@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los restos de la espesura está orientado a lectores de narrativa contemporánea que prefieren obras de extensión moderada. Con 182 páginas, se diferencia de las novelas largas y de los libros centrados en géneros como la fantasía o la divulgación científica.",
+      "texto": "Encaja con lectores interesados en las sagas familiares y en la influencia de los antepasados sobre las generaciones posteriores. Se aleja de las novelas centradas exclusivamente en la acción inmediata, pues concede especial importancia a la memoria y los secretos del pasado.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los restos de la espesura propone una lectura generacional situada entre los acontecimientos reales y las leyendas de una familia. Sus 21 capítulos abarcan más de un siglo y relacionan la trayectoria de Rodrigo Yáñez con los episodios que marcaron a sus antepasados.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los restos de la espesura puede leerse en tapa blanda o Kindle, con una extensión de 182 páginas. El ejemplar físico permite conservarlo en la biblioteca y consultarlo sin pantalla, mientras que Kindle resulta práctico para llevar la lectura en el móvil o en un lector electrónico.",
+      "texto": "La tapa blanda permite manejar con comodidad una novela de 182 páginas y conservarla en la biblioteca personal. La edición Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de la letra.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los restos de la espesura y (A)típicas ofrecen alternativas dentro de la narrativa en español. La primera desarrolla una historia familiar a través de varias generaciones bajo la firma de Cipriano Zotes, mientras que la segunda reúne a Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8de74cf3d0c766c",
+  "fuente_hash": "0f55b5b25ec37a4d",
   "origen": "chatgpt-web"
 }

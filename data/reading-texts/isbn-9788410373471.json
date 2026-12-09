@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patria de sangre, de Mario Niebla Del Toro Carrión, se orienta a lectores de novela histórica que también buscan aventuras y narrativa contemporánea. Con 458 páginas, encaja con quienes prefieren una lectura narrativa extensa, pero menos con quienes buscan relatos breves o textos de carácter divulgativo.",
+      "texto": "Encaja con lectores adultos interesados en las sagas familiares, los secretos del pasado y la historia de España. El peso de la herencia y las convenciones aristocráticas ocupa el centro del conflicto, por lo que responde menos a los intereses de quienes buscan aventuras militares o una narración exclusivamente política.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica de carácter familiar que combina la evocación del pasado con el descubrimiento de secretos generacionales. Desde Sevilla en 1975, la memoria del protagonista recupera acontecimientos que se remontan a 1920 y examina el peso de las convenciones aristocráticas.",
+      "evidencias": [
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Patria de sangre está publicada en tapa blanda por Samarcanda y contiene 458 páginas en castellano. Es una opción para leer la novela completa en papel y conservarla en la biblioteca, aunque su extensión supone un volumen considerable para transportarlo a diario.",
+      "texto": "La edición en tapa blanda reúne 458 páginas, una extensión que permite distribuir la lectura a lo largo de varias jornadas. El formato físico facilita regresar a episodios anteriores para relacionar los acontecimientos familiares de distintas épocas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patria de sangre comparte con A bordo del Destino: 347 (HQN) el interés por los vínculos familiares y sentimentales. Mientras la primera desarrolla secretos hereditarios dentro de una familia aristocrática española, la segunda parte de un desplazamiento a Nueva York motivado por un amor mantenido en secreto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370177010"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "464b5d2939a29579",
+  "fuente_hash": "027fb9ae61e68a31",
   "origen": "chatgpt-web"
 }

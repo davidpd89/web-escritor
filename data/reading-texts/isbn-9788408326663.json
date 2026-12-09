@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sueño de Troya (Novela histórica), de Alfonso Goizueta, encaja con lectores de ficción histórica y aventuras que buscan una narración extensa. Sus 464 páginas lo alejan de las lecturas breves y de los libros centrados exclusivamente en la exposición documental de hechos históricos.",
+      "texto": "Encaja con lectores de novela histórica interesados en la arqueología, las civilizaciones antiguas y las consecuencias de la ambición. Quienes busquen una recreación directa de la guerra de Troya encontrarán, en cambio, una historia centrada en la búsqueda de sus restos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la novela histórica de ambientación arqueológica con una trama de aventuras y obsesión personal. La búsqueda de las ruinas de Troya sirve para explorar los límites que los personajes están dispuestos a cruzar en nombre de un descubrimiento.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sueño de Troya (Novela histórica) se publica en tapa blanda, en una edición de bolsillo de Booket con 464 páginas. Este formato permite transportar una novela extensa con mayor facilidad que una edición de gran tamaño y mantener la lectura íntegra en papel.",
+      "texto": "La edición de bolsillo de Booket reúne en tapa blanda las 464 páginas de esta novela histórica. Su tamaño compacto facilita llevar una lectura extensa en la mochila durante viajes o desplazamientos diarios. También permite volver a pasajes relacionados con la excavación arqueológica y las referencias a la Antigüedad mediante la consulta directa del ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés narrativo por el pasado remoto con Al otro lado de la niebla (Novela), de Juan Luis Arsuaga. La diferencia está en la perspectiva temporal: aquella obra recrea la prehistoria, mientras Alfonso Goizueta aborda la recuperación arqueológica de una ciudad antigua.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423370849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c17b49a98a5c6620",
+  "fuente_hash": "26352d7d9981228b",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El hechizo más oscuro (Faeris Editorial), de Wanda Hellmund, se dirige al público juvenil que busca fantasía con componentes románticos. Combina las clasificaciones de fantasía, romantasy y romance, por lo que se diferencia de una novela realista o de una historia centrada únicamente en relaciones sentimentales sin elementos fantásticos.",
+      "texto": "Encaja con lectores juveniles que buscan fantasía romántica ambientada en instituciones académicas, con magia oscura e investigaciones criminales. Se aleja de las historias universitarias realistas y del romance cotidiano por la presencia de asesinatos, secuelas bélicas y conspiraciones mágicas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fantasía romántica que combina investigación criminal y aprendizaje de magia oscura en un entorno universitario. La relación sentimental se desarrolla mediante una colaboración inicialmente conflictiva, condicionada por las experiencias bélicas de los protagonistas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de El hechizo más oscuro (Faeris Editorial) reúne 552 páginas en una edición física de Faeris, adecuada para conservar en la biblioteca o regalar. Kindle permite leer esta novela extensa sin cargar con el volumen, mientras que el audiolibro ofrece la posibilidad de escucharla durante desplazamientos u otras actividades.",
+      "texto": "La tapa dura ofrece una edición física de 552 páginas con cubierta rígida para conservar en la biblioteca personal. Kindle permite llevar la novela completa en un dispositivo electrónico sin transportar el volumen. El audiolibro ofrece una alternativa para escuchar la historia durante desplazamientos o tareas cotidianas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Academia selentia, de Judith Camacho, la referencia a un entorno académico. La propuesta específica de Wanda Hellmund combina estudios universitarios de magia, una investigación por asesinato y una relación entre personajes afectados por la guerra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a40fe1c8860f92a",
+  "fuente_hash": "737323e53c3e6a63",
   "origen": "chatgpt-web"
 }

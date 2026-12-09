@@ -4,25 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Biblioteca de la Medianoche: La novela gráfica (AdN Editorial Grupo Anaya) se dirige a lectores interesados en la fantasía, las aventuras y la narrativa contemporánea presentada como novela gráfica. No encaja con quien busca una obra exclusivamente en prosa o un ensayo, ya que pertenece al ámbito del cómic y la ficción narrativa.",
+      "texto": "Encaja con lectores de novela gráfica interesados en la fantasía que explora las decisiones personales y sus consecuencias. Su conflicto existencial, centrado en el arrepentimiento y la insatisfacción vital, se aleja de las historias fantásticas orientadas principalmente a la acción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura combina narrativa gráfica y fantasía de carácter introspectivo. Las existencias alternativas que Nora puede experimentar sirven para explorar el peso de las decisiones, las oportunidades perdidas y la búsqueda de una vida satisfactoria, mediante la versión gráfica realizada por Fred Fordham.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Biblioteca de la Medianoche: La novela gráfica (AdN Editorial Grupo Anaya) está editada en tapa dura y tiene 256 páginas. Este formato físico permite conservar el volumen en una encuadernación rígida, adecuada para guardar una novela gráfica en la estantería o entregarla como regalo.",
+      "texto": "La edición en tapa dura reúne 256 páginas de narrativa gráfica. El soporte físico permite apreciar la composición de las páginas y seguir la relación entre imágenes y texto, mientras que la cubierta rígida protege el volumen durante su conservación y relectura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida imposible (Novela contemporánea) comparte autoría con esta obra de Matt Haig, aunque pertenece a una modalidad narrativa diferente. La Biblioteca de la Medianoche: La novela gráfica (AdN Editorial Grupo Anaya) incorpora el lenguaje visual de Fred Fordham para desarrollar una historia fantástica sobre las consecuencias de las decisiones personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bec35f4c90a78795",
+  "fuente_hash": "ca84c31f35ec5f49",
   "origen": "chatgpt-web"
 }

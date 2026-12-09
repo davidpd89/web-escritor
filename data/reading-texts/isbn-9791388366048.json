@@ -1,44 +1,48 @@
 {
   "id": "isbn-9791388366048",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memento Administrativo 2027 está dirigido a lectores que necesitan consultar contenidos de derecho administrativo. La obra de Lefebvre, con 2064 páginas, responde a un perfil de lectura jurídica y de consulta extensa, no a quien busca una introducción breve o una narración de entretenimiento.",
+      "texto": "Está dirigido a profesionales del derecho y lectores que necesitan resolver cuestiones relacionadas con los procedimientos administrativos. Su orientación técnica y el análisis de jurisprudencia lo alejan de las introducciones generales al funcionamiento de las instituciones públicas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de consulta profesional organizada en torno a problemas de derecho administrativo. Combina ejemplos de aplicación normativa, referencias judiciales y comparaciones entre la legislación anterior y la vigente, tanto estatal como autonómica.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Memento Administrativo 2027 se ofrece en tapa blanda, con 2064 páginas en castellano. Su considerable extensión lo convierte en un volumen físico de consulta que requiere espacio para manejarlo y conservarlo, especialmente frente a libros jurídicos de menor tamaño.",
+      "texto": "La edición en tapa blanda reúne 2064 páginas de contenido jurídico. Su extensión y orientación práctica permiten utilizar el ejemplar como material de consulta en el despacho, localizar cuestiones concretas y realizar anotaciones junto a las referencias normativas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memento Administrativo 2027 puede compararse con Memento Cierre Fiscal-Contable. Ejercicio 2026, también de Lefebvre. Ambos pertenecen al ámbito de la consulta profesional, pero el primero se identifica con el derecho administrativo y el segundo con el cierre fiscal y contable de un ejercicio concreto.",
+      "texto": "Comparte con Formularios Prácticos Concursales 2027, de Lefebvre, la orientación hacia el ejercicio profesional del derecho. Mientras aquel reúne documentos destinados a la tramitación concursal, Memento Administrativo 2027 analiza la normativa administrativa y su aplicación mediante ejemplos y referencias jurisprudenciales.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388366055"
+        "isbn-9791388366154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c43a2f1a1cf5468",
+  "fuente_hash": "f004246dc5531e55",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de ciencia ficción que prefieren historias contadas mediante cómic o novela gráfica. El título lo identifica como el n.º 5 de El barco de teseo, de Toshiya Higashimoto; quien busque una novela convencional en prosa encontrará aquí una propuesta de otro formato narrativo.",
+      "texto": "Encaja con lectores de cómic que disfrutan de las investigaciones criminales y las historias sobre la alteración del pasado. Al tratarse del desenlace de la serie, resulta menos adecuado para quienes buscan una historia independiente o prefieren evitar la violencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina el suspense criminal con la ciencia ficción mediante un conflicto entre personajes que intentan modificar el pasado. Este último volumen concentra la resolución de una historia marcada por amenazas, incendios y enfrentamientos entre intereses contrapuestos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El barco de teseo 05: 5 está disponible en tapa blanda, con 388 páginas publicadas por Norma Editorial. Es una edición física de extensión considerable dentro del cómic y la novela gráfica, pensada para leer y conservar sus páginas impresas en lugar de recurrir a una pantalla.",
+      "texto": "La edición en tapa blanda reúne 388 páginas en castellano. El formato permite conservar el desenlace de la serie junto a las entregas anteriores y facilita su manejo durante sesiones prolongadas de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El barco de teseo 02 comparte autoría con este volumen, que corresponde al desenlace de la historia. También presenta afinidad con Blade runner 2019 integral: 1 por su componente de ciencia ficción, aunque este último sitúa la acción en una sociedad futurista y el cómic de Toshiya Higashimoto gira alrededor de la modificación del pasado.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467979503",
+        "isbn-9788467986167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8f598433b50b271",
+  "fuente_hash": "ba28634aeb1ee621",
   "origen": "chatgpt-web"
 }

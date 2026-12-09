@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desierto sonoro (Feltrinelli) se orienta a lectores de narrativa contemporánea que prefieren novelas de cierta extensión. Con 480 páginas, requiere más tiempo que una lectura breve y resulta menos adecuado para quien busca específicamente poesía o narrativa juvenil. La obra está firmada por Valeria Luiselli.",
+      "texto": "Se dirige a lectores interesados en la narrativa familiar con dimensión social, especialmente en cuestiones de migración, infancia y justicia. Su tratamiento de los conflictos matrimoniales y fronterizos se aleja de las expectativas de quien busca una aventura ligera en carretera.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura literaria que relaciona los problemas de una familia con las consecuencias humanas de las políticas migratorias. Los testimonios sonoros, los relatos históricos y la imaginación infantil intervienen en la manera de interpretar los acontecimientos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desierto sonoro (Feltrinelli) cuenta con una edición en tapa blanda publicada por Feltrinelli Editores. Sus 480 páginas conforman un volumen físico para leer de manera continuada o por sesiones, sin necesidad de pantalla. El texto está editado en castellano.",
+      "texto": "La tapa blanda permite leer sus 480 páginas en papel y señalar los pasajes dedicados a la memoria y la transmisión de historias. La versión Kindle facilita transportar la novela completa y ajustar el tamaño de letra durante sesiones prolongadas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, permite establecer una comparación desde el interés por la memoria. Frente al enfoque memorialístico que anuncia ese título, Valeria Luiselli desarrolla una ficción que vincula los recuerdos familiares con la historia colectiva y la migración.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67be6815fb6d5e77",
+  "fuente_hash": "349f5a932e6c0d80",
   "origen": "chatgpt-web"
 }

@@ -1,47 +1,50 @@
 {
   "id": "isbn-9791388243578",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía intimista interesados en el duelo, la autoestima y los cambios emocionales. Queda fuera de las expectativas de quienes buscan una autobiografía cronológica o ejercicios prácticos de desarrollo personal.",
+      "texto": "Encaja con lectores de poesía que buscan explorar experiencias relacionadas con la pérdida, la autoestima y los cambios personales. No responde tanto a los intereses de quienes prefieren una novela con acontecimientos encadenados o un manual de ejercicios de desarrollo personal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la reconstrucción emocional desde una perspectiva personal expresada mediante versos. La pérdida, las dudas sobre uno mismo y la recuperación de la autoestima articulan una reflexión sobre la capacidad de afrontar nuevas experiencias.",
+      "modulo": "encaje_documentado",
+      "texto": "Intentémoslo propone una lectura poética de carácter introspectivo. Los versos recorren distintos estados emocionales, desde la inseguridad y el duelo hasta la recuperación de la confianza personal, con una perspectiva vinculada a las experiencias de la autora.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 138 páginas de poesía introspectiva. El formato físico facilita señalar versos, regresar a determinados pasajes y distribuir la lectura en sesiones breves.",
+      "texto": "La edición en tapa blanda contiene 138 páginas de poesía. El soporte físico permite alternar la lectura continuada con sesiones breves, marcar versos y volver a determinados pasajes según el momento personal.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Intentémoslo comparte con La luz y el hilo (Láurea) el interés por los sentimientos y el significado del amor. El poemario de Andreina Pérez Armas amplía esa reflexión hacia el duelo, la inseguridad y la recuperación de la confianza personal.",
+      "texto": "Intentémoslo comparte con 100 poemas para matar el tiempo la escritura en verso como forma de expresión literaria. La diferencia está en el planteamiento: Andreina Pérez Armas centra su poemario en la evolución emocional, mientras que el título de Manuel Vivanco presenta una recopilación de 100 poemas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788439747222"
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0135820ab9ca8e6",
+  "fuente_hash": "f0efdbf19f8863ef",
   "origen": "chatgpt-web"
 }

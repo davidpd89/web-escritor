@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788426438515",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfred y Emily (Narrativa), de Doris Lessing, se dirige a lectores de narrativa contemporánea interesados también en las biografías y las memorias. Su clasificación editorial lo aleja de las búsquedas centradas exclusivamente en fantasía o ciencia ficción.",
+      "texto": "Encaja con lectores interesados en la memoria familiar, las relaciones entre generaciones y las consecuencias personales de los conflictos bélicos. Se aparta de la biografía estrictamente documental al incorporar una versión imaginaria de la existencia de los padres de la autora.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda las consecuencias familiares de la Primera Guerra Mundial mediante una combinación de ficción y memoria autobiográfica. Doris Lessing contrapone una existencia imaginaria para sus padres con la reconstrucción de sus experiencias reales, acompañada de fotografías antiguas.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "Alfred y Emily (Narrativa) puede leerse en tapa blanda o Kindle. La edición física de Lumen reúne 328 páginas y permite conservar el ejemplar en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "La edición en tapa blanda contiene 328 páginas y permite recorrer el relato en papel, alternando la lectura con la observación de las fotografías. Kindle ofrece una alternativa para leer en dispositivos electrónicos y adaptar el tamaño del texto.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfred y Emily (Narrativa) comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano e Inge Kloepfer, el interés por la experiencia vital. Frente al planteamiento de lecciones personales del segundo título, Doris Lessing explora la historia de sus padres mediante el contraste entre invención y recuerdo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c6dea6d9876b4a5",
+  "fuente_hash": "d1edab0ee3b7d7e1",
   "origen": "chatgpt-web"
 }

@@ -1,43 +1,49 @@
 {
   "id": "isbn-9788410332201",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La balada del norte. Tomo 2 (Sillón Orejero) encaja con lectores interesados en la historia contada mediante viñetas. Alfonso Zapico firma este volumen de 256 páginas, cuyo título lo identifica como el tomo 2; quien busque una narración histórica exclusivamente en prosa encontrará aquí otro lenguaje.",
+      "texto": "Encaja con lectores de novela gráfica interesados en los conflictos obreros y la representación narrativa de acontecimientos históricos. Su tratamiento de una insurrección violenta se aleja de las historietas centradas en el entretenimiento ligero o la comedia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela gráfica histórica ambientada en Oviedo durante los acontecimientos revolucionarios de 1934. La experiencia individual de Tristán Valdivia se entrelaza con el conflicto colectivo protagonizado por los mineros. El volumen forma parte de una tetralogía.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La balada del norte. Tomo 2 (Sillón Orejero) tiene una edición en tapa dura de 256 páginas, publicada por Astiberri Ediciones. La cubierta rígida aporta protección al volumen durante su conservación y facilita reunirlo físicamente con otros tomos de la colección.",
+      "texto": "Sus 256 páginas se presentan en una encuadernación de tapa dura. La cubierta rígida protege las ilustraciones interiores durante el almacenamiento y facilita la conservación del ejemplar como parte de la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La balada del norte. Tomo 2 (Sillón Orejero) tiene una relación directa de autoría con La balada del norte 03 (nueva edición) (Sillón Orejero): ambos títulos son de Alfonso Zapico. El primero se identifica como tomo 2 y el segundo lleva 03 en el título, además de indicar que es una nueva edición. Son volúmenes distintos de una misma línea de lectura histórica y gráfica.",
+      "texto": "La balada del norte. Tomo 1 (Sillón Orejero) y La balada del norte 03 (nueva edición) (Sillón Orejero) pertenecen a la misma serie de Alfonso Zapico. El primero sitúa parte de su acción en Madrid en 1933, mientras que el posterior aborda las consecuencias del fracaso revolucionario. Este volumen se concentra en el estallido de la insurrección.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419670373"
+        "isbn-9788419670373",
+        "isbn-9788410332195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "480ee697f186dba8",
+  "fuente_hash": "1995dd501efdf3e4",
   "origen": "chatgpt-web"
 }

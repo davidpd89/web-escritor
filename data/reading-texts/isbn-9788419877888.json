@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cerco de San Marino: XXXI Certamen de Letras Hispánicas Rafael de Cózar (modalidad teatro): 19 (El teatro moderno) se dirige a lectores interesados en textos teatrales y en la creación literaria contemporánea. Sus 92 páginas ofrecen una extensión breve frente a la novela larga, pero su orientación teatral puede alejar a quienes buscan exclusivamente narrativa en prosa.",
+      "texto": "Encaja con lectores de teatro contemporáneo interesados en las alegorías políticas y los conflictos de responsabilidad colectiva. Su tratamiento simbólico de una crisis nacional se distancia de las obras que buscan reconstruir acontecimientos históricos mediante personajes y situaciones estrictamente realistas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una pieza teatral en un acto con cinco personajes alegóricos reunidos en un espacio institucional. El conflicto dramático gira alrededor de su resistencia a asumir responsabilidades ante una amenaza colectiva, con la indiferencia y la solidaridad como cuestiones centrales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El cerco de San Marino: XXXI Certamen de Letras Hispánicas Rafael de Cózar (modalidad teatro): 19 (El teatro moderno) se publica en tapa blanda y consta de 92 páginas. El volumen de Ediciones Espuela de Plata permite consultar el texto teatral en papel y conservarlo como parte de una biblioteca dedicada al teatro.",
+      "texto": "La tapa blanda reúne 92 páginas de texto teatral para lectura individual o trabajo sobre la obra. La estructura en un acto permite abordar el conflicto dramático en una sesión y volver sobre las intervenciones de los personajes durante una lectura compartida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adolescentes. Antología de obras breves teatrales comparte con la pieza de David Alberto Martínez Vallejo el interés por las formas dramáticas de extensión reducida. La diferencia reside en que la antología reúne varias obras, mientras que David Alberto Martínez Vallejo concentra una alegoría sobre la responsabilidad colectiva en un único acto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c711f5f4fbedf7b",
+  "fuente_hash": "9d1d1fdcd161fb29",
   "origen": "chatgpt-web"
 }

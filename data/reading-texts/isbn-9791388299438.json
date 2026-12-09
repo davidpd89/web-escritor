@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El inventario de las sombras: 71 (Caldera del Dagda) encaja con lectores de narrativa contemporánea que prefieren una obra de extensión moderada. Sus 192 páginas lo diferencian de las novelas especialmente largas, aunque no responde a quien busca específicamente un manual práctico o un libro de divulgación.",
+      "texto": "Encaja con lectores de narrativa breve interesados en el arte, la memoria y los misterios asociados a objetos del pasado. Su estructura de historias conectadas se aleja de las novelas que mantienen un único conflicto en un mismo escenario durante toda la narración.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de relatos interconectados en la que el significado de cada historia cambia conforme avanza el conjunto. Las anomalías vinculadas a distintas creaciones artísticas introducen una intriga compartida que atraviesa escenarios y periodos diferentes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El inventario de las sombras: 71 (Caldera del Dagda) se presenta en tapa blanda, con 192 páginas en castellano. Es una edición física manejable para leer fuera de casa o guardar en una estantería, y su extensión permite repartir la lectura en sesiones relativamente breves.",
+      "texto": "La edición en tapa blanda contiene 192 páginas y permite distribuir la lectura en sesiones dedicadas a distintos relatos. El ejemplar físico facilita volver a historias anteriores para revisar detalles que adquieren otro significado al avanzar la trama común.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el formato de narrativa breve con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. La diferencia está en el eje temático: Óscar Gonzalo Prieto construye una intriga común alrededor de la creación artística y la memoria, frente a la temática sentimental y navideña del otro volumen.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b534e18963b8aa9",
+  "fuente_hash": "1f26ff34928b01e6",
   "origen": "chatgpt-web"
 }

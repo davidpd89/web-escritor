@@ -1,33 +1,39 @@
 {
   "id": "isbn-9791388464379",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este manual se dirige a personas que preparan el Certificado de Aptitud de profesor de formación vial y necesitan estudiar técnicas de conducción. Su orientación profesional responde a necesidades de formación específica, frente a la lectura recreativa o la búsqueda de contenidos de desarrollo personal.",
+      "texto": "Está dirigido a docentes y aspirantes a profesores de formación vial que necesitan trabajar las competencias prácticas de conducción. Su orientación profesional lo aleja de los materiales centrados exclusivamente en preparar el examen teórico del permiso de conducir.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de capacitación profesional que combina conocimientos sobre conducción con actividades y una evaluación final. Trabaja la preparación del vehículo, la circulación de turismos y motocicletas y la ejecución de maniobras. Las soluciones de los ejercicios y del examen pueden solicitarse gratuitamente a la editorial.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tutor Formación publica este manual en tapa blanda, con 318 páginas en castellano. La edición impresa permite trabajar con el contenido técnico, señalar apartados y volver a consultar las técnicas de conducción durante el estudio de la formación vial.",
+      "texto": "La edición en tapa blanda reúne 318 páginas de formación técnica. El soporte impreso permite tomar anotaciones durante las clases, resolver las actividades y consultar los contenidos sobre circulación y maniobras durante la preparación de las sesiones formativas.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Didáctica de la formación para la seguridad vial. SSC_B_1658. (Certificado de Aptitud de profesor de formación vial) comparte autor, Miguel Ángel Ladrón Jiménez, y ámbito de formación profesional con este manual. La diferencia reside en el objeto de estudio: la metodología educativa aplicada a la seguridad vial frente a las técnicas de conducción.",
+      "texto": "Comparte autor y ámbito profesional con Didáctica de la formación para la seguridad vial. SSC_B_1658. (Certificado de Aptitud de profesor de formación vial). La diferencia reside en el enfoque: este manual desarrolla competencias prácticas de circulación y maniobras, mientras que el otro aborda la metodología de enseñanza de la seguridad vial.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388464386"
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc8fa026cfeaacd7",
+  "fuente_hash": "044c692605df24f3",
   "origen": "chatgpt-web"
 }

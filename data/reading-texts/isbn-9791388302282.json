@@ -4,25 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mellignum. Parte 2: El crujir de las cenizas encaja con lectores de fantasía que buscan aventuras y elementos románticos en una misma obra. Por su combinación de géneros, se aleja de las novelas centradas exclusivamente en relaciones sentimentales o conflictos realistas.",
+      "texto": "Se dirige a lectores de fantasía romántica interesados en protagonistas que deben reconstruir su vida después de una pérdida. Tiene menos afinidad con quienes buscan una historia amorosa desligada de la magia y las responsabilidades políticas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía y romance mediante un conflicto que enfrenta las necesidades personales de Gabinne con sus obligaciones hacia su pueblo. La pérdida de sus poderes y las responsabilidades asociadas a la corona condicionan sus decisiones sentimentales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Mellignum. Parte 2: El crujir de las cenizas se presenta en tapa blanda, con 338 páginas en castellano. Es una opción física para leer por sesiones, transportar el volumen o conservarlo en la estantería, sin el peso habitual de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda de Éride Ediciones reúne 338 páginas de fantasía romántica en castellano. El formato permite incorporar este segundo volumen de Mellignum a una colección física y conservarlo para releer pasajes relacionados con los poderes de Gabinne, sus relaciones sentimentales y sus responsabilidades hacia el reino.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, por su vinculación con la fantasía. La obra de M.r. Mona incorpora un componente romántico ligado a la pérdida de poderes, el duelo y las obligaciones de gobierno.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "465b3844d04359c3",
+  "fuente_hash": "62e52022c6851a00",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791388366062",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memento Penal 2027 se dirige a lectores que necesitan una obra jurídica centrada en el ámbito penal. Sus 2274 páginas lo sitúan entre los volúmenes extensos de consulta y estudio del derecho. No responde a la búsqueda de una introducción breve ni de una lectura narrativa.",
+      "texto": "Está destinado a profesionales de la abogacía, asesores empresariales y lectores que necesitan resolver cuestiones jurídicas penales. También contempla a quienes tienen menos experiencia en esta materia, aunque su orientación técnica lo aleja de una introducción divulgativa para el público general.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como una obra de consulta profesional sobre derecho penal, con explicaciones sustentadas en disposiciones legales, resoluciones judiciales y doctrina jurídica. Incluye ejemplos prácticos y un índice alfabético que permite localizar cuestiones concretas sin realizar una lectura consecutiva.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Memento Penal 2027 está disponible en tapa blanda y reúne 2274 páginas en castellano. Por su extensión, resulta más práctico reservarle un lugar fijo de consulta que transportarlo diariamente. El formato físico permite acceder a sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda alcanza las 2274 páginas, una extensión propia de una obra de referencia profesional. Por su volumen y organización temática, resulta más adecuada para la consulta en un escritorio que para el transporte habitual.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y orientación jurídica con Cuadernos de Litigación Tributaria 3ª Edición y Formularios Prácticos Sociedades Anónimas 2027, ambos de Lefebvre-El Derecho. El primero se ocupa del litigio tributario y el segundo reúne documentación societaria, mientras que Memento Penal 2027 aborda la resolución de cuestiones penales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388366291",
+        "isbn-9791388366079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56856f79058052d6",
+  "fuente_hash": "b70baf4d4a09e8e3",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Noche de Luna (Premio Compostela), de Guia Risari y Paolo Domeniconi, pertenece al ámbito de la literatura infantil y juvenil. Con 28 páginas, se ajusta a quienes buscan un libro infantil breve, mientras que su extensión lo aleja de las novelas juveniles largas.",
+      "texto": "Encaja con pequeños lectores que disfrutan observando ilustraciones y compartiendo historias sobre la naturaleza y la belleza del cielo nocturno. Su planteamiento contemplativo se aleja de las aventuras centradas en la acción y de los libros que explican fenómenos astronómicos desde una perspectiva científica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición de Kalandraka consta de 28 páginas en tapa dura y presenta una historia escrita por Guia Risari e ilustrada por Paolo Domeniconi. El tratamiento de la iluminación nocturna y el lenguaje poético forman parte de una narración en la que las imágenes tienen importancia propia.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Noche de Luna (Premio Compostela) tiene una edición en tapa dura de 28 páginas, publicada por Kalandraka. La encuadernación rígida ofrece mayor protección para las páginas durante la manipulación y permite conservar el ejemplar en una biblioteca infantil.",
+      "texto": "La tapa dura protege las 28 páginas del álbum durante las lecturas compartidas y las consultas repetidas de sus ilustraciones. El formato físico permite detenerse en los detalles de las escenas nocturnas y conservar el ejemplar para futuras relecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) su orientación hacia la lectura infantil. Frente al humor de ese título, el álbum de Guia Risari y Paolo Domeniconi utiliza la contemplación del cielo nocturno y las ilustraciones para abordar el disfrute compartido de la belleza.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a907b202cc2068d7",
+  "fuente_hash": "e72a3295886d9a9a",
   "origen": "chatgpt-web"
 }

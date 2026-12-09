@@ -1,43 +1,50 @@
 {
   "id": "isbn-9791370205577",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Itálica (Arte y patrimonio), de Rosa García Perea, se dirige a quienes leen sobre viajes, arte y patrimonio cultural. Su orientación temática encaja menos con lectores que buscan una novela de ficción o una historia centrada en personajes.",
+      "texto": "Se dirige a lectores interesados en el patrimonio arqueológico, la arquitectura antigua y las costumbres de otras épocas. También encaja con quienes preparan una visita cultural a Santiponce, más que con quienes buscan información sobre alojamientos, restaurantes o transportes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Explica la vida urbana de Itálica mediante la interpretación de sus restos arqueológicos. La distribución de las calles, los mosaicos domésticos, las instalaciones termales y los espacios destinados a espectáculos permiten comprender tanto la organización de la ciudad como las actividades de sus habitantes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Itálica (Arte y patrimonio) se publica en tapa blanda y tiene 112 páginas en castellano. La edición de Almuzara ofrece un volumen de extensión contenida, manejable para llevar durante una visita o consultar en papel.",
+      "texto": "La edición en tapa blanda reúne 112 páginas dedicadas al patrimonio y la vida cotidiana de la antigua ciudad. Su extensión reducida facilita leerla antes de una visita cultural o llevarla durante el recorrido para recuperar las explicaciones sobre los edificios y espacios públicos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Itálica (Arte y patrimonio) puede compararse con Italica (Versión en inglés) (Arte y patrimonio), también de Rosa García Perea. Ambos títulos comparten autora y referencia patrimonial, pero el primero está editado en castellano y el segundo se identifica expresamente como versión en inglés. La elección depende principalmente del idioma de lectura.",
+      "texto": "Itálica (Arte y patrimonio) comparte autora y temática con Italica (Versión en inglés) (Arte y patrimonio), con el idioma como diferencia principal. Frente a Egipto (GUIARAMA COMPACT), orientado a preparar una estancia turística breve, la obra de Rosa García Perea concentra su atención en el patrimonio y el funcionamiento cotidiano de una ciudad antigua.",
       "evidencias": [
         "titulo",
         "autores",
         "idioma",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370205591"
+        "isbn-9791370205591",
+        "isbn-9791387915094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bfab7cc05fc2e28",
+  "fuente_hash": "a7586c92e73f5efc",
   "origen": "chatgpt-web"
 }

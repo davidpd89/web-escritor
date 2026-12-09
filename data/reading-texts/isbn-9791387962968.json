@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los diarios de la boticaria (la novela original) 1-2 (pack de lanzamiento): El fenómeno de misterio y romance que ha conquistado a 45 millones de lectores (Distrito Novela) se orienta a quienes buscan misterio, romance y aventuras en formato narrativo. El pack reúne las entregas identificadas como 1 y 2, con 600 páginas en total. No responde a quien prefiera una lectura breve o una historia ajena a estos géneros.",
+      "texto": "Encaja con lectores juveniles interesados en los enigmas palaciegos, las intrigas cortesanas y los personajes que resuelven problemas mediante sus conocimientos. Se distancia de las novelas centradas exclusivamente en el romance, pues la medicina y los secretos de palacio ocupan un lugar importante.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina misterio de ambientación imperial con conflictos sociales y conocimientos de medicina. La investigación depende de la capacidad de observación de Maomao y de su necesidad de ocultar sus habilidades dentro de una estructura cortesana jerarquizada.",
+      "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El pack de Los diarios de la boticaria se presenta en tapa blanda y suma 600 páginas en castellano. Esta edición física permite tener juntas las entregas 1 y 2 identificadas en el título, sin adquirirlas como volúmenes separados. Resulta una alternativa de compra conjunta para quienes quieren comenzar ambas lecturas en papel.",
+      "texto": "El pack en tapa blanda suma 600 páginas entre las dos primeras novelas e incorpora un regalo exclusivo. Este formato permite adquirir conjuntamente el inicio de la serie y conservar el material adicional de la edición de lanzamiento.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pack Los diarios de la boticaria (la novela original) 1-2 se compara directamente con Los diarios de la boticaria (la novela original) 1 y Los diarios de la boticaria (la novela original) 2. Los títulos individuales presentan, respectivamente, la llegada de Maomao al palacio imperial y su posterior regreso al servicio de la corte. La diferencia práctica es que el pack agrupa ambas entregas en una edición de 600 páginas, mientras que los otros títulos permiten elegir cada una por separado.",
+      "texto": "Los diarios de la boticaria (la novela original) 1 y Los diarios de la boticaria (la novela original) 2 corresponden a las novelas reunidas en este pack. Las ediciones individuales permiten adquirir cada entrega por separado, mientras que el conjunto incorpora también un regalo exclusivo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387962821",
@@ -40,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "532ec1b85d8eea82",
+  "fuente_hash": "323cbb9c359220e6",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pollo Pepe y los deportes (El pollo Pepe y sus amigos), de Ant Parker, está dirigido al público infantil y gira, según su título, alrededor de los deportes. Con 12 páginas, encaja con quienes buscan un libro breve para compartir durante la lectura; no responde a la búsqueda de una historia juvenil extensa.",
+      "texto": "Está pensado para niños pequeños que disfrutan reconociendo animales, escuchando sonidos y compartiendo lecturas breves con un adulto. Su propuesta se aleja de los cuentos extensos destinados a lectores que ya leen de manera autónoma.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El pollo Pepe y los deportes (El pollo Pepe y sus amigos) se presenta en tapa dura, con 12 páginas en castellano. Su extensión permite recorrer el libro en una sesión breve y volver a sus páginas en otras ocasiones. La encuadernación rígida resulta práctica para conservarlo en una biblioteca infantil o entregarlo como regalo.",
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura combina las actividades deportivas de los personajes con la escucha de sonidos de animales. Durante la lectura compartida, el adulto puede invitar al niño a identificar qué animal está escuchando o a imitar los sonidos de la granja.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura tiene 12 páginas y facilita las sesiones breves de lectura compartida. Su encuadernación rígida ofrece mayor resistencia a la manipulación frecuente por parte de los pequeños lectores.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte público infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat. La diferencia está en la actividad lectora: este libro propone reconocer sonidos y acompañar a personajes animales, mientras que el otro aborda acontecimientos históricos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa44d176ff0692e9",
+  "fuente_hash": "b01eae2a1640444d",
   "origen": "chatgpt-web"
 }

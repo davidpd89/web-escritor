@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791388422164",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Te cuento las pecas se dirige a lectores que buscan obras de misterio en castellano. Por su clasificación temática, encaja menos con quienes prefieren narrativa juvenil o divulgación científica.",
+      "texto": "Se orienta a lectores interesados en las dificultades de integración escolar y las relaciones entre adolescentes. Encaja menos con quienes buscan un misterio desvinculado de los problemas de identidad, la presión social y el acoso entre compañeros.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina elementos de misterio con conflictos propios de la convivencia adolescente. La tensión narrativa nace de las amenazas entre estudiantes y de cómo estas afectan a la confianza, la amistad y la necesidad de pertenecer al grupo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 256 páginas de Te cuento las pecas en un ejemplar físico, publicado por Universo de Letras. La edición Kindle ofrece una alternativa digital para llevar la lectura en un dispositivo compatible.",
+      "texto": "La tapa blanda contiene 256 páginas y permite conservar la novela en una biblioteca personal. Kindle ofrece una alternativa para leer fuera de casa, continuar la historia desde dispositivos compatibles y ajustar el tamaño del texto.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte los elementos de suspense con 25 días hasta Navidad, de Per Jacobsen. La diferencia está en el contexto de la tensión narrativa: el adviento en ese título y las relaciones conflictivas entre estudiantes en la obra de Damià Olivés Buixó.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4674b6b6bc920643",
+  "fuente_hash": "5abc7b8cc38bc03b",
   "origen": "chatgpt-web"
 }

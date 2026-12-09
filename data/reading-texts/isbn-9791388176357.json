@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "AKITA: Las lágrimas y el mensaje de María se dirige a lectores interesados en religión y espiritualidad, especialmente en contenidos relacionados con María. Su enfoque religioso lo diferencia de las obras de ficción de aventuras o de los manuales sobre cuestiones profesionales.",
+      "texto": "Se dirige a lectores interesados en las manifestaciones marianas, la espiritualidad católica y el estudio de acontecimientos considerados sobrenaturales. Su perspectiva testimonial y religiosa se aleja de la ficción de misterio y de los manuales de oración.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura testimonial sobre acontecimientos religiosos ocurridos en Akita. Teiji Yasuda reconstruye los episodios que presenció como capellán mediante los documentos que preparó para la investigación eclesiástica.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 312 páginas de AKITA: Las lágrimas y el mensaje de María pueden leerse en tapa blanda o Kindle. La primera opción ofrece un ejemplar físico para consultar y conservar; la segunda permite acceder al mismo título desde un lector electrónico o un móvil compatible.",
+      "texto": "La edición en tapa blanda contiene 312 páginas y permite señalar pasajes durante la consulta de los acontecimientos documentados. Kindle facilita la búsqueda de términos y la lectura en dispositivos electrónicos.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la devoción mariana con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014). Mientras este último aborda una cofradía religiosa, Teiji Yasuda reconstruye acontecimientos sobrenaturales desde su experiencia como testigo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788484654629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "381c7ddf75257053",
+  "fuente_hash": "3f1ac405153fa1f3",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Mago. La historia de Thomas Mann (Contemporánea | Narrativa) se dirige a lectores de narrativa contemporánea interesados en relatos centrados en figuras literarias. Con 568 páginas, exige más tiempo que una novela breve y encaja menos con quienes buscan fantasía, aventuras o una lectura de extensión reducida.",
+      "texto": "Está dirigida a lectores adultos de ficción histórica interesados en la creación literaria, la identidad sexual y las relaciones familiares. Su atención a las contradicciones íntimas de Thomas Mann la distancia de las novelas históricas centradas en batallas o aventuras.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica de carácter biográfico que combina documentación e imaginación literaria. Colm Tóibín examina el contraste entre la posición pública de Thomas Mann y sus conflictos privados, situados en el contexto del nazismo, el exilio y las pérdidas familiares.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de El Mago. La historia de Thomas Mann (Contemporánea | Narrativa) reúne sus 568 páginas en tapa blanda, un formato físico pensado para transportar y guardar con facilidad. Kindle permite llevar la obra en formato digital y leerla sin cargar con el volumen impreso.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 568 páginas y ofrece una alternativa en papel para una lectura prolongada. Kindle permite llevar la novela en un dispositivo móvil, ajustar el tamaño de letra y continuar la lectura durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "formato_edicion",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un largo invierno y El Mago. La historia de Thomas Mann (Contemporánea | Narrativa) comparten autor, Colm Tóibín, pero presentan focos narrativos distintos. El primero parte de la desaparición de una madre tras una discusión familiar en el Pirineo catalán; el segundo se centra, desde su propio título, en la historia de Thomas Mann.",
+      "texto": "Comparte autoría con The Master: Retrato del novelista adulto (Contemporánea | Narrativa) y el interés por la figura del escritor. También guarda relación con Un largo invierno por la presencia de conflictos familiares, aunque esta última obra parte de una desaparición y aquí el centro narrativo es la trayectoria vital de Thomas Mann.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466390842",
         "isbn-9788426434456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2f2fda3e76409c2",
+  "fuente_hash": "df236f729a3bff46",
   "origen": "chatgpt-web"
 }

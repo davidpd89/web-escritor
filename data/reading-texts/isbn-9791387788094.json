@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amor, nieve y chocolate (ROMÁNTICA) se dirige a quienes buscan narrativa contemporánea en castellano, con una orientación romántica anunciada en el título. Quien prefiera cómic, ensayo o relatos de ambientación histórica encontrará aquí una propuesta editorial de otro tipo.",
+      "texto": "Encaja con lectores de romance que disfrutan de las segundas oportunidades sentimentales y las historias ambientadas en paisajes invernales. Interesa menos a quienes prefieren que el suspense, la acción o los conflictos ajenos a las relaciones amorosas ocupen el centro de la narración.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un romance de recuperación emocional ambientado en los Alpes suizos. El conflicto nace de la necesidad de Mina de recomponerse tras una decepción sentimental, mientras que el entorno montañoso y la presencia del chocolate aportan una dimensión gastronómica y vacacional a la historia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 352 páginas de Amor, nieve y chocolate (ROMÁNTICA) en un volumen físico, adecuado para conservarlo en la estantería o regalarlo. Kindle permite leer la misma obra en formato digital, sin transportar el ejemplar impreso. Son las dos opciones de edición disponibles.",
+      "texto": "La tapa dura ofrece una edición física de 352 páginas, adecuada para regalar o conservar en una colección de novelas románticas. La versión Kindle permite llevar la historia durante las vacaciones sin añadir peso al equipaje y adaptar el tamaño de letra a las preferencias de lectura.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños comparte la combinación de romance y ambientación estacional, aunque distribuye la lectura entre relatos independientes en lugar de desarrollar una única historia sentimental. 9 de noviembre (Bestseller) también sitúa el amor en el centro de la trama, pero incorpora la relación entre un escritor y su musa.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90e7a3f7284a460c",
+  "fuente_hash": "5b075e2ac677c8c6",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791399109085",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mundos imaginales: Según Corbin, Hillman y Jung: 4 (ANIMA) se dirige a lectores interesados en psicología, ensayo y desarrollo personal. Su enfoque temático encaja menos con quienes buscan ficción narrativa o un manual centrado exclusivamente en ejercicios prácticos.",
+      "texto": "Se dirige a lectores interesados en el psicoanálisis, la dimensión simbólica de los sueños y las relaciones entre psicología y espiritualidad. Se aleja de las necesidades de quien busca ejercicios terapéuticos o instrucciones para gestionar problemas emocionales cotidianos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Mundos imaginales: Según Corbin, Hillman y Jung: 4 (ANIMA) está disponible en tapa blanda, con 218 páginas en castellano. El volumen físico permite marcar pasajes y volver a ellos durante la lectura de los contenidos psicológicos y ensayísticos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la imaginación como una dimensión de la experiencia humana desde perspectivas psicológicas y espirituales. Los ensayos relacionan las aportaciones de Henry Corbin, Carl Jung y James Hillman con el significado de los sueños, las visiones y la creatividad.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 218 páginas de ensayos breves. El soporte impreso permite alternar la lectura de las distintas contribuciones con anotaciones y consultas de pasajes anteriores.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Elogio de la renuncia: Un ensayo sobre lo que dejamos ir para vivir el interés por la experiencia interior. Mientras Adam Phillips aborda la renuncia, Marco André Schwarzstein y Paulo Pitta presentan una recopilación centrada en la imaginación y sus vínculos con la psicología profunda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410358409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46a36cd823e26d21",
+  "fuente_hash": "75955924dff22ac9",
   "origen": "chatgpt-web"
 }

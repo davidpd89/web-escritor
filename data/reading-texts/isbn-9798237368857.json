@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Para qué estoy aquí?, de Israel Meza, se dirige a lectores interesados en religión y espiritualidad. Sus 256 páginas se sitúan en ese ámbito temático, por lo que se aleja de las lecturas centradas en narrativa contemporánea o ficción de aventuras.",
+      "texto": "Se dirige a lectores cristianos que atraviesan cambios personales o desean reconsiderar el sentido de sus decisiones desde la fe. Encaja menos con quienes buscan herramientas de desarrollo personal ajenas a las creencias religiosas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura espiritual organizada en 60 reflexiones sobre la identidad y el sentido de la existencia. Su estructura permite abordar por separado cuestiones personales relacionadas con la incertidumbre, las expectativas incumplidas y la confianza en Dios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Para qué estoy aquí? puede leerse en tapa blanda o en Kindle. La edición impresa reúne 256 páginas y permite conservar el ejemplar físico; Kindle ofrece una alternativa digital para leer en el móvil o en un dispositivo compatible sin transportar el libro en papel.",
+      "texto": "La tapa blanda contiene 256 páginas y permite subrayar fragmentos o añadir anotaciones personales durante la reflexión. Kindle facilita la consulta de los textos en distintos momentos del día desde un lector electrónico o un móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con La oveja negra de la familia, también de Israel Meza. Mientras ese título remite al ámbito familiar, ¿Para qué estoy aquí? amplía el foco hacia la búsqueda de sentido personal, la incertidumbre y la relación entre las decisiones vitales y la fe cristiana.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798237841589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6427c6b9dd3e87ea",
+  "fuente_hash": "274b7e4ff5e899b1",
   "origen": "chatgpt-web"
 }

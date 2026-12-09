@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Megalith: La saga del Olimpo se dirige a lectores de cómic y novela gráfica que prefieren la narración visual a la novela escrita únicamente en prosa. Sus 184 páginas, firmadas por Matt Kind y Lewis LaRosa, plantean una lectura de extensión acotada dentro de ese formato.",
+      "texto": "Se orienta a lectores de cómic interesados en fenómenos extraterrestres, amenazas desconocidas y catástrofes urbanas. Se aleja de la ciencia ficción centrada exclusivamente en la exploración espacial, puesto que el conflicto comienza con las consecuencias de un impacto sobre una ciudad terrestre.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una historia de ciencia ficción en formato de cómic, construida alrededor de una amenaza de procedencia extraterrestre. El desconocimiento sobre la naturaleza del objeto y su capacidad para superar los sistemas de vigilancia introducen una dimensión de misterio tecnológico.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Megalith: La saga del Olimpo se presenta en tapa blanda, con 184 páginas en castellano. Esta edición física de Moztros Producciones SL permite consultar las páginas ilustradas y volver a ellas sin utilizar un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 184 páginas de cómic en castellano. Su encuadernación flexible permite manejar el volumen durante la lectura y conservar la composición impresa de las páginas sin depender de una pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Megalith: La saga del Olimpo comparte el medio narrativo del cómic con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). La diferencia reside en su planteamiento: Matt Kind y Lewis LaRosa parten de una catástrofe causada por un objeto extraterrestre, mientras el otro título traslada una obra literaria al formato gráfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca5e7f34bbddf16a",
+  "fuente_hash": "3dbab1ef5f8e77bb",
   "origen": "chatgpt-web"
 }

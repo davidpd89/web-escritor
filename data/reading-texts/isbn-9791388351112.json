@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791388351112",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tendencias Actuales En Psicología se orienta a lectores interesados en la psicología y el desarrollo personal. La autoría de Academia de Psicología de España sitúa el libro en ese ámbito, por lo que encaja menos con quienes buscan una novela de ficción.",
+      "texto": "Se orienta a profesionales, investigadores y estudiantes interesados en el ámbito académico de la psicología. Su origen como homenaje a Helio Carpintero lo distancia de las lecturas destinadas al desarrollo personal o a la resolución de dificultades emocionales cotidianas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra de carácter académico concebida con motivo del término del mandato de Helio Carpintero al frente de la Academia de Psicología de España. Su contexto editorial vincula la psicología con la actividad universitaria, la investigación y la trayectoria institucional de la disciplina.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tendencias Actuales En Psicología se ofrece en tapa blanda, en una edición de 428 páginas en castellano. El formato permite consultar capítulos en papel y utilizar marcadores para localizar pasajes durante el estudio o la lectura por sesiones.",
+      "texto": "La edición en tapa blanda tiene 428 páginas y permite realizar anotaciones durante el estudio. Su extensión y carácter académico favorecen el uso como volumen de consulta en una biblioteca personal o universitaria.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) comparte el ámbito profesional de la psicología con Tendencias Actuales En Psicología. El primero se concentra en la intervención terapéutica con adolescentes, mientras que el segundo nace como homenaje académico a Helio Carpintero.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c55dc5d08462c1b2",
+  "fuente_hash": "a97336a1f534ec45",
   "origen": "chatgpt-web"
 }

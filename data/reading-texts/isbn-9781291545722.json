@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9781291545722",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue 【entity-Gran hermano¦canonical_name=Gran hermano】 catorze y busca una lectura vinculada al tiempo libre de Francisco Muñoz. No encaja con quien espera una novela al uso, porque la editorial lo incluye en Ocio y tiempo libre y Ocio y aficiones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en Tapa blanda, que es el formato de esta edición de Lulu.com. Con 636 páginas, es un volumen extenso para subrayar y guardar en estantería y que se lleva mejor en mochila que en mano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Gran hermano doze y con Gran hermano doze más uno, dos títulos recogidos en afines_catalogo. Los tres comparten autoría de Francisco Muñoz y la materia en torno a Gran hermano catorze, y cada uno corresponde a una entrega distinta del mismo seguimiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781291523775",
+        "isbn-9781291533491"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "6993192133958961",
+  "origen": "meta-web"
+}

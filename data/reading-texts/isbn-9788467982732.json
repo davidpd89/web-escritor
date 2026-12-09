@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bakuman. Edición coleccionista 01: 1, de Tsugumi Ohba y Takeshi Obata, está dirigido a lectores de cómic y novela gráfica. Sus 308 páginas se ajustan a quienes buscan una edición física de extensión intermedia, pero no a quienes prefieren narrativa presentada únicamente en prosa; el título lo identifica como el n.º 1.",
+      "texto": "Encaja con lectores juveniles interesados en el dibujo, la escritura y las aspiraciones profesionales de personajes adolescentes. Moritaka Mashiro tiene 14 años y su experiencia se centra en el aprendizaje creativo, más que en aventuras sobrenaturales o enfrentamientos físicos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Bakuman. Edición coleccionista 01: 1 está editado en tapa blanda por Norma Editorial y contiene 308 páginas en castellano. El volumen permite conservar la obra en papel, consultar sus páginas y colocarla en una colección de cómics sin recurrir a una pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una historia de crecimiento personal vinculada al oficio de crear manga. La colaboración entre estudiantes permite abordar las dificultades de convertir una vocación artística en una carrera profesional, desde una perspectiva cercana a la vida cotidiana.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Bakuman. Edición coleccionista 01: 1 y Hikaru no GO 13 comparten la participación de Takeshi Obata en su autoría. En el primero trabaja junto a Tsugumi Ohba, mientras que Hikaru no GO 13 está firmado también por Yumi Hotta. La numeración de sus títulos los distingue: Bakuman se identifica como el n.º 1 y Hikaru no GO como el n.º 13.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición coleccionista en tapa blanda contiene 308 páginas en castellano. Su presentación física permite detenerse en el dibujo y la distribución de las viñetas, además de incorporar esta reedición a una colección de manga.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Death note 02 (Nuevo pvp): 2 comparte la autoría de Tsugumi Ohba y Takeshi Obata, además del protagonismo estudiantil. En Bakuman. Edición coleccionista 01: 1, el interés narrativo se desplaza hacia la colaboración artística y las dificultades de acceder profesionalmente al mundo del manga.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467965919"
+        "isbn-9788467984101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d2406a00aceb955",
+  "fuente_hash": "dc24daeda22ed7ba",
   "origen": "chatgpt-web"
 }

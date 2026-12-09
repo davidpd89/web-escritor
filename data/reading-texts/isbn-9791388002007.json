@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791388002007",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nueva York: Ciudad de dragones (LITTLE REX), de Mari Mancusi, encaja con lectores que buscan fantasía y sienten interés por los dragones. Por su género, se distancia de las novelas realistas y de quienes prefieren historias sin elementos fantásticos.",
+      "texto": "Encaja con lectores juveniles interesados en las aventuras de supervivencia, los dragones y las amistades que desafían las normas familiares. Se aleja de la fantasía medieval tradicional al situar el conflicto en una ciudad contemporánea devastada, donde la convivencia entre especies plantea decisiones difíciles.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una aventura fantástica de ambientación posapocalíptica en la que la supervivencia comparte protagonismo con los conflictos familiares. La relación entre Noah y Asha introduce un dilema moral sobre la posibilidad de convivir con quienes hasta entonces eran considerados enemigos. La búsqueda de recursos y la amenaza de los dragones sostienen la acción.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nueva York: Ciudad de dragones (LITTLE REX) puede leerse en tapa blanda o en Kindle. La edición impresa de Puck tiene 320 páginas y permite conservar el libro en papel; Kindle ofrece la lectura digital, también desde un móvil compatible, sin transportar el volumen físico.",
+      "texto": "La edición en tapa blanda contiene 320 páginas y permite seguir la aventura en un volumen físico de extensión media. El formato Kindle facilita repartir la lectura en sesiones breves desde un dispositivo electrónico, sin necesidad de transportar el ejemplar.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Agencia Perdido 1: Los últimos recuperadores el planteamiento de una aventura marcada por circunstancias familiares que alteran la vida de sus protagonistas. Mientras aquella parte de una desaparición materna, Mari Mancusi centra el conflicto en la supervivencia y en las consecuencias familiares de establecer una amistad con una dragona.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399214000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2910a41d8193d6a",
+  "fuente_hash": "540045fac8904f49",
   "origen": "chatgpt-web"
 }

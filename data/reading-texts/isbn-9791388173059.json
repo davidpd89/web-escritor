@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Astur Noir: Leyendas locales, intriga, asesinatos y supersticiones ambientados en Asturias. (EMBOLSILLO) se dirige a lectores de misterio criminal con interés por las leyendas y supersticiones de Asturias. Sus 1192 páginas y la presencia de asesinatos lo alejan de quienes buscan una lectura corta o un misterio sin delitos violentos.",
+      "texto": "Encaja con lectores de novela negra que disfrutan de las investigaciones criminales vinculadas al folclore y a lugares reconocibles de Asturias. Los secuestros, asesinatos y situaciones de cautiverio lo alejan de quienes buscan misterios ligeros o historias costumbristas sin violencia.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El pack reúne una trilogía criminal en la que el entorno asturiano y las creencias populares forman parte de la intriga. La memoria del tejo gira alrededor de un secuestro, El tercer lago relaciona distintas muertes violentas y Flor de agua incorpora las supersticiones de la noche de San Juan al conflicto criminal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack Astur Noir: Leyendas locales, intriga, asesinatos y supersticiones ambientados en Asturias. (EMBOLSILLO) se ofrece en tapa blanda. Sus 1192 páginas forman un volumen extenso para leer y conservar en papel, aunque su tamaño puede resultar menos cómodo para llevarlo diariamente que el de una novela breve.",
+      "texto": "La edición en tapa blanda agrupa las novelas La memoria del tejo, El tercer lago y Flor de agua, con una extensión total de 1192 páginas. El formato permite plantear la lectura por novelas completas, con descansos entre ellas, en lugar de afrontar toda la trilogía de manera continuada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el género del thriller y el interés por mantener la intriga. La diferencia está en el planteamiento: el libro de Per Jacobsen se presenta como un thriller de adviento, mientras que Marta Huelves reúne varias investigaciones criminales ligadas a la geografía y las tradiciones asturianas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "065da76b6542f086",
+  "fuente_hash": "c78c761f49aaebc7",
   "origen": "chatgpt-web"
 }

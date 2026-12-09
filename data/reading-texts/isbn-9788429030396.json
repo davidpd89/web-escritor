@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Derecho penal 4.0: el Derecho penal en la cuarta revolución industrial: 124 (Propiedad Intelectual) se dirige a quienes estudian el derecho penal y su relación con las transformaciones tecnológicas. Sus 228 páginas en castellano responden a un interés jurídico especializado, no a la búsqueda de una novela sobre delitos o tecnología.",
+      "texto": "Se dirige principalmente a profesionales, investigadores y estudiantes de Derecho interesados en las consecuencias jurídicas del desarrollo tecnológico. Su tratamiento de la imputación penal y la regulación algorítmica lo aleja de una introducción general a la inteligencia artificial para lectores sin formación jurídica.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica basada en las aportaciones de un congreso internacional celebrado en octubre de 2025. Examina la responsabilidad penal ante los sistemas autónomos, la protección jurídica frente a la neurotecnología y los conflictos derivados de la criminalidad digital. Su enfoque es analítico y abierto al debate jurídico.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Derecho penal 4.0: el Derecho penal en la cuarta revolución industrial: 124 (Propiedad Intelectual) es de tapa blanda y contiene 228 páginas. El soporte impreso permite subrayar, añadir notas y consultar apartados durante el estudio; Editorial Reus S.a. publica esta edición en castellano.",
+      "texto": "La edición en tapa blanda contiene 228 páginas y está organizada en seis partes temáticas. El soporte impreso permite incorporar anotaciones y consultar por separado los trabajos relacionados con cada problema jurídico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Derecho penal 4.0: el Derecho penal en la cuarta revolución industrial: 124 (Propiedad Intelectual) puede compararse con Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal por su enfoque penal. El primero aborda la cuarta revolución industrial, mientras que la obra de Víctor Rodríguez Alonso delimita su estudio a una disposición concreta del Código Penal.",
+      "texto": "Comparte con Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal el estudio especializado del Derecho penal. Mientras aquella obra aborda una disposición concreta, este libro examina problemas de responsabilidad jurídica vinculados a diferentes tecnologías emergentes.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370475949"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46f86bfcb25e452b",
+  "fuente_hash": "6b87805fdd7796d2",
   "origen": "chatgpt-web"
 }

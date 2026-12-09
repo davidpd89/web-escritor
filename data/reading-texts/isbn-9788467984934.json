@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una enfermedad llamada amor 18. ED. Especial está dirigida a quienes buscan historias románticas en formato de cómic. El título identifica el volumen 18 y una edición especial, por lo que no responde a la búsqueda de una novela romántica independiente en prosa.",
+      "texto": "Encaja con lectores juveniles interesados en las relaciones sentimentales, el descubrimiento del amor y las diferencias emocionales dentro de una pareja. Resulta menos afín a quienes buscan romances independientes, pues este volumen presenta el desenlace de una relación ya desarrollada.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura romántica centrada en la evolución emocional de una pareja con distintas maneras de entender el amor. La reconciliación convive con responsabilidades académicas, como la preparación de los exámenes finales, antes de cerrar la historia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Una enfermedad llamada amor 18. ED. Especial contiene 224 páginas y está publicada por Norma Editorial. Su presentación física permite incorporarla a una colección de volúmenes impresos y consultar directamente las páginas del cómic.",
+      "texto": "La edición especial en tapa blanda contiene 224 páginas e incorpora un minilibro exclusivo. Este contenido adicional distingue el ejemplar físico para quienes desean conservar el desenlace junto con el material complementario.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una enfermedad llamada amor 18 y su edición especial pertenecen a la misma obra romántica en formato cómic de Megumi Morino. Ambas corresponden al volumen 18, pero Una enfermedad llamada amor 18. ED. Especial incorpora una denominación editorial diferente que permite distinguir las dos versiones al elegir cuál adquirir.",
+      "texto": "Una enfermedad llamada amor 18 comparte autoría, protagonistas y conflicto sentimental con esta edición especial. La diferencia relevante para el coleccionista es que Una enfermedad llamada amor 18. ED. Especial incorpora un minilibro exclusivo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467984927"
@@ -37,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e076fe7267da7f92",
+  "fuente_hash": "43a30b8e083f32d9",
   "origen": "chatgpt-web"
 }

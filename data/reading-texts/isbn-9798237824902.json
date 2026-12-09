@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan ficción romántica en una extensión relativamente contenida. Jengibre y Corazones Acorazados, de Hayden Templar, pertenece al romance y cuenta con 194 páginas, por lo que no responde a la búsqueda de una novela de fantasía épica o de un ensayo sobre las relaciones.",
+      "texto": "Encaja con lectores de romance navideño entre hombres que disfrutan de las relaciones fingidas, la convivencia forzada y las reuniones familiares. Su conflicto sentimental y su ambientación festiva lo alejan de las preferencias de quienes buscan romances históricos o historias dominadas por la intriga criminal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una comedia romántica navideña construida alrededor de una relación fingida con fecha de finalización. La convivencia de Toby y Jules en un refugio de montaña convierte las expectativas familiares y el contraste entre sus personalidades en obstáculos para mantener el acuerdo inicial.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y Kindle, con 194 páginas en su edición impresa. La tapa blanda permite leer y conservar la novela en papel, mientras que Kindle resulta útil para continuar la lectura en el móvil o en un dispositivo compatible sin llevar el ejemplar físico.",
+      "texto": "La edición en tapa blanda tiene 194 páginas y ofrece un ejemplar físico de extensión moderada para regalar durante las fiestas navideñas. Kindle permite llevar la historia completa en el móvil o en un lector electrónico durante los desplazamientos y las vacaciones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte el enfoque romántico, pero propone varios relatos ligados a la Navidad. Jengibre y Corazones Acorazados, de Hayden Templar, figura como una obra de romance de 194 páginas, sin que su título la presente como una colección de historias navideñas.",
+      "texto": "Comparte con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, la combinación de sentimientos amorosos y celebraciones navideñas. La diferencia está en la estructura narrativa: Hayden Templar desarrolla una relación fingida entre dos protagonistas, mientras que Patricia Bonet reúne distintas historias románticas en forma de relatos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788409929177"
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdea00707e5b2e7c",
+  "fuente_hash": "91fb5df2e4a5ac80",
   "origen": "chatgpt-web"
 }

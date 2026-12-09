@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788492917525",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ACE: Lo que la asexualidad desvela sobre el deseo, la sociedad y el significado del sexo (Tendencias) se dirige a lectores interesados en la asexualidad y en cómo se relacionan el deseo, el sexo y las expectativas sociales. Su enfoque ensayístico lo distingue de una novela romántica o de una guía centrada exclusivamente en la crianza.",
+      "texto": "Se dirige a lectores interesados en la asexualidad, la diversidad afectiva y las expectativas sociales que condicionan las relaciones íntimas. Su enfoque periodístico y cultural se distancia de los manuales de pareja centrados en proporcionar instrucciones para resolver conflictos sentimentales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina qué significa experimentar atracción sexual y cómo su ausencia permite cuestionar las convenciones sobre la intimidad. Angela Chen combina testimonios de personas asexuales con experiencias propias y análisis periodístico para abordar el consentimiento, las expectativas de género y los vínculos románticos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 264 páginas de ACE: Lo que la asexualidad desvela sobre el deseo, la sociedad y el significado del sexo (Tendencias) para leer y consultar en papel. Kindle facilita la lectura digital desde distintos dispositivos, mientras que el audiolibro permite escuchar el contenido sin mantener la vista en la página.",
+      "texto": "La tapa blanda reúne 264 páginas y permite anotar las reflexiones sobre sexualidad y relaciones afectivas. Kindle facilita buscar conceptos y recuperar fragmentos destacados durante la lectura. El audiolibro ofrece la posibilidad de seguir los testimonios y argumentos mediante la escucha durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Amar no duele (No ficción), de Júlia Martí, el interés por comprender las relaciones afectivas más allá del sentimiento amoroso. Angela Chen aborda esta cuestión específicamente desde la asexualidad, examinando las expectativas sobre el deseo, el consentimiento y las distintas maneras de experimentar la intimidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388139017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86c5aca72648330d",
+  "fuente_hash": "ceb2c7fd3bf74f5f",
   "origen": "chatgpt-web"
 }

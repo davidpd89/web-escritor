@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una enfermedad llamada amor 18 se dirige a lectores de romance contado mediante cómic y novela gráfica. Sus 224 páginas permiten seguir una historia de este género en formato visual; encaja menos con quienes buscan una novela romántica escrita exclusivamente en prosa.",
+      "texto": "Encaja con lectores juveniles interesados en las primeras relaciones amorosas, las diferencias en la manera de expresar los sentimientos y las preocupaciones académicas. Al contener el desenlace de la historia, resulta menos adecuado como primer contacto con sus protagonistas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una historia romántica de narrativa gráfica que aborda el aprendizaje emocional dentro de una relación de pareja. Este volumen cierra el recorrido sentimental de sus protagonistas y combina la resolución de sus conflictos afectivos con responsabilidades cotidianas como los exámenes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una enfermedad llamada amor 18 está disponible en tapa blanda, con 224 páginas en castellano. Esta edición de Norma Editorial permite conservar el volumen en papel y consultar sus páginas sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda reúne 224 páginas en castellano y contiene el desenlace de la historia romántica. El ejemplar físico permite completar la colección en papel y conservar las escenas finales de la relación para futuras relecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una enfermedad llamada amor 18. ED. Especial comparte autoría, protagonistas y situación sentimental con Una enfermedad llamada amor 18. Ambas presentan la reconciliación de la pareja ante sus obligaciones académicas, pero se distinguen por su identificación editorial como edición especial y edición en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb5b5ed2deeee8e4",
+  "fuente_hash": "7643e80d99366cf6",
   "origen": "chatgpt-web"
 }

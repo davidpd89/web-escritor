@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Almuerzo en el café Gotham: Ed. 2026 (Ilustrados) se orienta a lectores de terror y narrativa contemporánea, con presencia también en el ámbito juvenil. No responde a quien busque una lectura centrada exclusivamente en el romance o un libro práctico, porque su clasificación corresponde a la ficción de terror.",
+      "texto": "Encaja con lectores de terror que prefieren historias breves donde el miedo surge en ambientes cotidianos y afecta a personajes adultos. Se aleja de las historias centradas en aventuras sobrenaturales o relaciones sentimentales reconfortantes, pues parte de una ruptura matrimonial y del malestar provocado por la abstinencia.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Almuerzo en el café Gotham: Ed. 2026 (Ilustrados) está disponible en tapa blanda y tiene 96 páginas. Su extensión permite una lectura en papel relativamente breve, y el título identifica esta publicación como una edición de ilustrados.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Carrie (edición serie) comparte con Almuerzo en el café Gotham: Ed. 2026 (Ilustrados) la autoría de Stephen King y su relación con el terror. Carrie presenta a una joven acosada en el instituto y marcada por su entorno familiar; Almuerzo en el café Gotham: Ed. 2026 (Ilustrados) se distingue aquí por su edición ilustrada de 96 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de terror en la que el deterioro emocional del protagonista precede a una situación amenazante. La separación matrimonial y la dependencia del tabaco aportan una dimensión psicológica al conflicto, que acaba trasladándose a un restaurante de Manhattan.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 96 páginas, una extensión que permite abordar el relato en pocas sesiones. Al tratarse de una publicación individual de una historia aparecida originalmente en una antología, facilita su lectura sin adquirir una recopilación más extensa.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Carrie (edición serie) la autoría de Stephen King y el protagonismo de personajes sometidos a presión emocional. Mientras Carrie (edición serie) aborda el acoso escolar y el fanatismo religioso en el ámbito familiar, este relato sitúa el conflicto inicial en una separación matrimonial y la dependencia del tabaco.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466396806"
@@ -36,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a68c435a82e694",
+  "fuente_hash": "323b2100e020ab5d",
   "origen": "chatgpt-web"
 }

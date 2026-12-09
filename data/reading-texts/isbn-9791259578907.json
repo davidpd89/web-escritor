@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes disfrutan resolviendo enigmas criminales y quieren participar en los casos asociados a Agatha Christie. Su orientación hacia el entretenimiento y la resolución de misterios lo distingue de una novela policíaca convencional destinada únicamente a seguir una historia.",
+      "texto": "Encaja con aficionados a los enigmas detectivescos que disfrutan examinando indicios e identificando culpables. Su propuesta participativa se diferencia de la lectura convencional de una novela policíaca, en la que la investigación avanza principalmente a través de los personajes.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un libro de entretenimiento detectivesco basado en situaciones y escenarios de las novelas de Agatha Christie. La actividad del lector consiste en observar los detalles, relacionar los indicios con los posibles sospechosos y formular sus propias conclusiones sobre cada caso.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 64 páginas de Agatha Christie. ¿Quién lo hizo? Resuelve los casos más famosos de la Reina del Crimen (FICCIÓN) en un volumen físico. Su extensión permite manejarlo como libro de actividades y volver a consultar los casos sin depender de una pantalla.",
+      "texto": "La edición en tapa dura presenta 64 páginas de entretenimiento detectivesco. La cubierta rígida protege el volumen durante las consultas repetidas que pueden requerir la observación de pistas y la resolución de los casos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) comparte la propuesta de resolver enigmas mediante la deducción. El libro de Sarah Dvojack utiliza situaciones inspiradas en las novelas de Agatha Christie, mientras que el otro plantea casos breves dirigidos expresamente a lectores jóvenes.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76da9f821f6072c1",
+  "fuente_hash": "a12e07c3a10811c3",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cocina asiática (LAROUSSE - Libros Ilustrados/ Prácticos - Gastronomía), de Séverine Augé, se dirige a lectores interesados en la gastronomía asiática y en los libros prácticos de cocina. Su temática culinaria encaja menos con quienes buscan ensayos sobre historia y cultura o recetarios centrados exclusivamente en la gastronomía de un solo país.",
+      "texto": "Está dirigido a quienes desean ampliar su repertorio doméstico con recetas tradicionales asiáticas, desde preparaciones rápidas al wok hasta platos de cocción lenta. Su enfoque práctico responde menos a los intereses de quienes buscan estudiar la historia de la gastronomía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne 100 recetas con instrucciones detalladas para preparar platos de distintas tradiciones culinarias asiáticas. Incluye curris, caldos, empanadillas, arroces y postres, con técnicas que abarcan desde la cocción al vapor hasta los salteados al wok. Las preparaciones permiten organizar tanto comidas cotidianas como menús para ocasiones especiales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 240 páginas en castellano publicadas por Larousse. El formato físico ofrece una encuadernación rígida para consultar el libro en la cocina y conservarlo en una colección de gastronomía, además de servir como regalo relacionado con esta afición.",
+      "texto": "La edición en tapa dura reúne 240 páginas en un volumen pensado para conservar y consultar durante la preparación de las recetas. La encuadernación rígida favorece su resistencia al uso frecuente y permite presentarlo como regalo gastronómico.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y enfoque práctico con Curso de cocina - Recetas italianas, de Séverine Augé. Ambos recetarios explican las preparaciones por pasos, pero este volumen reúne tradiciones gastronómicas asiáticas, mientras que el otro se concentra en la cocina italiana.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9780241831397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a57fb80b102aef1e",
+  "fuente_hash": "f204ac0e83959fb1",
   "origen": "chatgpt-web"
 }

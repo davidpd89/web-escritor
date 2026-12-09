@@ -1,31 +1,48 @@
 {
   "id": "isbn-9788467985924",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The boxer 13 se orienta a lectores de cómic y novela gráfica interesados en la obra de Jihun Jung. El título lo identifica como el n.º 13 y sus 320 páginas suponen una extensión considerable para quien busque un cómic corto o una primera entrega.",
+      "texto": "Se dirige a lectores juveniles interesados en el boxeo, la competición deportiva y la preparación estratégica de los combatientes. Encaja menos con quienes buscan una historia centrada en las relaciones sentimentales o prefieren evitar los enfrentamientos físicos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de narrativa gráfica deportiva en la que la capacidad de anticiparse al adversario condiciona el resultado del combate. Lee Siha representa un desafío táctico por su habilidad para estudiar al contrincante y aprovechar después sus debilidades.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The boxer 13 se publica en tapa blanda, con 320 páginas en castellano. La edición de Norma Editorial ofrece un volumen impreso que puede leerse sin conexión ni batería y conservarse en una colección física.",
+      "texto": "La edición en tapa blanda contiene 320 páginas de narrativa gráfica en castellano. El formato físico permite seguir la secuencia de viñetas durante los enfrentamientos deportivos y volver a consultar las escenas relacionadas con la estrategia de los boxeadores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Bakuman. Edición coleccionista 01: 1 el interés por personajes que trabajan para alcanzar una meta exigente. Mientras aquella obra aborda la aspiración de convertirse en mangaka mediante la colaboración, The boxer 13 sitúa la preparación individual y la superación en el ámbito del boxeo.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f23317bf59a8874",
+  "fuente_hash": "6670185fdcc8f318",
   "origen": "chatgpt-web"
 }

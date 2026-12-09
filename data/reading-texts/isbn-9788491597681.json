@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788491597681",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el estudio de la morfología y sus relaciones con la gramática. Su orientación lingüística especializada encaja menos con quienes buscan una introducción general a la lectura o a la escritura.",
+      "texto": "Se dirige a estudiantes universitarios, investigadores y lectores interesados en la teoría gramatical y la morfología. Su enfoque especializado encaja menos con quienes buscan aprender ortografía, resolver dudas de escritura cotidiana o iniciarse en la gramática básica.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica de carácter colectivo, centrada en la posición que ocupa la morfología dentro del sistema gramatical. Las contribuciones combinan discusiones teóricas generales con estudios de fenómenos concretos, lo que permite contrastar distintas perspectivas sobre una misma disciplina.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 186 páginas en castellano y permite consultar el volumen en papel. Por su extensión, puede utilizarse para una lectura continuada o para volver a apartados concretos durante el estudio de la gramática.",
+      "texto": "La edición en tapa blanda reúne 186 páginas de contenido especializado en un volumen manejable para el estudio universitario. El soporte impreso facilita las anotaciones, el subrayado de argumentos teóricos y la consulta alterna de las distintas contribuciones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por los estudios gramaticales con Teoría gramatical y canon en la Bolivia del siglo XIX: 61 (Editum Signos), de María Martínez-Atienza de Dios, quien también participa en esta monografía colectiva. La diferencia reside en el objeto de estudio: la reflexión sobre la morfología frente al análisis de la tradición gramatical en un contexto histórico y geográfico determinado.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388376023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd56d4b8674ebf06",
+  "fuente_hash": "c9e943557cfdc6a3",
   "origen": "chatgpt-web"
 }

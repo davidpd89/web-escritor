@@ -4,45 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dc finest. wonder woman: la leyenda de wonder woman está dirigido a lectores de cómic de superhéroes interesados en las aventuras de personajes del universo DC. Su planteamiento reúne distintas entregas protagonizadas por Wonder Woman y material complementario, por lo que se orienta a quien busca historias de continuidad superheroica y no una novela convencional.",
+      "texto": "Encaja con lectores interesados en las aventuras de superheroínas y en recuperar etapas anteriores de sus colecciones. Sus 640 páginas se ajustan menos a quienes buscan una lectura breve o un único episodio independiente.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una recopilación extensa de aventuras de superhéroes anteriores a Crisis en tierras infinitas. Reúne publicaciones de distintas series, con los enfrentamientos de Diana contra sus adversarios como parte del contenido.",
+      "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La recopilación reúne distintas etapas de las aventuras de Wonder Woman dentro del universo de DC. Incluye los números 306-329 de Wonder Woman, además de tres publicaciones complementarias y cuatro entregas de The Legend of Wonder Woman, con trabajos de Kurt Busiek, Gerry Conway, Eduardo Barreto, Don Heck y Mark Beachum.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra 640 páginas en una edición Bunko de Panini DC. Su extensión permite reunir en un solo volumen numerosos episodios y materiales complementarios de Wonder Woman, en lugar de adquirir cada entrega por separado.",
+      "texto": "La edición en tapa blanda y formato Bunko concentra 640 páginas en un solo volumen. La cubierta flexible facilita su manipulación, aunque su extensión hace más cómoda la lectura sobre una superficie de apoyo durante sesiones prolongadas.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "«Marvel essentials 49: doctor muerte. señor de latveria» es otra recopilación de cómic superheroico, en este caso vinculada al universo Marvel. Dc finest. wonder woman: la leyenda de wonder woman se centra en las aventuras de Wonder Woman y reúne material de distintas publicaciones de DC, mientras que el volumen de Doctor Muerte se articula alrededor de ese personaje.",
+      "texto": "Marvel essentials 49: doctor muerte. señor de latveria comparte con Dc finest. wonder woman: la leyenda de wonder woman el carácter recopilatorio y la participación de Kurt Busiek. La diferencia está en los personajes que protagonizan las respectivas colecciones y en las series originales reunidas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370581336"
@@ -51,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac3b9f1e892ce86f",
+  "fuente_hash": "b7578ed7d635f5ce",
   "origen": "chatgpt-web"
 }

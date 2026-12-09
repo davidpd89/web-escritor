@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trámites del desencuentro (Valparaíso Poesía), de E. Fernández, encaja con lectores que buscan poesía contemporánea en castellano y libros de extensión breve. Sus 66 páginas lo sitúan lejos de las novelas largas y de las obras que combinan numerosos géneros literarios.",
+      "texto": "Está dirigido a lectores de poesía interesados en el desamor, la soledad y las relaciones sentimentales en entornos digitales. Encaja menos con quienes buscan una historia romántica convencional o consejos prácticos sobre las relaciones de pareja.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética sobre los vínculos afectivos condicionados por la comunicación digital. El contenido se organiza en cinco etapas que recorren las expectativas iniciales, la desconexión emocional y la aceptación.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Trámites del desencuentro (Valparaíso Poesía) está disponible en tapa blanda y contiene 66 páginas. Es un volumen físico de extensión reducida, manejable para llevar durante los desplazamientos y guardar junto a otros poemarios. Valparaíso Ediciones lo publica en castellano.",
+      "texto": "La tapa blanda contiene un poemario de 66 páginas que ocupa poco espacio y permite alternar lecturas breves con relecturas. El soporte impreso también facilita marcar los pasajes relacionados con cada etapa emocional.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, constituye otra opción dentro de la lectura poética. Mientras ese título presenta una colección de poemas, la obra de E. Fernández articula sus textos alrededor de los desencuentros sentimentales y las formas digitales de comunicación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f309658e4a5b391a",
+  "fuente_hash": "a6500f063531a681",
   "origen": "chatgpt-web"
 }

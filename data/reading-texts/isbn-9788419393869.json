@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colette se dirige a lectores de cómic y novela gráfica interesados en las biografías y memorias, también dentro del ámbito juvenil. Sus 240 páginas ofrecen una extensión intermedia; no responde a la búsqueda de una novela de aventuras o fantasía.",
+      "texto": "Está orientado a lectores interesados en las biografías gráficas, la historia literaria y la independencia femenina. Encaja menos con quienes buscan una obra de ficción o prefieren conocer la trayectoria de una escritora únicamente a través de sus publicaciones.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la autonomía personal y profesional de Colette frente a las convenciones de su tiempo. Su actividad periodística, literaria y artística permite examinar las distintas facetas de su trayectoria, junto con el reconocimiento institucional que recibió al final de su vida.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Colette se publica en tapa blanda, con 240 páginas en castellano. Esta edición de Garbuix Books permite leer y consultar el cómic en papel, con una encuadernación flexible que facilita su transporte frente a una tapa rígida.",
+      "texto": "La edición en tapa blanda reúne 240 páginas de narrativa gráfica. El soporte impreso permite apreciar la composición de las páginas y volver a consultar las distintas etapas de la biografía sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colette comparte con Andersen: una vida de cuentos (Tiralíneas) el interés biográfico por figuras vinculadas a la literatura. La obra de Séverine Vidal concede especial atención a la libertad personal de su protagonista y a sus distintas ocupaciones, mientras que el otro título se presenta desde su relación con los cuentos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387702274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5780213b80b3e7c",
+  "fuente_hash": "8e5b5d77151d0b98",
   "origen": "chatgpt-web"
 }

@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de misterio y thriller que buscan una novela extensa de Juan Gómez-Jurado. El título identifica Todo vuelve como Todo arde 2, por lo que resulta menos apropiado para quien prefiere comenzar por una obra sin numeración de serie o busca una lectura breve.",
+      "texto": "Encaja con lectores de thrillers centrados en la supervivencia, las estrategias de fuga y los vínculos familiares. La violencia física y el peligro inmediato tienen más peso en su planteamiento que la investigación detectivesca tradicional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una continuación de saga que construye la tensión mediante una cuenta atrás y una amenaza física. La necesidad de reunirse con sus hijas y sus amigas determina las decisiones de Aura Reyes y da al conflicto una dimensión personal.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todo vuelve (Todo arde 2) (Best Seller | Ficción) está disponible en tapa dura, tapa blanda, Kindle y audiolibro. La edición de bolsillo de Penguin Bolsillo reúne 608 páginas; la tapa dura ofrece una encuadernación más rígida, Kindle permite llevar el texto en formato digital y el audiolibro sustituye la lectura visual por la escucha.",
+      "texto": "Para una novela de 608 páginas, la tapa dura ofrece una encuadernación rígida destinada a conservar el ejemplar, mientras que la tapa blanda resulta más manejable durante los desplazamientos. Kindle permite ajustar el tamaño de letra y el audiolibro facilita seguir la historia durante otras actividades.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amanda Black 15 - El laberinto del minotauro (Juan Gómez-Jurado y Bárbara Montes) comparte con Todo vuelve (Todo arde 2) (Best Seller | Ficción) la participación de Juan Gómez-Jurado y la numeración de serie. La diferencia de autoría es clara: Todo vuelve está firmado únicamente por Juan Gómez-Jurado, mientras que Amanda Black incorpora a Bárbara Montes. Ambos títulos identifican su posición mediante un número, aunque pertenecen a series distintas.",
+      "texto": "Su comparación más directa es Todo arde (edición limitada): 1 (Campaña | Ahora por menos), por pertenecer a la misma saga de Juan Gómez-Jurado. La continuación concentra su conflicto inicial en la supervivencia de Aura Reyes, mientras que el volumen anterior presenta la historia de tres mujeres.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387994426"
+        "isbn-9788410381773"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9e5c9517ed51357",
+  "fuente_hash": "6650db5878167271",
   "origen": "chatgpt-web"
 }

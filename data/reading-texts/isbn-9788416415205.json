@@ -1,33 +1,42 @@
 {
   "id": "isbn-9788416415205",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes estudian dirección de cocina o buscan contenidos sobre la preparación previa y la conservación de alimentos. Su enfoque técnico resulta menos adecuado para quien busca únicamente recetas domésticas o narrativa juvenil.",
+      "texto": "Se orienta a estudiantes de dirección de cocina y lectores que necesitan conocimientos sobre el tratamiento profesional de los alimentos. No responde a la búsqueda de un recetario doméstico, ya que su contenido se concentra en la preparación previa, los rendimientos y la conservación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone un estudio técnico de las operaciones que preceden a la elaboración culinaria y de los procedimientos de conservación. Organiza los contenidos por grupos de alimentos e incorpora cuestiones de equipamiento, aprovisionamiento, envasado y regeneración.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 208 páginas en castellano, publicadas por Editorial Altamar. Es una opción física para consultar los contenidos de preelaboración y conservación durante el estudio, con una extensión que permite organizar la lectura por sesiones.",
+      "texto": "Sus 208 páginas en tapa blanda permiten transportar el manual entre el aula y el espacio de estudio. El formato impreso facilita marcar los apartados correspondientes a cada grupo de alimentos y consultarlos durante el repaso.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Control del aprovisionamiento de materias primas (MODULOS TRANSVERSALES - COCINA) comparte autoría con este manual y también aborda una parte del trabajo profesional en cocina. Mientras aquel se centra en el suministro de materias primas, Procesos de preelaboración y conservación en cocina (CFGS DIRECCIÓN DE COCINA) trata su preparación previa y conservación.",
+      "texto": "El manual comparte autoría y contenidos sobre materias primas con Control del aprovisionamiento de materias primas (MODULOS TRANSVERSALES - COCINA). Este último se centra en el abastecimiento, mientras que Procesos de preelaboración y conservación en cocina (CFGS DIRECCIÓN DE COCINA) amplía el estudio al tratamiento, envasado y conservación de los alimentos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416415199"
@@ -36,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69bf669ea125b0df",
+  "fuente_hash": "ae3450ad8ce2e7c2",
   "origen": "chatgpt-web"
 }

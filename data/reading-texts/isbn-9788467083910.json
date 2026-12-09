@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El baile de las que sobran (Novela histórica) se dirige a quienes buscan ficción vinculada con la historia. Sus 512 páginas plantean una lectura extensa, menos adecuada para quien prefiera novelas breves o relatos contemporáneos desligados de una ambientación histórica.",
+      "texto": "Encaja con lectores de novela histórica interesados en la experiencia femenina durante los conflictos políticos y en los secretos transmitidos entre generaciones. Se aleja de quienes buscan una lectura centrada exclusivamente en las operaciones militares, pues concede espacio a la represión y sus consecuencias familiares.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica que combina conflictos familiares y acontecimientos políticos en la España de 1938 a 1961. La investigación del pasado familiar permite abordar las experiencias de mujeres vinculadas a distintos bandos y las consecuencias personales de la represión posterior.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Booket reúne las 512 páginas en una edición de bolsillo, apropiada para llevar en el bolso o la mochila. Kindle permite leerla en un dispositivo compatible sin transportar el volumen físico, mientras que el audiolibro ofrece la alternativa de escucharla durante desplazamientos u otras actividades.",
+      "texto": "La tapa blanda de bolsillo contiene 512 páginas y permite conservar un ejemplar físico de dimensiones reducidas. Kindle facilita transportar la novela completa y ajustar el tamaño de letra. El audiolibro permite seguir los acontecimientos históricos y familiares durante desplazamientos o actividades cotidianas.",
       "evidencias": [
         "edicion",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez, ofrece un punto de comparación por su referencia temporal al conflicto español. El baile de las que sobran (Novela histórica) desarrolla ese contexto mediante una narración centrada en las mujeres, los vínculos familiares y las consecuencias de la posguerra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a97d77127fdee8b7",
+  "fuente_hash": "aec94aa17d651a40",
   "origen": "chatgpt-web"
 }

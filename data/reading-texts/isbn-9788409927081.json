@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alegoria se dirige a lectores de misterio, thriller y narrativa contemporánea que buscan una obra de gran extensión. Con 868 páginas, exige más tiempo de lectura que una novela breve y se aleja de quienes prefieren libros cortos o centrados en actividades prácticas.",
+      "texto": "Encaja con lectores adultos que buscan investigaciones policiales extensas, asesinos metódicos y enigmas relacionados con el arte. Las escenas criminales perturbadoras y el tratamiento de la violencia pueden resultar incómodos para quienes prefieren misterios ligeros.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Alegoria puede leerse en tapa blanda o Kindle, dos opciones para abordar sus 868 páginas. La tapa blanda permite conservar la edición física de Aitor SAN Jose Gallastegui, mientras que Kindle evita transportar un volumen tan extenso y facilita continuar la lectura desde el móvil.",
+      "modulo": "encaje_documentado",
+      "texto": "Alegoria combina la investigación policial con la interpretación de símbolos artísticos y el suspense criminal. La resolución del caso exige relacionar distintas escenas delictivas, mientras las consecuencias de una investigación anterior condicionan las decisiones de los protagonistas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 868 páginas, la tapa blanda ofrece una edición física para una lectura prolongada. El formato Kindle reduce el peso durante los desplazamientos y permite buscar referencias a personajes o pistas conforme avanza la investigación.",
+      "evidencias": [
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alegoria comparte con 25 días hasta Navidad su pertenencia al thriller. La diferencia está en el planteamiento: el segundo adopta una propuesta de suspense vinculada al adviento, mientras Alegoria desarrolla una investigación policial centrada en asesinatos y referencias artísticas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20613e5f05d06f8d",
+  "fuente_hash": "e6a021711d4c2b43",
   "origen": "chatgpt-web"
 }

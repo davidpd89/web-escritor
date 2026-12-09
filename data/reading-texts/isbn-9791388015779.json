@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pacto de sangre (ROMÁNTICA), de N.E. Davenport, encaja con lectores que buscan fantasía y aventuras en una novela extensa. Su orientación hacia lo fantástico lo aleja de las preferencias de quienes buscan relatos realistas o ensayos sobre hechos históricos.",
+      "texto": "Encaja con lectores de fantasía romántica interesados en relaciones entre enemigos, matrimonios concertados y disputas por el poder. Quienes prefieren romances realistas o historias sentimentales ajenas a los conflictos políticos encontrarán aquí una propuesta condicionada por las obligaciones de la protagonista hacia su reino.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una fantasía romántica en la que los compromisos sentimentales tienen consecuencias políticas. La dinámica de enemigos que desarrollan una atracción mutua se combina con rivalidades entre territorios feéricos, deseos de venganza y decisiones que enfrentan la libertad individual con las responsabilidades de gobierno.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 448 páginas de Pacto de sangre (ROMÁNTICA) en un volumen físico, apropiado para conservarlo en una estantería o regalarlo. Kindle permite leer esa misma obra en formato digital y transportarla sin cargar con el libro impreso.",
+      "texto": "La tapa dura reúne 448 páginas y permite conservar la novela como ejemplar físico o destinarla a regalo. La versión Kindle evita transportar ese volumen durante los desplazamientos y permite ajustar el tamaño de letra para sesiones de lectura prolongadas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A una traición de perdernos (SIREN FANTASY) comparte el marco de fantasía asociado a conflictos de lealtad, mientras que Al oeste de la maldad (DARK ROMANCE) ofrece una referencia dentro del romance oscuro. La obra de N.E. Davenport concentra su conflicto sentimental en las alianzas matrimoniales y las rivalidades entre reinos feéricos.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387864293",
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdecbe1ee7e68f46",
+  "fuente_hash": "64d9adc4e7f82ec5",
   "origen": "chatgpt-web"
 }

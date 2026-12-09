@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige principalmente a lectores juveniles interesados en conocer la historia de la filosofía mediante una novela gráfica. Encaja con quienes prefieren combinar la lectura de textos con la narración visual, frente a quienes buscan un tratado filosófico especializado o exclusivamente expositivo.",
+      "texto": "Encaja con lectores juveniles que desean iniciarse en la filosofía mediante una historia ilustrada y situaciones narrativas. Su combinación de humor, aventura y preguntas sobre la existencia se aparta del enfoque académico que buscan quienes necesitan un tratado filosófico especializado.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el origen del mundo, el conocimiento de uno mismo y el pensamiento filosófico occidental desde Sócrates hasta Galileo. Presenta estas cuestiones mediante las experiencias de una protagonista joven, utilizando el lenguaje del cómic y el humor para introducir conceptos filosóficos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,43 +20,30 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El volumen aborda la historia de la filosofía desde Sócrates hasta Galileo mediante el lenguaje del cómic. Vincent Zabus y Nicoby firman esta presentación gráfica de contenidos filosóficos, dirigida al ámbito juvenil. El título identifica la entrega como volumen I y sitúa los límites históricos de su recorrido.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Ediciones Siruela publica este volumen de 264 páginas en tapa dura y en castellano. Las cubiertas rígidas protegen las hojas durante el almacenamiento, mientras que la presentación en papel permite consultar directamente las ilustraciones y los textos de la novela gráfica.",
+      "texto": "La tapa dura reúne 264 páginas de narrativa gráfica en un volumen físico. La encuadernación permite conservar las páginas ilustradas y volver a consultar las explicaciones filosóficas durante una relectura, tanto individual como compartida.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo de Sofía (la novela gráfica) 1 - La filosofía desde Sócrates a Galileo: La filosofía desde Sócrates hasta Galileo (Best Seller | Ficción), de Vincent Zabus, coincide en autoría y recorrido filosófico con esta edición de Ediciones Siruela, firmada también por Nicoby. Introduccion a la Filosofia en manga (la otra h), de Masahiro Morioka, comparte el uso de narración gráfica para tratar filosofía, pero se presenta expresamente como manga.",
+      "texto": "Comparte con Introduccion a la Filosofia en manga (la otra h) el acercamiento al pensamiento filosófico mediante la narrativa gráfica. La obra de Vincent Zabus y Nicoby se distingue por desarrollar las cuestiones filosóficas a través de las experiencias de Sofía y partir de la novela de Jostein Gaarder.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466380522",
         "isbn-9788416763863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3e252fbd2da2cff",
+  "fuente_hash": "9cf591db82421445",
   "origen": "chatgpt-web"
 }

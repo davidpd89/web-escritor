@@ -1,30 +1,48 @@
 {
   "id": "isbn-9798235679900",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "International Escorts se encuentra en el ámbito de las biografías y memorias, por lo que encaja con lectores interesados en relatos vinculados a experiencias personales. Su clasificación lo aleja de quienes buscan manuales técnicos, divulgación científica o novelas de fantasía.",
+      "texto": "Encaja con lectores adultos interesados en testimonios personales sobre profesiones poco conocidas y relaciones humanas vinculadas al dinero. Su perspectiva autobiográfica se aleja tanto de la ficción romántica como de los manuales de gestión empresarial.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "International Escorts está publicado en tapa blanda, con 142 páginas en castellano. Esta edición firmada por Luigi ofrece una lectura en papel de extensión relativamente breve, con una cubierta flexible que facilita guardarlo y transportarlo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "International Escorts aborda la confianza, la discreción profesional y los límites del poder económico desde la experiencia de un intermediario. El crecimiento de su agencia permite observar estos temas en distintos ambientes sociales y comerciales.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda tiene 142 páginas, una extensión que permite distribuir la lectura en sesiones relativamente cortas. El soporte físico facilita su transporte y la relectura de episodios concretos de las memorias.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "International Escorts comparte la perspectiva personal de 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop). Mientras este último organiza su propuesta alrededor de aprendizajes vitales, Luigi centra sus recuerdos en la dirección de una agencia de acompañantes y las relaciones surgidas de su actividad profesional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59c76ae1cde68e7a",
+  "fuente_hash": "4ad19b2488f0f560",
   "origen": "chatgpt-web"
 }

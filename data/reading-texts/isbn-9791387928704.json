@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Que viene el lobo! (Salamandra Narrativa) se dirige a lectores de misterio que también buscan narrativa contemporánea. Sus 352 páginas ofrecen una extensión intermedia, aunque por su clasificación encaja menos con quienes prefieren fantasía épica o romance como género principal.",
+      "texto": "Encaja con lectores de misterio que disfrutan siguiendo pistas desde perspectivas poco habituales y con presencia de humor. Su protagonismo animal se aparta de las convenciones de la novela policiaca realista centrada en investigadores profesionales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una investigación criminal protagonizada por un rebaño de ovejas, con elementos humorísticos derivados de su perspectiva animal. El misterio combina una amenaza desconocida, la aparición de un cadáver y la búsqueda de indicios en un entorno rural. Es una continuación de Las ovejas detectives.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de ¡Que viene el lobo! (Salamandra Narrativa) reúne 352 páginas en un volumen físico flexible. Kindle permite llevar la lectura en formato digital, una alternativa para quienes prefieren no transportar el ejemplar de papel.",
+      "texto": "La tapa blanda reúne 352 páginas y permite señalar pasajes o volver sobre las pistas durante la investigación. Kindle facilita la lectura en dispositivos compatibles y permite buscar términos dentro del texto para recuperar referencias anteriores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la combinación de misterio y humor con Detectives de barrio 3 - ¿Quién la está liando en la feria? (Montena), de Isaac Palmiola. La diferencia reside en el escenario y la naturaleza del enigma: Leonie Swann presenta una investigación criminal conducida por ovejas, frente al misterio ambientado en una feria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387924959"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdc65adb7de8362d",
+  "fuente_hash": "f31d551ab05fe3cf",
   "origen": "chatgpt-web"
 }

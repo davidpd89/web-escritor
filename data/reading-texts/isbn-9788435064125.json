@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ave César (Narrativas Históricas) se dirige a lectores interesados en la novela histórica, con una clasificación que también incluye narrativa juvenil. Sus 752 páginas plantean una lectura extensa, alejada de quien busca una obra breve o un manual de divulgación histórica.",
+      "texto": "Se dirige a lectores de novela histórica interesados en la antigua Roma, las disputas políticas y la formación de sus gobernantes. Encaja menos con quienes buscan una narración breve centrada exclusivamente en batallas, pues concede espacio a la diplomacia, la oratoria y el ejercicio del poder.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ave César (Narrativas Históricas) cuenta con una edición en tapa blanda de 752 páginas, adecuada para quienes prefieren leer y conservar una novela histórica en papel. La alternativa Kindle permite transportar digitalmente una obra de esta extensión sin cargar con el volumen físico.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una reconstrucción novelada de la trayectoria de Julio César que combina elementos biográficos y memorísticos con ficción histórica. La edición reúne El joven César y César imperial en un volumen que permite seguir tanto su formación política como su ascenso al poder.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 752 páginas de la edición en tapa blanda reúnen las dos novelas en un mismo ejemplar, sin necesidad de adquirirlas por separado. El formato Kindle resulta más manejable durante los desplazamientos y permite continuar una lectura extensa sin transportar el volumen físico.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) el interés narrativo por épocas pasadas. Mientras Rex Warner reconstruye una trayectoria política en la antigua Roma mediante la prosa, el otro título aborda una historia de naufragio mediante el formato de cómic.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76b7f3bd6574d46f",
+  "fuente_hash": "b65c367c44518370",
   "origen": "chatgpt-web"
 }

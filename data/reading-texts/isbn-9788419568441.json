@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El año de la nada: 12 (Poesía) está dirigido a lectores que buscan poesía contemporánea en castellano. Sus 136 páginas corresponden a una edición de Erato Ediciones; no responde a la búsqueda de una novela de argumento continuado ni de un manual práctico.",
+      "texto": "Encaja con lectores de poesía que buscan reflexiones sobre la rutina, la espera y los cambios personales. Se aleja de los gustos de quienes prefieren historias con una trama definida y conflictos externos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura poética de carácter contemplativo, centrada en la percepción del tiempo. Los espacios cotidianos y los pequeños acontecimientos sirven para explorar la sensación de estancamiento y la posibilidad de empezar de nuevo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El año de la nada: 12 (Poesía) se publica en tapa blanda y reúne 136 páginas. Esta presentación permite leer y consultar el volumen en papel, marcar páginas y conservarlo en una biblioteca personal; la edición en castellano pertenece a Erato Ediciones.",
+      "texto": "La tapa blanda de 136 páginas ofrece un volumen de poesía en castellano fácil de transportar y consultar durante los desplazamientos. Su contenido, centrado en la rutina, la espera y el paso del tiempo, admite lecturas fragmentadas sin necesidad de mantener el hilo de una trama narrativa. El ejemplar físico también permite subrayar versos, marcar páginas y recuperar poemas concretos en distintos momentos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 poemas para matar el tiempo, de Manuel Vivanco, el interés poético por el tiempo. Marc J. Mellado aborda específicamente la espera, la monotonía cotidiana y la sensación de que la vida permanece detenida.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "450ab18702abe321",
+  "fuente_hash": "d970de32c04d785c",
   "origen": "chatgpt-web"
 }

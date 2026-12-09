@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tierra negra: Algunos secretos crecen en la oscuridad (MAEVA noir) se dirige a lectores de misterio y thriller interesados en relatos relacionados con secretos. Sus 320 páginas corresponden a una novela de extensión media, alejada de la fantasía y de las aventuras infantiles.",
+      "texto": "Encaja con lectores de novela negra interesados en investigaciones policiales donde los intereses económicos condicionan las relaciones familiares. Quienes prefieran misterios ajenos a los conflictos profesionales y personales de los investigadores encontrarán aquí una presencia significativa de ambos aspectos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una investigación criminal ambientada en Teruel y Madrid, con el negocio de la trufa como trasfondo económico. La búsqueda de una mujer desaparecida permite explorar las relaciones de poder dentro de una familia, mientras la teniente Aitana Cobos afronta su regreso al trabajo tras la maternidad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tierra negra: Algunos secretos crecen en la oscuridad (MAEVA noir) puede leerse en tapa blanda o escucharse en audiolibro. La edición impresa de 320 páginas permite seguir el texto en papel, mientras que el audiolibro ofrece una alternativa para escuchar durante desplazamientos o actividades cotidianas.",
+      "texto": "La edición en tapa blanda contiene 320 páginas y permite consultar pasajes anteriores para recuperar detalles de la investigación policial. El audiolibro permite seguir la narración mediante la escucha durante desplazamientos o actividades que no requieren atención visual.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el interés por el suspense. Mientras este último vincula su propuesta al calendario de adviento, Ángela Armero desarrolla una investigación policial relacionada con los intereses económicos de una familia dedicada al comercio de la trufa.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4560a1c10387453e",
+  "fuente_hash": "2692bdb8f7e9e8e8",
   "origen": "chatgpt-web"
 }

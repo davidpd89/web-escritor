@@ -1,31 +1,49 @@
 {
   "id": "isbn-9791370275129",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "HOT_A_3036_04. Empleo de recursos de manera eficiente. HOT_C_002_3B, de Beatriz Coronado García, se dirige a lectores interesados en divulgación científica y en el empleo eficiente de recursos. Sus 66 páginas corresponden a una publicación breve, diferenciada de los libros de narrativa y ficción.",
+      "texto": "Está dirigido a estudiantes y profesionales interesados en gestionar el consumo de recursos y reducir las consecuencias ambientales de la actividad alimentaria. Su enfoque formativo y sectorial se aleja de la divulgación ambiental destinada al público general.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El manual de Beatriz Coronado García propone una lectura técnica organizada mediante objetivos y unidades de aprendizaje. Combina el estudio del impacto ambiental con procedimientos de ahorro energético, reutilización de materiales y corrección de problemas relacionados con el consumo.",
+      "evidencias": [
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "HOT_A_3036_04. Empleo de recursos de manera eficiente. HOT_C_002_3B, de Beatriz Coronado García, está disponible en tapa blanda y tiene 66 páginas. Su formato físico permite consultar el contenido en papel y transportar el ejemplar con facilidad, sin manejar un libro de gran extensión.",
+      "texto": "La edición en tapa blanda contiene 66 páginas y permite manejar el manual durante sesiones de formación. Su extensión facilita la consulta de contenidos concretos y la incorporación de anotaciones directamente sobre el papel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Boletines derivados de una instalación-IMAI0010 y Entorno publicitario-IMSV026PO comparten autoría con este manual de Beatriz Coronado García. Sus ámbitos temáticos son diferentes: las instalaciones y la publicidad, respectivamente, frente a la gestión ambiental de los recursos empleados en la industria alimentaria.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411354790",
+        "isbn-9788411354691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ded7a1490321d42e",
+  "fuente_hash": "b00e7b7c7cefe8dc",
   "origen": "chatgpt-web"
 }

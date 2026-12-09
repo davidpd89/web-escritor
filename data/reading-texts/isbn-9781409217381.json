@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9781409217381",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Dirigido a estudiantes o docentes de historia contemporánea que buscan un material de apoyo de extensión reducida. No encaja con lectores que busquen narraciones literarias, poesía o divulgación popular ligera, dado que su enfoque es académico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, una opción práctica para llevar apuntes o manual en el aula. Sus 80 páginas lo convierten en un volumen compacto y fácil de manejar para consulta rápida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia claramente de «100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1», de Francisco Martín Moreno, por su enfoque específico en el mundo contemporáneo en lugar de la historia mexicana. También contrasta con la obra de poesía y prosa de Federico García Lorca, ya que carece de estructura literaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073848442"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "ad4b0b1f546f0fdd",
+  "origen": "groq-api:qwen/qwen3.8-27b"
+}

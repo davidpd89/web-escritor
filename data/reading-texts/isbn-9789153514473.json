@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Sombra del Dra Rose se orienta a lectores interesados en biografías y memorias, según su clasificación editorial. Sus 398 páginas corresponden a una obra de no ficción de Daniel Hartwell, por lo que no responde a la búsqueda de una novela de fantasía o de un manual técnico.",
+      "texto": "Encaja con lectores interesados en testimonios personales sobre estafas, manipulación y pérdidas económicas. Su perspectiva autobiográfica se aparta de las novelas policiacas de ficción y de los manuales dedicados exclusivamente a prevenir fraudes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el fraude de cobro por adelantado desde la experiencia personal de Daniel Hartwell. El relato examina cómo la voluntad de prestar ayuda humanitaria puede convertirse en una situación de manipulación prolongada, con consecuencias emocionales y patrimoniales.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Sombra del Dra Rose está disponible en tapa blanda y tiene 398 páginas en castellano. La edición de Hartwell Publishing permite una lectura continuada en papel y conservar el libro para futuras consultas.",
+      "texto": "La edición en tapa blanda contiene 398 páginas y permite repartir la lectura en sesiones sucesivas. El soporte físico facilita marcar pasajes y volver a episodios anteriores para seguir la evolución del fraude descrito.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por las experiencias personales como materia narrativa. Mientras aquel título plantea una reflexión organizada alrededor de aprendizajes vitales, Daniel Hartwell concentra su relato en una experiencia de fraude y sus consecuencias.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d3009187c76e231",
+  "fuente_hash": "2717e2041ece7df0",
   "origen": "chatgpt-web"
 }

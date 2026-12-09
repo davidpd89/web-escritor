@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788436282764",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la supervisión de centros formativos y en su estudio académico. Su orientación de grado y su enfoque especializado lo alejan de quienes buscan una narración sobre experiencias escolares o una introducción general a la educación.",
+      "texto": "Está dirigido a estudiantes universitarios de Pedagogía y Educación Social, así como a profesionales interesados en la inspección educativa. Su orientación hacia la evaluación institucional y las responsabilidades de supervisión se aleja de los libros destinados a familias que buscan pautas educativas domésticas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica y aplicada sobre la supervisión de instituciones educativas. Combina modelos de actuación profesional, procedimientos de evaluación, fundamentos normativos y recursos didácticos multimodales, además de incorporar la inteligencia artificial al estudio de la actividad supervisora.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y contiene 198 páginas en castellano. Este formato permite consultar y transportar el volumen durante el estudio, además de volver a sus apartados en papel cuando se necesite revisar cuestiones de supervisión educativa.",
+      "texto": "La edición en tapa blanda contiene 198 páginas destinadas al aprendizaje universitario y la consulta profesional. El formato físico permite subrayar conceptos, señalar referencias normativas y recuperar los apartados dedicados a la evaluación de centros durante la preparación de actividades académicas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte con este manual la orientación hacia la formación profesional y la incorporación de tecnologías a la gestión. El primero aborda el desarrollo del talento, mientras que este volumen se especializa en supervisión educativa, evaluación institucional y cumplimiento normativo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50c542200ec57122",
+  "fuente_hash": "c5242443a849e07a",
   "origen": "chatgpt-web"
 }

@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Concreta quién lee: profesionales y estudiantes de Derecho interesados en el consentimiento sexual. Evítalo si buscas ficción o divulgación general, ya que es un ensayo especializado. La edición de Comares en tapa blanda, publicada en 2026, ofrece un formato accesible para consulta.",
+      "texto": "Encaja con lectores de Ensayo interesados en el consentimiento sexual y que busquen un texto en castellano de Maria Luisa Maqueda Abreu publicado por Comares. No encaja con quien busca novela o manual jurídico procesal al uso, porque la editorial lo incluye en ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "editorial",
-        "formato_edicion",
-        "fecha_publicacion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compara con Actuación conjunta en la agresión sexual: Análisis dogmático y comparado del artículo 180.1.1ª del Código Penal de Víctor Rodríguez Alonso en su enfoque penal. Difiere de Acoso en el trabajo: Guía práctica para trabajadores, mandos y empresas de José Luis Efraín Zeballos al tratar el consentimiento y no protocolos laborales.",
+      "texto": "Abogacía Internacional: Nuevos horizontes de una profesión global coincide en el fondo jurídico, pero se ocupa de la abogacía global y no del consentimiento. Acoso en el trabajo: Guía práctica para trabajadores, mandos y empresas: reconocerlo, prevenirlo y actuar. Laboral, sexual, por razón de sexo y LGTBI. Con 50 casos y sentencias, test y protocolos trata también acoso y dimensión sexual, aunque desde la prevención laboral práctica.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399320732",
-        "isbn-9791370475949"
+        "isbn-9791388078644",
+        "isbn-9791399320732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6042b32a316ff150",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "meta-web"
 }

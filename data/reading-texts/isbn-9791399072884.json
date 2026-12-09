@@ -1,30 +1,49 @@
 {
   "id": "isbn-9791399072884",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ejército negro 7: Arturo, de Santiago García-Clairac, encaja con lectores de fantasía infantil y juvenil acostumbrados a libros extensos. Sus 608 páginas pueden resultar menos adecuadas para quienes prefieren cuentos breves o lecturas de iniciación; el título lo identifica como el n.º 7.",
+      "texto": "Encaja con lectores juveniles de fantasía que disfrutan de los enfrentamientos entre fuerzas sobrenaturales y los misterios sobre la identidad de los protagonistas. Al cerrar una saga, encaja menos con quienes buscan una historia independiente o quieren iniciarse en este universo narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de fantasía juvenil que combina un conflicto bélico con la búsqueda de respuestas personales. La acción alterna entre Arquimia y el mundo real, donde las revelaciones sobre la Fundación afectan a la identidad de Arturo Adragón. Este volumen cierra la saga.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ejército negro 7: Arturo está disponible en tapa blanda, con 608 páginas en castellano. Este formato permite leerlo en papel y conservarlo junto a otros volúmenes; por su extensión, conviene tener en cuenta el tamaño del libro al transportarlo.",
+      "texto": "La edición en tapa blanda tiene 608 páginas, una extensión que permite distribuir la lectura en varias sesiones. El ejemplar físico también puede incorporarse a una colección de los volúmenes anteriores de la saga.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación más directa es con El ejército negro 2: 2. Alexia, del mismo Santiago García-Clairac y perteneciente a la misma saga de fantasía. Mientras aquel título identifica una entrega anterior, este volumen concentra la resolución del conflicto de Arquimia y las incógnitas sobre el protagonista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399072839"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57a9d8e7ca200458",
+  "fuente_hash": "121f948747f934a9",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rajaestrellas: 1 (La espada más larga jamás contada) encaja con lectores de fantasía y aventuras que buscan una obra extensa. Sus 444 páginas lo alejan de una lectura breve y de quienes prefieren narrativa realista sin elementos fantásticos. El título lo identifica como el n.º 1.",
+      "texto": "Se dirige a lectores de fantasía épica que disfrutan de las aventuras protagonizadas por guerreras enfrentadas a poderes sobrenaturales. Encaja menos con quienes prefieren conflictos cotidianos o historias ambientadas en mundos realistas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La particularidad narrativa de esta aventura fantástica es que la historia está contada por la espada de su protagonista. El conflicto combina enfrentamientos bélicos, criaturas celestiales y la resistencia de una mortal frente a la voluntad divina.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rajaestrellas: 1 (La espada más larga jamás contada) está disponible en tapa blanda y cuenta con 444 páginas. La edición física permite conservar el volumen en la estantería, marcar el avance y releer pasajes. Es la opción recogida para este título en castellano.",
+      "texto": "La edición en tapa blanda reúne 444 páginas en un volumen físico. Su extensión permite distribuir la lectura en varias sesiones, mientras que la cubierta flexible facilita su transporte frente a una encuadernación rígida equivalente.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rajaestrellas: 1 (La espada más larga jamás contada) puede compararse con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), ya que ambas obras están firmadas por Sergio Sánchez Morán. Rajaestrellas se sitúa en la fantasía de aventuras, mientras que el otro título remite a la enseñanza mágica. Sus títulos identifican entregas numeradas de obras distintas.",
+      "texto": "Comparte con Abril Abremundos 1 - El bosque susurrador (Montena) la combinación de magia y aventuras. La diferencia está en el enfoque: aquella serie se dirige al público infantil y preadolescente, mientras que esta historia gira alrededor de una guerra y del enfrentamiento con las divinidades.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399305517"
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91f234cd69a86b50",
+  "fuente_hash": "345e30d6d8124ffa",
   "origen": "chatgpt-web"
 }

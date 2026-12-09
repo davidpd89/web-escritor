@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hacia lo azul, de Emma Brodie, pertenece a la narrativa contemporánea y tiene una extensión de 480 páginas. Se dirige a lectores que buscan una novela larga de este género, más que a quienes prefieren relatos breves o libros de ensayo.",
+      "texto": "Encaja con lectores de romances de segundas oportunidades que disfrutan de las relaciones interrumpidas y los reencuentros condicionados por secretos. Quienes prefieran historias sentimentales ligeras encontrarán un conflicto emocional más ligado a las heridas del pasado y a las consecuencias de la separación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela romántica que combina el reencuentro sentimental con el ambiente profesional de la televisión. La relación entre los protagonistas se desarrolla en etapas separadas por varios años, y el trabajo interpretativo que comparten convierte la distinción entre sentimientos reales y ficción en parte del conflicto.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hacia lo azul puede leerse en tapa blanda o en Kindle. La edición impresa de Stefano Books tiene 480 páginas y permite conservar el volumen físico; Kindle facilita llevar la lectura en un dispositivo compatible sin cargar con el libro de papel.",
+      "texto": "La tapa blanda ofrece las 480 páginas de la novela en un ejemplar físico para lectura doméstica o regalo. Kindle reduce el espacio necesario para transportar una obra de esta extensión y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "9 de noviembre (Bestseller), de Colleen Hoover, comparte la combinación de romance y creación artística. Mientras esa historia vincula sentimentalmente a un escritor con su musa, Emma Brodie sitúa el conflicto amoroso entre profesionales de la interpretación que vuelven a encontrarse durante una producción televisiva.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26e02860c77b5a31",
+  "fuente_hash": "a04d794975600e93",
   "origen": "chatgpt-web"
 }

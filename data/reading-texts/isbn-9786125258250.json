@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El impredecible Rufino Vasconcelos: El hombre que ~no~ jamás aceptó perder se dirige a lectores interesados en la narrativa contemporánea y los relatos. Su título plantea la resistencia a aceptar una derrota como rasgo del personaje central, mientras que sus 116 páginas lo sitúan entre las lecturas breves; no responde a la búsqueda de una novela histórica o de un manual de superación personal.",
+      "texto": "Encaja con lectores que disfrutan de personajes pícaros y conflictos familiares relacionados con el engaño. El enfrentamiento entre un hombre que se resiste a perder y su suegro responde a intereses distintos de los de quien busca una historia centrada en el romance.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura de narrativa contemporánea con elementos propios de la picaresca. La tensión nace del contraste entre la conducta del protagonista y la determinación de su suegro por descubrir sus engaños, con Lima y Celendín como escenarios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El impredecible Rufino Vasconcelos: El hombre que ~no~ jamás aceptó perder se ofrece en tapa blanda y Kindle. La edición en papel contiene 116 páginas, una extensión manejable para llevar el libro fuera de casa; Kindle permite leerlo en el móvil o en un dispositivo electrónico sin cargar con el ejemplar físico.",
+      "texto": "La edición en tapa blanda ofrece una lectura en papel de 116 páginas, con una extensión manejable para llevar fuera de casa. La versión Kindle permite leer desde un dispositivo compatible y ajustar el tamaño de la letra según las preferencias personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP ofrece otro punto de entrada a la lectura literaria desde una autoría colectiva. Frente a esa propuesta, este libro está escrito por Francisco Sáenz Ráez y centra su conflicto narrativo en la conducta de un personaje pícaro y su relación con el suegro.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca27924e0ba84fff",
+  "fuente_hash": "432865c67da247f3",
   "origen": "chatgpt-web"
 }

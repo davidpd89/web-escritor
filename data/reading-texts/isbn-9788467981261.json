@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Killer peter 02: 2, de Junghyun Kim y Lina Lim, se dirige a lectores de cómic y novela gráfica interesados en entregas numeradas. El título lo identifica como el n.º 2, de modo que resulta menos apropiado para quien busque una obra presentada como independiente; cuenta con 304 páginas.",
+      "texto": "Encaja con lectores juveniles interesados en historias de infiltración, organizaciones criminales y combates. La presencia de asesinos y la amenaza constante de que el protagonista sea descubierto lo alejan de las lecturas de misterio sin violencia física.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un thriller gráfico en el que mantener una identidad oculta resulta tan importante como superar los enfrentamientos físicos. Una prueba médica amenaza con descubrir al protagonista, lo que introduce una carrera contra el tiempo dentro de un entorno vigilado por combatientes.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Killer peter 02: 2 está editado en tapa blanda y contiene 304 páginas en castellano. Esta presentación de Norma Editorial permite conservar la entrega en papel; la encuadernación flexible facilita sujetar el volumen durante sesiones de lectura prolongadas.",
+      "texto": "La edición en tapa blanda reúne 304 páginas en castellano. La lectura en papel permite seguir las secuencias de combate y detenerse en los detalles visuales de las escenas de infiltración, además de conservar el tomo dentro de la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Killer peter 01: 1 pertenece a la misma serie y comparte la autoría de Junghyun Kim y Lina Lim. Para distinguir ambos ejemplares, el título identifica el presente volumen como el n.º 2, cuyo conflicto gira alrededor de una prueba médica capaz de revelar la identidad del protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467981254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c87a87dcc0ce180",
+  "fuente_hash": "851f71c760a7eef7",
   "origen": "chatgpt-web"
 }

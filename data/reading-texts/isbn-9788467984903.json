@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kamudo 01: 1 se orienta a lectores interesados en la fantasía y el cómic que buscan una entrega identificada como inicio de colección. El título lo identifica como el n.º 1, una característica útil para quienes prefieren comenzar una serie desde su primer volumen. No responde al formato de una novela extensa exclusivamente textual, ya que se encuadra también en el ámbito del cómic y la novela gráfica.",
+      "texto": "Encaja con lectores juveniles de cómic interesados en la mitología japonesa, las profecías y los mundos habitados por seres sobrenaturales. Se aparta de las preferencias de quienes buscan historias realistas sin componentes mágicos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una historia de fantasía mitológica en la que el origen del protagonista determina su relación con la sociedad que lo acoge. El título lo identifica como el n.º 1 y su conflicto combina el misterio de una profecía con la incertidumbre sobre sus consecuencias.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kamudo 01: 1 cuenta con una edición en tapa blanda de 200 páginas, publicada por Norma Editorial. El volumen puede conservarse en papel como parte de una colección y consultarse sin pantalla. Su extensión permite identificarlo como una entrega física delimitada, con el n.º 1 indicado en el propio título.",
+      "texto": "La edición en tapa blanda contiene 200 páginas de narrativa gráfica. Permite disfrutar de las viñetas en papel y conservar el ejemplar físico para futuras relecturas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The legend OF zelda perfect edition 5: Four swords adventures (Nuevo pvp) comparte autoría y temática fantástica con Kamudo 01: 1. Mientras aquel recopila una aventura completa centrada en una personalidad dividida, este desarrolla una historia marcada por una profecía y la mitología japonesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467979770"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fabf16c888fb3615",
+  "fuente_hash": "7be380bf6fb977de",
   "origen": "chatgpt-web"
 }

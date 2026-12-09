@@ -4,36 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Papá Noel de los animales (Hector Dexet) se orienta a lectores infantiles interesados en los animales y los personajes navideños. Su edición de cartón de 22 páginas se aparta de las novelas de fantasía extensas dirigidas a lectores de mayor edad.",
+      "texto": "Está pensado para bebés que empiezan a explorar libros mediante el tacto y los juegos de anticipación. Su temática navideña y las sorpresas escondidas tras las pestañas favorecen la participación infantil, frente a las historias destinadas a lectores que ya pueden seguir argumentos complejos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El libro permite una lectura compartida de 22 páginas alrededor de los animales y Papá Noel. Se puede recorrer página a página y conversar sobre los personajes del título, sin convertir la lectura en una actividad con reglas de juego.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El Papá Noel de los animales (Hector Dexet) está disponible en tapa dura, con páginas de cartón. Sus 22 páginas permiten manejar un volumen breve durante la lectura compartida y conservarlo para repetirla en otras ocasiones.",
+      "modulo": "como_se_utiliza",
+      "texto": "El juego consiste en adivinar qué regalo corresponde a cada animal antes de mover la pestaña. Al deslizarla aparece la respuesta, con asociaciones humorísticas entre los destinatarios y sus regalos, como los calcetines de la araña o el trineo del pingüino.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura consta de 22 páginas de cartón con esquinas redondeadas. El soporte físico cumple una función esencial en la actividad, ya que las pestañas móviles permiten al bebé intervenir directamente en el descubrimiento de los regalos y repetir el juego.",
+      "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte el uso del humor dentro de una propuesta imaginativa infantil. Se diferencia por dirigirse a lectores de narrativa infantil de aventuras, mientras que el libro de Hector Dexet propone a los bebés un juego físico de descubrimiento mediante pestañas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21e300c3fef22f37",
+  "fuente_hash": "4479806ceb19899c",
   "origen": "chatgpt-web"
 }

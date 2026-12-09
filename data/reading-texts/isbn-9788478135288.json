@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788478135288",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navegantes del eco: El legado del I Ching en Medicina China (Medicinas blandas) se dirige a lectores interesados en las relaciones entre el I Ching y la medicina china. Por su temática especializada y sus 758 páginas, encaja menos con quienes buscan una introducción breve a los hábitos cotidianos de bienestar.",
+      "texto": "Encaja con estudiantes y lectores interesados en los fundamentos filosóficos de la medicina china y la acupuntura. Su tratamiento de los orígenes de la enfermedad y las hipótesis terapéuticas responde a un interés especializado, distinto del de quienes buscan consejos cotidianos de bienestar.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Encarnación de Naverán Arriero estudia la relación entre el I Ching y los fundamentos conceptuales de la medicina china. Examina las interpretaciones tradicionales sobre el origen de las enfermedades, establece correspondencias entre perspectivas orientales y occidentales y plantea hipótesis terapéuticas acompañadas de imágenes.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Navegantes del eco: El legado del I Ching en Medicina China (Medicinas blandas) cuenta con una edición en tapa blanda de 758 páginas, publicada por Miraguano Ediciones. El papel permite consultar apartados y volver a páginas anteriores durante el estudio, aunque su extensión hace menos cómodo llevarlo a diario.",
+      "texto": "La edición en tapa blanda reúne 758 páginas de contenido especializado acompañado de imágenes. Por su extensión, admite un uso como volumen de estudio o consulta, con la posibilidad de marcar capítulos y recuperar pasajes concretos sobre filosofía, diagnóstico y acupuntura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el diálogo entre tradiciones orientales y occidentales con De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde). Esta obra relaciona la fenomenología, la investigación científica y el budismo, mientras Encarnación de Naverán Arriero concentra su estudio en los fundamentos filosóficos de la medicina china.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425454851"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83970ad0a1408ba4",
+  "fuente_hash": "bfd8fe64df37bd15",
   "origen": "chatgpt-web"
 }

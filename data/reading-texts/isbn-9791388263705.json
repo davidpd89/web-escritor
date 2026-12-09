@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El efecto de la bruma: 236 (Narrativa), de Rosa Chover, se dirige a lectores de narrativa juvenil y contemporánea. Sus 394 páginas encajan con quienes buscan una novela de cierta extensión, pero no con quienes prefieren lecturas breves o ensayos.",
+      "texto": "Encaja con lectores interesados en la amistad adulta, las relaciones profesionales y la influencia del pasado sobre la identidad personal. Se distancia de quienes buscan aventuras fantásticas o historias desvinculadas del contexto social y laboral.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela contemporánea que combina la memoria personal con el retrato de un entorno profesional internacional. El contraste entre la Bruselas de los noventa y el reencuentro posterior permite explorar cómo determinadas experiencias condicionan la vida adulta.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El efecto de la bruma: 236 (Narrativa) está disponible en tapa blanda, con 394 páginas en castellano. Esta edición de Loto Azul permite tener el texto completo en papel y consultar o retomar pasajes sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 394 páginas. Por su extensión, permite distribuir la lectura en varias sesiones y disponer de un ejemplar físico más flexible que una encuadernación rígida.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de las lecturas afines, (A)típicas ofrece una propuesta firmada conjuntamente por Laura Távora de la Riva y Paula Domínguez Domínguez. Rosa Chover firma en solitario una novela cuyo rasgo temático distintivo es la revisión del pasado profesional y afectivo de unas amigas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2c8ced6b161c4cb",
+  "fuente_hash": "87b62bb7ddd1ffb2",
   "origen": "chatgpt-web"
 }

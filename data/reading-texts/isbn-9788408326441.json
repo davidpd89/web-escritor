@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amor y sexo en España contado para escépticos (Historia) se dirige a lectores de ensayo histórico interesados en las relaciones afectivas y sexuales en España. Sus 512 páginas plantean una lectura de no ficción centrada en ese ámbito, por lo que se aparta de la novela romántica y de los manuales prácticos sobre relaciones.",
+      "texto": "Se dirige a lectores adultos interesados en la historia de España desde la perspectiva de la sexualidad y las relaciones privadas. Su contenido responde menos a quienes buscan un manual de educación sexual o una historia centrada exclusivamente en acontecimientos políticos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la influencia del deseo sexual sobre las relaciones familiares, las instituciones religiosas y el ejercicio del poder. Su marco temporal abarca desde la prehistoria hasta el siglo XXI y combina acontecimientos históricos con episodios de la vida privada.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amor y sexo en España contado para escépticos (Historia) cuenta con una edición de bolsillo en tapa blanda publicada por Booket. Sus 512 páginas ofrecen una lectura extensa en un formato físico que puede transportarse y consultarse por partes, tanto en casa como durante desplazamientos.",
+      "texto": "La edición en tapa blanda presenta las 512 páginas en formato de bolsillo. Sus dimensiones propias de esta clase de edición favorecen el transporte de una obra extensa y permiten alternar la lectura doméstica con la realizada durante desplazamientos.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor y sexo en España contado para escépticos (Historia) y La Guerra Fría contada para escépticos comparten autor, Juan Eslava Galán, y un planteamiento histórico dirigido a lectores escépticos. El primero trata el amor y la sexualidad en España; el segundo aborda la Guerra Fría y sitúa su materia en el siglo XX. La coincidencia está en la autoría y el enfoque histórico, no en el periodo o asunto tratado.",
+      "texto": "Comparte autor y propósito de divulgación histórica con La Guerra Fría contada para escépticos, también de Juan Eslava Galán. Mientras aquel libro se concentra en un periodo histórico concreto, esta obra estudia la sexualidad en España a lo largo de distintas épocas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408326380"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "562895888f361b5a",
+  "fuente_hash": "47838d5fe8586b97",
   "origen": "chatgpt-web"
 }

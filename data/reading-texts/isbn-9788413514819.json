@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788413514819",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viaje y la mujer moderna en la narrativa de Carmen de Burgos: 12 (Sobre las mujeres) se dirige a quienes estudian la literatura, la representación de la mujer y el viaje como asunto narrativo. Es un ensayo de 452 páginas, por lo que se distancia de una lectura breve de ficción o de una recopilación de relatos.",
+      "texto": "Se dirige a lectores interesados en los estudios literarios, la independencia femenina y la relación entre literatura y sociedad. Encaja menos con quienes buscan una novela de viajes o una biografía centrada exclusivamente en la trayectoria personal de Carmen de Burgos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica de la producción literaria y periodística de Carmen de Burgos. Claudia Cristina Martino estudia el desplazamiento geográfico como recurso narrativo para examinar los conflictos entre las relaciones sentimentales, las convenciones sociales y la autonomía femenina.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El viaje y la mujer moderna en la narrativa de Carmen de Burgos: 12 (Sobre las mujeres) cuenta con una edición en tapa blanda de 452 páginas. Publicada por Universidad de Almería en castellano, permite consultar en papel un ensayo extenso y regresar a sus apartados durante el estudio.",
+      "texto": "La edición en tapa blanda reúne 452 páginas de análisis literario. Su presentación en papel permite alternar la lectura continuada con las consultas puntuales y las anotaciones durante el estudio de los distintos temas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte su carácter especializado con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. La diferencia está en la materia: Claudia Cristina Martino desarrolla un estudio literario sobre la autonomía femenina, mientras que María José Rivas aborda la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07204edf06b23608",
+  "fuente_hash": "5fa7fbb40e5c142d",
   "origen": "chatgpt-web"
 }

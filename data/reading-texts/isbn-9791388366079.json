@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Formularios Prácticos Sociedades Anónimas 2027 está dirigido a lectores que trabajan o estudian cuestiones jurídicas relacionadas con las sociedades anónimas. Por su especialización en derecho y sus 1400 páginas, no responde a la búsqueda de narrativa de entretenimiento ni de una introducción breve.",
+      "texto": "Está destinado a notarios, registradores y especialistas en derecho mercantil que necesitan preparar documentación de sociedades anónimas. Su carácter técnico responde al trabajo profesional con formularios, más que a una introducción general al funcionamiento de las empresas.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como una herramienta de consulta jurídica organizada por operaciones societarias. Los modelos documentales siguen el orden de los trámites correspondientes e incorporan explicaciones sobre doctrina y jurisprudencia para orientar la elección del formulario.",
+      "evidencias": [
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 1400 páginas de Formularios Prácticos Sociedades Anónimas 2027. Su extensión favorece la consulta en una mesa de trabajo, mientras que el volumen resulta menos cómodo para transportarlo diariamente.",
+      "texto": "La edición en tapa blanda contiene 1400 páginas y permite consultar los formularios mediante índices temáticos y alfabéticos. La obra incorpora también un programa informático para adaptar los documentos, consultar anotaciones y guardar o imprimir los modelos personalizados.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Formularios Prácticos Sociedades Anónimas 2027 y Formularios Prácticos Sociedades Limitadas 2027 comparten autoría, Lefebvre-El Derecho, y orientación hacia formularios societarios. La diferencia principal está en el tipo de sociedad tratado: anónimas en el primero y limitadas en el segundo.",
+      "texto": "Formularios Prácticos Sociedades Limitadas 2027, también de Lefebvre-El Derecho, comparte el enfoque documental aplicado al derecho mercantil. La diferencia fundamental reside en la modalidad societaria a la que se destinan los formularios: sociedades limitadas frente a sociedades anónimas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388366086"
@@ -35,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac8d82e164eee098",
+  "fuente_hash": "3f56cf9ec390168c",
   "origen": "chatgpt-web"
 }

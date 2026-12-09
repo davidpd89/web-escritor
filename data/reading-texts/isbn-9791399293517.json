@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ecos de Medianoche: Cuentos clásicos del siniestro fantástico: 1 (Ultravioleta) se dirige a lectores de terror interesados en cuentos de temática siniestra y fantástica. Por su planteamiento de relatos, se aleja de quien busca una única historia desarrollada como novela continua.",
+      "texto": "Encaja con lectores de terror clásico que disfrutan de las apariciones sobrenaturales y los límites ambiguos entre realidad e imaginación. Su estructura de antología responde menos a quienes prefieren una novela de miedo con protagonistas recurrentes y un conflicto continuo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura fragmentada de terror fantástico mediante cuentos procedentes de distintas tradiciones literarias. La selección reúne autores como Gustavo Adolfo Bécquer, Emilia Pardo Bazán y Horacio Quiroga, con situaciones en las que los fenómenos inexplicables alteran la percepción de la realidad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ecos de Medianoche: Cuentos clásicos del siniestro fantástico: 1 (Ultravioleta) es en tapa blanda y tiene 202 páginas. Este formato permite llevar el volumen de relatos en papel y alternar su lectura con otros libros, sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 202 páginas y permite alternar la lectura de cuentos con otras obras. Su extensión facilita distribuir la antología en sesiones independientes, sin necesidad de mantener el hilo de una única trama.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Anatomía del miedo el formato de antología y la irrupción de acontecimientos perturbadores en la realidad cotidiana. Mientras esa recopilación contiene más de 80 cuentos vinculados con lo macabro, la selección de Noviembre Nocturno destaca por reunir relatos clásicos de tradición fantástica escritos a ambos lados del Atlántico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d570c2e160bceb4f",
+  "fuente_hash": "1fda8f3ebbe7b90d",
   "origen": "chatgpt-web"
 }

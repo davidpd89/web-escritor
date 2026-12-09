@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ORIENTE: La señal del cielo (Mascarón ficción) encaja con lectores de narrativa contemporánea que prefieren novelas de extensión media o larga. La obra de Gonzalo Ortiz del Río Blas tiene 364 páginas y se ofrece en castellano; se aleja de lo que busca quien necesita un manual práctico o un ensayo especializado.",
+      "texto": "Encaja con lectores de aventuras históricas interesados en las civilizaciones antiguas, las expediciones comerciales y los misterios que conectan personajes alejados geográficamente. Se distancia de las novelas centradas en un único protagonista o escenario al reunir trayectorias procedentes de distintos imperios.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la novela histórica con las aventuras y el misterio en una trama situada en el año 8 a. C. Los desplazamientos por la Ruta de la Seda y el mar Rojo conectan distintos escenarios comerciales y culturales, mientras una misión común vincula las trayectorias de cuatro desconocidos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ORIENTE: La señal del cielo (Mascarón ficción) puede leerse en tapa blanda o en Kindle. La primera permite conservar, prestar o regalar un ejemplar físico de 364 páginas; Kindle facilita llevar la novela en un lector electrónico o en un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "La edición en tapa blanda ofrece 364 páginas para una lectura continuada de las distintas expediciones y escenarios históricos. La versión Kindle facilita el transporte de la novela y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura en dispositivos compatibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con La estirpe de Mitra: Una aventura de misterio en la Europa de los años 40 en la combinación de intriga y ambientación histórica. La diferencia principal reside en la época y la geografía: Gonzalo Ortiz del Río Blas sitúa su aventura en el año 8 a. C., entre civilizaciones conectadas por antiguas rutas comerciales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409932825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cedcc05716c3a2fa",
+  "fuente_hash": "fe9d5be0fdc930e7",
   "origen": "chatgpt-web"
 }

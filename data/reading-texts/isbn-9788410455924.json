@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dolor magenta: 214 (Narrativa), de Erik González de Lopidana (Erik Oz), se dirige a lectores interesados en el misterio y el thriller. Sus 290 páginas en castellano corresponden a una obra de este género, por lo que se aleja de las lecturas centradas en poesía o ensayo.",
+      "texto": "Encaja con lectores adultos interesados en la novela negra protagonizada por policías moralmente cuestionables. El consumo de drogas, la violencia y las relaciones destructivas lo alejan de quienes prefieren los misterios amables o las investigaciones policiales convencionales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela negra urbana centrada en el encubrimiento de un crimen y la degradación personal de su protagonista. El confinamiento de Barcelona durante la Navidad de 2020 condiciona una trama que combina persecución criminal, adicciones y dependencia afectiva.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dolor magenta: 214 (Narrativa) está disponible en tapa blanda, con 290 páginas. Esta edición de Editorial Alreves, S.l permite leerlo en papel y conservarlo en la estantería sin el peso añadido de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda contiene 290 páginas y permite transportar el libro durante los desplazamientos cotidianos. Su extensión admite una lectura repartida en varias sesiones sin manejar un volumen especialmente grueso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad, de Per Jacobsen, el género de suspense y la ambientación vinculada a las fiestas navideñas. Mientras aquel se presenta como un thriller de adviento, Dolor magenta: 214 (Narrativa) sitúa el conflicto en la corrupción policial y los ambientes marginales de Barcelona durante el confinamiento.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04b5725313ae28ea",
+  "fuente_hash": "f0fff78a31fe08e9",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte de Ivan Ilich /Historia de un caballo: 15 (Colección Escolar de / Filosofía), de Lev N. Tolstoi, se dirige a lectores de narrativa contemporánea y juvenil interesados en textos literarios vinculados a una colección escolar de filosofía. Por su orientación narrativa y filosófica, se distancia de quienes buscan manuales prácticos o lecturas exclusivamente informativas.",
+      "texto": "Encaja con lectores jóvenes interesados en la literatura que plantea preguntas filosóficas sobre la existencia humana. También responde a objetivos de lectura escolar, aunque su atención a la mortalidad, el deterioro físico y la marginación de los ancianos puede alejarse de quienes buscan entretenimiento ligero.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne dos relatos de ficción con una marcada dimensión filosófica. Lev N. Tolstoi aborda la conciencia de la mortalidad y las consecuencias sociales del envejecimiento mediante situaciones narrativas que invitan a reconsiderar el valor de la existencia y el trato hacia las personas mayores.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La muerte de Ivan Ilich /Historia de un caballo: 15 (Colección Escolar de / Filosofía) tiene una edición en tapa blanda de 212 páginas, publicada por Ediciones Siruela. Su extensión permite trabajar ambos textos en papel, realizar anotaciones durante la lectura y utilizarlos como material de lectura en un contexto escolar.",
+      "texto": "La edición en tapa blanda reúne ambos relatos en un volumen de 212 páginas perteneciente a una colección escolar de filosofía. Su formato permite subrayar fragmentos, anotar preguntas para el debate en clase y consultar pasajes de cada relato durante su análisis comparado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1+1 Clásicos POP comparte con esta edición el interés por la literatura clásica. Frente a la autoría colectiva de aquel volumen, la obra de Lev N. Tolstoi reúne dos relatos del mismo escritor alrededor de cuestiones filosóficas concretas: la muerte, la vejez y el sentido de la existencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36a3f9a1de280314",
+  "fuente_hash": "95145314ad569c6c",
   "origen": "chatgpt-web"
 }

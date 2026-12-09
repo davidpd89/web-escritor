@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788472099982",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hollywood ¿Nunca aprenderás? (A contraluz) se dirige a lectores interesados en el cine de Hollywood desde una perspectiva vinculada al arte y el diseño. Sus 476 páginas encajan con quien busca una lectura extensa sobre ese ámbito, más que con quien prefiere una obra breve de ficción.",
+      "texto": "Se dirige a lectores interesados en el cine, la literatura experimental y las dificultades de adaptar una obra escrita a la pantalla. Su atención a William S. Burroughs y la contracultura lo diferencia de las introducciones generales a la historia del cine o de los manuales prácticos de realización cinematográfica.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El ensayo examina las posibilidades expresivas del cine cuando se enfrenta a una literatura experimental. Diego Luis Sanromán Peña aborda las adaptaciones de El almuerzo desnudo y Queer, entre otras referencias, para estudiar las dificultades de transformar en imágenes el universo literario de William S. Burroughs.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hollywood ¿Nunca aprenderás? (A contraluz) está disponible en tapa blanda, con 476 páginas en castellano. Esta edición de Unión Editorial permite consultar el volumen en papel y resulta más flexible de manejar que una encuadernación rígida, aunque su extensión requiere espacio para transportarlo.",
+      "texto": "La edición en tapa blanda reúne 476 páginas de análisis sobre las relaciones entre literatura y cine. El soporte físico permite subrayar argumentos, señalar referencias a distintos cineastas y recuperar pasajes concretos durante la relectura del ensayo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) el interés por los procesos de creación artística, aunque aquí el centro del análisis es la adaptación cinematográfica de la literatura. Algunos coleccionistas (Elba) ofrece otra aproximación al arte, centrada en los objetos coleccionados y sus particularidades.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419969323",
+        "isbn-9791399207729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "676d58e39a3ba3c2",
+  "fuente_hash": "e9284b8551877cab",
   "origen": "chatgpt-web"
 }

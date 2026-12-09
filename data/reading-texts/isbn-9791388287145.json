@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un día para sopas, pan y gatos (VR), de Yoko Mure, pertenece a la narrativa contemporánea y se relaciona con los temas familiares. Encaja con lectores que buscan ficción vinculada a la vida cotidiana y las relaciones personales, más que con quienes prefieren manuales prácticos o ensayos históricos. Su edición en papel tiene 240 páginas.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en el duelo, los cambios profesionales y las relaciones familiares. Aunque la gastronomía ocupa un lugar en la historia, su propósito es narrativo y emocional, distinto del de un recetario o un manual de cocina.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela propone una lectura intimista sobre la reconstrucción personal después de una pérdida familiar. El entorno del restaurante y las relaciones vecinales sirven para explorar la soledad, la memoria de la madre y la formación de nuevos vínculos afectivos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un día para sopas, pan y gatos (VR) está disponible en tapa blanda y Kindle. La edición impresa reúne 240 páginas en un volumen flexible, mientras que Kindle permite leer la novela desde un dispositivo compatible y ajustar la visualización del texto. La elección depende de si se prefiere conservar el libro en papel o llevarlo en formato digital.",
+      "texto": "La tapa blanda reúne 240 páginas en un volumen de extensión moderada para la lectura en papel. La edición Kindle permite leer la novela en el móvil o en un lector electrónico compatible, con opciones de ajuste del tamaño de letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un día para sopas, pan y gatos (VR) puede compararse con Dime, niña bonita (Narrativa) por su vinculación con la narrativa y las relaciones personales. La obra de Yoko Mure se clasifica como narrativa contemporánea relacionada con la familia, mientras que el título de Laura Galve pone el foco en una forma de dirigirse a otra persona. La primera incorpora referencias domésticas y animales en su título; la segunda utiliza una expresión de trato personal.",
+      "texto": "Comparte el interés por las relaciones familiares con Dime, niña bonita (Narrativa), de Laura Galve. Yoko Mure aborda la reconstrucción personal tras la muerte de la madre, mientras que Laura Galve sitúa el conflicto familiar en el abandono materno y la convivencia con un padre que recurre al alcohol.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387605964"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d58e14dddfe3b99e",
+  "fuente_hash": "64fbb668697ca224",
   "origen": "chatgpt-web"
 }

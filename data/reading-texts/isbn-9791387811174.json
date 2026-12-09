@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miseria (Conrad), de María Zabay, se dirige a lectores de misterio, aventuras y narrativa contemporánea. Por su combinación de géneros, encaja menos con quienes buscan poesía o una lectura centrada exclusivamente en el romance.",
+      "texto": "Encaja con lectores de novelas sobre fortunas familiares, corrupción empresarial y conflictos de conciencia. Quienes prefieren historias románticas centradas en relaciones saludables encontrarán aquí vínculos afectivos deteriorados y decisiones condicionadas por intereses económicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela contemporánea de conflicto moral con elementos de intriga empresarial. La investigación de irregularidades económicas y la amenaza sobre el patrimonio familiar introducen tensión, mientras las relaciones personales del protagonista permiten examinar las consecuencias íntimas del abuso de poder.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Miseria (Conrad) está disponible en tapa blanda, con 264 páginas en castellano. Esta edición de Editorial Berenice permite leer en papel y transportarla sin el peso habitual de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda contiene 264 páginas, una extensión intermedia para una novela que combina conflictos familiares e intriga económica. El formato permite repartir la lectura en varias sesiones y recuperar pasajes anteriores para seguir las conexiones entre personajes y negocios.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miseria (Conrad) y 25 últimos veranos (Memorias) ofrecen propuestas narrativas diferenciadas por su planteamiento. La primera convierte el pasado familiar en un conflicto empresarial y moral, mientras que el título de la segunda remite a una perspectiva retrospectiva vinculada a los recuerdos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "709a7bff57e06ff2",
+  "fuente_hash": "39abdcc735e88455",
   "origen": "chatgpt-web"
 }

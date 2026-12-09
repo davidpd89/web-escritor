@@ -4,47 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en acercarse a diferentes clásicos de la literatura mediante una selección de 24 obras. No responde a quien busca una novela completa de un solo autor o un recorrido limitado a un género, pues reúne títulos de narrativa, poesía, ensayo y otras formas literarias.",
+      "texto": "Está pensado para lectores que buscan familiarizarse con obras clásicas de diferentes géneros y épocas. Encaja menos con quienes prefieren una novela extensa, una historia continua o una colección dedicada exclusivamente a un escritor.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los clásicos que hay que leer al menos una vez en la vida (Cofanetto) ofrece una selección de 24 obras de distintas épocas y tradiciones literarias. Incluye títulos como Lazarillo de Tormes, Sherlock Holmes. El signo de los cuatro, Romancero gitano y Una habitación propia, junto a textos de reflexión y relatos de terror.",
+      "texto": "Propone una lectura variada mediante una selección de 24 clásicos que combina narrativa, poesía, teatro y pensamiento. Entre las obras reunidas figuran Lazarillo de Tormes, Romancero gitano, El arte de la guerra y Novela de ajedrez.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 128 páginas en un volumen físico que contiene la selección de 24 clásicos. Permite conservar el conjunto en papel y consultar los distintos títulos desde un mismo ejemplar, en lugar de reunir cada obra por separado.",
+      "texto": "La presentación en estuche con libros en tapa blanda permite manejar las obras por separado. Este formato facilita alternar títulos, organizar la lectura por intereses y conservar la colección reunida.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1+1 Clásicos POP, de Varios autores, comparte la orientación hacia la literatura clásica y las selecciones de varios textos. Los clásicos que hay que leer al menos una vez en la vida (Cofanetto), de Varios autores, reúne 24 obras de formas y procedencias diversas, mientras que Antología del cuento grotesco: 1 (Clásica), de Varios autores, delimita su propuesta a un tipo concreto de relato.",
+      "texto": "Comparte con 1+1 Clásicos POP la presencia de literatura clásica y con No te entretengas en el bosque: Relatos para salirse del sendero la participación de varios autores. Se distingue por reunir 24 obras que abarcan géneros diferentes, en lugar de centrarse exclusivamente en los relatos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387788476",
-        "isbn-9788467026191"
+        "isbn-9791399165289"
       ]
     }
   ],

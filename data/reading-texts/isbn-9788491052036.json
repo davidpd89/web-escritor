@@ -1,0 +1,48 @@
+{
+  "id": "isbn-9788491052036",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores que quieren una novela clásica extensa con trama de misterio. La casa lúgubre, de Charles Dickens, suma 1072 páginas en libro de bolsillo de Penguin Clásicos. No encaja con quien busca cuento breve o lectura juvenil de pocas páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en Tapa blanda en formatos_disponibles, en edición de Penguin Clásicos. Con 1072 páginas, la tapa blanda aligera peso para leer en casa por capítulos. No hay en la ficha edición en tapa dura ni en Kindle para este registro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con «Casa desolada (NARRATIVA)» del mismo Charles Dickens y con «Canción de Navidad (Austral Mínima)», también de Charles Dickens. La casa lúgubre es novela larga de misterio con 1072 páginas, mientras Canción de Navidad es relato corto navideño y Casa desolada es la misma obra bajo otro título y sello.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408292074",
+        "isbn-9791388398025",
+        "isbn-9791370313258",
+        "isbn-9788416995905"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "02308320d310c12e",
+  "origen": "meta-web"
+}

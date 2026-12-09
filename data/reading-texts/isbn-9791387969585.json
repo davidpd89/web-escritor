@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Globo de helio se dirige a lectores interesados en narraciones ilustradas breves, de carácter íntimo y centradas en los vínculos familiares. Georgina Palazón Gray desarrolla visualmente el tema de la protección mediante imágenes monocromas y técnicas combinadas. Quien busque una historia extensa de acción encontrará una propuesta de alcance y tratamiento diferentes.",
+      "texto": "Encaja con lectores de narrativa gráfica interesados en las relaciones de cuidado, la expresión visual y las historias de carácter íntimo. Se aleja de quienes buscan aventuras extensas, acción continuada o relatos sostenidos principalmente por la palabra escrita.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Globo de helio presenta una narración ilustrada sobre la protección, con una intensidad que aumenta conforme avanza el relato. Georgina Palazón Gray combina procedimientos tradicionales y digitales para construir imágenes monocromas de marcada textura. La obra incorpora un texto íntimo de Òscar Palazón dedicado a su madre, abuela de la ilustradora.",
+      "texto": "Globo de helio propone una narración ilustrada breve que desarrolla de manera progresiva el tema de la protección. Las imágenes monocromáticas combinan procedimientos tradicionales y digitales, mientras que el texto de Òscar Palazón incorpora una dimensión familiar e íntima al conjunto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Globo de helio se publica en tapa blanda y cuenta con 32 páginas. La edición de Editorial Comanegra permite apreciar en papel las ilustraciones monocromas y las texturas que forman parte de su propuesta narrativa. Por su extensión, puede leerse en una sesión y revisarse después para observar los detalles de las imágenes.",
+      "texto": "La edición en tapa blanda reúne 32 páginas de narrativa ilustrada. Su extensión permite recorrer la historia en una sesión y volver después sobre las imágenes monocromáticas para apreciar sus texturas y la evolución visual del tema de la protección.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Globo de helio y Ana la de tejas verdes (Clásicos manga) (Nuevo pvp): 1, de Crystal S Chan, comparten el lenguaje gráfico y el interés por las relaciones de cuidado. Frente a la historia de adopción vinculada a la vida en una granja, Georgina Palazón Gray desarrolla el tema de la protección mediante una narración breve e imágenes monocromáticas.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467983074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3dfcc465452c4616",
+  "fuente_hash": "0be0355d67abdf5f",
   "origen": "chatgpt-web"
 }

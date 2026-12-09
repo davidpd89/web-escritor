@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en estudiar los cinco primeros libros de la Biblia desde una perspectiva introductoria y religiosa. El Pentateuco: Introducción a los cinco primeros libros de la Biblia (Estudios Bíblicos), de Joseph Blenkinsopp, se centra en el estudio bíblico, por lo que no responde a la búsqueda de una novela ni de una guía de espiritualidad cotidiana.",
+      "texto": "Está dirigido a estudiantes de estudios bíblicos, docentes y lectores interesados en comprender cómo se formaron los textos fundamentales de la tradición judía y cristiana. Su planteamiento académico se distancia de las lecturas devocionales centradas en la oración o la reflexión espiritual cotidiana.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una introducción académica al Pentateuco que combina el estudio histórico con la interpretación literaria y teológica. Examina la composición y el significado de Génesis, Éxodo, Levítico, Números y Deuteronomio, atendiendo tanto a su formación como a su relación dentro del conjunto bíblico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El Pentateuco: Introducción a los cinco primeros libros de la Biblia (Estudios Bíblicos) contiene 348 páginas en castellano. El volumen publicado por Editorial Verbo Divino permite mantener reunido el material introductorio sobre los cinco primeros libros bíblicos para su lectura y consulta en papel.",
+      "texto": "La edición en tapa blanda reúne 348 páginas dedicadas al estudio del Pentateuco. El soporte impreso permite subrayar argumentos, incorporar anotaciones y mantener el volumen junto a los textos bíblicos durante las consultas académicas o la preparación de clases.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción comparte con El Pentateuco: Introducción a los cinco primeros libros de la Biblia (Estudios Bíblicos) el interés por el estudio de asuntos bíblicos. El libro de Sofía Noemy Quintanilla Ramírez aborda la adopción desde la teología y la pastoral, mientras que el de Joseph Blenkinsopp introduce los cinco primeros libros de la Biblia.",
+      "texto": "Comparte el interés por la contextualización histórica de los textos bíblicos con Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro), de Eduardo Arens. Mientras este estudia las circunstancias del cristianismo primitivo, Joseph Blenkinsopp examina la composición y el contenido teológico del Pentateuco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387625535"
+        "isbn-9788425455346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c15c997d2a69f354",
+  "fuente_hash": "2c570f0c2fa90cbb",
   "origen": "chatgpt-web"
 }

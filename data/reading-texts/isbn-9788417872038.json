@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en las actividades de ocio y tiempo libre dentro de la enseñanza y animación sociodeportiva. Su encuadre formativo lo separa de los libros de pasatiempos y de las propuestas de entretenimiento individual, por lo que no responde a quien busca únicamente juegos para resolver.",
+      "texto": "Está dirigido a estudiantes de formación profesional y personas interesadas en organizar actividades recreativas. Su orientación académica y organizativa responde menos a las necesidades de quien únicamente busca ideas para entretenerse durante su tiempo libre.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa centrada en la preparación de actividades recreativas. Combina el estudio del ocio con la gestión de espacios, los recursos necesarios para desarrollar juegos y la programación de actividades en la naturaleza.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Altamar se presenta en tapa blanda y contiene 224 páginas en castellano. Su formato permite llevar el libro a clase y consultar los contenidos sobre actividades de ocio y tiempo libre durante el estudio de enseñanza y animación sociodeportiva.",
+      "texto": "La edición en tapa blanda reúne 224 páginas en un volumen que puede trasladarse al aula. El soporte impreso permite subrayar conceptos y añadir anotaciones durante el estudio de los contenidos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Contexto de la animación sociocultural (CFGS ANIMACIÓN SOCIOCULTURAL Y TURÍSTICA) comparte autoría con este manual a través de P. Figueras y aborda la intervención sociocultural. Ambos pertenecen a la formación profesional, aunque este volumen se concentra en la preparación de actividades recreativas y la organización del ocio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788415309093"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4aee261109cc1a05",
+  "fuente_hash": "21f5e760c6fef70f",
   "origen": "chatgpt-web"
 }

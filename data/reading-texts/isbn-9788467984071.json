@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Muerte a la villana 05: 5 está dirigido a quienes leen cómic y novela gráfica y siguen obras de HAEGI y Your April. El título lo identifica como el n.º 5, una característica que puede alejar a quienes prefieren comenzar por el primer volumen de una colección.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las relaciones románticas sometidas a peligros sobrenaturales. Es menos afín a quienes buscan una historia sentimental realista, puesto que la aparición de monstruos altera directamente el desarrollo de la relación.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía romántica y acción mediante el contraste entre la intimidad sentimental y el peligro exterior. Una declaración amorosa interrumpida por criaturas hostiles transforma el conflicto emocional en una situación de amenaza física.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Muerte a la villana 05: 5 cuenta con una edición en tapa blanda de 272 páginas, publicada en castellano por Norma Editorial. Su presentación en papel permite guardarlo con otros volúmenes numerados y consultarlo sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda contiene 272 páginas de narrativa gráfica que alterna situaciones románticas con escenas de acción fantástica. El ejemplar físico permite apreciar las transiciones entre ambos tipos de escenas y conservar el volumen junto a otras entregas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El dios de la muerte no puede matar (BL) comparte el contraste entre los sentimientos amorosos y una amenaza sobrenatural. En aquella obra, el peligro está ligado a la identidad de quien se enamora, mientras que Muerte a la villana 05: 5 introduce una amenaza externa que interrumpe una declaración sentimental.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c79b990d08b6460",
+  "fuente_hash": "02fa28a2befd1326",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta propuesta de G. T. Karber se dirige a quienes disfrutan resolviendo casos mediante puzles y actividades de lógica. Su planteamiento combina el montaje de un laberinto con la resolución de un misterio, por lo que se aleja de la lectura continuada de una novela convencional.",
+      "texto": "Está pensado para aficionados a los rompecabezas, los enigmas criminales y los juegos de deducción, tanto individuales como compartidos. Su componente manipulativo y la necesidad de analizar pruebas lo diferencian de una novela policíaca destinada únicamente a la lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una investigación criminal interactiva que combina razonamiento lógico y montaje de un rompecabezas de 500 piezas. El participante debe relacionar pruebas mediante tablas deductivas, reconstruir la escena sin disponer de una imagen general de referencia y resolver un laberinto para identificar al responsable.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Magazzini Salani está disponible en tapa dura y cuenta con 2 páginas. El formato físico permite abordar la actividad de montaje del puzle y la resolución del caso que plantea el título, en lugar de una lectura extensa.",
+      "texto": "La edición física en tapa dura incorpora un puzle de 500 piezas y un cuaderno con tablas para organizar las deducciones. Su uso requiere una superficie donde montar el rompecabezas y permite plantear la investigación como actividad individual, competitiva o cooperativa.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Merry Murdle la autoría de G. T. Karber, el protagonismo del Detective Lógico y la investigación de asesinatos. Mientras aquel título presenta varios crímenes durante las fiestas, este concentra la actividad en un caso asociado a un rompecabezas de 500 piezas y un laberinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388279324"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6192183659fa966",
+  "fuente_hash": "6591b90efa066bd0",
   "origen": "chatgpt-web"
 }

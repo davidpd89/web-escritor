@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Morir a solas (ejercicio de taller): 71 (Caldera del Dagda), de Antonio Tocornal, encaja con lectores interesados en narrativa contemporánea en castellano. Con 154 páginas, ofrece una extensión relativamente breve frente a novelas de varios centenares de páginas; no responde a una búsqueda centrada específicamente en fantasía o thriller.",
+      "texto": "Encaja con lectores interesados en la soledad, las relaciones familiares y la construcción de la identidad mediante la escritura. Su tratamiento recurrente de la muerte lo distancia de quienes buscan una lectura de evasión centrada en la aventura o el humor.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La narración adopta la forma de un ejercicio de escritura realizado por una adolescente. El retrato de la protagonista se construye indirectamente mediante las historias de otras personas, cuyas muertes comparten la ausencia de compañía.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Morir a solas (ejercicio de taller): 71 (Caldera del Dagda) se presenta en tapa blanda y reúne 154 páginas. Es un volumen de extensión contenida para transportar y leer en papel, publicado por Eolas Ediciones en castellano.",
+      "texto": "La edición en tapa blanda tiene 154 páginas, una extensión que permite llevar el volumen durante desplazamientos. También facilita la relectura de los pasajes que contribuyen a construir el retrato de la narradora.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 25 últimos veranos (Memorias) por su aproximación a la experiencia vital desde la escritura. Antonio Tocornal construye el retrato de una adolescente mediante las muertes de personas cercanas, mientras que el título de Stephan Schäfer remite a la memoria.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f05f4a096b0ace77",
+  "fuente_hash": "093c72cb26b7df7a",
   "origen": "chatgpt-web"
 }

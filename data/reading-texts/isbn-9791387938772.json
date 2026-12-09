@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Boa constrictor: 37 (Barlovento), de Iván Frankó, se encuadra en la narrativa contemporánea y tiene 128 páginas. Se ajusta a quien busca ficción de extensión breve, frente a lectores que prefieren novelas extensas o libros de carácter divulgativo.",
+      "texto": "Se dirige a lectores adultos interesados en la literatura de crítica social y los conflictos morales asociados a la riqueza. Encaja menos con quienes buscan una historia de aventuras, pues concede especial importancia a la conciencia del protagonista y a las consecuencias de la explotación laboral.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una fábula de carácter psicológico y social sobre la codicia y la explotación laboral. Ambientada a mediados del siglo XIX, contrapone la prosperidad de un empresario petrolero con el sufrimiento de sus trabajadores. Los recuerdos y las pesadillas del protagonista introducen una dimensión íntima en el retrato del capitalismo industrial.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Boa constrictor: 37 (Barlovento) cuenta con una edición en tapa blanda de 128 páginas, publicada por Altamarea Ediciones. Su extensión permite llevar el volumen físico en el bolso o la mochila y leerlo sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda contiene 128 páginas y permite transportar la obra sin cargar con un volumen extenso. Su extensión facilita completar la lectura en pocas sesiones o alternarla con otras obras de narrativa literaria.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte espacio dentro de la narrativa literaria con 1+1 Clásicos POP. Mientras este último figura bajo una autoría colectiva, la obra de Iván Frankó constituye una propuesta individual centrada en la codicia, la explotación laboral y el desarrollo industrial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec001c6833f561de",
+  "fuente_hash": "fbce4d06bab1c40e",
   "origen": "chatgpt-web"
 }

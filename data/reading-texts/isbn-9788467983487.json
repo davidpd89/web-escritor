@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Four knights OF the apocalypse 21, de Nakaba Suzuki, se dirige a lectores de cómic y novela gráfica que buscan una entrega identificada con el número 21. El título lo identifica como el n.º 21, y sus 192 páginas encajan menos con quienes prefieren novelas exclusivamente en prosa o lecturas independientes de una numeración.",
+      "texto": "Encaja con lectores juveniles interesados en cómics de fantasía, competiciones y enfrentamientos entre personajes. El protagonismo de los combates y la continuidad de la historia lo alejan de las narraciones independientes centradas en situaciones cotidianas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una aventura de fantasía en formato de cómic que sitúa la competición entre gladiadores en el centro del conflicto. La clasificación de los participantes y los resultados de sus enfrentamientos determinan el avance de la historia. El título lo identifica como el n.º 21.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Four knights OF the apocalypse 21 se ofrece en tapa blanda, con 192 páginas. La edición física de Norma Editorial permite conservar este número en una colección de cómics, consultarlo en papel y mantenerlo junto a otros volúmenes de la misma numeración.",
+      "texto": "La edición en tapa blanda contiene 192 páginas. El formato físico permite seguir la narración mediante sus viñetas e incorporar este volumen a una colección de entregas de la misma obra.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con The seven deadly sins 22 (Nuevo pvp), de Nakaba Suzuki, y el protagonismo de los enfrentamientos competitivos. En este volumen, la tensión se concentra en las eliminatorias y la clasificación de los gladiadores, mientras que el otro presenta una competición que desemboca en una batalla decisiva.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467984828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96e1872f5c8f8a54",
+  "fuente_hash": "2a82ae80230378cb",
   "origen": "chatgpt-web"
 }

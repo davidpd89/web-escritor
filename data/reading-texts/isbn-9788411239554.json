@@ -1,33 +1,47 @@
 {
   "id": "isbn-9788411239554",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gran Bilbao, de Martin Mendo, se dirige a lectores interesados en publicaciones de arte y diseño. Con 220 páginas y una edición en tapa dura, se sitúa en el ámbito de los libros de esta materia, no en el de los manuales financieros ni en el de la narrativa de ficción.",
+      "texto": "Encaja con lectores interesados en la fotografía urbana, el patrimonio industrial y la evolución arquitectónica de Bilbao. Su combinación de imágenes y artículos sobre economía, industria y urbanismo responde a un interés documental más que a la búsqueda de una guía turística práctica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura documental que combina fotografía urbana y análisis histórico de la transformación de Bilbao. Las imágenes registran cambios arquitectónicos, mientras que diecinueve artículos explican los antecedentes industriales, económicos y urbanísticos de la ciudad. Permite relacionar los espacios fotografiados con los procesos que modificaron su entorno.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gran Bilbao se presenta en tapa dura, con 220 páginas en castellano y edición de Bod - Books On Demand. La cubierta rígida facilita su conservación en una biblioteca de arte y diseño y permite consultarlo repetidamente sin la flexibilidad propia de una encuadernación blanda.",
+      "texto": "La edición en tapa dura contiene 220 páginas que combinan fotografías y artículos sobre la evolución urbana. La encuadernación rígida facilita su conservación como volumen de consulta y permite alternar la observación de imágenes con la lectura detenida de los textos explicativos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 fotografías que remueven la conciencia el uso de la imagen como testimonio histórico. Mientras ese título reúne fotografías conocidas de la historia contemporánea, Gran Bilbao concentra su documentación visual en una ciudad concreta y complementa las imágenes con artículos que explican su transformación industrial y urbana.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7e8bbddc8efc5a1",
+  "fuente_hash": "325e9af7c5f2e97f",
   "origen": "chatgpt-web"
 }

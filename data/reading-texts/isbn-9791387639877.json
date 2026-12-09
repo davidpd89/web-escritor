@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "NO: El arte de la denuncia (Serie General Universitaria), de Sara Ahmed, se dirige a quienes buscan un ensayo sobre la denuncia como asunto de reflexión. Su pertenencia a la Serie General Universitaria y sus 362 páginas lo sitúan lejos de una lectura de ficción breve o de un poemario.",
+      "texto": "Está dirigido a lectores interesados en las relaciones de poder, la injusticia institucional y las posibilidades de transformación colectiva. Su enfoque analítico se distancia de los manuales prácticos destinados a resolver conflictos personales mediante instrucciones concretas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sara Ahmed estudia la denuncia como una práctica política que permite examinar el funcionamiento de las instituciones. Analiza los mecanismos que desacreditan a quienes protestan, el aislamiento derivado de esa resistencia y la capacidad de las reclamaciones compartidas para generar cambios colectivos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "NO: El arte de la denuncia (Serie General Universitaria) cuenta con una edición en tapa dura de 362 páginas. La encuadernación rígida proporciona una cubierta resistente para conservar el volumen y consultarlo repetidamente, especialmente en una lectura de ensayo que puede requerir volver a determinados pasajes.",
+      "texto": "La edición en tapa dura contiene 362 páginas y pertenece a la Serie General Universitaria. La rigidez de las cubiertas protege el volumen durante las consultas repetidas, especialmente cuando se utiliza para estudiar sus planteamientos sobre el poder institucional y la acción colectiva.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción), de Brais Cedeira, comparte el interés por los problemas vinculados al funcionamiento institucional. Frente al caso concreto anunciado en ese título, Sara Ahmed desarrolla una reflexión general sobre las denuncias y los mecanismos empleados para neutralizarlas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408319054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2153782cd946ab83",
+  "fuente_hash": "4958a34f4ad0353d",
   "origen": "chatgpt-web"
 }

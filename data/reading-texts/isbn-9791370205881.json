@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Eduardo Caamaño sobre la época victoriana se dirige a lectores interesados en la historia de ese periodo. Sus 384 páginas ofrecen una extensión propia de un volumen histórico desarrollado, frente a las lecturas breves. Por su temática, no corresponde a quienes buscan ficción romántica o aventuras fantásticas.",
+      "texto": "Se orienta a lectores interesados en la historia social británica, las costumbres funerarias y las contradicciones del progreso industrial. Su atención a la experimentación médica, el crimen y las prácticas relacionadas con la muerte lo distancia de las lecturas centradas exclusivamente en la monarquía o la historia institucional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Eduardo Caamaño aborda la época victoriana desde las contradicciones entre modernización tecnológica y desigualdad social. Relaciona el desarrollo ferroviario y las reformas del saneamiento urbano con problemas sanitarios, prácticas médicas cuestionables y convenciones funerarias que condicionaban la vida cotidiana.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de Eduardo Caamaño dedicado a la época victoriana está publicado en tapa blanda, con 384 páginas en castellano. La edición de Almuzara permite consultar el contenido histórico en papel, regresar a capítulos anteriores y conservar el volumen en una biblioteca personal.",
+      "texto": "La edición en tapa blanda presenta las 384 páginas en un volumen físico que permite alternar la lectura continuada con la consulta de cuestiones históricas concretas. El lector puede utilizar marcadores o anotaciones para recuperar los pasajes dedicados a medicina, industria y costumbres sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Barcos con historia y La huella nazi en Galicia comparten con este libro la autoría de Eduardo Caamaño y el interés por acontecimientos del pasado. Frente al enfoque marítimo del primero y al ámbito geográfico y político del segundo, este volumen estudia una sociedad a través de sus transformaciones industriales, culturales y sociales.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399212938",
+        "isbn-9791399212990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69947b206007f218",
+  "fuente_hash": "7550099bc0223b02",
   "origen": "chatgpt-web"
 }

@@ -1,37 +1,37 @@
 {
   "id": "isbn-9788466684156",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un fuego azul (La Trama), de Pedro Feijoo, se dirige a lectores de misterio y thriller que prefieran una novela extensa en castellano. Sus 528 páginas lo alejan de las lecturas breves y de quienes busquen una obra centrada en poesía o divulgación.",
+      "texto": "Encaja con lectores de novela negra que buscan investigaciones policiales complejas y personajes emocionalmente vulnerables. El grado de violencia de los crímenes puede resultar excesivo para quienes prefieren misterios ligeros.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una investigación criminal ambientada en Vigo, con especial atención a la brutalidad de los asesinatos y sus consecuencias. La incertidumbre nace tanto de la identidad del responsable como de los cambios de rumbo que experimenta la investigación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un fuego azul (La Trama) se publica en tapa blanda, con 528 páginas. Esta edición de Ediciones B permite leer el thriller en papel y conservarlo como volumen independiente, aunque su extensión exige más espacio que la de una novela corta.",
+      "texto": "La edición en tapa blanda reúne 528 páginas y permite seguir la investigación en papel durante varias sesiones de lectura. Kindle facilita llevar la novela completa en un dispositivo electrónico sin cargar con el volumen físico.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un fuego azul (La Trama) comparte autor con La buena muerte, de Pedro Feijoo, y ambos se relacionan con el misterio. La buena muerte sitúa sus secretos en la Ribeira Sacra, mientras que Un fuego azul (La Trama) se identifica como una obra de misterio y thriller sin incorporar un escenario geográfico a su título.",
+      "texto": "Comparte autoría con La buena muerte, también de Pedro Feijoo, y sitúa su conflicto en tierras gallegas. Mientras aquella vincula el misterio con los secretos de la Ribeira Sacra, esta novela centra la acción en una investigación policial en Vigo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466685344"
@@ -40,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ba7b0f8c0c0ccbb",
+  "fuente_hash": "8d897d7140066128",
   "origen": "chatgpt-web"
 }

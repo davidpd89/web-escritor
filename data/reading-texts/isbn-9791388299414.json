@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Incluso si nada renace: 31 (Aura), de Arantxa Rochet, encaja con lectores que buscan poesía en castellano. Con 94 páginas, ofrece una extensión breve frente a obras narrativas largas; quienes prefieran una novela de trama continuada estarán eligiendo un género distinto.",
+      "texto": "Se dirige a lectores de poesía intimista interesados en la pérdida familiar, la memoria y los cuidados. Su atención al duelo anticipado puede resultar emocionalmente exigente para quienes prefieren una lectura de evasión.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un poemario sobre el duelo que comienza antes de la muerte de un ser querido. Arantxa Rochet examina la relación entre padre e hija mediante objetos domésticos, recuerdos y referencias a los procesos naturales de transformación de la materia.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Incluso si nada renace: 31 (Aura) cuenta con una edición en tapa blanda de 94 páginas, publicada por Eolas Ediciones. Su tamaño editorial permite llevar el volumen en papel y volver a leer fragmentos sin manejar un libro extenso, una opción práctica para consultar poesía en diferentes momentos.",
+      "texto": "La edición en tapa blanda reúne 94 páginas y ocupa poco espacio. Su extensión permite distribuir la lectura en sesiones breves y regresar a los poemas relacionados con distintas experiencias del duelo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el formato poético con 100 poemas para matar el tiempo, de Manuel Vivanco. El libro de Arantxa Rochet presenta un núcleo temático definido alrededor de la pérdida del padre, los cuidados y la conservación de la memoria familiar.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c404f219a05c719",
+  "fuente_hash": "47f6fd5da9064d5d",
   "origen": "chatgpt-web"
 }

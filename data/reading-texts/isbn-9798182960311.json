@@ -1,45 +1,50 @@
 {
   "id": "isbn-9798182960311",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amor de una madre se sitúa en el ámbito de la familia, la crianza y las experiencias personales, por lo que encaja con lectores interesados en las relaciones familiares. Sus 60 páginas ofrecen una extensión breve; resulta menos afín a quien busca un estudio amplio sobre educación o una obra extensa.",
+      "texto": "El amor de una madre se dirige a quienes buscan testimonios personales sobre los vínculos familiares y la gratitud hacia una madre. No responde al interés por una novela de ficción ni por un manual práctico de crianza.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra aborda el cuidado materno, la gratitud y el acompañamiento durante la enfermedad y el duelo desde la experiencia personal de Brian Edlin. Cada recuerdo autobiográfico incorpora un poema y una reflexión. El cierre reserva una página en blanco para escribir una dedicatoria personal.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El amor de una madre se presenta en tapa blanda, con 60 páginas en castellano publicadas por Self Publisher. Su extensión permite llevar el libro en un bolso y leerlo en sesiones cortas, mientras que la edición física puede conservarse o entregarse como regalo relacionado con la maternidad.",
+      "texto": "La edición en tapa blanda contiene 60 páginas y está concebida también como regalo personal. La página en blanco del final permite añadir una dedicatoria manuscrita antes de entregarlo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La imaginación de Michael y El amor de una madre comparten autor, Brian Edlin, pero sus títulos apuntan a asuntos diferentes: la imaginación individual frente al vínculo materno. También puede compararse con John y su nuevo amigo Ash, del mismo escritor, cuyo título introduce una relación de amistad en lugar de una relación familiar.",
+      "texto": "El amor de una madre comparte autoría con La extraña aventura: Ser diferente te hace ser tú y La imaginación de Michael. Mientras estos títulos presentan personajes de ficción, el libro sobre la relación materna reúne experiencias reales de Brian Edlin acompañadas de poemas y reflexiones.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798182960182",
-        "isbn-9798182960151"
+        "isbn-9798182959094",
+        "isbn-9798182960182"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1abf7c3e52a029ba",
+  "fuente_hash": "0497e57914609bb7",
   "origen": "chatgpt-web"
 }

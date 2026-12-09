@@ -1,0 +1,50 @@
+{
+  "id": "isbn-9789870566182",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee poesía contemporánea en castellano y sigue a Nicolás Rey en formato breve. No encaja con quien busque novela o ensayo extenso, porque Ballotage consta de 101 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece Tapa blanda en formatos_disponibles, en edición Tapa blanda · Lulu.com de Lulu.com en castellano. Ballotage consta de 101 páginas en tapa-blanda, un volumen de poesía ligero para subrayar y llevar marcado con tiras.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "titulo",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Conflicto de Poderes, de Nicolás Rey, comparte autoría en poesía y formato en tapa blanda, pero es título distinto. Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en poesía y se diferencia por autor y por planteamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9789870566175",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2e00a29d9871c394",
+  "origen": "meta-web"
+}

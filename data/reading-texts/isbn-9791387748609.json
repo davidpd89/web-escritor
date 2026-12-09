@@ -4,29 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arbusto genealógico (Blackie Books), de Beatriz Mateos, se dirige a lectores de narrativa contemporánea en castellano. Sus 176 páginas permiten abordar una obra de extensión moderada; por su clasificación, queda fuera de las búsquedas centradas específicamente en fantasía o ensayo.",
+      "texto": "Encaja con lectores interesados en las relaciones familiares y las dificultades escolares vistas desde la infancia. El déficit de atención y la necesidad de ordenar los pensamientos tienen más presencia en su planteamiento que la aventura o el misterio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de narrativa contemporánea que incorpora la escritura de cartas como recurso narrativo. La experiencia escolar, los vínculos familiares y el diálogo interior permiten acercarse a la manera en que una niña interpreta su entorno.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arbusto genealógico (Blackie Books) se presenta en tapa blanda, con 176 páginas en castellano. Esta edición de Blackie Books permite leerlo en papel y transportarlo sin la rigidez de una cubierta dura; su extensión facilita repartir la lectura entre varios desplazamientos.",
+      "texto": "La edición en tapa blanda de Blackie Books reúne 176 páginas en castellano, una extensión que permite distribuir la lectura en unas pocas sesiones. Las cartas que Ágata escribe a Britney Spears ofrecen un recurso narrativo sobre el que detenerse para reflexionar acerca de la infancia, las relaciones familiares y el déficit de atención. El formato en papel facilita volver a esos pasajes, subrayarlos o comentarlos en un club de lectura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa contemporánea, 25 últimos veranos (Memorias), de Stephan Schäfer, ofrece otro punto de partida relacionado con la experiencia personal. Beatriz Mateos adopta una perspectiva infantil y utiliza las cartas para explorar la vida familiar y escolar, frente al planteamiento memorialístico sugerido por el otro título.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8b1c4e9162c132f",
+  "fuente_hash": "0dda8427049808a9",
   "origen": "chatgpt-web"
 }

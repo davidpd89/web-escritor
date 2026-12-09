@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El árbol más solitario del mundo se sitúa entre la narrativa contemporánea y la juvenil, por lo que encaja con lectores interesados en ambos ámbitos. Su clasificación se aleja de los géneros de misterio histórico y aventura fantástica, de modo que no responde a una búsqueda centrada en esos tipos de historias.",
+      "texto": "Se dirige a lectores interesados en las relaciones familiares y las dificultades económicas de las comunidades rurales. Queda lejos de las novelas centradas en la aventura, ya que el conflicto nace del trabajo agrícola y de las aspiraciones de los personajes.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela contemporánea de carácter familiar y social. Las preocupaciones económicas, las expectativas de los hijos y las tensiones entre generaciones adquieren importancia dentro de una comunidad dedicada al cultivo del tabaco.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El árbol más solitario del mundo se publica en tapa blanda y tiene 272 páginas en castellano. La edición de Editorial Tránsito ofrece una extensión intermedia para leer en papel, tanto en casa como durante los desplazamientos, sin recurrir a un dispositivo electrónico.",
+      "texto": "La tapa blanda ofrece una edición de 272 páginas manejable para alternar la lectura doméstica con los desplazamientos. El soporte impreso también permite marcar pasajes y volver a ellos durante una relectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El árbol más solitario del mundo y 25 últimos veranos (Memorias), de Stephan Schäfer, permiten comparar propuestas narrativas desde perspectivas distintas. La obra de Mariana Salomão Carrara se centra en la convivencia y la subsistencia de una familia rural, mientras que el otro título incorpora una referencia explícita a las memorias.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17ee05fbe6181f86",
+  "fuente_hash": "5850d631391a4e79",
   "origen": "chatgpt-web"
 }

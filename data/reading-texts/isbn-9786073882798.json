@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa de terror con elementos de fantasía y ficción contemporánea. Su propuesta se aleja de una lectura centrada exclusivamente en el romance o en la aventura fantástica, mientras que su presentación especial también responde al interés por las ediciones físicas decoradas.",
+      "texto": "Se dirige a lectores de terror que también disfrutan de la ciencia ficción. Su presentación especial puede interesar a quienes coleccionan ediciones cuidadas, mientras que su género se aleja de los gustos de quienes prefieren lecturas alejadas del horror.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Agustina Bazterrica se distingue por los cantos pintados y la encuadernación en tapa dura. Penguin Random House Grupo Editorial presenta el volumen en castellano, con 576 páginas y fecha de publicación prevista para mayo de 2027.",
+      "texto": "La edición especial de la novela de Agustina Bazterrica se distingue por los cantos pintados, un acabado decorativo aplicado a los bordes exteriores de las páginas, y la encuadernación en tapa dura. Consta de 576 páginas en castellano y Penguin Random House Grupo Editorial tiene prevista su publicación para el 4 de mayo de 2027. Frente a Cadáver exquisito (Mapa de las lenguas) (Hispánica), esta presentación pone el acento en el acabado físico del ejemplar, especialmente relevante para coleccionistas o para regalar.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "formato_edicion",
-        "idioma",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura responde a quienes buscan conservar el volumen como objeto físico o destinarlo a un regalo. Sus 576 páginas y los cantos pintados hacen que la presentación y la resistencia de la encuadernación tengan especial relevancia frente a la facilidad de transporte.",
+      "texto": "La tapa dura proporciona una encuadernación rígida para sus 576 páginas. Los cantos pintados añaden un componente decorativo que cobra especial importancia cuando el ejemplar se destina a una colección o a un regalo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -35,21 +36,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las indignas (Hispánica) y Diecinueve garras y un pájaro oscuro (Hispánica) permiten continuar la lectura de otras obras de Agustina Bazterrica. La particularidad de este volumen frente a esos títulos reside en su presentación como edición especial en tapa dura con cantos pintados.",
+      "texto": "Cadáver exquisito (Mapa de las lenguas) (Hispánica) permite comparar otra presentación de la obra de Agustina Bazterrica con esta edición especial de cantos pintados. Las indignas (Hispánica) ofrece la posibilidad de continuar leyendo a la misma autora con un título diferente.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "formato_edicion"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788420477169",
-        "isbn-9791387846145"
+        "isbn-9788420433424"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35f7cb8e3fef518f",
+  "fuente_hash": "f2a63b4aef09e680",
   "origen": "chatgpt-web"
 }

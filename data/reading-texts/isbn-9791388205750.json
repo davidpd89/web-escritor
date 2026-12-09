@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pink Floyd: Un moderno Frankenstein (Sílex Música), de Javier Franco Madrid, se dirige a lectores interesados en ensayos sobre música y cultura artística. Con 524 páginas, pertenece a la no ficción y se distingue de las novelas que desarrollan personajes y conflictos imaginarios.",
+      "texto": "Se dirige a lectores interesados en la historia del rock y en las circunstancias culturales que rodean la creación de canciones. Su enfoque se aleja de los manuales de técnica instrumental y de los cancioneros destinados a interpretar música.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Javier Franco Madrid estudia la evolución de Pink Floyd a través de su repertorio musical y sus vínculos con la cultura popular. Examina la presencia de la sátira, la protesta social y la experimentación sonora en las distintas etapas de la banda.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pink Floyd: Un moderno Frankenstein (Sílex Música) está disponible en tapa blanda. Sus 524 páginas forman un volumen físico extenso, publicado por Sílex Ediciones, que permite mantener el ensayo en papel para su lectura y consulta.",
+      "texto": "La edición en tapa blanda reúne 524 páginas dedicadas a la trayectoria musical de la banda. La encuadernación flexible permite alternar la lectura continuada con consultas sobre canciones y etapas concretas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1966. El año del nacimiento del rock / 1966. The Year Rock Was Born el interés por la historia del rock. Mientras Alberto Blanco centra su obra en un año concreto, Javier Franco Madrid examina la evolución de una banda durante más de medio siglo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073842242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "482d2a3d126b0fe5",
+  "fuente_hash": "3633d2583c0073c4",
   "origen": "chatgpt-web"
 }

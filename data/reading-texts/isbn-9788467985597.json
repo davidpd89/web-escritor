@@ -4,30 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The end encaja con lectores de cómic y novela gráfica que buscan una obra de 124 páginas en castellano. Quien prefiera narrativa contemporánea en prosa encontrará aquí un tipo de lectura distinto, firmado por Fernando Llor y Alicia Garcia.",
+      "texto": "Se dirige a lectores juveniles interesados en el cine de serie B, las artes marciales y las aventuras fantásticas que permiten alterar acontecimientos ficticios. Encaja menos con quienes buscan una historia realista sobre el comercio cinematográfico o un estudio especializado sobre películas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una aventura fantástica de narrativa gráfica que convierte las películas en escenarios donde intervenir físicamente. El conflicto gira alrededor de la posibilidad de modificar desenlaces cinematográficos, combinando la afición por el cine con situaciones de acción y elementos sobrenaturales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The end se presenta en tapa blanda, con 124 páginas y edición en castellano de Astronave. Este formato permite conservar el cómic en papel y transportarlo sin el peso habitual de una encuadernación rígida.",
+      "texto": "Astronave publica este cómic de 124 páginas en tapa blanda y en castellano. Su extensión permite organizar la lectura en sesiones breves y el soporte físico facilita volver sobre las secuencias de artes marciales y las escenas ambientadas dentro de las películas.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The end comparte la participación de Fernando Llor con Planeta Manga: Brain Rot (Universo Planeta Manga). La diferencia está en la colaboración creativa: Carles Dalmau figura en la autoría de aquella obra, mientras que Alicia Garcia participa en este cómic sobre la posibilidad de cambiar los finales cinematográficos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387780913"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c32e1103fff5401a",
+  "fuente_hash": "1b6a8fd60545ee21",
   "origen": "chatgpt-web"
 }

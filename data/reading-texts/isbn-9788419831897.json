@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todas las navidades posibles: Esta historia de amor la eliges tú (Romántica), de Michelle Durán, se dirige a lectores de romance juvenil interesados en historias de amor con un componente de elección. El título sitúa la historia en un contexto navideño y anuncia la participación del lector en las decisiones, por lo que se aleja de quienes prefieren narraciones sin componente romántico.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las historias románticas navideñas y quieren intervenir en las decisiones de la protagonista. Resulta menos afín a quienes prefieren una narración lineal con un desenlace único o conflictos alejados de las relaciones sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela romántica interactiva en la que las elecciones del lector condicionan el desenlace. Las dudas universitarias de Clara y sus vínculos afectivos introducen un conflicto de identidad personal que acompaña al sentimental. Incluye cinco finales alternativos con ilustraciones en color.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Todas las navidades posibles: Esta historia de amor la eliges tú (Romántica) reúne 336 páginas en castellano y permite leerla y conservarla en papel. Kindle ofrece una alternativa digital para llevar la lectura en un dispositivo compatible, especialmente cuando se prefiere prescindir del volumen físico.",
+      "texto": "La tapa blanda contiene 336 páginas y permite consultar físicamente los distintos desenlaces ilustrados durante las relecturas. Kindle facilita llevar la novela en un dispositivo electrónico y explorar sus posibilidades narrativas sin transportar el ejemplar impreso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Romeos y Julietos (Romántica) comparte autoría con esta novela de Michelle Durán y pertenece también al ámbito sentimental. Otra lectura relacionada es 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, cuya propuesta gira alrededor de una carta diaria, frente a las decisiones narrativas y los finales alternativos de esta historia navideña.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419831538",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e4d4d1ae50676d01",
+  "fuente_hash": "247360ede81d2826",
   "origen": "chatgpt-web"
 }

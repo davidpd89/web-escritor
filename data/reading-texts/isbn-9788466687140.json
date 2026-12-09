@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mil mares de distancia (Grandes novelas) se dirige a lectores de narrativa contemporánea en castellano que buscan una obra de cierta extensión. Sus 416 páginas requieren más tiempo de lectura que un libro breve; por su clasificación editorial, no es una elección orientada específicamente a la fantasía o la ciencia ficción.",
+      "texto": "Encaja con lectores de novela histórica que buscan misterios familiares, conflictos sociales y personajes enfrentados a las convenciones de su época. Resulta menos afín a quienes prefieren una investigación criminal contemporánea o una historia centrada exclusivamente en el romance.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela histórica con una desaparición como eje del misterio, ambientada a partir de 1898. La investigación personal de Elisa se desarrolla en un contexto de desigualdad social, intereses económicos y restricciones que condicionan la independencia de las mujeres.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mil mares de distancia (Grandes novelas) puede leerse en tapa blanda o Kindle. La edición física reúne sus 416 páginas en un volumen de Ediciones B, mientras que Kindle permite llevar la lectura en un dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "Con 416 páginas en la edición de referencia, la tapa dura ofrece una encuadernación más rígida para conservar el ejemplar o regalarlo. La tapa blanda facilita su manejo durante la lectura. Kindle permite llevar la novela en un dispositivo electrónico y ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja por la presencia de acontecimientos vinculados a la navegación en un contexto histórico. La diferencia está en el conflicto central: el naufragio que identifica aquel título frente a la desaparición de un marido durante una travesía transatlántica.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd42df2cb035408b",
+  "fuente_hash": "eb02bdd4626116ce",
   "origen": "chatgpt-web"
 }

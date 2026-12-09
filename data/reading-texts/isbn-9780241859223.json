@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a aficionados al manga de terror, la animación y el diseño de personajes interesados en conocer cómo se construye visualmente una obra de horror. Encaja menos con quienes buscan una colección de relatos para leer de principio a fin o prefieren evitar las representaciones visuales perturbadoras.",
+      "texto": "Encaja con aficionados al manga de terror, la animación y el diseño de personajes que desean conocer cómo se construye visualmente una obra de horror. Su contenido se orienta al análisis artístico y al proceso creativo, por lo que ofrece una experiencia distinta de la lectura de un manga narrativo.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,25 +12,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un libro de arte que permite alternar la observación de imágenes con la lectura de explicaciones sobre el proceso creativo del anime. Los diseños de escenarios y personajes se acompañan de comentarios técnicos y análisis sobre la estética surrealista del terror. También examina la evolución de figuras como Tomie, Soichi y Fuchi.",
+      "texto": "Es un libro de arte centrado en el desarrollo visual de la serie de anime Junji Ito Collection. Combina imágenes conceptuales, estudios de personajes y bocetos de escenarios con explicaciones técnicas sobre la representación del horror. También examina la evolución de personajes como Tomie, Soichi y Fuchi.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de DK presenta en castellano un volumen ilustrado de 232 páginas encuadernado en tapa dura. Su contenido combina cientos de imágenes, materiales de desarrollo visual y comentarios sobre las decisiones artísticas y técnicas adoptadas durante la creación del anime.",
+      "texto": "La edición de DK reúne 232 páginas en castellano y está encuadernada en tapa dura. Su contenido combina cientos de imágenes con comentarios sobre las decisiones artísticas y técnicas que intervienen en la creación de la serie de anime.",
       "evidencias": [
         "editorial",
         "numero_paginas",
+        "idioma",
         "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar y consultar repetidamente las ilustraciones y los bocetos incluidos en sus 232 páginas. La naturaleza visual del contenido favorece una lectura reposada, con tiempo para examinar los detalles de los escenarios y comparar los diseños de personajes.",
+      "texto": "La tapa dura resulta funcional para conservar un libro de arte de 232 páginas destinado a la observación y consulta de imágenes. La encuadernación rígida facilita su uso como volumen de referencia para volver a examinar bocetos, diseños de personajes y detalles de escenografía.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -39,7 +41,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Star Wars. Los diseños: Planos y dibujos técnicos originales de la saga Skywalker comparte con este libro la autoría de DK y el interés por los materiales gráficos empleados en la creación audiovisual. La diferencia está en el objeto de estudio: los planos y dibujos técnicos de una saga frente al diseño de personajes, ambientes y recursos visuales del anime de terror.",
+      "texto": "Star Wars. Los diseños: Planos y dibujos técnicos originales de la saga Skywalker comparte con este volumen la autoría de DK y el interés por los procesos de creación visual de producciones audiovisuales. La diferencia reside en el objeto de estudio: aquí predominan los personajes, escenarios y recursos gráficos empleados para representar el terror en la animación.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -52,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d587fd6fb60fafbd",
+  "fuente_hash": "bf5931faabd5db9a",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dan da dan 22, de Yukinobu Tatsu, encaja con lectores de cómic y novela gráfica que prefieren la narración mediante viñetas. El título lo identifica como el n.º 22, por lo que quien busque una primera entrega o una novela escrita exclusivamente en prosa encontrará una propuesta distinta.",
+      "texto": "Se dirige a lectores juveniles de manga que disfrutan de los enfrentamientos sobrenaturales y las amenazas extraterrestres. Las decapitaciones y la violencia contra estudiantes pueden resultar inadecuadas para quienes prefieren aventuras sin imágenes o situaciones violentas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina acción sobrenatural, ciencia ficción y conflictos surgidos en el entorno escolar. El título lo identifica como el n.º 22, y la presencia de enfrentamientos ya iniciados sitúa la lectura dentro de una trama en desarrollo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dan da dan 22 se presenta en tapa blanda y reúne 194 páginas en castellano. La edición de Norma Editorial ofrece una lectura física de cómic, con páginas que se pueden consultar y volver a abrir sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda contiene 194 páginas de narrativa gráfica. Su extensión y encuadernación favorecen el transporte y permiten incorporar el volumen a una colección física de manga.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dan da dan 22 comparte con Dragon Ball Z Anime Androides nº 03: 3 (Manga Shonen) los enfrentamientos contra adversarios de naturaleza extraordinaria. Mientras la obra de Akira Toriyama presenta androides como amenaza, Yukinobu Tatsu combina ataques extraterrestres, fenómenos sobrenaturales y conflictos escolares.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388103636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b92711e66bc4dfa",
+  "fuente_hash": "a9e2515468f44102",
   "origen": "chatgpt-web"
 }

@@ -4,25 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magic knight rayearth premium collection 01: Primera parte: 1 se dirige a lectores de fantasía contada mediante cómic. Su propuesta gráfica se aparta de la novela fantástica escrita únicamente en prosa, y el título identifica esta entrega como parte inicial de una colección.",
+      "texto": "Se orienta a lectores juveniles que disfrutan de las aventuras protagonizadas por estudiantes que adquieren poderes mágicos. El traslado a otro mundo y la misión de rescatar a una princesa lo distancian de las historias escolares centradas en situaciones cotidianas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina fantasía de portal y aventuras con una misión de rescate desarrollada en formato manga. Las protagonistas deben abandonar su entorno escolar, asumir una responsabilidad desconocida y convertirse en guerreras capaces de impedir la destrucción de otro mundo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda reúne 202 páginas de Magic knight rayearth premium collection 01: Primera parte: 1. Es una opción física para leer sus páginas ilustradas y conservar el volumen en una colección de cómics.",
+      "texto": "La edición en tapa blanda de la colección premium contiene 202 páginas en castellano. El ejemplar físico permite apreciar el trabajo gráfico de CLAMP y conservar esta primera parte junto a otros volúmenes de la colección.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tokyo Babylon 06 (Manga Shojo) y X nº 02: 2 (Manga Shojo) comparten la autoría de CLAMP y el formato manga. Frente a esos volúmenes de otras series, este título presenta una primera parte centrada en estudiantes transportadas a un mundo fantástico y encargadas de rescatar a una princesa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387919665",
+        "isbn-9791387918057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb055b82a3910406",
+  "fuente_hash": "754f79011ccb0608",
   "origen": "chatgpt-web"
 }

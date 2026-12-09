@@ -1,30 +1,48 @@
 {
   "id": "isbn-9788415309567",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coloración capilar (CFGM PELUQUERÍA Y COSMETICA CAPILAR) se dirige a quienes buscan contenidos relacionados con la coloración del cabello y la formación en peluquería. Su enfoque temático y sus 152 páginas lo diferencian de las lecturas generales sobre bienestar o hábitos saludables.",
+      "texto": "Se orienta a estudiantes de peluquería y personas que necesitan formación técnica sobre los cambios de color del cabello. Su contenido se centra en fundamentos y procedimientos profesionales, frente a las publicaciones dedicadas a tendencias estéticas o consejos generales de belleza.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual que relaciona los fundamentos cromáticos con las técnicas profesionales de peluquería. Estudia la pigmentación natural del cabello, los productos cosméticos empleados para modificarla y las etapas de los tratamientos. Distingue entre técnicas de coloración, decoloración y cambios parciales de color.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Coloración capilar (CFGM PELUQUERÍA Y COSMETICA CAPILAR) está editado en tapa blanda por Editorial Altamar. Es un volumen físico de 152 páginas en castellano, que permite mantener el contenido a mano para su lectura y consulta durante el estudio.",
+      "texto": "Con 152 páginas en tapa blanda, el volumen permite organizar el estudio de las técnicas de coloración en un soporte físico de extensión contenida. Puede utilizarse para repasar los fundamentos del color antes de consultar los procedimientos específicos de decoloración o coloración parcial.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis capilar (CFGM PELUQUERÍA Y COSMETICA CAPILAR) pertenece al mismo ámbito de formación profesional. Ambos títulos estudian el cabello desde una perspectiva técnica, aunque el primero se centra en su análisis y el manual de F. Moreno desarrolla los conocimientos necesarios para modificar su color.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788415309130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d61c27f0fd06c46",
+  "fuente_hash": "98bc8fee6247d2dd",
   "origen": "chatgpt-web"
 }

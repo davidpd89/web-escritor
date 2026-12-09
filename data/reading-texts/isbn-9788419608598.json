@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vejer fotográfico y algunas otras historias se dirige a lectores interesados en la historia, la fotografía y el arte vinculados a Vejer. Su orientación temática y sus 152 páginas lo diferencian de una guía general de ocio o de un manual de técnicas fotográficas.",
+      "texto": "Se dirige a lectores interesados en la historia local, el patrimonio y la evolución de Vejer. Su combinación de recuerdos personales, fotografías y episodios históricos lo distingue de una guía destinada principalmente a organizar visitas turísticas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la transformación de Vejer desde la memoria personal y colectiva de sus habitantes. Combina fotografías de espacios y costumbres con reflexiones sobre las murallas, las hazas, las tradiciones y la convivencia cultural, desde la perspectiva de alguien vinculado al pueblo durante toda su vida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 152 páginas de Vejer fotográfico y algunas otras historias en una edición física de Q-book Cultura Integral, S.l. Permite conservar el libro y consultarlo en papel, una elección relacionada con su temática histórica y artística.",
+      "texto": "La edición en tapa blanda reúne 152 páginas de contenido fotográfico e histórico. El formato impreso permite alternar la observación de las imágenes con la lectura de los recuerdos y consultar distintos pasajes relacionados con el patrimonio local.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Historia y arte del jardín japonés el interés por la historia de espacios vinculados a una cultura. Sin embargo, la obra de Antonio Morillo Crespo aborda la memoria de Vejer desde sus fotografías, tradiciones y testimonios, en lugar de centrarse en la historia de los jardines.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410404236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad1fb0494a6df85e",
+  "fuente_hash": "dc470ea4843e49d3",
   "origen": "chatgpt-web"
 }

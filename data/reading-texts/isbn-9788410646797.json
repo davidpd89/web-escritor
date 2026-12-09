@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788410646797",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dibuja con Itspoli (HARPERKIDS) se orienta a lectores interesados en el dibujo y las actividades relacionadas con la creación gráfica. El título plantea una aproximación práctica al dibujo y el volumen tiene 160 páginas. No corresponde a quienes buscan una novela con una trama de ficción.",
+      "texto": "Encaja con lectores infantiles que quieren iniciarse en el dibujo o mejorar la precisión de sus trazos. Su contenido responde a intereses creativos y prácticos, más que a la búsqueda de cuentos ilustrados o historias de ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como una guía práctica de dibujo con ejercicios de dificultad progresiva. Con un lápiz y una goma de borrar se pueden practicar trazos, representar rostros y extremidades, trabajar la perspectiva y aprender a crear volumen mediante diferentes texturas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dibuja con Itspoli (HARPERKIDS) está disponible en tapa blanda, con 160 páginas en castellano. La encuadernación flexible facilita manejar el volumen durante las sesiones de dibujo y guardarlo junto a otros materiales. Esta edición está publicada por Harperkids.",
+      "texto": "La edición en tapa blanda reúne 160 páginas de aprendizaje y ejercicios de dibujo. El formato físico permite consultar las instrucciones junto al papel de trabajo y recuperar las explicaciones sobre perspectiva, proporciones y texturas durante la práctica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dibuja con Itspoli (HARPERKIDS) comparte con 30 misiones para ver el mundo con otros ojos: Retos de fotografía con móvil para descubrir, crear y contar historias el interés por desarrollar habilidades creativas mediante actividades. La diferencia está en la herramienta empleada: el dibujo a lápiz frente a la fotografía con el móvil.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409910434"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59fbde3cb821b187",
+  "fuente_hash": "f07eb8becb4e9411",
   "origen": "chatgpt-web"
 }

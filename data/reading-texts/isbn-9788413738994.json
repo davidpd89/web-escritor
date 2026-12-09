@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El juego de la eternidad se dirige a lectores interesados en la filosofía y el ensayo, especialmente a quienes buscan una lectura de reflexión. Sus 200 páginas corresponden a una obra de no ficción, por lo que no responde a la búsqueda de una novela de aventuras o de una historia romántica.",
+      "texto": "Está dirigido a lectores interesados en la meditación, el significado espiritual de los símbolos y la exploración de la conciencia. Su planteamiento contemplativo encaja menos con quienes buscan una exposición académica de filosofía o un juego centrado en la competición.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda el autoconocimiento y la relación entre la conciencia individual y la trascendencia mediante la interpretación simbólica. El sistema descrito se organiza en 64 cartas cuyos motivos centrales y elementos marginales sirven de apoyo para la meditación, la reflexión y el reconocimiento de arquetipos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El juego de la eternidad está editado en tapa blanda y tiene 200 páginas. Esta presentación permite leerlo en papel, transportarlo y volver a los pasajes durante la reflexión, sin recurrir a un dispositivo electrónico. La edición en castellano corresponde a Bod - Books On Demand.",
+      "texto": "En tapa blanda, sus 200 páginas permiten alternar la lectura con momentos de reflexión individual. El soporte físico resulta práctico para señalar interpretaciones simbólicas, tomar notas personales y recuperar pasajes durante distintas sesiones de meditación.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aforismos para reflexionar y meditar: 109 (Fragmentos), de Raimon Panikkar, comparte con El juego de la eternidad el ámbito de la reflexión filosófica. El primero se presenta como una obra de aforismos, mientras que el segundo figura como ensayo de . Medhananda. La comparación permite distinguir entre una propuesta identificada por sus textos breves y un libro de filosofía de 200 páginas.",
+      "texto": "Aforismos para reflexionar y meditar: 109 (Fragmentos) comparte la finalidad contemplativa, pero presenta pensamientos breves en lugar de estructurar la reflexión mediante símbolos. Amo ergo sum: Mi visión del mundo: el sentido de la vida, los estados expandidos de la consciencia y el contacto con lo trascendente (Ensayo) coincide en el interés por la conciencia y la trascendencia, desde un planteamiento ensayístico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387548278"
+        "isbn-9791387548278",
+        "isbn-9791388381522",
+        "isbn-9791388182365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd6db3667628260a",
+  "fuente_hash": "a6460445496e2150",
   "origen": "chatgpt-web"
 }

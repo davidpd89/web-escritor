@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788491925682",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el análisis de la narrativa hispánica contemporánea y en la representación literaria de la intimidad. Su orientación crítica y temática se distancia de las novelas de ficción y de las guías de escritura creativa.",
+      "texto": "Se dirige a lectores interesados en cómo la narrativa contemporánea expresa la intimidad en una sociedad marcada por la exposición pública y la inteligencia artificial. Su enfoque reflexivo responde a intereses distintos de quienes buscan una historia de ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un ensayo de análisis literario centrado en las dificultades de representar la experiencia íntima mediante la escritura. Examina esa cuestión dentro de un contexto cultural marcado por la exposición pública, la inteligencia artificial y la uniformidad discursiva.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 282 páginas en castellano y pertenece al catálogo de Iberoamericana Editorial Vervuert. El soporte impreso permite consultar y marcar pasajes de un estudio centrado en distintas obras y autores de la narrativa contemporánea.",
+      "texto": "La edición en tapa blanda reúne 282 páginas de reflexión literaria. El soporte físico permite subrayar argumentos, incorporar anotaciones y recuperar pasajes durante el estudio de la narrativa contemporánea.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide parcialmente con (ADGD349PO) Programa avanzado en transformación digital en su atención al contexto tecnológico contemporáneo. La diferencia es disciplinar: este ensayo examina la expresión literaria de la intimidad, mientras que el otro título se orienta hacia la formación en transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cf2aae3a1dffe5f",
+  "fuente_hash": "e6adb6a01fe16bb3",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aguas muertas: Las novelas que han inspirado la famosa serie Shetland, emitida en Filmin (Principal Noir) se dirige a lectores de misterio y thriller. Sus 360 páginas permiten abordar una narración de extensión media; por género, queda fuera de las preferencias de quienes buscan principalmente ensayo o narrativa romántica.",
+      "texto": "Encaja con lectores de novela policial que disfrutan reconstruyendo los antecedentes de un crimen mediante testimonios contradictorios y relaciones personales. Se aleja de las historias centradas exclusivamente en la acción, pues la investigación también concede espacio al duelo del inspector y a las tensiones de una comunidad insular.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una investigación criminal en la que el entorno social resulta determinante para interpretar las pistas. Las versiones contradictorias sobre los motivos del regreso de la víctima obligan a examinar tanto sus actividades profesionales como sus vínculos personales. El componente psicológico se incorpora mediante el duelo de Jimmy Perez.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Aguas muertas: Las novelas que han inspirado la famosa serie Shetland, emitida en Filmin (Principal Noir) reúne 360 páginas en castellano. Este formato permite leer la novela en papel y colocarla en una colección física de misterio, sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 360 páginas y permite distribuir la investigación policial en varias sesiones de lectura. El ejemplar físico facilita volver a declaraciones anteriores y revisar los detalles relacionados con los sospechosos y las circunstancias del crimen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad, de Per Jacobsen, comparte con la novela de Ann Cleeves el componente de suspense, aunque incorpora una estructura vinculada al adviento. Ann Cleeves desarrolla una investigación policial centrada en los secretos de una comunidad insular y las contradicciones que rodean a la víctima.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e628463e935faea",
+  "fuente_hash": "915fdd7de7d6018f",
   "origen": "chatgpt-web"
 }

@@ -4,53 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sociedad de los pixeles. Descripción crítica de la sociedad tecnológica global (Plural -Colombia-) se dirige a lectores adultos interesados en el análisis crítico de la tecnología y sus efectos sociales. Su planteamiento corresponde al ensayo sobre la sociedad tecnológica, no a una obra de ficción ni a un manual de aprendizaje técnico.",
+      "texto": "Se dirige a lectores interesados en reflexionar sobre la dimensión social de la tecnología. Su orientación crítica encaja menos con quienes buscan instrucciones prácticas para utilizar herramientas digitales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 328 páginas en un volumen físico para una lectura continuada y consulta. Es el formato disponible de esta edición de Tirant Humanidades, publicada en castellano.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Amor virtual con variaciones: 7 (Ucronía), de Martha Riva Palacio Obón, comparte con La sociedad de los pixeles. Descripción crítica de la sociedad tecnológica global (Plural -Colombia-) la referencia a un entorno virtual. La diferencia está en el enfoque: el primero se presenta como una obra de ficción, mientras que el libro de Gabriel Andrés Arévalo-Robles plantea una descripción crítica de la sociedad tecnológica.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791399004632"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El ensayo aborda la sociedad tecnológica global desde una perspectiva crítica. Gabriel Andrés Arévalo-Robles plantea una descripción de las transformaciones sociales relacionadas con la tecnología, con un enfoque de reflexión y análisis propio del ensayo.",
+      "texto": "El objeto de estudio es la sociedad contemporánea desde su dimensión tecnológica. Gabriel Andrés Arévalo-Robles adopta una perspectiva crítica de alcance global, centrada en la sociedad antes que en el funcionamiento técnico de los dispositivos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 328 páginas y permite trabajar directamente sobre el texto. Es un formato que facilita la anotación de argumentos y la consulta posterior de pasajes durante la lectura del ensayo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, el interés por comprender la sociedad contemporánea. Gabriel Andrés Arévalo-Robles delimita su análisis al ámbito tecnológico, mientras que Manuel Bellido plantea una aproximación temporal mediante conversaciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132697"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "ad994b9764ab9970",
+  "fuente_hash": "f1c7d96c7585f668",
   "origen": "chatgpt-web"
 }

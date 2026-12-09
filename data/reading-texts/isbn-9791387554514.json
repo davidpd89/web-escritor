@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Eowyn Ivey se dirige a lectores de narrativa contemporánea que buscan una novela extensa en castellano. Sus 520 páginas requieren más tiempo de lectura que un relato corto, por lo que encaja menos con quienes prefieren libros breves o lecturas que puedan terminarse en una sola sesión.",
+      "texto": "Encaja con lectores de novela histórica interesados en las expediciones geográficas, la naturaleza y las relaciones personales condicionadas por su época. Se distancia de las aventuras centradas exclusivamente en la acción, pues concede espacio a la observación científica y a la experiencia matrimonial.",
       "evidencias": [
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela histórica de estructura documental que incorpora elementos sobrenaturales a una expedición iniciada en 1885. La narración alterna correspondencia, anotaciones científicas y registros de exploración para mostrar las experiencias de un matrimonio separado por sus circunstancias.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Hoja de Lata tiene 520 páginas y puede adquirirse en tapa blanda o Kindle. La tapa blanda permite leer y conservar el volumen en papel, mientras que Kindle facilita llevar la obra completa en un dispositivo compatible sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda contiene 520 páginas y permite consultar físicamente los distintos documentos que componen la narración. Kindle ofrece una alternativa para leer durante desplazamientos y ajustar el tamaño de letra sin cargar con el volumen.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene en común con Al otro lado de la niebla (Novela) la recreación narrativa de épocas alejadas del presente y la relación humana con el entorno natural. Eowyn Ivey sitúa su historia en 1885 y emplea documentos personales, mientras que Juan Luis Arsuaga ambienta su novela en la prehistoria.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423370849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "851d03ab293b9713",
+  "fuente_hash": "a4d04c78d2c3c46f",
   "origen": "chatgpt-web"
 }

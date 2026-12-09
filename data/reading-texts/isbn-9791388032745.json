@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La oscura historia de mi madre: 586 (Nuevos Tiempos), de Ana Rodríguez Fischer, pertenece a la narrativa contemporánea y se dirige a quienes buscan ficción de este género. Tiene 320 páginas, por lo que no responde a la búsqueda de una lectura de pocas decenas de páginas ni a la de un ensayo.",
+      "texto": "Se dirige a lectores interesados en las relaciones maternofiliales y en la influencia de la experiencia familiar sobre la creación artística. Su estructura de monólogos retrospectivos se aleja de las novelas centradas en la acción externa o en una única trayectoria vital.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La narración adopta la forma de confesiones dirigidas por diferentes artistas a sus madres. Figuras como Virginia Woolf, Van Gogh y Marguerite Duras permiten abordar la memoria familiar desde perspectivas distintas, relacionando los afectos y resentimientos personales con las circunstancias históricas y el trabajo creativo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La oscura historia de mi madre: 586 (Nuevos Tiempos) se presenta en tapa blanda, con 320 páginas en castellano. Esta edición de Ediciones Siruela permite consultar y releer pasajes sobre papel, además de transportarla sin la rigidez de una cubierta dura.",
+      "texto": "Las 320 páginas de la edición en tapa blanda permiten alternar la lectura continuada con sesiones dedicadas a las distintas voces artísticas. El ejemplar físico facilita señalar pasajes y recuperar reflexiones sobre los vínculos familiares para una segunda lectura.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa contemporánea puede compararse con 25 últimos veranos (Memorias), de Stephan Schäfer, por su vinculación con la memoria. La particularidad del libro de Ana Rodríguez Fischer reside en reunir las voces de diferentes artistas que revisan su relación con sus respectivas madres.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ac9f0e607b2e866",
+  "fuente_hash": "eeb2879f9a86552c",
   "origen": "chatgpt-web"
 }

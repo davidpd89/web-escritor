@@ -4,27 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La voz de Aspasia (Empátheia) se sitúa en el ámbito del arte y el diseño, por lo que encaja con lectores interesados en publicaciones de esa temática. No está orientado a quienes buscan específicamente un manual de cocina o una guía jurídica, ya que su clasificación editorial corresponde al terreno artístico.",
+      "texto": "Se dirige a lectores adultos interesados en el teatro filosófico, la libertad de pensamiento y los conflictos morales. Encaja menos con quienes buscan una narración histórica dominada por la acción, pues el conflicto se desarrolla mediante el diálogo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una obra teatral de ambientación histórica en la que la palabra sostiene la tensión dramática. El conflicto enfrenta la integridad intelectual de Aspasia con el instinto de supervivencia ante una posible condena a muerte.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La voz de Aspasia (Empátheia) cuenta con una edición en tapa blanda de 128 páginas, publicada en castellano por Guillermo Escolar Editor. Su extensión permite manejar el volumen físico durante la lectura y conservarlo en una biblioteca dedicada al arte y el diseño.",
+      "texto": "La edición en tapa blanda reúne 128 páginas de texto teatral. Su extensión permite manejar el ejemplar durante una lectura dramatizada, consultar los diálogos y realizar anotaciones para su estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La voz de Aspasia (Empátheia) comparte el ámbito teatral con 1936: 278 (Teatro) y Adolescentes. Antología de obras breves teatrales. Frente al carácter antológico del segundo título, presenta una pieza centrada en un juicio y sus consecuencias morales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6ed0fb43133d538",
+  "fuente_hash": "789edb172c6aed8f",
   "origen": "chatgpt-web"
 }

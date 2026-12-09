@@ -1,38 +1,43 @@
 {
   "id": "isbn-9791399180725",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La partida, de Esteban Moneo, pertenece al ámbito del misterio y el thriller. Con 416 páginas en tapa blanda, se orienta a quienes buscan una lectura de este género y de extensión considerable; no corresponde a las preferencias de quienes buscan cuentos infantiles breves o poesía.",
+      "texto": "La partida encaja con lectores de misterio que disfrutan reconstruyendo secretos compartidos y examinando las motivaciones de los sospechosos. Se aleja de las historias detectivescas centradas exclusivamente en resolver un crimen, pues concede importancia a la amistad, la culpa y las responsabilidades colectivas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de intriga policial con una dimensión psicológica y moral. Tudela sirve de escenario para una investigación en la que las relaciones personales y los acontecimientos del pasado condicionan la búsqueda de conexiones entre las víctimas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La partida está disponible en tapa blanda, con una edición de 416 páginas publicada por Editorial Fanes. El formato físico permite conservar el volumen en una biblioteca personal, prestarlo o regalarlo; por su extensión, requiere transportar un libro de mayor tamaño que una lectura breve.",
+      "texto": "La edición en tapa blanda de Editorial Fanes tiene 416 páginas. Su extensión permite plantear la lectura en varias sesiones, mientras que el soporte físico facilita volver a conversaciones anteriores para revisar posibles pistas y conexiones entre personajes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La partida se puede comparar con 25 días hasta Navidad, de Per Jacobsen, por su vinculación con el thriller. La obra de Per Jacobsen incorpora expresamente el marco del adviento, mientras que La partida, de Esteban Moneo, se presenta dentro del misterio y el thriller sin esa referencia temática. También se distingue por sus 416 páginas y su edición de Editorial Fanes.",
+      "texto": "La partida comparte el interés por el suspense con 25 días hasta Navidad, de Per Jacobsen. Mientras este último plantea un thriller de adviento, Esteban Moneo sitúa la intriga en una comunidad cuyos habitantes arrastran secretos y responsabilidades del pasado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427055063"
@@ -41,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e2111d773d19f0b",
+  "fuente_hash": "10fc86d13a717e73",
   "origen": "chatgpt-web"
 }

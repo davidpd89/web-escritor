@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No subir montañas: 10 (Bastardilla) se dirige a lectores interesados en ensayo, memorias y textos relacionados con el tiempo libre. Sus 160 páginas ofrecen una extensión breve frente a las obras de consulta voluminosas, aunque su clasificación como no ficción lo aleja de la narrativa fantástica.",
+      "texto": "Encaja con lectores interesados en la memoria familiar, la fotografía y las formas de representar el paisaje. Su combinación de documentos personales y escenas imaginadas responde a una búsqueda literaria distinta de la de quienes necesitan instrucciones técnicas de escalada.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la relación entre las imágenes, los recuerdos familiares y la construcción cultural del paisaje montañoso. Paula Pontes trabaja con archivos de familiares alpinistas e incorpora elementos ficticios para explorar el duelo y cuestionar la representación de la montaña como espacio de conquista.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No subir montañas: 10 (Bastardilla) cuenta con una edición en tapa blanda de 160 páginas publicada por La Caja Books. El volumen físico permite llevarlo en desplazamientos y leerlo por partes, sin necesitar el espacio que ocupan las obras de mayor extensión.",
+      "texto": "La tapa blanda reúne 160 páginas en un volumen físico que puede transportarse durante los desplazamientos. El formato permite marcar pasajes del diario y de las reflexiones sobre las imágenes, así como volver a ellos durante la relectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No subir montañas: 10 (Bastardilla) puede compararse con Alpinismo de secano: La esencia de la escalada natural (Literatura no ficción Desnivel) por su relación temática con las montañas y las actividades al aire libre. La obra de Paula Pontes combina su clasificación entre ensayo, memorias y tiempo libre, mientras que la de Eduard Sallent Vilanova señala expresamente la escalada natural como asunto central.",
+      "texto": "Comparte el interés por la montaña con Alpinismo de secano: La esencia de la escalada natural (Literatura no ficción Desnivel), de Eduard Sallent Vilanova. Mientras ese título sitúa la escalada natural en primer plano, No subir montañas: 10 (Bastardilla) utiliza el entorno montañoso para reflexionar sobre la memoria, las imágenes y el duelo familiar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788498297461"
@@ -37,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2898008cfb95ffd1",
+  "fuente_hash": "06c6e2906c4455e4",
   "origen": "chatgpt-web"
 }

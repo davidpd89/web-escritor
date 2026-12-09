@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta novela de Satoshi Yagisawa se dirige a lectores interesados en la narrativa contemporánea. Sus 288 páginas en castellano plantean una lectura de extensión media; quienes busquen un ensayo o un manual práctico encontrarán aquí un género distinto.",
+      "texto": "Encaja con quienes disfrutan de las historias familiares pausadas, centradas en la convivencia y la gestión de las emociones. La pérdida de los padres y las responsabilidades cotidianas tienen más peso que los conflictos de acción o suspense.",
       "evidencias": [
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela sobre el duelo y la convivencia familiar, construida alrededor de situaciones cotidianas. La relación entre Yoichi y Yukari permite explorar el reparto de responsabilidades domésticas, las dificultades para expresar afecto y los cambios que introduce la aparición de un gato en su hogar.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de VIVIR CONTIGO (CHI): La nueva novela del autor de Mis días en la librería Morisaki (Plata) se presenta en tapa blanda. Sus 288 páginas permiten llevar el volumen en papel y leerlo por sesiones; Plata lo publica en castellano.",
+      "texto": "Plata publica esta novela en tapa blanda con una extensión de 288 páginas. El formato permite llevarla durante los desplazamientos y distribuir su narración pausada en sesiones de lectura ajustadas a la rutina diaria.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa contemporánea, 25 últimos veranos (Memorias), de Stephan Schäfer, constituye otra propuesta de autor individual, frente a la autoría compartida de (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez. La novela de Satoshi Yagisawa se distingue por abordar el duelo familiar a través de la convivencia doméstica entre hermanastros.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b37efa95dd6e305",
+  "fuente_hash": "dac1f539dbf0b61e",
   "origen": "chatgpt-web"
 }

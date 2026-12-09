@@ -4,31 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pais del noroeste, de Antonio Moreno, se dirige a lectores interesados en los libros de viajes. Su clasificación editorial lo diferencia de las novelas de ficción y de los manuales de otras materias, por lo que encaja menos con quienes buscan esas lecturas. Está publicado en castellano y en tapa blanda.",
+      "texto": "Encaja con lectores adultos que disfrutan de relatos de viajes y reflexiones culturales; puede no resultar atractivo para niños o para quienes buscan ficción. La edición en tapa blanda sugiere un formato cómodo para la lectura prolongada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor) es una comparación directa para Pais del noroeste porque ambos libros están firmados por Antonio Moreno y sus títulos remiten a lugares. El primero se presenta como un cuaderno asturiano, mientras que Pais del noroeste se clasifica como libro de viajes. La autoría compartida permite relacionarlos sin atribuirles el mismo recorrido.",
+      "texto": "Al igual que \"Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor)\" de Antonio Moreno, \"Pais del noroeste\" es un texto de no ficción del mismo autor que explora territorio, pero el primero se centra en una región asturiana y en formato de cuaderno, mientras que el segundo ofrece una visión más amplia del noroeste. También guarda relación con \"Alessandro Volta (1745-1827): El triunfo de la electricidad (Divulgación Científica)\" de Antonio Moreno por compartir el enfoque de divulgación, aunque el tema pasa de viajes a biografía científica, lo que marca una diferencia clara de contenido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388381362"
+        "isbn-9791388381362",
+        "isbn-9791387941017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49eac72cb14fe1dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38a30d375371a54e",
+  "origen": "groq-api:openai/gpt-oss-120b"
 }

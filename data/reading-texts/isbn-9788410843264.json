@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Brillo en el bosque (Color y brillo en la oscuridad) se dirige al público infantil interesado en libros ambientados en el bosque. Su planteamiento, vinculado al color y al brillo en la oscuridad, se aleja de las novelas juveniles extensas y de las lecturas centradas en conflictos adultos.",
+      "texto": "Está pensado para niños que disfrutan coloreando y sienten curiosidad por la naturaleza del bosque. Su propuesta se basa en la participación mediante actividades plásticas, en lugar de ofrecer una historia narrativa para leer de principio a fin.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "La actividad consiste en dar color a las ilustraciones relacionadas con la vida del bosque. El libro incorpora una lámina desplegable que también puede colorearse y cuyo efecto luminoso se aprecia en la oscuridad.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Brillo en el bosque (Color y brillo en la oscuridad) está disponible en tapa blanda, con 58 páginas en castellano. Esta edición permite manejar el libro en papel y guardarlo sin el volumen de una encuadernación rígida; su extensión también facilita repartir la lectura entre varias sesiones breves.",
+      "texto": "La edición en tapa blanda contiene 58 páginas y está concebida para trabajar directamente sobre el papel. El formato físico permite colorear las ilustraciones y extender la lámina desplegable para observar su efecto luminoso.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Brillo en el bosque (Color y brillo en la oscuridad) comparte colección y autoría editorial con Brillo en el espacio (Color y brillo en la oscuridad), aunque sus títulos sitúan la temática en escenarios diferentes: el bosque y el espacio. Frente a Animales, también de Susaeta Ediciones, se distingue por su propuesta de color y brillo, mientras que el otro libro reúne seis cuentos ilustrados protagonizados por animales.",
+      "texto": "Comparte con Brillo en el espacio (Color y brillo en la oscuridad) la propuesta de colorear ilustraciones temáticas y la autoría de Susaeta Ediciones. La diferencia está en el entorno representado: la vida del bosque frente a los planetas, las galaxias y otros elementos del espacio.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370341589",
         "isbn-9788410843271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "245f37e6ad773ccd",
+  "fuente_hash": "974c8d6bf35f2208",
   "origen": "chatgpt-web"
 }

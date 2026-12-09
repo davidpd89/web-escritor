@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Siglo de Oro español: De Garcilaso a Calderón (Libros sobre libros), de Mariano Fazio Fernández, se dirige a lectores interesados en el ensayo sobre literatura española. Su enfoque anunciado en el título y sus 208 páginas lo separan de la novela de ficción y de las narraciones centradas en personajes inventados.",
+      "texto": "Encaja con lectores interesados en la historia cultural española y en las circunstancias que rodearon el desarrollo de su literatura y pintura durante el Siglo de Oro. Su enfoque relaciona la creación artística con los cambios políticos y militares, en lugar de limitarse al estudio de obras literarias individuales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre el poder político español y la producción artística durante el periodo comprendido entre 1492 y 1681. Presta atención al contraste entre la decadencia política y el esplendor cultural mediante figuras literarias como Cervantes y Lope, junto a pintores como Velázquez y Zurbarán.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Siglo de Oro español: De Garcilaso a Calderón (Libros sobre libros) se publica en tapa blanda, con 208 páginas en castellano. Esta edición de Ediciones Rialp S.a. permite consultar y releer pasajes en papel, una opción práctica para un ensayo centrado en la literatura.",
+      "texto": "La edición en tapa blanda concentra en 208 páginas un panorama histórico y cultural que abarca desde 1492 hasta 1681. Su extensión permite realizar una lectura de conjunto y utilizar posteriormente el ejemplar para recuperar referencias sobre escritores, pintores y acontecimientos del periodo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, el interés por estudiar la cultura dentro de su contexto histórico. Mariano Fazio Fernández aborda un periodo anterior, comprendido entre 1492 y 1681, y relaciona la evolución política española con el desarrollo de la literatura y la pintura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01254c507d56f681",
+  "fuente_hash": "133f91b0c1dd48fa",
   "origen": "chatgpt-web"
 }

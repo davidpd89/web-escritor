@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Krabat (Alma Juvenil) se orienta a lectores interesados en fantasía y clásicos literarios. La edición de 272 páginas, publicada por Editorial Alma, se diferencia de las obras centradas exclusivamente en el realismo contemporáneo por su vinculación con la literatura fantástica.",
+      "texto": "Encaja con lectores juveniles que disfrutan de la fantasía oscura y de los conflictos relacionados con el aprendizaje de la magia. La presencia de la muerte, los pactos diabólicos y la pérdida de libertad puede resultar inquietante para quienes busquen una aventura fantástica de carácter ligero.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Krabat (Alma Juvenil) plantea una historia de aprendizaje mágico en la que adquirir conocimientos sobrenaturales implica renunciar a la libertad. El conflicto gira alrededor de las consecuencias de ese intercambio y del papel que desempeñan la amistad y el amor frente al dominio de las artes oscuras.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Krabat (Alma Juvenil) está disponible en una edición de tapa dura de 272 páginas publicada por Editorial Alma. La encuadernación rígida resulta práctica para conservar el volumen en una biblioteca personal o entregarlo como regalo, especialmente cuando se busca una edición física.",
+      "texto": "La edición en tapa dura de Editorial Alma contiene 272 páginas y ofrece una cubierta rígida que protege el ejemplar durante sucesivas lecturas. Su extensión permite distribuir la historia en varias sesiones, tanto en la lectura individual como en la compartida en familia.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aprendizaje de la magia permite establecer una comparación con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán. En la obra de Otfried Preussler, ese aprendizaje adopta la forma de un oficio en un molino y queda condicionado por un pacto que amenaza la libertad del protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c05a05d4d362ece4",
+  "fuente_hash": "64dc5535d1fee801",
   "origen": "chatgpt-web"
 }

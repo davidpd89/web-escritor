@@ -1,10 +1,18 @@
 {
   "id": "isbn-9798234208057",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las habilidades comerciales, la influencia interpersonal y el reconocimiento del engaño. Por su concentración en las relaciones comunicativas y comerciales, queda fuera de las lecturas centradas en contabilidad o análisis macroeconómico.",
+      "texto": "Se dirige a lectores interesados en la influencia interpersonal y las habilidades comerciales, especialmente en situaciones de venta o negociación. Encaja menos con quienes buscan una introducción general a la psicología sin orientación hacia las relaciones comerciales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de psicología aplicada a la comunicación y los intercambios comerciales. Sus contenidos relacionan la capacidad de persuadir, el reconocimiento del engaño y las habilidades necesarias para negociar.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,27 +20,18 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Blurb publica esta versión en castellano de la obra de Maxwel José Martins, cuya traducción se ha realizado mediante una herramienta en línea. La edición consta de 96 páginas y corresponde al ISBN 9798234208057.",
+      "texto": "La edición de Blurb reúne 96 páginas en castellano y se presenta en tapa blanda. El texto es una traducción realizada mediante un traductor en línea, una característica relevante para quienes valoran la naturalidad de la redacción.",
       "evidencias": [
         "editorial",
-        "idioma",
-        "autores",
-        "sinopsis_editorial",
         "numero_paginas",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda la comunicación desde su aplicación a las relaciones comerciales y personales. Combina el estudio de la influencia sobre otras personas con el reconocimiento de afirmaciones engañosas y las habilidades necesarias para negociar y vender.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "idioma",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar un ejemplar de 96 páginas durante sesiones breves de lectura o consulta. Su extensión facilita transportarlo y volver sobre los contenidos relacionados con una negociación o una conversación comercial.",
+      "texto": "La tapa blanda permite manejar con facilidad un volumen de 96 páginas dedicado a la comunicación comercial. Su extensión facilita alternar la lectura continuada con consultas breves sobre persuasión o negociación.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -41,19 +40,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "99 fraudes: Así nos engañan comparte con la obra de Maxwel José Martins el interés por las conductas engañosas. El título de Rubén Sánchez se centra en los fraudes, mientras que el de Maxwel José Martins amplía el campo de lectura hacia las habilidades de venta, la persuasión y la negociación.",
+      "texto": "Comparte con Empresas que cuidan: Salud mental y liderazgo emocional en las organizaciones el interés por la dimensión psicológica de las relaciones profesionales. Mientras ese título se centra en el bienestar y el liderazgo dentro de las organizaciones, Maxwel José Martins aborda la influencia interpersonal, las ventas y la negociación.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788409929818"
+        "isbn-9791388080746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a55c69900ec02da8",
+  "fuente_hash": "a366601b8c2080c4",
   "origen": "chatgpt-web"
 }

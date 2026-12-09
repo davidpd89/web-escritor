@@ -1,31 +1,48 @@
 {
   "id": "isbn-9791387878290",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un deseo, de Martina Aranda, se dirige al público infantil y juvenil. Sus 52 páginas permiten elegir una lectura de extensión reducida dentro de ese ámbito; quien busque una obra extensa o dirigida específicamente al público adulto encontrará aquí una propuesta diferente.",
+      "texto": "Encaja con niños que disfrutan de los álbumes ilustrados sobre animales, amistad y situaciones imaginarias. Su carácter poético y el tratamiento de la despedida lo alejan de las historias centradas en la acción o el humor constante.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Se presta a la lectura compartida entre adultos y niños, alternando el texto con la observación de las ilustraciones realizadas en pintura acrílica. Los encuentros entre Mía y el burrito permiten conversar sobre los deseos, la imaginación y las emociones que acompañan una despedida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un deseo está disponible en tapa dura, con 52 páginas en castellano. Esta edición de Editorial Entredos reúne el contenido en un volumen físico de cubierta rígida, una opción para conservarlo en una estantería o entregarlo como regalo.",
+      "texto": "La edición en tapa dura reúne 52 páginas con ilustraciones realizadas en pintura acrílica. La cubierta rígida facilita el manejo durante la lectura compartida y protege el álbum frente al uso repetido.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) comparte con Un deseo su orientación hacia el público infantil. Mientras el primero propone historias breves de humor, el álbum de Martina Aranda desarrolla una experiencia de amistad e imaginación con un tratamiento poético.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65063862fcf9b26d",
+  "fuente_hash": "798b8764b0d0960b",
   "origen": "chatgpt-web"
 }

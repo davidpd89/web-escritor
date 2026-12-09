@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La conspiración de la luz 2ª edición está dirigida a lectores de misterio y thriller que buscan una lectura larga. Sus 588 páginas la alejan de los relatos breves y de las novelas ligeras en extensión, por lo que encaja menos con quien desea terminar un libro en pocas sesiones.",
+      "texto": "Encaja con lectores de intriga histórica interesados en los templarios, la arquitectura gótica y las conspiraciones religiosas. Su combinación de investigación contemporánea, enigmas medievales y conflictos sentimentales responde menos a quienes buscan una novela policíaca centrada exclusivamente en resolver un asesinato.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una novela de misterio histórico con una investigación situada en el siglo XXI. La arquitectura de las catedrales góticas y la presencia templaria en Jerusalén proporcionan las claves del enigma, mientras que los compromisos personales del protagonista añaden un conflicto de lealtades a la búsqueda.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 588 páginas de La conspiración de la luz 2ª edición en un único volumen. Esta edición de Npq Editores, publicada en castellano, permite leerla en papel y conservar una novela de misterio extensa sin recurrir a una edición de tapa dura.",
+      "texto": "La segunda edición en tapa blanda contiene 588 páginas, una extensión que permite repartir la lectura de la investigación en numerosas sesiones. El ejemplar físico facilita señalar las referencias arquitectónicas e históricas y recuperar pistas anteriores conforme avanza la conspiración.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el género de suspense con 25 días hasta Navidad, de Per Jacobsen. Frente al planteamiento de thriller de adviento de este último, Josefina Palenzuela construye su intriga alrededor de una investigación contemporánea sobre secretos medievales, órdenes religiosas y arquitectura gótica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "734e206534231e28",
+  "fuente_hash": "00595c0032091bf1",
   "origen": "chatgpt-web"
 }

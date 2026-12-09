@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juramento de fuego y ceniza se dirige a lectores de fantasía y aventuras, con interés también por los relatos. Sus 430 páginas suponen una lectura de cierta extensión; queda fuera de las preferencias de quien busca exclusivamente narrativa realista o un texto breve.",
+      "texto": "Encaja con lectores de fantasía interesados en la magia elemental, las profecías y los conflictos de lealtad. Su mundo ficticio y el peso de los enfrentamientos mágicos lo alejan de las aventuras ambientadas en escenarios realistas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura de fantasía épica que combina persecución, magia prohibida y secretos históricos. El conflicto enfrenta las obligaciones heredadas del protagonista con el descubrimiento de verdades que cuestionan el orden de su mundo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Juramento de fuego y ceniza cuenta con una edición en tapa blanda de 430 páginas, publicada por Arkania Ediciones. La cubierta flexible permite abrir y manejar el volumen sin una encuadernación rígida; por su extensión, resulta más apropiado reservarle espacio en la mochila que tratarlo como un libro de bolsillo pequeño.",
+      "texto": "La edición en tapa blanda reúne 430 páginas en un volumen de cubiertas flexibles. Por su extensión, es un ejemplar que permite repartir la lectura en sesiones prolongadas sin añadir la rigidez de una encuadernación en tapa dura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juramento de fuego y ceniza comparte con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) la presencia de la magia como elemento temático. La obra de Marta Montoya sitúa el conflicto en una persecución vinculada a poderes prohibidos, mientras que el título afín remite al ámbito de la enseñanza mágica.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c5405bfc0468284",
+  "fuente_hash": "0b56f515bc9316bc",
   "origen": "chatgpt-web"
 }

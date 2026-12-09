@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida que pensamos. Cuentos de fútbol (Hispánica) encaja con lectores interesados en el fútbol como tema literario y en las historias breves. Su orientación también abarca la narrativa juvenil y contemporánea. Resulta menos afín a quienes prefieren una novela extensa con una sola trama o buscan contenidos deportivos exclusivamente prácticos.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La vida que pensamos. Cuentos de fútbol (Hispánica) se ofrece en tapa blanda, con 336 páginas en castellano. El formato permite llevar los cuentos en un único volumen y alternar su lectura con otras actividades. La edición pertenece a Alfaguara y está pensada para la lectura en papel.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La vida que pensamos comparte autor, Eduardo Sacheri, con Papeles en el viento, otra obra de narrativa contemporánea. La diferencia está en que La vida que pensamos reúne cuentos sobre fútbol, mientras que Papeles en el viento no anuncia ese tema en su título. También puede compararse con The Life We Imagined, que presenta el mismo tema deportivo mediante un título en inglés.",
+      "texto": "Encaja con lectores de Relatos que disfrutan de cuentos de fútbol y siguen a 【entity-Eduardo Sacheri¦canonical_name=Eduardo Sacheri】, autor de La vida que pensamos. Cuentos de fútbol (Hispánica). No encaja con quien busca una novela larga unitaria o un manual técnico, porque son piezas breves ligadas a Ocio y tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, La vida que pensamos. Cuentos de fútbol (Hispánica) suma 336 páginas y aguanta bien la relectura por cuentos sueltos. Al figurar solo Tapa blanda en formatos_disponibles, no hay edición en Kindle listada para este título concreto.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Papeles en el viento (Hispánica) comparte autor, 【entity-Eduardo Sacheri¦canonical_name=Eduardo Sacheri】, pero aquel es novela y este es libro de Relatos. Con El fútbol, de la mano / Football Hand in Hand vuelve al mismo tema del fútbol, aunque el formato y el enfoque cambian al ser relatos frente a otras propuestas del autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788420403205"
+        "isbn-9788420403205",
+        "isbn-9786073874106"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fbd317daf84c2e6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "419c14b7374c2012",
+  "origen": "meta-web"
 }

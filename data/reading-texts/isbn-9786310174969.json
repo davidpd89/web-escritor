@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblos Arquitectura Simbólica, de Diego Kurilo, se dirige a lectores interesados en el arte, el diseño y la arquitectura simbólica. Sus 716 páginas encajan con quien busca una lectura extensa sobre este ámbito, más que con quien prefiere un libro breve.",
+      "texto": "Se dirige a lectores adultos interesados en la arquitectura histórica, el simbolismo y los métodos de comparación entre tradiciones constructivas. Encaja menos con quienes buscan instrucciones prácticas de construcción o interpretaciones esotéricas desvinculadas de la documentación histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura analítica sobre las relaciones entre arquitectura, rituales y sistemas simbólicos. Su método distingue las semejanzas constructivas surgidas de condiciones técnicas equivalentes de aquellas que pueden explicarse mediante una transmisión histórica documentada.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Biblos Arquitectura Simbólica está disponible en tapa blanda, con 716 páginas en castellano. Esta edición de Sophia Lux permite consultar el volumen en papel y volver a sus páginas durante la lectura, aunque su extensión supone un libro considerable para transportar.",
+      "texto": "La tapa blanda contiene 716 páginas, una extensión que favorece la lectura por sesiones y la consulta pausada. Por el volumen del ejemplar, una mesa o un atril pueden facilitar su manejo durante el estudio prolongado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la arquitectura y su dimensión simbólica con Cuerpo y Alma del Templo de la Sagrada Familia, de Enrique Solana de Quesada. Frente al interés por un templo concreto, Diego Kurilo desarrolla un estudio comparativo de distintas tradiciones arquitectónicas antiguas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399311549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d9bc3e7cf489f3d",
+  "fuente_hash": "17e01fa8c0dabea5",
   "origen": "chatgpt-web"
 }

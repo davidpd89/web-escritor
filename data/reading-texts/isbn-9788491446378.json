@@ -1,31 +1,50 @@
 {
   "id": "isbn-9788491446378",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elles juguen fort se sitúa entre la narrativa contemporánea y el ensayo, por lo que encaja con lectores interesados en esos ámbitos. Su autoría colectiva y sus 225 páginas pueden atraer a quienes buscan una publicación de extensión intermedia, pero menos a quienes prefieren una obra firmada por una sola persona.",
+      "texto": "Se dirige a lectores interesados en el deporte femenino y en las dificultades personales que acompañan a la práctica deportiva. Su atención a las renuncias, las lesiones y las dudas encaja menos con quienes buscan un manual de entrenamiento o una lectura centrada exclusivamente en resultados deportivos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la dimensión personal del deporte femenino más allá de la exposición pública de las deportistas. El enfoque reúne cuestiones relacionadas con el esfuerzo cotidiano, las consecuencias físicas del entrenamiento y las dificultades emocionales que intervienen en la decisión de continuar o abandonar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elles juguen fort se presenta en tapa blanda, con 225 páginas y edición de Universitat Lleida. Es una opción física de extensión intermedia, que permite llevar el volumen para leer fuera de casa sin recurrir a un dispositivo electrónico.",
+      "texto": "Universitat Lleida publica Elles juguen fort en tapa blanda, con 225 páginas. La extensión del volumen permite repartir la lectura en sesiones dedicadas a reflexionar sobre el esfuerzo deportivo, las renuncias personales y la perseverancia.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elles juguen fort comparte con Ocho mujeres que cambiaron el mundo (Aventuras) el protagonismo femenino y la autoría colectiva. El primero examina las dificultades personales vinculadas al deporte, mientras que el segundo aborda las contribuciones de mujeres en ámbitos como la ciencia, el gobierno y el arte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370345785"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a60e34f830041259",
+  "fuente_hash": "0b3771bbcc7652ad",
   "origen": "chatgpt-web"
 }

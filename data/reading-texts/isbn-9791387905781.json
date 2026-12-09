@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Regio (Novela) encaja con lectores que buscan narrativa contemporánea en la que confluyen el romance y el misterio. Sus 352 páginas corresponden a una novela de extensión media, distinta de una lectura exclusivamente romántica o de un relato centrado únicamente en la intriga.",
+      "texto": "Encaja con lectores que disfrutan de las rivalidades familiares, los secretos patrimoniales y las relaciones sentimentales condicionadas por el poder económico. Se aleja del romance centrado exclusivamente en la pareja, ya que la competición por una herencia ocupa una posición central.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina misterio familiar y romance dentro de un entorno empresarial marcado por los privilegios. La tensión narrativa procede de las pruebas que debe superar la protagonista, las rivalidades entre posibles herederos y la dificultad de distinguir el afecto del interés personal.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Regio (Novela) puede leerse en tapa blanda o en Kindle. La edición en papel reúne 352 páginas y permite conservar el volumen físico; Kindle facilita llevar la novela en un dispositivo compatible y continuar la lectura sin transportar el libro.",
+      "texto": "La tapa blanda permite leer las 352 páginas en papel sin recurrir a un volumen encuadernado en cartoné. Kindle ofrece una alternativa para repartir la lectura entre distintos momentos del día y ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor Eterno nº 03: 3 (Thriller) comparte con Regio (Novela) la combinación de intriga y sentimientos amorosos. El primero desarrolla una historia centrada en el amor eterno, mientras que Miguel Carbajosa vincula el conflicto sentimental con la ambición y las disputas dentro de una familia hotelera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388103483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a240a5d74e6c366a",
+  "fuente_hash": "eb58151758371a2f",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ocio con dignidad (Bolsillo), de Carlos Marín-Blázquez, se dirige a quienes buscan un ensayo relacionado con el ocio. Sus 156 páginas ofrecen una extensión más corta que la de muchos libros de varios centenares de páginas; no responde a la búsqueda de una novela de ficción.",
+      "texto": "Encaja con lectores interesados en cuestionar sus hábitos de descanso y la influencia del consumo sobre su bienestar. Su planteamiento filosófico y social responde mejor a quien busca comprender esos hábitos que a quien necesita un repertorio de actividades recreativas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cómo los intereses comerciales condicionan la manera de disfrutar del tiempo libre. Relaciona el entretenimiento orientado al consumo con la ansiedad y el malestar psicológico. Frente a ese modelo, plantea una concepción del descanso vinculada al desarrollo moral y la convivencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ocio con dignidad (Bolsillo) está disponible en tapa blanda, con 156 páginas en castellano. La edición de Ediciones Rialp S.a. reúne el ensayo en un volumen físico que permite consultar y releer apartados sin utilizar una pantalla.",
+      "texto": "La edición de bolsillo en tapa blanda tiene 156 páginas y facilita llevar el ensayo durante los desplazamientos. Su extensión permite distribuir la lectura en sesiones breves y dedicar tiempo a reflexionar sobre los argumentos del autor.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, comparte el interés por las alternativas a las convenciones sociales. Mientras ese título sitúa el inconformismo en primer plano, Carlos Marín-Blázquez concentra su reflexión en la autonomía personal frente a la comercialización del ocio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e2ef03e97fd52ba",
+  "fuente_hash": "6e82ac56030c0c64",
   "origen": "chatgpt-web"
 }

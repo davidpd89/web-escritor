@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791370341701",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alfa Romeo (Atlas Ilustrado), de Víctor Saornil, se dirige a lectores interesados en la temática automovilística y en publicaciones de la colección Atlas Ilustrado. Está clasificado dentro del ámbito juvenil, por lo que se diferencia de los títulos orientados específicamente a la primera infancia o a la lectura de cuentos breves.",
+      "texto": "Está dirigido a aficionados al automovilismo interesados en la evolución de los vehículos italianos y su trayectoria deportiva. Su planteamiento histórico encaja menos con quienes buscan instrucciones de mecánica o mantenimiento del automóvil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra relaciona la evolución de Alfa Romeo con sus resultados en las competiciones automovilísticas. Examina la identidad de la marca desde su fundación mediante una selección de vehículos representativos de su diseño y sus prestaciones.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alfa Romeo (Atlas Ilustrado) se publica en tapa dura y cuenta con 256 páginas en castellano. La encuadernación rígida resulta práctica para conservar el volumen en una estantería, consultarlo repetidamente o entregarlo como regalo físico; su extensión permite dedicarle distintas sesiones de lectura.",
+      "texto": "La edición en tapa dura reúne 256 páginas dedicadas a la trayectoria de la marca. Su encuadernación favorece la conservación del volumen para consultas periódicas o como parte de una colección sobre automovilismo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Aston Martin (Atlas Ilustrado), de Yomikoko, el interés por la historia del automóvil, la competición y el diseño. La diferencia reside en la tradición automovilística estudiada: italiana en el libro de Víctor Saornil y británica en el de Yomikoko.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370342715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2eccdaaa41456442",
+  "fuente_hash": "7c8526a3148f486f",
   "origen": "chatgpt-web"
 }

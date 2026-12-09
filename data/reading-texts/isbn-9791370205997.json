@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarteroni y los piratas malayos (Mascarón no ficción) se dirige a lectores interesados en las biografías y las memorias, especialmente cuando el asunto anunciado incluye piratas malayos. Su orientación hacia la no ficción lo diferencia de las novelas de aventuras y de los relatos fantásticos.",
+      "texto": "Encaja con lectores de biografías históricas interesados en la navegación, la piratería y la esclavitud durante el siglo XIX. Aunque incorpora enfrentamientos marítimos y operaciones de rescate, su carácter biográfico lo diferencia de las novelas de aventuras protagonizadas por personajes ficticios.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la esclavitud, la actividad comercial marítima y las relaciones entre poderes coloniales a través de la trayectoria de Carlos Cuarteroni. La biografía relaciona sus operaciones para liberar cautivos filipinos con las tensiones políticas y religiosas existentes en los territorios próximos a Borneo durante el siglo XIX.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 318 páginas de Cuarteroni y los piratas malayos (Mascarón no ficción), publicado por Mascarón de Proa. Permite una lectura continuada en papel y facilita volver a pasajes concretos durante la consulta o la relectura.",
+      "texto": "Sus 318 páginas se presentan en tapa blanda, un formato adecuado para distribuir la lectura de la biografía en varias sesiones. La edición física facilita marcar episodios de la trayectoria de Carlos Cuarteroni y recuperar referencias a los conflictos coloniales que contextualizan su actividad.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Algo quedará de mí: Historia de diez heroínas de la Resistencia en el campo de Ravensbrück (Ensayo) el interés por recuperar trayectorias personales vinculadas a la defensa de otras personas. Mercedes Monmany aborda la experiencia colectiva de unas mujeres de la Resistencia, mientras que Alicia Castellanos Escudier reconstruye la actividad marítima y humanitaria de Carlos Cuarteroni.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387605735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53611e80af37a179",
+  "fuente_hash": "8a44ae9cc27a1bc2",
   "origen": "chatgpt-web"
 }

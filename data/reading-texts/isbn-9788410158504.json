@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flechazo: 42 (Bromelia) se dirige a lectores de cómic y novela gráfica interesados en las biografías y memorias, también dentro del ámbito juvenil. Por su clasificación, se aleja de las lecturas centradas exclusivamente en la ficción narrativa en prosa.",
+      "texto": "Encaja con lectores interesados en el cómic autobiográfico y en comprender cómo las experiencias familiares y sentimentales condicionan las relaciones afectivas. Su tratamiento de la sexualidad, los vínculos tóxicos y las vivencias traumáticas lo distancia de quienes buscan una comedia romántica ligera.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Stepánka Jislová utiliza sus experiencias personales para examinar el origen de los patrones afectivos y su repetición en distintas relaciones. El enfoque autobiográfico incorpora cuestiones contemporáneas, entre ellas las aplicaciones para ligar, las expectativas asociadas al género y las consecuencias emocionales de los vínculos dañinos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Flechazo: 42 (Bromelia) está disponible en tapa blanda, con 240 páginas en castellano. Esta edición de Liana Editorial permite consultar las páginas ilustradas en papel y conservar el volumen en una estantería de cómics o novelas gráficas.",
+      "texto": "La edición en tapa blanda contiene 240 páginas de narrativa gráfica autobiográfica. El soporte impreso permite detenerse en las viñetas, volver a secuencias anteriores y observar la relación entre el dibujo y el texto durante la lectura de las experiencias personales de la autora.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 200 de psa el uso de experiencias personales para abordar situaciones emocionalmente difíciles. El libro de Javier Marquina y Vicente Benavent se centra en el deterioro físico del padre de Javier Marquina por el cáncer de próstata, mientras que Stepánka Jislová examina sus relaciones sentimentales y los patrones afectivos que las condicionan.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467985665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faaddd169ae8858f",
+  "fuente_hash": "074b1a5a2ce1af9b",
   "origen": "chatgpt-web"
 }

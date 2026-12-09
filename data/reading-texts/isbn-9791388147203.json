@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Eloy Moreno: (Contiene: El bolígrafo de gel verde | Tierra | El regalo | Cuando era divertido |Lo que encontré bajo el sofá) (Best Seller | Ficción) reúne narrativa contemporánea y misterio para lectores interesados en varias obras de Eloy Moreno. Sus 2080 páginas corresponden a un conjunto de cinco títulos, por lo que no es una edición pensada para quien busque una sola novela breve.",
+      "texto": "Encaja con lectores interesados en novelas sobre los cambios personales, las decisiones vitales y las consecuencias de conocer determinadas verdades. Se ajusta menos a quienes buscan exclusivamente intriga criminal o una colección de historias pertenecientes al mismo universo narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche reúne novelas de Eloy Moreno que combinan la reflexión sobre la experiencia personal con elementos de intriga. Entre sus cuestiones centrales figuran la posibilidad de comenzar de nuevo, las consecuencias de buscar respuestas y la transformación de las personas con el paso del tiempo.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este estuche de Eloy Moreno se ofrece en tapa blanda, con libros de bolsillo publicados por Penguin Bolsillo. Sus 2080 páginas corresponden a cinco títulos reunidos en una misma edición, lo que permite mantenerlos juntos en la biblioteca o regalar el conjunto.",
+      "texto": "El estuche de Penguin Bolsillo reúne 2080 páginas distribuidas entre novelas en tapa blanda. La presentación permite llevar cada volumen por separado durante los desplazamientos y conservar todas las obras incluidas en una misma colección física.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "edicion",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Eloy Moreno: (Contiene: El bolígrafo de gel verde | Tierra | El regalo | Cuando era divertido |Lo que encontré bajo el sofá) (Best Seller | Ficción) puede compararse con Estuche Tierra + El regalo (Best Seller | Ficción). Ambos reúnen obras de Eloy Moreno, pero el primero contiene cinco títulos y el segundo identifica dos. Tierra (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) ofrece otra presentación de una de las obras incluidas.",
+      "texto": "Comparte autor y contenido con Estuche Tierra + El regalo (Best Seller | Ficción), pues ambas novelas forman parte de las dos colecciones. La diferencia reside en la amplitud de la selección: este estuche incorpora también El bolígrafo de gel verde, Cuando era divertido y Lo que encontré bajo el sofá.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,12 +41,12 @@
       ],
       "enlaces": [
         "isbn-9791388147197",
-        "isbn-9791388147623"
+        "isbn-9788413148779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d99c44ef34cf7b4b",
+  "fuente_hash": "91e233e23c3b9170",
   "origen": "chatgpt-web"
 }

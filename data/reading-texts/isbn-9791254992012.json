@@ -1,34 +1,35 @@
 {
   "id": "isbn-9791254992012",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con inversores interesados en seleccionar empresas y mantener posiciones a largo plazo. Su atención a la concentración de activos y al funcionamiento de los mercados lo aleja de los libros centrados en el ahorro doméstico o la motivación personal.",
+      "texto": "Se dirige a lectores interesados en comprender la inversión concentrada y sus diferencias respecto a la diversificación convencional. Su atención a la selección empresarial, las matemáticas financieras y la psicología del inversor lo aleja de los libros centrados exclusivamente en el ahorro doméstico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura de análisis financiero centrada en las carteras compuestas por un número reducido de empresas. Examina los fundamentos de esta estrategia mediante cuestiones como la percepción del riesgo, la eficiencia de los mercados y las decisiones de inversión a largo plazo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición del 25.º aniversario amplía el contenido original con reflexiones sobre la inversión concentrada en mercados volátiles. Publicada por Ulrico Hoepli en castellano, incorpora nuevos capítulos y desarrolla con mayor profundidad el pensamiento de Charlie Munger.",
+      "texto": "La edición del 25.º aniversario amplía el contenido original con reflexiones posteriores de Robert G. Hagstrom. Sus 288 páginas incorporan nuevos capítulos y apartados dedicados al pensamiento de Charlie Munger, los fundamentos matemáticos de la estrategia y el comportamiento psicológico del inversor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "El contenido combina fundamentos financieros, razonamiento matemático y psicología del inversor. Permite examinar los criterios de selección de empresas y contrastar las ventajas y limitaciones de concentrar una cartera frente a las estrategias de diversificación convencionales.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 288 páginas de esta edición actualizada. Es un formato que permite subrayar conceptos financieros, incorporar anotaciones personales y volver a consultar los apartados matemáticos durante el estudio de una estrategia de inversión.",
+      "texto": "La tapa blanda permite trabajar con las 288 páginas mediante subrayados, anotaciones y consultas sucesivas. El formato resulta funcional para alternar la lectura de los fundamentos teóricos con la revisión de los apartados matemáticos y psicológicos de la inversión.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -37,19 +38,18 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casa Arcadia, semillas de prosperidad: Un viaje del miedo a la confianza financiera, donde cada página libera tu verdadero potencial comparte el interés por las decisiones económicas personales. Robert G. Hagstrom adopta un enfoque centrado en la composición de carteras, mientras que el otro título orienta su propuesta hacia la confianza financiera.",
+      "texto": "Comparte con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) el interés por las cuestiones económicas. El manual fiscal aborda la tributación, mientras que este libro estudia la selección de empresas para invertir, la concentración de carteras y la gestión del riesgo a largo plazo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781300517818"
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6bfb8086b2c89de",
+  "fuente_hash": "b95599b16eb28eda",
   "origen": "chatgpt-web"
 }

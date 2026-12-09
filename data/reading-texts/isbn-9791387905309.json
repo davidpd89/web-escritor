@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Qué hago, ¿me mato? está dirigido a adultos que disfrutan del humor ácido sobre la convivencia, la política y los comportamientos sociales. Su lenguaje directo y sus referencias a la desesperación, el suicidio y el deterioro colectivo pueden resultar incómodos para quienes buscan humor amable o una lectura de evasión.",
+      "texto": "Se dirige a lectores adultos que disfrutan del humor negro y las reflexiones satíricas sobre el comportamiento colectivo. Su tratamiento de la frustración social, con referencias a la muerte y al suicidio, se distancia del humor amable o destinado a todos los públicos.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,8 +13,9 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Marc Biarnés plantea una crítica social humorística desde una voz que expresa hartazgo ante las conductas ajenas y la situación política. La referencia a Mauro Morandi, que vivió aislado en una isla, sirve de contrapunto a las dificultades de convivir con una sociedad que el narrador observa con sarcasmo.",
+      "texto": "Qué hago, ¿me mato? plantea una lectura humorística sobre el hartazgo ante la sociedad contemporánea. Marc Biarnés recurre a la exageración, el sarcasmo y las referencias a situaciones absurdas para expresar su desencanto con la convivencia y la actualidad política.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -23,13 +23,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Qué hago, ¿me mato? se publica en tapa blanda con solapas y tiene 288 páginas, una opción física para leer y conservar sus reflexiones humorísticas. En Kindle puede llevarse en el móvil o en un lector electrónico, con la ventaja de acceder al texto sin cargar con el ejemplar impreso.",
+      "texto": "Las 288 páginas de la edición en tapa blanda con solapas permiten disponer de un ejemplar físico para releer o prestar. Kindle ofrece una alternativa para consultar el texto en el móvil o en un lector electrónico y adaptar la presentación de la letra.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corrupcionario: Diccionario en viñetas de corrupción española (Random Cómics), de Bernardo Vergara, comparte con Qué hago, ¿me mato? el interés por cuestiones políticas y sociales. El primero aborda la corrupción española mediante viñetas, mientras que Marc Biarnés utiliza el sarcasmo para expresar su hartazgo ante el comportamiento humano y la convivencia.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417247003"
       ]
     }
   ],

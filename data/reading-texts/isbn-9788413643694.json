@@ -1,27 +1,47 @@
 {
   "id": "isbn-9788413643694",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Psicología del yoga y la meditación: Lecciones impartidas en la ETH de Zúrich. Octubre de 1938 junio de 1939 y noviembre de 1940 (Estructuras y procesos. Psicología Cognitiva) se dirige a lectores interesados en la relación entre psicología, filosofía y prácticas contemplativas. Su carácter de lecciones y ensayo encaja menos con quienes buscan exclusivamente rutinas prácticas de yoga o ejercicios guiados de meditación.",
+      "texto": "Se dirige a lectores interesados en las relaciones entre psicología, meditación y pensamiento religioso oriental. Su carácter teórico y comparativo lo distancia de los libros destinados a aprender posturas de yoga o establecer una rutina diaria de meditación.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura tiene un carácter académico y reúne lecciones sobre la interpretación psicológica de distintas prácticas espirituales. Carl Gustav Jung establece conexiones entre la imaginación activa, la meditación budista y las tradiciones del yoga. El análisis incorpora también referencias al pensamiento hermético y la alquimia medieval.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Psicología del yoga y la meditación: Lecciones impartidas en la ETH de Zúrich. Octubre de 1938 junio de 1939 y noviembre de 1940 (Estructuras y procesos. Psicología Cognitiva) está disponible en tapa blanda y reúne 376 páginas. El papel facilita consultar pasajes y volver a las lecciones durante una lectura de estudio.",
+      "texto": "Las 376 páginas de la edición en tapa blanda permiten trabajar con el contenido de las lecciones de manera progresiva. El soporte físico facilita subrayar conceptos, incorporar anotaciones y regresar a los pasajes donde se comparan las diferentes tradiciones psicológicas y espirituales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) comparte el interés por las conexiones entre psicología y espiritualidad. Julia Kristeva aborda la relación entre psicoanálisis y fe, mientras que Carl Gustav Jung estudia las prácticas meditativas orientales mediante comparaciones con tradiciones del pensamiento occidental.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425454462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3f8cc6cd7c07bfb",
+  "fuente_hash": "5376c21ffb6adfae",
   "origen": "chatgpt-web"
 }

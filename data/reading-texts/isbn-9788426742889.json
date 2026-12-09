@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788426742889",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "GuÍA. Dele contexto a la IA se orienta a lectores interesados en la inteligencia artificial desde una perspectiva divulgativa. Camilo Chacón Sartori aborda este asunto en un volumen de 76 páginas, más cercano a una lectura breve sobre tecnología que a una novela o a un tratado científico extenso.",
+      "texto": "Está dirigido a profesionales, estudiantes y usuarios que necesitan mejorar sus peticiones a herramientas de inteligencia artificial generativa. Su enfoque práctico responde a problemas de comunicación con estas herramientas, más que al interés por su funcionamiento técnico interno.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual práctico centrado en proporcionar contexto a la inteligencia artificial para obtener respuestas ajustadas a objetivos concretos. Organiza el aprendizaje en principios aplicables a la formulación de peticiones, la división de tareas complejas y la detección de respuestas falsas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "GuÍA. Dele contexto a la IA está publicado en tapa blanda y tiene 76 páginas en castellano. Su extensión permite recorrer el volumen en sesiones relativamente cortas y consultar de nuevo sus contenidos en papel, sin necesidad de un dispositivo electrónico.",
+      "texto": "Sus 76 páginas en tapa blanda permiten abordar el método en sesiones breves de lectura. El ejemplar físico también sirve como material de consulta junto al ordenador mientras se ponen en práctica los principios y ejemplos del libro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y ámbito temático con CriterIA: Piense antes de pedirle a la IA (INFORMATICA). Mientras ese título plantea la reflexión previa a formular una petición, este manual desarrolla específicamente cómo aportar contexto, establecer límites y comprobar las respuestas obtenidas.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788426742483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "26151fb26ce4514c",
+  "fuente_hash": "e9c09464efd989e8",
   "origen": "chatgpt-web"
 }

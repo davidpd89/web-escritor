@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ahogada (Narrativa) se dirige a lectores de misterio y narrativa contemporánea que buscan una obra de extensión breve. Sus 160 páginas y su clasificación literaria la distinguen de los manuales prácticos y de las novelas de mayor extensión.",
+      "texto": "Encaja con lectores de suspense psicológico interesados en las relaciones familiares, el deseo y los secretos dentro de la pareja. Su atención a los conflictos íntimos lo aleja del misterio centrado en investigaciones policiales y persecuciones.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El suspense nace de la dificultad para interpretar las intenciones de los personajes y aquello que deciden callar. La convivencia durante el verano sirve para explorar la desconfianza, la atracción y las relaciones de poder entre personas cercanas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer y conservar físicamente las 160 páginas de La ahogada (Narrativa). Kindle ofrece la misma obra en formato digital para leerla en un dispositivo compatible, sin transportar el volumen impreso.",
+      "texto": "La tapa blanda ofrece una edición de 160 páginas para quienes prefieren la lectura en papel. Kindle permite ajustar el tamaño de letra y continuar la novela desde un dispositivo móvil durante desplazamientos o sesiones breves.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad comparte con esta novela el recurso al suspense. Mientras aquella adopta el marco temporal del adviento, Therese Bohman sitúa la tensión durante el verano y la desarrolla mediante los silencios y deseos de sus personajes.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "619ef4366e7265fd",
+  "fuente_hash": "dcd6d50492476a4c",
   "origen": "chatgpt-web"
 }

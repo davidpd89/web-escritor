@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Platos de cuchara (Gastronomía y cocina) se dirige a lectores interesados en la cocina y, concretamente, en preparaciones que se sirven y consumen con cuchara. Su temática culinaria lo aleja de quienes buscan una novela o un libro de entretenimiento sin contenido gastronómico.",
+      "texto": "Encaja con quienes buscan recuperar recetas tradicionales de cocina casera, especialmente preparaciones calientes que requieren cocción. Su temática resulta menos adecuada para lectores interesados principalmente en repostería o platos fríos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Platos de cuchara (Gastronomía y cocina) está disponible en tapa blanda y Kindle, con 120 páginas en su edición impresa. La tapa blanda permite consultar el libro físicamente mientras se cocina; Kindle facilita llevarlo en un dispositivo compatible y acceder a su contenido sin transportar el ejemplar de papel.",
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne recetas de cocina tradicional centradas en preparaciones de cuchara, desde cocidos y potajes hasta sopas y cremas. Sirve para ampliar el repertorio doméstico de guisos y recuperar platos asociados a la cocina familiar.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne 120 páginas en un volumen manejable para consultar mientras se cocina. La edición Kindle permite revisar las recetas desde un dispositivo electrónico sin ocupar espacio en la encimera con el ejemplar impreso.",
+      "evidencias": [
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría colectiva y temática culinaria con Dulces caseros (Gastronomía y cocina) y Dulces veganos: 4 (Cocina Saludable). Frente a estos títulos, centrados en preparaciones dulces, su repertorio gira alrededor de los guisos, las sopas y los potajes tradicionales.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370310547",
+        "isbn-9788466237505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24168f1b165d399e",
+  "fuente_hash": "6bb186db6a93bcff",
   "origen": "chatgpt-web"
 }

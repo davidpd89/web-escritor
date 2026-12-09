@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que estudian procedimientos civiles, legislación y documentación judicial histórica. Su contenido normativo exige interés por los textos jurídicos y se aparta de las novelas de tribunales o los relatos sobre conflictos legales.",
+      "texto": "Está dirigido a lectores interesados en el derecho procesal civil uruguayo y en la documentación jurídica de carácter histórico. Su contenido normativo se aleja de las introducciones generales al derecho destinadas a lectores sin conocimientos especializados.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Se trata de una recopilación jurídica de carácter documental, no de una obra narrativa. Su estructura gira alrededor del procedimiento civil y las anotaciones legislativas, con referencias a decretos, acuerdos judiciales y un apéndice complementario.",
+      "texto": "Propone una lectura documental y jurídica basada en un código procesal civil acompañado de anotaciones y disposiciones complementarias. Su contenido permite examinar la normativa junto con decretos y acuerdos judiciales, en lugar de seguir una exposición narrativa.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -20,33 +22,35 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publica esta edición en castellano y tapa blanda, con 354 páginas y fecha del 18 de julio de 2023. El título identifica una recopilación anotada de normas y acuerdos del Tribunal Superior de Justicia, además de un apéndice.",
+      "texto": "Legare Street Press publica esta edición en castellano en 2023, con 354 páginas encuadernadas en tapa blanda. El volumen contiene un código procesal civil anotado que incorpora disposiciones jurídicas complementarias y un apéndice.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar con el código sobre una mesa, consultar sus anotaciones y señalar referencias durante el estudio. Su presentación en papel resulta práctica para alternar entre el articulado y el apéndice sin utilizar una pantalla.",
+      "texto": "La tapa blanda permite manejar las 354 páginas del volumen durante las consultas documentales. El soporte impreso facilita señalar disposiciones concretas, incorporar marcadores y volver a las anotaciones jurídicas durante el estudio.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 1782. Prevención de riesgos laborales. Artes gráficas el interés por materias sujetas a regulación. Mientras este último aborda la seguridad laboral en un sector profesional concreto, el código reúne disposiciones relativas al procedimiento civil.",
+      "texto": "Comparte con Abogacía Internacional: Nuevos horizontes de una profesión global el interés por el ámbito jurídico. Mientras ese título aborda la dimensión internacional de la profesión, este volumen se concentra en la normativa procesal civil y sus disposiciones complementarias.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370275211"
+        "isbn-9791388078644"
       ]
     }
   ],

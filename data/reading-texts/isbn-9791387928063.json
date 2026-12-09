@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luz entre los océanos (Salamandra Narrativa), de M.L. Stedman, encaja con lectores que buscan narrativa histórica con elementos de aventura y narrativa contemporánea. Sus 384 páginas corresponden a una novela de extensión media, alejada de los formatos breves y de la lectura ensayística.",
+      "texto": "Encaja con lectores de novela histórica interesados en los dilemas morales, la maternidad y las relaciones familiares. La pérdida de seres queridos y el sufrimiento asociado a la separación entre una madre y su hija pueden resultar difíciles para quienes prefieren lecturas emocionalmente ligeras.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una novela histórica de carácter íntimo, ambientada en una isla australiana en 1926. El conflicto gira alrededor de la responsabilidad moral de un matrimonio y las consecuencias de sus decisiones, con las secuelas de la Primera Guerra Mundial como trasfondo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luz entre los océanos (Salamandra Narrativa) se presenta en tapa blanda, en una edición de Salamandra. El volumen tiene 384 páginas y permite leer la obra en papel, conservarla en la biblioteca o prestarla sin necesidad de dispositivos electrónicos.",
+      "texto": "La edición en tapa blanda de 384 páginas presenta la novela en un volumen transportable. El formato físico permite repartir la lectura en varias sesiones, llevar el libro durante los desplazamientos y conservarlo para futuras relecturas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Una vida lejana (Salamandra Narrativa), otra novela de M.L. Stedman. La luz entre los océanos (Salamandra Narrativa) se distingue por situar su conflicto familiar en una isla australiana en 1926, donde la maternidad y la responsabilidad moral condicionan las decisiones de los protagonistas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387640231"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65fe2a7b7aed9043",
+  "fuente_hash": "d0093c788edc8255",
   "origen": "chatgpt-web"
 }

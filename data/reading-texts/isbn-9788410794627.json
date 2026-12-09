@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788410794627",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la educación social y su relación con los cambios sociales. Educación Social: tecnología, ciudadanía y sostenibilidad para la transformación social (Horizontes Universidad) trata cuestiones educativas y sociales, no una historia de ficción ni una introducción infantil a la tecnología.",
+      "texto": "Está dirigido a profesionales de la educación social, docentes e investigadores interesados en la transformación digital y la intervención comunitaria. Su enfoque académico y metodológico se aleja de las introducciones generales a la tecnología destinadas al público no especializado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica que combina investigación empírica y reflexión sobre la práctica socioeducativa. Examina los sesgos de la inteligencia artificial, la evaluación formativa y métodos participativos como la fotovoz y el aprendizaje-servicio.",
+      "evidencias": [
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 152 páginas en castellano. Su extensión permite trabajar en papel los distintos asuntos que anuncia el título, desde la tecnología hasta la sostenibilidad, y consultar los apartados durante el estudio.",
+      "texto": "La edición en tapa blanda reúne 152 páginas sobre pedagogía social y metodologías de intervención. Su extensión permite incorporarla a sesiones de formación y utilizar el ejemplar impreso para anotar conceptos o preparar consultas profesionales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa el interés por los cambios tecnológicos en entornos profesionales. La obra de María José Rivas se orienta al ámbito empresarial, mientras que Encarnación Pedrero-García y Juan Agustín Morón-Marchena abordan sus implicaciones educativas y comunitarias.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0fe646c5547916bc",
+  "fuente_hash": "fa0122a9af74a16a",
   "origen": "chatgpt-web"
 }

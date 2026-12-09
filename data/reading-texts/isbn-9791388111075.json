@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Regreso a Trieste (Feltrinelli) se sitúa en la narrativa contemporánea con una vinculación temática a la familia. Sus 280 páginas corresponden a una lectura de extensión media, distinta de los manuales de crianza o de las novelas clasificadas como fantasía.",
+      "texto": "Encaja con lectores interesados en las relaciones familiares difíciles, la memoria personal y el sentimiento de pertenencia. Su tratamiento de las consecuencias íntimas de la guerra se aleja de las novelas bélicas centradas en operaciones militares o enfrentamientos armados.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura introspectiva en la que el pasado familiar adquiere sentido a través de la historia colectiva. El regreso de Alma a su ciudad natal concentra el conflicto en una estancia de tres días. La herencia paterna y el reencuentro pendiente con Vili sirven para explorar las lealtades personales y la identidad de quienes han crecido entre fronteras.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Regreso a Trieste (Feltrinelli) está disponible en tapa blanda y Kindle. La edición impresa de Feltrinelli Editores contiene 280 páginas y permite conservar el volumen en papel; Kindle facilita llevar la obra en un dispositivo de lectura digital.",
+      "texto": "La tapa blanda ofrece una edición de 280 páginas para quienes prefieren leer en papel y conservar el ejemplar. Kindle permite ajustar el tamaño de letra y continuar la lectura desde un dispositivo compatible, una alternativa para desplazamientos o sesiones breves fuera de casa.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Regreso a Trieste (Feltrinelli) y Dime, niña bonita (Narrativa) se relacionan por su pertenencia al ámbito narrativo, aunque son obras de Federica Manzon y Laura Galve, respectivamente. La primera se presenta como narrativa contemporánea vinculada a la familia; la segunda se identifica por su título con la narrativa, sin establecer esa misma delimitación temática.",
+      "texto": "Comparte con Dime, niña bonita (Narrativa) el interés por las relaciones familiares marcadas por ausencias y conflictos entre generaciones. Mientras aquella novela presenta a una protagonista atrapada en un entorno familiar deteriorado, Federica Manzon aborda la revisión del pasado desde el regreso al hogar y las consecuencias de una guerra.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387605964"
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3657ff99c98fa071",
+  "fuente_hash": "0166612b5776b308",
   "origen": "chatgpt-web"
 }

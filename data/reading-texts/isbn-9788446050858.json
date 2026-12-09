@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diccionario de historia medieval ibérica: 385 (Universitaria) está dirigido a lectores adultos que necesitan consultar conceptos y materias de historia medieval de la península ibérica. Su condición de diccionario universitario lo distingue de una introducción histórica narrativa destinada a una lectura continuada.",
+      "texto": "Está dirigido a estudiantes universitarios, investigadores y lectores interesados en la historia medieval peninsular. Su estructura de diccionario responde a necesidades de consulta especializada más que a la búsqueda de una narración histórica continua.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El diccionario reúne más de 1.000 entradas dedicadas a las sociedades peninsulares entre los siglos VIII y XV. Su perspectiva interdisciplinar abarca instituciones políticas, economía, religión, derecho y manifestaciones culturales, con atención también a Portugal.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Diccionario de historia medieval ibérica: 385 (Universitaria) se presenta en tapa dura, con una extensión de 1504 páginas. El volumen físico permite mantenerlo como referencia de biblioteca y localizar contenidos mediante consultas sucesivas, aunque su tamaño hace menos cómodo transportarlo habitualmente.",
+      "texto": "La edición en tapa dura contiene 1504 páginas y está orientada al uso como volumen de referencia. La cubierta rígida aporta protección durante las consultas repetidas, mientras que su extensión favorece el uso en una biblioteca personal o sobre una mesa de estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diccionario de historia medieval ibérica: 385 (Universitaria) comparte autoría con Lisboa (GUIARAMA COMPACT) y Oporto (GUIARAMA COMPACT) a través de Àlex Tarradellas Gordo. También coinciden en su atención a territorios portugueses, aunque el diccionario ofrece conocimiento histórico especializado y las otras obras tienen una finalidad turística y práctica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387915056",
+        "isbn-9791387915162"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92ea1a74379f9ad5",
+  "fuente_hash": "126d41be9b7445b5",
   "origen": "chatgpt-web"
 }

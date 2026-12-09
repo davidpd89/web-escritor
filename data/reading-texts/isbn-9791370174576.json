@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secuestrada por el deseo: 3257 (Bianca) encaja con lectores de romance que buscan una obra de extensión contenida, con 160 páginas. El título sitúa el deseo en el centro de la propuesta; quienes prefieran lecturas jurídicas, ensayos o poesía encontrarán aquí un género diferente.",
+      "texto": "Se dirige a lectores adultos que buscan romance de temática mafiosa, relaciones conflictivas y tensión sexual en una ambientación navideña. El secuestro, la manipulación reproductiva y el desequilibrio de poder entre los protagonistas pueden resultar poco afines a quienes prefieren relaciones sentimentales sin elementos coercitivos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un romance mafioso en el que la convivencia forzada condiciona la relación sentimental. El embarazo de la protagonista y los intereses criminales del protagonista masculino introducen un conflicto entre la protección, la autonomía personal y el deseo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Secuestrada por el deseo: 3257 (Bianca) puede leerse en tapa blanda o Kindle. La edición impresa reúne 160 páginas y permite conservar el volumen en papel, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda ofrece una novela de 160 páginas, manejable para llevar fuera de casa. La edición Kindle permite leerla desde un dispositivo compatible sin transportar el ejemplar físico y adaptar la presentación del texto a las preferencias del lector.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Secuestrada por el deseo: 3257 (Bianca) y 24 historias para enamorarte en navidad: Relatos navideños comparten el romance como referencia de lectura. La obra de Millie Adams se presenta como un título de la colección Bianca, mientras que la de Patricia Bonet anuncia expresamente relatos ambientados en Navidad. La diferencia principal está en el planteamiento editorial y la temática señalada por cada título.",
+      "texto": "Comparte con 24 historias para enamorarte en navidad: Relatos navideños la combinación de amor y ambientación festiva, aunque desarrolla una única relación en lugar de reunir relatos. Frente a 9 de noviembre (Bestseller), cuyo vínculo sentimental implica a un escritor y su musa, la novela de Millie Adams introduce la maternidad y el entorno mafioso como condicionantes de la pareja.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788409929177",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8e08aca76dfd86b",
+  "fuente_hash": "079c7cdfedc388ae",
   "origen": "chatgpt-web"
 }

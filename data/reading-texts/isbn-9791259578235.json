@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que disfruta de los cuentos navideños con elementos desplegables. Su formato pop-up y sus 12 páginas lo diferencian de las novelas de fantasía extensas y de los libros pensados únicamente para una lectura continuada de texto.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan de los cuentos navideños, las aventuras fantásticas y los libros con elementos desplegables. Su planteamiento visual y su breve extensión encajan menos con quienes buscan una narración larga para leer de forma autónoma.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El cascanueces. Un cuento de Navidad en pop-up (FICCIÓN) se utiliza abriendo sus páginas para observar los elementos desplegables del cuento. La combinación de relato y estructuras pop-up permite alternar la lectura con la exploración visual de sus 12 páginas.",
-      "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "La lectura combina el cuento con la observación de seis escenas desplegables. Al abrir las páginas, las figuras de papel adquieren volumen y permiten detenerse en los detalles visuales mientras un adulto acompaña la narración o el niño explora el libro por su cuenta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 12 páginas del cuento y sus elementos pop-up en un libro físico. Es un formato pensado para abrir las páginas y observar los desplegables, tanto durante una lectura compartida como al volver a recorrer las escenas navideñas.",
+      "texto": "La edición en tapa dura contiene 12 páginas y seis pop-ups. La cubierta rígida ayuda a proteger los mecanismos de papel durante el almacenamiento, aunque los desplegables requieren una manipulación cuidadosa. Su presentación física también permite utilizarlo como regalo navideño.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la reinterpretación de la literatura tradicional con A la luz de la oscuridad (La pequeña Salamandra), de Aitor Saraiba. El cuento navideño de Steve Patschke y Zanna Goldhawk se distingue por incorporar seis desplegables que convierten la observación de las escenas en parte de la lectura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387906023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "986945ad204748b2",
+  "fuente_hash": "b2716543f0b0684f",
   "origen": "chatgpt-web"
 }

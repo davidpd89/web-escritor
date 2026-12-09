@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cada cosa al moverse: 1321 (Visor de Poesía) se dirige a lectores de poesía que buscan un volumen breve en castellano. Sus 74 páginas lo diferencian de las recopilaciones extensas y de las obras narrativas en prosa.",
+      "texto": "Se dirige a lectores de poesía reflexiva interesados en la memoria, la identidad y los límites del lenguaje. Encaja menos con quienes buscan versos de interpretación inmediata, debido a la complejidad de las construcciones sintácticas y sus significados.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El poemario examina cómo cambia un recuerdo cuando se convierte en palabras. Establece una relación conceptual con el principio de incertidumbre de la física cuántica para explorar la dificultad de expresar una memoria que nunca permanece completamente estable.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cada cosa al moverse: 1321 (Visor de Poesía) cuenta con una edición en tapa blanda de 74 páginas. El formato permite llevar el volumen en papel y volver a sus páginas durante distintas sesiones de lectura, una posibilidad práctica para un libro de poesía de esta extensión.",
+      "texto": "Sus 74 páginas en tapa blanda permiten alternar sesiones breves de lectura con relecturas detenidas. El soporte impreso también facilita anotar interpretaciones y señalar los versos cuya construcción requiere mayor atención.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito poético con 100 poemas para matar el tiempo, de Manuel Vivanco. La diferencia documentada está en el planteamiento: Javier Vicedo Alós desarrolla una reflexión sobre la transformación de los recuerdos mediante el lenguaje, mientras que el otro título presenta la poesía como forma de ocupar el tiempo.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cd6fe41c04ef1bd",
+  "fuente_hash": "a299c3fbdf5ffe1d",
   "origen": "chatgpt-web"
 }
