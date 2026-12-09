@@ -28,7 +28,7 @@ const readingOffers = (() => {
   api.onChange = fn => listeners.push(fn);
   const refresh = () => { api.prune(); for (const fn of listeners) fn(); };
   api.prune();
-  fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
+  fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
   return api;
 })();
@@ -675,7 +675,9 @@ const readingOffers = (() => {
   const refresh = () => { pruneOffers(); renderNovelty(); renderMarket(); if (ready) apply(false); };
   readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
-  if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => { /* The static catalogue stays available. */ }); refresh();
+  // no-cache y no no-store (09/12): igual de fresco (revalida con ETag), pero en cada ficha siguiente es un 304 vacío
+  // en vez de volver a bajar ~150 KB de mercado.
+  if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => { /* The static catalogue stays available. */ }); refresh();
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
   if (form) {
