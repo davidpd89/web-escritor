@@ -73,7 +73,8 @@ try {
       if(state.paginas&&range(c)!==state.paginas)return false;
       if(state.precio_min||state.precio_max){const min=state.precio_min?Math.round(state.precio_min*100):0,max=state.precio_max?Math.round(state.precio_max*100):Infinity;
         if(!prices(c).some(([f,v])=>(state.precio_formato?f===state.precio_formato:!state.formato||state.formato.includes(f))&&v>=min&&v<=max))return false;}
-      for(const k of ['grupo','genero','edad','formato']){const want=state[k];if(!want)continue;
+      // Todas las facetas de casillas de la página (emoción incluida): una faceta nueva no debe quedar sin comprobar.
+      for(const k of new Set([...form.querySelectorAll('input[data-facet]')].map(b=>b.dataset.facet))){const want=state[k];if(!want)continue;
         const have=k==='grupo'?[c.dataset.group]:k==='formato'?(c.dataset.formats||'').split(' '):(c.dataset.categories||'').split(' ');
         if(!want.some(w=>have.includes(w)))return false;}
       return true;
