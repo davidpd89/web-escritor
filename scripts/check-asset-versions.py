@@ -74,7 +74,7 @@ HASH_LOCK_PATH = ROOT / "scripts" / "asset-version-hashes.json"
 # that changes the given asset. Then run this checker; it will list every
 # page still on the old version, or still completely unversioned.
 TRACKED_ASSETS = {
-    "script.js": "202610-launch-35",
+    "script.js": "202610-launch-36",
     "email-reveal.js": "5",
     "styles.css": "202609-launch-1",
     "v1-fonts.css": "3",
@@ -190,8 +190,8 @@ TRACKED_ASSETS = {
     "vendor/driver/driver.js.iife.js": "1",
     "vendor/driver/driver.css": "1",
     "reading-list.css": "2",
-    "reading-catalogue.css": "50",
-    "reading-catalogue.js": "59",
+    "reading-catalogue.css": "52",
+    "reading-catalogue.js": "60",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "2",
     "v1-samuel.css": "2",

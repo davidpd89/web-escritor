@@ -662,7 +662,7 @@ function _amazonOutboundCategory(href, pathname, inHeader, inCatalogue) {
     return null;
   }
   if (inHeader) return "comprar-amazon-header";
-  if (inCatalogue) return "comprar-amazon-recomendaciones";
+  if (inCatalogue) return "comprar-amazon-recomendaciones" + (typeof inCatalogue === "string" ? "-" + inCatalogue : "");
   if (pathname.startsWith("/las-manecillas-del-recuerdo/")) return "comprar-amazon-manecillas";
   if (pathname.startsWith("/libros/samuel-entre-mundos/")) return "comprar-amazon-samuel";
   if (pathname === "/") return "comprar-amazon-home";
@@ -684,7 +684,7 @@ document.addEventListener("click", (event) => {
         link.href,
         window.location.pathname,
         Boolean(link.closest(".header-buy")),
-        Boolean(link.closest("[data-reading-catalogue]"))
+        _catalogueClickPosition(link) || false
       );
   if (category) _gcEvent(category, "Clic saliente de lector (no implica compra ni reseña)");
   // Author Follow: el clic no equivale a un seguidor verificado.
@@ -701,6 +701,20 @@ document.addEventListener("click", (event) => {
     }
   }
 });
+
+// Dónde está el enlace dentro del catálogo: tarjeta (portada, título, formato,
+// botón) o ficha. Sirve para decidir con datos si el título debe llevar a la
+// ficha propia o a Amazon; null fuera del catálogo.
+function _catalogueClickPosition(link) {
+  if (!link.closest("[data-reading-catalogue]")) return null;
+  const card = link.closest(".catalogue-card");
+  const where = card ? "tarjeta" : "ficha";
+  if (card && link.closest(".catalogue-card__cover")) return where + "-portada";
+  if (card && link.closest("h3")) return where + "-titulo";
+  if (link.closest(".catalogue-format")) return where + "-formato";
+  if (link.closest(".catalogue-buy-link")) return where + "-boton";
+  return where;
+}
 
 // Leer fragmento gratis -- eventos separados por libro (H.2, 2026-08-23):
 // antes un unico tracker con el patron `/fragmento/` (singular) mezclaba
