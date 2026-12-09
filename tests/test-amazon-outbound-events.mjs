@@ -96,3 +96,24 @@ test('listener: reseñas y Author Follow nunca cuentan como compra', () => {
   assert.deepEqual(runClick({ href: review, page: '/libros/samuel-entre-mundos/' }), []);
   assert.deepEqual(runClick({ href: 'https://www.amazon.es/dp/OTRO000000#customerReviews', dataset: { readerReview: 'amazon', book: 'samuel' } }), []);
 });
+
+test('listener: el catálogo distingue tarjeta (portada, título, formato, botón) y ficha', () => {
+  const cat = '[data-reading-catalogue]';
+  const card = '.catalogue-card';
+  const cases = [
+    [[cat, card, '.catalogue-card__cover'], 'comprar-amazon-recomendaciones-tarjeta-portada'],
+    [[cat, card, 'h3'], 'comprar-amazon-recomendaciones-tarjeta-titulo'],
+    [[cat, card, '.catalogue-format'], 'comprar-amazon-recomendaciones-tarjeta-formato'],
+    [[cat, card, '.catalogue-buy-link'], 'comprar-amazon-recomendaciones-tarjeta-boton'],
+    [[cat, card], 'comprar-amazon-recomendaciones-tarjeta'],
+    [[cat, '.catalogue-format'], 'comprar-amazon-recomendaciones-ficha-formato'],
+    [[cat, '.catalogue-buy-link'], 'comprar-amazon-recomendaciones-ficha-boton'],
+    [[cat], 'comprar-amazon-recomendaciones-ficha'],
+  ];
+  for (const [inside, name] of cases) {
+    assert.deepEqual(runClick({ href: product, page: '/recomendaciones/', inside }), [name]);
+    assert.ok(names.has(name), `${name} sin registrar en data/analytics-events.json`);
+  }
+  // La cabecera sigue mandando aunque esté dentro de una página del catálogo.
+  assert.deepEqual(runClick({ href: short, page: '/recomendaciones/', inside: [cat, '.header-buy'] }), ['comprar-amazon-header']);
+});
