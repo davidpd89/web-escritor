@@ -39,12 +39,17 @@ casos de prueba y code review.
   Cancelar antes las cargas en cola con e22bf11e8 (48469931320, 48463772124, 48463121677, 48455706590).
 - [~] Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada.
 - [ ] Guía v7 (.worktrees/guias2, ac4742d686d, al día con main): abrir PR cuando baje el tope.
-- [ ] (Alarmas de carga 02-07 h) #2053 cerrada por duplicar a #2049 (que trae el rótulo determinista y el reflow de
-  hitos). Lo que #2049 no cubre va en **#2057** (auto-merge): QA reading-intake-browser (enlace a
-  /recomendaciones/editoriales/) y reading-commerce-browser (menú del hub). Esta noche NO entró ningún libro:
-  3 cargas fallidas por el rótulo de autores (tope MAX_FALLIDOS) y desde las 06:00 ya es de día. En cuanto
-  #2049 esté en main: `gh workflow run reading-catalogue-sync.yml -f motivo=manual` (carga real, carga de día)
-  y vigilar su PR de datos. Después aplicar delta_fotos (scratchpad) y quitar worktrees carga-check y qa-menu.
+- [~] (Alarmas de carga 02-07 h, cierre 07:03) #2049 fusionada ~06:26. Carga manual real 48479744267 despachada a
+  las 06:28 (motivo=manual): a las 07:15 seguía en «Discover, validate and publish»; su PR de datos AÚN NO comprobada.
+  Si cae: mirar el paso que falla y relanzar con `gh workflow run reading-catalogue-sync.yml -f motivo=manual`.
+- [~] #2057 (QA intake + commerce, auto-merge). Tercer arreglo dentro: la ficha del sello tiene «Próximos
+  lanzamientos» y «Novedades» con la misma clase .catalogue-author-books y la prueba sumaba duplicados (51 frente a
+  39 en Taurus); ahora cuenta solo section[aria-labelledby="publisher-books"]. update-branch hecho tras #2049
+  (content-indexes estaba rojo por correr antes de #2049). CI pendiente.
+- [ ] npm supply-chain watch rojo en main (48482733521): 3 avisos moderados nuevos de css-what 6.2.2
+  (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff), arreglo solo en 8.1.0 y css-select pide ^6.1.0.
+  Decidir: override a 8.1.0 probando quién usa css-select, o anotarlo en la línea base con su motivo. No afecta a la carga.
+- [ ] Tras la PR de datos: aplicar delta_fotos (scratchpad) y quitar el worktree qa-menu cuando #2057 entre.
 - [ ] Bucle Perplexity (textos) parado: cupo gratuito agotado (~3 h) y EPIPE; relanzar más tarde. Meta sigue.
 - [~] En curso esta tarde: #2029 (reflow, regex de grupo), #2030, cero (`.worktrees/cero`: 5a56ae6 recuento por
   bloques y anunciado + 273ec41 #novedad=N enorme ya no bloquea el catálogo; falta subir JS v=65 y CSS v=63 y abrir PR),

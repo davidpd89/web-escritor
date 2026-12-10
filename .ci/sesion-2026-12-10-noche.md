@@ -96,3 +96,19 @@ Encargo: todo lo pendiente (N1–N10 en PENDIENTES.md), 2 rondas GPT por tarea, 
 - Plan: cuando #2049 entre en main, carga manual real (`motivo=manual`, sin dry_run): noche.py la deja cargar a
   cualquier hora («una carga manual carga siempre»).
 - Perplexity: el bucle de textos se paró solo (cupo gratuito agotado y EPIPE). Meta sigue en marcha.
+
+## Alarma 07:03 (cierre)
+
+Comprobado:
+- Esta noche no entró ningún libro por reloj: las cargas 48438918770, 48451650057 y 48447680442 cayeron en el
+  `--check` de recomendaciones/autores/index.html (rótulo de grupo editorial según PYTHONHASHSEED); con 3 fallidas
+  noche.py dejó de reintentar y a las 06:00 pasó a «de día». Las de las 04:10 y 04:28 terminaron en verde sin PR de datos.
+- #2049 (otra sesión) con el arreglo de raíz está fusionada en main.
+- Carga manual real 48479744267 despachada a las 06:28, justo tras fusionar #2049.
+- #2057: además del enlace a la editorial y el menú del hub, la prueba de la ficha del sello contaba los libros de
+  «Próximos lanzamientos» y «Novedades» (misma clase); acotada a la sección paginada del catálogo.
+
+Pendiente (no comprobado):
+- Que la carga 48479744267 termine y su PR de datos se fusione.
+- CI verde de #2057 tras el update-branch.
+- npm supply-chain watch (css-what < 8.1.0), fuera de la carga; ver PENDIENTES.
