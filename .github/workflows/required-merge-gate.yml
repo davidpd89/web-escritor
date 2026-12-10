@@ -55,15 +55,6 @@ jobs:
       - name: Check lockfile consistency
         run: python3 tests/test_requirements_lock.py
 
-      # GitHub solo aplica los filtros `paths` de ~65 workflows de QA a los 3.000 primeros ficheros del diff: en una PR
-      # más grande, un workflow cuyo único fichero queda detrás se saltaría sin dejar rojo (CI-031). Segundos.
-      - name: PR de más de 3.000 ficheros solo con contenido generado
-        if: github.event_name == 'pull_request'
-        env:
-          MERGE_SHA: ${{ github.sha }}
-          CHANGED_FILES: ${{ github.event.pull_request.changed_files }}
-        run: python3 scripts/check_limite_diff.py
-
   # Construir una vez (08/12): los cinco jobs de abajo materializaban a la vez tras `previa`; en una PR que toca fuentes
   # (data/**, build-*.py) todos fallaban la caché en el mismo minuto y construían cada uno (~6 min x 5, PR #1936). Este
   # job deja la caché `generados-v3-<huella>` y los cinco la restauran con su mismo paso Materializar (acierto).

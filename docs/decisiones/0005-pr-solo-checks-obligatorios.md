@@ -17,6 +17,12 @@ Sustituye a la fase 1 del ADR 0003 (rutas propias en `pull_request`).
   Cualquier otro workflow en la PR retrasa la fusión sin poder frenarla.
 - Un check no obligatorio en rojo no frena la fusión (#1934): se arregla en main. Correrlo en la PR solo gasta cola.
 
+## Alternativas
+
+- Seguir afinando rutas por workflow (ADR 0003): ya probado dos días; una PR normal seguía lanzando 19-23 workflows.
+- Agrupar los 64 workflows en uno con jobs condicionales: menos runs, pero los mismos jobs en cola; descartado.
+- Hacer obligatorios más checks: alarga la puerta y no reduce la cola; descartado.
+
 ## Decisión
 
 En `pull_request` corren únicamente los workflows con checks del ruleset: `required-merge-gate`,
@@ -35,3 +41,14 @@ en el ruleset.
 - Una regresión de un check no obligatorio se ve tras fusionar, en main, como ya se trataba. La puerta previa local
   (`scripts/puerta_previa.py`) y los contratos Python de la puerta siguen corriendo antes.
 - Para volver atrás un workflow basta con devolverle `pull_request` y añadirlo a la lista del contrato.
+- `scripts/check_limite_diff.py` (CI-031) se retira: vigilaba que el límite de 3.000 ficheros de GitHub no saltara
+  un workflow con `pull_request.paths`, y en la PR ya no queda ninguno con `paths`.
+
+## Control automático
+
+- `tests/test_pr_solo_obligatorios.py`: todo workflow con `pull_request` debe estar en la lista del ruleset.
+
+## Fuentes
+
+- Runs de `Required merge gate` del 07/12 al 10/12 y PR #2074, #2075 y #2076.
+- ADR 0003 (rutas propias en `pull_request`).
