@@ -13,6 +13,39 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
   update-branch de una PR a la vez.
 
+## Encargo de David 10/12 mañana (no parar con PR/CI en curso; trabajar en paralelo; acelerar lo que esté mal)
+
+- [ ] D1 Telegram/Discord: crear yo las invitaciones por canal desde el Edge del .bat (puerto con sesión) y
+  añadirlas a data/communities.json (`discord_invite` por grupo «temas»; enlaces de Telegram por género).
+- [ ] D2 Formatos por libro incompletos: «Los fuegos de diciembre» (Sanderson, Nova) muestra tapa dura + Kindle,
+  pero Amazon tiene además audiolibro (13,79 €). Igual «Las aventuras de Cliff Booth». Buscar la causa por clase
+  (de dónde salen los formatos en la carga), arreglarla y testear todo el catálogo.
+- [ ] D3 Revisar lo que dijo la otra sesión (alarmas 02-07 h): carga 48479744267, #2057, css-what.
+- [ ] D4 Portada nueva de verdad: tarjetas creativas e identificativas, cada una con su imagen propia y un diseño
+  llamativo. Después, la guía con popups. Cada tarjeta lleva a una «web» por tipo de persona:
+  - conocer al autor, con menos menús y todo bien explicado;
+  - soy escritor y busco herramientas;
+  - busco recomendaciones de libros.
+  Cada bloque, con su menú y sus explicaciones. Así se pueden congelar los demás bloques y los tests duran
+  menos. El selector actual «¿Qué buscas?» (#2036) NO le gusta. Mínimo 3 rondas GPT con referencias.
+- [ ] D5 Catálogo más sencillo:
+  - La cabecera «Inicio / Libros recomendados / Catálogo · Libros / Elige tu próxima lectura…» ocupa mucho;
+    dejarla compacta sin perder SEO.
+  - «¿Qué te apetece leer? Haz el test» y «¿Qué te apetece sentir?» salen del catálogo y pasan a una sección
+    propia del test, simple y bien explicada.
+- [ ] D6 Filtros:
+  - Quitar «Sin edad indicada» y que no quede ningún libro sin clasificar: si queda uno, es un fallo.
+  - Precio: quitar las bolitas y dejar solo «desde» y «hasta».
+  - Si se pone precio sin formato: aviso visible (rojo o popup) con una explicación corta de que pueden salir
+    libros que no encajan.
+- [ ] D7 Fecha «publicado hasta»: al escribir 11 12 2026, el 12 no entra y sale 02. Bug de la entrada.
+- [ ] D8 Cobertura de filtros: con unos 20.000 libros, todo libro debe poder alcanzarse con los filtros. Medir
+  cuántos se quedan fuera de cada filtro y arreglarlo.
+- [ ] D9 Diseño visual elegante y coherente:
+  - Hoy hay demasiados colores que no encajan (rectángulo azul, colores de categoría, etiquetas básicas).
+  - Portadas alineadas como en autores: mismo marco aunque cambie el tamaño, sin hueco blanco arriba.
+  - Mínimo 3 rondas GPT de crítica con referencias, para dejar de parecer amateur.
+
 ## Encargo nocturno 09→10/12 (David duerme; «no parar»; alarmas 22:05, 03:10, 08:15)
 
 Orden de David. Por tarea: 2 rondas GPT como mínimo (9263, High, chat nuevo), con referencias top revisables y repos
