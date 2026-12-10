@@ -1879,13 +1879,24 @@ PRICE_QUICK = ('<div class="catalogue-price-range__quick" role="group" aria-labe
     f'<button type="button" class="catalogue-price-chip" data-price-range data-min="{lo}" data-max="{hi}" aria-pressed="false">{t}</button>' for lo, hi, t in PRICE_RANGES) + '</div>')
 
 
+def unique_facet_options(options):
+    """Una opción por valor, en el sitio de la primera y con una etiqueta que no depende del orden de entrada.
+
+    10/12: quedarse con «la primera» de dos etiquetas del mismo valor dependía del orden de un set (PYTHONHASHSEED):
+    el build escribía «GRUPO ANAYA» y su --check, en otro proceso, «Grupo Anaya»; la carga caía en
+    «Catálogo desactualizado: recomendaciones/autores/index.html». Se elige la de menos mayúsculas y, a igualdad,
+    la menor."""
+    labels = {}
+    for v, t in options:
+        labels.setdefault(v, []).append(t)
+    return [(v, min(labels.pop(v), key=lambda t: (sum(c.isupper() for c in t), t))) for v, _ in options if v in labels]
+
+
 def facet_group(key, label, options, opened=False, counts=None):
     def badge(v):
         return f'({counts.get((key, v), 0)})' if counts is not None else ''
-    # Dos nombres pueden dar el mismo valor («Grupo Anaya» y una variante): una casilla por valor, la primera,
-    # o el id del input se repite (pa11y, #2042) y el filtro marca dos casillas a la vez.
-    seen = set()
-    options = [(v, t) for v, t in options if not (v in seen or seen.add(v))]
+    # Dos nombres pueden dar el mismo valor («Grupo Anaya» y «GRUPO ANAYA»): una casilla por valor (pa11y, #2042).
+    options = unique_facet_options(options)
     boxes = ''.join(f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>' for v, t in options)
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
@@ -4115,7 +4126,7 @@ def render_author_filters(data, rows, counts):
         facets += facet_group('epoca', 'Época (nacimiento)', [(v, 'Siglo ' + ROMAN[int(v[6:])]) for v in centuries], counts=counts)
     # Solo los grupos con peso (≥5 autores): 77 casillas de un autor cada una no ayudan a descubrir a nadie.
     owners = sorted((o for o in {o for r in rows for o in r['owners']} if counts.get(('editorial', 'editorial-' + slugify(o)), 0) >= 5),
-                    key=lambda o: (-counts[('editorial', 'editorial-' + slugify(o))], o.casefold()))
+                    key=lambda o: (-counts[('editorial', 'editorial-' + slugify(o))], o.casefold(), o))
     if len(owners) > 1:
         facets += facet_group('editorial', 'Grupo editorial', [('editorial-' + slugify(o), o) for o in owners], counts=counts)
     controls = '<label>Con algún libro publicado desde<input type="date" name="desde" data-filter="desde" min="1000-01-01" max="2100-12-31"></label>'

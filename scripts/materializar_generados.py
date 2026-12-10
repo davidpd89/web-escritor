@@ -87,7 +87,10 @@ def entrada(path: str) -> bool:
 
 def _py(root: Path, script: str, *args: str) -> None:
     print('  ' + ' '.join((script, *args)), flush=True)
-    subprocess.run([sys.executable, 'scripts/' + script, *args], cwd=root, check=True)
+    # Semilla de hash fija en toda la cadena: el build y su --check corren en procesos distintos y cualquier orden
+    # sacado de un set de cadenas cambiaba entre ambos (10/12: dos cargas caídas en «Catálogo desactualizado»).
+    subprocess.run([sys.executable, 'scripts/' + script, *args], cwd=root, check=True,
+                   env={**os.environ, 'PYTHONHASHSEED': '0'})
 
 
 def registrar_rutas_nuevas(root: Path = ROOT) -> list[str]:

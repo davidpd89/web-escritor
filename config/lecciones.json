@@ -144,6 +144,16 @@
       "invariante": "Un job que espera la caché de generados de la puerta (esperar-en-pr) tiene un timeout que cubre el plazo entero de la espera más construir y su trabajo: Lighthouse, con 15 min frente a un plazo de 15, se canceló a mitad de la medición en #2039 y #2040 (09/12).",
       "control": ["tests/test_timeout_cubre_espera_cache.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "salida-determinista-entre-procesos",
+      "clase": "builders",
+      "invariante": "Un builder da el mismo HTML en cualquier proceso: nada que llegue a la página depende del orden de un set ni de «el primero» de un empate; la cadena de materializar fija PYTHONHASHSEED para que el build y su --check no diverjan (10/12: «GRUPO ANAYA»/«Grupo Anaya» en /autores/ tumbó dos cargas en «Catálogo desactualizado»).",
+      "control": [
+        "tests/test_reading_facet_counts.py",
+        "tests/test_materializar_generados.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
