@@ -33,7 +33,7 @@ class CatalogueNavigationUX(unittest.TestCase):
         cls.hub = '\n'.join(builder.render_hub_pages(cls.data, cls.books, cls.template))
 
     def test_amazon_box_follows_the_heading_before_the_orientation_texts(self):
-        priced = [b for b in self.books if builder.amazon_prices(b) and builder.own_text_section(b, self.data)]
+        priced = [b for b in self.books if builder.amazon_prices(b) and 'catalogue-own-text' in builder.own_text_section(b, self.data)]
         self.assertTrue(priced)
         for b in priced[:20]:
             html = builder.render_book(self.data, b, self.template)
@@ -42,6 +42,18 @@ class CatalogueNavigationUX(unittest.TestCase):
             self.assertLess(buy, formats, f'{b["id"]}: el botón de compra va antes que «Formatos y precios» (D2)')
             self.assertLess(max(formats, buy), html.index('catalogue-own-text'), b['id'])
             self.assertLess(max(formats, buy), html.index('data-catalogue-description'), b['id'])
+
+    def test_para_quien_goes_between_buy_and_formats_and_only_once(self):
+        led = [b for b in self.books if builder.amazon_prices(b) and builder.own_lead(b, self.data)]
+        self.assertTrue(led)
+        for b in led[:20]:
+            html = builder.render_book(self.data, b, self.template)
+            lead = html.index('catalogue-own-lead')
+            buy, formats = html.index('catalogue-buy-link'), html.index('catalogue-formats', lead)
+            self.assertLess(buy, lead, f'{b["id"]}: el botón de compra sigue primero (D2)')
+            self.assertLess(lead, formats, f'{b["id"]}: «Para quién es» antes de «Formatos y precios»')
+            self.assertEqual(html.count('>Para quién es</h'), 1, f'{b["id"]}: «Para quién es» no se repite abajo')
+            self.assertEqual(html.count('catalogue-synopsis-heading'), 1, b['id'])
 
     def test_genre_filter_ends_with_unknown_and_every_book_has_a_genre_value(self):
         group = re.search(r'data-facet-group="genero".*?</details>', self.hub, re.S).group(0)

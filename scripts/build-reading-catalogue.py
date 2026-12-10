@@ -996,15 +996,33 @@ def own_block_html(x, live):
     return '<h3>' + MODULE_TITLES[x['modulo']] + '</h3><p>' + ''.join(out) + '</p>'
 
 
+LEAD_MODULE = 'para_quien'
+
+
+def own_lead(b, data=None):
+    """«Para quién es» entero bajo el botón de compra y antes de «Formatos y precios» (P0 ficha, 10/12): la respuesta
+    propia sube arriba sin repetirse en «Antes de elegir este libro». Sin módulo validado no hay bloque de relleno."""
+    t = OWN_TEXTS.get(b['id'])
+    x = next((x for x in t['bloques'] if x['modulo'] == LEAD_MODULE), None) if t else None
+    if not x:
+        return ''
+    live = cached(data, 'published_by_id', lambda: {y['id']: y for y in published_books(data)}) if data else {}
+    html = own_block_html(x, live)
+    if not html:
+        return ''
+    return ('<section class="catalogue-own-lead" aria-labelledby="para-quien">'
+            + html.replace('<h3>', '<h2 id="para-quien">', 1).replace('</h3>', '</h2>', 1) + '</section>')
+
+
 def own_text_section(b, data=None):
-    """«Antes de elegir este libro»: solo aparece si el libro tiene módulos validados."""
+    """«Antes de elegir este libro»: solo aparece si el libro tiene módulos validados (sin «Para quién es», que va arriba)."""
     t = OWN_TEXTS.get(b['id'])
     if not t:
         return ''
     live = cached(data, 'published_by_id', lambda: {x['id']: x for x in published_books(data)}) if data else {}
-    blocks = ''.join(own_block_html(x, live) for x in t['bloques']) if t else ''
+    blocks = ''.join(own_block_html(x, live) for x in t['bloques'] if x['modulo'] != LEAD_MODULE)
     if not blocks:
-        return ''
+        return '<h2 class="catalogue-synopsis-heading">Sinopsis de la editorial</h2>' if own_lead(b, data) else ''
     return ('<section class="catalogue-own-text"><h2>Antes de elegir este libro</h2>' + blocks
             + '</section><h2 class="catalogue-synopsis-heading">Sinopsis de la editorial</h2>')
 
@@ -2306,7 +2324,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     offer=main_offer(b, anchor)
     buy_label=amazon_action_label(b)+buy_suffix(b, anchor)
     # D2 (09/12): el botón va antes que «Formatos y precios»; en 360x740 quedaba bajo la primera pantalla.
-    buy=(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')+format_box(b, anchor=anchor)
+    buy=(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')+own_lead(b,data)+format_box(b, anchor=anchor)
     cover=image(b, sizes='(max-width: 700px) 32vw, 400px')
     amazon_href = amazon_destination(b)
     if amazon_href:
