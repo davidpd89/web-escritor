@@ -14,10 +14,26 @@ qué hago yo después.
 
 ## Primero: Amazon (lo que ya da dinero)
 
-- [ ] **Plan de comisiones de Afiliados:** https://afiliados.amazon.es/ratePlan (requiere sesión de David).
-  - Revisar qué plan tiene la cuenta `davidporto-21`, si hay planes o bonificaciones elegibles y si conviene cambiar.
-  - Anotar aquí las tarifas por categoría que salgan en el panel.
-- [ ] Cruzar ese plan con lo que vende la web: libros y Kindle al 7 % según el radar (M01). Mirar si Kindle Unlimited, Audible o Prime dan pago fijo por alta (bounties) y en qué páginas encajarían.
+- [x] **Plan de comisiones de Afiliados (leído el 10/12/2026 en https://afiliados.amazon.es/ratePlan, tienda `davidporto-21`).**
+  - **Libros y eBooks Kindle: 5 %**, no el 7 % del radar (M01 está mal: la cifra correcta es la del panel). Audible (compra), CD/vinilo, hogar, cocina y bricolaje también al 5 %. Moda y relojes al 6 %. Dispositivos Kindle, papelería y juguetes al 3 %. Cualquier otro producto al 3 %.
+  - **Sin comisión:** suscripción a Kindle Unlimited, Amazon Prime y cheques regalo.
+  - **Bonus fijos por alta** (enlace a la página indicada, con `tag=davidporto-21`):
+
+    | Alta | Bonus | Página de destino |
+    |---|---|---|
+    | Suscripción Audible | 15,00 € | `amazon.es/hz/audible/mlp/mdp/discovery` |
+    | Prueba gratis Audible | 10,00 € | `amazon.es/hz/audible/mlp/membership/plus` |
+    | Prueba gratis Kindle+ | 3,00 € | `amazon.es/kindleunlimited` |
+    | Prueba Prime / Prime Student / Prime Video | 3,00 € | `amazon.es/pruebaprime`, `/joinstudent` |
+    | Prueba Amazon Music Unlimited | 3,00 € | `amazon.es/music/unlimited` |
+
+- [ ] **Siguiente: bonus de Audible en las fichas con edición en audiolibro.** La web ya detecta las ediciones de Audible (`reading_amazon_market.py`), pero no enlaza la prueba. Una prueba son 10 €, lo mismo que la comisión de unos 13 libros de 15 €. Plan:
+  1. Mostrar un enlace discreto «Escúchalo con la prueba gratis de Audible» solo en las fichas que tengan edición `audiolibro`.
+  2. Medirlo con un evento propio en `data/analytics-events.json`.
+  3. Tras 2–4 semanas, comparar en el panel las altas de Audible con los clics.
+
+  Queda pendiente de que se libere un hueco de PR de producto.
+- [ ] Kindle+ (3 €): mismo patrón en las fichas de eBooks incluidos en Kindle Unlimited, pero solo si la API indica la inclusión. Si no lo indica, no se inventa.
 
 ## Método (igual para cada vía)
 
@@ -43,4 +59,4 @@ qué hago yo después.
 
 | Fecha | Programa | Cuenta / ID (sin secreto) | Dónde vive la credencial | Integrado en | Estado |
 |---|---|---|---|---|---|
-| (antes) | Amazon Afiliados ES | davidporto-21 | — | fichas, ofertas, cabecera | activo |
+| (antes) | Amazon Afiliados ES | davidporto-21 | — | fichas, ofertas, cabecera | activo; plan leído el 10/12 (libros 5 %) |
