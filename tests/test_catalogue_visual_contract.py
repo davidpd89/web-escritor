@@ -14,8 +14,15 @@ BUILD = (ROOT / "scripts/build-reading-catalogue.py").read_text(encoding="utf-8"
 
 
 def reglas(selector):
-    """Cuerpos de todas las reglas cuyo selector contiene `selector` (sin anidar @media)."""
-    return [m.group(2) for m in re.finditer(r"([^{}]+)\{([^{}]*)\}", CSS) if selector in m.group(1)]
+    """Cuerpos de las reglas cuyo selector contiene `selector`; con «{» al final, solo las que acaban en él."""
+    exacto = selector.endswith("{")
+    clave = selector.rstrip("{ ")
+    cuerpos = []
+    for m in re.finditer(r"([^{}]+)\{([^{}]*)\}", CSS):
+        sel = m.group(1).strip()
+        if (exacto and sel.endswith(clave)) or (not exacto and clave in sel):
+            cuerpos.append(m.group(2))
+    return cuerpos
 
 
 class CatalogueVisualContract(unittest.TestCase):
@@ -25,7 +32,7 @@ class CatalogueVisualContract(unittest.TestCase):
         self.assertIn('<h2 class="sr-only">El catálogo</h2>', BUILD)
 
     def test_portada_en_marco_comun_3_4(self):
-        cuerpos = " ".join(reglas(".catalogue-card__cover{") + reglas(".catalogue-card__cover {"))
+        cuerpos = " ".join(reglas("html.v1 .catalogue-card__cover{"))
         self.assertIn("aspect-ratio:3/4", cuerpos.replace(" ", ""))
         self.assertIn("object-fit:scale-down", CSS.replace(" ", ""))
 
