@@ -62,12 +62,12 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
     dejarla compacta sin perder SEO.
   - «¿Qué te apetece leer? Haz el test» y «¿Qué te apetece sentir?» salen del catálogo y pasan a una sección
     propia del test, simple y bien explicada.
-- [~] D6 (rama fix/filtros-catalogo hecha; PR al fusionarse #2047) Filtros:
+- [x] D6 (fusionado en #2068, comprobado 10/12) Filtros:
   - Quitar «Sin edad indicada» y que no quede ningún libro sin clasificar: si queda uno, es un fallo.
   - Precio: quitar las bolitas y dejar solo «desde» y «hasta».
   - Si se pone precio sin formato: aviso visible (rojo o popup) con una explicación corta de que pueden salir
     libros que no encajan.
-- [~] D7 (en fix/filtros-catalogo) Fecha «publicado hasta»: al escribir 11 12 2026, el 12 no entra y sale 02. Bug de la entrada.
+- [x] D7 (fusionado en #2068) Fecha «publicado hasta»: al escribir 11 12 2026, el 12 no entra y sale 02. Bug de la entrada.
 - [x] D8 (medido 10/12: 0 fuera por edad tras D6, formato, género y grupo; la emoción sale del catálogo) Cobertura de filtros: con unos 20.000 libros, todo libro debe poder alcanzarse con los filtros. Medir
   cuántos se quedan fuera de cada filtro y arreglarlo.
 - [~] D9 (ronda 1 GPT hecha 10/12 en 9263 con capturas de producción; scratchpad d9/) Diseño visual elegante y coherente:
