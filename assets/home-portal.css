@@ -337,3 +337,14 @@
     outline-color: Highlight;
   }
 }
+
+/* Botón «Entrar» de la intro: centrado con left:50% y translate, con 3rem de
+   relleno lateral; a 320 px con texto al 200 % sobresale por los dos bordes.
+   La regla de v1-reflow-hardening-v7.css cuelga de data-lrb-home="true" y esta
+   portada lo pone en false, así que se recorta aquí. */
+@media (max-width: 399px) {
+  html.v1 .intro .intro__enter {
+    padding-inline: 1.2rem;
+    max-width: calc(100vw - 2rem);
+  }
+}
