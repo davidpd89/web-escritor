@@ -93,7 +93,7 @@ TRACKED_ASSETS = {
     "v1-text-resilience-v8.css": "1",
     "v1-shell.css": "21",
     "v1-shell.js": "47",
-    "home-portal.css": "1",
+    "home-portal.css": "2",
     "v1-components.css": "3",
     "v1-families.css": "2",
     "newsletter-general.js": "6",
