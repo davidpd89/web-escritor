@@ -146,6 +146,13 @@
       "estado": "automatica"
     },
     {
+      "id": "formatos-se-buscan-al-salir",
+      "clase": "carga",
+      "invariante": "Los formatos de un libro (Kindle, audiolibro) se vuelven a buscar el día de su salida y a las dos semanas, no solo cada 90 días desde la última búsqueda: Amazon los da de alta al publicarse y un libro buscado meses antes (anunciado) salía sin ellos hasta el trimestre siguiente («Los fuegos de Diciembre», 10/12).",
+      "control": ["tests/test_reading_amazon_market.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "render-no-depende-de-semilla-hash",
       "clase": "carga",
       "invariante": "El HTML generado no depende de PYTHONHASHSEED: un orden con empates que recorre un set (rótulos «Grupo Anaya» y «GRUPO ANAYA», mismo slug) cambia en cada proceso y el --check del catálogo sale rojo justo después de escribir; tumbó la carga y las regeneraciones del 10/12. Todo orden de salida desempata por el valor completo y los rótulos de un mismo valor se eligen con una regla fija.",
