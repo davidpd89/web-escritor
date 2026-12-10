@@ -206,3 +206,21 @@ Hecho y comprobado:
 - **#2068** (Contratos 3/3 en rojo): la franja sintética edad-infantil no está en data/categorias y el test la veía como un tipo desconocido.
   - Arreglo: el test añade las franjas del constructor (674f8503731).
 - Error de consola ajeno, ya existente: getStoredAnalyticsConsent is not defined (assets/analytics-consent-banner.js del repo principal).
+
+## Noche 10/12: D4 lista, guías en PR
+
+- **#2071, Guía «?» con pasos por zona** (feat/guia-zonas-v7):
+  - Rebase sobre main con un conflicto en asistente/index.html: queda shell v46 + assistant v4.
+  - QA de la guía (guia-web.js local contra producción): rc=0 y todas las páginas ok a 1440 y 390.
+  - Auto-merge activado.
+- **D4, portada de tres caminos** (feat/portada-destinos, .worktrees/portada-d4, 8175bec576a; sin subir):
+  - Va apilada sobre #2071. Lleva guia-web v8 y v1-shell v47 (92 referencias), además de home-portal.css v1.
+  - Arreglo visual: `:root.v1:has(.dp-portal)` gana a la hoja editorial y ya no aparece la franja blanca.
+  - Pasos de la guía de inicio: «Tú decides», «Mis novelas», «Para escritores», «Tu próxima lectura» y «Más recursos».
+  - QA nueva qa/home-map-interaction.mjs, que valida el portal (5 vistas, clic, sin JS, CLS y foco): PASS en local.
+  - Test nuevo tests/test-home-portal-contract.py: OK. mw-0080, home-header-navigation y pr95: OK.
+  - Retiradas las pruebas de la portada vieja: home-editorial-fallback (QA, workflow y contrato), mw-0083 y el boletín de la portada en newsletter-consent. home-editorial-fallback-qa también sale de data/expertos.json. Ese nombre no era una comprobación obligatoria.
+  - check-asset-versions no corre en un worktree ligero (materializar): lo comprueba Actions.
+  - Para abrir la PR hacen falta dos cosas: que se fusione #2071 (`git rebase --onto origin/main 625bd3c51f2`) y que la página del test (D5 PR 2) esté publicada, porque la portada la enlaza. Después, regenerar-pr.yml.
+- Tope de producto: #2068 + #2071. Atlas espera.
+- Cerrado el http.server del 8801. El 8792 (b0b079tha) sigue para D5.

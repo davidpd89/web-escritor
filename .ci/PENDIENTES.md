@@ -23,7 +23,7 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - [~] D3 (css-what: #2065 línea base, auto-merge) Revisar lo que dijo la otra sesión (alarmas 02-07 h): carga 48479744267, #2057, css-what.
 - [~] Memoria (David 10/12 11 h): Edge de Meta 9265 bajo demanda (#2069, auto-merge; entra al reiniciar el bucle 18448), review_app 8765 cerrado.
   GPT: proyectos de ChatGPT con 403 en 9261/9263 (APIs internas gizmos/pins/models); rondas con SIN_PROYECTO=1 (chat normal).
-- [ ] D4 (ronda 1 hecha: d4-ronda1.md en scratchpad gpt-d5; ronda 2 con rutas reales y paleta real) Portada nueva de verdad: tarjetas creativas e identificativas, cada una con su imagen propia y un diseño
+- [~] D4 (hecha en local, 8175bec576a; ver sesion-2026-12-10-noche.md) (ronda 1 hecha: d4-ronda1.md en scratchpad gpt-d5; ronda 2 con rutas reales y paleta real) Portada nueva de verdad: tarjetas creativas e identificativas, cada una con su imagen propia y un diseño
   llamativo. Después, la guía con popups. Cada tarjeta lleva a una «web» por tipo de persona:
   - conocer al autor, con menos menús y todo bien explicado;
   - soy escritor y busco herramientas;
@@ -75,7 +75,8 @@ casos de prueba y code review.
   (058b1a5d18d, test de semillas + lección). Tras fusionarla: lanzar reading-catalogue-sync en main y regenerar #2048.
   Cancelar antes las cargas en cola con e22bf11e8 (48469931320, 48463772124, 48463121677, 48455706590).
 - [~] (reflow de hitos de autor arreglado en #2049) Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada.
-- [ ] Guía v7 (.worktrees/guias2, ac4742d686d, al día con main): abrir PR cuando baje el tope. Atlas
+- [~] Guía v7: PR #2071 abierta con auto-merge (10/12 noche). D4 (portada-d4, 8175bec576a) va apilada encima
+  con guía v8/shell v47: rebase --onto main al fusionarse #2071 y PR cuando esté D5 PR 2. Atlas
   (.worktrees/atlas3): igual.
 - [~] Candado anti-duplicadas en la autorreparación: #2059 (auto-merge, 07:00 10/12). Origen: #2058 = #2050.
 - [~] Concursos: #2050 (main fusionado a mano, conflicto de lecciones) y #2051 (Sonar S8707 arreglado con ruta_cli),
