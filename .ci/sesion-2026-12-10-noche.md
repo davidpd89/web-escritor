@@ -112,3 +112,18 @@ Pendiente (no comprobado):
 - Que la carga 48479744267 termine y su PR de datos se fusione.
 - CI verde de #2057 tras el update-branch.
 - npm supply-chain watch (css-what < 8.1.0), fuera de la carga; ver PENDIENTES.
+
+## Cierre (06:00 Madrid)
+
+- **#2049 fusionada** (78b3e667c). Además del rótulo por semilla, trae el arreglo del **reflow rojo en main** desde
+  #2042: los hitos (`.catalogue-milestones > li`) de la ficha de autor con foto desbordaban a 320 px con letra al
+  200 % + espaciado WCAG (carmen-laforet, juan-benet, odile-fernandez, sir-arthur-conan-doyle,
+  luz-maria-galan-briseno). Causa: elemento de rejilla con `min-width:auto` y palabra larga. Arreglo:
+  `min-width:0; overflow-wrap:anywhere` (reading-catalogue.css v=66). Reproducido y verificado con Playwright en local
+  (323 px -> 320 px) y en CI (44 verdes).
+- Carga con el arreglo en marcha: run 48479744267 (dispatch 05:28, 78b3e667c). Las cargas viejas ya no estaban en cola.
+- #2054 actualizada con main (update-branch); auto-merge activo.
+- Cerradas por duplicadas: #2053 y #2056 (= #2049), #2055 (= #2054); 14 runs suyos cancelados.
+- Revisado: no hay más recorridos de `set` con empate en builders (los restantes solo cuentan o borran).
+- Lección del método: el bot de autorreparación y otras sesiones abren PR duplicadas del mismo rojo en minutos
+  (#2044, #2053, #2055, #2056). Falta un candado «ya hay PR abierta para este run/causa» antes de abrir otra.

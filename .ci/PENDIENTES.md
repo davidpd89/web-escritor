@@ -34,10 +34,10 @@ casos de prueba y code review.
   CTA de ficha/género ya enlaza el servidor; un enlace al canal del género exige invitaciones por canal creadas en
   Discord (los webhooks no pueden; discord.com/channels/... solo sirve a miembros). Si David crea una invitación por
   canal, añadir `discord_invite` a cada grupo «temas» de data/communities.json y usarla en genre_channel_cta.
-- [ ] Carga 48438918770 caída: rótulo de grupo editorial dependiente de PYTHONHASHSEED. Arreglo por clase en #2049
+- [x] Carga 48438918770 caída (#2049 fusionada; carga nueva 48479744267 en marcha): rótulo de grupo editorial dependiente de PYTHONHASHSEED. Arreglo por clase en #2049
   (058b1a5d18d, test de semillas + lección). Tras fusionarla: lanzar reading-catalogue-sync en main y regenerar #2048.
   Cancelar antes las cargas en cola con e22bf11e8 (48469931320, 48463772124, 48463121677, 48455706590).
-- [~] Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada.
+- [~] (reflow de hitos de autor arreglado en #2049) Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada.
 - [ ] Guía v7 (.worktrees/guias2, ac4742d686d, al día con main): abrir PR cuando baje el tope.
 - [~] (Alarmas de carga 02-07 h, cierre 07:03) #2049 fusionada ~06:26. Carga manual real 48479744267 despachada a
   las 06:28 (motivo=manual): a las 07:15 seguía en «Discover, validate and publish»; su PR de datos AÚN NO comprobada.
@@ -343,3 +343,6 @@ la carga y el método.
 - [x] Guía con pop-ups por zona (Driver.js, como automatizasinhumo): #1941.
 - [ ] Mejor diseño sobre lo existente.
 - [ ] Vídeos por zona en YouTube (y en la web si encaja) para atraer tráfico.
+
+- [ ] Autorreparación: candado para no abrir PR si ya hay una abierta para el mismo run/causa (duplicadas #2044, #2053, #2055, #2056 el 10/12).
+- [ ] Comprobar la carga 48479744267 y relanzar la regeneración de #2048 (regenerar-pr) cuando acabe.
