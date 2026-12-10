@@ -235,3 +235,20 @@ Hecho y comprobado:
 - **D5 PR 2** (feat/test-de-lectura, 14ab8372135): rebasada sobre PR 1, CSS v70 y JS v68 (main ya tenía 67).
   Tests quiz, mood hubs y contrato visual OK; `node --check` OK. Subida sin PR: tope de 2 de producto (#2071, #2072).
 - Cerrados el servidor 8792 y el monitor viejo. Monitor nuevo (bpohajl8l) para #2071/#2072.
+
+## Noche 10/12 (3): #2072 fusionada, #2074 abierta
+
+- **#2072 fusionada** (a8b0302d85f en main).
+- **#2074, D5 PR 2** (test de lectura): abierta con auto-merge.
+  - Fallaban production-focus-contract y static-regression con `KeyError: 'sourceFile'` en build-site-shell.py (ensure_registry).
+  - Causa: la entrada nueva `reading-test-de-lectura` del registro no tenía sourceFile.
+  - Arreglo 8584555d60f: la entrada ya lleva sourceFile.
+  - Clase de fallo: ensure_registry ahora nombra la entrada y los campos que faltan, en vez de dar un KeyError sin contexto.
+  - Prueba local: test del quiz OK; ensure_registry sobre el registro real (26 484 entradas) OK.
+  - CI relanzada.
+- **#2071** (guías): «Comprobaciones del artefacto» fallaba porque 3 páginas A_MANO seguían en v1-shell v45.
+  - Son las páginas sparse, ausentes del disco en el worktree ligero.
+  - Arreglo fa62b61fa20: sync_ref.py ahora reescribe también en el índice.
+  - Resultado: 45 verdes y 3 pendientes.
+- **Atlas** (690ada2e3f1) y **Discord** (669dfe10a4d) están rebasadas y subidas, sin PR: el tope de producto está lleno.
+  - Atlas tiene que regenerarse con CSS v70 cuando se fusione #2074.
