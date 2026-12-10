@@ -2,10 +2,6 @@ name: Image format ladder QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-check-image-format-ladder.py'
-      - '.github/workflows/image-format-ladder-qa.yml'
   push:
     branches: [main]
     paths:

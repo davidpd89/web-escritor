@@ -1,7 +1,8 @@
 name: Reading catalogue UX and moderated reviews (offline)
 
 on:
-  pull_request:
+  push:
+    branches: [main]
     paths:
       - 'scripts/build-reading-catalogue.py'
       - 'scripts/export-reading-approved-reviews.py'

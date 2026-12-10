@@ -1,7 +1,8 @@
 name: Small UI gaps audit (advisory)
 
 on:
-  pull_request:
+  push:
+    branches: [main]
     paths:
       - '**/*.html'
       - 'assets/**/*.json'

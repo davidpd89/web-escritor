@@ -2,34 +2,6 @@ name: Recommendations browser QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-reading-catalogue.py'
-      - 'qa/reading-catalogue-browser.mjs'
-      - 'qa/reading-catalogue-script-failure-smoke.mjs'
-      - 'qa/reading-commerce-browser.mjs'
-      - 'qa/catalogue-ratings-trust.mjs'
-      - 'qa/reading-type-selector-browser.mjs'
-      - 'qa/reading-catalogue-v2-browser.mjs'
-      - 'qa/catalogue-mobile-discovery.mjs'
-      - 'qa/catalogue-pagination-shareable-url.mjs'
-      - 'qa/catalogue-device-matrix.mjs'
-      - 'qa/catalogue-facet-count-parity.mjs'
-      - 'qa/catalogue-sequence-fuzz.mjs'
-      - 'qa/catalogue-facet-count-dependent.mjs'
-      - 'qa/catalogue-filter-matrix.mjs'
-      - 'qa/catalogue-filter-interaction-matrix.mjs'
-      - 'qa/catalogue-filter-parity.mjs'
-      - 'qa/catalogue-filter-reference.mjs'
-      - 'qa/catalogue-random-walk.mjs'
-      - 'qa/reading-upcoming-browser.mjs'
-      - 'qa/guia-web-browser.mjs'
-      - 'qa/reading-novedades-browser.mjs'
-      - 'qa/reading-intake-browser.mjs'
-      - 'tests/test_reading_catalogue_isbn_search_smoke.py'
-      - 'qa/build-reading-scale-fixture.py'
-      - 'qa/recommendations-browser.mjs'
-      - '.github/workflows/recommendations-browser-qa.yml'
   push:
     branches: [main]
     paths:

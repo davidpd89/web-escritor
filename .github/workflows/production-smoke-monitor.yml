@@ -1,7 +1,8 @@
 name: Production smoke monitor
 
 on:
-  pull_request:
+  push:
+    branches: [main]
     paths:
       - "tests/test-staging-smoke.mjs"
       - ".github/workflows/production-smoke-monitor.yml"

@@ -2,10 +2,6 @@ name: Home masthead nav interaction QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/home-map-interaction.mjs'
-      - '.github/workflows/home-map-interaction-qa.yml'
   push:
     branches: [main]
     paths:

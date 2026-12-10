@@ -2,10 +2,6 @@ name: Sitewide console errors QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/sitewide-console-errors-browser.mjs'
-      - '.github/workflows/sitewide-console-errors-qa.yml'
   push:
     branches: [main]
     paths:
