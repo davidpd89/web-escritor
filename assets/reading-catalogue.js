@@ -1,5 +1,26 @@
 /* Static books and purchase links work without JS; optional market data expires. */
 'use strict';
+// Barra de compra fija en móvil (ficha de libro): aparece al pasar el botón principal hacia arriba y se esconde
+// cuando vuelve a verse o cuando asoma el pie. Es una copia del enlace (mismo destino y rel), sin estado propio.
+(() => {
+  const main = document.querySelector('.catalogue-book-heading + a.catalogue-buy-link');
+  if (!main || !('IntersectionObserver' in window) || !window.matchMedia) return;
+  const mobile = matchMedia('(max-width: 699px)');
+  const bar = document.createElement('div');
+  bar.className = 'catalogue-buybar'; bar.hidden = true;
+  const link = main.cloneNode(true);
+  link.removeAttribute('id'); link.classList.add('catalogue-buybar__link');
+  bar.append(link); document.body.append(bar);
+  let past = false, footer = false;
+  const sync = () => {
+    const show = mobile.matches && past && !footer;
+    bar.hidden = !show; document.documentElement.classList.toggle('catalogue-buybar-on', show);
+  };
+  new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }).observe(main);
+  const foot = document.querySelector('footer');
+  if (foot) new IntersectionObserver(([e]) => { footer = e.isIntersecting; sync(); }).observe(foot);
+  mobile.addEventListener?.('change', sync);
+})();
 // Caja «Ir a la página» del paginador estático (todas las páginas del listado, también /pagina/N/ sin filtros).
 (() => {
   for (const jump of document.querySelectorAll('form[data-catalogue-jump]')) {
