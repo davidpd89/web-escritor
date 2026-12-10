@@ -32,9 +32,28 @@ def clave(texto):
     return hashlib.sha1(norm.encode('utf-8')).hexdigest()[:16]
 
 
-def pasos_del_grupo(workflow, job, grupo):
+RAIZ = Path(__file__).resolve().parents[1]
+WORKFLOWS = RAIZ / '.github' / 'workflows'
+
+
+def _acotar(ruta, *bases):
+    """Ruta de argv dentro de una de las bases permitidas (Sonar S8707/S8701: ruta de argv sin acotar)."""
+    real = Path(ruta).resolve()
+    for base in bases:
+        if base and real.is_relative_to(Path(base).resolve()):
+            return real
+    raise SystemExit(f'ci_fondo: {ruta} fuera de {", ".join(str(b) for b in bases if b)}')
+
+
+def _temporales():
+    import tempfile
+    return [os.environ.get('RUNNER_TEMP'), tempfile.gettempdir()]
+
+
+def pasos_del_grupo(workflow, job, grupo, bases=None):
     import yaml
-    pasos = yaml.safe_load(Path(workflow).read_text(encoding='utf-8'))['jobs'][job]['steps']
+    ruta = _acotar(workflow, *(bases or [WORKFLOWS, *_temporales()]))
+    pasos = yaml.safe_load(ruta.read_text(encoding='utf-8'))['jobs'][job]['steps']
     inicio = next((i for i, p in enumerate(pasos) if p.get('name') == PASO_LANZADOR), None)
     if inicio is None:
         return []
@@ -61,7 +80,8 @@ def _vivo(pid):
 
 
 def lanzar(args):
-    destino = Path(args.dir or Path(os.environ.get('RUNNER_TEMP', '.')) / 'ci-fondo')
+    destino = (_acotar(args.dir, *_temporales()) if args.dir
+               else Path(os.environ.get('RUNNER_TEMP') or _temporales()[1]) / 'ci-fondo')
     destino.mkdir(parents=True, exist_ok=True)
     pasos = pasos_del_grupo(args.workflow, args.job, args.grupo)
     for nombre, run in pasos:
@@ -103,7 +123,7 @@ def supervisar(destino):
 
 
 def paso(args):
-    script = Path(args.script)
+    script = _acotar(args.script, *_temporales())  # Actions escribe el `run` de cada paso en RUNNER_TEMP
     texto = script.read_text(encoding='utf-8')
     destino = Path(os.environ['CI_FONDO_DIR']) if os.environ.get('CI_FONDO_DIR') else None
     k = clave(texto)
