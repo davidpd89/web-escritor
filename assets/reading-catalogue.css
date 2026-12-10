@@ -478,9 +478,12 @@ html.v1 body:has([data-catalogue-grid]) .dp-telegram-fab__label{display:none;}
 @media (max-width:699px){html.v1 body:has([data-catalogue-grid]) .dp-telegram-fab{display:none;}}
 /* Móvil: la barra de pastillas repite el selector «Mostrar»; queda el selector (una fila, todas las opciones). Atajos en dos columnas. Barra de compra fija en la ficha (reading-catalogue.js). */
 @media(max-width:600px){html.v1 .catalogue-results-head .catalogue-views{display:none;}html.v1 .catalogue-results-head .catalogue-shortcuts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.35rem .9rem;font-size:.82rem;line-height:1.3;}html.v1 .catalogue-results-head .catalogue-shortcuts>details[open]{grid-column:1/-1;}}
-html.v1 .catalogue-buybar{position:fixed;left:0;right:0;bottom:0;z-index:calc(var(--z-sticky,100) + 5);padding:.55rem max(.75rem,env(safe-area-inset-right)) calc(.55rem + env(safe-area-inset-bottom)) max(.75rem,env(safe-area-inset-left));background:rgba(255,255,255,.97);border-top:1px solid #e4ddd0;box-shadow:0 -4px 16px rgba(23,20,18,.08);}
-html.v1 .catalogue-buybar[hidden]{display:none;}
+html.v1 .catalogue-buybar{position:fixed;left:0;right:0;bottom:0;z-index:calc(var(--z-sticky,100) + 5);padding:.55rem max(.75rem,env(safe-area-inset-right)) max(.5rem,env(safe-area-inset-bottom,0px)) max(.75rem,env(safe-area-inset-left));background:rgba(255,255,255,.97);border-top:1px solid #e4ddd0;box-shadow:0 -4px 16px rgba(23,20,18,.08);transition:opacity .15s ease;}
+html.v1 .catalogue-buybar[hidden]{display:none !important;}
 html.v1 .catalogue-buybar .catalogue-buybar__link{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:none;min-height:46px;margin:0;box-sizing:border-box;}
-html.v1.catalogue-buybar-on .dp-telegram-fab,html.v1.catalogue-buybar-on .assistant-widget,html.v1.catalogue-buybar-on .dp-guia-boton{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 66px);}
-html.v1.catalogue-buybar-on body{padding-bottom:66px;}
-@media print{html.v1 .catalogue-buybar{display:none;}}
+/* Con la barra a la vista: Telegram se retira (no compite con la compra) y la ayuda sube lo que mide la barra (--buybar-h, medido con ResizeObserver). */
+html.v1.catalogue-buybar-on .dp-telegram-fab{display:none;}
+html.v1.catalogue-buybar-on .assistant-widget,html.v1.catalogue-buybar-on .dp-guia-boton{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + var(--buybar-h,66px));}
+html.v1.catalogue-buybar-on{scroll-padding-bottom:var(--buybar-h,66px);}
+@media print,(max-height:420px){html.v1 .catalogue-buybar{display:none !important;}}
+@media(prefers-reduced-motion:reduce){html.v1 .catalogue-buybar{transition:none;}}

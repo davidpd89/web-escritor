@@ -3,23 +3,48 @@
 // Barra de compra fija en móvil (ficha de libro): aparece al pasar el botón principal hacia arriba y se esconde
 // cuando vuelve a verse o cuando asoma el pie. Es una copia del enlace (mismo destino y rel), sin estado propio.
 (() => {
+  // Barra de compra fija en móvil: copia del botón principal de la ficha (mismo enlace y etiqueta) que aparece
+  // cuando ese botón ya quedó por encima de la pantalla y desaparece con el pie, con un campo de texto activo
+  // (teclado virtual), con un diálogo abierto o si la ventana es muy baja (CSS, max-height:420px).
   const main = document.querySelector('.catalogue-book-heading + a.catalogue-buy-link');
   if (!main || !('IntersectionObserver' in window) || !window.matchMedia) return;
   const mobile = matchMedia('(max-width: 699px)');
   const bar = document.createElement('div');
-  bar.className = 'catalogue-buybar'; bar.hidden = true;
+  bar.className = 'catalogue-buybar';
+  bar.hidden = true;
   const link = main.cloneNode(true);
-  link.removeAttribute('id'); link.classList.add('catalogue-buybar__link');
-  bar.append(link); document.body.append(bar);
-  let past = false, footer = false;
+  link.removeAttribute('id');
+  link.classList.add('catalogue-buybar__link');
+  link.dataset.gc = 'amazon-barra-ficha';
+  bar.append(link);
+  document.body.append(bar);
+  const root = document.documentElement;
+  let past = false;
+  let footer = false;
+  let typing = false;
+  const field = (el) => el && el.matches && el.matches('input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]),textarea,select,[contenteditable=""],[contenteditable=true]');
+  const keyboard = () => window.visualViewport ? (innerHeight - visualViewport.height) > 150 : false;
   const sync = () => {
-    const show = mobile.matches && past && !footer;
-    bar.hidden = !show; document.documentElement.classList.toggle('catalogue-buybar-on', show);
+    const show = mobile.matches && past && !footer && !typing && !keyboard() && !document.querySelector('dialog[open]');
+    bar.hidden = !show;
+    root.classList.toggle('catalogue-buybar-on', show);
   };
-  new IntersectionObserver(([e]) => { past = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }).observe(main);
+  new IntersectionObserver(([e]) => {
+    past = !e.isIntersecting && e.boundingClientRect.bottom < 0;
+    sync();
+  }, { rootMargin: '-10px 0px 0px 0px' }).observe(main);
   const foot = document.querySelector('footer');
   if (foot) new IntersectionObserver(([e]) => { footer = e.isIntersecting; sync(); }).observe(foot);
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(() => {
+      if (bar.offsetHeight) root.style.setProperty('--buybar-h', bar.offsetHeight + 'px');
+    }).observe(bar);
+  }
+  document.addEventListener('focusin', (e) => { typing = field(e.target); sync(); });
+  document.addEventListener('focusout', () => { typing = false; sync(); });
+  window.visualViewport?.addEventListener('resize', sync);
   mobile.addEventListener?.('change', sync);
+  new MutationObserver(sync).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['open'] });
 })();
 // Caja «Ir a la página» del paginador estático (todas las páginas del listado, también /pagina/N/ sin filtros).
 (() => {
