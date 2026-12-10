@@ -21,6 +21,19 @@ BOOK = {'id': 'lib-1', 'titulo': 'El volumen del tiempo', 'autores': ['Solvej Ba
 
 
 class FormatBoxTest(unittest.TestCase):
+    def test_audible_trial_only_with_a_checked_audiobook(self):
+        self.assertNotIn('audible-prueba-ficha', m.format_box(BOOK))
+        audio = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
+            {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]}
+        box = m.format_box(audio)
+        self.assertIn('data-gc="audible-prueba-ficha"', box)
+        self.assertIn('membership/plus?actionCode=AMSTM1450129210001&amp;tag=davidporto-21', box)
+        self.assertIn('rel="sponsored nofollow noopener noreferrer"', box)
+        self.assertNotIn('audible-prueba-ficha', m.format_box(audio, compact=True))
+        no_price = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
+            {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123')}]}
+        self.assertNotIn('audible-prueba-ficha', m.format_box(no_price))
+
     def test_four_formats_always_in_the_same_order_with_price_or_cross(self):
         box = m.format_box(BOOK)
         order = [box.index(f'data-{kind}-format="{f}"') for f, kind in
