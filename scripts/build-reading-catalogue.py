@@ -172,8 +172,16 @@ NO_VALUE = {"edad": NO_AGE, "genero": NO_GENRE}  # por faceta: valor de reserva 
 AGE_ADULTS = {"tipo": "edad", "id": "adultos", "nombre": "Adultos"}
 AGE_YOUTH = {"tipo": "edad", "id": "juvenil", "nombre": "Juvenil"}
 # Franja madre de todo libro infantil, traiga o no su edad exacta: elegirla muestra todos los infantiles.
-AGE_CHILDREN = {"tipo": "edad", "id": "edad-infantil", "nombre": "Infantil (todas las edades)"}
+AGE_CHILDREN = {"tipo": "edad", "id": "edad-infantil", "nombre": "Infantil (general)"}
 YOUTH_GENRES = {'juvenil', 'fantasia-juvenil', 'narrativa-juvenil'}
+# Rótulos del filtro (ronda GPT 10/12): «Adultos» afirmaba algo que no sabemos de un ensayo o una novela sin edad;
+# es público general. «Infantil (general)» = infantil sin franja concreta, sin inventar edades.
+AGE_FILTER_LABELS = {'adultos': 'Público general y adulto'}
+
+
+def age_option(c):
+    """(id, rótulo) de una casilla de edad del filtro."""
+    return (c['id'], AGE_FILTER_LABELS.get(c['id'], c['nombre']))
 
 
 def age_band(cats, book=None):
@@ -1944,7 +1952,7 @@ def render_filters(data, type_options, counts=None, quick=()):
         if not choices:
             continue
         # «Sin edad indicada» no se ofrece (David, 10/12): casi ningún libro trae edad y la casilla no ayuda a elegir.
-        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and kind != 'edad' else [])
+        options = [age_option(c) if kind == 'edad' else (c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and kind != 'edad' else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
@@ -4154,7 +4162,7 @@ def render_author_filters(data, rows, counts):
     facets = facet_group('grupo', 'Tipo que escribe', group_options(groups), True, counts)
     for kind in PUBLIC_TYPES:
         choices = sorted((c for c in data['categorias'] + [AGE_CHILDREN] if c['tipo'] == kind and c.get('activa', True) and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
-        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if NO_VALUE[kind]['id'] in used else [])
+        options = [age_option(c) if kind == 'edad' else (c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if NO_VALUE[kind]['id'] in used else [])
         if options:
             facets += facet_group(kind, TYPES[kind] if kind == 'genero' else 'Edad del lector', options, counts=counts)
     centuries = sorted({v for v in used if v.startswith('siglo-')}, key=lambda v: int(v[6:]))
