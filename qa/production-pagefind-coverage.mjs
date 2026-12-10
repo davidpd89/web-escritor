@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { assertProductionRelease } from './production-release-marker.mjs';
+import { rutaCanonica } from './lib/ruta-canonica.mjs';
 
 const O=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const S=(process.env.EXPECTED_RELEASE_SHA||'').trim();
@@ -40,14 +41,15 @@ try{
   assert.equal(nav?.status(),200,'Pagefind coverage bootstrap failed');
   for(const x of sample){
     try{
-      const expected=new URL(x.url,O).pathname;
+      const expected=rutaCanonica(x.url,O);
       const {total,rank,top}=await page.evaluate(async ([query,expected,TOP,MAX])=>{
+        const canon=u=>{let p=new URL(u,location.origin).pathname.replace(/\/index\.html$/,'/').replace(/\.html$/,'');if(p.length>1)p=p.replace(/\/+$/,'');return p||'/'};
         const pagefind=await import('/pagefind/pagefind.js');
         const all=(await pagefind.search(query)).results||[];
         const urls=[];
         for(let i=0;i<Math.min(all.length,MAX);i+=50){
           urls.push(...await Promise.all(all.slice(i,i+50).map(async r=>(await r.data()).url)));
-          const hit=urls.findIndex(u=>new URL(u,location.origin).pathname===expected);
+          const hit=urls.findIndex(u=>canon(u)===expected);
           if(hit>=0)return {total:all.length,rank:hit,top:[]};
         }
         return {total:all.length,rank:-1,top:urls.slice(0,TOP)};
