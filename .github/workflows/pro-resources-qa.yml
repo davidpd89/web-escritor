@@ -1,33 +1,7 @@
 name: Professional resources QA
 
 on:
-  pull_request:
-    paths:
-      - 'data/editoriales.json'
-      - 'data/radar-opportunities.json'
-      - 'data/radar-sources.json'
-      - 'editoriales/**'
-      - 'convocatorias-escritores/**'
-      - 'assets/editoriales.css'
-      - 'assets/editoriales.js'
-      - 'assets/radar-convocatorias.css'
-      - 'assets/radar-convocatorias.js'
-      - 'scripts/build-editoriales.py'
-      - 'scripts/build-radar-opportunities.py'
-      - 'scripts/check-professional-resources.py'
-      - 'tests/test-editoriales-builder-parity-v1.py'
-      - 'tests/test-editorial-date-consistency.py'
-      - 'scripts/check-radar-clock-current.py'
-      - 'tests/test-radar-clock-current.py'
-      - 'scripts/site_clock.py'
-      - 'tests/test-site-clock.py'
-      - 'tests/test-radar-refresh-schedule.py'
-      - '.github/workflows/radar-clock-refresh.yml'
-      - 'tests/test-radar-dates.mjs'
-      - 'qa/radar-live-clock-contract.mjs'
-      - 'qa/pro-resources-browser.mjs'
-      - 'lighthouserc-pro-resources.json'
-      - '.github/workflows/pro-resources-qa.yml'
+  # ADR 0003: en la PR solo si cambia su propio test; ADR 0005: en la PR no corre, se vigila en main.
   push:
     branches: [main]
     paths:

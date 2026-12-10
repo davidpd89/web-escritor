@@ -7,7 +7,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 JOBS = yaml.safe_load((ROOT / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8'))['jobs']
-TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones', 'public-artifact-contract', 'sonar']
+TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones', 'evidencia-2', 'evidencia-3', 'public-artifact-contract', 'sonar']
 TOPE_RUNNER = 360  # minutos: máximo de un job en un runner de GitHub, aunque timeout-minutes declare más
 
 
@@ -45,18 +45,24 @@ class GateEsperaTests(unittest.TestCase):
         self.assertEqual(puerta['if'], '${{ always() }}')
         # Todo corre tras la previa, y la puerta exige cada resultado: saltados o cancelados = roja.
         # Jobs sueltos, sin matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
+        # Los trozos de contratos esperan además a `orden` (10/12): los tres reparten con la misma lista. Si `orden`
+        # falla, los trozos quedan saltados y la puerta, roja.
+        self.assertNotIn('if', JOBS['orden'])
         for job in TRABAJOS:
-            self.assertIn(JOBS[job]['needs'], ('previa', ['previa', 'construir']), job)
+            permitidos = (['previa', 'construir', 'orden'],) if job.startswith('contratos-') else (
+                'previa', ['previa', 'construir'])
+            self.assertIn(JOBS[job]['needs'], permitidos, job)
             self.assertNotIn('if', JOBS[job])
             self.assertNotIn('strategy', JOBS[job])
         exige = [s for s in puerta['steps'] if s.get('env') == {
             'CONTRATOS_1': '${{ needs.contratos-1.result }}', 'CONTRATOS_2': '${{ needs.contratos-2.result }}',
             'CONTRATOS_3': '${{ needs.contratos-3.result }}',
             'COMPROBACIONES': '${{ needs.comprobaciones.result }}',
+            'EVIDENCIA_2': '${{ needs.evidencia-2.result }}', 'EVIDENCIA_3': '${{ needs.evidencia-3.result }}',
             'ARTEFACTO': '${{ needs.public-artifact-contract.result }}',
             'SONAR': '${{ needs.sonar.result }}'}]
         self.assertEqual([s['run'].strip() for s in exige],
-                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$ARTEFACTO" = success && test "$SONAR" = success'])
+                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success && test "$SONAR" = success'])
         self.assertTrue(all('if' not in s for s in exige))
 
     def test_los_trozos_de_contratos_cubren_todos(self):

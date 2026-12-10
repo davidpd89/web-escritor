@@ -1,7 +1,8 @@
 name: Atlas contract offline tests
 
 on:
-  pull_request:
+  push:
+    branches: [main]
     paths:
       - 'schemas/atlas/**'
       - 'scripts/atlas_contract_check.py'
