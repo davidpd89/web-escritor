@@ -56,8 +56,13 @@ GENEROS = {'cuento': 'cuento', 'relato': 'relato', 'microrrelato': 'microrrelato
            'novela': 'novela', 'ensayo': 'ensayo', 'teatro': 'teatro', 'comic': 'cómic', 'periodismo': 'periodismo',
            'no_ficcion': 'no ficción', 'infantil': 'literatura infantil y juvenil'}
 # Pago en las bases: importe junto a «cuota/derechos/tasa de inscripción/participación/lectura».
-PAGO = re.compile(r'(?:cuota|derechos?|tasa|precio)\s+de\s+(?:inscripci[oó]n|participaci[oó]n|lectura)'
-                  r'[^.]{0,80}?\d+(?:[.,]\d+)?\s*(?:€|euros?\b|eur\b|usd\b|us\$|\$)')
+_IMPORTE = r'[1-9]\d*(?:[.,]\d+)?\s*(?:€|euros?\b|eur\b|usd\b|us\$|\$)'
+PAGO = re.compile(r'(?:(?:cuota|derechos?|tasa|precio|coste)\s+de\s+(?:inscripci[oó]n|participaci[oó]n|lectura)'
+                  r'|inscripci[oó]n\s*(?::|con un coste de)'
+                  r'|(?:abono|transferencia|ingreso|pago)\s+de)[^.]{0,80}?' + _IMPORTE, re.I)
+# Convocatoria anulada o suspendida que sigue publicada con su plazo: fuera.
+ANULADA = re.compile(r'quedan? sin efecto|(?:se|ha sido|han sido|queda|quedan)\s+(?:cancelad|suspendid|anulad)[oa]s?\b'
+                     r'|convocatoria\s+(?:cancelada|suspendida|anulada)\b|se\s+(?:cancela|suspende|anula)\b', re.I)
 TITULO_MIN = 0.6  # fracción de palabras significativas del título que deben aparecer en la página oficial
 DIAS_MIN = 7
 
@@ -117,7 +122,7 @@ def titulo_confirmado(titulo: str, texto: str) -> bool:
     if not palabras:
         return False
     t = _norm(texto)
-    presentes = sum(1 for w in palabras if re.search(rf'\b{re.escape(w)}', t))
+    presentes = sum(1 for w in palabras if re.search(rf'\b{re.escape(w)}(?:e?s)?\b', t))
     return presentes / len(palabras) >= TITULO_MIN
 
 
@@ -180,8 +185,9 @@ def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
         return None, f'la página no menciona {cand["deadline"][:4]}: ¿edición anterior?'
     if not titulo_confirmado(cand['title'], texto):
         return None, 'la página oficial no nombra la convocatoria'
-    pide_pago = bool(PAGO.search(texto))
-    if pide_pago:
+    if ANULADA.search(texto):
+        return None, 'la página habla de convocatoria anulada o suspendida'
+    if PAGO.search(texto):
         return None, 'las bases piden cuota'
     fee = 0 if cand.get('fee') == 'gratis' else None
     fuente = {'convoca': 'Convoca (convocaliteraria.com, CC BY 4.0)', 'bdns': 'la BDNS', 'boe': 'el BOE'}.get(
@@ -207,23 +213,33 @@ def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
     return ficha, ''
 
 
+def comprobar_seguro(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
+    """comprobar() sin que una candidata mal formada (plazo '31/01/2027', título None…) tumbe la ejecución."""
+    try:
+        return comprobar(cand, hoy, fetch)
+    except Exception as e:  # noqa: BLE001 - la candidata defectuosa queda fuera y las demás siguen
+        return None, f'error interno: {type(e).__name__}'
+
+
 def promover(data: dict, candidatas: list[dict], hoy: date, fetch=rv.descargar, hilos: int = 6) -> dict:
     """Añade a data['items'] las fichas confirmadas. Devuelve el informe {altas, descartes}."""
     usados = {i['id'] for i in [*data.get('items', []), *data.get('watchlist', [])]}
     indice = disc.known_index(data)
     pendientes = []
     for cand in candidatas:
+        if not isinstance(cand.get('title'), str) or not cand['title'].strip():
+            continue  # candidata mal formada: ni se compara con lo conocido
         # El descubridor ya filtra lo conocido; se repite por si las candidatas vienen de otra ejecución.
         entrada = disc.match_known(cand['title'], [cand.get('official_url', ''), cand.get('discovery_url', '')], indice)
         if entrada and not disc.new_edition_of(entrada, cand, hoy.isoformat()):
             continue
         pendientes.append(cand)
     with ThreadPoolExecutor(max(1, hilos)) as ex:
-        resultados = list(ex.map(lambda c: comprobar(c, hoy, fetch), pendientes))
+        resultados = list(ex.map(lambda c: comprobar_seguro(c, hoy, fetch), pendientes))
     altas, descartes = [], []
     for cand, (ficha, motivo) in zip(pendientes, resultados):
         if not ficha:
-            descartes.append({'title': cand['title'], 'url': cand.get('official_url') or cand.get('discovery_url'),
+            descartes.append({'title': cand.get('title'), 'url': cand.get('official_url') or cand.get('discovery_url'),
                               'motivo': motivo})
             continue
         # Dos candidatas de la misma ejecución que resultan el mismo premio: entra la primera.

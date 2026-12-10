@@ -87,6 +87,28 @@ d = data_vacia()
 inf = rp.promover(d, [cand(title='Premio de Novela Corta Ciudad de Nadie')], HOY, fetch=fetch_ok, hilos=1)
 check(not d['items'] and 'no nombra' in inf['descartes'][0]['motivo'], 'título ausente en la página -> fuera')
 
+# Palabra completa: «arte» no se confirma con «artesanía» (sí con plurales).
+check(not rp.titulo_confirmado('Premio Arte Joven', 'premio de artesanía joven'), 'subcadena no confirma el título')
+check(rp.titulo_confirmado('Premio Relato Joven', 'premios de relatos jóvenes joven'), 'plural confirma el título')
+
+# Cuota con otras formas; importe cero no es cuota.
+for frase in ('Para participar deberá realizarse una transferencia de 15 €.', 'Inscripción: 20 EUR.',
+              'Inscripción con un coste de 12 €.', 'CUOTA DE INSCRIPCIÓN: 10 EUROS.'):
+    check(bool(rp.PAGO.search(frase)), f'cuota detectada: «{frase}»')
+check(not rp.PAGO.search('la cuota de inscripción es de 0 euros.'), 'cuota de 0 euros no es pago')
+
+# Convocatoria anulada o suspendida con el plazo aún en la página.
+for aviso in ('La presente convocatoria queda sin efecto.', 'El certamen ha sido suspendido.'):
+    d = data_vacia()
+    inf = rp.promover(d, [cand()], HOY, hilos=1, fetch=lambda u, a=aviso: PAGINA.replace('</p>', f' {a}</p>'))
+    check(not d['items'] and 'anulada' in inf['descartes'][0]['motivo'], f'«{aviso}» -> fuera')
+
+# Una candidata mal formada no tumba la ejecución: las demás entran.
+d = data_vacia()
+inf = rp.promover(d, [cand(deadline='31/01/2027'), cand(title=None), cand()], HOY, fetch=fetch_ok, hilos=2)
+check(len(inf['altas']) == 1 and any(x['motivo'].startswith('error interno') for x in inf['descartes']),
+      'plazo mal formado -> error interno, el resto sigue')
+
 
 def red_caida(url):
     raise OSError('timeout')
