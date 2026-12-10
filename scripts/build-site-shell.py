@@ -450,6 +450,9 @@ def ensure_registry(registry_raw: dict) -> dict[str, Entry]:
     for raw in entries_raw:
         merged = {**defaults, **raw}
         item_id = merged["id"]
+        missing = [k for k in ("url", "label", "shortLabel", "sourceFile") if k not in merged]
+        if missing:
+            raise ValueError(f"content-registry: la entrada {item_id!r} no tiene {', '.join(missing)}")
         territory = merged.get("territory")
         if item_id in NAV_FAMILY_OVERRIDES:
             nav_family = NAV_FAMILY_OVERRIDES[item_id]
