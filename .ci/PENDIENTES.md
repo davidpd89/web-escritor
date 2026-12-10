@@ -452,6 +452,14 @@ la carga y el método.
   - Lao-Tse y San Agustín se regeneran y se publican con «a. C.»;
   - la primera tanda de fichas de autor sale `chatgpt-web-instant`;
   - qué proporción sale sin «parecidos».
+  - Ojo: el bucle de textos (wt-textos-bucle) solo hace checkout de origin/main al arrancar (00:02); #2085 entra
+    en las fichas desde el arranque del 11/12. Arreglo de clase propuesto: refrescar origin/main entre tandas
+    (sin tocar el bucle en marcha; PR cuando haya hueco).
+- [~] #2086 (fix/diseno-catalogo-ficha, auto-merge): título en h1 dividido (obra + subtítulo), rejilla más
+  aireada, etiqueta Novedad, descuento sin pastilla, CSS v72. Al fusionar, capturas de producción antes/después.
+- [ ] Diseño PR 2 (ronda GPT 10/12): cabecera móvil de 56 px, subnav de 3, botones Filtros/Ordenar con panel,
+  sin botones flotantes en el catálogo, 6 opciones por faceta + «Ver más», barra de compra fija en móvil en la
+  ficha, «Consultar otros formatos», segundo CTA tras el texto editorial. Primeras portadas antes de 270 px en móvil.
 - [ ] `fichas-editorial` sigue en High. Compararla con Instant (como en Flaubert y Colazo) cuando arranquen las editoriales, que van después de autores al 100 %.
 - [ ] Arquitectura CI (veredicto GPT High 10/12):
   - P0.2: `preflight.py --changed|--full`, y que un contrato sin su HTML falle;
