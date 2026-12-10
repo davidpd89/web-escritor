@@ -40,12 +40,50 @@ def fecha_en_texto(texto: str, plazo: str) -> bool:
                  f'{d:02d}.{m:02d}.{y}', f'{d:02d}/{m:02d}/{y % 100:02d}']
     if any(x in t for x in literales):
         return True
-    return re.search(rf'(?<!\d){d}\s*(?:de\s+)?{mes}\b', t) is not None
+    if re.search(rf'(?<!\d)0?{d}\s*(?:de\s+)?{mes}\b', t):
+        return True
+    # «hasta las 00:00 (horas) del 31 de diciembre» cierra al acabar el día 30: el plazo guardado es el día anterior.
+    sig = date(y, m, d) + timedelta(days=1)
+    return re.search(rf'\b(?:00:00|24:00|0:00)\s*(?:h\b|horas?\b|hrs?\b)?\.?\s*(?:del?\s+)?(?:d[ií]a\s+)?'
+                     rf'0?{sig.day}\s*(?:de\s+)?{MESES[sig.month - 1]}\b', t) is not None
+
+
+# Páginas de comprobación antibots (Cloudflare, Sucuri, foros con recarga por JS): no son «la fuente sin plazo».
+_ANTIBOT = re.compile(r'(?i)just a moment|cf-chl|checking your browser|attention required|sucuri|'
+                      r'enable javascript|window\.location\.reload|ddos-guard')
+
+
+def motivo_sin_plazo(texto: str, plazo: str) -> str:
+    """Por qué la fuente no confirma el plazo, para que la revisión manual sepa qué mirar."""
+    if _ANTIBOT.search(texto[:5000]) or len(_texto(texto) if '<' in texto else texto) < 300:
+        return 'la fuente pide comprobación antibots o no tiene texto: revisar en el navegador'
+    y, m, _d = map(int, plazo.split('-'))
+    t = _texto(texto) if '<' in texto else texto.lower()
+    if re.search(rf'\b{MESES[m - 1]}\s+(?:de\s+|del\s+)?{y}\b', t):
+        return f'la fuente solo da el mes ({MESES[m - 1]} de {y}), no el día guardado'
+    if str(y) not in t:
+        return f'la fuente ya no menciona {y}: ¿página de otra edición?'
+    return 'la fuente no muestra ya el plazo'
+
+
+def texto_pdf(raw: bytes) -> str:
+    """Texto de un PDF de bases. Sin pypdf (requirements-radar.txt) devuelve '' y la ficha queda sin confirmar."""
+    try:
+        import io
+        from pypdf import PdfReader
+    except ImportError:
+        return ''
+    try:
+        return ' '.join((p.extract_text() or '') for p in PdfReader(io.BytesIO(raw)).pages[:30])
+    except Exception:  # noqa: BLE001 - PDF roto o cifrado = sin texto, nunca «confirmada»
+        return ''
 
 
 def descargar(url: str, timeout: int = 25) -> str:
     req = urllib.request.Request(url, headers={'User-Agent': UA})
     raw = urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()).read()
+    if raw[:5] == b'%PDF-':
+        return texto_pdf(raw)
     return raw.decode('utf-8', 'ignore')
 
 
@@ -64,8 +102,9 @@ def reverificar(data: dict, hoy: date, fetch=descargar, edad_min: int = 10, paus
             time.sleep(pausa)
         primera = False
         try:
-            ok = fecha_en_texto(fetch(item['source_url']), plazo)
-            motivo = 'la fuente no muestra ya el plazo' if not ok else ''
+            pagina = fetch(item['source_url'])
+            ok = fecha_en_texto(pagina, plazo)
+            motivo = motivo_sin_plazo(pagina, plazo) if not ok else ''
         except Exception as e:  # noqa: BLE001 - cualquier fallo de red es «sin confirmar», nunca «confirmada»
             ok, motivo = False, f'fuente inaccesible: {str(e)[:60]}'
         if ok:

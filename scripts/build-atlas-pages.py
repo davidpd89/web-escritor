@@ -267,6 +267,43 @@ def relation_chips(atlas: Atlas, place_id: str) -> list[tuple[str, str]]:
             if r["relationship_type"] in RELATION_LABELS]
 
 
+CATALOGUE_AUTHORS = "/recomendaciones/autores/"
+
+
+def authors_at(atlas: Atlas, place_ids: list[str]) -> list[dict]:
+    """Autores con relación aprobada con alguno de estos lugares: directa (vida, homenaje) o por una obra suya.
+    Enlaza a su ficha del catálogo solo si el Atlas declara catalogue_slug: las páginas del Atlas van en git con
+    --check y no pueden depender de datos que cambia la carga nocturna. Cada autor una vez, por nombre."""
+    found: dict[str, dict] = {}
+    for pid in place_ids:
+        for rel in atlas.rels_by_place.get(pid, []):
+            if rel["relationship_type"] not in RELATION_LABELS:
+                continue
+            if rel["subject_type"] == "author":
+                ids = [rel["subject_id"]]
+            else:
+                work = atlas.works.get(rel["subject_id"]) if rel["subject_type"] == "work" else None
+                ids = list(work.get("author_ids", [])) if work else []
+            for aid in ids:
+                author = atlas.authors.get(aid)
+                if not author or aid in found:
+                    continue
+                slug = author.get("catalogue_slug")
+                found[aid] = {"name": author["name"], "href": f"{CATALOGUE_AUTHORS}{slug}/" if slug else None}
+    return sorted(found.values(), key=lambda a: norm(a["name"]))
+
+
+def authors_section(authors: list[dict]) -> str:
+    if not authors:
+        return ""
+    rows = "".join(
+        f'<li><a href="{esc(a["href"])}">{esc(a["name"])}</a><small>Sus libros en el catálogo</small></li>' if a["href"]
+        else f'<li><strong>{esc(a["name"])}</strong></li>'
+        for a in authors
+    )
+    return f'<section aria-labelledby="atlas-autores"><h2 id="atlas-autores">Autores</h2><ul class="atlas-stops atlas-stops--plain">{rows}</ul></section>'
+
+
 def card_attrs(**values: str) -> str:
     return " ".join(f'data-{k}="{esc(v)}"' for k, v in values.items())
 
@@ -486,6 +523,7 @@ def render_entry(atlas: Atlas, slug: str) -> str:
             for p in stops_places
         )
         aside.append(f'<section aria-labelledby="atlas-paradas"><h2 id="atlas-paradas">Paradas</h2><ol class="atlas-stops">{stops}</ol></section>')
+        aside.append(authors_section(authors_at(atlas, route["place_ids"])))
     elif kind == "destination":
         dest = atlas.dest[slug]
         here = [p for p in atlas.places.values() if p["destination_id"] == slug]
@@ -496,12 +534,14 @@ def render_entry(atlas: Atlas, slug: str) -> str:
         if routes_here:
             rows = "".join(f'<li><a href="/atlas-literario/{r["slug"]}/">{esc(r["title"])}</a></li>' for r in routes_here)
             aside.append(f'<section aria-labelledby="atlas-rutas"><h2 id="atlas-rutas">Rutas</h2><ul class="atlas-plain">{rows}</ul></section>')
+        aside.append(authors_section(authors_at(atlas, [p["id"] for p in here])))
     elif kind == "place":
         place = atlas.places[slug]
         chips = relation_chips(atlas, slug)
         if chips:
             rows = "".join(f"<li><strong>{esc(k)}</strong> {esc(v)}</li>" for k, v in chips)
             aside.append(f'<section aria-labelledby="atlas-vinculos"><h2 id="atlas-vinculos">Vínculo con los libros</h2><ul class="atlas-plain">{rows}</ul></section>')
+        aside.append(authors_section(authors_at(atlas, [slug])))
         dest = atlas.dest[place["destination_id"]]
         crumbs = [("Inicio", SITE + "/"), ("Atlas literario", ATLAS_URL), (page["title"], None)]
     aside.append(f'<section aria-labelledby="atlas-datos"><h2 id="atlas-datos">Qué sabemos</h2><ul class="atlas-facts">{facts_html(atlas, page)}</ul></section>')
