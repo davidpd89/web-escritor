@@ -4126,7 +4126,7 @@ def render_author_filters(data, rows, counts):
         facets += facet_group('epoca', 'Época (nacimiento)', [(v, 'Siglo ' + ROMAN[int(v[6:])]) for v in centuries], counts=counts)
     # Solo los grupos con peso (≥5 autores): 77 casillas de un autor cada una no ayudan a descubrir a nadie.
     owners = sorted((o for o in {o for r in rows for o in r['owners']} if counts.get(('editorial', 'editorial-' + slugify(o)), 0) >= 5),
-                    key=lambda o: (-counts[('editorial', 'editorial-' + slugify(o))], o.casefold(), o))
+                    key=lambda o: (-counts[('editorial', 'editorial-' + slugify(o))], o.casefold()))
     if len(owners) > 1:
         facets += facet_group('editorial', 'Grupo editorial', [('editorial-' + slugify(o), o) for o in owners], counts=counts)
     controls = '<label>Con algún libro publicado desde<input type="date" name="desde" data-filter="desde" min="1000-01-01" max="2100-12-31"></label>'
