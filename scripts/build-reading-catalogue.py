@@ -169,12 +169,48 @@ NO_GENRE = {"tipo": "genero", "id": "sin-genero", "nombre": "Sin género indicad
 NO_VALUE = {"edad": NO_AGE, "genero": NO_GENRE}  # por faceta: valor de reserva para los libros que no traen ninguno
 
 
-def facet_categories(cats):
-    """Categorías públicas para filtrar; un libro sin franja de edad o sin género entra en «Sin edad indicada» /
-    «Sin género indicado» en vez de quedar fuera del filtro (6 787 de 7 427 no traen edad; 23 no traen género) o de
-    contarse como «Adultos» sin saberlo. Vale también para los libros que traiga la carga nocturna."""
+AGE_ADULTS = {"tipo": "edad", "id": "adultos", "nombre": "Adultos"}
+AGE_YOUTH = {"tipo": "edad", "id": "juvenil", "nombre": "Juvenil"}
+# Franja madre de todo libro infantil, traiga o no su edad exacta: elegirla muestra todos los infantiles.
+AGE_CHILDREN = {"tipo": "edad", "id": "edad-infantil", "nombre": "Infantil (todas las edades)"}
+YOUTH_GENRES = {'juvenil', 'fantasia-juvenil', 'narrativa-juvenil'}
+
+
+def age_band(cats, book=None):
+    """Franja de edad de un libro, siempre una (David, 10/12: «si queda uno sin clasificar, es un fallo»).
+
+    Manda la edad declarada (categoría o `edad_recomendada`); sin ella, la clase del libro: géneros juveniles →
+    Juvenil; género infantil, público infantil de Amazon o tipo «Infantil y juvenil» → Infantil; el resto es un
+    libro para adultos (ensayo, cocina, novela de adultos…). El 92 % del catálogo no trae edad (10/12): con «Sin edad
+    indicada» el filtro de edad escondía a casi todos."""
+    ids = {c['id'] for c in cats}
+    declared = [c for c in cats if c['tipo'] == 'edad']
+    ages = [int(n) for c in declared for n in re.findall(r'\d+', c['id'])[:1]]
+    if any(c['id'] == 'adultos' for c in declared):
+        return AGE_ADULTS
+    if any(c['id'] == 'juvenil' for c in declared):
+        return AGE_YOUTH
+    if ages:
+        return AGE_CHILDREN if min(ages) <= 12 else AGE_YOUTH
+    age = min_age(book) if book else None
+    if age is not None:
+        return AGE_CHILDREN if age <= 12 else AGE_YOUTH if age < 18 else AGE_ADULTS
+    if ids & YOUTH_GENRES:
+        return AGE_YOUTH
+    if 'infantil' in ids or (book or {}).get('publico_amazon') == 'infantil' or book_group(cats, book) == 'infantil':
+        return AGE_CHILDREN
+    return AGE_ADULTS
+
+
+def facet_categories(cats, book=None):
+    """Categorías públicas para filtrar. La edad siempre lleva su franja (age_band): «Infantil (todas las edades)»
+    se suma a la franja exacta de un infantil para que la casilla madre los muestre todos. Un libro sin género entra
+    en «Sin género indicado» en vez de quedar fuera del filtro. Vale también para los libros de la carga nocturna."""
     shown = public(cats)
-    return shown + [fallback for kind, fallback in NO_VALUE.items() if not any(c["tipo"] == kind for c in shown)]
+    band = age_band(cats, book)
+    if not any(c['id'] == band['id'] for c in shown):
+        shown = shown + [band]
+    return shown + [fallback for kind, fallback in NO_VALUE.items() if kind != 'edad' and not any(c["tipo"] == kind for c in shown)]
 
 
 PRICE_FIELDS = {'precio_centimos', 'precio_referencia_centimos'}
@@ -1818,8 +1854,8 @@ def publication_date_label(b):
 
 def age_order(c):
     """Adultos y Juvenil primero; después las franjas de edad de menor a mayor («De 0 a 3» antes que «A partir de 4»)."""
-    if c['id'] in ('adultos', 'juvenil'):
-        return (0 if c['id'] == 'adultos' else 1, 0, 0)
+    if c['id'] in ('adultos', 'juvenil', AGE_CHILDREN['id']):
+        return (('adultos', 'juvenil', AGE_CHILDREN['id']).index(c['id']), 0, 0)
     ages = [int(n) for n in re.findall(r'\d+', c['id'])] or [99]
     return (2, ages[0], ages[-1] if len(ages) > 1 else 99)
 
@@ -1864,7 +1900,7 @@ def facet_counts(data, books, anchor):
         if lower and anchor and lower > anchor:
             continue
         cats = categories(data, b, index)
-        keys = [('grupo', book_group(cats, b))] + [(c['tipo'], c['id']) for c in facet_categories(cats)]
+        keys = [('grupo', book_group(cats, b))] + [(c['tipo'], c['id']) for c in facet_categories(cats, b)]
         keys += [('formato', f) for f in {o['formato'] for o in purchase_formats(b)} | ({b['formato_edicion']} if b.get('formato_edicion') else set())]
         keys += [('emocion', reading_moods.PREFIJO + m) for m in MOODS.get(b['id'], ())]
         for key in keys:
@@ -1901,7 +1937,10 @@ def render_filters(data, type_options, counts=None, quick=()):
         if kind not in PUBLIC_TYPES:
             continue
         # Una categoría sin libros solo añadiría una casilla muerta al filtro.
-        choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
+        pool = data['categorias'] + ([AGE_CHILDREN] if kind == 'edad' else [])
+        # La edad se ofrece por lo que cuentan las tarjetas (age_band asigna franja a todos), no por las categorías
+        # declaradas: «Adultos» sale aunque casi ningún libro la declare.
+        choices = sorted((c for c in pool if c['tipo'] == kind and c.get('activa', True) and (counts.get((kind, c['id'])) if kind == 'edad' and counts is not None else c['id'] in used)), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
         if not choices:
             continue
         # «Sin edad indicada» no se ofrece (David, 10/12): casi ningún libro trae edad y la casilla no ayuda a elegir.
@@ -2115,7 +2154,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         formats = ' '.join(sorted(set([o['formato'] for o in purchase_formats(b)] + ([b['formato_edicion']] if b.get('formato_edicion') else []))))
         published = b.get('fecha_publicacion', '')
         year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
-        attrs = f'data-catalogue-book data-group="{group}" data-book-id="{esc(b["id"])}" data-categories="{esc(" ".join([c["id"] for c in facet_categories(cats)] + [reading_moods.PREFIJO + m for m in MOODS.get(b["id"], ())]))}" data-title="{esc(b["titulo"])}" data-author="{esc(", ".join(b["autores"]))}" data-isbn="{esc(b.get("isbn13", ""))}" data-formats="{formats}" data-published="{esc(published)}" data-published-month="{esc(b.get("fecha_publicacion_parcial", ""))}" data-year="{esc(year)}" data-pages="{esc(b.get("numero_paginas", ""))}" data-format-prices="{format_prices(b)}" data-format-discounts="{format_discounts(b, anchor)}"'
+        attrs = f'data-catalogue-book data-group="{group}" data-book-id="{esc(b["id"])}" data-categories="{esc(" ".join([c["id"] for c in facet_categories(cats, b)] + [reading_moods.PREFIJO + m for m in MOODS.get(b["id"], ())]))}" data-title="{esc(b["titulo"])}" data-author="{esc(", ".join(b["autores"]))}" data-isbn="{esc(b.get("isbn13", ""))}" data-formats="{formats}" data-published="{esc(published)}" data-published-month="{esc(b.get("fecha_publicacion_parcial", ""))}" data-year="{esc(year)}" data-pages="{esc(b.get("numero_paginas", ""))}" data-format-prices="{format_prices(b)}" data-format-discounts="{format_discounts(b, anchor)}"'
         # Missing optional values have the same runtime meaning as empty ones.
         attrs = re.sub(r' data-(?:isbn|published|published-month|year|pages|format-prices|format-discounts)=""', '', attrs)
         attrs += genre_attr(public(cats))
@@ -4001,7 +4040,8 @@ def author_rows(authors, books, data, publishers, anchor):
         cats = {b['id']: categories(data, b, index) for b in bs}
         shown = {}
         for b in bs:
-            for c in public(cats[b['id']]):
+            # Con la franja de edad de cada libro (age_band): ningún autor queda en «Sin edad indicada».
+            for c in [c for c in facet_categories(cats[b['id']], b) if c is not NO_GENRE]:
                 shown.setdefault(c['tipo'], {}).setdefault(c['id'], [c, 0])[1] += 1
         genres = _dominant(sorted(shown.get('genero', {}).values(), key=lambda t: (-t[1], t[0]['nombre'])), len(bs))
         if 'genero' in shown:
@@ -4113,7 +4153,7 @@ def render_author_filters(data, rows, counts):
     groups = {g for r in rows for g in r['groups']}
     facets = facet_group('grupo', 'Tipo que escribe', group_options(groups), True, counts)
     for kind in PUBLIC_TYPES:
-        choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
+        choices = sorted((c for c in data['categorias'] + [AGE_CHILDREN] if c['tipo'] == kind and c.get('activa', True) and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
         options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if NO_VALUE[kind]['id'] in used else [])
         if options:
             facets += facet_group(kind, TYPES[kind] if kind == 'genero' else 'Edad del lector', options, counts=counts)
