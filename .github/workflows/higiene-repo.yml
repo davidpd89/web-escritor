@@ -5,7 +5,8 @@ name: Higiene del repositorio
 # Informativo: cada herramienta deja su resultado en el resumen y no bloquea la PR. Cuando una quede limpia,
 # se quita su «continue-on-error» y pasa a ser obligatoria.
 on:
-  pull_request:
+  push:
+    branches: [main]
     paths:
       - ".github/workflows/**"
       - ".github/actions/**"

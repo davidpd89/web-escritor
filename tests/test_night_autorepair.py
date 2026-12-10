@@ -261,10 +261,9 @@ class PublicacionesLocales(unittest.TestCase):
         self.assertIn(na.MARCA_QA_MAIN, llamadas[0])
 
     def test_todo_qa_partido_lleva_la_marca(self):
-        """ADR 0003: sin la marca, el rojo en main de un QA partido pasaría sin reparar."""
-        import test_qa_tras_fusion as adr3
-        sin_marca = [f.name for f, _ in adr3.candidatos()
-                     if f.name not in adr3.PENDIENTES and na.MARCA_QA_MAIN not in f.read_text(encoding='utf-8')]
+        """ADR 0003/0005: sin la marca, el rojo en main de un QA que no corre en la PR pasaría sin reparar."""
+        import test_qa_tras_fusion as adr5
+        sin_marca = [f.name for f in adr5.vigilados() if na.MARCA_QA_MAIN not in f.read_text(encoding='utf-8')]
         self.assertEqual(sin_marca, [])
 
     def test_la_vigilancia_incluye_las_locales(self):

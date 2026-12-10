@@ -140,6 +140,18 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
         for c in claves(r):
             buscadas.setdefault(c, r)
     cambia_workflow = any(r.startswith('.github/workflows/') for r in rutas)
+    # Un contrato que recorre la carpeta de un fichero tocado (docs/decisiones/*.md, 10/12: el ADR 0005 sin sus
+    # secciones solo se vio en CI) la nombra como 'docs/decisiones' o 'docs' / 'decisiones'. Solo carpetas de dos
+    # niveles o más: «docs» o «data» a secas elegirían cientos de contratos.
+    carpetas = {}
+    for r in rutas:
+        partes = Path(r).parent.parts
+        if len(partes) >= 2 and not r.startswith('.github/workflows/'):
+            for k in range(2, len(partes) + 1):
+                d = partes[:k]
+                patron = re.compile(re.escape('/'.join(d)) + r"(?![\w.-])|"
+                                    + r"\s*/\s*".join(re.escape(f"'{x}'") for x in d))
+                carpetas.setdefault('/'.join(d), patron)
 
     # Vuelta indirecta: scripts que nombran lo tocado (o recorren los workflows) y que los contratos importan.
     intermedios: dict[str, str] = {}
@@ -158,6 +170,8 @@ def elegir(rutas: list[str], raiz: Path = RAIZ, nuevos: tuple[str, ...] = ()) ->
         motivo = next((f'nombra {o}' for c, o in buscadas.items() if _nombra(texto, c)), None)
         if motivo is None and cambia_workflow and RECORRE_WORKFLOWS.search(texto):
             motivo = 'recorre los workflows'
+        if motivo is None:
+            motivo = next((f'recorre {d}/' for d, patron in carpetas.items() if patron.search(texto)), None)
         if motivo is None:
             motivo = next((f'recorre {c}/ y hay ficheros nuevos' for c in nuevos_en
                            if RECORRE_CARPETA[c].search(texto)), None)

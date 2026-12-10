@@ -2,16 +2,6 @@ name: Assistant hardening QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-assistant-*.mjs'
-      - 'tests/test-assistant-contract.py'
-      - 'qa/assistant-browser.mjs'
-      - 'qa/assistant-widget-navigation-browser.mjs'
-      - 'qa/assistant-recommendation-benchmark.mjs'
-      - 'tests/test-build-pagefind-index.py'
-      - 'qa/pagefind-search-browser.mjs'
-      - '.github/workflows/assistant-hardening-qa.yml'
   push:
     branches: [main]
     paths:

@@ -2,13 +2,6 @@ name: Cross-engine smoke
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/cross-engine-smoke.mjs'
-      - 'qa/books-index-cross-engine.mjs'
-      - 'qa/manecillas-cross-engine.mjs'
-      - 'qa/samuel-design-cross-engine.mjs'
-      - '.github/workflows/cross-engine-smoke.yml'
   push:
     branches: [main]
     paths:
@@ -62,6 +55,7 @@ on:
       - '!recomendaciones/generos/*/index.html'
       - '!recomendaciones/generos/*/feed.xml'
       - '!recomendaciones/emociones/index.html'
+      - '!recomendaciones/test-de-lectura/index.html'
       - '!recomendaciones/emociones/*/index.html'
       - '!recomendaciones/novedades.xml'
       - '!recomendaciones/novedades-de-la-semana/index.html'

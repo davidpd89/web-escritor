@@ -5,10 +5,6 @@ name: Navigation menus multi-device QA
 # cierre bien y ofrezca los mismos destinos en todas las páginas.
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/navigation-menus-multidevice.mjs'
-      - '.github/workflows/navigation-menus-qa.yml'
   push:
     branches: [main]
     paths:

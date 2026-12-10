@@ -2,11 +2,6 @@ name: Eventos browser QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/identity-public-browser.mjs'
-      - 'qa/eventos-design-browser.mjs'
-      - '.github/workflows/eventos-browser-qa.yml'
   push:
     branches: [main]
     paths:

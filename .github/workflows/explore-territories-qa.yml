@@ -2,11 +2,6 @@ name: Explore territories QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/explore-territories-browser.mjs'
-      - 'tests/test-check-navigation-coverage-territories.py'
-      - '.github/workflows/explore-territories-qa.yml'
   push:
     branches: [main]
     paths:

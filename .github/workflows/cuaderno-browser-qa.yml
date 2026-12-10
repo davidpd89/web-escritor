@@ -1,22 +1,10 @@
 name: Cuaderno editorial browser QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; ADR 0005: en la PR no corre, se vigila en main.
   push:
     # Sin rama, cada push a una rama con PR corría dos veces (push + pull_request) (r23, 02/12)
     branches: [main]
-    paths:
-      - 'cuaderno/**'
-      - 'assets/cuaderno-index.css'
-      - 'assets/v1-editorial.css'
-      - 'assets/v1-editorial.js'
-      - 'assets/article-print.css'
-      - 'assets/article-sources.css'
-      - 'assets/article-tools.css'
-      - 'assets/article-tools.js'
-      - 'qa/cuaderno-browser.mjs'
-      - 'qa/cuaderno-index-design-browser.mjs'
-      - '.github/workflows/cuaderno-browser-qa.yml'
-  pull_request:
     paths:
       - 'cuaderno/**'
       - 'assets/cuaderno-index.css'

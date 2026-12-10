@@ -8,7 +8,8 @@ name: Ortografía de los textos propios
 # abre. No es check requerido. Una palabra correcta que no conoce el diccionario se añade a
 # qa/cspell-propios.txt; una errata se corrige en la página.
 on:
-  pull_request:
+  push:
+    branches: [main]
     paths:
       - "*.html"
       - "*/**/*.html"

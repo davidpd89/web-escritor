@@ -47,6 +47,12 @@ jobs:
     if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    # 10/12: los chequeos de un grupo corren a la vez (scripts/ci_fondo.py). El paso «Lanzar chequeos en paralelo»
+    # los arranca en segundo plano y este shell hace que cada paso espere y reproduzca su resultado; un paso que no
+    # se lanzó corre aquí como con el bash por defecto. El texto de cada `run` no cambia.
+    defaults:
+      run:
+        shell: python scripts/ci_fondo.py paso {0}
     strategy:
       fail-fast: false
       matrix:
@@ -89,6 +95,20 @@ jobs:
           pagefind: ${{ matrix.grupo == 'general' }}
           esperar-en-pr: 'true'  # check obligatorio: espera a «construir» de la puerta (ADR 0003 fase 2a)
 
+      # 06/12: internal-graph, local-assets, heading-structure y social-cards recorrían cada uno las ~18.700 páginas
+      # con su propio HTMLParser (~2 min por paso). Se tokeniza una vez, en paralelo, y cada check reproduce los
+      # eventos de la caché (scripts/html_eventos.py, paridad en tests/test_html_eventos.py).
+      - name: Caché de eventos HTML (una tokenización por job)
+        if: matrix.grupo == 'paginas'
+        run: |
+          echo "HTML_EVENTOS_DIR=$RUNNER_TEMP/html-eventos" >> "$GITHUB_ENV"
+          HTML_EVENTOS_DIR="$RUNNER_TEMP/html-eventos" python scripts/html_eventos.py --calentar -j 4 || echo "::warning::html_eventos: sin caché previa; cada check tokeniza"
+      # Arranca a la vez todos los chequeos posteriores de este grupo; cada paso de abajo espera el suyo.
+      - name: Lanzar chequeos en paralelo
+        run: python scripts/ci_fondo.py lanzar --workflow .github/workflows/content-index-check.yml --job grupo --grupo "$GRUPO"
+        env:
+          GRUPO: ${{ matrix.grupo }}
+
       # Tras materializar: comprueban el árbol con lo generado en disco, igual que la puerta, que en PR ya no los
       # repite (required-merge-gate.yml, `if: github.event_name != 'pull_request'`).
       - name: Check the prev/next page order is up to date
@@ -110,14 +130,6 @@ jobs:
         if: matrix.grupo == 'general'
         run: python scripts/build-public-dist.py --check-assetsignore
 
-      # 06/12: internal-graph, local-assets, heading-structure y social-cards recorrían cada uno las ~18.700 páginas
-      # con su propio HTMLParser (~2 min por paso). Se tokeniza una vez, en paralelo, y cada check reproduce los
-      # eventos de la caché (scripts/html_eventos.py, paridad en tests/test_html_eventos.py).
-      - name: Caché de eventos HTML (una tokenización por job)
-        if: matrix.grupo == 'paginas'
-        run: |
-          echo "HTML_EVENTOS_DIR=$RUNNER_TEMP/html-eventos" >> "$GITHUB_ENV"
-          HTML_EVENTOS_DIR="$RUNNER_TEMP/html-eventos" python scripts/html_eventos.py --calentar -j 4 || echo "::warning::html_eventos: sin caché previa; cada check tokeniza"
 
       # Los checks que release-readiness de la puerta omite (--omitir-cubiertos) van después de materializar: así
       # ven el mismo árbol que la puerta cuando los generados salgan de git (tests/test_release_readiness_cubiertos.py).

@@ -2,19 +2,6 @@ name: Publishing tools browser QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-metadatos-libro.mjs'
-      - 'tests/test-jsonld-escritores-core.mjs'
-      - 'tests/test-kit-prensa-core.mjs'
-      - 'tests/test-book-page-audit-rules.mjs'
-      - 'tests/test-tarjeta-estoy-leyendo.mjs'
-      - 'qa/tools-publishing-browser.mjs'
-      - 'qa/tarjeta-estoy-leyendo-browser.mjs'
-      - 'qa/text-spacing-publishing.css'
-      - 'qa/validate-press-kit.py'
-      - 'qa/publishing-metadata-preservation.mjs'
-      - '.github/workflows/tools-publishing-browser-qa.yml'
   push:
     branches: [main]
     paths:

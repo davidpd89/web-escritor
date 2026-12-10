@@ -44,15 +44,15 @@ class Plan(unittest.TestCase):
         self.assertFalse(plan('lighthouse', files, lane='content')['run'])
         self.assertTrue(plan('visual', files, lane='content')['run'])
 
-    def test_paginas_sueltas_un_shard_y_codigo_dos(self):
+    def test_paginas_sueltas_un_shard_y_codigo_tres(self):
         self.assertEqual(plan('reflow', ['sobre-mi/index.html'])['shards'], [0])
         r = plan('reflow', ['assets/css/site.css'])
-        self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, [0, 1], 250))
+        self.assertEqual((r['run'], r['shards'], r['detail_budget']), (True, [0, 1, 2], 250))
         self.assertTrue(plan('reflow', ['scripts/build-reading-list.py'])['run'])
 
     def test_pagina_borrada_no_acota(self):
         r = plan('reflow', ['sobre-mi/index.html'], exists=lambda f: False)
-        self.assertEqual(r['shards'], [0, 1])
+        self.assertEqual(r['shards'], [0, 1, 2])
 
     def test_pa11y_paginas_sueltas_solo_esas_rutas(self):
         r = plan('pa11y', ['sobre-mi/index.html'])

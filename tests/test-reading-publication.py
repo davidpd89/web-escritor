@@ -23,7 +23,10 @@ for path in ['data/reading-catalogue.json', 'recomendaciones/libros/obra-9780140
 # no estaba admitida y la ejecución 41981533719 falló al ensamblar la PR).
 builder_spec = importlib.util.spec_from_file_location('reading_builder_contract', ROOT / 'scripts/build-reading-catalogue.py')
 builder = importlib.util.module_from_spec(builder_spec); builder_spec.loader.exec_module(builder)
-_, builder_outputs = builder.render_outputs(ROOT, catalogue_store.load(ROOT / 'data/reading-catalogue.json'))
+# Sobre una muestra con todos los tipos de página (10/12): el catálogo entero costaba 514 s y crecía con él.
+sys.path.insert(0, str(ROOT / 'tests'))
+from reading_muestra import rutas_del_builder  # noqa: E402
+builder_outputs = rutas_del_builder(builder, ROOT, catalogue_store.load(ROOT / 'data/reading-catalogue.json'))
 rejected = sorted(p for p in builder_outputs if not m.allowed_path(p))
 assert not rejected, 'El publicador rechazaría salidas del builder: ' + ', '.join(rejected)
 for path in ['scripts/run.py', '.github/workflows/anything.yml', 'data/editoriales.json',

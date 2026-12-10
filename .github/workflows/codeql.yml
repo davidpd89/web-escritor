@@ -4,9 +4,6 @@
 name: CodeQL
 
 on:
-  pull_request:
-    branches: [main]
-    paths: ['scripts/**', 'qa/**', 'tests/**', 'assets/js/**', '.github/workflows/**']
   push:
     branches: [main]
     paths: ['scripts/**', 'qa/**', 'assets/js/**', '.github/workflows/**']

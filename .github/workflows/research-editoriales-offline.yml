@@ -3,18 +3,6 @@ name: Research editoriales — offline regression
 # The merge gate (run-python-contracts.sh) runs test-*.py and test_*.py; this adds the offline editoriales suite.
 # Offline contracts only: no network pilot, secrets or publication.
 on:
-  pull_request:
-    paths:
-      - '.github/workflows/research-editoriales-offline.yml'
-      - 'scripts/research/gpt_editoriales_*.py'
-      - 'tests/test_gpt_editoriales_*.py'
-      - 'docs/research/gpt/editoriales*.json'
-      - 'scripts/build-editoriales.py'
-      - 'scripts/reading*.py'
-      - 'scripts/editoriales*.py'
-      - 'scripts/site*.py'
-      - 'data/editoriales.json'
-      - 'data/reading*.json'
   push:
     branches:
       - main

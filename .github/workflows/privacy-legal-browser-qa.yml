@@ -2,12 +2,6 @@ name: Privacy legal browser QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/privacy-contract-browser.mjs'
-      - 'qa/newsletter-worker-contract.mjs'
-      - '.github/workflows/privacy-legal-browser-qa.yml'
-      - 'qa/lectores-beta-browser.mjs'
   push:
     branches: [main]
     paths:

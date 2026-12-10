@@ -2,12 +2,6 @@ name: Identity public browser QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-awards-evidence.py'
-      - 'qa/identity-public-browser.mjs'
-      - 'qa/awards-evidence-browser.mjs'
-      - '.github/workflows/identity-public-browser-qa.yml'
   push:
     branches: [main]
     paths:

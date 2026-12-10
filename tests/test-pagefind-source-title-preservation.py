@@ -55,6 +55,13 @@ class TitlePreservation(unittest.TestCase):
         for rel in builder.eligible_pages(ROOT):
             original = (ROOT / rel).read_text(encoding='utf-8')
             generated = builder.inject_registry_search_title(original, registry.get(rel))
+            # La inyección solo escribe antes del primer </head>: con uno solo, lo de después debe quedar idéntico y
+            # basta con analizar la cabecera (analizar las 26.000 páginas enteras costaba 361 s en la puerta, 10/12).
+            fin = re.search(r'</head\s*>', original, re.I)
+            if fin and len(re.findall(r'</head\s*>', original, re.I)) == 1:
+                cola = original[fin.end():]
+                self.assertTrue(generated.endswith(cola), f'{rel}: la inyección cambió el cuerpo')
+                original, generated = original[:fin.end()], generated[:len(generated) - len(cola)]
             self.assertEqual(titles(generated), titles(original), f'{rel}: se modificó el título HTML publicado')
             self.assertEqual(structured_names(generated), structured_names(original), f'{rel}: cambiaron los nombres JSON-LD publicados')
             checked += 1

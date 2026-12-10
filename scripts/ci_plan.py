@@ -96,9 +96,11 @@ def suite_routes(suite: str, text: str) -> list[str]:
 # páginas sueltas, los índices y las 5 fichas más pesadas de cada tipo se auditan siempre; main y la auditoría
 # nocturna (03:17) siguen con el presupuesto completo.
 # 03/12: el reflow mide 3 rutas a la vez por runner (REFLOW_CONCURRENCY, x2,2 con informes idénticos), así que
-# 4 shards en main y 2 en una PR tardan lo mismo que 8 y 4 y dejan libres la mitad de los runners.
+# 4 shards en main y 2 en una PR (3 desde el 10/12) tardan lo mismo que 8 y 4 y dejan libres la mitad de los runners.
 FULL_SHARDS = {'reflow': 4, 'pa11y': 4}
-PR_SHARDS = {'reflow': 2, 'pa11y': 4}
+# 10/12: con 2 shards el reflow era el camino crítico de toda PR (15,5 min de auditoría + 4 de arranque = 20 min,
+# el doble que la puerta de fusión). Con 3 baja a ~14 min con la misma muestra; cuesta un arranque de runner más.
+PR_SHARDS = {'reflow': 3, 'pa11y': 4}
 DETAIL_BUDGET_MAIN, DETAIL_BUDGET_PR = 1000, 250
 
 # Suite `indices` (content-index-check.yml, 06/12/2026): 100 jobs medidos de 4,8 min de media, tres por PR aunque la

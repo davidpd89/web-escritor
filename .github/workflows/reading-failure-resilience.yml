@@ -1,17 +1,7 @@
 name: Catalogue failure resilience (advisory)
 
 on:
-  pull_request:
-    paths:
-      - 'assets/reading-catalogue.*'
-      - 'assets/reading-market.json'
-      - 'assets/v1-shell.js'
-      - 'recomendaciones/**'
-      - 'data/reading-catalogue.json'
-      - 'data/reading-catalogue/*.json'
-      - 'data/reading-catalogue/libros/*.json'
-      - 'qa/reading-failure-resilience-browser.mjs'
-      - '.github/workflows/reading-failure-resilience.yml'
+  # ADR 0003: en la PR solo si cambia su propio test; ADR 0005: en la PR no corre, se vigila en main.
   push:
     branches: [main]
     paths:

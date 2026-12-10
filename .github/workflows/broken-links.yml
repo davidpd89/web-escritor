@@ -2,12 +2,6 @@ name: Check external links
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-link-timeout-recheck.py'
-      - 'tests/test-link-check-budget.py'
-      - 'tests/test-link-input-selection.py'
-      - '.github/workflows/broken-links.yml'
   push:
     branches: [main]
     paths:

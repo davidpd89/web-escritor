@@ -65,7 +65,10 @@ try {
     assert((await page.locator('[data-catalogue-book]:visible').evaluateAll(es=>es.map(e=>Number(e.dataset.pages)))).every(n=>n>=400&&n<600));
     await page.getByRole('button',{name:'Restablecer',exact:true}).click();
     await closeFilters(page);
-    await page.locator('.catalogue-quiz>summary').click();
+    // D5: el test tiene su propia página; el catálogo solo enlaza a ella.
+    assert.equal(await page.locator('.catalogue-quiz').count(),0);
+    await page.goto(base+'/recomendaciones/test-de-lectura/',{waitUntil:'networkidle'});
+    await page.waitForFunction(() => document.querySelector('.catalogue-quiz__now'), null, { polling: 250 });
     // Sin contador de progreso y con salida directa a los resultados desde la primera pregunta.
     assert.equal(await page.locator('.catalogue-quiz__progress:visible').count(),0);
     assert.match(await page.locator('.catalogue-quiz__now').innerText(),/^Mostrar ya los resultados \(\d+ libros?\)$/);
@@ -80,7 +83,8 @@ try {
     await page.getByRole('button',{name:'Terror',exact:true}).click();
     // D5: con el terror clasificado sale la emoción, con su nota y cuántos libros deja cada opción.
     assert.match(await page.locator('.catalogue-quiz__panel h2').innerText(),/sentir/);
-    assert.match(await page.locator('.catalogue-quiz__note').innerText(),/sin emoción clasificada/);
+    // La emoción ordena (las que coinciden, primero) y no descarta.
+    assert.match(await page.locator('.catalogue-quiz__note').innerText(),/sin descartar las demás/);
     assert.match(await page.locator('.catalogue-quiz__choices button').first().innerText(),/ · \d+$/);
     for(let step=0;step<12;step++) {
       if(await page.getByRole('button',{name:'Ver mis resultados',exact:true}).count()) break;
@@ -228,9 +232,12 @@ try {
   const staticPage=await staticContext.newPage(); await staticPage.goto(base+'/recomendaciones/');
   const published=readCatalogue().libros.filter(b=>b.estado==='publicado').length;
   assert.equal(await staticPage.locator('[data-catalogue-book]:visible').count(),Math.min(published,96));
+  // D5: el test vive en su página; sin JS, esa página remite al catálogo y el catálogo no lo incrusta.
+  assert.equal(await staticPage.locator('.catalogue-quiz').count(),0);
+  await staticPage.goto(base+'/recomendaciones/test-de-lectura/');
   assert.equal(await staticPage.locator('.catalogue-quiz button').count(),0);
-  await staticPage.locator('.catalogue-quiz>summary').click();
-  assert.match(await staticPage.locator('.catalogue-quiz__panel').innerText(),/consultar todas las fichas/);
+  assert.match(await staticPage.locator('.catalogue-quiz__panel').innerText(),/El test necesita JavaScript/);
+  assert.equal(await staticPage.locator('.catalogue-quiz__panel a[href="/recomendaciones/"]').count(),1);
   await staticContext.close();
   const cold=await catalogueContext({viewport:{width:390,height:900}});
   const coldPage=await cold.newPage();
