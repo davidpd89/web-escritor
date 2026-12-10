@@ -86,3 +86,13 @@ Encargo: todo lo pendiente (N1–N10 en PENDIENTES.md), 2 rondas GPT por tarea, 
 - Sobre las cargas en cola: tras follow_main el árbol es el main del momento y los builders corren como subprocesos
   desde disco, así que una carga que llegue a assemble después de fusionar el arreglo usa el código nuevo; si alguna
   cae igual, relanzar en vez de esperar.
+
+## Alarma 06:03
+
+- #2053 la cerró la otra sesión por duplicar a #2049. Los dos arreglos de QA que #2049 no lleva van en **#2057**
+  (fix/qa-intake-commerce-menu, auto-merge), sin CSS para no chocar con la subida de reading-catalogue.css de #2049.
+- Resultado de la noche: ninguna carga llegó a abrir PR de datos. Las tres caídas por el rótulo de autores agotaron
+  MAX_FALLIDOS=3 y a partir de las 06:00 noche.py ya no carga por reloj ni reintento. Última PR de datos: #2013 (09/12).
+- Plan: cuando #2049 entre en main, carga manual real (`motivo=manual`, sin dry_run): noche.py la deja cargar a
+  cualquier hora («una carga manual carga siempre»).
+- Perplexity: el bucle de textos se paró solo (cupo gratuito agotado y EPIPE). Meta sigue en marcha.
