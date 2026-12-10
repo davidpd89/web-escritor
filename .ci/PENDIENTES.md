@@ -435,6 +435,10 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   buscador «Título, autor o ISBN», solo «Filtros» y «Ordenar» (Mostrar dentro de filtros), pastillas de género al
   panel salvo las activas, los 4 enlaces secundarios y test/emociones/Telegram tras las 8-12 primeras tarjetas.
   Mantener H1, migas y enlaces en el HTML. Prueba Playwright con la posición de la primera portada (<=450).
+  → HECHO en rama feat/catalogo-movil-compacto (446 px a 390, 488 a 320; PR tras #2089). GPT (chat 6b1b0ec1)
+  rectificó: pastillas se quedan en la fila junto a Filtros (coste 0 px). Quedan aparte:
+  - [ ] Pastillas: activas primero y el resto por popularidad real.
+  - [ ] A/B: enlaces secundarios tras la 8.ª tarjeta (~32 px más); medir ingresos/1.000 sesiones móviles.
 - [ ] Ediciones verificadas primero (ISBN/ASIN con precio); las búsquedas genéricas bajo «Buscar otros formatos».
 - [ ] Orden de lectura con compra en fichas de sagas (volúmenes anteriores y siguientes con portada y Amazon).
 - [ ] Lecturas afines como tarjetas comerciales (2-3, tras la sinopsis y antes de Telegram).
