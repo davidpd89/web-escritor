@@ -2817,14 +2817,17 @@ def itinerary_mention(data, b, authors=None):
     return ('<p class="reading-itinerary-mention"><strong>Por dónde empezar:</strong> es ' + (', '.join(parts[:-1]) + ' y ' + parts[-1] if len(parts) > 1 else parts[0]) + '.</p>')
 
 
-def author_text_sections(a, t, selected, related_by_name):
-    """Secciones del texto propio: (índice de la página, antes de las ediciones, después de las ediciones)."""
+def author_text_sections(a, t, selected, related_by_name, editions=('author-books', 'Ediciones en España')):
+    """Secciones del texto propio: (índice de la página, antes de las ediciones, después de las ediciones).
+
+    `editions` es la sección de ediciones que existe en la página (ancla, rótulo), o None: un autor con solo
+    próximas ediciones no tiene #author-books y el índice enlazaba un ancla inexistente (pa11y, 10/12)."""
     name = a['nombre']
     by_key = {}
     for b in selected:
         by_key.setdefault(edition_key(b['titulo']), b)
     link = lambda title: author_title_link(title, a, by_key)
-    nav = [('empezar', 'Por dónde empezar'), ('obras', 'Libros en orden'), ('author-books', 'Ediciones en España')]
+    nav = [('empezar', 'Por dónde empezar'), ('obras', 'Libros en orden')] + ([editions] if editions else [])
     before = render_reading_itinerary('empezar', 'Por dónde empezar a leer a ' + name, author_itinerary_steps(a, t, selected))
     before += ('<section class="catalogue-author-text" aria-labelledby="obras"><h2 id="obras">Libros de ' + esc(name) + ' en orden de publicación</h2>'
                '<p>Año de la primera edición original.</p><ol class="catalogue-author-works">'
@@ -3052,7 +3055,8 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     faq=author_faq(a,selected,genres,anchor) if person_like else []
     toc=before=after=''
     if own:
-        toc,before,after=author_text_sections(a,own,selected,related_pool)
+        editions=('author-books','Ediciones en España') if items else (('author-upcoming','Próximas ediciones') if coming else None)
+        toc,before,after=author_text_sections(a,own,selected,related_pool,editions)
         # Las del catálogo que el texto propio ya responde (nacimiento, géneros) ceden su sitio a las suyas.
         faq=[(x['pregunta'],x['respuesta']) for x in own['faq']]+[(q,r) for q,r in faq if not q.startswith(('¿Cuándo nació','¿Qué tipo de libros escribe'))]
     shown_ids=[(AUTHOR_ID_LABELS[k],a['identificadores'][k]) for k in ('web','wikipedia') if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]

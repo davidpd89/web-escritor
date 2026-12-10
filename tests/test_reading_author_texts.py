@@ -90,6 +90,20 @@ class BuilderTest(unittest.TestCase):
         self.assertIn('/autores/luis-gomez/', after)
         self.assertIn('Revisado el 23 de noviembre de 2026', after)
 
+    def test_index_links_only_the_editions_section_that_exists(self):
+        """Autor con solo próximas ediciones: el índice no enlaza #author-books (pa11y 10/12, Javier González Alcázar)."""
+        text, _ = rat.validate(PAYLOAD, answer(), year=2026)
+        a = {'nombre': 'Ana Pérez', 'slug': 'ana-perez'}
+        book = {'id': 'isbn-9788400000001', 'titulo': 'La niebla', 'slug': 'la-niebla'}
+        nav, _, _ = builder.author_text_sections(a, text, [book], {}, ('author-upcoming', 'Próximas ediciones'))
+        self.assertIn('href="#author-upcoming"', nav)
+        self.assertNotIn('#author-books', nav)
+        nav, _, _ = builder.author_text_sections(a, text, [book], {}, None)
+        self.assertNotIn('#author-books', nav)
+        self.assertNotIn('#author-upcoming', nav)
+        source = (Path(__file__).resolve().parents[1] / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+        self.assertIn("('author-books','Ediciones en España') if items else", source)
+
 
 class LoopTest(unittest.TestCase):
     def run_loop(self, saved, publish_every, fail_after=None):
