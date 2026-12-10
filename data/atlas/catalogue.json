@@ -652,7 +652,13 @@
       "author_ids": [
         "james-joyce"
       ],
-      "original_language": "en"
+      "original_language": "en",
+      "catalogue_books": [
+        {
+          "slug": "ulises-rustica-narrativa-9791388236754",
+          "label": "Galaxia Gutenberg"
+        }
+      ]
     },
     {
       "id": "don-quijote",
@@ -662,7 +668,21 @@
       "author_ids": [
         "miguel-de-cervantes"
       ],
-      "original_language": "es"
+      "original_language": "es",
+      "catalogue_books": [
+        {
+          "slug": "el-ingenioso-hidalgo-don-quijote-de-la-mancha-9788410648371",
+          "label": "Texto íntegro"
+        },
+        {
+          "slug": "don-quijote-de-la-mancha-edicion-de-la-rae-adaptada-por-arturo-perez-revert-9788468025384",
+          "label": "Adaptación de la RAE"
+        },
+        {
+          "slug": "don-quijote-de-la-mancha-puesto-en-castellano-actual-integra-y-fielmente-po-9788423355235",
+          "label": "En castellano actual (Trapiello)"
+        }
+      ]
     }
   ],
   "authors": [

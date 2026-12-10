@@ -88,8 +88,21 @@ def file_for(root: Path, url: str) -> Path:
     return p
 
 
+def published_book_slugs(root: Path) -> set[str]:
+    """Slugs de libros publicados según el catálogo en git. Las fichas de libro se generan en el despliegue a partir
+    de él (ADR 0002), así que un checkout sin materializar no tiene su HTML aunque el enlace sea bueno."""
+    path = root / "data" / "reading-catalogue.json"  # nombre lógico: el almacén resuelve su formato troceado
+    try:
+        import reading_catalogue_store as store  # scripts/, mismo directorio que este script
+        data = store.load(path)
+    except Exception:  # noqa: BLE001 - sin catálogo legible solo vale el HTML
+        return set()
+    return {b.get("slug") for b in data.get("libros", []) if b.get("estado") == "publicado" and b.get("slug")}
+
+
 def audit(root: Path, manifest: dict) -> list[str]:
     errors: list[str] = []
+    published: set[str] | None = None
     records = manifest.get("routes")
     if manifest.get("schema_version") != 1 or not isinstance(records, list) or not records:
         return ["Manifest sin schema_version=1 o rutas"]
@@ -190,7 +203,9 @@ def audit(root: Path, manifest: dict) -> list[str]:
                     errors.append(url + " enlace a libro con ruta no canónica: " + parsed.path)
                 else:
                     book_html = root / parsed.path.lstrip("/") / "index.html"
-                    if not book_html.is_file():
+                    if published is None:
+                        published = published_book_slugs(root)
+                    if not book_html.is_file() and parsed.path.strip("/").rsplit("/", 1)[-1] not in published:
                         errors.append(url + " enlaza a libro sin HTML: " + parsed.path)
 
     # No indexable atlas route may be silently omitted from the approved manifest.

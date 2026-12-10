@@ -160,6 +160,15 @@ class Atlas:
         self.rels_by_place: dict[str, list[dict]] = {}
         for r in self.rels:
             self.rels_by_place.setdefault(r["place_id"], []).append(r)
+        # Una official_url que comparten varios lugares es la web de una institución o del destino, no la del lugar.
+        seen: dict[str, int] = {}
+        for p in self.places.values():
+            if p.get("official_url"):
+                seen[p["official_url"]] = seen.get(p["official_url"], 0) + 1
+        self.shared_urls = {u for u, n in seen.items() if n > 1}
+
+    def official_label(self, place: dict) -> str:
+        return "Más información" if place.get("official_url") in self.shared_urls else "Web oficial"
 
     def kind(self, slug: str) -> str | None:
         if slug in self.routes:
@@ -336,10 +345,10 @@ def build_cards(atlas: Atlas) -> list[dict]:
             href = atlas.parent_page(place)
             cta = "Ver en " + ("la ruta" if href and "ruta-" in href else dest["name"])
         if not href:
-            href, external, cta = place["official_url"], True, "Web oficial"
+            href, external, cta = place["official_url"], True, atlas.official_label(place)
         cards.append({
             "kind": "place", "title": place["name"], "href": href, "external": external, "cta": cta,
-            "official": place.get("official_url", ""),
+            "official": place.get("official_url", ""), "official_label": atlas.official_label(place),
             "where": f"{dest['name']} · {atlas.country_name(dest['country_iso2'])}",
             "summary": summary_of(place, atlas.pages.get(place["slug"])),
             "pais": dest["country_iso2"], "destino": dest["id"], "tipo": place["place_type"],
@@ -402,7 +411,7 @@ def render_card(card: dict, index: int) -> str:
     external = bool(card.get("external"))
     if card.get("official") and card["kind"] == "place" and not external and not card["href"].endswith("/" + slug_id(card["title"]) + "/"):
         official = (f'<a class="atlas-card__official" href="{esc(card["official"])}" target="_blank" '
-                    f'rel="noopener noreferrer">Web oficial<span class="sr-only"> de {esc(card["title"])} (otra pestaña)</span></a>')
+                    f'rel="noopener noreferrer">{esc(card.get("official_label", "Web oficial"))}<span class="sr-only"> de {esc(card["title"])} (otra pestaña)</span></a>')
     cta = card.get("cta") or ("Explorar" if card["kind"] != "place" else "Ver ficha")
     tgt = ' target="_blank" rel="noopener noreferrer"' if external else ""
     hidden_ext = f'<span class="sr-only"> (otra pestaña)</span>' if external else ""
@@ -490,13 +499,60 @@ def facts_html(atlas: Atlas, page: dict) -> str:
     )
 
 
+def official_link(atlas: Atlas, place: dict) -> str:
+    if not place.get("official_url"):
+        return ""
+    return (f' <a href="{esc(place["official_url"])}" target="_blank" rel="noopener noreferrer">{atlas.official_label(place)}'
+            f'<span class="sr-only"> de {esc(place["name"])} (otra pestaña)</span></a>')
+
+
+CATALOGUE_BOOKS = "/recomendaciones/libros/"
+
+
+def works_at(atlas: Atlas, place_ids: list[str]) -> list[dict]:
+    """Obras del Atlas vinculadas a estos lugares, con las ediciones del catálogo que declara catalogue_books.
+    Como authors_at: solo slugs declarados en git, para que --check no dependa de la carga nocturna."""
+    found: dict[str, dict] = {}
+    for pid in place_ids:
+        for rel in atlas.rels_by_place.get(pid, []):
+            if rel["relationship_type"] not in RELATION_LABELS or rel["subject_type"] != "work":
+                continue
+            work = atlas.works.get(rel["subject_id"])
+            if not work or work["id"] in found:
+                continue
+            authors = [atlas.authors[a]["name"] for a in work.get("author_ids", []) if a in atlas.authors]
+            found[work["id"]] = {
+                "title": work["title"], "authors": authors,
+                "editions": [(f"{CATALOGUE_BOOKS}{b['slug']}/", b["label"]) for b in work.get("catalogue_books", [])],
+            }
+    return sorted(found.values(), key=lambda w: norm(w["title"]))
+
+
+def works_section(works: list[dict]) -> str:
+    """Libros para leer antes de ir: la obra del Atlas y, aparte, sus ediciones en el catálogo."""
+    if not works:
+        return ""
+    rows = []
+    for w in works:
+        by = f'<small>{esc(", ".join(w["authors"]))}</small>' if w["authors"] else ""
+        if len(w["editions"]) == 1:
+            rows.append(f'<li><a href="{esc(w["editions"][0][0])}">{esc(w["title"])}</a>{by}</li>')
+        elif w["editions"]:
+            eds = " · ".join(f'<a href="{esc(h)}">{esc(label)}<span class="sr-only">: {esc(w["title"])}</span></a>'
+                             for h, label in w["editions"])
+            rows.append(f'<li><strong>{esc(w["title"])}</strong>{by}{eds}</li>')
+        else:
+            rows.append(f'<li><strong>{esc(w["title"])}</strong>{by}</li>')
+    return ('<section aria-labelledby="atlas-libros"><h2 id="atlas-libros">Libros para leer antes de ir</h2>'
+            f'<ul class="atlas-stops atlas-stops--plain">{"".join(rows)}</ul></section>')
+
+
 def place_row(atlas: Atlas, place: dict) -> str:
     href = atlas.place_page_url(place)
     name = f'<a href="{href}">{esc(place["name"])}</a>' if href else f'<strong>{esc(place["name"])}</strong>'
     kind = PLACE_TYPES[place["place_type"]]
     chips = "; ".join(f"{k}: {v}" for k, v in relation_chips(atlas, place["id"]))
-    official = (f' <a href="{esc(place["official_url"])}" target="_blank" rel="noopener noreferrer">Web oficial'
-                f'<span class="sr-only"> de {esc(place["name"])} (otra pestaña)</span></a>') if place.get("official_url") and not href else ""
+    official = official_link(atlas, place) if not href else ""
     return (f'<li>{name}<small>{esc(kind)}{" · " + esc(chips) if chips else ""}</small>'
             f'{esc(place["summary_original"]) if not href else ""}{official}</li>')
 
@@ -521,11 +577,12 @@ def render_entry(atlas: Atlas, slug: str) -> str:
         stops = "".join(
             f'<li>{"<a href=" + chr(34) + (atlas.place_page_url(p) or "") + chr(34) + ">" + esc(p["name"]) + "</a>" if atlas.place_page_url(p) else "<strong>" + esc(p["name"]) + "</strong>"}'
             f'<small>{esc(PLACE_TYPES[p["place_type"]])}</small>{esc(p["summary_original"])}'
-            + (f' <a href="{esc(p["official_url"])}" target="_blank" rel="noopener noreferrer">Web oficial<span class="sr-only"> de {esc(p["name"])} (otra pestaña)</span></a>' if p.get("official_url") else "")
+            + official_link(atlas, p)
             + "</li>"
             for p in stops_places
         )
         aside.append(f'<section aria-labelledby="atlas-paradas"><h2 id="atlas-paradas">Paradas</h2><ol class="atlas-stops">{stops}</ol></section>')
+        aside.append(works_section(works_at(atlas, route["place_ids"])))
         aside.append(authors_section(authors_at(atlas, route["place_ids"])))
     elif kind == "destination":
         dest = atlas.dest[slug]
@@ -537,6 +594,7 @@ def render_entry(atlas: Atlas, slug: str) -> str:
         if routes_here:
             rows = "".join(f'<li><a href="/atlas-literario/{r["slug"]}/">{esc(r["title"])}</a></li>' for r in routes_here)
             aside.append(f'<section aria-labelledby="atlas-rutas"><h2 id="atlas-rutas">Rutas</h2><ul class="atlas-plain">{rows}</ul></section>')
+        aside.append(works_section(works_at(atlas, [p["id"] for p in here])))
         aside.append(authors_section(authors_at(atlas, [p["id"] for p in here])))
     elif kind == "place":
         place = atlas.places[slug]
@@ -544,6 +602,7 @@ def render_entry(atlas: Atlas, slug: str) -> str:
         if chips:
             rows = "".join(f"<li><strong>{esc(k)}</strong> {esc(v)}</li>" for k, v in chips)
             aside.append(f'<section aria-labelledby="atlas-vinculos"><h2 id="atlas-vinculos">Vínculo con los libros</h2><ul class="atlas-plain">{rows}</ul></section>')
+        aside.append(works_section(works_at(atlas, [slug])))
         aside.append(authors_section(authors_at(atlas, [slug])))
         dest = atlas.dest[place["destination_id"]]
         crumbs = [("Inicio", SITE + "/"), ("Atlas literario", ATLAS_URL), (page["title"], None)]
