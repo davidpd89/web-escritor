@@ -36,6 +36,8 @@ try {
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), false, `${width}px: los filtros no se pliegan`);
     assert.equal(await page.locator('[data-filter="orden"]').isVisible(), true, `${width}px: el orden no está accesible`);
+    // Los rótulos «Mostrar» y «Ordenar por» se ocultan a la vista en móvil (font-size:0), no al lector de pantalla.
+    for (const name of ['Mostrar', 'Ordenar por']) assert.equal(await page.getByRole('combobox', { name, exact: true }).count(), 1, `${width}px: el desplegable «${name}» perdió su nombre accesible`);
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     assert.ok(overflow <= 0, `${width}px: scroll horizontal de ${overflow} px`);
     console.log(`${width}px: primera tarjeta a ${card} px`);
