@@ -20,7 +20,11 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
   - Instant no la gasta. La API se factura aparte.
   - Se puede consultar en Configuración → Uso.
   - Fuentes: help.openai.com/en/articles/20001625 y /20001354.
-- [ ] Hacer un inventario de todos los procesos automatizados que usan GPT web, con su puerto de Edge, su script y su modo actual. Algunos:
+- [x] (10/12) Inventario y modo por proceso hechos en los tres repos:
+  - web-escritor: `config/gpt-modos.json` + `scripts/gpt_modo.py` (veredictos en Instant), rama `feat/gpt-modo-por-proceso` fa293848ddf, PR pendiente de cupo.
+  - RRSS: `tools/gpt_modos.json` + `chatgpt_consult.power_por_proceso()` (6d26323d, push a integracion/crecimiento-2026-10): respuestas, Reddit, tipos, segunda mano, Vinted, servicios y round_queue en Instantánea; keyword research y ask_chatgpt_rrss en Media; consultas sueltas (`_consulta_gpt_*`, lanzadores de Claude) en Alta por defecto. `power=` explícito manda; `GPT_PROCESO` permite fijarlo para subprocesos.
+  - automatizasinhumo: `scripts/gpt/ask.py` (9241) no fija modo; son consultas sueltas, se deja.
+- [ ] (histórico) Inventario de procesos con GPT web, con su puerto de Edge, su script y su modo actual. Algunos:
   - textos y fichas: 9261, 9265 y meta_web;
   - veredictos de clasificación: 9262;
   - Vine: 9270;
@@ -114,7 +118,7 @@ casos de prueba y code review.
 - [x] (línea base #2065, fusionada) npm supply-chain watch rojo en main (48482733521): 3 avisos moderados nuevos de css-what 6.2.2
   (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff), arreglo solo en 8.1.0 y css-select pide ^6.1.0.
   Decidir: override a 8.1.0 probando quién usa css-select, o anotarlo en la línea base con su motivo. No afecta a la carga.
-- [ ] Tras la PR de datos: aplicar delta_fotos (scratchpad) y quitar el worktree qa-menu cuando #2057 entre.
+- [x] delta_fotos (10/12): las 7 fotos ya estaban en main por #1981; la marca `foto_wikipedia_probada` no la lee ningún script → no se aplica. #2057 fusionada y worktree qa-menu ya quitado.
 - [ ] Bucle Perplexity (textos) parado: cupo gratuito agotado (~3 h) y EPIPE; relanzar más tarde. Meta sigue.
 - [~] En curso esta tarde: #2029 (reflow, regex de grupo), #2030, cero (`.worktrees/cero`: 5a56ae6 recuento por
   bloques y anunciado + 273ec41 #novedad=N enorme ya no bloquea el catálogo; falta subir JS v=65 y CSS v=63 y abrir PR),
@@ -333,6 +337,11 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   css v=46 con 47 declarado, content-indexes rojo).
 - [ ] Scripts huérfanos (08/12): 15 candidatos sin referencias, todos herramientas manuales (assets de manecillas,
   audio, radar, openai, instaladores de tareas). No se borra nada sin decidir uno a uno.
+  - (10/12, recalculado sobre main: 10) Conservar como herramientas manuales: build-al-otro-lado-social-card,
+    build-community-avatars, build-manecillas-{campaign-assets,hero-bg,mockup}, install-telegram-guardian-task.ps1,
+    build-reading-audio, enrich-amazon-author-ids.mjs, verify-amazon-author-ids. Candidato a borrar:
+    scan-radar-sources.py (radar apagado); va en la próxima PR de limpieza, no merece PR propia.
+    Script: scratchpad `huerfanos.py <repo>`.
 - [x] Paridad de filtros en páginas profundas: causa = refresh (pageshow/60 s) entre location.hash y hashchange reescribía la página; arreglo restoredHash + regresión en la QA (rama fix/catalogo-hash-carrera, 08/12; lote #1942).
 - [ ] Build incremental / capas inmutables («congelar lo viejo, entra lo nuevo»).
 
