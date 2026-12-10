@@ -2858,6 +2858,35 @@ def author_seo(a, selected, own, genres, has_bio, person_like):
     return title, meta
 
 
+@functools.lru_cache(maxsize=1)
+def _atlas():
+    """El Atlas literario publicado, para los enlaces inversos de las fichas de autor. Sin datos del Atlas
+    (worktree o prueba mínima) no hay sección: nunca se inventa un lugar."""
+    path = ROOT / 'data' / 'atlas' / 'catalogue.json'
+    if not path.is_file():
+        return None, None
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('build_atlas_pages', ROOT / 'scripts' / 'build-atlas-pages.py')
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module, module.load_atlas(path)
+
+
+def author_atlas_places(a):
+    """«Lugares vinculados a X»: los del Atlas con una relación aprobada con el autor o con una obra suya
+    (build-atlas-pages.places_for_author). Enlaza a la ficha del lugar o a la página que lo explica."""
+    module, atlas = _atlas()
+    places = module.places_for_author(atlas, a['nombre']) if atlas else []
+    if not places:
+        return ''
+    rows = ''.join('<li><a href="'+esc(x['href'])+'">'+esc(x['name'])+'</a>'+(' · '+esc(x['where']) if x['where'] else '')
+                   +'<br><small>'+esc(x['reason'])+(': '+esc(x['note']) if x['note'] else '')+'</small></li>' for x in places)
+    return ('<section class="catalogue-author-atlas" aria-labelledby="author-atlas"><h2 id="author-atlas">Lugares vinculados a '+esc(a['nombre'])+'</h2>'
+            '<p>Del <a href="/atlas-literario/">Atlas literario</a>: sitios que se pueden visitar, con su relación documentada.</p>'
+            '<ul>'+rows+'</ul></section>')
+
+
 def render_author(a,data,books,template,all_authors=(),anchor=None):
     selected=_newest_first([b for b in books if a['nombre'] in b['autores']])
     canonical=SITE+author_url(a)
@@ -2917,7 +2946,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
           +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count"><a href="#author-books">'+str(count)+(' libro' if count==1 else ' libros')+' en el catálogo</a></p>'+release_milestones(selected,anchor)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
           +'<p>'+esc(bio)+'</p>'+biography_source+links+cta+'</div></header>'+toc+before
           +'<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">'+items+'</ul></section>'
-          +after+context+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
+          +after+(author_atlas_places(a) if person_like else '')+context+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
           +(('<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>') if photo and a.get('foto') else '')+'</main>')
     person={'@type':'Person' if person_like else 'Organization','@id':canonical+'#person','name':a['nombre'],'url':canonical,'description':bio}
     if a.get('nacimiento'):
