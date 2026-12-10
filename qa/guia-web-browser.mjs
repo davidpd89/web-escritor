@@ -79,6 +79,8 @@ const fallos = [];
 
 const nuevoContexto = async (viewport, extra = {}) => {
   const context = await browser.newContext({viewport, reducedMotion: 'reduce', ...extra});
+  // GUIA_JS_LOCAL: probar un guia-web.js local contra la web publicada (GUIA_BASE_URL) sin desplegar.
+  if (process.env.GUIA_JS_LOCAL) await context.route(/\/assets\/guia-web\.js/, r => r.fulfill({path: process.env.GUIA_JS_LOCAL, contentType: 'application/javascript'}));
   // Sin popup de newsletter; el aviso de la guía se aplaza solo en la primera carga (se abre con el botón «?»).
   await context.addInitScript(() => {
     localStorage.setItem('nl-popup-ts', String(Date.now()));
@@ -244,8 +246,66 @@ async function probarRobustez() {
   }
 }
 
+// Carga de Driver.js (revisión GPT r2, 10/12): (a) si falla la descarga, el segundo intento abre la guía sin recargar;
+// (b) si la pantalla cruza el corte mientras se descarga, los pasos se toman después y apuntan a bloques visibles;
+// (c) cruzar el corte ya en el último paso no da la guía por vista.
+async function probarCarga() {
+  const ruta = '/recomendaciones/', zona = 'catalogo', etiqueta = `carga ${ruta}`;
+  // Sin service worker: lo que sirve él no pasa por page.route y la descarga fallida no se podría simular.
+  const context = await nuevoContexto({width: 1280, height: 900}, {serviceWorkers: 'block'});
+  const page = await context.newPage(), errores = [];
+  page.on('pageerror', e => errores.push(e.message));
+  let intentos = 0, liberar = null;
+  await page.route(/\/driver\.js\.iife\.js/, async (r) => {
+    intentos++;
+    if (intentos === 1) return r.abort('failed');
+    if (intentos === 2) await new Promise((ok) => { liberar = ok; });
+    return r.continue();
+  });
+  try {
+    await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
+    const boton = page.locator('.dp-guia-boton');
+    await boton.waitFor({state: 'attached', timeout: 20000});
+    if (await boton.isHidden()) await page.locator('.dp-guia-aviso [data-guia="ahora-no"]').click();
+    // (a) primer intento: descarga fallida, sin guía ni errores de página.
+    await boton.click();
+    for (let i = 0; i < 50 && intentos < 1; i++) await page.waitForTimeout(100);
+    await page.waitForTimeout(800);
+    assert.equal(await page.locator('.driver-popover').count(), 0, `${etiqueta}: con la descarga fallida aparece una guía`);
+    // (b) segundo intento retenido; mientras, la pantalla pasa a móvil.
+    await boton.click();
+    for (let i = 0; i < 50 && !liberar; i++) await page.waitForTimeout(100);
+    assert.ok(liberar, `${etiqueta}: el segundo clic no vuelve a pedir Driver.js (la carga fallida quedó cacheada)`);
+    await page.setViewportSize({width: 390, height: 844});
+    await page.waitForTimeout(300);
+    liberar();
+    await page.locator('.driver-popover-progress-text').waitFor({timeout: 15000});
+    assert.ok((await page.evaluate(pasoActual)).visible, `${etiqueta}: tras cruzar el corte durante la descarga, el paso apunta a un bloque oculto`);
+    // (c) hasta el último paso y cruzar el corte: se cierra sin marcarla vista.
+    const total = await totalPasos(page);
+    for (let i = 1; i < total; i++) {
+      await esperarPaso(page, i);
+      await page.locator('.driver-popover-next-btn').click();
+    }
+    await esperarPaso(page, total);
+    await page.setViewportSize({width: 1280, height: 900});
+    await page.locator('.driver-popover').waitFor({state: 'detached', timeout: 5000});
+    assert.notEqual(await estadoZona(page, zona), 'visto', `${etiqueta}: cruzar el corte en el último paso da la guía por vista`);
+    assert.deepEqual(errores, [], `${etiqueta}: errores de página`);
+    console.log(`ok ${etiqueta}`);
+  } catch (e) {
+    fallos.push(e.message);
+    console.error(`FALLO ${e.message}`);
+  } finally {
+    await context.close();
+  }
+}
+
 try {
-  if (!filtro.length || filtro.includes('/recomendaciones/')) await probarRobustez();
+  if (!filtro.length || filtro.includes('/recomendaciones/')) {
+    await probarRobustez();
+    await probarCarga();
+  }
   const fichasPedidas = filtro.length ? filtro.filter(r => FICHAS[r]) : Object.keys(FICHAS);
   const todas = {...ZONAS, ...await resolverFichas(fichasPedidas)};
   const rutas = Object.entries(todas).filter(([r, z]) => !filtro.length || filtro.includes(r) || (FICHAS[z] && filtro.includes(z)));

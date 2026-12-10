@@ -291,12 +291,18 @@
 
   // Visible de verdad: con caja, sin visibility:hidden y sin opacidad 0 (propia o heredada si el navegador lo sabe).
   const visible = (el) => {
-    if (!(el instanceof HTMLElement) || !el.getClientRects().length) return false;
+    if (!(el instanceof HTMLElement) || !el.isConnected) return false;
+    const caja = el.getBoundingClientRect();
+    if (caja.width <= 0 || caja.height <= 0) return false; // con caja de verdad, no un bloque vacío
     if (typeof el.checkVisibility === 'function') {
       return el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
     }
-    const css = getComputedStyle(el);
-    return css.visibility !== 'hidden' && Number(css.opacity) > 0;
+    if (getComputedStyle(el).visibility !== 'visible') return false;
+    // Sin checkVisibility: la opacidad 0 de un antepasado también lo oculta.
+    for (let nodo = el; nodo; nodo = nodo.parentElement) {
+      if (Number(getComputedStyle(nodo).opacity) === 0) return false;
+    }
+    return true;
   };
   // Un selector puede casar con una copia oculta (móvil/escritorio): se usa la primera que se ve.
   const pasosVisibles = () => zona.pasos.flatMap(([selector, title, description]) => {
@@ -309,7 +315,6 @@
     if (window.driver?.js?.driver) return Promise.resolve(window.driver.js.driver);
     if (carga) return carga;
     carga = new Promise((resolve, reject) => {
-      void enlazarCss(DRIVER_CSS);
       const script = document.createElement('script');
       script.src = DRIVER_JS;
       script.onload = () => (window.driver?.js?.driver ? resolve(window.driver.js.driver) : reject(new Error('driver.js')));
@@ -322,47 +327,59 @@
 
   let aviso = null;
   let boton = null;
+  let observadorAviso = null;
   const cerrarAviso = () => {
+    observadorAviso?.disconnect();
+    observadorAviso = null;
     aviso?.remove();
     aviso = null;
     if (boton) boton.hidden = false;
   };
 
   // Quien la abre no espera a la promesa: un fallo inesperado no debe quedar como rechazo sin atender.
-  const lanzar = () => { empezar().catch(() => {}); };
+  const lanzar = () => { empezar().catch((error) => { console.warn('[guia] no se pudo abrir', error); }); };
 
   // Una sola guía a la vez; si la página cruza el corte móvil/escritorio los pasos cambian de bloque,
-  // así que la guía abierta se cierra (sin marcarla vista: onDestroyed solo la aplaza).
+  // así que la guía abierta se cierra sin marcarla vista, aunque ya estuviera en el último paso.
   let activa = null;
   let abriendo = false;
+  let cierrePorCorte = false;
   const corte = matchMedia('(max-width: 900px)');
-  const alCruzarCorte = () => { activa?.destroy(); };
+  const alCruzarCorte = () => {
+    if (!activa) return;
+    cierrePorCorte = true;
+    activa.destroy();
+  };
   if (typeof corte.addEventListener === 'function') corte.addEventListener('change', alCruzarCorte);
 
   async function empezar() {
-    if (activa || abriendo) return;
+    if (activa || abriendo || pasosVisibles().length < 2) return;
+    // El foco se toma antes de quitar el aviso: si estaba en él, se perdería al quitarlo.
+    const foco = document.activeElement;
     cerrarAviso();
-    const pasos = pasosVisibles();
-    if (!pasos.length) return;
     abriendo = true;
     try {
-      await abrir(pasos);
+      await abrir(foco instanceof HTMLElement && foco.isConnected ? foco : null);
     } finally {
       abriendo = false;
     }
   }
 
-  async function abrir(pasos) {
-    void enlazarCss(GUIA_CSS);
-    const previo = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  async function abrir(previo) {
     let driver;
     try {
+      // Sin sus estilos Driver.js mide cajas falsas: se esperan las dos hojas antes de arrancar.
+      await Promise.all([enlazarCss(GUIA_CSS), enlazarCss(DRIVER_CSS)]);
       driver = await cargarDriver();
     } catch {
       return; // sin red o bloqueado: la página sigue igual
     }
+    // Los pasos se resuelven ahora, no antes de la descarga: la pantalla puede haber cruzado el corte.
+    const pasos = pasosVisibles();
+    if (pasos.length < 2) return;
     const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
     let completa = false;
+    cierrePorCorte = false;
     activa = driver({
       steps: pasos,
       showProgress: pasos.length > 1,
@@ -381,22 +398,35 @@
       onHighlighted: (_el, _paso, { driver: d }) => { completa = completa || d.isLastStep(); },
       onDestroyed: () => {
         activa = null;
-        if (completa) guardar({ [zona.id]: 'visto' });
+        if (completa && !cierrePorCorte) guardar({ [zona.id]: 'visto' });
         else aplazarEnSesion();
-        (previo && previo.isConnected ? previo : document.querySelector('main'))?.focus?.({ preventScroll: true });
+        // main no siempre es enfocable: si el foco anterior ya no está, vuelve al botón de la guía.
+        const destino = previo && previo.isConnected && visible(previo) ? previo : boton;
+        destino?.focus?.({ preventScroll: true });
       },
     });
-    activa.drive();
+    try {
+      activa.drive();
+    } catch (error) {
+      // Una excepción aquí no debe dejar la guía marcada como abierta para siempre.
+      try { activa?.destroy(); } finally { activa = null; }
+      console.warn('[guia] no se pudo abrir', error);
+    }
   }
 
+  // Se comprueba antes y después de esperar el CSS: en ese rato pueden abrir la guía o cambiar la pantalla.
+  const puedeOfrecer = () => !aviso && !activa && !abriendo && !noOfrecer() && pasosVisibles().length >= 2;
   let ofreciendo = false;
   async function ofrecer() {
-    if (aviso || ofreciendo || pasosVisibles().length < 2) return;
+    if (ofreciendo || !puedeOfrecer()) return;
     // Sin su CSS el aviso no es fijo: medirlo antes daría una caja falsa y luego taparía el foco sin enterarse.
     ofreciendo = true;
-    await enlazarCss(GUIA_CSS);
-    ofreciendo = false;
-    if (aviso) return;
+    try {
+      await enlazarCss(GUIA_CSS);
+    } finally {
+      ofreciendo = false;
+    }
+    if (!puedeOfrecer()) return;
     aviso = document.createElement('aside');
     aviso.className = 'dp-guia-aviso';
     aviso.setAttribute('aria-label', 'Guía de esta página');
@@ -415,7 +445,10 @@
     if (boton) boton.hidden = true; // el aviso ocupa su sitio
     document.body.append(aviso);
     // Si cambia su caja (fuente cargada, zoom, texto), se vuelve a comprobar el foco.
-    if (typeof ResizeObserver === 'function') new ResizeObserver(() => recolocar(aviso)).observe(aviso);
+    if (typeof ResizeObserver === 'function') {
+      observadorAviso = new ResizeObserver(() => recolocar(aviso));
+      observadorAviso.observe(aviso);
+    }
     apartarDelFoco();
   }
 
@@ -424,7 +457,7 @@
   async function ponerBoton() {
     if (boton || zona.id === 'general' || pasosVisibles().length < 2) return;
     await enlazarCss(GUIA_CSS); // sin su CSS no es fijo
-    if (boton) return;
+    if (boton || pasosVisibles().length < 2) return;
     boton = document.createElement('button');
     boton.type = 'button';
     boton.className = 'dp-guia-boton';
