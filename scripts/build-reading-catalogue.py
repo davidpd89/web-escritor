@@ -660,6 +660,7 @@ DETAIL_TAGS = 8         # hueco fijo de etiquetas en la ficha (alimentan los fil
 CARD_TITLE_CHARS = 44   # dos líneas de la tarjeta (~22 caracteres por línea a 200 px)
 CARD_SYNOPSIS = 200     # descripción sin distintivo
 CARD_SYNOPSIS_BADGE = 150  # con «Novedad» o «Próximamente» la cabecera ocupa más: menos texto, misma altura
+HEADING_TITLE_CHARS = 60  # h1 de la ficha: más largo y con «:» → obra en el h1, resto como subtítulo pequeño
 NOVELTY_DAYS = 30       # «Novedad» desde el día de salida hasta un mes después; antes, «Próximamente»
 
 
@@ -774,9 +775,24 @@ def card_synopsis(b, limit=None, anchor=None):
     return cut(' '.join(synopsis_paragraphs(b)), limit)
 
 
+def title_parts(title):
+    """(obra, subtítulo) de un título comercial de Amazon: corte en el primer «:» si el título no cabe en el h1 y lo
+    que queda delante es un título de verdad (al menos tres letras y no solo una cifra: «2001: Una odisea…» se queda
+    entero). Los cortos («Dune: Mesías») no se parten. Siempre se cumple obra + subtítulo == título sin espacios."""
+    head, sep, tail = title.partition(':')
+    head, tail = head.strip(), tail.strip()
+    if len(title) <= HEADING_TITLE_CHARS or not sep or not tail or sum(c.isalpha() for c in head) < 3:
+        return title, ''
+    return head, tail
+
+
 def card_title(b):
-    """Título de la tarjeta en dos líneas: primero la versión sin serie ni subtítulo, y si aún no cabe, «…»."""
+    """Título de la tarjeta en dos líneas: primero la versión sin serie ni subtítulo, luego la obra antes del primer
+    «:» (títulos comerciales con varios «:») y, si aún no cabe, «…»."""
     titles = short_titles(display_title(b['titulo']))
+    work = title_parts(display_title(b['titulo']))[0]
+    if work not in titles:
+        titles.append(work)
     name = next((t for t in titles if len(t) <= CARD_TITLE_CHARS), titles[-1])
     return cut(name, CARD_TITLE_CHARS)
 
@@ -2399,7 +2415,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(shown)+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+itinerary_mention(data,b)+series_mention(data,b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+details+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))+mood_links(b, mood_hub_keys(data, published_books(data)))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(title_parts(shown)[0])+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p>'+heading(shown)+'<p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+itinerary_mention(data,b)+series_mention(data,b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+details+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))+mood_links(b, mood_hub_keys(data, published_books(data)))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
@@ -2413,6 +2429,14 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
     return with_community_css(render_detail_page(template,main,canonical,title,description,schema,b))
+
+
+def heading(shown):
+    """h1 de la ficha: la obra en grande y el subtítulo comercial, si lo hay, en pequeño dentro del mismo h1."""
+    work, sub = title_parts(shown)
+    if not sub:
+        return '<h1>'+esc(shown)+'</h1>'
+    return '<h1>'+esc(work)+'<span class="sr-only">: </span><span class="catalogue-subtitle">'+esc(sub)+'</span></h1>'
 
 
 AUDIENCES=(('infantil',{'infantil'}),('juvenil',{'juvenil','fantasia-juvenil'}),('adultos',{'adultos'}))
