@@ -95,7 +95,7 @@ def test_cta_markup():
     assert p.h2 == 1
     hrefs = [a["href"] for a in p.links]
     assert hrefs[0] == group["invite"] and hrefs[0].startswith("https://t.me/")
-    assert CONFIG["platforms"]["discord"]["invite"] in hrefs and "/comunidad/" in hrefs
+    assert group["discord_invite"] in hrefs and "/comunidad/" in hrefs
     assert all("target" not in a for a in p.links)
     assert "tg://" not in out and "ejemplo" not in out.lower() and "TODO" not in out
 
@@ -135,8 +135,28 @@ def test_empty_config_is_respected():
 def test_incomplete_group_skipped_and_discord_optional():
     g = _group()
     assert B.genre_channel([cat("fantasia")], {"groups": [dict(g, name="")]}) is None
-    out = B.genre_channel_cta(g, "book", {"groups": [g]})
+    sin = {k: v for k, v in g.items() if k != "discord_invite"}
+    out = B.genre_channel_cta(sin, "book", {"groups": [sin]})
     assert out and "discord" not in out.lower() and "/comunidad/" in out
+
+
+def test_discord_channel_per_genre_with_server_fallback():
+    g = _group()
+    assert g["discord_invite"].startswith("https://discord.gg/")
+    out = B.genre_channel_cta(g, "book", CONFIG)
+    assert f'href="{g["discord_invite"]}"' in out and "Mismo canal en Discord" in out
+    sin = {k: v for k, v in g.items() if k != "discord_invite"}
+    server = CONFIG["platforms"]["discord"]["invite"]
+    out2 = B.genre_channel_cta(sin, "book", CONFIG)
+    assert f'href="{server}"' in out2 and "Comunidad en Discord" in out2
+
+
+def test_every_genre_group_has_its_own_discord_channel():
+    temas = [g for g in CONFIG["groups"] if g.get("section") == "temas"]
+    assert temas
+    invites = [g.get("discord_invite", "") for g in temas]
+    assert all(i.startswith("https://discord.gg/") for i in invites), [g["id"] for g in temas if not g.get("discord_invite")]
+    assert len(set(invites)) == len(invites)
 
 
 def test_texts_and_cadence():
