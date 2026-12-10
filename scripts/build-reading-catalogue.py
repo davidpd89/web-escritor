@@ -2339,7 +2339,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(shown)+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+itinerary_mention(data,b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+details+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))+mood_links(b, mood_hub_keys(data, published_books(data)))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(shown)+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+itinerary_mention(data,b)+series_mention(data,b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+details+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))+mood_links(b, mood_hub_keys(data, published_books(data)))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
@@ -2457,6 +2457,23 @@ def series_block(data, book):
     return ('<section class="catalogue-series" aria-labelledby="series-books"><h2 id="series-books">Serie en orden: '
             + esc(serie['nombre']) + '</h2><ol>' + ''.join(items) + '</ol><p class="catalogue-series__note">'
             'El número es el de la entrega; solo aparecen las que hay en el catálogo.</p></section>')
+
+
+def series_mention(data, book):
+    """Bajo la compra: qué entrega es y, si no es la primera y la primera está en el catálogo, por cuál empezar.
+
+    10/12 (GPT High): «Serie en orden» quedaba al final de la ficha; quien llegaba a la entrega 3 compraba sin saber
+    que era la tercera."""
+    serie, entries = book_series(data, book)
+    own = next((n for n, x in entries if x['id'] == book['id']), None)
+    if not serie or own is None:
+        return ''
+    text = (f'Libro {own} de la serie «{esc(serie["nombre"])}». '
+            '<a href="#series-books">Ver la serie en orden</a>')
+    first_n, first = entries[0]
+    if own != first_n and first_n == 1:
+        text += f'. Si no la has empezado, el primero es <a href="{url(first)}">{esc(reading_series.work(display_title(first["titulo"])))}</a>'
+    return '<p class="catalogue-series-mention" data-series-mention>' + text + '.</p>'
 
 
 def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
