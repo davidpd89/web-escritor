@@ -41,6 +41,9 @@ class FormatBoxTest(unittest.TestCase):
         self.assertEqual(order, sorted(order))
         self.assertIn('<span>Kindle</span> <strong>10,44 €</strong>', box)
         self.assertIn('<span>Tapa blanda</span> <strong>Ver precio</strong>', box)
+        # Ficha de producto (aunque sin precio) frente a búsqueda: cada enlace dice qué es.
+        self.assertEqual(box.count('data-format-link="ficha"'), 2)
+        self.assertNotIn('data-format-link="busqueda"', box)  # sin ISBN no hay búsqueda: guion, no enlace
         # El nombre accesible empieza por el texto visible (Lighthouse «label-in-name»): sin aria-label que lo tape.
         self.assertNotIn('aria-label="Tapa', box)
         self.assertNotIn('aria-label="Kindle', box)
@@ -78,7 +81,11 @@ class FormatBoxTest(unittest.TestCase):
         box = m.format_box(book)
         self.assertNotIn('✕', box)
         self.assertNotIn('no disponible', box)
-        self.assertIn('data-purchase-format="tapa-dura" href="https://www.amazon.es/s?k=9788410318557&amp;tag=davidporto-21', box)
+        self.assertIn('data-purchase-format="tapa-dura" data-format-link="busqueda" href="https://www.amazon.es/s?k=9788410318557&amp;tag=davidporto-21', box)
+        # 10/12: una búsqueda no se presenta como ficha con precio pendiente.
+        self.assertIn('<span>Tapa dura</span> <strong>Buscar por ISBN</strong>', box)
+        self.assertNotIn('Ver precio', box)
+        self.assertEqual(box.count('data-format-link="busqueda"'), 4)
         self.assertEqual(box.count('is-missing'), 3)
         self.assertIn('i=digital-text&amp;tag=davidporto-21', box)
         self.assertIn('i=audible', box)

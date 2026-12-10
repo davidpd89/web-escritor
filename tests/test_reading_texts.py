@@ -530,7 +530,8 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertIn('Antes de elegirlo: qué tipo de lectura propone y para quién es.', page)
         self.assertIn('href="' + builder.url(affine) + '"', page.split('Sinopsis de la editorial')[0])
         self.assertNotIn('Con qué otros libros compararlo', without)
-        self.assertIn('<h3>Para quién es</h3>', without)
+        self.assertIn('<h2 id="para-quien">Para quién es</h2>', without)
+        self.assertLess(without.index('catalogue-own-lead'), without.index('Antes de elegir este libro'))
         self.assertNotIn('Preguntas frecuentes', page)
 
     def test_instant_power_moves_selector_to_minimum_and_closes_menu(self):
