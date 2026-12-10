@@ -2539,16 +2539,56 @@ def series_block(data, book):
     serie, entries = book_series(data, book)
     if not serie:
         return ''
+    target, kicker = series_pick(book, entries)
     items = []
     for n, x in entries:
         name = esc(reading_series.work(display_title(x['titulo'])))  # la obra, sin la serie ni la edición
         if x['id'] == book['id']:
             items.append(f'<li value="{n}" aria-current="page"><span class="catalogue-series__title">{name}</span> <span class="catalogue-series__here">(este libro)</span></li>')
+        elif target is x:
+            items.append(series_card(data, n, x, kicker))
         else:
             items.append(f'<li value="{n}"><a href="{url(x)}">{name}</a></li>')
     return ('<section class="catalogue-series" aria-labelledby="series-books"><h2 id="series-books">Serie en orden: '
             + esc(serie['nombre']) + '</h2><ol>' + ''.join(items) + '</ol><p class="catalogue-series__note">'
             'El número es el de la entrega; solo aparecen las que hay en el catálogo.</p></section>')
+
+
+def series_pick(book, entries):
+    """La entrega que se ofrece comprar desde la serie: la inmediatamente siguiente si está en el catálogo; en la
+    última, la 1 para quien empieza por el final. Nunca una posterior como si fuera la siguiente (GPT High 10/12)."""
+    own = next((n for n, x in entries if x['id'] == book['id']), None)
+    if own is None:
+        return None, ''
+    following = next((x for n, x in entries if n == own + 1), None)
+    if following:
+        return following, f'Siguiente · libro {own + 1}'
+    if entries[-1][0] == own and entries[0][0] == 1 and own != 1:
+        return entries[0][1], 'Empieza por el libro 1'
+    return None, ''
+
+
+def series_card(data, n, x, kicker):
+    """Una sola entrada enriquecida dentro de «Serie en orden» con portada y compra (veredicto GPT d3 y revisión
+    High 10/12: dos tarjetas aparte duplicaban la lista y doblaban la altura en móvil). El precio solo si la oferta
+    está vigente; el formato va encima, como dato, y el botón queda corto."""
+    anchor = cached(data, 'anchor', lambda: data_anchor(published_books(data)))
+    title = reading_series.work(display_title(x['titulo']))
+    href = url(x)
+    destination = amazon_destination(x)
+    offer = main_offer(x, anchor)
+    fmt = primary_format(x)
+    short = 'Amazon · ' + money(offer['precio_centimos']) if offer else 'Ver en Amazon'
+    label = 'Comprar «' + title + '» en Amazon' + buy_suffix(x, anchor)
+    buy = ('<a class="catalogue-buy-link catalogue-series__buy" href="' + esc(destination) + '" target="_blank" '
+           'rel="sponsored nofollow noopener noreferrer" aria-label="' + esc(label) + ' (otra pestaña)">'
+           + esc(short) + ' <span aria-hidden="true">↗</span></a>') if destination else ''
+    return (f'<li value="{n}" class="catalogue-series__card" data-series-offer>'
+            f'<a class="catalogue-series__cover" href="{href}" tabindex="-1" aria-hidden="true">'
+            + image(x, True, '64px', 'catalogue-series__image', '') + '</a><div>'
+            f'<p class="catalogue-series__kicker">{esc(kicker)}</p><a href="{href}">{esc(title)}</a>'
+            + (f'<p class="catalogue-series__format">{esc(FORMATS[fmt])}</p>' if fmt and destination else '')
+            + buy + '</div></li>')
 
 
 def series_mention(data, book):

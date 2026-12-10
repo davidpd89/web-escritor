@@ -217,6 +217,27 @@ class RelatedBooksTest(unittest.TestCase):
         self.assertNotIn('el primero es', sin_primera, 'la entrega 1 no está en el catálogo: no se inventa')
         self.assertEqual(suelto, '')
 
+    def test_la_serie_ofrece_comprar_solo_la_siguiente_o_la_primera(self):
+        uno, dos, tres, cinco = ({'id': i, 'titulo': t} for i, t in (('a', 'Uno'), ('b', 'Dos'), ('c', 'Tres'), ('e', 'Cinco')))
+        full = [(1, uno), (2, dos), (3, tres)]
+        self.assertEqual(builder.series_pick(uno, full), (dos, 'Siguiente · libro 2'))
+        self.assertEqual(builder.series_pick(dos, full), (tres, 'Siguiente · libro 3'))
+        self.assertEqual(builder.series_pick(tres, full), (uno, 'Empieza por el libro 1'), 'en la última, la primera')
+        hueco = [(1, uno), (3, tres), (5, cinco)]
+        self.assertEqual(builder.series_pick(uno, hueco), (None, ''), 'la 3 no es la siguiente de la 1')
+        self.assertEqual(builder.series_pick(cinco, [(3, tres), (5, cinco)]), (None, ''), 'sin la 1 no se inventa el inicio')
+        # Catálogo real: una sola entrada con compra, dentro de la lista, con tag y rel de afiliado.
+        saga = next(b for b in self.books if len(builder.book_series(self.data, b)[1]) >= 3
+                    and builder.book_series(self.data, b)[1][0][1]['id'] == b['id'])
+        html = builder.series_block(self.data, saga)
+        self.assertEqual(html.count('data-series-offer'), 1)
+        self.assertEqual(html.count('<ol>'), 1)
+        self.assertNotIn('<ul', html, 'nada de tarjetas aparte que dupliquen la lista')
+        for tag in re.findall(r'<a class="catalogue-buy-link catalogue-series__buy"[^>]+>', html):
+            self.assertIn('tag=davidporto-21', tag)
+            self.assertIn('rel="sponsored nofollow noopener noreferrer"', tag)
+            self.assertRegex(tag, r'aria-label="Comprar «[^»]+» en Amazon')
+
 
 class AboutAuthorTest(unittest.TestCase):
     BIO = ('Nació en Cartagena en 1951. Fue reportero de guerra durante veintiún años. ' + 'Palabra ' * 70 + 'final.')
