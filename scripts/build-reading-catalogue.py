@@ -1816,6 +1816,13 @@ def publication_date_label(b):
     return str(b.get('anio_publicacion') or '')
 
 
+def edition_date_html(b):
+    """Fecha de la edición (no la de publicación original) en <time datetime>, con la misma precisión que el dato."""
+    label = publication_date_label(b)
+    when = b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion') or '')
+    return f'<time datetime="{esc(when)}">{esc(label)}</time>' if label and when else esc(label)
+
+
 def age_order(c):
     """Adultos y Juvenil primero; después las franjas de edad de menor a mayor («De 0 a 3» antes que «A partir de 4»)."""
     if c['id'] in ('adultos', 'juvenil'):
@@ -2596,7 +2603,10 @@ def author_faq(a, selected, genres, anchor):
         names = [g['nombre'].lower() for g in genres[:3]]
         out.append((f'¿Qué tipo de libros escribe {name}?', 'En este catálogo, sobre todo ' + (', '.join(names[:-1]) + ' y ' + names[-1] if len(names) > 1 else names[0]) + '.'))
     titles = ', '.join('«' + b['titulo'] + '»' for b in selected[:3])
-    out.append((f'¿Dónde comprar los libros de {name}?', 'En Amazon.es: cada libro de esta página enlaza a su ficha de compra' + (f' ({titles}' + (' y más)' if len(selected) > 3 else ')') if titles else '') + ', y el botón «Sus libros en Amazon» abre la página del autor con todas sus ediciones.'))
+    cta = {'Sus libros en Amazon': ', y el botón «Sus libros en Amazon» abre su página de autor en Amazon',
+           'Ver un libro suyo en Amazon': ', y el botón de la cabecera abre la ficha de uno de sus libros',
+           'Buscar sus libros en Amazon': ', y el botón de la cabecera busca sus libros por nombre'}[amazon_author_label(a, selected)]
+    out.append((f'¿Dónde comprar los libros de {name}?', 'Las fichas del catálogo incluyen enlaces a Amazon.es cuando están disponibles' + (f' ({titles}' + (' y más)' if len(selected) > 3 else ')') if titles else '') + cta + '.'))
     return out
 
 
@@ -2846,7 +2856,7 @@ def author_text_sections(a, t, selected, related_by_name):
 def author_lead(a, genre_names, person_like, summary):
     """Entradilla de un autor sin biografía: quién es según Wikidata («economista indio», con años) si se sabe, y si no
     la frase de géneros. Un colectivo se queda con el recuento."""
-    tail = ' Aquí están sus libros publicados en España y los próximos lanzamientos.'
+    tail = ' Aquí están sus ediciones con fecha y sello, y los próximos lanzamientos.'
     dead = bool(a.get('fallecimiento'))
     if person_like and a.get('wikidata_descripcion'):
         born = (a.get('nacimiento') or '')[:4]
@@ -2995,7 +3005,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     if own:
         bio=own['intro']
         has_bio=True
-    biography_source='' if own else ('<p class="catalogue-source"><a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or 'Fuente biográfica')+' ↗'+NEW_TAB+'</a>'+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
+    biography_source='' if own else ('<p class="catalogue-source"><a href="'+esc(a['biografia_fuente_url'])+'" target="_blank" rel="noopener noreferrer">Nota biográfica: '+esc(a.get('biografia_fuente_nombre') or urlparse(a['biografia_fuente_url']).netloc.removeprefix('www.') or 'Fuente biográfica')+' ↗'+NEW_TAB+'</a>'+(' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '')+'</p>') if a.get('biografia_breve') else ''
     context='<section aria-labelledby="author-context"><h2 id="author-context">Su obra en este catálogo</h2><p>'+esc(summary)+'</p>'
     if topics:
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()), hubs=genre_hub_ids(data, books))
@@ -3007,18 +3017,37 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
         context+='<p>Autores de géneros parecidos: '+', '.join('<a href="'+esc(author_url(o))+'">'+esc(o['nombre'])+'</a>' for o in related)+'.</p>'
     context+='</section>'
     sponsored=' target="_blank" rel="sponsored nofollow noopener noreferrer"'
+    today=(anchor or '')[:10]
+    # Próximo = su primer día posible cae después de hoy: una fecha parcial del mes en curso sigue en la lista.
+    upcoming=sorted((b for b in selected if today and release_lower_bound(b)>today),key=lambda b:(release_lower_bound(b),b['titulo']))
+    upcoming_ids={b['id'] for b in upcoming}
+    released=[b for b in selected if b['id'] not in upcoming_ids]
+    groups=group_editions(released)
     items=''
-    for b,others in group_editions(selected):
-        metadata=' · '.join(str(v) for v in (publication_date_label(b),b.get('editorial'),(str(b['numero_paginas'])+' páginas') if b.get('numero_paginas') else '') if v)
+    for b,others in groups:
+        metadata=' · '.join(v for v in (edition_date_html(b),esc(b.get('editorial') or ''),(str(b['numero_paginas'])+' páginas') if b.get('numero_paginas') else '') if v)
         buy=amazon_destination(b)
         # Formato y precio vigente del enlace del botón: lo mismo que dice el botón de la ficha del libro.
         price=buy_suffix(b, anchor)
         more=('<p>Otras ediciones: '+', '.join('<a href="'+url(o)+'">'+esc(' · '.join(str(v) for v in (o.get('editorial'),publication_date_label(o)) if v) or o['titulo'])+'</a>' for o in others)+'</p>') if others else ''
-        items+=('<li><a href="'+url(b)+'">'+image(b,True)+'<span>'+esc(b['titulo'])+'</span></a><p>'+esc(metadata)+'</p>'+more
+        items+=('<li><a href="'+url(b)+'">'+image(b,True)+'<span>'+esc(b['titulo'])+'</span></a><p>'+metadata+'</p>'+more
                 +('<a class="catalogue-buy-link" href="'+esc(buy)+'"'+sponsored+' aria-label="Comprar «'+esc(b['titulo'])+'» en Amazon'+price+' (otra pestaña)">'+amazon_action_label(b)+price+' <span aria-hidden="true">↗</span></a>' if buy else '')+'</li>')
+    coming=''
+    for b in upcoming:
+        buy=amazon_destination(b)
+        metadata=' · '.join(v for v in ('Salida prevista: '+edition_date_html(b),esc(b.get('editorial') or '')) if v)
+        coming+=('<li><a href="'+url(b)+'">'+image(b,True)+'<span>'+esc(b['titulo'])+'</span></a><p>'+metadata+'</p>'
+                 +('<a class="catalogue-buy-link" href="'+esc(buy)+'"'+sponsored+' aria-label="Ver «'+esc(b['titulo'])+'» en Amazon (otra pestaña)">Ver en Amazon <span aria-hidden="true">↗</span></a>' if buy else '')+'</li>')
+    upcoming_html=('<section aria-labelledby="author-upcoming"><h2 id="author-upcoming">Próximas ediciones</h2><p>Por fecha de salida prevista, de la más cercana a la más lejana.</p><ul class="catalogue-author-books">'+coming+'</ul></section>') if coming else ''
+    works=len(group_editions(selected))
+    count_text=(str(count)+(' libro' if count==1 else ' libros')+' en el catálogo') if works==count else (str(count)+' ediciones · '+str(works)+(' obra' if works==1 else ' obras'))
+    count_anchor='#author-books' if items else ('#author-upcoming' if coming else '')
+    count_html=('<a href="'+count_anchor+'">'+count_text+'</a>') if count_anchor else count_text
+    breakdown_html=('<span class="catalogue-author-breakdown"> · '+str(len(upcoming))+(' próxima edición' if len(upcoming)==1 else ' próximas ediciones')+'</span>') if upcoming else ''
     life=life_line(a) if person_like else ''
-    chips=''.join('<li><a href="'+AUTHORS_BASE+'#genero='+esc(g['id'])+'">'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
-    cta=('<p class="catalogue-author-cta"><a class="catalogue-buy-link" href="'+esc(amazon_author_destination(a,selected))+'"'+sponsored+'>Sus libros en Amazon <span aria-hidden="true">↗</span>'+NEW_TAB+'</a></p>') if person_like else ''
+    hubs=genre_hub_ids(data,books)
+    chips=''.join('<li><a href="'+tag_href(g,hubs)+'"'+genre_attr([g])+'>'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
+    cta=('<p class="catalogue-author-cta"><a class="catalogue-buy-link" href="'+esc(amazon_author_destination(a,selected))+'"'+sponsored+'>'+amazon_author_label(a,selected)+' <span aria-hidden="true">↗</span>'+NEW_TAB+'</a></p>') if person_like else ''
     photo=('<figure class="catalogue-author-figure">'+author_photo(a,False)+'</figure>') if person_like else ''
     faq=author_faq(a,selected,genres,anchor) if person_like else []
     toc=before=after=''
@@ -3033,9 +3062,9 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     crumbs=''.join('<li><a href="'+href+'">'+esc(label)+'</a></li>' for label,href in trail[:-1])+'<li aria-current="page">'+esc(a['nombre'])+'</li>'
     main=('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>'+crumbs+'</ol></nav>'
           '<header class="catalogue-author-hero'+(' catalogue-author-hero--photo' if photo else '')+'">'+photo+'<div><p class="eyebrow">Autores · Libros recomendados</p><h1>'+esc(a['nombre'])+'</h1>'
-          +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count"><a href="#author-books">'+str(count)+(' libro' if count==1 else ' libros')+' en el catálogo</a></p>'+release_milestones(selected,anchor)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
+          +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count">'+count_html+breakdown_html+'</p>'+release_milestones(selected,anchor)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
           +'<p>'+esc(bio)+'</p>'+biography_source+links+cta+'</div></header>'+toc+before
-          +'<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">'+items+'</ul></section>'
+          +upcoming_html+('<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">'+items+'</ul></section>' if items else '')
           +after+(author_atlas_places(a) if person_like else '')+context+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
           +(('<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>') if photo and a.get('foto') else '')+'</main>')
     person={'@type':'Person' if person_like else 'Organization','@id':canonical+'#person','name':a['nombre'],'url':canonical,'description':bio}
@@ -3932,6 +3961,16 @@ def amazon_author_destination(a, books=()):
         if amazon_asin(link):
             return link
     return amazon_es('https://www.amazon.es/s?i=stripbooks&rh=' + quote('p_27:' + a['nombre'], safe='') + '&tag=' + AUTHOR_TAG)
+
+
+def amazon_author_label(a, books=()):
+    """Texto del botón de Amazon de la ficha de autor, fiel al destino de amazon_author_destination: su página de autor,
+    la ficha de uno de sus libros o una búsqueda por su nombre."""
+    if a.get('amazon_autor_id'):
+        return 'Sus libros en Amazon'
+    if any(amazon_asin(amazon_destination(b)) for b in books):
+        return 'Ver un libro suyo en Amazon'
+    return 'Buscar sus libros en Amazon'
 
 
 def author_photo(a, lazy=True):

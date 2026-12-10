@@ -28,12 +28,12 @@ class AuthorCountTest(unittest.TestCase):
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
         for a in authors:
             html = builder.render_author(a, data, books, template, authors, builder.data_anchor(books))
-            found = re.search(r'catalogue-author-count"><a href="#author-books">(\d+) libros? en el catálogo</a>', html)
+            found = re.search(r'catalogue-author-count"><a href="#(author-(?:books|upcoming))">(\d+) (?:libros? en el catálogo|ediciones · \d+ obras?)</a>', html)
             self.assertTrue(found, a['nombre'])
             self.assertLess(html.index('</h1>'), found.start(), a['nombre'])
-            self.assertLess(found.start(), html.index('id="author-books"'), a['nombre'])
+            self.assertLess(found.start(), html.index('id="' + found.group(1) + '"'), a['nombre'])
             # Mismo recuento (ediciones) que el resumen de «Su obra en este catálogo»; la lista agrupa otras ediciones.
-            self.assertIn(': ' + found.group(1) + (' libro disponible' if found.group(1) == '1' else ' libros disponibles'), html)
+            self.assertIn(': ' + found.group(2) + (' libro disponible' if found.group(2) == '1' else ' libros disponibles'), html)
 
             # Las ediciones agrupadas en «Otras ediciones» no llevan botón: basta con que salga alguno de los precios.
             prices = [' · ' + builder.money(o['precio_centimos']) + ' <span aria-hidden="true">↗</span>' for b in books

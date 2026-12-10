@@ -122,7 +122,7 @@ class AuthorLeadTest(unittest.TestCase):
         a = {'nombre': 'Abhijit Banerjee', 'wikidata_descripcion': 'economista indio', 'nacimiento': '1961-02-21'}
         self.assertEqual(builder.author_lead(a, ['economía y empresa'], True, 'x'),
                          'Abhijit Banerjee (1961) es economista indio. En este catálogo, sobre todo economía y empresa.'
-                         ' Aquí están sus libros publicados en España y los próximos lanzamientos.')
+                         ' Aquí están sus ediciones con fecha y sello, y los próximos lanzamientos.')
         muerto = {**a, 'fallecimiento': '2020'}
         self.assertTrue(builder.author_lead(muerto, [], True, 'x').startswith('Abhijit Banerjee (1961–2020) fue economista indio.'))
 
@@ -157,6 +157,51 @@ class BuyButtonTest(unittest.TestCase):
         source = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
         author = source[source.index('def render_author('):source.index('def render_author_filters(')]
         self.assertIn('buy_suffix(b, anchor)', author)
+
+
+class AmazonAuthorLabelTest(unittest.TestCase):
+    """El botón de Amazon dice a dónde lleva: página de autor, ficha de un libro o búsqueda (ronda GPT 10/12)."""
+
+    def setUp(self):
+        self.saved = builder.amazon_destination, builder.amazon_asin
+
+    def tearDown(self):
+        builder.amazon_destination, builder.amazon_asin = self.saved
+
+    def test_author_page(self):
+        self.assertEqual(builder.amazon_author_label({'amazon_autor_id': 'B000000001'}, []), 'Sus libros en Amazon')
+
+    def test_search_fallback(self):
+        self.assertEqual(builder.amazon_author_label({'nombre': 'X'}, []), 'Buscar sus libros en Amazon')
+
+    def test_book_fallback_does_not_promise_the_latest(self):
+        builder.amazon_destination = lambda b: 'https://www.amazon.es/dp/1234567890'
+        builder.amazon_asin = lambda u: '1234567890'
+        self.assertEqual(builder.amazon_author_label({'nombre': 'X'}, [{'id': '1'}]), 'Ver un libro suyo en Amazon')
+
+
+class EditionDateHtmlTest(unittest.TestCase):
+    def test_datetime_keeps_the_precision_of_the_data(self):
+        cases = [({'fecha_publicacion': '2027-03-04'}, '2027-03-04'),
+                 ({'fecha_publicacion_parcial': '2027-03'}, '2027-03'),
+                 ({'anio_publicacion': 2027}, '2027')]
+        for book, expected in cases:
+            with self.subTest(book=book):
+                self.assertIn('<time datetime="' + expected + '">', builder.edition_date_html(book))
+
+    def test_without_date_no_time_element(self):
+        self.assertNotIn('<time', builder.edition_date_html({}))
+
+
+class AuthorCountWordingTest(unittest.TestCase):
+    """Recuento: obras sin contar dos veces las próximas, y ancla solo a secciones que existen (ronda GPT 10/12)."""
+
+    def test_render_author_counts_works_once_and_links_existing_sections(self):
+        source = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+        author = source[source.index('def render_author('):source.index('def render_author_filters(')]
+        self.assertIn('works=len(group_editions(selected))', author)
+        self.assertIn("'#author-upcoming' if coming", author)
+        self.assertNotIn('<span id="author-books"></span>', author)
 
 
 if __name__ == '__main__':
