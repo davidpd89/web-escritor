@@ -60,6 +60,19 @@ class CheckpointTests(unittest.TestCase):
         repo.git('clean', '-qfd')
         self.assertEqual(refresh.carry(branch, root=repo.work), ['nuevo1'])
 
+    def test_a_deleted_source_travels_as_a_deletion(self):
+        """GPT r25-08: una fuente versionada que la carga borra entera no se queda viva en el punto de guardado.
+
+        Las fuentes que nunca existieron (aquí casi todas) siguen sin hacer fallar el guardado."""
+        repo = self.repo
+        repo.write({CATALOGUE: books('a', 'b', 'c', 'd', 'e', 'f', 'nuevo1')})
+        (repo.work / 'data/reading-intake-state.json').unlink()
+        branch = refresh.save_checkpoint('2026-12-10', root=repo.work)
+        repo.git('fetch', '-q', 'origin', branch)
+        cambios = repo.git('show', '--name-status', '--format=', 'FETCH_HEAD').splitlines()
+        self.assertIn('D\tdata/reading-intake-state.json', cambios)
+        self.assertIn('M\t' + CATALOGUE, cambios)
+
     def test_nothing_consulted_leaves_no_branch(self):
         self.assertIsNone(self.repo.git('status', '--porcelain') or refresh.save_checkpoint('2026-11-06', root=self.repo.work))
         self.assertEqual(refresh.checkpoints(root=self.repo.work), [])
