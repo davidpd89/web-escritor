@@ -146,6 +146,13 @@
       "estado": "automatica"
     },
     {
+      "id": "render-no-depende-de-semilla-hash",
+      "clase": "carga",
+      "invariante": "El HTML generado no depende de PYTHONHASHSEED: un orden con empates que recorre un set (rótulos «Grupo Anaya» y «GRUPO ANAYA», mismo slug) cambia en cada proceso y el --check del catálogo sale rojo justo después de escribir; tumbó la carga y las regeneraciones del 10/12. Todo orden de salida desempata por el valor completo y los rótulos de un mismo valor se eligen con una regla fija.",
+      "control": ["tests/test_reading_catalogue_determinismo.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "cobertura-radar-reloj-fijo",
       "clase": "tests",
       "invariante": "Un test que fija el reloj en la fecha de una revisión mide todas las salidas (JSON público y ICS) con las fichas normalizadas a esa fecha, nunca con el verified_at vivo: la reverificación del reloj del radar lo adelanta y sacaba del ICS fichas vigentes, con lo que tumbaba la PR automática (#2046, Elcano, 10/12).",
