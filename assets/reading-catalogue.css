@@ -12,12 +12,12 @@ html.v1 .reading-catalogue .eyebrow{color:#926600;font:700 .74rem/1.4 var(--font
 html.v1 .catalogue-hero,html.v1 .catalogue-author-hero{max-width:none;padding:clamp(1.5rem,3vw,3rem) 0 2rem;background:linear-gradient(var(--catalogue-blue),var(--catalogue-blue)) left calc(100% - 4px)/100% 1.5px no-repeat,linear-gradient(var(--catalogue-gold),var(--catalogue-gold)) left bottom/100% 1.5px no-repeat;border:0;}
 html.v1 .reading-catalogue.recommendations-hub{padding-top:1rem;}
 html.v1 .reading-catalogue.recommendations-hub>.book-breadcrumb{padding-top:0;margin-bottom:.25rem;}
-html.v1 .catalogue-hero{padding:.25rem 0 1rem;background:none;border-bottom:1px solid #e6e1d7;}
+html.v1 .catalogue-hero{padding:.25rem 0 1rem;background:none;border-bottom:1px solid #dddfe3;}
 html.v1 .catalogue-hero h1,html.v1 .catalogue-author-hero h1{max-width:none;margin:.3rem 0 1rem;color:var(--catalogue-blue);font:400 clamp(2.5rem,5.2vw,5.4rem)/.98 var(--font-display);letter-spacing:-.035em;overflow-wrap:anywhere;}
 html.v1 .catalogue-hero>p:last-child,html.v1 .catalogue-author-hero>p:last-child{max-width:65ch;margin-bottom:0;line-height:1.65;}
 html.v1 .catalogue-hero h1{margin:0 0 .35rem;font-size:2.25rem;line-height:1.1;letter-spacing:-.02em;}
 html.v1 .catalogue-hero>p:last-child{font-size:1rem;line-height:1.5;}
-html.v1 .catalogue-filters{margin:2rem 0;padding:1.5rem;border:1px solid #e6e1d7;border-radius:6px;box-shadow:none;background:#fff;min-width:0;}
+html.v1 .catalogue-filters{margin:2rem 0;padding:1.5rem;border:1px solid #dddfe3;border-radius:6px;box-shadow:none;background:#fff;min-width:0;}
 html.v1 .catalogue-filters fieldset{min-width:0;margin:0;padding:0;border:0;}
 html.v1 .catalogue-filters legend{padding:0 0 1.25rem;color:var(--catalogue-deep);font:700 .82rem/1.5 var(--font-ui);letter-spacing:.06em;text-transform:uppercase;}
 html.v1 .catalogue-filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:1rem;}
@@ -48,10 +48,10 @@ html.v1 .reading-catalogue .catalogue-chip:hover .catalogue-chip__x,html.v1 .rea
 html.v1 .catalogue-relax{margin:.8rem 0 0;}html.v1 .catalogue-relax p{margin:0 0 .5rem;}html.v1 .catalogue-relax__list{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none;}
 @media (pointer:coarse){html.v1 .reading-catalogue .catalogue-chip{min-height:44px;}}
 html.v1 .catalogue-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:1rem;list-style:none;padding:0;margin:1rem 0 2.5rem;}
-html.v1 .catalogue-card{content-visibility:auto;contain-intrinsic-size:auto 420px;display:grid;grid-template-rows:auto 1fr;gap:.6rem;min-width:0;padding:.75rem;border:1px solid #e6e1d7;border-radius:4px;background:#fff;box-shadow:none;}
+html.v1 .catalogue-card{content-visibility:auto;contain-intrinsic-size:auto 420px;display:grid;grid-template-rows:auto 1fr;gap:.6rem;min-width:0;padding:.75rem;border:1px solid #dddfe3;border-radius:4px;background:#fff;box-shadow:none;}
 html.v1 .catalogue-card>div,html.v1 .catalogue-book-layout>div{min-width:0;}
 html.v1 .catalogue-card>div{display:flex;flex-direction:column;}
-html.v1 .catalogue-card__cover{display:grid;place-items:center;box-sizing:border-box;aspect-ratio:3/4;width:100%;min-width:0;max-height:none;padding:10px;background:#f5f4f0;border-radius:3px;overflow:hidden;}
+html.v1 .catalogue-card__cover{display:grid;place-items:center;box-sizing:border-box;aspect-ratio:3/4;width:100%;min-width:0;max-height:none;padding:10px;background:#f7f8fa;border-radius:3px;overflow:hidden;}
 html.v1 .catalogue-card__cover img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:scale-down;object-position:center;box-shadow:none;}
 html.v1 .catalogue-book-cover{display:block;width:100%;height:auto;object-fit:contain;}
 html.v1 .catalogue-card h3{margin:.15rem 0 .2rem;color:var(--catalogue-blue);font:400 clamp(1.15rem,1.5vw,1.35rem)/1.12 var(--font-display);letter-spacing:-.01em;overflow-wrap:anywhere;}
@@ -71,7 +71,7 @@ html.v1 .reading-catalogue [data-catalogue-description]{font-size:1.05rem;line-h
 html.v1 .reading-catalogue audio{display:block;min-width:0;max-width:100%;width:100%;color-scheme:light;}
 html.v1 .catalogue-tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:1rem 0;padding:0;}
 html.v1 .catalogue-tags li{min-width:0;max-width:100%;}
-html.v1 .catalogue-tags a,html.v1 .catalogue-tags span{display:inline-flex;min-height:44px;max-width:100%;align-items:center;padding:.45rem .7rem;border:1px solid #e6e1d7;color:#3a3631;background:#faf9f6;font:600 .76rem/1.5 var(--font-ui);text-decoration:none;overflow-wrap:anywhere;white-space:normal;}
+html.v1 .catalogue-tags a,html.v1 .catalogue-tags span{display:inline-flex;min-height:44px;max-width:100%;align-items:center;padding:.45rem .7rem;border:1px solid #dddfe3;color:#3a3631;background:#faf9f6;font:600 .76rem/1.5 var(--font-ui);text-decoration:none;overflow-wrap:anywhere;white-space:normal;}
 html.v1 .catalogue-details{margin-top:.8rem;padding-block:.35rem;border-top:1px solid var(--catalogue-rule);}
 html.v1 .catalogue-details summary{min-height:44px;padding-block:.7rem;color:var(--catalogue-deep);font:600 .9rem/1.5 var(--font-ui);cursor:pointer;overflow-wrap:anywhere;}
 html.v1 .catalogue-details summary::marker{color:var(--catalogue-blue);}
@@ -188,7 +188,7 @@ html.v1 .catalogue-pagination__jump{display:flex;flex-wrap:wrap;align-items:cent
 html.v1 .catalogue-pagination__jump[hidden]{display:none;}
 html.v1 .catalogue-pagination__jump input{width:5.5rem;min-height:44px;margin-inline-start:.35rem;}
 html.v1 .catalogue-pagination__jump button{min-width:44px;min-height:44px;}
-html.v1 .catalogue-quiz{margin-block:.75rem 0;border:1px solid #e6e1d7;border-radius:6px;box-shadow:none;background:transparent;}
+html.v1 .catalogue-quiz{margin-block:.75rem 0;border:1px solid #dddfe3;border-radius:6px;box-shadow:none;background:transparent;}
 html.v1 .catalogue-quiz>summary{padding:.6rem .75rem;color:var(--catalogue-blue);font:600 .95rem/1.5 var(--font-ui);min-height:44px;cursor:pointer;}
 html.v1 .catalogue-quiz__panel{padding:0 1.5rem 1.5rem;}
 html.v1 .catalogue-quiz__panel h2{color:var(--catalogue-deep);font:400 clamp(1.8rem,3vw,2.6rem)/1.15 var(--font-display);margin-block:1rem;}
@@ -273,9 +273,9 @@ html.v1 .catalogue-card .catalogue-stars{font-size:11px;letter-spacing:0;}
 html.v1 .catalogue-formats{margin:0 0 .9rem;}
 html.v1 .catalogue-formats h2{margin:0 0 .5rem;color:var(--catalogue-blue);font:600 .72rem/1.3 var(--font-ui);letter-spacing:.08em;text-transform:uppercase;}
 html.v1 .catalogue-formats ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem;margin:0;padding:0;list-style:none;}
-html.v1 .catalogue-format{display:flex;flex-direction:column;justify-content:center;gap:.1rem;min-height:56px;padding:.45rem .6rem;border:2px solid #e6e1d7;border-radius:10px;background:#fff;color:#5a5650;font:600 .72rem/1.25 var(--font-ui);text-decoration:none;}
+html.v1 .catalogue-format{display:flex;flex-direction:column;justify-content:center;gap:.1rem;min-height:56px;padding:.45rem .6rem;border:2px solid #dddfe3;border-radius:10px;background:#fff;color:#5a5650;font:600 .72rem/1.25 var(--font-ui);text-decoration:none;}
 html.v1 .catalogue-format strong{color:var(--catalogue-deep,#1d3a5f);font:700 1.1rem/1.2 var(--font-ui);white-space:nowrap;}
-html.v1 a.catalogue-format:hover,html.v1 a.catalogue-format:focus-visible{background:#f5f4f0;color:var(--catalogue-deep,#1d3a5f);}
+html.v1 a.catalogue-format:hover,html.v1 a.catalogue-format:focus-visible{background:#f7f8fa;color:var(--catalogue-deep,#1d3a5f);}
 html.v1 .catalogue-format.is-primary{border-color:#bdb6aa;background:#faf9f6;box-shadow:none;}
 html.v1 .catalogue-format.is-missing{border:1px dashed var(--catalogue-rule);background:#f4f4f2;color:#67635e;}
 html.v1 .catalogue-format.is-missing strong{color:#67635e;font-weight:600;}
@@ -371,7 +371,7 @@ html.v1 .catalogue-own-text p{max-width:65ch;margin:0 0 1rem;line-height:1.65;}
 html.v1 .catalogue-author-count{margin:.25rem 0 .6rem;font-size:.95rem;}
 
 /* Familias de color por género (GPT UX r3, 08/12): mismo color en catálogo, géneros y autores. */
-html.v1 [data-genero]{--genre-accent:#d9d4ca;--genre-bg:#f5f4f0;--genre-ink:#1b1917;}
+html.v1 [data-genero]{--genre-accent:#d9d4ca;--genre-bg:#f7f8fa;--genre-ink:#1b1917;}
 html.v1 .catalogue-tags a[data-genero]{background:var(--genre-bg);color:var(--genre-ink);border-color:var(--genre-accent);}
 html.v1 .catalogue-card .catalogue-tags--compact a{font-size:.8125rem;}
 html.v1 .catalogue-author-hero[data-genero]{border-top:6px solid var(--genre-accent);padding-top:1rem;}
@@ -398,7 +398,7 @@ html.v1 .reading-catalogue [data-catalogue-count]{font-weight:700;font-variant-n
 /* D1 (09/12): referencias Casa del Libro con nuestros colores. Cabeceras de faceta en caja, tarjeta compacta
    (sinopsis a 3 líneas, sin celdas «Buscar», compra abajo), tramos de precio y «Ocultar filtros» en escritorio. */
 html.v1 .catalogue-facets{gap:.45rem;}
-html.v1 .catalogue-facet{border:0;border-bottom:1px solid #e6e1d7;border-radius:0;background:transparent;}
+html.v1 .catalogue-facet{border:0;border-bottom:1px solid #dddfe3;border-radius:0;background:transparent;}
 html.v1 .catalogue-facet>summary{padding:0;}
 html.v1 .catalogue-facet[open]>summary{border-bottom:0;background:transparent;}
 html.v1 .catalogue-facet>summary:focus-visible{outline:3px solid var(--catalogue-blue);outline-offset:-3px;}
@@ -526,12 +526,12 @@ html.v1 .genre-fan img:nth-child(1){z-index:3;transform:translateX(-50%);}
 html.v1 .genre-fan img:nth-child(2){z-index:2;transform:translateX(-112%) rotate(-7deg);}
 html.v1 .genre-fan img:nth-child(3){z-index:1;transform:translateX(12%) rotate(7deg);}
 html.v1 li.genre-card>a:hover .genre-fan img:nth-child(1){transform:translateX(-50%) translateY(-6px);}
-html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-card__name{display:block;padding:0;background:none;border-radius:0;color:var(--catalogue-deep);font:400 1.45rem/1.15 var(--font-display);}
+html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-card__name{display:block;padding:0;background:none;border-radius:0;color:var(--catalogue-deep);font:600 1.125rem/1.3 var(--font-ui);}
 html.v1 li.genre-card>a:hover .genre-card__name{text-decoration:underline;text-underline-offset:3px;}
 html.v1 li.genre-card .genre-stats{color:#475569;font:500 .88rem/1.4 var(--font-ui);}
 html.v1 li.genre-card .genre-stats strong{font-size:inherit;color:inherit;}
 html.v1 li.genre-card .genre-upcoming{display:inline;margin:0;padding:0;background:none;color:var(--catalogue-blue);font-size:inherit;}
-@media(max-width:450px){html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-fan{height:150px;}html.v1 .genre-fan img.catalogue-index__image{bottom:16px;height:110px;}html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-card__name{font-size:1.15rem;}}
+@media(max-width:450px){html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-fan{height:150px;}html.v1 .genre-fan img.catalogue-index__image{bottom:16px;height:110px;}html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-card__name{font-size:1rem;}}
 
 /* Barra del catálogo calcada de Casa del Libro / Bookshop (10/12): buscador ancho encima de los resultados,
    pestañas de texto con subrayado, «Ordenar» a la derecha, filtros sin caja y atajos tras la lista. */
