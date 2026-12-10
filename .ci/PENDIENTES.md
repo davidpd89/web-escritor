@@ -39,6 +39,13 @@ casos de prueba y code review.
   Cancelar antes las cargas en cola con e22bf11e8 (48469931320, 48463772124, 48463121677, 48455706590).
 - [~] Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada.
 - [ ] Guía v7 (.worktrees/guias2, ac4742d686d, al día con main): abrir PR cuando baje el tope.
+- [ ] (Alarmas de carga 02-07 h, otra sesión) #2053 fix/facetas-deterministas (851e96990c0, auto-merge, regenerar-pr
+  48471947456 despachado): complementa a #2049 sin solaparse (merge-tree limpio). Trae: facet_group de catálogo y Atlas
+  con rótulo independiente del orden de entrada, PYTHONHASHSEED=0 en materializar._py (build y --check iguales), y los
+  rojos de «Recommendations browser QA» de main tras #2042/#2043: reading-intake-browser (la ficha enlaza a
+  /recomendaciones/editoriales/<catálogo|sello>/), reading-commerce-browser (menú nuevo del hub) y reflow F.2 en
+  napoleon-hill (editorial «Www.bnpublishing.com» desbordaba a 320 px; overflow-wrap heredado en .reading-catalogue,
+  reading-catalogue.css v66). Fusionar #2049 y #2053 en serie; la segunda solo necesita update-branch.
 - [~] En curso esta tarde: #2029 (reflow, regex de grupo), #2030, cero (`.worktrees/cero`: 5a56ae6 recuento por
   bloques y anunciado + 273ec41 #novedad=N enorme ya no bloquea el catálogo; falta subir JS v=65 y CSS v=63 y abrir PR),
   despliegue de 9dcbedea4 (producción aún en css v=60/js v=62 a las 18:50 UTC; build en curso).

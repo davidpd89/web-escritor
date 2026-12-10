@@ -71,3 +71,18 @@ Encargo: todo lo pendiente (N1–N10 en PENDIENTES.md), 2 rondas GPT por tarea, 
 - #2044 (autorreparación) solo normalizaba la QA con `new Function` (Sonar S1523): cerrada apuntando a #2054.
 - Guía v7 (`.worktrees/guias2`, ac4742d686d) ya al día con main (v1-shell 46, guia-web 7); falta PR por el tope.
 - Telegram/Discord: las invitaciones por canal de Discord las tiene que crear David.
+
+## Alarma 04:03-05:30 (sesión de alarmas de la carga)
+
+- Causa raíz de las cargas 48438918770 y 48451650057 (`Catálogo desactualizado: recomendaciones/autores/index.html`):
+  rótulo «GRUPO ANAYA»/«Grupo Anaya» elegido por orden de set, distinto entre el proceso del build y el del --check.
+  La otra sesión lo arregla en #2049 (render_author_filters); esta, en **#2053** por la clase (facet_group en los dos
+  builders + PYTHONHASHSEED=0 en la cadena de materializar), sin solaparse: `git merge-tree` limpio.
+- Rojos de «Recommendations browser QA» en main (run 48464192702), metidos en #2053 para una sola CI:
+  - reading-intake-browser: «La ficha enlaza a la página de su editorial» (desde #2042 siempre /recomendaciones/editoriales/).
+  - reading-commerce-browser: menú del hub tras #2043 (Novedades de la semana, Géneros, Por emociones; sin Concursos).
+  - reflow F.2 (también rojo en #2050): napoleon-hill a 320 px con texto al 200 %, overflow=18 por «Www.bnpublishing.com»;
+    `overflow-wrap:break-word` heredado en `.reading-catalogue` (reading-catalogue.css v66).
+- Sobre las cargas en cola: tras follow_main el árbol es el main del momento y los builders corren como subprocesos
+  desde disco, así que una carga que llegue a assemble después de fusionar el arreglo usa el código nuevo; si alguna
+  cae igual, relanzar en vez de esperar.
