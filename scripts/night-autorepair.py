@@ -850,7 +850,8 @@ def reparar(flujo, run, dry, historial=None, auto=True):  # skipcq: PY-R1000 (or
             resumen = resumen_f.read_text(encoding='utf-8', errors='replace').strip() if resumen_f.exists() else ''
             resumen_f.unlink(missing_ok=True)
             sh(['git', 'add', '-A', '--', '.', ':!node_modules'], cwd=wt)
-            ok, motivo = diff_valido(sh(['git', 'diff', '--cached'], cwd=wt).stdout)
+            diff = sh(['git', 'diff', '--cached'], cwd=wt).stdout
+            ok, motivo = diff_valido(diff)
             if not ok:
                 log(f"{flujo}: {nombre} rechazado ({motivo})"); sh(['git', 'reset', '-q'], cwd=wt); deshacer(wt); continue
             # Tras cada arreglo: si el agente cambió el comando de un paso en el YAML, la puerta corre el nuevo.
@@ -861,11 +862,66 @@ def reparar(flujo, run, dry, historial=None, auto=True):  # skipcq: PY-R1000 (or
                 # arreglos correctos rehechos desde cero, uno tras otro).
                 log(f"{flujo}: {nombre} no pasa la puerta local:\n{salida_puerta[-1500:]}"); sh(['git', 'reset', '-q'], cwd=wt)
                 prompt = prompt_continuar(prompt, nombre, salida_puerta); continue
+            if (otra := pr_que_ya_lo_arregla(diff)):
+                log(f"{flujo}: el arreglo de {nombre} ya está en la PR abierta #{otra}; no abro otra y espero a esa")
+                return {'pr': otra, 'agente': nombre, 'titulo': f'ya lo arregla #{otra}', 'duplicada': True}
             return publicar_arreglo(flujo, run, wt, rama, nombre, resumen, trailer, auto, salida_puerta)
         log(f"{flujo}: ninguna IA dejó un arreglo válido")
         return {'fallido': True}
     finally:
         limpiar_worktree(wt)
+
+
+COMENTARIO = ('#', '//', '/*', '<!--')
+
+
+def lineas_de_codigo(diff: str) -> dict[str, set[str]]:
+    """Líneas añadidas por fichero, recortadas, sin vacías ni comentarios: lo que de verdad cambia la conducta."""
+    por_fichero: dict[str, set[str]] = {}
+    actual = None
+    for linea in diff.splitlines():
+        if linea.startswith('+++ '):
+            ruta = linea[4:].strip()
+            actual = None if ruta == '/dev/null' else ruta.removeprefix('b/')
+            continue
+        if actual is None or not linea.startswith('+') or linea.startswith('+++'):
+            continue
+        texto = linea[1:].strip()
+        if texto and not texto.startswith(COMENTARIO):
+            por_fichero.setdefault(actual, set()).add(texto)
+    return por_fichero
+
+
+def es_duplicado(propio: dict[str, set[str]], otro: dict[str, set[str]]) -> bool:
+    """Otro diff ya contiene este arreglo: toca todos sus ficheros y trae al menos la mitad de sus líneas de código.
+
+    10/12: la autorreparación abrió #2058 con la misma línea que #2050 (abierta, de otra sesión), y la noche anterior
+    cuatro PR en 30 min repetían arreglos de #2049 y #2054. El agente ve la lista de PR abiertas en el prompt, pero
+    no sus diffs: el candado tiene que ser determinista y estar al publicar."""
+    if not propio or not set(propio) <= set(otro):
+        return False
+    lineas = [(f, t) for f, ts in propio.items() for t in ts]
+    comunes = sum(1 for f, t in lineas if t in otro[f])
+    return comunes * 2 >= len(lineas)
+
+
+def pr_que_ya_lo_arregla(diff: str) -> int | None:
+    """Número de una PR abierta (de quien sea) que ya trae este arreglo, o None. Si gh falla, no bloquea: publica."""
+    propio = lineas_de_codigo(diff)
+    if not propio:
+        return None
+    try:
+        prs = gh_listas.lista(gh_json, 'pr', 'list', '--repo', GH_REPO, '--state', 'open', '--json', 'number,files')
+    except Exception as exc:
+        log(f"candado de duplicadas: no pude listar las PR abiertas ({exc}); se publica")
+        return None
+    for pr in prs:
+        if not set(propio) <= {f.get('path') for f in pr.get('files') or []}:
+            continue
+        r = sh(['gh', 'pr', 'diff', str(pr['number']), '--repo', GH_REPO])
+        if r.returncode == 0 and es_duplicado(propio, lineas_de_codigo(r.stdout)):
+            return pr['number']
+    return None
 
 
 def linea_comprobado(puerta: str) -> str:
@@ -935,7 +991,12 @@ def pasada(dry=False, solo=None, ahora=None):  # skipcq: PY-R1000 (orden P2-1: r
                     if not dry:
                         sh(['gh', 'pr', 'merge', str(previo['pr']), '--repo', GH_REPO, '--auto', '--squash'], check=True)
                     previo.pop('auto_pendiente', None)
-                elif (motivo := pr_atascada(pr, ahora)):
+                elif (motivo := pr_atascada(pr, ahora)) and previo.get('duplicada'):
+                    # La PR es de otro (otra sesión o David): no se cierra; se deja de esperarla y se vuelve a intentar.
+                    log(f"{flujo}: la PR #{previo['pr']} que ya traía el arreglo no entra ({motivo}); dejo de esperarla")
+                    previo['pr_cerrada'] = True
+                    anotar(previo, f'la PR ajena no entra: {motivo}')
+                elif motivo:
                     log(f"{flujo}: PR #{previo['pr']} no puede entrar ({motivo}); la cierro y cuento el intento como fallido")
                     if not dry:
                         sh(['gh', 'pr', 'close', str(previo['pr']), '--repo', GH_REPO, '--delete-branch', '--comment',
@@ -1005,10 +1066,12 @@ def pasada(dry=False, solo=None, ahora=None):  # skipcq: PY-R1000 (orden P2-1: r
 
 def registrar_intento(e: dict, res: dict, run: dict, ahora: dt.datetime):
     e.setdefault('intentos', []).append(ahora.isoformat())
-    for k in ('sin_arreglo', 'fallido', 'pr', 'agente', 'titulo', 'error', 'auto_pendiente'):
+    for k in ('sin_arreglo', 'fallido', 'pr', 'agente', 'titulo', 'error', 'auto_pendiente', 'duplicada'):
         e.pop(k, None)
     e.update(res, run=run['databaseId'], pr_cerrada=not res.get('pr'))
-    if res.get('pr'):
+    if res.get('duplicada'):
+        resultado = f"arreglo igual al de la PR abierta #{res['pr']}: no se abre otra; se espera a esa"
+    elif res.get('pr'):
         resultado = 'PR abierta con auto-merge'
     elif res.get('error'):
         resultado = 'error durante la reparación: ' + str(res['error'])

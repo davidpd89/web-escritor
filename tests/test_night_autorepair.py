@@ -394,6 +394,17 @@ class Pasada(unittest.TestCase):
         self.assertIn(('gh', 'pr', 'close'), self.hechos)
         self.assertTrue(self.estado['x.yml']['pr_cerrada'])
 
+    def test_pr_ajena_en_rojo_no_se_cierra(self):
+        """La PR que ya traía el arreglo es de otro: se deja de esperar, pero nunca se cierra."""
+        self.estado['x.yml'] = {'pr': 5, 'duplicada': True, 'historial': [{'resultado': 'arreglo igual'}]}
+        na.ultima_ejecucion = lambda f: run(status='in_progress')
+        creada = (AHORA - dt.timedelta(hours=5)).isoformat()
+        na.gh_json = lambda *a: {'state': 'OPEN', 'createdAt': creada, 'statusCheckRollup': []}
+        na.pasada(solo='x.yml')
+        self.assertNotIn(('gh', 'pr', 'close'), self.hechos)
+        self.assertTrue(self.estado['x.yml']['pr_cerrada'])
+        self.assertIn('ajena', self.estado['x.yml']['historial'][-1]['resultado'])
+
     def test_error_al_crear_pr_cuenta_y_no_repite_sin_limite(self):
         from unittest.mock import patch
         hoy = dt.datetime.now(dt.timezone.utc)
@@ -1056,6 +1067,83 @@ class EnsayosNoSonEstado(unittest.TestCase):
                     self.assertTrue(all(e in run_name for e in ensayo), run_name)
                     self.assertRegex(re.findall(r"'([^']*)'", run_name)[0], na.ENSAYO)
         self.assertIn('reading-catalogue-sync.yml', revisados)
+
+
+# Diffs reales del 10/12: #2058 (autorreparación) repetía la línea de código de #2050 (otra sesión), con otro comentario.
+DIFF_2058 = """diff --git a/tests/test-radar-drive-coverage.py b/tests/test-radar-drive-coverage.py
+--- a/tests/test-radar-drive-coverage.py
++++ b/tests/test-radar-drive-coverage.py
+@@ -26,7 +26,9 @@
+-ics = radar.build_ics(items, clock)
++# El ICS se mide igual que el JSON público: con verified_at fijado al reloj de la revisión.
++ics = radar.build_ics(fresh, clock)
+"""
+DIFF_2050 = """diff --git a/config/lecciones.json b/config/lecciones.json
+--- a/config/lecciones.json
++++ b/config/lecciones.json
+@@ -144,6 +144,13 @@
++      "id": "cobertura-radar-reloj-fijo",
+diff --git a/tests/test-radar-drive-coverage.py b/tests/test-radar-drive-coverage.py
+--- a/tests/test-radar-drive-coverage.py
++++ b/tests/test-radar-drive-coverage.py
+@@ -26,7 +26,9 @@
+-ics = radar.build_ics(items, clock)
++# El calendario se mide igual: con el verified_at real, la reverificación sacaba fichas del ICS.
++ics = radar.build_ics(fresh, clock)
+"""
+
+
+class CandadoDuplicadas(unittest.TestCase):
+    """Antes de abrir PR, la autorreparación mira si otra PR abierta ya trae el mismo arreglo (10/12: #2058 = #2050)."""
+
+    def test_lineas_de_codigo_ignora_comentarios_y_borradas(self):
+        self.assertEqual(na.lineas_de_codigo(DIFF_2058),
+                         {'tests/test-radar-drive-coverage.py': {'ics = radar.build_ics(fresh, clock)'}})
+
+    def test_caso_real_2058_es_duplicado_de_2050(self):
+        self.assertTrue(na.es_duplicado(na.lineas_de_codigo(DIFF_2058), na.lineas_de_codigo(DIFF_2050)))
+
+    def test_al_reves_no_lo_es_porque_toca_mas_ficheros(self):
+        self.assertFalse(na.es_duplicado(na.lineas_de_codigo(DIFF_2050), na.lineas_de_codigo(DIFF_2058)))
+
+    def test_mismo_fichero_con_otro_arreglo_no_es_duplicado(self):
+        otro = DIFF_2050.replace('build_ics(fresh, clock)', 'build_ics(items, clock, normalizar=True)')
+        self.assertFalse(na.es_duplicado(na.lineas_de_codigo(DIFF_2058), na.lineas_de_codigo(otro)))
+
+    def test_solo_comentarios_nunca_es_duplicado(self):
+        solo = DIFF_2058.replace('+ics = radar.build_ics(fresh, clock)\n', '')
+        self.assertFalse(na.es_duplicado(na.lineas_de_codigo(solo), na.lineas_de_codigo(DIFF_2050)))
+
+    def test_pr_que_ya_lo_arregla_consulta_solo_las_que_tocan_sus_ficheros(self):
+        from unittest.mock import patch
+        prs = [{'number': 2054, 'files': [{'path': 'scripts/site_shell.py'}]},
+               {'number': 2050, 'files': [{'path': 'config/lecciones.json'},
+                                          {'path': 'tests/test-radar-drive-coverage.py'}]}]
+        pedidos = []
+
+        def sh(args, **kw):
+            pedidos.append(args[3])
+            return subprocess.CompletedProcess(args, 0, DIFF_2050, '')
+        with patch.object(na, 'gh_json', lambda *a: prs), patch.object(na, 'sh', sh):
+            self.assertEqual(na.pr_que_ya_lo_arregla(DIFF_2058), 2050)
+        self.assertEqual(pedidos, ['2050'])
+
+    def test_si_gh_falla_publica(self):
+        from unittest.mock import patch
+
+        def roto(*a):
+            raise RuntimeError('API caída')
+        with patch.object(na, 'gh_json', roto), patch.object(na, 'log', lambda m: None):
+            self.assertIsNone(na.pr_que_ya_lo_arregla(DIFF_2058))
+
+    def test_registrar_duplicada_espera_a_la_otra_pr(self):
+        e = {}
+        na.registrar_intento(e, {'pr': 2050, 'agente': 'claude', 'titulo': 'ya lo arregla #2050', 'duplicada': True},
+                             {'databaseId': 1, 'url': 'u'}, AHORA)
+        self.assertEqual(e['pr'], 2050)
+        self.assertFalse(e['pr_cerrada'])
+        self.assertIn('#2050', e['historial'][-1]['resultado'])
+        self.assertEqual(na.decidir(run(), e, AHORA, 1), 'esperar_pr')
 
 
 if __name__ == '__main__':
