@@ -398,6 +398,10 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
     index,follow: es descubrimiento o presupuesto de rastreo. 2 527 de 3 106 autores tienen lastmod 07/12 (máxima
     fecha_actualizacion de sus libros). Comprobado 08/12: no es ruido; los 5 561 libros ya existentes con fecha
     07/12 cambiaron de categorías (reclasificación) y ninguno solo de precio. El lastmod es honesto: no se toca.
+- [ ] **Monetización por toda la web (encargo 10/12): `.ci/monetizacion/README.md`.** Cosa a cosa. Primero el
+  ratePlan de Amazon (https://afiliados.amazon.es/ratePlan, sesión de David). Luego las altas P0 de
+  `.ci/monetizacion/altas.md` (17; las hace David): Fnac/Awin, AbeBooks, Rakuten (Kobo), TradeDoubler, eBay...
+  Integrar cada una en un grupo pequeño de páginas con evento propio y medir antes de extender.
 - [ ] Afiliados: plan en `.ci/estado-2026-12-04.md` (medir clics primero; solo tiendas que cubran lo que Amazon no).
 - [ ] Portada por bloques (hoja v0.7/v0.8 en `.ci/portada-v07/`): SOLO INSPECCIÓN; informe A/B para David. #1892 no.
 - [ ] README y docs públicas: decidir qué texto sobra (repo privado descartado: 2.000 min/mes de Actions).
