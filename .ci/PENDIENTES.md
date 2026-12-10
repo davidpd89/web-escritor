@@ -278,8 +278,11 @@ Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo q
     cada worktree de trabajo.
   - [x] R1 resuelto de raíz (07/12, David: «cuestionar el pasado»): no se aparca, se quita lo que obligaba a aparcar.
     La PR del corte (rama `feat/corte-html`) elimina la congelación de main y el job «Espera a la carga».
-  - [ ] R8 rojos heredados: main-contratos publica un JSON de fallos por SHA y la puerta compara base y candidato
-    por firma de fallo (un rojo que ya está en main = aviso, no bloqueo).
+  - [-] R8 rojos heredados: main-contratos publica un JSON de fallos por SHA y la puerta compara base y candidato
+    por firma de fallo (un rojo que ya está en main = aviso, no bloqueo). APLAZADO 10/12 por datos: main-contratos
+    rojo 8 veces del 25/11 al 10/12, todas 03-06/12, y 66 verdes seguidos desde el 07/12 (autorreparación +
+    main-contratos lo cubren). Rebajar a aviso arriesga tapar regresiones reales. Reabrir si hay ≥3 rojos de
+    main-contratos en 7 días; la base ya existe (`main_verde.gh_firmas` lee los `FALLA:` de cada run).
   - [ ] Modo sombra del selector en la CI: plan de puerta_previa frente a fallos reales, solo como aviso, durante
     30-50 PR. Después, R4: un único gate agregador y el resto por impacto.
   - [ ] R2 `sync_registries.py --fix/--check`; R7 regenerar en local antes del push; R9 agrupar pushes.
@@ -350,7 +353,10 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
 - [ ] P0 GPT: errores globales tipificados, foto inmutable del raw. Carga con latido + reanudación en vez de topes.
 - [ ] Cargas pequeñas y frecuentes en vez de una de 3 h (lotes que fallan aislados).
 - [ ] Un mes estable sin intervención: inyección de fallos y contrato de estabilidad diario.
-- [ ] Backlog r25: borrados de rutas enteras fuera del checkpoint.
+- [~] Backlog r25: borrados de rutas enteras fuera del checkpoint. 08 (10/12): rama `fix/checkpoint-borrados`
+  (38d6c4628a9, test que reproduce; cuerpo en scratchpad d9/pr_checkpoint.md), PR cuando haya hueco. 09 ya en
+  main (`check=True`). 10 descartado: comprobar la autoría al reanudar una PR verde atascaría la carga por un
+  commit humano en la rama de datos (06/12) sin reducir riesgo, porque la PR ya está verde.
 - [ ] Backlog (#2005, CodeRabbit Minor): ficha generic/Planeta aplazada que al releerse trae otro ISBN conserva
   el `isbn13` viejo en estado y ruta de portada (`reading_intake_pipeline.py` ~726). Improbable.
 - [ ] (09/12) QA navegador del catálogo solo corre tras fusionar (ADR 0003): #1992 rompió
