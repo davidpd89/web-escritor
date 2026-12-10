@@ -206,7 +206,8 @@ const readingOffers = (() => {
     if (minute !== dateMinute) { dateMinute = minute; dateValue = madridDate.format(new Date()); }
     return dateValue;
   };
-  const ageDays = s => /^\d{4}-\d{2}-\d{2}$/.test(s || '') ? (Date.parse(today() + 'T00:00:00Z') - Date.parse(s + 'T00:00:00Z')) / 86400000 : NaN;
+  const exactDay = s => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return NaN; const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s ? t : NaN; };
+  const ageDays = s => (Date.parse(today() + 'T00:00:00Z') - exactDay(s)) / 86400000;
   const isNew = (s, window) => { const days = ageDays(s); return window === 'proximamente' ? days < 0 : days >= 0 && (window === '15' ? days < 15 : days <= Number(window)); };
   function renderNovelty(scope = root) {
     for (const label of scope.querySelectorAll('[data-release-label]')) {
@@ -236,9 +237,17 @@ const readingOffers = (() => {
   const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = (card.dataset.categories || '').split(' ')); };
   const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = (card.dataset.group || '').split(' ')); };
   // Autores: data-dates con las fechas de sus libros; «publicados» y «próximos» se deciden con la fecha de hoy.
-  const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(' ').filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort()); };
+  const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const hasReleased = card => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= today());
   const hasUpcoming = card => card.dataset.dates === undefined ? !released(lowerOf(card)) : cardDates(card).some(d => d > today());
+  // «Novedades · 7 días»: fecha exacta (día) entre hoy-6 y hoy en Madrid; mes o año sueltos no cuentan.
+  const inWeek = s => { const days = ageDays(s); return days >= 0 && days < 7; };  // hoy y los seis días anteriores (Madrid)
+  const isFresh = card => card.dataset.dates === undefined ? inWeek(card.dataset.published) : cardDates(card).some(inWeek);
+  // Vista efectiva: vacío = «Ya publicados», salvo con búsqueda, que mira todo. Filtro, pestañas y orden usan esta misma regla.
+  const effectiveView = v => v.estado || (v.q && v.q.trim() ? 'todos' : 'publicados');
+  const estadoOk = (card, v) => { const view = effectiveView(v); return view === 'todos' || (view === 'novedades' ? isFresh(card) : view === 'proximos' ? hasUpcoming(card) : hasReleased(card)); };
+  // En Novedades manda la edición que cae en la semana (una reedición de bolsillo de hoy va arriba, no por su tapa dura de septiembre).
+  const freshDate = card => (card.dataset.dates === undefined ? [card.dataset.published || ''] : cardDates(card)).filter(inWeek).sort().pop() || '';
   const cardFormats = card => { const m = memoFor(card); return m.formats || (m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)])); };
   // Las fichas que trae la hidratación pasan también por la vigencia (readingOffers poda el documento inicial).
   const pruneOffers = readingOffers.prune;
@@ -308,7 +317,7 @@ const readingOffers = (() => {
   const lowerOf = card => boundsOf(card).lower;
   const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
   // Condiciones que no son casillas: búsqueda, estado, extensión, fechas, nota, precio y descuento.
-  const baseMatch = (card, v) => queryOf(v).every(term => searchIndex.get(card).includes(term)) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'proximos' ? hasUpcoming(card) : hasReleased(card))) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  const baseMatch = (card, v) => queryOf(v).every(term => searchIndex.get(card).includes(term)) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -409,6 +418,8 @@ const readingOffers = (() => {
     const compare = (a, b) => {
       // Orden por defecto adaptado: con un filtro de valoración, de menos a más estrellas (3, 3,5, 4…);
       // en próximos lanzamientos, el más cercano primero.
+      // Novedades es una vista cronológica: la fecha manda también con un filtro de valoración.
+      if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.valoracion) return nullable(rating(a), rating(b)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
       switch (v.orden) {
@@ -444,7 +455,14 @@ const readingOffers = (() => {
     renderPagination(pages, visible);
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
-      const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos';
+      const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
+      // Vistas (pestañas-enlace): la actual lleva aria-current y cada enlace conserva los demás filtros.
+      for (const a of root.querySelectorAll('[data-catalogue-view]')) {
+        const view = a.dataset.catalogueView, current = view === effectiveView(v);
+        if (current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+        const hash = stateHash({...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' && !current ? 'editorial' : v.orden}), href = hash.size ? '#' + hash : '#';
+        if (a.getAttribute('href') !== href) a.setAttribute('href', href);
+      }
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       renderActive(v); renderRelax(v, visible);
@@ -727,6 +745,7 @@ const readingOffers = (() => {
     if (!form) return;
     form.querySelector('fieldset').disabled = !on; form.querySelector('[type="reset"]').disabled = !on;
     for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
+    const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;
   // Solo datos de mercado de libros presentes en la página (se recalcula al añadir el resto del catálogo).
@@ -851,7 +870,22 @@ const readingOffers = (() => {
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
-    form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); }); form.addEventListener('reset', () => setTimeout(() => { currentPage = 1; apply(); }, 0)); window.addEventListener('hashchange', restore);    if (touched && !location.hash.slice(1)) { currentPage = 1; apply(); } else restore();
+    form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); }); form.addEventListener('reset', () => setTimeout(() => { currentPage = 1; apply(); }, 0)); window.addEventListener('hashchange', restore);
+    // Vistas: con el catálogo listo el clic cambia el estado sin saltar arriba (un href «#» vuelve al principio).
+    root.addEventListener('click', event => {
+      const a = event.target.closest?.('[data-catalogue-view]'), select = root.querySelector('[data-filter="estado"]');
+      if (!a || !select || select.disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const view = a.dataset.catalogueView, orden = root.querySelector('[data-filter="orden"]');
+      event.preventDefault(); if (a.getAttribute('aria-current') === 'true') return;  // la vista actual no reinicia orden ni página
+      select.value = view === 'publicados' && !root.querySelector('[data-filter="q"]')?.value.trim() ? '' : view;
+      if (view === 'novedades' && orden) orden.value = 'editorial';
+      currentPage = 1; pushNext = true; apply(); pushNext = false;
+    });
+    // Pestaña abierta a medianoche (Madrid): se recalculan novedades y próximos sin añadir historial.
+    let renderedDay = today();
+    const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
+    setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
+    if (touched && !location.hash.slice(1)) { currentPage = 1; apply(); } else restore();
   }
   setupQuiz();
   // El test pudo abrirse antes de terminar la descarga: se pinta ahora.
