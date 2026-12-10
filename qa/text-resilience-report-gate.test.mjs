@@ -19,6 +19,14 @@ assert.equal(
   null,
 );
 assert.equal(classifyIntentionalVisualHiding({ selector: 'div.card > p' }), null);
+assert.equal(
+  classifyIntentionalVisualHiding({ selector: 'li.rl-book > article > div > h3.rl-book__title > a', whiteSpace: 'normal' }),
+  'catalogue-card-title-clamp',
+);
+assert.equal(
+  classifyIntentionalVisualHiding({ selector: 'li.rl-book > article > div > p.rl-book__author', whiteSpace: 'nowrap' }),
+  null,
+);
 
 const reconciled = reconcileTextResilience({
   textResilience: {

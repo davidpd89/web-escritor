@@ -56,10 +56,10 @@ const readingOffers = (() => {
     // Sin DOMParser: analizar 23 páginas completas costaba ~3 s de CPU en un móvil al primer clic. Se cortan las fichas
     // del texto y cada una queda como <li> vacío con sus data-* (bastan para filtrar, contar y ordenar); su contenido
     // se crea al mostrarse (materialize). El generador escapa <, >, & y comillas en los atributos (html.escape).
-    const MARK = '<li class="catalogue-card" data-catalogue-book';
+    const MARK = '<li data-catalogue-book';
     const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
     const splitCards = text => {
-      const start = text.indexOf('<ul class="catalogue-grid">'), nav = text.indexOf('data-catalogue-static-pagination', start), end = text.lastIndexOf('</ul>', nav);
+      const start = text.indexOf(' data-catalogue-grid>'), nav = text.indexOf('data-catalogue-static-pagination', start), end = text.lastIndexOf('</ul>', nav);
       if (start < 0 || nav < 0 || end < start) throw new Error('Invalid catalogue page');
       const out = [];
       for (let at = text.indexOf(MARK, start); at >= 0 && at < end;) {
@@ -113,7 +113,7 @@ const readingOffers = (() => {
       if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
       const fragment = document.createDocumentFragment();
       for (const card of parts) { card.hidden = true; fragment.append(card); }
-      root.querySelector('.catalogue-grid').append(fragment);
+      root.querySelector('[data-catalogue-grid]').append(fragment);
       // Solo con el catálogo completo se pasa a la paginación de 24: si falla, sigue la página estática entera.
       localCards.slice(24).forEach(card => { card.hidden = true; });
     } catch {
@@ -277,7 +277,7 @@ const readingOffers = (() => {
       if (box.dataset.ratingDone) continue;
       box.dataset.ratingDone = 'true';
       const isbn = /^\d{13}$/.test(box.dataset.isbn || '') && box.dataset.isbn;
-      box.replaceChildren(); box.hidden = Boolean(box.closest('.catalogue-card')) || !isbn;
+      box.replaceChildren(); box.hidden = Boolean(box.closest('[data-catalogue-book]')) || !isbn;
       if (box.hidden) continue;
       const ref = document.createElement('a'); ref.target = '_blank'; ref.rel = 'noopener noreferrer'; ref.className = 'catalogue-rating__ref';
       ref.href = 'https://www.goodreads.com/book/isbn/' + isbn; ref.dataset.ratingState = 'unavailable'; ref.textContent = 'Goodreads · ver opiniones';
@@ -444,7 +444,7 @@ const readingOffers = (() => {
       }
     };
     // Filtrar antes de ordenar: solo se ordenan los resultados.
-    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
+    const grid = root.querySelector('[data-catalogue-grid]'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
     // Recuentos de facetas tras el pintado (INP).
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
@@ -623,7 +623,7 @@ const readingOffers = (() => {
     if (!nav) {
       nav = document.createElement('nav'); nav.className = 'catalogue-pagination';
       nav.dataset.cataloguePagination = ''; nav.setAttribute('aria-label', 'Páginas del catálogo');
-      root.querySelector('.catalogue-grid').after(nav);
+      root.querySelector('[data-catalogue-grid]').after(nav);
     }
     nav.replaceChildren(); nav.hidden = pages <= 1;
     const move = (label, page, disabled) => {

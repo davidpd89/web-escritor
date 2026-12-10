@@ -33,6 +33,13 @@ export function classifyIntentionalVisualHiding(entry) {
     return 'catalogue-card-teaser-clamp';
   }
 
+  // D9 (10/12): the catalogue card clamps its title (3 lines) and author line
+  // (2 lines; 3+ authors are already summarised server-side). Both link to the
+  // book page, which shows the full title and every author.
+  if ((selector.includes('.rl-book__title') || selector.includes('.rl-book__author')) && entry?.whiteSpace !== 'nowrap') {
+    return 'catalogue-card-title-clamp';
+  }
+
   return null;
 }
 

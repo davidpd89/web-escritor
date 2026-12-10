@@ -442,5 +442,27 @@ html.v1 .catalogue-related .catalogue-related__more a{font:600 .95rem/1.3 var(--
 html.v1 .catalogue-card .catalogue-card__ficha{border-bottom:0;}
 html.v1 .catalogue-card .catalogue-card__ficha:hover{text-decoration:underline;text-underline-offset:3px;}
 /* En el catálogo el botón de Telegram va solo con icono para no tapar la última columna; el texto sale al pasar el ratón. */
-html.v1 body:has(.catalogue-grid) .dp-telegram-fab__label{display:none;}
-@media (max-width:699px){html.v1 body:has(.catalogue-grid) .dp-telegram-fab{display:none;}}
+/* D9 (10/12, ronda 4 GPT High): tarjeta editorial de altura natural. Portada y título → ficha; Amazon, enlace discreto.
+   La rejilla no estira las filas: cada libro mide lo que su texto (autores resumidos en Python, recorte visual de respaldo). */
+html.v1 .rl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));column-gap:clamp(12px,1.6vw,22px);row-gap:24px;align-items:start;list-style:none;padding:0;margin:1rem 0 2.5rem;}
+html.v1 .rl-book{content-visibility:auto;contain-intrinsic-size:auto 360px;min-width:0;margin:0;padding:0;}
+html.v1 .rl-book *,html.v1 .rl-book *::before,html.v1 .rl-book *::after{box-sizing:border-box;}
+html.v1 .rl-book__article{display:flex;flex-direction:column;gap:8px;height:auto;min-width:0;}
+html.v1 .rl-book__cover{display:block;width:100%;aspect-ratio:3/4;padding:4px;background:#faf9f7;overflow:hidden;text-decoration:none;}
+html.v1 .rl-book__cover img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;box-shadow:none;}
+html.v1 .rl-book__body{display:flex;flex-direction:column;flex:0 1 auto;align-items:flex-start;gap:4px;min-width:0;}
+html.v1 .rl-book__title{margin:0;color:var(--catalogue-blue);font:400 clamp(1.125rem,1.4vw,1.1875rem)/1.2 var(--font-display);overflow-wrap:anywhere;hyphens:none;}
+html.v1 .rl-book__title a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:24px;color:inherit;text-decoration:none;}
+html.v1 .rl-book__title a:hover,html.v1 .rl-book__title a:focus-visible{text-decoration:underline;text-underline-offset:3px;}
+html.v1 .rl-book__author{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0;max-width:100%;color:var(--catalogue-deep);font:400 .8125rem/1.35 var(--font-ui);overflow-wrap:anywhere;}
+html.v1 .rl-book__author a{color:inherit;text-decoration-color:var(--catalogue-gold);text-underline-offset:3px;}
+html.v1 .rl-book__meta{display:flex;flex-wrap:wrap;gap:0 2px;margin:0;max-width:100%;color:#5f5a52;font:400 .75rem/1.4 var(--font-ui);overflow-wrap:anywhere;}
+html.v1 .rl-book__meta .catalogue-novelty{margin-inline-end:4px;color:var(--catalogue-blue);font-weight:600;}
+html.v1 .rl-book__price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;margin:4px 0 0;color:var(--catalogue-ink,#1f1d1a);font:600 .875rem/1.4 var(--font-ui);font-variant-numeric:tabular-nums;}
+html.v1 .rl-book__price small{color:#5f5a52;font-size:.75rem;font-weight:400;}
+html.v1 .rl-book__price .catalogue-format__off{font-style:normal;}
+html.v1 a.rl-book__shop.catalogue-buy-link{display:inline-flex;align-items:center;justify-content:flex-start;gap:.25rem;width:auto;min-height:32px;padding:0;color:var(--catalogue-blue);background:none;border:0;border-radius:0;box-shadow:none;font:500 .8125rem/1.2 var(--font-ui);text-decoration:underline;text-underline-offset:3px;}html.v1 a.rl-book__shop.catalogue-buy-link:hover,html.v1 a.rl-book__shop.catalogue-buy-link:focus-visible{color:var(--catalogue-deep);background:none;border:0;}
+@media(max-width:699px){html.v1 .rl-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;} html.v1 .rl-book__title{font-size:1.125rem;}}
+@media print{html.v1 .rl-grid{display:block;} html.v1 .rl-book{break-inside:avoid;margin-bottom:1rem;} html.v1 .rl-book__shop{display:none;}}
+html.v1 body:has([data-catalogue-grid]) .dp-telegram-fab__label{display:none;}
+@media (max-width:699px){html.v1 body:has([data-catalogue-grid]) .dp-telegram-fab{display:none;}}

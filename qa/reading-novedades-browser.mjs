@@ -27,7 +27,7 @@ const extract = cards => cards.map(card => ({
   id: card.dataset.bookId, hasDates: card.dataset.dates !== undefined,
   dates: card.dataset.dates === undefined ? [card.dataset.published || ''] : card.dataset.dates.split(/\s+/).filter(Boolean),
   published: card.dataset.published || '', month: card.dataset.publishedMonth || '', year: card.dataset.year || ''}));
-const visible = page => page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', extract);
+const visible = page => page.$$eval('[data-catalogue-grid] > [data-catalogue-book]:not([hidden])', extract);
 const allCards = page => page.$$eval('[data-reading-catalogue] [data-catalogue-book]', extract);
 const current = page => page.$$eval('[data-catalogue-view][aria-current="true"]', links => links.map(a => a.dataset.catalogueView));
 const count = async page => Number(((await page.locator('[data-catalogue-count]').innerText()).match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, ''));

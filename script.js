@@ -707,9 +707,9 @@ document.addEventListener("click", (event) => {
 // ficha propia o a Amazon; null fuera del catálogo.
 function _catalogueClickPosition(link) {
   if (!link.closest("[data-reading-catalogue]")) return null;
-  const card = link.closest(".catalogue-card");
+  const card = link.closest("[data-catalogue-book]");
   const where = card ? "tarjeta" : "ficha";
-  if (card && link.closest(".catalogue-card__cover")) return where + "-portada";
+  if (card && link.closest(".rl-book__cover")) return where + "-portada";
   if (card && link.closest("h3")) return where + "-titulo";
   if (link.closest(".catalogue-format")) return where + "-formato";
   if (link.closest(".catalogue-buy-link")) return where + "-boton";
