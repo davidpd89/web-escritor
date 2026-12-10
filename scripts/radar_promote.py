@@ -38,8 +38,19 @@ import reverify_radar as rv  # noqa: E402
 
 DATA = ROOT / 'data' / 'radar-opportunities.json'
 # Banderas de radar_discovery.tier que impiden el alta automática. «gratuidad sin acreditar» no: la cuota queda null.
-BLOQUEAN = ('solo agregador', 'plazo en las bases', 'cuota de inscripción', 'requisitos de residencia/edad',
-            'posible vanity', 'cesión de derechos')
+BLOQUEAN = ('solo agregador', 'plazo en las bases', 'cuota de inscripción', 'posible vanity', 'cesión de derechos')
+# «requisitos de residencia/edad» no bloquea: es el «restricted» de Convoca (28 de 142 descartes el 10/12, sobre
+# todo certámenes municipales). Entra con «Quién puede participar» sacado de la página, o con un aviso genérico.
+RESTRINGIDA = 'requisitos de residencia/edad'
+REQUISITO = re.compile(
+    r'(?:empadronad[oa]s?|residentes?\s+en|residir\s+en|vecin[oa]s?\s+de|nacid[oa]s?\s+en|naturales\s+de|'
+    r'mayores\s+de\s+(?:edad|\d{1,2}\s+años)|menores\s+de\s+\d{1,2}\s+años|entre\s+\d{1,2}\s+y\s+\d{1,2}\s+años|'
+    r'de\s+\d{1,2}\s+a\s+\d{1,2}\s+años|alumn[oa]s?\s+(?:de|matriculad)|estudiantes\s+de)', re.I)
+ELEGIBILIDAD_GENERICA = ('Con requisitos de participación (edad, residencia o vinculación con el convocante): '
+                         'consulta las bases antes de enviar.')
+ELEGIBILIDAD_MAX = 220
+ARRANQUE = re.compile(r'\b(?:Podr[áa]n?|Pueden?|Abiert[oa]|Dirigid[oa]|Destinad[oa]|El concurso|El certamen|'
+                      r'La convocatoria|Los participantes|Las personas|Requisitos:)')
 # Géneros del descubridor -> etiqueta pública (la que ya usan las fichas hechas a mano).
 GENEROS = {'cuento': 'cuento', 'relato': 'relato', 'microrrelato': 'microrrelato', 'poesia': 'poesía',
            'novela': 'novela', 'ensayo': 'ensayo', 'teatro': 'teatro', 'comic': 'cómic', 'periodismo': 'periodismo',
@@ -115,6 +126,31 @@ def fecha_es(plazo: str) -> str:
     return f'{d} de {rv.MESES[m - 1]} de {y}'
 
 
+def requisitos(pagina: str) -> str:
+    """Primera frase de la página que fija quién puede participar (edad, residencia, centro); '' si no hay."""
+    if '<' in pagina:
+        pagina = re.sub(r'(?is)<(script|style)\b.*?</\1>', ' ', pagina)
+        pagina = rv.html.unescape(re.sub(r'<[^>]+>', ' ', pagina))
+    plano = re.sub(r'\s+', ' ', pagina).strip()
+    m = REQUISITO.search(plano)
+    if not m:
+        return ''
+    punto = plano.rfind('. ', 0, m.start())
+    inicio = max(punto + 2 if punto >= 0 else 0, m.start() - 120)
+    # Sin punto, la ventana arrastra el título del apartado («REQUISITOS DEL PARTICIPANTE Podrán…»):
+    # se empieza en el último arranque de frase de requisitos, si lo hay.
+    arranques = list(ARRANQUE.finditer(plano, inicio, m.start()))
+    if arranques:
+        inicio = arranques[-1].start()
+    fin = plano.find('. ', m.end())
+    fin = len(plano) if fin < 0 else fin + 1
+    frase = re.sub(r'^(?:\d{1,2}|[a-z])\s*[-.)º]\s*', '', plano[inicio:fin].strip(' ,;:-'))
+    if len(frase) > ELEGIBILIDAD_MAX:
+        corte = frase.rfind(' ', 0, ELEGIBILIDAD_MAX - 1)
+        frase = frase[:corte if corte > 0 else ELEGIBILIDAD_MAX - 1].rstrip(' ,;:') + '…'
+    return frase[:1].upper() + frase[1:]
+
+
 def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
     """(ficha, '') si la página oficial la confirma; (None, motivo) si no."""
     motivo = bloqueada(cand)
@@ -162,6 +198,8 @@ def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
     }
     if not ficha['organizer']:
         return None, 'sin organizador'
+    if any(f.startswith(RESTRINGIDA) for f in cand.get('flags', [])) or cand.get('restricted'):
+        ficha['eligibility'] = requisitos(pagina) or ELEGIBILIDAD_GENERICA
     return ficha, ''
 
 

@@ -91,7 +91,7 @@ inf = rp.promover(d, [cand()], HOY, fetch=red_caida, hilos=1)
 check(not d['items'] and inf['descartes'][0]['motivo'].startswith('fuente inaccesible'), 'red caída -> fuera')
 
 # Banderas que impiden el alta automática.
-for flag in ('solo agregador', 'requisitos de residencia/edad', 'posible vanity: coedición',
+for flag in ('solo agregador', 'posible vanity: coedición',
              'cesión de derechos: leer alcance', 'cuota de inscripción', 'plazo en las bases'):
     d = data_vacia()
     rp.promover(d, [cand(flags=[flag])], HOY, fetch=fetch_ok, hilos=1)
@@ -116,6 +116,30 @@ check(len(d['items']) == 1, 'misma convocatoria dos veces -> una ficha')
 antes = copy.deepcopy(d)
 rp.promover(d, [cand()], HOY, fetch=fetch_ok, hilos=1)
 check(d == antes, 'segunda ejecución no duplica')
+
+# Residencia/edad: entra, con «Quién puede participar» de la página o el aviso genérico; nunca inventado.
+RESTR = ['gratuidad sin acreditar', 'requisitos de residencia/edad']
+d = data_vacia()
+pag = PAGINA.replace('</p>', '</p><p>Bases. Podrán participar las personas empadronadas en Alhaurín el Grande '
+                     'mayores de 16 años. Cada autor enviará un relato.</p>')
+rp.promover(d, [cand(flags=RESTR, restricted=True)], HOY, fetch=lambda u: pag, hilos=1)
+el = d['items'][0].get('eligibility', '') if d['items'] else ''
+check(el == 'Podrán participar las personas empadronadas en Alhaurín el Grande mayores de 16 años.',
+      f'requisito sacado de la página: {el!r}')
+builder.validate(d['items'][0])
+d = data_vacia()
+rp.promover(d, [cand(flags=RESTR, restricted=True)], HOY, fetch=fetch_ok, hilos=1)
+check(d['items'] and d['items'][0]['eligibility'] == rp.ELEGIBILIDAD_GENERICA, 'sin frase en la página -> aviso genérico')
+largo = rp.requisitos('<p>Residentes en ' + 'la comarca y alrededores ' * 30 + '.</p>')
+check(len(largo) <= rp.ELEGIBILIDAD_MAX and largo.endswith('…'), f'requisito largo recortado: {len(largo)}')
+check(rp.requisitos('<script>var residentes en = 1</script><p>Abierto a todo el mundo.</p>') == '',
+      'el código de la página no cuenta como requisito')
+check(rp.requisitos('Requisitos: tener entre 18 y 35 años') == 'Requisitos: tener entre 18 y 35 años',
+      'frase sin punto final completa')
+check(rp.requisitos('<h2>REQUISITOS DEL PARTICIPANTE</h2><p>Podrán tomar parte las personas residentes en España.</p>')
+      == 'Podrán tomar parte las personas residentes en España.', 'sin el título del apartado')
+check(rp.requisitos('<li>2- Pueden participar alumnos matriculados en secundaria.</li>')
+      == 'Pueden participar alumnos matriculados en secundaria.', 'sin el número de la base')
 
 # Microrrelato y tipos.
 check(rp.generos(cand(title='Concurso de microrrelatos Abracadabra')) == ['microrrelato'], 'microrrelato desde el título')
