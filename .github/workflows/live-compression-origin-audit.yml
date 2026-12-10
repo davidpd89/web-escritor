@@ -1,7 +1,8 @@
 name: Live compression origin audit
 
 on:
-  pull_request:
+  push:
+    branches: [main]
     paths:
       - "qa/live-compression-origin.mjs"
       - ".github/workflows/live-compression-origin-audit.yml"

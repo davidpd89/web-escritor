@@ -203,6 +203,35 @@ def checks_to_run(skip_covered: bool) -> tuple[list[tuple[str, str]], list[tuple
     return run_list, skipped
 
 
+# Segundos medidos en la puerta (run 48536341914, 4 a la vez en 4 CPU). Solo sirven para repartir en partes
+# equilibradas; una comprobación sin peso cuenta PESO_DEFECTO.
+PESOS = {
+    "CI parity: editorial facts": 554,
+    "CI parity: public document/form contract": 354,
+    "CI parity: public time semantics": 317,
+    "CI parity: jsonld absolute URLs": 303,
+    "CI parity: interaction a11y anti-patterns": 253,
+}
+PESO_DEFECTO = 60
+# La parte 1 corre en «Comprobaciones del artefacto», que ya tiene ~5 min de otros pasos (contratos Node, versiones).
+CARGA_PARTE_1 = 300
+
+
+def repartir(checks: list[tuple[str, str]], parte: int, partes: int) -> list[tuple[str, str]]:
+    """Las comprobaciones de la parte `parte` (1..partes): mayor peso primero a la parte menos cargada (LPT).
+
+    Determinista y en el orden declarado en CHECKS: cada check cae en una sola parte y la unión es la lista entera."""
+    if partes <= 1:
+        return list(checks)
+    carga = [CARGA_PARTE_1] + [0] * (partes - 1)
+    destino: dict[str, int] = {}
+    for label, _ in sorted(checks, key=lambda c: (-PESOS.get(c[0], PESO_DEFECTO), CHECKS.index(c) if c in CHECKS else 0)):
+        i = min(range(partes), key=lambda k: (carga[k], k))
+        destino[label] = i + 1
+        carga[i] += PESOS.get(label, PESO_DEFECTO)
+    return [c for c in checks if destino[c[0]] == parte]
+
+
 def status_label(code: int) -> str:
     return "PASS" if code == 0 else "FAIL"
 
@@ -213,7 +242,7 @@ def clip(text: str, limit: int = 900) -> str:
     return text[:limit] + "\n... [truncated]"
 
 
-def build_report(output: Path, skip_covered: bool = False) -> int:  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
+def build_report(output: Path, skip_covered: bool = False, parte: int = 1, partes: int = 1) -> int:  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     now = dt.datetime.now(dt.timezone.utc).isoformat()
     head = git_output(["rev-parse", "HEAD"])
     branch = git_output(["branch", "--show-current"])
@@ -225,6 +254,9 @@ def build_report(output: Path, skip_covered: bool = False) -> int:  # skipcq: PY
     # Las comprobaciones son independientes y de solo lectura: en serie tardaban ~18 min. Se ejecutan a la vez y el
     # informe conserva el orden declarado en CHECKS.
     checks, skipped = checks_to_run(skip_covered)
+    # 10/12: con 40 comprobaciones en 4 CPU el paso tardaba 11 min; la puerta lo reparte en jobs paralelos.
+    checks = repartir(checks, parte, partes)
+    print(f"release-readiness: parte {parte}/{partes}: {len(checks)} comprobaciones")
     workers = min(len(checks), max(2, os.cpu_count() or 2))
     with ThreadPoolExecutor(max_workers=workers) as pool:
         outcomes = list(pool.map(lambda check: timed_run(check[1]), checks))
@@ -251,7 +283,7 @@ def build_report(output: Path, skip_covered: bool = False) -> int:  # skipcq: PY
 
     sitemap_urls = load_sitemap_urls()
     route_results = []
-    for route, mode in ROUTE_CHECKS:
+    for route, mode in (ROUTE_CHECKS if parte == 1 else []):  # el inventario de rutas, una sola vez
         if mode == "sitemap":
             ok = route_in_sitemap(route, sitemap_urls)
         else:
@@ -368,10 +400,18 @@ def main() -> int:
         action="store_true",
         help="Omitir los checks que content-index-check.yml ya ejecuta con el mismo comando (solo en la puerta de PR)",
     )
+    parser.add_argument(
+        "--parte",
+        default="1/1",
+        help="K/N: ejecutar solo la parte K de N (la puerta reparte las comprobaciones en jobs paralelos)",
+    )
     args = parser.parse_args()
+    parte, partes = (int(x) for x in args.parte.split("/"))
+    if not 1 <= parte <= partes:
+        parser.error(f"--parte fuera de rango: {args.parte}")
     output = ROOT / args.output
     output.parent.mkdir(parents=True, exist_ok=True)
-    code = build_report(output, skip_covered=args.omitir_cubiertos)
+    code = build_report(output, skip_covered=args.omitir_cubiertos, parte=parte, partes=partes)
     print(f"release-readiness: wrote {output.relative_to(ROOT)}")
     if code != 0:
         print("release-readiness: BLOCKED (one or more checks failed)")

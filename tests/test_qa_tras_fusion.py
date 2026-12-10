@@ -1,11 +1,9 @@
-"""ADR 0003: un QA de navegador no obligatorio corre en la PR solo si cambia su propio test.
+"""ADR 0005 (sustituye en la PR al ADR 0003): un QA no obligatorio no corre en la PR; se comprueba tras fusionar.
 
-08/12: en una PR amplia (#1936) se lanzaban 135 jobs no obligatorios (292 min de runner) frente a 14 obligatorios
-(73 min). Con 20 runners, lo obligatorio esperaba en cola detrás de lo que no decide la fusión. Los ficheros
-compartidos (CSS/JS globales, builders, datos) se comprueban tras fusionar, con `push` a main.
-
-Regla por forma: en todo workflow que monte navegador o generados y no dé un check obligatorio, cada ruta de
-`pull_request.paths` es propia (qa/, tests/, .github/) y las rutas amplias van en `push`.
+08/12: una PR amplia (#1936) lanzaba 135 jobs no obligatorios frente a 14 obligatorios; 10/12: aun con el ADR 0003,
+#2074 lanzaba 19 workflows y la puerta esperaba 17 min en cola. Ahora en la PR corren solo los que dan checks
+obligatorios (tests/test_pr_solo_obligatorios.py); el resto corre con `push` a main, y la vigilancia de main
+(el autorreparador nocturno, por la marca MARCA_QA_MAIN) repara su rojo.
 """
 from pathlib import Path
 import re
@@ -13,56 +11,63 @@ import re
 import yaml
 
 RAIZ = Path(__file__).resolve().parents[1]
-# Workflows que dan los checks obligatorios del ruleset de main: corren completos en la PR.
 OBLIGATORIOS = {'required-merge-gate.yml', 'lighthouse-ci.yml', 'pa11y-baseline.yml', 'sitewide-reflow-qa.yml',
-                'visual-regression-qa.yml', 'content-index-check.yml', 'pro-resources-qa.yml', 'pr-marcadores.yml'}
-PROPIAS = ('qa/', 'tests/', '.github/workflows/', '.github/actions/')
-# Ya tenían push o workflow_run antes del ADR; se revisan en su fase (sin entradas muertas).
+                'visual-regression-qa.yml', 'content-index-check.yml', 'pr-marcadores.yml'}
+# Sin push a main por diseño (los relanza otro disparador); sin entradas muertas.
 PENDIENTES = {
-    'cuaderno-browser-qa.yml': 'push propio previo',
-    'cuaderno-topics-browser-qa.yml': 'push propio previo',
-    'navigation-roundtrip-audit.yml': 'push propio previo',
     'postdeploy-deep-audit.yml': 'tras el despliegue (workflow_run)',
-    'reading-failure-resilience.yml': 'push propio previo',
 }
+
+
+# Corren en main pero no son QA vigilado por la marca: tienen su propia vigilancia o son despliegue/generación.
+NO_VIGILADOS = {'deploy-pages.yml', 'generados-main.yml', 'main-contratos.yml', 'postdeploy-deep-audit.yml'}
+
+
+def vigilados():
+    """QA no obligatorio que corre en push a main: su rojo lo repara el autorreparador por la marca."""
+    return [f for f, on in candidatos() if 'push' in on and f.name not in NO_VIGILADOS]
 
 
 def disparadores(f):
     wf = yaml.safe_load(f.read_text(encoding='utf-8'))
-    return wf.get(True) or wf.get('on') or {}
+    on = wf.get(True) or wf.get('on') or {}
+    if isinstance(on, str):
+        return {on: None}
+    if isinstance(on, list):
+        return dict.fromkeys(on)
+    return on
 
 
 def candidatos():
+    """QA de navegador o sobre generados que no da check obligatorio."""
     for f in sorted((RAIZ / '.github/workflows').glob('*.yml')):
         if f.name in OBLIGATORIOS or not re.search(r'playwright|materializar', f.read_text(encoding='utf-8')):
             continue
-        on = disparadores(f)
-        if isinstance(on, dict) and isinstance(on.get('pull_request'), dict):
-            yield f, on
+        yield f, disparadores(f)
 
 
-def propia(p):
-    return p.startswith(PROPIAS) or 'fixture' in p
-
-
-def test_pr_solo_con_rutas_propias():
-    malos = {}
-    for f, on in candidatos():
-        if f.name in PENDIENTES:
-            continue
-        ajenas = [p for p in on['pull_request'].get('paths') or ['(sin paths: toda PR)'] if not propia(p)]
-        if ajenas:
-            malos[f.name] = ajenas[:3]
-    assert malos == {}, ('QA no obligatorio con rutas compartidas en pull_request: muévelas a push (ADR 0003) o, si '
-                         'debe decidir la fusión, hazlo check obligatorio')
+def test_ningun_qa_no_obligatorio_en_la_pr():
+    en_pr = [f.name for f, on in candidatos() if 'pull_request' in on or 'pull_request_target' in on]
+    assert en_pr == []
 
 
 def test_lo_compartido_se_comprueba_tras_fusionar():
-    sin_push = [f.name for f, on in candidatos() if f.name not in PENDIENTES
-                and (on.get('push') or {}).get('branches') != ['main']]
-    assert sin_push == []
+    sin_main = []
+    for f, on in candidatos():
+        if f.name in PENDIENTES or 'push' not in on:
+            continue
+        if ((on.get('push') or {}).get('branches') or ['main']) != ['main']:
+            sin_main.append(f.name)
+    assert sin_main == []
 
 
 def test_sin_pendientes_muertos():
     vivos = {f.name for f, _ in candidatos()}
     assert set(PENDIENTES) - vivos == set()
+
+
+if __name__ == '__main__':
+    for nombre, fn in list(globals().items()):
+        if nombre.startswith('test_'):
+            fn()
+    print('ok')

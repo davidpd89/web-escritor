@@ -140,7 +140,9 @@ for name in EXCLUDED:
     text = (ROOT / f".github/workflows/{name}.yml").read_text(encoding="utf-8")
     m = re.search(r"^  pull_request:[ \t]*\n((?:    .*\n|\s*\n)*)", text, re.M)
     if not m:
-        falla(f"{name}: sin pull_request")
+        # Sin pull_request (ADR 0005): un PR de contenido no puede dispararlo; basta con que lo relance la auditoría.
+        if f"{name}.yml" not in weekly:
+            falla(f"{name}: no está en weekly-full-audit.yml")
         continue
     block = m.group(1)
     propias = re.findall(r"^      - '([^'!][^']*)'", block, re.M)

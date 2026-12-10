@@ -2,10 +2,6 @@ name: Manecillas buy CTA QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/manecillas-buy-cta-contract.mjs'
-      - '.github/workflows/manecillas-buy-cta-qa.yml'
   push:
     branches: [main]
     paths:

@@ -2,11 +2,6 @@ name: Analytics hostname allowlist QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-third-party-integrations.py'
-      - 'qa/analytics-hostname-allowlist-browser.mjs'
-      - '.github/workflows/analytics-hostname-allowlist-qa.yml'
   push:
     branches: [main]
     paths:
