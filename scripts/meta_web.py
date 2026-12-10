@@ -8,8 +8,16 @@ la de otro proceso.
 Edge con sesión iniciada en Meta AI y en Perplexity y sin extensiones: puerto 9265 por defecto (`META_PUERTO`),
 perfil %USERPROFILE%\\.edge-meta-9265, en el menú de «Abrir Edge por puerto». Cada chat es una entrada de SITIOS:
 sumar otro es dar su URL y sus selectores, no copiar el módulo.
+
+10/12 (David: memoria): el Edge 9265 quedaba abierto (~550 MB) cuando el bucle no hacía nada. Ahora se abre bajo
+demanda si el puerto está cerrado (`abrir_edge`) y `send.reposo()` lo cierra por CDP (`Browser.close`, guarda las
+cookies; nunca un kill) cuando no queda ninguna pestaña con trabajo. reading-texts lo llama tras REPOSO_S de espera
+sin lotes, y también al salir del proceso.
 """
+import atexit
 import os
+import socket
+import subprocess
 import time
 from dataclasses import dataclass
 
@@ -33,6 +41,12 @@ SIN_SESION = ('Iniciar sesión', 'Log in')
 # apartaba sin culpa del libro. «Unas horas» es todo lo que dice el servicio: se duerme ese plazo y se vuelve a mirar.
 SIN_CUPO = ('alcanzado tu límite', 'alcanzado el límite', 'reached your limit', 'reached the limit')
 SIN_CUPO_ESPERA_S = 3 * 3600
+EDGE = os.environ.get('META_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
+ARRANQUE_S = 30
+# Error de un Edge cerrado a mitad de lote (por otro proceso que lo puso en reposo, o por David): se reconecta y se
+# repite el lote una vez en vez de contarlo como fallo del libro.
+CERRADO = ('Target page, context or browser has been closed', 'Browser has been closed', 'Connection closed',
+           'Target closed', 'ECONNREFUSED')
 # Aviso de cookies que tapa el compositor la primera vez (o cuando caduca la elección).
 COOKIES = ('Solo las necesarias', 'Only necessary', 'Rechazar todo', 'Reject all')
 
@@ -114,6 +128,51 @@ def _enviar(page, texto, sitio=SITIOS['meta']):
     caja.press('Enter')
 
 
+def puerto_abierto(puerto, host='127.0.0.1', timeout=0.6):
+    try:
+        with socket.create_connection((host, puerto), timeout=timeout):
+            return True
+    except OSError:
+        return False
+
+
+def perfil(puerto):
+    return os.path.join(os.path.expanduser('~'), f'.edge-meta-{puerto}')
+
+
+def edge_args(puerto):
+    """Edge ligero y propio: su perfil (con la sesión de Meta AI y Perplexity), sin extensiones ni ventana inicial."""
+    return [f'--remote-debugging-port={puerto}', f'--user-data-dir={perfil(puerto)}', '--no-first-run',
+            '--no-default-browser-check', '--disable-extensions', '--disable-sync', '--no-startup-window']
+
+
+def abrir_edge(puerto, espera_s=ARRANQUE_S, lanzar=subprocess.Popen, abierto=puerto_abierto, dormir=time.sleep):
+    """Abre el Edge del puerto si está cerrado. True si lo abrió este proceso; False si ya estaba abierto."""
+    if abierto(puerto):
+        return False
+    if not os.path.exists(EDGE):
+        raise RuntimeError(f'Edge {puerto} cerrado y no se encuentra {EDGE} para abrirlo')
+    flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
+    lanzar([EDGE, *edge_args(puerto)], creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for _ in range(espera_s):
+        if abierto(puerto):
+            return True
+        dormir(1)
+    raise RuntimeError(f'el Edge {puerto} no abre el puerto en {espera_s} s')
+
+
+def _con_trabajo(url):
+    """Pestaña que frena el reposo: cualquiera salvo en blanco o la portada de un chat (la deja el menú al abrir)."""
+    url = (url or '').rstrip('/')
+    if not url or url.startswith(('about:', 'edge://', 'chrome://')):
+        return False
+    return url not in {s.url.rstrip('/') for s in SITIOS.values()}
+
+
+def _edge_cerrado(exc):
+    return any(m in str(exc) for m in CERRADO)
+
+
 def _abrir(contexto, sitio=SITIOS['meta']):
     page = contexto.new_page()
     try:
@@ -147,22 +206,61 @@ def make_send(puerto=None, sitio='meta'):
 
     def contexto():
         if 'ctx' not in estado:
+            abrir_edge(puerto)
             estado['pw'] = sync_playwright().start()
             navegador = estado['pw'].chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=15000)
-            estado['ctx'] = navegador.contexts[0]
+            estado['nav'], estado['ctx'] = navegador, navegador.contexts[0]
         return estado['ctx']
 
+    def soltar():
+        pw = estado.pop('pw', None)
+        estado.pop('ctx', None)
+        estado.pop('nav', None)
+        if pw:
+            try:
+                pw.stop()
+            except Exception:  # noqa: BLE001 - conexión ya caída
+                pass
+
+    def reposo():
+        """Cierra el Edge si no queda ninguna pestaña con trabajo (de este u otro bucle). True si lo cerró."""
+        if 'ctx' not in estado:
+            return False
+        try:
+            if any(_con_trabajo(p.url) for p in estado['ctx'].pages):
+                return False
+            sesion = estado['nav'].new_browser_cdp_session()
+            try:
+                sesion.send('Browser.close')
+            except Exception:  # noqa: BLE001 - el navegador corta la conexión al cerrarse
+                pass
+            return True
+        except Exception:  # noqa: BLE001 - sin respuesta: se deja como esté
+            return False
+        finally:
+            soltar()
+
     def send(question, _port, wait_min, follow_up):
+        try:
+            return _send(question, wait_min, follow_up)
+        except (SinSesion, SinCupo):
+            raise
+        except Exception as exc:
+            if not _edge_cerrado(exc):
+                raise
+            # Edge cerrado a mitad de lote: se reabre y se repite una vez.
+            soltar()
+            return _send(question, wait_min, follow_up)
+
+    def _send(question, wait_min, follow_up):
         plazo = max(120, wait_min * 60)
         try:
             page = _abrir(contexto(), sitio)
         except (SinSesion, SinCupo):
             raise
         except Exception:
-            # Edge reiniciado o conexión CDP caída: se reconecta en el siguiente lote.
-            if estado.get('pw'):
-                estado.pop('pw').stop()
-            estado.pop('ctx', None)
+            # Edge reiniciado o conexión CDP caída: se reconecta en el siguiente intento.
+            soltar()
             raise
         try:
             message, n = question, 0
@@ -186,4 +284,6 @@ def make_send(puerto=None, sitio='meta'):
                 pass
 
     send.origen = sitio.origen
+    send.reposo = reposo
+    atexit.register(reposo)
     return send

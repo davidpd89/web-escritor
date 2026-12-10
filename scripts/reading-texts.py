@@ -829,10 +829,27 @@ def consult_batch(payloads, state, args):
         wait = idle_seconds(exc)
         # El mensaje, no solo el tipo: «RuntimeError» no distingue un 413 (lote demasiado grande) de un 401.
         print(f'Lote {ids[0]}…: {type(exc).__name__}: {str(exc)[:300]}; espera {wait // 60:.0f} min', flush=True)
-        time.sleep(wait)
+        esperar(args, wait)
         # Sin sesión o sin cupo, ningún lote podía salir: no es culpa de estos libros y no cuenta para apartarlos
         # (09/12: Perplexity sin cupo apartó lote tras lote toda la noche).
         return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo'} else None
+
+
+# 10/12 (David: memoria): el Edge del chat web (Meta/Perplexity, ~550 MB) quedaba abierto mientras el bucle esperaba
+# libros nuevos o cupo. Con REPOSO_S de espera acumulada sin lotes se cierra (`send.reposo`) y el siguiente lote lo
+# reabre. Las esperas cortas sueltas no lo cierran: entre lote y lote sigue abierto.
+REPOSO_S = 5 * 60
+
+
+def esperar(args, segundos, dormir=None):
+    # time.sleep se busca al llamar (no al definir): los tests que lo sustituyen siguen sin dormir de verdad.
+    dormir = dormir or time.sleep
+    args.ocioso = getattr(args, 'ocioso', 0) + segundos
+    reposo = getattr(getattr(args, 'send', None), 'reposo', None)
+    if reposo and args.ocioso >= REPOSO_S:
+        if reposo():
+            print('Edge del chat en reposo (cerrado hasta el siguiente lote)', flush=True)
+    dormir(segundos)
 
 
 STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión
@@ -1279,22 +1296,22 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
             if rows is None:
                 streak = note_failure([b['id'] for b in books], streak, parked)
                 continue
-            streak = {}
+            streak, args.ocioso = {}, 0
             write_json(STATE, state)
             done += len(books)
             since_publish += saved
             print(f'Lote de {len(books)}: {saved} guardados, {rejected} rechazados', flush=True)
         elif cola:  # todo lo pendiente lo tienen reservado otros bucles: se espera a que acaben o caduque la reserva
-            time.sleep(60)
+            esperar(args, 60)
         elif not args.refresh_data:
             # revisión de #1612: sigue vivo el reintento de una aplazada, o hay textos (de una fallida) para la próxima hora fija
             if publishing is not None or retry_at or (args.publish_at and since_publish):
-                time.sleep(60)
+                esperar(args, 60)
                 continue
             print('Sin pendientes', flush=True)
             break
         else:  # sin pendientes se esperan los libros nuevos que traiga la ingesta
-            time.sleep(600)
+            esperar(args, 600)
         if args.refresh_data:
             try:
                 data, seen = refreshed_catalogue(data, seen)
