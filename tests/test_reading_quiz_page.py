@@ -54,6 +54,22 @@ class QuizPageContractTest(unittest.TestCase):
                     '.catalogue-emotions-link', '[data-mood-match]'):
             self.assertIn(sel, CSS)
 
+    def test_entradas_del_registro_con_campos_obligatorios(self):
+        """Cada entrada que el constructor añade al registro trae lo que exige check-navigation-coverage."""
+        import json
+        nav = importlib.util.spec_from_file_location('nav_coverage_quiz', ROOT / 'scripts/check-navigation-coverage.py')
+        nav_mod = importlib.util.module_from_spec(nav)
+        sys.modules['nav_coverage_quiz'] = nav_mod
+        nav.loader.exec_module(nav_mod)
+        defaults = json.loads((ROOT / 'data/content-registry.json').read_text(encoding='utf-8')).get('defaults', {})
+        src = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+        lines = [ln for ln in src.splitlines() if "registry['entries']" in ln and "'id'" in ln]
+        self.assertTrue(lines)
+        for ln in lines:
+            keys = set(re.findall(r"'(\w+)'\s*:", ln))
+            missing = nav_mod.REQUIRED_EFFECTIVE_FIELDS - set(defaults) - keys
+            self.assertFalse(missing, f'faltan {sorted(missing)} en: {ln.strip()[:120]}')
+
     def test_ruta_en_publicador_y_generados(self):
         for rel in ('scripts/publish-reading-refresh.py', 'scripts/ci_content_lane.py'):
             self.assertIn(PATH, (ROOT / rel).read_text(encoding='utf-8'), rel)
