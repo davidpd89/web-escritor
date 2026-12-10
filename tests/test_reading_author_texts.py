@@ -66,6 +66,19 @@ class ValidateTest(unittest.TestCase):
         self.assertEqual(rat.extract('Aquí va:\n```json\n{"slug": "ana-perez", "x": 1}\n```')['x'], 1)
 
 
+class OrigenTest(unittest.TestCase):
+    def test_origen_records_the_mode_that_ran(self):
+        # El origen guardado dice el modo real (GPT_MODO o config/gpt-modos.json), no «high» fijo.
+        import os
+        from unittest import mock
+        text, _ = rat.validate(PAYLOAD, answer(), year=2026)
+        for modo in ('instant', 'high'):
+            with tempfile.TemporaryDirectory() as tmp, mock.patch.dict(os.environ, {'GPT_MODO': modo}):
+                self.assertTrue(rat.save(PAYLOAD, text, [], {}, out=Path(tmp)))
+                saved = json.loads((Path(tmp) / 'ana-perez.json').read_text(encoding='utf-8'))
+                self.assertEqual(saved['origen'], 'chatgpt-web-' + modo)
+
+
 class BuilderTest(unittest.TestCase):
     def test_broken_or_incomplete_files_are_ignored(self):
         text, _ = rat.validate(PAYLOAD, answer(), year=2026)

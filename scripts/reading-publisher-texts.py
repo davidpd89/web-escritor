@@ -204,7 +204,7 @@ def save(p, text, errors, state, out=OUT):
     h = source_hash(p)
     base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
     if text is not None and not errors:
-        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': 'chatgpt-web-high',
+        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': 'chatgpt-web-' + au.gpt_modo('fichas-editorial'),
                                                   'fecha_revision': datetime.now(ZoneInfo('Europe/Madrid')).strftime('%Y-%m-%d')})
         state[p['slug']] = {'hash': h, 'intentos': 0}
         return True
