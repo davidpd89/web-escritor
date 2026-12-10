@@ -1634,16 +1634,20 @@ def format_box(b, compact=False, anchor=None):
     for f in BOX_ORDER:
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
-            o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
+            o = {'formato': f, 'url': b['amazon_busqueda_isbn'], 'busqueda': True}
         if o:
-            price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver precio'
+            # 10/12: la búsqueda por ISBN no es una ficha comprobada; no dice «Ver precio» como si lo fuera.
+            searched = bool(o.get('busqueda'))
+            price = money(o['precio_centimos']) if o.get('precio_centimos') else ('Buscar por ISBN' if searched else 'Ver precio')
+            kind = 'busqueda' if searched else 'ficha'
+            hint = ' en Amazon, sin precio comprobado (otra pestaña)' if searched else ' en Amazon (otra pestaña)'
             found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
             # Porcentaje rojo junto al precio; el navegador lo muestra solo si la comprobación sigue vigente.
             badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
             said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
-            cells.append(f'<li><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} en Amazon (otra pestaña)</span></a></li>')
+            cells.append(f'<li><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" data-format-link="{kind}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said}{hint}</span></a></li>')
         elif (search := amazon_format_search(b, f)):
-            cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>Buscar</strong><span class="sr-only"> en Amazon, sin precio comprobado (otra pestaña)</span></a></li>')
+            cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" data-format-link="busqueda" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>Buscar</strong><span class="sr-only"> en Amazon, sin precio comprobado (otra pestaña)</span></a></li>')
         else:
             cells.append(f'<li><span class="catalogue-format is-missing" data-missing-format="{f}"><span>{FORMATS[f]}</span> <strong aria-hidden="true">—</strong><span class="sr-only">: sin precio comprobado en Amazon</span></span></li>')
     if compact:
