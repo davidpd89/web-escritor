@@ -2,11 +2,6 @@ name: Ferias archive parity QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-ferias-parity.py'
-      - 'qa/ferias-archive-browser.mjs'
-      - '.github/workflows/ferias-archive-parity-qa.yml'
   push:
     branches: [main]
     paths:

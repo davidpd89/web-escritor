@@ -2,12 +2,6 @@ name: Newsletter consent QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-newsletter-client-contract.mjs'
-      - 'qa/newsletter-consent-browser.mjs'
-      - 'qa/newsletter-popup-success-browser.mjs'
-      - '.github/workflows/newsletter-consent-qa.yml'
   push:
     branches: [main]
     paths:

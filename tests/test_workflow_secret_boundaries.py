@@ -21,9 +21,8 @@ SECRET_INHERIT = re.compile(r"^\s*secrets:\s*inherit\s*$", re.M)
 MODEL_USES = re.compile(r"(anthropics/claude-code|anthropics/claude-code-action|openai/codex-action)", re.I)
 MODEL_SECRET = re.compile(r"(ANTHROPIC|CLAUDE|OPENAI)", re.I)
 # Escrituras permitidas en pull_request, con motivo. Sin entradas muertas (test_allowlist_has_no_dead_entries).
-WRITE_ALLOWED = {
-    ("codeql.yml", "*:security-events"): "subir resultados a code scanning; no escribe en el repo",
-}
+# codeql.yml ya no corre en pull_request (ADR 0005), así que no hace falta ninguna excepción.
+WRITE_ALLOWED: dict = {}
 
 
 def load(path):
