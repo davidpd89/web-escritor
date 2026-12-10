@@ -2,12 +2,6 @@ name: Global discoverability closure QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'tests/test-pwa-api-bypass.mjs'
-      - 'tests/test-staging-publication-gate.py'
-      - 'qa/global-discoverability-browser.mjs'
-      - '.github/workflows/global-discoverability-closure-qa.yml'
   push:
     branches: [main]
     paths:

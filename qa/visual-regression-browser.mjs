@@ -176,7 +176,12 @@ async function capture(browser, routePath, viewport) {
   await page.clock.setFixedTime(new Date('2026-10-20T16:00:00Z'));
   await blockExternalNetwork(page);
   await stabilize(page);
+  // font-display:optional decide en ~100 ms si usa la fuente web; en frío era una moneda al aire y la página
+  // cambiaba de alto (home__tablet 2013 -> 2027 px, #2075). Una primera carga deja la fuente en la caché del
+  // contexto y la segunda la usa siempre.
   await page.goto(`${ORIGIN}${routePath}`, { waitUntil: 'load', timeout: 20000 });
+  await page.evaluate(() => document.fonts.ready);
+  await page.reload({ waitUntil: 'load', timeout: 20000 });
   await settle(page);
   const buffer = await page.screenshot({ fullPage: true });
   await context.close();

@@ -13,10 +13,6 @@ name: Section context parity QA
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/section-context-parity.mjs'
-      - '.github/workflows/section-context-parity-qa.yml'
   push:
     branches: [main]
     paths:

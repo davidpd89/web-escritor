@@ -11,15 +11,7 @@ on:
       - 'data/topic-collections.json'
       - 'qa/cuaderno-topics-browser.mjs'
       - '.github/workflows/cuaderno-topics-browser-qa.yml'
-  pull_request:
-    paths:
-      - 'cuaderno/temas/**'
-      - 'assets/v1-cuaderno-topics.css'
-      - 'scripts/build-topic-collections.py'
-      - 'data/topic-collections.json'
-      - 'qa/cuaderno-topics-browser.mjs'
-      - '.github/workflows/cuaderno-topics-browser-qa.yml'
-
+  workflow_dispatch:
 permissions:
   actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read

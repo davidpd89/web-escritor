@@ -1,17 +1,6 @@
 name: Catalogue failure resilience (advisory)
 
 on:
-  pull_request:
-    paths:
-      - 'assets/reading-catalogue.*'
-      - 'assets/reading-market.json'
-      - 'assets/v1-shell.js'
-      - 'recomendaciones/**'
-      - 'data/reading-catalogue.json'
-      - 'data/reading-catalogue/*.json'
-      - 'data/reading-catalogue/libros/*.json'
-      - 'qa/reading-failure-resilience-browser.mjs'
-      - '.github/workflows/reading-failure-resilience.yml'
   push:
     branches: [main]
     paths:
