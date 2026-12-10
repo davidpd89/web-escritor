@@ -77,6 +77,12 @@ check(not d['items'] and inf['descartes'][0]['motivo'] == 'las bases piden cuota
 d = data_vacia()
 inf = rp.promover(d, [cand(deadline='2027-01-16')], HOY, fetch=fetch_ok, hilos=1)
 check(not d['items'], 'plazo que la página no muestra -> fuera')
+# Edición anterior en la misma URL: día y mes sin año, o con el año pasado.
+for vieja in ('hasta el 15 de enero.', 'hasta el 15 de enero de 2026.'):
+    d = data_vacia()
+    inf = rp.promover(d, [cand()], HOY, fetch=lambda u, v=vieja: PAGINA.replace('hasta el 15 de enero de 2027.', v),
+                      hilos=1)
+    check(not d['items'], f'«{vieja}» sin el año del plazo -> fuera')
 d = data_vacia()
 inf = rp.promover(d, [cand(title='Premio de Novela Corta Ciudad de Nadie')], HOY, fetch=fetch_ok, hilos=1)
 check(not d['items'] and 'no nombra' in inf['descartes'][0]['motivo'], 'título ausente en la página -> fuera')

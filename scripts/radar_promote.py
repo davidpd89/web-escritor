@@ -174,6 +174,10 @@ def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
     texto = rv._texto(pagina) if '<' in pagina else pagina.lower()
     if not rv.fecha_en_texto(pagina, cand['deadline']):
         return None, rv.motivo_sin_plazo(pagina, cand['deadline'])
+    # «Hasta el 31 de enero» sin año confirma el día, pero no la edición: sin el año del plazo en ninguna parte de
+    # la página puede ser la convocatoria anterior. Mejor fuera (la reverificación la recogerá cuando se actualice).
+    if cand['deadline'][:4] not in texto:
+        return None, f'la página no menciona {cand["deadline"][:4]}: ¿edición anterior?'
     if not titulo_confirmado(cand['title'], texto):
         return None, 'la página oficial no nombra la convocatoria'
     pide_pago = bool(PAGO.search(texto))
