@@ -157,3 +157,8 @@ Pendiente (no comprobado a las 07:10):
 - #2054, #2047, #2048, #2050, #2051, #2059: OPEN/BLOCKED con CI en curso y auto-merge. #2052 (PR automática del
   reloj del radar) sin auto-merge: mirar si #2050 la deja de sobra.
 - Guía v7 (.worktrees/guias2) y Atlas (.worktrees/atlas3): sin PR; hay 6 de producto abiertas.
+
+## Después del cierre
+
+- Comprobado: la carga manual 48479744267 terminó en verde y su PR de datos #2060 se fusionó (08:03 UTC) con 716
+  ediciones; 5 libros apartados en cuarentena por contratos de datos, sin tumbar el lote.

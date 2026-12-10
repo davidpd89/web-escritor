@@ -79,9 +79,8 @@ casos de prueba y code review.
 - [x] #2032 NO se fusiona: lleva «No fusionar» (revisión del código existente, como #1969). El cierre de las 06:00 se
   equivocó al darla por lista.
 - [~] #2047: CSS subido a v67 al fusionar main (rama y main estaban en v66 con contenido distinto).
-- [~] (Alarmas de carga 02-07 h, cierre 07:03) #2049 fusionada ~06:26. Carga manual real 48479744267 despachada a
-  las 06:28 (motivo=manual): a las 07:15 seguía en «Discover, validate and publish»; su PR de datos AÚN NO comprobada.
-  Si cae: mirar el paso que falla y relanzar con `gh workflow run reading-catalogue-sync.yml -f motivo=manual`.
+- [x] (Alarmas de carga 02-07 h) Carga manual 48479744267 en verde; PR de datos **#2060** fusionada 08:03 UTC con
+  716 ediciones (5 en cuarentena por contrato: 3 títulos repetidos, 1 lema en mayúsculas, 1 ficha sin texto real).
 - [~] #2057 (QA intake + commerce, auto-merge). Tercer arreglo dentro: la ficha del sello tiene «Próximos
   lanzamientos» y «Novedades» con la misma clase .catalogue-author-books y la prueba sumaba duplicados (51 frente a
   39 en Taurus); ahora cuenta solo section[aria-labelledby="publisher-books"]. update-branch hecho tras #2049
