@@ -26,7 +26,9 @@ fresh_watch = [{**item, "verified_at": coverage["reviewed_at"]} for item in watc
 public = json.loads(radar.public_json(fresh, clock, fresh_watch))
 published = {item["id"] for key in ("items", "expired", "watchlist") for item in public[key]}
 assert targets <= published, f"reviewed contests missing from public output: {sorted(targets - published)}"
-ics = radar.build_ics(items, clock)
+# El ICS se mide igual que el JSON público: con verified_at fijado al reloj de la revisión. Con las fichas reales,
+# una reverificada después de esa fecha (verified_at > reloj) cuenta como «stale» y sale del calendario (10/12).
+ics = radar.build_ics(fresh, clock)
 pending = [item for item in watch if item.get("watch_kind") == "verification"]
 assert pending, "the source review has unresolved primary bases"
 for item in pending:
