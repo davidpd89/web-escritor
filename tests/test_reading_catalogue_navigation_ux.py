@@ -176,6 +176,8 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         hub = ''.join(p.read_text(encoding='utf-8') for p in pages)
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         kinds = {c['id']: c['tipo'] for c in data['categorias']}
+        # Franjas de edad que pone el constructor aunque los datos no las declaren (todo libro lleva una).
+        kinds.update({c['id']: c['tipo'] for c in (builder.AGE_ADULTS, builder.AGE_YOUTH, builder.AGE_CHILDREN)})
         for hidden in ('temporada', 'tematica', 'contenido', 'epoca'):
             self.assertNotIn(f'data-facet="{hidden}"', hub)
             self.assertNotIn(f'data-facet-group="{hidden}"', hub)
