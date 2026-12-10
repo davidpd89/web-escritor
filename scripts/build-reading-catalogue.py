@@ -4438,7 +4438,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, genre
     continuation_links = ''.join(f'<li><a href="{catalogue_page_url(n)}">Catálogo: página {n}</a></li>' for n in range(2, math.ceil(len(books) / CATALOGUE_PAGE_SIZE) + 1))
     continuation_links += ''.join(f'<li><a href="{authors_page_url(n)}">Autores: página {n}</a></li>' for n in range(2, author_pages + 1))
     continuation_links += ''.join(f'<li><a href="{publisher_page_url(p, n)}">{esc(p["nombre"])}: página {n}</a></li>' for p in publishers for n in range(2, publisher_page_count(p, books) + 1))
-    block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a> · <a href="' + PHOTO_CREDITS_URL + '">Créditos de las fotos de autores</a></p>'
+    block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="' + QUIZ_URL + '">Test de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a> · <a href="' + PHOTO_CREDITS_URL + '">Créditos de las fotos de autores</a></p>'
     if continuation_links:
         block += '<details class="directory-reading-books"><summary>Ver todas las páginas del catálogo</summary><ul class="directory-list">' + continuation_links + '</ul></details>'
     publisher_links = ''.join(f'<li><a href="{publisher_url(p)}">{esc(p["nombre"])}</a></li>' for p in publishers if any(book_publisher_slug(b) == p['slug'] for b in books))

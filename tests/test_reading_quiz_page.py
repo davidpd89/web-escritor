@@ -82,6 +82,11 @@ class QuizPageContractTest(unittest.TestCase):
         src = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
         self.assertFalse(re.search(r"['\"]#emocion=", src), 'el constructor aún genera enlaces #emocion=')
 
+    def test_el_mapa_del_sitio_enlaza_el_test(self):
+        # check-global-discoverability exige toda ruta del sitemap en el mapa del sitio (#2074 cayó en la puerta).
+        mapa = builder.render_map('<main></main>', [{'id': 'x'}])
+        self.assertIn(f'href="{builder.QUIZ_URL}"', mapa)
+
 
 if __name__ == '__main__':
     unittest.main()

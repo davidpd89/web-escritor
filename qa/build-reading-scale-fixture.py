@@ -64,6 +64,8 @@ with tempfile.TemporaryDirectory(prefix='reading-scale-') as directory:
         selected['libro_categorias']=[r for r in selected['libro_categorias'] if r['libro_id'] in selected_ids]
         builder.validate(selected,root)
         output['catalogues'][str(count)]={'html':builder.render_hub(selected,selected['libros'],template),'books':selected['libros'], 'pages':{builder.catalogue_page_url(n):builder.render_hub(selected,selected['libros'],template,page_number=n) for n in range(2,(count+builder.CATALOGUE_PAGE_SIZE-1)//builder.CATALOGUE_PAGE_SIZE+1)}}
+        # El test de lectura vive en su página (D5): misma fixture, servida en su ruta.
+        output['catalogues'][str(count)]['pages'][builder.QUIZ_URL]=builder.render_quiz_page(selected,selected['libros'],template)
     output['cover']=base64.b64encode((covers/'qa-reading-0.png').read_bytes()).decode()
 destination=Path(sys.argv[1])
 destination.parent.mkdir(parents=True,exist_ok=True)
