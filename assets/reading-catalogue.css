@@ -531,7 +531,7 @@ html.v1 li.genre-card>a:hover .genre-card__name{text-decoration:underline;text-u
 html.v1 li.genre-card .genre-stats{color:#475569;font:500 .88rem/1.4 var(--font-ui);}
 html.v1 li.genre-card .genre-stats strong{font-size:inherit;color:inherit;}
 html.v1 li.genre-card .genre-upcoming{display:inline;margin:0;padding:0;background:none;color:var(--catalogue-blue);font-size:inherit;}
-@media(max-width:450px){html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-fan{height:150px;}html.v1 .genre-fan img.catalogue-index__image{bottom:16px;height:110px;}html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-card__name{font-size:1rem;}}
+@media(max-width:699px){html.v1 [aria-labelledby="genres-list"] .catalogue-author-books{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.75rem .9rem;}html.v1 [aria-labelledby="genres-list"] li.genre-card>a{gap:.5rem;}html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-fan{height:136px;}html.v1 .genre-fan img.catalogue-index__image{bottom:14px;height:98px;}html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-card__name{font-size:.9375rem;}html.v1 li.genre-card .genre-stats{font-size:.8125rem;}}@media(max-width:699px){html.v1 .dp-guia-aviso{left:.5rem;right:4.75rem;bottom:.5rem;max-width:none;padding:.6rem .75rem;font-size:.875rem;}html.v1 .dp-guia-aviso__titulo{margin:0 0 .4rem;}html.v1 .dp-guia-aviso__acciones{gap:.3rem;}html.v1 .dp-guia-aviso button{min-height:2.5rem;padding:.25rem .6rem;font-size:.8125rem;}}
 
 /* Barra del catálogo calcada de Casa del Libro / Bookshop (10/12): buscador ancho encima de los resultados,
    pestañas de texto con subrayado, «Ordenar» a la derecha, filtros sin caja y atajos tras la lista. */
