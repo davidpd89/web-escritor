@@ -45,8 +45,13 @@ class GateEsperaTests(unittest.TestCase):
         self.assertEqual(puerta['if'], '${{ always() }}')
         # Todo corre tras la previa, y la puerta exige cada resultado: saltados o cancelados = roja.
         # Jobs sueltos, sin matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
+        # Los trozos de contratos esperan además a `orden` (10/12): los tres reparten con la misma lista. Si `orden`
+        # falla, los trozos quedan saltados y la puerta, roja.
+        self.assertNotIn('if', JOBS['orden'])
         for job in TRABAJOS:
-            self.assertIn(JOBS[job]['needs'], ('previa', ['previa', 'construir']), job)
+            permitidos = (['previa', 'construir', 'orden'],) if job.startswith('contratos-') else (
+                'previa', ['previa', 'construir'])
+            self.assertIn(JOBS[job]['needs'], permitidos, job)
             self.assertNotIn('if', JOBS[job])
             self.assertNotIn('strategy', JOBS[job])
         exige = [s for s in puerta['steps'] if s.get('env') == {

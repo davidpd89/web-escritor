@@ -55,6 +55,40 @@ jobs:
       - name: Check lockfile consistency
         run: python3 tests/test_requirements_lock.py
 
+  # Orden de los contratos (10/12): tests/contratos-lentos.txt reparte los tres trozos y llevaba desfasado desde el
+  # 05/12 porque nadie lo regeneraba; el trozo 1/3 cargaba con los dos más lentos (~22 min frente a ~12). Este job lo
+  # rehace con los últimos runs verdes, en paralelo con construir (fuera del camino crítico), y lo pasa por artefacto:
+  # los tres trozos y sus relanzamientos usan la misma lista, así que ninguno se salta ni repite un contrato. Si la API
+  # falla, sube la lista versionada.
+  orden:
+    name: Orden de los contratos
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/
+            /tests/
+
+      - name: Regenerar el orden con los últimos runs verdes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: timeout 180 python3 scripts/contratos_lentos.py --runs 3 || echo "::warning::Sin tiempos recientes; se usa la lista versionada."
+
+      - name: Subir la lista
+        uses: actions/upload-artifact@v7
+        with:
+          name: contratos-lentos
+          path: tests/contratos-lentos.txt
+          retention-days: 3
+
   # Construir una vez (08/12): los cinco jobs de abajo materializaban a la vez tras `previa`; en una PR que toca fuentes
   # (data/**, build-*.py) todos fallaban la caché en el mismo minuto y construían cada uno (~6 min x 5, PR #1936). Este
   # job deja la caché `generados-v3-<huella>` y los cinco la restauran con su mismo paso Materializar (acierto).
@@ -106,7 +140,7 @@ jobs:
   # Tres jobs sueltos y no una matriz: GitHub puede agregar como success una matriz con una entrada cancelada.
   contratos-1:
     name: Contratos Python (1/3)
-    needs: [previa, construir]
+    needs: [previa, construir, orden]
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -143,6 +177,12 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+
+      - name: Orden de los contratos (el mismo en los tres trozos)
+        uses: actions/download-artifact@v8
+        with:
+          name: contratos-lentos
+          path: tests
 
       - name: Run Python contracts
         shell: bash
@@ -150,7 +190,7 @@ jobs:
 
   contratos-2:
     name: Contratos Python (2/3)
-    needs: [previa, construir]
+    needs: [previa, construir, orden]
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -187,6 +227,12 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+
+      - name: Orden de los contratos (el mismo en los tres trozos)
+        uses: actions/download-artifact@v8
+        with:
+          name: contratos-lentos
+          path: tests
 
       - name: Run Python contracts
         shell: bash
@@ -194,7 +240,7 @@ jobs:
 
   contratos-3:
     name: Contratos Python (3/3)
-    needs: [previa, construir]
+    needs: [previa, construir, orden]
     runs-on: ubuntu-latest
     timeout-minutes: 130
     steps:
@@ -231,6 +277,12 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+
+      - name: Orden de los contratos (el mismo en los tres trozos)
+        uses: actions/download-artifact@v8
+        with:
+          name: contratos-lentos
+          path: tests
 
       - name: Run Python contracts
         shell: bash
