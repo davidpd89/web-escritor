@@ -10,8 +10,13 @@ html.v1 .reading-catalogue [hidden]{display:none!important;}
 html.v1 .reading-catalogue :is(button,input,select,a,summary):focus-visible{outline:2px solid var(--catalogue-blue);outline-offset:3px;}
 html.v1 .reading-catalogue .eyebrow{color:#926600;font:700 .74rem/1.4 var(--font-ui);letter-spacing:.075em;text-transform:uppercase;}
 html.v1 .catalogue-hero,html.v1 .catalogue-author-hero{max-width:none;padding:clamp(1.5rem,3vw,3rem) 0 2rem;background:linear-gradient(var(--catalogue-blue),var(--catalogue-blue)) left calc(100% - 4px)/100% 1.5px no-repeat,linear-gradient(var(--catalogue-gold),var(--catalogue-gold)) left bottom/100% 1.5px no-repeat;border:0;}
+html.v1 .reading-catalogue.recommendations-hub{padding-top:1rem;}
+html.v1 .reading-catalogue.recommendations-hub>.book-breadcrumb{padding-top:0;margin-bottom:.25rem;}
+html.v1 .catalogue-hero{padding:.25rem 0 1rem;background:none;border-bottom:1px solid #e6e1d7;}
 html.v1 .catalogue-hero h1,html.v1 .catalogue-author-hero h1{max-width:none;margin:.3rem 0 1rem;color:var(--catalogue-blue);font:400 clamp(2.5rem,5.2vw,5.4rem)/.98 var(--font-display);letter-spacing:-.035em;overflow-wrap:anywhere;}
 html.v1 .catalogue-hero>p:last-child,html.v1 .catalogue-author-hero>p:last-child{max-width:65ch;margin-bottom:0;line-height:1.65;}
+html.v1 .catalogue-hero h1{margin:0 0 .35rem;font-size:2.25rem;line-height:1.1;letter-spacing:-.02em;}
+html.v1 .catalogue-hero>p:last-child{font-size:1rem;line-height:1.5;}
 html.v1 .catalogue-filters{margin:2rem 0;padding:1.5rem;border:1px solid var(--catalogue-rule);border-top:3px solid var(--catalogue-blue);box-shadow:inset 0 3px 0 var(--catalogue-gold);background:linear-gradient(135deg,var(--catalogue-pale),#fff 75%);min-width:0;}
 html.v1 .catalogue-filters fieldset{min-width:0;margin:0;padding:0;border:0;}
 html.v1 .catalogue-filters legend{padding:0 0 1.25rem;color:var(--catalogue-deep);font:700 .82rem/1.5 var(--font-ui);letter-spacing:.06em;text-transform:uppercase;}
@@ -46,8 +51,8 @@ html.v1 .catalogue-grid{display:grid;grid-template-columns:repeat(auto-fill,minm
 html.v1 .catalogue-card{content-visibility:auto;contain-intrinsic-size:auto 420px;display:grid;grid-template-rows:auto 1fr;gap:.6rem;min-width:0;padding:.75rem;border:1px solid var(--catalogue-rule);border-top:3px solid var(--catalogue-blue);background:#fff;box-shadow:inset 0 2px 0 var(--catalogue-gold);}
 html.v1 .catalogue-card>div,html.v1 .catalogue-book-layout>div{min-width:0;}
 html.v1 .catalogue-card>div{display:flex;flex-direction:column;}
-html.v1 .catalogue-card__cover{display:flex;justify-content:center;align-items:flex-end;aspect-ratio:2/3;max-height:260px;}
-html.v1 .catalogue-card__cover img{width:auto;max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 2px 8px rgba(0,0,0,.18);}
+html.v1 .catalogue-card__cover{display:grid;place-items:center;box-sizing:border-box;aspect-ratio:3/4;width:100%;min-width:0;max-height:none;padding:10px;background:#f5f4f0;border-radius:3px;overflow:hidden;}
+html.v1 .catalogue-card__cover img{display:block;width:100%;height:100%;min-width:0;min-height:0;object-fit:scale-down;object-position:center;box-shadow:none;}
 html.v1 .catalogue-book-cover{display:block;width:100%;height:auto;object-fit:contain;}
 html.v1 .catalogue-card h3{margin:.15rem 0 .2rem;color:var(--catalogue-blue);font:400 clamp(1.15rem,1.5vw,1.35rem)/1.12 var(--font-display);letter-spacing:-.01em;overflow-wrap:anywhere;}
 html.v1 .catalogue-card h3 a{display:inline-block;min-width:24px;min-height:24px;color:inherit;text-decoration:none;}
@@ -217,8 +222,9 @@ html.v1 .catalogue-byline a{display:inline-flex;align-items:center;min-height:24
 html.v1 .catalogue-card .catalogue-rating{min-height:0;}
 html.v1 .catalogue-card .catalogue-rating a{min-height:24px;font-size:.76rem;}
 /* Comprar en Amazon: botón llamativo */
-html.v1 a.catalogue-buy-link{color:#1b1300;background:linear-gradient(180deg,#ffc94d,#f5a623);border:1px solid #c7861a;border-radius:999px;font-weight:700;letter-spacing:.01em;box-shadow:0 2px 0 #c7861a,0 6px 14px rgba(199,134,26,.28);transition:transform .12s,box-shadow .12s;}
-html.v1 a.catalogue-buy-link:hover,html.v1 a.catalogue-buy-link:focus-visible{color:#1b1300;background:linear-gradient(180deg,#ffd470,#ffb23d);border-color:#c7861a;transform:translateY(-1px);box-shadow:0 3px 0 #c7861a,0 9px 18px rgba(199,134,26,.34);}
+html.v1 a.catalogue-buy-link{color:#242424;background:#ffd814;border:1px solid #ffd814;border-radius:4px;font-weight:600;letter-spacing:.01em;text-transform:none;box-shadow:none;}
+html.v1 a.catalogue-buy-link:hover{color:#242424;background:#f7ca00;border-color:#f7ca00;}
+html.v1 a.catalogue-buy-link:focus-visible{color:#242424;background:#f7ca00;border-color:#f7ca00;outline:2px solid #173657;outline-offset:3px;}
 html.v1 .catalogue-rating a{color:#1f2a37;text-decoration:none;font:500 .85rem/1.4 var(--font-ui);}
 html.v1 .catalogue-price-range__fields{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;}
 html.v1 .catalogue-price-range__hint{margin:0 0 .5rem;font-size:.78rem;line-height:1.4;}
@@ -354,20 +360,7 @@ html.v1 .catalogue-own-text p{max-width:65ch;margin:0 0 1rem;line-height:1.65;}
 html.v1 .catalogue-author-count{margin:.25rem 0 .6rem;font-size:.95rem;}
 
 /* Familias de color por género (GPT UX r3, 08/12): mismo color en catálogo, géneros y autores. */
-html.v1 [data-genero="fantasia"]{--genre-accent:#7c3aed;--genre-bg:#ede9fe;--genre-ink:#5b21b6;}
-html.v1 [data-genero="romantasy"]{--genre-accent:#db2777;--genre-bg:#fce7f3;--genre-ink:#9d174d;}
-html.v1 [data-genero="romance"]{--genre-accent:#e11d48;--genre-bg:#ffe4e6;--genre-ink:#9f1239;}
-html.v1 [data-genero="thriller"]{--genre-accent:#475569;--genre-bg:#e2e8f0;--genre-ink:#334155;}
-html.v1 [data-genero="terror"]{--genre-accent:#dc2626;--genre-bg:#fee2e2;--genre-ink:#991b1b;}
-html.v1 [data-genero="cifi"]{--genre-accent:#2563eb;--genre-bg:#dbeafe;--genre-ink:#1e40af;}
-html.v1 [data-genero="historia"]{--genre-accent:#b45309;--genre-bg:#fef3c7;--genre-ink:#78350f;}
-html.v1 [data-genero="infantil"]{--genre-accent:#16a34a;--genre-bg:#dcfce7;--genre-ink:#166534;}
-html.v1 [data-genero="narrativa"]{--genre-accent:#0d9488;--genre-bg:#ccfbf1;--genre-ink:#115e59;}
-html.v1 [data-genero="ensayo"]{--genre-accent:#64748b;--genre-bg:#f1f5f9;--genre-ink:#334155;}
-html.v1 [data-genero="comic"]{--genre-accent:#ea580c;--genre-bg:#ffedd5;--genre-ink:#9a3412;}
-html.v1 [data-genero="poesia"]{--genre-accent:#4f46e5;--genre-bg:#e0e7ff;--genre-ink:#3730a3;}
-html.v1 [data-genero="bienestar"]{--genre-accent:#0891b2;--genre-bg:#cffafe;--genre-ink:#155e75;}
-html.v1 .catalogue-card[data-genero]{border-top:4px solid var(--genre-accent);}
+html.v1 [data-genero]{--genre-accent:#d9d4ca;--genre-bg:#f5f4f0;--genre-ink:#1b1917;}
 html.v1 .catalogue-tags a[data-genero]{background:var(--genre-bg);color:var(--genre-ink);border-color:var(--genre-accent);}
 html.v1 .catalogue-card .catalogue-tags--compact a{font-size:.8125rem;}
 html.v1 .catalogue-author-hero[data-genero]{border-top:6px solid var(--genre-accent);padding-top:1rem;}
@@ -390,7 +383,7 @@ html.v1 .quick-genres a{display:inline-flex;align-items:center;min-height:36px;p
 html.v1 .quick-genres a:hover{text-decoration:underline;}
 html.v1 .quick-genres a:focus-visible{outline:3px solid var(--genre-accent,var(--catalogue-blue));outline-offset:2px;}
 html.v1 .reading-catalogue [data-catalogue-count]{font-weight:700;font-variant-numeric:tabular-nums;}
-@media (max-width:600px){html.v1 .catalogue-hero{padding:.9rem 0 1rem;}html.v1 .catalogue-hero h1{margin:.2rem 0 .5rem;font-size:2rem;line-height:1.08;}html.v1 .catalogue-hero>p:last-child{font-size:.9rem;line-height:1.45;}html.v1 .catalogue-quiz{margin-block:.5rem;}html.v1 .quick-genres{flex-wrap:nowrap;overflow-x:auto;}html.v1 .quick-genres a{flex:none;white-space:nowrap;}}
+@media (max-width:600px){html.v1 .catalogue-hero{padding:.9rem 0 1rem;}html.v1 .catalogue-hero h1{margin:.2rem 0 .5rem;font-size:1.75rem;line-height:1.1;}html.v1 .catalogue-hero>p:last-child{font-size:.9rem;line-height:1.45;}html.v1 .catalogue-quiz{margin-block:.5rem;}html.v1 .quick-genres{flex-wrap:nowrap;overflow-x:auto;}html.v1 .quick-genres a{flex:none;white-space:nowrap;}}
 /* D1 (09/12): referencias Casa del Libro con nuestros colores. Cabeceras de faceta en caja, tarjeta compacta
    (sinopsis a 3 líneas, sin celdas «Buscar», compra abajo), tramos de precio y «Ocultar filtros» en escritorio. */
 html.v1 .catalogue-facets{gap:.45rem;}
@@ -432,7 +425,7 @@ html.v1 .catalogue-series__here,html.v1 .catalogue-series__note{color:#5a5650;fo
 /* D4 (09/12, GPT r1-r2): en móvil, una tarjeta por fila con la portada al lado; dos columnas de 159 px partían
    título, sello y sinopsis en muchas líneas (≈820 px por fila). «Ver ficha» va junto a los formatos y «Comprar»
    ocupa el ancho del texto. Mismo componente en catálogo, autor, sello y género (.catalogue-grid/.catalogue-card). */
-@media(max-width:450px){html.v1 .catalogue-grid{grid-template-columns:minmax(0,1fr);gap:.5rem;} html.v1 .catalogue-card{grid-template-columns:min(5.5rem,28%) minmax(0,1fr);grid-template-rows:auto;column-gap:.75rem;align-items:start;contain-intrinsic-size:auto 300px;} html.v1 .catalogue-card__cover{max-height:none;width:100%;} html.v1 .catalogue-card>div{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:.75rem;align-items:end;} html.v1 .catalogue-card>div>*{grid-column:1/-1;} html.v1 .catalogue-card>div>.catalogue-formats--card:has(.catalogue-format:not(.is-missing)){grid-column:1;} html.v1 .catalogue-card>div>.catalogue-formats--card:has(.catalogue-format:not(.is-missing))+.catalogue-card__ficha{grid-column:2;justify-self:end;white-space:nowrap;} html.v1 .catalogue-card>div>.catalogue-card__ficha{margin:.35rem 0 0;} html.v1 .catalogue-card>div>.catalogue-card__buy{margin-top:.4rem;} html.v1 .catalogue-card .catalogue-formats--card ul{grid-template-columns:repeat(auto-fit,minmax(min(6.5rem,100%),1fr));} html.v1 .catalogue-card .catalogue-when{flex-direction:row;flex-wrap:wrap;gap:0 .4rem;}}
+@media(max-width:450px){html.v1 .catalogue-grid{grid-template-columns:minmax(0,1fr);gap:.5rem;} html.v1 .catalogue-card{grid-template-columns:min(5.5rem,28%) minmax(0,1fr);grid-template-rows:auto;column-gap:.75rem;align-items:start;contain-intrinsic-size:auto 300px;} html.v1 .catalogue-card__cover{width:100%;padding:6px;} html.v1 .catalogue-card>div{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:.75rem;align-items:end;} html.v1 .catalogue-card>div>*{grid-column:1/-1;} html.v1 .catalogue-card>div>.catalogue-formats--card:has(.catalogue-format:not(.is-missing)){grid-column:1;} html.v1 .catalogue-card>div>.catalogue-formats--card:has(.catalogue-format:not(.is-missing))+.catalogue-card__ficha{grid-column:2;justify-self:end;white-space:nowrap;} html.v1 .catalogue-card>div>.catalogue-card__ficha{margin:.35rem 0 0;} html.v1 .catalogue-card>div>.catalogue-card__buy{margin-top:.4rem;} html.v1 .catalogue-card .catalogue-formats--card ul{grid-template-columns:repeat(auto-fit,minmax(min(6.5rem,100%),1fr));} html.v1 .catalogue-card .catalogue-when{flex-direction:row;flex-wrap:wrap;gap:0 .4rem;}}
 /* D4 (09/12): cabecera compacta en móvil para que el primer libro asome en la primera pantalla. Mismos bloques y textos
    (miga, hero, test, buscador, filtros plegados, mostrar/ordenar); solo menos aire y la cabecera de resultados en dos filas. */
 @media(max-width:600px){html.v1 .reading-catalogue>.book-breadcrumb{padding-top:.5rem;margin-bottom:0;} html.v1 .catalogue-hero{padding:.35rem 0 .7rem;} html.v1 .catalogue-hero h1{margin:.1rem 0 .3rem;} html.v1 .catalogue-hero>p:last-child{margin-top:0;} html.v1 .catalogue-quiz{margin-block:.5rem 0;} html.v1 .catalogue-quiz>summary{padding:.6rem .85rem;min-height:44px;font-size:.92rem;line-height:1.35;} html.v1 .catalogue-sidebar .catalogue-filters{margin:.5rem 0 0;padding:.65rem .8rem;} html.v1 .catalogue-sidebar .catalogue-filters legend,html.v1 .catalogue-hero>.eyebrow{margin:0;font-size:.8rem;line-height:1.3;} html.v1 .catalogue-search{gap:.25rem;} html.v1 .quick-genres{margin:.35rem 0 0;} html.v1 .reading-catalogue .catalogue-refine-toggle{margin-top:.5rem;min-height:44px;padding-block:.4rem;} html.v1 .catalogue-main .catalogue-results-head{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.35rem .6rem;padding:.6rem 0 .5rem;} html.v1 .catalogue-results-head h2{grid-column:1/-1;font-size:1.45rem;} html.v1 .catalogue-results-controls{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem;} html.v1 .catalogue-shortcuts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.15rem 1rem;font-size:.85rem;} html.v1 .catalogue-results-head [role="status"]{grid-column:1/-1;} html.v1 .catalogue-grid{margin-top:.6rem;}}
