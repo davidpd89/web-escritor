@@ -1,0 +1,106 @@
+name: Reading catalogue reaper
+# Vigía de cargas muertas. Cuando el runner pierde la comunicación (20/11: «The hosted runner lost communication»)
+# o el job llega al límite, los pasos «Close the night turn» y «Retry a failed night batch» de la propia carga no
+# corren: el libro de la noche queda con la carga en curso y no se reintenta hasta el siguiente reloj, si lo hay.
+# `workflow_run` es un evento, no un cron: GitHub no lo descarta con carga. Solo actúa si el apunte de esa carga sigue en
+# curso (scripts/noche.py huerfana); una carga que falló «normal» ya decidió su reintento ella misma.
+on:
+  workflow_run:
+    workflows: ['Reading catalogue intake']
+    types: [completed]
+    branches: [main]  # solo ejecuciones de main (tests/test-workflow-run-solo-main.py)
+  schedule:
+    # Repaso: un evento perdido dejaba las PR en borrador hasta el final de la carga siguiente (30/11) y la carga muerta
+    # sin recoger (r29). Descongela si no queda carga activa y recoge las cargas terminadas que siguen en curso.
+    - cron: '37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  recoger:
+    # Solo ejecuciones en rojo de la carga real sobre main; las canceladas a mano o por el grupo no se reintentan.
+    if: github.event_name == 'workflow_run' && contains(fromJSON('["failure","timed_out","cancelled","startup_failure"]'), github.event.workflow_run.conclusion) && github.event.workflow_run.head_branch == 'main' && vars.READING_INTAKE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write   # libro de la noche en la rama catalogo-estado
+      actions: write    # despacho del reintento
+    concurrency:
+      group: reading-catalogue-reaper
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts/noche.py
+            scripts/catalogo_estado.py
+            scripts/despachar_carga.sh
+            scripts/app_token.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Close a dead load and retry it
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+          MUERTA: ${{ github.event.workflow_run.id }}
+          INTENTO: ${{ github.event.workflow_run.run_attempt }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if python scripts/noche.py huerfana --run-muerto "$MUERTA" --intento-muerto "$INTENTO"; then
+            bash scripts/despachar_carga.sh reintento
+            echo "Carga muerta $MUERTA: reintento despachado." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  reconciliar:
+    # El evento workflow_run se pierde en una incidencia de GitHub (r29, 02/12): la carga muerta quedaba en curso en
+    # el libro hasta el reloj siguiente. Por cron se cotejan los apuntes en curso con Actions; una ejecución ya
+    # terminada se recoge igual que con el evento (mismo `noche.py huerfana`, mismo reintento).
+    if: github.event_name != 'workflow_run' && vars.READING_INTAKE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write   # libro de la noche en la rama catalogo-estado
+      actions: write    # despacho del reintento
+    concurrency:
+      group: reading-catalogue-reaper
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts/noche.py
+            scripts/catalogo_estado.py
+            scripts/despachar_carga.sh
+            scripts/app_token.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Recover loads whose completion event was lost
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
+        shell: bash
+        run: |
+          set -uo pipefail
+          python scripts/noche.py abiertas | while read -r run intento; do
+            estado="$(timeout 60 gh api "repos/$GH_REPO/actions/runs/$run/attempts/$intento" -q .status 2>/dev/null || true)"
+            if [ "$estado" != completed ]; then
+              echo "Carga $run/$intento: ${estado:-sin respuesta}; se deja." >> "$GITHUB_STEP_SUMMARY"
+              continue
+            fi
+            if python scripts/noche.py huerfana --run-muerto "$run" --intento-muerto "$intento"; then
+              bash scripts/despachar_carga.sh reintento
+              echo "Carga $run/$intento terminada sin evento: reintento despachado." >> "$GITHUB_STEP_SUMMARY"
+            fi
+          done
