@@ -52,6 +52,23 @@ class Resumir(unittest.TestCase):
         self.assertTrue(m['main_rojo_ahora'])
         self.assertIn('1/2 (50 %)', ca.markdown_metodo(m))
 
+    def test_fantasmas_sin_jobs_no_cuentan_como_fallos_ni_ramas_rojas(self):
+        def r(i, rama, conclusion):
+            d = run(i, ca.PUERTA, 'pull_request', '2026-12-10T10:00:00Z', '2026-12-10T10:00:00Z',
+                    '2026-12-10T12:00:00Z', conclusion)
+            d['head_branch'] = rama
+            return d
+        runs = [r(1, 'radar', 'failure'), r(2, 'radar', 'success'), r(3, 'otra', 'failure')]
+        detalle = {1: [], 2: [{'name': 'x'}], 3: [{'name': 'x'}]}  # el 1 se marcó rojo sin ejecutar nada
+        fantasmas = ca.fantasmas_de(runs, detalle)
+        self.assertEqual(fantasmas, {1})
+        self.assertEqual(ca.fantasmas_de(runs, {}), set())  # sin detalle no se adivina
+        fila = ca.resumir(runs, {2: 5.0, 3: 5.0}, fantasmas)[0]
+        self.assertEqual((fila['runs'], fila['fallidos'], fila['fantasmas'], round(fila['reloj'])), (2, 1, 1, 240))
+        m = ca.metodo(runs, fantasmas=fantasmas)
+        self.assertEqual((m['ramas_pr'], m['ramas_rojas']), (2, 1))
+        self.assertIn('fantasmas (fallidos sin jobs, no cuentan): 1', ca.markdown([fila], 7, True))
+
     def test_markdown_has_totals(self):
         filas = ca.resumir([run(1, 'A', 'push', '2026-12-02T10:00:00Z', '2026-12-02T10:00:00Z',
                                 '2026-12-02T10:10:00Z')])

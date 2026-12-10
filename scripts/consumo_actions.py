@@ -89,14 +89,26 @@ def por_job(jobs_por_run):
             for n, v in sorted(g.items(), key=lambda kv: -kv[1]['minutos'])]
 
 
-def resumir(runs, jobs=None):
-    """Agrupa por (workflow, evento). `jobs` opcional: {run_id: minutos de job}."""
+def fantasmas_de(runs, detalle):
+    """Runs fallidos sin ningún job: GitHub crea runs `pull_request` vacíos en PR abiertas con el token del bot y
+    los marca `failure` al fusionar (10/12: 55 de 60 rojos de las PR del radar). No gastan runner ni son fallos
+    reales; solo se distinguen con el detalle de jobs (`--jobs`): el run no trae ningún campo que los marque."""
+    return {r['id'] for r in runs if r.get('status') == 'completed' and r.get('conclusion') == 'failure'
+            and detalle.get(r['id']) == []}
+
+
+def resumir(runs, jobs=None, fantasmas=frozenset()):
+    """Agrupa por (workflow, evento). `jobs` opcional: {run_id: minutos de job}. Los `fantasmas` se cuentan
+    aparte y no suman runs, reloj ni fallos."""
     g = collections.defaultdict(lambda: {'runs': 0, 'reloj': 0.0, 'cola': 0.0, 'jobs': 0.0, 'cancelados': 0,
-                                         'fallidos': 0})
+                                         'fallidos': 0, 'fantasmas': 0})
     for r in runs:
         if r.get('status') != 'completed':
             continue
         e = g[(r['name'], r['event'])]
+        if r.get('id') in fantasmas:
+            e['fantasmas'] += 1
+            continue
         e['runs'] += 1
         e['reloj'] += minutos(r.get('run_started_at'), r.get('updated_at'))
         e['cola'] += minutos(r.get('created_at'), r.get('run_started_at'))
@@ -112,14 +124,14 @@ PUERTA = 'Required merge gate'
 CONTRATOS_MAIN = 'Contratos en main tras fusionar'
 
 
-def metodo(runs, ahora=None):
+def metodo(runs, ahora=None, fantasmas=frozenset()):
     """Métricas del método (ADR 0001) con los mismos runs, sin llamadas extra:
     - ramas de PR con la puerta en rojo alguna vez / ramas con puerta (incluye los rojos de «Espera a la carga»:
       son PR abiertas o actualizadas durante la carga, otra causa propia evitable);
     - runs relanzados (`run_attempt` > 1): cada uno es trabajo repetido;
     - minutos con main rojo: desde un «Contratos en main» fallido hasta el siguiente verde (o `ahora`)."""
     ahora = ahora or dt.datetime.now(dt.timezone.utc)
-    hechos = [r for r in runs if r.get('status') == 'completed']
+    hechos = [r for r in runs if r.get('status') == 'completed' and r.get('id') not in fantasmas]
     puerta = [r for r in hechos if r.get('name') == PUERTA and r.get('event') == 'pull_request']
     ramas = {r.get('head_branch') for r in puerta}
     rojas = {r.get('head_branch') for r in puerta if r.get('conclusion') == 'failure'}
@@ -154,7 +166,10 @@ def markdown(filas, dias, con_jobs):
     cab = f'## Consumo de Actions, últimos {dias} días\n\n'
     cab += (f'Runs: {tot("runs")} · minutos de reloj: {tot("reloj"):.0f}'
             + (f' · minutos de job: {tot("jobs"):.0f}' if con_jobs else '')
-            + f' · cancelados: {tot("cancelados")} · fallidos: {tot("fallidos")}\n\n')
+            + f' · cancelados: {tot("cancelados")} · fallidos: {tot("fallidos")}'
+            + (f' · fantasmas (fallidos sin jobs, no cuentan): {tot("fantasmas")}' if con_jobs else
+               ' · sin --jobs los runs fantasma (fallidos sin jobs) cuentan como fallidos')
+            + '\n\n')
     cab += '| workflow | evento | runs | min reloj | ' + ('min job | ' if con_jobs else '') + \
         'cola media (min) | cancel. | fallos |\n|---|---|---|---|' + ('---|' if con_jobs else '') + '---|---|---|\n'
     for f in filas:
@@ -175,8 +190,9 @@ def main(argv=None):
     sin_detalle = [i for i, js in detalle.items() if js is None]
     detalle = {i: js for i, js in detalle.items() if js is not None}
     jobs = {i: sum(minutos(j.get('started_at'), j.get('completed_at')) for j in js) for i, js in detalle.items()}
-    filas = resumir(runs, jobs if a.jobs else None)
-    texto = markdown(filas, a.dias, a.jobs) + markdown_metodo(metodo(runs))
+    fantasmas = fantasmas_de(runs, detalle)
+    filas = resumir(runs, jobs if a.jobs else None, fantasmas)
+    texto = markdown(filas, a.dias, a.jobs) + markdown_metodo(metodo(runs, fantasmas=fantasmas))
     if a.jobs:
         texto += ('\n### Por job (top 30)\n\n| job | ejecuciones | min de runner | cola media (min) |\n'
                   '|---|---|---|---|\n')

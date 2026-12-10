@@ -3013,6 +3013,11 @@ def itinerary_mention(data, b, authors=None):
     return ('<p class="reading-itinerary-mention"><strong>Por dónde empezar:</strong> es ' + (', '.join(parts[:-1]) + ' y ' + parts[-1] if len(parts) > 1 else parts[0]) + '.</p>')
 
 
+def work_year_label(year):
+    """Año de una obra en la ficha de autor: los a. C. llegan en negativo (Lao-Tse, Homero)."""
+    return f'{-year} a. C.' if year < 0 else str(year)
+
+
 def author_text_sections(a, t, selected, related_by_name, editions=('author-books', 'Ediciones en España')):
     """Secciones del texto propio: (índice de la página, antes de las ediciones, después de las ediciones).
 
@@ -3027,7 +3032,7 @@ def author_text_sections(a, t, selected, related_by_name, editions=('author-book
     before = render_reading_itinerary('empezar', 'Por dónde empezar a leer a ' + name, author_itinerary_steps(a, t, selected))
     before += ('<section class="catalogue-author-text" aria-labelledby="obras"><h2 id="obras">Libros de ' + esc(name) + ' en orden de publicación</h2>'
                '<p>Año de la primera edición original.</p><ol class="catalogue-author-works">'
-               + ''.join('<li><span class="catalogue-author-works__year">' + str(w['anio']) + '</span> ' + link(w['titulo'])
+               + ''.join('<li><span class="catalogue-author-works__year">' + work_year_label(w['anio']) + '</span> ' + link(w['titulo'])
                          + (' <span class="catalogue-author-works__original">(' + esc(w['titulo_original']) + ')</span>' if w.get('titulo_original') else '')
                          + (' · <span>' + esc(w['saga']) + '</span>' if w.get('saga') else '') + '</li>' for w in t['obras']) + '</ol></section>')
     if t.get('sagas'):
@@ -3288,7 +3293,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     graph=[person,{'@type':'CollectionPage','@id':canonical,'url':canonical,'name':a['nombre']+' · Información y libros','dateModified':modified,'mainEntity':{'@id':canonical+'#person'},'hasPart':[{'@id':SITE+url(b)+'#book'} for b in selected],**({'citation':cited} if cited else {})},_breadcrumb_schema(trail)]
     if own:
         graph.append({'@type':'ItemList','@id':canonical+'#obras','name':'Libros de '+a['nombre']+' en orden de publicación','itemListOrder':'https://schema.org/ItemListOrderAscending',
-                      'itemListElement':[{'@type':'ListItem','position':i,'item':{'@type':'Book','name':w['titulo'],**({'datePublished':str(w['anio'])} if str(w['anio'])<=(anchor or data_anchor(books))[:4] else {}),'author':{'@id':canonical+'#person'}}} for i,w in enumerate(own['obras'],1)]})
+                      'itemListElement':[{'@type':'ListItem','position':i,'item':{'@type':'Book','name':w['titulo'],**({'datePublished':f"{w['anio']:04d}"} if 0 < w['anio'] <= int((anchor or data_anchor(books))[:4]) else {}),'author':{'@id':canonical+'#person'}}} for i,w in enumerate(own['obras'],1)]})
         if (route:=itinerary_schema(canonical,'por-donde-empezar','Por dónde empezar a leer a '+a['nombre'],author_itinerary_steps(a,own,selected))):
             graph.append(route)
     elif selected and person_like:
