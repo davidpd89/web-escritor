@@ -57,5 +57,17 @@ Encargo: todo lo pendiente (N1–N10 en PENDIENTES.md), 2 rondas GPT por tarea, 
 ## Pendiente
 
 - Ver PENDIENTES.md, sección «Encargo nocturno 09→10/12».
-- Sin investigar en main: «Post-deploy deep audit» y «Navigation round trips (advisory)».
+- Cargas en cola con código viejo (e22bf11e8: 48469931320, 48463772124, 48463121677, 48455706590): un dispatch corre con
+  el commit del momento en que se lanzó, así que fallarían igual. Cancelarlas al fusionar #2049 y lanzar una nueva.
+
+## Rojos de main investigados (05:30)
+
+- **Navigation round trips** (run 48449558366): a 390 px el pie no tenía Novedades, Géneros ni Emociones (las añadió
+  #2043 solo al menú). Arreglo en **#2054**: las tres al pie «Leer y recursos» + contrato en
+  `tests/test-navigation-footer-registry-groups.py` (toda entrada del menú del catálogo tiene enlace en el pie).
+- **Post-deploy deep audit** (run 48454724894): `missing /premios`, porque Pagefind indexa la URL del fichero
+  (`/premios.html`). Arreglo de origen en **#2054**: `build-pagefind-index.py` inyecta `public_url` del registro y
+  el asistente y la QA lo usan (assistant.js v=4). Tests `tests/test_pagefind_public_url.py` (4, pasan en local).
+- #2044 (autorreparación) solo normalizaba la QA con `new Function` (Sonar S1523): cerrada apuntando a #2054.
+- Guía v7 (`.worktrees/guias2`, ac4742d686d) ya al día con main (v1-shell 46, guia-web 7); falta PR por el tope.
 - Telegram/Discord: las invitaciones por canal de Discord las tiene que crear David.

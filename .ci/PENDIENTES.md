@@ -36,6 +36,9 @@ casos de prueba y code review.
   canal, añadir `discord_invite` a cada grupo «temas» de data/communities.json y usarla en genre_channel_cta.
 - [ ] Carga 48438918770 caída: rótulo de grupo editorial dependiente de PYTHONHASHSEED. Arreglo por clase en #2049
   (058b1a5d18d, test de semillas + lección). Tras fusionarla: lanzar reading-catalogue-sync en main y regenerar #2048.
+  Cancelar antes las cargas en cola con e22bf11e8 (48469931320, 48463772124, 48463121677, 48455706590).
+- [~] Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada.
+- [ ] Guía v7 (.worktrees/guias2, ac4742d686d, al día con main): abrir PR cuando baje el tope.
 - [~] En curso esta tarde: #2029 (reflow, regex de grupo), #2030, cero (`.worktrees/cero`: 5a56ae6 recuento por
   bloques y anunciado + 273ec41 #novedad=N enorme ya no bloquea el catálogo; falta subir JS v=65 y CSS v=63 y abrir PR),
   despliegue de 9dcbedea4 (producción aún en css v=60/js v=62 a las 18:50 UTC; build en curso).
