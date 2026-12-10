@@ -88,7 +88,7 @@ try {
   const live = await browser.newPage({ viewport: { width: 390, height: 900 } });
   await live.route('**/assets/reading-market.json', route => route.fulfill({ json: { schema_version: 1, offers: [], ratings: [{ ...payload.ratings[0], libro_id: 'lib-0001', actualizado_en: new Date(Date.now() - 3600000).toISOString(), caduca_en: new Date(Date.now() + 3600000).toISOString() }] } }));
   await live.goto(`${base}/`);
-  assert.deepEqual(await live.locator('#masthead-submenu-recommendations-hub a').allTextContents(), ['Catálogo de libros', 'Autores', 'Editoriales', 'Atlas literario', 'Concursos']);
+  assert.deepEqual(await live.locator('#masthead-submenu-recommendations-hub a').allTextContents(), ['Catálogo de libros', 'Novedades de la semana', 'Géneros', 'Por emociones', 'Autores', 'Editoriales', 'Atlas literario']);
   await live.goto(`${base}/recomendaciones/libros/coraline/`);
   // La ficha solo enlaza a Goodreads por ISBN, aunque el mercado traiga una nota (David, 08/11).
   const ratingLink = live.locator('[data-rating-book] a');

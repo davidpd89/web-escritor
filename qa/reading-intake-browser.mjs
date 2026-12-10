@@ -54,7 +54,8 @@ try {
     assert.equal(ld['@graph'].find(x => x['@type'] === 'Book').isbn, b.isbn13);
     assert(!JSON.stringify(ld).includes('aggregateRating'));
     if (b.editorial_slug || b.editorial_catalogo_slug) {
-    const publisherHref = b.editorial_slug ? '/editoriales/' + b.editorial_slug + '/' : '/recomendaciones/editoriales/' + b.editorial_catalogo_slug + '/';
+    // #2042: todo sello tiene ficha de catálogo; mismo orden que book_publisher_slug (catálogo primero).
+    const publisherHref = '/recomendaciones/editoriales/' + (b.editorial_catalogo_slug || b.editorial_slug) + '/';
     assert(await page.locator('main a[href="' + publisherHref + '"]').count(), 'La ficha enlaza a la página de su editorial');
     }
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
@@ -90,6 +91,9 @@ try {
     await page.screenshot({ path: '.ci/reading-intake-browser/book-mobile.png', fullPage: true });
   }
   assert.deepEqual(errors, []);
+  // Lo esperado sigue la regla de book_publisher_slug (#2042): todo libro publicado cuyo sello de catálogo, o en su
+  // defecto el del directorio, es ese. Se recorren solo los sellos de catálogo de los importados para no alargar la QA.
+  const publisherSlug = b => b.editorial_catalogo_slug || b.editorial_slug || '';
   for (const publisher of new Set(imported.filter(b => b.editorial_catalogo_slug).map(b => b.editorial_catalogo_slug))) {
     // Paginada de 96 en 96 (#1828): se suman los libros de todas sus páginas siguiendo rel="next".
     let next = base + '/recomendaciones/editoriales/' + publisher + '/';
@@ -97,11 +101,12 @@ try {
     for (let guard = 0; next && guard < 200; guard++) {
       await page.goto(next);
       assert.equal(await page.locator('h1').count(), 1);
-      listed += await page.locator('.catalogue-author-books li').count();
+      // Solo la lista paginada del catálogo: «Próximos lanzamientos» y «Novedades» repiten libros con la misma clase.
+      listed += await page.locator('section[aria-labelledby="publisher-books"] .catalogue-author-books li').count();
       const rel = page.locator('.catalogue-static-pagination a[rel="next"]');
       next = await rel.count() ? new URL(await rel.first().getAttribute('href'), page.url()).href : '';
     }
-    assert.equal(listed, imported.filter(b => b.editorial_catalogo_slug === publisher).length, 'La ficha del sello lista sus libros');
+    assert.equal(listed, books.filter(b => publisherSlug(b) === publisher).length, 'La ficha del sello lista sus libros');
   }
   console.log(`PASS ${imported.length} imported books (${sample.length} detail pages in browser), ${new Set(imported.map(b => b.editorial_slug || b.editorial_catalogo_slug)).size} publishers, sitemap disclosure, edition identity, author links, Madrid/DST novelty boundaries`);
 } finally { await browser.close(); }

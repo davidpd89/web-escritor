@@ -26,7 +26,9 @@ fresh_watch = [{**item, "verified_at": coverage["reviewed_at"]} for item in watc
 public = json.loads(radar.public_json(fresh, clock, fresh_watch))
 published = {item["id"] for key in ("items", "expired", "watchlist") for item in public[key]}
 assert targets <= published, f"reviewed contests missing from public output: {sorted(targets - published)}"
-ics = radar.build_ics(items, clock)
+# El calendario se mide igual: con el verified_at real, la reverificación del reloj (verified_at > reviewed_at)
+# sacaba del ICS fichas vigentes y tumbaba la PR automática del radar (#2046, Elcano).
+ics = radar.build_ics(fresh, clock)
 pending = [item for item in watch if item.get("watch_kind") == "verification"]
 assert pending, "the source review has unresolved primary bases"
 for item in pending:
