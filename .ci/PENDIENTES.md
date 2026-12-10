@@ -23,16 +23,15 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - [~] D3 (css-what: #2065 línea base, auto-merge) Revisar lo que dijo la otra sesión (alarmas 02-07 h): carga 48479744267, #2057, css-what.
 - [~] Memoria (David 10/12 11 h): Edge de Meta 9265 bajo demanda (#2069, auto-merge; entra al reiniciar el bucle 18448), review_app 8765 cerrado.
   GPT: proyectos de ChatGPT con 403 en 9261/9263 (APIs internas gizmos/pins/models); rondas con SIN_PROYECTO=1 (chat normal).
-- [~] D4 (hecha en local, 8175bec576a; ver sesion-2026-12-10-noche.md) (ronda 1 hecha: d4-ronda1.md en scratchpad gpt-d5; ronda 2 con rutas reales y paleta real) Portada nueva de verdad: tarjetas creativas e identificativas, cada una con su imagen propia y un diseño
+- [~] D4 (hecha en local, 26e2d44013f sobre f8a999e4b46 de #2071; ver sesion-2026-12-10-noche.md) (ronda 1 hecha: d4-ronda1.md en scratchpad gpt-d5; ronda 2 con rutas reales y paleta real) Portada nueva de verdad: tarjetas creativas e identificativas, cada una con su imagen propia y un diseño
   llamativo. Después, la guía con popups. Cada tarjeta lleva a una «web» por tipo de persona:
   - conocer al autor, con menos menús y todo bien explicado;
   - soy escritor y busco herramientas;
   - busco recomendaciones de libros.
   Cada bloque, con su menú y sus explicaciones. Así se pueden congelar los demás bloques y los tests duran
   menos. El selector actual «¿Qué buscas?» (#2036) NO le gusta. Mínimo 3 rondas GPT con referencias.
-- [~] D5 (PR 1 feat/catalogo-compacto b7898e8a801 CSS v69; PR 2 feat/test-de-lectura ebf17ef0a40 sobre PR 1, CSS v70/JS v67,
-  probada en navegador local; sin subir: el cupo de 2 PR producto lo llenan #2068/#2069 y #2068 también sube JS a v67 →
-  rebasar y volver a subir versiones tras fusionarse) Catálogo más sencillo:
+- [~] D5 (PR 1 = #2072 auto-merge, CSS v69, 12ae8f10dd4; PR 2 feat/test-de-lectura 14ab8372135 subida SIN PR por el tope,
+  CSS v70/JS v68, cuerpo en scratchpad gpt-d5/pr2.md: abrirla al fusionarse #2071 o #2072) Catálogo más sencillo:
   - La cabecera «Inicio / Libros recomendados / Catálogo · Libros / Elige tu próxima lectura…» ocupa mucho;
     dejarla compacta sin perder SEO.
   - «¿Qué te apetece leer? Haz el test» y «¿Qué te apetece sentir?» salen del catálogo y pasan a una sección
@@ -76,7 +75,7 @@ casos de prueba y code review.
   Cancelar antes las cargas en cola con e22bf11e8 (48469931320, 48463772124, 48463121677, 48455706590).
 - [~] (reflow de hitos de autor arreglado en #2049) Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada.
 - [~] Guía v7: PR #2071 abierta con auto-merge (10/12 noche). D4 (portada-d4, 8175bec576a) va apilada encima
-  con guía v8/shell v47: rebase --onto main al fusionarse #2071 y PR cuando esté D5 PR 2. Atlas
+  con guía v8/shell v47: `git rebase --onto origin/main f8a999e4b46` al fusionarse #2071 y PR (scratchpad pr_d4.md) cuando esté D5 PR 2. Atlas
   (.worktrees/atlas3): igual.
 - [~] Candado anti-duplicadas en la autorreparación: #2059 (auto-merge, 07:00 10/12). Origen: #2058 = #2050.
 - [~] Concursos: #2050 (main fusionado a mano, conflicto de lecciones) y #2051 (Sonar S8707 arreglado con ruta_cli),

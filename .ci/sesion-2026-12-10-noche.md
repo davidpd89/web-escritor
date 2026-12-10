@@ -224,3 +224,14 @@ Hecho y comprobado:
   - Para abrir la PR hacen falta dos cosas: que se fusione #2071 (`git rebase --onto origin/main 625bd3c51f2`) y que la página del test (D5 PR 2) esté publicada, porque la portada la enlaza. Después, regenerar-pr.yml.
 - Tope de producto: #2068 + #2071. Atlas espera.
 - Cerrado el http.server del 8801. El 8792 (b0b079tha) sigue para D5.
+
+## Noche 10/12 (2): D5 PR 1 abierta
+
+- #2068 fusionada. #2071: Sonar marcaba 2 BLOCKER («not modified in this loop») en qa/guia-web-browser.mjs.
+  - Arreglo f8a999e4b46: helper `esperarA(cond)` que lee las variables del callback de page.route. QA de la guía rc=0.
+- **#2072, D5 PR 1** (catálogo compacto): rebasada sobre main tras #2068, CSS v69, contrato visual OK. Auto-merge.
+  - Incidente: mi resolvedor de rebase partía `viejo=nuevo` por el primer `=` y rompió `?v=` en 3 ficheros
+    («/assets/68=reading-catalogue.css?v=69=68»). Corregido en 12ae8f10dd4. Nuevo resolvedor con separador `>>`.
+- **D5 PR 2** (feat/test-de-lectura, 14ab8372135): rebasada sobre PR 1, CSS v70 y JS v68 (main ya tenía 67).
+  Tests quiz, mood hubs y contrato visual OK; `node --check` OK. Subida sin PR: tope de 2 de producto (#2071, #2072).
+- Cerrados el servidor 8792 y el monitor viejo. Monitor nuevo (bpohajl8l) para #2071/#2072.
