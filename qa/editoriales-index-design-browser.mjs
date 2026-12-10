@@ -137,7 +137,7 @@ try {
       assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), 'https://davidportodiaz.com/editoriales/', `${name}: canonical alterado`);
       assert.equal(await page.locator('h1').count(), 1, `${name}: H1 no único`);
       assert.equal((await page.locator('h1').textContent()).trim(), 'Editoriales y recepción de manuscritos, con fuentes.', `${name}: H1 alterado`);
-      assert.equal(await page.locator('.section-context [aria-current="page"]').getAttribute('href'), '/editoriales/', `${name}: contexto no marca Editoriales`);
+      assert.equal(await page.locator('.section-context [aria-current="page"]').getAttribute('href'), '/recomendaciones/editoriales/', `${name}: contexto no marca Editoriales (enlace canónico del menú desde #2042)`);
 
       const cards = page.locator('[data-editorial-card]');
       assert.equal(await cards.count(), editorialData.length, `${name}: el HTML no refleja el dataset público completo`);

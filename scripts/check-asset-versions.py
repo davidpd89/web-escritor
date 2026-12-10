@@ -190,7 +190,7 @@ TRACKED_ASSETS = {
     "vendor/driver/driver.js.iife.js": "1",
     "vendor/driver/driver.css": "1",
     "reading-list.css": "2",
-    "reading-catalogue.css": "66",
+    "reading-catalogue.css": "67",
     "reading-catalogue.js": "66",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "2",

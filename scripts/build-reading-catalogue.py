@@ -4122,10 +4122,17 @@ def render_author_filters(data, rows, counts):
     if len(centuries) > 1:
         facets += facet_group('epoca', 'Época (nacimiento)', [(v, 'Siglo ' + ROMAN[int(v[6:])]) for v in centuries], counts=counts)
     # Solo los grupos con peso (≥5 autores): 77 casillas de un autor cada una no ayudan a descubrir a nadie.
-    owners = sorted((o for o in {o for r in rows for o in r['owners']} if counts.get(('editorial', 'editorial-' + slugify(o)), 0) >= 5),
-                    key=lambda o: (-counts[('editorial', 'editorial-' + slugify(o))], o.casefold()))
+    # Un rótulo por valor y siempre el mismo: «Grupo Anaya» y «GRUPO ANAYA» comparten slug y casefold, así que el orden
+    # empataba y decidía el set, que sigue la semilla de hash del proceso; cada build pintaba un rótulo y el --check
+    # de la carga salía rojo (10/12). Se prefiere la variante que no va en mayúsculas y, en empate, la menor.
+    labels = {}
+    for o in sorted({o for r in rows for o in r['owners']}):
+        labels.setdefault(slugify(o), []).append(o)
+    labels = {s: min(v, key=lambda o: (o.isupper(), o)) for s, v in labels.items()}
+    owners = sorted((s for s in labels if counts.get(('editorial', 'editorial-' + s), 0) >= 5),
+                    key=lambda s: (-counts[('editorial', 'editorial-' + s)], labels[s].casefold(), s))
     if len(owners) > 1:
-        facets += facet_group('editorial', 'Grupo editorial', [('editorial-' + slugify(o), o) for o in owners], counts=counts)
+        facets += facet_group('editorial', 'Grupo editorial', [('editorial-' + s, labels[s]) for s in owners], counts=counts)
     controls = '<label>Con algún libro publicado desde<input type="date" name="desde" data-filter="desde" min="1000-01-01" max="2100-12-31"></label>'
     search = '<label class="catalogue-search">Buscar por autor, título o ISBN<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="Nombre, libro o ISBN"></label>'
     toggle = '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle>Filtros <span class="catalogue-refine-count" data-catalogue-refine-count></span><span aria-hidden="true">＋</span></button>'
