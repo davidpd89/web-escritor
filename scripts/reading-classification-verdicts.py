@@ -325,11 +325,11 @@ class ConductorRoto(RuntimeError):
     """El conductor no puede arrancar (dependencia ausente): repetir lotes no lo arregla."""
 
 
-def preguntar(texto_prompt: str, puerto: int) -> str:
+def preguntar(texto_prompt: str, puerto: int, proceso: str = 'veredictos-clasificacion') -> str:
     """Una consulta en pestaña nueva (conversación nueva) con scripts/gpt-consulta.mjs; '' si falla."""
     try:
         r = subprocess.run(['node', str(ROOT / 'scripts/gpt-consulta.mjs')], cwd=ROOT, input=texto_prompt,
-                           env={**os.environ, 'GPT_PUERTO': str(puerto)}, capture_output=True, text=True,
+                           env={**os.environ, 'GPT_PUERTO': str(puerto), 'GPT_PROCESO': proceso}, capture_output=True, text=True,
                            encoding='utf-8', errors='replace', timeout=1900)
     except subprocess.TimeoutExpired:
         return ''

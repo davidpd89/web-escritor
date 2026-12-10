@@ -315,7 +315,7 @@ def run(args) -> int:
         tids = [f'b{n:02d}' for n in range(1, len(ids) + 1)]
         mapa = {t: (ctx[i][0], publico(ctx[i][1])) for t, i in zip(tids, ids)}
         texto_prompt = prompt([(t, b, p) for t, (b, p) in mapa.items()], cfg)
-        return fase, dict(zip(tids, ids)), validar(cv.preguntar(texto_prompt, args.puerto), mapa, permitidas)
+        return fase, dict(zip(tids, ids)), validar(cv.preguntar(texto_prompt, args.puerto, 'veredictos-emociones'), mapa, permitidas)
 
     salida, fallos_seguidos = 0, 0
     pool = ThreadPoolExecutor(max_workers=args.pestanas)

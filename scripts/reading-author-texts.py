@@ -30,6 +30,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from gpt_modo import modo as gpt_modo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-author-texts/out'
@@ -53,6 +54,7 @@ def load_module(name, rel):
 
 
 rt = load_module('reading_texts_for_authors', 'scripts/reading-texts.py')
+INSTANT_POWER = rt.instant_power  # el de reading-texts, antes de que converse lo cambie
 catalogue = rt.catalogue
 read_json, write_json = rt.read_json, rt.write_json
 
@@ -292,7 +294,8 @@ def extract(answer):
 def converse(p, port, wait_min, send=None):
     """Respuesta del autor tras hasta REPAIR_TURNS correcciones: (texto, errores) del último turno válido."""
     send = send or rt.chat
-    rt.instant_power = high_power  # rt.chat llama a instant_power al abrir la pestaña: aquí va en High
+    # rt.chat llama a instant_power al abrir la pestaña: el modo sale de config/gpt-modos.json.
+    rt.instant_power = high_power if gpt_modo('textos-autor') == 'high' else INSTANT_POWER
     result = {'text': None, 'errors': ['sin respuesta']}
 
     def follow_up(answer, n):
