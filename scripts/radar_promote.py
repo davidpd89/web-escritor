@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""Da de alta en el radar las candidatas del descubridor que su página oficial confirma.
+
+Hasta el 10/12/2026 el descubridor (radar_discovery.py) dejaba ~175 candidatas por semana en un issue y nadie las
+pasaba a ficha: el radar tenía 165 fichas pero solo 10 abiertas. Este script cierra ese hueco sin inventar nada:
+
+- Solo entran candidatas con URL oficial (no agregador), plazo conocido, sin cuota declarada, sin requisitos de
+  residencia/edad, sin señales de vanity ni de cesión de derechos (las «banderas» de radar_discovery.tier).
+- La página oficial (HTML o PDF de bases) tiene que mostrar el día del plazo (la misma prueba que reverify_radar) y la
+  mayoría de las palabras del título. Si no, la candidata se queda fuera y se informa el motivo.
+- Los campos salen de la candidata (Convoca, CC BY 4.0; BDNS; BOE) y de lo que la página confirma. La cuota solo es 0
+  si la fuente la declara gratuita y las bases no piden pago; si no consta, queda en null («no consta»).
+- eligibility, prize y submission_mode quedan vacíos: no se deducen.
+
+Las fichas entran publicadas con verified_at = hoy; a partir de ahí las mantiene reverify_radar.py (renueva o deja
+caducar a los 30 días). Lo que no se confirma queda en el informe para revisión.
+
+Uso: python scripts/radar_promote.py [--candidatas candidates.json] [--informe promote.json] [--today AAAA-MM-DD]
+Sin --candidatas ejecuta el descubridor (red).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import time
+import unicodedata
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+
+import radar_discovery as disc  # noqa: E402
+import reverify_radar as rv  # noqa: E402
+
+DATA = ROOT / 'data' / 'radar-opportunities.json'
+# Banderas de radar_discovery.tier que impiden el alta automática. «gratuidad sin acreditar» no: la cuota queda null.
+BLOQUEAN = ('solo agregador', 'plazo en las bases', 'cuota de inscripción', 'requisitos de residencia/edad',
+            'posible vanity', 'cesión de derechos')
+# Géneros del descubridor -> etiqueta pública (la que ya usan las fichas hechas a mano).
+GENEROS = {'cuento': 'cuento', 'relato': 'relato', 'microrrelato': 'microrrelato', 'poesia': 'poesía',
+           'novela': 'novela', 'ensayo': 'ensayo', 'teatro': 'teatro', 'comic': 'cómic', 'periodismo': 'periodismo',
+           'no_ficcion': 'no ficción', 'infantil': 'literatura infantil y juvenil'}
+# Pago en las bases: importe junto a «cuota/derechos/tasa de inscripción/participación/lectura».
+PAGO = re.compile(r'(?:cuota|derechos?|tasa|precio)\s+de\s+(?:inscripci[oó]n|participaci[oó]n|lectura)'
+                  r'[^.]{0,80}?\d+(?:[.,]\d+)?\s*(?:€|euros?\b|eur\b|usd\b|us\$|\$)')
+TITULO_MIN = 0.6  # fracción de palabras significativas del título que deben aparecer en la página oficial
+DIAS_MIN = 7
+
+
+def _norm(texto: str) -> str:
+    texto = unicodedata.normalize('NFKD', texto.lower())
+    return ''.join(c for c in texto if not unicodedata.combining(c))
+
+
+def bloqueada(cand: dict) -> str:
+    for flag in cand.get('flags') or []:
+        for b in BLOQUEAN:
+            if flag.startswith(b):
+                return flag
+    return ''
+
+
+def generos(cand: dict) -> list[str]:
+    micro = 'microrrelat' in _norm(cand.get('title', ''))
+    out = []
+    for g in cand.get('genres') or []:
+        etiqueta = GENEROS.get(g)
+        # Convoca agrupa el microrrelato en «cuento»: si el título lo pide, se etiqueta como las fichas a mano.
+        if micro and etiqueta == 'cuento':
+            etiqueta = 'microrrelato'
+        if etiqueta and etiqueta not in out:
+            out.append(etiqueta)
+    return out
+
+
+def tipo(cand: dict) -> str:
+    titulo = _norm(cand['title'])
+    if cand.get('origin') == 'bdns' and re.search(r'\b(ayuda|subvenci|beca)', titulo):
+        return 'ayuda'
+    if 'revista' in titulo and not re.search(r'\b(concurso|premio|certamen)', titulo):
+        return 'manuscritos'
+    return 'premio' if re.match(r'^(?:[\w.ºª]+\s+)?premios?\b', titulo) else 'concurso'
+
+
+def slug(texto: str, anio: str, usados: set[str]) -> str:
+    base = re.sub(r'[^a-z0-9]+', '-', _norm(texto)).strip('-')
+    # Fuera palabras vacías, ordinales («4.º» deja una «o»), números romanos y años: el año va al final.
+    palabras = [w for w in base.split('-') if len(w) > 2 and w not in disc.STOP and not w.isdigit()
+                and not disc.ROMAN.match(w)]
+    raiz = '-'.join(palabras[:6])[:60].rstrip('-') or 'convocatoria'
+    cand = f'{raiz}-{anio}'
+    n = 2
+    while cand in usados:
+        cand = f'{raiz}-{anio}-{n}'
+        n += 1
+    usados.add(cand)
+    return cand
+
+
+def titulo_confirmado(titulo: str, texto: str) -> bool:
+    palabras = disc.tokens(titulo)
+    if not palabras:
+        return False
+    t = _norm(texto)
+    presentes = sum(1 for w in palabras if re.search(rf'\b{re.escape(w)}', t))
+    return presentes / len(palabras) >= TITULO_MIN
+
+
+def fecha_es(plazo: str) -> str:
+    y, m, d = map(int, plazo.split('-'))
+    return f'{d} de {rv.MESES[m - 1]} de {y}'
+
+
+def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
+    """(ficha, '') si la página oficial la confirma; (None, motivo) si no."""
+    motivo = bloqueada(cand)
+    if motivo:
+        return None, f'bandera: {motivo}'
+    if not cand.get('official_url') or disc.is_aggregator(cand['official_url']):
+        return None, 'sin URL oficial'
+    if not cand.get('deadline'):
+        return None, 'sin plazo'
+    if (date.fromisoformat(cand['deadline']) - hoy).days < DIAS_MIN:
+        return None, 'cierra en menos de una semana'
+    if not cand['official_url'].startswith('https://'):
+        return None, 'la URL oficial no es HTTPS'
+    gen = generos(cand)
+    if not gen:
+        return None, 'sin género literario reconocible'
+    try:
+        pagina = fetch(cand['official_url'])
+    except Exception as e:  # noqa: BLE001 - cualquier fallo de red deja la candidata fuera, nunca dentro
+        return None, f'fuente inaccesible: {str(e)[:60]}'
+    texto = rv._texto(pagina) if '<' in pagina else pagina.lower()
+    if not rv.fecha_en_texto(pagina, cand['deadline']):
+        return None, rv.motivo_sin_plazo(pagina, cand['deadline'])
+    if not titulo_confirmado(cand['title'], texto):
+        return None, 'la página oficial no nombra la convocatoria'
+    pide_pago = bool(PAGO.search(texto))
+    if pide_pago:
+        return None, 'las bases piden cuota'
+    fee = 0 if cand.get('fee') == 'gratis' else None
+    fuente = {'convoca': 'Convoca (convocaliteraria.com, CC BY 4.0)', 'bdns': 'la BDNS', 'boe': 'el BOE'}.get(
+        cand.get('origin'), 'una fuente abierta')
+    ficha = {
+        'title': cand['title'].strip(),
+        'type': tipo(cand),
+        'organizer': (cand.get('organizer') or '').strip(),
+        'deadline': cand['deadline'],
+        'genres': gen,
+        'fee_eur': fee,
+        'source_url': cand['official_url'],
+        'verified_at': hoy.isoformat(),
+        'editorial_note': (f'Alta automática: la página oficial mostraba el plazo ({fecha_es(cand["deadline"])}) '
+                           f'el {fecha_es(hoy.isoformat())}. Descubierta en {fuente}. Lee las bases completas '
+                           'antes de enviar: requisitos, extensión y forma de envío.'),
+        'published': True,
+    }
+    if not ficha['organizer']:
+        return None, 'sin organizador'
+    return ficha, ''
+
+
+def promover(data: dict, candidatas: list[dict], hoy: date, fetch=rv.descargar, hilos: int = 6) -> dict:
+    """Añade a data['items'] las fichas confirmadas. Devuelve el informe {altas, descartes}."""
+    usados = {i['id'] for i in [*data.get('items', []), *data.get('watchlist', [])]}
+    indice = disc.known_index(data)
+    pendientes = []
+    for cand in candidatas:
+        # El descubridor ya filtra lo conocido; se repite por si las candidatas vienen de otra ejecución.
+        entrada = disc.match_known(cand['title'], [cand.get('official_url', ''), cand.get('discovery_url', '')], indice)
+        if entrada and not disc.new_edition_of(entrada, cand, hoy.isoformat()):
+            continue
+        pendientes.append(cand)
+    with ThreadPoolExecutor(max(1, hilos)) as ex:
+        resultados = list(ex.map(lambda c: comprobar(c, hoy, fetch), pendientes))
+    altas, descartes = [], []
+    for cand, (ficha, motivo) in zip(pendientes, resultados):
+        if not ficha:
+            descartes.append({'title': cand['title'], 'url': cand.get('official_url') or cand.get('discovery_url'),
+                              'motivo': motivo})
+            continue
+        # Dos candidatas de la misma ejecución que resultan el mismo premio: entra la primera.
+        if disc.already_known(ficha['title'], [ficha['source_url']], indice):
+            continue
+        ficha = {'id': slug(ficha['title'], ficha['deadline'][:4], usados), **ficha}
+        data.setdefault('items', []).append(ficha)
+        indice.append((disc.tokens(ficha['title']), ficha['source_url'].rstrip('/'), ficha['deadline'], ficha['id']))
+        altas.append(ficha['id'])
+    return {'altas': altas, 'descartes': descartes}
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument('--data', default=str(DATA))
+    ap.add_argument('--candidatas', default=None, help='candidates.json de radar_discovery (si no, lo ejecuta)')
+    ap.add_argument('--informe', default=None)
+    ap.add_argument('--today', default=None)
+    args = ap.parse_args()
+    from site_clock import site_today
+    hoy = date.fromisoformat(args.today) if args.today else site_today()
+    path = Path(args.data)
+    data = json.loads(path.read_text(encoding='utf-8'))
+    if args.candidatas:
+        candidatas = json.loads(Path(args.candidatas).read_text(encoding='utf-8'))['candidates']
+    else:
+        candidatas = disc.discover(data, disc.get_json, hoy)['candidates']
+    inicio = time.monotonic()
+    informe = promover(data, candidatas, hoy)
+    if informe['altas']:
+        path.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
+    if args.informe:
+        Path(args.informe).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
+    print(f"altas={len(informe['altas'])} descartes={len(informe['descartes'])} "
+          f"segundos={time.monotonic() - inicio:.0f}")
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

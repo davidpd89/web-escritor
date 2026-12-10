@@ -48,6 +48,7 @@ jobs:
         run: |
           python tests/test_radar_source_monitor.py
           python tests/test_radar_discovery.py
+          python tests/test_radar_promote.py
       - name: Check sources
         env:
           MAX_SOURCES: ${{ github.event.inputs.max_sources || '40' }}
