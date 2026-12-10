@@ -10,10 +10,12 @@ river-grid, promo-band, bolet√≠n y FAQ), ni el ocultado previo al JS que depend√
 from __future__ import annotations
 
 import re
-from html.parser import HTMLParser
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from html_eventos import HTMLParser  # noqa: E402
 INDEX = ROOT / "index.html"
 CSS = ROOT / "assets" / "home-portal.css"
 

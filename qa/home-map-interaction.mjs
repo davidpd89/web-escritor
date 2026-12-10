@@ -96,6 +96,15 @@ for (const [width, height] of VIEWPORTS) {
   const cls = await page.evaluate(() => window.__homeCls);
   assert.ok(cls < 0.1, `${label}: CLS ${cls.toFixed(3)} >= 0.1`);
   assert.deepEqual(errors.pageErrors, [], `${label}: errores JS`);
+  // Bajo el corte de <=899px la cabecera delega en el botón Explorar. 42px, no 44: v1-shell-lrb-v2.css lo
+  // fija a 42px para evitar el desborde a 390px+200 % de zoom; es el contrato del proyecto (24px es el
+  // mínimo WCAG, no la línea base; tests/test-post-128-qa-contracts.py).
+  if (width <= 899) {
+    const explore = page.locator('[data-explore-open]').first();
+    assert.ok(await explore.isVisible(), `${width}: hamburger/Explore visible`);
+    const box = await explore.boundingBox();
+    assert.ok(box && box.height >= 42 && box.width >= 42, `${width}: hamburger target >= 42px (project contract)`);
+  }
   await page.screenshot({ path: path.join(OUT, `portal-${width}.png`), fullPage: true });
   // Navegación real: la tarjeta de lectores lleva al catálogo.
   if (width === 1440) {
