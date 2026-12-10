@@ -1,6 +1,7 @@
 name: Cuaderno topics editorial QA
 
 on:
+  # ADR 0003: en la PR solo si cambia su propio test; ADR 0005: en la PR no corre, se vigila en main.
   push:
     # Sin rama, cada push a una rama con PR corría dos veces (push + pull_request) (r23, 02/12)
     branches: [main]
@@ -11,15 +12,7 @@ on:
       - 'data/topic-collections.json'
       - 'qa/cuaderno-topics-browser.mjs'
       - '.github/workflows/cuaderno-topics-browser-qa.yml'
-  pull_request:
-    paths:
-      - 'cuaderno/temas/**'
-      - 'assets/v1-cuaderno-topics.css'
-      - 'scripts/build-topic-collections.py'
-      - 'data/topic-collections.json'
-      - 'qa/cuaderno-topics-browser.mjs'
-      - '.github/workflows/cuaderno-topics-browser-qa.yml'
-
+  workflow_dispatch:
 permissions:
   actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
   contents: read

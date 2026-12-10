@@ -16,9 +16,9 @@ const grabar = process.env.GUIA_GRABAR === '1';
 // es el recorrido completo; en las de ficha (autor, libro, género, sello) y en la portada depende de los datos o
 // del diseño responsive, y solo se exige que los obligatorios salgan en este orden.
 const OBLIGATORIOS = {
-  // «Elige por dónde empezar» (nav.home-paths) y «Cambia de vista» ([data-catalogue-views]) llegan con la portada
-  // nueva y la vista de novedades de 7 días: cuando estén en main, se añaden aquí como obligatorios.
-  inicio: {exacto: false, escritorio: ['La obra actual', 'Herramientas gratuitas', 'Novedades por email']},
+  // «Cambia de vista» ([data-catalogue-views]) llega con la vista de novedades de 7 días: cuando esté en main, se
+  // añade aquí como obligatorio.
+  inicio: {exacto: false, escritorio: ['Elige por dónde empezar', 'La obra actual', 'Herramientas gratuitas', 'Novedades por email']},
   catalogo: {
     exacto: false,
     escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Precio y formato', 'Resultados', 'Otras formas de explorar'],
@@ -35,23 +35,40 @@ const OBLIGATORIOS = {
   // «Cerradas» solo sale si hay convocatorias cerradas a la vista.
   convocatorias: {exacto: false, escritorio: ['Concursos y convocatorias', 'Filtra', 'Abiertas']},
   editoriales: {exacto: true, escritorio: ['Guía de editoriales', 'Filtra', 'Las editoriales']},
+  // Los días y los géneros de la semana dependen de lo que salga esa semana.
+  'novedades-semana': {exacto: false, escritorio: ['Novedades de la semana', 'Día a día', 'Lo que viene']},
+  emociones: {exacto: true, escritorio: ['Libros por emoción', '¿Qué te apetece sentir?', 'Cómo los elegimos']},
+  emocion: {exacto: false, escritorio: ['Esta emoción', 'Por dónde empezar']},
+  herramientas: {exacto: true, escritorio: ['Herramientas gratuitas', '¿Qué necesitas hacer?', 'Antes de abrir una']},
+  herramienta: {exacto: true, escritorio: ['Para qué sirve', 'Empieza aquí', 'Cómo leer el resultado']},
+  obras: {exacto: true, escritorio: ['Obras publicadas', 'Las manecillas del recuerdo', 'Samuel entre mundos', 'Antologías', 'Para lectores y prensa']},
+  comunidad: {exacto: true, escritorio: ['La comunidad lectora', 'Telegram', 'Discord', 'Tú eliges los avisos', 'Otras formas de seguir']},
+  'lectores-beta': {exacto: true, escritorio: ['Lectores beta', 'Apúntate']},
 };
 // Ruta → zona. Las fichas se buscan en su índice (el catálogo cambia cada noche; un slug fijo se quedaría viejo).
 const ZONAS = {
   '/': 'inicio',
   '/atlas-literario/': 'atlas',
   '/convocatorias-escritores/': 'convocatorias',
+  '/comunidad/': 'comunidad',
   '/editoriales/': 'editoriales',
+  '/herramientas/': 'herramientas',
+  '/herramientas/manuscrito/': 'herramienta',
+  '/lectores-beta/': 'lectores-beta',
+  '/libros/': 'obras',
   '/recomendaciones/': 'catalogo',
   '/recomendaciones/autores/': 'autores',
   '/recomendaciones/editoriales/': 'sellos',
+  '/recomendaciones/emociones/': 'emociones',
   '/recomendaciones/generos/': 'generos',
+  '/recomendaciones/novedades-de-la-semana/': 'novedades-semana',
 };
 const FICHAS = {
   ficha: ['/recomendaciones/', /^\/recomendaciones\/libros\/[^/]+\/$/],
   autor: ['/recomendaciones/autores/', /^\/recomendaciones\/autores\/[^/]+\/$/],
   genero: ['/recomendaciones/generos/', /^\/recomendaciones\/generos\/[^/]+\/$/],
   sello: ['/recomendaciones/editoriales/', /^\/recomendaciones\/editoriales\/[^/]+\/$/],
+  emocion: ['/recomendaciones/emociones/', /^\/recomendaciones\/emociones\/[^/]+\/$/],
 };
 const filtro = (process.env.GUIA_PAGINAS || '').split(',').map(s => s.trim()).filter(Boolean);
 for (const r of filtro) {
@@ -62,6 +79,8 @@ const fallos = [];
 
 const nuevoContexto = async (viewport, extra = {}) => {
   const context = await browser.newContext({viewport, reducedMotion: 'reduce', ...extra});
+  // GUIA_JS_LOCAL: probar un guia-web.js local contra la web publicada (GUIA_BASE_URL) sin desplegar.
+  if (process.env.GUIA_JS_LOCAL) await context.route(/\/assets\/guia-web\.js/, r => r.fulfill({path: process.env.GUIA_JS_LOCAL, contentType: 'application/javascript'}));
   // Sin popup de newsletter; el aviso de la guía se aplaza solo en la primera carga (se abre con el botón «?»).
   await context.addInitScript(() => {
     localStorage.setItem('nl-popup-ts', String(Date.now()));
@@ -227,8 +246,70 @@ async function probarRobustez() {
   }
 }
 
+// Carga de Driver.js (revisión GPT r2, 10/12): (a) si falla la descarga, el segundo intento abre la guía sin recargar;
+// (b) si la pantalla cruza el corte mientras se descarga, los pasos se toman después y apuntan a bloques visibles;
+// (c) cruzar el corte ya en el último paso no da la guía por vista.
+async function probarCarga() {
+  const ruta = '/recomendaciones/', zona = 'catalogo', etiqueta = `carga ${ruta}`;
+  // Sin service worker: lo que sirve él no pasa por page.route y la descarga fallida no se podría simular.
+  const context = await nuevoContexto({width: 1280, height: 900}, {serviceWorkers: 'block'});
+  const page = await context.newPage(), errores = [];
+  page.on('pageerror', e => errores.push(e.message));
+  let intentos = 0, liberar = null;
+  await page.route(/\/driver\.js\.iife\.js/, async (r) => {
+    intentos++;
+    if (intentos === 1) return r.abort('failed');
+    if (intentos === 2) await new Promise((ok) => { liberar = ok; });
+    return r.continue();
+  });
+  try {
+    await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
+    const boton = page.locator('.dp-guia-boton');
+    await boton.waitFor({state: 'attached', timeout: 20000});
+    if (await boton.isHidden()) await page.locator('.dp-guia-aviso [data-guia="ahora-no"]').click();
+    // (a) primer intento: descarga fallida, sin guía ni errores de página.
+    await boton.click();
+    // intentos y liberar cambian en el callback de page.route: se leen a través de una función en cada vuelta.
+    const esperarA = async (cond) => {
+      for (let i = 0; i < 50 && !cond(); i++) await page.waitForTimeout(100);
+    };
+    await esperarA(() => intentos >= 1);
+    await page.waitForTimeout(800);
+    assert.equal(await page.locator('.driver-popover').count(), 0, `${etiqueta}: con la descarga fallida aparece una guía`);
+    // (b) segundo intento retenido; mientras, la pantalla pasa a móvil.
+    await boton.click();
+    await esperarA(() => liberar !== null);
+    assert.ok(liberar, `${etiqueta}: el segundo clic no vuelve a pedir Driver.js (la carga fallida quedó cacheada)`);
+    await page.setViewportSize({width: 390, height: 844});
+    await page.waitForTimeout(300);
+    liberar();
+    await page.locator('.driver-popover-progress-text').waitFor({timeout: 15000});
+    assert.ok((await page.evaluate(pasoActual)).visible, `${etiqueta}: tras cruzar el corte durante la descarga, el paso apunta a un bloque oculto`);
+    // (c) hasta el último paso y cruzar el corte: se cierra sin marcarla vista.
+    const total = await totalPasos(page);
+    for (let i = 1; i < total; i++) {
+      await esperarPaso(page, i);
+      await page.locator('.driver-popover-next-btn').click();
+    }
+    await esperarPaso(page, total);
+    await page.setViewportSize({width: 1280, height: 900});
+    await page.locator('.driver-popover').waitFor({state: 'detached', timeout: 5000});
+    assert.notEqual(await estadoZona(page, zona), 'visto', `${etiqueta}: cruzar el corte en el último paso da la guía por vista`);
+    assert.deepEqual(errores, [], `${etiqueta}: errores de página`);
+    console.log(`ok ${etiqueta}`);
+  } catch (e) {
+    fallos.push(e.message);
+    console.error(`FALLO ${e.message}`);
+  } finally {
+    await context.close();
+  }
+}
+
 try {
-  if (!filtro.length || filtro.includes('/recomendaciones/')) await probarRobustez();
+  if (!filtro.length || filtro.includes('/recomendaciones/')) {
+    await probarRobustez();
+    await probarCarga();
+  }
   const fichasPedidas = filtro.length ? filtro.filter(r => FICHAS[r]) : Object.keys(FICHAS);
   const todas = {...ZONAS, ...await resolverFichas(fichasPedidas)};
   const rutas = Object.entries(todas).filter(([r, z]) => !filtro.length || filtro.includes(r) || (FICHAS[z] && filtro.includes(z)));

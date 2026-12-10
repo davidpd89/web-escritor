@@ -35,6 +35,19 @@ const readingOffers = (() => {
 (async () => {
   const root = document.querySelector('[data-reading-catalogue]');
   if (!root) return;
+  if (root.dataset.emotionRoutes && new URLSearchParams(location.hash.slice(1)).has('emocion')) {
+    const params = new URLSearchParams(location.hash.slice(1)), chosen = params.get('emocion');
+    params.delete('emocion');
+    if ([...params.keys()].length) history.replaceState(history.state, '', location.pathname + location.search + '#' + params);
+    else {
+      let routes = {};
+      try { routes = JSON.parse(root.dataset.emotionRoutes) || {}; } catch { /* sin mapa: índice de emociones */ }
+      const to = Object.hasOwn(routes, chosen) ? routes[chosen] : '';
+      location.replace(/^\/recomendaciones\/emociones\/[a-z0-9-]*\/?$/.test(to) ? to : '/recomendaciones/emociones/');
+      return;
+    }
+  }
+  const quizPage = root.hasAttribute('data-quiz-page');
   // Mismo motor para libros y autores: rutas, sustantivo y datos de mercado salen del HTML.
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
@@ -444,7 +457,9 @@ const readingOffers = (() => {
       }
     };
     // Filtrar antes de ordenar: solo se ordenan los resultados.
-    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
+    const liked = card => v.preferir ? cardCategories(card).includes(v.preferir) : false;
+    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => liked(b) - liked(a) || compare(a, b) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
+    for (const card of found) card.toggleAttribute('data-mood-match', liked(card));
     // Recuentos de facetas tras el pintado (INP).
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
@@ -497,7 +512,7 @@ const readingOffers = (() => {
     const out = [];
     for (const f of fields) {
       const k = f.dataset.filter, value = f.value.trim();
-      if (!value || f.disabled || k === 'orden') continue;
+      if (!value || f.disabled || k === 'orden' || k === 'preferir') continue;
       // El formato del precio solo acota junto a un mínimo o un máximo: solo, no filtra nada.
       if (k === 'precio_formato' && !v.precio_min && !v.precio_max) continue;
       const name = textOf(f.closest('label')?.firstChild || f);
@@ -669,7 +684,8 @@ const readingOffers = (() => {
     if (!quiz) return;
     const panel = quiz.querySelector('.catalogue-quiz__panel');
     panel.replaceChildren();
-    let criteria = {}, index = 0, history = [], started = false, done = false;
+    let criteria = {}, index = 0, history = [], started = false, done = false, quiet = quizPage;
+    const section = quizPage ? root.querySelector('#catalogo') : null;
     const optionsFrom = name => FACETS.includes(name) ? boxes.filter(b => b.dataset.facet === name && !b.value.startsWith('sin-')).map(b => ({label: b.nextElementSibling.textContent, values: {[name]: b.value}})) : [...(fields.find(f => f.dataset.filter === name)?.options || [])].filter(o => o.value && !o.disabled).map(o => ({label: o.textContent, values: {[name]: o.value}}));
     const steps = [
       {key: 'grupo', question: '¿Qué tipo de libro buscas?', options: () => optionsFrom('grupo')},
@@ -677,10 +693,9 @@ const readingOffers = (() => {
         {label: 'Sí, de los últimos 30 días', values: {desde: new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10)}},
         {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
       {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
-      // Emoción (GPT r1-r3 09/12): solo cubre los libros con sinopsis clasificada, así que el test la pregunta cuando al
-      // menos la mitad de lo que queda lo está (el filtro voluntario no tiene umbral) y hay dos emociones con 5 libros
-      // o más; cada opción dice cuántos deja.
-      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Al elegir, se excluyen los libros sin emoción clasificada.', coverage: 0.5, min: 5, counts: true, options: () => optionsFrom('emocion')},
+      // Emoción (D5): no filtra; las fichas que coinciden salen primero y el resto sigue en los resultados. Se pregunta si
+      // hay al menos dos emociones con 5 libros o más entre lo que queda; cada opción dice cuántos coinciden.
+      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Las lecturas con esa emoción saldrán primero, sin descartar las demás.', prefer: true, min: 5, counts: true, options: () => optionsFrom('emocion').map(o => ({label: o.label, values: {preferir: o.values.emocion}}))},
       {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
       {key: 'epoca', question: '¿De qué época?', options: () => optionsFrom('epoca')},
       {key: 'paginas', question: '¿Cuánto te apetece leer?', options: () => optionsFrom('paginas')},
@@ -693,8 +708,9 @@ const readingOffers = (() => {
     // preguntas de sí o no (novedad, presupuesto: «single») sí valen con una opción: acotar ya es la decisión.
     const usable = step => {
       const rest = cards.filter(card => matches(card, criteria)), left = rest.length;
-      if (step.coverage && rest.filter(card => cardCategories(card).some(c => c.startsWith(step.key + '-'))).length < step.coverage * left) return [];
-      const found = step.options().map(o => ({...o, n: cards.filter(card => matches(card, {...criteria, ...o.values})).length})).filter(o => o.n >= (step.min || 1) && o.n < left);
+      const found = step.prefer
+        ? step.options().map(o => ({...o, n: rest.filter(card => cardCategories(card).includes(o.values.preferir)).length})).filter(o => o.n >= step.min)
+        : step.options().map(o => ({...o, n: cards.filter(card => matches(card, {...criteria, ...o.values})).length})).filter(o => o.n >= (step.min || 1) && o.n < left);
       return found.length < (step.single ? 1 : 2) ? [] : found;
     };
     const button = (label, action) => {
@@ -705,6 +721,7 @@ const readingOffers = (() => {
     const showResults = () => {
       for (const field of fields) field.value = criteria[field.dataset.filter] || (field.dataset.filter === 'orden' ? 'editorial' : '');
       for (const box of boxes) box.checked = pick(criteria[box.dataset.facet]).includes(box.value);
+      if (section) section.hidden = false;
       currentPage = 1; apply(); done = true; render();
       const result = root.querySelector('.catalogue-results-head h2'); result.tabIndex = -1; result.focus({preventScroll: true}); result.scrollIntoView({block: 'start'});
     };
@@ -720,9 +737,12 @@ const readingOffers = (() => {
       const choices = document.createElement('div'); choices.className = 'catalogue-quiz__choices';
       if (done) {
         // El test sigue abierto con los resultados aplicados.
-        status.textContent = 'Resultados del test aplicados · ' + noun(cards.filter(card => matches(card, values())).length);
-        heading.textContent = 'Estos son tus ' + NOUN[1];
-        choices.append(button('Restablecer filtros', () => { form.reset(); reset(); }));
+        const v = values(), shown = cards.filter(card => matches(card, v));
+        status.textContent = 'Resultados del test aplicados · ' + noun(shown.length);
+        heading.textContent = shown.length ? 'Estos son tus ' + NOUN[1] : 'No hemos encontrado libros con todas tus preferencias. Prueba a cambiar el género, el formato o el presupuesto.';
+        if (shown.length && v.preferir && !shown.some(card => cardCategories(card).includes(v.preferir))) { note.textContent = 'No hay coincidencias registradas con esa emoción, pero estos libros encajan con tus demás preferencias.'; note.hidden = false; }
+        if (section) choices.append(button('Cambiar mis preferencias', () => { form.reset(); section.hidden = true; reset(); if (location.hash) window.history.replaceState(window.history.state, '', location.pathname + location.search); }));
+        else choices.append(button('Restablecer filtros', () => { form.reset(); reset(); }));
       } else if (index < steps.length) {
         const question = steps[index].question;
         heading.textContent = typeof question === 'function' ? question() : question;
@@ -743,7 +763,18 @@ const readingOffers = (() => {
       if (history.length) actions.append(button('← Volver', () => { const previous = history.pop(); done = false; index = previous.index; criteria = previous.criteria; render(); }));
       actions.append(button('Empezar de nuevo', reset));
       status.hidden = !status.textContent;
-      panel.append(status, heading, note, choices, actions); heading.focus({preventScroll: true});
+      panel.append(status, heading, note, choices, actions);
+      // En su página, la primera pregunta se pinta al cargar: sin robar el foco ni saltar.
+      if (quiet) quiet = false; else heading.focus({preventScroll: true});
+    }
+    if (quizPage) {
+      // Un enlace con estado (#genero=…) abre directamente los resultados.
+      if (location.hash.slice(1)) {
+        const v = values();
+        criteria = Object.fromEntries(Object.entries(v).filter(([k, x]) => k !== 'orden' && (Array.isArray(x) ? x.length : x)));
+        done = true; if (section) section.hidden = false;
+      }
+      started = true; render(); return;
     }
     quiz.addEventListener('toggle', () => { if (quiz.open && !started) { started = true; render(); } });
   }
@@ -775,7 +806,8 @@ const readingOffers = (() => {
     // se guarda en localStorage y en móvil (≤900 px) no se aplica: allí manda el botón «Filtros». Se monta antes de
     // hidratar para que la preferencia se vea al cargar; pulsarlo no descarga el catálogo.
     const layout = root.querySelector('.catalogue-layout'), sidebar = layout?.querySelector(':scope>.catalogue-sidebar'), countLine = layout?.querySelector('.catalogue-count-line');
-    if (sidebar && countLine) {
+    // En la página del test no hay barra lateral a la vista (CSS): un «Ocultar filtros» no haría nada.
+    if (sidebar && countLine && !quizPage) {
       const KEY = 'catalogue-filters-hidden', toggle = document.createElement('button');
       toggle.type = 'button'; toggle.className = 'catalogue-clear-link catalogue-filters-toggle'; sidebar.id ||= 'catalogue-sidebar'; toggle.setAttribute('aria-controls', sidebar.id);
       const show = hidden => { layout.classList.toggle('is-filters-hidden', hidden); toggle.textContent = hidden ? 'Mostrar filtros' : 'Ocultar filtros'; toggle.setAttribute('aria-expanded', String(!hidden)); };
@@ -793,7 +825,7 @@ const readingOffers = (() => {
     root.addEventListener('change', () => { touched = true; }, true);
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch { /* opcional */ }
-    if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
+    if (!location.hash.slice(1) && !resume && root.dataset.catalogueHydrate !== 'now') await new Promise(resolve => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
@@ -809,7 +841,12 @@ const readingOffers = (() => {
     });
     const count = root.querySelector('[data-catalogue-count]');
     if (count) count.textContent = 'Preparando la búsqueda en todo el catálogo…';
-    if (!await hydrate()) { enableControls(false); return; }
+    if (!await hydrate()) {
+      enableControls(false);
+      const progress = quizPage && root.querySelector('.catalogue-quiz__progress');
+      if (progress) progress.textContent = 'No se ha podido cargar el test. Recarga la página o busca en el catálogo de libros.';
+      return;
+    }
     // Una tarea por paso: todo seguido bloqueaba el primer filtro más de un segundo en móviles.
     const pause = () => new Promise(resolve => setTimeout(resolve, 0));
     hydrated = true; await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();

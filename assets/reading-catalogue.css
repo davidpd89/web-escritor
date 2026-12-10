@@ -201,6 +201,16 @@ html.v1 .catalogue-quiz .catalogue-filter-actions button:hover{background:var(--
 html.v1 .catalogue-quiz .catalogue-filter-actions .catalogue-quiz__now{background:var(--catalogue-blue);color:#fff;}
 @media (max-width:450px){html.v1 .catalogue-quiz>summary{padding:1rem;} html.v1 .catalogue-quiz__panel{padding:0 1rem 1rem;}}
 @media print{html.v1 .catalogue-quiz,html.v1 .catalogue-pagination{display:none!important;}}
+/* Test de lectura en su página (/recomendaciones/test-de-lectura/, D5): sin desplegable; la rejilla sale al terminar.
+   Allí la emoción solo ordena: sin barra de filtros (su faceta de emoción excluiría) ni controles de orden. */
+html.v1 .catalogue-quiz--page>.catalogue-quiz__panel{padding-top:1rem;}
+html.v1 .catalogue-quiz__about{max-width:68ch;margin:.75rem 0 0;color:var(--catalogue-deep);font:400 .9rem/1.55 var(--font-ui);}
+html.v1 [data-quiz-page] .catalogue-layout{grid-template-columns:minmax(0,1fr);}
+html.v1 [data-quiz-page] .catalogue-sidebar,html.v1 [data-quiz-page] .catalogue-refine-toggle,html.v1 [data-quiz-page] .catalogue-results-controls{display:none;}
+html.v1 [data-quiz-page] .catalogue-card[data-mood-match]>div::before{content:"Coincide con la emoción elegida";display:block;margin-bottom:.25rem;color:var(--catalogue-deep);font:600 .75rem/1.4 var(--font-ui);}
+/* Accesos al test y a las emociones desde el catálogo (fila de atajos). */
+html.v1 .catalogue-test-link,html.v1 .catalogue-emotions-link{display:inline-flex;align-items:center;min-height:32px;color:var(--catalogue-blue);font:600 .875rem/1.4 var(--font-ui);}
+html.v1 .catalogue-test-link:focus-visible,html.v1 .catalogue-emotions-link:focus-visible{outline:2px solid var(--catalogue-blue);outline-offset:2px;}
 html.v1 .catalogue-related{padding-block:2rem;border-top:1px solid var(--catalogue-rule);}
 html.v1 .catalogue-related h2{color:var(--catalogue-blue);font:400 clamp(1.8rem,3vw,2.8rem)/1.2 var(--font-display);}
 html.v1 .catalogue-related ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:1rem;list-style:none;padding:0;}

@@ -58,6 +58,19 @@ def test_js_publico_corre_los_verificadores_que_la_pr_ya_no_corre(tmp_path: Path
     assert not puerta_previa.elegir(['assets/reading-catalogue.css', 'assets/sub/x.js'], raiz)
 
 
+def test_fichero_de_carpeta_recorrida_elige_su_contrato(tmp_path: Path) -> None:
+    """#2076 (10/12): el ADR 0005 sin «## Alternativas» solo lo vio test_lecciones en la CI."""
+    raiz = _repo(tmp_path, {'tests/test_lecciones.py': "carpeta = RAIZ / 'docs' / 'decisiones'\n",
+                            'tests/test_barra.py': "Path('docs/decisiones').glob('*.md')\n",
+                            'tests/test_docs.py': "Path('docs').glob('*.md')\n",
+                            'tests/test_ajeno.py': 'import json\n'})
+    elegidos = puerta_previa.elegir(['docs/decisiones/0005-x.md'], raiz)
+    assert elegidos.get('tests/test_lecciones.py') == 'recorre docs/decisiones/', elegidos
+    assert 'tests/test_barra.py' in elegidos
+    assert 'tests/test_docs.py' not in elegidos and 'tests/test_ajeno.py' not in elegidos
+    assert not puerta_previa.elegir(['docs/decisiones-viejas/x.md'], raiz)
+
+
 def test_py_modificado_corre_los_trinquetes_de_su_carpeta(tmp_path: Path) -> None:
     """#2000 (09/12): un `git ls-files` suelto en un script ya existente solo lo vio el trinquete en la CI."""
     raiz = _repo(tmp_path, {'tests/test_trinquete.py': "for f in (ROOT / 'scripts').rglob('*.py'): pass\n",

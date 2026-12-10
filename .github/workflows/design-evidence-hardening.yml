@@ -2,13 +2,6 @@ name: Design evidence hardening
 
 on:
   # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
-  pull_request:
-    paths:
-      - 'qa/autor-design-browser.mjs'
-      - 'qa/eventos-design-browser.mjs'
-      - 'qa/prensa-design-browser.mjs'
-      - 'qa/design-evidence-hardening.mjs'
-      - '.github/workflows/design-evidence-hardening.yml'
   push:
     branches: [main]
     paths:
