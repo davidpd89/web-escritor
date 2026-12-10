@@ -357,6 +357,16 @@ def build(out_dir: Path, root: Path = ROOT) -> tuple[int, int]:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import reading_cover_store
     reading_cover_store.apply_to_dist(out_dir, root)
+    # ADR 0006 fase 1: `?v=` = huella del contenido del asset en el dist. Cuarentena: HUELLA_ASSETS=0 lo apaga y un
+    # fallo deja los `?v=N` del repo (los de siempre) con un aviso, sin tumbar el despliegue.
+    if _os.environ.get("HUELLA_ASSETS", "1") != "0":
+        import huella_assets
+        try:
+            r = huella_assets.aplicar(out_dir)
+            print(f"Huella de assets: {r['assets']} assets, {r['referencias']} referencias en {r['ficheros']} ficheros; "
+                  f"{r['sin_resolver']} sin resolver")
+        except Exception as exc:  # noqa: BLE001 — cuarentena: aviso y se publica con los ?v=N del repo
+            print(f"::warning::huella de assets no aplicada: {exc}")
     return included, excluded
 
 
