@@ -105,9 +105,10 @@ class Pagina:
         self.cerrada = True
 
 
-def preparar(pagina, reloj):
-    contexto = types.SimpleNamespace(new_page=lambda: pagina)
-    navegador = types.SimpleNamespace(contexts=[contexto])
+def preparar(pagina, reloj, pestanas=()):
+    contexto = types.SimpleNamespace(new_page=lambda: pagina, pages=list(pestanas))
+    cdp = mock.Mock()
+    navegador = types.SimpleNamespace(contexts=[contexto], new_browser_cdp_session=mock.Mock(return_value=cdp))
     pw = mock.Mock()
     pw.chromium.connect_over_cdp.return_value = navegador
     sync = mock.Mock(return_value=mock.Mock(start=mock.Mock(return_value=pw)))
@@ -115,7 +116,10 @@ def preparar(pagina, reloj):
     modulo.sync_playwright = sync
     parches = [mock.patch.dict(sys.modules, {'playwright': types.ModuleType('playwright'),
                                              'playwright.sync_api': modulo}),
-               mock.patch.object(meta.time, 'time', reloj.time)]
+               mock.patch.object(meta.time, 'time', reloj.time),
+               mock.patch.object(meta, 'abrir_edge', mock.Mock(return_value=False)),
+               mock.patch.object(meta.atexit, 'register')]
+    pw.cdp = cdp
     return parches, pw
 
 
@@ -208,6 +212,63 @@ class MetaWeb(unittest.TestCase):
         pagina.botones = {'Solo las necesarias'}
         self.correr(pagina, reloj, lambda r, n: None)
         self.assertEqual(pagina.pulsados, ['Solo las necesarias'])
+
+    def test_reposo_cierra_el_edge_sin_pestanas_con_trabajo(self):
+        """10/12: el Edge 9265 (~550 MB) quedaba abierto con el bucle esperando libros nuevos."""
+        reloj = Reloj()
+        pagina = Pagina(reloj, ['ok'])
+        portada = types.SimpleNamespace(url='https://www.meta.ai/')
+        parches, pw = preparar(pagina, reloj, [portada, types.SimpleNamespace(url='about:blank')])
+        for p in parches:
+            p.start()
+            self.addCleanup(p.stop)
+        send = meta.make_send(9265)
+        self.assertFalse(send.reposo())  # sin conectar todavía: nada que cerrar
+        send('pregunta', None, 3, lambda r, n: None)
+        self.assertTrue(send.reposo())
+        pw.cdp.send.assert_called_once_with('Browser.close')
+        meta.atexit.register.assert_called_once_with(send.reposo)
+
+    def test_reposo_respeta_la_pestana_de_otro_bucle(self):
+        reloj = Reloj()
+        pagina = Pagina(reloj, ['ok'])
+        ajena = types.SimpleNamespace(url='https://www.perplexity.ai/search/abc')
+        parches, pw = preparar(pagina, reloj, [ajena])
+        for p in parches:
+            p.start()
+            self.addCleanup(p.stop)
+        send = meta.make_send(9265)
+        send('pregunta', None, 3, lambda r, n: None)
+        self.assertFalse(send.reposo())
+        pw.cdp.send.assert_not_called()
+
+    def test_edge_cerrado_a_mitad_de_lote_se_reabre_y_repite(self):
+        reloj = Reloj()
+        pagina = Pagina(reloj, ['ok'])
+        enviar, fallos = pagina.enviar, []
+
+        def enviar_una_vez_cerrado():
+            if not fallos:
+                fallos.append(1)
+                raise RuntimeError('Target page, context or browser has been closed')
+            enviar()
+        pagina.enviar = enviar_una_vez_cerrado
+        pw = self.correr(pagina, reloj, lambda r, n: None)
+        self.assertEqual(pw.chromium.connect_over_cdp.call_count, 2)
+        self.assertEqual(len(pagina.mensajes), 1)
+
+    def test_abrir_edge_solo_si_el_puerto_esta_cerrado(self):
+        lanzar = mock.Mock()
+        self.assertFalse(meta.abrir_edge(9265, lanzar=lanzar, abierto=lambda p: True))
+        lanzar.assert_not_called()
+        estados = iter([False, False, True])
+        with mock.patch.object(meta.os.path, 'exists', return_value=True):
+            self.assertTrue(meta.abrir_edge(9265, lanzar=lanzar, abierto=lambda p: next(estados),
+                                            dormir=lambda s: None))
+        args = lanzar.call_args.args[0]
+        self.assertIn('--remote-debugging-port=9265', args)
+        self.assertIn('--disable-extensions', args)
+        self.assertTrue(any(a.startswith('--user-data-dir=') and a.endswith('.edge-meta-9265') for a in args))
 
     def test_el_cli_acepta_meta_y_perplexity(self):
         texto = (RAIZ / 'scripts/reading-texts.py').read_text(encoding='utf-8')
