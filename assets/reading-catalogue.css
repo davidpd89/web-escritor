@@ -487,3 +487,11 @@ html.v1.catalogue-buybar-on .assistant-widget,html.v1.catalogue-buybar-on .dp-gu
 html.v1.catalogue-buybar-on{scroll-padding-bottom:var(--buybar-h,66px);}
 @media print,(max-height:420px){html.v1 .catalogue-buybar{display:none !important;}}
 @media(prefers-reduced-motion:reduce){html.v1 .catalogue-buybar{transition:none;}}
+/* Tarjeta del catálogo: «Novedad» como etiqueta sobria (la caligráfica queda para la ficha), fecha en su línea sin punto suelto y compra en Amazon como botón discreto. */
+html.v1 .rl-book__meta .catalogue-novelty{order:-1;margin:0 4px 2px 0;padding:1px 6px;color:#7a5300;background:#fbf2dc;border-radius:3px;font:700 .625rem/1.5 var(--font-ui);letter-spacing:.06em;text-transform:uppercase;visibility:visible;}
+html.v1 .rl-book__meta .catalogue-novelty[data-estado="proximo"]{color:var(--catalogue-blue);background:#eaf0f8;}
+html.v1 .rl-book__meta>span[aria-hidden="true"]{display:none;}
+html.v1 .rl-book__meta .catalogue-date{flex-basis:100%;font-weight:400;letter-spacing:0;}
+html.v1 .rl-book__meta .catalogue-novelty+.catalogue-date::before,html.v1 .rl-book__meta .catalogue-date::before{content:none;}
+html.v1 a.rl-book__shop.catalogue-buy-link{justify-content:center;width:100%;min-height:40px;margin-top:6px;padding:0 .75rem;color:var(--catalogue-deep);background:#fffaf0;border:1px solid #d9c49a;border-radius:6px;font-weight:600;text-decoration:none;box-sizing:border-box;}
+html.v1 a.rl-book__shop.catalogue-buy-link:hover,html.v1 a.rl-book__shop.catalogue-buy-link:focus-visible{color:var(--catalogue-deep);background:#fbf0d6;border:1px solid #b8964f;text-decoration:none;}
