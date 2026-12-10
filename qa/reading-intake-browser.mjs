@@ -54,7 +54,8 @@ try {
     assert.equal(ld['@graph'].find(x => x['@type'] === 'Book').isbn, b.isbn13);
     assert(!JSON.stringify(ld).includes('aggregateRating'));
     if (b.editorial_slug || b.editorial_catalogo_slug) {
-    const publisherHref = b.editorial_slug ? '/editoriales/' + b.editorial_slug + '/' : '/recomendaciones/editoriales/' + b.editorial_catalogo_slug + '/';
+    // #2042: todo sello tiene ficha de catálogo; mismo orden que book_publisher_slug (catálogo primero).
+    const publisherHref = '/recomendaciones/editoriales/' + (b.editorial_catalogo_slug || b.editorial_slug) + '/';
     assert(await page.locator('main a[href="' + publisherHref + '"]').count(), 'La ficha enlaza a la página de su editorial');
     }
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
