@@ -15,31 +15,35 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 
 ## Encargo de David 10/12 mañana (no parar con PR/CI en curso; trabajar en paralelo; acelerar lo que esté mal)
 
-- [ ] D1 Telegram/Discord: crear yo las invitaciones por canal desde el Edge del .bat (puerto con sesión) y
+- [~] D1 (rama feat/discord-canal-por-genero, 629afea39a8: discord_invite en 23 grupos; PR al fusionarse #2047) Telegram/Discord: crear yo las invitaciones por canal desde el Edge del .bat (puerto con sesión) y
   añadirlas a data/communities.json (`discord_invite` por grupo «temas»; enlaces de Telegram por género).
-- [ ] D2 Formatos por libro incompletos: «Los fuegos de diciembre» (Sanderson, Nova) muestra tapa dura + Kindle,
+- [~] D2 (#2066, auto-merge: Kindle/audio se rebuscan el día de salida y +14 d; 3.531 libros ya, 1.696 al salir) Formatos por libro incompletos: «Los fuegos de diciembre» (Sanderson, Nova) muestra tapa dura + Kindle,
   pero Amazon tiene además audiolibro (13,79 €). Igual «Las aventuras de Cliff Booth». Buscar la causa por clase
   (de dónde salen los formatos en la carga), arreglarla y testear todo el catálogo.
-- [ ] D3 Revisar lo que dijo la otra sesión (alarmas 02-07 h): carga 48479744267, #2057, css-what.
-- [ ] D4 Portada nueva de verdad: tarjetas creativas e identificativas, cada una con su imagen propia y un diseño
+- [~] D3 (css-what: #2065 línea base, auto-merge) Revisar lo que dijo la otra sesión (alarmas 02-07 h): carga 48479744267, #2057, css-what.
+- [~] Memoria (David 10/12 11 h): Edge de Meta 9265 bajo demanda (#2069, auto-merge; entra al reiniciar el bucle 18448), review_app 8765 cerrado.
+  GPT: proyectos de ChatGPT con 403 en 9261/9263 (APIs internas gizmos/pins/models); rondas con SIN_PROYECTO=1 (chat normal).
+- [ ] D4 (ronda 1 hecha: d4-ronda1.md en scratchpad gpt-d5; ronda 2 con rutas reales y paleta real) Portada nueva de verdad: tarjetas creativas e identificativas, cada una con su imagen propia y un diseño
   llamativo. Después, la guía con popups. Cada tarjeta lleva a una «web» por tipo de persona:
   - conocer al autor, con menos menús y todo bien explicado;
   - soy escritor y busco herramientas;
   - busco recomendaciones de libros.
   Cada bloque, con su menú y sus explicaciones. Así se pueden congelar los demás bloques y los tests duran
   menos. El selector actual «¿Qué buscas?» (#2036) NO le gusta. Mínimo 3 rondas GPT con referencias.
-- [ ] D5 Catálogo más sencillo:
+- [~] D5 (PR 1 feat/catalogo-compacto b7898e8a801 CSS v69; PR 2 feat/test-de-lectura ebf17ef0a40 sobre PR 1, CSS v70/JS v67,
+  probada en navegador local; sin subir: el cupo de 2 PR producto lo llenan #2068/#2069 y #2068 también sube JS a v67 →
+  rebasar y volver a subir versiones tras fusionarse) Catálogo más sencillo:
   - La cabecera «Inicio / Libros recomendados / Catálogo · Libros / Elige tu próxima lectura…» ocupa mucho;
     dejarla compacta sin perder SEO.
   - «¿Qué te apetece leer? Haz el test» y «¿Qué te apetece sentir?» salen del catálogo y pasan a una sección
     propia del test, simple y bien explicada.
-- [ ] D6 Filtros:
+- [~] D6 (rama fix/filtros-catalogo hecha; PR al fusionarse #2047) Filtros:
   - Quitar «Sin edad indicada» y que no quede ningún libro sin clasificar: si queda uno, es un fallo.
   - Precio: quitar las bolitas y dejar solo «desde» y «hasta».
   - Si se pone precio sin formato: aviso visible (rojo o popup) con una explicación corta de que pueden salir
     libros que no encajan.
-- [ ] D7 Fecha «publicado hasta»: al escribir 11 12 2026, el 12 no entra y sale 02. Bug de la entrada.
-- [ ] D8 Cobertura de filtros: con unos 20.000 libros, todo libro debe poder alcanzarse con los filtros. Medir
+- [~] D7 (en fix/filtros-catalogo) Fecha «publicado hasta»: al escribir 11 12 2026, el 12 no entra y sale 02. Bug de la entrada.
+- [x] D8 (medido 10/12: 0 fuera por edad tras D6, formato, género y grupo; la emoción sale del catálogo) Cobertura de filtros: con unos 20.000 libros, todo libro debe poder alcanzarse con los filtros. Medir
   cuántos se quedan fuera de cada filtro y arreglarlo.
 - [ ] D9 Diseño visual elegante y coherente:
   - Hoy hay demasiados colores que no encajan (rectángulo azul, colores de categoría, etiquetas básicas).

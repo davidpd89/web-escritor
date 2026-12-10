@@ -162,3 +162,47 @@ Pendiente (no comprobado a las 07:10):
 
 - Comprobado: la carga manual 48479744267 terminó en verde y su PR de datos #2060 se fusionó (08:03 UTC) con 716
   ediciones; 5 libros apartados en cuarentena por contratos de datos, sin tumbar el lote.
+
+## Mañana 10/12: encargo D1-D9 de David
+
+Hecho y comprobado:
+- **D3 css-what:**
+  - Por qué no basta un override: css-what 8.1.0 solo existe como ESM, y css-select 5.2.2, que llega por pa11y-ci > cheerio, lo carga con `require` y pide ^6.1.0.
+  - Decisión: aceptar temporalmente los 3 avisos (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942 y GHSA-9j36-46c5-8qff) en `data/npm-supply-chain-baseline.json`, con revisión el 29/12.
+  - Resultado: `test-npm-supply-chain-baseline.py` en verde (4 avisos coinciden con `npm audit`).
+  - PR: **#2065**, con auto-merge.
+- **D2 formatos:**
+  - Cambio: el Kindle y el audiolibro se vuelven a buscar el día de salida y a las dos semanas (antes solo cada 90 días desde la última búsqueda).
+  - Pruebas: 53 tests en verde y lección `formatos-se-buscan-al-salir`.
+  - PR: **#2066**, con auto-merge. La prueba real es la siguiente carga.
+- **#2048 ficha de autor:** el reflow a 320 px venía del rótulo largo del botón de Amazon. Ahora los rótulos son «Sus libros en Amazon», «Un libro en Amazon» y «Buscar en Amazon», y un test limita su longitud (f14433d8bcd).
+- **D6/D7** (rama fix/filtros-catalogo):
+  - fecha tecleable;
+  - precio solo con «desde» y «hasta», más un aviso si no se elige formato;
+  - todo libro con franja de edad, con los rótulos «Público general y adulto» e «Infantil (general)» (bdf20777b6c).
+
+  Sin PR todavía: espera a que entre #2047, que también sube CSS y JS.
+- **D8:**
+  - Medición sobre producción: ningún libro se queda fuera por tipo, género, formato ni edad.
+  - Fallos que quedaban: 19.812 libros en «sin edad», que se arreglan en fix/filtros-catalogo, y 18.257 sin emoción. La emoción sale del catálogo y queda solo en el test (D5).
+- **D1:** las invitaciones de Discord por canal ya están creadas en feat/discord-canal-por-genero: los 23 grupos de géneros de Telegram llevan la de su canal. Sin PR: toca build-reading-catalogue.py, igual que #2047.
+- **D5/D9 GPT:** ronda 2 hecha (decisiones cerradas en el scratchpad gpt-d5/ronda2.md); ronda 3 en marcha.
+- **#2051 fusionada.**
+
+## Tarde 10/12: D5 PR 2 y #2068
+
+- **D5 PR 2** (feat/test-de-lectura, ebf17ef0a40, sobre la PR 1; sin subir):
+  - Página /recomendaciones/test-de-lectura/ con el motor del catálogo y la rejilla oculta hasta terminar.
+  - La emoción solo ordena: se pide como «preferir» y las coincidencias se marcan, sin descartar libros.
+  - El catálogo enlaza al test y a /recomendaciones/emociones/; los enlaces #emocion= migran.
+  - La ruta nueva está en el publicador, en ci_content_lane y en las exclusiones de 6 workflows de QA.
+  - Comprobado en Chromium local, renderizando las 233 páginas en el scratchpad:
+    - el test completo funciona en escritorio y en móvil;
+    - 20.390 resultados con 119 marcados por la emoción «Reír»;
+    - «Cambiar mis preferencias» reinicia el test;
+    - #emocion=<desconocida> lleva al índice de emociones.
+  - Arreglado en la prueba: en escritorio la rejilla caía en la columna de la barra lateral oculta y salía un «Ocultar filtros» inútil.
+  - Tests: test_reading_quiz_page.py (7) y test_reading_mood_hubs.py (8) en verde. Los de integración, en Actions al abrir la PR.
+- **#2068** (Contratos 3/3 en rojo): la franja sintética edad-infantil no está en data/categorias y el test la veía como un tipo desconocido.
+  - Arreglo: el test añade las franjas del constructor (674f8503731).
+- Error de consola ajeno, ya existente: getStoredAnalyticsConsent is not defined (assets/analytics-consent-banner.js del repo principal).
