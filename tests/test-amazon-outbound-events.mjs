@@ -99,9 +99,9 @@ test('listener: reseñas y Author Follow nunca cuentan como compra', () => {
 
 test('listener: el catálogo distingue tarjeta (portada, título, formato, botón) y ficha', () => {
   const cat = '[data-reading-catalogue]';
-  const card = '.catalogue-card';
+  const card = '[data-catalogue-book]';
   const cases = [
-    [[cat, card, '.catalogue-card__cover'], 'comprar-amazon-recomendaciones-tarjeta-portada'],
+    [[cat, card, '.rl-book__cover'], 'comprar-amazon-recomendaciones-tarjeta-portada'],
     [[cat, card, 'h3'], 'comprar-amazon-recomendaciones-tarjeta-titulo'],
     [[cat, card, '.catalogue-format'], 'comprar-amazon-recomendaciones-tarjeta-formato'],
     [[cat, card, '.catalogue-buy-link'], 'comprar-amazon-recomendaciones-tarjeta-boton'],

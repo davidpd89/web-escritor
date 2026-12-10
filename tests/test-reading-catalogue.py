@@ -105,8 +105,9 @@ with tempfile.TemporaryDirectory() as tmp:
     assert 'data-catalogue-speak' not in book and '<audio' not in book and 'Referencia técnica externa' in book
     assert 'Fixture aislada de QA' not in book
     assert hub.count('data-catalogue-book ') == 1
-    # Con enlace de Amazon, portada y título van a Amazon y solo «Ver ficha» apunta a la ficha.
-    assert hub.count('href="' + m.url(b) + '"') == (1 if m.amazon_destination(b) else 3)
+    # D9 (10/12): portada y título llevan a la ficha; Amazon es un único enlace discreto aparte.
+    assert hub.count('href="' + m.url(b) + '"') == 2
+    assert hub.count('class="rl-book__shop') == (1 if m.amazon_destination(b) else 0)
     assert all(c in hub for c in ('fantasia', 'romantasy', 'juvenil'))
     assert 'halloween' not in hub, 'temporada: regla propia, ni etiqueta ni filtro (David, 08/11)'
     assert len(m.registry_entries([b])) == 1

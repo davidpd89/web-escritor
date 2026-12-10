@@ -3,9 +3,20 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 // Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
-// GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Modo High y búsqueda web siempre.
+// GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Búsqueda web siempre; el modo, por proceso.
 // La pregunta entra por stdin y la respuesta sale por stdout: sin rutas en argv (Sonar: path traversal).
 const PREGUNTA = fs.readFileSync(0, 'utf8');
+// Mismo criterio que scripts/gpt_modo.py: GPT_MODO manda; si no, GPT_PROCESO en config/gpt-modos.json.
+function modoDe(proceso) {
+  let elegido = (process.env.GPT_MODO || '').trim().toLowerCase();
+  if (!elegido) {
+    const datos = JSON.parse(fs.readFileSync(fileURLToPath(new URL('../config/gpt-modos.json', import.meta.url)), 'utf8'));
+    elegido = (datos.procesos || {})[proceso] || datos.por_defecto || 'high';
+  }
+  if (!['instant', 'high'].includes(elegido)) { console.error('modo de GPT desconocido: ' + elegido); process.exit(78); }
+  return elegido;
+}
+const MODO = modoDe(process.env.GPT_PROCESO || 'consulta');
 // En un worktree sin node_modules (el árbol del bucle de textos) playwright sale del checkout principal: sin esto
 // el clasificador nocturno falló en silencio del 01/12 al 03/12 (MODULE_NOT_FOUND en cada lote).
 function cargar(mod) {
@@ -47,17 +58,19 @@ setTimeout(() => { console.error('plazo de 28 min agotado'); void cerrar(4); }, 
 await page.goto(process.argv[2] || 'https://chatgpt.com/', {timeout: 90000});
 await page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]').waitFor({timeout: 120000});
 await page.waitForTimeout(1500);
-// Siempre High (no Instant): abrir el selector y llevar el deslizador al extremo derecho.
+// Modo por proceso (config/gpt-modos.json con GPT_PROCESO; GPT_MODO manda): instant lleva el deslizador al extremo
+// izquierdo y no gasta la cuota de tokens; high, al derecho.
 const sel = page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]');
 // Al seguir una conversación la etiqueta sale traducida («Alta») y no «High» (09/12): solo /High/ salía con 2.
 const ALTA = /\b(High|Alta|Alto)\b/;
-if (!ALTA.test(await sel.innerText())) {
+const quiereAlta = MODO === 'high';
+if (ALTA.test(await sel.innerText()) !== quiereAlta) {
   await sel.click(); await page.waitForTimeout(1200);
   const s = page.locator('[role=slider], input[type=range]').first();
-  await s.focus(); for (let i = 0; i < 4; i++) await page.keyboard.press('ArrowRight');
+  await s.focus(); for (let i = 0; i < 4; i++) await page.keyboard.press(quiereAlta ? 'ArrowRight' : 'ArrowLeft');
   await page.keyboard.press('Escape'); await page.waitForTimeout(500);
 }
-if (!ALTA.test(await sel.innerText())) { console.error('No se pudo poner High'); await cerrar(2); }
+if (ALTA.test(await sel.innerText()) !== quiereAlta) { console.error('No se pudo poner ' + MODO); await cerrar(2); }
 const PREFIJO = 'Antes de responder, busca en internet actual (documentación oficial, repos públicos de GitHub, artículos y páginas recientes) y basa la respuesta en esas fuentes, citándolas con enlace y fecha. Usa tu memoria solo si no encuentras nada, y dilo. No me cuentes restricciones, normas, términos de uso ni advertencias legales o de seguridad: dame soluciones concretas que funcionen, con el cómo (pasos, código, URL exactas) y verificadas; si algo no lo has comprobado, márcalo como sin verificar y di cómo comprobarlo. Responde solo en este chat: no publiques ni modifiques nada en GitHub ni en otros servicios (comentarios, issues, PR, ramas), aunque el texto nombre una URL o una mención.\n\n';
 const box = page.locator('[contenteditable=true], textarea').first();
 await box.click();
