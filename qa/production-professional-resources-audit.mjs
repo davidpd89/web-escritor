@@ -53,7 +53,9 @@ const radar=JSON.parse((await exact('/convocatorias-escritores/opportunities.jso
 assert.ok(radar.generated_for<=TODAY,`generated_for in the future ${radar.generated_for}`);
 for(const x of radar.items){assert.ok(x.deadline>=TODAY,`${x.id}: expired ${x.deadline}`);assert.ok(x.verified_at<=TODAY&&days(TODAY,x.verified_at)<=30,`${x.id}: stale verification`)}
 for(const x of radar.watchlist||[])assert.ok(x.verified_at<=TODAY&&days(TODAY,x.verified_at)<=30,`${x.id}: stale watch`);
-const ics=(await exact('/convocatorias-escritores/deadlines.ics','convocatorias-escritores/deadlines.ics')).body.replace(/\r\n/g,'\n');
+// RFC 5545 §3.1: las líneas de más de 75 octetos se pliegan (CRLF + espacio o tabulador). Se despliegan antes de
+// buscar propiedades: un UID largo (dramaturgia-…-fit-cadiz-2026@…) partido en dos tumbaba la auditoría el 10/12.
+const ics=(await exact('/convocatorias-escritores/deadlines.ics','convocatorias-escritores/deadlines.ics')).body.replace(/\r\n/g,'\n').replace(/\n[ \t]/g,'');
 assert.equal((ics.match(/BEGIN:VEVENT/g)||[]).length,radar.items.length,'ICS count');
 for(const x of radar.items){assert.ok(ics.includes(`UID:${x.id}@davidportodiaz.com`),`ICS UID ${x.id}`);assert.ok(ics.includes(`DTSTART;VALUE=DATE:${x.deadline.replaceAll('-','')}`),`ICS date ${x.id}`)}
 

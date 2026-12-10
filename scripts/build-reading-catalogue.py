@@ -1939,15 +1939,17 @@ def facet_group(key, label, options, opened=False, counts=None):
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
-def render_filters(data, type_options, counts=None, quick=()):
+def render_filters(data, type_options, counts=None, quick=(), moods=False):
     def select(key, label, options, extra=''):
         return f'<label>{label}<select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
     search = '<label class="catalogue-search">Buscar por título, autor o ISBN<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="¿Qué te apetece leer?"></label>'
     used = {r['categoria_id'] for r in data['libro_categorias']}
     facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts)
-    # «¿Qué te apetece sentir?» (D5): emociones de las dos pasadas a ciegas de GPT que coinciden; ver load_moods.
-    if MOOD_OPTIONS:
+    # Emociones (D5): fuera del catálogo; solo la página del test las lleva, como opciones de su pregunta de orden.
+    # «preferir» guarda la emoción elegida: ordena primero las que coinciden y no descarta ninguna ficha.
+    if moods and MOOD_OPTIONS:
         facets += facet_group('emocion', '¿Qué te apetece sentir?', MOOD_OPTIONS, counts=counts)
+        search += '<input type="hidden" name="preferir" data-filter="preferir">'
     for kind, label in TYPES.items():
         if kind not in PUBLIC_TYPES:
             continue
@@ -2148,6 +2150,27 @@ def hub_context(data, books):
             'modified': max((b['fecha_actualizacion'] for b in books), default='2026-10-20')}
 
 
+QUIZ_URL = '/recomendaciones/test-de-lectura/'
+QUIZ_TITLE = 'Test de lectura: ¿qué libro leer? | David Porto Díaz'
+QUIZ_H1 = '¿Qué libro leer? Haz el test de lectura'
+QUIZ_DESCRIPTION = ('Descubre qué libro leer según tus gustos, género favorito, edad, presupuesto y las emociones que buscas. '
+                    'Encuentra lecturas entre miles de títulos.')
+QUIZ_LEDE = ('¿No sabes qué leer? Elige tus preferencias y encuentra libros que encajen con tus gustos, tu presupuesto y lo '
+             'que te apetece sentir.')
+QUIZ_NOTE = ('Las recomendaciones tienen en cuenta el género, el público, el formato y el precio de los libros. Si eliges una '
+             'emoción, tendrán prioridad las lecturas relacionadas con ella, sin descartar otros títulos compatibles.')
+
+
+def emotion_routes(data, books):
+    """Enlaces antiguos #emocion=…: valor de la faceta → página publicada de la emoción (la migración va en el cliente)."""
+    return {reading_moods.PREFIJO + key: mood_url(key) for key in sorted(mood_hub_keys(data, books))}
+
+
+def render_quiz_page(data, books, template, ctx=None):
+    """/recomendaciones/test-de-lectura/: el motor del catálogo sin la rejilla a la vista; pinta los resultados del test."""
+    return render_hub(data, books, template, 1, ctx, quiz=True)
+
+
 def render_hub_pages(data, books, template):
     """Todas las páginas del catálogo, de la 1 a la última, con el contexto común calculado una sola vez."""
     ctx = hub_context(data, books)
@@ -2200,7 +2223,7 @@ def library_card(b, cats, attrs, lazy, anchor):
             + card_price(b, anchor) + shop_link + '</div></article></li>')
 
 
-def render_hub(data, books, template, page_number=1, ctx=None):
+def render_hub(data, books, template, page_number=1, ctx=None, quiz=False):  # skipcq: PY-R1000
     ctx = ctx or hub_context(data, books)
     cards = []
     books, anchor, index, groups = ctx['books'], ctx['anchor'], ctx['index'], ctx['groups']
@@ -2208,7 +2231,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     require(type(page_number) is int and 1 <= page_number <= page_count, 'Página de catálogo fuera de rango')
     offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
     visible_books = books[offset:offset + CATALOGUE_PAGE_SIZE]
-    canonical = SITE + catalogue_page_url(page_number)
+    canonical = SITE + (QUIZ_URL if quiz else catalogue_page_url(page_number))
     for i,b in enumerate(visible_books):
         cats = categories(data,b,index)
         group = book_group(cats, b)
@@ -2232,36 +2255,59 @@ def render_hub(data, books, template, page_number=1, ctx=None):
              '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>')
     # Sin enlace «Ver los próximos»: la pestaña «Próximos» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
-    upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana →</a>' + community_cta() + '</div>'
+    # El test y las emociones tienen página propia (D5): aquí, dos enlaces en la fila de atajos.
+    upcoming = ('<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana →</a>'
+                + f'<a class="catalogue-test-link" href="{QUIZ_URL}">¿Qué libro leer? Haz el test</a>'
+                + f'<a class="catalogue-emotions-link" href="{MOODS_BASE}">Explorar libros por emociones</a>' + community_cta() + '</div>')
     # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
-    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor), [c for c, _ in genre_hubs(data, books)[:5]]).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
+    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor), [c for c, _ in genre_hubs(data, books)[:5]], moods=quiz).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if page_number > 1:
         show = sort = upcoming = views = ''
+    if quiz:
+        upcoming = views = ''
     static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'
     catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><h2 class="sr-only">El catálogo</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + views + upcoming + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><ul class="rl-grid" data-catalogue-grid>' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
-    quiz='<details class="catalogue-quiz"><summary>¿Qué te apetece leer? Haz el test y encuentra tu próximo libro</summary><div class="catalogue-quiz__panel"><p>Puedes recorrer las páginas del catálogo para consultar todas las fichas.</p></div></details>' if books and page_number == 1 else ''
-    page=template.replace('{{catalogue}}',quiz+catalogue)
+    intro = ''
+    if quiz:
+        # Los resultados se pintan en la rejilla del motor, oculta hasta terminar el test; sin JS, el catálogo.
+        catalogue = catalogue.replace('<section class="catalogue-section" id="catalogo"', '<section class="catalogue-section" id="catalogo" hidden', 1)
+        intro = ('<section class="catalogue-quiz catalogue-quiz--page" aria-label="Test de lectura"><div class="catalogue-quiz__panel">'
+                 '<p class="catalogue-quiz__progress" role="status">Preparando el test…</p>'
+                 '<noscript><p>El test necesita JavaScript. <a class="text-action" href="/recomendaciones/">Buscar en el catálogo de libros →</a></p></noscript>'
+                 '</div></section><p class="catalogue-quiz__about">' + esc(QUIZ_NOTE) + '</p>')
+    page=template.replace('{{catalogue}}',intro+catalogue)
     if page_number == 1:
         # Sin fijar la ?v= de reading-catalogue.css: al subirla, un replace literal dejaba de inyectar en silencio.
         page = re.sub(r'(<link rel="stylesheet" href="/assets/reading-catalogue\.css\?v=\d+">)',
                       r'\1<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=3">', page, count=1)
-    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}" data-family=')
+    extra = ''
+    if quiz:
+        extra = ' data-quiz-page data-catalogue-hydrate="now"'
+    elif page_number == 1:
+        extra = ' data-emotion-routes="' + esc(json.dumps(emotion_routes(data, books), ensure_ascii=False, sort_keys=True, separators=(',', ':'))) + '"'
+    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}"{extra} data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
-    if books:
+    if books and not quiz:
         schema={'@context':'https://schema.org','@type':'ItemList','@id':canonical+'#catalogo','name':'Libros recomendados','numberOfItems':len(visible_books),'itemListElement':[{'@type':'ListItem','position':i+1,'item':{'@type':'Book','@id':SITE+url(b)+'#book','name':display_title(b['titulo']),'url':SITE+url(b),'image':SITE+b['portada_local']}} for i,b in enumerate(visible_books)]}
         page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')+'</script>\n</head>')
-    crumbs = [('Inicio','/'),('Libros recomendados','/recomendaciones/')] + ([(f'Página {page_number}', catalogue_page_url(page_number))] if page_number > 1 else [])
+    crumbs = [('Inicio','/'),('Libros recomendados','/recomendaciones/')] + ([(f'Página {page_number}', catalogue_page_url(page_number))] if page_number > 1 else []) + ([('Test de lectura', QUIZ_URL)] if quiz else [])
     breadcrumb={'@context':'https://schema.org',**_breadcrumb_schema(crumbs)}
     page=page.replace('</head>','<script type="application/ld+json">'+json.dumps(breadcrumb,ensure_ascii=False)+'</script>\n</head>',1)
-    if page_number > 1:
-        title = f'Libros recomendados: página {page_number} | David Porto Díaz'
-        description = f'Página {page_number} del catálogo de libros recomendados: fichas de lectura, autores, formatos y fuentes. Vuelve al catálogo para buscar en todas las páginas.'
-        page = page.replace(' data-reading-catalogue ', ' ')
-        page = page.replace('<h1>Libros recomendados</h1>', f'<h1>Libros recomendados: página {page_number}</h1>')
-        page = page.replace('<li aria-current="page">Libros recomendados</li>', f'<li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Página {page_number}</li>')
+    if page_number > 1 or quiz:
+        if quiz:
+            title, description = QUIZ_TITLE, QUIZ_DESCRIPTION
+            page = page.replace('<h1>Libros recomendados</h1>', '<h1>' + esc(QUIZ_H1) + '</h1>', 1)
+            page = re.sub(r'(<header class="recommendations-hero catalogue-hero"><h1>.*?</h1>)<p>.*?</p>', lambda m: m[1] + '<p>' + esc(QUIZ_LEDE) + '</p>', page, count=1, flags=re.S)
+            page = page.replace('<li aria-current="page">Libros recomendados</li>', '<li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Test de lectura</li>')
+        else:
+            title = f'Libros recomendados: página {page_number} | David Porto Díaz'
+            description = f'Página {page_number} del catálogo de libros recomendados: fichas de lectura, autores, formatos y fuentes. Vuelve al catálogo para buscar en todas las páginas.'
+            page = page.replace(' data-reading-catalogue ', ' ')
+            page = page.replace('<h1>Libros recomendados</h1>', f'<h1>Libros recomendados: página {page_number}</h1>')
+            page = page.replace('<li aria-current="page">Libros recomendados</li>', f'<li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Página {page_number}</li>')
         page = re.sub(r'<title>.*?</title>', lambda _: '<title>' + esc(title) + '</title>', page, count=1)
         for key, value in {'description':description,'og:title':title,'og:description':description,'og:url':canonical,'twitter:title':title,'twitter:description':description}.items():
             page = re.sub(r'(<meta (?:name|property)="'+re.escape(key)+r'" content=")[^"]*', lambda m:m[1]+esc(value), page)
@@ -3716,11 +3762,11 @@ def mood_picks(key, selected):
 
 
 def mood_links(b, keys):
-    """Emociones de una ficha: enlace a su página si la tiene; si no, al catálogo filtrado."""
+    """Emociones de una ficha: enlace a su página si la tiene; si no, al índice de emociones."""
     moods = [m for m in MOODS.get(b['id'], ()) if m in MOOD_DEFS]
     if not moods:
         return ''
-    items = ''.join('<li><a href="' + (mood_url(m) if m in keys else '/recomendaciones/#emocion=' + reading_moods.PREFIJO + m) + '">'
+    items = ''.join('<li><a href="' + (mood_url(m) if m in keys else MOODS_BASE) + '">'
                     + esc(MOOD_DEFS[m]['nombre']) + '</a></li>' for m in moods)
     return '<div class="catalogue-moods"><p class="catalogue-moods__label">Para leer si te apetece:</p><ul class="catalogue-tags">' + items + '</ul></div>'
 
@@ -3741,7 +3787,8 @@ def render_mood(key, e, selected, data, books, template, genre_hubs_list, author
     anchor = data_anchor(books)
     canonical = SITE + mood_url(key)
     title_text, heading = mood_titles(key, e)
-    filter_url = '/recomendaciones/#emocion=' + reading_moods.PREFIJO + key
+    # El catálogo ya no filtra por emoción: «ver todos» lleva al test, que ordena por la emoción sin descartar libros.
+    filter_url = QUIZ_URL
     released = _newest_first([b for b in selected if is_released(b, anchor)])
     picks, pick_notes = mood_picks(key, selected)
     recent = [b for b in released if badge(b, anchor) == 'novedad' and b['id'] not in pick_notes][:MOOD_HUB_RECENT]
@@ -3772,7 +3819,7 @@ def render_mood(key, e, selected, data, books, template, genre_hubs_list, author
     summary = (heading + ': ' + f'{count:,}'.replace(',', '.') + ' libros del catálogo para ' + e['nombre'].lower()
                + ', con novedades, géneros y autores. ' + 'Cada libro, con su ficha de edición.')
     intro = MOOD_INTROS.get(key) or (e['nombre'] + ': ' + e['definicion'] + '.')
-    actions = ([('#mood-start', 'Por dónde empezar')] if picks else []) + [(filter_url, 'Ver todos los libros')] + ([('#mood-recent', 'Novedades')] if recent else [])
+    actions = ([('#mood-start', 'Por dónde empezar')] if picks else []) + [(filter_url, 'Haz el test de lectura')] + ([('#mood-recent', 'Novedades')] if recent else [])
     nav = '<nav class="genre-actions" aria-label="Explorar ' + esc(heading.lower()) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
     related = ''
     if near_genres:
@@ -3786,7 +3833,7 @@ def render_mood(key, e, selected, data, books, template, genre_hubs_list, author
             '<header class="catalogue-author-hero"><p class="eyebrow">Emociones · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(intro) + '</p>'
             + nav + '</header>'
             + render_reading_itinerary('mood-start', 'Por dónde empezar', steps, ordered=False, intro='Una selección de lecturas con esta emoción en el centro.')
-            + '<p class="mood-all"><a class="text-action" href="' + filter_url + '">Ver los ' + f'{count:,}'.replace(',', '.') + ' libros con filtros de género, formato, edad y precio</a></p>'
+            + '<p class="mood-all"><a class="text-action" href="' + filter_url + '">Haz el test de lectura: género, formato, edad y precio</a></p>'
             + section('recent', 'Novedades', 'Publicados en los últimos ' + str(NOVELTY_DAYS) + ' días.', recent)
             + section('latest', 'Más recientes', 'Ediciones ordenadas de la más reciente a la más antigua.', latest)
             + related + method
@@ -3828,11 +3875,11 @@ def render_moods_index(hubs, books, template):
 
 
 def mood_redirect(key):
-    """Una emoción que ya no tiene página: noindex y vuelta al catálogo filtrado (como un género bajo el mínimo)."""
-    target = '/recomendaciones/#emocion=' + reading_moods.PREFIJO + esc(key)
+    """Una emoción que ya no tiene página: noindex y vuelta al índice de emociones."""
+    target = MOODS_BASE
     return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow">'
             '<meta http-equiv="refresh" content="0; url=' + target + '">'
-            '<title>Emoción sin página propia</title></head><body><p><a href="' + target + '">Ver esta emoción en el catálogo</a></p></body></html>\n')
+            '<title>Emoción sin página propia</title></head><body><p><a href="' + target + '">Ver los libros por emociones</a></p></body></html>\n')
 
 
 WEEK_URL = '/recomendaciones/novedades-de-la-semana/'
@@ -4426,7 +4473,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, genre
     continuation_links = ''.join(f'<li><a href="{catalogue_page_url(n)}">Catálogo: página {n}</a></li>' for n in range(2, math.ceil(len(books) / CATALOGUE_PAGE_SIZE) + 1))
     continuation_links += ''.join(f'<li><a href="{authors_page_url(n)}">Autores: página {n}</a></li>' for n in range(2, author_pages + 1))
     continuation_links += ''.join(f'<li><a href="{publisher_page_url(p, n)}">{esc(p["nombre"])}: página {n}</a></li>' for p in publishers for n in range(2, publisher_page_count(p, books) + 1))
-    block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a> · <a href="' + PHOTO_CREDITS_URL + '">Créditos de las fotos de autores</a></p>'
+    block = start + '<section class="directory-section"><h2>Libros recomendados</h2><p><a href="/recomendaciones/">Explorar el catálogo de lectura</a> · <a href="' + QUIZ_URL + '">Test de lectura</a> · <a href="/recomendaciones/autores/">Autores</a> · <a href="/recomendaciones/editoriales/">Editoriales del catálogo</a> · <a href="' + PHOTO_CREDITS_URL + '">Créditos de las fotos de autores</a></p>'
     if continuation_links:
         block += '<details class="directory-reading-books"><summary>Ver todas las páginas del catálogo</summary><ul class="directory-list">' + continuation_links + '</ul></details>'
     publisher_links = ''.join(f'<li><a href="{publisher_url(p)}">{esc(p["nombre"])}</a></li>' for p in publishers if any(book_publisher_slug(b) == p['slug'] for b in books))
@@ -4466,7 +4513,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     authors = author_records(root)
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hubs = render_hub_pages(data, books, template)
-    outputs = {'recomendaciones/index.html': hubs[0]}
+    outputs = {'recomendaciones/index.html': hubs[0], QUIZ_URL.lstrip('/') + 'index.html': render_quiz_page(data, books, template)}
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     for b in books:
@@ -4543,6 +4590,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'].append({'id':'reading-autores-creditos-fotos','url':PHOTO_CREDITS_URL,'label':'Créditos de las fotos de autores','shortLabel':'Créditos de fotos','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':PHOTO_CREDITS_URL.lstrip('/')+'index.html'})
     registry['entries'] += [{'id':f'reading-page-autores-{n}','url':authors_page_url(n),'label':f'Autores: página {n}','shortLabel':f'Autores · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':authors_page_url(n).lstrip('/')+'index.html'} for n in range(2, author_pages + 1)]
     registry['entries'] += [{'id':f'reading-page-editorial-{p["slug"]}-{n}','url':publisher_page_url(p, n),'label':f'{p["nombre"]}: página {n}','shortLabel':f'{p["nombre"]} · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':publisher_page_url(p, n).lstrip('/')+'index.html'} for p in active_publishers for n in range(2, publisher_pages[p['slug']] + 1)]
+    registry['entries'].append({'id': 'reading-test-de-lectura', 'url': QUIZ_URL, 'label': 'Test de lectura: ¿qué libro leer?', 'shortLabel': 'Test de lectura', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'sourceFile': QUIZ_URL.lstrip('/') + 'index.html'})
     registry['entries'] = merge_registry(previous, registry['entries'])
     outputs['data/content-registry.json'] = json.dumps(registry, ensure_ascii=False, indent=2) + '\n'
     return books, outputs
