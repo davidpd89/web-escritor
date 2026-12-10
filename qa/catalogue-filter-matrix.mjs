@@ -67,7 +67,8 @@ try {
     const prices=c=>(c.dataset.formatPrices||'').split(' ').filter(Boolean).map(x=>x.split(':')).map(([f,v])=>[f,Number(v)]);
     const ok=c=>{
       const [lo,up]=bounds(c);
-      if(state.estado==='proximos'?!(lo&&lo>today):state.estado!=='todos'&&lo&&lo>today)return false;
+      if(state.estado==='novedades'){const p=c.dataset.published,d=p?(Date.parse(today+'T00:00:00Z')-Date.parse(p+'T00:00:00Z'))/864e5:NaN;if(!(d>=0&&d<7))return false;}  // fecha exacta, hoy y los 6 días anteriores
+      else if(state.estado==='proximos'?!(lo&&lo>today):state.estado!=='todos'&&lo&&lo>today)return false;
       if(state.desde&&!(up&&up>=state.desde))return false;
       if(state.hasta&&!(lo&&lo<=state.hasta))return false;
       if(state.paginas&&range(c)!==state.paginas)return false;

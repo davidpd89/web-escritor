@@ -32,6 +32,8 @@ export function filtrar(libros, consulta, ctx = {}) {
   const ratingFor = ctx.ratingFor || (() => null);
   const rankFor = ctx.rankFor || (() => null);
   const ageDays = s => isDay(s) ? (Date.parse(today + 'T00:00:00Z') - Date.parse(s + 'T00:00:00Z')) / 86400000 : NaN;
+  // «Novedades · 7 días»: fecha exacta entre hoy-6 y hoy (Madrid); mes o año sueltos no cuentan.
+  const inWeek = s => { const days = ageDays(s); return days >= 0 && days < 7; };
   const isNew = (s, window) => { const days = ageDays(s); return window === 'proximamente' ? days < 0 : days >= 0 && (window === '15' ? days < 15 : days <= Number(window)); };
   // «formato:%» sin fecha = reconfirmada en el último barrido (ctx.offersChecked, de ofertas-estado.json).
   const offerCurrent = own => { const checked = own || ctx.offersChecked; return isDay(checked) && (Date.parse(today) - Date.parse(checked)) / 864e5 <= OFFER_MAX_DAYS; };
@@ -62,7 +64,7 @@ export function filtrar(libros, consulta, ctx = {}) {
   const searchOf = b => normalize(b.search || `${b.title} ${b.author} ${b.isbn || ''}`);
   const baseMatch = b => {
     const {lower, upper} = bounds(b);
-    return terms.every(term => searchOf(b).includes(term)) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
+    return terms.every(term => searchOf(b).includes(term)) && (v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'novedades' ? inWeek(b.published) : v.estado === 'proximos' ? !released(lower) : released(lower))) && (!v.paginas || v.paginas === rangeOf(b)) && (!v.novedad || isNew(b.published, v.novedad)) && (!v.desde || (upper && upper >= v.desde)) && (!v.hasta || (lower && lower <= v.hasta)) && ratingOk(b) && priceOk(b) && (!v.descuento || matchingOffers(b).length > 0);
   };
   const facetValues = (b, k) => k === 'formato' ? formatsOf(b) : new Set(k === 'grupo' ? [b.group] : cats(b));
   const facetMatch = (b, k) => {
@@ -77,6 +79,7 @@ export function filtrar(libros, consulta, ctx = {}) {
   const dateOf = b => b.published || b.publishedMonth || b.year ? Date.parse(b.published || (b.publishedMonth ? b.publishedMonth + '-01' : b.year + '-01-01')) : null;
   const orden = v.orden || 'editorial';
   const compare = (a, b) => {
+    if (orden === 'editorial' && v.estado === 'novedades') return (inWeek(b.published) ? b.published : '').localeCompare(inWeek(a.published) ? a.published : '') || nullable(dateOf(a), dateOf(b), true);
     if (orden === 'editorial' && v.valoracion) return nullable(ratingFor(a.bookId), ratingFor(b.bookId)) || nullable(dateOf(a), dateOf(b), true);
     if (orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
     switch (orden) {
