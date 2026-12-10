@@ -269,12 +269,16 @@ async function probarCarga() {
     if (await boton.isHidden()) await page.locator('.dp-guia-aviso [data-guia="ahora-no"]').click();
     // (a) primer intento: descarga fallida, sin guía ni errores de página.
     await boton.click();
-    for (let i = 0; i < 50 && intentos < 1; i++) await page.waitForTimeout(100);
+    // intentos y liberar cambian en el callback de page.route: se leen a través de una función en cada vuelta.
+    const esperarA = async (cond) => {
+      for (let i = 0; i < 50 && !cond(); i++) await page.waitForTimeout(100);
+    };
+    await esperarA(() => intentos >= 1);
     await page.waitForTimeout(800);
     assert.equal(await page.locator('.driver-popover').count(), 0, `${etiqueta}: con la descarga fallida aparece una guía`);
     // (b) segundo intento retenido; mientras, la pantalla pasa a móvil.
     await boton.click();
-    for (let i = 0; i < 50 && !liberar; i++) await page.waitForTimeout(100);
+    await esperarA(() => liberar !== null);
     assert.ok(liberar, `${etiqueta}: el segundo clic no vuelve a pedir Driver.js (la carga fallida quedó cacheada)`);
     await page.setViewportSize({width: 390, height: 844});
     await page.waitForTimeout(300);
