@@ -6,7 +6,9 @@ import { chromium } from 'playwright';
 // scroll corto. En main, a 390×844 la primera tarjeta empezaba a 1.985 px tras 1.228 px de filtros.
 const origin = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const url = `${origin}/recomendaciones/`;
-const CARD_BUDGET = 1000; // px desde el inicio a 390×844 (presupuesto del encargo)
+// px desde el inicio. Móvil compacto (GPT d3, 10/12): la primera portada a <=450 px a 390x844
+// (medido 446); 320 px suma una línea de controles. 768 conserva el presupuesto del encargo #1004.
+const CARD_BUDGETS = { 320: 520, 390: 460, 768: 1000 };
 const VIEWPORT_HEIGHT = 844;
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 
@@ -24,7 +26,7 @@ try {
   for (const width of [320, 390, 768]) {
     const { context, page } = await open(width);
     const card = await top(page, '[data-catalogue-book]:not([hidden])');
-    assert.ok(card <= CARD_BUDGET, `${width}px: la primera tarjeta empieza a ${card} px (presupuesto ${CARD_BUDGET})`);
+    assert.ok(card <= CARD_BUDGETS[width], `${width}px: la primera tarjeta empieza a ${card} px (presupuesto ${CARD_BUDGETS[width]})`);
     const search = page.locator('[data-filter="q"]');
     assert.equal(await search.isVisible(), true, `${width}px: la búsqueda no está a la vista`);
     assert.ok(await top(page, '[data-filter="q"]') < 844, `${width}px: la búsqueda queda fuera de la primera pantalla`);
@@ -190,7 +192,7 @@ try {
     assert.ok(await page.locator('[data-catalogue-book] .rl-book__title a[href]').count() > 0, 'sin JS no hay fichas enlazadas');
     // La cabecera sin JS del sitio añade ~64 px; lo que importa es que los filtros (inútiles sin JS) no se interpongan.
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), false, 'sin JS los filtros deshabilitados ocupan la pantalla');
-    assert.ok(await top(page, '[data-catalogue-book]') <= CARD_BUDGET + 100, 'sin JS la primera tarjeta queda lejos');
+    assert.ok(await top(page, '[data-catalogue-book]') <= CARD_BUDGETS[390] + 100, 'sin JS la primera tarjeta queda lejos');
     assert.equal(await page.locator('[data-catalogue-refine-toggle]').isDisabled(), true, 'sin JS Filtros parece utilizable');
     await context.close();
   }
