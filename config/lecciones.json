@@ -2,6 +2,16 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "salida-determinista-entre-procesos",
+      "clase": "builders",
+      "invariante": "Un builder da el mismo HTML en cualquier proceso: nada que llegue a la página depende del orden de un set ni de «el primero» de un empate; la cadena de materializar fija PYTHONHASHSEED para que el build y su --check no diverjan (10/12: «GRUPO ANAYA»/«Grupo Anaya» en /autores/ tumbó dos cargas en «Catálogo desactualizado»).",
+      "control": [
+        "tests/test_reading_facet_counts.py",
+        "tests/test_materializar_generados.py"
+      ],
+      "estado": "automatica"
+    },
+    {
       "id": "fusionar-durante-carga",
       "clase": "integración",
       "invariante": "La carga no exige que main esté quieto: lo generado no va en git (#1934), la PR de datos solo toca data/ y un avance de main no la deja desfasada; fusionar no espera a la carga.",

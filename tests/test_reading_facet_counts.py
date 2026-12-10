@@ -69,5 +69,17 @@ class BuiltHubTests(unittest.TestCase):
         self.assertNotIn('Grupo ANAYA', html)
 
 
+    def test_la_etiqueta_no_depende_del_orden_de_entrada(self):
+        # 10/12: los grupos salen de un set; con «la primera» el build y su --check elegían etiquetas distintas.
+        a = [('editorial-grupo-anaya', 'GRUPO ANAYA'), ('editorial-planeta', 'Planeta'), ('editorial-grupo-anaya', 'Grupo Anaya')]
+        b = [a[2], a[1], a[0]]
+        self.assertEqual(m.unique_facet_options(a), [('editorial-grupo-anaya', 'Grupo Anaya'), ('editorial-planeta', 'Planeta')])
+        self.assertEqual(m.facet_group('editorial', 'Grupo editorial', a), m.facet_group('editorial', 'Grupo editorial', b))
+        atlas_spec = importlib.util.spec_from_file_location('atlas_pages', ROOT / 'scripts/build-atlas-pages.py')
+        atlas = importlib.util.module_from_spec(atlas_spec)
+        atlas_spec.loader.exec_module(atlas)
+        self.assertIn('>Grupo Anaya<', atlas.facet_group('editorial', 'Grupo', a))
+        self.assertIn('>Grupo Anaya<', atlas.facet_group('editorial', 'Grupo', b))
+
 if __name__ == '__main__':
     unittest.main()

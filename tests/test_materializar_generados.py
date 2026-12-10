@@ -411,5 +411,19 @@ class RutasNuevas(unittest.TestCase):
             self.assertNotEqual(mat.huella(root), antes)
 
 
+
+class SemillaFija(unittest.TestCase):
+    def test_cada_builder_de_la_cadena_corre_con_la_misma_semilla(self):
+        # 10/12: el build y su --check, en procesos distintos, ordenaban un set de otra manera y la carga caía en
+        # «Catálogo desactualizado». Toda la cadena (construir y comprobar) pasa por _py con PYTHONHASHSEED fija.
+        llamadas = []
+        real = mat.subprocess.run
+        mat.subprocess.run = lambda cmd, **kw: llamadas.append(kw.get('env') or {})
+        try:
+            mat._py(ROOT, 'build-reading-catalogue.py', '--check')
+        finally:
+            mat.subprocess.run = real
+        self.assertEqual([e.get('PYTHONHASHSEED') for e in llamadas], ['0'])
+
 if __name__ == '__main__':
     unittest.main()

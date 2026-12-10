@@ -46,7 +46,7 @@ CSS_OLD = '<link rel="stylesheet" href="/assets/v1-cuaderno-topics.css?v=1"><lin
 CSS_PAGE = '<link rel="stylesheet" href="/assets/v1-atlas.css?v=4">'
 CSS_HUB = (
     '<link rel="stylesheet" href="/assets/v1-tools.css?v=7"><link rel="stylesheet" href="/assets/v1-recommendations.css?v=5">'
-    '<link rel="stylesheet" href="/assets/reading-catalogue.css?v=65"><link rel="stylesheet" href="/assets/v1-atlas.css?v=4">'
+    '<link rel="stylesheet" href="/assets/reading-catalogue.css?v=66"><link rel="stylesheet" href="/assets/v1-atlas.css?v=4">'
 )
 HUB_SCRIPT = '<script defer src="/assets/atlas-catalogue.js?v=3"></script>'
 LABELS = ("hecho", "tradicion", "atribucion", "ficcion")
@@ -373,9 +373,12 @@ def build_cards(atlas: Atlas) -> list[dict]:
 def facet_group(key: str, title: str, options: list[tuple[str, str]], opened: bool = False) -> str:
     if not options:
         return ""
-    # Una casilla por valor: un valor repetido repite el id del input (mismo arreglo que el catálogo, #2042).
-    seen: set[str] = set()
-    options = [(v, label) for v, label in options if not (v in seen or seen.add(v))]
+    # Una casilla por valor: un valor repetido repite el id del input (#2042). La etiqueta elegida no depende del
+    # orden de entrada (mismo criterio que unique_facet_options del catálogo, 10/12).
+    labels: dict[str, list[str]] = {}
+    for v, label in options:
+        labels.setdefault(v, []).append(label)
+    options = [(v, min(labels.pop(v), key=lambda t: (sum(c.isupper() for c in t), t))) for v, _ in options if v in labels]
     boxes = "".join(
         f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}">'
         f'<span>{esc(label)}</span><small data-facet-count></small></label>'
