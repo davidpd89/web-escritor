@@ -22,8 +22,10 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 import sys
+import tempfile
 import time
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
@@ -279,6 +281,23 @@ def promover(data: dict, candidatas: list[dict], hoy: date, fetch=rv.descargar, 
     return {'altas': altas, 'descartes': descartes}
 
 
+def ruta_cli(raw: str | None) -> Path | None:
+    """Ruta de argv acotada al repo y a los temporales (Sonar S8707: realpath + commonpath)."""
+    if raw is None:
+        return None
+    real = os.path.realpath(raw)
+    raices = [ROOT, Path(tempfile.gettempdir())]
+    if os.environ.get('RUNNER_TEMP'):
+        raices.append(Path(os.environ['RUNNER_TEMP']))
+    for raiz in (os.path.realpath(r) for r in raices):
+        try:
+            if os.path.commonpath([raiz, real]) == raiz:
+                return Path(real)
+        except ValueError:  # otra unidad en Windows
+            continue
+    raise SystemExit(f'Ruta fuera del repo y del temporal: {real}')
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--data', default=str(DATA))
@@ -288,10 +307,10 @@ def main() -> int:
     args = ap.parse_args()
     from site_clock import site_today
     hoy = date.fromisoformat(args.today) if args.today else site_today()
-    path = Path(args.data)
+    path = ruta_cli(args.data)
     data = json.loads(path.read_text(encoding='utf-8'))
     if args.candidatas:
-        candidatas = json.loads(Path(args.candidatas).read_text(encoding='utf-8'))['candidates']
+        candidatas = json.loads(ruta_cli(args.candidatas).read_text(encoding='utf-8'))['candidates']
     else:
         candidatas = disc.discover(data, disc.get_json, hoy)['candidates']
     inicio = time.monotonic()
@@ -301,7 +320,7 @@ def main() -> int:
         tmp.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
         tmp.replace(path)
     if args.informe:
-        Path(args.informe).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
+        ruta_cli(args.informe).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
     print(f"altas={len(informe['altas'])} descartes={len(informe['descartes'])} "
           f"segundos={time.monotonic() - inicio:.0f}")
     return 0
