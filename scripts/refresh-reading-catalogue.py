@@ -197,7 +197,9 @@ def save_checkpoint(day, root=ROOT, branch=None):
     # El punto de guardado registra portadas del almacén externo: sus bytes se suben antes, o una ejecución
     # posterior podría publicar el catálogo con portadas que no existen (Codex #1495). Sin almacén: no-op.
     cover_store.flush('Portadas de la carga ' + day, root)
-    paths = [p for p in SOURCE_PATHS if (root / p).exists()]
+    # Todas las fuentes, también las que ya no están en disco: `preparar` omite las que nunca existieron y
+    # registra el borrado de las versionadas (GPT r25-08: filtrar por `exists()` dejaba viva la versión borrada).
+    paths = list(SOURCE_PATHS)
     index = root / git('rev-parse', '--git-path', 'checkpoint-index', root=root).decode().strip()
     env = {**os.environ, 'GIT_INDEX_FILE': str(index)}
     try:
