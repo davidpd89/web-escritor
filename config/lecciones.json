@@ -158,6 +158,13 @@
       "invariante": "La autorreparación no abre una PR cuyo arreglo ya trae otra PR abierta (de quien sea): compara las líneas de código añadidas antes de publicar y, si coinciden, espera a esa PR sin cerrarla nunca. Ver la lista de PR en el prompt no bastaba: #2058 repitió #2050 y la noche del 09/12 cuatro PR repetían #2049 y #2054.",
       "control": ["tests/test_night_autorepair.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "cobertura-radar-reloj-fijo",
+      "clase": "tests",
+      "invariante": "Un test que fija el reloj en la fecha de una revisión mide todas las salidas (JSON público y ICS) con las fichas normalizadas a esa fecha, nunca con el verified_at vivo: la reverificación del reloj del radar lo adelanta y sacaba del ICS fichas vigentes, con lo que tumbaba la PR automática (#2046, Elcano, 10/12).",
+      "control": ["tests/test-radar-drive-coverage.py"],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
