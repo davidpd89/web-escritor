@@ -232,9 +232,12 @@ try {
   const staticPage=await staticContext.newPage(); await staticPage.goto(base+'/recomendaciones/');
   const published=readCatalogue().libros.filter(b=>b.estado==='publicado').length;
   assert.equal(await staticPage.locator('[data-catalogue-book]:visible').count(),Math.min(published,96));
+  // D5: el test vive en su página; sin JS, esa página remite al catálogo y el catálogo no lo incrusta.
+  assert.equal(await staticPage.locator('.catalogue-quiz').count(),0);
+  await staticPage.goto(base+'/recomendaciones/test-de-lectura/');
   assert.equal(await staticPage.locator('.catalogue-quiz button').count(),0);
-  await staticPage.locator('.catalogue-quiz>summary').click();
-  assert.match(await staticPage.locator('.catalogue-quiz__panel').innerText(),/consultar todas las fichas/);
+  assert.match(await staticPage.locator('.catalogue-quiz__panel').innerText(),/El test necesita JavaScript/);
+  assert.equal(await staticPage.locator('.catalogue-quiz__panel a[href="/recomendaciones/"]').count(),1);
   await staticContext.close();
   const cold=await catalogueContext({viewport:{width:390,height:900}});
   const coldPage=await cold.newPage();
