@@ -1,5 +1,6 @@
 """Ficha de autor: ediciones de una misma obra agrupadas y autores parecidos solo por géneros (auditoría 23/11)."""
 import importlib.util
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -172,12 +173,21 @@ class AmazonAuthorLabelTest(unittest.TestCase):
         self.assertEqual(builder.amazon_author_label({'amazon_autor_id': 'B000000001'}, []), 'Sus libros en Amazon')
 
     def test_search_fallback(self):
-        self.assertEqual(builder.amazon_author_label({'nombre': 'X'}, []), 'Buscar sus libros en Amazon')
+        self.assertEqual(builder.amazon_author_label({'nombre': 'X'}, []), 'Buscar en Amazon')
+
+    def test_labels_fit_the_mobile_header(self):
+        # El botón no parte línea: un rótulo más largo que «Sus libros en Amazon» desbordó la cabecera a 320 px con
+        # texto al 200 % (reflow de #2048, María Dolores Salmerón).
+        source = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+        body = source.split('def amazon_author_label', 1)[1].split('\ndef ', 1)[0]
+        labels = re.findall(r"return '([^']+)'", body)
+        self.assertEqual(len(labels), 3, labels)
+        self.assertTrue(all(len(t) <= len('Sus libros en Amazon') for t in labels), labels)
 
     def test_book_fallback_does_not_promise_the_latest(self):
         builder.amazon_destination = lambda b: 'https://www.amazon.es/dp/1234567890'
         builder.amazon_asin = lambda u: '1234567890'
-        self.assertEqual(builder.amazon_author_label({'nombre': 'X'}, [{'id': '1'}]), 'Ver un libro suyo en Amazon')
+        self.assertEqual(builder.amazon_author_label({'nombre': 'X'}, [{'id': '1'}]), 'Un libro en Amazon')
 
 
 class EditionDateHtmlTest(unittest.TestCase):

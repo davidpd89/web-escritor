@@ -2604,8 +2604,8 @@ def author_faq(a, selected, genres, anchor):
         out.append((f'¿Qué tipo de libros escribe {name}?', 'En este catálogo, sobre todo ' + (', '.join(names[:-1]) + ' y ' + names[-1] if len(names) > 1 else names[0]) + '.'))
     titles = ', '.join('«' + b['titulo'] + '»' for b in selected[:3])
     cta = {'Sus libros en Amazon': ', y el botón «Sus libros en Amazon» abre su página de autor en Amazon',
-           'Ver un libro suyo en Amazon': ', y el botón de la cabecera abre la ficha de uno de sus libros',
-           'Buscar sus libros en Amazon': ', y el botón de la cabecera busca sus libros por nombre'}[amazon_author_label(a, selected)]
+           'Un libro en Amazon': ', y el botón de la cabecera abre la ficha de uno de sus libros',
+           'Buscar en Amazon': ', y el botón de la cabecera busca sus libros por nombre'}[amazon_author_label(a, selected)]
     out.append((f'¿Dónde comprar los libros de {name}?', 'Las fichas del catálogo incluyen enlaces a Amazon.es cuando están disponibles' + (f' ({titles}' + (' y más)' if len(selected) > 3 else ')') if titles else '') + cta + '.'))
     return out
 
@@ -3969,12 +3969,13 @@ def amazon_author_destination(a, books=()):
 
 def amazon_author_label(a, books=()):
     """Texto del botón de Amazon de la ficha de autor, fiel al destino de amazon_author_destination: su página de autor,
-    la ficha de uno de sus libros o una búsqueda por su nombre."""
+    la ficha de uno de sus libros o una búsqueda por su nombre. Rótulos no más anchos que «Sus libros en Amazon»:
+    a 320 px con texto al 200 % y espaciado WCAG uno más largo desbordaba la cabecera (reflow de #2048)."""
     if a.get('amazon_autor_id'):
         return 'Sus libros en Amazon'
     if any(amazon_asin(amazon_destination(b)) for b in books):
-        return 'Ver un libro suyo en Amazon'
-    return 'Buscar sus libros en Amazon'
+        return 'Un libro en Amazon'
+    return 'Buscar en Amazon'
 
 
 def author_photo(a, lazy=True):
