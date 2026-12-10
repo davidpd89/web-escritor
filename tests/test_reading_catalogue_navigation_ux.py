@@ -54,8 +54,7 @@ class CatalogueNavigationUX(unittest.TestCase):
     def test_age_filter_lists_adults_juvenile_then_ages_from_youngest(self):
         group = re.search(r'data-facet-group="edad".*?</details>', self.hub, re.S).group(0)
         ids = re.findall(r'value="([^"]+)" data-facet="edad"', group)
-        self.assertEqual(ids[-1], 'sin-edad', '«Sin edad indicada» va la última')
-        ids = ids[:-1]
+        self.assertNotIn('sin-edad', ids, '«Sin edad indicada» ya no se ofrece (David, 10/12)')
         named = [i for i in ('adultos', 'juvenil') if i in ids]
         self.assertEqual(ids[:len(named)], named)
         ages = [[int(n) for n in re.findall(r'\d+', i)] for i in ids[len(named):]]

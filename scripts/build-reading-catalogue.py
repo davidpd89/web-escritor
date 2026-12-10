@@ -1872,11 +1872,9 @@ def facet_counts(data, books, anchor):
     return counts
 
 
-# Tramos rápidos de precio (D1, 09/12, GPT r2): sin solapes y sin techo; cada botón solo rellena «Desde»/«Hasta», así
-# que la URL, las etiquetas activas y el formato del precio siguen siendo los de los campos de siempre.
-PRICE_RANGES = (('', '10', 'Hasta 10 €'), ('10.01', '15', '10–15 €'), ('15.01', '20', '15–20 €'), ('20.01', '30', '20–30 €'), ('30.01', '', 'Más de 30 €'))
-PRICE_QUICK = ('<div class="catalogue-price-range__quick" role="group" aria-label="Tramos de precio">' + ''.join(
-    f'<button type="button" class="catalogue-price-chip" data-price-range data-min="{lo}" data-max="{hi}" aria-pressed="false">{t}</button>' for lo, hi, t in PRICE_RANGES) + '</div>')
+# Precio solo con «Desde» y «Hasta» (David, 10/12): sin tramos. Lo que no sea un importe no filtra y se avisa en rojo.
+PRICE_ERROR = ('<p class="catalogue-price-range__error" id="catalogue-price-error" role="alert" data-price-error hidden>'
+               'Escribe el precio solo con números, por ejemplo 12 o 12,50.</p>')
 
 
 def facet_group(key, label, options, opened=False, counts=None):
@@ -1906,12 +1904,13 @@ def render_filters(data, type_options, counts=None, quick=()):
         choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
         if not choices:
             continue
-        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE else [])
+        # «Sin edad indicada» no se ofrece (David, 10/12): casi ningún libro trae edad y la casilla no ayuda a elegir.
+        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and kind != 'edad' else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
     price_format = '<label class="catalogue-price-range__format">Formato<select name="precio_formato" data-filter="precio_formato">' + '<option value="">Cualquier formato</option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in BOX_ORDER) + '</select></label>'
-    facets += '<div class="catalogue-facet catalogue-price-range"><p class="catalogue-facet__title">Precio (€)</p><p class="catalogue-price-range__hint">Elige el formato para no mezclar precios de Kindle y de papel.</p>' + price_format + PRICE_QUICK + '<div class="catalogue-price-range__fields">' + ''.join(f'<label>{t}<input type="number" min="0" max="100000" step="0.01" inputmode="decimal" name="{k}" data-filter="{k}" placeholder="{ph}"></label>' for k, t, ph in (('precio_min', 'Desde', '0'), ('precio_max', 'Hasta', '100'))) + '</div></div>'
+    facets += '<div class="catalogue-facet catalogue-price-range"><p class="catalogue-facet__title">Precio (€)</p><p class="catalogue-price-range__hint">Elige el formato para no mezclar precios de Kindle y de papel.</p>' + price_format + '<div class="catalogue-price-range__fields">' + ''.join(f'<label>{t}<input type="text" inputmode="decimal" maxlength="9" autocomplete="off" name="{k}" data-filter="{k}" placeholder="{ph}" aria-describedby="catalogue-price-error"></label>' for k, t, ph in (('precio_min', 'Desde', '0'), ('precio_max', 'Hasta', '100'))) + '</div>' + PRICE_ERROR + '</div>'
     # Orden de las preguntas (David, 09/11): qué libro (tipo, género, edad), cómo leerlo (formato, precio de ese
     # formato, extensión) y cuándo salió y si está de oferta. Sin «Novedades»: «Publicado desde» ya lo cubre.
     controls = select('paginas', 'Extensión', [('', 'Cualquier extensión'), ('breve', 'Menos de 200 páginas'), ('media', 'De 200 a 399 páginas'), ('larga', 'De 400 a 599 páginas'), ('muy-larga', '600 páginas o más')])
