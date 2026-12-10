@@ -1,8 +1,7 @@
 // Buy/Comprar CTA contract for Las manecillas del recuerdo, checked AFTER
 // JS execution (not static source analysis) across every real surface that
-// carries one: header (sitewide), Home hero + Home rail (both dynamically
-// built by assets/v1-home-editorial-v3.js), the book page, fragmentos, and
-// the Kindle landing page.
+// carries one: header (sitewide, also on Home, which since #2075 has no
+// hero or rail CTA), the book page, fragmentos, and the Kindle landing page.
 //
 // This exists because two real regressions shipped invisibly to static
 // analysis: (1) Home's dynamically-created Comprar links were missing
@@ -132,19 +131,13 @@ try {
     expectedEvent: 'comprar-amazon-header',
   });
 
+  // Desde la portada de tres caminos (#2075) la Home no tiene hero ni carril de compra:
+  // su único CTA es el de la cabecera, que se comprueba también ahí.
   await checkSurface(page, {
     route: '/',
-    selector: '.yale-lead__actions a[href*="amzn.to"]',
-    label: 'Home hero (dynamic, paperback)',
-    expectedEvent: 'comprar-amazon-home',
-  });
-
-  await checkSurface(page, {
-    route: '/',
-    selector: '.yale-rail a[href*="amzn.to"]',
-    label: 'Home rail (dynamic, Kindle card)',
-    expectedEvent: 'comprar-amazon-home',
-    expectedUrl: KINDLE_BUY_URL,
+    selector: '.site-header a.header-buy',
+    label: 'Home (header)',
+    expectedEvent: 'comprar-amazon-header',
   });
 
   await checkSurface(page, {
