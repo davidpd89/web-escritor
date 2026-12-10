@@ -103,6 +103,20 @@ for aviso in ('La presente convocatoria queda sin efecto.', 'El certamen ha sido
     inf = rp.promover(d, [cand()], HOY, hilos=1, fetch=lambda u, a=aviso: PAGINA.replace('</p>', f' {a}</p>'))
     check(not d['items'] and 'anulada' in inf['descartes'][0]['motivo'], f'«{aviso}» -> fuera')
 
+# La fecha de la candidata es la del fallo o de la entrega, no la del cierre (T01 de la revisión GPT).
+for frase, fuera in (('El plazo de presentación finaliza el 30 de noviembre de 2026. El fallo del jurado se '
+                      'publicará el 15 de enero de 2027.', True),
+                     ('La entrega de premios tendrá lugar el 15 de enero de 2027.', True),
+                     ('Fallo del jurado: 15 de enero de 2027.', True),
+                     ('El fallo se conocerá en marzo; el plazo de presentación termina el 15 de enero de 2027.', False),
+                     ('Plazo de presentación: hasta el 15 de enero de 2027.', False),
+                     ('Fecha límite: 15 de enero de 2027.', False)):
+    check(rp.plazo_es_de_otra_cosa(frase.lower(), '2027-01-15') is fuera, f'rol de la fecha ({fuera}): «{frase[:60]}»')
+d = data_vacia()
+inf = rp.promover(d, [cand()], HOY, hilos=1, fetch=lambda u: PAGINA.replace(
+    'Plazo de presentación: hasta el 15 de enero de 2027.', 'Entrega de premios: 15 de enero de 2027.'))
+check(not d['items'] and 'fallo' in inf['descartes'][0]['motivo'], 'fecha de la ceremonia como plazo -> fuera')
+
 # Una candidata mal formada no tumba la ejecución: las demás entran.
 d = data_vacia()
 inf = rp.promover(d, [cand(deadline='31/01/2027'), cand(title=None), cand()], HOY, fetch=fetch_ok, hilos=2)

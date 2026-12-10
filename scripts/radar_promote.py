@@ -131,6 +131,31 @@ def fecha_es(plazo: str) -> str:
     return f'{d} de {rv.MESES[m - 1]} de {y}'
 
 
+_ROL_OTRO = re.compile(r'fallo|entrega\s+de\s+(?:los\s+)?premios|acto\s+de\s+entrega|ceremonia|resoluci[oó]n'
+                       r'|se\s+(?:dar[áa]\s+a\s+conocer|publicar[áa]|comunicar[áa])|jurado')
+_ROL_PLAZO = re.compile(r'plazo|presentaci[oó]n|admisi[oó]n|recepci[oó]n|env[ií]o|inscripci[oó]n|hasta|finaliza'
+                        r'|termina|concluye|cierre|cierra')
+
+
+def _ultima(patron: re.Pattern, frase: str) -> int:
+    return max((m.start() for m in patron.finditer(frase)), default=-1)
+
+
+def plazo_es_de_otra_cosa(texto: str, plazo: str) -> bool:
+    """True si en cada mención del día del plazo la palabra clave más cercana por delante (en su frase) es «fallo»,
+    «entrega de premios», «jurado»… y no «plazo/presentación/hasta»: el descubridor tomó como cierre la fecha del
+    fallo o de la ceremonia. Sin ninguna de las dos, la mención cuenta como plazo (no se descarta por dudar)."""
+    _, m, d = map(int, plazo.split('-'))
+    menciones = list(re.finditer(rf'(?<!\d)0?{d}\s*(?:de\s+)?{rv.MESES[m - 1]}\b', texto))
+    if not menciones:
+        return False
+    for mt in menciones:
+        frase = re.split(r'[.;]\s', texto[max(0, mt.start() - 160):mt.start()])[-1]
+        if _ultima(_ROL_OTRO, frase) <= _ultima(_ROL_PLAZO, frase):
+            return False
+    return True
+
+
 def requisitos(pagina: str) -> str:
     """Primera frase de la página que fija quién puede participar (edad, residencia, centro); '' si no hay."""
     if '<' in pagina:
@@ -183,6 +208,8 @@ def comprobar(cand: dict, hoy: date, fetch) -> tuple[dict | None, str]:
     # la página puede ser la convocatoria anterior. Mejor fuera (la reverificación la recogerá cuando se actualice).
     if cand['deadline'][:4] not in texto:
         return None, f'la página no menciona {cand["deadline"][:4]}: ¿edición anterior?'
+    if plazo_es_de_otra_cosa(texto, cand['deadline']):
+        return None, 'la fecha del plazo es la del fallo o la entrega de premios'
     if not titulo_confirmado(cand['title'], texto):
         return None, 'la página oficial no nombra la convocatoria'
     if ANULADA.search(texto):
@@ -270,7 +297,9 @@ def main() -> int:
     inicio = time.monotonic()
     informe = promover(data, candidatas, hoy)
     if informe['altas']:
-        path.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
+        tmp = path.with_suffix('.json.tmp')  # un corte a mitad no deja el JSON del radar truncado
+        tmp.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
+        tmp.replace(path)
     if args.informe:
         Path(args.informe).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
     print(f"altas={len(informe['altas'])} descartes={len(informe['descartes'])} "
