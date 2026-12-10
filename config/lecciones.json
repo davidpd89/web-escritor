@@ -166,6 +166,7 @@
       "control": ["tests/test_night_autorepair.py"],
       "estado": "automatica"
     },
+    {"id": "main-rojo-sin-aviso", "clase": "CI", "invariante": "Un workflow que solo corre en main tras fusionar (ADR 0003) avisa en cuanto su último veredicto es un fallo: el pulso por workflow solo miraba si hubo un éxito reciente y main estuvo rojo horas sin que nadie lo supiera (#1992 a 320 px, 09/12; recomendaciones y ICS, 10/12).", "control": ["scripts/pulso.py", "tests/test_pulso.py"], "estado": "automatica"},
     {
       "id": "cobertura-radar-reloj-fijo",
       "clase": "tests",

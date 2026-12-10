@@ -10,6 +10,8 @@ no el código de salida:
 - `local`: JSON de `estado_local` (publicaciones locales) en marcha demasiado tiempo, fallido o viejo.
 - `workflow`: workflow de Actions sin un run con éxito en `max_horas` (o, con `desde_hora`, sin éxito hoy en Madrid
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
+- `main_rojo`: el último veredicto de algún workflow en main es un fallo (cancelados y saltados no cuentan; `ignorar`
+  excluye por nombre). Los QA que solo corren tras fusionar dejaron main en rojo horas sin aviso (09/12).
 - `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
   cayó así sin aviso. Credenciales: CLOUDFLARE_ANALYTICS_TOKEN o la sesión OAuth de wrangler (`wrangler login`).
@@ -175,6 +177,36 @@ def ultimo_ciclo(workflow, repo, paso, gh=None):
                for job in jobs for p in job.get('steps') or []):
             return _fecha(run['createdAt'])
     return None
+
+
+VEREDICTOS = {'success', 'failure', 'timed_out', 'startup_failure'}  # cancelado/saltado no dice nada del código
+
+
+def runs_main(repo, n):
+    """Los `n` runs terminados más recientes en main, de todos los workflows."""
+    return gh_listas.ultimas(_gh, 'run', 'list', '-R', repo, '-b', 'main', '-s', 'completed',
+                             '--json', 'workflowName,conclusion,createdAt,url', n=n)
+
+
+def chequear_main_rojo(c, t, runs=None):
+    """Avisa si el último veredicto de algún workflow en main es un fallo: (bien, texto).
+
+    Los QA que solo corren tras fusionar (ADR 0003) dejaron main en rojo horas sin aviso (#1992 rompió
+    catalogue-mobile-discovery a 320 px, 09/12): el pulso por workflow solo mira si hubo un éxito reciente.
+    """
+    try:
+        lista = (runs or runs_main)(c.get('repo', 'davidpd89/web-escritor'), c.get('ventana', 200))
+    except RuntimeError as e:
+        return None, f'gh no responde: {e}'
+    ultimo = {}
+    for run in sorted(lista, key=lambda r: r['createdAt'], reverse=True):
+        if run.get('conclusion') in VEREDICTOS:
+            ultimo.setdefault(run['workflowName'], run)
+    ignorar = set(c.get('ignorar', []))
+    rojos = sorted(n for n, r in ultimo.items() if r['conclusion'] != 'success' and n not in ignorar)
+    if rojos:
+        return False, f'{len(rojos)} en rojo: ' + ', '.join(f"{n} ({ultimo[n]['url']})" for n in rojos)
+    return True, f'{len(ultimo)} workflows con último veredicto verde'
 
 
 def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
@@ -355,6 +387,8 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_local(c, t, locales)
             elif 'workflow' in c:
                 resultados[n] = chequear_workflow(c, t, exito)
+            elif 'main_rojo' in c:
+                resultados[n] = chequear_main_rojo(c, t)
             elif 'cupo_workers' in c:
                 resultados[n] = chequear_cupo_workers(c, t, cupo)
         except Exception as e:  # una comprobación rota se avisa como tal, no tumba las demás

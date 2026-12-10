@@ -1,5 +1,5 @@
 {
- "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions. max_horas = horas sin correr o sin avanzar antes de avisar.",
+ "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions; main_rojo: último veredicto de cada workflow en main (ignorar = nombres). max_horas = horas sin correr o sin avanzar antes de avisar.",
  "comprobaciones": [
   {
    "nombre": "tarea web-escritor-autorepair",
@@ -106,6 +106,12 @@
    "nombre": "cupo workers",
    "cupo_workers": 100000,
    "umbral": 0.8
+  },
+  {
+   "nombre": "main en rojo",
+   "main_rojo": true,
+   "ventana": 200,
+   "ignorar": []
   },
   {
    "nombre": "smoke producción",
