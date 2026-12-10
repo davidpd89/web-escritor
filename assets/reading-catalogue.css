@@ -484,6 +484,7 @@ html.v1 .catalogue-buybar .catalogue-buybar__link{display:flex;justify-content:s
 /* Con la barra a la vista: Telegram se retira (no compite con la compra) y la ayuda sube lo que mide la barra (--buybar-h, medido con ResizeObserver). */
 html.v1.catalogue-buybar-on .dp-telegram-fab{display:none;}
 html.v1.catalogue-buybar-on .assistant-widget,html.v1.catalogue-buybar-on .dp-guia-boton{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + var(--buybar-h,66px));}
+html.v1.catalogue-buybar-on .back-to-top{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + var(--buybar-h,66px) + 68px);}
 html.v1.catalogue-buybar-on{scroll-padding-bottom:var(--buybar-h,66px);}
 @media print,(max-height:420px){html.v1 .catalogue-buybar{display:none !important;}}
 @media(prefers-reduced-motion:reduce){html.v1 .catalogue-buybar{transition:none;}}
@@ -493,5 +494,5 @@ html.v1 .rl-book__meta .catalogue-novelty[data-estado="proximo"]{color:var(--cat
 html.v1 .rl-book__meta>span[aria-hidden="true"]{display:none;}
 html.v1 .rl-book__meta .catalogue-date{flex-basis:100%;font-weight:400;letter-spacing:0;}
 html.v1 .rl-book__meta .catalogue-novelty+.catalogue-date::before,html.v1 .rl-book__meta .catalogue-date::before{content:none;}
-html.v1 a.rl-book__shop.catalogue-buy-link{justify-content:center;width:100%;min-height:40px;margin-top:6px;padding:0 .75rem;color:var(--catalogue-deep);background:#fffaf0;border:1px solid #d9c49a;border-radius:6px;font-weight:600;text-decoration:none;box-sizing:border-box;}
+html.v1 a.rl-book__shop.catalogue-buy-link{justify-content:center;width:100%;min-height:44px;margin-top:6px;padding:0 .75rem;color:var(--catalogue-deep);background:#fffaf0;border:1px solid #d9c49a;border-radius:6px;font-weight:600;text-decoration:none;box-sizing:border-box;}
 html.v1 a.rl-book__shop.catalogue-buy-link:hover,html.v1 a.rl-book__shop.catalogue-buy-link:focus-visible{color:var(--catalogue-deep);background:#fbf0d6;border:1px solid #b8964f;text-decoration:none;}

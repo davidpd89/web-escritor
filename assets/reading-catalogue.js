@@ -13,7 +13,7 @@
   bar.className = 'catalogue-buybar';
   bar.hidden = true;
   const link = main.cloneNode(true);
-  link.removeAttribute('id');
+  for (const el of [link, ...link.querySelectorAll('[id]')]) el.removeAttribute('id');
   link.classList.add('catalogue-buybar__link');
   link.dataset.gc = 'amazon-barra-ficha';
   bar.append(link);
@@ -24,15 +24,23 @@
   let typing = false;
   const field = (el) => el && el.matches && el.matches('input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]),textarea,select,[contenteditable=""],[contenteditable=true]');
   const keyboard = () => window.visualViewport ? (innerHeight - visualViewport.height) > 150 : false;
+  // Con zoom de pellizco la barra fija tapa media pantalla (y en iOS se descoloca): se oculta.
+  const zoomed = () => (window.visualViewport?.scale ?? 1) > 1.05;
   const sync = () => {
-    const show = mobile.matches && past && !footer && !typing && !keyboard() && !document.querySelector('dialog[open]');
+    const show = mobile.matches && past && !footer && !typing && !keyboard() && !zoomed() && !document.querySelector('dialog[open]');
+    // Si la copia tenía el foco y se esconde, el foco pasa al botón original en vez de perderse.
+    if (!show && bar.contains(document.activeElement)) main.focus({ preventScroll: true });
     bar.hidden = !show;
     root.classList.toggle('catalogue-buybar-on', show);
   };
-  new IntersectionObserver(([e]) => {
-    past = !e.isIntersecting && e.boundingClientRect.bottom < 0;
-    sync();
-  }, { rootMargin: '-10px 0px 0px 0px' }).observe(main);
+  // Por posición, no por IntersectionObserver: un salto de scroll (restaurar al volver de Amazon, un ancla, un
+  // gesto rápido en pantalla baja) que pasa de «botón debajo» a «botón encima» sin cruzarlo no dispara el observador.
+  let frame = 0;
+  const measure = () => { frame = 0; past = main.getBoundingClientRect().bottom < 0; sync(); };
+  const onScroll = () => { if (!frame) frame = requestAnimationFrame(measure); };
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('pageshow', onScroll);
+  measure();
   const foot = document.querySelector('footer');
   if (foot) new IntersectionObserver(([e]) => { footer = e.isIntersecting; sync(); }).observe(foot);
   if ('ResizeObserver' in window) {
