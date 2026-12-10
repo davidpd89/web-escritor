@@ -283,8 +283,16 @@ Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo q
     rojo 8 veces del 25/11 al 10/12, todas 03-06/12, y 66 verdes seguidos desde el 07/12 (autorreparación +
     main-contratos lo cubren). Rebajar a aviso arriesga tapar regresiones reales. Reabrir si hay ≥3 rojos de
     main-contratos en 7 días; la base ya existe (`main_verde.gh_firmas` lee los `FALLA:` de cada run).
-  - [ ] Modo sombra del selector en la CI: plan de puerta_previa frente a fallos reales, solo como aviso, durante
-    30-50 PR. Después, R4: un único gate agregador y el resto por impacto.
+  - [x] Modo sombra del selector, medido a posteriori (10/12) en vez de 30-50 PR en la CI: 26 rojos reales de
+    «Contratos Python» (03-10/12): la selección de `puerta_previa.elegir` cubría 58/66 contratos fallidos. Los
+    8 que faltan son todos de PR con >100 ficheros (#1920, #1987, #2075, #2076), donde `gh pr list --json files`
+    corta en 100: artefacto de la medida; en las 22 con lista completa, 100 %. Coste: elige ~130-540 de 856
+    contratos (mediana ~250; los VERIFICADORES_TRAS_FUSIONAR pesan). Script: scratchpad d9/sombra.py (copiar a
+    scripts/ si se repite).
+  - [ ] R4: un único gate agregador y el resto por impacto (selección de puerta_previa en la CI). Recall
+    demostrado arriba; ahorro esperado ~40-70 % de contratos por PR. Cambio de arquitectura: ADR + rondas GPT.
+    Prioridad baja (10/12): los contratos son 3 jobs de 8-12 min (~31 min-runner por PR, run 48563399101); el
+    camino crítico lo marca reflow (~14 min tras #2077). Ganancia ~15 min-runner/PR a cambio de más rojos en main.
   - [ ] R2 `sync_registries.py --fix/--check`; R7 regenerar en local antes del push; R9 agrupar pushes.
 - [x] (hecho: #1923 fusionada 07/12, lección ya automatica) Al fusionar #1923: lección `listas-a-mano-vs-ruleset` a `automatica` (control `tests/test_radar_required_jobs_ruleset.py`).
 
@@ -396,8 +404,16 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
     test_reading_itemlist_detail_title_parity). No abrir PR; borrar rama y worktree `titulo-limpio` tras fusionar
     #1942. GPT pedía grupo de control (1 000 fichas, ediciones de una obra en el mismo grupo, sin Reset): con el
     lote sale a todas; medir antes/después en GSC con la fecha de fusión de #1942 y las 5 393 fichas afectadas.
-  - [ ] P0 de GPT (08/12) para la ficha: respuesta directa bajo el H1 (para quién es, en una frase), FAQ visibles
-    sin marcado FAQPage y sin precio en el title. Ronda propia antes de tocar `_own_meta` (contratos de 24 000 fichas).
+  - [~] P0 de GPT (08/12) para la ficha. Crítica GPT High 10/12 (scratchpad d9/p0ficha.md, chat 6b1adaf0): el
+    title ya va sin precio; «Para quién es» ENTERO (no la primera frase) sube entre el botón de compra y «Formatos y
+    precios», sin repetirse abajo (rama feat/ficha-para-quien-arriba, worktree ficha-lead; D2 se conserva). FAQ:
+    NO (GPT afirma que Google retiró los resultados de FAQ el 07/05/2026; sin verificar). Medir antes/después en
+    GSC con la fecha de fusión (9 907 fichas); GPT proponía A/B/C de 3 000 fichas, descartado por tráfico.
+  - [ ] De la misma ronda, por orden: (1) distinguir formatos confirmados de enlaces de búsqueda en Amazon;
+    (2) exportar GSC con el ámbito de búsqueda generativa (GPT dice `searchanalytics` acepta scope `generativeAi` desde
+    09/12/2026: VERIFICAR en la doc antes de programar; GSC_SA_JSON ya existe); (3) detectar `que_formato_elegir`
+    genérico (9 759 fichas, el más expuesto a repetir lugares comunes); (4) orden de lectura de sagas con enlaces
+    (mirar antes qué cubre `series_block`); (5) sin texto de relleno para las 14 000 fichas sin módulos.
   - Mapa del sitio: 23 981 impresiones con CTR 0,23 %. «alice walker» 2 393 con 0,13 %.
   - Indexación de 46 URL: 37 indexadas, 7 «Google no reconoce esta URL» (sobre todo autores: mijail-bulgakov,
     elizabeth-strout, lewis-spence, martin-ortega), 2 «Descubierta: sin indexar». Todas en el sitemap, 200 e
@@ -432,3 +448,11 @@ la carga y el método.
 - [x] Autorreparación: candado para no abrir PR si ya hay una abierta para el mismo run/causa (duplicadas #2044, #2053, #2055, #2056 el 10/12).
   Hecho por #2059 (08:41 UTC, después de las duplicadas): `pr_que_ya_lo_arregla` compara el diff con las PR abiertas de cualquiera.
 - [x] Comprobar la carga 48479744267 (success) y #2048 (fusionada).
+- [~] #2085 (fix/origen-modo-gpt, auto-merge). Al fusionar, comprobar que:
+  - Lao-Tse y San Agustín se regeneran y se publican con «a. C.»;
+  - la primera tanda de fichas de autor sale `chatgpt-web-instant`;
+  - qué proporción sale sin «parecidos».
+- [ ] `fichas-editorial` sigue en High. Compararla con Instant (como en Flaubert y Colazo) cuando arranquen las editoriales, que van después de autores al 100 %.
+- [ ] Arquitectura CI (veredicto GPT High 10/12):
+  - P0.2: `preflight.py --changed|--full`, y que un contrato sin su HTML falle;
+  - P0.3: reflow por impacto, con shards repartidos por duración.
