@@ -75,7 +75,7 @@
         ['/recomendaciones/', 'Catálogo'],
         ['/recomendaciones/generos/', 'Géneros'],
         ['/recomendaciones/autores/', 'Autores'],
-        ['/editoriales/', 'Editoriales'],
+        ['/recomendaciones/editoriales/', 'Editoriales'],
         ['/atlas-literario/', 'Atlas literario'],
         ['/convocatorias-escritores/', 'Concursos']
       ]
@@ -85,8 +85,9 @@
       matches: (path) => path.startsWith('/editoriales/') || path.startsWith('/convocatorias-escritores/'),
       links: [
         ['/recomendaciones/', 'Catálogo'],
+        ['/recomendaciones/generos/', 'Géneros'],
         ['/recomendaciones/autores/', 'Autores'],
-        ['/editoriales/', 'Editoriales'],
+        ['/recomendaciones/editoriales/', 'Editoriales'],
         ['/atlas-literario/', 'Atlas literario'],
         ['/convocatorias-escritores/', 'Concursos']
       ]
@@ -167,10 +168,10 @@
     // specific) prefix qualifies. Scoring every link independently used to
     // let an exact match ("El libro") and its own ancestor family link
     // ("← Obras") both claim aria-current="page" on the same page.
-    // Mirrors FAMILY_ALIASES in scripts/build-section-context-nav.py: las
-    // fichas de sellos del catálogo marcan «Editoriales» aunque el enlace
-    // lleve al directorio general.
-    const familyAliases = { '/editoriales/': ['/recomendaciones/editoriales/'] };
+    // Mirrors FAMILY_ALIASES in scripts/build-section-context-nav.py: desde
+    // el 09/12 «Editoriales» lleva a las fichas de sellos del catálogo y el
+    // directorio antiguo (/editoriales/) sigue marcándolo.
+    const familyAliases = { '/recomendaciones/editoriales/': ['/editoriales/'] };
     const scored = context.links.map(([href, label]) => {
       const linkPath = normalise(href);
       const exact = currentPath === linkPath;
