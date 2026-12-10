@@ -422,12 +422,24 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
     07/12 cambiaron de categorías (reclasificación) y ninguno solo de precio. El lastmod es honesto: no se toca.
 - [ ] **Monetización por toda la web (encargo 10/12): `.ci/monetizacion/README.md`.** Cosa a cosa. Primero el
   ratePlan de Amazon (HECHO 10/12: libros/Kindle 5 %, bonus Audible prueba 10 € y suscripción 15 €, Kindle+ 3 €;
-  rama feat/audible-prueba-ficha lista, 331 fichas, PR cuando haya hueco de producto). Luego las altas P0 de
+  Audible en fichas fusionado en #2081). Luego las altas P0 de
   `.ci/monetizacion/altas.md` (17; las hace David): Fnac/Awin, AbeBooks, Rakuten (Kobo), TradeDoubler, eBay...
   Integrar cada una en un grupo pequeño de páginas con evento propio y medir antes de extender.
 - [ ] Afiliados: plan en `.ci/estado-2026-12-04.md` (medir clics primero; solo tiendas que cubran lo que Amazon no).
 - [ ] Portada por bloques (hoja v0.7/v0.8 en `.ci/portada-v07/`): SOLO INSPECCIÓN; informe A/B para David. #1892 no.
 - [ ] README y docs públicas: decidir qué texto sobra (repo privado descartado: 2.000 min/mes de Actions).
+
+## Diseño y monetización: veredicto GPT d3 (10/12 noche, chat 6b1b0b9e)
+
+- [ ] Catálogo móvil: primera portada a <=450 px en 390x844 (hoy 636 con #2089). Orden: migas+H1 compactos,
+  buscador «Título, autor o ISBN», solo «Filtros» y «Ordenar» (Mostrar dentro de filtros), pastillas de género al
+  panel salvo las activas, los 4 enlaces secundarios y test/emociones/Telegram tras las 8-12 primeras tarjetas.
+  Mantener H1, migas y enlaces en el HTML. Prueba Playwright con la posición de la primera portada (<=450).
+- [ ] Ediciones verificadas primero (ISBN/ASIN con precio); las búsquedas genéricas bajo «Buscar otros formatos».
+- [ ] Orden de lectura con compra en fichas de sagas (volúmenes anteriores y siguientes con portada y Amazon).
+- [ ] Lecturas afines como tarjetas comerciales (2-3, tras la sinopsis y antes de Telegram).
+- [ ] IDs de seguimiento por ubicación (catálogo, ficha, barra fija, afines, sagas): los crea David en Amazon
+  Afiliados; métrica = ingresos por 1.000 sesiones, no CTR.
 
 ## Esperando a David
 
