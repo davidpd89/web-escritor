@@ -26,14 +26,17 @@ LARGO = 10
 TEXTO = {'.html', '.htm', '.css', '.js', '.mjs', '.webmanifest'}
 CITABLE = {'.css', '.js', '.mjs'}
 # Ruta del asset (sin esquema: `//` o `http:` quedan fuera porque `:` no entra) + ?v= + valor literal.
-REF_RE = re.compile(r'(?<![A-Za-z0-9_./~:-])(?P<ref>[A-Za-z0-9_./~-]*[A-Za-z0-9_-]\.(?:css|js|mjs))\?v=(?P<v>[A-Za-z0-9_.-]+)')
+# Los bordes cortan en cualquier carácter de ruta (\w es Unicode, % de escapes, $ { + de plantillas): sin ellos
+# `niño.js?v=1` casaba `o.js?v=1` y `?v=1${x}` se quedaba en `?v=1` (crítica GPT High 10/12/2026).
+REF_RE = re.compile(r'(?<![\w./~:%-])(?P<ref>[A-Za-z0-9_./~-]*[A-Za-z0-9_-]\.(?:css|js|mjs))'
+                    r'\?v=(?P<v>[A-Za-z0-9_.-]+)(?![\w.%$+{-])')
 
 
 class CicloError(RuntimeError):
     pass
 
 
-def _resolver(dist: Path, fichero: Path, ref: str, por_nombre: dict[str, Path | None]) -> Path | None:
+def _resolver(dist: Path, fichero: Path, ref: str) -> Path | None:
     if ref.startswith('//'):
         return None
     if ref.startswith('/'):
@@ -45,25 +48,14 @@ def _resolver(dist: Path, fichero: Path, ref: str, por_nombre: dict[str, Path | 
         cand.relative_to(dist)
     except (OSError, ValueError):
         cand = None
-    if cand is not None and cand.is_file():
-        return cand
-    if '/' not in ref:  # nombre suelto en un JS ('v1-shell.css?v=21'): solo si es único en el dist
-        return por_nombre.get(ref)
-    return None
-
-
-def _indice_nombres(citables: list[Path]) -> dict[str, Path | None]:
-    idx: dict[str, Path | None] = {}
-    for p in citables:
-        idx[p.name] = None if p.name in idx else p
-    return idx
+    # Solo lo que el navegador resolvería desde este fichero; un nombre suelto que no existe
+    # junto al fichero queda sin resolver (no se adivina por nombre único en el dist).
+    return cand if cand is not None and cand.is_file() else None
 
 
 def aplicar(dist: Path, *, escribir: bool = True) -> dict:
     dist = dist.resolve()
     ficheros = [p for p in dist.rglob('*') if p.is_file() and p.suffix.lower() in TEXTO]
-    citables = [p.resolve() for p in ficheros if p.suffix.lower() in CITABLE]
-    por_nombre = _indice_nombres(citables)
     texto: dict[Path, str] = {}
 
     def leer(p: Path) -> str | None:
@@ -83,7 +75,7 @@ def aplicar(dist: Path, *, escribir: bool = True) -> dict:
 
         def sub(m: re.Match) -> str:
             nonlocal cambios
-            destino = _resolver(dist, p, m.group('ref'), por_nombre)
+            destino = _resolver(dist, p, m.group('ref'))
             if destino is None:
                 sueltas.append(m.group(0))
                 return m.group(0)

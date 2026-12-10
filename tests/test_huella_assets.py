@@ -91,15 +91,23 @@ class HuellaAssets(unittest.TestCase):
         self.assertEqual(r['ficheros'], 0)
         self.assertGreaterEqual(r['sin_resolver'], 1)
 
-    def test_nombre_suelto_solo_si_unico(self):
+    def test_nombre_suelto_no_se_adivina(self):
+        # El navegador resuelve 'v1-shell.css' junto al fichero que lo cita; si no está ahí, no se toca.
         self.w('css/v1-shell.css', 'a{}')
-        self.w('css/dup.css', 'b{}')
-        self.w('otros/dup.css', 'c{}')
-        self.w('js/carga.js', 'f("v1-shell.css?v=21");g("dup.css?v=5")')
+        self.w('js/carga.js', 'f("v1-shell.css?v=21")')
+        self.w('css/junto.js', 'f("v1-shell.css?v=3")')
+        r = ha.aplicar(self.dist)
+        self.assertIn('v1-shell.css?v=21', self.r('js/carga.js'))
+        self.assertIn(f'v1-shell.css?v={h(b"a{}")}', self.r('css/junto.js'))
+        self.assertEqual(r['sin_resolver'], 1)
+
+    def test_no_captura_parciales(self):
+        for nombre in ('niño.js', 'mi app.js', 'a.js'):
+            self.w('js/' + nombre, 'x')
+        fuente = 'a("/js/niño.js?v=1");b("/js/mi%20app.js?v=1");c(`/js/a.js?v=1${x}`);d("/js/a.js?v=1+2")'
+        self.w('index.js', fuente)
         ha.aplicar(self.dist)
-        js = self.r('js/carga.js')
-        self.assertIn(f'v1-shell.css?v={h(b"a{}")}', js)
-        self.assertIn('dup.css?v=5', js)
+        self.assertEqual(self.r('index.js'), fuente)
 
     def test_conserva_finales_de_linea(self):
         self.w('css/site.css', 'body{}')

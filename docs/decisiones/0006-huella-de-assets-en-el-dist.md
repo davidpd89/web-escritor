@@ -52,12 +52,18 @@ número manual (2) o cuestan una migración de herramientas (3).
 - **Fase 2 (PR aparte, tras unos días de despliegues sin aviso):** retirar el bump manual, el candado
   `asset-version-hashes.json` y los checks que exigen subir `?v=N` (`check-asset-versions.py`,
   `test-v1-shell-preload-parity.py`, `regenerar_pr.py`, `rebase-regenerando.py`); el repo queda con un `?v=1` fijo.
+  Revisión crítica (GPT High, 10/12) para esa fase: el fallo pasa a error en vez de dejar `?v=N`; extracción
+  por contexto (`html.parser`, `tinycss2`) en lugar de una regex global; inventario de lo que se carga sin
+  `?v=` (imports ES de `assets/assistant*` y `analizador-capitulos*`, `modulepreload`, workers); contrato
+  independiente sobre el dist dentro del job ya existente; y que el service worker revalide los assets cuya
+  huella va solo en la query. Más adelante, nombres con hash (esbuild) si hiciera falta.
 - Se pierde la lectura humana del número de versión en el HTML publicado; el historial está en git.
 
 ## Control automático
 
 `tests/test_huella_assets.py`: rutas absolutas y relativas, idempotencia, transitividad JS → CSS, ciclo sin dist a
-medias, externas y plantillas intactas, nombre suelto solo si es único, finales de línea conservados y que no salga
+medias, externas y plantillas intactas, sin capturas parciales (`niño.js`, `%20`, `${x}`, `+2`), un nombre suelto
+solo se resuelve junto al fichero que lo cita (nunca por adivinar en el dist), finales de línea conservados y que no salga
 del dist. La fase 2 añadirá un check sobre el dist que falle si queda algún `?v=` local que no sea una huella.
 
 ## Fuentes
