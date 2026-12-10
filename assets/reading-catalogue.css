@@ -120,7 +120,7 @@ html.v1 .catalogue-views__week{display:inline-flex;align-items:center;min-height
 @media(max-width:359px){html.v1 .catalogue-views{gap:.25rem;}html.v1 .catalogue-views__week{min-height:2.5rem;}}
 @media(forced-colors:active){html.v1 .catalogue-views a[aria-current="true"]{border-width:3px;border-color:Highlight;}}
 html.v1 .catalogue-layout{display:grid;grid-template-columns:minmax(15rem,18.5rem) minmax(0,1fr);gap:0 2rem;align-items:start;}
-html.v1 .catalogue-sidebar{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow:auto;min-width:0;}
+html.v1 .catalogue-sidebar{min-width:0;}
 html.v1 .catalogue-sidebar .catalogue-filters{margin:1rem 0;padding:1rem;}
 html.v1 .catalogue-sidebar .catalogue-filter-grid{grid-template-columns:minmax(0,1fr);}
 html.v1 .catalogue-main{min-width:0;}
@@ -132,7 +132,7 @@ html.v1 .catalogue-check span{min-width:0;overflow-wrap:anywhere;}
 html.v1 .catalogue-facet[hidden]{display:none;}
 html.v1 .catalogue-facet>summary{display:flex;align-items:center;gap:.4rem;min-height:44px;cursor:pointer;color:var(--catalogue-deep);font:700 .82rem/1.4 var(--font-ui);letter-spacing:.04em;text-transform:uppercase;}
 html.v1 .catalogue-facet>summary small{color:#6b655c;font-weight:600;text-transform:none;letter-spacing:0;}
-html.v1 .catalogue-facet__options{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0;padding:0 0 .6rem;max-height:15rem;overflow:auto;}
+html.v1 .catalogue-facet__options{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:0;padding:0 0 .6rem;}
 html.v1 .catalogue-check{display:flex!important;grid-template-columns:none;align-items:center;gap:.55rem;min-height:30px;margin:0;padding:.12rem .2rem;font:500 .88rem/1.35 var(--font-ui)!important;letter-spacing:0!important;text-transform:none!important;color:var(--catalogue-ink,inherit)!important;cursor:pointer;}
 html.v1 .catalogue-check[hidden]{display:none!important;}
 html.v1 .catalogue-check input{flex:none;width:1.05rem;height:1.05rem;margin:0;accent-color:var(--catalogue-blue);}
@@ -452,27 +452,41 @@ html.v1 .catalogue-related .catalogue-related__more a{font:600 .95rem/1.3 var(--
 html.v1 .catalogue-card .catalogue-card__ficha{border-bottom:0;}
 html.v1 .catalogue-card .catalogue-card__ficha:hover{text-decoration:underline;text-underline-offset:3px;}
 /* En el catálogo el botón de Telegram va solo con icono para no tapar la última columna; el texto sale al pasar el ratón. */
-/* D9 (10/12, ronda 4 GPT High): tarjeta editorial de altura natural. Portada y título → ficha; Amazon, enlace discreto.
-   La rejilla no estira las filas: cada libro mide lo que su texto (autores resumidos en Python, recorte visual de respaldo). */
-html.v1 .rl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));column-gap:clamp(12px,1.6vw,22px);row-gap:24px;align-items:start;list-style:none;padding:0;margin:1rem 0 2.5rem;}
-html.v1 .rl-book{content-visibility:auto;contain-intrinsic-size:auto 360px;min-width:0;margin:0;padding:0;}
+/* Tarjeta de libro (10/12, rediseño por referencias Casa del Libro/Bookshop, especificación GPT High):
+   tarjeta blanca con borde fino, portada sobre blanco anclada abajo, «Novedad» sobre la portada, título serif en dos
+   líneas, autor, precio y botón lleno «Ver en Amazon» alineado al pie en toda la fila. */
+html.v1 .reading-catalogue{--catalog-primary:#1f3a68;--catalog-primary-hover:#142b4c;--catalog-accent:#f2cd65;--catalog-surface:#f7f8fa;--catalog-border:#dddfe3;--catalog-text:#172334;--catalog-muted:#626b76;--catalog-discount:#356448;}
+html.v1 .rl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(176px,100%),1fr));gap:20px;align-items:stretch;list-style:none;padding:0;margin:1rem 0 2.5rem;}
+html.v1 .rl-book{content-visibility:auto;contain-intrinsic-size:auto 440px;min-width:0;margin:0;padding:0;display:flex;}
 html.v1 .rl-book *,html.v1 .rl-book *::before,html.v1 .rl-book *::after{box-sizing:border-box;}
-html.v1 .rl-book__article{display:flex;flex-direction:column;gap:8px;height:auto;min-width:0;}
-html.v1 .rl-book__cover{display:block;width:100%;aspect-ratio:3/4;padding:4px;background:#faf9f7;overflow:hidden;text-decoration:none;}
-html.v1 .rl-book__cover img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;box-shadow:none;}
-html.v1 .rl-book__body{display:flex;flex-direction:column;flex:0 1 auto;align-items:flex-start;gap:4px;min-width:0;}
-html.v1 .rl-book__title{margin:0;color:var(--catalogue-blue);font:400 clamp(1.125rem,1.4vw,1.1875rem)/1.2 var(--font-display);overflow-wrap:anywhere;hyphens:none;}
-html.v1 .rl-book__title a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:24px;color:inherit;text-decoration:none;}
-html.v1 .rl-book__title a:hover,html.v1 .rl-book__title a:focus-visible{text-decoration:underline;text-underline-offset:3px;}
-html.v1 .rl-book__author{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0;max-width:100%;color:var(--catalogue-deep);font:400 .8125rem/1.35 var(--font-ui);overflow-wrap:anywhere;}
-html.v1 .rl-book__author a{color:inherit;text-decoration-color:var(--catalogue-gold);text-underline-offset:3px;}
-html.v1 .rl-book__meta{display:flex;flex-wrap:wrap;gap:0 2px;margin:0;max-width:100%;color:#5f5a52;font:400 .75rem/1.4 var(--font-ui);overflow-wrap:anywhere;}
-html.v1 .rl-book__meta .catalogue-novelty{margin-inline-end:4px;color:var(--catalogue-blue);font-weight:600;}
-html.v1 .rl-book__price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px;margin:4px 0 0;color:var(--catalogue-ink,#1f1d1a);font:600 .875rem/1.4 var(--font-ui);font-variant-numeric:tabular-nums;}
-html.v1 .rl-book__price small{color:#5f5a52;font-size:.75rem;font-weight:400;}
-html.v1 .rl-book__price .catalogue-format__off{font-style:normal;}
-html.v1 a.rl-book__shop.catalogue-buy-link{display:inline-flex;align-items:center;justify-content:flex-start;gap:.25rem;width:auto;min-height:32px;padding:0;color:var(--catalogue-blue);background:none;border:0;border-radius:0;box-shadow:none;font:500 .8125rem/1.2 var(--font-ui);text-decoration:underline;text-underline-offset:3px;}html.v1 a.rl-book__shop.catalogue-buy-link:hover,html.v1 a.rl-book__shop.catalogue-buy-link:focus-visible{color:var(--catalogue-deep);background:none;border:0;}
-@media(max-width:699px){html.v1 .rl-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;} html.v1 .rl-book__title{font-size:1.125rem;}}
+html.v1 .rl-book__article{position:relative;display:flex;flex-direction:column;gap:10px;width:100%;min-width:0;padding:12px;background:#fff;border:1px solid var(--catalog-border);border-radius:8px;transition:border-color .15s ease;}
+html.v1 .rl-book__article:hover{border-color:#b9bec7;}
+html.v1 .rl-book__cover{display:flex;align-items:flex-end;justify-content:center;width:100%;height:240px;padding:0;background:#fff;overflow:hidden;text-decoration:none;}
+html.v1 .rl-book__cover img{display:block;width:auto;max-width:100%;height:auto;max-height:100%;object-fit:contain;object-position:center bottom;box-shadow:0 1px 2px rgba(23,35,52,.12);}
+html.v1 .rl-book__body{display:flex;flex-direction:column;flex:1 1 auto;align-items:stretch;gap:4px;min-width:0;}
+html.v1 .rl-book__title{margin:0;color:var(--catalog-text);font:400 1.25rem/1.2 var(--font-display);overflow-wrap:anywhere;hyphens:none;}
+html.v1 .rl-book__title a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:inherit;text-decoration:none;}
+html.v1 .rl-book__title a:hover,html.v1 .rl-book__title a:focus-visible{color:var(--catalog-primary);text-decoration:underline;text-underline-offset:3px;}
+html.v1 .rl-book__author{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:0;max-width:100%;color:#526174;font:400 .8125rem/1.35 var(--font-ui);overflow-wrap:anywhere;}
+html.v1 .rl-book__author a{color:inherit;text-decoration:none;}
+html.v1 .rl-book__author a:hover{color:var(--catalog-primary);text-decoration:underline;text-underline-offset:3px;}
+html.v1 .rl-book__meta{display:flex;flex-wrap:wrap;gap:0 4px;margin:0;max-width:100%;color:var(--catalog-muted);font:400 .75rem/1.4 var(--font-ui);overflow-wrap:anywhere;}
+html.v1 .rl-book__meta>span[aria-hidden="true"]{display:none;}
+html.v1 .rl-book__meta .catalogue-date{flex-basis:100%;}
+html.v1 .rl-book__meta .catalogue-date::before,html.v1 .rl-book__meta .catalogue-novelty:not([hidden])+.catalogue-date::before{content:none;margin:0;}
+html.v1 .rl-book__meta .catalogue-date{color:var(--catalog-muted);font:400 .75rem/1.4 var(--font-ui);letter-spacing:0;}
+/* «Novedad» / «Próximamente»: etiqueta sobre la esquina de la portada (el JS la muestra según la fecha). */
+html.v1 .rl-book__meta .catalogue-novelty{position:absolute;top:20px;left:20px;z-index:1;margin:0;padding:4px 7px;color:#30250f;background:var(--catalog-accent);border-radius:3px;font:700 .625rem/1 var(--font-ui);letter-spacing:.06em;text-transform:uppercase;}
+html.v1 .rl-book__meta .catalogue-novelty[data-estado="proximo"]{color:#fff;background:var(--catalog-primary);}
+html.v1 .rl-book__price{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin:4px 0 0;color:var(--catalog-text);font:600 1.1875rem/1.3 var(--font-ui);font-variant-numeric:tabular-nums;}
+html.v1 .rl-book__price small{color:var(--catalog-muted);font-size:.75rem;font-weight:400;}
+html.v1 .rl-book__price .catalogue-format__off{padding:0;background:none;border-radius:0;color:var(--catalog-discount);font-size:.6875rem;font-weight:700;font-style:normal;}
+html.v1 a.rl-book__shop.catalogue-buy-link{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;margin:auto 0 0;padding:0 .75rem;color:#fff;background:var(--catalog-primary);border:0;border-radius:4px;box-shadow:none;font:600 .8125rem/1.2 var(--font-ui);text-decoration:none;}
+html.v1 .rl-book__price+a.rl-book__shop.catalogue-buy-link,html.v1 .rl-book__body>a.rl-book__shop.catalogue-buy-link{margin-top:auto;}
+html.v1 .rl-book__body>:nth-last-child(2){margin-bottom:10px;}
+html.v1 a.rl-book__shop.catalogue-buy-link:hover,html.v1 a.rl-book__shop.catalogue-buy-link:focus-visible{color:#fff;background:var(--catalog-primary-hover);text-decoration:none;}
+html.v1 a.rl-book__shop.catalogue-buy-link:focus-visible{outline:3px solid var(--catalog-accent);outline-offset:2px;}
+@media(max-width:699px){html.v1 .rl-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;} html.v1 .rl-book__article{padding:10px;} html.v1 .rl-book__cover{height:200px;} html.v1 .rl-book__title{font-size:1.0625rem;} html.v1 .rl-book__meta .catalogue-novelty{top:16px;left:16px;}}
 @media print{html.v1 .rl-grid{display:block;} html.v1 .rl-book{break-inside:avoid;margin-bottom:1rem;} html.v1 .rl-book__shop{display:none;}}
 html.v1 body:has([data-catalogue-grid]) .dp-telegram-fab__label{display:none;}
 @media (max-width:699px){html.v1 body:has([data-catalogue-grid]) .dp-telegram-fab{display:none;}}
@@ -488,14 +502,6 @@ html.v1.catalogue-buybar-on .back-to-top{bottom:calc(max(1rem,env(safe-area-inse
 html.v1.catalogue-buybar-on{scroll-padding-bottom:var(--buybar-h,66px);}
 @media print,(max-height:420px){html.v1 .catalogue-buybar{display:none !important;}}
 @media(prefers-reduced-motion:reduce){html.v1 .catalogue-buybar{transition:none;}}
-/* Tarjeta del catálogo: «Novedad» como etiqueta sobria (la caligráfica queda para la ficha), fecha en su línea sin punto suelto y compra en Amazon como botón discreto. */
-html.v1 .rl-book__meta .catalogue-novelty{order:-1;margin:0 4px 2px 0;padding:1px 6px;color:#7a5300;background:#fbf2dc;border-radius:3px;font:700 .625rem/1.5 var(--font-ui);letter-spacing:.06em;text-transform:uppercase;visibility:visible;}
-html.v1 .rl-book__meta .catalogue-novelty[data-estado="proximo"]{color:var(--catalogue-blue);background:#eaf0f8;}
-html.v1 .rl-book__meta>span[aria-hidden="true"]{display:none;}
-html.v1 .rl-book__meta .catalogue-date{flex-basis:100%;font-weight:400;letter-spacing:0;}
-html.v1 .rl-book__meta .catalogue-novelty+.catalogue-date::before,html.v1 .rl-book__meta .catalogue-date::before{content:none;}
-html.v1 a.rl-book__shop.catalogue-buy-link{justify-content:center;width:100%;min-height:44px;margin-top:6px;padding:0 .75rem;color:var(--catalogue-deep);background:#fffaf0;border:1px solid #d9c49a;border-radius:6px;font-weight:600;text-decoration:none;box-sizing:border-box;}
-html.v1 a.rl-book__shop.catalogue-buy-link:hover,html.v1 a.rl-book__shop.catalogue-buy-link:focus-visible{color:var(--catalogue-deep);background:#fbf0d6;border:1px solid #b8964f;text-decoration:none;}
 /* Móvil: los libros antes. La subnavegación cabe en una fila (su título repite el h1 en el catálogo), el título
    y la etiqueta del buscador quedan solo para lectores de pantalla (el campo tiene placeholder y lupa) y los
    atajos se juntan. Objetivo medido: primera portada por debajo de ~600 px a 390x844. */
@@ -506,4 +512,91 @@ html.v1:has(main.reading-catalogue) .section-context__links a{flex:none;white-sp
 html.v1 .reading-catalogue .catalogue-sidebar .catalogue-filters legend{position:absolute;width:1px;height:1px;margin:0;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
 html.v1 .reading-catalogue .catalogue-search{display:grid;gap:0;font-size:0;}
 html.v1 .reading-catalogue .catalogue-search input[type="search"]{font-size:1rem;line-height:1.4;}
+}
+/* Géneros como las listas de Bookshop.org (10/12): abanico de tres portadas sobre fondo claro y nombre en serif;
+   sin caja beige ni marco gris. */
+html.v1 [aria-labelledby="genres-list"] .catalogue-author-books{grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:2.25rem 1.5rem;}
+html.v1 [aria-labelledby="genres-list"] li.genre-card{gap:.3rem;padding:0;border:0;border-radius:0;}
+html.v1 [aria-labelledby="genres-list"] li.genre-card>a{gap:.7rem;text-decoration:none;}
+html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-fan{position:relative;display:block;height:200px;padding:0;background:#eef2f7;border-radius:4px;overflow:hidden;}
+html.v1 .genre-fan img.catalogue-index__image{position:absolute;bottom:22px;left:50%;width:auto;height:150px;max-width:none;max-height:none;box-shadow:0 3px 8px rgba(13,44,87,.28);transform-origin:50% 100%;transition:transform .2s ease;}
+html.v1 .genre-fan img:nth-child(1){z-index:3;transform:translateX(-50%);}
+html.v1 .genre-fan img:nth-child(2){z-index:2;transform:translateX(-112%) rotate(-7deg);}
+html.v1 .genre-fan img:nth-child(3){z-index:1;transform:translateX(12%) rotate(7deg);}
+html.v1 li.genre-card>a:hover .genre-fan img:nth-child(1){transform:translateX(-50%) translateY(-6px);}
+html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-card__name{display:block;padding:0;background:none;border-radius:0;color:var(--catalogue-deep);font:400 1.45rem/1.15 var(--font-display);}
+html.v1 li.genre-card>a:hover .genre-card__name{text-decoration:underline;text-underline-offset:3px;}
+html.v1 li.genre-card .genre-stats{color:#475569;font:500 .88rem/1.4 var(--font-ui);}
+html.v1 li.genre-card .genre-stats strong{font-size:inherit;color:inherit;}
+html.v1 li.genre-card .genre-upcoming{display:inline;margin:0;padding:0;background:none;color:var(--catalogue-blue);font-size:inherit;}
+@media(max-width:450px){html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-fan{height:150px;}html.v1 .genre-fan img.catalogue-index__image{bottom:16px;height:110px;}html.v1 [aria-labelledby="genres-list"] li.genre-card>a>.genre-card__name{font-size:1.15rem;}}
+
+/* Barra del catálogo calcada de Casa del Libro / Bookshop (10/12): buscador ancho encima de los resultados,
+   pestañas de texto con subrayado, «Ordenar» a la derecha, filtros sin caja y atajos tras la lista. */
+html.v1 .catalogue-searchbar{max-width:720px;margin:0 0 1rem;}
+html.v1 .catalogue-searchbar .catalogue-search{display:block;margin:0;}
+html.v1 .catalogue-searchbar input[type="search"]{width:100%;box-sizing:border-box;min-height:48px;padding:.7rem 1rem .7rem 2.75rem;border:1px solid #9aa3b0;border-radius:4px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23526174' stroke-width='2'%3E%3Ccircle cx='8.5' cy='8.5' r='6'/%3E%3Cpath d='m13 13 5 5'/%3E%3C/svg%3E") no-repeat .85rem center;font:400 1rem/1.4 var(--font-ui);color:#1b1f24;}
+html.v1 .catalogue-searchbar input[type="search"]:focus{outline:3px solid #1f3a68;outline-offset:1px;border-color:#1f3a68;}
+html.v1 .catalogue-results-head{border-bottom:0;padding-bottom:0;}
+html.v1 .catalogue-results-controls{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.5rem 1.5rem;border-bottom:1px solid #dddfe3;margin:0 0 .25rem;}
+html.v1 .catalogue-results-controls>label:not(.sr-only){display:flex;align-items:center;gap:.5rem;margin:0 0 .5rem;font:600 .875rem/1.3 var(--font-ui);color:#526174;}
+html.v1 .catalogue-results-controls>label select{width:auto;min-height:40px;padding:.35rem 2rem .35rem .6rem;border:1px solid #c5cad3;border-radius:4px;background-color:#fff;font:500 .9rem/1.3 var(--font-ui);color:#1b1f24;}
+html.v1 .catalogue-results-head .catalogue-views{display:flex;flex-wrap:wrap;gap:0 1.5rem;align-items:stretch;margin:0;font:600 .95rem/1.3 var(--font-ui);}
+html.v1 .catalogue-views a{min-height:44px;padding:0;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:#526174;margin-bottom:-1px;}
+html.v1 .catalogue-views a:hover{color:#1f3a68;border-bottom-color:#c5cad3;}
+html.v1 .catalogue-views a[aria-current="true"]{background:none;color:#1f3a68;border-bottom-color:#1f3a68;font-weight:700;text-decoration:none;}
+html.v1 .catalogue-count-line{margin:.5rem 0 1rem;color:#526174;font:400 .875rem/1.4 var(--font-ui);}
+@media(max-width:699px){
+  html.v1 .catalogue-results-head .catalogue-views{gap:0 1rem;font-size:.875rem;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%;}
+  html.v1 .catalogue-views a{white-space:nowrap;}
+  html.v1 .catalogue-results-controls{flex-direction:column;align-items:stretch;gap:.25rem;}
+  html.v1 .catalogue-results-controls>label:not(.sr-only){order:-1;justify-content:space-between;margin:0;}
+  html.v1 .catalogue-searchbar{margin-bottom:.75rem;}
+}
+/* Filtros: columna lateral sin caja, como Casa del Libro; el título de cada grupo en azul y sin mayúsculas. */
+html.v1 .catalogue-filters{margin:0;padding:0 1.5rem 0 0;border:0;border-right:1px solid #dddfe3;border-radius:0;background:none;}
+html.v1 .catalogue-filters legend{margin:0 0 .5rem;padding:0;font:700 1.05rem/1.3 var(--font-ui);color:#1b1f24;}
+html.v1 .catalogue-facets{gap:0;margin:.25rem 0 1rem;}
+html.v1 .catalogue-facet{border:0;border-bottom:1px solid #dddfe3;}
+html.v1 .catalogue-facet>summary{min-height:44px;color:#1f3a68;font:600 .875rem/1.35 var(--font-ui);letter-spacing:0;text-transform:none;}
+html.v1 .catalogue-facet__options{padding:0 0 .6rem;}
+html.v1 .catalogue-check{min-height:32px;}
+html.v1 .catalogue-check small{color:#6b7380;}
+html.v1 .catalogue-price-range .catalogue-facet__title{color:#1f3a68;font:600 .875rem/1.35 var(--font-ui);letter-spacing:0;text-transform:none;}
+@media(max-width:900px){html.v1 .catalogue-filters{padding:0;border-right:0;}}
+html.v1 .reading-catalogue .catalogue-filters-toggle{display:none;}
+/* Más formas de descubrir: tras la lista y el paginador, como bloque de enlaces sobrio. */
+html.v1 .catalogue-discover{margin:2.5rem 0 1rem;padding:1.25rem 0 0;border-top:1px solid #dddfe3;}
+html.v1 .catalogue-discover__title{margin:0 0 .75rem;font:700 1.1rem/1.3 var(--font-ui);color:#1b1f24;}
+html.v1 .catalogue-discover .catalogue-shortcuts{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin:0;font:600 .9rem/1.4 var(--font-ui);}
+html.v1 .catalogue-discover .catalogue-shortcuts a{display:inline-flex;align-items:center;min-height:44px;color:#1f3a68;text-decoration:underline;text-underline-offset:.2em;}
+html.v1 .catalogue-layout>.catalogue-searchbar{grid-column:1/-1;max-width:none;margin:0 0 1.5rem;}
+html.v1 .catalogue-layout>.catalogue-searchbar .catalogue-search{max-width:720px;}
+html.v1 .catalogue-results-head{display:block;}
+html.v1 .catalogue-filters legend{text-transform:none;letter-spacing:0;}
+html.v1 .catalogue-results-controls>label{white-space:nowrap;}
+/* Subnavegación del catálogo: texto sans con subrayado del activo, como las pestañas de sección de Bookshop. */
+html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.5rem;}
+html.v1:has(main.reading-catalogue) .section-context__links a{padding:0;border:0;border-bottom:3px solid transparent;font:500 .875rem/1 var(--font-ui);color:#526174;background:none;}
+html.v1:has(main.reading-catalogue) .section-context__links a:hover,html.v1:has(main.reading-catalogue) .section-context__links a:focus-visible{background:none;color:#1f3a68;border-bottom-color:#c5cad3;}
+html.v1:has(main.reading-catalogue) .section-context__links a[aria-current="page"]{background:none;color:#1f3a68;font-weight:700;border-bottom-color:#1f3a68;}
+html.v1 .catalogue-filters>fieldset{margin:0;padding:0;border:0;min-width:0;}
+html.v1 .catalogue-layout>.catalogue-searchbar{margin:1.25rem 0 1.25rem;}
+@media(max-width:900px){
+  html.v1 .catalogue-layout>.catalogue-searchbar{margin:.75rem 0 .5rem;}
+  html.v1 .reading-catalogue .catalogue-refine-toggle{margin-top:0!important;}
+  html.v1 .catalogue-sidebar,html.v1 .catalogue-filters{margin:0;padding:0;}
+}
+@media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem;}}
+html.v1 main.reading-catalogue .catalogue-filters{margin:0;padding:0 1.5rem 0 0;}
+html.v1 main.reading-catalogue .catalogue-results-head{padding:0;margin:0;}
+html.v1 main.reading-catalogue .catalogue-results-head .catalogue-views{padding:0;}
+html.v1 main.reading-catalogue .rl-grid{margin-top:.25rem;}
+@media(max-width:900px){html.v1 main.reading-catalogue .catalogue-filters{padding:0;margin:0 0 .5rem;}}
+/* Móvil: la primera pantalla enseña libros con su botón de compra (Casa del Libro móvil: título, buscador, filtros, libros). */
+@media(max-width:600px){
+  html.v1 main.reading-catalogue .catalogue-hero>p{display:none;}
+  html.v1 main.reading-catalogue .catalogue-hero{padding-bottom:.25rem;}
+  html.v1 main.reading-catalogue .catalogue-count-line{margin:.35rem 0 .5rem;}
+  html.v1 main.reading-catalogue .rl-book__cover{height:180px;}
 }

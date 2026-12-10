@@ -835,7 +835,7 @@ const readingOffers = (() => {
   const enableControls = on => {
     if (!form) return;
     form.querySelector('fieldset').disabled = !on; form.querySelector('[type="reset"]').disabled = !on;
-    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
+    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"], [data-filter="q"]')) select.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;
