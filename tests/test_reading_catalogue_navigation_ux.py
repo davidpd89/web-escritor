@@ -43,6 +43,16 @@ class CatalogueNavigationUX(unittest.TestCase):
             self.assertLess(max(formats, buy), html.index('catalogue-own-text'), b['id'])
             self.assertLess(max(formats, buy), html.index('data-catalogue-description'), b['id'])
 
+    def test_edition_data_open_right_after_the_synopsis(self):
+        for b in [b for b in self.books if b.get('isbn13')][:20]:
+            html = builder.render_book(self.data, b, self.template)
+            self.assertEqual(html.count('data-edition-data open'), 1, b['id'])
+            datos = html.index('data-edition-data')
+            self.assertLess(html.index('data-catalogue-description'), datos, b['id'])
+            self.assertLess(datos, html.index('</article>'), b['id'])
+            self.assertIn('<dt>ISBN-13</dt><dd>' + b['isbn13'] + '</dd>', html[datos:], b['id'])
+            self.assertNotIn('Más datos de la edición', html, b['id'])
+
     def test_para_quien_goes_between_buy_and_formats_and_only_once(self):
         led = [b for b in self.books if builder.amazon_prices(b) and builder.own_lead(b, self.data)]
         self.assertTrue(led)
