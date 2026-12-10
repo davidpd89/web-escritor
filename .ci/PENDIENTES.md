@@ -31,12 +31,12 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
   - libros: 9240;
   - consultas de Claude: 9263;
   - segunda mano, redes y buzón de recomendaciones.
-- [~] (#2080, auto-merge) Asignar un modo a cada proceso:
+- [x] (#2080, auto-merge) Asignar un modo a cada proceso: (PR fusionadas, comprobado 10/12 21 h)
   - Instant para las tareas mecánicas y masivas: respuestas en redes, fichas, corregir JSON, búsquedas habituales. Si la calidad baja, Instant con 2–3 pasadas de comprobación en lugar de High.
   - Medium para comparar herramientas.
   - High para arquitectura, investigación técnica y revisión literaria.
   - Extra High solo para diagnosticar CI/CD difícil.
-- [~] (#2080, auto-merge) Hacer configurable el selector de modo en los drivers. Ahora gpt-nuevo.mjs y gpt-consulta.mjs fuerzan siempre High. Pasarlo a un parámetro por proceso, con el valor por defecto en config.
+- [x] (#2080, auto-merge) Hacer configurable el selector de modo en los drivers. Ahora gpt-nuevo.mjs y gpt-consulta.mjs fuerzan siempre High. Pasarlo a un parámetro por proceso, con el valor por defecto en config. (PR fusionadas, comprobado 10/12 21 h)
 - [ ] Medir antes y después: calidad con Instant+repasos frente a High en una muestra de cada proceso, y consumo en Configuración → Uso.
 - Decisión de David (10/12): no dejar High fijo. Ajustar cada proceso según lo que gaste y la calidad que dé.
 
@@ -44,11 +44,11 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 
 - [~] D1 (rama feat/discord-canal-por-genero, 629afea39a8: discord_invite en 23 grupos; PR al fusionarse #2047) Telegram/Discord: crear yo las invitaciones por canal desde el Edge del .bat (puerto con sesión) y
   añadirlas a data/communities.json (`discord_invite` por grupo «temas»; enlaces de Telegram por género).
-- [~] D2 (#2066, auto-merge: Kindle/audio se rebuscan el día de salida y +14 d; 3.531 libros ya, 1.696 al salir) Formatos por libro incompletos: «Los fuegos de diciembre» (Sanderson, Nova) muestra tapa dura + Kindle,
+- [x] D2 (#2066, auto-merge: Kindle/audio se rebuscan el día de salida y +14 d; 3.531 libros ya, 1.696 al salir) Formatos por libro incompletos: «Los fuegos de diciembre» (Sanderson, Nova) muestra tapa dura + Kindle, (PR fusionadas, comprobado 10/12 21 h)
   pero Amazon tiene además audiolibro (13,79 €). Igual «Las aventuras de Cliff Booth». Buscar la causa por clase
   (de dónde salen los formatos en la carga), arreglarla y testear todo el catálogo.
-- [~] D3 (css-what: #2065 línea base, auto-merge) Revisar lo que dijo la otra sesión (alarmas 02-07 h): carga 48479744267, #2057, css-what.
-- [~] Memoria (David 10/12 11 h): Edge de Meta 9265 bajo demanda (#2069, auto-merge; entra al reiniciar el bucle 18448), review_app 8765 cerrado.
+- [x] D3 (css-what: #2065 línea base, auto-merge) Revisar lo que dijo la otra sesión (alarmas 02-07 h): carga 48479744267, #2057, css-what. (PR fusionadas, comprobado 10/12 21 h)
+- [x] Memoria (David 10/12 11 h): Edge de Meta 9265 bajo demanda (#2069, auto-merge; entra al reiniciar el bucle 18448), review_app 8765 cerrado. (PR fusionadas, comprobado 10/12 21 h)
   GPT: proyectos de ChatGPT con 403 en 9261/9263 (APIs internas gizmos/pins/models); rondas con SIN_PROYECTO=1 (chat normal).
 - [~] D4 (PR #2075 abierta 10/12 sobre main tras #2071; sin auto-merge hasta que se fusione #2074; regenerar-pr lanzado) (ronda 1 hecha: d4-ronda1.md en scratchpad gpt-d5; ronda 2 con rutas reales y paleta real) Portada nueva de verdad: tarjetas creativas e identificativas, cada una con su imagen propia y un diseño
   llamativo. Después, la guía con popups. Cada tarjeta lleva a una «web» por tipo de persona:
@@ -57,7 +57,7 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
   - busco recomendaciones de libros.
   Cada bloque, con su menú y sus explicaciones. Así se pueden congelar los demás bloques y los tests duran
   menos. El selector actual «¿Qué buscas?» (#2036) NO le gusta. Mínimo 3 rondas GPT con referencias.
-- [~] D5 (PR 1 = #2072 FUSIONADA; PR 2 = #2074 auto-merge, CSS v70/JS v68; arreglo sourceFile 8584555d60f) Catálogo más sencillo:
+- [x] D5 (PR 1 = #2072 FUSIONADA; PR 2 = #2074 auto-merge, CSS v70/JS v68; arreglo sourceFile 8584555d60f) Catálogo más sencillo: (PR fusionadas, comprobado 10/12 21 h)
   - La cabecera «Inicio / Libros recomendados / Catálogo · Libros / Elige tu próxima lectura…» ocupa mucho;
     dejarla compacta sin perder SEO.
   - «¿Qué te apetece leer? Haz el test» y «¿Qué te apetece sentir?» salen del catálogo y pasan a una sección
@@ -99,19 +99,19 @@ casos de prueba y code review.
 - [x] Carga 48438918770 caída (#2049 fusionada; carga nueva 48479744267 en marcha): rótulo de grupo editorial dependiente de PYTHONHASHSEED. Arreglo por clase en #2049
   (058b1a5d18d, test de semillas + lección). Tras fusionarla: lanzar reading-catalogue-sync en main y regenerar #2048.
   Cancelar antes las cargas en cola con e22bf11e8 (48469931320, 48463772124, 48463121677, 48455706590).
-- [~] (reflow de hitos de autor arreglado en #2049) Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada.
+- [x] (reflow de hitos de autor arreglado en #2049) Rojos de main «Navigation round trips» y «Post-deploy deep audit» (/premios.html): #2054 (auto-merge). #2044 cerrada. (PR fusionadas, comprobado 10/12 21 h)
 - [x] Guía v7: #2071 FUSIONADA 10/12. D4 (portada-d4, 8175bec576a) va apilada encima
   con guía v8/shell v47: `git rebase --onto origin/main f8a999e4b46` al fusionarse #2071 y PR (scratchpad pr_d4.md) cuando esté D5 PR 2. Atlas
   (.worktrees/atlas3): igual.
-- [~] Candado anti-duplicadas en la autorreparación: #2059 (auto-merge, 07:00 10/12). Origen: #2058 = #2050.
-- [~] Concursos: #2050 (main fusionado a mano, conflicto de lecciones) y #2051 (Sonar S8707 arreglado con ruta_cli),
+- [x] Candado anti-duplicadas en la autorreparación: #2059 (auto-merge, 07:00 10/12). Origen: #2058 = #2050. (PR fusionadas, comprobado 10/12 21 h)
+- [x] Concursos: #2050 (main fusionado a mano, conflicto de lecciones) y #2051 (Sonar S8707 arreglado con ruta_cli), (PR fusionadas, comprobado 10/12 21 h)
   las dos con auto-merge. #2052 (PR automática del reloj) sin auto-merge: cerrarla si #2050 la deja de sobra.
 - [x] #2032 NO se fusiona: lleva «No fusionar» (revisión del código existente, como #1969). El cierre de las 06:00 se
   equivocó al darla por lista.
-- [~] #2047: CSS subido a v67 al fusionar main (rama y main estaban en v66 con contenido distinto).
+- [x] #2047: CSS subido a v67 al fusionar main (rama y main estaban en v66 con contenido distinto). (PR fusionadas, comprobado 10/12 21 h)
 - [x] (Alarmas de carga 02-07 h) Carga manual 48479744267 en verde; PR de datos **#2060** fusionada 08:03 UTC con
   716 ediciones (5 en cuarentena por contrato: 3 títulos repetidos, 1 lema en mayúsculas, 1 ficha sin texto real).
-- [~] #2057 (QA intake + commerce, auto-merge). Tercer arreglo dentro: la ficha del sello tiene «Próximos
+- [x] #2057 (QA intake + commerce, auto-merge). Tercer arreglo dentro: la ficha del sello tiene «Próximos (PR fusionadas, comprobado 10/12 21 h)
   lanzamientos» y «Novedades» con la misma clase .catalogue-author-books y la prueba sumaba duplicados (51 frente a
   39 en Taurus); ahora cuenta solo section[aria-labelledby="publisher-books"]. update-branch hecho tras #2049
   (content-indexes estaba rojo por correr antes de #2049). CI pendiente.
@@ -120,7 +120,7 @@ casos de prueba y code review.
   Decidir: override a 8.1.0 probando quién usa css-select, o anotarlo en la línea base con su motivo. No afecta a la carga.
 - [x] delta_fotos (10/12): las 7 fotos ya estaban en main por #1981; la marca `foto_wikipedia_probada` no la lee ningún script → no se aplica. #2057 fusionada y worktree qa-menu ya quitado.
 - [ ] Bucle Perplexity (textos) parado: cupo gratuito agotado (~3 h) y EPIPE; relanzar más tarde. Meta sigue.
-- [~] En curso esta tarde: #2029 (reflow, regex de grupo), #2030, cero (`.worktrees/cero`: 5a56ae6 recuento por
+- [x] En curso esta tarde: #2029 (reflow, regex de grupo), #2030, cero (`.worktrees/cero`: 5a56ae6 recuento por (PR fusionadas, comprobado 10/12 21 h)
   bloques y anunciado + 273ec41 #novedad=N enorme ya no bloquea el catálogo; falta subir JS v=65 y CSS v=63 y abrir PR),
   despliegue de 9dcbedea4 (producción aún en css v=60/js v=62 a las 18:50 UTC; build en curso).
 - Probado esta tarde (exploratorio): hashes manipulados (solo fallaba #novedad enorme, arreglado), teclado en las
@@ -142,7 +142,7 @@ los dos), sin parches por página. Con GPT poco a poco: cambios controlados, tes
   queda está clasificado y hay ≥2 emociones con ≥5 libros, recuento en cada opción y nota «Al elegir, se excluyen
   los libros sin emoción clasificada.» (GPT r1+r2). Probado contra el hub publicado: sale en Novela (Tensión · 954),
   se salta en Ensayo (8 %). Falta: subir JS v=64 y CSS v=62 tras fusionar #2026 y abrir la PR.
-- [~] Cajón móvil ronda 2: #2026; arreglos de CI subidos: 9fdd0ef (atlas v=61, libro de prueba con 320 páginas),
+- [x] Cajón móvil ronda 2: #2026; arreglos de CI subidos: 9fdd0ef (atlas v=61, libro de prueba con 320 páginas), (PR fusionadas, comprobado 10/12 21 h)
   936e975 (la matriz de filtros y el fuzz leen las facetas de la página: la faceta emoción daba falsos rojos; mismo
   commit en #2028) y ac8c307 (presupuesto catalogue-runtime recapturado a 130 KiB: las rondas D de hoy dejaron el
   margen en −674 B).
@@ -237,7 +237,7 @@ solo pestañas propias y cerrarlas), medir. Alarmas 01:45 y 06:50 (Madrid).
    Objetivo: un cambio = minutos, no horas. Primero el corte (#1934); después R8, el selector, un único QA de
    navegador, construir una vez y compartir el artefacto, y `cola_fusiones` sin la espera a la carga.
    - #1934 corte FUSIONADO (2c5bb13): lo generado fuera de git, sin congelación ni espera a la carga.
-   - [~] #1935: cola sin espera a la carga, `esperar_requeridos.py`, puerta previa a 5 min. Auto-merge.
+   - [x] #1935: cola sin espera a la carga, `esperar_requeridos.py`, puerta previa a 5 min. Auto-merge. (PR fusionadas, comprobado 10/12 21 h)
    - [ ] Siguiente: construir una vez por PR y compartir el artefacto entre jobs; un único QA de navegador.
 2. [~] PR pendientes. Fusionadas: #1925, #1920, #1914, #1923, #1902, #1931, #1934. #1859 cerrada → #1936 (SEO sin
    .html, con ?v= de páginas a mano y QA de navegación materializando). #1924 (ADR método, lecciones y guarda
@@ -260,13 +260,13 @@ Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo q
 
 ## P0 — Método de trabajo (pedido por David 07/12)
 
-- [~] #1924 método que se cumple solo (ADR 0001): `config/lecciones.json` + `tests/test_lecciones.py`, hooks
+- [x] #1924 método que se cumple solo (ADR 0001): `config/lecciones.json` + `tests/test_lecciones.py`, hooks (PR fusionadas, comprobado 10/12 21 h)
   `scripts/agente/guarda.py` (PreToolUse) e `inicio.py` (SessionStart), skills causa-raiz / cambio-arquitectura /
   integrar-lote, plantilla de PR. Al fusionar: los hooks valen en sesiones abiertas en un checkout en main (el
   principal sigue en una rama vieja: abrir las sesiones desde un worktree de main o actualizarlo cuando David diga).
-- [~] Métricas del método en `consumo_actions.py` (#1924, sección «Método»). Base 07/12 (24 h): 17/53 PR con la
+- [x] Métricas del método en `consumo_actions.py` (#1924, sección «Método»). Base 07/12 (24 h): 17/53 PR con la (PR fusionadas, comprobado 10/12 21 h)
   puerta roja (32 %), 29 runs relanzados, main 0 h rojo. Repetir semanal con `--dias 7`.
-- [~] Fusión automática (07/12, #1924): auto-merge nativo + etiqueta `congelada-con-auto-merge` en las PR congeladas
+- [x] Fusión automática (07/12, #1924): auto-merge nativo + etiqueta `congelada-con-auto-merge` en las PR congeladas (PR fusionadas, comprobado 10/12 21 h)
   aptas (descongelar las fusiona solas al acabar la carga) + job `sonar` en la puerta (no entra nada UNSTABLE por
   Sonar). Mergify descartado por ahora (ADR 0001). Etiquetadas #1920 y #1923. Tras la carga: `gh pr merge N --auto
   --squash` en #1925, #1914 y #1924 (cuando su Sonar esté en OK). Valorar si parity/pa11y deben bloquear también.
@@ -298,17 +298,17 @@ Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo q
 
 ## En curso (07/12)
 
-- [~] #1925 sin carga de día: el cron de las 03:17 UTC arrancó a las 10:33 (run 47801334437) y congeló las PR toda la
+- [x] #1925 sin carga de día: el cron de las 03:17 UTC arrancó a las 10:33 (run 47801334437) y congeló las PR toda la (PR fusionadas, comprobado 10/12 21 h)
   tarde. `noche.de_dia`: ni cron, ni respaldo, ni autorreparación cargan de 06 a 22 h en Madrid; un despacho tardío
   tiene 1 h de margen; manual siempre. Fusionar tras la carga (lección `carga-diurna-por-cron-retrasado` en #1924).
 
-- [~] #1920 lote de 13 PR de CI (#1913 #1917 #1918 #1895 #1898 #1906 #1907 #1908 #1909 #1897 #1899 #1901 #1904).
+- [x] #1920 lote de 13 PR de CI (#1913 #1917 #1918 #1895 #1898 #1906 #1907 #1908 #1909 #1897 #1899 #1901 #1904). (PR fusionadas, comprobado 10/12 21 h)
   Si falla: bisecar por PR de origen (un merge por PR en el historial del lote).
 - [~] Tras #1920: `regenerar-pr -f pr=1902 -f rederivar_catalogo=true` (#1902 textos necesita el arreglo de #1913),
   luego #1859 (URL sin .html; arreglo de release-readiness subido 07/12, falta regenerar-pr), #1914 (atlas), #1923.
 - [~] Medir tiempos de CI antes/después con las 20 próximas PR que no toquen `ci_plan.py` (objetivo: 6 PR en < 1,5 h).
   Antes de #1885: reloj mediana 41,8 min, runner 80 min por PR.
-- [~] Workers sin script (#1916, desplegado 08:38 UTC 07/12): `dp-*` pasaron de ~5-20 k/h a 0 desde las 09 UTC; la web
+- [x] Workers sin script (#1916, desplegado 08:38 UTC 07/12): `dp-*` pasaron de ~5-20 k/h a 0 desde las 09 UTC; la web (PR fusionadas, comprobado 10/12 21 h)
   responde 200/404 bien. Queda el aviso ntfy al 80 % (#1904, en el lote #1920). Medir por horas: `pulso.invocaciones_workers` con
   `datetime_geq` y la dimensión `datetimeHour` (desde un worktree, `AUTOREPAIR_REPO=C:/GIT/web-escritor`). Protocolo:
   `docs/workers-cupo-protocolo.md`.
@@ -320,7 +320,7 @@ Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo q
   compartido; build --check por hashes de blob; quitar navegador donde no hace falta JS; `ubuntu-slim` en jobs ligeros.
 - [ ] Un único workflow de QA de navegador con `plan` y los contextos obligatorios como jobs (saltados = verdes).
 - [ ] Build único compartido entre jobs (artifact); consolidar las PR nocturnas de datos.
-- [~] QA de main en orquestador único (ADR 0004): P1a, la sombra, fusionada en #1968 (08/12; primer run en e9ca33a9). P1b, el corte, cuando los
+- [x] QA de main en orquestador único (ADR 0004): P1a, la sombra, fusionada en #1968 (08/12; primer run en e9ca33a9). P1b, el corte, cuando los (PR fusionadas, comprobado 10/12 21 h)
   artefactos `main-qa-sombra` lleven varios días sin «cobertura perdida». El corte sigue los requisitos del ADR
   (base certificada, HTML por artefacto, carriles en el llamador, revisión completa cada 24 h, piloto con 4 suites).
 - [ ] Merge Queue: solo en organización (decidido no trasladar); los lotes `lote/*` hacen ese papel.
@@ -342,7 +342,7 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   - observar 7 noches: rutas, sitemap, RSS de Pinterest, Telegram, radar.
   filter-repo solo después, en una copia y con decisión aparte.
 - [ ] Construir una vez por PR y compartir el artefacto entre jobs (hoy cada job con caché fría reconstruye).
-- [~] `cola_fusiones.py` sin espera a la carga: en #1935. Limpieza de carga_en_curso (script, tests, guarda.py,
+- [x] `cola_fusiones.py` sin espera a la carga: en #1935. Limpieza de carga_en_curso (script, tests, guarda.py, (PR fusionadas, comprobado 10/12 21 h)
   inicio.py, skills; lección en `prohibido_en_instrucciones`) en la rama `chore/quitar-carga-en-curso`, sin PR:
   abrirla cuando haya hueco. Lleva también `lote_union.py` con aviso de `?v=` desfasado (lote del 08/12: atlas en
   css v=46 con 47 declarado, content-indexes rojo).

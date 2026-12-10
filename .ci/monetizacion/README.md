@@ -27,7 +27,7 @@ qué hago yo después.
     | Prueba Prime / Prime Student / Prime Video | 3,00 € | `amazon.es/pruebaprime`, `/joinstudent` |
     | Prueba Amazon Music Unlimited | 3,00 € | `amazon.es/music/unlimited` |
 
-- [ ] **Siguiente: bonus de Audible en las fichas con edición en audiolibro.** La web ya detecta las ediciones de Audible (`reading_amazon_market.py`), pero no enlaza la prueba. Una prueba son 10 €, lo mismo que la comisión de unos 13 libros de 15 €. Plan:
+- [x] **Bonus de Audible en las fichas con edición en audiolibro:** hecho en #2081, con el evento `audible-prueba-ficha`. Medir 2–4 semanas desde el 10/12. La web ya detecta las ediciones de Audible (`reading_amazon_market.py`), pero no enlaza la prueba. Una prueba son 10 €, lo mismo que la comisión de unos 13 libros de 15 €. Plan:
   1. Mostrar un enlace discreto «Escúchalo con la prueba gratis de Audible» solo en las fichas que tengan edición `audiolibro`.
   2. Medirlo con un evento propio en `data/analytics-events.json`.
   3. Tras 2–4 semanas, comparar en el panel las altas de Audible con los clics.
