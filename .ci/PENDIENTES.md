@@ -283,7 +283,7 @@ Todo apoyado en GPT (High, con búsqueda web), consumiendo poco y adoptando lo q
   - [ ] Modo sombra del selector en la CI: plan de puerta_previa frente a fallos reales, solo como aviso, durante
     30-50 PR. Después, R4: un único gate agregador y el resto por impacto.
   - [ ] R2 `sync_registries.py --fix/--check`; R7 regenerar en local antes del push; R9 agrupar pushes.
-- [ ] Al fusionar #1923: lección `listas-a-mano-vs-ruleset` a `automatica` (control `tests/test_radar_required_jobs_ruleset.py`).
+- [x] (hecho: #1923 fusionada 07/12, lección ya automatica) Al fusionar #1923: lección `listas-a-mano-vs-ruleset` a `automatica` (control `tests/test_radar_required_jobs_ruleset.py`).
 
 ## En curso (07/12)
 
@@ -335,7 +335,7 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   inicio.py, skills; lección en `prohibido_en_instrucciones`) en la rama `chore/quitar-carga-en-curso`, sin PR:
   abrirla cuando haya hueco. Lleva también `lote_union.py` con aviso de `?v=` desfasado (lote del 08/12: atlas en
   css v=46 con 47 declarado, content-indexes rojo).
-- [ ] Scripts huérfanos (08/12): 15 candidatos sin referencias, todos herramientas manuales (assets de manecillas,
+- [x] (10/12: los 10 restantes se conservan como herramientas; scan-radar ya fuera) Scripts huérfanos (08/12): 15 candidatos sin referencias, todos herramientas manuales (assets de manecillas,
   audio, radar, openai, instaladores de tareas). No se borra nada sin decidir uno a uno.
   - (10/12, recalculado sobre main: 10) Conservar como herramientas manuales: build-al-otro-lado-social-card,
     build-community-avatars, build-manecillas-{campaign-assets,hero-bg,mockup}, install-telegram-guardian-task.ps1,
@@ -362,7 +362,7 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
 ## Contenido
 
 - [ ] 100 % automatizado: alta → texto → foto → clasificación; enlazar los bucles de textos a la carga nocturna.
-- [ ] Textos fase 1: `_publish_once` abre la PR solo con data/ y despacha regenerar-pr (medir antes una regeneración
+- [x] (hecho en #1848: solo data/ + regenerar-pr en Actions, 25-35 min el 10/12) Textos fase 1: `_publish_once` abre la PR solo con data/ y despacha regenerar-pr (medir antes una regeneración
   de catálogo entero, >75 min en #1846).
 - [x] Ficha en móvil: portada pequeña junto al título, H1 de 660 a 338 px (rama ux/ficha-movil-compacta, 08/12; lote #1942).
 - [x] Títulos con coletilla de categoría Amazon («(Castellano - A PARTIR DE 3 AÑOS - MANIPULATIVOS ...)», «(NARRATIVA (NOVELA))»): display_title los quita (51 fichas; rama seo/titulo-limpio-ficha, 08/12).
