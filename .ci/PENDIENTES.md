@@ -66,7 +66,7 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - [~] D7 (en fix/filtros-catalogo) Fecha «publicado hasta»: al escribir 11 12 2026, el 12 no entra y sale 02. Bug de la entrada.
 - [x] D8 (medido 10/12: 0 fuera por edad tras D6, formato, género y grupo; la emoción sale del catálogo) Cobertura de filtros: con unos 20.000 libros, todo libro debe poder alcanzarse con los filtros. Medir
   cuántos se quedan fuera de cada filtro y arreglarlo.
-- [ ] D9 Diseño visual elegante y coherente:
+- [~] D9 (ronda 1 GPT hecha 10/12 en 9263 con capturas de producción; scratchpad d9/) Diseño visual elegante y coherente:
   - Hoy hay demasiados colores que no encajan (rectángulo azul, colores de categoría, etiquetas básicas).
   - Portadas alineadas como en autores: mismo marco aunque cambie el tamaño, sin hueco blanco arriba.
   - Mínimo 3 rondas GPT de crítica con referencias, para dejar de parecer amateur.
@@ -111,7 +111,7 @@ casos de prueba y code review.
   lanzamientos» y «Novedades» con la misma clase .catalogue-author-books y la prueba sumaba duplicados (51 frente a
   39 en Taurus); ahora cuenta solo section[aria-labelledby="publisher-books"]. update-branch hecho tras #2049
   (content-indexes estaba rojo por correr antes de #2049). CI pendiente.
-- [ ] npm supply-chain watch rojo en main (48482733521): 3 avisos moderados nuevos de css-what 6.2.2
+- [x] (línea base #2065, fusionada) npm supply-chain watch rojo en main (48482733521): 3 avisos moderados nuevos de css-what 6.2.2
   (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff), arreglo solo en 8.1.0 y css-select pide ^6.1.0.
   Decidir: override a 8.1.0 probando quién usa css-select, o anotarlo en la línea base con su motivo. No afecta a la carga.
 - [ ] Tras la PR de datos: aplicar delta_fotos (scratchpad) y quitar el worktree qa-menu cuando #2057 entre.
@@ -142,9 +142,9 @@ los dos), sin parches por página. Con GPT poco a poco: cambios controlados, tes
   936e975 (la matriz de filtros y el fuzz leen las facetas de la página: la faceta emoción daba falsos rojos; mismo
   commit en #2028) y ac8c307 (presupuesto catalogue-runtime recapturado a 130 KiB: las rondas D de hoy dejaron el
   margen en −674 B).
-- [ ] CI: rama `ci/reflow-qa-ajeno` lista (un qa/*.mjs de otra suite ya no lanza el reflow, ~36 min de runner por
+- [ ] (rehacer sobre main tras #2076: la rama está desfasada y toca lo mismo) CI: rama `ci/reflow-qa-ajeno` lista (un qa/*.mjs de otra suite ya no lanza el reflow, ~36 min de runner por
   PR; y check-asset-versions deja de repetirse en content-indexes en PR). Abrir PR cuando haya hueco.
-- [ ] Guía de la ficha (`assets/guia-web.js`, paso `#related-books`): dice «Más lecturas del mismo autor o del mismo
+- [x] (ya en main, guia-web.js v=8) Guía de la ficha (`assets/guia-web.js`, paso `#related-books`): dice «Más lecturas del mismo autor o del mismo
   género», pero desde D2 el bloque solo trae otros autores con «Comparte «X»». Texto nuevo: «Lecturas de otros
   autores con algo en común; cada una dice qué comparte con esta.» Subir guia-web.js a v=6 arrastra v1-shell.js a
   v=44 en 95 páginas: hacerlo junto al próximo cambio que ya toque v1-shell.
@@ -409,5 +409,6 @@ la carga y el método.
 - [ ] Mejor diseño sobre lo existente.
 - [ ] Vídeos por zona en YouTube (y en la web si encaja) para atraer tráfico.
 
-- [ ] Autorreparación: candado para no abrir PR si ya hay una abierta para el mismo run/causa (duplicadas #2044, #2053, #2055, #2056 el 10/12).
-- [ ] Comprobar la carga 48479744267 y relanzar la regeneración de #2048 (regenerar-pr) cuando acabe.
+- [x] Autorreparación: candado para no abrir PR si ya hay una abierta para el mismo run/causa (duplicadas #2044, #2053, #2055, #2056 el 10/12).
+  Hecho por #2059 (08:41 UTC, después de las duplicadas): `pr_que_ya_lo_arregla` compara el diff con las PR abiertas de cualquiera.
+- [x] Comprobar la carga 48479744267 (success) y #2048 (fusionada).
