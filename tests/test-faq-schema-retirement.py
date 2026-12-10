@@ -59,9 +59,9 @@ PAGES = {
     },
     "Home": {
         "path": ROOT / "index.html",
-        "human_marker": 'id="faq"',
-        "heading": "Preguntas frecuentes",
-        "min_details": 8,
+        # Portada D4 (#2075): el FAQ visible se retiro con el rediseno (test-home-portal-contract.py lo veta);
+        # aqui solo siguen los tipos de datos estructurados y el veto a FAQPage.
+        "human_marker": None,
         "required_types": {"WebSite", "WebPage", "Person"},
     },
 }
@@ -122,9 +122,10 @@ def structured_nodes(html: str) -> list[dict]:
 
 for label, contract in PAGES.items():
     html = contract["path"].read_text(encoding="utf-8")
-    assert contract["human_marker"] in html, f"{label}: human FAQ section disappeared"
-    assert contract["heading"] in html, f"{label}: visible FAQ heading disappeared"
-    assert html.count("<details") >= contract["min_details"], f"{label}: visible FAQ answers were removed with schema"
+    if contract["human_marker"] is not None:
+        assert contract["human_marker"] in html, f"{label}: human FAQ section disappeared"
+        assert contract["heading"] in html, f"{label}: visible FAQ heading disappeared"
+        assert html.count("<details") >= contract["min_details"], f"{label}: visible FAQ answers were removed with schema"
 
     nodes = structured_nodes(html)
     for node in nodes:
