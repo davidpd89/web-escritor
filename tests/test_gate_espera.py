@@ -7,7 +7,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 JOBS = yaml.safe_load((ROOT / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8'))['jobs']
-TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones', 'public-artifact-contract', 'sonar']
+TRABAJOS = ['contratos-1', 'contratos-2', 'contratos-3', 'comprobaciones', 'evidencia-2', 'evidencia-3', 'public-artifact-contract', 'sonar']
 TOPE_RUNNER = 360  # minutos: máximo de un job en un runner de GitHub, aunque timeout-minutes declare más
 
 
@@ -53,10 +53,11 @@ class GateEsperaTests(unittest.TestCase):
             'CONTRATOS_1': '${{ needs.contratos-1.result }}', 'CONTRATOS_2': '${{ needs.contratos-2.result }}',
             'CONTRATOS_3': '${{ needs.contratos-3.result }}',
             'COMPROBACIONES': '${{ needs.comprobaciones.result }}',
+            'EVIDENCIA_2': '${{ needs.evidencia-2.result }}', 'EVIDENCIA_3': '${{ needs.evidencia-3.result }}',
             'ARTEFACTO': '${{ needs.public-artifact-contract.result }}',
             'SONAR': '${{ needs.sonar.result }}'}]
         self.assertEqual([s['run'].strip() for s in exige],
-                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$ARTEFACTO" = success && test "$SONAR" = success'])
+                         ['test "$CONTRATOS_1" = success && test "$CONTRATOS_2" = success && test "$CONTRATOS_3" = success && test "$COMPROBACIONES" = success && test "$EVIDENCIA_2" = success && test "$EVIDENCIA_3" = success && test "$ARTEFACTO" = success && test "$SONAR" = success'])
         self.assertTrue(all('if' not in s for s in exige))
 
     def test_los_trozos_de_contratos_cubren_todos(self):
