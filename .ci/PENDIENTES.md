@@ -13,6 +13,29 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
   update-branch de una PR a la vez.
 
+## Encargo 10/12 tarde: GPT con cuota por tokens (ChatGPT y Codex la comparten)
+
+- [ ] Desde diciembre de 2026, ChatGPT Plus y Codex comparten una cuota medida en tokens.
+  - Medium, High y Extra High la gastan, y también Codex en VS Code.
+  - Instant no la gasta. La API se factura aparte.
+  - Se puede consultar en Configuración → Uso.
+  - Fuentes: help.openai.com/en/articles/20001625 y /20001354.
+- [ ] Hacer un inventario de todos los procesos automatizados que usan GPT web, con su puerto de Edge, su script y su modo actual. Algunos:
+  - textos y fichas: 9261, 9265 y meta_web;
+  - veredictos de clasificación: 9262;
+  - Vine: 9270;
+  - libros: 9240;
+  - consultas de Claude: 9263;
+  - segunda mano, redes y buzón de recomendaciones.
+- [ ] Asignar un modo a cada proceso:
+  - Instant para las tareas mecánicas y masivas: respuestas en redes, fichas, corregir JSON, búsquedas habituales. Si la calidad baja, Instant con 2–3 pasadas de comprobación en lugar de High.
+  - Medium para comparar herramientas.
+  - High para arquitectura, investigación técnica y revisión literaria.
+  - Extra High solo para diagnosticar CI/CD difícil.
+- [ ] Hacer configurable el selector de modo en los drivers. Ahora gpt-nuevo.mjs y gpt-consulta.mjs fuerzan siempre High. Pasarlo a un parámetro por proceso, con el valor por defecto en config.
+- [ ] Medir antes y después: calidad con Instant+repasos frente a High en una muestra de cada proceso, y consumo en Configuración → Uso.
+- Decisión de David (10/12): no dejar High fijo. Ajustar cada proceso según lo que gaste y la calidad que dé.
+
 ## Encargo de David 10/12 mañana (no parar con PR/CI en curso; trabajar en paralelo; acelerar lo que esté mal)
 
 - [~] D1 (rama feat/discord-canal-por-genero, 629afea39a8: discord_invite en 23 grupos; PR al fusionarse #2047) Telegram/Discord: crear yo las invitaciones por canal desde el Edge del .bat (puerto con sesión) y
