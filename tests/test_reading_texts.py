@@ -97,6 +97,16 @@ class ReadingTextsTest(unittest.TestCase):
         record = {'id': self.book['id'], 'bloques': [block]}
         self.assertEqual([x['modulo'] for x in texts.publishable_blocks(p, record)], ['para_quien'])
 
+    def test_publishing_restores_tildes_in_texts_saved_before_the_fix(self):
+        # out/ guarda textos aceptados antes de #2039 («version digital», isbn-9781365636226): cada publicación los
+        # copiaba y COPY TILDES tumbaba la PR de datos. La restauración corre al publicar, no solo al aceptar.
+        p = {**self.payload, 'modulos_permitidos': [m for m in self.payload['modulos_permitidos'] if m['modulo'] == 'para_quien']}
+        block = {**self.others[0], 'evidencias': ['categorias', 'sinopsis_editorial']}
+        block['texto'] = block['texto'].rstrip('. ') + ', sin buscar version digital que no consta.'
+        published = texts.publishable_blocks(p, {'id': self.book['id'], 'bloques': [block]})
+        self.assertIn('versión digital', published[0]['texto'])
+        self.assertNotIn('version digital', published[0]['texto'])
+
     def test_publishing_keeps_a_single_own_module_and_drops_a_text_under_the_threshold(self):
         # La decisión real de _publish_once: se sustituyen solo GitHub, el árbol limpio y los builds.
         only_own = {**self.payload, 'modulos_permitidos': [m for m in self.payload['modulos_permitidos'] if m['modulo'] == 'para_quien']}

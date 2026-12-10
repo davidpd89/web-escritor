@@ -950,7 +950,11 @@ def publishable_blocks(p, record):
     """Bloques que se publican: el umbral es el del validador, min(MIN_BLOCKS, módulos permitidos).
     Un libro que hoy solo admite «para_quien» (perdió sus afines al crecer el catálogo) conserva su texto."""
     blocks = valid_blocks(p, record.get('bloques'))
-    return blocks if len(blocks) >= min(MIN_BLOCKS, len(p['modulos_permitidos'])) else []
+    if len(blocks) < min(MIN_BLOCKS, len(p['modulos_permitidos'])):
+        return []
+    # Los textos de out/ guardados antes de #2039 conservan «version digital»: restaurar al guardar no los toca y cada PR
+    # de datos los copiaba de nuevo (COPY TILDES rojo, 09-10/12). La restauración también va aquí, en el último paso.
+    return [{**x, 'texto': restore_accents_outside(x['texto'], title_spans(p, x['texto']))} for x in blocks]
 
 
 class _MainPublisher:
