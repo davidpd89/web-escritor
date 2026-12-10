@@ -418,9 +418,10 @@ const readingOffers = (() => {
     const compare = (a, b) => {
       // Orden por defecto adaptado: con un filtro de valoración, de menos a más estrellas (3, 3,5, 4…);
       // en próximos lanzamientos, el más cercano primero.
+      // Novedades es una vista cronológica: la fecha manda también con un filtro de valoración.
+      if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.valoracion) return nullable(rating(a), rating(b)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
-      if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
       switch (v.orden) {
         case 'editorial': case 'fecha_desc': case 'fecha_asc': return nullable(dateOf(a), dateOf(b), v.orden !== 'fecha_asc');
         case 'paginas_asc': case 'paginas_desc': return nullable(Number(a.dataset.pages) || null, Number(b.dataset.pages) || null, v.orden === 'paginas_desc');
@@ -459,7 +460,7 @@ const readingOffers = (() => {
       for (const a of root.querySelectorAll('[data-catalogue-view]')) {
         const view = a.dataset.catalogueView, current = view === effectiveView(v);
         if (current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
-        const hash = stateHash({...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' ? 'editorial' : v.orden}), href = hash.size ? '#' + hash : '#';
+        const hash = stateHash({...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' && !current ? 'editorial' : v.orden}), href = hash.size ? '#' + hash : '#';
         if (a.getAttribute('href') !== href) a.setAttribute('href', href);
       }
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }

@@ -15,7 +15,8 @@ const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const browser = await chromium.launch({headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? {executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH} : {})});
 const dayMs = 86400000;
 const realToday = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Madrid'}).format(new Date());
-const validDay = s => /^\d{4}-\d{2}-\d{2}$/.test(s || '') && new Date(s + 'T00:00:00Z').toISOString().slice(0, 10) === s;
+// Date.parse antes de toISOString: una fecha imposible (2026-13-01) da false, no RangeError (GPT r2).
+const validDay = s => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return false; const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s; };
 const shift = (day, n) => new Date(Date.parse(day + 'T00:00:00Z') + n * dayMs).toISOString().slice(0, 10);
 // Instante UTC en que empieza el día `day` en Madrid (UTC+1 en invierno, UTC+2 en verano).
 const madridMidnight = day => [1, 2].map(h => Date.parse(day + 'T00:00:00Z') - h * 3600000)
@@ -23,14 +24,17 @@ const madridMidnight = day => [1, 2].map(h => Date.parse(day + 'T00:00:00Z') - h
 const results = [];
 
 const extract = cards => cards.map(card => ({
-  id: card.dataset.bookId,
+  id: card.dataset.bookId, hasDates: card.dataset.dates !== undefined,
   dates: card.dataset.dates === undefined ? [card.dataset.published || ''] : card.dataset.dates.split(/\s+/).filter(Boolean),
-  month: card.dataset.publishedMonth || '', year: card.dataset.year || ''}));
+  published: card.dataset.published || '', month: card.dataset.publishedMonth || '', year: card.dataset.year || ''}));
 const visible = page => page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', extract);
 const allCards = page => page.$$eval('[data-reading-catalogue] [data-catalogue-book]', extract);
 const current = page => page.$$eval('[data-catalogue-view][aria-current="true"]', links => links.map(a => a.dataset.catalogueView));
 const count = async page => Number(((await page.locator('[data-catalogue-count]').innerText()).match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, ''));
 const weekOf = (book, today) => book.dates.filter(d => validDay(d) && d >= shift(today, -6) && d <= today).sort().pop() || '';
+// Próximos: alguna edición con fecha exacta futura; sin data-dates, el primer día posible (día, mes o año) es futuro.
+const upcomingOf = (book, today) => book.hasDates ? book.dates.some(d => validDay(d) && d > today)
+  : (lower => !!lower && lower > today)(book.published || (book.month ? book.month + '-01' : book.year ? book.year + '-01-01' : ''));
 // El catálogo hidrata al primer toque de un control (pointerdown/focusin/keydown) o con hash; selectOption no lo
 // dispara: se hace como una persona (foco en «Ordenar por») y se espera a data-catalogue-ready.
 const ready = async page => {
@@ -60,6 +64,8 @@ try {
   const since = shift(today, -6), noon = Date.parse(today + 'T11:00:00Z');
   const expected = catalogue.filter(b => weekOf(b, today));
   assert.ok(expected.length > 0, 'el oráculo debe tener al menos una novedad');
+  assert.equal(new Set(catalogue.map(b => b.id)).size, catalogue.length, 'ids de ficha repetidos en el catálogo');
+  const expectedUpcoming = catalogue.filter(b => upcomingOf(b, today));
 
   for (const [viewport, timezoneId] of [[{width: 1280, height: 900}, 'Europe/Madrid'], [{width: 390, height: 844}, 'Europe/Madrid'], [{width: 320, height: 640}, 'Pacific/Kiritimati'], [{width: 1280, height: 900}, 'America/Los_Angeles']]) {
     const label = `${viewport.width}px ${timezoneId}`;
@@ -69,6 +75,9 @@ try {
     const week = page.locator('.catalogue-views__week');
     assert.equal(await week.isVisible(), true, `${label}: el resumen semanal se ve sin JS`);
     assert.equal(await week.evaluate(a => !a.closest('[data-catalogue-views]')), true, `${label}: el resumen va fuera de la barra de vistas`);
+    const weekHref = await week.getAttribute('href');
+    assert.ok(weekHref && !weekHref.startsWith('#'), `${label}: el resumen enlaza a otra página (${weekHref})`);
+    assert.equal((await page.request.get(new URL(weekHref, base).href)).status(), 200, `${label}: el resumen semanal responde 200`);
     await ready(page);
     const nav = page.getByRole('navigation', {name: 'Vistas del catálogo'});
     assert.equal(await nav.getByRole('tab').count(), 0, `${label}: enlaces, no tabs ARIA`);
@@ -126,6 +135,8 @@ try {
     assert.equal(await page.locator('[data-filter="orden"]').inputValue(), 'fecha_asc', `${label}: pulsar la vista actual no reinicia el orden`);
     assert.equal(page.url(), urlBefore, `${label}: pulsar la vista actual no cambia la URL`);
     assert.equal(await page.evaluate(() => history.length), historyBefore, `${label}: pulsar la vista actual no añade historial`);
+    // Abrirla en otra pestaña (Ctrl+clic) da el mismo estado: el href de la vista actual conserva el orden.
+    assert.equal(new URLSearchParams((await fresh.getAttribute('href')).slice(1)).get('orden'), 'fecha_asc', `${label}: el enlace de la vista actual conserva el orden`);
 
     // Los enlaces de vista conservan los demás filtros (orden) y solo cambian el estado.
     const href = new URLSearchParams((await page.locator('[data-catalogue-view="proximos"]').getAttribute('href')).slice(1));
@@ -135,7 +146,8 @@ try {
     await page.locator('[data-catalogue-view="proximos"]').click();
     await page.waitForFunction(() => document.querySelector('[data-catalogue-view="proximos"]')?.getAttribute('aria-current') === 'true');
     const upcoming = await visible(page);
-    // Puede no haber próximos: no se exige que haya, solo que lo visible no haya salido aún (alguna edición futura).
+    // Puede no haber próximos, pero el recuento debe ser el del oráculo (un filtro que no devuelve nada no aprueba).
+    assert.equal(await count(page), expectedUpcoming.length, `${label}: Próximos debe traer ${expectedUpcoming.length}`);
     assert.ok(upcoming.every(b => b.dates.some(d => validDay(d) ? d > today : (d || b.month || b.year) >= today.slice(0, (d || b.month || b.year).length))), `${label}: Próximos solo trae lo que no ha salido`);
     // Atrás vuelve a Novedades (cada cambio de vista deja historial) y Adelante a Próximos.
     await page.goBack();
@@ -188,13 +200,32 @@ try {
   await ready(page);
   await page.waitForFunction(() => document.querySelector('[data-catalogue-view="novedades"]')?.getAttribute('aria-current') === 'true');
   assert.equal(await count(page), prevExpected.length, `medianoche: antes, novedades de [${shift(since, -1)}, ${shift(today, -1)}]`);
+  // Por identificador, no solo por recuento: si sale un libro y entra otro el número no cambia (GPT r2). Los que
+  // entran llevan fecha de hoy y van primero; si caben en la primera página, deben aparecer tras la medianoche.
+  const prevIds = new Set(prevExpected.map(b => b.id)), entering = expected.filter(b => !prevIds.has(b.id)).map(b => b.id);
+  const firstBefore = new Set((await visible(page)).map(b => b.id));
+  assert.ok(entering.every(id => !firstBefore.has(id)), 'medianoche: antes ya se veían libros de mañana');
   const historyBefore = await page.evaluate(() => history.length);
   await page.clock.fastForward(61000);
   await page.waitForFunction(n => Number((document.querySelector('[data-catalogue-count]')?.textContent.match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, '')) === n, expected.length, {timeout: 10000});
+  // Tras la medianoche van primero los libros con una edición de hoy (freshDate = hoy).
+  const todays = expected.filter(b => weekOf(b, today) === today).map(b => b.id), todaySet = new Set(todays);
+  const firstAfter = (await visible(page)).map(b => b.id);
+  if (todays.length <= firstAfter.length) assert.deepEqual(todays.filter(id => !firstAfter.includes(id)), [], 'medianoche: faltan en la primera página los libros de hoy');
+  else assert.deepEqual(firstAfter.filter(id => !todaySet.has(id)), [], 'medianoche: la primera página debe ser de libros de hoy');
   assert.equal(await page.evaluate(() => history.length), historyBefore, 'medianoche: el refresco no añade historial');
   assert.deepEqual(errors, [], 'medianoche: errores de página');
   await context.close();
-  results.push({medianoche: {antes: prevExpected.length, despues: expected.length}});
+  results.push({medianoche: {antes: prevExpected.length, despues: expected.length, entran: entering.length}});
+
+  // 3) La semana es la de Madrid aunque el navegador esté en UTC: a las 23:30 UTC del día anterior en Madrid ya es hoy.
+  const utc = await newPage({width: 1280, height: 900}, 'UTC', {fixed: midnight + 30 * 60000});
+  await utc.page.goto(base + '/recomendaciones/#estado=novedades', {waitUntil: 'domcontentloaded'});
+  await ready(utc.page);
+  await utc.page.waitForFunction(() => document.querySelector('[data-catalogue-view="novedades"]')?.getAttribute('aria-current') === 'true');
+  assert.equal(await count(utc.page), expected.length, `UTC 00:30 Madrid: la semana es [${since}, ${today}]`);
+  assert.deepEqual(utc.errors, [], 'UTC: errores de página');
+  await utc.context.close();
   console.log(JSON.stringify({ok: true, since, today, results}));
 } finally {
   await browser.close();
