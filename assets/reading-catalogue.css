@@ -17,7 +17,7 @@ html.v1 .catalogue-hero h1,html.v1 .catalogue-author-hero h1{max-width:none;marg
 html.v1 .catalogue-hero>p:last-child,html.v1 .catalogue-author-hero>p:last-child{max-width:65ch;margin-bottom:0;line-height:1.65;}
 html.v1 .catalogue-hero h1{margin:0 0 .35rem;font-size:2.25rem;line-height:1.1;letter-spacing:-.02em;}
 html.v1 .catalogue-hero>p:last-child{font-size:1rem;line-height:1.5;}
-html.v1 .catalogue-filters{margin:2rem 0;padding:1.5rem;border:1px solid var(--catalogue-rule);border-top:3px solid var(--catalogue-blue);box-shadow:inset 0 3px 0 var(--catalogue-gold);background:linear-gradient(135deg,var(--catalogue-pale),#fff 75%);min-width:0;}
+html.v1 .catalogue-filters{margin:2rem 0;padding:1.5rem;border:1px solid #e6e1d7;border-radius:6px;box-shadow:none;background:#fff;min-width:0;}
 html.v1 .catalogue-filters fieldset{min-width:0;margin:0;padding:0;border:0;}
 html.v1 .catalogue-filters legend{padding:0 0 1.25rem;color:var(--catalogue-deep);font:700 .82rem/1.5 var(--font-ui);letter-spacing:.06em;text-transform:uppercase;}
 html.v1 .catalogue-filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:1rem;}
@@ -187,8 +187,8 @@ html.v1 .catalogue-pagination__jump{display:flex;flex-wrap:wrap;align-items:cent
 html.v1 .catalogue-pagination__jump[hidden]{display:none;}
 html.v1 .catalogue-pagination__jump input{width:5.5rem;min-height:44px;margin-inline-start:.35rem;}
 html.v1 .catalogue-pagination__jump button{min-width:44px;min-height:44px;}
-html.v1 .catalogue-quiz{margin-block:1.5rem 0;border:1px solid var(--catalogue-rule);border-top:3px solid var(--catalogue-blue);box-shadow:inset 0 2px 0 var(--catalogue-gold);background:var(--catalogue-pale);}
-html.v1 .catalogue-quiz>summary{padding:1.2rem 1.5rem;color:var(--catalogue-blue);font:600 1rem/1.5 var(--font-ui);min-height:56px;cursor:pointer;}
+html.v1 .catalogue-quiz{margin-block:.75rem 0;border:1px solid #e6e1d7;border-radius:6px;box-shadow:none;background:transparent;}
+html.v1 .catalogue-quiz>summary{padding:.6rem .75rem;color:var(--catalogue-blue);font:600 .95rem/1.5 var(--font-ui);min-height:44px;cursor:pointer;}
 html.v1 .catalogue-quiz__panel{padding:0 1.5rem 1.5rem;}
 html.v1 .catalogue-quiz__panel h2{color:var(--catalogue-deep);font:400 clamp(1.8rem,3vw,2.6rem)/1.15 var(--font-display);margin-block:1rem;}
 html.v1 .catalogue-quiz__progress{color:var(--catalogue-deep);font:600 .8rem/1.5 var(--font-ui);}
@@ -387,14 +387,14 @@ html.v1 .reading-catalogue [data-catalogue-count]{font-weight:700;font-variant-n
 /* D1 (09/12): referencias Casa del Libro con nuestros colores. Cabeceras de faceta en caja, tarjeta compacta
    (sinopsis a 3 líneas, sin celdas «Buscar», compra abajo), tramos de precio y «Ocultar filtros» en escritorio. */
 html.v1 .catalogue-facets{gap:.45rem;}
-html.v1 .catalogue-facet{border:1px solid var(--catalogue-rule);border-radius:6px;background:#fff;}
-html.v1 .catalogue-facet>summary{padding:0 .75rem;}
-html.v1 .catalogue-facet[open]>summary{border-bottom:1px solid #e6e1d7;background:#faf9f6;}
+html.v1 .catalogue-facet{border:0;border-bottom:1px solid #e6e1d7;border-radius:0;background:transparent;}
+html.v1 .catalogue-facet>summary{padding:0;}
+html.v1 .catalogue-facet[open]>summary{border-bottom:0;background:transparent;}
 html.v1 .catalogue-facet>summary:focus-visible{outline:3px solid var(--catalogue-blue);outline-offset:-3px;}
 html.v1 .catalogue-facet__options{padding:.35rem .55rem .6rem;}
-html.v1 .catalogue-facet>.catalogue-facet__search,html.v1 .catalogue-facet>.catalogue-facet__more{margin-inline:.55rem;}
-html.v1 .catalogue-facet>.catalogue-facet__search{width:calc(100% - 1.1rem);box-sizing:border-box;}
-html.v1 .catalogue-price-range{padding:.6rem .75rem .75rem;}
+html.v1 .catalogue-facet>.catalogue-facet__search,html.v1 .catalogue-facet>.catalogue-facet__more{margin-inline:0;}
+html.v1 .catalogue-facet>.catalogue-facet__search{width:100%;box-sizing:border-box;}
+html.v1 .catalogue-price-range{padding:.6rem 0 .75rem;}
 html.v1 .catalogue-price-range .catalogue-facet__title{margin:0 0 .35rem;color:var(--catalogue-deep);font:700 .82rem/1.4 var(--font-ui);letter-spacing:.04em;text-transform:uppercase;}
 html.v1 .catalogue-price-range__error{margin:.45rem 0 0;color:#b3261e;font:600 .82rem/1.4 var(--font-ui);}
 html.v1 .catalogue-price-range input[aria-invalid="true"]{border-color:#b3261e;outline-color:#b3261e;box-shadow:0 0 0 1px #b3261e;}
