@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { assertProductionRelease } from './production-release-marker.mjs';
+import { canonicalPath } from './pagefind-path.mjs';
 
 const O=(process.env.SITE_BASE_URL||'https://davidportodiaz.com').replace(/\/$/,'');
 const S=(process.env.EXPECTED_RELEASE_SHA||'').trim();
@@ -40,18 +41,19 @@ try{
   assert.equal(nav?.status(),200,'Pagefind coverage bootstrap failed');
   for(const x of sample){
     try{
-      const expected=new URL(x.url,O).pathname;
-      const {total,rank,top}=await page.evaluate(async ([query,expected,TOP,MAX])=>{
+      const expected=canonicalPath(new URL(x.url,O).pathname);
+      const {total,rank,top}=await page.evaluate(async ([query,expected,TOP,MAX,canon])=>{
+        const canonicalPath=new Function('p',`return (${canon})(p)`);
         const pagefind=await import('/pagefind/pagefind.js');
         const all=(await pagefind.search(query)).results||[];
         const urls=[];
         for(let i=0;i<Math.min(all.length,MAX);i+=50){
           urls.push(...await Promise.all(all.slice(i,i+50).map(async r=>(await r.data()).url)));
-          const hit=urls.findIndex(u=>new URL(u,location.origin).pathname===expected);
+          const hit=urls.findIndex(u=>canonicalPath(new URL(u,location.origin).pathname)===expected);
           if(hit>=0)return {total:all.length,rank:hit,top:[]};
         }
         return {total:all.length,rank:-1,top:urls.slice(0,TOP)};
-      },[x.label,expected,TOP,MAX_RESULTS]);
+      },[x.label,expected,TOP,MAX_RESULTS,canonicalPath.toString()]);
       assert.ok(rank>=0,`${x.territory}/${x.id}: search for "${x.label}" missing ${expected} among ${total} results; top: ${top.map(u=>new URL(u,O).pathname).join(', ')}`);
       if(rank>=TOP)lowRank.push(`${x.territory}/${x.id}: "${x.label}" -> ${expected} at #${rank+1} of ${total}`);
     }catch(e){failures.push(String(e?.message||e))}
