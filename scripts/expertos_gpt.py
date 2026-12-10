@@ -31,7 +31,7 @@ def gh(*args):
 
 def consultar(pregunta, puerto):
     r = subprocess.run(['node', str(CONSULTA)], cwd=ROOT, input=pregunta, capture_output=True, text=True,
-                       encoding='utf-8', timeout=PLAZO, env=dict(os.environ, GPT_PUERTO=str(puerto)))
+                       encoding='utf-8', timeout=PLAZO, env=dict(os.environ, GPT_PUERTO=str(puerto), GPT_PROCESO='expertos'))
     if r.returncode:
         raise RuntimeError(f'gpt-consulta código {r.returncode}: {r.stderr[:300]}')
     return r.stdout
