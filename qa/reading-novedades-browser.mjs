@@ -31,7 +31,8 @@ const visible = page => page.$$eval('.catalogue-grid > [data-catalogue-book]:not
 const allCards = page => page.$$eval('[data-reading-catalogue] [data-catalogue-book]', extract);
 const current = page => page.$$eval('[data-catalogue-view][aria-current="true"]', links => links.map(a => a.dataset.catalogueView));
 const count = async page => Number(((await page.locator('[data-catalogue-count]').innerText()).match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, ''));
-const weekOf = (book, today) => book.dates.filter(d => validDay(d) && d >= shift(today, -6) && d <= today).sort().pop() || '';
+const byText = (a, b) => String(a).localeCompare(String(b));
+const weekOf = (book, today) => book.dates.filter(d => validDay(d) && d >= shift(today, -6) && d <= today).sort(byText).pop() || '';
 // Próximos: alguna edición con fecha exacta futura; sin data-dates, el primer día posible (día, mes o año) es futuro.
 const upcomingOf = (book, today) => book.hasDates ? book.dates.some(d => validDay(d) && d > today)
   : (lower => !!lower && lower > today)(book.published || (book.month ? book.month + '-01' : book.year ? book.year + '-01-01' : ''));
@@ -59,7 +60,7 @@ try {
   await ready(probe.page);
   const catalogue = await allCards(probe.page);
   await probe.context.close();
-  const today = catalogue.flatMap(b => b.dates).filter(d => validDay(d) && d <= realToday).sort().pop();
+  const today = catalogue.flatMap(b => b.dates).filter(d => validDay(d) && d <= realToday).sort(byText).pop();
   assert.ok(today, 'el catálogo no tiene ninguna fecha exacta ya publicada');
   const since = shift(today, -6), noon = Date.parse(today + 'T11:00:00Z');
   const expected = catalogue.filter(b => weekOf(b, today));
@@ -115,7 +116,7 @@ try {
     assert.ok(books.length > 0, `${label}: la primera página de Novedades no puede estar vacía`);
     assert.ok(books.every(b => weekOf(b, today)), `${label}: fuera de la semana: ` + JSON.stringify(books.filter(b => !weekOf(b, today)).slice(0, 3)));
     const keys = books.map(b => weekOf(b, today));
-    assert.deepEqual(keys, [...keys].sort().reverse(), `${label}: de la edición más reciente a la más antigua`);
+    assert.deepEqual(keys, [...keys].sort(byText).reverse(), `${label}: de la edición más reciente a la más antigua`);
     // La última página es la que delata una ventana demasiado ancha (la primera siempre trae lo más reciente).
     const pages = Number((await page.locator('[data-catalogue-count]').innerText()).match(/de (\d+)$/)?.[1] || 1);
     if (pages > 1) {
