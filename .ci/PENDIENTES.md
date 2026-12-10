@@ -18,16 +18,24 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 Orden de David. Por tarea: 2 rondas GPT como mínimo (9263, High, chat nuevo), con referencias top revisables y repos
 públicos para clonar y adaptar. Tope: 2 PR de producto y 1 de datos abiertas. Si no queda nada: testear y pedir a GPT
 casos de prueba y code review.
-- [ ] N1 Nueva portada (frontal) con botones de elegir (en una PR nueva; #1892 sigue sin fusionarse).
-- [ ] N2 Menús nuevos.
-- [ ] N3 Guías por página que vayan saltando (guia-web.js; incluye el texto de #related-books).
-- [ ] N4 Catálogo: géneros (rama fix/grupo-ficcion en .worktrees/grupos lista: ficción ya no cae en Ensayo; teatro
-  con la poesía) y pestaña nueva «Novedades» solo de los últimos 7 días.
-- [ ] N5 Autores: lo que falte (mismo componente que libros).
-- [ ] N6 Editoriales (prioridad última de las fichas): formato homogéneo con libros y autores; quitar «acepta
+- [x] N1 Nueva portada (frontal) con botones de elegir: #2036 fusionada 09/12 (selector «¿Qué buscas?»).
+- [x] N2 Menús nuevos: territorios (Libros / Escritores / El autor / Comunidad), lote #2043 fusionado 10/12.
+- [~] N3 Guías por página que vayan saltando: rama feat/guia-zonas-v7 (.worktrees/guias2, c942e99, revisión GPT r2
+  + QA de carga de Driver.js; 42 ok contra producción con GUIA_JS_LOCAL). Falta: rebase tras #2042 con
+  guia-web.js v7 / v1-shell v46 + check-asset-versions --update-hashes, y PR.
+- [~] N4 Catálogo: géneros #2035 fusionada (ficción ya no cae en Ensayo; teatro con la poesía). Pestaña
+  «Novedades · 7 días»: rama feat/novedades-7-dias (.worktrees/novedades7, 66a93ef), PR #2047 abierta (regeneración verde; Sonar arreglado en 34f4f0f6ec0).
+- [~] N5 Autores: PR #2048 (próximas ediciones, recuento por obras, botón Amazon); relanzar su regeneración tras #2049.
+- [x] N6 (#2042 fusionada 10/12) Editoriales (prioridad última de las fichas): formato homogéneo con libros y autores; quitar «acepta
   manuscritos» y similares; enlazar con Amazon y mostrar su información.
-- [ ] N7 Atlas: adaptar al formato. N8 Concursos: mismo formato y alimentarlos de forma automática.
-- [ ] N9 Mejorar los menús en general. N10 Enlazar bien Telegram y Discord.
+- [~] N7 Atlas: #2040 fusionada (español, lugares en fichas de autor); autores en lugares/rutas en el lote #2043.
+  N8 Concursos: radar de descubrimiento (Convoca+BDNS) en #2040; niveles, BOE y reverificación con PDF en #2043.
+- [~] N9 Mejorar los menús en general (#2043). N10 Telegram por género en #2043; Discord por género valorado (10/12): el
+  CTA de ficha/género ya enlaza el servidor; un enlace al canal del género exige invitaciones por canal creadas en
+  Discord (los webhooks no pueden; discord.com/channels/... solo sirve a miembros). Si David crea una invitación por
+  canal, añadir `discord_invite` a cada grupo «temas» de data/communities.json y usarla en genre_channel_cta.
+- [ ] Carga 48438918770 caída: rótulo de grupo editorial dependiente de PYTHONHASHSEED. Arreglo por clase en #2049
+  (058b1a5d18d, test de semillas + lección). Tras fusionarla: lanzar reading-catalogue-sync en main y regenerar #2048.
 - [~] En curso esta tarde: #2029 (reflow, regex de grupo), #2030, cero (`.worktrees/cero`: 5a56ae6 recuento por
   bloques y anunciado + 273ec41 #novedad=N enorme ya no bloquea el catálogo; falta subir JS v=65 y CSS v=63 y abrir PR),
   despliegue de 9dcbedea4 (producción aún en css v=60/js v=62 a las 18:50 UTC; build en curso).
