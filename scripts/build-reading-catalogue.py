@@ -2217,7 +2217,7 @@ def library_card(b, cats, attrs, lazy, anchor):
     return (f'<li {attrs} class="rl-book"><article class="rl-book__article">'
             f'<a class="rl-book__cover" {ficha} aria-label="Ver ficha de {title} (otra pestaña)" tabindex="-1">'
             f'{image(b, lazy, sizes="(max-width: 600px) 45vw, 200px")}</a>'
-            f'<div class="rl-book__body"><h3 class="rl-book__title"><a {ficha}>{esc(card_title(b))}{NEW_TAB}</a></h3>'
+            f'<div class="rl-book__body"><h3 class="rl-book__title"><a {ficha} aria-label="Abrir ficha de {title} en otra pestaña">{esc(card_title(b))}</a></h3>'
             f'<p class="rl-book__author">{card_authors(b)}</p>'
             + (f'<p class="rl-book__meta">{meta}</p>' if meta else '')
             + card_price(b, anchor) + shop_link + '</div></article></li>')
