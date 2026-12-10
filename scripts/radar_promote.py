@@ -15,17 +15,16 @@ pasaba a ficha: el radar tenía 165 fichas pero solo 10 abiertas. Este script ci
 Las fichas entran publicadas con verified_at = hoy; a partir de ahí las mantiene reverify_radar.py (renueva o deja
 caducar a los 30 días). Lo que no se confirma queda en el informe para revisión.
 
-Uso: python scripts/radar_promote.py [--candidatas candidates.json] [--informe promote.json] [--today AAAA-MM-DD]
-Sin --candidatas ejecuta el descubridor (red).
+Uso: python scripts/radar_promote.py [--candidatas] [--informe] [--today AAAA-MM-DD]
+Con --candidatas lee radar-candidates.json del directorio actual; sin él ejecuta el descubridor (red).
+--informe escribe radar-promote.json en el directorio actual. Ninguna ruta llega por argumentos (Sonar S8707).
 """
 from __future__ import annotations
 
 import argparse
 import json
-import os
 import re
 import sys
-import tempfile
 import time
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
@@ -281,43 +280,22 @@ def promover(data: dict, candidatas: list[dict], hoy: date, fetch=rv.descargar, 
     return {'altas': altas, 'descartes': descartes}
 
 
-def raices_permitidas() -> list[str]:
-    """Donde puede leer o escribir el CLI: el repo, el temporal del runner y el del sistema."""
-    raices = [ROOT, Path(tempfile.gettempdir())]
-    if os.environ.get('RUNNER_TEMP'):
-        raices.append(Path(os.environ['RUNNER_TEMP']))
-    return [os.path.realpath(r) for r in raices]
-
-
-def ruta_cli(raw: str | None) -> str | None:
-    """Ruta de argv acotada a raices_permitidas() (Sonar S8707: realpath + commonpath, misma forma que
-    reparto_workers.ruta_cli; con el return dentro del try Sonar no la reconoce)."""
-    if raw is None:
-        return None
-    real = os.path.realpath(raw)
-    for raiz in raices_permitidas():
-        try:
-            dentro = os.path.commonpath([raiz, real]) == raiz
-        except ValueError:  # otra unidad en Windows
-            dentro = False
-        if dentro:
-            return real
-    raise SystemExit(f'Ruta fuera del repo y del temporal: {real}')
+CANDIDATAS = 'radar-candidates.json'  # nombres fijos: ninguna ruta llega por argumentos (Sonar S8707)
+INFORME = 'radar-promote.json'
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument('--data', default=str(DATA))
-    ap.add_argument('--candidatas', default=None, help='candidates.json de radar_discovery (si no, lo ejecuta)')
-    ap.add_argument('--informe', default=None)
+    ap.add_argument('--candidatas', action='store_true', help=f'lee {CANDIDATAS} (si no, ejecuta el descubridor)')
+    ap.add_argument('--informe', action='store_true', help=f'escribe {INFORME}')
     ap.add_argument('--today', default=None)
     args = ap.parse_args()
     from site_clock import site_today
     hoy = date.fromisoformat(args.today) if args.today else site_today()
-    path = Path(ruta_cli(args.data))
+    path = DATA
     data = json.loads(path.read_text(encoding='utf-8'))
     if args.candidatas:
-        candidatas = json.loads(Path(ruta_cli(args.candidatas)).read_text(encoding='utf-8'))['candidates']
+        candidatas = json.loads(Path(CANDIDATAS).read_text(encoding='utf-8'))['candidates']
     else:
         candidatas = disc.discover(data, disc.get_json, hoy)['candidates']
     inicio = time.monotonic()
@@ -327,7 +305,7 @@ def main() -> int:
         tmp.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
         tmp.replace(path)
     if args.informe:
-        Path(ruta_cli(args.informe)).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
+        Path(INFORME).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
     print(f"altas={len(informe['altas'])} descartes={len(informe['descartes'])} "
           f"segundos={time.monotonic() - inicio:.0f}")
     return 0

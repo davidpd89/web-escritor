@@ -109,7 +109,7 @@ jobs:
           set -uo pipefail
           if ! python tests/test_radar_promote.py; then
             echo "::warning::test_radar_promote falló; no se promueve nada en esta ejecución"
-          elif ! python scripts/radar_promote.py --informe "$RUNNER_TEMP/promote.json" | tee -a "$GITHUB_STEP_SUMMARY"; then
+          elif ! python scripts/radar_promote.py | tee -a "$GITHUB_STEP_SUMMARY"; then
             echo "::warning::radar_promote falló; el refresco sigue sin altas nuevas"
             git checkout -- data/radar-opportunities.json
           fi
