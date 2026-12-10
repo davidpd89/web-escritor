@@ -246,7 +246,7 @@ SHELL_FOOTER = '''  <footer class="site-footer">
     </div>
   </footer>
 
-    <script defer src="/assets/v1-shell.js?v=45"></script>
+    <script defer src="/assets/v1-shell.js?v=46"></script>
 </body>
 </html>
 '''
