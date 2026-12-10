@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la prosa poética, los fragmentos sobre el amor y las obras ilustradas. Por su planteamiento literario y su extensión de 128 páginas, se aleja de las novelas extensas con una trama desarrollada a lo largo de numerosos capítulos.",
+      "texto": "Encaja con lectores interesados en la expresión del amor mediante fragmentos de prosa poética y su combinación con las ilustraciones. Su planteamiento se aleja de lo que busca quien prefiere una novela convencional con una trama continuada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de La Conga Editorial combina textos de Carmina Such con ilustraciones de AdiósMargarita!. Se publica en castellano, en tapa dura y con 128 páginas, características que permiten distinguirla por su presentación ilustrada y su formato físico.",
+      "texto": "El rasgo distintivo de esta edición es la incorporación de ilustraciones a la prosa poética de Carmina Such. Publicada por La Conga Editorial, reúne 128 páginas en castellano con encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "edicion",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 128 páginas de esta edición ilustrada en un volumen físico que puede conservarse y regalarse. Al combinar prosa poética e ilustraciones, permite consultar los fragmentos y contemplar el trabajo gráfico de AdiósMargarita! en papel.",
+      "texto": "La tapa dura permite conservar las 128 páginas de esta edición ilustrada en un volumen físico destinado tanto a la lectura personal como al regalo. Su composición mediante fragmentos de prosa poética permite alternar sesiones breves de lectura con la observación de las ilustraciones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo",
         "autores"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con la obra de Carmina Such el interés por la expresión poética. La diferencia está en la presentación: el primero anuncia una colección de poemas, mientras que Carmina Such reúne fragmentos amorosos en prosa poética acompañados de ilustraciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d39cc44bc320390c",
+  "fuente_hash": "8c3212e2d02a36ce",
   "origen": "chatgpt-web"
 }

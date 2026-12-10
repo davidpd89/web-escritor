@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Silencio de la Ciudad Blanca (edición ilustrada 10.º aniversario) (Autores Españoles e Iberoamericanos) está dirigido a lectores adultos interesados en el misterio dentro de la narrativa contemporánea. Su orientación se aleja de la fantasía y de las historias centradas exclusivamente en relaciones románticas, y esta presentación añade un componente ilustrado.",
+      "texto": "Se dirige a lectores de misterio y suspense interesados en novelas donde la arqueología interviene en la construcción del enigma. Sus 480 páginas encajan menos con quienes prefieren historias breves o buscan una lectura centrada exclusivamente en el romance.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones y la presentación conmemorativa del aniversario distinguen esta edición publicada por Editorial Planeta. El volumen contiene 480 páginas en castellano, encuadernadas en tapa dura.",
+      "texto": "Editorial Planeta presenta una edición ilustrada conmemorativa del 10.º aniversario de la obra de Eva García Sáenz de Urturi. El volumen consta de 480 páginas, está publicado en castellano y cuenta con encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "autores",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las 480 páginas de El Silencio de la Ciudad Blanca (edición ilustrada 10.º aniversario) (Autores Españoles e Iberoamericanos) en una encuadernación rígida. Al tratarse de una edición ilustrada, el papel permite consultar sus imágenes directamente y resulta apropiado para quien busca una versión física conmemorativa.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
         "edicion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos) presenta la misma obra de Eva García Sáenz de Urturi, pero destaca los cantos decorados en lugar de las ilustraciones conmemorativas. El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos) comparte autora y serie, aunque el título lo identifica como el n.º 4.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura favorece la conservación de las 480 páginas de esta edición ilustrada. Su carácter conmemorativo añade un componente de colección y regalo frente al uso cotidiano de una edición de bolsillo.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos) ofrece otra presentación de la misma obra de Eva García Sáenz de Urturi. La diferencia editorial está en los acabados: aquella destaca los cantos decorados y esta incorpora ilustraciones con motivo del 10.º aniversario.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408310938",
         "isbn-9788408310884",
         "isbn-9788408331650"
       ]
@@ -48,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e06f13e5f0e08286",
+  "fuente_hash": "928b7678df17a1dd",
   "origen": "chatgpt-web"
 }

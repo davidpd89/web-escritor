@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cabo Trafalgar (Best Seller | Ficción), de Arturo Pérez-Reverte, encaja con quien busca novela histórica y aventuras de mar. No es la opción para quien quiere misterio urbano actual, pues la editorial la sitúa en historia y aventura.",
+      "texto": "Encaja con quien busca en castellano novela histórica y aventuras de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】, con edición breve de 280 páginas. No encaja con quien busca misterio actual o manual técnico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cabo Trafalgar (Best Seller | Ficción) figura solo en Tapa blanda en formatos_disponibles. Son 280 páginas en libro de bolsillo de Penguin Bolsillo en castellano, publicado el 2015-05-21, que cabe en mochila y se maneja con una mano. Al no haber Kindle listado, la tapa blanda es la vía para subrayar y prestar.",
+      "texto": "Está en Tapa blanda, en libro de bolsillo de Penguin Bolsillo, con 280 páginas fáciles de transportar. Al ser una edición corta, entra en un bolsillo grande y aguanta el uso diario.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "formato_edicion",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】, comparte autor y vena de aventuras en el mar. La isla de la mujer dormida (Best Seller | Ficción) también es de Arturo Pérez-Reverte y mantiene mar y aventuras, ambientada según su afín en el Egeo durante la Guerra Civil.",
+      "texto": "Comparado con Corsarios de Levante / Pirates of the Levant: 6 (Best Seller | Ficción), comparte autor y el terreno de aventuras marítimas. Frente a El capitán Alatriste (Las aventuras del capitán Alatriste 1) (Best Seller | Ficción), también de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】, mantiene la novela histórica pero cambia de época y protagonista.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788466329194",
-        "isbn-9788466390323",
-        "isbn-9788466390408"
+        "isbn-9788466329149"
       ]
     }
   ],

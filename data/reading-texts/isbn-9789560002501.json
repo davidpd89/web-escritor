@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca Ensayo sobre globalización e identidad en América Latina. América Latina moderna?: Globalización e identidad, de Jorge Larraín, tiene 164 páginas y plantea una lectura de ideas; no encaja si se espera poesía o narrativa de ficción.",
+      "texto": "Es para quien quiere leer a Jorge Larraín sobre América Latina moderna?: Globalización e identidad en clave de ensayo. No es una novela ni un relato breve, sino un texto de 164 páginas publicado por LOM Ediciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda en formatos_disponibles, con 164 páginas editadas por LOM Ediciones. Esa edición en castellano resulta manejable para subrayar y consultar, sin versión en tapa dura, Kindle o audiolibro en esta ficha.",
+      "texto": "En el registro figura solo tapa blanda, de 164 páginas, con edición de LOM Ediciones del 2017-07-04. Ese formato permite subrayar y consultar, sin que consten otras opciones de lectura en formatos_disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 100 historias breves sobre diseño, de Cristóbal Páez, que trata diseño, América Latina moderna?: Globalización e identidad, de Jorge Larraín, trata globalización e identidad. Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, ambos son ensayos sobre procesos históricos, pero con geografías y objetos de estudio distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419555601",
+        "isbn-9786073848442"
       ]
     }
   ],

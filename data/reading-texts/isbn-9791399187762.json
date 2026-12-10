@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de poesía interesados en una selección de textos de Carilda Oliver Labra acompañada de un prólogo. Su estructura de selección poética lo diferencia de una novela con argumento continuo y de una recopilación sin intervención editorial declarada.",
+      "texto": "Encaja con lectores que buscan acercarse a la poesía de Carilda Oliver Labra mediante una selección de su obra. Su naturaleza poética responde a intereses distintos de los de quien prefiere una narración con argumento continuado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,24 +13,34 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Con gusto derramada: Selección y prólogo Bibiana Collado Cabrera (Rosita y Amparo por... Bibiana Collado Cabrera) incorpora una selección y un prólogo atribuidos a Bibiana Collado Cabrera. Rosita y Amparo Editores la publica en castellano, en tapa blanda y con 128 páginas.",
+      "texto": "El rasgo distintivo de esta edición es la intervención de Bibiana Collado Cabrera, responsable tanto del prólogo como de la selección poética. Rosita y Amparo Editores publica el volumen en tapa blanda, con 128 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
-        "numero_paginas",
-        "edicion"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta selección poética de 128 páginas. Su extensión permite transportar el volumen y consultar por separado los poemas y el prólogo incluidos en la edición de Rosita y Amparo Editores.",
+      "texto": "La edición en tapa blanda tiene 128 páginas, una extensión manejable para llevar el libro fuera de casa. El soporte impreso permite marcar poemas y regresar a ellos durante lecturas sucesivas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con esta obra la lectura en verso. La diferencia está en que el volumen de Carilda Oliver Labra presenta una selección realizada por Bibiana Collado Cabrera, quien también firma el prólogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],

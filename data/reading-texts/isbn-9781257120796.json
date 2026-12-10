@@ -4,41 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano con De Amor y Trenes de Raúl Tomás Torres Marín; sus 107 páginas permiten una lectura en pocos ratos. No encaja con quien quiere ensayo o poesía, porque el libro está incluido en narrativa contemporánea.",
+      "texto": "De Amor y Trenes, de Raúl Tomás Torres Marín, encaja con lectores que quieren relatos cortos en castellano, con 107 páginas y la etiqueta de narrativa contemporánea que le da la editorial. No encaja con quien espera una novela extensa o un poemario.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De Amor y Trenes consta en formatos_disponibles como Tapa blanda; con 107 páginas resulta liviano para mochila o mesilla. La edición de Lulu.com en tapa blanda ofrece lectura directa en papel sin depender de batería.",
+      "texto": "De Amor y Trenes circula en Tapa blanda según formatos_disponibles, con 107 páginas que caben en un bolsillo y resisten el transporte. La edición de Lulu.com en tapa blanda permite marcar páginas y prestarlo sin depender de batería.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, De Amor y Trenes comparte la narrativa contemporánea pero con autoría y foco de Raúl Tomás Torres Marín. Respecto a 13 Elefantes Rosados, de Gaba Agudo Adriani, coincide en género y se diferencia en extensión y voz narrativa.",
+      "texto": "Comparado con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, De Amor y Trenes comparte formato breve pero cambia el tono humorístico infantil por relatos de amor y trenes en tapa blanda. Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, coincide en la forma de relato corto y se diferencia en el tema central y en la autoría de Raúl Tomás Torres Marín.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9789801883333"
+        "isbn-9788427256774",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c1d7c97761afbb3",
+  "fuente_hash": "62297e59d4d556a1",
   "origen": "meta-web"
 }

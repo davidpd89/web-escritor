@@ -1,27 +1,28 @@
 {
   "id": "isbn-9781409248286",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una base breve sobre la etapa de educación infantil desde el desarrollo evolutivo; el título El desarrollo evolutivo en la etapa de educación infantil lo acota. No encaja con quien busque intervención clínica detallada o relato, porque se encuadra en ensayo de 32 páginas.",
+      "texto": "Encaja con profesionales y estudiantes de educación infantil interesados en el desarrollo evolutivo en esa etapa. No encaja con quien busca cuento infantil o novela, porque es un texto breve de 32 páginas incluido en ensayo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 32 páginas se leen de una sentada y sirven para consulta puntual. Es el único formato listado en formatos_disponibles, ligero para llevar en la mochila del aula.",
+      "texto": "Está disponible en Tapa blanda según formatos_disponibles, con 32 páginas en la edición de Lulu Press, Inc.. Ese formato de pocas páginas resulta manejable para consulta rápida en clase y transporte en cartera.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría y franja con Trastornos y dificultades más frecuentes en la edad infantil, de SARA Castro CASTRO CASTRO; ambos abordan la infancia en formato breve. Se diferencia porque El desarrollo evolutivo en la etapa de educación infantil describe la evolución normativa, mientras el otro se centra en dificultades y trastornos.",
+      "texto": "Trastornos y dificultades más frecuentes en la edad infantil mantiene autora, SARA Castro CASTRO CASTRO, y etapa. Si El desarrollo evolutivo en la etapa de educación infantil describe el desarrollo, el otro se centra en trastornos y dificultades de esa misma edad.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -34,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b159601f8822da6",
+  "fuente_hash": "60fbc73e1b2e9c10",
   "origen": "meta-web"
 }

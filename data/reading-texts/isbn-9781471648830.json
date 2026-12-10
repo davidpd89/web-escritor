@@ -1,43 +1,43 @@
 {
   "id": "isbn-9781471648830",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matemáticas Aplicadas a las Ciencias Sociales I, de Ernesto Aranda, Javier Maroto, Francisco Ureña, encaja con estudiante que cursa esa materia y necesita apoyo estructurado. No encaja con quien busca lectura divulgativa sin ejercicios, porque la obra es de ensayo académico de 285 páginas.",
+      "texto": "Encaja con lectores de Juvenil interesados en la materia que da título al libro. Matemáticas Aplicadas a las Ciencias Sociales I, de Ernesto Aranda, Javier Maroto, Francisco Ureña, reúne 285 páginas en edición de Lulu.com y no encaja con quien busca narrativa o ensayo literario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Matemáticas Aplicadas a las Ciencias Sociales I, de Ernesto Aranda, Javier Maroto, Francisco Ureña, se ofrece en Tapa blanda y suma 285 páginas según la edición de Lulu.com en castellano. El papel permite escribir operaciones al margen y señalar definiciones durante el curso.",
+      "texto": "Solo figura en Tapa blanda en formatos_disponibles, con 285 páginas para trabajar ejercicios y anotaciones a mano. La edición de Lulu.com en tapa blanda resulta práctica para llevar a clase y consultar sobre mesa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los títulos listados como afines en el catálogo pertenecen a literatura, historia y curiosidades, como 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno. Frente a ellos, Matemáticas Aplicadas a las Ciencias Sociales I mantiene un enfoque didáctico de matemáticas y no narrativo.",
+      "texto": "A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que aborda fiscalidad, este título se centra en matemáticas de Sociales I. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, no trata de empresa digital sino de contenidos curriculares de aula.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073848442"
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46c91570760324ae",
+  "fuente_hash": "a5605d1c5e42357b",
   "origen": "meta-web"
 }

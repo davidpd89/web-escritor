@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la conservación de la naturaleza desde las ciencias sociales y la antropología. Su enfoque resulta más cercano al estudio de las relaciones humanas con el entorno que a una guía de actividades al aire libre o a un manual de identificación de especies.",
+      "texto": "Se dirige a lectores interesados en la conservación ambiental desde las ciencias sociales y la antropología. Encaja menos con quienes buscan instrucciones prácticas para proteger especies o identificar elementos del medio natural.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la conservación de la naturaleza desde una perspectiva antropológica. Su enfoque sitúa las cuestiones ambientales en el ámbito del estudio de las sociedades humanas, dentro del género ensayístico.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Conservar las naturalezas : perspectivas antropológicas: 70 (Biblíoteca de Antropología) examina la conservación desde una perspectiva antropológica. El título sitúa el debate sobre la naturaleza en el ámbito de las ciencias sociales, con una orientación de ensayo y estudio académico más que de divulgación naturalista general.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para este volumen de 226 páginas. La edición del Consejo Superior de Investigaciones Científicas permite trabajar con el texto impreso y volver a sus apartados durante el estudio de las perspectivas antropológicas sobre conservación.",
+      "texto": "La edición en tapa blanda reúne 226 páginas en un volumen manejable para la lectura académica o personal. El formato permite trabajar directamente sobre el texto mediante anotaciones y marcas de lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia) el interés por cuestiones relacionadas con el entorno humano. Mientras este último estudia el territorio desde los textos coloniales, el ensayo sobre conservación adopta una perspectiva antropológica centrada en la naturaleza.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62e71470ae1f0516",
+  "fuente_hash": "83c05e2bba6bf32b",
   "origen": "chatgpt-web"
 }

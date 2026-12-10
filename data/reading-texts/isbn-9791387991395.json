@@ -1,34 +1,41 @@
 {
   "id": "isbn-9791387991395",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El antisemitismo como excusa: La instrumentalización del antisemitismo: 563 (Antrazyt) se dirige a lectores adultos interesados en el debate político sobre el antisemitismo y sus usos públicos. Su enfoque temático y sus 220 páginas lo distinguen de una novela o de una introducción general a la historia de las religiones.",
+      "texto": "Se orienta a lectores interesados en el análisis político del antisemitismo y su instrumentalización. Su planteamiento ensayístico encaja menos con quienes buscan una narración de ficción o una introducción histórica general al fenómeno.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El antisemitismo como excusa: La instrumentalización del antisemitismo: 563 (Antrazyt) contiene 220 páginas en castellano. El soporte impreso permite subrayar y consultar pasajes durante la lectura de sus textos políticos, además de conservar el volumen como referencia física.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El antisemitismo como excusa: La instrumentalización del antisemitismo: 563 (Antrazyt) puede compararse con Caminos opuestos: Contra el sionismo (Biblioteca Judith Butler) por su proximidad temática y la participación de Judith Butler. La primera obra reúne a nueve autores alrededor de la instrumentalización del antisemitismo; la segunda se atribuye únicamente a Judith Butler y centra su título en el sionismo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La cuestión central es el uso instrumental del antisemitismo dentro del ámbito político. La autoría colectiva reúne distintas firmas alrededor de este problema, abordado desde el estudio del poder y la reflexión ensayística.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 220 páginas se presentan en tapa blanda y en castellano. El ejemplar físico permite marcar argumentos, incorporar observaciones al margen y volver a los pasajes que susciten debate.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminos opuestos: Contra el sionismo (Biblioteca Judith Butler) comparte la participación de Judith Butler y el interés por cuestiones políticas relacionadas con el ámbito judío. A diferencia de esa obra, centrada en una posición teórica ante el conflicto judeo-palestino, este ensayo colectivo tiene como eje la instrumentalización del antisemitismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788449346071"
@@ -37,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a248dec3f2a7f34f",
+  "fuente_hash": "ef77fb89ca058314",
   "origen": "chatgpt-web"
 }

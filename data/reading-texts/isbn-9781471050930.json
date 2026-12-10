@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781471050930",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Divulgación científica interesados en cardiología intervencionista y cirugía coronaria en la franja de 50 y 59 años. Intervencionismo percutáneo y cirugía coronaria entre 50 y 59 años, de Eladio Sánchez Domínguez, no encaja con quien busca divulgación general o narrativa sobre hospitales.",
+      "texto": "Intervencionismo percutáneo y cirugía coronaria entre 50 y 59 años, de Eladio Sánchez Domínguez, encaja con quien busca Manuales y formación sobre procedimientos coronarios en ese intervalo de edad. Quien busque ficción o un texto de iniciación general no encaja, porque el contenido se ciñe al intervencionismo y la cirugía coronaria.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Intervencionismo percutáneo y cirugía coronaria entre 50 y 59 años solo está en Tapa blanda, edición de Lulu.com en castellano con formato_edicion tapa-blanda. Con 144 páginas, funciona como monográfico breve para consulta y estudio, fácil de transportar y anotar. Al no aparecer Kindle ni audiolibro en formatos_disponibles, no hay opción de lectura en el móvil ni de escucha.",
+      "texto": "Se ofrece en tapa blanda según formatos_disponibles, con 144 páginas en la edición de Lulu.com. Ese soporte hace manejable Intervencionismo percutáneo y cirugía coronaria entre 50 y 59 años para consulta repetida y para tenerlo a mano en entorno clínico o de estudio.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Controversias en cirugia coronaria, del mismo Eladio Sánchez Domínguez, comparte autor y campo de la cirugía coronaria y aborda controversias en lugar de un grupo de edad concreto. Intervencionismo percutáneo y cirugía coronaria en mayores de 80 años, también del mismo autor, mantiene el mismo procedimiento y cambia la población de 50 y 59 años a mayores de 80.",
+      "texto": "Comparte autor y ámbito con Afectación cerebral en cirugía cardiaca y con Intervencionismo percutáneo y cirugía coronaria en mayores de 80 años, ambos en afines_catalogo. Intervencionismo percutáneo y cirugía coronaria entre 50 y 59 años delimita 50 y 59 años, frente al enfoque en mayores de 80 o en complicaciones cerebrales de los otros.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781471647178",
+        "isbn-9781471084546",
         "isbn-9781471057410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74cd4c0d3d72092e",
+  "fuente_hash": "ca2bc2c6b0e75a45",
   "origen": "meta-web"
 }

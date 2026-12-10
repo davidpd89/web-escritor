@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Gran Simpático encaja con lectores que siguen narrativa contemporánea en castellano y quieren una novela de 286 páginas de Luis Eduardo Reyes. Su extensión y edición en tapa blanda lo sitúan fuera del relato breve o infantil. No encaja si se busca poesía, memorias o aventura juvenil.",
+      "texto": "El Gran Simpático de Luis Eduardo Reyes encaja con quien busca Humor y una novela de 286 páginas en castellano. No encaja con quien quiere otro género o una lectura en otro idioma.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ficha recoge Tapa blanda como único formato en formatos_disponibles para El Gran Simpático, con 286 páginas en edición de Lulu.com. Ese soporte en tapa blanda sirve para lectura continua y anotaciones a mano. No aparecen aquí opciones en tapa dura, Kindle ni audiolibro para elegir.",
+      "texto": "En Tapa blanda, El Gran Simpático mantiene sus 286 páginas en papel para anotaciones y préstamo. En 【entity-Kindle¦canonical_name=Kindle】 se transporta completo en el móvil y permite retomar la lectura en cualquier sitio.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de (A)típicas, El Gran Simpático figura como obra individual de Luis Eduardo Reyes y no como coautoría. Frente a 25 últimos veranos (Memorias), ambos en tapa blanda, el primero se incluye en narrativa contemporánea y el segundo en memorias, lo que marca distinto enfoque de lector.",
+      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), El Gran Simpático comparte el terreno del Humor pero con autoría y extensión distintas, 286 páginas de Luis Eduardo Reyes. Con 50 sombras de Luisi (Biblioteca Ángel Sanchidrián) coincide en tono humorístico, aunque cada uno propone un planteamiento propio dentro del género.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9788427256774",
+        "isbn-9788445019191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8aacbe6af7ddaf3f",
+  "fuente_hash": "f195ad2016a4ae82",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano y quiere la obra poética de Emilio Ballagas en una edición autorizada de 292 páginas. No encaja si espera narrativa o ensayo, porque Obra poética de Emilio Ballagas Edición autorizada está incluida por la editorial en poesía.",
+      "texto": "Obra poética de Emilio Ballagas Edición autorizada, de Manuel Ballagas, encaja con lectores que buscan la poesía reunida de Emilio Ballagas en un solo volumen. Con 292 páginas y adscrita a poesía, queda al margen de quien busca ensayo o novela.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,25 +14,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Obra poética de Emilio Ballagas Edición autorizada reúne 292 páginas, un volumen con cuerpo para lectura en casa y para consulta de poemas. Al ser el formato señalado en formatos_disponibles, sirve tanto para estudio como para regalo.",
+      "texto": "Obra poética de Emilio Ballagas Edición autorizada, de Manuel Ballagas, solo está en Tapa blanda según formatos_disponibles, edición de Lulu.com en castellano. Con 292 páginas, reúne la obra en un solo tomo que aguanta relectura sin ser voluminoso. La tapa blanda facilita tenerlo a mano para lectura continuada y marcar poemas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Hotel París, de Manuel Ballagas, del mismo responsable de la edición, y dialoga con 100 poemas para matar el tiempo, de Manuel Vivanco por reunir poemas en un solo tomo. Obra poética de Emilio Ballagas Edición autorizada se distingue por ser edición autorizada centrada en Emilio Ballagas, no antología general.",
+      "texto": "Frente a Hotel París, de Manuel Ballagas, coincide en autor, Manuel Ballagas, y se diferencia por género: uno es obra poética de Emilio Ballagas y el otro es Hotel París. Con \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, comparte edición en tapa blanda en castellano y se distancia por ser recopilación poética autorizada frente a otro texto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781312430501",
-        "isbn-9789560116741"
+        "isbn-9781716131264"
       ]
     }
   ],

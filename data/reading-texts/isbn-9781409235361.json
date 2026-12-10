@@ -1,31 +1,48 @@
 {
   "id": "isbn-9781409235361",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien sigue la música contemporánea y quiere un apunte sobre el XVII Festival de Primavera. XVII Festival de Primavera de Música Contemporánea de Tamar Adán Adán García tiene 42 páginas y se encuadra en ensayo, así que no encaja con quien espera una historia general de la música o un método práctico.",
+      "texto": "Encaja con quien sigue la música contemporánea y quiere el programa del XVII Festival de Primavera de Música Contemporánea, de Tamar Adán Adán García, en 42 páginas. No encaja con quien busca una historia de la música extensa, porque es una edición breve en tapa blanda de Lulu Press, Inc.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 42 páginas que caben en cualquier carpeta de concierto. La edición en castellano de Lulu Press, Inc. de XVII Festival de Primavera de Música Contemporánea de Tamar Adán Adán García sirve para consulta rápida antes o después del festival.",
+      "texto": "Está únicamente en Tapa blanda según formatos_disponibles, con 42 páginas en castellano y edición de Lulu Press, Inc. del 30 de septiembre de 2008. Ese folleto breve se consulta en mano durante el XVII Festival de Primavera de Música Contemporánea y se guarda sin ocupar sitio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, que recoge lecciones personales de un director, XVII Festival de Primavera de Música Contemporánea de Tamar Adán Adán García es un programa de 42 páginas de un festival concreto. Con 12 sones para 12 poetas comparte el vínculo música y texto, pero aquel es un proyecto poético-musical y este es material de festival.",
+      "evidencias": [
         "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42f50ff9251a8a5b",
+  "fuente_hash": "d11cacd32428840a",
   "origen": "meta-web"
 }

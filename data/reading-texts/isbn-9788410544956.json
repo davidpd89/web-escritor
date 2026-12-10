@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788410544956",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enfocado a lectores adultos interesados en la genética clínica y su relación con el cáncer hereditario, especialmente dentro del estudio de materias sanitarias. Su contenido especializado y su extensión de 51 páginas lo distinguen de los libros generales sobre el cáncer o la herencia biológica.",
+      "texto": "Está orientado a estudiantes y profesionales sanitarios interesados en la relación entre genética y oncología. Encaja menos con quienes buscan una explicación general del cáncer o una lectura centrada en la experiencia personal de los pacientes.",
       "evidencias": [
         "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura científica especializada en la dimensión hereditaria de las enfermedades oncológicas. El enfoque clínico distingue su objeto de estudio del tratamiento general de la genética y de otras formas de cáncer.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La presentación en tapa blanda y sus 51 páginas configuran un volumen manejable para sesiones de estudio. El formato físico permite conservar subrayados y anotaciones junto al material de formación sanitaria.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 51 páginas en castellano, reunidas en una edición física de extensión breve. Este formato permite consultar el contenido sobre genética clínica del cáncer hereditario en papel y conservarlo como material de estudio especializado.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico comparte el ámbito de las enfermedades neoplásicas y parte de la autoría, pero se centra en el diagnóstico de un grupo específico de trastornos. Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica aborda otra área de la medicina, mientras que esta obra se ocupa de la genética del cáncer hereditario.",
+      "texto": "Genética clínica del cáncer hereditario comparte varios autores y el interés por las enfermedades oncológicas con Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico. La diferencia está en el objeto de estudio: la herencia genética del cáncer frente al diagnóstico de un grupo específico de neoplasias.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410545007",
         "isbn-9788410544925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9002b2b7703ac808",
+  "fuente_hash": "2514a667bbaf35b4",
   "origen": "chatgpt-web"
 }

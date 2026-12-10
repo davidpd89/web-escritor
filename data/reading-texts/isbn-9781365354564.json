@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere un relato breve en castellano de memoria personal firmado por 【entity-Diego Torres¦canonical_name=Diego Torres】. No encaja si se busca una biografía extensa con aparato documental, porque De este lado del muro tiene 96 páginas en edición de Lulu.com en tapa blanda dentro de biografías y memorias.",
+      "texto": "Encaja con quien busca un testimonio breve firmado por 【entity-Diego Torres¦canonical_name=Diego Torres】 dentro de Biografías y memorias. No encaja con quien espera una novela larga, porque De este lado del muro consta de 96 páginas y se centra en experiencia personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda dentro de formatos_disponibles, con 96 páginas en edición de Lulu.com. Ese formato ligero se lee de una sentada y se guarda fácil, sin edición en tapa dura, Kindle o audiolibro registrada para este título.",
+      "texto": "En tapa blanda, De este lado del muro ofrece 96 páginas fáciles de llevar y prestar; es la edición de Lulu.com en castellano. En Kindle, ese mismo texto de 96 páginas se lee entero en el móvil y permite buscar fragmentos sin cargar el ejemplar.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Saben que lo sé todo: Mi vida en Françafrique, que narra una trayectoria política, De este lado del muro de 【entity-Diego Torres¦canonical_name=Diego Torres】 propone memoria en formato corto de 96 páginas. Con 1 de 700. Mi historia comparte la etiqueta de biografías y memorias, pero se diferencia por autoría y enfoque personal propio de Diego Torres.",
+      "texto": "Se acerca a 1 de 700. Mi historia, de Rocío Ortega López, por compartir enfoque autobiográfico en primera persona, aunque De este lado del muro es de 【entity-Diego Torres¦canonical_name=Diego Torres】 y tiene 96 páginas frente a otro recorrido vital. Respecto a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, coincide en el marco de Biografías y memorias, pero se diferencia por ámbito geográfico y por autoría.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9782315023707",
         "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a48915ec4fc8cec6",
+  "fuente_hash": "d514052518ef4b76",
   "origen": "meta-web"
 }

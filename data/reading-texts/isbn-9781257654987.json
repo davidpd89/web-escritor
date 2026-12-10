@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca textos breves de Martin Ortega en castellano y lee dentro de poesía y narrativa juvenil. No encaja con quien quiere novela extensa, porque Noche Bella consta de 68 páginas.",
+      "texto": "Noche Bella, de Martin Ortega, encaja con lectores que buscan poesía en castellano en 68 páginas, dentro de las etiquetas de poesía y narrativa contemporánea que recoge la ficha. No encaja con quien busca una novela larga o un ensayo académico extenso.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Noche Bella, de Martin Ortega, está solo en Tapa blanda, edición de Lulu.com en castellano con 68 páginas y fecha de 30 de abril de 2011. Con tan pocas páginas, la tapa blanda se lee de una sentada, cabe en cualquier bolsillo y se presta bien para compartir.",
+      "texto": "Noche Bella está en Tapa blanda según formatos_disponibles, con 68 páginas que se leen de una sentada y se guardan fácil. La edición de Lulu.com en tapa blanda sirve para anotar versos y tener el ejemplar a mano.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Flor Secreta, de Martin Ortega, comparte autoría y brevedad, pero Noche Bella se incluye además en narrativa contemporánea. Frente a El dolor de decir adiós, de Faty Salinas, ambos tocan lo íntimo en pocas páginas, mientras que Noche Bella lo hace desde la voz de Martin Ortega.",
+      "texto": "Respecto a Flor Secreta, de Martin Ortega, Noche Bella comparte autoría de Martin Ortega, idioma y edición de Lulu.com en tapa blanda, con distinta colección de poemas. Frente a Meditacion, de Martin Ortega, mantiene las 68 páginas breves y el sello de Lulu.com, variando el motivo poético dentro del mismo catálogo del autor.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "idioma"
       ],
       "enlaces": [
         "isbn-9781365521942",
-        "isbn-9798279257607"
+        "isbn-9780557097616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a440e25b4496ecf8",
+  "fuente_hash": "cb6e867252561ab5",
   "origen": "meta-web"
 }

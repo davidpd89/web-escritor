@@ -1,31 +1,32 @@
 {
   "id": "isbn-9788466393638",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la fantasía, los misterios y las aventuras de Harry Potter. El título lo identifica como el n.º 6 de la serie, por lo que resulta menos adecuado para quienes buscan comenzar una historia desde su primera entrega.",
+      "texto": "Se dirige a lectores juveniles interesados en las aventuras fantásticas y en continuar una saga literaria. Sus 576 páginas pueden quedar fuera de las preferencias de quienes buscan una narración breve o una historia independiente.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo presenta una portada ilustrada por Jonny Duddle e incluye un marcapáginas de regalo. Publicada el 16 de julio de 2026, reúne 576 páginas en castellano y se presenta en encuadernación de tapa blanda.",
+      "texto": "Esta edición de bolsillo incorpora una cubierta ilustrada por Jonny Duddle y un marcapáginas de regalo. Penguin Bolsillo la publicó el 16 de julio de 2026 con 576 páginas en castellano. El título lo identifica como el n.º 6 de la saga.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
         "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 576 páginas en un volumen de bolsillo, pensado para transportarlo sin recurrir a una encuadernación rígida. Esta presentación incorpora además el marcapáginas anunciado en el título, que permite señalar el punto de lectura sin doblar las páginas.",
+      "texto": "La presentación en tapa blanda reúne las 576 páginas en una edición de bolsillo pensada para el transporte y la lectura fuera de casa. El marcapáginas incluido permite señalar el punto de lectura sin doblar las hojas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -35,7 +36,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 4) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo comparte autoría, serie y presentación ilustrada con este volumen. El título identifica aquel libro como el n.º 4, mientras que Harry Potter y el misterio del príncipe figura como el n.º 6; ambos pertenecen a la fantasía de J.K. Rowling.",
+      "texto": "Comparte autora, saga y diseño de cubierta con Harry Potter y el cáliz de fuego (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 4) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo. Ambos incluyen un marcapáginas, pero sus títulos identifican entregas distintas de la serie fantástica de J.K. Rowling.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -50,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32cd11c4702beaa5",
+  "fuente_hash": "b3506bd65dde329f",
   "origen": "chatgpt-web"
 }

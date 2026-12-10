@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que la nieve susurra al caer: Edición limitada a precio especial (Colección Especial) se orienta a lectores adultos de romance y narrativa contemporánea. Su clasificación combina las relaciones sentimentales con la ficción contemporánea, por lo que queda fuera de las búsquedas centradas en fantasía épica o investigación criminal.",
+      "texto": "Encaja con lectores de narrativa romántica contemporánea que buscan una novela extensa, de 448 páginas. Su propuesta se dirige al público interesado en la ficción sentimental antes que a quienes prefieren aventuras fantásticas o investigaciones criminales.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket presenta Lo que la nieve susurra al caer: Edición limitada a precio especial (Colección Especial) en una edición limitada de bolsillo. Sus 448 páginas están impresas en castellano y el ISBN 9788408323570 identifica esta versión. El título la distingue por su pertenencia a una colección especial y su condición de edición limitada.",
+      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, con encuadernación de bolsillo en tapa blanda. La edición de julio de 2026 contiene 448 páginas en castellano y se distingue por presentar la novela en un formato físico compacto.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
+        "formato_edicion",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo es el formato disponible de Lo que la nieve susurra al caer: Edición limitada a precio especial (Colección Especial). Sus 448 páginas se presentan en una encuadernación flexible, pensada para manejar el libro durante la lectura y transportarlo sin la rigidez de una tapa dura.",
+      "texto": "El formato de bolsillo en tapa blanda facilita el transporte de una novela de 448 páginas. Está orientado a quienes prefieren continuar la lectura en papel durante los desplazamientos o repartirla entre distintas sesiones fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas"
@@ -34,21 +34,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo que la nieve susurra al caer: Edición limitada a precio especial (Colección Especial) comparte autora con Mensajes en tazas de café (Ficción), de María Martínez. El primero se identifica expresamente como romance contemporáneo en una edición limitada de bolsillo; el segundo aparece como otra obra de ficción de la misma escritora, sin esa presentación editorial en su título.",
+      "texto": "Comparte autora con Cuando no queden más estrellas que contar. Edición especial con cantos decorados, aunque esta última incorpora un acabado ornamental frente al formato de bolsillo. También se diferencia de 24 historias para enamorarte en navidad: Relatos navideños por desarrollar su propuesta romántica en una novela en lugar de una colección de relatos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "edicion",
-        "afines_catalogo"
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408326519"
+        "isbn-9788408327042",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c683613fc71b9591",
+  "fuente_hash": "57f6b644ee5e9edc",
   "origen": "chatgpt-web"
 }

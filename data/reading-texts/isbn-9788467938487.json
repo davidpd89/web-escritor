@@ -1,0 +1,50 @@
+{
+  "id": "isbn-9788467938487",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lector de cómic de ciencia ficción que sigue a Enki Bilal y busca una entrega breve de 80 páginas. No encaja con quien busca novela extensa, manual didáctico o lectura para público infantil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, las 80 páginas de Bug. Libro 2 se protegen mejor para manejo y colección. Al figurar solo Tapa dura entre los soportes, la opción es conservar la edición de 【entity-Norma Editorial¦canonical_name=Norma Editorial】 del 2019-10-31.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en Ciencia ficción y Cómic y novela gráfica con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) y con Abc warriors vol. 2. Bug. Libro 2 mantiene autoría de Enki Bilal y 80 páginas en tapa dura de Norma Editorial, mientras los otros dos títulos figuran con otros autores en el catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615327",
+        "isbn-9791388441059"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f46fa16b7cbe48a6",
+  "origen": "meta-web"
+}

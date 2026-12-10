@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Gamers Piratas 5. El juego de los mil mundos (Superhéroes Roberto Santiago) se orienta al público infantil que lee historias de aventuras y misterio. Su clasificación incluye también cómic y novela gráfica, por lo que responde a intereses distintos de los de quien busca una novela realista para adultos.",
+      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras, los misterios y las historias relacionadas con los videojuegos. Sus 328 páginas plantean una lectura más extensa que la de un cuento breve destinado a los primeros lectores.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego al que alude Los Gamers Piratas 5. El juego de los mil mundos (Superhéroes Roberto Santiago) forma parte del título de una obra de lectura. Sus 328 páginas permiten seguirla por sesiones, retomando la historia donde se dejó; el título la identifica como el n.º 5 de Los Gamers Piratas.",
+      "texto": "La propuesta consiste en seguir una aventura de misterio vinculada al universo de los videojuegos. Sus 328 páginas permiten repartir la lectura en varias sesiones y comentar las posibles soluciones a los enigmas conforme avanza la historia.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite disponer de un ejemplar físico de 328 páginas para leer en casa o intercambiar con otros lectores. Kindle facilita llevar la aventura completa en un dispositivo electrónico sin añadir otro volumen a la mochila.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer físicamente las 328 páginas de Los Gamers Piratas 5. El juego de los mil mundos (Superhéroes Roberto Santiago) y conservar el ejemplar en una estantería. Kindle ofrece una alternativa digital para llevar la lectura en un dispositivo compatible sin transportar el libro impreso.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los Gamers Piratas 1. Destino: Mítica Infinite (Superhéroes Roberto Santiago) pertenece a la misma serie identificada en el título y comparte la autoría de Roberto Santiago. El volumen El juego de los mil mundos figura como n.º 5 y está firmado también por Eduardo de los Santos Molina, mientras que el primero incluye a Estíbaliz Burgaleta.",
+      "texto": "Los Gamers Piratas 1. Destino: Mítica Infinite (Superhéroes Roberto Santiago) pertenece a la misma serie de aventuras y comparte la autoría de Roberto Santiago. El título de El juego de los mil mundos lo identifica como el n.º 5, mientras que Destino: Mítica Infinite figura como el n.º 1.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788408260226"
@@ -44,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9d9f9ecf757aaae3",
+  "fuente_hash": "37391c98ab159be0",
   "origen": "chatgpt-web"
 }

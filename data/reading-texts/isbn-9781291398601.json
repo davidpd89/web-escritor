@@ -1,43 +1,45 @@
 {
   "id": "isbn-9781291398601",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Psicología aplicada I (Viendo pasar…), de Luis Fernández, encaja con quien busca una lectura breve de psicología aplicada vinculada a familia y crianza. No encaja si se busca ficción narrativa o un manual técnico extenso.",
+      "texto": "Para lectores que buscan psicología aplicada en formato corto y divulgativo. Psicología aplicada I (Viendo pasar…), de Luis Fernández, con 138 páginas, se mueve en psicología y familia y crianza; quien espere un manual académico con casos clínicos extensos no encaja con esta propuesta.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 138 páginas. Ese formato facilita subrayar y llevarlo en la mochila, y aguanta el uso cotidiano mejor que una edición digital para este tipo de libro.",
+      "texto": "Solo está en Tapa blanda, edición de Lulu.com en castellano con 138 páginas. Esa extensión en tapa blanda permite una lectura seguida sin dividirla en tomos y facilita tomar notas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Sin equilibrio no hay paz ni libertad. III. Evolución de la prehumanidad, también de Luis Fernández, mantiene la autoría y el enfoque reflexivo, pero Psicología aplicada I (Viendo pasar…) se centra en psicología aplicada y no en prehumanidad. Respecto a Amigos mejores: Construye amistades sanas, suelta las que no lo son y cura las heridas del pasado (GROU), de Alicia González, comparte el terreno de desarrollo personal, con distinto autor y objeto.",
+      "texto": "Sin equilibrio no hay paz ni libertad. III. Evolución de la prehumanidad, también de Luis Fernández, comparte autoría pero cambia el foco hacia evolución de la prehumanidad. 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia mantiene el ámbito de la psicología, aunque centrado en clínica infantojuvenil, mientras Psicología aplicada I (Viendo pasar…) se presenta como psicología aplicada general.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781471678110",
-        "isbn-9788419501820"
+        "isbn-9791388501142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32c44456eb7ced91",
+  "fuente_hash": "5a138d34cdd584af",
   "origen": "meta-web"
 }

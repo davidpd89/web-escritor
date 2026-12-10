@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee poesía contemporánea en castellano y sigue a Nicolás Rey en formato breve. No encaja con quien busque novela o ensayo extenso, porque Ballotage consta de 101 páginas en tapa blanda.",
+      "texto": "Para quien sigue la poesía en castellano de Nicolás Rey y busca textos breves. Ballotage, de Lulu.com, tiene 101 páginas y se encuadra en poesía, no en narrativa. Quien espere una novela extensa o un ensayo argumentativo no lo encontrará aquí.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
+        "idioma",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda en formatos_disponibles, en edición Tapa blanda · Lulu.com de Lulu.com en castellano. Ballotage consta de 101 páginas en tapa-blanda, un volumen de poesía ligero para subrayar y llevar marcado con tiras.",
+      "texto": "Solo figura en Tapa blanda, con 101 páginas en castellano. Con ese grosor se lee en una sentada y no abulta en la mochila. La edición es Tapa blanda · Lulu.com, de Nicolás Rey.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formato_edicion",
-        "titulo",
-        "categorias",
-        "idioma"
+        "idioma",
+        "edicion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Conflicto de Poderes, de Nicolás Rey, comparte autoría en poesía y formato en tapa blanda, pero es título distinto. Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en poesía y se diferencia por autor y por planteamiento.",
+      "texto": "Conflicto de Poderes, de Nicolás Rey, comparte autoría con Ballotage y plantea otro asunto desde la misma voz. (B)andadas, de David Rejas Plazas, coincide en el tema poético en castellano y se diferencia por ser de otro autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo",
-        "formato_edicion"
+        "idioma"
       ],
       "enlaces": [
         "isbn-9789870566175",
-        "isbn-9789560116741"
+        "isbn-9791388532122"
       ]
     }
   ],

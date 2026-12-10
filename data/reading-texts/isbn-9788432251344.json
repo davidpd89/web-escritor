@@ -4,53 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciudad de los prodigios (edición especial) (Biblioteca Breve) se dirige a lectores adultos interesados en la narrativa de Eduardo Mendoza y en las novelas de extensión amplia. Sus 576 páginas y su presentación como edición especial la distinguen de los libros breves o de las lecturas infantiles.",
+      "texto": "Encaja con lectores de novela histórica interesados en la narrativa de Eduardo Mendoza y en obras de extensión considerable. Sus 576 páginas plantean una experiencia de lectura distinta de la que busca quien prefiere relatos breves o textos históricos de carácter exclusivamente documental.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La ciudad de los prodigios (edición especial) (Biblioteca Breve) presenta la obra de Eduardo Mendoza en tapa dura, con 576 páginas en castellano. Publicada por Seix Barral, se identifica expresamente como una edición especial de Biblioteca Breve.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "idioma",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición especial de Eduardo Mendoza pertenece a la colección Biblioteca Breve de Seix Barral. Publicada en septiembre de 2026, reúne 576 páginas en castellano con encuadernación en tapa dura, características que identifican esta presentación editorial de la novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La ciudad de los prodigios (edición especial) (Biblioteca Breve) está disponible en tapa dura, con 576 páginas. Es una presentación física destinada a la lectura y conservación del volumen, que también puede utilizarse como regalo para lectores de Eduardo Mendoza.",
+      "texto": "La edición especial en tapa dura reúne 576 páginas en un volumen físico. La cubierta rígida ofrece protección durante el almacenamiento y las relecturas, aunque su extensión y encuadernación favorecen el uso en casa frente al transporte cotidiano.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciudad de los prodigios: Prólogo de Sergio Vila-Sanjuán ofrece otra edición de la misma novela de Eduardo Mendoza. Ambas comparten obra y autoría, pero se diferencian en su presentación editorial: una incorpora el prólogo mencionado en su título y la edición especial de Biblioteca Breve se publica en tapa dura con 576 páginas.",
+      "texto": "Comparte autoría con Estuche Premio Planeta y Finalista 2010, firmado por Eduardo Mendoza y Carmen Amoraga. Ambas publicaciones permiten conocer la narrativa de Eduardo Mendoza, aunque esta edición especial presenta una única novela histórica y la otra reúne obras de distintos autores en un estuche.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "numero_paginas",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788432240669"
+        "isbn-9788408097242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bda73853f9e23dc3",
+  "fuente_hash": "c144620fab3e731e",
   "origen": "chatgpt-web"
 }

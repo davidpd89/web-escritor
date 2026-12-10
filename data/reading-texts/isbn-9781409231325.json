@@ -1,44 +1,46 @@
 {
   "id": "isbn-9781409231325",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano Unha escola para tod@s e entre tod@s de Uxía Quintela Quintela Díaz y quiere un ensayo breve sobre escuela. No encaja si espera ficción o novela larga, porque consta de 84 páginas y la editorial lo incluye en ensayo.",
+      "texto": "Encaja con docentes o estudiantes de educación que buscan un texto breve de 84 páginas sobre escuela inclusiva titulado Unha escola para tod@s e entre tod@s, de Uxía Quintela Quintela Díaz. No encaja con quien busca ficción narrativa, porque la obra está catalogada en Manuales y formación y editada en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Unha escola para tod@s e entre tod@s suma 84 páginas y queda como cuaderno de lectura rápida y anotaciones. Al figurar solo como Tapa blanda en formatos_disponibles, toda la consulta se hace en la edición de Lulu Press, Inc.",
+      "texto": "Solo consta en Tapa blanda en formatos_disponibles, con 84 páginas en edición de Lulu Press, Inc. en castellano y formato tapa-blanda. Con esa extensión cabe en la mochila y permite subrayar y anotar para trabajo en el aula, sin versión digital o sonora listada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
         "editorial",
-        "formato_edicion"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, que aborda historia de México, Unha escola para tod@s e entre tod@s se centra en la escuela en 84 páginas. Con 1001 curiosidades de pkmn: 1ª generación comparte formato breve, pero difiere en tema y público.",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, que trata talento y transformación digital en empresa, Unha escola para tod@s e entre tod@s de Uxía Quintela Quintela Díaz se centra en escuela. Con (ADGD349PO) Programa avanzado en transformación digital comparte el carácter formativo, pero aquel es de empresa y este es de ámbito educativo.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073848442",
-        "isbn-9791388074264"
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5746ea9168a6a4df",
+  "fuente_hash": "8210f86d22d2fec4",
   "origen": "meta-web"
 }

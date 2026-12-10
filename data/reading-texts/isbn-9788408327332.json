@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Magic Animals. Misiones especiales 1 y 2 se dirige al público infantil que busca aventuras con elementos de fantasía. Su planteamiento se aleja de las lecturas realistas y de los libros centrados en contenidos informativos.",
+      "texto": "Estuche Magic Animals. Misiones especiales 1 y 2 encaja con lectores infantiles que disfrutan de las aventuras fantásticas y prefieren disponer de varias entregas juntas. Su propuesta se aleja de quienes buscan historias realistas o libros informativos sobre animales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El estuche reúne las misiones especiales identificadas en el título como 1 y 2, que pueden leerse consecutivamente. Sus 384 páginas permiten repartir la lectura en varias sesiones y seguir las aventuras de los personajes.",
+      "texto": "El estuche permite organizar la lectura de las misiones especiales en sesiones independientes. Sus 384 páginas ofrecen espacio para repartir la lectura entre varios días, avanzar por entregas y retomar cada aventura en el punto donde se interrumpió.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -21,12 +22,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, presentada como libro de cartón por Destino Infantil & Juvenil. Sus 384 páginas forman un volumen que puede guardarse junto a otros libros de la colección y utilizarse para sucesivas lecturas.",
+      "texto": "La edición física en tapa dura reúne 384 páginas y presenta las misiones especiales en un estuche. Esta presentación permite conservar las entregas juntas, protegerlas durante el almacenamiento y disponer de ellas como conjunto para regalo.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magic Animals 10. La guarida de las águilas y Magic Animals 11. El tesoro del laberinto comparten colección y autoría con este estuche. Los títulos de esas entregas presentan aventuras identificadas mediante escenarios concretos, mientras que el estuche agrupa las misiones especiales 1 y 2.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408303961",
+        "isbn-9788408316763"
       ]
     }
   ],

@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crisalida encaja con quien sigue la obra de Miriam Mejía y busca una lectura corta en castellano dentro de narrativa contemporánea. Con 88 páginas, no encaja con quien quiere una novela extensa o una trama de género muy marcada.",
+      "texto": "Encaja con lectores que buscan relatos breves en castellano y siguen la obra de Miriam Mejía. Crisalida, de Miriam Mejía, consta de 88 páginas en edición de Lulu.com y no encaja con quien busca novela larga o manual formativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 88 páginas que hacen ligero el traslado en bolso y cómoda la lectura en trayectos. Al ser tapa blanda de Lulu.com resulta manejable para anotar y releer.",
+      "texto": "Solo consta en Tapa blanda dentro de formatos_disponibles, con 88 páginas que se leen en una tarde y se anotan con facilidad. La edición de Lulu.com en tapa blanda, de Miriam Mejía, permite llevar Crisalida en bolso y consultarlo en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formato_edicion",
+        "editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con de fantasmas interiores y otras complejidades, de Miriam Mejía, mantiene la misma autoría y el tono contemporáneo, pero Crisalida es una pieza única y más breve. Frente a Bitácora del encierro, de Miriam Mejía, comparte la voz de la autora, aunque aquel sugiere un registro de encierro mientras este se presenta como narrativa independiente.",
+      "texto": "Frente a Bitácora del encierro, de Miriam Mejía, Crisalida comparte autora y formato breve pero es un título distinto de 88 páginas. Respecto a De fantasmas interiores y otras complejidades, de Miriam Mejía, mantiene el relato corto en castellano sin ampliarse a otra colección.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9780983448228",
-        "isbn-9781716032936"
+        "isbn-9781716032936",
+        "isbn-9780983448228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cd0acbf86a6139d",
+  "fuente_hash": "bc0619ca5acc855c",
   "origen": "meta-web"
 }

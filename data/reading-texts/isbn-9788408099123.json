@@ -4,25 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan en castellano Félix Fantoba y el Club de los Escapistas: 1 (Cuatrovientos +14), de Emilio Calderón, con 144 páginas y enfoque juvenil. No encaja con quien quiere narrativa adulta extensa, porque la editorial lo incluye en narrativa contemporánea y novela juvenil.",
+      "texto": "Encaja con lectores desde los 14 años que siguen colecciones de narrativa juvenil de misterio, como indica Cuatrovientos +14 en el título. No encaja con quien busque una novela para adultos o fuera del misterio y thriller juvenil.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Félix Fantoba y el Club de los Escapistas: 1 (Cuatrovientos +14), de Emilio Calderón, solo figura en Tapa blanda, edición de Planetalector en castellano con 144 páginas. Ese formato, de 144 páginas, resulta ligero para mochila escolar, de lectura seguida y para anotar pistas sin miedo a estropear una edición más delicada.",
+      "texto": "En tapa blanda, las 144 páginas de Félix Fantoba y el Club de los Escapistas: 1 (Cuatrovientos +14) se llevan en la mochila y se leen de un tirón. Es el único formato disponible para esta edición en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
         "numero_paginas",
+        "titulo",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Buscando lo Invisible, de Alondra Chavarría, comparte la adscripción a narrativa juvenil con intriga, aunque el de Emilio Calderón se presenta como primer volumen de serie. Frente a Cuatro Cristales Rotos: Los secretos pesan más que la nieve, de Diego Molina, coincide en el misterio para jóvenes, pero el título Cuatro Cristales Rotos apunta a secretos ligados a la nieve y este al Club de los Escapistas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789709630725",
+        "isbn-9789564238357"
       ]
     }
   ],

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Furia se orienta a lectores adultos interesados en narraciones sobre violencia, deseo y vínculos familiares marcados por el conflicto. La presencia de erotismo, sufrimiento y alteraciones de la conciencia la aleja de una lectura centrada en relaciones sentimentales ligeras o aventuras convencionales.",
+      "texto": "Furia encaja con lectores interesados en las relaciones familiares marcadas por la violencia, el deseo y el sufrimiento heredado. Se aleja de las novelas bélicas centradas en las campañas militares, pues concede mayor importancia a la intimidad de los personajes.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Furia propone una narración de estructura entrelazada, donde la guerra y las relaciones familiares condicionan las experiencias de varios personajes. Clyo Mendoza utiliza el desierto como escenario de una historia sobre herencias afectivas, identidades que se confunden y cuerpos atravesados por el deseo y la violencia.",
+      "texto": "La novela combina conflictos familiares con una exploración de la identidad y los límites de la conciencia. La guerra proporciona el contexto de unas relaciones en las que intervienen el erotismo, la locura y la transmisión del daño entre generaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Furia está disponible en tapa blanda y Kindle. La edición física tiene 264 páginas, apropiadas para una lectura continuada en papel; Kindle permite llevar el texto en un dispositivo móvil y retomar los pasajes dedicados a la conciencia y las relaciones entre personajes.",
+      "texto": "La tapa blanda de 264 páginas permite leer la novela en papel y conservarla sin ocupar demasiado espacio. La edición Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de la letra.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Furia y 25 últimos veranos (Memorias) permiten contrastar distintas formas de abordar la experiencia humana desde la narrativa. Clyo Mendoza construye una ficción sobre vínculos familiares y violencia, mientras que el título de Stephan Schäfer remite al terreno de las memorias.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],

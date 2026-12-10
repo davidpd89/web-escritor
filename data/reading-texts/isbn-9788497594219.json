@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores que aprecian las narrativas contemporáneas centradas en vínculos afectivos y familiares. No encaja en quienes buscan tramas de acción intensa o ciencia ficción, ya que el foco está en la dimensión sentimental de la historia.",
+      "texto": "Es para lectores de romance que siguen a Danielle Steel y buscan novela de 456 páginas. El precio del amor (Best Seller | Ficción) encaja con quien lee narrativa contemporánea centrada en familia y crianza; no encaja con quien busca ensayo o historia política.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 456 páginas ofrecen un formato ligero para leer en casa o llevar en el bolso. La versión Kindle permite llevar el libro entero en el dispositivo electrónico sin ocupar espacio físico.",
+      "texto": "El precio del amor (Best Seller | Ficción), de Danielle Steel, está en tapa blanda y en Kindle. En tapa blanda, como libro de bolsillo de Penguin Bolsillo, sus 456 páginas se leen seguidas y se prestan sin peso extra; en Kindle se lleva entero en el móvil y permite cambiar tamaño de letra y buscar. Edición en castellano de 23 de abril de 2003, con el mismo texto en ambos soportes.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con «El color de la esperanza» y «Nunca digas nunca», ambas centradas en reinicios vitales y emociones profundas. Se diferencia de «El color de la esperanza» por no estar ambientada en el País Vasco francés y de «Nunca digas nunca» al no partir de una crisis matrimonial de veinticinco años.",
+      "texto": "Con El color de la esperanza, de Danielle Steel, comparte autora y sello romance, pero aquel se ambienta en el País Vasco francés y este es El precio del amor (Best Seller | Ficción). Con Nunca digas nunca (Best Seller | Ficción), de Danielle Steel, coincide en historia de mujer que empieza de nuevo tras ruptura matrimonial, con distinta trama y personajes.",
       "evidencias": [
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788401040368",
@@ -36,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65b289de7b788d87",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "076775cbcf00108d",
+  "origen": "meta-web"
 }

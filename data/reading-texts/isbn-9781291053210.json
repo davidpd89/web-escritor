@@ -1,35 +1,32 @@
 {
   "id": "isbn-9781291053210",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un manual corto sobre grupo sanguíneo y pruebas pretransfusionales dentro de Divulgación científica. Grupo sanguíneo y pruebas pretransfusionales tiene 91 páginas en castellano y enfoque técnico de laboratorio. Quien espere novela o poesía no encuentra aquí ese contenido.",
+      "texto": "Para quien estudia o trabaja en laboratorio clínico y busca un texto centrado en Grupo sanguíneo y pruebas pretransfusionales. Por su inclusión en Manuales y formación y sus 91 páginas, encaja con consulta técnica breve; no encaja con quien quiera narrativa o temas no sanitarios.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda en formatos_disponibles para esta edición de Lulu.com. Grupo sanguíneo y pruebas pretransfusionales, con 91 páginas, en papel facilita subrayar protocolos y tenerlo a mano en el puesto. No hay en los datos versión Kindle ni audiolibro para consultar en móvil o escuchar.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en Tapa blanda según formatos_disponibles, en edición de Lulu.com de 91 páginas. Ese formato facilita llevarlo al laboratorio y anotar procedimientos junto al puesto de trabajo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se alinea con Alteraciones de los hematíes y técnicas de laboratorio y Alteraciones leucocitarias y pruebas de laboratorio, dos títulos del mismo bloque de laboratorio del catálogo. Grupo sanguíneo y pruebas pretransfusionales comparte temática de análisis y pruebas, pero se centra en grupo sanguíneo y pruebas pretransfusionales. Quien ya tiene uno de hematíes o leucocitos completa con este volumen específico.",
+      "texto": "Con Alteraciones de los hematíes y técnicas de laboratorio comparte enfoque de pruebas de laboratorio, pero uno se centra en hematíes y este en Grupo sanguíneo y pruebas pretransfusionales. Con Alteraciones leucocitarias y pruebas de laboratorio la diferencia es similar: misma línea técnica breve de 91 páginas, distinto objeto de estudio dentro del laboratorio.",
       "evidencias": [
         "titulo",
         "afines_catalogo",
-        "categorias"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781291081534",
@@ -39,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56e272c09c020b56",
+  "fuente_hash": "70b60f07ac6f08d2",
   "origen": "meta-web"
 }

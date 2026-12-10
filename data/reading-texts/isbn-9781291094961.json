@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781291094961",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes o técnicos que necesitan Métodos de determinación de proteínas plasmáticas. Con 66 páginas de contenido específico de laboratorio, no es para quien busque divulgación general o ficción.",
+      "texto": "Encaja con quien necesita un manual breve sobre determinación de proteínas plasmáticas y trabaja con 66 páginas de consulta directa en laboratorio. No encaja con quien busca narrativa o divulgación general fuera de Manuales y formación.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,28 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda dentro de formatos_disponibles, edición de Lulu.com de 66 páginas. El formato impreso facilita tenerlo a mano en el puesto de estudio y subrayar protocolos.",
+      "texto": "En tapa blanda, sus 66 páginas se subrayan, se llevan a prácticas y se prestan en clase sin depender de pantalla. Al figurar solo Tapa blanda en formatos_disponibles, no hay alternativa en digital para este título.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con Alteraciones de los hematíes y técnicas de laboratorio, que aborda técnicas de laboratorio centradas en hematíes, mientras Métodos de determinación de proteínas plasmáticas se centra en proteínas plasmáticas. Frente a Grupo sanguíneo y pruebas pretransfusionales, uno trata determinación de proteínas y el otro pruebas pretransfusionales y grupo sanguíneo.",
+      "texto": "Frente a Alteraciones de los hematíes y técnicas de laboratorio, comparte enfoque de manual corto de 66 páginas pero cambia el analito, de hematíes a proteínas plasmáticas. Con Alteraciones leucocitarias y pruebas de laboratorio mantiene estructura de manual técnico y varía el objeto de estudio hacia leucocitos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781291081534",
-        "isbn-9781291053210"
+        "isbn-9781291076714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc7ae5e5baaf6e4a",
+  "fuente_hash": "f5d40155110d774e",
   "origen": "meta-web"
 }

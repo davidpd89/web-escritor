@@ -4,33 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee Poesía breve y busca una entrega de 88 páginas; Coyunda recia (A los cuatro vientos) de Blanca Sarasúa Muñoz se presenta en esa colección. Quien busque narrativa extensa o novela juvenil de aventuras no encontrará aquí una trama continuada.",
+      "texto": "Para lectores de poesía que siguen la obra de Blanca Sarasúa Muñoz. Coyunda recia (A los cuatro vientos) es un poemario breve editado por Desclée de Brouwer, con 88 páginas en castellano. No encaja con quien busca novela o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda según formatos_disponibles, con 88 páginas de Desclée de Brouwer. Ese formato ligero permite llevarlo en mano, releer poemas sueltos y regalar sin volumen extra.",
+      "texto": "La única opción listada es Tapa blanda, con 88 páginas en castellano. Ese tamaño cabe sin peso en bolsa y se hojea con facilidad. La edición es Tapa blanda · Desclée de Brouwer, de Blanca Sarasúa Muñoz.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "edicion",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo comparte el formato de poemario breve, con una antología más extensa centrada en el paso del tiempo. 12 sones para 12 poetas también se mueve en poesía, pero desde el diálogo entre poetas y música, no desde una voz única.",
+      "texto": "Frente a (B)andadas, de David Rejas Plazas, comparte el encuadre en poesía pero con autoría distinta. Respecto a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en ser poemario en castellano y se diferencia en extensión y voz poética.",
       "evidencias": [
+        "categorias",
         "afines_catalogo",
-        "categorias"
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9789560116741",
-        "isbn-9791387753689"
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],

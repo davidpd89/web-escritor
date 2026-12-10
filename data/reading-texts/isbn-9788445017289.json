@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la fantasía que disfrutan de las narraciones acompañadas de ilustraciones. Sus 304 páginas requieren una lectura más prolongada que la de un cuento breve, por lo que responde menos a quienes buscan libros infantiles de lectura rápida.",
+      "texto": "Encaja con lectores infantiles y juveniles interesados en la fantasía ilustrada y con quienes disfrutan de la lectura compartida en familia. Sus 304 páginas requieren una dedicación distinta de la que supone un cuento ilustrado breve.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,26 +13,36 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición revisada reside en las ilustraciones de Alan Lee, frente a otras versiones ilustradas por el propio autor o con cantos decorados. Publicada por Minotauro en octubre de 2024, reúne 304 páginas en castellano bajo una encuadernación en tapa dura. Su propuesta editorial permite distinguir entre las ediciones que priorizan las ilustraciones interiores y aquellas que destacan por el acabado exterior del volumen.",
+      "texto": "Esta edición revisada incorpora ilustraciones de Alan Lee y pertenece a la biblioteca dedicada a Tolkien. Publicada por Minotauro, presenta 304 páginas en castellano y una encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "afines_catalogo"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar las ilustraciones de Alan Lee en un volumen físico destinado a la lectura y la consulta. Sus 304 páginas hacen que esta presentación resulte más apropiada para una biblioteca personal que para llevar el libro a diario.",
+      "texto": "La tapa dura protege las 304 páginas durante las relecturas y las sesiones de lectura compartida. El soporte físico permite detenerse en las ilustraciones de Alan Lee y conservar el ejemplar como parte de una colección.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte obra original con El hobbit (Nueva edición), aunque los nombres que acompañan al autor son distintos. La edición revisada incorpora ilustraciones de Alan Lee y presenta 304 páginas encuadernadas en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788467909227"
       ]
     }
   ],

@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wild Eyes: Mirada salvaje: Rose Hill 2 (Contraluz) encaja con lectores de narrativa romántica que buscan una novela de 440 páginas. El título la identifica como la entrega n.º 2 de Rose Hill, por lo que no responde a quien prefiere una lectura ajena al romance o busca expresamente una obra sin identificación de serie.",
+      "texto": "Encaja con lectores adultos de romance contemporáneo que buscan relaciones sentimentales ambientadas en localidades pequeñas, con protagonistas que arrastran conflictos personales. La presencia de contenido sexual y el protagonismo de la relación amorosa lo alejan del romance juvenil y de las historias centradas en la aventura.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura romántica contemporánea en la que confluyen la intimidad familiar, la exposición pública y la búsqueda de estabilidad personal. El conflicto sentimental enfrenta el deseo de construir una relación con las consecuencias de una carrera musical marcada por la atención mediática. El título lo identifica como el n.º 2 de Rose Hill.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y conservar las 440 páginas de Wild Eyes: Mirada salvaje: Rose Hill 2 (Contraluz) en papel. Kindle facilita llevar la novela en el móvil o lector electrónico, mientras que el audiolibro permite escucharla durante desplazamientos o actividades cotidianas.",
+      "texto": "La tapa blanda reúne 440 páginas para quienes prefieren conservar la novela en formato físico. Kindle permite llevar esa extensión en un dispositivo electrónico, mientras que el audiolibro ofrece la posibilidad de seguir la historia durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y género romántico con Powerless: Sin control: La saga Chestnut Springs: Libro 3 (Novela romántica). La diferencia está en la serie a la que pertenece cada obra y en el conflicto particular de esta entrega de Rose Hill, centrado en una cantante de country y un padre soltero dedicado al entrenamiento de caballos.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387739317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24c31b29e5dbafe6",
+  "fuente_hash": "74e7356aa48f9f39",
   "origen": "chatgpt-web"
 }

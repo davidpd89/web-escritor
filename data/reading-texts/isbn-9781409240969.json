@@ -1,34 +1,37 @@
 {
   "id": "isbn-9781409240969",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Propuesta didáctica para Educación Física de Enrique Rivas Pulpeiro encaja con docentes que necesitan una guía práctica para clase. Con 66 páginas, no es lectura para quien busque narrativa o poesía, porque la editorial la incluye en ensayo.",
+      "texto": "Encaja con docentes que necesitan una propuesta didáctica para Educación Física en castellano. No encaja con quien busca narrativa o ensayo general, porque es un texto de 66 páginas orientado a programación de aula.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Propuesta didáctica para Educación Física de Enrique Rivas Pulpeiro está en Tapa blanda según formatos_disponibles. Con 66 páginas, esa edición se abre bien en mesa, se puede llevar al gimnasio y anotar directamente.",
+      "texto": "Solo figura en tapa blanda, edición de Lulu Press en castellano de 66 páginas. Publicado el 25 de octubre de 2008, el formato de tapa blanda deja el libro abierto sobre la mesa para consultar la propuesta didáctica para Educación Física. Al no haber Kindle ni audiolibro en los formatos disponibles, la consulta depende del ejemplar físico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a El juego: Recurso metodológico para la educación física, de Enrique Rivas Pulpeiro, Propuesta didáctica para Educación Física de Enrique Rivas Pulpeiro comparte autor y enfoque en educación física. Ambos abordan recursos para clase, pero cada título propone un recorte distinto: uno centrado en el juego, el otro en propuesta didáctica.",
+      "texto": "Comparte autor y temática con El juego: Recurso metodológico para la educación física, ambos de Enrique Rivas Pulpeiro. Mientras Propuesta didáctica para Educación Física plantea la programación didáctica, El juego se centra en el juego como recurso metodológico.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781409247951"
@@ -37,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3cbae029c35305a",
+  "fuente_hash": "ec3f18d173e17418",
   "origen": "meta-web"
 }

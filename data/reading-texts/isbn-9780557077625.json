@@ -1,45 +1,45 @@
 {
   "id": "isbn-9780557077625",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Godi Gutierrez y busca un texto de Desarrollo personal en castellano; Libre Interpretación 2 consta de 160 páginas y la editorial la incluye en autoayuda. No encaja si se busca novela o un manual académico, porque su enfoque y su extensión apuntan a lectura breve de crecimiento personal.",
+      "texto": "Encaja con quien busca un ensayo breve de 160 páginas sobre interpretación libre y quiere leer a Godi Gutierrez en castellano. No encaja con quien busca poesía o una guía clínica reglada, pues la editorial lo incluye en autoayuda dentro de ensayo y Psicología.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Libre Interpretación 2 ofrece 160 páginas en un volumen ligero de Lulu Press, fácil de llevar y de anotar. Al estar disponible solo en ese formato, concentra la lectura en papel sin alternativa digital en esta edición.",
+      "texto": "Solo en Tapa blanda, edición de Lulu Press de 160 páginas del 11 de junio de 2009. El papel permite subrayado y relectura pausada; no hay edición Kindle para llevar en el móvil ni audiolibro para escucha.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
+        "fecha_publicacion",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "#Quiérete Mucho: Y otros clichés, de 【entity-Daniela Ginestar¦canonical_name=Daniela Ginestar】, comparte con Libre Interpretación 2 la autoría en castellano centrada en el trabajo personal y la autoayuda. 1 de 700. Mi historia, de Rocío Ortega López, también parte de una experiencia personal, pero Libre Interpretación 2 se presenta como segunda entrega y mantiene el foco en interpretación, no en relato biográfico.",
+      "texto": "Se acerca a Crisis ecológica, cambio climático y psicología humana, de Antoni Talarn, por compartir el encuadre en Psicología y ensayo, pero Libre Interpretación 2 no trata crisis ecológica. Frente a Anatomía de la nostalgia: Una disertación médica (fuera de colección), de Johannes Hofer, ambos son ensayos con base psicológica, con objeto distinto: interpretación libre frente a disertación médica sobre nostalgia.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789561238459",
-        "isbn-9791388202933"
+        "isbn-9788425453281",
+        "isbn-9791387970437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b49c5c56be5c170a",
+  "fuente_hash": "7f5a1550a4e3d298",
   "origen": "meta-web"
 }

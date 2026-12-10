@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos que buscan un acercamiento ligero y humorístico a la atención plena. No encaja con quien busque una guía técnica exhaustiva de meditación o con públicos infantiles, dado el tono ilustrado y las referencias de la colección Pequeños Clásicos Ilustrados.",
+      "texto": "Encaja con lectores que buscan humor sobre autoayuda y tiempo libre en formato breve. El libro de Jason Hazeley, 【entity-Joel Morris¦canonical_name=Joel Morris】 tiene 64 páginas y está en tapa dura, dentro de Pequeños Clásicos Ilustrados. No encaja con quien espera un manual práctico de mindfulness ni con quien evita la parodia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible es en tapa dura, una edición con 64 páginas que resiste bien el manejo frecuente. Al ser un libro de baja extensión, este formato físico compacto resulta práctico para llevárselo a cualquier parte sin necesidad de soportes digitales adicionales.",
+      "texto": "Solo consta tapa dura en formatos_disponibles, con 64 páginas de Debolsillo. Ese formato de tapa dura conserva mejor las ilustraciones y funciona como regalo de sobremesa. No hay edición 【entity-Kindle¦canonical_name=Kindle】 ni audiolibro listados para este título.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte coautoría y estilo gráfico con «El trastero (Pequeños Clásicos Ilustrados)», de Jason Hazeley, Joel Morris, aunque este aborda un tema de autoayuda. También se relaciona con «Diario de una ansiosa: Historias de mi supuesta vida adulta (Random Cómics)», de Beth Evans, en cuanto al humor gráfico sobre la vida cotidiana, pero sin el formato narrativo de historieta.",
+      "texto": "El trastero (Pequeños Clásicos Ilustrados), de Jason Hazeley, 【entity-Joel Morris¦canonical_name=Joel Morris】, comparte autores y colección con Mindfulness (Pequeños Clásicos Ilustrados). Ambos están editados por Debolsillo en tapa dura y suman 64 páginas cada uno. La diferencia es el tema que parodia, mindfulness en uno y trastero en otro.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788466337625",
-        "isbn-9788417247010"
+        "isbn-9788466337625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1063eabd43e9c565",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "meta-web"
 }

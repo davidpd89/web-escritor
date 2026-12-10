@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788467928570",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue a 【entity-Milo Manara¦canonical_name=Milo Manara】 y busca cómic y novela gráfica en 112 páginas con Coleccion manara 4. El perfume del invisible. No encaja con quien espera novela escrita o un relato largo autoconclusivo sin componente gráfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en Tapa dura dentro de formatos_disponibles, adecuada para 112 páginas de dibujo que se abren mejor en cartoné. Esa encuadernación protege las láminas y lo hace presentable como volumen de colección.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Colección 【entity-milo manara¦canonical_name=Milo Manara】 8. Odiseas iniciáticas (Comic europeo) comparte autor y colección, pero aquel agrupa odiseas iniciáticas y este se centra en El perfume del invisible. Con Odisea (Lumen Gráfica) también comparte autoría de 【entity-Milo Manara¦canonical_name=Milo Manara】 y lenguaje gráfico, cambiando el referente literario y el desarrollo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426434494"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "017f9eb35a2c38dd",
+  "origen": "meta-web"
+}

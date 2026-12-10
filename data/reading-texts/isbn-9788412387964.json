@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de arenas movedizas: 2 (Midian), de Carlton Mellick III, encaja con lectores interesados en la fantasía y las aventuras. Su clasificación por géneros lo aleja de quienes buscan una lectura centrada en el realismo cotidiano. El título lo identifica como el n.º 2 de Midian.",
+      "texto": "Encaja con quien busca La casa de arenas movedizas: 2 (Midian), de Carlton Mellick III, en Orciny Press, con 268 páginas y filiación en terror, aventuras y ciencia ficción. No encaja con quien espera relato infantil o manual, por tono y por el sello Midian.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa de arenas movedizas: 2 (Midian) se presenta en tapa blanda, con 268 páginas en castellano y edición de Orciny Press. Es un volumen físico que permite leer sin dispositivos electrónicos, colocar marcadores y consultar pasajes anteriores directamente en papel.",
+      "texto": "Consta solo en Tapa blanda según formatos_disponibles, en edición de Orciny Press de 268 páginas. Ese formato permite llevarla en bolsa y marcar páginas sin preocuparse por una sobrecubierta delicada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caníbales de caramelandia, de Carlton Mellick III, coincide en autor y en terror y aventuras de Orciny Press, con otro enfoque distinto a La casa de arenas movedizas: 2 (Midian). Bicho hambriento, de Carlton Mellick III, también es del mismo autor y se mueve en terror, con historia independiente y sin el número de entrega que marca este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412837278",
+        "isbn-9788412604207"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "207475a88d02343a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3228ef5bc5b178f2",
+  "origen": "meta-web"
 }

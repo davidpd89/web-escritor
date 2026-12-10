@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos) está orientado a lectores adultos que buscan ficción histórica con aventuras y componentes románticos. Su combinación de géneros se distancia tanto del romance exclusivamente sentimental como de la narrativa contemporánea sin ambientación histórica.",
+      "texto": "Encaja con lectores de novela histórica que disfrutan de la combinación de aventuras y componentes románticos. Sus 576 páginas requieren una dedicación mayor que la de una lectura breve y su naturaleza novelesca la distingue de los libros destinados al estudio documental de la historia.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada de verano pertenece a Penguin Bolsillo y está encuadernada en tapa blanda. Conserva una extensión de 576 páginas en castellano dentro de una presentación de bolsillo.",
+      "texto": "Esta edición especial limitada de verano pertenece a la colección de bolsillo de Penguin Bolsillo y se publica en junio de 2026. Reúne 576 páginas en castellano bajo una presentación en tapa blanda que favorece el transporte de una novela extensa.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 576 páginas de Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos) en formato de bolsillo. Permite conservar una novela extensa de Santiago Díaz en papel y transportarla sin recurrir a una edición de tapa dura, aunque su número de páginas supone un volumen considerable.",
+      "texto": "La tapa blanda de bolsillo permite transportar una novela histórica de 576 páginas sin recurrir a una encuadernación rígida. Su extensión favorece una lectura repartida en varias jornadas, tanto durante las vacaciones como en los desplazamientos cotidianos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, comparte el interés por recrear literariamente el pasado, aunque sitúa su relato en la prehistoria. La novela de Santiago Díaz combina la ambientación histórica con elementos de aventuras y romance, lo que establece una orientación narrativa diferente.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423370849"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fba6c2aab65c0e6",
+  "fuente_hash": "5fddbaa3d1f2def1",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este estuche se dirige a lectores adultos interesados en los clásicos románticos y en las obras de Emily Brontë y Charlotte Brontë. Reúne Cumbres borrascosas y Jane Eyre, por lo que responde menos a quien busca una única novela breve o una lectura infantil.",
+      "texto": "El estuche encaja con lectores interesados en la narrativa romántica clásica y en reunir las obras de Emily Brontë y Charlotte Brontë. Su extensión de 1112 páginas resulta menos adecuada para quienes buscan una lectura breve o prefieren adquirir una sola novela.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,23 +14,37 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Clásicos reúne Cumbres borrascosas y Jane Eyre en un estuche de tapa dura con cantos tintados. Publicada el 22 de octubre de 2026, suma 1112 páginas y presenta juntas las obras de Emily Brontë y Charlotte Brontë.",
+      "texto": "Reúne Cumbres borrascosas y Jane Eyre en un estuche de Penguin Clásicos con cantos tintados. La presentación en tapa dura y las 1112 páginas del conjunto distinguen esta edición de los volúmenes individuales.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para este estuche de 1112 páginas, distribuido entre dos obras clásicas. Su presentación conjunta y los cantos tintados permiten conservar ambos títulos en una misma edición física, también destinada a quien busca regalarlos juntos.",
+      "texto": "La presentación en tapa dura con cantos tintados responde a un uso de colección, conservación o regalo. Las 1112 páginas corresponden al conjunto de las novelas, por lo que su adquisición permite reunir ambas obras en una misma edición.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cumbres borrascosas (Penguin Clásicos) permite adquirir por separado la novela de Emily Brontë incluida en el estuche. La diferencia principal es que el conjunto incorpora también Jane Eyre, de Charlotte Brontë, y presenta las obras con cantos tintados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370311360",
+        "isbn-9788491057819",
+        "isbn-9788491056645",
+        "isbn-9788466391139",
+        "isbn-9788491055280"
       ]
     }
   ],

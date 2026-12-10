@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788467948868",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Antonio Altarriba, KEKO y buscan una historia corta en formato comic europeo. No encaja con quien quiere una novela de texto largo, porque son 64 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en Tapa blanda, con 64 páginas de 【entity-Norma Editorial¦canonical_name=Norma Editorial】. En tapa blanda se hojea rápido y se guarda sin ocupar mucho, útil para una lectura breve.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ala rota. Edición bolsillo: 1 comparte autoría de Antonio Altarriba y tono de memoria personal en cómic. Amber Blake. Edición integral (Súper BD) también es cómic europeo, pero con autoría de Lagardère Jade, Guice Butch y trama sobre una institución con abusos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467985047",
+        "isbn-9791388003592"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7ed9698d56409c53",
+  "origen": "meta-web"
+}

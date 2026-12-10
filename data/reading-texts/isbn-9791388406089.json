@@ -1,27 +1,46 @@
 {
   "id": "isbn-9791388406089",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en comprender las emociones, el pensamiento y la toma de decisiones desde la neurociencia. Su orientación hacia la psicología y el desarrollo personal se aparta de quienes buscan una novela o un tratado centrado exclusivamente en la anatomía cerebral.",
+      "texto": "Encaja con lectores interesados en comprender el funcionamiento cerebral de las emociones y su influencia sobre las decisiones cotidianas. Su perspectiva neurocientífica se distancia de las lecturas centradas exclusivamente en consejos motivacionales.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la relación entre las emociones, el razonamiento y la conducta desde la neurociencia. Virginia Russu aborda sentimientos asociados a la supervivencia y a las relaciones personales, vinculándolos con la capacidad de interpretar y regular las propias respuestas emocionales.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y subrayar físicamente sus 192 páginas sobre neurociencia, emociones y decisiones. La versión Kindle ofrece el mismo título en formato digital, para consultarlo desde un lector electrónico o la aplicación del móvil sin transportar el ejemplar impreso.",
+      "texto": "La edición en tapa blanda tiene 192 páginas y permite subrayar conceptos o incorporar anotaciones durante la lectura. Kindle facilita la consulta desde dispositivos electrónicos y evita transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por el funcionamiento cerebral con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara). Este último organiza su propuesta alrededor de la actividad cotidiana, mientras Virginia Russu centra la atención en los mecanismos emocionales y su regulación.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a2f19ba77a8c523",
+  "fuente_hash": "d8ddcab1210a2fd1",
   "origen": "chatgpt-web"
 }

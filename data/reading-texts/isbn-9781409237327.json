@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien quiere un panorama breve de la ópera desde sus inicios hasta el siglo XVII. Historia de la ópera y teatro musical: desde sus inicios hasta el siglo XVII de Tamar Adán García tiene 42 páginas y se encuadra en ensayo, por lo que no encaja con quien busca una biografía de compositores o un manual de canto.",
+      "texto": "Encaja con quien inicia el estudio de ópera y teatro musical y quiere un resumen desde sus inicios hasta el siglo XVII, de Tamar Adán García, en 42 páginas. No encaja con quien busca una historia completa hasta la actualidad, porque el título delimita el alcance y la extensión es breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 42 páginas muy manejables para llevar a clase o al teatro. La edición en castellano de Lulu Press de Historia de la ópera y teatro musical: desde sus inicios hasta el siglo XVII de Tamar Adán García funciona como apunte de consulta y para subrayar.",
+      "texto": "Se encuentra en Tapa blanda según formatos_disponibles, con 42 páginas en edición de Lulu Press en castellano. Ese formato permite llevarlo a clase o al teatro y subrayar fechas y obras.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, que recopila imágenes históricas, Historia de la ópera y teatro musical: desde sus inicios hasta el siglo XVII de Tamar Adán García ofrece un recorrido cronológico acotado de 42 páginas sobre ópera. Con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 comparte el foco en teatro musical, pero aquel se centra en zarzuelas montañesas y este en los inicios hasta el siglo XVII.",
+      "evidencias": [
         "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9791399183030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8766cd834522cc00",
+  "fuente_hash": "d21fd0a6de019087",
   "origen": "meta-web"
 }

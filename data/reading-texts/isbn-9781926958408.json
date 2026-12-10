@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores interesados en el pensamiento político de Karl Marx y Friedrich Engels que quieran acceder a una presentación ilustrada de su obra. No responde a la búsqueda de una novela de ficción ni de una introducción desvinculada del texto original.",
+      "texto": "Encaja con lectores interesados en el pensamiento comunista que desean combinar la lectura gráfica con la consulta del documento original. Su contenido político lo distancia de los cómics concebidos principalmente como entretenimiento narrativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda el pensamiento político de Karl Marx y Friedrich Engels mediante una serie ilustrada de cuatro capítulos. El volumen reúne la serie completa y el texto original del manifiesto comunista, combinando la lectura gráfica con la del documento político.",
+      "texto": "La edición presenta el pensamiento político de Karl Marx y Friedrich Engels mediante una serie ilustrada de cuatro capítulos acompañada del manifiesto original. Esta combinación permite contrastar la presentación gráfica de las ideas con su formulación escrita.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,12 +22,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es una tapa blanda de 184 páginas publicada por Red Quill Books. Este formato permite consultar en papel tanto los cuatro capítulos ilustrados como el texto original, conservando ambas partes reunidas en un único ejemplar.",
+      "texto": "La tapa blanda reúne en 184 páginas tanto la serie gráfica completa como el documento político original. El soporte físico permite alternar entre las ilustraciones y el texto, señalar pasajes y regresar a ellos durante una lectura comparada.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Manifiesto comunista. Ed. Especial (Ilustrados) comparte la autoría de Karl Marx y Friedrich Engels y la presentación ilustrada del mismo documento político. La particularidad de este volumen es que incorpora una serie gráfica organizada en cuatro capítulos junto al manifiesto original.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466347617",
+        "isbn-9791388306594"
       ]
     }
   ],

@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caricias al tiempo, de Diego Fortunato, encaja con quien lee poesía y busca un libro corto para leer por partes. Con 110 páginas, se ajusta a ratos breves y a relectura suelta. No encaja con quien espera una novela con trama continuada.",
+      "texto": "Caricias al tiempo de Diego Fortunato encaja con quien busca poesía en castellano en formato manejable. No encaja con quien espera novela histórica o ensayo, porque la editorial la incluye en poesía y consta de 110 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí figura en Tapa blanda, con 110 páginas, ligero y fácil de llevar para leer poemas sueltos. La edición de Lulu Press en tapa blanda permite abrirlo en cualquier página sin aparato. No hay en los datos otros formatos para este título.",
+      "texto": "Caricias al tiempo de Diego Fortunato solo está en Tapa blanda, 110 páginas en castellano en la edición de Lulu Press. Con esa extensión se lee en ratos cortos y se transporta sin peso, y el papel facilita releer y marcar versos sin depender de batería.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a EL PAPIRO (Primer libro de la trilogía EL PAPIRO)., comparte autor Diego Fortunato y editorial Lulu Press, pero cambia de género, de narrativa contemporánea a poesía. Comparado con 100 poemas para matar el tiempo, ambos son poesía breve en castellano, con distinta voz autoral.",
+      "texto": "Se puede poner al lado de EL PAPIRO (Primer libro de la trilogía EL PAPIRO)., de Diego Fortunato, del mismo autor pero orientado a trilogía, y de (B)andadas, de David Rejas Plazas. Caricias al tiempo se mantiene en poesía breve de 110 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781301208708",
-        "isbn-9789560116741"
+        "isbn-9791388532122"
       ]
     }
   ],

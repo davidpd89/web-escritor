@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788466353656",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca La vida mola (Best Seller | Ficción), de Raúl Gómez (Maraton Man), un libro de 272 páginas incluido en biografías y memorias y tiempo libre. No encaja con quien espera ficción inventada o manual técnico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda dentro de formatos_disponibles, con 272 páginas en libro de bolsillo de Penguin Bolsillo. Ese formato sirve para lectura diaria y para guardar sin cuidados especiales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alpinismo de secano: La esencia de la escalada natural (Literatura no ficción Desnivel) y Antihéroes Olímpicos (DIVULGACION), comparte el área de ocio y tiempo libre. La vida mola se diferencia por ser memoria personal de Raúl Gómez (Maraton Man), no una guía de técnica o de historias olímpicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498297461",
+        "isbn-9788467941517"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3312313eadaf9630",
+  "origen": "meta-web"
+}

@@ -4,33 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No eres tú, es el sistema se dirige a lectores juveniles interesados en comprender cómo las estructuras sociales influyen en sus decisiones cotidianas. Su combinación de ensayo y narrativa, con referencias a la cultura popular, se aleja de una novela de ficción y de un tratado exclusivamente académico.",
+      "texto": "Encaja con lectores jóvenes interesados en comprender cómo la sociedad condiciona sus decisiones, sus hábitos y su entorno. Se aleja de la autoayuda centrada exclusivamente en la responsabilidad individual, pues examina la influencia de las estructuras sociales.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Miriam Jiménez Lastra examina la relación entre la vida cotidiana, la meritocracia y el capitalismo de plataformas desde la sociología crítica. Utiliza referencias como Apple, Ikea y Pokemon Go para conectar conceptos sociales con experiencias reconocibles, mediante una combinación de ensayo y narrativa.",
+      "texto": "Miriam Jiménez Lastra aborda la meritocracia, el individualismo y el capitalismo de plataformas desde la sociología crítica. Combina recursos narrativos y argumentativos con referencias a la cultura popular y al consumo cotidiano para acercar conceptos sociológicos al público juvenil.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No eres tú, es el sistema está disponible en tapa blanda y Kindle. La edición física de Alfaguara contiene 192 páginas y solapas, mientras que la versión Kindle permite consultar sus explicaciones sociológicas en un lector electrónico o móvil.",
+      "texto": "La edición impresa tiene 192 páginas y una cubierta flexible con solapas, adecuada para subrayar conceptos y consultar pasajes durante el estudio. Kindle permite acceder al ensayo desde dispositivos compatibles y ajustar el tamaño de letra.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algoritmos de resistencia (Ensayo), de Emiliano Treré y Tiziano Bonini, comparte con No eres tú, es el sistema el interés por cuestiones vinculadas al entorno digital. Miriam Jiménez Lastra adopta una perspectiva sociológica más amplia, dirigida al público juvenil, que incorpora también la meritocracia y el individualismo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483813218"
       ]
     }
   ],

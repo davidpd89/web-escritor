@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en videojuegos relacionados con magos, bárbaros y elfos. Baldur's Gate forma parte de la Colección Videojuegos Legendarios, por lo que su planteamiento temático es distinto al de una novela fantástica protagonizada por esos personajes.",
+      "texto": "Encaja con aficionados a los videojuegos de rol, coleccionistas y lectores interesados en el desarrollo histórico de las franquicias. Su contenido documental sobre estudios, personajes y evolución del género lo diferencia de las novelas de fantasía y los manuales destinados a superar partidas.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de RBA Coleccionables presenta 152 páginas en castellano. Es una edición física que permite reunir este volumen con otros de la Colección Videojuegos Legendarios y mantenerlos organizados como conjunto editorial.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura documental e ilustrada sobre la evolución de Baldur’s Gate desde sus antecedentes en el rol de mesa hasta Baldur’s Gate 3. Examina la participación de BioWare, Black Isle Studios y Larian Studios, además de personajes como Minsc, Imoen, Astarion y Shadowheart.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura de RBA Coleccionables contiene 152 páginas en castellano y material gráfico. La encuadernación rígida favorece su conservación como pieza de colección y la consulta repetida de las ilustraciones, cronologías y contenidos dedicados a la historia de los videojuegos.",
+      "evidencias": [
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Castlevania. Drácula aterroriza las consolas | Colección Videojuegos Legendarios | Libro XXXIII y Half-life. La nueva generación del shooter | Colección Videojuegos Legendarios | Libro XXXVIII pertenecen a la misma colección. Comparten el interés por la historia del videojuego, pero sus respectivos focos son el enfrentamiento entre los Belmont y Drácula y la evolución de la acción en primera persona, frente al desarrollo del rol occidental que aborda este volumen.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410574694",
+        "isbn-9788410574748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "46549fc1f3700892",
+  "fuente_hash": "8c6455e9037a6274",
   "origen": "chatgpt-web"
 }

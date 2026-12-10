@@ -4,32 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Canciones rosa para una niña gris metal de René Rodríguez Soriano y lee poesía en formato breve de 64 páginas. No encaja con quien espera novela, ensayo o un poemario extenso de cientos de páginas.",
+      "texto": "Encaja con lectores de poesía que buscan un poemario corto de 64 páginas como Canciones rosa para una niña gris metal. No encaja con quien busca un manual o una novela extensa, es un libro en castellano incluido en poesía.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Canciones rosa para una niña gris metal mantiene sus 64 páginas en papel, cómodo para leer de una sentada y regalar. Es edición en castellano de Lulu.com, pensada para tener el texto a mano sin pantalla.",
+      "texto": "En Tapa blanda tiene 64 páginas, cómodo para tener en estantería y subrayar. En Kindle se lleva entero en el móvil y permite buscar versos, manteniendo el mismo texto en castellano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
+        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rumor de pez, de René Rodríguez Soriano, comparte autor con Canciones rosa para una niña gris metal y el mismo encuadre en poesía, pero con otro conjunto de poemas de René Rodríguez Soriano. El mal del tiempo, de René Rodríguez Soriano, también es de René Rodríguez Soriano en poesía, y permite comparar dos entregas breves del mismo autor.",
+      "texto": "Comparte autoría y género con Rumor de pez y con El mal del tiempo, ambos de René Rodríguez Soriano, por lo que coinciden en voz poética y en ser poemarios breves. La diferencia está en el libro concreto: Canciones rosa para una niña gris metal aporta otro conjunto de poemas dentro de la misma línea de poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9789993469162",
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3377a24959e9e3cd",
+  "fuente_hash": "4e532300a11e557c",
   "origen": "meta-web"
 }

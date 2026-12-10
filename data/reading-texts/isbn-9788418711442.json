@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La campaña escarlata: 2 (Los magos de la pólvora), de Brian McClellan, encaja con lectores de fantasía que también buscan aventuras en una narración extensa. Sus 606 páginas lo sitúan lejos de las lecturas breves y de quienes prefieren historias ajenas a los elementos fantásticos. El título lo identifica como el n.º 2 de Los magos de la pólvora.",
+      "texto": "La campaña escarlata: 2 (Los magos de la pólvora), de Brian McClellan, encaja con quien sigue fantasía de magos y pólvora y busca una entrega larga de 606 páginas. No encaja con quien quiere una historia autoconclusiva breve, porque el título lo identifica como el n.º 2 y forma parte de Los magos de la pólvora.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La campaña escarlata: 2 (Los magos de la pólvora) tiene una edición en tapa dura de 606 páginas, publicada por Gamon Fantasy. La encuadernación rígida proporciona protección física a un volumen extenso y permite conservarlo en una biblioteca o entregarlo como regalo.",
+      "texto": "La campaña escarlata: 2 (Los magos de la pólvora), de Brian McClellan, está solo en Tapa dura entre los formatos disponibles. Con 606 páginas en castellano y edición de Gamon Fantasy en tapa dura, el formato sostiene mejor el volumen para lectura larga y relectura en estantería.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "editorial",
+        "edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La república de otoño: 3 (Los magos de la pólvora), de Brian McClellan, La campaña escarlata: 2 (Los magos de la pólvora) comparte autor y serie, pero es la entrega anterior dentro de Los magos de la pólvora. Comparado con los títulos de fantasía juvenil listados en el catálogo, se diferencia por ser tapa dura de 606 páginas y por pertenecer a una saga adulta de Gamon Fantasy.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419767004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7967b17c1bd0f7ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1e970106deeaa3b1",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El problema final (edición serie) se dirige a lectores adultos interesados en los enigmas policiales clásicos y los crímenes aparentemente imposibles. Su planteamiento exige prestar atención a las deducciones y a las pistas, por lo que encaja menos con quienes buscan una historia centrada en la acción.",
+      "texto": "El problema final (edición serie) encaja con lectores de misterio que disfrutan examinando pistas y formulando hipótesis sobre los sospechosos. Su planteamiento deductivo y el aislamiento de los personajes lo alejan del thriller basado principalmente en persecuciones y acción física.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,22 +13,35 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela plantea un misterio de habitación cerrada en una isla aislada por un temporal, donde todos los huéspedes pueden resultar sospechosos. El investigador es un actor que interpretó a Sherlock Holmes y debe trasladar sus conocimientos cinematográficos a un crimen real. La resolución se articula como un desafío deductivo para el lector.",
+      "texto": "La novela plantea un misterio clásico de habitación cerrada, ambientado en una isla incomunicada en 1960. La investigación introduce una particularidad: quien debe interpretar las pistas es un actor que interpretó a Sherlock Holmes, no un detective profesional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El problema final (edición serie) está disponible en tapa blanda, con 328 páginas en castellano. Esta presentación de Penguin Bolsillo permite leer la novela en papel y transportarla sin el peso habitual de una edición de tapa dura.",
+      "texto": "Penguin Bolsillo publica esta edición en tapa blanda, con 328 páginas. La encuadernación flexible facilita llevar la novela durante desplazamientos y volver a los pasajes anteriores para contrastar pistas conforme avanza la investigación.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El problema final (edición limitada) (Best Seller | Ficción) corresponde a otra edición de la misma obra de Arturo Pérez-Reverte. Ambas permiten abordar el mismo misterio de habitación cerrada, mientras que El problema final (edición serie) se presenta en tapa blanda dentro de Penguin Bolsillo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466355278"
       ]
     }
   ],

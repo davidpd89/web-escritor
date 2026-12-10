@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cinco cuentos se dirige a lectores desde los 4 años interesados en historias ilustradas con humor y personajes diferentes. Sus relatos combinan recursos del álbum ilustrado y del cómic, por lo que se alejan de la narrativa infantil compuesta únicamente por texto.",
+      "texto": "Está dirigido a niños a partir de 4 años que disfrutan de las historias ilustradas con humor y a familias que practican la lectura compartida. Las introducciones de Posy Simmonds amplían su interés para lectores adultos familiarizados con la narrativa gráfica, aunque su propuesta se aleja de quienes buscan una novela extensa en prosa.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada comienza a los 4 años y la edición de Salamandra tiene 152 páginas en tapa dura. El volumen reúne cinco relatos de Posy Simmonds, acompañados de material original e introducciones de la autora, con una presentación que combina ilustración y narrativa gráfica.",
+      "texto": "La edad recomendada comienza a los 4 años y la edición presenta 152 páginas encuadernadas en tapa dura. Al reunir cinco historias que combinan recursos del cómic y del álbum ilustrado, permite distribuir la lectura en sesiones independientes en lugar de abordar todo el volumen de una vez.",
       "evidencias": [
         "edad_recomendada",
-        "editorial",
         "numero_paginas",
-        "edicion",
-        "autores",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 152 páginas en un volumen físico que puede utilizarse para lecturas compartidas y conservarse en una biblioteca infantil. La versión Kindle permite acceder a los cinco relatos desde un dispositivo compatible, aunque las ilustraciones hacen especialmente relevante el tamaño de la pantalla.",
+      "texto": "La tapa dura de 152 páginas favorece la lectura compartida y la conservación de una recopilación que combina texto e ilustraciones. Kindle permite transportar todas las historias en un dispositivo, aunque una pantalla amplia facilita apreciar la composición gráfica durante la lectura.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cinco cuentos comparte con Cuentos para fabricar sueños: Cuentos para ser leídos por las amamas y los aitites a sus nietos la posibilidad de disfrutar de historias breves en familia. La obra de Angel Susaeta Begoña plantea expresamente una lectura intergeneracional, mientras Posy Simmonds combina el lenguaje del cómic con el del álbum ilustrado e incorpora introducciones propias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409943760"
       ]
     }
   ],

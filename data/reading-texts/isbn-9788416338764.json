@@ -1,44 +1,44 @@
 {
   "id": "isbn-9788416338764",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien cursa el módulo MF0604 Puesta en servicio y operación de instalaciones solares térmicas y necesita el contenido técnico de Jose Cano Pina. No encaja con quien busca ciencia general, porque es un manual de 120 páginas de formación profesional.",
+      "texto": "Encaja con quien necesita un manual de formación sobre puesta en servicio y operación de instalaciones solares térmicas firmado por Jose Cano Pina. No encaja con quien busca literatura general, porque MF0604 Puesta en servicio y operación de instalaciones solares térmicas (SIN COLECCION) pertenece a Manuales y formación y consta de 120 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está solo como Tapa blanda en formatos_disponibles, con 120 páginas manejables en el taller y fáciles de consultar durante la puesta en servicio. La edición de Cano Pina S.l. en tapa blanda se deja anotar y llevar junto a la instalación.",
+      "texto": "Solo está disponible en tapa blanda, que para MF0604 Puesta en servicio y operación de instalaciones solares térmicas (SIN COLECCION) facilita la consulta rápida en taller con sus 120 páginas. El volumen de Cano Pina S.l. se guarda sin ocupar mucho espacio y resiste el uso como manual de trabajo.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de 10 Preguntas Clave en Psiquiatría Clínica: Genética en psiquiatría: depresión y ansiedad, de José Humberto Nicolini Sánchez, que aborda psiquiatría clínica y no instalaciones. También se separa de 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, centrado en divulgación numérica.",
+      "texto": "Comparte familia formativa con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, ambos en línea de manuales para cualificación, aunque uno trata gestión del talento y MF0604 Puesta en servicio y operación de instalaciones solares térmicas (SIN COLECCION) trata instalaciones solares térmicas. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, coincide en formato de manual estructurado, pero difiere en temática y en autoría de Jose Cano Pina.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388501135",
-        "isbn-9791388501142",
-        "isbn-9791388501159",
-        "isbn-9788466368216"
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40cd70dab472c2a7",
+  "fuente_hash": "8077c931390994cf",
   "origen": "meta-web"
 }

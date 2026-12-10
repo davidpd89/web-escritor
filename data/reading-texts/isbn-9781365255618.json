@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan poesía breve y concentrada. Haikus y (paréntesis), de Jaime Moreda Santamaría, tiene 50 páginas y está incluido en poesía, por lo que no encaja con quien busca novela o relato largo.",
+      "texto": "Para lectores que buscan haiku en español en formato muy corto, obra de Jaime Moreda Santamaría titulada Haikus y (paréntesis). Entra si interesa la poesía breve de 50 páginas en tapa blanda, no si se espera novela o ensayo extenso.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Haikus y (paréntesis) solo figura en tapa blanda según formatos_disponibles, con 50 páginas en edición de Lulu.com. Son 50 páginas en castellano, en tapa-blanda, con poemas breves que se prestan a relectura suelta. Como libro en papel, se hojea rápido y se tiene a mano para anotaciones.",
+      "texto": "La única opción listada es tapa blanda, con 50 páginas editadas por Lulu.com. Ese tamaño facilita llevarlo en el bolso y leerlo en ratos cortos, sin alternativa Kindle para este registro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Poemas a mujeres, de Jaime Moreda Santamaría, comparte autor y género poesía, con distinta selección de 50 páginas en Haikus y (paréntesis). Respecto a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en poesía y se diferencia en autoría y en enfoque de haikus con paréntesis.",
+      "texto": "Con Poemas a mujeres, de Jaime Moreda Santamaría, comparte autor y tono lírico breve, pero Haikus y (paréntesis) se ciñe al molde del haiku y al juego del paréntesis. Frente a (B)andadas, de David Rejas Plazas, coincide en poemario breve en español para lector de verso contemporáneo y se diferencia en voz poética y en que el de Moreda es de 2016 y 50 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
+        "fecha_publicacion",
         "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781312293434",
-        "isbn-9789560116741"
+        "isbn-9791388532122"
       ]
     }
   ],

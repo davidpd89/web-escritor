@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788411922784",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a profesionales adultos que trabajan con clientes empresariales y buscan aplicar inteligencia artificial a sus procesos comerciales. Su orientación hacia la captación, la conversión y la retención lo aleja de una introducción general a la tecnología o de una lectura centrada en consumidores particulares.",
+      "texto": "Está orientado a profesionales del marketing y las ventas entre empresas interesados en incorporar inteligencia artificial a sus procesos comerciales. Su especialización en la adquisición y fidelización de clientes lo diferencia de las introducciones generales a la inteligencia artificial o de los manuales de programación.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de formación empresarial centrada en el uso comercial de la inteligencia artificial en entornos B2B. Su ámbito comprende desde la identificación de clientes potenciales hasta su conversión comercial y el mantenimiento de la relación con ellos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esic Editorial ofrece esta obra en tapa blanda, con 240 páginas en castellano. El formato impreso facilita volver a las distintas etapas del proceso comercial y consultar sus aplicaciones de inteligencia artificial durante el trabajo.",
+      "texto": "La tapa blanda contiene 240 páginas en castellano de formación empresarial. El formato físico permite señalar contenidos relacionados con cada fase comercial, añadir anotaciones de trabajo y recuperar conceptos durante la planificación de estrategias de captación o fidelización.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa la aplicación de la tecnología al ámbito empresarial. Mientras ese título aborda la digitalización de la empresa en términos generales, ACELERA TU FUNNEL B2B CON IA: Inteligencia artificial aplicada a la captación, conversión y retención de clientes (Libros profesionales de empresa) delimita su alcance a los procesos comerciales entre empresas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75d870c2326e71d2",
+  "fuente_hash": "f914e6291ea2c0e1",
   "origen": "chatgpt-web"
 }

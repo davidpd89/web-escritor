@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de terror literario interesados en su combinación con la ciencia ficción. Por su orientación temática, encaja menos con quienes buscan una lectura centrada en las relaciones sentimentales o una historia de carácter humorístico.",
+      "texto": "Se dirige a lectores interesados en los clásicos del terror que incorporan elementos de ciencia ficción. Su extensión de 160 páginas encaja con quienes prefieren una lectura breve frente a las novelas de terror más voluminosas.",
       "evidencias": [
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial conmemorativa de Penguin Clásicos presenta la obra en castellano, con encuadernación en tapa dura y una extensión de 160 páginas. Pertenece a Ediciones Conmemorativas, una presentación diferenciada de las ediciones de otras colecciones.",
+      "texto": "Penguin Clásicos presenta una edición especial conmemorativa en castellano, encuadernada en tapa dura. El volumen tiene 160 páginas y su publicación está prevista para el 18 de marzo de 2027, características que permiten distinguirlo de otras ediciones de la obra.",
       "evidencias": [
         "titulo",
         "editorial",
         "idioma",
         "formato_edicion",
         "numero_paginas",
-        "afines_catalogo"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una cubierta rígida que protege las 160 páginas del volumen. Es una presentación adecuada para conservar el ejemplar en una biblioteca personal, regalarlo o recuperarlo en sucesivas relecturas.",
+      "texto": "La tapa dura favorece la conservación del ejemplar para quienes desean incorporarlo a una colección de clásicos del terror. Sus 160 páginas permiten disponer de un volumen de extensión reducida que también puede destinarse a regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En las montañas de la locura (Biblioteca Austral de Terror) y En las montañas de la locura (Austral Singular) contienen la misma obra que esta edición conmemorativa. La diferencia para el lector reside en la colección editorial y la presentación del ejemplar, que en esta edición consta de 160 páginas en tapa dura.",
+      "texto": "En las montañas de la locura (Biblioteca Austral de Terror) ofrece la misma obra en otra edición, frente al carácter conmemorativo de este volumen. El Sabueso y otros relatos (Novela gráfica) comparte autoría literaria, pero permite acercarse al terror mediante una narración gráfica en lugar de exclusivamente textual.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788432251337",
-        "isbn-9788432237676"
+        "isbn-9791387919139"
       ]
     }
   ],

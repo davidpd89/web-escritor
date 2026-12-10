@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781471084485",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Divulgación científica que buscan un apunte centrado en La fibrilación auricular y la cirugía cardiaca de Eladio Sánchez Domínguez. No encaja con quien quiere un tratado amplio de cirugía coronaria o valvular con controversias desarrolladas.",
+      "texto": "La fibrilación auricular y la cirugía cardiaca, de Eladio Sánchez Domínguez, encaja con quien necesita un manual breve sobre arritmia y cirugía cardiaca. No encaja con quien busca narrativa o una introducción general a la cardiología sin tecnicismos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,31 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 42 páginas que se leen de una sentada y se guardan como cuaderno de consulta. Ese formato de Lulu.com de 2012 concentra la edición y facilita llevarlo a rotación o biblioteca.",
+      "texto": "La fibrilación auricular y la cirugía cardiaca está en Tapa blanda, edición de Lulu.com en castellano con 42 páginas. Es un folleto corto de Eladio Sánchez Domínguez dentro de Manuales y formación. Con ese tamaño se consulta entre casos y se subraya sin depender de pantalla.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Afectación cerebral en cirugía cardiaca, de Eladio Sánchez Domínguez, comparte autor y ámbito quirúrgico pero cambia el foco cerebral por la fibrilación auricular. Frente a Controversias en cirugia coronaria, de Eladio Sánchez Domínguez, mantiene el formato breve y el mismo sello, pero reduce la extensión a 42 páginas y evita la discusión de controversias.",
+      "texto": "Frente a Afectación cerebral en cirugía cardiaca, del mismo Eladio Sánchez Domínguez, comparte editorial y ámbito de cirugía cardiaca, pero varía el foco de complicación neurológica a arritmia. Respecto a Controversias en cirugia valvular, también de Eladio Sánchez Domínguez, coincide en formato manual y cambia de fibrilación a patología valvular.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781471084546",
-        "isbn-9781471647178"
+        "isbn-9781471647192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b23716040c2062d",
+  "fuente_hash": "732e1c1b55923c9f",
   "origen": "meta-web"
 }

@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura corta en castellano sobre un laberinto como El Laberinto de Pedro N. González, con tono de exploración histórica. No encaja con quien busca manuales de empresa o ficción contemporánea y no quiere un relato de trasfondo histórico.",
+      "texto": "El Laberinto de Pedro N. González encaja con lectores interesados en Historia y en Política y actualidad que busquen un volumen de 195 páginas. No encaja con quien espere ficción de género, porque la edición se encuadra en historia.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda dentro de formatos_disponibles, con 195 páginas en formato tapa-blanda. Con ese grosor resulta cómodo para lectura seguida y para subrayar sin forzar el lomo.",
+      "texto": "El Laberinto solo figura en Tapa blanda dentro de formatos_disponibles, con 195 páginas que facilitan subrayar y llevar de un sitio a otro. La edición de Lulu.com del 2011-06-06 sirve para consulta, préstamo y anotación al margen.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a La Planificacion Estrategica para la mediana y pequeña empresa, de Pedro N. González por compartir autoría y tono de manual sobre gestión. El Laberinto cambia de objeto y propone un recorrido histórico distinto.",
+      "texto": "Frente a La Planificacion Estrategica para la mediana y pequeña empresa de Pedro N. González, El Laberinto comparte autoría y tono expositivo pero cambia de tema, de la estrategia empresarial a la historia reciente. Junto a Las empresas cooperativas y el Arte Empresarial del mismo autor, mantiene la mirada práctica y el público adulto interesado en comprender organizaciones, con objeto distinto.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781291307795"
+        "isbn-9781291307795",
+        "isbn-9781257835348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd2cebd86a24f0b5",
+  "fuente_hash": "3cb552db89d5f96e",
   "origen": "meta-web"
 }

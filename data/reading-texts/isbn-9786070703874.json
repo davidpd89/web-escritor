@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los doce / The Twelve: El comienzo de una nueva era para la humanidad / A New Beginning for Humanity encaja con lectores que siguen aventuras firmadas por William Gladstone. Son 245 páginas en castellano publicadas por Editorial Diana S.a. de C.v. No encaja si se busca novela contemporánea centrada en lo urbano o poesía.",
+      "texto": "Los doce / The Twelve: El comienzo de una nueva era para la humanidad / A New Beginning for Humanity de William Gladstone encaja con quien busca Aventuras en tapa blanda. No encaja con quien quiere otro género o una lectura en otro idioma distinto de es.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda según formatos_disponibles, y ese formato recoge las 245 páginas de Los doce / The Twelve: El comienzo de una nueva era para la humanidad / A New Beginning for Humanity. Esa presentación en tapa blanda facilita llevarlo y guardarlo en estantería estándar. No hay en esta ficha edición en tapa dura, Kindle o audiolibro.",
+      "texto": "Circula en Tapa blanda, con 245 páginas que caben en mochila y permiten lectura continuada. Al ser el único formato en formatos_disponibles, no hay alternativa en Kindle o audiolibro para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 6. Corto Maltés En Siberia (B/N), Los doce / The Twelve: El comienzo de una nueva era para la humanidad / A New Beginning for Humanity comparte el componente de Aventuras pero cambia autoría y extensión. Con Abril Abremundos 1 - El bosque susurrador (Montena) coincide en aventuras, aunque uno es obra de William Gladstone de 245 páginas y el otro es una serie middle grade de Mar Benegas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467944372",
+        "isbn-9791387972936"
       ]
     }
   ],

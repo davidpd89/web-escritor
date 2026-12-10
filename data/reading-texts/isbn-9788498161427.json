@@ -4,44 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Constituciones fundacionales del Perú: 49 (Leyes), de Varios autores, en tapa blanda de Linkgua Ediciones. Con 48 páginas y encuadre en derecho, historia, poder y política, se aparta de quien espera narrativa o un manual extenso.",
+      "texto": "Es para quien necesita el texto de las constituciones fundacionales del Perú en edición breve. Constituciones fundacionales del Perú: 49 (Leyes), de Varios autores, con 48 páginas, encaja con lectores de derecho, historia y poder y política; no encaja con quien busca novela o guía de pareja.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 48 páginas se manejan como cuaderno de consulta y se subrayan sin peso. Es la presentación recogida en formatos_disponibles para esta edición de 2005.",
+      "texto": "Solo está en tapa blanda de Linkgua Ediciones. Con 48 páginas, en tapa blanda funciona como cuaderno de consulta legal que cabe en carpeta y se subraya.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "fecha_publicacion",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Constitución de La Gran Colombia de 1821: 36 (Leyes), de Varios autores, comparte editorial Linkgua Ediciones, colección Leyes y autoría colectiva. Constituciones fundacionales del Perú: 49 (Leyes) consta de 48 páginas y se centra en Perú.",
+      "texto": "Con Constitución de La Gran Colombia de 1821: 36 (Leyes), de Varios autores, comparte colección Leyes y autoría de Varios autores, pero aquella es de Gran Colombia y esta de Perú. Con Constitución de las Provincias Unidas del Centro de América: 37 (Leyes), de Varios autores, coincide en ser texto constitucional fundacional breve, con distinto territorio y proceso histórico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788498161342"
+        "isbn-9788498161342",
+        "isbn-9788498161359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab65685bebd0018a",
+  "fuente_hash": "41194c1b2e36afc3",
   "origen": "meta-web"
 }

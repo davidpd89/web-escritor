@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Once 1. El delantero que volaba al atardecer. Edición limitada a precio espe (Superhéroes Roberto Santiago) se orienta a lectores infantiles interesados en aventuras, superhéroes y misterios. No es una lectura dirigida principalmente a quienes buscan narrativa realista o historias ajenas a la acción.",
+      "texto": "Está dirigido al público infantil que disfruta de las aventuras de superhéroes con elementos fantásticos y referencias al fútbol. Sus 368 páginas plantean una lectura más extensa que la de un cuento breve, por lo que encaja menos con quienes buscan historias para terminar en una sola sesión.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Destino Infantil & Juvenil está publicada en castellano y pertenece a la línea Superhéroes Roberto Santiago. El título incorpora la indicación de edición limitada a precio especial y la fecha de publicación es el 2025-07-02.",
+      "texto": "Es una edición limitada en tapa blanda publicada por Destino Infantil & Juvenil en julio de 2025. El volumen contiene 368 páginas en castellano y el título lo identifica como el n.º 1 de Los Once.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Once 1. El delantero que volaba al atardecer. Edición limitada a precio espe (Superhéroes Roberto Santiago) se ofrece en tapa blanda, con 368 páginas. Es una opción de lectura física que puede transportarse y guardarse en una estantería sin el peso propio de una encuadernación rígida.",
+      "texto": "La tapa blanda permite llevar las 368 páginas en la mochila sin el peso adicional de una cubierta rígida. Es un formato práctico para distribuir la lectura entre varias sesiones en casa o durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Once 10. El brazalete dorado (Superhéroes Roberto Santiago) comparte colección y autoría con este libro. La diferencia está en la numeración de sus títulos y en la participación de Eduardo de los Santos Molina como coautor de la otra entrega.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408311072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dc2607ed3d01517",
+  "fuente_hash": "e1caf38e9c753b53",
   "origen": "chatgpt-web"
 }

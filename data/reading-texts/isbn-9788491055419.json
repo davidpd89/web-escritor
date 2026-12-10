@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788491055419",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca clásicos de ciencia ficción en castellano de H.G. Wells y quiere una lectura breve de 224 páginas. No encaja con quien evita las ediciones de bolsillo centradas en clásicos y ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 224 páginas de El hombre invisible (Penguin Clásicos) se manejan como libro de bolsillo de Penguin Clásicos. En Kindle, el mismo texto se lleva completo en el móvil para consultas rápidas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Guerra de los mundos / The War of the Worlds (Penguin Clasicos) comparte sello Penguin Clásicos y ciencia ficción, pero cambia la invisibilidad por invasión a gran escala. La máquina del tiempo: Ediciones icónicas (Penguin Clásicos) mantiene el mismo sello y la brevedad de 224 páginas del original, centrada en el viaje temporal en lugar del experimento óptico.",
+      "evidencias": [
+        "afines_catalogo",
+        "editorial",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073837675",
+        "isbn-9788491052395"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "083ce9ccfd2a9dcd",
+  "origen": "meta-web"
+}

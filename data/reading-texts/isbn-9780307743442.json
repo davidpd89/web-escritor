@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un testimonio en primera persona de Maria Antonieta Collins que combina biografía, ensayo y autoayuda en torno al humor ante la adversidad. No encaja con quien espera novela o manual técnico, porque la obra se inscribe en biografías y memorias, desarrollo personal y ensayo y suma 209 páginas.",
+      "texto": "Encaja con quien busca una memoria personal contada con humor sobre cómo afrontar una etapa difícil, en la línea de Biografías y memorias y Desarrollo personal. No encaja con quien espera novela o ensayo académico; es un relato en primera persona de 【entity-Maria Antonieta Collins¦canonical_name=Maria Antonieta Collins】 de 209 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 209 páginas en la edición de PRH Grupo Editorial, se maneja bien para anotar y compartir. No hay en formatos_disponibles 【entity-Kindle¦canonical_name=Kindle】 ni audiolibro, así que esa edición es la única vía de lectura.",
+      "texto": "Solo está en tapa blanda, con 209 páginas de PRH Grupo Editorial, cómodo para lectura seguida y para anotar. Al ser edición en tapa blanda, se guarda fácil y se presta sin depender de dispositivo.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Estoy aquí: Todo lo que le conté a mi diario sobre mi trastorno alimentario, de Maria Crivillé, comparte el componente de relato personal en primera persona, pero cambia la temática del humor resiliente al diario sobre trastorno alimentario. Con 1 de 700. Mi historia, de Rocío Ortega López, también parte de una historia vivida, aunque con otro protagonista y otro contexto.",
+      "texto": "Comparte con Aprendiendo a crecer desde la magia interior, de Carmen Roca Nadal, el partir de una vivencia personal contada en primera persona dentro de Desarrollo personal. Se diferencia de Antihéroes Olímpicos (DIVULGACION), de Cris Broquetas & Paula Blumen, que se centra en deporte olímpico, mientras ¿Muerta?... ¡Pero de la risa! / Dying, But of Laughter se mueve en Biografías y memorias con el sello de Maria Antonieta Collins.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791387813895",
-        "isbn-9791388202933"
+        "isbn-9788467941517",
+        "isbn-9791399265217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a78f0320d608e0b",
+  "fuente_hash": "dccb70e4454d761a",
   "origen": "meta-web"
 }

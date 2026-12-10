@@ -1,40 +1,53 @@
 {
   "id": "isbn-9788410908413",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El burlador de Sevilla: Edición con prólogo y notas se dirige a lectores adultos interesados en el teatro y en las obras literarias acompañadas de material explicativo. Su naturaleza dramática lo diferencia de una novela convencional, mientras que el prólogo y las notas aportan apoyo para su lectura.",
+      "texto": "Encaja con lectores interesados en el teatro y en el estudio de la obra de Tirso de Molina. Su naturaleza dramática y la presencia de notas responden a una experiencia de lectura distinta de la novela convencional.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de El burlador de Sevilla: Edición con prólogo y notas incorpora los dos elementos complementarios anunciados en el título: un prólogo y notas. Editorial Letra Minúscula la publicó el 19 de octubre de 2026 en castellano, con 176 páginas y encuadernación en tapa blanda.",
+      "texto": "La incorporación de un prólogo y notas distingue esta edición de una publicación que contenga únicamente el texto dramático. Editorial Letra Minúscula presenta la obra en un volumen de 176 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El burlador de Sevilla: Edición con prólogo y notas se ofrece en tapa blanda, con 176 páginas. Esta presentación permite leer el texto y consultar las notas en el mismo ejemplar, además de facilitar su transporte por su extensión relativamente breve.",
+      "texto": "La tapa blanda ofrece un volumen de 176 páginas manejable para la lectura y el estudio. El soporte físico permite alternar entre el texto teatral y las notas, además de incorporar anotaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adolescentes. Antología de obras breves teatrales comparte con este libro el empleo del género dramático. La diferencia reside en que la edición de Tirso de Molina se concentra en una obra acompañada de prólogo y notas, mientras que la antología reúne varias piezas teatrales breves.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7603c6fa95c6e08d",
+  "fuente_hash": "b35792725f992ccb",
   "origen": "chatgpt-web"
 }

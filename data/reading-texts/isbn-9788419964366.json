@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles interesados en el cosmos y en las personas que contribuyeron a comprender el universo. Su enfoque combina ciencia y figuras biográficas, por lo que se aleja de una novela de aventuras espaciales o de una historia de ficción.",
+      "texto": "Encaja con lectores jóvenes interesados en el universo y en las personas vinculadas al desarrollo del conocimiento científico. Su componente biográfico lo diferencia de los manuales destinados al aprendizaje técnico de una disciplina científica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje del libro son los visionarios relacionados con la construcción del conocimiento sobre el universo. Antonio Pérez-Verde aborda esta materia desde un terreno que combina divulgación científica y biografías, en una obra de 280 páginas publicada dentro de la colección Arca de Darwin.",
+      "texto": "Antonio Pérez-Verde aborda el conocimiento del cosmos mediante una perspectiva que combina ciencia y biografía. El protagonismo recae en las figuras vinculadas a la construcción de nuestra comprensión del universo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pioneros del cosmos: Los visionarios que dieron forma a nuestro universo: 22 (Arca de Darwin) está disponible en tapa blanda. Sus 280 páginas forman un volumen de papel que puede leerse de manera continuada o retomarse para consultar los contenidos relacionados con el cosmos y sus protagonistas.",
+      "texto": "La edición en tapa blanda contiene 280 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y utilizar el ejemplar físico para señalar pasajes relacionados con las figuras científicas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 50 cosas que hay que saber sobre IA, de Keith Mansfield, el propósito de acercar conocimientos científicos al lector. Antonio Pérez-Verde centra su obra en el cosmos y sus figuras destacadas, mientras que Keith Mansfield aborda la inteligencia artificial.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434441309"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c11484555ecd4331",
+  "fuente_hash": "a3229a716be5f4c5",
   "origen": "chatgpt-web"
 }

@@ -4,52 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos de misterio y thriller que buscan una novela de intriga. El Silencio de la Ciudad Blanca (edición especial con cantos decorados): SERIE KRAKEN: 1 (Autores Españoles e Iberoamericanos) encaja menos con quienes prefieren relatos sin suspense o buscan una lectura infantil.",
+      "texto": "Se dirige a lectores de novelas de misterio que disfrutan siguiendo interrogantes a lo largo de una narración extensa. Sus 480 páginas y su pertenencia a una serie literaria encajan menos con quienes buscan relatos breves o lecturas centradas en el romance.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición se distingue por los cantos decorados y su presentación en tapa blanda. Editorial Planeta la publicó el 26 de noviembre de 2025, con 480 páginas en castellano. El título la identifica como el n.º 1 de SERIE KRAKEN.",
+      "texto": "Esta edición especial incorpora cantos decorados y presenta la novela en tapa blanda. Publicada por Editorial Planeta en noviembre de 2025, reúne 480 páginas en castellano y se distingue por el acabado ornamental de los bordes del papel.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 480 páginas en papel y conservar los cantos decorados que caracterizan esta edición. Es una opción para quien quiere reunir los volúmenes de SERIE KRAKEN con una presentación específica, sin recurrir a una encuadernación rígida.",
+      "texto": "La tapa blanda combina las 480 páginas de la novela con el acabado decorativo de los cantos. La encuadernación flexible permite alternar la lectura doméstica con los desplazamientos, mientras que la decoración exterior aporta un elemento distintivo para conservar el ejemplar o regalarlo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos) comparte autora, género y presentación, pero el título lo identifica como el n.º 4 frente al n.º 1 de esta obra. El Silencio de la Ciudad Blanca (edición ilustrada 10.º aniversario) (Autores Españoles e Iberoamericanos) permite comparar otra presentación del mismo título, centrada en su carácter ilustrado.",
+      "texto": "Comparte autora y serie con El Libro Negro de las Horas (edición especial con cantos decorados): SERIE KRAKEN: 4 (Autores Españoles e Iberoamericanos). Ambos títulos presentan cantos decorados, pero ocupan posiciones diferentes dentro de la serie: el título de esta novela la identifica como el n.º 1.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408310938",
-        "isbn-9788408322702",
-        "isbn-9788408331650"
+        "isbn-9788408310938"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b523421a755fa9b0",
+  "fuente_hash": "5b4365ad4c1ee9ff",
   "origen": "chatgpt-web"
 }

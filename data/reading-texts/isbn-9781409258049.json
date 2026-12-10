@@ -1,45 +1,44 @@
 {
   "id": "isbn-9781409258049",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un texto técnico sobre Sistemas de dirección en el automóvil, de Isaac Paz Cabado, en castellano. No encaja con quien espera relato o ensayo general, porque la obra consta de 62 páginas y la editorial la incluye en ciencia con enfoque práctico.",
+      "texto": "Encaja con quien necesita Manuales y formación sobre el automóvil y quiere una introducción de 62 páginas. No encaja con quien busque una novela o un ensayo general, porque Sistemas de dirección en el automóvil, de Isaac Paz Cabado, está incluido por la editorial en ciencia.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda según formatos_disponibles, con 62 páginas que facilitan la consulta rápida en taller o aula. La edición de Lulu Press en tapa blanda permite abrirlo sobre la mesa y subrayar esquemas sin peso extra.",
+      "texto": "Está disponible en Tapa blanda según formatos_disponibles, con 62 páginas en tapa blanda de Lulu Press. Ese formato permite consultar esquemas en papel y llevarlo al taller, sin versión Kindle ni audiolibro en este registro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, ambos están en ciencia, pero Sistemas de dirección en el automóvil es un manual específico de automoción y no un ensayo divulgativo general. Respecto a 10 Preguntas Clave en Psiquiatría Clínica: Genética en psiquiatría: depresión y ansiedad, de José Humberto Nicolini Sánchez, comparte formato breve de Lulu Press, mientras uno trata mecánica y el otro psiquiatría clínica.",
+      "texto": "Comparte carácter de manual con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, ambos se presentan como material de formación técnica. Se diferencia de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, que trata habilidades y transformación digital en empresa, mientras Sistemas de dirección en el automóvil trata sistemas de dirección en el automóvil.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "editorial"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388501135",
-        "isbn-9791388501142",
-        "isbn-9791388501159",
-        "isbn-9788466368216"
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88d700707e94849a",
+  "fuente_hash": "9ad205ae472a58cc",
   "origen": "meta-web"
 }

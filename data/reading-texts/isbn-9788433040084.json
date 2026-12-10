@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788433040084",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro se dirige a lectores adultos interesados en psicoterapia, trastornos de la personalidad y regulación emocional. Por su enfoque sobre el funcionamiento interpersonal y los modelos terapéuticos, queda alejado de quien busque una narración de experiencias personales o consejos generales de bienestar.",
+      "texto": "Está orientado a profesionales y estudiantes de psicología interesados en ampliar su formación en psicoterapia cognitiva. Su especialización en trastornos de la personalidad lo aleja de las lecturas generalistas de desarrollo personal.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura especializada sobre la terapia contextual de esquemas desde una perspectiva integradora. Relaciona los trastornos de la personalidad con las dificultades para regular las emociones y desenvolverse en las relaciones interpersonales.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,27 +20,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 408 páginas en castellano, adecuadas para una lectura de estudio con anotaciones y consultas posteriores. Su presentación física permite trabajar sobre los conceptos terapéuticos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 408 páginas dedicadas a un ámbito especializado de la psicoterapia. El soporte físico permite incorporar anotaciones y señaladores para recuperar conceptos durante el estudio o la consulta profesional.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) comparte el interés por la intervención psicoterapéutica, pero se centra en adolescentes y terapia breve. Terapia contextual de esquemas. Un enfoque integrador de los trastornos de la personalidad, la desregulación emocional y el funcionamiento interpersonal.: 305 (PSICOTERAPIAS COGNITIVAS) aborda los esquemas, la personalidad y las relaciones interpersonales desde una perspectiva integradora.",
+      "texto": "Comparte el ámbito de la intervención psicológica con Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales). La diferencia reside en el modelo terapéutico y su aplicación: la atención a cuidadores informales frente al tratamiento de dificultades emocionales, interpersonales y de personalidad mediante la terapia contextual de esquemas.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425453595"
+        "isbn-9791370384241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1657c63dc171477e",
+  "fuente_hash": "181c67ee08ca35da",
   "origen": "chatgpt-web"
 }

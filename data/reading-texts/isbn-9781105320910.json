@@ -4,44 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Señorita Supermán Revisited, de Regina Swain, encaja con quien busca narrativa contemporánea breve en castellano, con 74 páginas. Quien espere un tratado de religión y espiritualidad o un manual técnico no encuentra aquí su enfoque.",
+      "texto": "La Señorita Supermán Revisited, de Regina Swain, encaja con quien busca Relatos breves en castellano para una lectura de una tarde. Quien espere una novela larga, un ensayo o un manual no lo encontrará aquí, porque el libro consta de 74 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda dentro de formatos_disponibles, con 74 páginas en edición de Lulu.com de 2011-12-04. Ese volumen ligero en tapa blanda se lee de una sentada y se guarda sin ocupar sitio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
         "formato_edicion"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda según formatos_disponibles, con 74 páginas en la edición de Lulu.com. Ese formato facilita llevar La Señorita Supermán Revisited, anotar y guardar en estantería sin ocupar mucho sitio.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, La Señorita Supermán Revisited comparte la etiqueta de narrativa contemporánea pero con autoría de Regina Swain y 74 páginas. Con 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, coincide en formato breve, aunque difiere en autora y planteamiento.",
+      "texto": "Coincide en brevedad con 13 Elefantes Rosados y con 24 historias para enamorarte en navidad: Relatos navideños, ambos incluidos en afines_catalogo. La Señorita Supermán Revisited, de Regina Swain, se presenta como una sola pieza, mientras aquellos reúnen varias historias bajo el mismo título.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9788412983401"
+        "isbn-9789801883333",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "154dd7a6c42dcfb8",
+  "fuente_hash": "9401713b036c0ea5",
   "origen": "meta-web"
 }

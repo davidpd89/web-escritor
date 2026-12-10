@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781409244363",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fase de logro en educación física: Propuestas prácticas para educación primaria. de Eva Álvarez Álvarez Díaz encaja con profesorado de primaria que prepara sesiones de educación física. Tiene 112 páginas de propuestas prácticas y no encaja con quien busque novela o relato.",
+      "texto": "Encaja con maestros de educación primaria que preparan la fase de logro en educación física. No encaja con quien espera literatura general, porque son propuestas prácticas de 112 páginas para aula.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La fase de logro en educación física: Propuestas prácticas para educación primaria. de Eva Álvarez Álvarez Díaz está en Tapa blanda según formatos_disponibles. Con 112 páginas, ese formato permite tenerlo a mano en el aula, marcar ejercicios y fotocopiar guiones si hace falta.",
+      "texto": "Solo está en tapa blanda, con 112 páginas. Ese formato de Lulu Press, Inc. facilita llevarlo al gimnasio y consultar las actividades sobre la marcha.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El catálogo lo acerca a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital por su carácter formativo, pero aquel trata gestión empresarial y este educación física. Con (ADGD352PO) Transformación digital de la empresa también comparte etiqueta de manual, con objeto de estudio totalmente distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "695a55ba67f4f700",
+  "fuente_hash": "92e32a813080192c",
   "origen": "meta-web"
 }

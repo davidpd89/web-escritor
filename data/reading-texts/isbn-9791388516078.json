@@ -1,47 +1,52 @@
 {
   "id": "isbn-9791388516078",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la reflexión personal y en obras que combinan escritura y expresión gráfica. Su estructura asociativa se distancia de los ensayos que desarrollan una argumentación sistemática o presentan conclusiones cerradas.",
+      "texto": "El tercer vértice encaja con lectores interesados en las obras gráficas de carácter introspectivo que permiten construir interpretaciones personales. Se aparta de los cómics convencionales centrados en la acción, los enfrentamientos entre personajes o una sucesión de acontecimientos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cristina Medrano Moreno explora las conexiones entre elementos aparentemente independientes y su capacidad para generar significados. Recurre a imágenes geométricas y asociaciones visuales para plantear cuestiones sobre la identidad, dejando parte de la interpretación en manos del lector.",
+      "modulo": "encaje_documentado",
+      "texto": "Cristina Medrano Moreno propone una lectura gráfica basada en la asociación de imágenes, palabras y significados. La participación interpretativa del lector forma parte de la obra, que utiliza las conexiones entre elementos para explorar aspectos de la identidad personal.",
       "evidencias": [
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 64 páginas y permite alternar la lectura de los textos con la observación de los trazos. Su extensión facilita volver sobre las asociaciones gráficas y escritas durante distintas sesiones de lectura.",
+      "texto": "Las 64 páginas de El tercer vértice se presentan en tapa blanda, una edición breve que permite alternar la lectura con la observación de los dibujos. El soporte físico facilita volver sobre las composiciones anteriores y establecer nuevas asociaciones entre imágenes y textos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Filosofía, cámara y acción: Apuntes de Filosofía y cine comparte el interés por relacionar la reflexión con formas de expresión artística. Pablo Huerga Melcóm establece ese vínculo con el cine, mientras que Cristina Medrano Moreno recurre a textos, trazos y asociaciones abiertas a la interpretación.",
+      "texto": "El tercer vértice comparte el lenguaje gráfico con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). La diferencia reside en su construcción: la segunda obra adapta un texto literario previo, mientras que Cristina Medrano Moreno desarrolla asociaciones visuales abiertas a la interpretación personal.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412652758"
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce1c7ed886e4df7e",
+  "fuente_hash": "89ad661567b0f1e7",
   "origen": "chatgpt-web"
 }

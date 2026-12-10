@@ -1,28 +1,49 @@
 {
   "id": "isbn-9788478128839",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia del arte, la arquitectura y la configuración urbana del Madrid barroco. Sus 576 páginas corresponden a una publicación extensa sobre una ciudad y un periodo artístico concretos, alejada de la novela histórica de ficción y de las guías turísticas generales.",
+      "texto": "Está dirigido a lectores interesados en la historia del arte, la arquitectura y el patrimonio urbano madrileño. Su delimitación geográfica y temporal lo diferencia de las introducciones generales al Barroco y de las guías turísticas destinadas a organizar visitas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Estudia la ciudad de Madrid durante el Barroco mediante la relación entre sus manifestaciones artísticas y su arquitectura. La autoría colectiva reúne distintas aportaciones dentro de una investigación centrada en el patrimonio y la historia urbana de ese periodo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 576 páginas y permite consultar físicamente una obra extensa sobre arte y arquitectura. Para estudiar sus contenidos puede mantenerse abierta en una mesa y utilizarse con marcadores de lectura. El volumen exige reservar espacio para guardarlo y transportarlo.",
+      "texto": "La edición en tapa blanda reúne 576 páginas de contenido sobre arte, arquitectura e historia urbana. Por su extensión, resulta más manejable como volumen de consulta en una mesa de trabajo que como libro de bolsillo para llevar durante recorridos por la ciudad.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por las manifestaciones visuales de distintos momentos históricos. Mientras ese volumen reúne fotografías representativas de la historia contemporánea, este estudio colectivo se concentra en el arte y la configuración arquitectónica del Madrid barroco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e04e8bc446ba341",
+  "fuente_hash": "818360e19f98a961",
   "origen": "chatgpt-web"
 }

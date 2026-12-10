@@ -1,31 +1,31 @@
 {
   "id": "isbn-9781409247951",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien imparte Educación Física y busca el juego como recurso metodológico; el título El juego: Recurso metodológico para la educación física lo delimita. No encaja con quien espera relato o teoría sin aplicación al aula, porque la obra de Enrique Rivas Pulpeiro se encuadra en ensayo orientado a la práctica.",
+      "texto": "Encaja con docentes de educación física que quieren aplicar el juego como recurso metodológico en clase, obra de Enrique Rivas Pulpeiro. No encaja con quien busca novela o un manual de otra materia, porque todo el enfoque es el uso del juego en el área de educación física.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 96 páginas se llevan fácil al patio o a la sala de profesores y permiten subrayar actividades. Es el único formato recogido en formatos_disponibles, manejable para consulta rápida entre clases.",
+      "texto": "Solo consta en Tapa blanda dentro de formatos_disponibles, con 96 páginas en la edición de Lulu Press. Ese formato facilita subrayar y llevarlo al pabellón o al aula sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y enfoque con Propuesta didáctica para Educación Física, de Enrique Rivas Pulpeiro; ambos trabajan la Educación Física desde la didáctica. Se diferencia porque El juego: Recurso metodológico para la educación física centra el foco en el juego como herramienta, mientras el otro amplía la propuesta a programación general.",
+      "texto": "Propuesta didáctica para Educación Física comparte autor, Enrique Rivas Pulpeiro, y ámbito. Mientras El juego: Recurso metodológico para la educación física se centra en el juego, el otro amplía a propuesta didáctica general para la misma área.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781409240969"
@@ -34,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3dec787844f0bb3",
+  "fuente_hash": "43ec40cff7a7e2c8",
   "origen": "meta-web"
 }

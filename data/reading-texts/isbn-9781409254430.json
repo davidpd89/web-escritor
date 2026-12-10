@@ -1,27 +1,39 @@
 {
   "id": "isbn-9781409254430",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien organiza salidas de senderismo en el contexto escolar y busca el caso O sendeiro dos frades; el título El senderismo en la escuela \"O sendeiro dos frades\" lo delimita. No encaja con quien quiera guía general de rutas o relato de viaje, porque la obra de José Felipe Felipe González Álvarez se encuadra en ensayo breve.",
+      "texto": "Encaja con docentes que quieren organizar senderismo escolar a partir de la experiencia O sendeiro dos frades, de José Felipe Felipe González Álvarez. No encaja con quien busca una guía general de montaña sin intención didáctica, porque el libro nace como propuesta para la escuela.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 32 páginas se guardan en una carpeta de campo y resisten anotaciones rápidas. Es el único formato recogido en formatos_disponibles, útil para llevar durante la actividad.",
+      "texto": "Consta en Tapa blanda en formatos_disponibles, con 32 páginas en la edición de Lulu.com. Ese formato breve en blanda cabe en mochila y sirve como cuadernillo de campo para preparar la salida.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena comparte el uso escolar del juego y la actividad al aire libre, pero se centra en dinámicas de grupo y no en senderismo. Fútbol fundamental: La revolución invisible del fútbol formativo (Educar en valores) también es de formación, aunque orientado a fútbol formativo y no a itinerarios a pie.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399267525",
+        "isbn-9791388155345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb3a018a4c75abcc",
+  "fuente_hash": "fac52c296e7cd8d0",
   "origen": "meta-web"
 }

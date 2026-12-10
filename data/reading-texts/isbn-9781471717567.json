@@ -1,34 +1,30 @@
 {
   "id": "isbn-9781471717567",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita repasar alteraciones renales y pruebas de laboratorio en un volumen breve de 70 páginas. No encaja si busca narrativa o ensayo general, porque Alteraciones renales y pruebas de laboratorio se incluye en ciencia y trata pruebas de laboratorio.",
+      "texto": "Encaja con quien necesita un apunte breve de 70 páginas sobre Alteraciones renales y pruebas de laboratorio. No encaja con quien busca novela o ensayo literario, porque el título y sus 70 páginas apuntan a consulta técnica y no a ficción.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Alteraciones renales y pruebas de laboratorio ocupa 70 páginas, fácil de tener a mano junto al puesto de trabajo o en la mochila de clase. Es el formato recogido en formatos_disponibles, pensado para consulta rápida y anotaciones.",
+      "texto": "Solo figura Tapa blanda en formatos_disponibles, con 70 páginas en edición de Lulu.com. Con esa extensión, la tapa blanda funciona como cuaderno de consulta rápida en bata o mochila de laboratorio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte enfoque con Alteraciones de los hematíes y técnicas de laboratorio y con Alteraciones leucocitarias y pruebas de laboratorio, ambos recogidos en afines_catalogo con el mismo planteamiento de alteraciones y pruebas. Los tres pertenecen a la misma serie técnica, cambiando el sistema analizado: hematíes, leucocitos o función renal.",
+      "texto": "Comparado con Alteraciones de los hematíes y técnicas de laboratorio y con Alteraciones leucocitarias y pruebas de laboratorio, comparte planteamiento centrado en pruebas de laboratorio y formato breve, pero este título se centra en lo renal y no en hematíes o leucocitos.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781291081534",
@@ -38,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21bd570271c2579b",
+  "fuente_hash": "af9d88915b943615",
   "origen": "meta-web"
 }

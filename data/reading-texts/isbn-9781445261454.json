@@ -1,44 +1,44 @@
 {
   "id": "isbn-9781445261454",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dificultades de aprendizaje en el aula, de Bibiana Ruzo Noya, encaja con quien necesita identificar y abordar dificultades en el aula. Quien busque novela o ensayo de divulgación amplia no encontrará aquí ese enfoque.",
+      "texto": "Encaja con profesorado que necesita detectar y abordar dificultades de aprendizaje en el aula en castellano. No encaja con quien busca novela o poesía, porque Dificultades de aprendizaje en el aula, de Bibiana Ruzo Noya, es un manual de 70 páginas clasificado en manuales y formación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dificultades de aprendizaje en el aula solo está en Tapa blanda, edición Tapa blanda · Lulu Press, Inc. de Lulu Press, Inc., con 70 páginas. Con ese recuento, la lectura se completa en una tarde y sirve como guía de consulta. La tapa blanda permite tenerlo a mano en el cajón del aula.",
+      "texto": "Figura únicamente en tapa blanda en formatos_disponibles. Con 70 páginas cabe en una carpeta, se consulta rápido entre clases y no exige lector electrónico, manteniendo la edición de Lulu Press, Inc. de 2010-01-28.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Programas de intervencion en el aula, de Bibiana Ruzo Noya, comparte autora y ámbito, pero este volumen pone el foco en dificultades y el otro en programas de intervención. Frente a Dificultades de aprendizaje aplicado a ciclos de fabricación mecánica, de Bibiana Ruzo Noya, la diferencia es el contexto: aula general frente a ciclos de fabricación mecánica.",
+      "texto": "Con Programas de intervencion en el aula comparte autora y enfoque de aula, pero este describe dificultades y aquel detalla programas. Respecto a Programas de intervención didáctica aplicados a ciclos de fabricación mecánica, ambos son de Bibiana Ruzo Noya y tratan intervención, si bien ese segundo la aplica a fabricación mecánica y Dificultades de aprendizaje en el aula la sitúa en el aula general.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781445745695",
-        "isbn-9781445261072"
+        "isbn-9781445261072",
+        "isbn-9781445745848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eec247b7ace6674d",
+  "fuente_hash": "3e3034feac1a6693",
   "origen": "meta-web"
 }

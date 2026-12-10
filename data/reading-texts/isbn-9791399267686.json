@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en la libertad del paciente y en el análisis de cuestiones sanitarias desde esa perspectiva. Su carácter de índice y su extensión de 56 páginas lo distinguen de los manuales clínicos y de los relatos personales sobre enfermedades.",
+      "texto": "Se dirige a lectores interesados en la libertad de los pacientes y su dimensión política. Su naturaleza ensayística lo sitúa fuera de las lecturas destinadas a quienes buscan consejos médicos para el cuidado personal.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La cuestión central es la libertad del paciente, tratada mediante un índice identificado con las siglas ILP y PFI. Juan Pina Mérida y Bosco Aspe Maella firman esta edición de 2026, publicada por la Fundación para el Avance de la Libertad.",
+      "texto": "La libertad del paciente constituye el objeto central de este índice correspondiente a 2026. Juan Pina Mérida y Bosco Aspe Maella abordan esta cuestión en una publicación de carácter ensayístico vinculada al ámbito científico.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 56 páginas del Índice de Libertad del Paciente (ILP) 2026: Patient Freedom Index (PFI) 2026 en papel. Su extensión permite manejarlo como documento de consulta para volver a sus contenidos sobre libertad del paciente.",
+      "texto": "La edición en tapa blanda reúne 56 páginas en castellano. Su extensión permite manejarla como un documento breve de consulta sobre la libertad del paciente, con posibilidad de realizar anotaciones directamente sobre el papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección) el interés por cuestiones de actualidad. Mientras este último plantea una perspectiva temporal amplia mediante conversaciones, el índice delimita su objeto de estudio a la libertad del paciente en 2026.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb63d5ae2bee5084",
+  "fuente_hash": "1a092de3f798ae52",
   "origen": "chatgpt-web"
 }

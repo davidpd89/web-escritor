@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para quien investiga ensayo sobre narrativa chilena y los motivos de erotismo y homosexualidad. Queda fuera para quien busca ficción o historia general, porque su foco es crítico y su editorial lo sitúa en ensayo.",
+      "texto": "Para quien investiga erotismo y homosexualidad en la narrativa chilena desde el ensayo. Erotismo y homosexualidad en la narrativa chilena, de Augusto Sarrocchi, consta de 266 páginas. No encaja con quien busca novela o poesía.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda, con 266 páginas de Mago Editores. Esa extensión en papel facilita el estudio con marcas y notas al margen, sin alternativa Kindle o audio listada en formatos_disponibles.",
+      "texto": "Solo figura en Tapa blanda en formatos_disponibles. Con 266 páginas de Mago Editores sostiene anotaciones y lectura por capítulos. La edición en tapa blanda facilita subrayar y llevar a clase.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez coincide con Erotismo y homosexualidad en la narrativa chilena en el ensayo sobre textos y territorio. 100 historias breves sobre diseño, de Cristóbal Páez se aparta por objeto de estudio, centrado en diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491925422",
+        "isbn-9788419555601"
       ]
     }
   ],

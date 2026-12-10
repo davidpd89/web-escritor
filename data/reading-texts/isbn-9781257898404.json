@@ -4,44 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último pétalo de la Flor de Fango, de Enrique Giordano, encaja con lectores de narrativa contemporánea que buscan una novela en castellano de 304 páginas. Quien necesite un manual técnico o un ensayo jurídico no encaja aquí.",
+      "texto": "El último pétalo de la Flor de Fango de Enrique Giordano encaja con lectores que disfrutan del teatro leído y de textos pensados para la escena, con 304 páginas para acotaciones y diálogos. No encaja con quien busque solo novela, porque su escritura y su edición en tapa blanda de Lulu.com responden a la representación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El último pétalo de la Flor de Fango, de Enrique Giordano, circula en Tapa blanda según formatos_disponibles, edición de Lulu.com en castellano con 304 páginas. Publicado el 2011-07-07, ese volumen se sostiene para lectura seguida sin el bulto de la tapa dura. La encuadernación blanda permite llevarlo y anotar al margen.",
+      "texto": "El último pétalo de la Flor de Fango solo figura en Tapa blanda según formatos_disponibles, con 304 páginas que soportan lectura en voz alta y anotaciones de montaje. La edición de Lulu.com del 2011-07-07 funciona para ensayar, marcar acotaciones y dejar ejemplares en sala.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte estante de narrativa contemporánea pero con autoría y tema distintos. Frente a 13 Elefantes Rosados, de Gaba Agudo Adriani, la coincidencia está en el género, no en la trama ni en la voz del autor.",
+      "texto": "Frente a 25 de noviembre o el comportamiento de las Mariposas de Jimena Coppolino, El último pétalo de la Flor de Fango comparte impulso teatral y público aficionado a la escena, pero con autoría distinta de Enrique Giordano y otro conflicto. Junto a A toda luz de Hispanic Writers Week Week, mantiene la forma dialogada y el tono para montaje, cambiando de tema y de elenco.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9789801883333"
+        "isbn-9791388282782",
+        "isbn-9781105459863"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be322ce3e21af352",
+  "fuente_hash": "efbbfca214db6d98",
   "origen": "meta-web"
 }

@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias que buscan en Algun dia tendremos alas, de Humberto Marin, un relato en primera persona en tapa blanda. No encaja con quien busca manual, ensayo o novela de fantasía, porque su encuadre editorial es testimonial.",
+      "texto": "Encaja con quien busca una memoria breve en castellano, de 118 páginas, centrada en una trayectoria personal. No encaja con quien espera novela larga o cómic; es un texto de Humberto Marin incluido por la editorial en Biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Algun dia tendremos alas suma 118 páginas y se lee en una tarde, fácil de subrayar y prestar. Al estar solo en Tapa blanda dentro de formatos_disponibles, no hay versión en Kindle ni audiolibro listada para este título.",
+      "texto": "En tapa blanda, Algun dia tendremos alas conserva sus 118 páginas de Lulu Press para lectura de una sentada y para prestar. En Kindle se lleva entero en el móvil y permite ajustar letra para leer en trayectos cortos.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con 1 de 700. Mi historia y con \"Saben que lo sé todo\": Mi vida en \"Françafrique\" en presentar una vida contada por su protagonista, rasgo propio de Biografías y memorias. Se diferencia porque 1 de 700. Mi historia es de Rocío Ortega López y \"Saben que lo sé todo\": Mi vida en \"Françafrique\" de Robert Bourgi, Frédéric Lejeal, mientras este es de Humberto Marin, con trayectorias distintas.",
+      "texto": "Comparte estructura de memoria personal con 1 de 700. Mi historia, de Rocío Ortega López, aunque Algun dia tendremos alas se presenta con 118 páginas de Humberto Marin. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, aquí no hay formato de lecciones dialogadas, sino relato autobiográfico continuo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9782315023707",
-        "isbn-9791388202933"
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "554d59e8d3495f29",
+  "fuente_hash": "b6ba5acf5a425fb9",
   "origen": "meta-web"
 }

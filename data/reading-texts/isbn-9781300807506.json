@@ -4,31 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Rebeca Perfecto un texto de ensayo centrado en el acoso, en castellano y de extensión contenida. No encaja con quien quiere ficción o narrativa, porque No Más Bully es un ensayo en tapa blanda de 160 páginas.",
+      "texto": "No Más Bully de Rebeca Perfecto encaja con quien busca una guía sobre acoso escolar desde la psicología. No encaja con quien espera ficción, porque la editorial la incluye en ensayo y consta de 160 páginas orientadas a entender y actuar.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No Más Bully, de Rebeca Perfecto, está en tapa blanda, con 160 páginas en la edición de Lulu Press en castellano. Ese volumen permite subrayar y transportarlo a clase o a consulta sin añadir peso. Al ser tapa blanda, la edición de 2013-03-05 se guarda fácil en mochila y se presta.",
+      "texto": "Está disponible en tapa blanda. En tapa blanda, las 160 páginas de No Más Bully permiten marcar capítulos y llevarlo al centro escolar, edición de Lulu Press en castellano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Homo tramposo: Por qué caes y cómo protegerte de las estafas digitales (TÍTULOS ESPECIALES), de María Ángeles Caballero Velasco, Dr. Gabriel Kaplan, porque ambos explican engaños y protección, uno en entorno digital y este en acoso entre iguales. Frente a 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo), de Toni Llobet, Pere Aymerich, difiere por completo de temática y uso, al ser guía de campo y no de orientación psicológica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "idioma",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788441553194",
+        "isbn-9788418735967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d33bb368b6e01ae3",
+  "fuente_hash": "bfde3a076d90545d",
   "origen": "meta-web"
 }

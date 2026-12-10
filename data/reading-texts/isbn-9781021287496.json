@@ -1,40 +1,51 @@
 {
   "id": "isbn-9781021287496",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en representaciones visuales de asuntos bíblicos y en publicaciones religiosas de carácter ilustrado. Su planteamiento se aleja de los manuales de doctrina o de las traducciones bíblicas centradas en el comentario textual.",
+      "texto": "Está dirigido a lectores interesados en la representación artística de los textos bíblicos y en la relación entre pintura y religión. Su planteamiento visual se distingue del de quienes buscan principalmente una explicación doctrinal o una guía de práctica religiosa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Legare Street Press se publicó el 18 de julio de 2023 en castellano, con 408 páginas y encuadernación en tapa blanda. El título la identifica con el número 2 y destaca su relación con cuadros de temática bíblica.",
+      "texto": "La edición de Legare Street Press, publicada en 2023, presenta 408 páginas en castellano y tapa blanda. El título identifica el ejemplar con el número 2 y sitúa los cuadros de temática bíblica como referencia de sus ilustraciones.",
       "evidencias": [
-        "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formato_edicion",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 408 páginas de esta obra ilustrada en un volumen físico. Para consultar las reproducciones y recorrer sus páginas, el soporte impreso permite mantener una secuencia visual sin utilizar una pantalla.",
+      "texto": "La tapa blanda permite consultar en papel las 408 páginas de esta obra dedicada a las ilustraciones bíblicas. El soporte físico facilita alternar entre distintas páginas y detenerse en la observación de las representaciones artísticas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Curso Superior De Religion la autoría anónima y el interés por la materia religiosa. La diferencia está en el tratamiento del contenido: esta obra se ocupa de las representaciones artísticas de temática bíblica, mientras que el otro título adopta el planteamiento de un curso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47e784abe660d906",
+  "fuente_hash": "0bcb17675b25eed5",
   "origen": "chatgpt-web"
 }

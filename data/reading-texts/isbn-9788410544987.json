@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788410544987",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en microbiología clínica, sepsis y procedimientos diagnósticos relacionados con las infecciones. Su enfoque especializado se aleja de una introducción general a la biología o de una lectura sobre salud cotidiana.",
+      "texto": "Está orientado a estudiantes de ciencias sanitarias y profesionales interesados en profundizar en el estudio de la sepsis. Su especialización temática lo aleja de las lecturas generales sobre salud destinadas a pacientes y familiares.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra combina el estudio de la relación entre los microorganismos y el organismo infectado con la perspectiva del diagnóstico microbiológico. Su ámbito de estudio es la sepsis, lo que delimita el contenido frente a los manuales generales sobre enfermedades infecciosas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +20,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 60 páginas en castellano y permite consultar el contenido en papel. Por su extensión, puede manejarse como un volumen breve de consulta sobre sepsis y microbiología, sin necesidad de trabajar con un manual de gran tamaño.",
+      "texto": "Sus 60 páginas en tapa blanda permiten utilizar el ejemplar como material complementario durante el estudio de las infecciones. El formato físico facilita marcar los apartados relacionados con el diagnóstico y añadir anotaciones junto al contenido.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Bioestadística aplicada al laboratorio clínico, centrado por su título en el tratamiento estadístico de datos, esta obra aborda la sepsis y su diagnóstico microbiológico. Comparte con ese título varios autores, pero delimita su contenido a un problema clínico concreto.",
+      "texto": "Efecto de los nuevos fármacos inmunomoduladores en la infección comparte el interés por la relación entre infección y respuesta inmunitaria, pero centra su atención en los medicamentos. Bioestadística aplicada al laboratorio clínico aborda el análisis de datos sanitarios, frente al estudio específico de la sepsis y su diagnóstico que propone este manual.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410544949"
+        "isbn-9788410544949",
+        "isbn-9788410544895"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23937b255bb66de9",
+  "fuente_hash": "54f61560dd5eaeae",
   "origen": "chatgpt-web"
 }

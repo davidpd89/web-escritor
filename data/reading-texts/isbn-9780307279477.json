@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias interesados en Ocio y tiempo libre y Divulgación científica, con historias breves basadas en hechos reales. Grayson (Spanish Edition) (Vintage Espanol), de Lynne Cox, no encaja con quien busca ficción de misterio o manual técnico, porque la editorial lo sitúa en biografías y memorias, ciencia, tiempo libre.",
+      "texto": "Para quien busca Grayson (Spanish Edition) (Vintage Espanol), de Lynne Cox, dentro de biografías y memorias y ocio y tiempo libre. Con 157 páginas en castellano, es una lectura de no ficción breve, no una novela de fantasía ni un manual técnico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 157 páginas forman un volumen ligero para llevar y regalar. Es el formato disponible para Grayson (Spanish Edition) (Vintage Espanol), de Lynne Cox, y facilita la lectura seguida sin dispositivos.",
+      "texto": "Solo aparece Tapa blanda en formatos_disponibles. Con 157 páginas, la tapa blanda de PRH Grupo Editorial resulta cómoda para lectura seguida y para llevar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al gato lo que es del gato: La guía definitiva para entender lo que dice, siente y necesita tu amigo felino (Divulgación), de Eva San Martín, comparte Divulgación sobre animales pero desde guía práctica, no memoria personal. Auge y caída de los dinosaurios: La nueva historia de un mundo perdido (Best Seller | Ficción), de Steve Brusatte, coincide en Divulgación científica con enfoque narrativo, aunque trata historia natural y no una experiencia vivida.",
+      "texto": "Amor de pana: Cómo construyendo mi gran sueño, un refugio de animales, descubrí el amor más incondicional que existe (No ficción juvenil), de Juan Manuel Jimeno Rodenas, comparte el vínculo con animales desde la no ficción, con tono más ligado a refugio. Alpinismo de secano: La esencia de la escalada natural (Literatura no ficción Desnivel), de Eduard Sallent Vilanova, también es no ficción de tiempo libre, pero centrada en escalada natural frente al relato de Lynne Cox.",
       "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408310471",
-        "isbn-9788466394659"
+        "isbn-9788498297461",
+        "isbn-9788427241572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "760f05fe2212e8a5",
+  "fuente_hash": "836d23305e0f874e",
   "origen": "meta-web"
 }

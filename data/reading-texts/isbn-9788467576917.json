@@ -1,45 +1,44 @@
 {
   "id": "isbn-9788467576917",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los primeros cursos que buscan una historia corta en castellano de Carmen Posadas dentro de El Barco de Vapor Blanca. No encaja si buscas novela adulta extensa, porque Kiwi: 6 (El Barco de Vapor Blanca) tiene 80 páginas y enfoque para público infantil.",
+      "texto": "Encaja con quien busca narrativa infantil de Carmen Posadas y quiere Kiwi: 6 (El Barco de Vapor Blanca) en castellano, tapa blanda de 80 páginas. No encaja con quien busca una novela extensa para adultos o una historia sin enfoque infantil",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En esta edición solo está en Tapa blanda de Ediciones SM, con 80 páginas en castellano de la colección El Barco de Vapor Blanca. Ese volumen fino se guarda en la mochila, aguanta la relectura en el colegio y funciona bien como regalo por su extensión breve, sin opción en Kindle o audiolibro en formatos_disponibles.",
+      "texto": "En tapa blanda, Kiwi: 6 (El Barco de Vapor Blanca) ofrece 80 páginas en edición de Ediciones SM, ligero para manos pequeñas y para llevar al colegio. Al ser el único formato entre los formatos_disponibles, funciona bien para lectura en voz alta y para guardar en estantería infantil.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "titulo",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El testigo invisible (Novela), de Carmen Posadas compartes autora, Carmen Posadas, pero aquel es novela para adultos y Kiwi: 6 (El Barco de Vapor Blanca) pertenece a la colección Blanca para infancia. Frente a Hoy caviar, mañana sardinas (ESPASA NARRATIVA), de Carmen Posadas, Gervasio Posadas, la diferencia de público es clara: memorias familiares adultas frente a relato breve infantil de 80 páginas.",
+      "texto": "Frente a El testigo invisible (Novela), de Carmen Posadas, Kiwi: 6 (El Barco de Vapor Blanca) mantiene la misma autora pero cambia público y extensión, 80 páginas frente a novela para adultos. Con La hija de Cayetana (Novela), de Carmen Posadas, la diferencia es similar: misma firma de Carmen Posadas, pero uno pensado para lectura infantil breve y el otro para lectores de novela histórica y contemporánea.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408126379",
-        "isbn-9788467060805"
+        "isbn-9788467051896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f59dcf1a7ac655a3",
+  "fuente_hash": "7c45de5311b1b045",
   "origen": "meta-web"
 }

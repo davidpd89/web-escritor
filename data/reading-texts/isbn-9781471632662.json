@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Fantasía y Relatos que buscan 172 páginas de Crónicas de érgon - el regreso de arkan de C. Tejera. No encaja con quien busca ensayo o una obra fuera de la fantasía breve en castellano y tapa blanda.",
+      "texto": "Crónicas de érgon - el regreso de arkan, de C. Tejera, encaja con quien busca fantasía y aventuras en castellano con 172 páginas. No encaja con quien quiere manual o ensayo, aunque la editorial la incluya también en esa etiqueta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 172 páginas que facilitan llevarlo y terminarlo en pocos ratos. Ese formato de Lulu.com de 2012 concentra la edición disponible y sirve para regalo breve.",
+      "texto": "Crónicas de érgon - el regreso de arkan está en Tapa blanda, edición de Lulu.com en castellano con 172 páginas. Es la única opción recogida en formatos_disponibles para este título de C. Tejera incluido en fantasía y aventuras. El libro en papel de esa extensión cabe en mochila y no necesita carga para continuar la serie.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados), de 【entity-Brandon Sanderson¦canonical_name=Brandon Sanderson】, comparte fantasía y relatos pero no construye un universo editorial de gran extensión. Respecto a Conan El Cimmerio nº 01/06: 1 (Conan Clásico), de Robert E. Howard, ambos son fantasía en tapa blanda, pero C. Tejera firma una crónica propia sin reeditar un clásico pulp.",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte fantasía con aventuras, pero uno presenta un mundo de érgon y el otro una serie middle grade con magia y humor. Respecto a Academia Unicornio. El Lago Destellos: Narrativa 2, de Academia Unicornio, coincide en criaturas fantásticas y difiere en tono escolar y público de la academia.",
       "evidencias": [
         "afines_catalogo",
         "categorias",
-        "titulo",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466397049",
-        "isbn-9788445017159"
+        "isbn-9791387972936",
+        "isbn-9788408314684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6cf74349a667b57",
+  "fuente_hash": "c124d4bfe6ec8052",
   "origen": "meta-web"
 }

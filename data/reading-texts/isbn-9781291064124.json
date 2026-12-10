@@ -1,45 +1,42 @@
 {
   "id": "isbn-9781291064124",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a lectores de enfermería que quieran el contenido concreto de nefrología que anuncia Compendio de enfermeria nefrologica tomo III, de Victor Manuel Ayala Milla. Quien espere relato, ensayo de ideas o manual general de salud no encontrará aquí ese enfoque, al ser una entrega breve de 33 páginas de ciencia.",
+      "texto": "Para quien estudia por tomos la enfermería nefrológica y busca Compendio de enfermeria nefrologica tomo III. Con 33 páginas y edición de Lulu.com, sirve como material de apoyo puntual para repasar un bloque concreto, no como guía extensa para público no sanitario.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Lulu.com hace que las 33 páginas de Compendio de enfermeria nefrologica tomo III sean ligeras para guardar en cajón o taquilla y para marcar con post-its. Solo consta ese formato en formatos_disponibles, pensado para consulta directa más que para lectura prolongada.",
+      "texto": "En formatos_disponibles solo aparece Tapa blanda, con 33 páginas en edición de Lulu.com. Ese formato ligero permite tener el tomo a mano en clase o en la unidad sin ocupar espacio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autor y planteamiento con Compendio de enfermeria nefrologica tomo IV y Compendio de enfermeria nefrologica tomo IX, de Victor Manuel Ayala Milla. Todos mantienen las 33 páginas y el mismo sello, cambian el número de tomo y el bloque temático interno; el título lo identifica como el n.º III.",
+      "texto": "Frente a Compendio de enfermeria nefrologica tomo I: y Compendio de enfermeria nefrologica tomo II, del mismo autor Victor Manuel Ayala Milla, mantiene autoría y enfoque de compendio, variando solo el número de tomo. Con Antropologia y cuidados enfermeros en hemodialisis comparte área nefrológica pero cambia el ángulo, de compendio temático a cuidados en hemodiálisis.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781291064568",
-        "isbn-9781291066296"
+        "isbn-9781291083309",
+        "isbn-9781291062717",
+        "isbn-9781291063257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7420c100708f25c6",
+  "fuente_hash": "16f4ea02604687d0",
   "origen": "meta-web"
 }

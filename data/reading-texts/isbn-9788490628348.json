@@ -4,34 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】 y busca una trama de misterio con fondo histórico. No encaja con quien evita las novelas de 448 páginas centradas en libros y bibliotecas.",
+      "texto": "Encaja con quien busca en castellano un misterio y thriller de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】 con trasfondo de narrativa contemporánea y novela histórica. No encaja con quien quiere infantil o con quien evita las tramas de libros y bibliografía rara.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El club Dumas (Best Seller | Ficción) figura solo en Tapa blanda, en Libro de bolsillo · Penguin Bolsillo, en castellano. Son 448 páginas en formato tapa-blanda, una extensión media que se lleva bien en bolsa y permite subrayar sin que el lomo sufra en relecturas.",
+      "texto": "En Tapa blanda, sus 448 páginas de la edición de Penguin Bolsillo se llevan bien en mochila y mesilla; es la edición de bolsillo en libro de bolsillo. En Kindle se lleva entero en el móvil para consultas rápidas y lectura nocturna.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El club Dumas. Edición Especial 30 aniversario / The Club Dumas: O la sombra de Richelieu (Hispánica) es el mismo título de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】 en otra edición, por lo que comparte trama y autoría. La tabla de Flandes (Best Seller | Ficción) también es de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】 y se mueve entre novela histórica y misterio, pero con un tablero como eje en lugar de libros antiguos.",
+      "texto": "Si lo comparas con El club Dumas. Edición Especial 30 aniversario / The Club Dumas: O la sombra de Richelieu (Hispánica), es el mismo texto de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】 en otra presentación dentro del catálogo. Frente a La tabla de Flandes (Best Seller | Ficción), comparte autor y el encuadre de misterio, pero aquel gira en torno a un cuadro y aquí el núcleo son libros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788420475417",
@@ -41,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f77ca681955861c6",
+  "fuente_hash": "6f2dc00de9e9b772",
   "origen": "meta-web"
 }

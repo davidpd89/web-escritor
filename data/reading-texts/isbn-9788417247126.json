@@ -1,30 +1,47 @@
 {
   "id": "isbn-9788417247126",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Universitaria estresada (Random Cómics) se dirige a quienes leen cómics relacionados con experiencias personales y tiempo libre. Su combinación de novela gráfica y memorias se aleja de los libros centrados exclusivamente en historia o ficción narrativa.",
+      "texto": "Para quien reconoce el estrés de la vida universitaria en clave de humor gráfico, Universitaria estresada (Random Cómics), de Universitaria estresada Universitaria Estresada, encaja por sus 144 páginas dentro de Cómic y novela gráfica. No encaja con quien busca ensayo extenso o ficción sin dibujo, porque es una obra breve de Random Cómic centrada en Ocio y tiempo libre.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Universitaria estresada (Random Cómics) está disponible en tapa dura, con 144 páginas en castellano. Esta edición de Random Cómic permite consultar sus páginas ilustradas en un volumen físico y conservarlo en una estantería.",
+      "texto": "Solo aparece Tapa dura entre los formatos disponibles para Universitaria estresada (Random Cómics), con 144 páginas en castellano en la edición de Random Cómic del 2018-09-20. La tapa dura protege las viñetas de Universitaria estresada Universitaria Estresada en la mochila y aguanta la relectura corta entre clases.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "idioma",
         "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Diario de una ansiosa: Historias de mi supuesta vida adulta (Random Cómics) comparte el enfoque de humor autobiográfico en Random Cómics y el retrato de la ansiedad cotidiana, aunque cambia la autora a Beth Evans. Frente a La imaginación al poder (Best Seller | Cómic), coincide en Cómic y novela gráfica, pero uno es diario universitario y el otro propuesta de otro autor dentro del mismo sello.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417247010",
+        "isbn-9788466342254"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ecbf1193283a1bbd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bfb7a5a39391b87b",
+  "origen": "meta-web"
 }

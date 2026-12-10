@@ -1,10 +1,19 @@
 {
   "id": "isbn-9791388077111",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la salud mental relacionada con la atención sanitaria, especialmente en el síndrome de burnout. Su enfoque sobre afecciones asociadas a ese entorno lo diferencia de los libros generales de bienestar emocional y de las narraciones personales sobre el trabajo.",
+      "texto": "Se dirige a profesionales sanitarios y lectores interesados en las consecuencias psicológicas de la actividad asistencial. Su temática especializada se aleja de los libros de desarrollo personal destinados al público general.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura especializada sobre la relación entre el trabajo sanitario y la salud mental. El síndrome de burnout constituye su tema central, acompañado de otras afecciones psicológicas vinculadas a la atención asistencial.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +21,17 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 64 páginas y permite consultar el trabajo directamente en papel. Su extensión facilita localizar y revisar los apartados dedicados al burnout y a otras afecciones de salud mental relacionadas con la atención sanitaria, además de conservar el volumen para futuras consultas.",
+      "texto": "La edición en tapa blanda reúne 64 páginas en un volumen de extensión reducida. Su formato físico permite realizar anotaciones y consultar el contenido durante sesiones de formación sanitaria.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Elementos cronodisruptores en la hospitalización cuando el ambiente trabaja en nuestra contra. comparte los mismos autores y el interés por las consecuencias de la actividad sanitaria. Ambos trabajos abordan cuestiones distintas: los factores ambientales durante la hospitalización y las afecciones de salud mental asociadas a la atención sanitaria, respectivamente.",
+      "texto": "Comparte equipo de autores y ámbito sanitario con Elementos cronodisruptores en la hospitalización cuando el ambiente trabaja en nuestra contra. Mientras este último aborda las alteraciones relacionadas con el entorno hospitalario, el presente volumen centra su atención en las consecuencias psicológicas de la actividad asistencial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e5db4303cc903d2a",
+  "fuente_hash": "8a05eee9a8c4fbc6",
   "origen": "chatgpt-web"
 }

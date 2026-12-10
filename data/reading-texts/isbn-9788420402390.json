@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Agustín Fernández Mallo y busca narrativa contemporánea con cruce hacia la poesía; Yo siempre regreso a los pezones y al punto 7 del Tractatus (Hispánica) se mueve en ese terreno híbrido que señala la editorial. No encaja si se espera una novela lineal al uso, porque combina registros y géneros.",
+      "texto": "Encaja con lectores de poesía y narrativa contemporánea que siguen a Agustín Fernández Mallo y su título Yo siempre regreso a los pezones y al punto 7 del Tractatus (Hispánica). No encaja con quien busca manual o novela histórica extensa, porque son 128 páginas de poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Yo siempre regreso a los pezones y al punto 7 del Tractatus (Hispánica) suma 128 páginas, un volumen ligero para llevar, subrayar y prestar. Al ser el único formato recogido en formatos_disponibles, concentra la lectura, el archivo y el regalo en esa edición.",
+      "texto": "Consta solo Tapa blanda en formatos_disponibles, con 128 páginas en edición de Alfaguara. Esa brevedad se lleva bien con la tapa blanda para lectura en trayectos y relectura por fragmentos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Postpoesía: Hacia un nuevo paradigma: 397 (Argumentos) y Limbo (Hispánica), ambos de Agustín Fernández Mallo, comparte autor y vínculo con poesía, pero este libro es poemario titulado con referencia al Tractatus, mientras el primero es ensayo sobre paradigma poético.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788433962928",
+        "isbn-9788420415918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a862c52128b67a7",
+  "fuente_hash": "faf4cfaf2cbc152d",
   "origen": "meta-web"
 }

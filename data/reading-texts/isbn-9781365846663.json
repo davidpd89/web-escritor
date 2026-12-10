@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca En la piel de la mujer, de Miguel Ariza, y quiere poesía contemporánea en castellano. Con 132 páginas en tapa blanda de Lulu.com, es un volumen corto centrado en voz poética; no encaja con quien busque ensayo o narrativa.",
+      "texto": "Para lectores de poesía que siguen la obra de Miguel Ariza bajo el título En la piel de la mujer. Entra si interesa un poemario en tapa blanda de 132 páginas, no si se busca ensayo o novela.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En la piel de la mujer está en Tapa blanda con 132 páginas. Ese formato de Lulu.com permite subrayar y prestar sin depender de dispositivo. En la lista no figura edición en Kindle ni tapa dura para elegir.",
+      "texto": "La edición listada es tapa blanda de Lulu.com, con 132 páginas en castellano. Ese soporte permite lectura lineal y anotaciones en margen, sin alternativa Kindle entre los formatos disponibles para este título.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (B)andadas, de David Rejas Plazas, este En la piel de la mujer, de Miguel Ariza, comparte poesía como género pero con otro autor y enfoque temático. Comparado con 12 sones para 12 poetas, de Anthony Geist, Paco Díez, aquel reúne varias firmas y este es obra de un solo autor.",
+      "texto": "Con \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, comparte estante de poesía en español y se distingue por autoría, Miguel Ariza frente a Edmundo Llamas. Con (B)andadas, de David Rejas Plazas, coincide en libro breve de poesía y cambia la voz y el proyecto del autor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9791387753689"
+        "isbn-9781716131264",
+        "isbn-9791388532122"
       ]
     }
   ],

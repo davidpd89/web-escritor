@@ -4,52 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nosotros en la luna: Edición limitada a precio especial (Colección Especial) se orienta a lectores adultos que buscan una novela romántica de ambientación contemporánea. Por su clasificación, encaja menos con quienes prefieren fantasía, misterio o historias en las que las relaciones sentimentales ocupan un lugar secundario.",
+      "texto": "Está dirigido a lectores de narrativa romántica contemporánea que buscan una novela de extensión amplia. Sus 480 páginas encajan menos con quienes prefieren relatos breves o buscan una historia perteneciente a otro género literario.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Booket pertenece a Colección Especial y se comercializa como una versión limitada en formato de bolsillo. Sus 480 páginas en castellano están encuadernadas en tapa blanda, con una presentación vinculada a una campaña de precio especial.",
+      "texto": "Pertenece a una colección especial de tirada limitada en formato de bolsillo. Booket publica esta edición en julio de 2026, con 480 páginas en castellano y encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "formato_edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nosotros en la luna: Edición limitada a precio especial (Colección Especial) está disponible en tapa blanda, concretamente como libro de bolsillo. Sus 480 páginas reúnen una novela romántica de extensión considerable en un volumen pensado para transportar, guardar y leer en papel sin recurrir a un dispositivo electrónico.",
+      "texto": "La tapa blanda de bolsillo permite llevar la novela durante desplazamientos y vacaciones. Sus 480 páginas reúnen una lectura extensa en un formato pensado para ocupar menos espacio que una edición convencional de mayor tamaño.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mapa de los anhelos (edición especial con cantos tintados) (Planeta) y Nosotros en la luna: Edición limitada a precio especial (Colección Especial) son obras de Alice Kellen. La diferencia verificable está en la edición: la primera destaca los cantos tintados y la segunda se ofrece como libro de bolsillo de 480 páginas, dentro de una colección limitada.",
+      "texto": "Donde todo brilla (Novela) comparte autoría con esta novela de Alice Kellen. El mapa de los anhelos (edición especial con cantos tintados) (Planeta) ofrece otra opción de la misma escritora para quienes buscan ediciones especiales, aunque esta obra se presenta específicamente en formato de bolsillo.",
       "evidencias": [
-        "titulo",
         "autores",
-        "edicion",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "edicion"
       ],
       "enlaces": [
+        "isbn-9788408283850",
+        "isbn-9788408268154",
         "isbn-9788408321521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb86465edcfc6c39",
+  "fuente_hash": "1777e9a832304959",
   "origen": "chatgpt-web"
 }

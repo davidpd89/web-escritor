@@ -4,42 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Odisea. Edición limitada con cantos decorados está orientada a lectores adultos interesados en la poesía de Homero y en las obras relacionadas con los viajes. Sus 448 páginas y su presentación de bolsillo se ajustan menos a quienes buscan una narración contemporánea breve o una guía práctica de destinos.",
+      "texto": "Encaja con lectores interesados en la poesía épica, las aventuras clásicas y los viajes literarios. Quienes prefieran una novela de aventuras contemporánea encontrarán una propuesta perteneciente a otra tradición literaria.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos decorados distinguen esta edición limitada de la obra de Homero publicada por Austral Editorial. Se presenta en castellano, como libro de bolsillo de tapa blanda, con 448 páginas y fecha de publicación de junio de 2026.",
+      "texto": "Esta edición limitada se distingue por los cantos decorados y su presentación en formato de bolsillo. Austral Editorial publica la obra en castellano, con 448 páginas y encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "edicion",
-        "idioma",
-        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo es el formato disponible para esta edición de Odisea, con 448 páginas. Frente a una encuadernación rígida, facilita llevar el libro en una mochila o bolso; los cantos decorados añaden una característica física que también puede influir en su elección como regalo.",
+      "texto": "La tapa blanda de bolsillo facilita el transporte de sus 448 páginas durante los desplazamientos. Los cantos decorados añaden un componente ornamental al ejemplar físico que también puede tener interés como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne dos obras de Homero, mientras que esta edición presenta únicamente la Odisea. Odisea. Nueva Edición Portátil / The Odyssey: New Pocket Edition comparte el planteamiento de bolsillo, frente al acabado decorativo que distingue esta publicación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9788408322610",
+        "isbn-9788427255982",
+        "isbn-9791388154881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49ab2c665aa74859",
+  "fuente_hash": "81af6cd7817f40d5",
   "origen": "chatgpt-web"
 }

@@ -1,40 +1,40 @@
 {
   "id": "isbn-9788466393683",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles que buscan fantasía y aventuras dentro de la serie Harry Potter. Sus 928 páginas requieren una lectura prolongada, por lo que encaja menos con quienes prefieren historias breves o libros infantiles de iniciación.",
+      "texto": "Está orientado a lectores juveniles que disfrutan de las sagas de fantasía y buscan continuar una historia de aventuras. El título lo identifica como el n.º 5, y sus 928 páginas lo alejan de las preferencias de quienes buscan una lectura corta o una obra independiente.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo se distingue por la cubierta ilustrada por Jonny Duddle y el marcapáginas de regalo. Se publica en castellano, con encuadernación de bolsillo y 928 páginas; el título la identifica como el n.º 5 de Harry Potter.",
+      "texto": "Esta edición de Penguin Bolsillo incorpora una cubierta ilustrada por Jonny Duddle y un marcapáginas de regalo. Publicada el 16 de julio de 2026, reúne 928 páginas en castellano dentro de una presentación en formato de bolsillo.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 928 páginas, publicada como libro de bolsillo. Permite conservar el volumen en papel y utilizar el marcapáginas incluido para retomar la lectura, aunque su extensión añade peso al transportarlo.",
+      "texto": "La tapa blanda en formato de bolsillo combina una presentación compacta con una extensión de 928 páginas. El grosor derivado de esa cantidad de páginas es un aspecto que conviene tener presente cuando se busca un ejemplar para transportar o sostener durante sesiones prolongadas de lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 4) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo comparte autoría y presentación editorial con este volumen. El título identifica aquel como el n.º 4 y este como el n.º 5, de modo que ocupan posiciones distintas dentro de Harry Potter.",
+      "texto": "Harry Potter Envío especial - Correo por Lechuza (estuche con la SAGA COMPLETA) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) comparte autora y estilo de ilustración de cubierta con este ejemplar. La diferencia reside en la presentación: el estuche reúne la saga completa en un baúl, mientras este volumen corresponde a una novela individual cuyo título lo identifica como el n.º 5.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -42,12 +42,12 @@
       ],
       "enlaces": [
         "isbn-9788418796746",
-        "isbn-9788466393669"
+        "isbn-9788466393614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "809cac6370df2274",
+  "fuente_hash": "adbc73e39cbe9fa1",
   "origen": "chatgpt-web"
 }

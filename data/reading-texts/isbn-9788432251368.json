@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea) se dirige a lectores adultos interesados en la narrativa de Yasunari Kawabata y en ediciones acompañadas de un texto introductorio. Sus 176 páginas ofrecen una extensión contenida frente a las novelas largas, aunque no está planteado como un libro infantil.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión contenida y acompañada de un prólogo. Sus 176 páginas responden a una preferencia de lectura distinta de la de quienes buscan novelas de gran extensión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El elemento distintivo de esta edición de Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea) es la incorporación del prólogo de Alejandra Kamiya. Publicada por Austral Editorial en septiembre de 2026, presenta la obra en castellano, con 176 páginas encuadernadas en tapa blanda.",
+      "texto": "Esta edición de Austral Editorial incorpora un prólogo de Alejandra Kamiya que acompaña al texto de Yasunari Kawabata. El volumen consta de 176 páginas, está escrito en castellano y se presenta en tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
+        "autores",
         "numero_paginas",
+        "sinopsis_editorial",
         "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dientes de león: Prólogo de Alejandra Kamiya (Contemporánea) está disponible en tapa blanda, con 176 páginas. Es una edición física de extensión relativamente breve, fácil de transportar y de conservar junto a otros libros de Yasunari Kawabata. El prólogo forma parte de esta presentación editorial.",
+      "texto": "La edición en tapa blanda de Austral Editorial reúne 176 páginas en castellano, una extensión adecuada para llevar el libro en desplazamientos o repartir la lectura en varias sesiones breves. El volumen incluye el prólogo de Alejandra Kamiya, que puede consultarse antes de comenzar la obra de Yasunari Kawabata o recuperarse tras terminarla. El soporte físico facilita marcar pasajes del texto y relacionarlos con las observaciones del prólogo durante una segunda lectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1+1 Clásicos POP el interés por la lectura literaria. La diferencia está en la autoría: el volumen de Yasunari Kawabata presenta una obra individual acompañada de un prólogo, mientras el otro título reúne a varios autores.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],

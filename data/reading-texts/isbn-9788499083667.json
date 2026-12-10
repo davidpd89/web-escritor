@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere 99 píldoras de filosofía radical contra las preocupaciones en formato corto, de Allan Percy. No encaja con quien busca un tratado académico sobre Nietzsche, porque la editorial lo incluye en autoayuda, filosofía, ensayo y consta de 128 páginas.",
+      "texto": "Encaja con quien busca Desarrollo personal y Filosofía en formato corto, con 99 píldoras para momentos de preocupación. No encaja con quien quiera un tratado académico extenso: Nietzsche para estresados: 99 píldoras de filosofía radical contra las preocupaciones (Best Seller | No Ficción), de Allan Percy, consta de 128 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 128 páginas de libro de bolsillo caben en el bolsillo y permiten lecturas de pocos minutos. Es el formato recogido en formatos_disponibles y la edición de Penguin Bolsillo facilita llevarlo en transporte.",
+      "texto": "Solo está en Tapa blanda según formatos_disponibles, en libro de bolsillo de 128 páginas. La edición de Penguin Bolsillo facilita llevarlo en el bolso y subrayar, sin opción de audiolibro ni tapa dura en este registro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
         "editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y enfoque breve con El libro de la toalla: Vacaciones mentales para inspirar tu vida (Imago Mundi), de Allan Percy, ambos plantean vacaciones mentales para inspirar. Frente a La escafandra del optimista (Genios para la vida cotidiana): Un kit de supervivencia para tiempos difíciles (Best Seller | No Ficción), que centra el kit en tiempos difíciles, Nietzsche para estresados: 99 píldoras de filosofía radical contra las preocupaciones (Best Seller | No Ficción) lo centra en filosofía radical contra las preocupaciones.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423365159",
+        "isbn-9788499081502"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef0f20d207ba8f17",
+  "fuente_hash": "68365751ed113ab5",
   "origen": "meta-web"
 }

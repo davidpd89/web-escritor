@@ -1,38 +1,35 @@
 {
   "id": "isbn-9781365522147",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la obra de Ricardo Méndez Aranguren y busca una lectura breve de 66 páginas dentro de tiempo libre. No encaja si buscas novela extensa o temas ajenos al ocio que propone Lulu Press en castellano.",
+      "texto": "El Eco de las Sombras, de Ricardo Méndez Aranguren, encaja con lectores de Ensayo y Filosofía que buscan una lectura breve de 66 páginas. No encaja con quien espera una guía extensa de Ocio y tiempo libre con desarrollo largo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, con 66 páginas, se lee de una sentada y se guarda sin ocupar. Es el único formato disponible de El Eco de las Sombras en Lulu Press, manejable para llevar.",
+      "texto": "Está disponible en Tapa blanda y en Kindle. La Tapa blanda de 66 páginas se lleva y anota con facilidad; en Kindle ocupa poco y se lee en el móvil.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El Águila dormida, de Ricardo Méndez Aranguren, repite autoría y edición en Lulu Press en castellano. Frente a Ángeles Caídos, de Ricardo Méndez Aranguren, mantiene la misma firma pero cambia de título dentro del mismo fondo breve.",
+      "texto": "Coincide en autor con El Águila dormida, de Ricardo Méndez Aranguren y con Ángeles Caídos, de Ricardo Méndez Aranguren, los tres en formato breve de Lulu Press. El Eco de las Sombras comparte con ellos el sello de tiempo libre, pero mantiene el enfoque de Ensayo y Filosofía frente a otras temáticas del mismo autor.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "editorial",
-        "titulo"
+        "afines_catalogo",
+        "categorias",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9781365636226",
@@ -42,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "256e37d949d9cd67",
+  "fuente_hash": "d2289248aad452f9",
   "origen": "meta-web"
 }

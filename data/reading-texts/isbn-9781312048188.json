@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mente de un ente presente, de Yisheng Leon, encaja con quien busca poemas breves en castellano y disfruta de la lectura fragmentada; sus 76 páginas invitan a entradas cortas y relectura. Quien busque novela, ensayo largo o historias para niños no encontrará aquí su tono ni su público.",
+      "texto": "Para quien busca poesía en castellano de Yisheng Leon en formato breve. Mente de un ente presente consta de 76 páginas y la editorial la incluye en poesía. No encaja con quien espera novela o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda según formatos_disponibles, en edición de Lulu.com con 76 páginas. Ese formato de 2014-02-25 resulta manejable para anotar y releer poemas, sin versión en tapa dura, Kindle o audiolibro en los datos.",
+      "texto": "Mente de un ente presente, de Yisheng Leon, solo figura en Tapa blanda dentro de formatos_disponibles. Con 76 páginas en castellano y edición de Lulu.com en tapa blanda, es un volumen fino que cabe en cualquier bolso y deja subrayar. Publicación editorial de 25 de febrero de 2014.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "edicion",
+        "editorial",
         "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a El grimorio, comparte autor Yisheng Leon y el trabajo en verso, con título y proyecto distintos. Frente a 100 poemas para matar el tiempo, coincide en la etiqueta de poesía pero cambia de autoría y de planteamiento del libro.",
+      "texto": "El grimorio, de Yisheng Leon comparte autor y colección de Lulu.com con Mente de un ente presente, por lo que mantiene la misma voz poética. (B)andadas, de David Rejas Plazas se separa por autoría y se sitúa en otro proyecto dentro de poesía.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "editorial"
       ],
       "enlaces": [
         "isbn-9781312410916",
-        "isbn-9789560116741"
+        "isbn-9791388532122"
       ]
     }
   ],

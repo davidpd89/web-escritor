@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788408171072",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) se dirige a lectores que están próximos al comienzo de la ESO o reconocen esa etapa escolar. Su planteamiento en forma de diario ilustrado queda lejos de una obra académica sobre el sistema educativo o de una novela para adultos.",
+      "texto": "Se dirige especialmente a lectores que se acercan al comienzo de la educación secundaria o atraviesan esa etapa escolar. Su temática resulta más próxima a sus intereses cotidianos que a los de quienes buscan cuentos destinados a los primeros años de la infancia.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,27 +12,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) está publicada por Editorial Planeta en castellano y tapa dura. Reúne 224 páginas y presenta las ilustraciones de Kim Amate como parte de su identidad editorial.",
+      "texto": "Editorial Planeta publica esta edición en tapa dura, con 224 páginas en castellano. El título identifica expresamente a Kim Amate como responsable de las ilustraciones, que acompañan la obra de María Menéndez-Ponte Cruzat.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) se ofrece en tapa dura y Kindle. El volumen físico tiene 224 páginas y permite conservar las ilustraciones en un libro encuadernado; Kindle facilita la lectura digital sin transportar el ejemplar impreso.",
+      "texto": "La tapa dura protege las 224 páginas y resulta práctica para conservar el ejemplar o entregarlo como regalo. Kindle permite llevar la lectura en un dispositivo electrónico sin añadir peso a la mochila escolar.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte su orientación hacia lectores jóvenes con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids). La diferencia está en el asunto y el planteamiento: el comienzo de la educación secundaria frente a historias humorísticas concebidas para lecturas breves.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e08b9b575223e5f",
+  "fuente_hash": "2788117b6bb51dff",
   "origen": "chatgpt-web"
 }

@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para quien busca poesía en castellano de Aixa Díaz-Páez Carballo en formato breve para lectura pausada. No encaja con quien quiere narrativa con trama continua, porque Entonces y Sólo Entonces tiene 76 páginas y la editorial la incluye en poesía.",
+      "texto": "Encaja con quien busca poemas en castellano de Aixa Díaz-Páez Carballo en formato breve. No encaja con quien espera narrativa extensa, porque Entonces y Sólo Entonces consta de 76 páginas y la editorial lo incluye en poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en Tapa blanda dentro de formatos_disponibles, con 76 páginas en edición de Lulu Press en tapa blanda. Ese acabado ligero invita a la relectura y al préstamo, sin versión en tapa dura, Kindle o audiolibro recogida en los datos para este título.",
+      "texto": "En tapa blanda, Entonces y Sólo Entonces ofrece 76 páginas que se leen de una sentada y se regalan fácil como libro de Lulu Press. En Kindle, esas 76 páginas se llevan en el móvil para releer poemas sueltos sin cargar el ejemplar físico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al lado de 100 poemas para matar el tiempo, de Manuel Vivanco, Entonces y Sólo Entonces de Aixa Díaz-Páez Carballo comparte el encuadre en poesía y el formato de pocas páginas. Frente a (B)andadas, de David Rejas Plazas, mantiene la autoría poética en castellano pero con voz y estructura propias de Aixa Díaz-Páez Carballo.",
+      "texto": "Se acerca a 100 poemas para matar el tiempo, de Manuel Vivanco, por compartir género de poesía y extensión corta para lectura fragmentada, aunque difiere en autoría: Aixa Díaz-Páez Carballo frente a Manuel Vivanco. Respecto a (B)andadas, de David Rejas Plazas, coincide en ser obra poética breve en castellano, pero Entonces y Sólo Entonces mantiene voz y estructura propias con 76 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
+        "numero_paginas",
         "categorias"
       ],
       "enlaces": [
@@ -41,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d9e19858e259741",
+  "fuente_hash": "702748b99a314f26",
   "origen": "meta-web"
 }

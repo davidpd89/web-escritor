@@ -4,32 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la conciencia y sus relaciones con la psicofisiología. Por su orientación hacia la psicología y el ensayo, se aleja de quienes buscan una novela de ciencia ficción o una introducción general a la ciencia sin especialización temática.",
+      "texto": "Encaja con lectores interesados en estudiar la conciencia desde la psicología y su relación con el espacio. Sus 552 páginas ofrecen una lectura extensa de ensayo, alejada de lo que busca quien prefiere una introducción breve a cuestiones psicológicas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra se centra en la relación entre el espacio y la conciencia, con un encuadre psicofisiológico señalado en el subtítulo. Su clasificación reúne psicología, ensayo y divulgación científica, por lo que aborda estas cuestiones desde un terreno de estudio situado entre esas disciplinas.",
+      "texto": "La relación entre el espacio y la conciencia constituye el asunto central del libro. Jacobo Grinberg-Zylberbaum sitúa esta cuestión en el ámbito de la psicofisiología, una disciplina que relaciona los procesos psicológicos con el funcionamiento fisiológico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 552 páginas en castellano. Este formato permite consultar y releer un volumen extenso sin la rigidez de una encuadernación de tapa dura; resulta especialmente práctico para mantenerlo en una biblioteca de estudio.",
+      "texto": "El libro se presenta en tapa blanda y contiene 552 páginas en castellano. Por su extensión y temática, el ejemplar físico permite organizar una lectura pausada, marcar conceptos y regresar a pasajes concretos durante el estudio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cerebro consciente / The Conscious Brain y La experiencia interna / The Inner Experience comparten autoría con este ensayo de Jacobo Grinberg-Zylberbaum. Sus respectivos planteamientos se centran en el cerebro consciente y la experiencia interna, frente al interés de este volumen por la relación entre el espacio y la conciencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073861625",
+        "isbn-9798890987457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "329871308fac845d",
+  "fuente_hash": "d9d0eef581a1e021",
   "origen": "chatgpt-web"
 }

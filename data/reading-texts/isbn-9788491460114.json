@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue Nana nº 04/21: 4 (Manga Shojo), de Ai Yazawa, y busca cómic y novela gráfica en clave shojo. El título lo identifica como el n.º 4 y pide haber leído los anteriores; no encaja con quien busque una historia autoconclusiva o de entrada.",
+      "texto": "Encaja con quien sigue en castellano el manga shojo de Ai Yazawa y busca Romance y Cómic y novela gráfica; el título lo identifica como el n.º 4 de 21. No encaja si no quiere continuar una serie, porque son 192 páginas en tapa blanda que avanzan una historia ya iniciada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nana nº 04/21: 4 (Manga Shojo) está en Tapa blanda, con 192 páginas según la edición de 【entity-Planeta Cómic¦canonical_name=Planeta Cómic】. Ese acabado se abre bien para la lectura de viñetas y se coloca junto al resto de la colección. En la lista no figura otra presentación para este tomo.",
+      "texto": "Solo figura Tapa blanda en formatos_disponibles, con 192 páginas en la edición de 【entity-Planeta Cómic¦canonical_name=Planeta Cómic】 del 21 de marzo de 2017. Ese formato conserva el sentido de lectura y el dibujo en papel, frente a una lectura en móvil que reduciría las viñetas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Historias cortas Ai Yazawa nº 01 ¡Sé como el viento!: 1 (Manga Josei), de Ai Yazawa, este Nana nº 04/21: 4 (Manga Shojo) no es un volumen de relatos sueltos, sino continuación de serie. Comparte autora y sello con Nana nº 01/07: 1 (Manga Shojo), de Ai Yazawa, aunque aquel es inicio y este, por su numeración, requiere orden.",
+      "texto": "Nana nº 01/21: 1 (Manga Shojo), de Ai Yazawa, comparte autora, serie y demografía, pero es el inicio, mientras que Nana nº 04/21: 4 (Manga Shojo) es continuación y el título lo identifica como el n.º 4. Historias cortas Ai Yazawa nº 03 (Usubeni no arashi / escape) también es de la misma autora, pero recopila relatos breves y personales, no la trama larga de Nana.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387920371",
-        "isbn-9788411618250"
+        "isbn-9791388102202",
+        "isbn-9788491460084"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f94675f16617847a",
+  "fuente_hash": "595d28c389a7f237",
   "origen": "meta-web"
 }
