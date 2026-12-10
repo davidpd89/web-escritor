@@ -212,7 +212,9 @@ try {
     assert(links.every(a=>a.target==='_blank'&&a.rel.includes('noopener')));
     const novelty=page.locator('[data-release-label]:not([hidden])');
     if(await novelty.count()) {
-      assert((await novelty.first().evaluate(e=>getComputedStyle(e).fontFamily)).includes('CatalogueNovelty'));
+      // En la tarjeta, «Novedad» es una etiqueta en versalitas de la fuente de interfaz (#2086), no la cursiva.
+      const st=await novelty.first().evaluate(e=>{const s=getComputedStyle(e);return {font:s.fontFamily,tt:s.textTransform,vis:s.visibility};});
+      assert(!st.font.includes('CatalogueNovelty')&&st.tt==='uppercase',`novedad ${JSON.stringify(st)}`);
       assert(await page.locator('main').evaluate(e=>e.classList.contains('catalogue-fonts-ready')));
     }
     await openFilters(page);
