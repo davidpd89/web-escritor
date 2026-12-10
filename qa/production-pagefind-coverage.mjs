@@ -46,7 +46,8 @@ try{
         const all=(await pagefind.search(query)).results||[];
         const urls=[];
         for(let i=0;i<Math.min(all.length,MAX);i+=50){
-          urls.push(...await Promise.all(all.slice(i,i+50).map(async r=>(await r.data()).url)));
+          // La URL pública del registro (meta public_url), como la enlaza el asistente; la del fichero es /premios.html.
+          urls.push(...await Promise.all(all.slice(i,i+50).map(async r=>{const d=await r.data();return d.meta?.public_url||d.url;})));
           const hit=urls.findIndex(u=>new URL(u,location.origin).pathname===expected);
           if(hit>=0)return {total:all.length,rank:hit,top:[]};
         }

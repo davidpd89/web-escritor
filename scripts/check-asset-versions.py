@@ -112,7 +112,7 @@ TRACKED_ASSETS = {
     "v1-book.css": "4",
     "v1-editoriales-detail.css": "1",
     "assistant.css": "1",
-    "assistant.js": "3",
+    "assistant.js": "4",
     "v1-legal.css": "2",
     "noveris.css": "1",
     "v1-cuaderno-topics.css": "1",

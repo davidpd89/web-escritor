@@ -242,7 +242,8 @@ async function pagefindFallback(query) {
     const first = await Promise.all((search.results || []).slice(0, 5).map((item) => item.data()));
     return first.map((item) => normalizeLocalResult({
       id: item.meta?.source_id || item.url,
-      url: item.url,
+      // public_url viene del registro (build-pagefind-index.py): /premios y no /premios.html.
+      url: item.meta?.public_url || item.url,
       title: item.meta?.title || item.meta?.source_title || item.url,
       plain_excerpt: item.plain_excerpt || item.sub_results?.[0]?.plain_excerpt || "",
       action: "Abrir página",

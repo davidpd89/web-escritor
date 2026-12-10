@@ -7,6 +7,12 @@ raw=json.loads((ROOT/'data/content-registry.json').read_text(encoding='utf-8'))
 extras=json.loads((ROOT/'data/site-shell-extras.json').read_text(encoding='utf-8'))
 registry={entry['id']:{**raw.get('defaults',{}),**entry} for entry in raw['entries']}
 assert len(nav['footer'])==4
+# En móvil y en las plantillas interiores no hay submenú de cabecera: el pie es la única vía a cada entrada del
+# menú del catálogo. #2043 añadió Novedades, Géneros y Emociones al menú sin ponerlas en el pie y el recorrido
+# «Navigation round trips» (qa/reading-navigation-roundtrips.mjs) cayó a 390 px (10/12).
+en_pie={item for ids in nav['footer'].values() for item in ids}
+faltan=[i['targetId'] for i in nav['menu']['recommendations-hub'] if i['targetId'] not in en_pie]
+assert not faltan,f'menú del catálogo: entradas sin enlace en el pie: {faltan}'
 for file in ['index.html','empieza-aqui/index.html','mapa-del-sitio/index.html']:
     html=(ROOT/file).read_text(encoding='utf-8')
     footer=re.search(r'<footer class="site-footer">(.*?)</footer>',html,re.S)
