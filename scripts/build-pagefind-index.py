@@ -171,6 +171,25 @@ def inject_registry_search_title(text: str, entry: dict | None) -> str:
     return re.sub(r"</head\s*>", lambda _m: tag + "\n</head>", text, count=1, flags=re.I)
 
 
+def inject_registry_public_url(text: str, entry: dict | None) -> str:
+    """Inject the registry's public URL as Pagefind meta `public_url`.
+
+    Pagefind takes a result's URL from the file path, so a flat page such as
+    premios.html came back as /premios.html while its public URL is /premios
+    (a redirect for readers, and a miss for the production coverage audit,
+    10/12). Readers of the index use `meta.public_url` first.
+    """
+    url = str((entry or {}).get("url") or "").strip()
+    if not url.startswith("/") or "#" in url:
+        return text
+    tag = (
+        '<meta data-pagefind-meta="public_url[content]" content="'
+        + html.escape(url, quote=True)
+        + '">'
+    )
+    return re.sub(r"</head\s*>", lambda _m: tag + "\n</head>", text, count=1, flags=re.I)
+
+
 def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
     if src_dir.exists():
         shutil.rmtree(src_dir)
@@ -181,7 +200,8 @@ def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
         dst.parent.mkdir(parents=True, exist_ok=True)
         source = (root / rel).read_text(encoding="utf-8", errors="ignore")
         dst.write_text(
-            inject_registry_search_title(source, by_source.get(rel)),
+            inject_registry_public_url(
+                inject_registry_search_title(source, by_source.get(rel)), by_source.get(rel)),
             encoding="utf-8", newline="\n",
         )
 
