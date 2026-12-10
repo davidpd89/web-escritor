@@ -151,6 +151,13 @@
       "invariante": "El HTML generado no depende de PYTHONHASHSEED: un orden con empates que recorre un set (rótulos «Grupo Anaya» y «GRUPO ANAYA», mismo slug) cambia en cada proceso y el --check del catálogo sale rojo justo después de escribir; tumbó la carga y las regeneraciones del 10/12. Todo orden de salida desempata por el valor completo y los rótulos de un mismo valor se eligen con una regla fija.",
       "control": ["tests/test_reading_catalogue_determinismo.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "autorreparacion-sin-pr-duplicadas",
+      "clase": "integración",
+      "invariante": "La autorreparación no abre una PR cuyo arreglo ya trae otra PR abierta (de quien sea): compara las líneas de código añadidas antes de publicar y, si coinciden, espera a esa PR sin cerrarla nunca. Ver la lista de PR en el prompt no bastaba: #2058 repitió #2050 y la noche del 09/12 cuatro PR repetían #2049 y #2054.",
+      "control": ["tests/test_night_autorepair.py"],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
