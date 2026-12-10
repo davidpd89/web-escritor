@@ -59,6 +59,15 @@ class ValidateTest(unittest.TestCase):
         self.assertEqual((text, errors), ({'slug': 'ana-perez', 'identificado': False}, []))
         self.assertIsNone(rat.publishable(PAYLOAD, text))
 
+    def test_ancient_works_keep_negative_years(self):
+        # Lao-Tse y San Agustín se rechazaban enteros: sus obras son anteriores al año 1000 (10/12).
+        obras = [{'titulo': 'Tao Te King', 'anio': -400}, {'titulo': 'Confesiones', 'anio': 398}, {'titulo': 'Sin año', 'anio': 0}]
+        text, errors = rat.validate(PAYLOAD, answer(obras=obras, sagas=[]), year=2026)
+        self.assertEqual(errors, [])
+        self.assertEqual([(w['titulo'], w['anio']) for w in text['obras']], [('Tao Te King', -400), ('Confesiones', 398)])
+        self.assertEqual(builder.work_year_label(-400), '400 a. C.')
+        self.assertEqual(builder.work_year_label(398), '398')
+
     def test_wrong_slug_is_rejected(self):
         self.assertEqual(rat.validate(PAYLOAD, answer(slug='otra'))[0], None)
 
@@ -102,6 +111,12 @@ class BuilderTest(unittest.TestCase):
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', before)
         self.assertIn('/autores/luis-gomez/', after)
         self.assertIn('Revisado el 23 de noviembre de 2026', after)
+
+    def test_ancient_work_shows_bc_label(self):
+        text, _ = rat.validate(PAYLOAD, answer(obras=[{'titulo': 'Tao Te King', 'anio': -400}], sagas=[]), year=2026)
+        _, before, _ = builder.author_text_sections({'nombre': 'Ana Pérez', 'slug': 'ana-perez'}, text, [], {})
+        self.assertIn('400 a. C.', before)
+        self.assertNotIn('-400', before)
 
     def test_index_links_only_the_editions_section_that_exists(self):
         """Autor con solo próximas ediciones: el índice no enlaza #author-books (pa11y 10/12, Javier González Alcázar)."""
