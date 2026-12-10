@@ -31,12 +31,12 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
   - libros: 9240;
   - consultas de Claude: 9263;
   - segunda mano, redes y buzón de recomendaciones.
-- [ ] Asignar un modo a cada proceso:
+- [~] (#2080, auto-merge) Asignar un modo a cada proceso:
   - Instant para las tareas mecánicas y masivas: respuestas en redes, fichas, corregir JSON, búsquedas habituales. Si la calidad baja, Instant con 2–3 pasadas de comprobación en lugar de High.
   - Medium para comparar herramientas.
   - High para arquitectura, investigación técnica y revisión literaria.
   - Extra High solo para diagnosticar CI/CD difícil.
-- [ ] Hacer configurable el selector de modo en los drivers. Ahora gpt-nuevo.mjs y gpt-consulta.mjs fuerzan siempre High. Pasarlo a un parámetro por proceso, con el valor por defecto en config.
+- [~] (#2080, auto-merge) Hacer configurable el selector de modo en los drivers. Ahora gpt-nuevo.mjs y gpt-consulta.mjs fuerzan siempre High. Pasarlo a un parámetro por proceso, con el valor por defecto en config.
 - [ ] Medir antes y después: calidad con Instant+repasos frente a High en una muestra de cada proceso, y consumo en Configuración → Uso.
 - Decisión de David (10/12): no dejar High fijo. Ajustar cada proceso según lo que gaste y la calidad que dé.
 
@@ -146,7 +146,7 @@ los dos), sin parches por página. Con GPT poco a poco: cambios controlados, tes
   936e975 (la matriz de filtros y el fuzz leen las facetas de la página: la faceta emoción daba falsos rojos; mismo
   commit en #2028) y ac8c307 (presupuesto catalogue-runtime recapturado a 130 KiB: las rondas D de hoy dejaron el
   margen en −674 B).
-- [ ] (rehacer sobre main tras #2076: la rama está desfasada y toca lo mismo) CI: rama `ci/reflow-qa-ajeno` lista (un qa/*.mjs de otra suite ya no lanza el reflow, ~36 min de runner por
+- [x] (10/12: ya en main por #2029, «reflow solo con sus QA y check-asset-versions una vez por PR») CI: rama `ci/reflow-qa-ajeno` lista (un qa/*.mjs de otra suite ya no lanza el reflow, ~36 min de runner por
   PR; y check-asset-versions deja de repetirse en content-indexes en PR). Abrir PR cuando haya hueco.
 - [x] (ya en main, guia-web.js v=8) Guía de la ficha (`assets/guia-web.js`, paso `#related-books`): dice «Más lecturas del mismo autor o del mismo
   género», pero desde D2 el bloque solo trae otros autores con «Comparte «X»». Texto nuevo: «Lecturas de otros
@@ -340,7 +340,7 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   - (10/12, recalculado sobre main: 10) Conservar como herramientas manuales: build-al-otro-lado-social-card,
     build-community-avatars, build-manecillas-{campaign-assets,hero-bg,mockup}, install-telegram-guardian-task.ps1,
     build-reading-audio, enrich-amazon-author-ids.mjs, verify-amazon-author-ids. Candidato a borrar:
-    scan-radar-sources.py (radar apagado); va en la próxima PR de limpieza, no merece PR propia.
+    scan-radar-sources.py (radar apagado; 10/12: ya no está en main, hecho); va en la próxima PR de limpieza, no merece PR propia.
     Script: scratchpad `huerfanos.py <repo>`.
 - [x] Paridad de filtros en páginas profundas: causa = refresh (pageshow/60 s) entre location.hash y hashchange reescribía la página; arreglo restoredHash + regresión en la QA (rama fix/catalogo-hash-carrera, 08/12; lote #1942).
 - [ ] Build incremental / capas inmutables («congelar lo viejo, entra lo nuevo»).
@@ -399,7 +399,8 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
     fecha_actualizacion de sus libros). Comprobado 08/12: no es ruido; los 5 561 libros ya existentes con fecha
     07/12 cambiaron de categorías (reclasificación) y ninguno solo de precio. El lastmod es honesto: no se toca.
 - [ ] **Monetización por toda la web (encargo 10/12): `.ci/monetizacion/README.md`.** Cosa a cosa. Primero el
-  ratePlan de Amazon (https://afiliados.amazon.es/ratePlan, sesión de David). Luego las altas P0 de
+  ratePlan de Amazon (HECHO 10/12: libros/Kindle 5 %, bonus Audible prueba 10 € y suscripción 15 €, Kindle+ 3 €;
+  rama feat/audible-prueba-ficha lista, 331 fichas, PR cuando haya hueco de producto). Luego las altas P0 de
   `.ci/monetizacion/altas.md` (17; las hace David): Fnac/Awin, AbeBooks, Rakuten (Kobo), TradeDoubler, eBay...
   Integrar cada una en un grupo pequeño de páginas con evento propio y medir antes de extender.
 - [ ] Afiliados: plan en `.ci/estado-2026-12-04.md` (medir clics primero; solo tiendas que cubran lo que Amazon no).
