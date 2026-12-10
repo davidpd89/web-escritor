@@ -117,8 +117,16 @@ const server = createServer((req, res) => {
   const clean = decodeURIComponent(url.pathname.split('?')[0]).replace(/^\/+/, '');
   const file = publicFile(ROOT, '/' + clean);
   if (!fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); res.end(); return; }
-  res.writeHead(200, { 'Content-Type': MIME.get(path.extname(file).toLowerCase()) || 'application/octet-stream' });
-  res.end(fs.readFileSync(file));
+  const ext = path.extname(file).toLowerCase();
+  res.writeHead(200, { 'Content-Type': MIME.get(ext) || 'application/octet-stream' });
+  // font-display:optional/swap deja al azar (ventana de ~100 ms) si la página usa la fuente web o la de reserva,
+  // y la página cambia de alto entre capturas (#2075, #2076). Solo en este servidor de pruebas: block espera a la
+  // fuente local, que siempre llega, y la captura es determinista. Producción no cambia.
+  if (ext === '.css' || ext === '.html') {
+    res.end(fs.readFileSync(file, 'utf8').replace(/font-display\s*:\s*(optional|swap|fallback|auto)/g, 'font-display:block'));
+  } else {
+    res.end(fs.readFileSync(file));
+  }
 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const ORIGIN = `http://127.0.0.1:${server.address().port}`;
@@ -176,12 +184,8 @@ async function capture(browser, routePath, viewport) {
   await page.clock.setFixedTime(new Date('2026-10-20T16:00:00Z'));
   await blockExternalNetwork(page);
   await stabilize(page);
-  // font-display:optional decide en ~100 ms si usa la fuente web; en frío era una moneda al aire y la página
-  // cambiaba de alto (home__tablet 2013 -> 2027 px, #2075). Una primera carga deja la fuente en la caché del
-  // contexto y la segunda la usa siempre.
+  // El servidor sirve font-display:block (ver createServer): la fuente web se usa siempre, sin recarga.
   await page.goto(`${ORIGIN}${routePath}`, { waitUntil: 'load', timeout: 20000 });
-  await page.evaluate(() => document.fonts.ready);
-  await page.reload({ waitUntil: 'load', timeout: 20000 });
   await settle(page);
   const buffer = await page.screenshot({ fullPage: true });
   await context.close();
