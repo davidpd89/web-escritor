@@ -58,6 +58,16 @@ class BuiltHubTests(unittest.TestCase):
         self.assertTrue(boxes)
         self.assertEqual([b for b in boxes if not re.fullmatch(r'\(\d+\)', b)], [])
 
+    def test_valor_repetido_una_sola_casilla(self):
+        # #2042: dos nombres de grupo con el mismo slug repetían el id del input (pa11y en /autores/).
+        html = m.facet_group('editorial', 'Grupo editorial',
+                             [('editorial-grupo-anaya', 'Grupo Anaya'), ('editorial-planeta', 'Planeta'),
+                              ('editorial-grupo-anaya', 'Grupo ANAYA')])
+        ids = re.findall(r'id="([^"]+)"', html)
+        self.assertEqual(len(ids), len(set(ids)), ids)
+        self.assertIn('>Grupo Anaya<', html)
+        self.assertNotIn('Grupo ANAYA', html)
+
 
 if __name__ == '__main__':
     unittest.main()

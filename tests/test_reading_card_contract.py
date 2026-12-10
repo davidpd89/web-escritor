@@ -100,8 +100,7 @@ class CardContractTest(unittest.TestCase):
                 exige(next(x for x in ld['@graph'] if x['@type'] == 'Book')['isbn'] == b['isbn13'], 'isbn del JSON-LD')
                 exige('aggregateRating' not in json.dumps(ld), 'sin aggregateRating')
                 if b.get('editorial_slug') or b.get('editorial_catalogo_slug'):
-                    publisher = ('/editoriales/' + b['editorial_slug'] if b.get('editorial_slug')
-                                 else '/recomendaciones/editoriales/' + b['editorial_catalogo_slug']) + '/'
+                    publisher = '/recomendaciones/editoriales/' + (b.get('editorial_catalogo_slug') or b['editorial_slug']) + '/'
                     exige(f'href="{publisher}"' in page, 'enlace a la editorial')
                 else:
                     exige(m.esc(b['editorial']) in page, 'editorial en texto')

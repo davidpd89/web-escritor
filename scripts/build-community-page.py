@@ -297,7 +297,7 @@ def render(config: dict) -> str:
     </section>
   </main>
   <footer class="site-footer"></footer>
-  <script src="/assets/v1-shell.js?v=44" defer></script>
+  <script src="/assets/v1-shell.js?v=45" defer></script>
 </body>
 </html>
 """
