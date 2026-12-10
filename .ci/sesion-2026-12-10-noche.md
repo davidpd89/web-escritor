@@ -127,3 +127,33 @@ Pendiente (no comprobado):
 - Revisado: no hay más recorridos de `set` con empate en builders (los restantes solo cuentan o borran).
 - Lección del método: el bot de autorreparación y otras sesiones abren PR duplicadas del mismo rojo en minutos
   (#2044, #2053, #2055, #2056). Falta un candado «ya hay PR abierta para este run/causa» antes de abrir otra.
+
+## Continuación (07:10 Madrid, sesión nueva)
+
+Hecho y comprobado:
+- **#2058 cerrada por duplicada**: era la misma línea (`ics = radar.build_ics(fresh, clock)`) que #2050; rama borrada,
+  sin runs activos.
+- **Corrección del cierre anterior: #2032 no se fusiona.** Su cuerpo dice «No fusionar» (revisión del código
+  existente, como #1969); se cierra sola.
+- **#2050** (reloj del radar): el update-branch dio 422 por conflicto en `config/lecciones.json`; fusionado main a mano
+  conservando las dos lecciones (`render-no-depende-de-semilla-hash` y `cobertura-radar-reloj-fijo`), ccc7d3a9f3a.
+  `test-radar-drive-coverage.py` y `test_lecciones.py` en verde.
+- **#2047** (Novedades · 7 días): main fusionado. El JS queda en v66 (solo lo cambia la rama); el CSS lo cambiaron
+  rama y main a v66, así que sube a **v67** (template, build-atlas-pages.py, atlas-literario/index.html,
+  TRACKED_ASSETS, hash 9f14e512…). `check_hashes()` vacío. 60043936c42.
+- **#2051** (promotor del radar): los 4 avisos MAJOR de Sonar (S8707, ruta de argv) arreglados con `ruta_cli`
+  (realpath + commonpath contra el repo, el tempdir y RUNNER_TEMP) en `--data`, `--candidatas` e `--informe`.
+  d274b056e7c; su test en verde y una ruta fuera del repo se rechaza.
+- **#2059 nueva (candado anti-duplicadas en la autorreparación)**: antes de abrir PR, `night-autorepair.py` compara
+  el diff con las PR abiertas que tocan los mismos ficheros (`gh pr diff` solo de esas). Si todos sus ficheros
+  están en la otra PR y coinciden al menos la mitad de las líneas de código, no abre PR y espera a esa. Si la ajena
+  se queda en rojo, no la cierra; marca el flujo y anota el motivo. Si gh falla, publica como antes. 8 tests con los
+  diffs reales de #2058/#2050 + 1 de la PR ajena; 96 verdes en `test_night_autorepair.py`, 30 en
+  `test_night_faults`/`test_turno_issues`. Lección `autorreparacion-sin-pr-duplicadas`. Auto-merge activo.
+  Abierta por encima del tope de 2 PR de producto porque es un arreglo de proceso que ahorra runners.
+
+Pendiente (no comprobado a las 07:10):
+- Carga 48479744267: sigue en `intake` (in_progress). Al terminar en verde: relanzar la regeneración de #2048.
+- #2054, #2047, #2048, #2050, #2051, #2059: OPEN/BLOCKED con CI en curso y auto-merge. #2052 (PR automática del
+  reloj del radar) sin auto-merge: mirar si #2050 la deja de sobra.
+- Guía v7 (.worktrees/guias2) y Atlas (.worktrees/atlas3): sin PR; hay 6 de producto abiertas.
