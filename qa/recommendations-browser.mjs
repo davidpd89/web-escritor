@@ -124,21 +124,22 @@ const REC_GOLD = 'rgb(184, 134, 11)';
 {
   const context = await contextFor({ width: 1440, height: 1000 });
   const { page } = await openChecked(context, '/recomendaciones/');
-  const hubColors = await page.evaluate(() => ({
-    h1: getComputedStyle(document.querySelector('.recommendations-hero h1')).color,
-    eyebrow: getComputedStyle(document.querySelector('.recommendations-hero .eyebrow')).color,
-  }));
+  // Un selector ausente se informa como fallo, no revienta la QA entera con getComputedStyle(null).
+  const hubColors = await page.evaluate(() => {
+    const color = (sel) => { const el = document.querySelector(sel); return el ? getComputedStyle(el).color : null; };
+    return { h1: color('.recommendations-hero h1'), eyebrow: color('.recommendations-hero .eyebrow') };
+  });
   check(hubColors.h1 === REC_BLUE, `hub: h1 should use editorial blue, got ${hubColors.h1}`);
-  // The small catalogue label uses the darker gold variant for text contrast.
-  check(hubColors.eyebrow === 'rgb(146, 102, 0)', `hub: eyebrow should use accessible editorial gold, got ${hubColors.eyebrow}`);
+  // D5 (#2072) quitó la etiqueta «Catálogo · Libros» de la cabecera compacta; si vuelve, debe ser el dorado accesible.
+  check(hubColors.eyebrow === null || hubColors.eyebrow === 'rgb(146, 102, 0)', `hub: eyebrow should use accessible editorial gold, got ${hubColors.eyebrow}`);
   await context.close();
 }
 for (const route of ['/recomendaciones/portal-fantasy-espanol/', '/recomendaciones/magia-con-coste/', '/recomendaciones/politica-de-recomendaciones/']) {
   const context = await contextFor({ width: 1440, height: 1000 });
   const { page } = await openChecked(context, route);
   const colors = await page.evaluate(() => ({
-    h1: getComputedStyle(document.querySelector('.article-header h1')).color,
-    eyebrow: getComputedStyle(document.querySelector('.article-header .eyebrow')).color,
+    h1: ((e) => e ? getComputedStyle(e).color : null)(document.querySelector('.article-header h1')),
+    eyebrow: ((e) => e ? getComputedStyle(e).color : null)(document.querySelector('.article-header .eyebrow')),
     hasIdentity: !!document.querySelector('link[href^="/assets/v1-recommendations.css"]'),
   }));
   check(colors.h1 === REC_BLUE, `${route}: h1 should use editorial blue, got ${colors.h1}`);
@@ -146,8 +147,8 @@ for (const route of ['/recomendaciones/portal-fantasy-espanol/', '/recomendacion
   check(colors.hasIdentity, `${route}: must load v1-recommendations.css`);
   if (route !== '/recomendaciones/politica-de-recomendaciones/') {
     const listColors = await page.evaluate(() => ({
-      position: getComputedStyle(document.querySelector('.rec-position')).color,
-      firstBookValue: getComputedStyle(document.querySelector('.rec-book-title')).color,
+      position: ((e) => e ? getComputedStyle(e).color : null)(document.querySelector('.rec-position')),
+      firstBookValue: ((e) => e ? getComputedStyle(e).color : null)(document.querySelector('.rec-book-title')),
     }));
     check(listColors.position === REC_BLUE, `${route}: position number should use editorial blue, got ${listColors.position}`);
     check(listColors.firstBookValue !== REC_BLUE && listColors.firstBookValue !== REC_GOLD, `${route}: book titles must stay neutral, not recolored`);
@@ -300,7 +301,7 @@ for (const route of routes) {
   const page = await context.newPage();
   const response = await page.goto(BASE + route.path, { waitUntil: 'load' });
   check(response?.ok(), `${route.path} no-JS: HTTP failure`);
-  const state = await page.evaluate(() => ({ text: document.querySelector('main')?.innerText.trim().length || 0, display: getComputedStyle(document.querySelector('main')).display, overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+  const state = await page.evaluate(() => ({ text: document.querySelector('main')?.innerText.trim().length || 0, display: ((e) => e ? getComputedStyle(e).display : null)(document.querySelector('main')), overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
   check(state.text > 250 && state.display !== 'none', `${route.path} no-JS: content unavailable`);
   check(state.overflow <= 1, `${route.path} no-JS: horizontal overflow ${state.overflow}`);
   await context.close();
@@ -331,17 +332,17 @@ for (const route of routes) {
   check(await page.locator('[data-print]').isVisible(), 'print: control not visible after JS initialization');
   await page.emulateMedia({ media: 'print' });
   const print = await page.evaluate(() => ({
-    header: getComputedStyle(document.querySelector('.site-header')).display,
-    footer: getComputedStyle(document.querySelector('.site-footer')).display,
+    header: ((e) => e ? getComputedStyle(e).display : null)(document.querySelector('.site-header')),
+    footer: ((e) => e ? getComputedStyle(e).display : null)(document.querySelector('.site-footer')),
     title: document.querySelector('#article-title')?.innerText || '',
     books: [...document.querySelectorAll('.rec-book-title')].filter((el) => getComputedStyle(el).display !== 'none' && el.innerText.trim()).length,
-    disclosure: getComputedStyle(document.querySelector('.affiliate-disclosure')).display,
+    disclosure: ((e) => e ? getComputedStyle(e).display : null)(document.querySelector('.affiliate-disclosure')),
   }));
   check(print.header === 'none', 'print: interactive header not hidden');
   check(print.footer === 'none', 'print: site footer not hidden');
   check(print.title.includes('10 libros'), 'print: title missing');
   check(print.books === 10, `print: expected 10 visible book titles, got ${print.books}`);
-  check(print.disclosure !== 'none', 'print: disclosure hidden');
+  check(print.disclosure !== null && print.disclosure !== 'none', 'print: disclosure hidden or missing');
   await page.screenshot({ path: path.join(OUT, 'portal-print.png'), fullPage: true });
   await context.close();
 }
