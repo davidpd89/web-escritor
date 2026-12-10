@@ -281,20 +281,27 @@ def promover(data: dict, candidatas: list[dict], hoy: date, fetch=rv.descargar, 
     return {'altas': altas, 'descartes': descartes}
 
 
-def ruta_cli(raw: str | None) -> Path | None:
-    """Ruta de argv acotada al repo y a los temporales (Sonar S8707: realpath + commonpath)."""
-    if raw is None:
-        return None
-    real = os.path.realpath(raw)
+def raices_permitidas() -> list[str]:
+    """Donde puede leer o escribir el CLI: el repo, el temporal del runner y el del sistema."""
     raices = [ROOT, Path(tempfile.gettempdir())]
     if os.environ.get('RUNNER_TEMP'):
         raices.append(Path(os.environ['RUNNER_TEMP']))
-    for raiz in (os.path.realpath(r) for r in raices):
+    return [os.path.realpath(r) for r in raices]
+
+
+def ruta_cli(raw: str | None) -> str | None:
+    """Ruta de argv acotada a raices_permitidas() (Sonar S8707: realpath + commonpath, misma forma que
+    reparto_workers.ruta_cli; con el return dentro del try Sonar no la reconoce)."""
+    if raw is None:
+        return None
+    real = os.path.realpath(raw)
+    for raiz in raices_permitidas():
         try:
-            if os.path.commonpath([raiz, real]) == raiz:
-                return Path(real)
+            dentro = os.path.commonpath([raiz, real]) == raiz
         except ValueError:  # otra unidad en Windows
-            continue
+            dentro = False
+        if dentro:
+            return real
     raise SystemExit(f'Ruta fuera del repo y del temporal: {real}')
 
 
@@ -307,10 +314,10 @@ def main() -> int:
     args = ap.parse_args()
     from site_clock import site_today
     hoy = date.fromisoformat(args.today) if args.today else site_today()
-    path = ruta_cli(args.data)
+    path = Path(ruta_cli(args.data))
     data = json.loads(path.read_text(encoding='utf-8'))
     if args.candidatas:
-        candidatas = json.loads(ruta_cli(args.candidatas).read_text(encoding='utf-8'))['candidates']
+        candidatas = json.loads(Path(ruta_cli(args.candidatas)).read_text(encoding='utf-8'))['candidates']
     else:
         candidatas = disc.discover(data, disc.get_json, hoy)['candidates']
     inicio = time.monotonic()
@@ -320,7 +327,7 @@ def main() -> int:
         tmp.write_bytes((json.dumps(data, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
         tmp.replace(path)
     if args.informe:
-        ruta_cli(args.informe).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
+        Path(ruta_cli(args.informe)).write_bytes(json.dumps(informe, ensure_ascii=False, indent=2).encode('utf-8'))
     print(f"altas={len(informe['altas'])} descartes={len(informe['descartes'])} "
           f"segundos={time.monotonic() - inicio:.0f}")
     return 0
