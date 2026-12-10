@@ -235,6 +235,14 @@ async function checkExplore(page, label, deep, viewport) {
   if (state.open || !state.focus) fail(label, `☰: Escape deja ${JSON.stringify(state)}`);
 }
 
+async function checkHomePortal(page, label) {
+  const cards = page.locator('.dp-portal-grid > a.dp-portal-card');
+  if ((await cards.count()) !== 3) { fail(label, `portada: ${await cards.count()} tarjetas (esperadas 3)`); return; }
+  const hrefs = await cards.evaluateAll(els => els.map(a => a.getAttribute('href')));
+  if (hrefs.join() !== '/libros/,/herramientas/,/recomendaciones/') fail(label, `portada: destinos ${hrefs.join()}`);
+  for (let i = 0; i < 3; i++) if (!(await cards.nth(i).isVisible())) fail(label, `portada: tarjeta ${i + 1} oculta`);
+}
+
 async function checkHomeMasthead(page, label, viewport) {
   const nav = page.locator('.masthead-nav');
   if (!(await nav.count()) || !(await nav.isVisible())) return;
@@ -298,7 +306,7 @@ try {
       await checkHeader(page, label);
       await checkSectionStrip(page, label);
       await checkExplore(page, label, DEEP_EXPLORE.has(pathname), viewport);
-      if (pathname === '/') await checkHomeMasthead(page, label, viewport);
+      if (pathname === '/') await checkHomePortal(page, label);
     }
     if (errors.length) fail(viewport.name, `errores JS: ${[...new Set(errors)].join(' | ')}`);
     await context.close();
