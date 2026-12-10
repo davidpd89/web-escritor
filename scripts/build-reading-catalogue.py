@@ -2219,6 +2219,52 @@ def render_hub_pages(data, books, template):
     return [render_hub(data, books, template, n, ctx) for n in range(1, ctx['page_count'] + 1)]
 
 
+def card_authors(b, authors=None):
+    """Autores de la tarjeta: uno o dos enteros; con tres o más, «Primero + N autores» (D9, 10/12).
+
+    La lista completa sigue en data-author (filtros) y en la ficha. Una antología con 30 firmas alargaba la tarjeta
+    hasta romper la fila."""
+    names = b['autores']
+    if len(names) <= 2:
+        return author_links(b, authors)
+    first = author_links({**b, 'autores': names[:1]}, authors)
+    return f'{first} <span class="rl-book__more">+ {len(names) - 1} autores</span>'
+
+
+def card_price(b, anchor):
+    """«12,30 € · Tapa blanda» del formato al que lleva el enlace de Amazon, con su descuento vigente; '' sin precio."""
+    offer = main_offer(b, anchor) if anchor else None
+    if not offer:
+        return ''
+    found = price_discount(b, offer, anchor) if offer.get('fecha_verificacion') else None
+    badge = f' <em class="catalogue-format__off"{offer_checked_attr(offer)}>-{found[1]} %</em>' if found else ''
+    return (f'<p class="rl-book__price">{money(offer["precio_centimos"])}{badge}'
+            f' <small>· {FORMATS[offer["formato"]]}</small></p>')
+
+
+def library_card(b, cats, attrs, lazy, anchor):
+    """Tarjeta del catálogo (D9, ronda 4 GPT High, 10/12): portada y título llevan a la ficha; Amazon, enlace discreto.
+
+    Altura natural: sin sinopsis, etiquetas ni caja de formatos, que siguen en la ficha. Los data-* de attrs son el
+    contrato de filtros y orden del navegador: no se tocan."""
+    title = esc(b['titulo'])
+    ficha = f'href="{url(b)}" target="_blank" rel="noopener noreferrer"'
+    genre = next((c['nombre'] for c in public(cats) if c['tipo'] == 'genero'), '')
+    when = release_line(b)
+    meta = '<span aria-hidden="true"> · </span>'.join(x for x in (esc(genre), when) if x)
+    shop = amazon_destination(b)
+    shop_link = (f'<a class="rl-book__shop catalogue-buy-link" href="{esc(shop)}" target="_blank" '
+                 f'rel="sponsored nofollow noopener noreferrer" aria-label="{esc(amazon_action_label(b))}: {title} (otra pestaña)">'
+                 'Amazon <span aria-hidden="true">↗</span></a>') if shop else ''
+    return (f'<li {attrs} class="rl-book"><article class="rl-book__article">'
+            f'<a class="rl-book__cover" {ficha} aria-label="Ver ficha de {title} (otra pestaña)" tabindex="-1">'
+            f'{image(b, lazy, sizes="(max-width: 600px) 45vw, 200px")}</a>'
+            f'<div class="rl-book__body"><h3 class="rl-book__title"><a {ficha} aria-label="Abrir ficha de {title} en otra pestaña">{esc(card_title(b))}</a></h3>'
+            f'<p class="rl-book__author">{card_authors(b)}</p>'
+            + (f'<p class="rl-book__meta">{meta}</p>' if meta else '')
+            + card_price(b, anchor) + shop_link + '</div></article></li>')
+
+
 def render_hub(data, books, template, page_number=1, ctx=None, quiz=False):  # skipcq: PY-R1000
     ctx = ctx or hub_context(data, books)
     cards = []
@@ -2238,18 +2284,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, quiz=False):  # s
         # Missing optional values have the same runtime meaning as empty ones.
         attrs = re.sub(r' data-(?:isbn|published|published-month|year|pages|format-prices|format-discounts)=""', '', attrs)
         attrs += genre_attr(public(cats))
-        affiliate_link = amazon_destination(b)
-        affiliate_cta = ('<a class="catalogue-buy-link catalogue-card__buy" href="' + esc(affiliate_link) + '" target="_blank" aria-label="' + esc(amazon_action_label(b)) + ': ' + esc(b["titulo"]) + ' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">' + esc(amazon_action_label(b)) + ' <span aria-hidden="true">↗</span></a>') if affiliate_link else ''
-        # Portada y título llevan directamente a Amazon con la etiqueta de afiliado; «Ver ficha» abre la ficha propia.
-        # Sin enlace de Amazon comprobado, portada y título siguen abriendo la ficha.
-        if affiliate_link:
-            amazon_attrs = f'href="{esc(affiliate_link)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
-            cover_link = amazon_attrs + f' aria-label="{esc(b["titulo"])} en Amazon (otra pestaña)"'
-            title_link = amazon_attrs + f' aria-label="{esc(b["titulo"])} en Amazon (otra pestaña)"'
-        else:
-            cover_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (otra pestaña)"'
-            title_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ficha de {esc(b["titulo"])} en otra pestaña"'
-        cards.append(f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {cover_link}>{image(b,i>1)}</a><div><p class="eyebrow catalogue-when">{release_line(b)}</p>{tags(cats, compact=True)}<h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<a class="text-action catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + '</div></li>')
+        cards.append(library_card(b, cats, attrs, lazy=i > 1, anchor=anchor))
     sort = '<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Publicación · más reciente primero</option><option value="fecha_asc">Publicación · más antigua primero</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
     show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select></label>'
@@ -2273,7 +2308,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, quiz=False):  # s
     if quiz:
         upcoming = views = ''
     static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'
-    catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><h2 class="sr-only">El catálogo</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + views + upcoming + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
+    catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><h2 class="sr-only">El catálogo</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + views + upcoming + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><ul class="rl-grid" data-catalogue-grid>' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     intro = ''
@@ -4282,7 +4317,7 @@ def author_card(r, lazy=True):
     life = life_line(a)
     if genres:
         attrs += genre_attr(genres)
-    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{author_photo(a, lazy)}</a>'
+    return (f'<li {attrs} class="catalogue-card"><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{author_photo(a, lazy)}</a>'
             + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
             + f'<h3><a {amazon} aria-label="Libros de {esc(a["nombre"])} en Amazon (otra pestaña)">{esc(a["nombre"])}</a></h3>'
             + (f'<p class="catalogue-author-life">{esc(life)}</p>' if life else '')
@@ -4367,7 +4402,7 @@ def render_authors_index(authors, books, template, data=None, page_number=1, pub
     catalogue = ('<section class="catalogue-section" id="catalogo" aria-label="Buscar autores"><div class="' + ('catalogue-layout' if first else 'catalogue-static-layout') + '">' + filters
                  + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>Los autores</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + upcoming
                  + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if first else '') + '</div>'
-                 + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if first else '') + '</div><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count, AUTHORS_BASE)
+                 + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if first else '') + '</div><ul class="catalogue-grid" data-catalogue-grid>' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count, AUTHORS_BASE)
                  + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if rows else '') + '><h2>No hay autores con estos filtros</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
                  '<noscript><p>Puedes consultar todos los autores recorriendo las páginas del índice. Los filtros requieren JavaScript.</p></noscript></div></div></section>')
     if not first:

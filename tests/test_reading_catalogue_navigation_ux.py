@@ -186,7 +186,9 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         anchor = builder.data_anchor(books)
         pages = [ROOT / 'recomendaciones/index.html', *sorted((ROOT / 'recomendaciones/pagina').glob('*/index.html'))]
         html = ''.join(p.read_text(encoding='utf-8') for p in pages)
-        expected = sum(1 for b in books for o in builder.amazon_prices(b) if builder.price_discount(b, o, anchor))
+        # D9 (10/12): la tarjeta enseña solo el precio del formato al que lleva su enlace; el resto, en la ficha.
+        expected = sum(1 for b in books if (o := builder.main_offer(b, anchor)) and o.get('fecha_verificacion')
+                       and builder.price_discount(b, o, anchor))
         self.assertGreater(expected, 0)
         self.assertEqual(html.count('class="catalogue-format__off"'), expected)
 
