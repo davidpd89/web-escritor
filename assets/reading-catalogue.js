@@ -237,13 +237,17 @@ const readingOffers = (() => {
   const cardCategories = card => { const m = memoFor(card); return m.cats || (m.cats = (card.dataset.categories || '').split(' ')); };
   const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = (card.dataset.group || '').split(' ')); };
   // Autores: data-dates con las fechas de sus libros; «publicados» y «próximos» se deciden con la fecha de hoy.
-  const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(' ').filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort()); };
+  const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
   const hasReleased = card => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= today());
   const hasUpcoming = card => card.dataset.dates === undefined ? !released(lowerOf(card)) : cardDates(card).some(d => d > today());
   // «Novedades · 7 días»: fecha exacta (día) entre hoy-6 y hoy en Madrid; mes o año sueltos no cuentan.
-  const inWeek = s => { const days = ageDays(s); return days >= 0 && days <= 6; };
+  const inWeek = s => { const days = ageDays(s); return days >= 0 && days < 7; };  // hoy y los seis días anteriores (Madrid)
   const isFresh = card => card.dataset.dates === undefined ? inWeek(card.dataset.published) : cardDates(card).some(inWeek);
-  const estadoOk = (card, v) => v.estado === 'todos' || (!v.estado && v.q) || (v.estado === 'novedades' ? isFresh(card) : v.estado === 'proximos' ? hasUpcoming(card) : hasReleased(card));  // 'publicados' (o vacío sin búsqueda): ya salidos
+  // Vista efectiva: vacío = «Ya publicados», salvo con búsqueda, que mira todo. Filtro, pestañas y orden usan esta misma regla.
+  const effectiveView = v => v.estado || (v.q && v.q.trim() ? 'todos' : 'publicados');
+  const estadoOk = (card, v) => { const view = effectiveView(v); return view === 'todos' || (view === 'novedades' ? isFresh(card) : view === 'proximos' ? hasUpcoming(card) : hasReleased(card)); };
+  // En Novedades manda la edición que cae en la semana (una reedición de bolsillo de hoy va arriba, no por su tapa dura de septiembre).
+  const freshDate = card => (card.dataset.dates === undefined ? [card.dataset.published || ''] : cardDates(card)).filter(inWeek).sort().pop() || '';
   const cardFormats = card => { const m = memoFor(card); return m.formats || (m.formats = new Set([...(card.dataset.formats || '').split(' '), ...offersFor(card.dataset.bookId).map(o => o.formato)])); };
   // Las fichas que trae la hidratación pasan también por la vigencia (readingOffers poda el documento inicial).
   const pruneOffers = readingOffers.prune;
@@ -416,6 +420,7 @@ const readingOffers = (() => {
       // en próximos lanzamientos, el más cercano primero.
       if (v.orden === 'editorial' && v.valoracion) return nullable(rating(a), rating(b)) || nullable(dateOf(a), dateOf(b), true);
       if (v.orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
+      if (v.orden === 'editorial' && v.estado === 'novedades') return freshDate(b).localeCompare(freshDate(a)) || nullable(dateOf(a), dateOf(b), true);
       switch (v.orden) {
         case 'editorial': case 'fecha_desc': case 'fecha_asc': return nullable(dateOf(a), dateOf(b), v.orden !== 'fecha_asc');
         case 'paginas_asc': case 'paginas_desc': return nullable(Number(a.dataset.pages) || null, Number(b.dataset.pages) || null, v.orden === 'paginas_desc');
@@ -452,7 +457,7 @@ const readingOffers = (() => {
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
       // Vistas (pestañas-enlace): la actual lleva aria-current y cada enlace conserva los demás filtros.
       for (const a of root.querySelectorAll('[data-catalogue-view]')) {
-        const view = a.dataset.catalogueView, current = view === 'publicados' ? v.estado === 'publicados' || (!v.estado && !v.q) : v.estado === view;
+        const view = a.dataset.catalogueView, current = view === effectiveView(v);
         if (current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
         const hash = stateHash({...v, estado: view === 'publicados' && !v.q ? '' : view, orden: view === 'novedades' ? 'editorial' : v.orden}), href = hash.size ? '#' + hash : '#';
         if (a.getAttribute('href') !== href) a.setAttribute('href', href);
@@ -870,10 +875,15 @@ const readingOffers = (() => {
       const a = event.target.closest?.('[data-catalogue-view]'), select = root.querySelector('[data-filter="estado"]');
       if (!a || !select || select.disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const view = a.dataset.catalogueView, orden = root.querySelector('[data-filter="orden"]');
-      event.preventDefault(); select.value = view === 'publicados' && !root.querySelector('[data-filter="q"]')?.value.trim() ? '' : view;
+      event.preventDefault(); if (a.getAttribute('aria-current') === 'true') return;  // la vista actual no reinicia orden ni página
+      select.value = view === 'publicados' && !root.querySelector('[data-filter="q"]')?.value.trim() ? '' : view;
       if (view === 'novedades' && orden) orden.value = 'editorial';
       currentPage = 1; pushNext = true; apply(); pushNext = false;
     });
+    // Pestaña abierta a medianoche (Madrid): se recalculan novedades y próximos sin añadir historial.
+    let renderedDay = today();
+    const refreshDay = () => { const day = today(); if (day === renderedDay) return; renderedDay = day; apply(false); };
+    setInterval(refreshDay, 30000); document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshDay(); }); window.addEventListener('focus', refreshDay);
     if (touched && !location.hash.slice(1)) { currentPage = 1; apply(); } else restore();
   }
   setupQuiz();

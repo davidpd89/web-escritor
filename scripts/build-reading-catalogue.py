@@ -2134,16 +2134,17 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         cards.append(f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {cover_link}>{image(b,i>1)}</a><div><p class="eyebrow catalogue-when">{release_line(b)}</p>{tags(cats, compact=True)}<h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<a class="text-action catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + '</div></li>')
     sort = '<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Publicación · más reciente primero</option><option value="fecha_asc">Publicación · más antigua primero</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
-    show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos">Todos</option></select></label>'
-    # Vistas del catálogo como enlaces (no tabs ARIA): sin JS cambian el hash; con JS conservan los demás filtros.
+    show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos">Todos</option></select></label>'
+    # Vistas del catálogo como enlaces (no tabs ARIA, patrón GOV.UK Service Navigation): filtran con JS y conservan los demás filtros;
+    # sin JS no filtran, por eso la barra queda oculta hasta que el catálogo está listo. La barra salta de línea, no se desplaza.
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
              '<a href="#" data-catalogue-view="publicados" aria-current="true">Ya publicados</a>'
              '<a href="#estado=novedades" data-catalogue-view="novedades">Novedades · 7 días</a>'
              '<a href="#estado=proximos" data-catalogue-view="proximos">Próximos</a>'
-             '<a href="#estado=todos" data-catalogue-view="todos">Todos</a>'
-             f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana →</a></nav>')
+             '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>')
     # Sin enlace «Ver los próximos»: la pestaña «Próximos» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
-    upcoming = '<div class="catalogue-shortcuts">' + community_cta() + '</div>'
+    # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
+    upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana →</a>' + community_cta() + '</div>'
     # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
     filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor), [c for c, _ in genre_hubs(data, books)[:5]]).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if page_number > 1:
