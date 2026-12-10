@@ -54,14 +54,39 @@ class CatalogueNavigationUX(unittest.TestCase):
     def test_age_filter_lists_adults_juvenile_then_ages_from_youngest(self):
         group = re.search(r'data-facet-group="edad".*?</details>', self.hub, re.S).group(0)
         ids = re.findall(r'value="([^"]+)" data-facet="edad"', group)
-        self.assertEqual(ids[-1], 'sin-edad', '«Sin edad indicada» va la última')
-        ids = ids[:-1]
-        named = [i for i in ('adultos', 'juvenil') if i in ids]
+        self.assertNotIn('sin-edad', ids, '«Sin edad indicada» ya no se ofrece (David, 10/12)')
+        named = [i for i in ('adultos', 'juvenil', 'edad-infantil') if i in ids]
         self.assertEqual(ids[:len(named)], named)
         ages = [[int(n) for n in re.findall(r'\d+', i)] for i in ids[len(named):]]
         self.assertEqual(ages, sorted(ages, key=lambda a: (a[0], a[-1] if len(a) > 1 else 99)))
         order = [builder.age_order({'id': i}) for i in ('edad-a-partir-de-9-anos', 'adultos', 'edad-a-partir-de-4-anos', 'juvenil', 'edad-de-0-a-3-anos')]
         self.assertEqual(sorted(order), [builder.age_order({'id': i}) for i in ('adultos', 'juvenil', 'edad-de-0-a-3-anos', 'edad-a-partir-de-4-anos', 'edad-a-partir-de-9-anos')])
+
+    def test_every_card_has_an_age_band(self):
+        """Ningún libro sin franja de edad (David, 10/12: «si queda uno, es un fallo»); nombra los que falten."""
+        bands = {c['id'] for c in self.data['categorias'] if c['tipo'] == 'edad'} | {builder.AGE_CHILDREN['id']}
+        missing = [book for book, found in re.findall(r'data-book-id="([^"]+)" data-categories="([^"]*)"', self.hub)
+                   if not bands & set(found.split())]
+        self.assertEqual(missing, [], 'libros sin franja de edad: ' + ', '.join(missing[:20]))
+
+    def test_age_band_by_class_when_no_age_is_declared(self):
+        def cat(*ids):
+            return [{'tipo': 'genero', 'id': i} for i in ids]
+
+        def band(cats, book=None):
+            return builder.age_band(cats, book)['id']
+        age = {'tipo': 'edad', 'id': 'edad-de-6-a-8-anos'}
+        self.assertEqual(band(cat('ensayo')), 'adultos')
+        self.assertEqual(band(cat('cocina')), 'adultos')
+        self.assertEqual(band(cat('fantasia-juvenil')), 'juvenil')
+        self.assertEqual(band(cat('infantil')), 'edad-infantil')
+        self.assertEqual(band(cat('narrativa'), {'publico_amazon': 'infantil'}), 'edad-infantil')
+        self.assertEqual(band(cat('narrativa'), {'edad_recomendada': 'A partir de 16 años'}), 'juvenil')
+        self.assertEqual(band(cat('infantil') + [age]), 'edad-infantil')
+        self.assertEqual(band(cat('infantil') + [{'tipo': 'edad', 'id': 'adultos'}]), 'adultos', 'la edad declarada manda')
+        shown = [c['id'] for c in builder.facet_categories(cat('infantil') + [age])]
+        self.assertIn('edad-de-6-a-8-anos', shown)
+        self.assertIn('edad-infantil', shown, 'la franja madre se suma a la exacta')
 
     def test_price_sort_and_filter_are_per_format(self):
         sort = re.search(r'<select name="orden".*?</select>', self.hub, re.S).group(0)
@@ -151,6 +176,8 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         hub = ''.join(p.read_text(encoding='utf-8') for p in pages)
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         kinds = {c['id']: c['tipo'] for c in data['categorias']}
+        # Franjas de edad que pone el constructor aunque los datos no las declaren (todo libro lleva una).
+        kinds.update({c['id']: c['tipo'] for c in (builder.AGE_ADULTS, builder.AGE_YOUTH, builder.AGE_CHILDREN)})
         for hidden in ('temporada', 'tematica', 'contenido', 'epoca'):
             self.assertNotIn(f'data-facet="{hidden}"', hub)
             self.assertNotIn(f'data-facet-group="{hidden}"', hub)

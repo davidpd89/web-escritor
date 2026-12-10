@@ -149,7 +149,6 @@ const readingOffers = (() => {
   // Filtros con varias opciones a la vez (OR dentro de cada uno, AND entre ellos), como casillas.
   // Solo filtros de fuente fiable (David, 08/11): temática, temporada y contenido eran reglas propias.
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
-  const priceChips = form ? [...form.querySelectorAll('[data-price-range]')] : [];
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
   const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
   // Formulario enviado sin JS o antes de cargar (?q=el+camino&…): se pasa al hash, que es lo que leen la hidratación y
@@ -229,7 +228,15 @@ const readingOffers = (() => {
     for (const k of FACETS) for (const x of v[k]) hash.append(k, x);
     return hash;
   }
-  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : f.value.trim()])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
+  // Precio tecleado a mano (D6, 10/12): «12», «12,5» o «12.50». Lo demás no filtra y se avisa en rojo junto al campo.
+  const PRICE_RE = /^[0-9]{1,6}([.,][0-9]{1,2})?$/, PRICE_KEYS = ['precio_min', 'precio_max'];
+  const fieldValue = f => { const raw = f.disabled ? '' : f.value.trim(); return PRICE_KEYS.includes(f.dataset.filter) ? (PRICE_RE.test(raw) ? raw.replace(',', '.') : '') : raw; };
+  const markPrices = () => {
+    let bad = false;
+    for (const f of fields) if (PRICE_KEYS.includes(f.dataset.filter)) { const raw = f.value.trim(), wrong = raw !== '' && !PRICE_RE.test(raw); bad ||= wrong; if (wrong) f.setAttribute('aria-invalid', 'true'); else f.removeAttribute('aria-invalid'); }
+    const note = form?.querySelector('[data-price-error]'); if (note) note.hidden = !bad;
+  };
+  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, fieldValue(f)])),...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
   const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
   // Caché por versión de mercado (renderMarket la invalida): recalcular en cada clic disparaba el INP.
   let memo = new Map();
@@ -471,8 +478,7 @@ const readingOffers = (() => {
       // Lector de pantalla: el recuento del cajón se anuncia una vez parado (300 ms), no en cada casilla.
       const refineStatus = root.querySelector('[data-catalogue-refine-status]');
       if (refineStatus) { clearTimeout(refineStatusTimer); refineStatusTimer = setTimeout(() => { const text = refineFrozen ? (visible ? noun(visible) + '.' : refineNone?.textContent || '') : ''; if (refineStatus.textContent !== text) refineStatus.textContent = text; }, 300); }
-      // Tramos: pulsado solo si los campos coinciden exactamente (edición a mano, reset, hash y atrás pasan por aquí).
-      for (const b of priceChips) b.setAttribute('aria-pressed', String((v.precio_min || '') === b.dataset.min && (v.precio_max || '') === b.dataset.max));
+      markPrices();
       if (save && !refineFrozen) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
       else if (!held && location.hash === restoredHash) {
         // #pagina fuera de rango: se corrige sin historial ni hashchange. Solo si el hash es el que se restauró: un
@@ -600,7 +606,7 @@ const readingOffers = (() => {
     restoredHash = location.hash;
     const params = new URLSearchParams(location.hash.slice(1));
     currentPage = pageFromHash(params.get('pagina'));
-    for (const f of fields) { const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }
+    for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
     // Enlaces antiguos con #novedad=N: el filtro se quitó (09/11) y equivale a «Publicado desde» hace N días.
     const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
@@ -765,12 +771,6 @@ const readingOffers = (() => {
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
   if (form) {
-    // Tramos de precio: rellenan «Desde»/«Hasta». Pulsado antes de hidratar cuenta como lo tecleado mientras carga.
-    for (const chip of priceChips) chip.addEventListener('click', () => {
-      const on = chip.getAttribute('aria-pressed') !== 'true', set = (k, x) => { const f = form.querySelector('[data-filter="' + k + '"]'); if (f) f.value = x; };
-      set('precio_min', on ? chip.dataset.min : ''); set('precio_max', on ? chip.dataset.max : '');
-      if (ready) { currentPage = 1; apply(); } else { touched = true; priceChips.forEach(b => b.setAttribute('aria-pressed', String(b === chip && on))); }
-    });
     // «Ocultar filtros» (escritorio): el botón va fuera del lateral, con los filtros activos a la vista; la preferencia
     // se guarda en localStorage y en móvil (≤900 px) no se aplica: allí manda el botón «Filtros». Se monta antes de
     // hidratar para que la preferencia se vea al cargar; pulsarlo no descarga el catálogo.
@@ -862,8 +862,13 @@ const readingOffers = (() => {
     }
     // Fechas al confirmar (change); «hasta» nunca antes de «desde».
     const from = form.querySelector('[data-filter="desde"]'), to = form.querySelector('[data-filter="hasta"]');
-    const linkDates = () => { if (!from || !to) return; if (from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || '1000-01-01'; from.max = to.value || '2100-12-31'; };
-    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => { linkDates(); currentPage = 1; apply(); }));
+    // Mientras se teclea, Chrome da por válida cada cifra del año (11/12/0002…) y lanza «change»: aplicar ahí, o
+    // corregir «hasta» con «desde», reescribía el campo a medio escribir y el mes tecleado se perdía (D7, 10/12).
+    // Solo cuenta un año de cuatro cifras, y la corrección «hasta ≥ desde» espera a salir del campo.
+    const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
+    const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || '1000-01-01'; from.max = to.value || '2100-12-31'; };
+    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => { markPrices(); if (partialDate(f)) return; linkDates(document.activeElement !== f); currentPage = 1; apply(); }));
+    [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
     boxes.forEach(b => b.addEventListener('change', () => {
       currentPage = 1; apply();
       // Al elegir tipo se abre solo «Género».
