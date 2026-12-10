@@ -1602,6 +1602,25 @@ def amazon_format_search(b, f):
     return f'https://www.amazon.es/s?k={parts[0]}&i={quote_plus(SEARCH_INDEX[f])}&tag={parts[1]}'
 
 
+# Bonus fijo del plan de Afiliados (ratePlan, 10/12/2026): 10 € por prueba gratis de Audible desde esta página.
+AUDIBLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/membership/plus?actionCode=AMSTM1450129210001'
+
+
+def audible_trial(b, by_format):
+    """Enlace a la prueba de Audible solo si el audiolibro de este libro está comprobado (con precio), con la etiqueta
+    de sus enlaces de compra. Sin audiolibro o sin etiqueta no se ofrece: no se promete un audio que no existe."""
+    o = by_format.get('audiolibro')
+    if not o or not o.get('precio_centimos'):
+        return ''
+    tag = (parse_qs(urlparse(o.get('url') or '').query).get('tag') or [''])[0]
+    if not tag:
+        return ''
+    href = AUDIBLE_TRIAL + '&tag=' + quote_plus(tag)
+    return ('<p class="catalogue-formats__audible"><a href="' + esc(href) + '" target="_blank" '
+            'rel="sponsored nofollow noopener noreferrer" data-gc="audible-prueba-ficha">'
+            'Escúchalo con la prueba gratis de Audible<span class="sr-only"> (otra pestaña)</span></a></p>')
+
+
 def format_box(b, compact=False, anchor=None):
     """Los cuatro formatos siempre en el mismo orden.
 
@@ -1632,7 +1651,8 @@ def format_box(b, compact=False, anchor=None):
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' en Amazon, sin precio comprobado (otra pestaña)', ', sin precio comprobado (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
     heading = '' if compact else '<h2>Formatos y precios en Amazon</h2>'
-    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul></section>'
+    trial = '' if compact else audible_trial(b, by_format)
+    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial + '</section>'
 
 
 MONTHS_ES = ('', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
