@@ -33,6 +33,14 @@ check(rr.fecha_en_texto('abierto hasta las 00:00 horas del 31 de diciembre de 20
 check(rr.fecha_en_texto('hasta las 00:00 h. del 1 de enero de 2027', '2026-12-31'), '00:00 del día siguiente, cambio de año')
 check(not rr.fecha_en_texto('hasta las 00:00 horas del 31 de diciembre', '2026-12-29'), '00:00 no confirma dos días antes')
 check(not rr.fecha_en_texto('a las 18:00 del 31 de diciembre', '2026-12-30'), 'otra hora no adelanta el plazo')
+# Edición del año pasado en la misma URL: el día y el mes coinciden, el año no (sería una ficha caducada).
+check(not rr.fecha_en_texto('Plazo: hasta el 31 de enero de 2026', '2027-01-31'), 'año distinto no confirma')
+check(not rr.fecha_en_texto('hasta el 31 de enero, 2026', '2027-01-31'), 'año distinto tras coma no confirma')
+check(not rr.fecha_en_texto('hasta las 00:00 h del 1 de febrero de 2026', '2027-01-31'), '00:00 con año distinto no confirma')
+check(rr.fecha_en_texto('hasta el 31 de enero de 2027', '2027-01-31'), 'mismo año confirma')
+check(rr.fecha_en_texto('hasta el 31 de enero (ver bases 2026)', '2027-01-31'), 'sin año pegado confirma')
+check(rr.fecha_en_texto('edición 2026: 31 de enero de 2026. Edición 2027: 31 de enero de 2027', '2027-01-31'),
+      'dos ediciones en la página: vale la del año del plazo')
 
 # Motivo de «sin confirmar»: dice qué mirar a mano.
 relleno = ' bases del certamen literario de relato corto abierto a todo el mundo' * 6

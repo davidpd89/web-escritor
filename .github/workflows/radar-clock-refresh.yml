@@ -100,6 +100,20 @@ jobs:
             fi
           fi
 
+      # Altas automáticas: el descubridor dejaba ~175 candidatas por semana en un issue y el radar tenía 10
+      # convocatorias abiertas (10/12). Solo entran las que su página oficial confirma (plazo y título); un fallo
+      # de red o de las fuentes no tumba el refresco del reloj.
+      - name: Promote discovered calls confirmed by their official source
+        shell: bash
+        run: |
+          set -uo pipefail
+          if ! python tests/test_radar_promote.py; then
+            echo "::warning::test_radar_promote falló; no se promueve nada en esta ejecución"
+          elif ! python scripts/radar_promote.py | tee -a "$GITHUB_STEP_SUMMARY"; then
+            echo "::warning::radar_promote falló; el refresco sigue sin altas nuevas"
+            git checkout -- data/radar-opportunities.json
+          fi
+
       - name: Resolve Madrid civil date and detect clock drift
         id: clock
         shell: bash

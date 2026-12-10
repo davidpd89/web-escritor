@@ -40,12 +40,21 @@ def fecha_en_texto(texto: str, plazo: str) -> bool:
                  f'{d:02d}.{m:02d}.{y}', f'{d:02d}/{m:02d}/{y % 100:02d}']
     if any(x in t for x in literales):
         return True
-    if re.search(rf'(?<!\d)0?{d}\s*(?:de\s+)?{mes}\b', t):
+    if _dia_mes(t, rf'(?<!\d)0?{d}\s*(?:de\s+)?{mes}\b', y):
         return True
     # «hasta las 00:00 (horas) del 31 de diciembre» cierra al acabar el día 30: el plazo guardado es el día anterior.
     sig = date(y, m, d) + timedelta(days=1)
-    return re.search(rf'\b(?:00:00|24:00|0:00)\s*(?:h\b|horas?\b|hrs?\b)?\.?\s*(?:del?\s+)?(?:d[ií]a\s+)?'
-                     rf'0?{sig.day}\s*(?:de\s+)?{MESES[sig.month - 1]}\b', t) is not None
+    return _dia_mes(t, rf'\b(?:00:00|24:00|0:00)\s*(?:h\b|horas?\b|hrs?\b)?\.?\s*(?:del?\s+)?(?:d[ií]a\s+)?'
+                       rf'0?{sig.day}\s*(?:de\s+)?{MESES[sig.month - 1]}\b', sig.year)
+
+
+def _dia_mes(t: str, patron: str, anio: int) -> bool:
+    """Día y mes sin año, o con el año del plazo. «31 de enero de 2026» no confirma el 31 de enero de 2027: es la
+    edición del año pasado que sigue en la misma URL, y darla por buena publicaría una convocatoria caducada."""
+    for m in re.finditer(patron + r'(?:\s*(?:de|del|,)?\s*(\d{4})\b)?', t):
+        if m.group(m.re.groups) in (None, str(anio)):
+            return True
+    return False
 
 
 # Páginas de comprobación antibots (Cloudflare, Sucuri, foros con recarga por JS): no son «la fuente sin plazo».
