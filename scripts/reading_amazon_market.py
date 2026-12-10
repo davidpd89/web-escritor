@@ -550,6 +550,8 @@ REDISCOVER_AFTER=timedelta(days=90)
 # A book with nothing to buy yet is looked for by title weekly; its printed edition
 # is still asked for every night by ISBN-10 in the shared getItems batches.
 UNLISTED_REDISCOVER_AFTER=timedelta(days=7)
+# Audible suele llegar días después del papel: segunda búsqueda a las dos semanas de la salida.
+RELEASE_RECHECK=timedelta(days=14)
 # Books priced together: their ASINs fill getItems batches of ten across books.
 PRICE_GROUP=50
 
@@ -558,13 +560,29 @@ def discovery_index(book):
     return 'All' if 'ebook' in {o['formato'] for o in book.get('formatos_compra',[])} else 'KindleStore'
 
 
+def release_checkpoints(book):
+    """Fechas tras las que se vuelve a buscar el Kindle y el audiolibro: el día de salida y dos semanas después.
+    Amazon los da de alta al publicarse, no cuando se anuncia la edición impresa: «Los fuegos de Diciembre» se buscó
+    el 03/11 para salir el 10/12 y su audiolibro no entraba hasta 90 días después (10/12)."""
+    try:
+        published=date.fromisoformat(str(book.get('fecha_publicacion') or ''))
+    except ValueError:
+        return ()
+    return (published,published+RELEASE_RECHECK)
+
+
 def needs_discovery(book,now):
     formats={o['formato'] for o in book.get('formatos_compra',[])}
     if {'ebook','audiolibro'}<=formats:
         return False
     searched=book.get('formatos_amazon_buscados')
+    if not searched:
+        return True
+    searched=date.fromisoformat(searched)
+    if any(searched<check<=now.date() for check in release_checkpoints(book)):
+        return True
     wait=REDISCOVER_AFTER if formats else UNLISTED_REDISCOVER_AFTER
-    return not searched or now.date()-date.fromisoformat(searched)>=wait
+    return now.date()-searched>=wait
 
 
 RELEASE_WATCH_DAYS=3

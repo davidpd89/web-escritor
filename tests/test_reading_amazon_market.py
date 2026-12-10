@@ -477,6 +477,36 @@ SWATCH_PAGE=('<ul><li id="tmm-grid-swatch-KINDLE" class="a-column swatchElement 
              '<li id="tmm-grid-swatch-PAPERBACK" class="a-column swatchElement selected"><a href="javascript:void(0)">Tapa blanda</a></li></ul>')
 
 
+class ReleaseRediscoveryTests(unittest.TestCase):
+    """Kindle y audiolibro se dan de alta al salir: buscados antes de la salida se vuelven a buscar ese día
+    y a las dos semanas, no a los 90 días («Los fuegos de Diciembre», 10/12)."""
+    needs=staticmethod(reading_amazon_market.needs_discovery)
+
+    def book(self,searched,published='2026-12-10',formats=('tapa-dura','ebook')):
+        return dict(BOOK,fecha_publicacion=published,formatos_amazon_buscados=searched,
+                    formatos_compra=[{'formato':f} for f in formats])
+
+    def at(self,day):
+        return datetime.fromisoformat(day+'T22:00:00+00:00')
+
+    def test_searched_before_release_is_searched_again_on_release_day(self):
+        b=self.book('2026-11-03')
+        self.assertFalse(self.needs(b,self.at('2026-12-09')),'antes de salir no hay nada nuevo que buscar')
+        self.assertTrue(self.needs(b,self.at('2026-12-10')))
+
+    def test_second_search_two_weeks_after_release_and_then_the_usual_wait(self):
+        b=self.book('2026-12-10')
+        self.assertFalse(self.needs(b,self.at('2026-12-23')))
+        self.assertTrue(self.needs(b,self.at('2026-12-24')))
+        b['formatos_amazon_buscados']='2026-12-24'
+        self.assertFalse(self.needs(b,self.at('2027-01-30')),'tras los dos hitos vuelve la espera de 90 días')
+
+    def test_complete_or_undated_books_are_not_searched_by_release(self):
+        self.assertFalse(self.needs(self.book('2026-11-03',formats=('ebook','audiolibro')),self.at('2026-12-10')))
+        self.assertFalse(self.needs(self.book('2026-11-03',published='2026'),self.at('2026-12-10')))
+        self.assertFalse(self.needs(self.book('2026-11-03',published=None),self.at('2026-12-10')))
+
+
 class EanBindingTests(unittest.TestCase):
     def test_979_book_priced_in_another_binding_adopts_amazons_binding(self):
         # Sin ISBN-10 (979) reconcile_edition_binding no actuaba: «Tapa blanda: Ver precio» con el precio en la tapa dura.
