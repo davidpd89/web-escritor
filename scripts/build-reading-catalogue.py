@@ -2737,7 +2737,7 @@ def related_card(candidate, why=None, price_anchor=None):
         buy=('<a class="catalogue-buy-link catalogue-related__buy" href="'+esc(destination)+'" target="_blank" '
              'rel="sponsored nofollow noopener noreferrer" aria-label="'+esc(label)+' (otra pestaña)">'
              +esc(short)+' <span aria-hidden="true">↗</span></a>')
-    return ('<li><a class="catalogue-related__cover" href="'+href+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+href+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'
+    return ('<li><a class="catalogue-related__cover" href="'+href+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a class="catalogue-related__title" href="'+href+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'
             +(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+fmt_line+buy+'</li>')
 
 

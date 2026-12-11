@@ -31,7 +31,7 @@ class RelatedBooksTest(unittest.TestCase):
         cache = type(self)._related_cache
         if b['id'] not in cache:
             html = builder.related_books(self.data, b)
-            cache[b['id']] = tuple(self.by_url[u] for u in dict.fromkeys(re.findall(r'<a href="([^"]+)">', html)))
+            cache[b['id']] = tuple(self.by_url[u] for u in dict.fromkeys(re.findall(r'<a class="catalogue-related__title" href="([^"]+)">', html)))
         return cache[b['id']]
 
     def test_related_books_never_cross_audiences_or_distant_ages(self):
@@ -124,7 +124,7 @@ class RelatedBooksTest(unittest.TestCase):
             builder.categories = original
         motivos = {}
         for card in html.split('<li>')[1:]:
-            title = re.search(r'<a href="[^"]+">([^<]+)</a>', card)[1]
+            title = re.search(r'<a class="catalogue-related__title" href="[^"]+">([^<]+)</a>', card)[1]
             why = re.search(r'catalogue-related__why">([^<]+)</p>', card)
             motivos[title] = why[1] if why else None
         # D2: el bloque del autor no repite «Del mismo autor»; los parecidos sí dicen por qué.
@@ -173,7 +173,7 @@ class RelatedBooksTest(unittest.TestCase):
         for n in range(12):
             html = self.render(data, data['libros'][n])
             self.assertEqual(html, self.render(data, data['libros'][n]), 'el orden es estable entre ejecuciones')
-            firsts.add(re.search(r'<a href="[^"]+">([^<]+)</a>', html)[1])
+            firsts.add(re.search(r'<a class="catalogue-related__title" href="[^"]+">([^<]+)</a>', html)[1])
         self.assertGreater(len(firsts), 3)
 
     def test_bloque_vacio_no_se_pinta(self):
