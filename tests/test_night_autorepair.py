@@ -519,6 +519,15 @@ class AgenteSinEscritura(unittest.TestCase):
             if linea.startswith('if ') and '& ' in linea:
                 self.fail(f'un `if` de una linea con & deja lo que sigue fuera de la condicion: {linea}')
 
+    def test_el_lanzador_se_guarda_con_crlf(self):
+        """11/12: la copia instalada lo trae con `git show origin/main:` (el blob, sin conversion de .gitattributes);
+        con LF `cmd` rompia sus bloques multilinea («"not" no se reconoce») y la tarea salia con 1 en 0 s."""
+        raiz = Path(__file__).resolve().parents[1]
+        datos = (raiz / 'scripts/night-autorepair.cmd').read_bytes()
+        self.assertIn(b'\r\n', datos)
+        self.assertNotIn(b'\n', datos.replace(b'\r\n', b''))
+        self.assertIn('scripts/night-autorepair.cmd -text', (raiz / '.gitattributes').read_text(encoding='utf-8'))
+
     @unittest.skipUnless(os.name == 'nt', 'el lanzador es un .cmd')
     def test_el_lanzador_no_falla_si_otra_pasada_tiene_abierto_el_log(self):
         """11/12 (tarea con resultado 1 a las 11:20): una pasada de 4 h mantenia abierto salida.log, Windows negaba el
@@ -526,8 +535,9 @@ class AgenteSinEscritura(unittest.TestCase):
         import ctypes
         carpeta = Path(self.enterContext(tempfile.TemporaryDirectory(ignore_cleanup_errors=True)))
         fuente = (Path(__file__).resolve().parents[1] / 'scripts/night-autorepair.cmd').read_text(encoding='utf-8')
-        cola = fuente[fuente.index('(type nul'):]
-        (carpeta / 'lanzador.cmd').write_text('@echo off\nset "DIR=' + str(carpeta) + '"\n' + cola, encoding='utf-8')
+        cola = fuente[fuente.index('set "LOG='):]
+        # Con LF, como lo entrega `git show origin/main:...` al lanzador: en cmd los bloques multilinea fallan asi.
+        (carpeta / 'lanzador.cmd').write_bytes(('@echo off\nset "DIR=' + str(carpeta) + '"\n' + cola.replace('\r\n', '\n')).encode())
         (carpeta / 'night-autorepair.py').write_text('print("pasada")\nimport sys\nsys.exit(7)\n', encoding='utf-8')
         ejecutar = lambda: subprocess.run(['cmd', '/c', str(carpeta / 'lanzador.cmd')], capture_output=True)
         self.assertEqual(ejecutar().returncode, 7)  # log libre: el codigo es el de Python
