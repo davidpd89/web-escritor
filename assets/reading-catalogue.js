@@ -841,7 +841,7 @@ const readingOffers = (() => {
   const enableControls = on => {
     if (!form) return;
     form.querySelector('fieldset').disabled = !on; form.querySelector('[type="reset"]').disabled = !on;
-    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"], [data-filter="q"]')) select.disabled = !on;
+    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"], [data-filter="q"], [data-catalogue-refine-toggle]')) select.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;
@@ -927,7 +927,7 @@ const readingOffers = (() => {
   }
   if (form) {
     enableControls(true);
-    const refineToggle = form.querySelector('[data-catalogue-refine-toggle]'), refine = form.querySelector('[data-catalogue-refine]');
+    const refineToggle = root.querySelector('[data-catalogue-refine-toggle]'), refine = form.querySelector('[data-catalogue-refine]');
     const refineDialog = form.querySelector('[data-catalogue-refine-dialog]'), mobile = matchMedia('(max-width: 900px)');
     if (refineToggle && refine && refineDialog?.showModal) {
       // Cajón móvil (GPT r2): el mismo panel pasa al <dialog> (mismo <form>: reset, submit y listeners intactos).

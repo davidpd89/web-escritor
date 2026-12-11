@@ -261,7 +261,7 @@ html.v1 a.catalogue-buy-link + .catalogue-synopsis{margin-top:1.75rem;}
 html.v1 .catalogue-related a.catalogue-related__cover{display:flex;justify-content:center;min-height:0;aspect-ratio:2/3;max-height:200px;background:transparent;}
 html.v1 .catalogue-related__image{width:auto;max-width:100%;max-height:100%;object-fit:contain;}
 html.v1 .catalogue-related li>a.catalogue-related__title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:1.1rem;min-height:3.6em;}
-html.v1 .catalogue-related li>a.catalogue-related__buy{width:100%;justify-content:center;text-align:center;gap:.4rem;min-height:44px;margin-top:auto;padding:.5rem .4rem;color:#242424;font:600 .85rem/1.3 var(--font-ui);white-space:normal;overflow-wrap:normal;}
+html.v1 .catalogue-related li>a.catalogue-related__buy{width:100%;flex-wrap:wrap;justify-content:center;text-align:center;gap:.4rem;min-height:44px;margin-top:auto;padding:.5rem .4rem;color:#242424;font:600 .85rem/1.3 var(--font-ui);white-space:normal;overflow-wrap:normal;}
 html.v1 .catalogue-related li p{margin:0;color:#67635e;font-size:.8rem;}
 /* Fichas de autor y sello: rejilla densa y homogénea,con portada también en los índices. */
 html.v1 .catalogue-author-books li>a{display:flex;flex-direction:column;gap:.75rem;font-size:1.25rem;}
@@ -655,4 +655,14 @@ html.v1 [data-vista="novedades"] .rl-book__meta .catalogue-novelty[data-estado="
   html.v1 .recommendations-hub .catalogue-layout>.catalogue-searchbar{margin:.75rem 0 .75rem;}
   html.v1 .recommendations-hub .catalogue-count-line{margin-bottom:.5rem;}
   html.v1 .recommendations-hub .rl-book__cover{height:208px;}html.v1 .recommendations-hub .rl-book__title{min-height:2.6em;}
+}
+/* Barra móvil en una fila (Bookshop, Casa del Libro): [Filtros][Ordenar ▾] y debajo las vistas. El botón del cajón
+   vive en la barra de resultados (REFINE_TOGGLE) y la etiqueta «Ordenar por» queda para lectores de pantalla. */
+@media(max-width:900px){
+  html.v1 .catalogue-results-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:center;gap:.5rem .5rem;padding-bottom:.5rem;}
+  html.v1 .reading-catalogue .catalogue-results-controls>.catalogue-refine-toggle{grid-row:1;grid-column:1;margin:0;min-height:44px;gap:.4rem;}
+  html.v1 .catalogue-results-controls>label:not(.sr-only){grid-row:1;grid-column:2;margin:0;}
+  html.v1 .catalogue-results-controls>label select{flex:1 1 auto;width:100%;min-height:44px;}
+  html.v1 .catalogue-results-controls>.catalogue-views{grid-row:2;grid-column:1/-1;}
+  html.v1 .catalogue-sort-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
 }
