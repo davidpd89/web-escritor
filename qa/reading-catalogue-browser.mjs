@@ -120,8 +120,16 @@ try {
     assert.ok(badges > 0, 'no discount badges rendered');
     for (const checked of await page.locator('.catalogue-format__off.is-current').evaluateAll((els, s) => els.map(e => e.dataset.offerChecked || s), sweep)) assert.ok((Date.parse(madrid) - Date.parse(checked)) / 864e5 <= 3, `expired badge ${checked}`);
     await page.locator('[data-filter="estado"]').evaluate(el => { el.value = 'todos'; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); });
+    await openFilters(page);
+    await page.locator('[data-panel-section="precio"]').evaluate(d => { d.open = true; });
+    const discountBox = page.locator('[data-filter="descuento"]');
+    await discountBox.check();
+    await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent), best.filter(pct => pct >= 1).length);
+    assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('descuento'), '1');
+    await discountBox.uncheck();
+    // Los enlaces antiguos mantienen sus umbrales aunque el control visible sea una casilla.
     for (const threshold of [5, 10, 25, 50]) {
-      await page.locator('[data-filter="descuento"]').evaluate((el, v) => { el.value = v; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); }, String(threshold));
+      await page.evaluate(v => { const hash = new URLSearchParams(location.hash.slice(1)); hash.set('descuento', v); location.hash = hash.toString(); }, String(threshold));
       const expected = best.filter(pct => pct >= threshold).length;
       await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
       console.log(`descuento >= ${threshold} %: ${expected} libros`);
@@ -164,7 +172,7 @@ try {
     assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
     await page.waitForFunction(n => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,24), realCount);
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
-    await page.getByRole('button', { name: 'Buscar libros', exact: true }).focus();
+    await page.locator('[data-catalogue-filters] button[type="submit"]').focus();
     await page.keyboard.press('Enter');
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);

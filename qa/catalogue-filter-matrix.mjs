@@ -19,7 +19,8 @@ try {
   // Orden lógico de los controles: tipo → género → edad → formato → precio → extensión → fechas → ofertas.
   const order=await page.$$eval('[data-catalogue-filters] [data-facet-group], [data-catalogue-filters] [data-filter]',els=>els.map(e=>e.dataset.facetGroup||e.dataset.filter));
   const at=k=>order.indexOf(k);
-  for (const [a,b] of [['grupo','genero'],['genero','edad'],['edad','formato'],['formato','precio_min'],['precio_min','paginas'],['paginas','desde'],['desde','hasta'],['hasta','descuento']]) assert.ok(at(a)>=0&&at(a)<at(b),`orden de filtros: ${a} debe ir antes que ${b} (${order.join(' ')})`);
+  for (const [a,b] of [['grupo','genero'],['genero','formato'],['formato','precio_min'],['precio_min','descuento'],['descuento','paginas'],['paginas','desde'],['desde','hasta']]) assert.ok(at(a)>=0&&at(a)<at(b),`orden de filtros: ${a} debe ir antes que ${b} (${order.join(' ')})`);
+  assert.equal(at('edad'),-1,'Edad se retiró del panel aprobado');
   assert.equal(await page.locator('[data-filter="novedad"], .catalogue-more-filters').count(),0,'«Novedades» y «Más filtros» ya no existen');
 
   const scenarios=await page.evaluate(()=>{
@@ -33,7 +34,7 @@ try {
     for(const [k,vs] of Object.entries(byFacet)) for(const v of vs) single.push({estado:'todos',[k]:[v]});
     for(const v of opts('paginas')) single.push({paginas:v},{estado:'todos',paginas:v});
     for(const v of opts('estado')) single.push({estado:v});
-    for(const v of opts('descuento')) single.push({descuento:v});
+    single.push({descuento:'1'});
     single.push({desde:ago(30)},{hasta:ago(365)},{desde:ago(400),hasta:ago(30)},{estado:'proximos',desde:today,hasta:ahead(60)},{estado:'todos',desde:ago(7),hasta:ahead(7)});
     single.push({precio_max:'10'},{precio_min:'20'},{precio_min:'10',precio_max:'15'});
     for(const f of opts('precio_formato')) single.push({precio_formato:f,precio_max:'12'});
@@ -52,11 +53,11 @@ try {
   const run=state=>page.evaluate(state=>{
     const root=document.querySelector('[data-reading-catalogue]'), form=document.querySelector('[data-catalogue-filters]');
     const fields=[...document.querySelectorAll('[data-filter]')].filter(f=>f.form===form||form.contains(f)||f.getAttribute('form')===form.id);
-    for(const f of fields) if(f.dataset.filter!=='orden') f.value='';
+    for(const f of fields) if(f.dataset.filter!=='orden') { if(f.type==='checkbox') {f.checked=false;f.value='1';} else f.value=''; }
     for(const b of form.querySelectorAll('input[data-facet]')) b.checked=false;
     for(const [k,v] of Object.entries(state)){
       if(Array.isArray(v)) for(const x of v) form.querySelector(`input[data-facet="${k}"][value="${CSS.escape(x)}"]`).checked=true;
-      else document.querySelector(`[data-filter="${k}"]`).value=v;
+      else {const field=document.querySelector(`[data-filter="${k}"]`);field.value=v;if(field.type==='checkbox')field.checked=!!v;}
     }
     document.querySelector('[data-filter="q"]').dispatchEvent(new Event('input',{bubbles:true}));
     // Reglas independientes, solo con los data-* publicados. Sin «precio en», el precio se mira en los formatos marcados.

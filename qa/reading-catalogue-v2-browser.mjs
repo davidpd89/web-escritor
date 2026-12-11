@@ -19,7 +19,11 @@ async function catalogueContext(options={}) {
   return context;
 }
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
-const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
+const openFilters = async page => {
+  const toggle = page.locator('[data-catalogue-refine-toggle]');
+  if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click();
+  await page.locator('[data-catalogue-refine] details').evaluateAll(details=>details.forEach(d=>{d.open=true;}));
+};
 try {
   for(const count of [100,200]) {
     const context=await catalogueContext({viewport:{width:390,height:900},reducedMotion:'reduce'});
@@ -170,7 +174,7 @@ try {
     const context=await catalogueContext(); const page=await context.newPage();
     await page.clock.install({time:new Date(time)});
     const dates=[0,29,30,31,45].map(days=>new Date(Date.parse(today+'T00:00:00Z')-days*86400000).toISOString().slice(0,10));
-    await context.route('**/reading-boundary/',r=>r.fulfill({contentType:'text/html',body:'<main data-reading-catalogue>'+dates.map(date=>'<span class="catalogue-novelty" data-release-label="'+date+'" hidden>Novedad</span>').join('')+'</main><script src="/assets/reading-catalogue.js?v=74"></script>'}));
+    await context.route('**/reading-boundary/',r=>r.fulfill({contentType:'text/html',body:'<main data-reading-catalogue>'+dates.map(date=>'<span class="catalogue-novelty" data-release-label="'+date+'" hidden>Novedad</span>').join('')+'</main><script src="/assets/reading-catalogue.js?v=75"></script>'}));
     await page.goto(base+'/reading-boundary/');
     assert.deepEqual(await page.locator('[data-release-label]').evaluateAll(es=>es.map(e=>e.hidden)),[false,false,false,true,true]);
     await page.clock.fastForward(86400000);

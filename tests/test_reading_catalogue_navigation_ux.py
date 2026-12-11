@@ -50,15 +50,8 @@ class CatalogueNavigationUX(unittest.TestCase):
         for found in re.findall(r'data-categories="([^"]*)"', self.hub):
             self.assertTrue(genres & set(found.split()), 'ficha sin ningún valor de género: ' + found)
 
-    def test_age_filter_lists_adults_juvenile_then_ages_from_youngest(self):
-        group = re.search(r'data-facet-group="edad".*?</details>', self.hub, re.S).group(0)
-        ids = re.findall(r'value="([^"]+)" data-facet="edad"', group)
-        self.assertEqual(ids[-1], 'sin-edad', '«Sin edad indicada» va la última')
-        ids = ids[:-1]
-        named = [i for i in ('adultos', 'juvenil') if i in ids]
-        self.assertEqual(ids[:len(named)], named)
-        ages = [[int(n) for n in re.findall(r'\d+', i)] for i in ids[len(named):]]
-        self.assertEqual(ages, sorted(ages, key=lambda a: (a[0], a[-1] if len(a) > 1 else 99)))
+    def test_age_filter_is_removed_but_age_metadata_order_stays_available(self):
+        self.assertNotIn('data-facet-group="edad"', self.hub)
         order = [builder.age_order({'id': i}) for i in ('edad-a-partir-de-9-anos', 'adultos', 'edad-a-partir-de-4-anos', 'juvenil', 'edad-de-0-a-3-anos')]
         self.assertEqual(sorted(order), [builder.age_order({'id': i}) for i in ('adultos', 'juvenil', 'edad-de-0-a-3-anos', 'edad-a-partir-de-4-anos', 'edad-a-partir-de-9-anos')])
 
@@ -199,4 +192,5 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         # Sin valoraciones fuera de la ficha (David, 08/11): ni «Menos de 3 estrellas» ni «5 estrellas».
         self.assertNotIn('value="menos-3"', html)
         self.assertNotIn('estrellas</option>', html)
-        self.assertIn('value="5">5 % o más', html)
+        self.assertIn('type="checkbox" name="descuento" value="1"', html)
+        self.assertIn('Solo con descuento', html)
