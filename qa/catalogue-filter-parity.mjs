@@ -98,7 +98,7 @@ try {
     for (const k of ['grupo', 'genero', 'edad', 'formato']) consulta[k] = [...root.querySelectorAll(`input[data-facet="${k}"]`)].filter(b => b.checked).map(b => b.value);
     return {
       consulta,
-      count: Number(root.querySelector('[data-catalogue-count]').textContent.match(/^\d+/)?.[0] ?? -1),
+      count: Number(root.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/^\d+/)?.[0] ?? -1),
       ids: [...root.querySelectorAll('[data-catalogue-grid] > [data-catalogue-book]')].filter(c => !c.hidden).map(c => c.dataset.bookId),
       facetas: Object.fromEntries(['grupo', 'genero', 'edad', 'formato'].map(k => [k, Object.fromEntries([...root.querySelectorAll(`input[data-facet="${k}"]`)].map(b => [b.value, Number(b.closest('label').dataset.count || 0)]))])),
     };

@@ -105,7 +105,9 @@ const readingOffers = (() => {
   // Mismo motor para libros y autores: rutas, sustantivo y datos de mercado salen del HTML.
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
-  const noun = n => n + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
+  // Separador de miles con punto desde 5 cifras (norma RAE: 9999 sin punto, 10.000 con él).
+  const miles = n => n >= 10000 ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : String(n);
+  const noun = n => miles(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
   // Small, linked static pages remain usable without JS. Enhance the hub only
   // after every page of this exact catalogue snapshot has been loaded.
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
