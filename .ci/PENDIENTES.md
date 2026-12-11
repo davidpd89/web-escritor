@@ -32,7 +32,12 @@ En curso (11/12 mediodía, delegado; sin PR ni fusiones; logs en C:/Users/pblac/
 Norma 11/12 tarde: PR, pruebas, fusión, despliegue, Actions y contenido se hacen sin preguntar; solo diseño/UX se consulta. Perplexity abandonado.
 - [~] samuel: publicar parity y checkpoint, fotos de autores, Telegram, autorepair, ramas viejas.
 - [~] samuel: pasadas extra en Instant y Meta que se recupere solo.
-- [~] portodiaz: auditoría de Actions; al acabar, aplicar los cambios de uno en uno con cifra y marcha atrás.
+- [x] portodiaz: auditoría de Actions (.ci/auditoria-actions-2026-12-11.md). Decisión de Claude:
+  - **CI CONGELADA hasta el 18/12**: ningún cambio de workflows ni de maquinaria de CI salvo revertir o poner en verde un rojo real. Incluye la «Arquitectura de CI» de abajo.
+  - [ ] 18/12: repetir la medida (scripts en .ci/auditoria-actions-2026-12-11/scripts) y comparar.
+  - [ ] Después: auditoría de producción solo de noche y fuera de la autorreparación.
+  - [ ] Quitar Codex de la autorreparación (46 intentos, 0 PR; gasta cuota): hacerlo cuando samuel acabe con la tarea de Windows, confirmando antes que el 0 no es culpa del script.
+  - [ ] Durante la pausa, solo mirar: por qué las PR del radar no llegan a arrancar.
 
 Visto hoy (11/12):
 - [ ] «Content parity — Libros + Manecillas» rojo en main desde #2101 (07:57 UTC; runs 48740647786 y 48758743844):
