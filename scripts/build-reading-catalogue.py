@@ -3475,7 +3475,7 @@ def first_sentence(text, limit=160):
     return sentence if len(sentence) <= limit else sentence[:limit - 1].rsplit(' ', 1)[0].rstrip(' ,;:') + '…'
 
 
-AUTHORS_ASSET_VERSION = '2'
+AUTHORS_ASSET_VERSION = '3'
 
 
 AUTHOR_TAG = 'davidporto-21'
