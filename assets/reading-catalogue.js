@@ -1,5 +1,59 @@
 /* Static books and purchase links work without JS; optional market data expires. */
 'use strict';
+// Barra de compra fija en móvil (ficha de libro): aparece al pasar el botón principal hacia arriba y se esconde
+// cuando vuelve a verse o cuando asoma el pie. Es una copia del enlace (mismo destino y rel), sin estado propio.
+(() => {
+  // Barra de compra fija en móvil: copia del botón principal de la ficha (mismo enlace y etiqueta) que aparece
+  // cuando ese botón ya quedó por encima de la pantalla y desaparece con el pie, con un campo de texto activo
+  // (teclado virtual), con un diálogo abierto o si la ventana es muy baja (CSS, max-height:420px).
+  const main = document.querySelector('.catalogue-book-heading + a.catalogue-buy-link');
+  if (!main || !('IntersectionObserver' in window) || !window.matchMedia) return;
+  const mobile = matchMedia('(max-width: 699px)');
+  const bar = document.createElement('div');
+  bar.className = 'catalogue-buybar';
+  bar.hidden = true;
+  const link = main.cloneNode(true);
+  for (const el of [link, ...link.querySelectorAll('[id]')]) el.removeAttribute('id');
+  link.classList.add('catalogue-buybar__link');
+  link.dataset.gc = 'amazon-barra-ficha';
+  bar.append(link);
+  document.body.append(bar);
+  const root = document.documentElement;
+  let past = false;
+  let footer = false;
+  let typing = false;
+  const field = (el) => el && el.matches && el.matches('input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]),textarea,select,[contenteditable=""],[contenteditable=true]');
+  const keyboard = () => window.visualViewport ? (innerHeight - visualViewport.height) > 150 : false;
+  // Con zoom de pellizco la barra fija tapa media pantalla (y en iOS se descoloca): se oculta.
+  const zoomed = () => (window.visualViewport?.scale ?? 1) > 1.05;
+  const sync = () => {
+    const show = mobile.matches && past && !footer && !typing && !keyboard() && !zoomed() && !document.querySelector('dialog[open]');
+    // Si la copia tenía el foco y se esconde, el foco pasa al botón original en vez de perderse.
+    if (!show && bar.contains(document.activeElement)) main.focus({ preventScroll: true });
+    bar.hidden = !show;
+    root.classList.toggle('catalogue-buybar-on', show);
+  };
+  // Por posición, no por IntersectionObserver: un salto de scroll (restaurar al volver de Amazon, un ancla, un
+  // gesto rápido en pantalla baja) que pasa de «botón debajo» a «botón encima» sin cruzarlo no dispara el observador.
+  let frame = 0;
+  const measure = () => { frame = 0; past = main.getBoundingClientRect().bottom < 0; sync(); };
+  const onScroll = () => { if (!frame) frame = requestAnimationFrame(measure); };
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('pageshow', onScroll);
+  measure();
+  const foot = document.querySelector('footer');
+  if (foot) new IntersectionObserver(([e]) => { footer = e.isIntersecting; sync(); }).observe(foot);
+  if ('ResizeObserver' in window) {
+    new ResizeObserver(() => {
+      if (bar.offsetHeight) root.style.setProperty('--buybar-h', bar.offsetHeight + 'px');
+    }).observe(bar);
+  }
+  document.addEventListener('focusin', (e) => { typing = field(e.target); sync(); });
+  document.addEventListener('focusout', () => { typing = false; sync(); });
+  window.visualViewport?.addEventListener('resize', sync);
+  mobile.addEventListener?.('change', sync);
+  new MutationObserver(sync).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['open'] });
+})();
 // Caja «Ir a la página» del paginador estático (todas las páginas del listado, también /pagina/N/ sin filtros).
 (() => {
   for (const jump of document.querySelectorAll('form[data-catalogue-jump]')) {
@@ -781,7 +835,7 @@ const readingOffers = (() => {
   const enableControls = on => {
     if (!form) return;
     form.querySelector('fieldset').disabled = !on; form.querySelector('[type="reset"]').disabled = !on;
-    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
+    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"], [data-filter="q"]')) select.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;

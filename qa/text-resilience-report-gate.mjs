@@ -18,6 +18,13 @@ export function classifyIntentionalVisualHiding(entry) {
     return 'compact-header-search-label';
   }
 
+  // Narrow catalogue sidebar: the filter fieldset legend stays for screen
+  // readers while the search field (placeholder + icon) labels itself.
+  // Source: reading-catalogue.css @media(max-width:600px).
+  if (/form\.catalogue-filters\s>\s*fieldset\s>\s*legend(?:[:.#]|$)/.test(selector)) {
+    return 'compact-catalogue-filters-legend';
+  }
+
   // When the masthead wordmark image is present, its text fallback stays
   // available to accessibility APIs but is visually clipped. This is a
   // component-level equivalent, not a route exception.

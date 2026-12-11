@@ -381,7 +381,7 @@
        a guaranteed cache miss regardless of whatever TTL a CDN has set. -->
   <link rel="stylesheet" href="/assets/v1-home.css?v=18" />
   <link rel="stylesheet" href="/assets/v1-book.css?v=4" />
-  <link rel="stylesheet" href="/assets/home-portal.css?v=1" />
+  <link rel="stylesheet" href="/assets/home-portal.css?v=2" />
 </head>
 
 <body>
@@ -552,6 +552,75 @@
 <!-- site-shell:dialog:end -->
 
   <main id="contenido" tabindex="-1">
+    <nav class="masthead-nav" aria-label="Territorios de la web">
+          <ul class="masthead-nav__list">
+            <li class="masthead-nav__item">
+              <a href="/libros/" data-territory="works-hub">Obras</a>
+              <button type="button" class="masthead-nav__submenu-trigger" aria-label="Ver opciones de Obras" aria-expanded="false" aria-controls="masthead-submenu-works-hub"><svg aria-hidden="true" viewBox="0 0 16 16" focusable="false"><use href="/assets/iconos.svg#i26f7a1"/></svg></button>
+              <div class="masthead-nav__submenu" id="masthead-submenu-works-hub" aria-label="Opciones de Obras">
+                <a href="/libros/">Todas las obras</a>
+                <a href="/las-manecillas-del-recuerdo/">Las manecillas del recuerdo</a>
+                <a href="/libros/samuel-entre-mundos/">Samuel entre mundos</a>
+                <a href="/libros/#memoria-tierras-norte">La memoria de las tierras del norte</a>
+              </div>
+            </li>
+            <li class="masthead-nav__item">
+              <a href="/autor" data-territory="author">Autor</a>
+              <button type="button" class="masthead-nav__submenu-trigger" aria-label="Ver opciones de Autor" aria-expanded="false" aria-controls="masthead-submenu-author"><svg aria-hidden="true" viewBox="0 0 16 16" focusable="false"><use href="/assets/iconos.svg#i26f7a1"/></svg></button>
+              <div class="masthead-nav__submenu" id="masthead-submenu-author" aria-label="Opciones de Autor">
+                <a href="/autor">Sobre David Porto Díaz</a>
+                <a href="/premios">Premios y reconocimientos</a>
+                <a href="/eventos">Eventos y firmas</a>
+                <a href="/cuaderno/">Cuaderno</a>
+              </div>
+            </li>
+            <li class="masthead-nav__item">
+              <a href="/recomendaciones/" data-territory="recommendations-hub">Libros recomendados</a>
+              <button type="button" class="masthead-nav__submenu-trigger" aria-label="Ver opciones de Libros recomendados" aria-expanded="false" aria-controls="masthead-submenu-recommendations-hub"><svg aria-hidden="true" viewBox="0 0 16 16" focusable="false"><use href="/assets/iconos.svg#i26f7a1"/></svg></button>
+              <div class="masthead-nav__submenu" id="masthead-submenu-recommendations-hub" aria-label="Opciones de Libros recomendados">
+                <a href="/recomendaciones/">Catálogo de libros</a>
+                <a href="/recomendaciones/novedades-de-la-semana/">Novedades de la semana</a>
+                <a href="/recomendaciones/generos/">Géneros</a>
+                <a href="/recomendaciones/emociones/">Por emociones</a>
+                <a href="/recomendaciones/autores/">Autores</a>
+                <a href="/editoriales/">Editoriales</a>
+                <a href="/atlas-literario/">Atlas literario</a>
+              </div>
+            </li>
+            <li class="masthead-nav__item">
+              <a href="/herramientas/" data-territory="tools-hub">Herramientas</a>
+              <button type="button" class="masthead-nav__submenu-trigger" aria-label="Ver opciones de Herramientas" aria-expanded="false" aria-controls="masthead-submenu-tools-hub"><svg aria-hidden="true" viewBox="0 0 16 16" focusable="false"><use href="/assets/iconos.svg#i26f7a1"/></svg></button>
+              <div class="masthead-nav__submenu" id="masthead-submenu-tools-hub" aria-label="Opciones de Herramientas">
+                <a href="/herramientas/">Todas las herramientas</a>
+                <a href="/convocatorias-escritores/">Concursos y convocatorias</a>
+                <a href="/herramientas/manuscrito/">Analizador de manuscrito</a>
+                <a href="/herramientas/dialogo/">Medidor de diálogo</a>
+                <a href="/herramientas/repeticiones/">Detector de repeticiones</a>
+                <a href="/herramientas/metadatos-libro/">Preparar publicación o promoción</a>
+                <a href="/lectores-beta/enviar-manuscrito/">Lectores beta para tu manuscrito</a>
+              </div>
+            </li>
+            <li class="masthead-nav__item">
+              <a href="/prensa" data-territory="press">Prensa</a>
+              <button type="button" class="masthead-nav__submenu-trigger" aria-label="Ver opciones de Prensa" aria-expanded="false" aria-controls="masthead-submenu-press"><svg aria-hidden="true" viewBox="0 0 16 16" focusable="false"><use href="/assets/iconos.svg#i26f7a1"/></svg></button>
+              <div class="masthead-nav__submenu" id="masthead-submenu-press" aria-label="Opciones de Prensa">
+                <a href="/prensa">Prensa y materiales</a>
+                <a href="/eventos">Eventos y firmas</a>
+                <a href="/ferias">Ferias del libro</a>
+                <a href="/premios">Premios y reconocimientos</a>
+              </div>
+            </li>
+            <li class="masthead-nav__item">
+              <a href="/lectores-beta/" data-territory="lectores-beta">Lectores beta</a>
+              <button type="button" class="masthead-nav__submenu-trigger" aria-label="Ver opciones de Lectores beta" aria-expanded="false" aria-controls="masthead-submenu-lectores-beta"><svg aria-hidden="true" viewBox="0 0 16 16" focusable="false"><use href="/assets/iconos.svg#i26f7a1"/></svg></button>
+              <div class="masthead-nav__submenu" id="masthead-submenu-lectores-beta" aria-label="Opciones de Lectores beta">
+                <a href="/lectores-beta/">Quiero ser lector beta</a>
+                <a href="/lectores-beta/enviar-manuscrito/">Quiero enviar mi manuscrito</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
     <section class="dp-portal" aria-labelledby="dp-portal-title">
       <header class="dp-portal-intro">
         <h1 id="dp-portal-title">David Porto Díaz, escritor y lector</h1>
