@@ -115,6 +115,11 @@ Visto hoy (11/12):
 - [ ] SEGUIMIENTO 18/12 (David lo pidió anotado): autorreparación tras arreglar el lanzador: cuántas pasadas, cuántas
   PR salen de Codex y cuánta cuota gasta; con eso, quitar Codex o dejarlo. Hacer junto a la medida de Actions (B8).
 
+- [x] Filtros, material 1: `C:\GIT\web-escritor\.ci\ronda-filtros\guia.md` (inventario, fallos, 8 partes).
+  [~] Material 2 (davidpd): Casa del Libro, Fnac, Waterstones y análisis de ChatGPT con web y repo -> `partes.md`.
+  Fallos reales hallados (van en el rediseño, no como parche): botón Filtros del móvil sin respuesta ~4 s, contador
+  23.137/21.258, Restablecer escondido, ventana de newsletter sobre la paginación.
+
 ## A) Se puede hacer ya sin David (por efecto en ingresos y estabilidad)
 
 - [ ] A1. `main` en rojo desde #2103 en «Recommendations browser QA»: `catalogue-mobile-discovery` (1097 px frente a 1000) y `guia-web-browser` (pasos de inicio). Ajustar las pruebas, no el aspecto. Run 48758743909.
