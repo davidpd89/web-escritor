@@ -29,6 +29,11 @@ En curso (11/12 mediodía, delegado; sin PR ni fusiones; logs en C:/Users/pblac/
 - [~] portodiaz (opus): auditoría de Actions solo lectura, .worktrees/ia-ci.
 - Codex solo de apoyo. Diseño, monetización y SEO visible: al final.
 
+Norma 11/12 tarde: PR, pruebas, fusión, despliegue, Actions y contenido se hacen sin preguntar; solo diseño/UX se consulta. Perplexity abandonado.
+- [~] samuel: publicar parity y checkpoint, fotos de autores, Telegram, autorepair, ramas viejas.
+- [~] samuel: pasadas extra en Instant y Meta que se recupere solo.
+- [~] portodiaz: auditoría de Actions; al acabar, aplicar los cambios de uno en uno con cifra y marcha atrás.
+
 Visto hoy (11/12):
 - [ ] «Content parity — Libros + Manecillas» rojo en main desde #2101 (07:57 UTC; runs 48740647786 y 48758743844):
   `qa/content-parity-manecillas.mjs:94` «portada: preload no es responsive». Causa probable: la reversión se llevó el
