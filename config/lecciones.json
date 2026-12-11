@@ -2,6 +2,13 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "sinopsis-plazo-y-errores-por-isbn",
+      "clase": "carga",
+      "invariante": "Publicar datos pendientes no deja sin tiempo propio la fase de sinopsis mientras quede margen de guardado. Un error transitorio de un ISBN no detiene la cola ni cuenta como ausencia de sinopsis; el plazo y HTTP 403/429 sí detienen la fuente sin marcar los libros.",
+      "control": ["tests/test_sinopsis_carga_real_smoke.py", "tests/test_sinopsis_ttl.py", "tests/test_sinopsis_google_books.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "textos-generados-marcado-campos-internos",
       "clase": "contenido generado",
       "invariante": "La prosa generada por GPT o Meta se limpia de citas y marcado del chat y de nombres internos al guardar y al materializar con main. Si no tiene arreglo seguro se aparta solo ese texto, sin detener el lote ni modificar evidencias o huellas.",

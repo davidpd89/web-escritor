@@ -49,7 +49,7 @@ class Regla(unittest.TestCase):
 
         def rellenar(c, consulta, *_a, **_k):
             for b in c['libros']:
-                if consulta(b['isbn13']) is None:
+                if parar() or consulta(b['isbn13']) is None:
                     break
                 vistos.append(b['isbn13'])
                 if b['isbn13'] in pone:
@@ -74,8 +74,37 @@ class Regla(unittest.TestCase):
         self.assertEqual(self.correr(state, parar=lambda: True, pone=()), [])
         self.assertEqual(state['sinopsis_ttl'], {})
 
+    def test_plazo_se_transmite_a_ambas_fuentes_sin_hacer_red(self):
+        state, stats, ttl, google = {}, {}, [], []
+        with patch.dict(pipeline.os.environ, {'READING_SYNOPSIS_NETWORK': '1', 'GOOGLE_BOOKS_API_KEY': 'fixture'}), \
+             patch.object(pipeline, 'consulta_ttl', return_value=lambda isbn: ttl.append(isbn)), \
+             patch.object(pipeline.sinopsis_google_books, 'consulta_google', return_value=lambda isbn: google.append(isbn)):
+            pipeline.os.environ.pop('PYTEST_CURRENT_TEST', None)
+            pipeline.sinopsis_de_respaldo(catalogo(), state, {}, HOY, stats, parar=lambda: True)
+        self.assertEqual((ttl, google), ([], []))
+        self.assertEqual(state['sinopsis_ttl'], {})
+        self.assertEqual(state['sinopsis_google'], {})
+
 
 class Fase(unittest.TestCase):
+    def test_publicacion_previa_no_deja_la_fase_sin_consultas(self):
+        reloj, vistos = [1000.0], []
+
+        def respaldo(books, state, config, day, stats, parar):
+            vistos.append(parar())
+            reloj[0] += 10 * 60
+            vistos.append(parar())
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            (root / 'data/reading-catalogue.json').write_text(json.dumps(catalogo()), encoding='utf-8')
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh, 'sinopsis_de_respaldo', respaldo), \
+                 patch.object(refresh.time, 'monotonic', side_effect=lambda: reloj[0]), \
+                 patch.object(refresh.publisher.publication, 'limite_del_job', return_value=1000 + 60 * 60):
+                refresh.sinopsis_refresh({}, publish=True)
+        self.assertEqual(vistos, [False, True])
+
     def correr(self, publish, completar=True, limite=None, maximo=None):
         llamada = {}
 
@@ -129,7 +158,7 @@ class Canal(unittest.TestCase):
         self.assertEqual(list(fallo.exception.libros), [malo['id']])
 
 
-@unittest.skipUnless((ROOT / 'data/reading-catalogue.json').exists(), 'sin data/ (checkout parcial)')
+@unittest.skipUnless(catalogue_store.exists(ROOT / 'data/reading-catalogue.json'), 'sin data/ (checkout parcial)')
 class Datos(unittest.TestCase):
     def test_toda_sinopsis_de_respaldo_lleva_fuente_https(self):
         libros = catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']

@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import re
 from datetime import date, timedelta
+from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -26,7 +27,7 @@ UA = 'DavidPortoReadingCatalogue/1.0 (davidportodiaz.com)'
 
 
 def consulta_google(clave, timeout=18):
-    """Devuelve una función isbn -> JSON de Google Books; None si Google falla (cuota, red)."""
+    """isbn -> JSON; None ante error transitorio, HTTPError 403/429 ante falta de acceso/cuota."""
     def consulta(isbn):
         params = {'q': f'isbn:{isbn}', 'maxResults': 5, 'printType': 'books'}
         if clave:
@@ -35,7 +36,11 @@ def consulta_google(clave, timeout=18):
         try:
             with urlopen(req, timeout=timeout) as resp:  # skipcq: BAN-B310 - URL fija https (API)
                 return json.load(resp)
-        except (OSError, ValueError):  # HTTPError, URLError y TimeoutError son OSError
+        except HTTPError as exc:
+            if exc.code in (403, 429):
+                raise  # Acceso/cuota de la fuente: detenerla, no solo saltar este ISBN.
+            return None
+        except (OSError, ValueError):
             return None
     return consulta
 
@@ -98,19 +103,29 @@ def _textos(extraer, respuesta, isbn):
 
 
 def rellenar(catalogo, consulta, intentos, hoy, max_libros=120, extraer=de_google, reintento_dias=REINTENTO_DIAS,
-             fallos=None):
+             fallos=None, parar=lambda: False):
     """Pone sinopsis a las fichas publicadas que no tienen; devuelve cuántas. `intentos` se modifica en sitio.
 
-    `consulta(isbn)` devuelve None si la fuente está caída (se para sin marcar); `extraer(respuesta, isbn)` da
+    `consulta(isbn)` devuelve None ante un error transitorio del ISBN (se sigue sin marcar). Un HTTP 403/429
+    detiene la fuente; `parar()` detiene por plazo sin nuevas peticiones. `extraer(respuesta, isbn)` da
     (url de procedencia, texto) solo si la respuesta es de ese ISBN exacto.
     """
     fallos = {} if fallos is None else fallos
     puestas = 0
     for book in candidatos(catalogo, intentos, hoy)[:max_libros]:
+        if parar():
+            break
         isbn = book['isbn13']
-        respuesta = consulta(isbn)
+        try:
+            respuesta = consulta(isbn)
+        except HTTPError as exc:
+            if exc.code in (403, 429):
+                break
+            continue
+        except OSError:
+            continue
         if respuesta is None:
-            break  # Google caído o sin cuota: lo que quede, la próxima noche (sin marcar como intentado).
+            continue  # Un ISBN defectuoso no bloquea la cola ni cuenta como ausencia de sinopsis.
         hallado = _textos(extraer, respuesta, isbn)
         if not hallado:
             intentos[isbn] = (hoy + timedelta(days=reintento_dias)).isoformat()
