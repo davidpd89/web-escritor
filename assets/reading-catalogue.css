@@ -612,3 +612,13 @@ html.v1 .rl-book__title a{min-height:24px;}
 /* Orden: con zoom de texto el select baja de línea en vez de salirse de la pantalla. */
 html.v1 .catalogue-results-controls>label:not(.sr-only){flex-wrap:wrap;max-width:100%;white-space:normal;}
 html.v1 .catalogue-results-controls>label select{max-width:100%;min-width:0;}
+/* Revisión GPT 11/12 (Bookshop): precio y botón de compra juntos al pie de la tarjeta; el hueco va encima del precio. */
+html.v1 .rl-book__body>.rl-book__price{margin-top:auto;margin-bottom:0;padding-top:6px;}
+html.v1 .rl-book__price+a.rl-book__shop.catalogue-buy-link{margin-top:8px;}
+@media(max-width:600px){
+  /* Ordenar en una línea (etiqueta y select juntos); con zoom de texto el select sigue bajando de línea. */
+  html.v1 .catalogue-results-controls>label:not(.sr-only){flex-direction:row;align-items:center;gap:.5rem;}
+  html.v1 .catalogue-results-controls>label select{flex:1 1 11rem;width:auto;}
+  /* Las cuatro vistas caben en 360-390 px sin cortar «Todos». */
+  html.v1 .catalogue-results-head .catalogue-views{gap:0 .8rem;font-size:.8125rem;}
+}

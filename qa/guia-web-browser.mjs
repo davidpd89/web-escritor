@@ -222,7 +222,10 @@ async function probarRobustez() {
     await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
     const boton = page.locator('.dp-guia-boton');
     await boton.waitFor({state: 'attached', timeout: 20000});
-    if (await boton.isHidden()) await page.locator('.dp-guia-aviso [data-guia="ahora-no"]').click();
+    // Zona con libros a la venta: la guía es a petición y el aviso no aparece solo (se ofrecería a los 4 s).
+    await page.waitForTimeout(5000);
+    assert.equal(await page.locator('.dp-guia-aviso').count(), 0, `${etiqueta}: el aviso de la guía aparece solo y tapa las tarjetas`);
+    assert.ok(await boton.isVisible(), `${etiqueta}: sin aviso, el botón «?» debe verse`);
     await page.evaluate(() => { const b = document.querySelector('.dp-guia-boton'); b.click(); b.click(); });
     await page.locator('.driver-popover-progress-text').waitFor({timeout: 15000});
     await page.waitForTimeout(500);
