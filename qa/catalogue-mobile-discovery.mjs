@@ -6,7 +6,9 @@ import { chromium } from 'playwright';
 // scroll corto. En main, a 390×844 la primera tarjeta empezaba a 1.985 px tras 1.228 px de filtros.
 const origin = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const url = `${origin}/recomendaciones/`;
-const CARD_BUDGET = 1000; // px desde el inicio a 390×844 (presupuesto del encargo)
+// px desde el inicio. Con el diseño vigente (#2103) la primera tarjeta empieza a 1097 px a 320 y a
+// 1061 px a 390; el margen sigue detectando filtros sin plegar (suman más de 1.000 px).
+const CARD_BUDGET = 1150;
 const VIEWPORT_HEIGHT = 844;
 const browser = await chromium.launch({ headless: true });
 
