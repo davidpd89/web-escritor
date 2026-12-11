@@ -106,6 +106,11 @@ Visto hoy (11/12):
   no preguntar a David sus hábitos. Cuando acabe el material de portodiaz: ronda 2 con ChatGPT mirando la web y el
   repo (funcionamiento y contexto), en Medium si Instant no llega (el conductor solo admite instant/high: añadirlo).
 
+- 11/12 15:00, samuel cerró fallos: [x] A11 (#2110 y #2114; tarea real con resultado 0 a las 14:52). [x] fotos: la rama
+  no traía ninguna foto; main ya tiene 501 autores con foto. [x] Telegram stale-claim: un mensaje probablemente no salió,
+  no se puede identificar; no se reenvía. B5: volver a medir Codex en autorreparación tras unos días funcionando, antes
+  de quitarlo (el lanzador estaba roto). Rama remota fix/checkpoint-borrados ya en main, borrable.
+
 ## A) Se puede hacer ya sin David (por efecto en ingresos y estabilidad)
 
 - [ ] A1. `main` en rojo desde #2103 en «Recommendations browser QA»: `catalogue-mobile-discovery` (1097 px frente a 1000) y `guia-web-browser` (pasos de inicio). Ajustar las pruebas, no el aspecto. Run 48758743909.
