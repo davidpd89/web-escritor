@@ -106,6 +106,17 @@ class DigitalMatchTests(unittest.TestCase):
         long_ = digital('B000000013', 'El infinito en un junco', 'Audible Audiolibro', languages=[])
         self.assertEqual(list(offers(results(long_))), ['audiolibro'])
 
+    def test_a_verified_sibling_asin_tolerates_amazons_way_of_writing_the_author(self):
+        """Kindle/audio hermanos ya verificados por la ficha del libro (en formatos_compra) sin precio por «González, Dra.Olga»:
+        309 entradas sin precio en el catálogo, 74 se arreglan con esta regla (isbn-9791388306181, isbn-9791388042775, isbn-9791387906115…)."""
+        def priced(name, title='Tribanas'):
+            kindle = digital('B0HKNOWN01', title, 'Versión Kindle', author=name)
+            return offers(results(kindle), titulo='Tribanas (Spanish Edition)', autores=['Olga González Domínguez'],
+                          formatos_compra=[{'formato': 'ebook', 'url': 'https://www.amazon.es/dp/B0HKNOWN01'}])
+        self.assertEqual(list(priced('González, Dra.Olga')), ['ebook'])
+        self.assertEqual(priced('Pérez, Juan'), {}, 'otra persona')
+        self.assertEqual(priced('González, Dra.Olga', title='Otro libro distinto'), {}, 'otro título')
+
     def test_the_identical_title_wins_over_a_cheaper_similar_one(self):
         exact = digital('B07VKLH7QG', 'El infinito en un junco: La invención de los libros en el mundo antiguo', 'Versión Kindle', amount=13.29)
         similar = digital('B0D3G7DQMJ', 'El infinito en un junco: La invención de los libros (Ensayo)', 'Versión Kindle', amount=9.99)

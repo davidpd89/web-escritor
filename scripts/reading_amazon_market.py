@@ -229,6 +229,16 @@ def subtitles_overlap(title,canonical):
     return len(a&b)*2>=min(len(a),len(b))
 
 
+def loose_author_match(info,book):
+    """Algún apellido o nombre (4 letras o más) en común con un autor de Amazon, que escribe «Apellido, Nombre», «Dra. Nombre»
+    o un solo nombre de pila. Solo para un ASIN ya verificado: con el título coincidente basta."""
+    theirs={w for c in amazon_list(amazon_dict(info.get('byLineInfo')).get('contributors'))
+            if isinstance(c,dict) and isinstance(c.get('name'),str) and isinstance(c.get('role'),str) and key(c['role']) in {'author','autor'}
+            for w in key(c['name']).split() if len(w)>=4}
+    ours={w for n in book['autores'] if isinstance(n,str) for w in key(n).split() if len(w)>=4}
+    return bool(theirs&ours)
+
+
 def search_title(book):
     """Título para buscar en Amazon: sin subtítulo ni serie entre paréntesis. La búsqueda con el título entero («… 3
     (28 días)», «… : Libro 2 (Romantasy)») no devolvía nada en 5 de 9 Kindle que existen (11/12)."""
@@ -327,6 +337,13 @@ def select_offers(book,payload,tag,now,mismatches=None):
         binding_value=amazon_dict(amazon_dict(info.get('classifications')).get('binding')).get('displayValue','')
         binding=key(binding_value) if isinstance(binding_value,str) else ''
         relaxed=False
+        if asin in known and known[asin] in DIGITAL_FORMATS and not (title_ok and author_ok) and isinstance(title,str):
+            # El Kindle o el audio que la propia ficha del libro enlaza como su formato hermano ya lo dio por bueno Amazon:
+            # solo se descarta otro título o a otra persona. 293 de 309 de estos ASIN seguían sin precio, y la web no los
+            # enseña sin precio, sobre todo por «González, Dra.Olga» frente a «Olga González Domínguez» (11/12). La edición
+            # especial sigue sin tomar el precio del Kindle de la normal.
+            title_ok=title_ok or digital_title_matches(title,book['titulo'])
+            author_ok=author_ok or loose_author_match(info,book)
         if not title_ok and author_ok and BINDINGS.get(binding) in DIGITAL_FORMATS and isinstance(title,str):
             # Kindle y audiolibro no tienen ISBN: el mismo título con otra serie o subtítulo es el mismo libro si el autor
             # coincide (11/12: 9 de 60 fichas sin el Kindle que Amazon vende).
