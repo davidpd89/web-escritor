@@ -6,7 +6,7 @@ Pega esto en una conversación nueva de Claude Code abierta en `C:\GIT\web-escri
 
 Contexto de la web (davidportodiaz.com, repo `davidpd89/web-escritor`). Responde siempre en español.
 
-## Qué pasó el 10-11/12
+## Qué pasó el 10-11/12 (dos reversiones)
 - El 10/12 por la noche Claude rediseñó por su cuenta la portada, el catálogo /recomendaciones/ y las fichas de libro. A David no le gustó («feísimo»).
 - El 11/12 se revirtió todo en la PR **#2101** (rama `revert/diseno-10-12`), que deja la web como el 09/12.
 - PR revertidas: #2072 (catálogo compacto D5 PR 1), #2074 (test de lectura en página propia, D5 PR 2), #2075 (portada de tres caminos, D4), #2079 (tarjeta de librería), #2082 (ficha: para quién, formatos, edición, serie), #2086 (título editorial y tarjetas a 4 columnas), #2089 (catálogo móvil con barra de compra fija), #2091 (contratos QA de la portada D4), #2093 (catálogo P0/P1 de GPT High), #2094 (QA Explorar, cabecera compacta), #2095 (lecturas afines como tarjetas), #2096 (formatos con precio primero), #2098 (segundo botón de compra), #2099 (filtros plegados a 6).
@@ -15,6 +15,13 @@ Contexto de la web (davidportodiaz.com, repo `davidpd89/web-escritor`). Responde
   - se quita `reading-test-de-lectura` del registro y del mapa del sitio;
   - se cambia la huella de materializar para que la caché de generados no devuelva el registro viejo.
 - Lección: el registro versionado no entra en la huella de `materializar_generados.py`. Si solo cambia él, la caché restaura el anterior.
+- **Segunda reversión (11/12, tarde), PR #2103** (rama `revert/diseno-09-12`). David pidió volver a antes de #2011 para recuperar:
+  - los 4 formatos en las tarjetas (tapa blanda, Kindle, Audible…), con el que falta marcado como no disponible;
+  - la portada sin las 4 tarjetas «¿Qué buscas?».
+- PR revertidas en #2103: #2011 (facetas en cajas, tramos de precio, tarjeta limpia, que ocultaba los formatos), #2014 (Serie en orden), #2015 (catálogo móvil D4), #2017 (ficha D2 «Sobre el autor»), #2021 (itinerario «Por dónde empezar» D6), #2023 (cajón móvil «Ver N»), #2026, #2027 y #2028 (emociones D5: faceta y páginas /recomendaciones/emociones/), #2030 (pregunta de emoción en el test), #2036 (portada «¿Qué buscas?») y #2068 (fecha tecleable, precio desde/hasta).
+- Se conservaron: #1989, #1992, #2034, #2035, #2037, #2040, #2042, #2043, #2047, #2048, #2049, #2054, #2071, #2081, #2085 y #2092, y todo lo que no es diseño.
+- Se quitó «Por emociones» del menú (`data/navigation.json`) y del registro. Assets en css 69 y js 68.
+- Se mantienen `config/reading-moods.json` y `scripts/reading-mood-verdicts.py`, que ya no tienen páginas propias.
 - #2100 cerrada sin fusionar.
 - Carga nocturna del 11/12 (run 48693367783): bien. Su PR de datos, #2097, está fusionada.
 - Se conservó todo lo que no es diseño: CI, carga, datos, monetización (documentos) y ADR.
@@ -65,4 +72,4 @@ Contexto de la web (davidportodiaz.com, repo `davidpd89/web-escritor`). Responde
 - Pendientes: `.ci/PENDIENTES.md` en la misma rama.
 - Memoria: `feedback-diseno-solo-a-peticion.md`.
 
-Primero comprueba que #2101 está fusionada y que producción tiene el aspecto del 09/12. Después espera instrucciones de David.
+Primero comprueba que #2101 y #2103 están fusionadas. En producción, las tarjetas de /recomendaciones/ deben mostrar los 4 formatos y la portada no debe tener «¿Qué buscas?». Después espera instrucciones de David.
