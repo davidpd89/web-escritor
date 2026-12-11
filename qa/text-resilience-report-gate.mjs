@@ -43,13 +43,8 @@ export function classifyIntentionalVisualHiding(entry) {
 
   // D9 (10/12): the catalogue card clamps its title (3 lines) and author line
   // (2 lines; 3+ authors are already summarised server-side). Both link to the
-  // book page, which shows the full title and every author. The related-books
-  // cards of a book page (11/12) clamp their title link the same way (3 lines)
-  // and it also leads to the book page with the full title.
-  const clampedTitle = selector.includes('.rl-book__title') || selector.includes('.rl-book__author')
-    || selector.includes('.catalogue-related__title')
-    || (Array.isArray(entry?.classes) && entry.classes.includes('catalogue-related__title'));
-  if (clampedTitle && entry?.whiteSpace !== 'nowrap') {
+  // book page, which shows the full title and every author.
+  if ((selector.includes('.rl-book__title') || selector.includes('.rl-book__author')) && entry?.whiteSpace !== 'nowrap') {
     return 'catalogue-card-title-clamp';
   }
 

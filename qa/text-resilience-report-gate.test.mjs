@@ -38,18 +38,6 @@ assert.equal(
   classifyIntentionalVisualHiding({ selector: 'li.rl-book > article > div > p.rl-book__author', whiteSpace: 'nowrap' }),
   null,
 );
-assert.equal(
-  classifyIntentionalVisualHiding({ selector: 'section.catalogue-related > ul > li:nth-of-type(3) > a.catalogue-related__title', whiteSpace: 'normal' }),
-  'catalogue-card-title-clamp',
-);
-assert.equal(
-  classifyIntentionalVisualHiding({ selector: 'section.catalogue-related > ul > li > a:nth-of-type(2)', classes: ['catalogue-related__title'], whiteSpace: 'normal' }),
-  'catalogue-card-title-clamp',
-);
-assert.equal(
-  classifyIntentionalVisualHiding({ selector: 'section.catalogue-related > ul > li > a:nth-of-type(2)', classes: [], whiteSpace: 'normal' }),
-  null,
-);
 
 const reconciled = reconcileTextResilience({
   textResilience: {

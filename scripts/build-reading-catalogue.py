@@ -2446,7 +2446,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
-    main+=extra+'</div></article>'+series_block(data,b)+related_books(data,b)+about_author(b)+genre_channel_cta(channel,'book')+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=extra+'</div></article>'+genre_channel_cta(channel,'book')+about_author(b)+series_block(data,b)+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b)
     schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]}
@@ -2704,16 +2704,15 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         similar.append((related_reason(data,candidate,authors,weight,mine),candidate))
     pick_ranked(other_rows,books_,take_similar,lambda:len(similar)>=RELATED_PER_BLOCK)
     out=''
-    price_anchor=cached(data,'anchor',lambda:data_anchor(published_books(data))) if mine_picked or similar else None
     if mine_picked:
         names=[a for a in book['autores'] if a not in COLLECTIVE_AUTHORS]
         record=author_index(author_records()).get(names[0]) if len(names)==1 else None
         # Con varios autores, «sus autores»: «Más libros de A y B» sugeriría que todas las obras son conjuntas.
         heading='Más libros de '+(names[0] if len(names)==1 else 'sus autores')
         more=('<p class="catalogue-related__more"><a class="text-action" href="'+esc(author_url(record))+'">Ver todos los libros de '+esc(names[0])+'</a></p>') if record else ''
-        out+=related_section('author-books',heading,[(None,c) for c in mine_picked],more,price_anchor)
+        out+=related_section('author-books',heading,[(None,c) for c in mine_picked],more)
     if similar:
-        out+=related_section('related-books','Libros parecidos',similar,'',price_anchor)
+        out+=related_section('related-books','Libros parecidos',similar)
     return out
 
 
@@ -2735,32 +2734,16 @@ def pick_ranked(rows, books, take, full):
             return
 
 
-def related_card(candidate, why=None, price_anchor=None):
-    """Tarjeta de libro recomendado, la misma en todos los bloques de la ficha; el motivo es opcional.
-
-    Tarjeta comercial (veredicto GPT d3, 10/12; como Casa del Libro, Bookshop o Penguin): debajo del autor, la compra
-    directa con el mismo botón corto que la tarjeta de «Serie en orden». El precio solo si la oferta está vigente."""
+def related_card(candidate, why=None):
+    """Tarjeta de libro recomendado, la misma en todos los bloques de la ficha; el motivo es opcional."""
     href=url(candidate)
-    destination=amazon_destination(candidate)
-    buy=fmt_line=''
-    if destination:
-        fmt=primary_format(candidate)
-        fmt_line=f'<p class="catalogue-related__format">{esc(FORMATS[fmt])}</p>' if fmt else ''
-        title=display_title(candidate['titulo'])
-        offer=main_offer(candidate,price_anchor) if price_anchor else None
-        # Espacio duro: el precio y el € nunca quedan en líneas distintas.
-        short='Amazon · '+money(offer['precio_centimos']).replace(' €',' €') if offer else 'Ver en Amazon'
-        label='Comprar «'+title+'» en Amazon'+(buy_suffix(candidate,price_anchor) if price_anchor else '')
-        buy=('<a class="catalogue-buy-link catalogue-related__buy" href="'+esc(destination)+'" target="_blank" '
-             'rel="sponsored nofollow noopener noreferrer" aria-label="'+esc(label)+' (otra pestaña)">'
-             +esc(short)+' <span aria-hidden="true">↗</span></a>')
-    return ('<li><a class="catalogue-related__cover" href="'+href+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a class="catalogue-related__title" href="'+href+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'
-            +(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+fmt_line+buy+'</li>')
+    return ('<li><a class="catalogue-related__cover" href="'+href+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+href+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'
+            +(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>')
 
 
-def related_section(anchor, heading, cards, after='', price_anchor=None):
+def related_section(anchor, heading, cards, after=''):
     return ('<section class="catalogue-related" aria-labelledby="'+anchor+'"><h2 id="'+anchor+'">'+esc(heading)+'</h2><ul>'
-            +''.join(related_card(c,why,price_anchor) for why,c in cards)+'</ul>'+after+'</section>')
+            +''.join(related_card(c,why) for why,c in cards)+'</ul>'+after+'</section>')
 
 
 ABOUT_AUTHOR_WORDS = 60
