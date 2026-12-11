@@ -9,7 +9,7 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from reading_amazon_market import select_offers,refresh_offers,CreatorsPrices,money_cents,discovery_index,miss_reason,discover_page_formats,swatch_formats,discover_real_covers,page_cover_url,isbn10,store_prices,prune_foreign_editions,reconcile_edition_binding,cover_kind,AMAZON_COVER_BASIS,recheck_generated_covers,fallback_cover_urls
+from reading_amazon_market import select_offers,refresh_offers,CreatorsPrices,money_cents,miss_reason,discover_page_formats,swatch_formats,discover_real_covers,page_cover_url,isbn10,store_prices,prune_foreign_editions,reconcile_edition_binding,cover_kind,AMAZON_COVER_BASIS,recheck_generated_covers,fallback_cover_urls
 import reading_amazon_market
 import tempfile
 
@@ -358,8 +358,6 @@ class AmazonFormatDiscoveryTests(unittest.TestCase):
 
     def test_books_without_ebook_are_searched_in_the_kindle_store(self):
         # Ten results across all departments miss the Kindle of a saga's fourth volume.
-        self.assertEqual(discovery_index(dict(BOOK,formatos_compra=[{'formato':'tapa-blanda'}])),'KindleStore')
-        self.assertEqual(discovery_index(dict(BOOK,formatos_compra=[{'formato':'ebook'}])),'All')
         class Provider:
             def __init__(self): self.searched=[]
             def __call__(self,book): return response()
@@ -481,6 +479,11 @@ class ReleaseRediscoveryTests(unittest.TestCase):
     """Kindle y audiolibro se dan de alta al salir: buscados antes de la salida se vuelven a buscar ese día
     y a las dos semanas, no a los 90 días («Los fuegos de Diciembre», 10/12)."""
     needs=staticmethod(reading_amazon_market.needs_discovery)
+
+    def setUp(self):
+        # El cambio de método (12/12) tiene sus propios tests: aquí solo cuentan los hitos de salida.
+        patcher=patch.object(reading_amazon_market,'DISCOVERY_METHOD_DAY',datetime(2000,1,1).date())
+        patcher.start(); self.addCleanup(patcher.stop)
 
     def book(self,searched,published='2026-12-10',formats=('tapa-dura','ebook')):
         return dict(BOOK,fecha_publicacion=published,formatos_amazon_buscados=searched,

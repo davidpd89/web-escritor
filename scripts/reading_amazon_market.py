@@ -34,11 +34,16 @@ AMAZON_DAILY_LIMIT=8640
 # Same bounds build-reading-catalogue.py enforces on formatos_compra: an offer outside
 # them is dropped here, so one odd Amazon price cannot fail the whole publication.
 PRICE_MIN_CENTS,PRICE_MAX_CENTS=100,100000
+# Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el digital.
+DIGITAL_PRICE_MIN_CENTS=99
 BINDINGS={'paperback':'tapa-blanda','tapa blanda':'tapa-blanda','mass market paperback':'tapa-blanda',
           'libro de bolsillo':'tapa-blanda','hardcover':'tapa-dura','tapa dura':'tapa-dura',
           'kindle':'ebook','formato kindle':'ebook','kindle edition':'ebook','version kindle':'ebook',
           'edicion kindle':'ebook','ebook kindle':'ebook','audio cd':'audiolibro','cd de audio':'audiolibro',
-          'audible audiobook':'audiolibro','audiolibro de audible':'audiolibro','audiolibro':'audiolibro'}
+          'audible audiobook':'audiolibro','audiolibro de audible':'audiolibro','audiolibro':'audiolibro',
+          # Así llama Creators.es a los de Audible: sin esta entrada ningún audiolibro encontrado por búsqueda entraba (11/12).
+          'audible audiolibro':'audiolibro','audiolibro audible':'audiolibro'}
+DIGITAL_FORMATS={'ebook','audiolibro'}
 
 
 def asin_from_url(url):
@@ -175,7 +180,9 @@ def isbn_title_matches(title,canonical):
 
 # Palabras que distinguen una edición de otra del mismo libro: la ficha de una edición especial agrupa en sus
 # formatos los de la normal («Neuromante (Edición especial)» frente a «Neuromante (NE)»), y su precio no es este.
-EDITION_MARKS={'especial','limitada','ilustrada','coleccionista','aniversario','lujo','bolsillo','conmemorativa'}
+EDITION_MARKS={'especial','limitada','ilustrada','coleccionista','aniversario','lujo','bolsillo','conmemorativa',
+               # Otra obra con el mismo título: «El infinito en un junco (adaptación gráfica)» no es el ensayo (11/12).
+               'adaptacion','grafica','grafico','comic','manga','resumen','abreviada','facil','bilingue','infantil','juvenil'}
 
 
 def same_work(title,canonical):
@@ -190,6 +197,53 @@ def same_work(title,canonical):
     bare=lambda t:_title_words(re.sub(r'[\(\[][^\)\]]*[\)\]]',' ',t))-EDITION_MARKS
     short,long_=sorted((bare(title),bare(canonical)),key=len)
     return len(short)>=2 and short<=long_
+
+
+def digital_title_matches(title,canonical):
+    """Título de un Kindle o audiolibro (sin ISBN) frente al del libro: el mismo título con otra serie entre paréntesis,
+    otro subtítulo o la puntuación cambiada («Mientras tanto... aquí estoy contigo.: Poemas…», «Generación inquilina: …
+    (Ensayo)»). title_matches exige el texto entero y descartaba 9 de cada 60 Kindle que Amazon sí vende (11/12). No vale
+    otra edición (marcas distintas) ni otro tomo (números sin nada en común)."""
+    if _title_words(title)&EDITION_MARKS!=_title_words(canonical)&EDITION_MARKS:
+        return False
+    numbers=lambda t:set(re.findall(r'\d+',t))
+    if numbers(title) and numbers(canonical) and not numbers(title)&numbers(canonical):
+        return False
+    if not subtitles_overlap(title,canonical):
+        return False
+    return same_title(title,canonical) or same_work(title,canonical)
+
+
+def subtitle_words(title):
+    parts=re.sub(r'\s*[\(\[].*?[\)\]]','',title).split(':',1)
+    return _title_words(parts[1]) if len(parts)>1 else set()
+
+
+def subtitles_overlap(title,canonical):
+    """Dos títulos con subtítulo propio solo son el mismo libro si los subtítulos se parecen: «Dune: Mesías» y «Dune: Los
+    hijos de Dune» tienen el mismo título antes de los dos puntos y son tomos distintos. Si uno no tiene subtítulo (Amazon
+    lo omite a menudo) no hay nada que comparar."""
+    a,b=subtitle_words(title),subtitle_words(canonical)
+    if not a or not b:
+        return True
+    return len(a&b)*2>=min(len(a),len(b))
+
+
+def loose_author_match(info,book):
+    """Algún apellido o nombre (4 letras o más) en común con un autor de Amazon, que escribe «Apellido, Nombre», «Dra. Nombre»
+    o un solo nombre de pila. Solo para un ASIN ya verificado: con el título coincidente basta."""
+    theirs={w for c in amazon_list(amazon_dict(info.get('byLineInfo')).get('contributors'))
+            if isinstance(c,dict) and isinstance(c.get('name'),str) and isinstance(c.get('role'),str) and key(c['role']) in {'author','autor'}
+            for w in key(c['name']).split() if len(w)>=4}
+    ours={w for n in book['autores'] if isinstance(n,str) for w in key(n).split() if len(w)>=4}
+    return bool(theirs&ours)
+
+
+def search_title(book):
+    """Título para buscar en Amazon: sin subtítulo ni serie entre paréntesis. La búsqueda con el título entero («… 3
+    (28 días)», «… : Libro 2 (Romantasy)») no devolvía nada en 5 de 9 Kindle que existen (11/12)."""
+    title=re.sub(r'\s*[\(\[].*?[\)\]]','',book.get('titulo') or '').split(':')[0]
+    return re.sub(r'\s+',' ',title).strip(' .') or (book.get('titulo') or '')
 
 
 def isbn_author_matches(source,catalogued):
@@ -234,10 +288,13 @@ def item_isbn_match(info,wanted):
     return bool(wanted) and wanted in {isbn13(v) for v in eans if isinstance(v,str)}
 
 
+def item_languages(info):
+    return amazon_list(amazon_dict(amazon_dict(info.get('contentInfo')).get('languages')).get('displayValues'))
+
+
 def in_spanish(info):
-    languages=amazon_list(amazon_dict(amazon_dict(info.get('contentInfo')).get('languages')).get('displayValues'))
     return any(isinstance(l,dict) and isinstance(l.get('displayValue'),str)
-               and key(l['displayValue']) in {'espanol','spanish','castellano'} for l in languages)
+               and key(l['displayValue']) in {'espanol','spanish','castellano'} for l in item_languages(info))
 
 
 def amazon_dict(value):
@@ -256,6 +313,7 @@ def select_offers(book,payload,tag,now,mismatches=None):
     container=next((value for field in ('searchResult','itemsResult','itemResults')
                     if isinstance((value:=payload.get(field)),dict)),{})
     offers={}
+    relaxed_fmt={}
     wanted=isbn13(book.get('isbn13'))
     if not wanted:
         return []
@@ -276,10 +334,22 @@ def select_offers(book,payload,tag,now,mismatches=None):
             # formatos quedaban en «Ver precio» con precio en la API (08/11).
             title_ok=title_ok or same_work(title,book['titulo'])
             author_ok=author_ok or (isbn_match and title_ok)
-        if not (title_ok and author_ok):
-            continue
         binding_value=amazon_dict(amazon_dict(info.get('classifications')).get('binding')).get('displayValue','')
         binding=key(binding_value) if isinstance(binding_value,str) else ''
+        relaxed=False
+        if asin in known and known[asin] in DIGITAL_FORMATS and not (title_ok and author_ok) and isinstance(title,str):
+            # El Kindle o el audio que la propia ficha del libro enlaza como su formato hermano ya lo dio por bueno Amazon:
+            # solo se descarta otro título o a otra persona. 293 de 309 de estos ASIN seguían sin precio, y la web no los
+            # enseña sin precio, sobre todo por «González, Dra.Olga» frente a «Olga González Domínguez» (11/12). La edición
+            # especial sigue sin tomar el precio del Kindle de la normal.
+            title_ok=title_ok or digital_title_matches(title,book['titulo'])
+            author_ok=author_ok or loose_author_match(info,book)
+        if not title_ok and author_ok and BINDINGS.get(binding) in DIGITAL_FORMATS and isinstance(title,str):
+            # Kindle y audiolibro no tienen ISBN: el mismo título con otra serie o subtítulo es el mismo libro si el autor
+            # coincide (11/12: 9 de 60 fichas sin el Kindle que Amazon vende).
+            title_ok=relaxed=digital_title_matches(title,book['titulo'])
+        if not (title_ok and author_ok):
+            continue
         # Con el EAN exacto el ASIN es esta edición: si Amazon la encuaderna con un nombre que no traducimos («Libro
         # de cartón», «Libro de tela», «Estuche»), su formato es el de la edición (08/11: 9 novedades sin precio).
         fmt=known.get(asin) or BINDINGS.get(binding) or (isbn_match and book.get('formato_edicion')) or None
@@ -290,7 +360,12 @@ def select_offers(book,payload,tag,now,mismatches=None):
             if mismatches is not None:
                 mismatches.append({'libro_id':book['id'],'asin':asin,'guardado':fmt,'amazon':BINDINGS[binding]})
             continue
-        digital=fmt in {'ebook','audiolibro'} and same_title(title,book['titulo']) and in_spanish(info)
+        # Audible no declara idioma (la lista llega vacía): vale el título y el autor; una edición en otro idioma lo
+        # traduce en el título. El Kindle sí lo declara y debe ser español.
+        # Un audiolibro sin idioma declarado solo vale con un título distintivo (3 palabras o más): «Coraline» sin idioma
+        # puede ser el audio en inglés; «El infinito en un junco» no existe con ese título en otro idioma.
+        unlabelled=fmt=='audiolibro' and not item_languages(info) and len(_title_words(re.sub(r'\s*[\(\[].*?[\)\]]','',title).split(':')[0]))>=3
+        digital=fmt in DIGITAL_FORMATS and (same_title(title,book['titulo']) or relaxed) and (in_spanish(info) or unlabelled)
         if not fmt or (asin not in known and not isbn_match and not digital):
             continue
         for listing in amazon_list(amazon_dict(item.get('offersV2')).get('listings')):
@@ -321,7 +396,7 @@ def select_offers(book,payload,tag,now,mismatches=None):
                 continue
             price=amazon_dict(listing.get('price'))
             cents=money_cents(price.get('money'))
-            if cents is None or not PRICE_MIN_CENTS<=cents<=PRICE_MAX_CENTS:
+            if cents is None or not (DIGITAL_PRICE_MIN_CENTS if fmt in DIGITAL_FORMATS else PRICE_MIN_CENTS)<=cents<=PRICE_MAX_CENTS:
                 continue
             offer={'libro_id':book['id'],'formato':fmt,'tipo':'compra','moneda':'EUR',
                    'precio_centimos':cents,'url':offer_url(item,asin,tag),'ean_exacto':bool(isbn_match),
@@ -330,8 +405,10 @@ def select_offers(book,payload,tag,now,mismatches=None):
             reference=money_cents(amazon_dict(price.get('savingBasis')).get('money'))
             if reference and reference>cents:
                 offer['precio_referencia_centimos']=reference
-            if fmt not in offers or offers[fmt]['precio_centimos']>cents:
+            # Con el título idéntico no se cambia por uno parecido más barato: el parecido es el último recurso.
+            if fmt not in offers or (relaxed,cents)<(relaxed_fmt[fmt],offers[fmt]['precio_centimos']):
                 offers[fmt]=offer
+                relaxed_fmt[fmt]=relaxed
     return list(offers.values())
 
 
@@ -484,13 +561,22 @@ class CreatorsPrices:
             'itemIds':list(asins)[:10],'itemIdType':'ASIN'},self.headers())
 
     def discover(self,book):
-        # Title + author finds the Kindle/Audible editions. Ten results across all
-        # departments miss the Kindle of a saga's later volumes, so a book without
-        # an ebook is searched in the Kindle store itself.
+        # Kindle editions have their own ASIN and no ISBN: they are searched in the Kindle store itself (ten results
+        # across all departments miss the Kindle of a saga's later volumes). The query is the short title plus the
+        # author: with the whole title and its series in brackets Amazon answered nothing for 5 of 9 Kindle that exist.
         return self.post('https://creatorsapi.amazon/catalog/v1/searchItems',{
             'marketplace':'www.amazon.es','partnerTag':self.tag,'condition':'New',
             'currencyOfPreference':'EUR','resources':RESOURCES+['itemInfo.contentInfo'],
-            'keywords':book['titulo']+' '+book['autores'][0],'searchIndex':discovery_index(book),'itemCount':10},
+            'keywords':search_title(book)+' '+book['autores'][0],'searchIndex':'KindleStore','itemCount':10},
+            self.headers())
+
+    def discover_audio(self,book):
+        # Audible audiobooks are not in the Kindle store, and without the word «audible» the Books index buries them
+        # under the paper editions: with it they come first (11/12, «El infinito en un junco»).
+        return self.post('https://creatorsapi.amazon/catalog/v1/searchItems',{
+            'marketplace':'www.amazon.es','partnerTag':self.tag,'condition':'New',
+            'currencyOfPreference':'EUR','resources':RESOURCES+['itemInfo.contentInfo'],
+            'keywords':search_title(book)+' '+book['autores'][0]+' audible','searchIndex':'Books','itemCount':10},
             self.headers())
 
 
@@ -556,10 +642,6 @@ RELEASE_RECHECK=timedelta(days=14)
 PRICE_GROUP=50
 
 
-def discovery_index(book):
-    return 'All' if 'ebook' in {o['formato'] for o in book.get('formatos_compra',[])} else 'KindleStore'
-
-
 def release_checkpoints(book):
     """Fechas tras las que se vuelve a buscar el Kindle y el audiolibro: el día de salida y dos semanas después.
     Amazon los da de alta al publicarse, no cuando se anuncia la edición impresa: «Los fuegos de Diciembre» se buscó
@@ -571,18 +653,57 @@ def release_checkpoints(book):
     return (published,published+RELEASE_RECHECK)
 
 
-def needs_discovery(book,now):
+# Día en que la búsqueda de formatos pasó a la consulta corta y a la búsqueda de audiolibros (11/12). Un libro buscado antes
+# de ese día sin Kindle o sin audiolibro se vuelve a buscar una vez con el método nuevo, sin esperar los 90 días.
+DISCOVERY_METHOD_DAY=date(2026,12,12)
+# Libros que se vuelven a buscar por cambio de método al día. Cada uno cuesta hasta tres peticiones (ISBN si no tiene ASIN,
+# Kindle y audio; dos en lo normal): 1200 libros son ≤3600 peticiones y dejan el resto de las 8640 de Amazon para el barrido de
+# precios. Los más recientes primero.
+BACKFILL_BOOKS_PER_DAY=1200
+
+
+def discovery_reason(book,now):
+    """Por qué toca buscar Kindle y audiolibro: 'nuevo' (nunca buscado), 'hito' (día de salida o dos semanas después),
+    'espera' (pasó la espera de 90 o 7 días) o 'metodo' (buscado antes de DISCOVERY_METHOD_DAY). None si no toca."""
     formats={o['formato'] for o in book.get('formatos_compra',[])}
-    if {'ebook','audiolibro'}<=formats:
-        return False
+    if DIGITAL_FORMATS<=formats:
+        return None
     searched=book.get('formatos_amazon_buscados')
     if not searched:
-        return True
+        return 'nuevo'
     searched=date.fromisoformat(searched)
     if any(searched<check<=now.date() for check in release_checkpoints(book)):
-        return True
+        return 'hito'
     wait=REDISCOVER_AFTER if formats else UNLISTED_REDISCOVER_AFTER
-    return now.date()-searched>=wait
+    if now.date()-searched>=wait:
+        return 'espera'
+    if searched<DISCOVERY_METHOD_DAY<=now.date():
+        return 'metodo'
+    return None
+
+
+def needs_discovery(book,now):
+    return discovery_reason(book,now) is not None
+
+
+def wants_audio_search(book,found):
+    """El audiolibro solo se busca si el libro tiene (o acaba de encontrar) Kindle: Audible edita lo que ya sale en digital,
+    y así la búsqueda extra cae a la mitad de los libros."""
+    have={o['formato'] for o in book.get('formatos_compra',[])}|set(found)
+    return 'audiolibro' not in have and 'ebook' in have
+
+
+def discovery_queue(books,now,day):
+    """Libros a los que hoy se les busca Kindle y audiolibro, por orden: primero los nuevos, hitos y esperas cumplidas
+    (todos), luego los de cambio de método, los más recientes primero y solo hasta BACKFILL_BOOKS_PER_DAY menos los ya
+    buscados hoy (varias cargas el mismo día no gastan más de lo previsto)."""
+    reasons={b['id']:discovery_reason(b,now) for b in books}
+    natural=[b for b in books if reasons[b['id']] in ('nuevo','hito','espera')]
+    backfill=sorted((b for b in books if reasons[b['id']]=='metodo'),
+                    key=lambda b:str(b.get('fecha_publicacion') or ''),reverse=True)
+    today=sum(1 for b in books if b.get('formatos_amazon_buscados')==day)
+    room=max(0,BACKFILL_BOOKS_PER_DAY-today)
+    return natural+backfill[:room]
 
 
 RELEASE_WATCH_DAYS=3
@@ -1193,10 +1314,14 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
     # A book coming out these days is re-read every night, not on its weekly turn:
     # its release-day announcement only links an Amazon product checked in the last two days.
     due+=[b for b in books[share:] if b.get('precios_amazon_revision')!=day and releases_soon(b,now)]
+    searching=set()
     if hasattr(provider,'discover'):
-        # A missing Kindle or audiobook is looked for the first night, not when the price turn comes.
+        # A missing Kindle or audiobook is looked for the first night, not when the price turn comes: a book that came in
+        # today (priced by its intake, so not due) is searched tonight too, not tomorrow (11/12, «Sigue adelante»).
+        queue=discovery_queue(books,now,day)
+        searching={b['id'] for b in queue}
         taken={b['id'] for b in due}
-        due+=[b for b in books[share:] if b['id'] not in taken and needs_discovery(b,now)]
+        due+=[b for b in queue if b['id'] not in taken]
     stats={'attempted':0,'updated':0,'prices':0,'requests':0,'formats_added':0,'failures':[],'sin_oferta':[],'errores_amazon':{},'formato_discrepante':[],'portadas_api':0}
     answers={}
     covers={}
@@ -1206,7 +1331,12 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         if stats['requests']>=budget:
             raise DailyLimitReached
         stats['requests']+=1
-        payload=call(*args)
+        try:
+            payload=call(*args)
+        except NotFound:
+            # Un 404 de Creators es «sin resultados» para ESTA búsqueda (un libro sin audiolibro), no una caída: el barrido sigue.
+            stats['errores_amazon']['NotFound']=stats['errores_amazon'].get('NotFound',0)+1
+            return {}
         if payload.get('errors') and not any(payload.get(key) for key in ['searchResult','itemsResult','itemResults']):
             # HTTP 200 with only errors (NoResults, an ISBN Amazon does not list) is
             # this book's miss, not an outage: count the code and keep sweeping.
@@ -1260,15 +1390,17 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         current,priced=group[0],False
         try:
             for current in group:
-                if not verified_formats(current) and (not price_asins(current,batched) or needs_discovery(current,now)):
+                if not verified_formats(current) and (not price_asins(current,batched) or (current['id'] in searching if hasattr(provider,'discover') else needs_discovery(current,now))):
                     # No ASIN yet: the ISBN search finds the printed edition. A 978 book is also
                     # asked by its ISBN-10 every night; the search, on its format-search nights,
                     # finds the listing Amazon sells it under when that ASIN has no offer
                     # (9788491459866 sells as 8497174585). The ASIN found is kept for getItems.
                     keep(found[current['id']],current,ask(provider,current))
-                if hasattr(provider,'discover') and needs_discovery(current,now):
+                if hasattr(provider,'discover') and current['id'] in searching:
                     # Kindle and audiobook editions have their own ASIN and no ISBN.
                     keep(found[current['id']],current,ask(provider.discover,current))
+                    if hasattr(provider,'discover_audio') and current['id'] not in broken and wants_audio_search(current,found[current['id']]):
+                        keep(found[current['id']],current,ask(provider.discover_audio,current))
                     if current['id'] not in broken:  # una respuesta rara no cuenta como búsqueda hecha (CodeRabbit #1595)
                         current['formatos_amazon_buscados']=day
             priced=True
