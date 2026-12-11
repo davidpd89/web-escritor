@@ -123,7 +123,7 @@ try {
       const last = page.locator(`[data-catalogue-pagination] button[aria-label="Página ${pages}"]`);
       assert.equal(await last.count(), 1, `${label}: botón de la última página`);
       await last.click();
-      await page.waitForFunction(p => document.querySelector('[data-catalogue-count]')?.textContent.includes(`página ${p} de`), pages);
+      await page.waitForFunction(p => document.querySelector('.catalogue-pagination [aria-current="page"]')?.textContent === String(p), pages);
       const tail = await visible(page);
       assert.ok(tail.length && tail.every(b => weekOf(b, today)), `${label}: la última página se sale de la semana: ` + JSON.stringify(tail.slice(-3)));
     }

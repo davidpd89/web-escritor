@@ -57,7 +57,7 @@ try {
     const last = page.locator(`[data-catalogue-pagination] button[aria-label="Página ${pages}"]`);
     if (await last.count()) {
       await last.click();
-      await page.waitForFunction(p => document.querySelector('[data-catalogue-count]')?.textContent.includes(`página ${p} de`), pages);
+      await page.waitForFunction(p => document.querySelector('.catalogue-pagination [aria-current="page"]')?.textContent === String(p), pages);
       assert.equal((await visible(page)).length, total - 24 * (pages - 1));
     }
     assert.deepEqual(errors, []);
