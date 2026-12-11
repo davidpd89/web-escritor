@@ -475,7 +475,7 @@ def validate(data, root, actual):
         for option in formats:
             require(isinstance(option, dict) and set(option) - PRICE_FIELDS == {'formato', 'url', 'fuente_url', 'fecha_verificacion'}, f'{name}: formato de compra inválido')
             for key in PRICE_FIELDS:
-                require(key not in option or (type(option[key]) is int and 100 <= option[key] <= 100000), f'{name}: precio de formato fuera de rango')
+                require(key not in option or (type(option[key]) is int and (99 if option.get('formato') in DIGITAL_FORMATS else 100) <= option[key] <= 100000), f'{name}: precio de formato fuera de rango')
             require(option['formato'] in FORMATS and option['formato'] not in seen_formats, f'{name}: formato duplicado o desconocido')
             seen_formats.add(option['formato'])
             p = urlparse(option['url'])

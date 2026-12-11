@@ -153,6 +153,13 @@
       "estado": "automatica"
     },
     {
+      "id": "formatos-digitales-se-encuentran-y-se-aceptan",
+      "clase": "carga",
+      "invariante": "El Kindle y el audiolibro que Amazon vende llegan a la ficha: se buscan con el título corto y el autor (el título entero con subtítulo y serie devolvía vacío), el audiolibro de Audible se busca aparte (índice Books con «audible»; el Kindle Store no lo trae) y su encuadernación «Audible Audiolibro» se traduce; el mismo título con otra serie o subtítulo vale si coincide el autor, y un Kindle a 0,99 € es un precio real. Un libro que entra con precio del día se busca esa misma noche. Una muestra real de 60 fichas (11/12) dio 9 libros sin su Kindle y 2 sin audio por estas causas.",
+      "control": ["tests/test_reading_formatos_digitales.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "render-no-depende-de-semilla-hash",
       "clase": "carga",
       "invariante": "El HTML generado no depende de PYTHONHASHSEED: un orden con empates que recorre un set (rótulos «Grupo Anaya» y «GRUPO ANAYA», mismo slug) cambia en cada proceso y el --check del catálogo sale rojo justo después de escribir; tumbó la carga y las regeneraciones del 10/12. Todo orden de salida desempata por el valor completo y los rótulos de un mismo valor se eligen con una regla fija.",
