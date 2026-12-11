@@ -129,7 +129,7 @@ def otro_vivo(pid_file=PID):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('--meta-port', type=int, default=int(os.environ.get('META_PUERTO', '9265')))
-    ap.add_argument('--tanda-h', type=float, default=TANDA_H)
+    ap.add_argument('--tanda-h', type=float, default=float(os.environ.get('META_TANDA_H', TANDA_H)))
     ap.add_argument('--una-tanda', action='store_true', help='una sola tanda y salir (pruebas)')
     args = ap.parse_args(argv)
     REGISTRO.parent.mkdir(parents=True, exist_ok=True)
@@ -146,9 +146,9 @@ def main(argv=None):
         if huella(__file__) != inicial:
             log('el supervisor ha cambiado en main: se relanza con el código nuevo')
             registro.flush()
-            return subprocess.call([sys.executable, '-u', str(Path(__file__).resolve()), '--meta-port', str(args.meta_port),
-                                    '--tanda-h', str(args.tanda_h)],
-                                   env={**os.environ, 'META_BUCLE_HIJO': '1'}, stdout=registro, stderr=registro,
+            return subprocess.call([sys.executable, '-u', str(Path(__file__).resolve())],
+                                   env={**os.environ, 'META_BUCLE_HIJO': '1', 'META_PUERTO': str(args.meta_port),
+                                        'META_TANDA_H': str(args.tanda_h)}, stdout=registro, stderr=registro,
                                    creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
         inicio = time.time()
         log(f'tanda de {args.tanda_h} h')
