@@ -1,42 +1,51 @@
 {
   "id": "isbn-9781021173638",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientada a lectores adultos que quieran consultar una traducción castellana de la Biblia acompañada de interpretación católica. Su extensión y aparato de anotaciones la alejan de una lectura introductoria breve sobre historia religiosa.",
+      "texto": "Se dirige a lectores interesados en el estudio de los textos bíblicos desde la tradición católica. Su carácter de traducción anotada responde a una búsqueda distinta de la lectura de novelas o de los manuales de espiritualidad práctica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta publicación de Legare Street Press apareció el 18 de julio de 2023 en tapa blanda y castellano, con 566 páginas. El título la identifica como el volumen 6 de la traducción anotada atribuida a Felipe Scio de San Miguel (Bishop).",
+      "texto": "Esta edición de Legare Street Press corresponde al volumen 6 de la traducción bíblica de Felipe Scio de San Miguel (Bishop). Publicada en 2023, reúne 566 páginas en castellano y conserva el enfoque de interpretación católica anunciado en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 566 páginas y permite trabajar directamente sobre un volumen físico. Es una opción para quienes prefieren consultar pasajes, señalar páginas y mantener las anotaciones junto al texto impreso.",
+      "texto": "La edición en tapa blanda contiene 566 páginas de texto bíblico anotado. Su presentación física permite realizar anotaciones personales, señalar pasajes y consultar fragmentos durante el estudio religioso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte traducción, orientación religiosa y autoría con La Santa Biblia: Traducida Al Español De La Vulgata Latina Y Anotada Conforme Al Sentido De Los Santos Padres Y Espositores Católicos, Volume 1... La diferencia entre ambos libros reside en el volumen de la obra bíblica al que corresponde cada edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021274700"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3848eddccb01e42d",
+  "fuente_hash": "5b1039c51d7ef3ba",
   "origen": "chatgpt-web"
 }

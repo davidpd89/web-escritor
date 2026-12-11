@@ -4,11 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caza sutil (caja baja) se dirige a lectores adultos interesados en la crítica literaria, los libros y la reflexión sobre la lectura. Su contenido gira alrededor de los textos, los autores y el trabajo de interpretación literaria, por lo que se aleja de la narrativa de ficción.",
+      "texto": "Encaja con quien disfruta de ensayos sobre libros y lectura escritos a partir de artículos, conferencias y prólogos. No encaja con quien busca una novela o un manual con estructura académica de tratado filológico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La caza sutil (caja baja) aborda la lectura entendida como caza sutil, según la expresión tomada de Ernst Jünger. Reúne ensayos que perfilan la autobiografía lectora del autor, con piezas breves como artículo, conferencia, prólogo y paseo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En formatos_disponibles consta Tapa blanda. Con 440 páginas, resulta manejable para llevar y anotar en una edición pensada para lectura continuada de ensayos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, ambos son ensayos breves sobre cultura, uno centrado en diseño y otro en lectura a partir de artículos, conferencias y prólogos. Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, los dos son no ficción de fondo histórico y cultural, con autoría y ámbito distintos, uno sobre México y otro sobre la autobiografía lectora de Julio Ramón Ribeyro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419555601",
+        "isbn-9786073848442"
       ]
     },
     {
@@ -21,35 +55,13 @@
         "numero_paginas",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda la lectura y la crítica literaria desde el trabajo de Julio Ramón Ribeyro como lector y escritor. Reúne artículos, conferencias, prólogos y otros textos dedicados a los libros, con una perspectiva que se aparta del tratado filológico y de la crítica académica convencional.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra los 440 páginas de La caza sutil (caja baja) en un volumen físico de La Caja Books. Es el formato de esta edición en castellano, que reúne los ensayos de Julio Ramón Ribeyro en un único libro.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
     }
   ],
   "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
+    "esta_edicion: copia 8 palabras seguidas de la sinopsis",
+    "faltan módulos: esta_edicion"
   ],
   "version": 3,
   "fuente_hash": "fae4f4d04e4e54e1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

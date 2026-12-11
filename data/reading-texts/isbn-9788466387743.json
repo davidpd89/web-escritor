@@ -4,20 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El nombre de la rosa (edición especial) (Best Seller | Ediciones Conmemorativas) encaja con lectores adultos que buscan una novela histórica con elementos de misterio. Las 784 páginas del volumen exigen disponer de tiempo para una lectura prolongada, por lo que responde menos a quienes prefieren relatos breves o novelas de corta extensión.",
+      "texto": "Se dirige a lectores que disfrutan de la combinación de narrativa histórica e intriga. Sus 784 páginas requieren dedicar tiempo a la lectura, por lo que responde menos a quienes buscan un misterio breve que pueda terminarse en pocas sesiones.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El nombre de la rosa (edición especial) (Best Seller | Ediciones Conmemorativas) es una edición especial conmemorativa publicada por Penguin Bolsillo. Se presenta en castellano, con encuadernación de tapa dura y 784 páginas, y su publicación editorial está fechada el 2026-02-12.",
+      "texto": "La particularidad de esta edición especial es su presentación conmemorativa en tapa dura. Penguin Bolsillo publica el volumen en castellano, con 784 páginas, el 12 de febrero de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "formato_edicion",
         "idioma",
         "numero_paginas",
         "fecha_publicacion"
@@ -25,32 +24,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El nombre de la rosa (edición especial) (Best Seller | Ediciones Conmemorativas) está disponible en tapa dura y tiene 784 páginas. El formato rígido resulta apropiado para conservar una novela extensa y volver a consultarla, aunque su volumen físico puede ser menos cómodo para llevar a diario que una edición más ligera.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar un volumen de 784 páginas durante sucesivas lecturas. Por su extensión y presentación conmemorativa, resulta más apropiada para la biblioteca personal o el regalo que para llevar el libro a diario.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2) (Lumen Gráfica), de Umberto Eco y Milo Manara, traslada la obra al formato de novela gráfica, mientras que El nombre de la rosa (edición especial) (Best Seller | Ediciones Conmemorativas) ofrece la novela en tapa dura. Arte y belleza en la estética medieval (Contemporánea | Ensayo), también de Umberto Eco, comparte el interés por el ámbito medieval, pero lo aborda desde el ensayo y no desde la ficción.",
+      "texto": "Estuche El nombre de la rosa (novela gráfica, vols. 1 y 2) (Lumen Gráfica) permite acercarse a la misma obra mediante la narrativa gráfica. Frente al volumen de 784 páginas, el estuche incorpora el trabajo de Milo Manara y una lámina con su firma.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "edicion",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788426438072",
-        "isbn-9788499894461"
+        "isbn-9788426438072"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0e0a01f6bd9df69",
+  "fuente_hash": "e092e282bbb991e8",
   "origen": "chatgpt-web"
 }

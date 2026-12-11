@@ -4,35 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra se dirige a lectores interesados en la historia de la música, la cultura popular y la evolución artística de Barcelona. Su contenido se centra en la rumba catalana y sus conexiones sociales y musicales, no en la ficción ni en el aprendizaje práctico de instrumentos.",
+      "texto": "Encaja con quien sigue la rumba catalana y la historia musical de Barcelona desde Peret hasta 【entity-Rosalía¦canonical_name=Rosalía】. No encaja con quien busca partituras o un cancionero práctico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 306 páginas y permite consultar en papel el recorrido histórico dedicado a la rumba catalana. Es la edición disponible para quienes prefieren leer un libro de historia musical en formato físico y conservarlo como parte de su biblioteca.",
+      "texto": "En Tapa blanda, sus 306 páginas incluyen fotos y se sostienen bien como libro de consulta de Editorial Comanegra. Es el único formato de formatos_disponibles, pensado para lectura lineal con imágenes.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "titulo"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al hollywood parisino la produccion hispana de paramount en comparte con esta obra el interés por reconstruir la historia de una expresión artística. El primero aborda la producción cinematográfica hispana, mientras que el libro de Jordi Barrachina estudia la rumba catalana, sus conexiones musicales y su relación con Barcelona.",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, que reúne imágenes de historia contemporánea, este título se centra en un género musical ligado a Barcelona. Con A pesar de todo.Otros imaginarios para una Guerra Civil 1936-1952, comparte el interés por cultura y memoria, pero uno desde la Guerra Civil y otro desde la rumba catalana.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788486877590"
+        "isbn-9791388023989",
+        "isbn-9791399084313"
       ]
     },
     {
@@ -46,9 +42,10 @@
     }
   ],
   "descartados": [
-    "encaje_documentado: módulo no permitido"
+    "temas_y_enfoque: copia 8 palabras seguidas de la sinopsis; valoración: ritmo",
+    "faltan módulos: temas_y_enfoque"
   ],
   "version": 3,
   "fuente_hash": "8589d30641a0dc63",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

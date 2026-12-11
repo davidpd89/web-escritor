@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores interesados en consultar mitos, dioses, héroes y leyendas desde una perspectiva de referencia. Por su carácter enciclopédico, se aleja de la novela de aventuras y de las historias centradas en un único personaje.",
+      "texto": "Encaja con lectores interesados en conocer personajes mitológicos, divinidades y relatos legendarios mediante una obra de consulta. Su naturaleza enciclopédica la diferencia de las novelas de fantasía y de los libros que desarrollan una única historia mitológica.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,26 +12,37 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la mitología a través de sus divinidades, figuras heroicas, relatos míticos y leyendas. El enfoque enciclopédico organiza estos asuntos como materia de consulta, dentro de un ámbito relacionado con la historia y las creencias religiosas.",
+      "texto": "Aborda la mitología a través de sus divinidades, figuras heroicas y tradiciones legendarias. El planteamiento enciclopédico orienta la lectura hacia el conocimiento de estos personajes y relatos, con conexiones temáticas con la historia y las creencias religiosas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Libsa se presenta en tapa dura y reúne 304 páginas en castellano. Es una opción física para mantener la obra en una biblioteca y volver a consultar sus contenidos mitológicos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa dura reúne 304 páginas en castellano. La encuadernación rígida resulta práctica para conservar el volumen como obra de referencia doméstica, realizar consultas recurrentes o entregarlo como regalo a lectores interesados en la mitología.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene en común con Grandes Mujeres de la Historia: Personajes entre el Mito y el Olvido que Cambiaron el Mundo: 1 (Grandes Personajes) el interés por figuras vinculadas al imaginario cultural. La enciclopedia se ocupa de divinidades, héroes y leyendas, mientras que el otro volumen centra su atención en mujeres de la historia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466238809"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0ac04fab896afaa",
+  "fuente_hash": "175d310d593ae47d",
   "origen": "chatgpt-web"
 }

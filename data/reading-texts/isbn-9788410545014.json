@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788410545014",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos vinculados al laboratorio hospitalario, especialmente facultativos que trabajan con la norma ISO 15189:2022. Su orientación hacia la aplicación profesional de una norma técnica lo diferencia de las obras de divulgación sobre análisis clínicos destinadas al público general.",
+      "texto": "Está dirigido al personal facultativo de laboratorio hospitalario interesado en la aplicación práctica de ISO 15189:2022. Su carácter profesional lo aleja de quienes buscan una introducción general a las ciencias sanitarias.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica sobre la aplicación de ISO 15189:2022 en el entorno hospitalario. Su planteamiento corresponde a la formación profesional vinculada al funcionamiento del laboratorio.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +20,15 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 56 páginas y ofrece un soporte físico breve para consultar cuestiones relacionadas con ISO 15189:2022. Permite señalar apartados y realizar anotaciones durante el trabajo o el estudio de la norma en el entorno hospitalario.",
+      "texto": "Sus 56 páginas en tapa blanda permiten disponer de un manual físico de extensión reducida. Este formato facilita el traslado entre espacios de trabajo y la incorporación de notas durante las consultas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bioestadística aplicada al laboratorio clínico comparte el entorno profesional del laboratorio y parte de los autores, pero se centra en el tratamiento estadístico de datos clínicos. ISO 15189:2022 en la práctica: manual para el facultativo de laboratorio hospitalario aborda, en cambio, la aplicación de una norma técnica al trabajo del facultativo.",
+      "texto": "Bioestadística aplicada al laboratorio clínico comparte equipo de autores y ámbito profesional con este manual. La diferencia reside en el objeto de estudio: la aplicación de métodos estadísticos en aquel título y el uso práctico de ISO 15189:2022 en este.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6467256ff312cc77",
+  "fuente_hash": "2f53ec125600fd2b",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788410908796",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas de la España insólita: Mitos, leyendas y misterios olvidados se dirige a lectores interesados en las tradiciones legendarias y los misterios asociados a España. Su enfoque temático se distingue de las novelas de fantasía que desarrollan una aventura ficticia con protagonistas y conflictos propios.",
+      "texto": "Se dirige a lectores interesados en las tradiciones legendarias, las curiosidades históricas y los enigmas de España. Su planteamiento ensayístico encaja menos con quienes buscan una novela de fantasía o una narración de aventuras.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece las 268 páginas de Crónicas de la España insólita: Mitos, leyendas y misterios olvidados en una edición física de encuadernación rígida. Kindle permite llevar el mismo título en un lector electrónico o dispositivo compatible y consultar sus contenidos sin transportar el volumen impreso.",
+      "texto": "La edición en tapa dura reúne 268 páginas y ofrece una encuadernación rígida para conservar el ejemplar o regalarlo. La versión Kindle permite realizar consultas y continuar la lectura desde dispositivos compatibles sin transportar el volumen físico.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, comparte el interés por los mitos vinculados al pasado de un país. J. V. Donaire centra su atención en las leyendas y los misterios españoles, frente al ámbito mexicano del otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04405426e54c5042",
+  "fuente_hash": "147fa037535a6243",
   "origen": "chatgpt-web"
 }

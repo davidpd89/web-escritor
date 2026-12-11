@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos interesados en comprender cómo se construye la identidad personal desde la psicología y el ensayo. Su atención a la política, la sexualidad y el arte lo diferencia de los manuales centrados exclusivamente en ejercicios de autoayuda o hábitos cotidianos.",
+      "texto": "Encaja con quien quiere entender la identidad desde la política, la sexualidad y el arte con un enfoque ensayístico. No encaja con quien busca un manual práctico o ficción, porque el libro se presenta como ensayo y psicología de 320 páginas de Miguel Ángel González Torres.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La cuestión central es cómo se configura la identidad a través de distintos ámbitos de la experiencia humana. Miguel Ángel González Torres relaciona esa construcción con la política, la sexualidad y el arte, desde un planteamiento situado entre la psicología y el ensayo.",
+      "texto": "Aborda la construcción de la identidad a través de la política, la sexualidad y el arte, como indica su título ¿Quién soy?: La construcción de la identidad a través de la política, la sexualidad y el arte (Contextos). Lo hace desde el ensayo publicado por Ediciones Paidós, con 320 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones Paidós contiene 320 páginas y permite conservar el libro para posteriores consultas. La versión Kindle facilita la lectura digital de este ensayo sobre la identidad, especialmente cuando se prefiere llevar el texto en el móvil o en un lector electrónico.",
+      "texto": "En tapa blanda, sus 320 páginas permiten subrayar y llevarlo en la mochila; es la edición de Ediciones Paidós. En Kindle se lleva entero en el móvil y facilita la búsqueda de conceptos.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, comparte psicología pero aquel es de consejos breves y este de Miguel Ángel González Torres aborda identidad desde política, sexualidad y arte. Con Anatomía de la nostalgia: Una disertación médica (fuera de colección), de Johannes Hofer, coincide en enfoque ensayístico, aunque aquel se centra en la nostalgia y este en la construcción del yo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467082128",
+        "isbn-9788425453281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2c8ae1a42551644d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

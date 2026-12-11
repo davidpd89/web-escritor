@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran gaea-tima 09 se orienta a lectores de cómic que siguen obras seriadas de KENT. El título lo identifica como el n.º 09, por lo que resulta menos apropiado para quien busca una historia independiente o prefiere una novela escrita únicamente en prosa.",
+      "texto": "Encaja con lectores de cómics que buscan historias donde coinciden la ciencia ficción y el misterio. Su presentación como narrativa gráfica responde a intereses distintos de quienes prefieren novelas de investigación escritas exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El gran gaea-tima 09 tiene 160 páginas y se publica en castellano mediante una edición de tapa blanda bunko de Panini Comics. Su presentación flexible facilita llevar el ejemplar y colocarlo junto a otros volúmenes de la serie en una estantería.",
+      "texto": "La edición en tapa blanda reúne 160 páginas en formato Bunko, pensado para una lectura manejable fuera de casa. Su encuadernación flexible facilita guardarla junto a otros volúmenes de cómic sin ocupar demasiado espacio.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El gran gaea-tima 09 comparte el terreno de la ciencia ficción gráfica con Blade runner 2019 integral: 1. Este último reúne una saga distópica ambientada entre una ciudad futurista y las colonias exteriores, mientras que El gran gaea-tima 09 presenta la combinación de misterio y ciencia ficción en un volumen de 160 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467986167"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef0b4475da1d3211",
+  "fuente_hash": "1fc321077a9431f8",
   "origen": "chatgpt-web"
 }

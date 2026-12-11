@@ -771,6 +771,7 @@ def amazon_intake(config, publish):
 CATALOGO_MAXIMO = 90 * 1024 * 1024   # GitHub rechaza ficheros de 100 MB; las sinopsis no pueden dejar la carga sin push
 RESERVA_PUBLICAR = 120 * 60          # construir, CI de la PR (~75 min) y Pages caben después de la fase
 SINOPSIS_ENSAYO = 5
+SINOPSIS_MINIMO = 10 * 60           # una publicación previa no consume también todo el tiempo de esta fase
 
 
 AUTORES_DATOS = ('data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-author-links.json')
@@ -820,10 +821,14 @@ def sinopsis_refresh(config, *, publish):
     state = read_json(state_path, {'schema_version': 1, 'items': {}})
     sin = [b for b in books['libros'] if not b.get('sinopsis_breve')]
     limite = publisher.publication.limite_del_job()
+    inicio = time.monotonic()
     if not publish:
         config = {**config, 'max_ttl_synopsis': SINOPSIS_ENSAYO, 'max_google_synopsis': SINOPSIS_ENSAYO}
     sinopsis_de_respaldo(books, state, config, datetime.now(ZoneInfo('Europe/Madrid')).date(), stats,
-                         parar=lambda: limite is not None and limite - time.monotonic() < RESERVA_PUBLICAR)
+                         parar=lambda: limite is not None and (
+                             limite - time.monotonic() < MIN_TRASLADO
+                             or (time.monotonic() - inicio >= SINOPSIS_MINIMO
+                                 and limite - time.monotonic() < RESERVA_PUBLICAR)))
     # Solo las recién puestas: no se toca el texto ya publicado de ningún otro libro.
     for book in sin:
         for field in ('sinopsis_breve', 'sinopsis_completa'):

@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel premiere. caza sangrienta. red band se dirige a lectores de cómics de Marvel interesados en una historia identificada con la denominación Red Band. Su planteamiento editorial se aleja de quien busca una novela en prosa o prefiere evitar una edición presentada con esa etiqueta.",
+      "texto": "Se dirige a lectores que buscan la combinación de terror y narrativa gráfica dentro de las publicaciones de Panini Marvel. Su temática se distancia de los intereses de quienes prefieren cómics humorísticos o aventuras alejadas de los elementos propios del terror.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Marvel premiere. caza sangrienta. red band cuenta con una edición de 184 páginas en tapa blanda bunko, publicada en castellano por Panini Marvel. El formato físico facilita consultar las ilustraciones y conservar el volumen en una colección de cómics, sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "idioma",
+        "categorias",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 184 páginas del cómic se reúnen en una edición bunko con cubierta flexible. La tapa blanda permite transportarlo durante los desplazamientos y conservarlo junto a otros volúmenes físicos de la colección sin añadir la rigidez de una encuadernación en tapa dura.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Marvel premiere. destino de x 03: preludio al dia del juicio comparte colección editorial y la participación de Pepe Larraz. A diferencia de esa entrega numerada, el volumen de caza sangrienta presenta la denominación red band y cuenta también con Jed Mackay y Sara Pichelli.",
+      "texto": "Comparte la colección editorial y la participación de Pepe Larraz con Marvel premiere. destino de x 03: preludio al dia del juicio. También admite una comparación temática con After God 7 (Shônen), cuyo planteamiento apocalíptico gira en torno a la supervivencia humana, frente a la propuesta de terror vinculada a Panini Marvel.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370582210"
+        "isbn-9791370582210",
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2717b4805a1df87f",
+  "fuente_hash": "bcf818045cc9b752",
   "origen": "chatgpt-web"
 }

@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la fantasía con elementos románticos. La combinación de ambos géneros puede encajar con quienes buscan relaciones sentimentales dentro de mundos imaginarios, pero no con quienes prefieren historias realistas sin componentes fantásticos.",
+      "texto": "Se dirige a lectores juveniles que buscan novelas donde la fantasía comparte protagonismo con el romance. Sus 528 páginas y su pertenencia a una serie encajan menos con quienes prefieren historias breves o ficción romántica sin elementos fantásticos.",
       "evidencias": [
         "categorias",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial de Faeris cuenta con cantos tintados, encuadernación en tapa dura y 528 páginas en castellano. El título identifica la obra como Libro 1 de Las Islas Verran, lo que permite distinguirla de otras entregas.",
+      "texto": "La particularidad de esta edición especial es la combinación de tapa dura y cantos tintados. Publicada por Faeris en castellano, contiene 528 páginas y el título la identifica como el libro 1 de Las Islas Verran.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 528 páginas de esta edición especial y conserva sus cantos tintados como parte del acabado físico. Kindle permite leer la obra en un dispositivo electrónico o en el móvil, sin depender del volumen impreso.",
+      "texto": "La tapa dura permite conservar la edición especial con sus cantos tintados y utilizarla como ejemplar de colección o regalo. Kindle facilita la lectura de una novela de 528 páginas en dispositivos electrónicos sin transportar el volumen físico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde nace la noche (Romantasy) y El fin del amanecer: Etérlume libro 1 (Romantasy) comparten la combinación de fantasía y romance. La obra de Madeline Taylor pertenece a Las Islas Verran, mientras que la de Mei Segura abre una serie distinta, Etérlume.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788445018798",
+        "isbn-9791387739409"
       ]
     }
   ],

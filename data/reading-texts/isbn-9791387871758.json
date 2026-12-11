@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Guardianes de la Ciudadela (contiene: El bestiario de Axlin | El secreto de Xein | La misión de Rox) (Best Seller | Ficción), de Laura Gallego, se dirige a lectores de fantasía y aventuras con elementos de misterio y terror. Reúne tres títulos en un mismo estuche, por lo que no responde a quien busca una novela realista independiente de elementos fantásticos.",
+      "texto": "El estuche está dirigido a lectores juveniles que disfrutan de mundos imaginarios habitados por criaturas peligrosas, investigaciones y conflictos entre personajes con responsabilidades enfrentadas. Encaja menos con quienes buscan una novela independiente o una fantasía centrada exclusivamente en las relaciones románticas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de fantasía juvenil que combina supervivencia, investigación de criaturas y conflictos sociales a lo largo de una trilogía completa. La recopilación de conocimientos sobre los monstruos tiene una función decisiva, mientras que las obligaciones de los Guardianes introducen conflictos de lealtad y relaciones personales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todos los hombres del rey (Best Seller | Ficción), de Laura Gallego, comparte autoría con Estuche Guardianes de la Ciudadela. La diferencia comprobable está en la presentación: el estuche reúne El bestiario de Axlin, El secreto de Xein y La misión de Rox, mientras que Todos los hombres del rey aparece como un título individual en el catálogo.",
+      "texto": "El bestiario de Axlin (Guardianes de la Ciudadela 1) (Best Seller | Ficción) permite comenzar la misma trilogía con un volumen independiente del estuche. La misión de Rox (Guardianes de la Ciudadela 3) (Best Seller | Ficción) corresponde a su cierre, mientras que el estuche reúne ambos títulos y la entrega intermedia de Laura Gallego.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388147852"
+        "isbn-9791387871598",
+        "isbn-9791387871611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55073fdf06b02793",
+  "fuente_hash": "9eae498773c5db56",
   "origen": "chatgpt-web"
 }

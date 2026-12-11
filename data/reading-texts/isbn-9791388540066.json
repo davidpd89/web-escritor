@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "PISANDO FUERTE: Dejando huella sin permiso está dirigido a quienes buscan un ensayo relacionado, por su título, con la afirmación personal y la voluntad de dejar huella. Su clasificación como ensayo lo diferencia de una novela de ficción o de una colección de relatos narrativos.",
+      "texto": "Se dirige a lectores interesados en el ensayo y las cuestiones políticas y de actualidad. Sus 150 páginas permiten abordar una lectura de no ficción relativamente breve, frente a quienes buscan una historia protagonizada por personajes ficticios.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "PISANDO FUERTE: Dejando huella sin permiso se presenta en tapa blanda, con 150 páginas en castellano. Esta edición de Livensoul ofrece un volumen físico de extensión contenida, que puede leerse de principio a fin o retomarse para consultar pasajes concretos.",
+      "texto": "La edición en tapa blanda contiene 150 páginas en castellano. Su extensión y encuadernación flexible permiten transportarla con facilidad, leerla fuera de casa y realizar anotaciones directamente sobre el papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "DEPRESIÓN: La enfermedad invisible comparte autoría con PISANDO FUERTE: Dejando huella sin permiso. Ambos pertenecen a la producción de Manel Rodriguez Moreno, aunque el primero aborda expresamente una cuestión de salud mental y el segundo se sitúa en el ámbito del ensayo y la actualidad política.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388540042"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fa33a4f09bfb95d",
+  "fuente_hash": "69348a4f8f160e33",
   "origen": "chatgpt-web"
 }

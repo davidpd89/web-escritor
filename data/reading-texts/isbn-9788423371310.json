@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para adultos interesados en la relación entre el uso de pantallas y el desarrollo cognitivo de niños y adolescentes. Su temática se aproxima a la crianza y la psicología del desarrollo, no a una guía de dispositivos electrónicos ni a una lectura recreativa dirigida a menores.",
+      "texto": "Está dirigido a familias y docentes interesados en comprender la relación entre el uso de dispositivos electrónicos y el desarrollo cognitivo de menores. Su perspectiva educativa y sus orientaciones prácticas responden a necesidades diferentes de las de quien busca aprender a manejar herramientas tecnológicas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 304 páginas y permite conservar el libro para consultar sus contenidos sobre infancia y adolescencia. Kindle facilita la lectura digital y la búsqueda de pasajes; el audiolibro permite seguir la exposición sin tener que leer en pantalla.",
+      "texto": "La tapa blanda de bolsillo permite consultar y marcar pasajes de sus 304 páginas para recuperar las orientaciones educativas. Kindle facilita la búsqueda de términos en el texto, mientras que el audiolibro permite conocer su contenido mediante la escucha.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y temática educativa con Cerebro, infancia y juego: Cómo los juegos de mesa cambian el cerebro (Imago Mundi). Ambos libros de María Couso exploran el desarrollo infantil desde perspectivas diferentes: uno estudia la influencia del juego de mesa y el otro aborda los efectos del consumo de contenidos digitales y ofrece pautas para regularlo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423362691",
+        "isbn-9788423369126"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d70878aa99bef40d",
+  "fuente_hash": "92ca8edbd16fe201",
   "origen": "chatgpt-web"
 }

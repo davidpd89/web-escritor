@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores infantiles que buscan fantasía y aventuras contadas mediante el lenguaje del cómic. Las crónicas de Rema 2: El reino del agua (Andana Gráfica), de Amy Kim, combina esos elementos en 240 páginas; no corresponde a una novela de fantasía escrita únicamente en prosa.",
+      "texto": "Está dirigido a lectores a partir de 9 años interesados en las aventuras fantásticas contadas mediante viñetas. La captura de un personaje y los secretos familiares introducen conflictos que pueden resultar intensos para quienes prefieren historias infantiles tranquilas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene las 240 páginas de Las crónicas de Rema 2: El reino del agua (Andana Gráfica). Publicada por Andana Gráfica en castellano, ofrece un volumen físico para seguir la narración gráfica y guardarlo junto a otros libros de la serie.",
+      "texto": "La tapa blanda contiene 240 páginas de narrativa gráfica y permite seguir las viñetas directamente sobre el papel. Por su extensión, puede repartirse entre varias tardes de lectura autónoma sin necesidad de completar toda la aventura en una sesión.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la presencia de elementos sobrenaturales y el lenguaje del cómic con Teatro fantasma: Novela gráfica sobrenatural ambientada en un teatro embrujado. (Cómic). La obra de Amy Kim se centra en el rescate de un compañero y los secretos familiares, mientras que la de Thiago Souto presenta a una huérfana enfrentada a su entorno.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418266546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3a4d335336e1ceb",
+  "fuente_hash": "61b9bcd140f4a253",
   "origen": "chatgpt-web"
 }

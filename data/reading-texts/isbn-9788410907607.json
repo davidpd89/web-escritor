@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el teatro y en las ediciones acompañadas de materiales de estudio. Su presentación con prólogo y notas responde mejor a la lectura de una obra dramática que a la búsqueda de una novela narrativa convencional.",
+      "texto": "Se dirige a lectores de teatro que prefieren acercarse a una obra acompañada de material explicativo. El prólogo y las notas también permiten plantear una lectura de estudio, mientras que quienes buscan una novela encontrarán una estructura literaria diferente.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,24 +12,36 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Editorial Letra Minúscula incorpora un prólogo y notas que complementan la lectura del texto teatral. El volumen reúne 174 páginas en castellano bajo una encuadernación en tapa blanda.",
+      "texto": "Esta edición de Editorial Letra Minúscula incorpora un prólogo y notas junto al texto dramático. Publicada en castellano en septiembre de 2026, reúne estos materiales en un volumen de 174 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda facilita manejar las 174 páginas durante la lectura y consultar las notas sin cambiar de soporte. El volumen físico también permite subrayar intervenciones y añadir anotaciones junto al texto, una utilidad concreta para el estudio de una obra teatral.",
+      "texto": "La tapa blanda reúne el texto teatral, el prólogo y las notas en 174 páginas. Su extensión permite llevar el ejemplar a clase, realizar anotaciones durante la lectura y consultar los materiales complementarios en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adolescentes. Antología de obras breves teatrales la posibilidad de acercarse a la literatura dramática mediante la lectura. La diferencia está en la composición del volumen: frente a una recopilación de piezas breves, presenta una obra individual acompañada de prólogo y notas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],

@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Si pudiera ser ave y traer un río en la boca está dirigido a lectores de poesía en castellano, especialmente a quienes buscan una obra de extensión breve. Sus 100 páginas y su clasificación poética lo alejan de las expectativas de quien prefiere una novela con desarrollo argumental continuo.",
+      "texto": "Está dirigido a lectores de poesía en castellano que disfrutan del lenguaje figurado y las imágenes literarias, presentes ya en su título mediante las referencias al ave y al río. Encaja menos con quienes buscan una narración extensa sustentada en acontecimientos y personajes.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Si pudiera ser ave y traer un río en la boca cuenta con una edición en tapa blanda de 100 páginas, publicada por Ediciones en el Mar. Su extensión permite llevar el volumen físico para leer poemas en distintos momentos y volver a ellos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda de Ediciones en el Mar tiene 100 páginas. Su extensión y encuadernación facilitan una lectura intermitente, con la posibilidad de regresar a determinados pasajes poéticos sin necesidad de transportar un volumen extenso.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si pudiera ser ave y traer un río en la boca comparte el género poético con 100 poemas para matar el tiempo, de Manuel Vivanco. Mientras que el título de Virginia Marín evoca imágenes de la naturaleza mediante el ave y el río, el de Manuel Vivanco identifica expresamente el número de poemas y alude al paso del tiempo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],

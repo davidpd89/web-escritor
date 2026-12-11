@@ -1,46 +1,49 @@
 {
   "id": "isbn-9781365636226",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores que buscan títulos de extensión contenida publicados por ediciones independientes. No es una obra de ficción fantástica ni juvenil, dado que el autor Ricardo Méndez Aranguren centra su obra en temas más alegóricos o históricos como se ve en sus otros títulos.",
+      "texto": "El Águila dormida, de Ricardo Méndez Aranguren, encaja con quien sigue Ensayo y Ocio y tiempo libre en piezas cortas de 80 páginas. No resulta afín a quien busca un tratado extenso de Política y actualidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción vigente es la edición en tapa blanda de Lulu Press con 80 páginas. Al ser un libro breve, este formato resulta práctico para llevarlo en la mochila o leerlo en sesiones cortas de ocio, sin necesidad de buscar versión digital que no consta.",
+      "texto": "El Águila dormida, de Ricardo Méndez Aranguren, se ofrece en Tapa blanda y Kindle, con 80 páginas en castellano editadas por Lulu Press. La Tapa blanda de la edición de 26 de diciembre de 2016 facilita tener a mano un texto breve de tiempo libre; en Kindle ocupa poco y permite llevarlo entero sin peso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con «El Eco de las Sombras» y «Ángeles Caídos» de Ricardo Méndez Aranguren, manteniendo la misma prosa y enfoque temático. Se diferencia de obras como «1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION)» de Foro De Opinión El Caballo Español por no tratar temas técnicos o de deportes ecuestres.",
+      "texto": "Se emparenta con El Eco de las Sombras, de Ricardo Méndez Aranguren y Ángeles Caídos, de Ricardo Méndez Aranguren, por autor y extensión contenida. El Águila dormida mantiene la línea de tiempo libre, mientras cada uno explora un tema distinto dentro del catálogo del autor.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781365522147",
-        "isbn-9781365794612",
-        "isbn-9788493189631"
+        "isbn-9781365794612"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a8886fb427790d8",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "78894d0f20638d16",
+  "origen": "meta-web"
 }

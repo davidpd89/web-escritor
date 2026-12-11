@@ -1,10 +1,18 @@
 {
   "id": "isbn-9780310184164",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el discipulado cristiano y en la relación entre vida emocional y espiritualidad. Su formato de guía de estudio responde a una búsqueda de formación religiosa, no a la lectura de unas memorias personales ni de una novela.",
+      "texto": "Se dirige a lectores interesados en trabajar su relación con Dios desde la dimensión emocional de la espiritualidad cristiana. Su planteamiento como guía de estudio responde a una búsqueda de formación religiosa, más que al interés por una narración biográfica o una lectura de psicología secular.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa centrada en el discipulado cristiano y su dimensión emocional. El planteamiento combina el estudio escrito con recursos audiovisuales, por lo que permite abordar la espiritualidad mediante distintos soportes de aprendizaje.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +20,17 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Zondervan consta de 146 páginas en tapa blanda y está escrita en castellano. El ejemplar impreso sirve como soporte para seguir la guía de estudio, mientras que el acceso a vídeos anunciado en el título complementa el trabajo con los contenidos.",
+      "texto": "La edición en tapa blanda reúne 146 páginas en castellano y permite consultar el contenido durante las sesiones de estudio. El acceso a vídeos anunciado en el título complementa el trabajo con el ejemplar físico.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual de Relaciones Emocionalmente Sanas, Edición ampliada, Guía de estudio con acceso a videos: Discipulado que cambia profundamente tu relación con los demás comparte autor, formato de estudio y orientación religiosa con esta obra. La diferencia principal está en el ámbito de las relaciones: el manual de espiritualidad se centra en la relación con Dios, mientras que el de relaciones aborda el vínculo con otras personas.",
+      "texto": "Comparte autor y planteamiento formativo con Manual de Relaciones Emocionalmente Sanas, Edición ampliada, Guía de estudio con acceso a videos: Discipulado que cambia profundamente tu relación con los demás. Ambos vinculan el discipulado con la salud emocional, aunque este volumen se centra en la relación con Dios y el otro aborda los vínculos interpersonales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36f39242547ba768",
+  "fuente_hash": "c3592e2aa835af54",
   "origen": "chatgpt-web"
 }

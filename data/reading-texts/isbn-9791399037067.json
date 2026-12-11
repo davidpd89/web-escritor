@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791399037067",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo construir un ser humano está dirigido al público infantil interesado en conocer el cuerpo humano desde una perspectiva científica. Clive Gifford presenta una obra de 64 páginas vinculada a la divulgación, distinta de una narración de aventuras o de un manual especializado para adultos.",
+      "texto": "Se dirige a niños interesados en comprender cómo funciona su organismo mediante explicaciones visuales y preguntas sobre anatomía. Encaja menos con quienes buscan una aventura de ficción, ya que la construcción imaginaria de una persona sirve para explicar conceptos científicos y hábitos saludables.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo construir un ser humano se publica en tapa dura, con 64 páginas en castellano. La encuadernación rígida resulta práctica para consultar el libro repetidamente y conservarlo entre otras lecturas infantiles de divulgación científica.",
+      "texto": "La edición en tapa dura contiene 64 páginas y combina explicaciones sobre anatomía con ilustraciones e infografías. La cubierta rígida facilita su conservación como libro de consulta infantil, al que se puede volver para repasar el funcionamiento de distintos órganos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo construir un ser humano y Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon) comparten el interés por acercar la anatomía al público infantil. La obra de Clive Gifford plantea el aprendizaje mediante la construcción imaginaria de una persona, mientras que la de Paul Mason pertenece a una colección dedicada al aprendizaje científico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d0e96003045a7006",
+  "fuente_hash": "304d221fa386055b",
   "origen": "chatgpt-web"
 }

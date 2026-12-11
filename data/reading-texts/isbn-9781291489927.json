@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano firmada por Susana Gómez Lages. No encaja con quien espera un ensayo sobre escritura o una antología coral, por tema y autoría.",
+      "texto": "Encaja con quien busca relatos en castellano de narrativa contemporánea firmados por Susana Gómez Lages, en concreto Arpegios de mar y fuego. Son 214 páginas de relatos, no un manual ni un ensayo. No encaja con quien necesita formación técnica o historia de la escritura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 214 páginas, un volumen manejable para llevar y subrayar. La edición de Lulu.com en tapa blanda lo hace cómodo para lectura seguida en casa.",
+      "texto": "Arpegios de mar y fuego, de Susana Gómez Lages, solo está en tapa blanda. Son 214 páginas de Lulu.com, editadas el 15 de julio de 2013, un volumen ligero para lectura seguida. En tapa blanda aguanta el subrayado y las notas al margen propias de relatos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historia de la escritura, de la grafología y su evolución, de Susana Gómez Lages comparte autora con Arpegios de mar y fuego pero cambia el enfoque, de narrativa a estudio histórico. (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez se aleja por autoría coral y por ser obra distinta dentro del catálogo.",
+      "texto": "Frente a Historia de la escritura, de la grafología y su evolución, de Susana Gómez Lages, comparte autora. Arpegios de mar y fuego es un libro de relatos, mientras el otro es un recorrido por escritura y grafología.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781291353334",
-        "isbn-9791399148749"
+        "isbn-9781291353334"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4efb32ebaf525150",
+  "fuente_hash": "10a6e7a4fa379b67",
   "origen": "meta-web"
 }

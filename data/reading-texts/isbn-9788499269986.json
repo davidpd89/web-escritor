@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788499269986",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el tratamiento de la diabetes mellitus tipo 1 y en la insulina glargina biosimilar. Su enfoque clínico especializado lo aleja de los libros de salud general o de las introducciones amplias a la diabetes.",
+      "texto": "Está dirigido a lectores con interés profesional o académico en el tratamiento de la diabetes mellitus tipo 1. Su atención a una insulina biosimilar concreta lo diferencia de los libros sobre hábitos saludables destinados al público general.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 16 páginas en castellano, una extensión breve para consultar un asunto clínico delimitado. El formato físico permite conservar el volumen y localizarlo entre otros materiales de consulta sanitaria.",
+      "texto": "La edición en tapa dura de Permanyer concentra en 16 páginas una cuestión farmacológica específica: la insulina glargina biosimilar en el tratamiento de la diabetes mellitus tipo 1. Por su extensión, puede consultarse durante una sesión de estudio centrada en este tratamiento, frente a la lectura prolongada de un manual general de diabetología. La cubierta rígida aporta protección al ejemplar durante su conservación en una biblioteca profesional.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa especializada con (ADGD352PO) Transformación digital de la empresa. La diferencia está en el ámbito de aplicación: el libro de Marisa Torres Lacruz aborda una cuestión farmacológica, mientras que el otro se ocupa de la digitalización empresarial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7c8e3d95112d25f",
+  "fuente_hash": "127b924a393f7951",
   "origen": "chatgpt-web"
 }

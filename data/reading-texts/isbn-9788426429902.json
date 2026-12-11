@@ -4,46 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la narrativa de Juan Marsé y en los relatos reunidos en un volumen. Su presentación como colección lo distingue de una novela concebida como una única narración extensa.",
+      "texto": "Encaja con lectores interesados en la narrativa breve de Juan Marsé y con quienes prefieren distribuir la lectura entre textos independientes. Su condición de colección de relatos ofrece una experiencia diferente de la novela extensa, donde el interés depende de seguir una misma trama durante todo el volumen.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Lumen de Colección particular: Prólogo de Ignacio Echevarría (Narrativa) se distingue por incluir un prólogo que acompaña los relatos de Juan Marsé. Publicada en febrero de 2024, reúne 384 páginas en castellano y se presenta en tapa blanda. El prólogo proporciona una lectura introductoria antes de abordar los relatos, mientras que el formato físico permite alternar entre ambos y volver a textos concretos.",
+      "texto": "La edición de Lumen incorpora un prólogo de Ignacio Echevarría que proporciona una lectura introductoria a la obra de Juan Marsé. Publicada en febrero de 2024, reúne 384 páginas en castellano y presenta los relatos en tapa blanda.",
       "evidencias": [
+        "editorial",
         "titulo",
         "autores",
-        "editorial",
-        "fecha_publicacion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "categorias"
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Lumen ofrece 384 páginas en papel, apropiadas para consultar el prólogo y regresar a los relatos. La versión Kindle permite llevar la misma obra en un lector electrónico o en el móvil, sin depender del ejemplar físico.",
+      "texto": "La tapa blanda permite conservar las 384 páginas de relatos en un volumen físico, marcar pasajes y regresar al prólogo de Ignacio Echevarría. Kindle facilita alternar lecturas breves durante los desplazamientos y llevar la colección completa en un dispositivo electrónico.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El embrujo de Shanghai (Narrativa) y Rabos de lagartija (Narrativa) comparten con Colección particular: Prólogo de Ignacio Echevarría (Narrativa) la autoría de Juan Marsé y su vinculación con la narrativa. La diferencia es que Colección particular se presenta como una colección de relatos con prólogo de Ignacio Echevarría, mientras que los otros títulos no anuncian esa estructura.",
+      "texto": "El embrujo de Shanghai (Narrativa) y Rabos de lagartija (Narrativa) permiten continuar explorando la producción literaria de Juan Marsé. La particularidad de esta colección reside en su presentación mediante relatos, que favorece una lectura por piezas independientes, y en la incorporación de un prólogo de Ignacio Echevarría.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788426429896",
@@ -53,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0679892db28b42e7",
+  "fuente_hash": "90ceefdd9a8fcb2a",
   "origen": "chatgpt-web"
 }

@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "720 retrats se orienta a lectores interesados en los retratos y en las publicaciones de arte y diseño de Xavier Mollà i Revert. Con 1522 páginas, exige espacio y tiempo de consulta; resulta menos adecuado para quien busca un libro breve o una novela centrada en una trama de ficción.",
+      "texto": "Encaja con lectores de Arte y diseño que quieren un volumen de 1522 páginas de Xavier Mollà i Revert en castellano. No encaja con quien busca novela histórica, infantil o ficción narrativa, porque 720 retrats se incluye en arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "720 retrats se publica en tapa dura y alcanza las 1522 páginas, una extensión que conviene tener presente antes de elegirlo. La encuadernación rígida favorece su conservación en una biblioteca personal y su consulta sobre una superficie estable, especialmente por el volumen de páginas que reúne.",
+      "texto": "En Tapa dura, 720 retrats ofrece sus 1522 páginas de Ed. Xavier Mollà I Revert con una encuadernación que soporta peso y consulta frecuente. Al ser el único formato disponible, es la opción para regalo, archivo y lectura en mesa.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "720 retrats y La sort de trobar un trèvol son obras de Xavier Mollà i Revert vinculadas al arte y diseño. La primera anuncia una recopilación de retratos y cuenta con 1522 páginas en tapa dura, mientras la segunda presenta un título de temática diferente. Para quien sigue al autor, la comparación permite distinguir una publicación centrada en retratos de otra con un planteamiento anunciado de forma distinta.",
+      "texto": "Comparado con Al bell mig de l'avenc, de Xavier Mollà i Revert, comparte autoría completa de Xavier Mollà i Revert y edición del mismo autor-editor. Frente a La sort de trobar un trèvol, de Xavier Mollà i Revert, mantiene el mismo creador y sello, cambiando el contenido dentro del ámbito de Xavier Mollà i Revert.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788412678888",
         "isbn-9788412115994"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d225f58a90e4bdf0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ebb5b85451591d78",
+  "origen": "meta-web"
 }

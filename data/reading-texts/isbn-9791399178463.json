@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro de las imaginaciones: 6 (Nuevas voces) se dirige a lectores adultos interesados en la fantasía y la narrativa contemporánea. Antonio Marset Boza firma un volumen de 180 páginas publicado por Libros de Aldarán. Su clasificación temática lo separa de las obras documentales y de los manuales centrados en contenidos prácticos.",
+      "texto": "Encaja con lectores interesados en la fantasía y su relación con la narrativa contemporánea. Pertenece a un ámbito literario distinto del que busca quien prefiere obras documentales o relatos sujetos exclusivamente al realismo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libro de las imaginaciones: 6 (Nuevas voces) está disponible en tapa dura, con 180 páginas en castellano. La encuadernación rígida favorece la conservación del ejemplar y su consulta posterior en papel. Libros de Aldarán presenta esta edición como un volumen físico que también puede incorporarse a una colección personal.",
+      "texto": "La edición en tapa dura contiene 180 páginas y ofrece una cubierta rígida que protege el interior durante el uso. El formato resulta apropiado para conservar el ejemplar en una biblioteca personal o entregarlo como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el componente fantástico con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán. Este último se vincula por su título con la enseñanza de la magia, mientras que Antonio Marset Boza se sitúa entre la fantasía y la narrativa contemporánea.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],

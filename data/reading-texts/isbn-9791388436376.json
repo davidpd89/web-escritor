@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791388436376",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Martín y la gota mágica (OCHO SURICATOS) se orienta a lectores interesados en relatos con elementos mágicos. Sus 100 páginas ofrecen una extensión relativamente breve, distinta de la que buscan quienes prefieren manuales prácticos de actividades o aficiones.",
+      "texto": "Se dirige al público infantil que disfruta de las aventuras con elementos mágicos. Sus 100 páginas permiten plantear una lectura repartida en varias sesiones, frente a las narraciones de mayor extensión que buscan otros lectores.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Martín y la gota mágica (OCHO SURICATOS) cuenta con una edición en tapa blanda de 100 páginas. El volumen publicado por Babidi-bu Libros permite leer la obra en papel y transportarla con mayor facilidad que un libro de gran extensión.",
+      "texto": "La edición en tapa blanda contiene 100 páginas en castellano. Su extensión facilita llevar el ejemplar en la mochila y continuar la lectura durante los desplazamientos o en los ratos de ocio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Conviértete en cíborg: 3 (Tú decides) el interés por las aventuras infantiles con elementos imaginarios. Mientras el título de esta última obra plantea una transformación tecnológica, el de Ariadna Rodríguez Collmalivern sitúa la magia como elemento distintivo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399207521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d981abd0b37eb32",
+  "fuente_hash": "b31977c78c10b5ae",
   "origen": "chatgpt-web"
 }

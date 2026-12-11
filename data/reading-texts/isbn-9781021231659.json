@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de las instituciones religiosas y su relación con los procesos revolucionarios. Su planteamiento documental y sus 324 páginas lo distinguen de una guía de práctica religiosa o de una introducción breve a la historia.",
+      "texto": "Está dirigido a lectores interesados en la historia eclesiástica y en las relaciones entre las instituciones religiosas y los procesos revolucionarios. Su planteamiento documental lo distingue de las lecturas centradas en la oración, la práctica espiritual o la formación religiosa introductoria.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la relación entre la Iglesia Romana y la revolución desde una perspectiva histórica y documental. El título presenta la obra como un trabajo elaborado a partir de documentos inéditos y la identifica con el número 2.",
+      "texto": "La obra estudia las relaciones entre la institución eclesiástica romana y la revolución mediante un planteamiento histórico basado en documentos presentados como inéditos. El título lo identifica como el n.º 2, dentro de una obra dedicada a esta cuestión.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -21,17 +20,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Legare Street Press publica esta edición en tapa blanda, con 324 páginas en castellano. El volumen físico permite señalar referencias y volver a los pasajes de interés durante una lectura de estudio.",
+      "texto": "El volumen de 324 páginas se presenta en tapa blanda, una encuadernación flexible para la lectura y la consulta documental. El ejemplar físico permite incorporar marcas y anotaciones durante el estudio de las relaciones entre religión e historia.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro) el estudio de la religión dentro de su contexto histórico. Eduardo Arens examina las circunstancias sociales y económicas del cristianismo temprano, mientras que Jacques-Augustin-Marie Crétineau-Joly se ocupa de las relaciones entre la institución eclesiástica y la revolución.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425455346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3009bf28101e420f",
+  "fuente_hash": "82c90a33bba15c4f",
   "origen": "chatgpt-web"
 }

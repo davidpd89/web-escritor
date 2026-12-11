@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como si hubiera ocurrido se dirige a lectores interesados en el cómic y la novela gráfica en castellano. Sus 128 páginas en edición bunko encajan con quien busca una obra gráfica breve, más que con quien prefiere una novela extensa en prosa.",
+      "texto": "Está dirigido a lectores interesados en el romance contado mediante una narración gráfica. Su presentación en viñetas responde a una forma de lectura distinta de la novela romántica en prosa, en la que el desarrollo narrativo depende principalmente del texto escrito.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda presenta 128 páginas en formato Bunko. El tamaño compacto permite transportar el cómic y leerlo fuera de casa, mientras que su extensión facilita repartir la lectura en sesiones breves sin manejar un volumen de gran tamaño.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Como si hubiera ocurrido se presenta en tapa blanda, con encuadernación bunko y 128 páginas. Es una opción física de extensión contenida para leer y guardar en una colección de cómics, publicada por Trenti Ediciones.",
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Afterimage slow motion, vol 2 por su pertenencia a la narrativa gráfica. La obra de JYANOME forma parte de la saga Twilight Outfocus, mientras que Como si hubiera ocurrido se presenta bajo un título sin numeración y está firmada por Lorenzo Coltellacci y Tamara Tantalo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "55738929cfe9bf92",
+  "fuente_hash": "569d3fe2bd4780aa",
   "origen": "chatgpt-web"
 }

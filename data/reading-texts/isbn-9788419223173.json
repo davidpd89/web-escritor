@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mujeres espías se orienta a quienes buscan lecturas sobre figuras femeninas relacionadas con el espionaje desde una perspectiva biográfica o ensayística. Por su clasificación editorial, se distancia de las novelas de intriga construidas alrededor de personajes ficticios.",
+      "texto": "Encaja con lectores interesados en la participación de las mujeres en el espionaje desde una perspectiva biográfica e histórica. Por su carácter de no ficción, responde menos a los intereses de quienes buscan una novela de intriga protagonizada por agentes secretos ficticios.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mujeres espías está publicado en tapa dura, con una extensión de 58 páginas. Su encuadernación rígida favorece la conservación y el regalo, mientras que la extensión permite una lectura en sesiones breves.",
+      "texto": "La edición en tapa dura tiene 58 páginas, una extensión que permite abordar su lectura en sesiones breves. La cubierta rígida aporta protección al volumen y facilita su conservación dentro de una colección de libros biográficos e históricos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mujeres espías comparte con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) el interés por las trayectorias femeninas. La obra de Marta Ponce se centra en el espionaje, mientras que la de Sandra Elmert aborda figuras femeninas desde una perspectiva más amplia y dirigida al público infantil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427215023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f61d956f9f8e227",
+  "fuente_hash": "be3b1bd7d3c44cf5",
   "origen": "chatgpt-web"
 }

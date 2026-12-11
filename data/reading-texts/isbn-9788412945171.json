@@ -4,52 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maktub: 'Está escrito' se dirige a lectores de poesía interesados en la experimentación verbal y la trayectoria de Ramón Buenaventura. Su atención a las palabras extranjeras y a la transformación del castellano lo aleja de quienes buscan una narración convencional con personajes y una trama continua.",
+      "texto": "Encaja con lectores de poesía que siguen a Ramón Buenaventura y su trabajo como introductor de Rimbaud. No encaja con quien busca verso breve ocasional, pues reúne su poesía reunida en 784 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Maktub: 'Está escrito' reúne la producción poética de Ramón Buenaventura en un volumen de 784 páginas. Su escritura trabaja con préstamos de otras lenguas, juegos verbales y una relación inventiva con el castellano, rasgos que sitúan el interés de la lectura en la expresión poética.",
+      "texto": "Propone una lectura de poesía reunida con vitalismo y juego idiomático. El volumen se presenta como edición moderna y cuidada de un autor nacido en Ciudad Internacional de Tánger en 1940, conocido por reunir palabras extranjeras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ultramarinos Editorial publica Maktub: 'Está escrito' como una recopilación de la poesía de Ramón Buenaventura en castellano. La edición, presentada en tapa blanda y con 784 páginas, reúne textos del autor en un volumen concebido para ofrecer una visión conjunta de su escritura poética.",
+      "texto": "Es Maktub: 'Está escrito', de Ramón Buenaventura, en tapa blanda de Ultramarinos Editorial. Consta de 784 páginas y su publicación editorial es de 2026-10-21, ofrecida por primera vez como poesía reunida en edición cuidada.",
       "evidencias": [
-        "editorial",
         "titulo",
         "autores",
-        "idioma",
         "edicion",
         "numero_paginas",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Maktub: 'Está escrito' está disponible en tapa blanda, con 784 páginas que reúnen la poesía de Ramón Buenaventura. El formato físico permite consultar distintos poemas, volver a pasajes anteriores y recorrer la recopilación sin necesidad de seguir una lectura lineal.",
+      "texto": "Al estar solo en tapa blanda en formatos_disponibles, las 784 páginas resultan más ligeras para lectura prolongada y anotaciones. El formato blando de Ultramarinos Editorial facilita llevar la poesía reunida sin añadir peso de tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 100 poemas para matar el tiempo comparte el género de poesía y el formato de recopilación, pero Maktub: 'Está escrito' reúne en un solo volumen la poesía de Ramón Buenaventura. Con \"Cuando se quiere de veras...\" 2da Ed coincide en ser obra de un solo autor en castellano, aunque difiere en tono y en el alcance de 784 páginas de poesía reunida.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781716131264",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "49362b9e2b694f6d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

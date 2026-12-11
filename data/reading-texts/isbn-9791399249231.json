@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andanzas de una cabeza (BIBLIOTECA DIBUJADA), de Susana Benet Fayos, se dirige a lectores de fantasía interesados en el cómic y la narración gráfica. Sus 72 páginas permiten abordar una obra breve, mientras que quienes buscan una novela extensa en prosa encontrarán un planteamiento formal diferente.",
+      "texto": "Se dirige a lectores que disfrutan de la narrativa gráfica con componentes fantásticos y humorísticos. Sus 72 páginas ofrecen una extensión reducida frente a otros tipos de lectura, especialmente para quienes prefieren el cómic a las novelas de fantasía escritas exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Andanzas de una cabeza (BIBLIOTECA DIBUJADA) cuenta con una edición en tapa blanda de 72 páginas, publicada en castellano por Ediciones Orígenes, SL. Su extensión y encuadernación permiten transportarla y leerla en papel sin manejar un volumen de gran tamaño.",
+      "texto": "La edición en tapa blanda contiene 72 páginas en castellano y conserva la disposición impresa de la narrativa gráfica. Su extensión y encuadernación flexible permiten transportarla con facilidad y recorrer sus páginas en sesiones breves, manteniendo la relación entre texto e imagen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Andanzas de una cabeza (BIBLIOTECA DIBUJADA) comparte el componente fantástico con Cabezones del universo. El volumen de Susana Benet Fayos combina fantasía y humor en 72 páginas, mientras que Enrique Vegas sitúa su propuesta en un escenario galáctico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388441271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56866896ccc8724f",
+  "fuente_hash": "5b4ec1a1f08421ac",
   "origen": "chatgpt-web"
 }

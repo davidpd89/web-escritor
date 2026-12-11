@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Street Fighter VS Darkstalkers se dirige a lectores juveniles interesados en los cómics de fantasía y aventuras vinculados a videojuegos. Su planteamiento gráfico lo diferencia de las novelas juveniles escritas únicamente en prosa, por lo que responde a una forma distinta de lectura.",
+      "texto": "Street Fighter VS Darkstalkers encaja con lectores juveniles que disfrutan de las aventuras fantásticas en formato de cómic. Su narración gráfica responde menos a los gustos de quienes prefieren novelas desarrolladas exclusivamente mediante prosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Street Fighter VS Darkstalkers se publica en tapa dura, con 256 páginas en castellano. Esta edición de Moztros Producciones SL permite conservar el cómic en un volumen físico de cubierta rígida, tanto para consulta posterior como para incorporarlo a una colección.",
+      "texto": "Las 256 páginas en tapa dura configuran una edición física destinada a la lectura y conservación del cómic. La encuadernación rígida protege las cubiertas durante las consultas repetidas y resulta práctica para mantener el volumen en una colección.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Street Fighter VS Darkstalkers comparte con Albus cambia el mundo vol.1 el ámbito de las aventuras fantásticas narradas gráficamente. Mientras este último presenta una entrega numerada, Street Fighter VS Darkstalkers plantea desde su título un enfrentamiento entre dos universos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055478"
       ]
     }
   ],

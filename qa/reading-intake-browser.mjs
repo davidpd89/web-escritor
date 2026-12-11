@@ -37,7 +37,7 @@ try {
     // El H1 es el título limpio (display_title): un prefijo no vacío del original, sin el paréntesis de colección.
     const h1 = await page.locator('main h1').innerText();
     assert.ok(h1 && b.titulo.startsWith(h1), `${b.slug}: «${h1}» no es prefijo de «${b.titulo}»`);
-    await page.locator('.catalogue-book-cover').evaluate(img => img.decode());
+    await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     // The main button names the edition it sells: «Comprar en Amazon · Tapa dura».
     const search = page.locator('a.catalogue-buy-link');
     assert.match(await search.textContent(), /^Comprar en Amazon(\s|$)/);

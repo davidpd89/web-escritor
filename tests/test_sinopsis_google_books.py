@@ -1,6 +1,8 @@
 """P1-11: sinopsis de respaldo desde Google Books, solo con ISBN exacto, en español y con procedencia https."""
 import sys
 import unittest
+from unittest.mock import patch
+from urllib.error import HTTPError
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -64,6 +66,37 @@ class PlazoSinopsisTest(unittest.TestCase):
 
 
 class SinopsisGoogleTest(unittest.TestCase):
+    def test_error_de_un_isbn_no_impide_consultar_los_siguientes(self):
+        for error in (None, OSError('timeout'), HTTPError('https://example.test', 500, 'error', {}, None)):
+            with self.subTest(error=error):
+                cat = {'libros': [libro('9788400000001'), libro('9788400000002')]}
+                intentos, fallos, llamadas = {}, {}, []
+
+                def consulta(isbn):
+                    llamadas.append(isbn)
+                    if isbn.endswith('1'):
+                        if isinstance(error, Exception):
+                            raise error
+                        return error
+                    return volumen(isbn)
+
+                self.assertEqual(gb.rellenar(cat, consulta, intentos, HOY, fallos=fallos), 1)
+                self.assertEqual(llamadas, ['9788400000001', '9788400000002'])
+                self.assertEqual(intentos, {})
+                self.assertEqual(fallos, {})
+
+    def test_cuota_o_acceso_y_plazo_paran_sin_marcar(self):
+        for codigo in (403, 429):
+            cat = {'libros': [libro('9788400000001'), libro('9788400000002')]}
+            intentos = {}
+            with patch.object(gb, 'urlopen', side_effect=HTTPError('https://example.test', codigo, 'error', {}, None)) as red:
+                self.assertEqual(gb.rellenar(cat, gb.consulta_google(''), intentos, HOY), 0)
+            self.assertEqual(red.call_count, 1)
+            self.assertEqual(intentos, {})
+        with patch.object(gb, 'urlopen') as red:
+            gb.rellenar(cat, gb.consulta_google(''), intentos, HOY, parar=lambda: True)
+        red.assert_not_called()
+
     def test_rellena_con_isbn_exacto_y_procedencia(self):
         cat = {'libros': [libro('9788400000001')]}
         n = gb.rellenar(cat, volumen, {}, HOY)

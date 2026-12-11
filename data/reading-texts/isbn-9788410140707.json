@@ -4,11 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tinderella encaja con lectores adultos interesados en las relaciones personales, la búsqueda de identidad y la rivalidad entre hermanas. Se aleja de las historias centradas en la acción, pues aborda las exigencias estéticas de una familia aristocrática y los conflictos derivados de las citas y los engaños.",
+      "texto": "Tinderella, de Inés DMiguel, encaja con quien sigue narrativa contemporánea sobre citas, mentiras y búsqueda de lugar propio. Parte de Ella Tacón de Aguja, la hermana mediana que crece invisible entre Marlene y Olivia, en una casa acomodada marcada por el culto a la imagen; quien no quiera una trama de familia, identidad en ruina y sin princesa que rescatar, no lo busca aquí.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 608 páginas aguantan la relectura y el préstamo entre amigas. En Kindle, Tinderella se lleva entero en el móvil y permite retomar la lectura entre citas sin cargar peso.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte el foco en mujeres y roles actuales, pero desde una coautoría a dos voces. (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, también aborda relaciones en clave contemporánea, con otra autoría y un planteamiento distinto dentro del mismo catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388058615"
       ]
     },
     {
@@ -19,21 +41,13 @@
         "sinopsis_editorial",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tinderella está disponible en tapa blanda y Kindle, con una edición impresa de 608 páginas publicada por NdeNovela. El volumen en rústica con solapas permite conservar la novela en papel, mientras que Kindle facilita llevar una obra de esta extensión en el móvil o en un lector electrónico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: repite otro bloque",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "fuente_hash": "22a70278775e1cca",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

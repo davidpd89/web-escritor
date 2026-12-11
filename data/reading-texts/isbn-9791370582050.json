@@ -4,33 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biblioteca vertigo the sandman 02. casa de muñecas encaja con lectores interesados en cómics de autoría compartida y colecciones de narrativa gráfica. El título identifica esta entrega como la 02, por lo que resulta menos apropiada para quien busque empezar una colección desde su primer volumen.",
+      "texto": "Encaja con lectores de fantasía que prefieren la narración mediante imágenes y viñetas. Sus 232 páginas corresponden a una obra de autoría compartida, distinta de las novelas fantásticas escritas exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Biblioteca vertigo the sandman 02. casa de muñecas es de tapa blanda bunko y contiene 232 páginas en castellano. Su presentación física facilita incorporarla a una colección de cómics y leerla sin pantalla; Panini DC es la editorial responsable de esta edición.",
+      "texto": "La edición en tapa blanda de tipo bunko reúne 232 páginas de narrativa gráfica. Esta encuadernación reduce el peso de la cubierta y facilita el almacenamiento junto a otros volúmenes de la colección.",
       "evidencias": [
-        "titulo",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca vertigo the sandman 02. casa de muñecas comparte con Coraline la participación de Neil Gaiman en su autoría. Coraline presenta a una protagonista que encuentra una versión alternativa de su hogar, mientras que Biblioteca vertigo the sandman 02. casa de muñecas es un cómic firmado también por Chris Bachalo, Michael Zulli, Mike Dringenberg y Steve Parkhouse.",
+      "texto": "Coraline comparte con esta obra la presencia de la fantasía y la participación de Neil Gaiman. La diferencia reside en la autoría: Coraline figura bajo su nombre, mientras que Biblioteca vertigo the sandman 02. casa de muñecas reúne el trabajo de varios autores.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
         "lib-0001"
@@ -39,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3f3330fbc78a91d",
+  "fuente_hash": "e29463bb32b8647a",
   "origen": "chatgpt-web"
 }

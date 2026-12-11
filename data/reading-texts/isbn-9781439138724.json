@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781439138724",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toma decisiones que no lamentarás (Making Great Decisions): Para alcanzar una vida sin límites (Atria Espanol) de T.D. Jakes encaja con lectores que buscan un texto de religión y espiritualidad sobre decisiones. No encaja con quien espere ficción o manual técnico, pues son 336 páginas de reflexión desde esa temática.",
+      "texto": "Toma decisiones que no lamentarás (Making Great Decisions): Para alcanzar una vida sin límites (Atria Espanol), de 【entity-T.D. Jakes¦canonical_name=T.D. Jakes】, encaja con lectores de desarrollo personal y de religión y espiritualidad. No encaja con quien no busque un texto de 336 páginas en esa línea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,29 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda y con 336 páginas permite subrayar y volver a pasajes. Ese formato de Atria resulta manejable para lectura continuada y para tenerlo a mano como consulta.",
+      "texto": "En tapa blanda, sus 336 páginas permiten lectura por capítulos y anotaciones al margen. Es el formato disponible en Atria para esta edición en castellano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con El poder del perdón: Perdona y serás perdonado (Atria Espanol) de T.D. Jakes, coincide en autor y en religión y espiritualidad, pero aquí el eje es decidir, no perdonar. Frente a 40 Días de Viaje en Silencio con Dios de Clara Duarte, ambos trabajan la vida cristiana, con una extensión menor en el segundo caso.",
+      "texto": "Respecto a El poder del perdón: Perdona y serás perdonado (Atria Espanol), del mismo 【entity-T.D. Jakes¦canonical_name=T.D. Jakes】, comparte autor, editorial Atria y encuadre en religión y espiritualidad. Toma decisiones que no lamentarás (Making Great Decisions): Para alcanzar una vida sin límites (Atria Espanol) suma 336 páginas centradas en decisiones, frente al enfoque del perdón del otro título.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781476725383",
-        "isbn-9798190512571"
+        "isbn-9781476725383"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8b5441f9da33a1f",
+  "fuente_hash": "d505b2a05419365e",
   "origen": "meta-web"
 }

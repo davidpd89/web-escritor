@@ -25,17 +25,22 @@ Los límites están en un único sitio, `scripts/build-reading-catalogue.py`, ju
 
 ## Contenido fijo de la tarjeta
 
-Cada tarjeta lleva siempre, en este orden:
+Cada tarjeta lleva siempre, en este orden (diseño sin caja, maqueta aprobada el 11/12/2026):
 
-1. Portada.
-2. Distintivo, si lo hay.
-3. Título en 2 líneas como máximo; el título completo va en `aria-label`.
-4. Autoría y editorial enlazadas.
-5. Páginas.
-6. Dos etiquetas como máximo.
-7. Descripción.
-8. Cuatro casillas de formato: tapa dura, tapa blanda, Kindle y audiolibro, con precio, «Ver precio» (solo el formato de la propia edición, aún sin precio barrido) o «Buscar» en esa sección de Amazon. Un formato hermano sin precio no se enlaza: puede estar agotado o ser otra edición.
-9. Botones «Comprar» y «Ver ficha».
+1. Portada, con el distintivo («Novedad» o «Próximamente») como cinta pequeña en su esquina inferior derecha.
+2. Fecha de publicación.
+3. Título en 3 líneas como máximo; el título completo va en `aria-label`.
+4. Autoría y editorial enlazadas, y páginas.
+5. Géneros como texto (`CARD_TAGS` como máximo), sin cajas ni colores.
+6. Descripción.
+7. Cuatro filas de formato: tapa dura, tapa blanda, Kindle y audiolibro, con precio, «Ver precio» (solo el formato de la propia edición, aún sin precio barrido) o «Buscar» en esa sección de Amazon. Un formato hermano sin precio no se enlaza: puede estar agotado o ser otra edición.
+8. Una fila de enlaces: «Ver ficha» y «Comprar en Amazon» (texto, no botón).
+
+Toda la tarjeta abre Amazon: el enlace del título se estira sobre ella (`::after`) y los demás enlaces (autor, editorial, género, formatos, «Ver ficha») quedan por encima y siguen a su destino.
+
+## Portada provisional
+
+Un libro sin cubierta editorial (`generated_cover`) lleva la portada que dibuja `scripts/portada_provisional.py`, el único componente: papel crema, doble filete dorado, título en Instrument Serif y autor y editorial en versalitas. Hay una sola variante (A), elegida a partir del ISBN (`variante()`). La web la pinta con marcado y CSS (`pcover*` en `assets/reading-catalogue.css`, en tarjetas, fichas y listas); `render()` dibuja la misma como imagen WebP para la ingesta, Telegram y Open Graph. No hay colores al azar.
 
 Comprar y la casilla del formato principal usan el mismo enlace de Amazon (`amazon_destination`).
 
@@ -44,7 +49,7 @@ Comprar y la casilla del formato principal usan el mismo enlace de Amazon (`amaz
 `tests/test_reading_card_contract.py` comprueba tres cosas:
 
 - las reglas, sobre casos límite;
-- todas las tarjetas publicadas: título, dos etiquetas como máximo, cuatro casillas de formato y «Ver ficha»;
+- todas las tarjetas publicadas: título, dos etiquetas como máximo, cuatro filas de formato y «Ver ficha»;
 - todas las fichas publicadas: enlace de compra, portada, autores, ISBN en los datos estructurados y editorial.
 
 Las fichas usan las mismas reglas, con `DETAIL_TAGS` en lugar de `CARD_TAGS`.

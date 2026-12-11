@@ -4,36 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La primera vez que le vi se dirige a lectores adultos que buscan suspense relacionado con desapariciones, persecuciones y secretos familiares. Su argumento gira alrededor de una amenaza persistente y una huida, por lo que encaja menos con quienes prefieren conflictos cotidianos sin peligro físico.",
+      "texto": "Encaja con quien disfruta de thrillers de huida y secretos familiares, con una protagonista y su hijastra perseguidas. No es para quien evite historias donde el peligro del pasado vuelve a alcanzar a la familia.",
       "evidencias": [
         "titulo",
-        "edad_recomendada",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un thriller de persecución construido sobre el regreso inesperado de una persona desaparecida. La incertidumbre acerca de quién amenaza a las protagonistas y qué ocurrió en el pasado sostiene el conflicto, mientras la relación entre madrastra e hijastra aporta una dimensión familiar a la investigación.",
+      "texto": "Propone una lectura de misterio y thriller donde Hannah lleva cinco años rehaciendo vida con su hijastra Bailey tras la desaparición de Owen. Al cruzarse con él en una muestra de Los Ángeles entiende que el peligro del que escaparon ha vuelto y ambas inician una huida con una historia oculta que podría destruirlas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La primera vez que le vi en tapa blanda con solapas contiene 288 páginas y permite conservarla en papel. La versión Kindle facilita llevar la novela en un lector electrónico o móvil sin transportar el volumen físico; ambas opciones corresponden a una misma historia de suspense.",
+      "texto": "En tapa blanda con solapas, sus 288 páginas de Roca Editorial se sostienen bien para lectura seguida y transporte. En Kindle, la misma extensión cabe entera en el móvil para avanzar por kilómetros de huida sin cargar peso.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, ambos se presentan como thriller, pero La primera vez que le vi se centra en la reaparición del marido de Hannah y la huida con su hijastra Bailey, con autoría de Laura Dave. Junto a A ciegas: 51 (Noches Negras), comparte tensión y persecución, aunque el de Josh Malerman lleva el conflicto a otro escenario y el de Dave lo ancla en la reconstrucción familiar tras una desaparición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063",
+        "isbn-9791387690458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3646f820e7606f08",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

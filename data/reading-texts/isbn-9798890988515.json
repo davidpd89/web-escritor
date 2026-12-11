@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798890988515",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡La Srta. Lulú no sabe ni la U! / Miss Daisy Is Crazy!: 1 (Una Escuela Rara) se orienta a lectores interesados en historias de ambiente escolar y familiar. Su título sitúa el foco en una profesora y su extensión de 96 páginas lo aleja de las novelas largas o de los manuales extensos de crianza.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan del humor relacionado con el colegio y sus profesores. Sus 96 páginas permiten plantearlo como una lectura autónoma de extensión reducida, menos ajustada a quienes buscan aventuras largas o historias de temática adulta.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,20 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡La Srta. Lulú no sabe ni la U! / Miss Daisy Is Crazy!: 1 (Una Escuela Rara) puede leerse en tapa blanda o Kindle. La edición impresa reúne 96 páginas y permite prestarlo físicamente; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "La tapa blanda ofrece una lectura de 96 páginas que puede llevarse en la mochila y utilizarse durante los ratos libres del colegio. La versión Kindle permite ajustar el tamaño de letra y continuar la lectura en dispositivos compatibles, una ventaja para quienes están adquiriendo soltura lectora.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El Más Gallina / Fight or Flight (Diario del Wimpy Kid) su orientación hacia el público infantil y el humor. Dan Gutman sitúa la comicidad en el entorno escolar y la figura de una profesora, mientras que el título de Jeff Kinney pertenece a una colección presentada como diario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890989772"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "ac449791243198ef",
+  "fuente_hash": "64f5e705bf9c3100",
   "origen": "chatgpt-web"
 }

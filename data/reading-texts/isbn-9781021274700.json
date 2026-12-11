@@ -1,42 +1,39 @@
 {
   "id": "isbn-9781021274700",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una versión castellana de la Biblia basada en la Vulgata Latina y acompañada de notas católicas. Sus 748 páginas y su orientación interpretativa resultan menos apropiadas para quien quiera una introducción breve a la historia de la religión.",
+      "texto": "Encaja con lectores interesados en el estudio de los textos bíblicos desde la tradición interpretativa católica. Su extensión de 748 páginas y la presencia de anotaciones responden a una lectura detenida, frente a quien busca una introducción religiosa breve.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en castellano el 18 de julio de 2023, con 748 páginas en tapa blanda. El título la identifica como el volumen 1 de la traducción anotada atribuida a Felipe Scio de San Miguel (Bishop).",
+      "texto": "Legare Street Press publicó esta edición en castellano en 2023, con 748 páginas y encuadernación en tapa blanda. El título identifica el ejemplar como el volumen 1 de una traducción bíblica acompañada de anotaciones de orientación católica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
         "formato_edicion",
-        "idioma"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 748 páginas de este volumen en soporte impreso. Su extensión favorece una lectura por secciones y la consulta puntual de las anotaciones, con la posibilidad de marcar pasajes directamente sobre papel.",
+      "texto": "La edición en tapa blanda reúne 748 páginas en un volumen físico destinado a la lectura y la consulta. Su extensión favorece el uso sobre una mesa, especialmente cuando se desea tomar apuntes o señalar pasajes durante el estudio.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Santa Biblia: Traducida Al Español De La Vulgata Latina Y Anotada Conforme Al Sentido De Los Santos Padres Y Espositores Católicos; Volume 6 comparte con esta edición la autoría de Felipe Scio de San Miguel (Bishop) y el enfoque de traducción comentada. El título identifica aquella edición como el volumen 6 frente al volumen 1 de esta ficha.",
+      "texto": "La Santa Biblia: Traducida Al Español De La Vulgata Latina Y Anotada Conforme Al Sentido De Los Santos Padres Y Espositores Católicos; Volume 6 comparte autoría, procedencia del texto bíblico y orientación de las anotaciones. La diferencia entre ambos títulos reside en la numeración del volumen: 1 frente a 6.",
       "evidencias": [
         "titulo",
         "autores",
@@ -49,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6257bd850f144bb1",
+  "fuente_hash": "58a3ad2c4d2903c0",
   "origen": "chatgpt-web"
 }

@@ -4,43 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para bebés y niños pequeños que exploran los libros mediante el tacto y la escucha, especialmente durante la época navideña. Su propuesta sensorial se aleja de los cuentos destinados a lectores autónomos que buscan una historia desarrollada.",
+      "texto": "Está pensado para bebés y niños pequeños que disfrutan tocando y escuchando. No encaja con quien busca una novela juvenil o un libro de texto con capítulos largos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El niño participa tocando las superficies suaves de las páginas para activar los sonidos de los personajes. Un adulto puede acompañar la exploración y animarle a imitar los ruidos, hasta llegar al cierre musical en el que intervienen todos los personajes.",
+      "texto": "Se juega tocando las suaves zonas sensoriales para que cada personaje invernal haga un sonido. Al final, todos los personajes hacen ruido a la vez en un cierre musical pensado para que los más pequeños bailen.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física es un libro de cartón de 10 páginas concebido para la manipulación infantil. Sus páginas rígidas y superficies sensoriales permiten que los pequeños participen mediante el contacto directo, una parte fundamental de la actividad de lectura.",
+      "texto": "Se publica en Tapa dura como libro de cartón de 10 páginas de Ediciones Usborne. El cartón rígido aguanta tirones y el uso de las zonas sensoriales, y las 10 páginas permiten una lectura completa en pocos minutos con sonido en cada apertura.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) el propósito de entretener al público infantil mediante el humor. Sin embargo, este libro utiliza estímulos táctiles y sonoros para bebés y niños pequeños, mientras que el otro presenta historias breves.",
+      "texto": "Se parece a 100 juegos divertidos- princesas y unicornios por proponer interacción directa para preescolares, pero cambia princesas por un muñeco de nieve navideño. Frente a 100 juegos divertidos - el fútbol, mantiene la idea de juego, aunque aquí el juego es sensorial y sonoro y no de actividades deportivas.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427256774"
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5b4243a9ba7e3c16",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

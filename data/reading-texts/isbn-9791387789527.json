@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los fundamentos de la lógica, la fenomenología y la metafísica. Su orientación teórica responde a intereses distintos de quienes buscan consejos prácticos o reflexiones sobre situaciones cotidianas.",
+      "texto": "Se dirige a estudiantes y lectores interesados en los fundamentos del pensamiento lógico y la metafísica. Su orientación teórica encaja menos con quienes buscan reflexiones filosóficas aplicadas a problemas cotidianos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,19 +12,33 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Emil Lask estudia el alcance de la forma lógica dentro del pensamiento filosófico. El planteamiento vincula cuestiones de lógica con problemas propios de la fenomenología y la metafísica, desde una perspectiva centrada en los conceptos.",
+      "texto": "Emil Lask aborda el alcance de la forma lógica y su relación con los fundamentos conceptuales de la filosofía. El problema central consiste en delimitar el ámbito de aplicación de dicha forma, una cuestión vinculada a la metafísica. El volumen desarrolla este asunto a lo largo de 296 páginas, desde una perspectiva teórica más próxima al estudio filosófico que a la enseñanza práctica de la lógica.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 296 páginas en castellano. El soporte impreso permite tomar anotaciones al margen, señalar pasajes y recuperar conceptos durante una lectura de estudio.",
+      "texto": "La edición en tapa blanda tiene 296 páginas. Para una lectura filosófica centrada en conceptos abstractos, el ejemplar impreso permite subrayar términos, anotar relaciones entre ideas y regresar a pasajes anteriores.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, comparte con la obra de Emil Lask el interés por cuestiones filosóficas fundamentales. Aristóteles centra su atención en el alma, mientras que Emil Lask estudia el alcance de la forma lógica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788424939397"
       ]
     }
   ],

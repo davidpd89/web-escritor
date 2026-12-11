@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788467941814",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue Neun 04: 4, de Tsutomu Takahashi, y busca cómic y novela gráfica con fondo de novela histórica y misterio y thriller. No encaja tanto con quien no quiere una entrega numerada de una serie en curso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda según formatos_disponibles, en la edición de 【entity-Norma Editorial¦canonical_name=Norma Editorial】 de 192 páginas. Ese formato mantiene el tomo ligero para llevar y guardar en estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Jumbo Max 07: 7 y Detonation Island 06: 6, los tres son de Tsutomu Takahashi y pertenecen a series numeradas. Se diferencian por la trama de cada serie, aunque comparten autor y formato de entrega en tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467976847",
+        "isbn-9788467970548"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1c1bd878af00a879",
+  "origen": "meta-web"
+}

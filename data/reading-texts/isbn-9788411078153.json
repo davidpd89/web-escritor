@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patria (edición 10 aniversario con cantos tintados) (Andanzas) se dirige a lectores adultos de narrativa contemporánea con interés por los conflictos históricos y políticos. Su clasificación temática la sitúa lejos de la fantasía o de las novelas centradas exclusivamente en relaciones románticas.",
+      "texto": "Encaja con lectores interesados en novelas contemporáneas que incorporan cuestiones históricas y políticas. Sus 736 páginas requieren mayor dedicación que una lectura breve y responden a intereses distintos de quienes buscan ficción centrada exclusivamente en el entretenimiento.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Patria (edición 10 aniversario con cantos tintados) (Andanzas) se distingue por su presentación conmemorativa y la coloración de los bordes de las páginas. Tusquets Editores publica esta edición en castellano, dentro de la colección Andanzas, en septiembre de 2026.",
+      "texto": "La presentación del 10 aniversario se distingue por los cantos tintados y la encuadernación en tapa dura. Tusquets Editores publica esta versión en castellano con una extensión de 736 páginas, dentro de la colección Andanzas.",
       "evidencias": [
         "titulo",
         "editorial",
         "idioma",
-        "fecha_publicacion"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura de Tusquets Editores, con 736 páginas. Por su extensión y encuadernación, está orientada a la lectura en papel y a conservar el ejemplar; los cantos tintados añaden un rasgo visual a su presentación como regalo.",
+      "texto": "La tapa dura proporciona una estructura rígida a un volumen de 736 páginas, especialmente útil para conservarlo y releerlo. Los cantos tintados añaden un acabado decorativo a esta presentación de aniversario, cuyo grosor favorece la lectura en casa frente al transporte cotidiano.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El niño (Andanzas) comparte autor con esta novela y también aborda circunstancias vinculadas al pasado reciente. La diferencia de enfoque reside en que El niño (Andanzas) parte de un accidente real y sus consecuencias familiares, mientras que esta obra incorpora cuestiones relacionadas con el poder y la política.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411074445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4162233dd96dfa7f",
+  "fuente_hash": "bdc46e7be5900955",
   "origen": "chatgpt-web"
 }

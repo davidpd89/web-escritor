@@ -1,40 +1,39 @@
 {
   "id": "isbn-9788469646472",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en las aventuras de Astérix, los personajes de cómic y las historias ambientadas en épocas pasadas. Su formato de álbum se aleja de las novelas históricas extensas y de los ensayos sobre acontecimientos reales.",
+      "texto": "Está dirigido a lectores infantiles y juveniles que disfrutan de las aventuras humorísticas narradas mediante viñetas, además de adultos aficionados al personaje. Su formato de cómic ofrece una experiencia distinta de las novelas de aventuras escritas en prosa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Astérix y los normandos. Edición especial es una publicación en castellano de Editorial Bruño, fechada el 24 de septiembre de 2026. Esta edición se presenta en tapa dura, contiene 64 páginas y está identificada expresamente como especial en su título.",
+      "texto": "El volumen se presenta expresamente como una edición especial de Astérix y los normandos. Editorial Bruño publica esta versión en castellano, con 64 páginas y encuadernación rígida, características que favorecen su conservación como ejemplar de colección.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece las 64 páginas del álbum en un ejemplar físico, adecuado para conservarlo o regalarlo. Kindle permite leer Astérix y los normandos. Edición especial en formato digital, sin necesidad de transportar el libro impreso.",
+      "texto": "La tapa dura reúne 64 páginas y facilita la lectura compartida del cómic en un soporte físico resistente al manejo frecuente. La versión Kindle permite llevar la aventura en un dispositivo compatible, aunque una pantalla pequeña puede dificultar la apreciación de las viñetas.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lucky luke 2 - cañón apache: Cañón apache y Lucky luke 3 - en canadá: Lucky luke en canadá comparten con el álbum de Astérix la autoría de René Goscinny. La diferencia reside en los personajes y escenarios de cada serie, con referencias a los normandos en este álbum y otros contextos en los títulos de Lucky Luke.",
+      "texto": "Lucky luke 1 Jesse James: Jesse James comparte la autoría de René Goscinny con Astérix y los normandos. Edición especial. Ambos títulos permiten explorar aventuras protagonizadas por personajes de series diferentes bajo la firma del mismo autor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,13 +41,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399214048",
-        "isbn-9791399214017"
+        "isbn-9791399214031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eaa5db488cb576d8",
+  "fuente_hash": "e78708526f26186d",
   "origen": "chatgpt-web"
 }

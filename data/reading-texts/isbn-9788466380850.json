@@ -4,56 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas), de Jorge Luis Borges, se dirige a quienes prefieren los relatos y los clásicos literarios frente a una novela extensa. Su clasificación como narrativa y relatos la distingue de los libros organizados alrededor de una única trama novelesca.",
+      "texto": "Se dirige a lectores adultos interesados en los clásicos literarios y en la narrativa breve. Su estructura de relatos permite distribuir la lectura en sesiones independientes, frente a quienes prefieren seguir una única historia extensa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas) se presenta como una edición especial conmemorativa de Penguin Bolsillo. Publicada el 26 de marzo de 2025, reúne 224 páginas en castellano y utiliza una encuadernación de tapa dura, rasgos que identifican esta versión editorial.",
+      "texto": "Penguin Bolsillo publicó esta edición especial conmemorativa el 26 de marzo de 2025. Presenta los relatos de Jorge Luis Borges en un volumen de 224 páginas, encuadernado en tapa dura y con ISBN 9788466380850.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formato_edicion",
+        "isbn13",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas) se ofrece en tapa dura. Las 224 páginas de esta edición de Penguin Bolsillo reúnen relatos en un volumen físico que puede consultarse por piezas independientes y cuya cubierta rígida favorece su conservación.",
+      "texto": "La tapa dura proporciona mayor protección exterior para conservar el volumen, regalarlo o releer sus relatos. Con 224 páginas, mantiene una extensión contenida para una edición conmemorativa destinada a la biblioteca personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ficciones (Hispánica), de Jorge Luis Borges, permite comparar otra presentación de la misma obra con Ficciones (edición especial conmemorativa) (Best Seller | Ediciones Conmemorativas). También puede considerarse El Aleph (Hispánica), del mismo autor: comparte la autoría, pero corresponde a un título distinto, mientras que la edición conmemorativa de Ficciones se distingue por su tapa dura y sus 224 páginas.",
+      "texto": "Ficciones (Hispánica) permite acceder a la misma obra de Jorge Luis Borges, mientras que esta edición se distingue por su presentación conmemorativa en tapa dura. Cuentos completos (edición especial en tapa dura) amplía el alcance de la lectura al reunir la totalidad de su producción cuentística.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "edicion",
-        "numero_paginas"
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791387846114",
+        "isbn-9788466392297",
         "isbn-9791387846107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "342e29a478dd82cd",
+  "fuente_hash": "a6e84665bf3a65df",
   "origen": "chatgpt-web"
 }

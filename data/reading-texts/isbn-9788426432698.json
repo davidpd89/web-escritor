@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan una novela histórica extensa y disfrutan de la narrativa de Markus Zusak. Su clasificación combina historia, misterio y aventuras, por lo que se diferencia de los ensayos históricos y de las novelas centradas exclusivamente en el romance.",
+      "texto": "Encaja con lectores de novela histórica que también disfrutan de las aventuras y los elementos de misterio. Sus 576 páginas requieren mayor dedicación que una lectura breve y su naturaleza narrativa la diferencia de los libros destinados al estudio de la historia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Lumen publicó esta edición especial por el 20º aniversario el 23 de octubre de 2025. Se presenta en tapa blanda, contiene 576 páginas y mantiene el título La ladrona de libros, de Markus Zusak, en una versión editorial identificada por la conmemoración.",
+      "texto": "Se trata de la edición especial por el 20º aniversario, publicada por Lumen en octubre de 2025. El volumen contiene 576 páginas en castellano y presenta una encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato de esta edición conmemorativa de 576 páginas. Permite manejar el volumen sin la rigidez de una cubierta dura, aunque su extensión sigue siendo considerable para transportarlo a diario; también puede conservarse como edición de aniversario.",
+      "texto": "La edición en tapa blanda permite disponer de las 576 páginas en un volumen físico con cubierta flexible. Su encuadernación facilita el manejo durante sesiones prolongadas de lectura y permite conservar el ejemplar conmemorativo del aniversario.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Tres perros salvajes (Narrativa), también de Markus Zusak. Frente a ese título, esta obra pertenece a la novela histórica e incorpora elementos de misterio y aventuras, además de presentarse en una edición conmemorativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788426431738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3dcb43e2b5f381e",
+  "fuente_hash": "31ec811ec704c518",
   "origen": "chatgpt-web"
 }

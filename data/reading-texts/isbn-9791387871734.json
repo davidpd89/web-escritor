@@ -4,38 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan misterio, persecuciones y componentes románticos dentro de una misma novela. Su combinación de aventuras y suspense la distancia de una historia centrada exclusivamente en las relaciones sentimentales o de una narración realista sin intriga.",
+      "texto": "Se dirige a lectores juveniles que buscan una combinación de relaciones románticas, misterio y suspense. El componente de amenaza que plantea su título lo distancia de las historias sentimentales centradas exclusivamente en la relación amorosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Bolsillo se presenta expresamente como revisada por Ariana Godoy y está publicada en castellano. Tiene 448 páginas, aparece fechada el 16 de julio de 2026 y el título la identifica como DARKS 1, lo que permite distinguirla de otras presentaciones de la obra.",
+      "texto": "Esta publicación de bolsillo presenta una versión revisada por Ariana Godoy. Penguin Bolsillo la editó el 16 de julio de 2026 en castellano y con una extensión de 448 páginas. El título lo identifica como el n.º 1 de DARKS.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "edicion",
-        "numero_paginas",
         "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción recogida es la tapa blanda en formato de bolsillo, con 448 páginas. Frente a una encuadernación rígida, el bolsillo facilita transportar una novela de esta extensión y guardarla en espacios reducidos; esta presentación pertenece al sello Penguin Bolsillo.",
+      "texto": "Las 448 páginas se presentan en tapa blanda y formato de bolsillo, con una cubierta flexible para transportar el ejemplar. Esta versión impresa contiene la revisión realizada por la propia autora y permite repartir la lectura en distintas sesiones.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El vínculo más directo se encuentra en Fleur. Mi desesperada decisión (DARKS 0) (Best Seller | Ficción), también escrita por Ariana Godoy. Ambas novelas pertenecen a DARKS, pero sus títulos las sitúan en posiciones diferentes dentro de la serie, una distinción relevante para quienes organizan sus lecturas por entregas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387871697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22aaa14d305fe9c0",
+  "fuente_hash": "a8643c4255b8a35e",
   "origen": "chatgpt-web"
 }

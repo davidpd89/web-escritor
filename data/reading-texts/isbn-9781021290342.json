@@ -1,39 +1,50 @@
 {
   "id": "isbn-9781021290342",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el teatro clásico y en la comparación de textos latinos con sus traducciones castellanas. La recopilación de comedias responde a un interés literario y teatral, más que a la búsqueda de una novela humorística contemporánea.",
+      "texto": "Se dirige a lectores interesados en el teatro clásico, la comedia y la traducción de textos latinos al castellano. Encaja menos con quienes buscan una novela contemporánea o una narración de aventuras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Legare Street Press apareció el 18 de julio de 2023 y reúne 418 páginas en tapa blanda. El título señala que las comedias siguen la edición de Faerno y se presentan impresas en latín y traducidas al castellano, rasgos que permiten identificar el contenido textual de este volumen.",
+      "texto": "Legare Street Press publicó esta edición en 2023, con 418 páginas y encuadernación en tapa blanda. El título identifica una recopilación de comedias que toma como referencia la edición de Faerno e incorpora su traducción castellana.",
       "evidencias": [
+        "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 418 páginas se ofrecen en tapa blanda, apropiada para manejar el volumen durante la lectura de las comedias. La edición física permite volver a escenas concretas y consultar la presentación latina y castellana mencionada en el título.",
+      "texto": "La tapa blanda permite reunir las 418 páginas de teatro en un volumen de consulta física. El formato facilita alternar la lectura de las comedias con la revisión de pasajes concretos y la toma de anotaciones.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adolescentes. Antología de obras breves teatrales la reunión de varias piezas dramáticas en un volumen. La diferencia está en que esta recopilación recoge comedias clásicas traducidas del latín, mientras que la antología reúne obras breves de temática adolescente.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bdb28b21b6b4a36",
+  "fuente_hash": "cdb24692192c2437",
   "origen": "chatgpt-web"
 }

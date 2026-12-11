@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aventura de gabi en el estadio metropolitano encaja con lectores que buscan aventuras breves vinculadas a un estadio. Con 48 páginas y texto en castellano, se aleja de las novelas largas y de las lecturas centradas en asuntos ajenos a la aventura.",
+      "texto": "Encaja con niños que sienten curiosidad por las aventuras relacionadas con el fútbol y los recintos deportivos. Sus 48 páginas ofrecen una extensión adecuada para sesiones cortas de lectura, frente a quienes buscan relatos más extensos o explicaciones sobre las reglas del deporte.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La aventura de gabi en el estadio metropolitano es de tapa dura y contiene 48 páginas. Este formato permite conservar el libro como objeto físico y regalarlo; su extensión resulta manejable para quien prefiere lecturas cortas en papel.",
+      "texto": "La tapa dura proporciona una cubierta resistente para conservar las 48 páginas de esta edición en castellano. Su extensión permite compartir la lectura entre adultos y niños en sesiones breves, mientras que la encuadernación protege el libro durante su uso habitual.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura de gabi en el estadio metropolitano comparte orientación infantil y autoría colectiva con Busca y encuentra: Monstruos. El primero plantea una aventura en un escenario futbolístico, mientras que el segundo centra la actividad lectora en localizar elementos dentro de diez escenas pobladas por criaturas fantásticas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410333963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f38ac0505df7041e",
+  "fuente_hash": "630ad20238669106",
   "origen": "chatgpt-web"
 }

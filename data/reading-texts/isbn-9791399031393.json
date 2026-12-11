@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las fuerzas del Mall: 10 (Poesía El Garaje) está dirigido a lectores de poesía en castellano, especialmente a quienes buscan libros de extensión breve. Sus 84 páginas y su clasificación poética lo separan de las novelas de argumento continuado y de los manuales de escritura.",
+      "texto": "Encaja con lectores de poesía en castellano que buscan un volumen breve para alternar con otras lecturas. Sus 84 páginas permiten distribuir la lectura en sesiones cortas, mientras que quienes buscan una historia desarrollada mediante capítulos narrativos encontrarán una propuesta literaria diferente.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las fuerzas del Mall: 10 (Poesía El Garaje) cuenta con una edición en tapa blanda de 84 páginas, publicada por El Garaje Ediciones S.l. Su extensión permite transportar el ejemplar con facilidad y volver a consultar los textos en papel, sin necesidad de una pantalla.",
+      "texto": "La edición en tapa blanda contiene 84 páginas de poesía en castellano. Su extensión reducida y la encuadernación flexible favorecen el transporte y la lectura intermitente, especialmente cuando se alternan los poemas con otros libros.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "numero_paginas",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(B)andadas y Las fuerzas del Mall: 10 (Poesía El Garaje) son obras de autores distintos que pueden compararse dentro de la lectura poética. 12 sones para 12 poetas ofrece otra referencia: su título anuncia una estructura vinculada a doce poetas, mientras que el libro de Carlos Mazarío Torrijos se identifica por su pertenencia a Poesía El Garaje.",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, y (B)andadas, de David Rejas Plazas, ofrecen alternativas dentro de la lectura poética. Las fuerzas del Mall: 10 (Poesía El Garaje) se distingue por la autoría de Carlos Mazarío Torrijos y por presentar su propuesta en un volumen de 84 páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791388532122",
-        "isbn-9791387753689"
+        "isbn-9789560116741"
       ]
     }
   ],

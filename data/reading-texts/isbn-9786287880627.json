@@ -4,22 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin remedio / No Remedy se dirige a lectores adultos interesados en narrativa literaria con componentes políticos. Su inclusión entre los clásicos y la narrativa contemporánea lo aleja de las lecturas centradas en la fantasía o en la resolución de un misterio como conflicto principal.",
+      "texto": "Se orienta a lectores de narrativa contemporánea interesados en cuestiones relacionadas con el poder y la política. Sus 648 páginas plantean una lectura de mayor extensión que la buscada por quienes prefieren relatos breves.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sin remedio / No Remedy se ofrece en tapa blanda, con 648 páginas en castellano. La edición de Alfaguara permite leer una obra extensa en papel y conservarla en una biblioteca de narrativa literaria, sin necesidad de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda reúne 648 páginas en un volumen físico. Por su extensión, permite distribuir la lectura en varias sesiones y utilizar marcadores para retomar los pasajes anteriores.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Demonios bajo la cama (SUSPENSE / THRILLER), de Javier Chicote, constituye otra opción dentro de la narrativa de ficción. La diferencia está en su orientación hacia el suspense, frente al tratamiento del poder y la política asociado a Sin remedio / No Remedy.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410645615"
       ]
     }
   ],

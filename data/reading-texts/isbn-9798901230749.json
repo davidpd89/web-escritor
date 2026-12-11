@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone encaja con lectores infantiles y juveniles que buscan fantasía y aventuras. Sus 288 páginas en castellano requieren una lectura más prolongada que la de un cuento breve; resulta menos afín a quien prefiere relatos cotidianos sin elementos fantásticos.",
+      "texto": "Encaja con lectores infantiles y juveniles que disfrutan de las aventuras fantásticas y los mundos mágicos. Sus 288 páginas plantean una lectura más extensa que la de un cuento breve, especialmente para quienes están adquiriendo autonomía lectora.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Harry Potter Y La Piedra Filosofal / Harry Potter and the Philosophers Stone se ofrece en tapa blanda y Kindle. La primera permite leer sus 288 páginas en papel y conservar el volumen en una estantería; Kindle facilita llevar la misma lectura en un dispositivo sin transportar el libro físico.",
+      "texto": "La tapa blanda ofrece una edición física de 288 páginas que puede incorporarse a una biblioteca infantil o juvenil. La versión Kindle permite continuar la lectura en dispositivos compatibles, ajustar el tamaño de letra y prescindir del peso del ejemplar impreso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte universo fantástico y autoría con Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter). Ambas obras son de J.K. Rowling, pero ofrecen experiencias diferentes: una lectura de aventuras frente a un compendio dedicado a las criaturas del mundo mágico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466395687",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "424042dba3a9d8db",
+  "fuente_hash": "d01e91007800a115",
   "origen": "chatgpt-web"
 }

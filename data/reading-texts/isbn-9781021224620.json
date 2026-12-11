@@ -1,29 +1,49 @@
 {
   "id": "isbn-9781021224620",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la correspondencia religiosa y en la espiritualidad cristiana. Las referencias a la virtud, los vicios y el fervor espiritual lo alejan de una biografía convencional o de una historia política de las misiones.",
+      "texto": "Encaja con lectores interesados en la espiritualidad cristiana a través de la correspondencia religiosa y las reflexiones sobre la conducta moral. Queda fuera de las preferencias de quienes buscan una novela de aventuras o ejercicios prácticos de desarrollo personal.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura adopta una forma epistolar y aborda cuestiones relacionadas con la virtud y el rechazo de los vicios. El interés del conjunto reside en conocer el pensamiento religioso de Francisco Javier (Santo) mediante sus cartas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 412 páginas en castellano y pertenece a una edición de Legare Street Press. El soporte impreso permite consultar cartas y volver a fragmentos concretos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 412 páginas en castellano. La estructura epistolar permite distribuir la lectura en sesiones dedicadas a distintas cartas y utilizar el ejemplar físico para realizar anotaciones sobre las reflexiones religiosas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion en su interés por la conducta desde una perspectiva cristiana. La diferencia está en el planteamiento: uno aborda los obstáculos para evangelizar y el otro presenta reflexiones religiosas mediante cartas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798988975045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f669e26513e7f9d",
+  "fuente_hash": "7684537c951dfc30",
   "origen": "chatgpt-web"
 }

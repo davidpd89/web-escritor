@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788466341851",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de tiras breves de humor y cómic y novela gráfica que disfrutan del trazo de 【entity-Liniers¦canonical_name=Liniers】 en formato corto. No encaja con quien busca novela larga o reportaje, porque Para gustos, colores (Best Seller | Cómic) consta de 80 páginas en libro de bolsillo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 80 páginas pesan poco y se abren bien para releer tiras sueltas de Para gustos, colores (Best Seller | Cómic). La edición en libro de bolsillo de Debolsillo cabe en bolso o mochila y se lleva a cualquier sitio.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La imaginación al poder (Best Seller | Cómic), de 【entity-Liniers¦canonical_name=Liniers】, comparte autor y formato de bolsillo con tiras breves, aunque cambia la selección de viñetas. Con Diario de una ansiosa: Historias de mi supuesta vida adulta (Random Cómics), de 【entity-Beth Evans¦canonical_name=Beth Evans】, coincide en humor cotidiano contado en cómic, con otra autoría y otro tono.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466342254",
+        "isbn-9788417247010"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "39e2048a4ad544bd",
+  "origen": "meta-web"
+}

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "John Ford (ESCRITOS SOBRE CINE DE MIGUEL MAROAS) se dirige a lectores adultos interesados en el cine y en los textos de Miguel Marías sobre esta materia. Por su orientación ensayística, se aleja de las novelas de ficción y de los manuales prácticos de creación audiovisual.",
+      "texto": "Se dirige a aficionados al cine que desean ampliar sus lecturas sobre esta disciplina artística mediante los escritos de Miguel Marías. Su planteamiento ensayístico se distancia de las novelas de ficción y de las lecturas centradas en el entretenimiento narrativo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de John Ford (ESCRITOS SOBRE CINE DE MIGUEL MAROAS) se presenta en tapa blanda, con 312 páginas en castellano. Es una opción física para leer y consultar los escritos de Miguel Marías, publicada por Confluencias.",
+      "texto": "La edición en tapa blanda reúne 312 páginas de escritos sobre cine en castellano. Su cubierta flexible permite transportar el ejemplar y facilita una lectura repartida en varias sesiones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) en el acercamiento escrito a una disciplina artística. El ámbito de interés distingue ambas obras: la creatividad musical en este último título y el cine en el libro de Miguel Marías.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
         "autores",
-        "editorial",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419969323"
       ]
     }
   ],

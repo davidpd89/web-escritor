@@ -1,29 +1,48 @@
 {
   "id": "isbn-9791370384487",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la investigación de las ciencias sociales y administrativas, especialmente desde una perspectiva académica. Por su orientación temática, encaja menos con quienes buscan narrativa de ficción o una introducción general a las humanidades.",
+      "texto": "Encaja con estudiantes, docentes e investigadores interesados en las ciencias sociales y administrativas. Su orientación académica lo aleja de las lecturas de divulgación general destinadas a conocer estas disciplinas sin profundizar en su investigación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura académica de carácter interdisciplinar, centrada en la investigación social y administrativa. La autoría colectiva reúne en un mismo volumen aportaciones vinculadas a estas áreas y a disciplinas relacionadas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 218 páginas en castellano y está publicada por Tirant Humanidades. El formato físico permite consultar distintos apartados, incorporar marcadores y conservar el volumen como material de estudio o referencia.",
+      "texto": "La edición en tapa blanda permite incorporar sus 218 páginas al material habitual de estudio o trabajo. El soporte impreso facilita las anotaciones al margen, el subrayado y la consulta simultánea con otros textos académicos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Innovación y Gestión para las Transformaciones Organizacionales y Económicas frente a los Desafíos Globales (Monografías Maior -México-) la participación de Miguel Castro Sánchez y Luz María Galán Briseño. El primero aborda la investigación en distintas disciplinas sociales y administrativas, mientras que el segundo centra su temática en la innovación y los cambios organizativos y económicos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370598921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61493265021bda52",
+  "fuente_hash": "afa96b596ab60629",
   "origen": "chatgpt-web"
 }

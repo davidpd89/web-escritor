@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marvel essentials 50: capitan america: blanco se dirige a quienes buscan cómics protagonizados por superhéroes y obras firmadas por Tim Sale y Jeph Loeb. Su formato de narrativa gráfica encaja menos con lectores que prefieren novelas contadas exclusivamente mediante prosa.",
+      "texto": "Para lectores de cómic y novela gráfica y de aventuras que buscan un volumen breve de 168 páginas en tapa blanda. Quien prefiera prosa sin viñetas o no disfrute de las historias de superhéroes en formato bunko encaja menos; quien colecciona la línea Marvel essentials encuentra aquí entrega corta y manejable.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marvel essentials 50: capitan america: blanco está editado en tapa blanda bunko, con 168 páginas en castellano. La edición de Panini Marvel reúne el contenido en un volumen físico que puede guardarse junto a otros cómics de la colección.",
+      "texto": "Solo está en tapa blanda (Bunko) de Panini Marvel, con 168 páginas en castellano y fecha de publicación 2026-12-17. Ese formato de Marvel essentials 50: capitan america: blanco ocupa poco en mochila y se coloca fácil junto a otros tomos de la misma línea. Al ser tapa blanda y breve, se abre cómodo para leer viñetas en transporte.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
+        "fecha_publicacion",
         "editorial",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, que es historia de revista española, Marvel essentials 50: capitan america: blanco, de Tim Sale y Jeph Loeb, es aventura de superhéroe estadounidense. Con 6. Corto Maltés En Siberia (B/N), de Hugo Pratt, comparte formato de cómic de aventuras en tapa blanda, pero cambia tono y universo: uno es europeo y marítimo, el otro es Marvel en 168 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9788467944372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8462bd0a2a00efe7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d685014720c591e6",
+  "origen": "meta-web"
 }

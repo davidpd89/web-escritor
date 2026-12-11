@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las controversias personales documentadas y los escritos históricos de defensa pública. Su planteamiento como respuesta a un libelo lo aleja de las memorias narradas de forma cronológica y de la ficción histórica.",
+      "texto": "El texto de José María Calatrava encaja con lectores interesados en documentos históricos y controversias políticas. Su carácter de respuesta personal a un escrito previo lo diferencia de una introducción general a la historia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "José María Calatrava aborda una acusación publicada contra él mediante la continuación y conclusión de una respuesta. El título sitúa el texto en el terreno de la réplica escrita y la defensa de la propia reputación, con una perspectiva vinculada directamente a la persona cuestionada.",
+      "texto": "El asunto central es la defensa escrita de José María Calatrava frente a un libelo dirigido contra su persona. El volumen contiene la continuación y el cierre de esa respuesta, planteada desde la perspectiva del propio autor.",
       "evidencias": [
         "titulo",
         "autores"
@@ -20,17 +21,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press se presenta en tapa blanda y reúne 128 páginas en castellano. Es una opción física manejable para consultar el escrito, señalar pasajes y conservarlo junto a otras publicaciones históricas.",
+      "texto": "La tapa blanda presenta este documento histórico en 128 páginas. Su extensión permite abordar la lectura completa en varias sesiones y señalar los pasajes de interés directamente sobre el papel.",
       "evidencias": [
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al pueblo y congreso norteamericanos: 213 (Historia) comparte con el texto de José María Calatrava el carácter de escrito vinculado a cuestiones históricas y políticas. La diferencia reside en sus destinatarios: Apolinario Mabini se dirige a un colectivo, mientras que José María Calatrava responde a un ataque personal publicado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498167030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62e150483261c5e7",
+  "fuente_hash": "424a774eb9c210fc",
   "origen": "chatgpt-web"
 }

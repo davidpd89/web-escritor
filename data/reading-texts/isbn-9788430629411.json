@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el debate económico sobre la riqueza extrema y sus límites. Por su enfoque ensayístico, encaja menos con quienes buscan un manual de gestión empresarial o una introducción técnica a la economía.",
+      "texto": "Se dirige a lectores interesados en los debates filosóficos y económicos sobre la acumulación extrema de riqueza. Su planteamiento pertenece al ensayo de pensamiento político y económico, antes que a los manuales orientados a gestionar las finanzas personales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Taurus se publica en tapa blanda y reúne 384 páginas en castellano. Es una opción física para leer y consultar el ensayo, con espacio para marcar pasajes y volver a sus argumentos.",
+      "texto": "La edición en tapa blanda de Taurus reúne 384 páginas de ensayo económico y filosófico en castellano. El formato permite realizar anotaciones, subrayar argumentos y volver sobre determinados pasajes durante una lectura de estudio o reflexión.",
       "evidencias": [
-        "edicion",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "HACER EL BIEN: Cómo el capitalismo ético puede crear un nuevo contrato social (ENSAYO), de Markus Gabriel, comparte con la obra de Ingrid Robeyns el interés por la dimensión ética de la economía. El primero aborda el capitalismo desde la perspectiva de un nuevo contrato social, mientras que el segundo centra su atención en los límites de la riqueza.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412899573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb0e1fda8269166b",
+  "fuente_hash": "b7c4b5d297281783",
   "origen": "chatgpt-web"
 }

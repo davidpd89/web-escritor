@@ -4,24 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magical girl dandelion 01 se orienta a lectores juveniles interesados en la fantasía y las aventuras narradas mediante cómic. El título lo identifica como el n.º 01 y sus 160 páginas ofrecen una extensión breve; resulta menos afín a quienes prefieren novelas de prosa sin elementos gráficos.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las aventuras fantásticas narradas mediante viñetas. Quienes prefieran novelas de fantasía escritas íntegramente en prosa encontrarán una experiencia de lectura diferente.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato bunko contiene las 160 páginas de Magical girl dandelion 01, de Kaeru Mizuho. Panini Comics publica esta edición en castellano, con una extensión que facilita llevar el libro y leerlo en sesiones cortas sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda de formato Bunko reúne 160 páginas en un volumen manejable. Su encuadernación facilita el transporte y su extensión permite repartir la lectura en sesiones breves.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Albus cambia el mundo vol.1 por tratarse de títulos que presentan una numeración inicial. La diferencia está en la autoría: Magical girl dandelion 01 lleva la firma de Kaeru Mizuho, mientras que Albus cambia el mundo vol.1 está firmado por Akihisa Maki y Miki Yatsubo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055478"
       ]
     }
   ],

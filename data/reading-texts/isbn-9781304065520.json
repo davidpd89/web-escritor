@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesus, La Pura Verdad, de Miguel Dammert Krebs, encaja con quien quiere una lectura breve de religión y espiritualidad en castellano, de 121 páginas. No encaja si se busca una novela o un ensayo de ocio y tiempo libre.",
+      "texto": "Jesus, La Pura Verdad, de Miguel Dammert Krebs, encaja con quien quiere una lectura breve de religión y espiritualidad en castellano. No encaja con quien busca una obra extensa, pues consta de 121 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,21 +15,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 121 páginas, lo que permite llevarlo y anotar. Al ser una edición de Lulu.com, la tapa blanda conserva mejor la lectura continuada que una versión suelta.",
+      "texto": "En tapa blanda, sus 121 páginas de la edición de Lulu.com en castellano se prestan a subrayar y llevar en la mochila. En Kindle, esa misma brevedad cabe entera en el móvil y permite retomar sin peso, útil si alternas lectura en papel y digital.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, ambos tratan religión y espiritualidad, pero Jesus, La Pura Verdad se presenta como obra propia y no como guía de estudio. Con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, comparte temática devocional, con autoría y estructura diferentes.",
+      "texto": "Frente a \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, comparte religión y espiritualidad pero uno es guía de estudio y el otro es Jesus, La Pura Verdad. Respecto a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, uno propone devocional por días y el otro es un texto de 121 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781955761604",
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f151913e2033f12",
+  "fuente_hash": "f4e7b1846a89ceaa",
   "origen": "meta-web"
 }

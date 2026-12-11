@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tan frio como el azul y tan agresivo como el rojo 10 se dirige a lectores de cómic que buscan continuar una obra seriada de TOMOMI. Por su identificación numérica, resulta menos adecuado para quien quiera empezar con una historia independiente.",
+      "texto": "Encaja con lectores que buscan historias románticas narradas mediante viñetas en lugar de novelas en prosa. El título lo identifica como el n.º 10, una numeración relevante para quienes prefieren comenzar las colecciones por sus primeras entregas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Panini Comics se presenta en tapa blanda, con encuadernación bunko y 162 páginas. Es una opción física de extensión contenida para guardar junto a otros volúmenes de la misma obra.",
+      "texto": "La edición en tapa blanda utiliza el formato Bunko y contiene 162 páginas en castellano. Su presentación compacta facilita el transporte y permite incorporar el volumen a una colección física sin ocupar el espacio de una edición de gran formato.",
       "evidencias": [
-        "editorial",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A Business Proposal nº 10 (Manhwa) por su presentación como cómic numerado. Ambos títulos identifican el volumen con el número 10, aunque pertenecen a obras de distinta autoría: TOMOMI firma el primero y Haehwa, Perilla y Narak firman el segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f1411ccef4d5900",
+  "fuente_hash": "19fd7ffa2dd2ba56",
   "origen": "chatgpt-web"
 }

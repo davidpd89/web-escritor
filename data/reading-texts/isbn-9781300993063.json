@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recortes, de Jose Miguel Musso Bravo, encaja con quien busca una lectura muy corta de tiempo libre, con 52 páginas. No encaja si se espera una novela larga o una guía de desarrollo personal.",
+      "texto": "Para quien busca ensayo breve sobre tiempo libre en castellano. Recortes, de Jose Miguel Musso Bravo, con 52 páginas en tapa blanda, encaja con lectores de ocio y tiempo libre; quien espere una novela larga o una guía práctica paso a paso no encaja.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y son 52 páginas, así que se lee de una sentada y se guarda sin ocupar sitio. Al ser una edición breve de Lulu.com, la tapa blanda funciona bien para consulta rápida.",
+      "texto": "Recortes consta solo en Tapa blanda, edición de Lulu.com en castellano de 52 páginas publicada el 1 de mayo de 2013. Con 52 páginas, la tapa blanda resulta ligera para una lectura de una sentada y para transportar. La ficha indica ISBN 9781300993063 y la editorial la incluye en tiempo libre.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "idioma",
+        "fecha_publicacion",
+        "isbn13",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), de Foro De Opinión El Caballo Español, ambos están en ocio, pero Recortes no se centra en equitación. Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, comparte la etiqueta de ocio y aficiones, con otro enfoque temático.",
+      "texto": "Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo), de Diego Guerrero, comparte la etiqueta de ensayo pero desde cocina y oficio de cocinero, no desde tiempo libre. Boxeadoras: No tan distintas, de Marina Porcelli, también toca ocio desde el deporte, mientras Recortes, de Jose Miguel Musso Bravo, se presenta como ensayo breve incluido en tiempo libre.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "afines_catalogo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788493189631",
-        "isbn-9791399267525"
+        "isbn-9788408327172",
+        "isbn-9791399054378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce26a4181d6ed956",
+  "fuente_hash": "7b489cf29be8dedd",
   "origen": "meta-web"
 }

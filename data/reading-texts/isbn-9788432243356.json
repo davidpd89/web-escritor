@@ -4,17 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de narrativa contemporánea interesados en los clásicos literarios de Antonio Muñoz Molina. Por su género, responde a una búsqueda de ficción narrativa antes que a la de un estudio académico o un manual de literatura.",
+      "texto": "Encaja con lectores interesados en la narrativa contemporánea de Antonio Muñoz Molina y en la recuperación de clásicos mediante ediciones con prólogo. Sus 624 páginas requieren una dedicación mayor que una lectura breve, por lo que se ajusta menos a quienes buscan terminar un libro en pocas sesiones.",
       "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Austral Editorial es la incorporación de un prólogo firmado por Pere Gimferrer. Publicada en 2024, reúne 624 páginas en castellano con encuadernación de tapa dura.",
+      "texto": "Esta edición incorpora un prólogo de Pere Gimferrer como introducción a la obra de Antonio Muñoz Molina. Publicada por Austral Editorial el 17 de abril de 2024, reúne 624 páginas en castellano y presenta una encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
@@ -24,25 +27,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible de esta edición de 624 páginas, una encuadernación rígida para conservar el volumen y releerlo. El formato permite mantener juntos el texto de Antonio Muñoz Molina y el prólogo de Pere Gimferrer en una edición de papel.",
+      "texto": "La tapa dura favorece la conservación de un volumen de 624 páginas destinado a lecturas prolongadas y posibles relecturas. Por su extensión y encuadernación, resulta más apropiado para leer en casa o conservar en una biblioteca personal que para llevar diariamente en una bolsa pequeña.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El verano de Cervantes: Una escritura desatada (Biblioteca A. Muñoz Molina) comparte la autoría de Antonio Muñoz Molina. Ambos libros permiten acercarse a su producción literaria desde perspectivas distintas: esta obra pertenece a la narrativa contemporánea, mientras que el otro título sitúa la escritura de Cervantes en el centro de su propuesta.",
+      "texto": "Ardor guerrero (Biblioteca Breve) y Beltenebros: 560 (Letras Hispánicas) comparten la autoría de Antonio Muñoz Molina con esta obra. Los tres títulos pertenecen a colecciones editoriales distintas, y esta edición se distingue por incorporar un prólogo de Pere Gimferrer que precede al texto literario.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788432251504"
+        "isbn-9788432248979",
+        "isbn-9788437621456"
       ]
     }
   ],

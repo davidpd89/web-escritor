@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas) está dirigido a lectores de literatura infantil y juvenil interesados en los clásicos de aventuras. Frances Hodgson Burnett figura en una edición que también puede formar parte de una biblioteca de clásicos familiares. No está planteado como un libro de actividades ni como una obra divulgativa.",
+      "texto": "Encaja con lectores que buscan un clásico de aventuras en edición cuidada para releer en casa. No encaja con quien quiere un libro de juegos o no ficción infantil actual, porque la obra es de Frances Hodgson Burnett y se encuadra en aventuras, clásicos e infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas) se publica como edición especial conmemorativa de Penguin Clásicos. Es un volumen en tapa dura, en castellano, de 360 páginas. La combinación de encuadernación rígida y presentación conmemorativa la distingue como objeto físico de colección.",
+      "texto": "Esta edición es la edición especial conmemorativa de Penguin Clásicos en tapa dura. Consta de 360 páginas y conserva el título El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas). Se publicó el 2026-09-10.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "idioma",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El jardín secreto (edición especial conmemorativa) (Ediciones Conmemorativas) está disponible en tapa dura. Sus 360 páginas forman un volumen rígido que resulta adecuado para conservar en una biblioteca familiar, prestar o regalar. La encuadernación protege las páginas durante las sucesivas lecturas y corresponde a su presentación conmemorativa.",
+      "texto": "Solo está disponible en tapa dura, y sus 360 páginas aguantan mejor la relectura y el regalo en estantería. Es la opción lógica para conservar un clásico de Frances Hodgson Burnett.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, ambos son infantil, pero este es una novela clásica de Frances Hodgson Burnett y aquel es divulgación histórica. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, comparte la etiqueta de clásicos, aunque aquel trata sobre una revista y este es una novela de aventuras en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a02cc3b3ac07e163",
-  "origen": "chatgpt-web"
+  "fuente_hash": "79ec801155bc7dfe",
+  "origen": "meta-web"
 }

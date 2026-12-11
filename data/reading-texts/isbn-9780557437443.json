@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de poesía breve en castellano. Palabras para tirar del puente, de Mari Cruz Agüera, encaja con quien busca poemas en formato corto; quien espere narrativa o ensayo no encaja, porque la obra está incluida en poesía.",
+      "texto": "Encaja con quien quiere poesía muy breve en castellano de Mari Cruz Agüera para una lectura en una sentada. No encaja con quien busca una novela larga o un estudio, porque Palabras para tirar del puente consta de 44 páginas y está incluido en poesía.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda. Con 44 páginas, la edición de Lulu.com se lee de una sentada y cabe en un bolsillo; al ser tapa blanda resulta manejable para anotar y para regalo pequeño.",
+      "texto": "Palabras para tirar del puente tiene 44 páginas en castellano, en edición de Lulu.com del 22 de abril de 2010, y se ofrece en tapa blanda y en Kindle. En tapa blanda queda como cuadernillo de poesía de Mari Cruz Agüera fácil de guardar y de prestar; en Kindle ocupa poco y se lee entero en el móvil para consultas rápidas.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (B)andadas, de David Rejas Plazas, ambos son poemarios en tapa blanda, pero Palabras para tirar del puente, de Mari Cruz Agüera, tiene 44 páginas y autoría distinta. Con 100 poemas para matar el tiempo, de Manuel Vivanco, la diferencia está en la extensión y en la selección: uno propone 100 piezas y otro un conjunto breve de 44 páginas.",
+      "texto": "\"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, coincide con Palabras para tirar del puente en ser poesía en castellano de extensión corta. (B)andadas, de David Rejas Plazas, también es poesía, con otra autoría y otro enfoque dentro del mismo género.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9781716131264",
+        "isbn-9791388532122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27d2ccc4fd4691c6",
+  "fuente_hash": "ab850b5324373e10",
   "origen": "meta-web"
 }

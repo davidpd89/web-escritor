@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788410544949",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos que estudian o trabajan con estadística aplicada al laboratorio clínico. Su orientación técnica y sus 50 páginas lo diferencian de los libros de divulgación científica general y de las introducciones extensas a la estadística.",
+      "texto": "Encaja con estudiantes y profesionales sanitarios interesados en la aplicación de métodos estadísticos al trabajo de laboratorio. Su especialización lo aleja de las lecturas de divulgación científica general y de los manuales de estadística sin orientación clínica.",
       "evidencias": [
         "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura técnica que vincula el análisis estadístico con el ámbito del laboratorio clínico. Su extensión de 50 páginas delimita una obra formativa breve centrada en una aplicación concreta de la bioestadística.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 50 páginas en tapa blanda permiten disponer de un ejemplar ligero para llevar a clase o consultar durante el estudio. El soporte impreso también facilita incorporar anotaciones personales relacionadas con la materia.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 50 páginas en castellano y ofrece un volumen físico de extensión reducida. Puede utilizarse para consultar en papel los contenidos de bioestadística vinculados al laboratorio clínico y para mantenerlos junto a otros materiales de estudio.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I comparte el ámbito clínico y parte de la autoría, pero se centra en microbiología e inmunología. ISO 15189:2022 en la práctica: manual para el facultativo de laboratorio hospitalario también se sitúa en el entorno del laboratorio, con un enfoque normativo frente al tratamiento bioestadístico de esta obra.",
+      "texto": "Comparte equipo de autores y ámbito profesional con ISO 15189:2022 en la práctica: manual para el facultativo de laboratorio hospitalario. Mientras este último se centra en la aplicación de una norma al trabajo hospitalario, Bioestadística aplicada al laboratorio clínico aborda la vertiente estadística de la actividad de laboratorio.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410544765",
         "isbn-9788410545014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18f53bfab6ffe7bc",
+  "fuente_hash": "6a19785f05be8d17",
   "origen": "chatgpt-web"
 }

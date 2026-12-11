@@ -4,54 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la ciencia ficción y las relaciones de poder. Los temas políticos forman parte de su clasificación editorial, por lo que se aleja de las lecturas centradas exclusivamente en conflictos cotidianos o realistas.",
+      "texto": "Se dirige a lectores adultos interesados en la ciencia ficción que examina las relaciones entre poder y política. Su orientación temática encaja menos con quienes buscan aventuras centradas en la exploración espacial o prefieren una lectura ajena a los conflictos políticos.",
       "evidencias": [
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de verano de Los testamentos (edición limitada · Verano) (Campaña | Ahora por menos), de Margaret Atwood, pertenece al sello Penguin Bolsillo. Sus 512 páginas en castellano se presentan en una encuadernación flexible de bolsillo, pensada para facilitar el transporte de una novela extensa. El ISBN 9788466391580 permite identificar esta presentación concreta frente a otras ediciones de la misma obra.",
+      "texto": "Esta edición limitada de verano salió en mayo de 2026 dentro del sello Penguin Bolsillo. Contiene 512 páginas en castellano y presenta la novela con encuadernación de tapa blanda en formato de bolsillo.",
       "evidencias": [
         "titulo",
-        "autores",
+        "fecha_publicacion",
         "editorial",
-        "edicion",
         "numero_paginas",
         "idioma",
         "formato_edicion",
-        "isbn13"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de bolsillo, con 512 páginas. Su encuadernación flexible permite transportarlo en una bolsa y leerlo en distintos lugares sin recurrir a un dispositivo electrónico. Es una edición física de Penguin Bolsillo.",
+      "texto": "El formato de bolsillo con tapa blanda facilita el transporte de una novela de 512 páginas. Permite repartir la lectura en sesiones fuera de casa y utilizar marcadores físicos para recuperar pasajes relacionados con los conflictos de poder.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuento de la criada y Penélope y las doce criadas comparten autoría con esta novela de Margaret Atwood. Son obras distintas de la misma escritora, mientras que el volumen de Penguin Bolsillo corresponde a una edición limitada de verano.",
+      "texto": "La comparación más directa es con Los testamentos (Best Seller | Ficción), también de Margaret Atwood. Se trata de la misma obra de ciencia ficción política presentada bajo otra denominación editorial, frente a esta edición limitada de verano en formato de bolsillo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "editorial",
-        "edicion"
+        "autores",
+        "categorias",
+        "edicion",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466377478",
-        "isbn-9788466390927"
+        "isbn-9788466377416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f2cd451d0d8408a",
+  "fuente_hash": "5dbd4f75f496a585",
   "origen": "chatgpt-web"
 }

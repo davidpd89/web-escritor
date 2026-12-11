@@ -1,44 +1,46 @@
 {
   "id": "isbn-9788410489455",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este cómic de John Patrick Green encaja con quienes buscan aventuras, misterios y humor dentro de una misma lectura. InvestiGators 2 - De cabeza al váter (Misterios y risas) se distancia de las novelas convencionales de suspense por su formato de cómic y su orientación hacia la aventura.",
+      "texto": "Encaja con lectores que siguen Misterios y risas y buscan cómic y novela gráfica de humor con investigación, con InvestiGators 2 - De cabeza al váter (Misterios y risas) de John Patrick Green. No encaja con quien quiere novela sin imágenes o misterio adulto, porque el planteamiento es de aventura gráfica de 208 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "InvestiGators 2 - De cabeza al váter (Misterios y risas) cuenta con una edición en tapa blanda de 208 páginas, publicada en castellano por Alfaguara. El soporte impreso permite seguir la disposición de las viñetas sobre la página y consultar ilustraciones anteriores sin cambiar de dispositivo.",
+      "texto": "Consta en tapa blanda en los formatos disponibles, con 208 páginas que se abren bien para viñetas y lectura en serie. Al ser edición de Alfaguara en tapa blanda, se maneja con comodidad para llevar al colegio y releer.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "InvestiGators 1 - Agentes con muchos dientes (Misterios y risas) pertenece a la misma colección y está escrito por John Patrick Green, aunque su título lleva el n.º 1. InvestiGators 3 - Hasta luego, cocodrilo (Misterios y risas) comparte esas características de autoría y colección, pero se identifica como el n.º 3. Este volumen ocupa la posición intermedia según la numeración de los títulos.",
+      "texto": "En el catálogo se compara directamente con InvestiGators 1 - Agentes con muchos dientes (Misterios y risas) y con InvestiGators 3 - Hasta luego, cocodrilo (Misterios y risas), ambos de John Patrick Green. Comparten autor, colección Misterios y risas y tono de misterio y humor; cada entrega cambia el caso y los antagonistas, manteniendo a los mismos investigadores.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788410190139",
-        "isbn-9788410489165"
+        "isbn-9788410489165",
+        "isbn-9798890988461",
+        "isbn-9798890988478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a08716a95731ecfd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a34150d8dd05bb36",
+  "origen": "meta-web"
 }

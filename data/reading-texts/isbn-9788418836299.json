@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788418836299",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que estudian o trabajan con procedimientos sanitarios relacionados con la ventilación mecánica no invasiva en urgencias. Por su especialización técnica, se distancia de las lecturas generales sobre ciencia o salud destinadas al público sin formación sanitaria.",
+      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en la asistencia respiratoria dentro de los servicios de urgencias. Su especialización en ventilación mecánica no invasiva lo diferencia de los manuales generales de primeros auxilios y de los libros divulgativos sobre salud respiratoria.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una lectura técnica centrada en la aplicación de la ventilación mecánica no invasiva al contexto asistencial de urgencias. La delimitación a una modalidad concreta de soporte respiratorio permite abordar su estudio por separado de otras técnicas y áreas de la medicina de urgencias.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Profármaco-2 está publicada en tapa blanda y contiene 138 páginas en castellano. Su extensión y encuadernación permiten llevar el manual para estudiarlo y consultar nuevamente los contenidos relacionados con la ventilación mecánica no invasiva.",
+      "texto": "La edición en tapa blanda presenta el manual sanitario en 138 páginas. Su extensión permite incorporarlo al material de estudio sobre medicina de urgencias, realizar anotaciones durante la formación y recuperar posteriormente los apartados relacionados con la asistencia respiratoria.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital la orientación hacia el aprendizaje especializado de adultos, aunque sus ámbitos profesionales son diferentes. El título de María José Rivas aborda la transformación digital, mientras este manual colectivo se ocupa de una técnica sanitaria aplicada a la atención urgente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f41df2232bfc0de0",
+  "fuente_hash": "12f0c9b4d3d2c363",
   "origen": "chatgpt-web"
 }

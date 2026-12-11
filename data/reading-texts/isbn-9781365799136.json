@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca material de economía y empresa centrado en la investigación como pilar de la enseñanza-aprendizaje, con el enfoque de La Investigación para el Empoderamiento Social: Pilar del Proceso de Enseñanza-Aprendizaje. No encaja con quien quiere un manual fiscal breve, porque son 280 páginas y pertenece a economía y empresa con cuatro autores.",
+      "texto": "Encaja con quien busca en castellano un trabajo sobre enseñanza-aprendizaje firmado por Ph. D. José Luis Ibave González y otros tres autores, dentro de Economía y empresa y Manuales y formación. No encaja si espera ficción, porque son 280 páginas centradas en investigación para el empoderamiento social.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda, que es la edición de Lulu.com. Con 280 páginas resulta manejable para subrayar y llevar a clase, manteniendo completo La Investigación para el Empoderamiento Social: Pilar del Proceso de Enseñanza-Aprendizaje.",
+      "texto": "Solo consta Tapa blanda en formatos_disponibles, con 280 páginas en la edición de Lulu.com en castellano. Ese volumen en rústica facilita subrayar y consultar el contenido en el aula sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que aborda normativa fiscal española, este libro se centra en investigación educativa vinculada a economía y empresa. Respecto a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte ámbito empresarial pero cambia el objeto: aquí el proceso de enseñanza-aprendizaje y no la gestión del talento.",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte el enfoque formativo y empresarial, pero se centra en talento y transformación digital, mientras que La Investigación para el Empoderamiento Social: Pilar del Proceso de Enseñanza-Aprendizaje aborda la investigación como eje del proceso educativo. (ADGD349PO) Programa avanzado en transformación digital también es de María José Rivas y apunta a empresa digital, no a metodología de investigación social.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eedbab3a047101b5",
+  "fuente_hash": "566d9f9c6b807daa",
   "origen": "meta-web"
 }

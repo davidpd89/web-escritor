@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788413426129",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen romance juvenil en formato largo, con Bloom nº 01 (Cómic infantil juvenil) de Kevin Panetta, Savanna Ganucheau. No encaja con quien busca novela solo texto o un autoconclusivo, porque la historia está planteada como cómic de 368 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda en los formatos disponibles, con 368 páginas que soportan bien la lectura visual continuada. Al ser de 【entity-Planeta Cómic¦canonical_name=Planeta Cómic】, la edición en tapa blanda se guarda como tomo único en la estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo aparece cerca de A Business Proposal nº 08: 8 (Manhwa) y de Afterimage slow motion, vol 2. Comparten estante de cómic y novela gráfica romántica, pero Bloom nº 01 (Cómic infantil juvenil) está acreditado a Kevin Panetta y Savanna Ganucheau y figura con 368 páginas, frente al formato manhwa y a la saga Afterimage.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387781552",
+        "isbn-9791388495366"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e5a5b475c58e357f",
+  "origen": "meta-web"
+}

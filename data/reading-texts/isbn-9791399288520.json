@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo también, César se dirige a lectores adultos interesados en biografías y memorias. Sus 160 páginas y su edición en castellano permiten elegirlo por su extensión y su género, mientras que quienes buscan ficción narrativa o un manual práctico encontrarán un planteamiento editorial diferente.",
+      "texto": "Encaja con lectores interesados en las experiencias personales y la escritura biográfica. Sus 160 páginas permiten abordar una obra de extensión contenida dentro de este género, frente a quienes buscan una narración de ficción o una biografía de gran extensión.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 160 páginas en castellano. Su extensión permite llevar el ejemplar durante los desplazamientos y distribuir la lectura en sesiones breves, con la posibilidad de marcar pasajes para volver a ellos.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Yo también, César se publica en tapa blanda, con 160 páginas en castellano. Es una edición física de S Cuadernos de Safo que permite consultar y releer el texto en papel, además de transportarlo sin el volumen habitual de una obra mucho más extensa.",
+      "modulo": "lecturas_afines",
+      "texto": "Yo también, César comparte el ámbito de la escritura biográfica con 1 de 700. Mi historia, de Rocío Ortega López. También admite una comparación con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), cuya diferencia formal reside en la autoría compartida frente a la firma individual de Paula San Vicente Pellicer.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],

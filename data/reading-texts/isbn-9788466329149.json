@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Aventuras que quieran iniciar Las aventuras del capitán Alatriste con Arturo Pérez-Reverte y Carlota Pérez-Reverte. No encaja con quien evita el inicio de serie en libro de bolsillo, porque el título lo identifica como el n.º 1 y tiene 240 páginas.",
+      "texto": "Encaja con quien busca novela histórica y de aventuras y quiere empezar una serie; el título lo identifica como el n.º 1. El libro de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】, Carlota Pérez-Reverte tiene 240 páginas y está editado por Penguin Bolsillo como libro de bolsillo. No encaja con quien evita las sagas largas o prefiere relatos contemporáneos sin ambientación histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece como Tapa blanda, en libro de bolsillo de Penguin Bolsillo con 240 páginas. Ese tamaño cabe en mochila y permite llevarlo entero para lecturas cortas.",
+      "texto": "En tapa blanda, con 240 páginas, resulta manejable para llevar y para anotar. En Kindle, el mismo texto se lleva en el móvil y ocupa poco. Ambos formatos aparecen en formatos_disponibles y la edición es de 2016-09-22.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y tono de aventuras históricas con Sidi (Hispánica), de Arturo Pérez-Reverte, aunque aquel es una novela independiente y este abre serie. Frente a Territorio comanche (Best Seller | Ficción), de Arturo Pérez-Reverte, este título se sitúa en otro periodo y como primer volumen de Las aventuras del capitán Alatriste.",
+      "texto": "Frente a Cabo Trafalgar (Best Seller | Ficción), de 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】, comparte autor y etiqueta de Best Seller | Ficción, pero aquel es un título independiente y este inicia Las aventuras del capitán Alatriste. Con El capitán Blood (Zenda-Edhasa), de Rafael Sabatini, 【entity-Arturo Pérez-Reverte¦canonical_name=Arturo Pérez-Reverte】, coincide en aventuras de capa y espada, aunque uno firma como coautor y el otro como autor de referencia de la colección Zenda-Edhasa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788420435473",
-        "isbn-9788484502630"
+        "isbn-9788490626603",
+        "isbn-9788435055703"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e9ef665d8e77fea",
+  "fuente_hash": "7e33955944eccd73",
   "origen": "meta-web"
 }

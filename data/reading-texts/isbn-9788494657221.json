@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788494657221",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la alimentación de los españoles y en el lugar que ocupa la carne de vacuno dentro de ella. Su temática nutricional concreta se aparta de los recetarios de cocina y de las guías generales sobre distintos grupos de alimentos.",
+      "texto": "Se dirige a lectores interesados en la nutrición y el papel de la carne de vacuno en la dieta española. Su enfoque temático responde a intereses alimentarios específicos, distintos de los de quien busca un recetario de cocina.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Grupo ICM de Comunicación reúne 92 páginas en castellano. Es un volumen físico de extensión breve, adecuado para consultar y señalar pasajes sobre el papel de la carne de vacuno en la alimentación española.",
+      "texto": "La edición en tapa blanda de Grupo ICM de Comunicación reúne 92 páginas dedicadas al papel de la carne de vacuno en la alimentación española. Su extensión permite leer el estudio completo sin manejar un manual voluminoso de nutrición. La presentación en papel facilita tomar anotaciones durante la lectura y recuperar posteriormente información sobre este alimento.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dietética Aplicada comparte el interés por la alimentación, aunque aborda la dietética desde una perspectiva más general. Cocina sana-HOTR0009 se orienta hacia la preparación de alimentos, mientras que el libro de SEMERGEN centra su atención en la carne de vacuno.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586477",
+        "isbn-9788411024655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40e1264a1faf56d5",
+  "fuente_hash": "1e0f7b44f2705e29",
   "origen": "chatgpt-web"
 }

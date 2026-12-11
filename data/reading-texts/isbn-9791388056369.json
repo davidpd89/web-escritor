@@ -4,43 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en las relaciones familiares, la memoria colectiva y la identidad territorial. Se aleja de las preferencias de quienes buscan una historia sentimental centrada exclusivamente en una pareja.",
+      "texto": "Tierra (Libros del Asteroide) encaja con quien busca novela histórica sobre Irlanda pocos años después de la Gran Hambruna y el proyecto de cartografiar la isla. No encaja con quien evita sagas familiares con saltos temporales y foco en colonización y rebeldía.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela histórica de alcance familiar que atraviesa distintas épocas y territorios. La cartografía funciona como punto de partida para explorar las consecuencias de la ocupación, la pérdida y la conservación de la memoria.",
+      "texto": "Propone una lectura de novela histórica centrada en Irlanda tras la Gran Hambruna, con el levantamiento de mapas como motor. El relato sigue a Tomás con su hijo Liam y a su familia con Phina, Enda, Rose y Eugene, entre tesoros enterrados y lealtades que persisten.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 464 páginas y permite conservar la novela en una biblioteca personal. Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra sin transportar el volumen físico.",
+      "texto": "Con 464 páginas en tapa blanda de Libros del Asteroide, el papel aligera una novela larga y facilita la lectura continuada. En Kindle permite llevar el recuento de nombres y lugares sin cargar peso.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con A bordo del Destino: 347 (HQN) el interés por los vínculos familiares y las relaciones personales. Mientras aquella obra parte de una expectativa amorosa, la novela de Maggie O'Farrell sitúa el conflicto familiar dentro de un proceso de transformación histórica y territorial.",
+      "texto": "Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja y 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo), comparte el interés por territorios remotos e islas, pero Tierra (Libros del Asteroide) es narrativa en prosa sobre Irlanda y colonización, no cómic europeo de naufragio.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370177010"
+        "isbn-9788467985542",
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "363e60b3af66576b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

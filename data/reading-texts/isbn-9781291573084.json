@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía que siguen a Tomás Morilla Massieu y buscan Amando... a La Vida.... No es para quien busca narrativa o ensayo expositivo, porque la editorial lo incluye en poesía.",
+      "texto": "Amando... a La Vida... de Tomás Morilla Massieu encaja con quien busca poesía en castellano de largo aliento. No encaja con quien quiere una lectura breve, porque consta de 713 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda en edición de Lulu.com. Con 713 páginas es un volumen muy extenso de poemas, que en tapa blanda resulta más ligero para tener abierto sobre mesa que en un formato rígido.",
+      "texto": "Solo está en Tapa blanda, con 713 páginas en la edición de Lulu.com. Ese volumen en papel facilita marcar poemas y volver atrás, mientras que un formato digital no consta entre los disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
+        "formato_edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Creando... desde muy adentro..., de Tomás Morilla Massieu, del mismo autor y también en poesía, y a 100 poemas para matar el tiempo, de Manuel Vivanco. Comparte con ambos el género poético, y se diferencia por ser un compendio de 713 páginas de Tomás Morilla Massieu centrado en Amando... a La Vida....",
+      "texto": "Se puede comparar con (B)andadas, de David Rejas Plazas, que comparte la etiqueta de poesía en castellano. Amando... a La Vida... de Tomás Morilla Massieu se distingue por su edición en Lulu.com y por sus 713 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9781446176870",
-        "isbn-9789560116741"
+        "isbn-9791388532122"
       ]
     }
   ],

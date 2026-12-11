@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788427257832",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Algún día (Serres) se sitúa entre las lecturas infantiles y los libros relacionados con la familia y la crianza. Sus 32 páginas ofrecen una extensión breve para compartir la lectura con niños, frente a las novelas juveniles de mayor longitud.",
+      "texto": "Está dirigido a familias que buscan un cuento sobre el afecto materno para compartir entre padres e hijos. Su contenido gira alrededor de los deseos de una madre ante el futuro de su hijo, en lugar de centrarse en aventuras o conflictos fantásticos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Algún día (Serres), de Alison McGhee, está disponible en tapa dura y tiene 32 páginas en castellano. La cubierta rígida facilita su conservación y el manejo durante las lecturas compartidas, además de resultar práctica para guardarlo en una biblioteca infantil.",
+      "texto": "La edición en tapa dura de 32 páginas tiene una extensión adecuada para una sesión de lectura compartida. La cubierta rígida facilita su conservación como regalo familiar y protege el ejemplar durante las sucesivas relecturas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atzean uzten dudana (Haur eta gazte Literatura) permite continuar explorando la producción literaria de Alison McGhee. Algún día (Serres) ofrece una lectura breve centrada específicamente en las expectativas y el cariño de una madre hacia su hijo.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788433031198"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1113552524253555",
+  "fuente_hash": "4e107345cc74024a",
   "origen": "chatgpt-web"
 }

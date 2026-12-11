@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pueblo / The People se dirige a lectores adultos interesados en política, historia y textos vinculados al poder. Sus 744 páginas y su clasificación como obra de no ficción lo alejan de quienes buscan una novela o una introducción breve a estos asuntos.",
+      "texto": "Pueblo / The People se dirige a lectores adultos interesados en la historia, el poder político y el ensayo. Sus 744 páginas corresponden a una lectura extensa, alejada de lo que busca quien prefiere una introducción breve a cuestiones políticas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Pueblo / The People permite subrayar y consultar sus 744 páginas durante la lectura. Kindle facilita el acceso al texto desde dispositivos electrónicos sin cargar con el volumen impreso. El audiolibro permite distribuir la escucha en distintas sesiones durante los desplazamientos o las actividades cotidianas.",
+      "texto": "La tapa blanda permite consultar y marcar pasajes de las 744 páginas en papel, mientras que Kindle facilita llevar el volumen completo en un dispositivo y localizar términos. El audiolibro ofrece una alternativa para distribuir la escucha entre desplazamientos o sesiones en casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pueblo / The People comparte el interés por la historia política con Cuba no existe: Historia crítica de la Revolución (ENSAYO), cuyo objeto de estudio es una revolución concreta. También se relaciona con Cuatro fronteras: Una reinterpretación de la geopolítica europea, que delimita su análisis al ámbito geopolítico europeo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417951665",
+        "isbn-9791399182019"
       ]
     }
   ],

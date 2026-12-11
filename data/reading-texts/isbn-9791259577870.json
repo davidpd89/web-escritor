@@ -1,31 +1,42 @@
 {
   "id": "isbn-9791259577870",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Granja Kawaii está dirigido a lectores interesados en aprender a dibujar animales, personajes y elementos relacionados con la vida en una granja. Su planteamiento se centra en la creación de dibujos de estética kawaii mediante lápices, bolígrafos o rotuladores, por lo que no corresponde a quien busca una narración de ficción o un manual de técnicas artísticas avanzadas.",
+      "texto": "Está dirigido a niños interesados en aprender a dibujar animales, alimentos y personajes de granja con estética Kawaii. Su planteamiento práctico requiere participar con lápices, bolígrafos o rotuladores, por lo que encaja menos con quienes prefieren leer una historia sin realizar actividades.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 128 páginas en un cuaderno físico que permite trabajar directamente sobre el papel con lápices, bolígrafos o rotuladores. Es el formato disponible para practicar los dibujos y conservar los ejercicios realizados durante el aprendizaje.",
+      "texto": "La tapa blanda contiene 128 páginas dedicadas al aprendizaje del dibujo. El formato físico permite mantener las instrucciones a mano junto al papel y los materiales, consultar las técnicas durante la práctica y volver a los motivos que se quieran repetir.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte su finalidad didáctica con Cómo dibujar cualquier cosa para niños: 365 animales, personajes, comida y mucho más para dibujar paso a paso. Ambos trabajan motivos como los animales y los alimentos, pero Angela Nguyen concentra sus propuestas en el entorno de la granja y la estética Kawaii, frente a la variedad temática del otro manual.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498748239"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2646996da2b578e0",
+  "fuente_hash": "2f84d35b30b90184",
   "origen": "chatgpt-web"
 }

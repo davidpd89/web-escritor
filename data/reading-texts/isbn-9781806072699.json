@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a niños pequeños interesados en reconocer sonidos y explorar objetos relacionados con el hogar. Su formato de cartón y sus 10 páginas lo sitúan en la lectura infantil breve y manipulativa, no en las historias extensas destinadas a lectores autónomos.",
+      "texto": "Así suena mi casa (Escucho, toco y descubro) encaja con pequeños lectores interesados en explorar su entorno mediante el oído y el tacto. Su extensión de 10 páginas y su planteamiento sensorial responden a necesidades distintas de las de quienes buscan cuentos con una trama desarrollada.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro propone explorar los sonidos de la casa mediante una experiencia de escucha y contacto, tal como indica la colección Escucho, toco y descubro. Sus 10 páginas permiten recorrerlo en sesiones breves y relacionar la lectura con los elementos cotidianos del hogar.",
+      "texto": "La actividad gira en torno a escuchar y explorar mediante el tacto los elementos relacionados con el hogar. Durante la lectura compartida, un adulto puede acompañar cada página con preguntas sobre los sonidos que el pequeño reconoce en su propia casa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa dura, presentada como libro de cartón de 10 páginas. Es un formato físico para pasar las páginas y explorar el contenido mediante el tacto, en consonancia con la propuesta de escucha y descubrimiento que identifica el título.",
+      "texto": "Las 10 páginas de cartón permiten que el pequeño manipule el libro durante las actividades sensoriales. La encuadernación rígida facilita el manejo repetido y la exploración de las páginas durante sesiones breves de lectura acompañada.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Orquestra de los animales toca música de Handel comparte autor y componente auditivo con Así suena mi casa (Escucho, toco y descubro). La diferencia reside en el contenido sonoro: el primero se centra en composiciones musicales y el segundo en la exploración del entorno doméstico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781806072835"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "447e2ca534a767bb",
+  "fuente_hash": "07270a9ba6f7416c",
   "origen": "chatgpt-web"
 }

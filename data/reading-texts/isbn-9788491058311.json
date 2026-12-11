@@ -4,52 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Jane Austen se dirige a lectores de clásicos literarios y narrativa romántica. Su clasificación como romance y clásico la distingue de la narrativa juvenil contemporánea y de los libros prácticos sobre relaciones personales.",
+      "texto": "Está dirigido a quienes disfrutan de los clásicos literarios de temática amorosa y quieren acercarse a la narrativa de Jane Austen. Encaja menos con lectores que buscan una historia romántica de ambientación actual o una lectura especialmente corta, dada su extensión de 376 páginas.",
       "evidencias": [
         "autores",
         "categorias",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición especial son los cantos pintados, una característica de presentación exterior del libro. Penguin Clásicos la publica en tapa dura y castellano, dentro de su campaña de ediciones con cantos tintados.",
+      "texto": "Esta edición especial de Penguin Clásicos se distingue por los cantos pintados y la encuadernación en tapa dura. Publicada en castellano, reúne 376 páginas en una presentación que combina la lectura del clásico con el interés por el libro como objeto de colección.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para las 376 páginas de esta edición. Su encuadernación rígida y los cantos pintados aportan características físicas relevantes para quienes conservan colecciones de clásicos o buscan un ejemplar para regalar.",
+      "texto": "La tapa dura protege mejor las cubiertas durante el uso repetido y permite conservar los cantos pintados como elemento decorativo. Con 376 páginas, esta presentación tiene sentido para una biblioteca doméstica o un regalo, mientras que su encuadernación añade peso al transporte cotidiano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma (Pocket) comparte autora con Sentido y sensibilidad, aunque corresponde a otra obra y se presenta bajo una denominación editorial distinta. Estuche Jane Austen (Contiene: Orgullo y prejuicio | Sentido y sensibilidad) (Campaña edición con cantos tintados) reúne dos títulos, mientras que esta edición especial se dedica únicamente a Sentido y sensibilidad.",
+      "texto": "Emma: Edición especial con cantos tintados (Alianza Clásicos) comparte la autoría de Jane Austen, la temática amorosa y el cuidado decorativo de los cantos, pero plantea una relación vinculada a la amistad. Emma (Pocket) permite acercarse a esa otra novela de la autora mediante una presentación diferente de las ediciones especiales.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791399290813",
         "isbn-9791387752606",
-        "isbn-9788491058304",
-        "isbn-9788491057345",
-        "isbn-9791388220203",
-        "isbn-9791370311353"
+        "isbn-9791370094430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "63d14973a72bc6f7",
+  "fuente_hash": "4513cd6bbcd6a32e",
   "origen": "chatgpt-web"
 }

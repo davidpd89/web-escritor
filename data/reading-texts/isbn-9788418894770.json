@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drácula: La maldición del Vampiro: 2 (ACE Gamebooks) se dirige a lectores interesados en el terror y las historias de vampiros. Sus 748 páginas suponen una lectura extensa, alejada de quienes buscan relatos breves o novelas de temática cotidiana.",
+      "texto": "Se dirige a lectores interesados en el terror de temática vampírica que buscan una obra de considerable extensión. Sus 748 páginas encajan menos con quienes prefieren historias sobrenaturales breves o lecturas alejadas del terror.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,13 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Drácula: La maldición del Vampiro: 2 (ACE Gamebooks) está disponible en tapa blanda, con 748 páginas en castellano. Esta edición de Celaeno Books permite conservar el volumen en papel y consultar sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 748 páginas en castellano. La extensión del volumen favorece una lectura repartida en varias sesiones, especialmente para quienes prefieren avanzar en casa antes que transportar un libro voluminoso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 días hasta Navidad el interés por las lecturas destinadas a generar inquietud. Mientras que este último plantea un thriller vinculado al calendario de adviento, la obra de Jonathan Green se sitúa en el terror de temática vampírica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],

@@ -4,18 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la fantasía y las aventuras, especialmente en publicaciones de autoría colectiva. Su orientación temática lo aleja de quienes buscan una novela realista o una obra firmada por una sola persona.",
+      "texto": "Encaja con lectores que prefieren alternar relatos de distintas firmas y sienten interés por la fantasía. Quienes buscan una novela extensa con una única voz narrativa encontrarán aquí una propuesta de naturaleza colectiva.",
       "evidencias": [
-        "categorias",
         "autores",
-        "titulo"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cuadernos de medusa, vol II combina su clasificación de fantasía y aventuras con una descripción editorial que también incorpora el ensayo. La presencia de numerosas firmas permite identificarlo como una publicación colectiva, aunque el título por sí solo no determina la estructura de sus contenidos.",
+      "texto": "Propone una lectura fragmentada en relatos de autoría colectiva, con presencia de la fantasía y las aventuras. La participación de distintas firmas permite acercarse al volumen desde el interés por la diversidad de voces literarias.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -23,18 +22,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 226 páginas en castellano publicadas por Amor de Madre Editoras. Es un formato físico manejable para transportar y conservar esta publicación colectiva, con la posibilidad de consultar sus contenidos directamente en papel.",
+      "texto": "La tapa blanda facilita transportar esta recopilación de 226 páginas. El formato físico permite marcar los relatos de interés y regresar a ellos sin necesidad de seguir una lectura continuada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la estructura de recopilación con 24 historias para enamorarte en navidad: Relatos navideños. Frente a la temática navideña y la autoría individual de ese libro, este volumen reúne distintas firmas y se vincula también con la fantasía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0866180a369d3043",
+  "fuente_hash": "1d99000c00caecb2",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nachín y Renacho 1 - Mutantes en la ciudad (Ficción Kids) está orientado al público infantil que busca aventuras con elementos de humor y cómic. Su planteamiento de mutantes y acción urbana se aparta de los libros informativos y de las historias realistas centradas en la vida cotidiana.",
+      "texto": "Encaja con lectores infantiles aficionados a los cómics humorísticos, los superhéroes y las situaciones absurdas. Sus protagonistas son alimentos antropomorfos que deben resolver una amenaza extraterrestre, lejos de las aventuras realistas o del tratamiento solemne de los héroes.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nachín y Renacho 1 - Mutantes en la ciudad (Ficción Kids) se publica en tapa dura, con 176 páginas en castellano. Esta presentación ofrece una encuadernación rígida para la lectura física y permite conservar el volumen en una colección infantil.",
+      "texto": "La edición en tapa dura contiene 176 páginas de cómic ilustrado. La cubierta rígida protege el volumen durante las consultas y relecturas, mientras que el formato físico permite recorrer las ilustraciones directamente sobre el papel.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Capitán Patata 2 - Quietecito o te dejo frito el humor absurdo y las aventuras de héroes inspirados en alimentos. El libro de Neil Coslett reúne cinco miniaventuras, mientras que el de Jota Jota desarrolla un conflicto centrado en la transformación de los habitantes de una ciudad en mutantes.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427254985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c8a46b7cf7dec92",
+  "fuente_hash": "688f002ca5cc8d0a",
   "origen": "chatgpt-web"
 }

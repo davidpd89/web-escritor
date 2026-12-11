@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9788467931921",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores de cómic y novela gráfica interesados en ciencia que siguen a Farinella. Los sentidos tiene 168 páginas de 【entity-Norma Editorial¦canonical_name=Norma Editorial】 y explica contenido de ciencia en viñetas, por lo que encaja menos con quien busca novela histórica o relato de fantasía puro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en Tapa dura en formatos_disponibles, con 168 páginas. La tapa dura de 【entity-Norma Editorial¦canonical_name=Norma Editorial】 aguanta mejor la lectura visual y el regalo, con fecha de publicación 2018-10-31.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Sapiens. Una historia gráfica 1 - El nacimiento de la humanidad por ser cómic que divulga ciencia e historia, pero Los sentidos, de Farinella, se centra en 168 páginas en los sentidos y no en la historia de la humanidad. Frente a Primates: La Intrepida Ciencia De 【entity-Jane Goodall¦canonical_name=Jane Goodall】, Dian Fossey y Birute Galdikas / The Intrepid Science of 【entity-Jane Goodall¦canonical_name=Jane Goodall】, Dian Fossey and Birute Galdikas (COMIC), comparte enfoque de cómic científico, con autoría y tema distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467934618",
+        "isbn-9788418006814"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "59f8fcade188c032",
+  "origen": "meta-web"
+}

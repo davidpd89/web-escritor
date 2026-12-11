@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la vida de Gustavo Cerati y en las biografías relacionadas con el ámbito artístico. Su carácter biográfico lo separa de los manuales de música, las antologías de canciones y las obras de ficción.",
+      "texto": "Se orienta a lectores interesados en la trayectoria vital de Gustavo Cerati y en las biografías de figuras artísticas. Sus 608 páginas corresponden a una lectura extensa, alejada de lo que busca quien prefiere una introducción biográfica breve.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sergio Marchi aborda la figura de Gustavo Cerati desde una perspectiva biográfica. El centro de la obra es la trayectoria personal de su protagonista, en lugar del estudio aislado de una creación artística.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,29 +21,18 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La trayectoria vital de Gustavo Cerati constituye el asunto central de este libro de Sergio Marchi. Su enfoque es biográfico y se sitúa en el terreno de las vidas de figuras vinculadas al arte, con una extensión de 608 páginas para desarrollar el recorrido.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Grijalbo se presenta en tapa blanda y contiene 608 páginas en castellano. Por su extensión, es un volumen pensado para una lectura prolongada en papel, que también permite volver a consultar pasajes de la biografía.",
+      "texto": "Grijalbo publica esta biografía en tapa blanda, con una extensión de 608 páginas. La edición física permite distribuir la lectura en varias sesiones, utilizar marcadores y señalar los pasajes biográficos que se quieran recuperar posteriormente.",
       "evidencias": [
         "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción), de Fernando Navarro, también se ocupa de vidas vinculadas a la música, aunque su título plantea una historia colectiva frente a la biografía individual de Gustavo Cerati. American Friends: Una antología de filias artísticas panamericanas: 1, de Alberto Casal González, comparte el interés por el ámbito artístico, pero adopta la forma de antología.",
+      "texto": "Tiene afinidad temática con Amaia: Plano secuencia (Sílex Música), de Luis Álvarez Borrero, por el interés en figuras del ámbito artístico. La obra de Sergio Marchi centra su atención en la biografía de Gustavo Cerati, mientras que el otro título aborda una figura diferente.",
       "evidencias": [
         "titulo",
         "autores",
@@ -42,13 +40,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466388597",
-        "isbn-9791399247213"
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea9bebb99b50d820",
+  "fuente_hash": "4bef8f3515e46f78",
   "origen": "chatgpt-web"
 }

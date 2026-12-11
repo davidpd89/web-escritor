@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que empiezan a leer y practican el reconocimiento de letras mayúsculas mediante historias de aventuras en viñetas. Su propuesta de iniciación lectora se diferencia de los cuentos en prosa y de los cómics destinados a lectores con mayor autonomía.",
+      "texto": "Está dirigido a niños que comienzan a leer de forma autónoma y disfrutan de las aventuras ilustradas con animales prehistóricos. La letra mayúscula y las historias breves responden a las necesidades de los primeros lectores, más que a las de quienes buscan narraciones extensas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,23 +13,22 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Cliper Plus se presenta en tapa dura y contiene 96 páginas. El formato físico reúne las viñetas y los textos en mayúsculas en un volumen que puede utilizarse para practicar la lectura y conservarse después en una biblioteca infantil.",
+      "texto": "La edición en tapa dura facilita la conservación del cómic durante las primeras etapas de aprendizaje lector. Sus 96 páginas permiten repartir la lectura en sesiones breves y volver a las distintas historias sin necesidad de seguir una narración extensa.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Toy Story 5. La novela gráfica (DISNEY. TOY STORY 5) la autoría de Disney y la narración mediante viñetas. La diferencia está en su orientación específica hacia los primeros lectores mediante el uso de letras mayúsculas.",
+      "texto": "Toy Story 5. La novela gráfica (DISNEY. TOY STORY 5) comparte con este libro la autoría de Disney y el formato de cómic. La diferencia está en los personajes y en la propuesta de lectura: las aventuras de animales prehistóricos se distribuyen en cuatro historias breves con letra mayúscula para primeros lectores.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387902285"
@@ -38,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08107a86bc62ebda",
+  "fuente_hash": "9a806bacb4d89634",
   "origen": "chatgpt-web"
 }

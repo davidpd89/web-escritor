@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo ríen las sirenas: 113 (Ala Delta - Serie azul) se dirige al público infantil interesado en historias de fantasía y seres imaginarios. David Fernández Sifres firma una obra de 172 páginas publicada en castellano. Su orientación infantil la diferencia de la fantasía escrita principalmente para lectores adultos.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan investigando misterios y explorando emociones relacionadas con la pérdida. La sospecha de un secuestro y el tratamiento del duelo pueden resultar inquietantes para quienes prefieren historias infantiles sin conflictos emocionales intensos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para Cómo ríen las sirenas: 113 (Ala Delta - Serie azul). Sus 172 páginas forman un volumen físico manejable para la lectura infantil y el transporte cotidiano. Editorial Luis Vives (edelvives) lo publica en castellano, por lo que puede leerse sin pantalla ni dispositivo de reproducción.",
+      "texto": "La edición en tapa blanda reúne 172 páginas en castellano. Su encuadernación flexible facilita llevarla en la mochila y la extensión permite organizar la lectura autónoma o acompañada en sesiones sucesivas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el público infantil y la presencia de elementos fantásticos con 100 juegos divertidos- princesas y unicornios. David Fernández Sifres desarrolla una investigación vinculada al duelo y las sirenas, mientras que el otro título propone actividades lúdicas relacionadas con princesas y unicornios.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b4c66ec47ca89cd",
+  "fuente_hash": "75e6cfa400c9a801",
   "origen": "chatgpt-web"
 }

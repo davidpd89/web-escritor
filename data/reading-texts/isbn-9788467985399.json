@@ -1,45 +1,44 @@
 {
   "id": "isbn-9788467985399",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minecraft 10 se orienta a lectores infantiles interesados en las aventuras fantásticas y los cómics relacionados con videojuegos. Su formato de narración gráfica se diferencia de los manuales de juego y de las novelas de aventuras escritas en prosa.",
+      "texto": "Minecraft 10 encaja con lectores infantiles aficionados a las aventuras fantásticas y los cómics ambientados en videojuegos. El secuestro del padre de Niko introduce una amenaza familiar que puede inquietar a quienes prefieren historias infantiles sin situaciones de peligro.",
       "evidencias": [
         "titulo",
         "categorias",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Minecraft 10 está editado en tapa blanda, con 192 páginas en castellano. Esta edición de Norma Editorial permite leer y guardar el manga en papel, con una extensión menor que la de otros volúmenes integrales de cómic.",
+      "texto": "La tapa blanda permite manejar las 192 páginas del cómic durante la lectura y conservar su presentación gráfica en papel. Es un formato de cubierta flexible que facilita incorporar el ejemplar a una colección de volúmenes del mismo autor.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft 10 comparte autor, Kazuyoshi Seto, y universo narrativo con Minecraft 09 y Minecraft 07: 7. Frente a Minecraft 09, cuya descripción menciona la victoria de Niko y sus amigos sobre el Dragón de Ender, el título Minecraft 10 identifica una entrega posterior de la misma serie.",
+      "texto": "Minecraft 10 comparte protagonista, autor y universo de aventuras con Minecraft 09, ambos firmados por Kazuyoshi Seto. Mientras que Minecraft 09 presenta el enfrentamiento contra el Dragón de Ender, Minecraft 10 centra su conflicto en el secuestro del padre de Niko.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467985375",
-        "isbn-9788467971040"
+        "isbn-9788467985375"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fdff273fd04023a",
+  "fuente_hash": "814747eba78d8f9f",
   "origen": "chatgpt-web"
 }

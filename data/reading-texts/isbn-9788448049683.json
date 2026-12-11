@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de poesía interesados en la obra escrita de Lana Del Rey y en las ediciones con características físicas especiales. Encaja menos con quienes buscan una novela de argumento continuo o un estudio sobre música, aunque el título de la colección incluya esa referencia.",
+      "texto": "Se dirige a lectores de poesía y a quienes buscan conocer la faceta literaria de Lana Del Rey. También responde al interés por las ediciones con acabados ornamentales, mientras que su género se distancia de las biografías musicales y las novelas convencionales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,36 +13,39 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Violet hace el puente sobre la hierba se distingue por sus cantos tintados, una característica indicada expresamente en el título. Libros Cúpula la publica en castellano, en tapa dura y con 160 páginas, dentro de la colección Música.",
+      "texto": "Los cantos tintados constituyen el rasgo distintivo de esta edición especial publicada por Libros Cúpula. El volumen presenta la obra poética de Lana Del Rey en castellano, con encuadernación en tapa dura y una extensión de 160 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "autores",
+        "categorias",
         "idioma",
+        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para las 160 páginas de esta edición especial. Su encuadernación rígida y los cantos tintados aportan características físicas relevantes para quienes conservan libros de poesía o buscan un ejemplar para regalar.",
+      "texto": "La tapa dura de 160 páginas incorpora cantos tintados, un acabado que forma parte del atractivo material del ejemplar. Su encuadernación responde tanto al uso como libro de lectura poética como a la conservación de una edición especial o su entrega como regalo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Apuntes Para Un Incendio de Los Ojos, de Gabriel Ventura, ofrece otra referencia vinculada a la escritura poética, aunque con distinta autoría. Canciones de inocencia y de experiencia (Letras Universales), de William Blake, permite comparar la poesía de Lana Del Rey con una obra cuyo título plantea un contraste entre inocencia y experiencia.",
+      "texto": "La creación poética constituye un punto de encuentro con Apuntes Para Un Incendio de Los Ojos, de Gabriel Ventura. La obra de Lana Del Rey combina la autoría poética con una presentación editorial específica: tapa dura y cantos tintados, características que también intervienen en la elección del ejemplar físico.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "titulo",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788433949875",
-        "isbn-9788437650487"
+        "isbn-9788433949875"
       ]
     }
   ],

@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791388150487",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se orienta al público infantil que disfruta de las aventuras en libros de extensión reducida. Sus 36 páginas permiten plantear sesiones breves de lectura, frente a las novelas juveniles de mayor recorrido narrativo.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura proporciona una cubierta rígida que protege las 36 páginas durante el manejo habitual del libro. Es una presentación adecuada para la lectura compartida, las relecturas infantiles y su conservación en una biblioteca familiar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación infantil hacia las aventuras con Abril Abremundos 1 - El bosque susurrador (Montena). Este último inicia una serie de aventuras mágicas para lectores infantiles de mayor recorrido, mientras que el libro de Maya Palacios ofrece una lectura de 36 páginas.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "43819a91a358c330",
+  "origen": "chatgpt-web"
+}

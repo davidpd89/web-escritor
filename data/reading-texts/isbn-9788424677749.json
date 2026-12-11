@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Club de los Prodigios 3: El ladrón de poderes se orienta al público infantil interesado en la fantasía y las historias sobre poderes. Su planteamiento se aparta de las lecturas realistas y de quienes buscan relatos sin elementos fantásticos.",
+      "texto": "Se dirige a lectores infantiles interesados en las criaturas fantásticas, las investigaciones paranormales y las misiones de grupo. La participación del lector en la aventura y el componente sobrenatural lo diferencian de las historias de investigación realistas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Club de los Prodigios 3: El ladrón de poderes se presenta en tapa blanda, con 304 páginas en castellano. La edición de La Galera permite leerlo en papel y guardarlo junto a otros volúmenes de la serie, identificados por su numeración.",
+      "texto": "Sus 304 páginas en tapa blanda permiten abordar la aventura mediante sesiones de lectura repartidas durante varios días. La edición física facilita volver a pasajes anteriores mientras el lector acompaña a los investigadores en su misión.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte la combinación de aventuras y magia destinadas al público infantil. El Club de los Prodigios 3: El ladrón de poderes se distingue por incorporar investigaciones paranormales y una amenaza contra las habilidades de los animales fantásticos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f897fdf22017bcf",
+  "fuente_hash": "619633bcd52a2a8c",
   "origen": "chatgpt-web"
 }

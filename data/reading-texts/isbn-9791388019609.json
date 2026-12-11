@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libros (1930-1939)- edición revisada: Obras Completas María Zambrano, volumen I se dirige a lectores adultos interesados en filosofía, ensayo y pensamiento político. Su carácter de recopilación de obras y sus 1176 páginas lo distinguen de una introducción breve a estas materias o de una narración de ficción.",
+      "texto": "Está dirigido a lectores interesados en el pensamiento filosófico y político de María Zambrano, especialmente a quienes desean estudiar su producción de 1930-1939. Por su carácter recopilatorio y sus 1176 páginas, responde a una búsqueda distinta de la de una introducción breve a la filosofía.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Galaxia Gutenberg publica una edición revisada en tapa dura de Libros (1930-1939)- edición revisada: Obras Completas María Zambrano, volumen I. El título identifica el volumen I de las obras completas y delimita su contenido al periodo 1930-1939. Esta presentación en castellano tiene 1176 páginas.",
+      "texto": "Galaxia Gutenberg presenta una edición revisada del volumen inicial de las obras completas de María Zambrano, correspondiente al periodo 1930-1939. Publicada en julio de 2026, reúne 1176 páginas en castellano bajo una encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible para este volumen de María Zambrano. Con 1176 páginas, se trata de un libro extenso, más apropiado para consultar sobre una mesa o conservar en una biblioteca que para transportar diariamente. La encuadernación rígida facilita su conservación durante las consultas repetidas.",
-      "evidencias": [
         "autores",
-        "formatos_disponibles",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
         "edicion"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura responde a las características de un volumen de 1176 páginas destinado a conservarse y consultarse en papel. Por su extensión, resulta más adecuado para la lectura en mesa y el estudio prolongado que para llevarlo habitualmente durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Libros (1930-1939)- edición revisada: Obras Completas María Zambrano, volumen I comparte autora y orientación filosófica con El corazón en llamas, de María Zambrano. El primero reúne libros de un periodo delimitado dentro de unas obras completas; el segundo selecciona fragmentos de procedencias diversas, entre ellas cartas, artículos y poemas.",
+      "texto": "El corazón en llamas comparte la autoría de María Zambrano, pero ofrece una selección de fragmentos procedentes de cartas, artículos y poemas, entre otros escritos. Frente a esa aproximación fragmentaria, este volumen de obras completas reúne la producción bibliográfica correspondiente a un periodo delimitado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -48,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2c358d4b82291bd",
+  "fuente_hash": "ab5bc1e533f08494",
   "origen": "chatgpt-web"
 }

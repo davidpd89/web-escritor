@@ -1,29 +1,29 @@
 {
   "id": "isbn-9781291081534",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia Alteraciones de los hematíes y técnicas de laboratorio y busca un repaso centrado en hematíes y técnicas. No encaja con quien quiera una lectura general de ciencia sin contenido de laboratorio.",
+      "texto": "Encaja con quien necesita repasar Alteraciones de los hematíes y técnicas de laboratorio desde Manuales y formación y prefiere un manual corto de 64 páginas para consulta de laboratorio. No encaja con quien busca narrativa, ensayo general o una introducción amplia a ciencia sin foco en hematíes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Alteraciones de los hematíes y técnicas de laboratorio reúne 64 páginas que caben en la mochila de prácticas y dejan margen para anotar técnicas de hematíes. Al ser el único formato disponible, con edición de Lulu.com en castellano, sirve como apunte manejable para repasar entre clases.",
+      "texto": "Está en Tapa blanda según formatos_disponibles y en tapa-blanda según formato_edicion, con 64 páginas. Ese formato permite subrayar, hacer anotaciones y llevarlo al puesto de prácticas sin depender de pantalla.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "formato_edicion",
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alteraciones leucocitarias y pruebas de laboratorio y Alteraciones plaquetarias y pruebas de laboratorio comparten enfoque por alteraciones concretas y pruebas de laboratorio. Este volumen se diferencia por centrarse en hematíes, frente a leucocitos y plaquetas de los otros.",
+      "texto": "Coincide con Alteraciones leucocitarias y pruebas de laboratorio en ser manual de laboratorio de la misma colección, pero este trata hematíes y aquel leucocitarias. Frente a Alteraciones plaquetarias y pruebas de laboratorio mantiene el formato breve y cambia el tipo celular analizado.",
       "evidencias": [
         "afines_catalogo",
         "titulo"
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7a26ecbb843abc2",
+  "fuente_hash": "9abf7bb1b3785cbf",
   "origen": "meta-web"
 }

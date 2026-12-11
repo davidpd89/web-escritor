@@ -4,36 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Riaño se dirige a lectores adultos interesados en la historia reciente de España, los conflictos territoriales y las consecuencias sociales de las grandes infraestructuras. Su atención a los desalojos, las protestas y la destrucción de pueblos lo diferencia de una historia centrada únicamente en la ingeniería hidráulica.",
+      "texto": "Riaño, de Emilio Gancedo, encaja con quien busca historia reciente de España ligada a territorio y memoria. No encaja con quien no quiera leer sobre desalojo y destrucción completa de pueblos y el conflicto entre vecinos, activistas y 【entity-Guardia Civil¦canonical_name=Guardia Civil】.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Riaño aborda el impacto social de la construcción de un embalse desde una perspectiva histórica. Examina la desaparición de localidades, la resistencia vecinal, los enfrentamientos con las fuerzas de seguridad y la cobertura internacional de los acontecimientos de 1987.",
+      "texto": "Trata la clausura de la presa de Riaño y la destrucción de la villa y de seis pueblos de la comarca a los pies de la cordillera. Aborda la batalla desigual entre vecinos y activistas y Guardia Civil, la polémica ciudadana y el despliegue de reporteros y fotógrafos europeos en el sur de la Cantábrica.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Riaño se publica en tapa blanda y tiene 320 páginas, una extensión que permite abordar el episodio histórico en un volumen físico. La edición de Pepitas de calabaza está destinada a la lectura en papel y puede conservarse como obra de consulta sobre los acontecimientos tratados.",
+      "texto": "En tapa blanda, con 320 páginas, Riaño se maneja bien para la lectura seguida y el subrayado. Al ser el único formato disponible, es el que concentra la edición de Pepitas de calabaza en castellano.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), de Álvaro Adot Lerga, Óscar Villarroel González, también es historia, pero centrada en diplomacia medieval, no en conflicto contemporáneo. 100 fotografías que remueven la conciencia, de Varios autores, comparte el interés por imágenes que documentan hechos, mientras Riaño reconstruye un episodio concreto con contexto local.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1eed1d444c4cb7a5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

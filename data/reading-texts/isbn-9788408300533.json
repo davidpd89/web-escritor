@@ -4,54 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maxton Hall 1 (Edición especial): Save Me (Planeta Internacional), de Mona Kasten, se dirige a lectores de romance juvenil que buscan una historia contemporánea. Su clasificación combina relaciones románticas y narrativa juvenil, por lo que no responde a quienes prefieren la novela histórica o los relatos de fantasía.",
+      "texto": "Está orientado a lectores jóvenes que disfrutan de las novelas románticas contemporáneas y de las historias organizadas en varios volúmenes. Encaja menos con quienes buscan una lectura centrada en otros géneros o prefieren evitar las series literarias.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Maxton Hall 1 (Edición especial): Save Me (Planeta Internacional) se identifica en su título como la entrega 1 de Maxton Hall y como una edición especial. Editorial Planeta publicó esta versión en castellano el 26 de marzo de 2025, con 416 páginas y encuadernación de tapa dura.",
+      "texto": "Editorial Planeta publicó esta edición especial en castellano el 26 de marzo de 2025, con 416 páginas y encuadernación en tapa dura. El título lo identifica como el n.º 1 y su ISBN es 9788408300533.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "idioma",
         "fecha_publicacion",
         "numero_paginas",
-        "edicion",
-        "idioma"
+        "formato_edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de Maxton Hall 1 (Edición especial): Save Me (Planeta Internacional). Con 416 páginas, esta edición de Editorial Planeta ofrece una encuadernación rígida para una lectura prolongada, la conservación en estantería o un regalo relacionado con el romance juvenil.",
+      "texto": "La encuadernación en tapa dura aporta rigidez y protección a sus 416 páginas, especialmente para conservar el ejemplar tras la lectura. También responde al interés por reunir las ediciones especiales de una misma serie en la biblioteca personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion",
-        "categorias"
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maxton Hall 2 (Edición especial): Save You (Planeta Internacional) y Maxton Hall 3 (Edición especial): Save Us (Planeta Internacional), ambos de Mona Kasten, comparten serie y autoría con Maxton Hall 1 (Edición especial): Save Me (Planeta Internacional). Los títulos identifican respectivamente las entregas 2, 3 y 1, de modo que la diferencia principal para el lector es la posición indicada en cada volumen.",
+      "texto": "Maxton Hall 2 (Edición especial): Save You (Planeta Internacional) comparte autora y pertenece a la misma serie numerada, por lo que la diferencia reside en su posición dentro de ella. 31 días para enamorarte: Cada día, una carta (Destino Juvenil) ofrece otra lectura romántica juvenil con un planteamiento vinculado a la correspondencia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788408300540",
-        "isbn-9788408300557"
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b8d19bffc30e0e3d",
+  "fuente_hash": "c3bfab38b5345654",
   "origen": "chatgpt-web"
 }

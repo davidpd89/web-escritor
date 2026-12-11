@@ -47,7 +47,7 @@ RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 # solo escribe data/) contaba como «main cambió entradas» y el radar abortaba con StaleMerge tras 75 min de CI.
 # tests/test_materializar_generados.py recalcula el cierre y falla si un builder importa algo que no está aquí.
 FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py', 'scripts/check-copy-tildes.py',
-           'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/huella_assets.py', 'scripts/reading_author_links.py',
+           'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/portada_provisional.py', 'scripts/huella_assets.py', 'scripts/reading_author_links.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
            'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
            'scripts/reading_taxonomy.py', 'scripts/reading_titles.py', 'scripts/site_clock.py', 'scripts/site_shell.py', 'scripts/sitemap_urls.py',

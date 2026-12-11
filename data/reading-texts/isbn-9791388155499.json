@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791388155499",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las nuevas preguntas: moral, ética y tecnología se dirige a lectores adultos interesados en las cuestiones morales que plantea la tecnología y su relación con la actividad económica. Es una obra de Varios autores de 158 páginas; no responde a la búsqueda de una novela ni de un temario de preparación de exámenes.",
+      "texto": "Se dirige a lectores interesados en las cuestiones morales y éticas vinculadas a la tecnología, especialmente desde el pensamiento filosófico. Su planteamiento temático encaja con la lectura reflexiva y el debate, más que con la búsqueda de instrucciones técnicas para utilizar herramientas digitales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Las nuevas preguntas: moral, ética y tecnología está disponible en tapa blanda y contiene 158 páginas. Publicada por Kolima Books, ofrece un volumen físico de extensión breve para leer y consultar las cuestiones que reúne sobre ética y tecnología.",
+      "texto": "La edición en tapa blanda de Kolima Books reúne 158 páginas. Su extensión permite organizar la lectura en sesiones breves de reflexión y facilita llevar el ejemplar a reuniones o grupos de debate sobre ética y tecnología.",
       "evidencias": [
         "titulo",
+        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la reflexión filosófica con Filosofía. Ideas, teorías y escuelas y Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía). Las nuevas preguntas: moral, ética y tecnología centra su planteamiento en cuestiones morales relacionadas con la tecnología, frente al enfoque general del primero y la reflexión estética del segundo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023309",
+        "isbn-9788425454257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8e28034444539a0",
+  "fuente_hash": "8f8c43f416929789",
   "origen": "chatgpt-web"
 }

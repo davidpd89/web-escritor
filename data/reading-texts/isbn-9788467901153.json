@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Cómic y novela gráfica, Fantasía y Aventuras que siguen la saga de The legend OF zelda 04 a link TO the past de Akira Himekawa. Con 179 páginas de manga, no es para quien busque novela sin imágenes o ensayo.",
+      "texto": "Para quien sigue el manga de Akira Himekawa y quiere leer The legend OF zelda 04 a link TO the past en 179 páginas dentro de cómic y novela gráfica. No encaja con quien no lee cómic o no conoce la saga y busca texto sin viñetas.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, edición de Norma Editorial de 179 páginas. El tomo en papel funciona para colección y lectura visual, sin versión Kindle o audiolibro en esta ficha.",
+      "texto": "En tapa blanda, las 179 páginas de 【entity-Norma Editorial¦canonical_name=Norma Editorial】 se leen y coleccionan como tomo único y se prestan bien. Al aparecer solo Tapa blanda en formatos_disponibles, no hay versión en Kindle ni en tapa dura para este número.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con The legend OF zelda 09 four swords adv.02, de Akira Himekawa, del mismo autor y franquicia, que cambia de arco argumental respecto a The legend OF zelda 04 a link TO the past. Frente a Kamudo 01: 1, de Akira Himekawa, también de Akira Himekawa, uno adapta una aventura conocida de Link y el otro parte de un mundo celestial con profecía.",
+      "texto": "Frente a The legend OF zelda 03. Majora's mask (Nuevo pvp): Majora's mask: 3, comparte saga, editorial y tapa blanda pero cambia entrega y episodio. Con The legend OF zelda perfect edition 1: Ocarina OF Time (Nuevo pvp) mantiene cómic y novela gráfica y fantasía y difiere en arco y punto de entrada a la historia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "categorias",
+        "formato_edicion",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788467904598",
-        "isbn-9788467984903"
+        "isbn-9788467965629",
+        "isbn-9788467965650"
       ]
     }
   ],

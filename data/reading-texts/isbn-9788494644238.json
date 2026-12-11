@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9788494644238",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien quiere en castellano un ensayo breve sobre poesía firmado por Ben Lerner, con 96 páginas en tapa blanda. No encaja si busca un poemario largo o una novela, porque la editorial lo incluye en ensayo, poesía y su extensión es muy contenida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece Tapa blanda en formatos_disponibles, con 96 páginas en la edición de Ediciones Alpha Decay S.a del 27 de febrero de 2017. Ese tamaño cabe en un bolsillo y permite la lectura completa en un trayecto corto.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las luces, de Ben Lerner, comparte autor y materia poética, pero reúne versos y prosas, mientras que El odio a la poesía: 90 (Héroes Modernos) se presenta como ensayo de 96 páginas en la colección Héroes Modernos. El instituto Topeka (【entity-Random House¦canonical_name=Random House】), también de Ben Lerner, se aparta del formato breve de ensayo sobre poesía para situarse en narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788433951151",
+        "isbn-9788439738282"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "fe1a8f8e8162f847",
+  "origen": "meta-web"
+}

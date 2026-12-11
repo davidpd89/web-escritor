@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las rosas del sur (Alfaguara) se dirige a lectores interesados en historia, viajes y arte. Su extensión de 696 páginas se ajusta a quienes buscan una lectura prolongada sobre esos ámbitos, más que a quienes prefieren una guía de consulta breve.",
+      "texto": "Encaja con lectores que siguen a Julio Llamazares y buscan historia, viajes y arte y diseño en un volumen extenso. No encaja con quien necesita una guía breve o novela, porque consta de 696 páginas y es no ficción de Alfaguara.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las rosas del sur (Alfaguara) se publica en tapa dura y tiene 696 páginas en castellano. Esta edición de Alfaguara ofrece un volumen físico de extensión considerable, apropiado para consultar sus contenidos de historia, viajes y arte desde una estantería o mesa de lectura.",
+      "texto": "Las rosas del sur (Alfaguara), de Julio Llamazares, está disponible en Tapa dura y Kindle, con 696 páginas en castellano en la edición de Alfaguara. En tapa dura aguanta mejor el peso del libro en mesa y como regalo. En Kindle se lleva entero en el móvil y permite buscar topónimos sin pasar las 696 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "editorial",
-        "categorias"
+        "formato_edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El viaje de mi padre (Hispánica), de Julio Llamazares, comparte autor y mirada viajera, pero este título se centra en otro territorio. Con Las rosas de piedra (Best Seller | Ficción), de Julio Llamazares, coincide en autor y en historia, mientras Las rosas del sur (Alfaguara) mantiene su propio recorrido.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420479279",
+        "isbn-9788466348744",
+        "isbn-9788466347808"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19dbc4eaab9b77d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3ea118b7f4f7d2ad",
+  "origen": "meta-web"
 }

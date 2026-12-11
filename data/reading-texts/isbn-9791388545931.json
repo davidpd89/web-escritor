@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Alas de Estrella (Disney Manga) está dirigido al público infantil que lee cómics y manga. La obra de Disney. Hadas reúne 424 páginas y se diferencia de los cuentos breves ilustrados por su extensión y su identificación editorial como manga.",
+      "texto": "Se dirige a lectores infantiles y juveniles interesados en el manga, los mundos feéricos y los conflictos entre el deber y los sentimientos. Encaja menos con quienes prefieren historias realistas o narrativa exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Alas de Estrella (Disney Manga) cuenta con una edición en tapa blanda de 424 páginas en castellano. La cubierta flexible permite manejar un volumen extenso de manga sin la rigidez de una encuadernación de tapa dura, tanto durante la lectura como al guardarlo.",
+      "texto": "La edición en tapa blanda reúne 424 páginas de manga en un volumen físico. Su extensión permite distribuir la lectura en varias sesiones y el formato facilita su transporte frente a una encuadernación rígida equivalente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la presencia de elementos sobrenaturales con Agencia de animales mágicos: Medianoche y la leyenda de Santuario (Mi primer cómic). Mientras este último presenta las aventuras de un grupo de animales, Alas de Estrella (Disney Manga) centra su conflicto en las decisiones personales de una futura reina de las hadas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788448875381"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12e7b8ad7d9ed6b7",
+  "fuente_hash": "bf2ff99570c663c3",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791399336207",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes estudian o trabajan contenidos formativos relacionados con las condiciones higiénico-sanitarias en restauración. UF0053. Aplicación de normas y condiciones higiénico-sanitarias en restauración, de Manuel Liberal García, responde a una materia profesional concreta, no a una lectura científica de carácter general.",
+      "texto": "Está dirigido a quienes estudian las exigencias sanitarias del sector de la restauración. Su enfoque formativo responde a necesidades profesionales, más que a las de quienes buscan recetas o técnicas culinarias.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 105 páginas dedicadas a la unidad UF0053. Su presentación impresa permite utilizar el volumen como material de estudio, realizar consultas durante la formación y mantenerlo junto a otros manuales de restauración.",
+      "texto": "La edición en tapa blanda reúne 105 páginas en un volumen de extensión reducida. El soporte impreso permite subrayar conceptos y consultar las normas durante las sesiones de estudio.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte materia y autoría con Guía del docente UF0053. Aplicación de normas y condiciones higiénico-sanitarias en restauración. Ambos títulos de Manuel Liberal García abordan la misma unidad formativa, aunque la guía tiene como destinatario específico al profesorado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399336214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e21f90104fcb83a",
+  "fuente_hash": "13c0956d539a3ddb",
   "origen": "chatgpt-web"
 }

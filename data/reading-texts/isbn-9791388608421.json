@@ -1,27 +1,39 @@
 {
   "id": "isbn-9791388608421",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios interesados en la evaluación de programas de gestión de crisis en urgencias pediátricas. Su especialización lo aleja de las lecturas introductorias sobre medicina infantil destinadas a familias y pacientes.",
+      "texto": "Se dirige a profesionales sanitarios interesados en evaluar la formación para gestionar situaciones de crisis en urgencias pediátricas. Su enfoque especializado se aleja de las necesidades de quienes buscan una introducción general a la medicina infantil.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra el estudio en 40 páginas. Su extensión reducida facilita el transporte y la consulta puntual del documento durante sesiones de estudio o formación sanitaria.",
+      "texto": "La edición en tapa blanda permite consultar y anotar el contenido directamente sobre el papel. Sus 40 páginas conforman un volumen breve que resulta manejable durante las sesiones de formación profesional.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital el interés por el desarrollo de competencias profesionales. Mientras que María José Rivas aborda la gestión del talento y la transformación digital, Alba Mira Sánchez estudia la efectividad de un programa aplicado a las urgencias pediátricas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "daaf32e915ca66d7",
+  "fuente_hash": "d14525a05a5c4345",
   "origen": "chatgpt-web"
 }

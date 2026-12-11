@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aventura de aimar en mendizorrotza se dirige a lectores interesados en aventuras relacionadas con escenarios deportivos. Sus 48 páginas en castellano permiten optar por una lectura breve; encaja menos con quien busca una obra extensa o centrada en otros géneros.",
+      "texto": "Su público son los niños interesados en las aventuras ambientadas en estadios de fútbol. La extensión de 48 páginas encaja con quienes prefieren lecturas cortas, más que con lectores que buscan novelas largas o contenidos técnicos sobre este deporte.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La aventura de aimar en mendizorrotza está disponible en tapa dura, con 48 páginas en castellano. Es una edición física de extensión breve que puede guardarse en una estantería o entregarse como regalo, sin necesidad de dedicar espacio a un volumen largo.",
+      "texto": "El libro se presenta en tapa dura, con 48 páginas escritas en castellano. La rigidez de las cubiertas facilita su manipulación durante la lectura infantil y aporta protección adicional cuando se guarda en una mochila o se utiliza repetidamente en casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura de aimar en mendizorrotza y Cuéntame un cuento espeluznante (que me dé un poquito de miedo) se orientan al público infantil y figuran bajo la misma autoría colectiva. Sus propuestas temáticas son distintas: una aventura vinculada al fútbol frente a una lectura centrada en el miedo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786313075041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e24552fd81af2aa",
+  "fuente_hash": "96fcbae772db5b81",
   "origen": "chatgpt-web"
 }

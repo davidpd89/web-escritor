@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399336221",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que estudian el uso del equipamiento básico de restaurante y las tareas previas al servicio. Su enfoque formativo sobre operaciones de restauración no corresponde a quien busca una lectura general sobre ciencia o gastronomía.",
+      "texto": "Responde a las necesidades de quienes se forman en las operaciones previas a la atención de clientes en restaurantes. La materia se centra en el equipamiento y la preparación del servicio, no en la elaboración de recetas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,31 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 103 páginas en castellano, publicadas por Liberial. El formato impreso permite consultar el contenido durante el estudio de la dotación básica del restaurante y las tareas de preservicio.",
+      "texto": "La edición en tapa blanda de 103 páginas permite compaginar el estudio teórico con las prácticas de restauración. El ejemplar impreso puede utilizarse para anotar indicaciones sobre el manejo del equipamiento del restaurante y señalar los contenidos relacionados con la preparación previa al servicio. Su extensión facilita transportarlo entre el aula y los espacios de prácticas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía del docente UF0058. Uso de la dotación básica del restaurante y asistencia en el preservicio comparte la unidad temática y la autoría de Manuel Liberal García, pero se presenta como guía para docentes. Guía del docente UF0059. Servicio básico de alimentos y bebidas y tareas de postservicio en el restaurante desplaza la atención hacia el servicio y las tareas posteriores, frente al preservicio de esta obra.",
+      "texto": "Su equivalente dirigido al profesorado es Guía del docente UF0058. Uso de la dotación básica del restaurante y asistencia en el preservicio. Los dos libros de Manuel Liberal García comparten materia, pero la guía presenta una orientación docente específica.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399336238",
-        "isbn-9791399336252"
+        "isbn-9791399336238"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a9d8474204e109d",
+  "fuente_hash": "4158f35e57a38fa5",
   "origen": "chatgpt-web"
 }

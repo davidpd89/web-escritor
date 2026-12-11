@@ -4,52 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tony Takitani se dirige a lectores adultos interesados en la narrativa breve de Haruki Murakami y en ediciones que incorporan ilustraciones. Su extensión de 80 páginas y su presentación ilustrada se alejan de las novelas largas y de los manuales dedicados al aprendizaje del dibujo.",
+      "texto": "Se dirige a lectores de narrativa contemporánea que buscan una obra breve acompañada de ilustraciones. Sus 80 páginas ofrecen una experiencia distinta de la lectura de una novela extensa o de un libro dedicado exclusivamente a las artes visuales.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Tony Takitani incorpora ilustraciones de Ignasi Font, un elemento destacado en el propio título. Editorial Planeta la publicó el 2019-10-29 en castellano, dentro de la colección Andanzas, con tapa dura y una extensión de 80 páginas.",
+      "texto": "Esta edición incorpora ilustraciones de Ignasi Font al relato de Haruki Murakami. Editorial Planeta publicó el volumen en castellano el 29 de octubre de 2019, con 80 páginas y encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
+        "sinopsis_editorial",
         "fecha_publicacion",
-        "idioma",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tony Takitani se ofrece en tapa dura, con 80 páginas y las ilustraciones de Ignasi Font anunciadas en el título. Esta presentación permite consultar el texto y su componente gráfico en un mismo volumen físico, con una encuadernación rígida para conservarlo o regalarlo.",
+      "texto": "La tapa dura protege las 80 páginas de esta edición ilustrada durante su conservación y manipulación. Su extensión permite leer el relato en pocas sesiones y la presentación física resulta adecuada para quienes desean conservar el trabajo gráfico de Ignasi Font.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Retratos de jazz (MAXI) y Tony Takitani comparten la autoría de Haruki Murakami y se relacionan con propuestas que combinan literatura y expresión artística. Tony Takitani identifica expresamente las ilustraciones de Ignasi Font, mientras que Retratos de jazz (MAXI) sitúa el jazz en el centro de su título.",
+      "texto": "Comparte autoría con La Ciudad Y Sus Muros Inciertos (Novela). Edición Tapa Dura / The City and Its Uncertain Walls (a Novel), de Haruki Murakami. Frente al formato de novela de ese título, este volumen presenta un relato ilustrado de 80 páginas, con una extensión más reducida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411078771"
+        "isbn-9788411078337",
+        "isbn-9786073946520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4de8234ff886ef6",
+  "fuente_hash": "915ad1826868fa28",
   "origen": "chatgpt-web"
 }

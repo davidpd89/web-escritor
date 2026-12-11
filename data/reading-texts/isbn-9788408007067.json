@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Allegro ma non troppo (Divulgación) es para quien disfruta del ensayo breve e irónico de Carlo M. Cipolla, con 112 páginas. No encaja con quien espera una novela extensa o un manual técnico, porque la editorial lo incluye en ensayo.",
+      "texto": "Encaja con quien quiere leer en castellano un texto corto de 112 páginas con ironía sobre la estupidez humana, firmado por Carlo M. Cipolla. No encaja con quien busca una novela extensa o un manual técnico, porque se mueve en la brevedad y el tono de divulgación.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "autores",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Allegro ma non troppo (Divulgación) circula en Tapa blanda como libro de bolsillo, con 112 páginas según la edición de Booket. Ese formato se lleva en el abrigo y se lee en trayectos cortos.",
+      "texto": "Solo consta Tapa blanda, como Libro de bolsillo de Booket para Allegro ma non troppo (Divulgación), de Carlo M. Cipolla. Con 112 páginas en castellano, pesa poco y cabe en bolsillo para trayectos cortos. Al ser una edición de bolsillo, facilita la relectura y el préstamo sin ocupar sitio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Allegro ma non troppo (Fuera de Colección) es el mismo texto de Carlo M. Cipolla en otra edición de bolsillo, con variación de colección. Las leyes fundamentales de la estupidez humana recoge el núcleo del ensayo de Carlo M. Cipolla con el tono mordaz que menciona la editorial, mientras Allegro ma non troppo (Divulgación) lo presenta en formato de divulgación de 112 páginas.",
+      "texto": "Las leyes fundamentales de la estupidez humana es del mismo autor, Carlo M. Cipolla, y mantiene el planteamiento de ensayo mordaz, mientras Allegro ma non troppo (Divulgación) añade el componente de Allegro. Allegro ma non troppo (Fuera de Colección) repite título y autor, pero cambia la colección respecto a Booket.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788484329077",
@@ -41,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81a5180c5d2f710e",
+  "fuente_hash": "19bcd57173e8eaa7",
   "origen": "meta-web"
 }

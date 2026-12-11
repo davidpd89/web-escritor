@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro infantil para quienes prefieren manipular piezas y jugar mientras pasan las páginas. Sus 16 páginas de cartón y su presentación como libro puzle lo distinguen de los cuentos pensados únicamente para seguir una narración.",
+      "texto": "Encaja con niños pequeños que disfrutan de los juegos de encajar piezas y de la manipulación de libros. Su planteamiento como libro juguete se aleja de las lecturas infantiles destinadas a practicar textos extensos.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) propone combinar la lectura con el juego de puzles. El formato de cartón permite manejar las páginas durante la actividad, que puede repetirse en distintas sesiones.",
+      "texto": "La actividad consiste en resolver puzles mediante la manipulación y el encaje de piezas. El formato de libro juguete permite alternar la exploración de sus páginas con momentos de juego.",
       "evidencias": [
         "titulo",
         "edicion"
@@ -22,12 +21,26 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con páginas de cartón y una extensión de 16 páginas. Este soporte permite alternar el manejo del libro con la actividad de puzle sin depender de una pantalla.",
+      "texto": "La edición en tapa dura de Beascoa utiliza páginas de cartón, más resistentes a la manipulación infantil que las de papel convencional. Sus 16 páginas permiten combinar la exploración del libro con sesiones breves de juego y resolución de puzles. Este formato físico favorece la participación directa del niño y permite compartir la actividad con un adulto, tanto en casa como durante las esperas fuera de ella.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Animales en piedra (Mandalas en piedra) la participación manual del lector. La diferencia está en la actividad: el libro de David McKee propone resolver puzles, mientras que el de Katie Cameron plantea decorar piedras con materiales de pintura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370345921"
       ]
     }
   ],

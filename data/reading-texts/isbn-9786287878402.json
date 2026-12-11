@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teorías conspirativas / Conspiracy Theories se dirige a lectores adultos interesados en el ensayo y en cuestiones relacionadas con la historia. Sus 144 páginas ofrecen una extensión breve frente a estudios más largos; por su clasificación editorial, encaja menos con quien busca una guía práctica de psicología.",
+      "texto": "Se dirige a lectores de ensayo interesados en las teorías conspirativas desde el ámbito de la no ficción. Por su temática y orientación editorial, se distingue de las novelas de suspense que utilizan las conspiraciones como argumento narrativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Teorías conspirativas / Conspiracy Theories, de Gabriel León. Esta edición de Ediciones B reúne 144 páginas en castellano y permite consultar el volumen físico sin depender de un dispositivo electrónico.",
+      "texto": "Ediciones B publica este ensayo sobre teorías conspirativas en tapa blanda, con 144 páginas en castellano. Su extensión permite repartir la lectura entre varias sesiones sin manejar un volumen demasiado grueso. El formato en papel facilita subrayar argumentos, señalar conceptos y volver a determinados pasajes para contrastarlos con otras lecturas sobre el mismo tema.",
       "evidencias": [
-        "titulo",
-        "autores",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito de la no ficción con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara). El libro de Jesús C. Guillén aborda el funcionamiento cerebral en la vida cotidiana, mientras que Gabriel León dedica su obra a las teorías conspirativas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388038129"
       ]
     }
   ],

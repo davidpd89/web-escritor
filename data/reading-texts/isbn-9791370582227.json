@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de cómics de Marvel interesados en la serie El viejo Logan. El título identifica esta entrega como el n.º 10, por lo que quienes busquen comenzar una colección desde su primera entrega deberán tener en cuenta esa numeración.",
+      "texto": "Encaja con aficionados al cómic de ciencia ficción que buscan continuar una colección centrada en un mismo personaje. El título lo identifica como el n.º 10, por lo que resulta menos adecuado para quienes prefieren comenzar una serie desde su primera entrega.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,20 +12,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición se presenta en tapa blanda bunko y contiene 288 páginas en castellano. Reúne en un volumen físico esta entrega de Marvel saga, con cubierta flexible para su lectura y almacenamiento junto a otros tomos de la colección.",
+      "texto": "La edición en tapa blanda contiene 288 páginas en formato bunko, una extensión que permite distribuir la lectura en varias sesiones. La cubierta flexible reduce el peso añadido por la encuadernación y facilita su transporte.",
       "evidencias": [
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) el formato de narración gráfica. Mientras este volumen forma parte de una serie numerada de Marvel, el otro título remite expresamente a una obra de George Orwell.",
+      "texto": "Comparte el lenguaje del cómic con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). Mientras ese título adapta una obra literaria, el volumen de Ed Brisson y Mike Henderson pertenece a una colección numerada de ciencia ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "afines_catalogo"
       ],
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41eee846dd64eaf4",
+  "fuente_hash": "a4ca261db792c731",
   "origen": "chatgpt-web"
 }

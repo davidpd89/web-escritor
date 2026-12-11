@@ -1,34 +1,36 @@
 {
   "id": "isbn-9781471669378",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perlas escondidas, de Elizabeth Quezada, encaja con quien busca narrativa contemporánea en castellano y lecturas breves. No encaja con quien espera un ensayo religioso, una biografía o un manual práctico.",
+      "texto": "Encaja con lectores que siguen a Elizabeth Quezada y quieren un texto breve, Perlas escondidas, de 116 páginas. No encaja con quien busca novela histórica larga o manual técnico, porque consta en ensayo y narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, formato en el que Perlas escondidas presenta sus 116 páginas. Ese volumen ligero facilita llevarlo y guardarlo, y conserva la edición de Lulu.com tal como se publicó.",
+      "texto": "En formatos_disponibles solo aparece Tapa blanda, que es la edición de Lulu.com de Perlas escondidas, de Elizabeth Quezada, con 116 páginas. Con esa extensión se lee en una tarde y la tapa blanda deja margen para anotar. No consta edición en tapa dura, bolsillo, Kindle o audiolibro en el listado.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "edicion",
+        "editorial",
         "titulo",
-        "editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diez Cuentos Con La Escala Bailando En Prosa Y Otros Textos., de Elizabeth Quezada, comparte autora y ámbito narrativo con Perlas escondidas, pero se organiza como colección de cuentos. Sinfonía al viento contracorriente, de Elizabeth Quezada, también es de Elizabeth Quezada y se mueve en la misma línea de narrativa contemporánea, con distinto título y proyecto.",
+      "texto": "Frente a Diez Cuentos Con La Escala Bailando En Prosa Y Otros Textos. y Sinfonía al viento contracorriente, ambos de Elizabeth Quezada, comparte autoría y brevedad, pero Perlas escondidas se presenta como ensayo mientras los otros dos títulos remiten por nombre a cuento y sinfonía.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781105230042",
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b33cbd37848c42c",
+  "fuente_hash": "b555a28ee999914e",
   "origen": "meta-web"
 }

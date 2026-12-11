@@ -1,42 +1,45 @@
 {
   "id": "isbn-9780557094608",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Acceso al Camino del Medio de Ismael Moya Garza encaja con lectores interesados en religión y espiritualidad y ocio y tiempo libre. No encaja con quien busque narrativa contemporánea extensa, porque son 64 páginas de exposición breve.",
+      "texto": "Encaja con quien busca en castellano una lectura breve vinculada a poesía, religión y espiritualidad y filosofía. No encaja con quien espera una novela larga o un manual técnico, porque El Acceso al Camino del Medio, de Ismael Moya Garza, consta de 64 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda y con 64 páginas resulta muy portable para lectura puntual. La edición de Lulu Press, Inc. en tapa blanda permite llevarlo en bolsillo y consultarlo sin ocupar.",
+      "texto": "Solo está en tapa blanda según formatos_disponibles. Con 64 páginas resulta ligero de llevar, de anotar y de prestar, y mantiene el texto íntegro de la edición de Lulu Press, Inc. de 2009-08-22.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Caminos de Ifá. Odi y Omolúos de Ernesto Valdés Jane, comparte el ámbito de religión y espiritualidad pero con tradición distinta. Respecto a Ceremonia, Ritos y Ofrendas a las Posiciones de Ernesto Valdés Jane, ambos abordan ritos y prácticas, con enfoques diferentes dentro del mismo campo.",
+      "texto": "Se puede comparar con El profeta (Best Seller | Ficción) porque ambos presentan reflexiones breves de corte espiritual en castellano, aunque El Acceso al Camino del Medio explicita su enfoque en religión y espiritualidad. Con Advaita-Vedanta: Blanco y en botella. comparte el interés por tradiciones no duales, si bien este último se centra en la exposición doctrinal y aquel se recoge en poesía.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias",
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9781105074141",
-        "isbn-9781105021688"
+        "isbn-9791388147357",
+        "isbn-9791399101379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df13da4b5eafb447",
+  "fuente_hash": "23a1003d6579a542",
   "origen": "meta-web"
 }

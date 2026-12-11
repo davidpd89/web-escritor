@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige tanto a quienes desean leer por primera vez la novela de Miguel de Cervantes como a quienes buscan releerla desde una perspectiva literaria actual. Sus 896 páginas y la conservación del texto original encajan menos con lectores que prefieren obras breves escritas en lenguaje contemporáneo.",
+      "texto": "Se dirige a lectores interesados en conocer el texto íntegro de Miguel de Cervantes y a quienes desean releer la novela desde una perspectiva literaria. Sus 896 páginas y el prólogo de carácter académico encajan menos con quienes buscan una lectura breve.",
       "evidencias": [
         "autores",
         "numero_paginas",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de la novela clásica que combina el acceso al texto original con una aproximación crítica contemporánea. El prólogo sitúa la obra en relación con cuestiones actuales, mientras que el cuerpo de la novela conserva la redacción cervantina.",
+      "texto": "Propone una lectura íntegra de un clásico de aventuras, acompañada de una aproximación crítica a su significado literario. El prólogo examina la relación entre la novela, la tradición literaria y las cuestiones que siguen presentes en la sociedad contemporánea.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,17 +21,16 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Harpercollins reúne 896 páginas en tapa dura, con cantos teñidos y una presentación de colección. Recupera la edición preparada por Francisco Rodríguez Marín e incorpora un prólogo inédito firmado por Jesús G. Maestro.",
+      "texto": "El volumen recupera la edición preparada por Francisco Rodríguez Marín e incorpora un prólogo inédito firmado por Jesús G. Maestro. Sus 896 páginas conservan el texto original y se presentan en tapa dura con los cantos tintados.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar o regalar un volumen de 896 páginas con cantos teñidos. Kindle facilita la lectura de una obra extensa sin transportar el ejemplar físico, mientras que el audiolibro permite distribuir la escucha en sesiones sucesivas.",
+      "texto": "La edición en tapa dura, con 896 páginas y cantos tintados, está orientada a la conservación en biblioteca y al regalo. Kindle permite distribuir la lectura en sesiones desde un dispositivo electrónico sin transportar el volumen físico. El audiolibro ofrece una alternativa para seguir la narración mediante la escucha.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -40,20 +39,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Don Quijote de la Mancha: Puesto en castellano actual íntegra y fielmente por Andrés Trapiello (Contemporánea) ofrece otra aproximación a la misma novela. La diferencia está en el tratamiento del lenguaje: aquella versión emplea castellano actual, mientras que esta edición mantiene la redacción original.",
+      "texto": "Don Quijote de la Mancha (Clásicos ilustrados) y Don Quijote de la Mancha (cómic) (Austral Cómic) comparten la autoría de Miguel de Cervantes y ofrecen propuestas de lectura vinculadas a la ilustración y la narrativa gráfica, respectivamente. Esta edición se distingue por conservar íntegro el texto original e incorporar un prólogo de análisis literario.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423355235",
         "isbn-9791387752385",
-        "isbn-9788408270881"
+        "isbn-9788408270881",
+        "isbn-9788466242851",
+        "isbn-9788468025384"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71c19de37370b13a",
+  "fuente_hash": "4809c0b8f0357dd0",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,52 @@
 {
   "id": "isbn-9791370384005",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la política de El Salvador, el funcionamiento de la democracia y las relaciones entre poder y derecho. Su enfoque histórico y político resulta menos afín a quienes prefieren una biografía personal o una novela ambientada en acontecimientos reales.",
+      "texto": "Se dirige a lectores interesados en las instituciones democráticas, el ejercicio del poder y la actualidad política de El Salvador. Su orientación jurídica e histórica responde a intereses distintos de quienes buscan ficción política o una biografía presidencial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de no ficción política centrada en la democracia salvadoreña durante el periodo de Bukele. La autoría colectiva y la vinculación con el derecho y la historia sitúan la obra en el estudio de las instituciones y el poder político.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tirant Humanidades está disponible en tapa blanda, con 386 páginas en castellano. El soporte impreso permite realizar anotaciones y consultar de nuevo los apartados relacionados con la historia política y las instituciones de El Salvador.",
+      "texto": "La edición en tapa blanda contiene 386 páginas en castellano. El formato impreso permite marcar pasajes sobre cuestiones jurídicas y políticas, incorporar anotaciones y recuperar fragmentos durante consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "idioma",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Asalto final a la justicia: Crónica de un juez en las trincheras el interés por el funcionamiento de las instituciones públicas. Mientras ese libro examina la justicia española, Democracia en suspenso: El Salvador en tiempos de Bukele (Crónica Historia) centra su atención en la situación democrática salvadoreña y presenta una autoría colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410944688"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfbc63b81c78ebc0",
+  "fuente_hash": "91809886052db82e",
   "origen": "chatgpt-web"
 }

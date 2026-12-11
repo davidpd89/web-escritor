@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Super Mario nº 34 (Manga Kodomo) se dirige a lectores de cómic infantil y juvenil que buscan historias de Super Mario. Sus 192 páginas y su presentación como manga lo alejan de quienes prefieren novelas en prosa o ensayos.",
+      "texto": "Encaja con quien sigue el manga de Yukio Sawada y quiere humor y aventuras con Mario, Koops y Goomarina cerca del desenlace de La Puerta Milenaria. No encaja con quien busca novela sin imágenes o un ensayo sobre videojuegos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Super Mario nº 34 (Manga Kodomo) está disponible en tapa blanda, con 192 páginas en castellano. Es una edición física de Planeta Cómic que permite leer las viñetas en papel y colocar el volumen junto a otros títulos de la colección.",
+      "texto": "Solo está en Tapa blanda, con 192 páginas en la edición de Planeta Cómic en castellano, formato manejable para lectura por capítulos. Al ser tomo único en ese acabado, no hay alternativa en tapa dura o audiolibro en los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
         "editorial",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Super Mario nº 35 (Manga Kodomo) comparte con Super Mario nº 34 (Manga Kodomo) el personaje principal, la autoría de Yukio Sawada y el formato de manga identificado en ambos títulos. La diferencia explícita es la numeración: uno lleva el nº 35 y el otro el nº 34, sin que eso establezca por sí solo el orden narrativo.",
+      "texto": "Super Mario nº 35 (Manga Kodomo) sigue la misma serie del mismo autor, Yukio Sawada, y abre otra saga distinta a la que se cierra aquí. Super Mario nº 33 (Manga Kodomo) es el tomo previo dentro de la misma línea de humor y aventuras.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388103551"
+        "isbn-9791388103551",
+        "isbn-9791388100178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97234d348c94c74b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cc924c9099371beb",
+  "origen": "meta-web"
 }

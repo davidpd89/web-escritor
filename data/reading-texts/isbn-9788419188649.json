@@ -4,34 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías narradas mediante viñetas y en la representación de la danza. Su combinación de arte y trayectoria personal se aleja de quienes buscan una novela juvenil de aventuras o un manual para aprender técnicas de baile.",
+      "texto": "Encaja con lectores juveniles y adultos interesados en la danza, las biografías artísticas y la narración mediante imágenes. Su naturaleza de novela gráfica responde a una forma de lectura distinta de la que ofrecen los tratados sobre danza o las biografías escritas exclusivamente en prosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La danza y la dimensión biográfica constituyen los ejes de esta novela gráfica. El enfoque combina narración visual y materia artística, con una extensión de 160 páginas que permite abordar el tema mediante una obra cerrada en formato de cómic.",
+      "texto": "Fernando González Viñas y Joaquín Santiago García abordan la relación entre la danza y la trayectoria vital de una figura artística mediante una novela gráfica. El enfoque biográfico convierte la actividad artística en un elemento central de la narración, desarrollada a través del lenguaje visual del cómic.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 160 páginas en castellano. Este formato permite consultar las viñetas en papel y transportar el volumen sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "La edición en tapa blanda contiene 160 páginas en castellano. Al tratarse de una novela gráfica, el soporte impreso permite apreciar la composición de las páginas, seguir la secuencia visual y detenerse en las ilustraciones durante la lectura o la relectura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Amaia: Plano secuencia (Sílex Música), de Luis Álvarez Borrero, el interés por las figuras vinculadas a las artes escénicas. Fernando González Viñas y Joaquín Santiago García centran su obra en la danza mediante una narración gráfica de carácter biográfico, mientras que el libro de Luis Álvarez Borrero se sitúa en el ámbito musical.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e5dbcd99d2083c9",
+  "fuente_hash": "e7d69ce96512769f",
   "origen": "chatgpt-web"
 }

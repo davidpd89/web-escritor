@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tienda de los deseos: Edición limitada a precio especial (Colección Especial) se orienta a lectores adultos que prefieren la fantasía combinada con narrativa contemporánea y aventuras. Por su clasificación editorial, se distancia de las novelas históricas y del realismo estricto, aunque mantiene vínculos con la narrativa contemporánea.",
+      "texto": "Encaja con lectores de fantasía que también disfrutan de la narrativa contemporánea y prefieren obras de extensión contenida. Sus 224 páginas y su componente fantástico lo alejan de quienes buscan una lectura extensa de carácter estrictamente realista.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, con encuadernación en tapa blanda. El volumen reúne 224 páginas en castellano y mantiene la presentación de un libro de bolsillo.",
+      "texto": "Booket publica esta obra de Hiyoko Kurisu dentro de una colección especial de ediciones limitadas. Se presenta en castellano, con formato de bolsillo y una extensión de 224 páginas.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "autores",
+        "titulo",
         "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 224 páginas de La tienda de los deseos: Edición limitada a precio especial (Colección Especial) forman un libro de bolsillo de extensión moderada. Esta presentación permite leerlo en papel durante trayectos o guardarlo en espacios reducidos, sin depender de un lector electrónico.",
+      "texto": "La edición en tapa blanda combina el formato de bolsillo con una extensión de 224 páginas. Sus características físicas facilitan transportarla en una bolsa y dedicarle sesiones de lectura durante los desplazamientos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El correo del crepúsculo: 2 (GRANDES ÉXITOS DE ASIA) comparte autoría con esta obra de Hiyoko Kurisu. Ambos títulos permiten explorar la producción literaria de la misma escritora, aunque presentan propuestas diferenciadas desde sus títulos: el correo y una tienda vinculada a los deseos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410427327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ab6ffb061aadbc2",
+  "fuente_hash": "77fff0ce030931df",
   "origen": "chatgpt-web"
 }

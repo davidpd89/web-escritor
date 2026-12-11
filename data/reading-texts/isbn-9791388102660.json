@@ -4,51 +4,61 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01 se dirige a lectores de cómic interesados en los universos de fantasía y aventuras. Su eje es Gunslinger Spawn, una figura del Universo Spawn cuya historia ocupa el centro de esta obra; no es una novela de narrativa convencional.",
+      "texto": "Encaja con lectores de cómic que siguen el Universo Spawn y quieren conocer la historia completa de Gunslinger Spawn. No encaja con quien busca narrativa en prosa sin ilustración o ajena al género de fantasía y aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra desarrolla la historia de Gunslinger Spawn dentro del Universo Spawn mediante narrativa gráfica. Jimmy Palmiotti firma el volumen, que cuenta con ilustraciones de Patric Reynolds y Dudu Pansica.",
+      "texto": "Spawn: Siniestros Relatos de Gunslinger nº 01, de Jimmy Palmiotti, propone una lectura de cómic centrada en una figura enigmática del Universo Spawn. El libro se presenta como el lugar donde se desvela completamente su historia, con guion de Jimmy Palmiotti.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Planeta Cómic reúne 304 páginas en tapa dura sin sobrecubierta, con encuadernación cartoné. Está publicada en castellano y corresponde a Spawn: Siniestros Relatos de Gunslinger nº 01.",
+      "texto": "Es la edición de 【entity-Planeta Cómic¦canonical_name=Planeta Cómic】 en castellano, identificada como nº 01. Formato cartoné sin sobrecubierta, de 304 páginas, con fecha 2027-01-20.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Spawn: Siniestros Relatos de Gunslinger nº 01 es de tapa dura, con 304 páginas ilustradas. El cartoné proporciona una encuadernación rígida para consultar de nuevo las secuencias gráficas y conservar el volumen en una colección física.",
+      "texto": "En formatos_disponibles figura Tapa dura. Sus 304 páginas en cartoné facilitan la lectura de viñetas a doble página y el archivo en estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Lobo: Retrato de un bastardo (Grandes Novelas Gráficas de DC), ambos comparten autor Jimmy Palmiotti y planteamiento de novela gráfica centrada en un personaje. Spawn: Siniestros Relatos de Gunslinger nº 01, de Jimmy Palmiotti, se distingue por centrarse en Gunslinger Spawn. Frente a Ace of Spades, ambos son lecturas de cómic con protagonista marcado por el conflicto, con universos y autoría diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419866295",
+        "isbn-9791370520021"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "d130f1b764a8ac9c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

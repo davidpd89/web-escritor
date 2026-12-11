@@ -1,21 +1,23 @@
 {
   "id": "isbn-9788410197459",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la trayectoria de deportistas y en las claves del éxito dentro de la competición profesional. Su enfoque en la mentalidad del campeón de la UFC lo aleja de los manuales de entrenamiento físico y de las narraciones deportivas de ficción.",
+      "texto": "Se dirige a lectores interesados en la mentalidad competitiva, el éxito deportivo y el desarrollo personal a través de la trayectoria de un campeón de la UFC. Su planteamiento se aleja de las lecturas centradas exclusivamente en la técnica deportiva o el entrenamiento físico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Roca Bolsillo reúne 256 páginas en castellano y se presenta en tapa blanda. Pertenece a la línea de libros de bolsillo y forma parte de la campaña comercial identificada en el título.",
+      "texto": "Roca Bolsillo publica esta edición limitada en julio de 2026 dentro de su colección de bolsillo. El volumen contiene 256 páginas en castellano y cuenta con encuadernación en tapa blanda.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "fecha_publicacion",
         "edicion",
         "numero_paginas",
         "idioma",
@@ -24,29 +26,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y formato de bolsillo, con 256 páginas en castellano. Su encuadernación flexible permite transportarla en una bolsa y consultar distintos pasajes sin cargar con un volumen de tapa rígida.",
+      "texto": "La presentación en tapa blanda de bolsillo facilita transportar sus 256 páginas y leerlas en sesiones breves. El formato físico permite marcar pasajes relacionados con la mentalidad competitiva para consultarlos posteriormente.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Has Nacido Para Esto / What You're Made For: Powerful Life Lessons from My Career in Sports comparte el interés por las enseñanzas vinculadas al deporte, mientras que Mentalidad Topuria se centra en las claves del éxito de un campeón de la UFC. Enzo Ferrari: Velocidad, sangre y gloria. La biografía definitiva sobre Ferrari y su legado en el mundo del automovilismo. (No ficción) aborda otra figura deportiva, vinculada al automovilismo.",
+      "texto": "Comparte el interés por la experiencia deportiva con Has Nacido Para Esto / What You're Made For: Powerful Life Lessons from My Career in Sports. Este último plantea aprendizajes derivados de una carrera vinculada al deporte, mientras que el libro de Miquel Blázquez examina los factores asociados al éxito de un campeón de la UFC.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788412955835",
         "isbn-9786073882088"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f86ed70b6b9888d",
+  "fuente_hash": "b6cc4130b6821701",
   "origen": "chatgpt-web"
 }

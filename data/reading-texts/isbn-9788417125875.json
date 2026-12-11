@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788417125875",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo indispensable de Unas lesbianas de cuidado (Reservoir Gráfica) se dirige a lectores interesados en el cómic, la novela gráfica y el ensayo. Su clasificación también incluye arte y diseño, por lo que se distancia de las novelas tradicionales presentadas únicamente como narrativa en prosa.",
+      "texto": "Para quien sigue la obra de Alison Bechdel en formato largo, Lo indispensable de Unas lesbianas de cuidado (Reservoir Gráfica) encaja por sus 416 páginas en tapa blanda dentro de Cómic y novela gráfica. No encaja con quien busca novela solo textual o una obra breve, porque es un volumen extenso de 【entity-Penguin Random House¦canonical_name=Penguin Random House】.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo indispensable de Unas lesbianas de cuidado (Reservoir Gráfica) cuenta con una edición en tapa blanda de 416 páginas. Publicada por Penguin Random House en castellano, permite leer y consultar el contenido gráfico en papel, con una encuadernación flexible.",
+      "texto": "Solo consta Tapa blanda entre los formatos disponibles, con 416 páginas en la edición de 【entity-Penguin Random House¦canonical_name=Penguin Random House】. Ese tamaño pide lectura en mesa y conserva bien las páginas a doble viñeta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Fun home (edición coleccionista): Una familia tragicómica (Reservoir Gráfica), comparte autora, Alison Bechdel, y sello Reservoir Gráfica, pero uno es antología de tiras y el otro memoria familiar. Frente a El secreto de la fuerza sobrehumana (Reservoir Gráfica), mantiene el cómic autobiográfico de Alison Bechdel con otro enfoque temático dentro del mismo catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418052125",
+        "isbn-9791387740818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a40d836955eb4cc9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f7c259d0681f736f",
+  "origen": "meta-web"
 }

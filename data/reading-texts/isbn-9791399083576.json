@@ -1,34 +1,39 @@
 {
   "id": "isbn-9791399083576",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ida y vuelta. Norteamérica 2026 encaja con lectores de ensayo interesados en Norteamérica y en libros relacionados con el ocio y el tiempo libre. Juan Villoro y Martín Caparrós firman esta obra en castellano, alejada de las propuestas de narrativa de ficción.",
+      "texto": "Encaja con lectores aficionados al fútbol que también se interesan por las relaciones entre deporte, identidad colectiva y poder. Su estructura epistolar y sus reflexiones sociales lo diferencian de los libros destinados a consultar estadísticas deportivas o resultados de partidos.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro examina el sentimiento de pertenencia nacional, la pasión deportiva, el ejercicio del poder y las consecuencias del progreso tecnológico. Juan Villoro y Martín Caparrós desarrollan estas cuestiones mediante las cartas que intercambiaron durante el Mundial de 2026, utilizando el fútbol como punto de partida para interpretar la sociedad.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La revolución ya no es lo que era (Random House) y Ojos que no ven (Narrativa) permiten comparar distintas obras vinculadas a Martín Caparrós. La diferencia de Ida y vuelta. Norteamérica 2026 está en su autoría compartida con Juan Villoro y en su clasificación como ensayo relacionado con el ocio y el tiempo libre.",
+      "texto": "Ida y vuelta. Norteamérica 2026 comparte con La revolución ya no es lo que era (Random House) la participación de Martín Caparrós y el interés por cuestiones políticas. El primero desarrolla sus reflexiones mediante una correspondencia vinculada al fútbol, mientras que el segundo centra su planteamiento en el concepto de revolución.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788439747512",
-        "isbn-9791388019920"
+        "isbn-9788439747512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62ff39e4c54fa2a9",
+  "fuente_hash": "d27e877c2e0d17e5",
   "origen": "chatgpt-web"
 }

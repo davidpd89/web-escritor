@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Aventuras y Clásicos que buscan narrativa de viaje con tono de época. Aventuras de Huckeleberry Finn: 1 (Clásica), de Mark Twain, con 382 páginas, no encaja con quien busca thriller contemporáneo, porque la editorial lo incluye en clásicos, narrativa contemporánea, historia.",
+      "texto": "Aventuras de Huckeleberry Finn: 1 (Clásica), de Mark Twain, encaja con quien busca Clásicos y Aventuras en tapa blanda. Con 382 páginas, es una lectura de fondo para seguir una travesía larga en primera persona. No encaja con quien quiere novela breve actual o relato sin trasfondo de época.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 382 páginas aguantan la anotación y la lectura pausada de un clásico. Es el formato disponible para Aventuras de Huckeleberry Finn: 1 (Clásica), de Mark Twain, adecuado para biblioteca personal.",
+      "texto": "En formatos_disponibles solo figura Tapa blanda, que es la edición de Austral Editorial con 382 páginas. Ese soporte permite subrayar, prestar y releer sin depender de batería. No hay Kindle ni audiolibro listados para este registro.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El príncipe y el mendigo: 89 (NUEVA FONTANA), de Mark Twain, comparte autor y fondo de Clásicos de aventuras, pero con intriga de identidades en lugar de travesía fluvial. Las aventuras de Tom Sawyer, de Mark Twain, coincide en protagonistas juveniles y Aventuras, con tono más infantil y escenario previo al de Huckeleberry Finn.",
+      "texto": "Frente a El príncipe y el mendigo: 89 (NUEVA FONTANA), del mismo Mark Twain, comparte autor y colección de clásicos, pero cambia el río por la corte y el intercambio de identidades. Con Las aventuras de Tom Sawyer, también de Mark Twain, comparte universo y referencia editorial en clásicos, mientras este título toma a otro protagonista para el viaje. Quien ya leyó Tom Sawyer encontrará aquí la misma época con recorrido distinto.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "titulo"
+        "autores",
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788416827947",
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bab5b35891908e9c",
+  "fuente_hash": "fbd279d110d1468d",
   "origen": "meta-web"
 }

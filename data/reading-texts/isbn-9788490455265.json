@@ -1,41 +1,54 @@
 {
   "id": "isbn-9788490455265",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobre la práctica de la traducción y la interpretación en la actualidad se dirige a lectores adultos interesados en el ejercicio de ambas disciplinas y en su contexto contemporáneo. Por su enfoque temático y sus 660 páginas, se distancia de una introducción breve a los idiomas o de una obra de ficción sobre traductores.",
+      "texto": "Se dirige a estudiantes y profesionales interesados en la práctica de la traducción y la interpretación. Por su temática especializada y sus 660 páginas, responde a necesidades de estudio más amplias que las de una introducción breve al aprendizaje de idiomas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Comares publicó esta edición en castellano y tapa blanda, con 660 páginas dedicadas a Sobre la práctica de la traducción y la interpretación en la actualidad. La fecha editorial es 2018-03-02 y su ISBN es 9788490455265, datos que permiten identificar este volumen concreto.",
+      "texto": "La edición de Editorial Comares, publicada en 2018, presenta la obra de Emilio Ortega Arjonilla en castellano y tapa blanda. Sus 660 páginas constituyen un volumen extenso dedicado al estudio de la traducción y la interpretación desde una perspectiva práctica.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "isbn13"
+        "autores",
+        "idioma",
+        "formato_edicion",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para las 660 páginas de Sobre la práctica de la traducción y la interpretación en la actualidad. El soporte impreso permite subrayar y consultar apartados durante el estudio de la traducción y la interpretación, aunque su extensión resulta menos manejable para llevarlo a diario.",
+      "texto": "La edición en tapa blanda permite trabajar directamente sobre el texto mediante anotaciones y marcas de lectura. Con 660 páginas dedicadas a la traducción y la interpretación, su extensión favorece el estudio por sesiones y la consulta desde una mesa de trabajo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital la orientación hacia ámbitos profesionales especializados. Mientras María José Rivas aborda la gestión del talento y los cambios tecnológicos, Emilio Ortega Arjonilla centra su obra en el ejercicio de la traducción y la interpretación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b6a2c5578344e32",
+  "fuente_hash": "1e0ce7360592e596",
   "origen": "chatgpt-web"
 }

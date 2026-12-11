@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El color de la piel de toro: Relatos de la España negra: 21 (BAAM Biblioteca Afro Americana Madrid) se dirige a lectores adultos interesados en las experiencias de la población negra en España. Su planteamiento ensayístico y su referencia a relatos lo alejan de los manuales prácticos y de las obras infantiles.",
+      "texto": "Se dirige a lectores interesados en la realidad social española y en las perspectivas culturales afrodescendientes. Su planteamiento ensayístico se aleja de las lecturas centradas en la evasión y el entretenimiento narrativo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la España negra mediante una propuesta identificada como relatos y clasificada dentro del ensayo. Su título vincula esas experiencias con una colección dedicada al ámbito afroamericano, situando la cuestión de la identidad y la presencia negra en el centro de la lectura.",
+      "texto": "La identidad negra en España constituye el eje temático del volumen. Su pertenencia a BAAM Biblioteca Afro Americana Madrid sitúa la obra dentro de un marco cultural afroamericano, con un tratamiento vinculado al ensayo y la actualidad social.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -20,16 +21,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El color de la piel de toro: Relatos de la España negra: 21 (BAAM Biblioteca Afro Americana Madrid) se publica en tapa blanda y reúne 198 páginas. Esta edición permite leer los textos en papel, realizar anotaciones y conservar el volumen como parte de una biblioteca de ensayo.",
+      "texto": "La edición en tapa blanda reúne 198 páginas en castellano. Su extensión permite llevar el volumen durante los desplazamientos y facilita una lectura que puede alternarse con otras obras de reflexión social.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la realidad social con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido. Mientras este último adopta una perspectiva temporal amplia mediante conversaciones, el volumen de BAAM Biblioteca Afro Americana Madrid concentra su atención en la España negra.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c2b57648141b554",
+  "fuente_hash": "056fcd8ffcab6f03",
   "origen": "chatgpt-web"
 }

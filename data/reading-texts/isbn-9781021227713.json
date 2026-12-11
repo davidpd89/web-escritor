@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en las controversias entre religión, medicina y derecho. Su planteamiento de réplica a una disertación teológico-médica encaja menos con quien busca una historia general de la medicina o una introducción a las creencias religiosas.",
+      "texto": "Se orienta a lectores interesados en las controversias intelectuales que relacionan medicina, teología y derecho. Su planteamiento de refutación de una disertación concreta responde a un interés especializado, distinto del que motiva la lectura de manuales médicos prácticos o textos de devoción.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +12,29 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra examina cuestiones teológicas, médicas y legales mediante una respuesta crítica a una disertación anterior. El título presenta el texto como una serie de conclusiones contrarias a las tesis de Diego Matheo Zapata, por lo que su enfoque es polémico y argumentativo, no el de un manual sanitario.",
+      "texto": "El texto examina cuestiones médicas, teológicas y jurídicas mediante una respuesta crítica a la disertación de Diego Matheo Zapata. Francisco Perena articula su intervención mediante conclusiones dirigidas contra los planteamientos de dicha disertación.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y reúne 100 páginas en castellano, una extensión manejable para consultar y releer sus argumentos. El volumen físico permite señalar pasajes y conservar juntas las referencias de una controversia especializada.",
+      "texto": "Con 100 páginas en tapa blanda, constituye un volumen de extensión reducida para la consulta de una controversia especializada. El soporte físico permite subrayar las conclusiones y volver sobre ellas durante el estudio de los argumentos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) por el cruce entre conocimientos históricos y cuestiones tradicionalmente vinculadas a otras disciplinas. La diferencia está en el planteamiento: Francisco Perena responde a una disertación teológico-médica concreta, mientras que el libro de Serge Hutin anuncia una historia de la alquimia.",
+      "texto": "Puede compararse con Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) por el interés de ambos textos en las relaciones históricas entre distintas formas de conocimiento. El libro de Serge Hutin aborda la historia de la alquimia, mientras que Francisco Perena desarrolla una controversia específica de naturaleza médica, teológica y jurídica.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388032585"
@@ -43,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "939a2478b068c85e",
+  "fuente_hash": "f973cc4710761423",
   "origen": "chatgpt-web"
 }

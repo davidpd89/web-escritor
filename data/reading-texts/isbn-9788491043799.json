@@ -4,35 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere tener en un solo volumen los Cuentos completos de Charles Perrault. Son 192 páginas en tapa dura, editadas por Alianza Editorial, dentro de clásicos y relatos. No encaja con quien busca una novela larga o una versión ilustrada infantil extensa.",
+      "texto": "Encaja con quien quiere Fantasía en formato breve de Relatos y con etiqueta de Clásicos, Cuentos completos (El libro de bolsillo - Literatura), de Charles Perrault, reúne ese perfil. No encaja si se busca narrativa contemporánea actual o historias largas fuera del cuento tradicional.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion",
-        "categorias",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 192 páginas de Charles Perrault. La tapa dura protege bien la relectura y el préstamo entre lectores. No hay edición en tapa blanda ni en Kindle listada para esta ficha.",
+      "texto": "Está en Tapa dura con 192 páginas, una extensión contenida que resiste la relectura y el préstamo. Cuentos completos (El libro de bolsillo - Literatura) en ese acabado se guarda bien y se abre plano para lectura en mesa.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "autores",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Cuentos de hadas (Clásicos ilustrados) y a Historias crueles: Cuentos de Perrault sin censura, ambos vinculados a Charles Perrault, por reunir el mismo repertorio de cuentos. Cuentos completos (El libro de bolsillo - Literatura) figura con 192 páginas en tapa dura, mientras las otras dos ediciones apuestan por presentación ilustrada o por enfoque sin censura.",
+      "texto": "Cuentos de hadas (Clásicos ilustrados) es el mismo Charles Perrault en otra edición de la misma obra base, mientras Cuentos completos (El libro de bolsillo - Literatura) se presenta como Cuentos completos (El libro de bolsillo - Literatura) de ese autor. Historias crueles: Cuentos de Perrault sin censura mantiene a Charles Perrault y el foco en cuentos, pero con un recorte distinto dentro del catálogo.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417430597",
@@ -42,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e32facdba04ade1",
+  "fuente_hash": "59e88547ede1cded",
   "origen": "meta-web"
 }

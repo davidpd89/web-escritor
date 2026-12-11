@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic romántico que buscan continuar una obra de Kou Toriya. El título identifica esta entrega como Vol. 3, de modo que resulta menos apropiada como primera lectura para quien prefiere empezar una serie por su comienzo.",
+      "texto": "Encaja con lectores interesados en las relaciones románticas desarrolladas mediante viñetas y distribuidas en varios volúmenes. Resulta menos adecuado para quienes buscan una novela sentimental en prosa o prefieren comenzar una colección por su entrega inicial.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Sekai Editorial tiene 150 páginas en castellano y se publica en tapa blanda. Su extensión permite incorporarla a una colección física de volúmenes de romance gráfico, manteniendo el formato de libro impreso.",
+      "texto": "La edición en tapa blanda contiene 150 páginas, una extensión manejable para repartir la lectura en sesiones cortas. El soporte físico permite seguir la distribución de las viñetas y conservar el volumen junto a las entregas anteriores.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando florece el deseo 1 comparte colección y autoría con Cuando florece el deseo Vol. 3: -. Ambos pertenecen a la obra de Kou Toriya, pero su numeración distingue el punto de entrada a la colección de una entrega posterior.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399140583"
       ]
     }
   ],

@@ -2057,12 +2057,12 @@
         "url": "https://www.amazon.es/dp/B0HN53ZGG1?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "formato": "ebook",
-        "url": "https://www.amazon.es/dp/B0HDSBTB38?tag=davidporto-21&linkCode=osi&th=1&psc=1",
-        "fuente_url": "https://www.amazon.es/dp/B0HDSBTB38",
         "fecha_verificacion": "2026-12-11",
+        "formato": "ebook",
+        "fuente_url": "https://www.amazon.es/dp/B0HDSBTB38",
+        "precio_centimos": 617,
         "precio_referencia_centimos": 649,
-        "precio_centimos": 617
+        "url": "https://www.amazon.es/dp/B0HDSBTB38?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2026-11-09",
@@ -2419,11 +2419,11 @@
         "url": "https://www.amazon.es/dp/8410929996?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "formato": "ebook",
-        "url": "https://www.amazon.es/dp/B0HSBN9L7G?tag=davidporto-21&linkCode=osi&th=1&psc=1",
-        "fuente_url": "https://www.amazon.es/dp/B0HSBN9L7G",
         "fecha_verificacion": "2026-12-11",
-        "precio_centimos": 899
+        "formato": "ebook",
+        "fuente_url": "https://www.amazon.es/dp/B0HSBN9L7G",
+        "precio_centimos": 899,
+        "url": "https://www.amazon.es/dp/B0HSBN9L7G?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2026-11-10",
@@ -4233,8 +4233,8 @@
         "fecha_verificacion": "2026-12-11",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/628787824X",
-        "url": "https://www.amazon.es/dp/628787824X?tag=davidporto-21&linkCode=ogi&th=1&psc=1",
-        "precio_centimos": 1925
+        "precio_centimos": 1925,
+        "url": "https://www.amazon.es/dp/628787824X?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-11",
@@ -5181,8 +5181,8 @@
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/B0H5VD4JLY",
         "precio_centimos": 1895,
-        "url": "https://www.amazon.es/dp/B0H5VD4JLY?tag=davidporto-21&linkCode=ogi&th=1&psc=1",
-        "precio_referencia_centimos": 1995
+        "precio_referencia_centimos": 1995,
+        "url": "https://www.amazon.es/dp/B0H5VD4JLY?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2026-11-15",
@@ -8073,6 +8073,7 @@
     "portada_fecha_revision": "2026-12-11",
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41vJbuzHEYL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788431341909-vcf1adb7d.webp",
+    "portada_sustituida": true,
     "portadas_amazon_buscadas": "2026-12-11",
     "precios_amazon_revision": "2026-12-11",
     "resenas": [
@@ -8083,8 +8084,7 @@
       }
     ],
     "slug": "estudios-sobre-teoria-del-conocimiento-9788431341909",
-    "titulo": "Estudios sobre teoria del conocimiento",
-    "portada_sustituida": true
+    "titulo": "Estudios sobre teoria del conocimiento"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791399332216&tag=davidporto-21",
@@ -14645,6 +14645,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41yxO9WYQhL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788466372183-v2320c245.webp",
     "portada_sustituida": true,
+    "portadas_amazon_buscadas": "2026-12-11",
     "precios_amazon_revision": "2026-12-11",
     "resenas": [
       {
@@ -14654,8 +14655,7 @@
       }
     ],
     "slug": "tan-cerca-de-ti-cerca-de-ti-1-best-seller-ficcion-9788466372183",
-    "titulo": "Tan cerca de ti (Cerca de ti 1) (Best Seller | Ficción)",
-    "portadas_amazon_buscadas": "2026-12-11"
+    "titulo": "Tan cerca de ti (Cerca de ti 1) (Best Seller | Ficción)"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791399120639&tag=davidporto-21",
@@ -18686,7 +18686,7 @@
     "edicion": "Tapa dura · Shackleton Books",
     "editorial": "Shackleton Books",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-03-30",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-dura",
@@ -18796,7 +18796,7 @@
     "edicion": "Tapa blanda · Editorial Academica Espanola",
     "editorial": "Editorial Academica Espanola",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-10-27",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-blanda",
@@ -18908,7 +18908,7 @@
     "editorial": "Editorial Planeta",
     "editorial_slug": "editorial-planeta",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2019-11-26",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-blanda",
@@ -18967,7 +18967,7 @@
     "editorial": "RBA Libros",
     "editorial_catalogo_slug": "rba-libros",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-04-08",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-dura",
@@ -19018,7 +19018,7 @@
     "edicion": "Tapa blanda · Valor Editions de España",
     "editorial": "Valor Editions de España",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-03-18",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-blanda",
@@ -19234,7 +19234,7 @@
     "editorial": "Ediciones Trea",
     "editorial_catalogo_slug": "ediciones-trea",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2025-04-11",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-blanda",
@@ -19334,7 +19334,7 @@
     "edicion": "Tapa blanda · Ediciones Universidad de Navarra, S.a.",
     "editorial": "Ediciones Universidad de Navarra, S.a.",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-01-23",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-blanda",
@@ -19489,7 +19489,7 @@
     "edicion": "Tapa blanda · Ediciones Cátedra",
     "editorial": "Ediciones Cátedra",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-04-01",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-blanda",
@@ -19547,7 +19547,7 @@
     "edicion": "Tapa blanda · Devir",
     "editorial": "Devir",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-08",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-08-26",
     "fecha_verificacion": "2026-12-08",
     "formato_edicion": "tapa-blanda",
@@ -19603,6 +19603,7 @@
     "fecha_publicacion": "2026-03-24",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2026-12-11",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -19626,6 +19627,7 @@
     "portada_local": "/assets/reading-covers/isbn-9791387881320.webp",
     "portada_sustituida": true,
     "precios_amazon_revision": "2026-12-11",
+    "publico_amazon": "infantil",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-10",
@@ -19634,9 +19636,7 @@
       }
     ],
     "slug": "mama-y-papa-que-fenomenos-infantil-9791387881320",
-    "titulo": "Mamá y papá, ¡qué fenómenos! (INFANTIL)",
-    "formatos_amazon_buscados": "2026-12-11",
-    "publico_amazon": "infantil"
+    "titulo": "Mamá y papá, ¡qué fenómenos! (INFANTIL)"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9789689727071&tag=davidporto-21",
@@ -19650,10 +19650,11 @@
     "edicion": "Tapa blanda · Panamericana",
     "editorial": "Panamericana",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-10",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-11-01",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2026-12-11",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -19685,8 +19686,7 @@
       }
     ],
     "slug": "histologia-basica-14a-ed-9789689727071",
-    "titulo": "Histologia basica 14ª ED",
-    "formatos_amazon_buscados": "2026-12-11"
+    "titulo": "Histologia basica 14ª ED"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791388366499&tag=davidporto-21",
@@ -19704,6 +19704,7 @@
     "fecha_publicacion": "2027-03-11",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2026-12-11",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -19735,8 +19736,7 @@
       }
     ],
     "slug": "memento-social-2027-9791388366499",
-    "titulo": "Memento Social 2027",
-    "formatos_amazon_buscados": "2026-12-11"
+    "titulo": "Memento Social 2027"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791370340469&tag=davidporto-21",
@@ -19755,6 +19755,7 @@
     "fecha_publicacion": "2026-02-13",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2026-12-11",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -19778,6 +19779,7 @@
     "portada_local": "/assets/reading-covers/isbn-9791370340469.webp",
     "portada_sustituida": true,
     "precios_amazon_revision": "2026-12-11",
+    "publico_amazon": "infantil",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-10",
@@ -19786,9 +19788,7 @@
       }
     ],
     "slug": "deseos-y-emociones-corazones-para-compartir-9791370340469",
-    "titulo": "Deseos y emociones (Corazones para compartir)",
-    "formatos_amazon_buscados": "2026-12-11",
-    "publico_amazon": "infantil"
+    "titulo": "Deseos y emociones (Corazones para compartir)"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788412776508&tag=davidporto-21",
@@ -19802,10 +19802,11 @@
     "edicion": "Tapa blanda · Editorial Nous",
     "editorial": "Editorial Nous",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-10",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2026-08-27",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2026-12-11",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -19838,8 +19839,7 @@
       }
     ],
     "slug": "iniciacion-humana-y-solar-escuela-arcana-9788412776508",
-    "titulo": "Iniciación humana y solar (Escuela arcana)",
-    "formatos_amazon_buscados": "2026-12-11"
+    "titulo": "Iniciación humana y solar (Escuela arcana)"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788409573257&tag=davidporto-21",
@@ -19857,6 +19857,7 @@
     "fecha_publicacion": "2026-02-27",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2026-12-11",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -19880,6 +19881,7 @@
     "portada_local": "/assets/reading-covers/isbn-9788409573257.webp",
     "portada_sustituida": true,
     "precios_amazon_revision": "2026-12-11",
+    "publico_amazon": "infantil",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-10",
@@ -19888,9 +19890,7 @@
       }
     ],
     "slug": "isabel-de-segura-los-amantes-de-teruel-9788409573257",
-    "titulo": "ISABEL DE SEGURA: Los Amantes de Teruel",
-    "formatos_amazon_buscados": "2026-12-11",
-    "publico_amazon": "infantil"
+    "titulo": "ISABEL DE SEGURA: Los Amantes de Teruel"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791387929428&tag=davidporto-21",
@@ -19908,6 +19908,8 @@
     "fecha_publicacion": "2026-01-05",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2026-12-11",
+    "formatos_compra": [],
     "fuente_bibliografica_url": "https://www.amazon.es/dp/B0GMJJBRRZ",
     "fuente_publicacion_url": "https://www.amazon.es/dp/B0GMJJBRRZ",
     "id": "isbn-9791387929428",
@@ -19930,9 +19932,7 @@
       }
     ],
     "slug": "el-monje-errante-camino-hacia-la-contemplacion-9791387929428",
-    "titulo": "El monje errante: camino hacia la contemplación",
-    "formatos_amazon_buscados": "2026-12-11",
-    "formatos_compra": []
+    "titulo": "El monje errante: camino hacia la contemplación"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9786208827434&tag=davidporto-21",
@@ -19948,10 +19948,11 @@
     "edicion": "Tapa blanda · Editorial Académica Española",
     "editorial": "Editorial Académica Española",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-10",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2025-07-01",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2026-12-11",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -19983,8 +19984,7 @@
       }
     ],
     "slug": "instalaciones-porcinas-diseno-costo-y-alternativas-diseno-estructural-y-cos-9786208827434",
-    "titulo": "Instalaciones Porcinas: Diseño, Costo y Alternativas: Diseño estructural y costo de instalaciones para granjas porcinas a pequeña escala: convencionales y alternativas",
-    "formatos_amazon_buscados": "2026-12-11"
+    "titulo": "Instalaciones Porcinas: Diseño, Costo y Alternativas: Diseño estructural y costo de instalaciones para granjas porcinas a pequeña escala: convencionales y alternativas"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788494515989&tag=davidporto-21",
@@ -20004,10 +20004,12 @@
     "edicion": "Tapa blanda · Ronin Literario",
     "editorial": "Ronin Literario",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-10",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2017-11-01",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2026-12-11",
+    "formatos_compra": [],
     "fuente_bibliografica_url": "https://www.amazon.es/dp/8494515985",
     "fuente_publicacion_url": "https://www.amazon.es/dp/8494515985",
     "id": "isbn-9788494515989",
@@ -20030,9 +20032,7 @@
       }
     ],
     "slug": "no-hay-brujas-buenas-9788494515989",
-    "titulo": "No hay brujas buenas",
-    "formatos_amazon_buscados": "2026-12-11",
-    "formatos_compra": []
+    "titulo": "No hay brujas buenas"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788494546242&tag=davidporto-21",
@@ -20046,10 +20046,11 @@
     "edicion": "Tapa blanda · Ápeiron Ediciones",
     "editorial": "Ápeiron Ediciones",
     "estado": "publicado",
-    "fecha_actualizacion": "2026-12-10",
+    "fecha_actualizacion": "2026-12-11",
     "fecha_publicacion": "2016-06-07",
     "fecha_verificacion": "2026-12-10",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2026-12-11",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -20081,8 +20082,7 @@
       }
     ],
     "slug": "secuestrados-mascaras-9788494546242",
-    "titulo": "Secuestrados (Máscaras)",
-    "formatos_amazon_buscados": "2026-12-11"
+    "titulo": "Secuestrados (Máscaras)"
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788409901067&tag=davidporto-21",
@@ -20951,5 +20951,661 @@
     ],
     "slug": "edmond-cros-y-los-estudios-sociocriticos-92-mirto-academis-9788412227505",
     "titulo": "Edmond Cros y los estudios sociocríticos: 92 (Mirto Academis)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9781958053690&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Mar M. G."
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Mytikas y el abismo de la esfera (La trilogía de las esferas), de Mar M.G.. Edición de Editorial Portable en castellano, en tapa blanda. Consta de 166 páginas. La editorial la incluye en aventuras, ciencia ficción, fantasía, novela juvenil. Publicación editorial: 9 de noviembre de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa blanda · Editorial Portable",
+    "editorial": "Editorial Portable",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-11-09",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-blanda",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-blanda",
+        "fuente_url": "https://www.amazon.es/dp/1958053694",
+        "precio_centimos": 947,
+        "url": "https://www.amazon.es/dp/1958053694?tag=davidporto-21&linkCode=osi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/1958053694",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/1958053694",
+    "id": "isbn-9781958053690",
+    "idioma": "es",
+    "isbn13": "9781958053690",
+    "numero_paginas": 166,
+    "portada_alto": 500,
+    "portada_ancho": 333,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/31w8oG-HZ-L.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9781958053690.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9781958053690"
+      }
+    ],
+    "slug": "mytikas-y-el-abismo-de-la-esfera-la-trilogia-de-las-esferas-9781958053690",
+    "titulo": "Mytikas y el abismo de la esfera (La trilogía de las esferas)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788432242120&tag=davidporto-21",
+    "anio_publicacion": 2023,
+    "autores": [
+      "Alana S. Portero"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "La mala costumbre (Biblioteca Breve), de Alana S. Portero. Edición de Seix Barral en castellano, en tapa blanda. Consta de 256 páginas. La editorial la incluye en ensayo, narrativa contemporánea. Publicación editorial: 3 de mayo de 2023.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa blanda · Seix Barral",
+    "editorial": "Seix Barral",
+    "editorial_slug": "seix-barral",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2023-05-03",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-blanda",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-blanda",
+        "fuente_url": "https://www.amazon.es/dp/8432242128",
+        "precio_centimos": 1890,
+        "precio_referencia_centimos": 1990,
+        "url": "https://www.amazon.es/dp/8432242128?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8432242128",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8432242128",
+    "id": "isbn-9788432242120",
+    "idioma": "es",
+    "isbn13": "9788432242120",
+    "numero_paginas": 256,
+    "portada_alto": 500,
+    "portada_ancho": 291,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41gpiKQ6yWL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788432242120.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788432242120"
+      }
+    ],
+    "slug": "la-mala-costumbre-biblioteca-breve-9788432242120",
+    "titulo": "La mala costumbre (Biblioteca Breve)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788432249822&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Eva Cosculluela"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "El club de las modernas (Los Tres Mundos), de Eva Cosculluela. Edición de Seix Barral en castellano, en tapa blanda. Consta de 440 páginas. La editorial la incluye en ensayo, historia. Publicación editorial: 29 de abril de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa blanda · Seix Barral",
+    "editorial": "Seix Barral",
+    "editorial_slug": "seix-barral",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-04-29",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-blanda",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-blanda",
+        "fuente_url": "https://www.amazon.es/dp/8432249823",
+        "precio_centimos": 2175,
+        "precio_referencia_centimos": 2290,
+        "url": "https://www.amazon.es/dp/8432249823?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8432249823",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8432249823",
+    "id": "isbn-9788432249822",
+    "idioma": "es",
+    "isbn13": "9788432249822",
+    "numero_paginas": 440,
+    "portada_alto": 500,
+    "portada_ancho": 293,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/31I-nYyfruL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788432249822.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788432249822"
+      }
+    ],
+    "slug": "el-club-de-las-modernas-los-tres-mundos-9788432249822",
+    "titulo": "El club de las modernas (Los Tres Mundos)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788427054820&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Mikecrack El Trollino",
+      "Timba Vk"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Los Compas se convierten en bebés (4You2), de Mikecrack El Trollino, Timba Vk. Edición de Ediciones Martínez Roca en castellano, en tapa dura. Consta de 200 páginas. La editorial la incluye en aventuras, infantil. Publicación editorial: 8 de abril de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa dura · Ediciones Martínez Roca",
+    "editorial": "Ediciones Martínez Roca",
+    "editorial_catalogo_slug": "ediciones-martinez-roca",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-04-08",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-dura",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-dura",
+        "fuente_url": "https://www.amazon.es/dp/8427054823",
+        "precio_centimos": 1986,
+        "precio_referencia_centimos": 2090,
+        "url": "https://www.amazon.es/dp/8427054823?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8427054823",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8427054823",
+    "id": "isbn-9788427054820",
+    "idioma": "es",
+    "isbn13": "9788427054820",
+    "numero_paginas": 200,
+    "portada_alto": 500,
+    "portada_ancho": 328,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/51ZCKBmtk4L.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788427054820.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788427054820"
+      }
+    ],
+    "slug": "los-compas-se-convierten-en-bebes-4you2-9788427054820",
+    "titulo": "Los Compas se convierten en bebés (4You2)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788421679074&tag=davidporto-21",
+    "anio_publicacion": 2013,
+    "autores": [
+      "Barbara Park"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Junie B. Jones y el amigo invisible (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones), de Barbara Park. Edición de Bruño en castellano, en tapa dura. Consta de 96 páginas. La editorial la incluye en aventuras, infantil. Publicación editorial: 30 de octubre de 2013.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa dura · Bruño",
+    "editorial": "Bruño",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2013-10-30",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-dura",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-dura",
+        "fuente_url": "https://www.amazon.es/dp/8421679074",
+        "precio_centimos": 997,
+        "precio_referencia_centimos": 1050,
+        "url": "https://www.amazon.es/dp/8421679074?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8421679074",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8421679074",
+    "id": "isbn-9788421679074",
+    "idioma": "es",
+    "isbn13": "9788421679074",
+    "numero_paginas": 96,
+    "portada_alto": 500,
+    "portada_ancho": 304,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/4144hGh1uvL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788421679074.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788421679074"
+      }
+    ],
+    "slug": "junie-b-jones-y-el-amigo-invisible-castellano-a-partir-de-6-anos-personajes-9788421679074",
+    "titulo": "Junie B. Jones y el amigo invisible (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788432249778&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Monika Kim"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Los ojos son la mejor parte (Crimen y misterio), de Monika Kim. Edición de Booket en castellano, en libro de bolsillo. Consta de 368 páginas. La editorial la incluye en narrativa contemporánea, terror, misterio. Publicación editorial: 13 de mayo de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Libro de bolsillo · Booket",
+    "editorial": "Booket",
+    "editorial_catalogo_slug": "booket",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-05-13",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-blanda",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-blanda",
+        "fuente_url": "https://www.amazon.es/dp/8432249777",
+        "precio_centimos": 1040,
+        "precio_referencia_centimos": 1095,
+        "url": "https://www.amazon.es/dp/8432249777?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8432249777",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8432249777",
+    "id": "isbn-9788432249778",
+    "idioma": "es",
+    "isbn13": "9788432249778",
+    "numero_paginas": 368,
+    "portada_alto": 500,
+    "portada_ancho": 329,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41FWicNq+fL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788432249778.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788432249778"
+      }
+    ],
+    "slug": "los-ojos-son-la-mejor-parte-crimen-y-misterio-9788432249778",
+    "titulo": "Los ojos son la mejor parte (Crimen y misterio)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788410264564&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Robert Crumb"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Relatos de la Paranoia: Relatos de la Paranoia (Robert Crumb), de Robert Crumb. Edición de Ediciones la Cúpula, S.l. en castellano, en tapa blanda. Consta de 44 páginas. La editorial la incluye en cómic y novela gráfica. Publicación editorial: 5 de marzo de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa blanda · Ediciones la Cúpula, S.l.",
+    "editorial": "Ediciones la Cúpula, S.l.",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-03-05",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-blanda",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-blanda",
+        "fuente_url": "https://www.amazon.es/dp/8410264560",
+        "precio_centimos": 1093,
+        "precio_referencia_centimos": 1150,
+        "url": "https://www.amazon.es/dp/8410264560?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8410264560",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8410264560",
+    "id": "isbn-9788410264564",
+    "idioma": "es",
+    "isbn13": "9788410264564",
+    "numero_paginas": 44,
+    "portada_alto": 500,
+    "portada_ancho": 381,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/513CePfWXXL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788410264564.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788410264564"
+      }
+    ],
+    "slug": "relatos-de-la-paranoia-relatos-de-la-paranoia-robert-crumb-9788410264564",
+    "titulo": "Relatos de la Paranoia: Relatos de la Paranoia (Robert Crumb)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788425373923&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Mary Claire Haver"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "La nueva perimenopausia: La guía definitiva para transitar los cambios hormonales de esta etapa clave (Bienestar, salud y vida sana), de Mary Claire Haver. Edición de Grijalbo en castellano, en tapa blanda. Consta de 368 páginas. La editorial la incluye en salud. Publicación editorial: 21 de mayo de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa blanda · Grijalbo",
+    "editorial": "Grijalbo",
+    "editorial_slug": "grijalbo",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-05-21",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-blanda",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-blanda",
+        "fuente_url": "https://www.amazon.es/dp/8425373921",
+        "precio_centimos": 2080,
+        "precio_referencia_centimos": 2190,
+        "url": "https://www.amazon.es/dp/8425373921?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8425373921",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8425373921",
+    "id": "isbn-9788425373923",
+    "idioma": "es",
+    "isbn13": "9788425373923",
+    "numero_paginas": 368,
+    "portada_alto": 500,
+    "portada_ancho": 329,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41BmHjqxfTL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788425373923.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788425373923"
+      }
+    ],
+    "slug": "la-nueva-perimenopausia-la-guia-definitiva-para-transitar-los-cambios-hormo-9788425373923",
+    "titulo": "La nueva perimenopausia: La guía definitiva para transitar los cambios hormonales de esta etapa clave (Bienestar, salud y vida sana)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788414066027&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Camille Babeau"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Los vehículos (Ideaka), de Camille Babeau. Edición de Ideaka Edelvives en castellano, en tapa dura. Consta de 91 páginas. La editorial la incluye en infantil. Publicación editorial: 15 de marzo de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa dura · Ideaka Edelvives",
+    "editorial": "Ideaka Edelvives",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-03-15",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-dura",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-dura",
+        "fuente_url": "https://www.amazon.es/dp/841406602X",
+        "precio_centimos": 1510,
+        "precio_referencia_centimos": 1590,
+        "url": "https://www.amazon.es/dp/841406602X?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/841406602X",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/841406602X",
+    "id": "isbn-9788414066027",
+    "idioma": "es",
+    "isbn13": "9788414066027",
+    "numero_paginas": 91,
+    "portada_alto": 500,
+    "portada_ancho": 405,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/51MeVZsuUHL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788414066027.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788414066027"
+      }
+    ],
+    "slug": "los-vehiculos-ideaka-9788414066027",
+    "titulo": "Los vehículos (Ideaka)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788410848085&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Eva María Gey"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Susaeta - La estrella de los Reyes Magos, de Eva María Gey. Edición de Susaeta Ediciones en castellano, en libro de cartón. Consta de 10 páginas. La editorial la incluye en infantil. Publicación editorial: 8 de octubre de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Libro de cartón · Susaeta Ediciones",
+    "editorial": "Susaeta Ediciones",
+    "editorial_catalogo_slug": "susaeta-ediciones",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-10-08",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-dura",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-dura",
+        "fuente_url": "https://www.amazon.es/dp/8410848082",
+        "precio_centimos": 1195,
+        "url": "https://www.amazon.es/dp/8410848082?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8410848082",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8410848082",
+    "id": "isbn-9788410848085",
+    "idioma": "es",
+    "isbn13": "9788410848085",
+    "numero_paginas": 10,
+    "portada_alto": 498,
+    "portada_ancho": 500,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/51ncIBzT3UL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788410848085.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788410848085"
+      }
+    ],
+    "slug": "susaeta-la-estrella-de-los-reyes-magos-9788410848085",
+    "titulo": "Susaeta - La estrella de los Reyes Magos"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788423369935&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Karin Smirnoff"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Los colmillos del lince (Serie Millennium, 8) (Bestseller), de Karin Smirnoff. Edición de Booket en castellano, en libro de bolsillo. Consta de 544 páginas. La editorial la incluye en misterio, narrativa contemporánea. Publicación editorial: 29 de abril de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Libro de bolsillo · Booket",
+    "editorial": "Booket",
+    "editorial_catalogo_slug": "booket",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-04-29",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-blanda",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-blanda",
+        "fuente_url": "https://www.amazon.es/dp/8423369935",
+        "precio_centimos": 1230,
+        "precio_referencia_centimos": 1295,
+        "url": "https://www.amazon.es/dp/8423369935?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8423369935",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8423369935",
+    "id": "isbn-9788423369935",
+    "idioma": "es",
+    "isbn13": "9788423369935",
+    "numero_paginas": 544,
+    "portada_alto": 500,
+    "portada_ancho": 328,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41zJCriqe-L.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788423369935.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788423369935"
+      }
+    ],
+    "slug": "los-colmillos-del-lince-serie-millennium-8-bestseller-9788423369935",
+    "titulo": "Los colmillos del lince (Serie Millennium, 8) (Bestseller)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9791370091965&tag=davidporto-21",
+    "anio_publicacion": 2026,
+    "autores": [
+      "Ken Liu"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Cuanto vemos o parecemos: Julia Z 1 (Runas), de Ken Liu. Edición de Alianza Editorial en castellano, en tapa dura. Consta de 472 páginas. La editorial la incluye en ensayo, narrativa contemporánea, relatos. Publicación editorial: 12 de marzo de 2026.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa dura · Alianza Editorial",
+    "editorial": "Alianza Editorial",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2026-03-12",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-dura",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-dura",
+        "fuente_url": "https://www.amazon.es/dp/B0G359FB2J",
+        "precio_centimos": 2370,
+        "precio_referencia_centimos": 2495,
+        "url": "https://www.amazon.es/dp/B0G359FB2J?tag=davidporto-21&linkCode=osi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/B0G359FB2J",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/B0G359FB2J",
+    "id": "isbn-9791370091965",
+    "idioma": "es",
+    "isbn13": "9791370091965",
+    "numero_paginas": 472,
+    "portada_alto": 500,
+    "portada_ancho": 334,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41CeI8kk2rL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9791370091965.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9791370091965"
+      }
+    ],
+    "slug": "cuanto-vemos-o-parecemos-julia-z-1-runas-9791370091965",
+    "titulo": "Cuanto vemos o parecemos: Julia Z 1 (Runas)"
+  },
+  {
+    "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788421681077&tag=davidporto-21",
+    "anio_publicacion": 2008,
+    "autores": [
+      "Barbara Park"
+    ],
+    "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+    "descripcion_breve": "Junie B. Jones y el cumpleaños no muy feliz (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones), de Barbara Park. Edición de Bruño en castellano, en tapa dura. Consta de 96 páginas. La editorial la incluye en aventuras, infantil. Publicación editorial: 28 de mayo de 2008.",
+    "descripcion_original_confirmada": true,
+    "edicion": "Tapa dura · Bruño",
+    "editorial": "Bruño",
+    "estado": "publicado",
+    "fecha_actualizacion": "2026-12-11",
+    "fecha_publicacion": "2008-05-28",
+    "fecha_verificacion": "2026-12-11",
+    "formato_edicion": "tapa-dura",
+    "formatos_compra": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "formato": "tapa-dura",
+        "fuente_url": "https://www.amazon.es/dp/8421681079",
+        "precio_centimos": 997,
+        "precio_referencia_centimos": 1050,
+        "url": "https://www.amazon.es/dp/8421681079?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      }
+    ],
+    "fuente_bibliografica_url": "https://www.amazon.es/dp/8421681079",
+    "fuente_publicacion_url": "https://www.amazon.es/dp/8421681079",
+    "id": "isbn-9788421681077",
+    "idioma": "es",
+    "isbn13": "9788421681077",
+    "numero_paginas": 96,
+    "portada_alto": 500,
+    "portada_ancho": 300,
+    "portada_edicion_verificada": true,
+    "portada_fecha_revision": "2026-12-11",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/51gF-v5-dBL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788421681077.webp",
+    "portada_sustituida": true,
+    "precios_amazon_revision": "2026-12-11",
+    "resenas": [
+      {
+        "fecha_verificacion": "2026-12-11",
+        "titulo": "Buscar reseñas en Goodreads",
+        "url": "https://www.goodreads.com/search?q=9788421681077"
+      }
+    ],
+    "slug": "junie-b-jones-y-el-cumpleanos-no-muy-feliz-castellano-a-partir-de-6-anos-pe-9788421681077",
+    "titulo": "Junie B. Jones y el cumpleaños no muy feliz (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones)"
   }
 ]

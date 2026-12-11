@@ -1,44 +1,45 @@
 {
   "id": "isbn-9781291066272",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien colecciona o estudia los compendios de Victor Manuel Ayala Milla y busca el volumen que el título identifica como el n.º VII. No encaja con quien quiera una obra autónoma de ciencia fuera de la enfermería nefrológica.",
+      "texto": "Encaja con profesionales y estudiantes que necesitan el tomo VII de Victor Manuel Ayala Milla dentro de enfermería nefrológica. Con 33 páginas en castellano y clasificación en ciencia, no encaja con quien espera una guía general de salud o una obra de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Compendio de enfermeria nefrologica tomo VII ofrece 33 páginas que se leen en una sentada y se pueden subrayar y llevar en la bata para repaso entre turnos. Al ser el único formato disponible, editado por Lulu.com en castellano, funciona como cuaderno de consulta breve más que como manual extenso.",
-      "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
+        "categorias",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, Compendio de enfermeria nefrologica tomo VII se consulta rápido y pesa poco con sus 33 páginas. Es el formato listado en formatos_disponibles, editado por Lulu.com.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Compendio de enfermeria nefrologica tomo I: y Compendio de enfermeria nefrologica tomo III comparten autor y planteamiento por entregas cortas de la misma materia. Este tomo VII mantiene esa estructura fragmentada, cambiando solo la entrega dentro de la serie que el título identifica como el n.º VII.",
+      "texto": "Mantiene autor y estructura con Compendio de enfermeria nefrologica tomo I: y Compendio de enfermeria nefrologica tomo IV, de Victor Manuel Ayala Milla. Son volúmenes de la misma serie breve; Antropologia y cuidados enfermeros en hemodialisis se separa al centrar la antropología de los cuidados.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
+        "isbn-9781291083309",
         "isbn-9781291062717",
-        "isbn-9781291063257",
-        "isbn-9781291064124"
+        "isbn-9781291064568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab7b284ad9c97b2f",
+  "fuente_hash": "8c2eb01e7648406a",
   "origen": "meta-web"
 }

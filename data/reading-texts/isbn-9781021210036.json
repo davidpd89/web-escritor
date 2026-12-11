@@ -1,10 +1,18 @@
 {
   "id": "isbn-9781021210036",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las devociones religiosas dedicadas a San José y en la meditación vinculada a la oración. Su contenido responde a una práctica espiritual concreta, por lo que se distancia de los libros centrados en historia general o análisis jurídico.",
+      "texto": "Está dirigido a lectores interesados en la devoción católica y la práctica de la oración meditada. Su contenido responde a una finalidad espiritual, distinta de la que buscan quienes prefieren una biografía religiosa o un estudio jurídico de las instituciones eclesiásticas.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura devocional centrada en San José mediante una novena meditada. Incorpora otras consideraciones religiosas que amplían el contenido dedicado a la oración y la reflexión espiritual.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,20 +20,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Legare Street Press reúne 298 páginas en castellano. El soporte impreso permite consultar las meditaciones y regresar a las consideraciones de la novena sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 298 páginas en castellano. El ejemplar físico permite mantener una lectura distribuida conforme a la práctica de la novena y señalar los pasajes destinados a posteriores meditaciones.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Regla De San Agustín Y Constituciones Para Las Hermanas Religiosas De La Visitación... comparte con la obra de Rafael José Ferriol el interés por la práctica religiosa. La diferencia reside en su finalidad: el primero aborda las normas de una comunidad religiosa, mientras que el segundo propone meditaciones dedicadas a San José.",
+      "texto": "Regla De San Agustín Y Constituciones Para Las Hermanas Religiosas De La Visitación... comparte con este libro su vinculación con la tradición religiosa católica. Aquel se ocupa de las normas de vida de una comunidad religiosa, mientras este desarrolla una práctica de devoción mediante la novena meditada.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dcb7d9c601c22cd",
+  "fuente_hash": "88215bf02235370e",
   "origen": "chatgpt-web"
 }

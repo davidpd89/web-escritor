@@ -1,40 +1,42 @@
 {
   "id": "isbn-9788413055671",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo santo: Sobre lo irracional en la idea de lo divino y su relación con lo racional (El velo de Isis) se dirige a lectores adultos interesados en la filosofía de la religión. Rudolf Otto plantea desde el propio título una cuestión conceptual sobre lo divino, alejada de la narrativa religiosa y de las guías prácticas de espiritualidad.",
+      "texto": "Está orientado a lectores interesados en la naturaleza de lo sagrado y en las relaciones entre religión y pensamiento filosófico. Su atención a los componentes racionales e irracionales de lo divino responde a una búsqueda de comprensión conceptual, más que a la necesidad de ejercicios espirituales cotidianos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 208 páginas y permite conservar el texto para volver a sus planteamientos sobre lo racional y lo irracional. Kindle facilita la lectura digital y la consulta desde dispositivos electrónicos, sin necesidad de llevar el volumen físico.",
+      "texto": "Las 208 páginas de la edición en tapa blanda permiten trabajar con el texto mediante subrayados y anotaciones sobre los conceptos religiosos y filosóficos. En Kindle, la búsqueda de palabras facilita recuperar pasajes durante la relectura y consultar términos recurrentes.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Advaita-Vedanta: Blanco y en botella. comparte con Lo santo: Sobre lo irracional en la idea de lo divino y su relación con lo racional (El velo de Isis) el interés por cuestiones espirituales. La diferencia está en el enfoque anunciado: Rudolf Otto examina la relación entre lo racional y lo irracional en la idea de lo divino, mientras que el otro título se presenta desde la tradición Advaita-Vedanta.",
+      "texto": "Aforismos para reflexionar y meditar: 109 (Fragmentos) comparte el interés por la reflexión espiritual, pero presenta los pensamientos de Raimon Panikkar mediante anotaciones breves. Rudolf Otto centra su obra en una cuestión específica: la relación entre la razón y los aspectos irracionales de lo divino.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399101379"
+        "isbn-9791387548278",
+        "isbn-9791388381522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6bf1adadb7506c3",
+  "fuente_hash": "1916cab556aa7dd0",
   "origen": "chatgpt-web"
 }

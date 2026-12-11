@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la tradición agustiniana y las vidas de figuras religiosas veneradas. Su orientación hacia santos, beatos y miembros de una orden concreta lo distancia de una historia general de la religión o de una introducción a sus creencias.",
+      "texto": "Se orienta a lectores interesados en las biografías religiosas y en la historia de las órdenes espirituales. Su planteamiento responde al interés por las vidas de figuras veneradas dentro de una tradición concreta, frente a la ficción de temática religiosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Recoge vidas de santos, beatos y religiosos vinculados a la orden de San Augustin, con una organización cronológica que el título relaciona con octubre y el año 1651. Su perspectiva combina la memoria de una comunidad religiosa con la presentación de figuras reconocidas por su tradición espiritual.",
+      "texto": "El contenido aborda las vidas de figuras religiosas pertenecientes a la orden agustiniana. Su perspectiva combina la dimensión biográfica con la espiritual, incluyendo tanto a hombres como a mujeres vinculados a dicha tradición.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -20,17 +21,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 516 páginas en castellano, una extensión considerable para una recopilación de vidas religiosas. Permite conservar el conjunto en un solo volumen y consultar las distintas figuras sin separar el material en libros independientes.",
+      "texto": "El volumen en tapa blanda contiene 516 páginas de materia biográfica y religiosa. Su presentación en papel permite señalar las distintas vidas recogidas en la obra y recuperar pasajes concretos durante las consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la dimensión biográfica y espiritual con Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección). El libro de Emilia Robles se centra en una figura individual, mientras que Sebastian de Portillo Y Aguilar y Francisco de Aviles reúnen vidas de diferentes religiosos y religiosas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425439919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14f362ab7f1d6640",
+  "fuente_hash": "67574823f1259f79",
   "origen": "chatgpt-web"
 }

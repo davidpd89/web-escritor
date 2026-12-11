@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788412544985",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Santo de los Tormentos - La vida de Elliott Smith se dirige a lectores interesados en conocer la trayectoria vital de Elliott Smith. Su enfoque biográfico lo diferencia de los manuales de creación artística y de los estudios generales sobre técnicas o movimientos culturales.",
+      "texto": "Encaja con lectores adultos interesados en conocer la trayectoria personal de Elliott Smith a través de una biografía. Responde a una búsqueda centrada en la vida del artista, antes que al interés por un manual de técnica musical.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Santo de los Tormentos - La vida de Elliott Smith cuenta con una edición en tapa blanda de 384 páginas. La extensión permite abordar una biografía de largo recorrido en papel, con una encuadernación flexible para transportarla y leerla fuera de casa.",
+      "texto": "La edición en tapa blanda permite transportar sus 384 páginas y repartir la lectura en varias sesiones. El soporte físico también facilita marcar pasajes y volver a ellos durante la lectura de la biografía.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Santo de los Tormentos - La vida de Elliott Smith comparte el interés por las biografías musicales con Algún tiempo atrás. La vida de Gustavo Cerati / Some Time Ago. The Life of Gusta vo Cerati: La vida de Gustavo Cerati/ the Life of Gustavo Cerati, de Sergio Marchi. La diferencia reside en el artista cuya trayectoria personal aborda cada libro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073836142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fd29c71fbce9398",
+  "fuente_hash": "4f216805686fd983",
   "origen": "chatgpt-web"
 }

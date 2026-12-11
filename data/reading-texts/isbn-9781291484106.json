@@ -1,32 +1,43 @@
 {
   "id": "isbn-9781291484106",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita Esquemas de accion social de la empresa (Ase y rse). Grado en relaciones laborales de la universidad de Extremadura, de Miguel Centella Moyano, para estudio de grado. No encaja con quien busca poesía o narrativa, porque es un texto de 222 páginas orientado a relaciones laborales.",
+      "texto": "Encaja con estudiantes del Grado en relaciones laborales de la universidad de Extremadura que trabajan acción social de la empresa, Ase y rse. No encaja con quien busca novela o un manual de fiscalidad general.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esquemas de accion social de la empresa (Ase y rse). Grado en relaciones laborales de la universidad de Extremadura, de Miguel Centella Moyano, figura solo en Tapa blanda, edición de Lulu.com. Son 222 páginas en castellano, extensión que permite trabajar con esquemas impresos. En tapa blanda se subraya y se anota al margen mientras se prepara la asignatura.",
+      "texto": "Esquemas de accion social de la empresa (Ase y rse). Grado en relaciones laborales de la universidad de Extremadura, de Miguel Centella Moyano, solo existe en tapa blanda. Son 222 páginas de Lulu.com, publicadas el 12 de julio de 2013, pensadas como esquema para repaso. En papel permite hojear, marcar epígrafes de acción social y llevarlo a clase.",
       "evidencias": [
         "titulo",
         "autores",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el área de economía y empresa pero con enfoque distinto. Este libro presenta esquemas de acción social de la empresa, el otro sistematiza fiscalidad española.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b661a409d8d1abd",
+  "fuente_hash": "608559d7f48dfb9d",
   "origen": "meta-web"
 }

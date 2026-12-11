@@ -1,43 +1,55 @@
 {
   "id": "isbn-9788466376655",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una educación (edición especial limitada Verano) (Campaña | Ahora por menos) se dirige a lectores adultos interesados en la narrativa contemporánea de Tara Westover. Con 472 páginas, plantea una lectura extensa y continuada; por su clasificación editorial, queda fuera de las búsquedas centradas en libros infantiles o manuales de consulta breve.",
+      "texto": "Encaja con lectores interesados en las memorias personales y la narrativa basada en experiencias vitales. Sus 472 páginas plantean una lectura extensa, distinta de la que busca quien prefiere una novela breve de ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial limitada Verano de Una educación (edición especial limitada Verano) (Campaña | Ahora por menos) pertenece a Penguin Bolsillo. Se presenta en tapa blanda, contiene 472 páginas en castellano y figura con fecha de publicación del 2026-07-02. La identificación de campaña permite distinguir esta presentación editorial.",
+      "texto": "Esta edición especial limitada de verano pertenece a la colección de bolsillo de Penguin Bolsillo. Publicada en julio de 2026, reúne 472 páginas en castellano encuadernadas en tapa blanda.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "formato_edicion",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la presentación disponible de Una educación (edición especial limitada Verano) (Campaña | Ahora por menos). Sus 472 páginas forman un volumen de bolsillo que puede transportarse para leer fuera de casa, aunque su extensión supone más peso y espacio que un libro corto.",
+      "texto": "El formato de bolsillo en tapa blanda facilita llevar consigo estas memorias de 472 páginas. Su encuadernación flexible permite sostener el volumen durante sesiones prolongadas de lectura fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las memorias de Tara Westover comparten el componente autobiográfico con 1 de 700. Mi historia y 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop). Este último organiza su propuesta alrededor de aprendizajes vitales, mientras que el primero presenta una historia personal.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c242474a262fc04b",
+  "fuente_hash": "f8b6f29bcb83d7d5",
   "origen": "chatgpt-web"
 }

@@ -4,41 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Biografías y memorias en castellano y quiere leer Cronicas De Una Nacion de Rigo Diaz. No encaja con quien busque poesía o ficción inventada, porque la obra se encuadra en crónicas de corte biográfico.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 294 páginas en la edición de Lulu.com. Ese formato hace manejable Cronicas De Una Nacion de Rigo Diaz para lectura seguida y para consultar por capítulos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, ambos están en biografías y memorias, pero Cronicas De Una Nacion es de autor único, Rigo Diaz. Respecto a 1 de 700. Mi historia, de Rocío Ortega López, comparte el enfoque memorialístico, con distinto ámbito y distinta extensión.",
+      "texto": "Encaja con quien busca biografías y memorias de Rigo Diaz y quiere Cronicas De Una Nacion en castellano, en tapa blanda de 294 páginas. No encaja con quien espera ficción pura o una lectura sin vínculo con religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, Cronicas De Una Nacion de Rigo Diaz suma 294 páginas en edición de Lulu.com, útil para anotar y conservar. En Kindle, el mismo texto se lleva entero en el móvil y permite buscar un pasaje rápido sin cargar el libro físico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), de Emilia Robles, Cronicas De Una Nacion coincide en el fondo espiritual pero desde la mirada de Rigo Diaz como crónica de nación. Con Autobiografía de un yogui (Best Seller | No Ficción), de Paramahansa Yogananda, comparte el interés por la experiencia religiosa, aunque uno parte de una memoria personal contemporánea y el otro de un clásico yóguico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9782315023707",
-        "isbn-9791388202933"
+        "isbn-9788425439919",
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d765765acb352465",
+  "fuente_hash": "8da7332f1ca36f9d",
   "origen": "meta-web"
 }

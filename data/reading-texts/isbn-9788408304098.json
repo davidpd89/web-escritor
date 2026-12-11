@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Roblox Story. El desafío de los siete mundos: Narrativa (Libros basados en juegos) se orienta al público infantil que disfruta de las aventuras relacionadas con videojuegos. Su planteamiento narrativo lo separa de los manuales de juego y de las lecturas centradas en explicaciones técnicas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Roblox Story. El desafío de los siete mundos: Narrativa (Libros basados en juegos) se utiliza como libro de lectura, no como juego de mesa ni como guía de instrucciones. Su propuesta consiste en seguir una aventura narrativa relacionada con el universo de los juegos, a través de un volumen de 256 páginas.",
+      "texto": "Se dirige a lectores infantiles interesados en los videojuegos, los desafíos y las aventuras fantásticas. Sus 256 páginas plantean una lectura más extensa que la de un cuento breve, especialmente vinculada al universo de Roblox.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -20,17 +12,25 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer Roblox Story. El desafío de los siete mundos: Narrativa (Libros basados en juegos) en papel y conservar sus 256 páginas en una biblioteca infantil. Kindle ofrece una alternativa digital para llevar la lectura en un dispositivo compatible sin transportar el ejemplar físico.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se utiliza como una lectura narrativa inspirada en videojuegos, en lugar de como una partida. Sus 256 páginas permiten repartir la aventura en varias sesiones de lectura autónoma o compartida con un adulto.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite leer sus 256 páginas sin depender de dispositivos electrónicos. La versión Kindle facilita continuar la aventura en un lector digital o una tableta, con la posibilidad de ajustar el tamaño de la letra.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Roblox Story 2. La invasión de los monstruos: Narrativa (Libros basados en juegos) comparte con este libro la autoría de Maeva Games Videos y su vinculación con los videojuegos. Los títulos distinguen sus respectivas aventuras: el desafío de varios mundos frente a una invasión de monstruos.",
+      "texto": "Roblox Story 2. La invasión de los monstruos: Narrativa (Libros basados en juegos) comparte autoría y ambientación vinculada al videojuego. Frente al desafío de recorrer distintos mundos, ese título plantea una amenaza relacionada con monstruos y el peligro que corre Liam.",
       "evidencias": [
         "titulo",
         "autores",
@@ -43,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60c466aaca932b26",
+  "fuente_hash": "454a921de0a5118a",
   "origen": "chatgpt-web"
 }

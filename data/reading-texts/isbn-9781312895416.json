@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Angel letal versión completa, de Julio César Carreras González, encaja con quien busca narrativa contemporánea en tapa blanda de 280 páginas. El título indica versión completa, lo que apunta a lectura de ficción seguida. No encaja con quien busca biografías y memorias o manual práctico.",
+      "texto": "Encaja con quien busca fantasía y aventuras de Julio César Carreras González y quiere Angel letal versión completa en castellano, en tapa blanda de 280 páginas. No encaja con quien necesita un manual breve o una lectura infantil de pocas páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "idioma",
         "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Angel letal versión completa figura en tapa blanda, con 280 páginas de extensión media que aguantan bien la lectura en papel. Al ser el único formato disponible según lo recogido, no hay opción en Kindle ni audiolibro. Ese soporte permite marcar escenas y volver atrás sin depender de batería.",
+      "texto": "En tapa blanda, Angel letal versión completa ofrece 280 páginas en edición de Lulu Press, cómoda para leer seguido y dejar marca. Al ser el único formato entre los formatos_disponibles, funciona tanto para la lectura en casa como para llevar en mochila.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide con Angel letal versión completa en narrativa contemporánea y tapa blanda, pero con autoría doble y otro recorte temático. 25 últimos veranos (Memorias), de Stephan Schäfer, se sitúa en otro territorio, el de memorias, y sirve para contrastar: ficción contemporánea frente a relato autobiográfico.",
+      "texto": "Frente a El cazador de shinigamis: 2 (Kujira), de Erik Reenberg, Angel letal versión completa comparte el terreno de la fantasía con criaturas letales, pero desde la autoría de Julio César Carreras González y como versión completa en un solo volumen. Con El Vuelo del Quetzal, un encuentro de dos Mundos, de Humberto Villafuerte, coincide en el componente de aventuras y encuentro entre mundos, aunque con ambientación y tono distintos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9788412927344",
+        "isbn-9781257782253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "36f23b1f8dd3982f",
+  "fuente_hash": "afc59cebe1f4a46c",
   "origen": "meta-web"
 }

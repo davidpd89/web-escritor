@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Magic Animals. Misiones especiales 2. El templo escondido se dirige a lectores de 9 a 12 años interesados en la fantasía, las aventuras y las misiones en grupo. La presencia de animales heridos y de una vegetación fuera de control puede resultar menos adecuada para quienes prefieren historias infantiles sin situaciones de peligro.",
+      "texto": "Está dirigido a lectores de 9 a 12 años interesados en las aventuras fantásticas, los animales y los misterios relacionados con la naturaleza. La presencia de vegetación anómala, animales heridos y una misión colectiva lo aleja de los cuentos realistas sobre la vida cotidiana.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,23 +13,36 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada es de 9 a 12 años y el libro tiene 192 páginas. Esta edición de Destino Infantil & Juvenil se presenta en tapa dura de cartoné, con una aventura fantástica que incluye una misión en la selva y un templo escondido.",
+      "texto": "La franja recomendada es de 9 a 12 años y la edición física consta de 192 páginas en tapa dura. Su extensión permite plantear una lectura autónoma repartida en varias sesiones, mientras que la encuadernación de cartoné aporta resistencia al manejo habitual.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 192 páginas en un volumen físico de cartoné, adecuado para conservarlo junto a otros libros de la serie. La edición Kindle permite llevar la misma lectura en un dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "La tapa dura ofrece un ejemplar de 192 páginas con encuadernación de cartoné, apropiado para conservar la colección o regalar. La edición Kindle permite llevar esta aventura en un dispositivo electrónico sin añadir otro volumen físico al equipaje.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
+        "categorias",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magic Animals 1. El poder del amuleto comparte universo y autoría con esta aventura, pero pertenece a la numeración principal de la colección. Estuche Magic Animals. Misiones especiales 1 y 2 reúne las entregas de esta línea de misiones, frente a la edición individual centrada en la búsqueda del Templo Escondido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408327332",
+        "isbn-9788408271833"
       ]
     }
   ],

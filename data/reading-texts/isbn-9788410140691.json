@@ -4,37 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela histórica con elementos de aventuras y una extensión considerable. Sus 608 páginas apuntan a una lectura prolongada, distinta de una novela breve o de una obra centrada en explicar acontecimientos históricos mediante un ensayo.",
+      "texto": "Reúne elementos de novela histórica, aventuras y temática familiar para lectores interesados en la combinación de estos ámbitos. Con 608 páginas, encaja menos con quienes prefieren novelas cortas o buscan una lectura centrada exclusivamente en acontecimientos históricos reales.",
       "evidencias": [
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket presenta Al subir la marea: Edición limitada a precio especial (Colección Especial) en una edición de bolsillo de 608 páginas. Publicada el 26 de agosto de 2026, utiliza tapa blanda y texto en castellano; el título identifica esta presentación como parte de la Colección Especial.",
+      "texto": "Esta publicación pertenece a la Colección Especial de Booket y presenta la novela en una edición limitada de bolsillo. Salió el 26 de agosto de 2026 y contiene 608 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 608 páginas de la novela en un formato de bolsillo, pensado para facilitar su transporte. Por su extensión, puede resultar más cómodo reservar momentos de lectura prolongados, aunque el tamaño de bolsillo también permite llevarla fuera de casa.",
+      "texto": "La tapa blanda de bolsillo reduce el volumen de transporte de una novela que alcanza las 608 páginas. Es una presentación pensada para la lectura individual, tanto en casa como durante desplazamientos, frente a formatos físicos más voluminosos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La alternativa que amplía la lectura de Ane Odriozola es Estuche El valle del hierro y Al subir la marea: Déjate arrastrar por la Euskadi más inquietante de Ane Odriozola (NdeNovela). El estuche reúne ambas novelas de la autora, mientras que esta edición permite adquirir por separado la obra en formato de bolsillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "edicion"
+      ],
+      "enlaces": [
+        "isbn-9788410140745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad5d812734cb3a27",
+  "fuente_hash": "0b3e4f206fed93b2",
   "origen": "chatgpt-web"
 }

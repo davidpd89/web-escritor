@@ -1,46 +1,44 @@
 {
   "id": "isbn-9788483463062",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Alejandro Jodorowsky y busca un libro de 288 páginas que la editorial sitúa entre autoayuda, narrativa contemporánea y novela histórica. No encaja con quien quiere una guía práctica paso a paso o una novela histórica al uso, porque Cabaret místico (Best Seller | Ficción) se presenta como libro de bolsillo de ficción.",
+      "texto": "Cabaret místico (Best Seller | Ficción), de 【entity-Alejandro Jodorowsky¦canonical_name=Alejandro Jodorowsky】, encaja con lectores que buscan Desarrollo personal y Religión y espiritualidad en formato de libro de bolsillo. Con 288 páginas, propone un acercamiento en primera persona a temas de autoayuda. No encaja con quien busca ficción narrativa pura o novela histórica al uso.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cabaret místico (Best Seller | Ficción) suma 288 páginas en libro de bolsillo de Penguin Bolsillo, edición del 2007-03-30. Ese formato lo hace ligero para llevar y releer, con un único formato entre las opciones recogidas.",
+      "texto": "En formatos_disponibles solo consta Tapa blanda, en este caso libro de bolsillo de Penguin Bolsillo con 288 páginas. Ese formato resulta manejable para llevar y anotar. No hay edición en Kindle ni audiolibro en los datos listados.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "fecha_publicacion"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con El loro de siete lenguas (Best Seller | Ficción) y con Psicomagia (Best Seller | Ficción), ambos de Alejandro Jodorowsky. Los tres pertenecen a Best Seller | Ficción, mientras Cabaret místico (Best Seller | Ficción) mantiene su propio enfoque dentro de esa línea.",
+      "texto": "Frente a Manual de Psicomagia (Best Seller | Ficción), del mismo Alejandro Jodorowsky, comparte autor y sello de Best Seller | Ficción, con otro enfoque dentro de los mismos temas de la editorial. Con Psicomagia (Best Seller | Ficción), también de Alejandro Jodorowsky, mantiene autor y colección y varía la forma expositiva. Para quien sigue al autor, Cabaret místico (Best Seller | Ficción) ofrece una entrada más narrativa dentro del mismo conjunto.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788483461792",
+        "isbn-9788499081663",
         "isbn-9788497936439"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c5a13c9c3f4bd9d",
+  "fuente_hash": "9323c8a84272cd60",
   "origen": "meta-web"
 }

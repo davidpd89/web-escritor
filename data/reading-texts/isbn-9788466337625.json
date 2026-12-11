@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788466337625",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca humor breve sobre la vida doméstica y el tiempo libre, en formato ilustrado de 64 páginas. No encaja con quien espera una novela o un manual práctico extenso.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa dura, según formatos_disponibles. Con sus 64 páginas, de Jason Hazeley, 【entity-Joel Morris¦canonical_name=Joel Morris】, resulta manejable para tener a mano y hojear.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mindfulness (Pequeños Clásicos Ilustrados), de Jason Hazeley, 【entity-Joel Morris¦canonical_name=Joel Morris】 comparte autores y colección con El trastero (Pequeños Clásicos Ilustrados), por lo que mantiene formato corto e ilustrado, aunque cambia el tema del trastero al mindfulness. 50 sombras de mami: Ser mujer, amiga, amante... y la madre que los parió (Guías ilustradas) también tira de humor sobre familia y crianza, pero con enfoque de guía ilustrada más personal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466335928",
+        "isbn-9788417858001"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "5800815418f4aa6a",
+  "origen": "meta-web"
+}

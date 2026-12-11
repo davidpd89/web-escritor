@@ -4,21 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles que buscan una novela romántica extensa. Cómo llamarte amor 1. A gritos: Edición limitada a precio especial (Colección Especial), de Alina Not, tiene 608 páginas y pertenece al romance juvenil; su planteamiento editorial no corresponde a una lectura breve ni a un libro de divulgación.",
+      "texto": "Está dirigido a lectores juveniles que buscan una novela centrada en el componente romántico. Sus 608 páginas requieren más tiempo de lectura que una narración breve, por lo que responde menos a quienes prefieren historias cortas o argumentos alejados de las relaciones sentimentales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La versión de Booket pertenece a la Colección Especial y se presenta como una edición limitada a precio especial. Sus 608 páginas en castellano están encuadernadas en tapa blanda. El título identifica la obra como el número 1 de Cómo llamarte amor.",
+      "texto": "La edición limitada de Booket pertenece a la Colección Especial y presenta la novela en formato de bolsillo. Publicada en octubre de 2026, reúne 608 páginas en castellano con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
         "formato_edicion"
@@ -26,12 +26,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Cómo llamarte amor 1. A gritos: Edición limitada a precio especial (Colección Especial). Al tratarse de un libro de bolsillo de 608 páginas, ofrece una lectura extensa en papel con cubierta flexible, una alternativa a los volúmenes rígidos para quien transporta sus libros.",
+      "texto": "El formato de bolsillo en tapa blanda permite transportar una novela romántica de 608 páginas sin recurrir a una encuadernación rígida. Pese al formato compacto, su extensión favorece una lectura repartida en varias sesiones y exige cierto espacio dentro del bolso o la mochila.",
+      "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bad Ash 1. Saltan chispas (Ficción) comparte autoría con esta novela de Alina Not. Ambas obras pertenecen a proyectos narrativos diferenciados cuyos títulos las identifican como el n.º 1, de modo que ofrecen puntos de entrada distintos a la producción literaria de la autora.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408243274"
       ]
     }
   ],

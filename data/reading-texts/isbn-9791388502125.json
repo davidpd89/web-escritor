@@ -4,30 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Simulación y control cinemático de un robot manipulador KUKA AGILUS se dirige a lectores interesados en robótica, simulación y control del movimiento de manipuladores. Por su especialización técnica, encaja menos con quienes buscan una introducción general a la ciencia o una lectura narrativa.",
+      "texto": "Se dirige a estudiantes y profesionales interesados en la robótica y el control de manipuladores industriales. Su especialización técnica lo aleja de las lecturas destinadas a quienes buscan una introducción general a la ciencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El libro propone una lectura técnica centrada en la simulación y el control cinemático de un robot manipulador KUKA AGILUS. Sus 168 páginas lo sitúan en el ámbito de los materiales de formación especializada, con un objeto de estudio concreto en lugar de una exposición científica general.",
+      "texto": "Propone una lectura técnica centrada en la simulación robótica y la cinemática aplicada. El objeto de estudio es el manipulador KUKA AGILUS, por lo que su temática se circunscribe a un modelo concreto de robot.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Palmito Books, S.l. está publicada en tapa blanda y contiene 168 páginas en castellano. El formato físico permite consultar el contenido técnico durante el estudio y regresar a apartados sobre simulación o control cinemático.",
+      "texto": "La edición en tapa blanda reúne 168 páginas de contenido especializado en robótica. Su extensión permite utilizarla como material de consulta durante sesiones de estudio y realizar anotaciones directamente sobre el papel.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa y tecnológica de (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas. La diferencia está en la especialización: mientras este último aborda la transformación digital, el estudio del manipulador KUKA AGILUS se concentra en la simulación robótica y el control cinemático.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],

@@ -4,36 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Walter Mucher un texto largo de filosofía y ensayo en castellano. No encaja con quien quiere narrativa de misterio o ficción de aventuras, porque de nihil es un ensayo de 394 páginas incluido en filosofía.",
+      "texto": "Encaja con quien busca filosofía y ensayo en un volumen extenso como De nihil. No encaja con quien quiere introducción corta o divulgación ligera, porque son 394 páginas con el planteamiento de Walter Mucher.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "de nihil, de Walter Mucher, está en tapa blanda, con 394 páginas en la edición de Lulu.com en castellano. Con ese número de páginas, el papel permite volver a párrafos y marcar notas al margen durante una lectura pausada de filosofía y ensayo. La edición de 2013-03-21 en tapa blanda ocupa poco más que un bolsillo grande y aguanta el uso continuado.",
+      "texto": "Está solo en Tapa blanda, en edición Tapa blanda · Lulu.com de Lulu.com. Son 394 páginas en castellano, un bloque que pide lectura por tramos y marca de página. Al no haber tapa dura, conviene funda si viaja mucho en mochila.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "edicion",
         "idioma",
-        "fecha_publicacion",
-        "categorias",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a cançó nocturne, también de Walter Mucher, comparte autoría pero de nihil se presenta como ensayo filosófico. Se diferencia de Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, por autor y por enfoque propio dentro del ensayo.",
+      "texto": "Mismo autor que Cançó nocturne, de Walter Mucher, con el que comparte firma pero no temática ensayística. Respecto a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, ambos se mueven entre ensayo y filosofía, aunque De nihil lo hace desde la propuesta de Walter Mucher.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781304616586",
@@ -43,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80c00d56a303bb71",
+  "fuente_hash": "27f63ffd79a797c5",
   "origen": "meta-web"
 }
