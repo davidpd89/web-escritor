@@ -590,7 +590,7 @@ const readingOffers = (() => {
     restoredHash = location.hash;
     const params = new URLSearchParams(location.hash.slice(1));
     currentPage = pageFromHash(params.get('pagina'));
-    for (const f of fields) { const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }
+    for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
     // Enlaces antiguos con #novedad=N: el filtro se quitó (09/11) y equivale a «Publicado desde» hace N días.
     const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
@@ -782,8 +782,12 @@ const readingOffers = (() => {
     }
     // Fechas al confirmar (change); «hasta» nunca antes de «desde».
     const from = form.querySelector('[data-filter="desde"]'), to = form.querySelector('[data-filter="hasta"]');
-    const linkDates = () => { if (!from || !to) return; if (from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || '1000-01-01'; from.max = to.value || '2100-12-31'; };
-    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => { linkDates(); currentPage = 1; apply(); }));
+    // Chrome lanza «change» con cada cifra del año (0002…): no reescribir una fecha a medio teclear (#2068).
+    // Solo cuenta un año de cuatro cifras; la corrección «hasta ≥ desde» espera a salir del campo.
+    const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
+    const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || '1000-01-01'; from.max = to.value || '2100-12-31'; };
+    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => { if (partialDate(f)) return; linkDates(document.activeElement !== f); currentPage = 1; apply(); }));
+    [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
     boxes.forEach(b => b.addEventListener('change', () => {
       currentPage = 1; apply();
       // Al elegir tipo se abre solo «Género».

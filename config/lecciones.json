@@ -173,6 +173,13 @@
       "invariante": "Un test que fija el reloj en la fecha de una revisión mide todas las salidas (JSON público y ICS) con las fichas normalizadas a esa fecha, nunca con el verified_at vivo: la reverificación del reloj del radar lo adelanta y sacaba del ICS fichas vigentes, con lo que tumbaba la PR automática (#2046, Elcano, 10/12).",
       "control": ["tests/test-radar-drive-coverage.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "catalogo-fecha-tecleada-por-segmentos",
+      "clase": "entrada de fecha",
+      "invariante": "Las fechas desde/hasta del catálogo conservan los segmentos al teclear: no restaurar el campo enfocado ni aplicar años parciales; corregir el rango al salir del campo (#2068, recuperado tras #2103).",
+      "control": ["qa/lib/catalogue-date-input.mjs", "qa/reading-catalogue-browser.mjs"],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
