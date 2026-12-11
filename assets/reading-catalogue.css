@@ -140,15 +140,12 @@ html.v1 .catalogue-refine-toggle{display:none!important;}
 html.v1 .catalogue-refine-apply{display:none;}
 html.v1 .catalogue-refine-dialog{box-sizing:border-box;position:fixed;inset:0;width:100%;max-width:none;height:100%;height:100dvh;max-height:none;margin:0;padding:0;border:0;background:#fff;color:inherit;overscroll-behavior:contain;}
 html.v1 .catalogue-refine-dialog[open]{display:flex;flex-direction:column;}
-html.v1 .catalogue-refine-dialog::backdrop{background:rgba(20,20,20,.45);overflow:hidden;overscroll-behavior:contain;}
-html.v1 .catalogue-refine-none{display:none;}
-html.v1 .catalogue-refine-dialog .catalogue-refine-none:not([hidden]){display:block;grid-column:1/-1;grid-row:1;margin:0;color:#8a1c1c;font-size:.95rem;}
-html.v1 .catalogue-refine-status{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+html.v1 .catalogue-refine-dialog::backdrop{background:rgba(20,20,20,.45);}
 html:has(.catalogue-refine-dialog[open]){overflow:hidden;}
 html.v1 .catalogue-refine-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:max(.5rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) .5rem max(1rem,env(safe-area-inset-left));border-bottom:1px solid #d9d4cc;}
 html.v1 .catalogue-refine-title{margin:0;font-weight:700;font-size:1.15rem;}
 html.v1 .reading-catalogue .catalogue-refine-close{min-width:44px;min-height:44px;padding:0;border:0;background:transparent;color:var(--catalogue-blue);font-size:1.75rem;line-height:1;}
-html.v1 .catalogue-refine-dialog .catalogue-refine{display:block;flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:.75rem max(1rem,env(safe-area-inset-right)) 0 max(1rem,env(safe-area-inset-left));}
+html.v1 .catalogue-refine-dialog .catalogue-refine{display:block;flex:1 1 auto;min-height:0;overflow-y:auto;padding:.75rem max(1rem,env(safe-area-inset-right)) 0 max(1rem,env(safe-area-inset-left));}
 html.v1 .catalogue-refine-dialog .catalogue-filter-actions{position:sticky;bottom:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.6rem;margin:1rem 0 0;padding:.75rem 0 max(.75rem,env(safe-area-inset-bottom));background:#fff;border-top:1px solid #d9d4cc;}
 html.v1 .catalogue-refine-dialog .catalogue-filter-actions button[type="submit"]{display:none;}
 html.v1 .catalogue-refine-dialog .catalogue-filter-actions button{min-height:44px;}

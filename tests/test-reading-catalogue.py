@@ -192,7 +192,7 @@ with tempfile.TemporaryDirectory() as tmp:
         # Only serialize synthetic HTML for interception in a browser test.
         b['titulo'] = 'Título de prueba técnica'
         second = copy.deepcopy(b)
-        second.update(id='contrato-dos', slug='contrato-dos', titulo='Lectura clásica técnica', autores=['Otro autor'], fecha_publicacion='1990-01-01', numero_paginas=320)
+        second.update(id='contrato-dos', slug='contrato-dos', titulo='Lectura clásica técnica', autores=['Otro autor'], fecha_publicacion='1990-01-01')
         old_data = copy.deepcopy(data)
         old_data['libros'].append(second)
         old_data['libro_categorias'].append({'libro_id': 'contrato-dos', 'categoria_id': 'clasicos'})

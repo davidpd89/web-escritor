@@ -104,17 +104,6 @@ try {
     await page.locator('[data-catalogue-refine-close]').click();
     await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-dialog]').open);
     assert.equal(await boxes.nth(1).isChecked(), false, 'cerrar no descarta lo cambiado');
-    // Cero resultados (GPT r2 09/12): «Ver» desactivado, motivo visible y anunciado; cerrar sigue cancelando.
-    await toggle.click();
-    await refine.locator('[data-filter="desde"]').fill('2100-12-31');
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-refine-apply]').disabled);
-    assert.equal(await page.locator('[data-catalogue-refine-none]').isVisible(), true, 'cero resultados sin motivo en el cajón');
-    await page.waitForFunction(() => /Ningún/.test(document.querySelector('[data-catalogue-refine-status]').textContent));
-    await page.locator('[data-catalogue-refine-close]').click();
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-dialog]').open);
-    assert.equal(page.url(), confirmed, 'cancelar desde cero resultados cambia la URL');
-    assert.equal(await see.isDisabled(), false, '«Ver» sigue desactivado tras cancelar');
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-status]').textContent);
     // Restablecer dentro del cajón y confirmar.
     await toggle.click();
     await refine.locator('button[type="reset"]').click();

@@ -169,7 +169,6 @@ const readingOffers = (() => {
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   let market = { offers: [], ratings: [], sales_ranks: [] };
   let currentPage = 1;
-  let refineStatusTimer = 0;
   let refineFrozen = false;  // cajón móvil abierto: la URL no cambia hasta confirmar («Ver») o cancelar
   let pushNext = false;  // paginar crea entrada de historial (Atrás vuelve a la página anterior); filtrar la reemplaza
   const pageSize = 24;
@@ -466,11 +465,7 @@ const readingOffers = (() => {
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       renderActive(v); renderRelax(v, visible);
-      const seeButton = root.querySelector('[data-catalogue-refine-apply]'); if (seeButton) { seeButton.textContent = 'Ver ' + noun(visible); seeButton.disabled = visible === 0; }
-      const refineNone = root.querySelector('[data-catalogue-refine-none]'); if (refineNone) refineNone.hidden = visible !== 0;
-      // Lector de pantalla: el recuento del cajón se anuncia una vez parado (300 ms), no en cada casilla.
-      const refineStatus = root.querySelector('[data-catalogue-refine-status]');
-      if (refineStatus) { clearTimeout(refineStatusTimer); refineStatusTimer = setTimeout(() => { const text = refineFrozen ? (visible ? noun(visible) + '.' : refineNone?.textContent || '') : ''; if (refineStatus.textContent !== text) refineStatus.textContent = text; }, 300); }
+      const seeButton = root.querySelector('[data-catalogue-refine-apply]'); if (seeButton) seeButton.textContent = 'Ver ' + noun(visible);
       // Tramos: pulsado solo si los campos coinciden exactamente (edición a mano, reset, hash y atrás pasan por aquí).
       for (const b of priceChips) b.setAttribute('aria-pressed', String((v.precio_min || '') === b.dataset.min && (v.precio_max || '') === b.dataset.max));
       if (save && !refineFrozen) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
