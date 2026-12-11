@@ -58,13 +58,14 @@ def consultar(token, inicio, fin, dimensiones, filas=250, alcance=None):
     return llamar('POST', url, token, cuerpo).get('rows') or []
 
 
-def todas_las_paginas(token, inicio, fin, lote=25000):
+def todas_las_paginas(token, inicio, fin, lote=25000, dimensiones=('page',)):
     """Todas las páginas con impresiones (la API pagina con startRow): con 250 no se podía comparar un grupo de
-    fichas con otro ni ordenar la carga de sinopsis por demanda (11/12/2026)."""
+    fichas con otro ni ordenar la carga de sinopsis por demanda (11/12/2026). Con ('query', 'page') se ve qué URL
+    compite con cuál por la misma búsqueda."""
     url = API + quote(SITE, safe='') + '/searchAnalytics/query'
     filas = []
     while True:
-        cuerpo = {'startDate': inicio, 'endDate': fin, 'dimensions': ['page'], 'rowLimit': lote,
+        cuerpo = {'startDate': inicio, 'endDate': fin, 'dimensions': list(dimensiones), 'rowLimit': lote,
                   'startRow': len(filas), 'dataState': 'all'}
         tanda = llamar('POST', url, token, cuerpo).get('rows') or []
         filas += tanda
@@ -179,6 +180,7 @@ def main(argv=None):
         consultas = consultar(token, inicio, fin, ['query'], 1000)
         todas = todas_las_paginas(token, inicio, fin)
         paginas = todas[:250]
+        cruce = todas_las_paginas(token, inicio, fin, dimensiones=('query', 'page'))
         ia = rendimiento_ia(token, inicio, fin)
         urls = muestra(urls_del_sitemap(), args.muestra, hoy.isocalendar()[:2]) if args.muestra >= 0 else []
         inspecciones = [inspeccionar(token, u) for u in urls]
@@ -199,7 +201,7 @@ def main(argv=None):
             return 2
         salida.write_text(json.dumps({'desde': inicio, 'hasta': fin, 'totales': totales, 'consultas': consultas,
                                            'paginas': paginas, 'oportunidades': opps, 'inspecciones': inspecciones,
-                                           'ia': ia, 'todas_las_paginas': todas},
+                                           'ia': ia, 'todas_las_paginas': todas, 'consultas_paginas': cruce},
                                           ensure_ascii=False, indent=1), encoding='utf-8')
     return 0
 
