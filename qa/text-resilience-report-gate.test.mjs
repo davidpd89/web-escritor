@@ -30,6 +30,8 @@ assert.equal(
   null,
 );
 assert.equal(classifyIntentionalVisualHiding({ selector: 'div.card > p' }), null);
+assert.equal(classifyIntentionalVisualHiding({ selector: 'label > span.catalogue-sort-label', visuallyHidden: true }), 'visually-hidden-pattern');
+assert.equal(classifyIntentionalVisualHiding({ selector: 'label > span.catalogue-sort-label', visuallyHidden: false }), null);
 assert.equal(
   classifyIntentionalVisualHiding({ selector: 'li.rl-book > article > div > h3.rl-book__title > a', whiteSpace: 'normal' }),
   'catalogue-card-title-clamp',

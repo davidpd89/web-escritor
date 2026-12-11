@@ -13,6 +13,10 @@ export function classifyIntentionalVisualHiding(entry) {
   // Matched by class too: an element with an id gets a bare `#id` selector.
   if (selector.includes('.sr-only') || (Array.isArray(entry?.classes) && entry.classes.includes('sr-only'))) return 'sr-only-utility';
 
+  // The same visually-hidden pattern applied by another class (e.g. a label hidden only on narrow screens):
+  // the collector measures it (absolute 1px box with clip), so the class name does not matter.
+  if (entry?.visuallyHidden === true) return 'visually-hidden-pattern';
+
   // Narrow-shell search keeps the accessible label in the DOM while the
   // visible icon becomes the compact control. Source: v1-shell-base.css.
   if (selector.includes('button.header-search') && /\s>\s*span(?:[:.#]|$)/.test(selector)) {

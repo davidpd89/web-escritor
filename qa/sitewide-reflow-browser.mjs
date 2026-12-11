@@ -350,6 +350,10 @@ async function measureClippedText(page) {
         overflowY: style.overflowY,
         textOverflow: style.textOverflow,
         whiteSpace: style.whiteSpace,
+        // Patrón estándar de «oculto a la vista, presente para lectores de pantalla» (caja absoluta de 1 px
+        // recortada): la puerta lo trata como ocultación intencionada sea cual sea la clase que lo aplique.
+        visuallyHidden: style.position === 'absolute' && el.clientWidth <= 1 && el.clientHeight <= 1
+          && (/^rect\(0(px)?,? 0(px)?,? 0(px)?,? 0(px)?\)$/.test(style.clip) || /^inset\(50%\)$/.test(style.clipPath)),
         text: (el.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 120),
       });
     }
