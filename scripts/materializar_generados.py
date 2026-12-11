@@ -46,7 +46,7 @@ RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 # Es el cierre exacto de imports de BUILDERS, no un glob ancho: con 'scripts/reading*.py', tocar reading-texts.py (que
 # solo escribe data/) contaba como «main cambió entradas» y el radar abortaba con StaleMerge tras 75 min de CI.
 # tests/test_materializar_generados.py recalcula el cierre y falla si un builder importa algo que no está aquí.
-FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py',
+FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py', 'scripts/arbol_publicado.py', 'scripts/check-copy-tildes.py',
            'scripts/genre_families.py', 'scripts/git_estado.py', 'scripts/huella_assets.py', 'scripts/reading_author_links.py',
            'scripts/reading_catalogue_store.py', 'scripts/reading_cover_store.py',
            'scripts/reading_intake_core.py', 'scripts/reading_publisher_links.py',
