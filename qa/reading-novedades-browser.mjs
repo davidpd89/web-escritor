@@ -120,7 +120,7 @@ try {
     // La última página es la que delata una ventana demasiado ancha (la primera siempre trae lo más reciente).
     const pages = Number(await page.locator('[data-catalogue-pagination] input[max]').getAttribute('max'));
     if (pages > 1) {
-      const last = page.locator(`[data-catalogue-pagination] button[aria-label="Página ${pages}"]`);
+      const last = page.locator(`[data-catalogue-pagination] a[aria-label="Página ${pages}"]`);
       assert.equal(await last.count(), 1, `${label}: botón de la última página`);
       await last.click();
       await page.waitForFunction(p => document.querySelector('.catalogue-pagination [aria-current="page"]')?.textContent === String(p), pages);

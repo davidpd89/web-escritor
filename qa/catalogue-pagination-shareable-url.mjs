@@ -11,9 +11,10 @@ try {
   const first=await context.newPage();
   await first.goto(BASE+route,{waitUntil:'domcontentloaded'});
   await first.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
-  await first.waitForFunction(()=>document.querySelector('[data-catalogue-pagination] button:not([disabled])'));
+  await first.waitForFunction(()=>document.querySelector('[data-catalogue-pagination] a[href]'));
   const initial=await snapshot(first);
-  const next=first.locator('[data-catalogue-pagination] button').filter({hasText:'Siguiente'});
+  const next=first.locator('[data-catalogue-pagination] a').filter({hasText:'Siguiente'});
+  assert.match(await next.getAttribute('href'), /pagina=2/, 'Siguiente debe tener un enlace compartible');
   await next.click();
   await first.waitForFunction(()=>new URLSearchParams(location.hash.slice(1)).get('pagina')==='2');
   const expected=await snapshot(first);

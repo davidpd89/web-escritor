@@ -12,6 +12,14 @@
 // STAGING_DISABLED_MESSAGE/_gcEvent, ya definidos por script.js, que se
 // carga antes que este fichero.
 (function () {
+  const path = window.location.pathname.replace(/\/index\.html$/, "/");
+  const channels = (() => {
+    if (!path.startsWith('/recomendaciones/')) return null;
+    try {
+      const links = JSON.parse(document.querySelector('meta[name="reading-channels"]')?.content || 'null');
+      return links && ['telegram','discord'].every(key => new URL(links[key]).protocol === 'https:') ? links : null;
+    } catch { return null; }
+  })();
   const DISMISSED_KEY = "nl-popup-ts";
   const SUBSCRIBED_KEY = "nl-subscribed";
   // "Ya pidió la suscripción desde este navegador": no afirma que haya confirmado el DOI
@@ -19,7 +27,7 @@
   const REQUESTED_KEY = "nl-requested";
   const COOLDOWN = 7 * 24 * 60 * 60 * 1000;
   const REQUESTED_COOLDOWN = 180 * 24 * 60 * 60 * 1000;
-  const path = window.location.pathname.replace(/\/index\.html$/, "/");
+
 
   // localStorage access throws (SecurityError) with storage blocked entirely
   // -- some privacy settings, some enterprise policies -- unlike every other
@@ -30,13 +38,17 @@
   function safeGet(key) { try { return localStorage.getItem(key); } catch { return null; } }
   function safeSet(key, value) { try { localStorage.setItem(key, value); } catch {} }
 
-  if (safeGet(SUBSCRIBED_KEY) === "1") return;
+  if (!channels && safeGet(SUBSCRIBED_KEY) === "1") return;
   const requestedTs = safeGet(REQUESTED_KEY);
-  if (requestedTs && Date.now() - Number(requestedTs) < REQUESTED_COOLDOWN) return;
+  if (!channels && requestedTs && Date.now() - Number(requestedTs) < REQUESTED_COOLDOWN) return;
   const ts = safeGet(DISMISSED_KEY);
   if (ts && Date.now() - Number(ts) < COOLDOWN) return;
 
   function popupCopy() {
+    if (channels) return {
+      eyebrow: 'Al día en libros', title: 'Tu próxima lectura, más cerca',
+      body: 'Recibe cada día en Telegram o Discord los nuevos libros que incorporamos al catálogo y descubre lecturas para todos los gustos.'
+    };
     if (path.startsWith("/universo/noveris/") || path.startsWith("/clubes-de-lectura/")) {
       return {
         eyebrow: "Primeros lectores de Noveris",
@@ -96,11 +108,45 @@
     });
   }
 
+  function wireDialog(d) {
+    d.querySelector("#nl-popup-close").addEventListener("click", dismiss);
+    d.querySelector("#nl-popup-skip").addEventListener("click", dismiss);
+    d.addEventListener("click", (event) => {
+      if (event.target === d) dismiss();
+    });
+    d.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      dismiss();
+    });
+    d.addEventListener("close", () => {
+      restoreFocus();
+      d.remove();
+      if (dialog === d) dialog = null;
+    }, { once: true });
+
+    trapTabCycle(d);
+  }
+
   function buildDialog(copy) {
     const d = document.createElement("dialog");
     d.id = "nl-popup-dialog";
     d.setAttribute("aria-labelledby", "nl-popup-title");
     d.setAttribute("aria-describedby", "nl-popup-body");
+    if (channels) {
+      d.classList.add('reading-channels-popup');
+      d.innerHTML = '<div id="nl-popup-panel"><button id="nl-popup-close" type="button" aria-label="Cerrar">&times;</button>'
+        + '<p class="eyebrow">' + copy.eyebrow + '</p><h2 id="nl-popup-title">' + copy.title + '</h2>'
+        + '<p id="nl-popup-body">' + copy.body + '</p><div class="reading-channel-actions"></div>'
+        + '<p class="reading-channel-note">Puedes dejar de seguirnos cuando quieras.</p><button id="nl-popup-skip" type="button">Ahora no</button></div>';
+      for (const [platform, href] of Object.entries(channels)) {
+        const link = document.createElement('a'), label = 'Seguir en ' + (platform === 'telegram' ? 'Telegram' : 'Discord');
+        link.className = 'reading-channel-action reading-channel-action--' + platform;
+        link.href = href; link.target = '_blank'; link.rel = 'noopener noreferrer';
+        link.textContent = label; link.setAttribute('aria-label', label + ' (otra pestaña)');
+        d.querySelector('.reading-channel-actions').append(link);
+      }
+      wireDialog(d); return d;
+    }
     d.innerHTML =
       '<div id="nl-popup-panel">' +
       '<button id="nl-popup-close" type="button" aria-label="Cerrar">&times;</button>' +
@@ -118,20 +164,7 @@
       '<button id="nl-popup-skip" type="button">No, gracias</button>' +
       '</div>';
 
-    d.querySelector("#nl-popup-close").addEventListener("click", dismiss);
-    d.querySelector("#nl-popup-skip").addEventListener("click", dismiss);
-    d.addEventListener("click", (event) => {
-      if (event.target === d) dismiss();
-    });
-    d.addEventListener("cancel", (event) => {
-      event.preventDefault();
-      dismiss();
-    });
-    d.addEventListener("close", () => {
-      restoreFocus();
-      d.remove();
-      if (dialog === d) dialog = null;
-    }, { once: true });
+    wireDialog(d);
 
     installNewsletterHoneypot(d.querySelector("#nl-popup-form"));
     d.querySelector("#nl-popup-email").addEventListener("input", function () {
@@ -195,7 +228,6 @@
       }, "user-blocking");
     });
 
-    trapTabCycle(d);
     return d;
   }
 

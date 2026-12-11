@@ -50,10 +50,10 @@ try {
         const b=pick(live); label=`facet ${await b.evaluate(x=>x.dataset.facet+'='+x.value)}`;
         await b.evaluate(x=>x.click());
       } else if(kind==='next'||kind==='prev'){
-        const btn=page.locator('.catalogue-pagination button',{hasText:kind==='next'?'Siguiente':'Anterior'}).first();
+        const btn=page.locator('.catalogue-pagination a',{hasText:kind==='next'?'Siguiente':'Anterior'}).first();
         if(!await btn.count()||!await btn.isVisible()||await btn.isDisabled())continue; await btn.click();
       } else if(kind==='jump'){
-        const nums=page.locator('.catalogue-pagination button[aria-label^="Página"]');
+        const nums=page.locator('.catalogue-pagination a[aria-label^="Página"]');
         const n=await nums.count(); if(!n)continue; const t=nums.nth(Math.floor(rng()*n)); label=`jump ${await t.getAttribute('aria-label')}`; if(!await t.isVisible()||await t.isDisabled())continue; await t.click();
       } else if(kind==='back'){await page.goBack({waitUntil:'commit'}).catch(()=>{});}
       else if(kind==='forward'){await page.goForward({waitUntil:'commit'}).catch(()=>{});}
