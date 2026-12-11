@@ -435,13 +435,14 @@ rondas GPT, con ADR en `docs/decisiones/` (opciones, pros/contras, riesgos, reve
   buscador «Título, autor o ISBN», solo «Filtros» y «Ordenar» (Mostrar dentro de filtros), pastillas de género al
   panel salvo las activas, los 4 enlaces secundarios y test/emociones/Telegram tras las 8-12 primeras tarjetas.
   Mantener H1, migas y enlaces en el HTML. Prueba Playwright con la posición de la primera portada (<=450).
-  → HECHO en rama feat/catalogo-movil-compacto (446 px a 390, 488 a 320; PR tras #2089). GPT (chat 6b1b0ec1)
+  → SUPERADA por feat/catalogo-p0 (409 px a 390; 759 px el CTA en 1366). Antes, en rama feat/catalogo-movil-compacto (446 px a 390, 488 a 320; PR tras #2089). GPT (chat 6b1b0ec1)
   rectificó: pastillas se quedan en la fila junto a Filtros (coste 0 px). Quedan aparte:
   - [ ] Pastillas: activas primero y el resto por popularidad real.
   - [ ] A/B: enlaces secundarios tras la 8.ª tarjeta (~32 px más); medir ingresos/1.000 sesiones móviles.
-- [ ] Ediciones verificadas primero (ISBN/ASIN con precio); las búsquedas genéricas bajo «Buscar otros formatos».
-- [ ] Orden de lectura con compra en fichas de sagas (volúmenes anteriores y siguientes con portada y Amazon).
-- [ ] Lecturas afines como tarjetas comerciales (2-3, tras la sinopsis y antes de Telegram).
+- [x] Ediciones verificadas primero (ISBN/ASIN con precio); las búsquedas genéricas bajo «Buscar otros formatos». → HECHO: #2096 fusionada 11/12 (feat/formatos-verificados, sin tocar CSS). Casillas solo para formatos comprobados (precio, ficha o búsqueda por ISBN), con precio primero; las búsquedas genéricas pasan a un renglón «Buscar otros formatos en Amazon: …». GPT High 9/10; capturas fmt2-antes/después a 390 y 1280 px. P2: el clic del renglón no lleva el formato en la analítica.
+- [x] Orden de lectura con compra en fichas de sagas (volúmenes anteriores y siguientes con portada y Amazon). → HECHO: #2093 fusionada 11/12 (70fd6dd1c58). Capturas antes/después + GPT High: aprobada (8,4/10), P2 aplicados en 28459369e70. 11/12: reflow al 200 % en rojo (botón de saga en nowrap, 49 casos; h2#genres-list.sr-only no reconocido, 9 casos) → arreglado en 369e97eb0e9 (la tarjeta se parte; la puerta reconoce sr-only por clase). En local, 0 px de desbordamiento a 320 px.
+- [x] Lecturas afines como tarjetas comerciales → HECHO: #2095 fusionada 11/12 (rebasada sobre main tras #2093; CSS v81). Formato y botón «Amazon · precio» en cada tarjeta, 4 columnas, orden de la ficha: serie → más del autor → parecidos → sobre el autor → Telegram. GPT High: 8,5/10, P2 aplicados. Reflow rojo (títulos a 3 líneas sin clase) arreglado en 6968655d496.
+- [x] P1 de GPT (11/12): en móvil, los botones flotantes tapaban tarjetas y botones de compra en las fichas. Resuelto en feat/afines-comerciales (91e62e4eeb9): por debajo de 700 px la ficha oculta el chat, la guía y Telegram. El botón de subir se queda encima de la barra de compra. La invitación de la guía ya no sale sola en las fichas desde #2093. Captura a 390: antes-flot-390 y v3-390.
 - [ ] IDs de seguimiento por ubicación (catálogo, ficha, barra fija, afines, sagas): los crea David en Amazon
   Afiliados; métrica = ingresos por 1.000 sesiones, no CTR.
 
@@ -471,12 +472,20 @@ la carga y el método.
   - Ojo: el bucle de textos (wt-textos-bucle) solo hace checkout de origin/main al arrancar (00:02); #2085 entra
     en las fichas desde el arranque del 11/12. Arreglo de clase propuesto: refrescar origin/main entre tandas
     (sin tocar el bucle en marcha; PR cuando haya hueco).
-- [~] #2086 (fix/diseno-catalogo-ficha, auto-merge): título en h1 dividido (obra + subtítulo), rejilla más
+- [x] #2086 (fusionada 10/12; fix/diseno-catalogo-ficha): título en h1 dividido (obra + subtítulo), rejilla más
   aireada, etiqueta Novedad, descuento sin pastilla, CSS v72. Al fusionar, capturas de producción antes/después.
 - [ ] Diseño PR 2 (ronda GPT 10/12): cabecera móvil de 56 px, subnav de 3, botones Filtros/Ordenar con panel,
   sin botones flotantes en el catálogo, 6 opciones por faceta + «Ver más», barra de compra fija en móvil en la
   ficha, «Consultar otros formatos», segundo CTA tras el texto editorial. Primeras portadas antes de 270 px en móvil.
+  Hecho 11/12: «Consultar otros formatos» (#2096), flotantes ocultos en ficha <700 px (#2095), segundo CTA (#2098;
+  GPT High lo APRUEBA y DESCARTA la barra fija en móvil por intrusiva). Quedan: cabecera de 56 px, subnav,
+  Filtros/Ordenar con panel y portadas antes de 270 px. 6 opciones + «Ver todas» → PR #2099 (auto-merge; GPT APROBAR).
+  P1 de GPT, hecho 11/12 en la rama feat/compacta-movil (PR tras #2100): la marcada ya no sube al primer puesto
+  (02e51c4cc39, medido) y «Ver todas» lleva aria-controls (931b285d446). #2098 fusionada (e887da6aff6).
+  En la misma rama: compactación a 600 px o menos y vistas al cajón; la primera portada queda en 300 px a 390x844.
+  Faltan: radios nativos en «Estado de publicación», un tamaño de página único (96 estático, 24 hidratado) y la cabecera de 56 px.
 - [ ] `fichas-editorial` sigue en High. Compararla con Instant (como en Flaubert y Colazo) cuando arranquen las editoriales, que van después de autores al 100 %.
 - [ ] Arquitectura CI (veredicto GPT High 10/12):
   - P0.2: `preflight.py --changed|--full`, y que un contrato sin su HTML falle;
   - P0.3: reflow por impacto, con shards repartidos por duración.
+- [ ] 11/12: #2101 (revert del diseño 10-11/12): verde, fusionada y producción con el aspecto del 09/12. Diseño solo a petición de David.
