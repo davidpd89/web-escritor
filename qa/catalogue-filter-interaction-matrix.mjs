@@ -71,7 +71,7 @@ try {
   const day = value => Date.parse(`${value}T00:00:00Z`);
   const isReleased = card => !card.lower || card.lower <= today;
   const visibleIds = () => page.locator('[data-catalogue-book]:visible').evaluateAll(cards => cards.map(card => card.dataset.bookId));
-  const resultCount = () => page.locator('[data-catalogue-count]').innerText().then(text => Number(text.match(/^\d+/)?.[0] || 0));
+  const resultCount = () => page.locator('[data-catalogue-count]').innerText().then(text => Number(text.replace(/\./g, '').match(/^\d+/)?.[0] || 0));
   const hashFor = entries => {
     const params = new URLSearchParams();
     for (const [key, value] of entries) params.append(key, value);
@@ -191,7 +191,7 @@ try {
   const searchStarted = Date.now();
   await page.locator('[data-filter="q"]').fill(searchTarget);
   await page.waitForFunction(({ value, expected }) => document.querySelector('[data-filter="q"]').value === value
-    && Number(document.querySelector('[data-catalogue-count]').textContent.match(/^\d+/)?.[0]) === expected, { value: searchTarget, expected: searchExpected });
+    && Number(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/^\d+/)?.[0]) === expected, { value: searchTarget, expected: searchExpected });
   searchLatencyMs = Date.now() - searchStarted;
   assert.ok(searchLatencyMs <= 1500, `buscar en ${catalogueSize} libros tardó ${searchLatencyMs} ms (límite: 1500 ms)`);
 
@@ -203,7 +203,7 @@ try {
   await page.locator(`[data-facet-group="${union.key}"]`).evaluate(details => { details.open = true; });
   await firstBox.check();
   await secondBox.check();
-  await page.waitForFunction(expected => Number(document.querySelector('[data-catalogue-count]').textContent.match(/^\d+/)?.[0]) === expected, union.expected);
+  await page.waitForFunction(expected => Number(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/^\d+/)?.[0]) === expected, union.expected);
   assert.ok((await visibleIds()).every(id => model.some(card => card.id === id)));
   // El orden de los valores repetidos en la URL sigue el de las opciones (que cambia con los recuentos), no el de los clics.
   assert.deepEqual(new URLSearchParams(new URL(page.url()).hash.slice(1)).getAll(union.key).sort(), [...union.values].sort());

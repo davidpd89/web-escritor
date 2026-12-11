@@ -2,6 +2,9 @@ import assert from 'node:assert/strict';
 import { classifyIntentionalVisualHiding, reconcileTextResilience } from './text-resilience-report-gate.mjs';
 
 assert.equal(classifyIntentionalVisualHiding({ selector: 'form > label.sr-only' }), 'sr-only-utility');
+// An id'd heading gets a bare `#id` selector: the class list still identifies the utility.
+assert.equal(classifyIntentionalVisualHiding({ selector: '#genres-list', classes: ['sr-only'] }), 'sr-only-utility');
+assert.equal(classifyIntentionalVisualHiding({ selector: '#genres-list', classes: [] }), null);
 assert.equal(
   classifyIntentionalVisualHiding({ selector: 'div.site-header__left > button.header-search > span' }),
   'compact-header-search-label',

@@ -208,7 +208,7 @@ try {
   assert.ok(entering.every(id => !firstBefore.has(id)), 'medianoche: antes ya se veían libros de mañana');
   const historyBefore = await page.evaluate(() => history.length);
   await page.clock.fastForward(61000);
-  await page.waitForFunction(n => Number((document.querySelector('[data-catalogue-count]')?.textContent.match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, '')) === n, expected.length, {timeout: 10000});
+  await page.waitForFunction(n => Number((document.querySelector('[data-catalogue-count]')?.textContent.replace(/\./g, '').match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, '')) === n, expected.length, {timeout: 10000});
   // Tras la medianoche van primero los libros con una edición de hoy (freshDate = hoy).
   const todays = expected.filter(b => weekOf(b, today) === today).map(b => b.id), todaySet = new Set(todays);
   const firstAfter = (await visible(page)).map(b => b.id);

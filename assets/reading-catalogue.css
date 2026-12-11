@@ -429,10 +429,20 @@ html.v1 .catalogue-series,html.v1 .catalogue-about-author{padding-block:2rem;bor
 html.v1 .catalogue-series h2,html.v1 .catalogue-about-author h2{color:var(--catalogue-blue);font:400 clamp(1.6rem,2.6vw,2.4rem)/1.2 var(--font-display);}
 html.v1 .catalogue-series ol{display:grid;grid-template-columns:minmax(0,1fr);gap:.25rem;margin:1rem 0 0;padding-left:2.2rem;}
 html.v1 .catalogue-series li::marker{color:var(--catalogue-blue);font-weight:600;}
-html.v1 .catalogue-series li{min-width:0;padding-left:.25rem;overflow-wrap:anywhere;}
-html.v1 .catalogue-series a{display:inline-flex;align-items:center;min-height:44px;color:var(--catalogue-blue);font:400 1.2rem/1.25 var(--font-display);}
+html.v1 .catalogue-series ol>li{min-width:0;padding-left:.25rem;overflow-wrap:anywhere;}
+html.v1 .catalogue-series ol>li>a:not(.catalogue-series__cover){display:inline-flex;align-items:center;min-height:44px;color:var(--catalogue-blue);font:400 1.2rem/1.25 var(--font-display);}
 html.v1 .catalogue-series li[aria-current] .catalogue-series__title{display:inline-flex;align-items:center;min-height:44px;font:600 1.2rem/1.25 var(--font-display);}
 html.v1 .catalogue-series__here,html.v1 .catalogue-series__note{color:#5a5650;font-size:.95rem;}
+html.v1 .catalogue-series ol>li.catalogue-series__card{display:grid;grid-template-columns:64px minmax(0,1fr);gap:.85rem;align-items:start;position:relative;max-width:26.5rem;margin-block:.4rem;padding:.75rem;border:1px solid var(--catalogue-rule);border-top:2px solid var(--catalogue-blue);}
+html.v1 .catalogue-series ol>li.catalogue-series__card::before{content:attr(value) ".";position:absolute;inset-inline-end:calc(100% + .45rem);top:.6rem;color:var(--catalogue-blue);font-weight:600;white-space:nowrap;overflow-wrap:normal;}
+html.v1 .catalogue-series__card>div{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem;min-width:0;}
+html.v1 .catalogue-series__card>div>*{max-width:100%;overflow-wrap:anywhere;}
+html.v1 .catalogue-series__format{margin:0;color:#5a5650;font-size:.85rem;}
+html.v1 .catalogue-series__cover{display:flex;justify-content:center;aspect-ratio:2/3;background:var(--catalogue-pale);}
+html.v1 .catalogue-series__image{width:auto;max-width:100%;max-height:100%;object-fit:contain;}
+html.v1 .catalogue-series__kicker{max-width:100%;overflow-wrap:anywhere;margin:0;color:#5a5650;font:600 .75rem/1.3 var(--font-ui);letter-spacing:.06em;text-transform:uppercase;}
+html.v1 .catalogue-series__card>div>a:not(.catalogue-buy-link){display:inline-flex;align-items:center;min-height:44px;color:var(--catalogue-blue);font:400 1.15rem/1.25 var(--font-display);overflow-wrap:anywhere;}
+html.v1 .catalogue-series__buy{width:auto;max-width:100%;gap:.5rem;margin-top:.25rem;padding:.6rem .9rem;white-space:normal;text-align:center;}
 /* D4 (09/12, GPT r1-r2): en móvil, una tarjeta por fila con la portada al lado; dos columnas de 159 px partían
    título, sello y sinopsis en muchas líneas (≈820 px por fila). «Ver ficha» va junto a los formatos y «Comprar»
    ocupa el ancho del texto. Mismo componente en catálogo, autor, sello y género (.catalogue-grid/.catalogue-card). */
@@ -589,7 +599,13 @@ html.v1 .catalogue-layout>.catalogue-searchbar{margin:1.25rem 0 1.25rem;}
   html.v1 .reading-catalogue .catalogue-refine-toggle{margin-top:0!important;}
   html.v1 .catalogue-sidebar,html.v1 .catalogue-filters{margin:0;padding:0;}
 }
-@media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem;}}
+/* Hub móvil: la miga «Inicio / Libros recomendados» repite la pestaña «Catálogo» de encima (Casa del Libro tampoco la
+   muestra en listados móviles); el BreadcrumbList del JSON-LD se queda. Primera portada por encima de 400 px. */
+@media(max-width:600px){html.v1 .reading-catalogue.recommendations-hub>.book-breadcrumb{display:none;}html.v1 .reading-catalogue.recommendations-hub{padding-top:.75rem;}}
+/* Hub: los flotantes de asistente, guía y Telegram tapaban los «Ver en Amazon» de la rejilla (móvil) y el filtro «Edad»
+   y la 4.ª tarjeta (escritorio). Siguen en el menú Explorar (/asistente/), en el pie y en RRSS (revisión GPT 11/12). */
+html.v1:has(main.reading-catalogue.recommendations-hub) :is(.assistant-widget,.dp-guia-boton,.dp-guia-aviso,.dp-telegram-fab){display:none;}
+@media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem 2rem;scroll-padding-inline:2rem;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 2rem),transparent);}}
 html.v1 main.reading-catalogue .catalogue-filters{margin:0;padding:0 1.5rem 0 0;}
 html.v1 main.reading-catalogue .catalogue-results-head{padding:0;margin:0;}
 html.v1 main.reading-catalogue .catalogue-results-head .catalogue-views{padding:0;}
@@ -612,3 +628,27 @@ html.v1 .rl-book__title a{min-height:24px;}
 /* Orden: con zoom de texto el select baja de línea en vez de salirse de la pantalla. */
 html.v1 .catalogue-results-controls>label:not(.sr-only){flex-wrap:wrap;max-width:100%;white-space:normal;}
 html.v1 .catalogue-results-controls>label select{max-width:100%;min-width:0;}
+/* Revisión GPT 11/12 (Bookshop): precio y botón de compra juntos al pie de la tarjeta; el hueco va encima del precio. */
+html.v1 .rl-book__body>.rl-book__price{margin-top:auto;margin-bottom:0;padding-top:6px;}
+html.v1 .rl-book__price+a.rl-book__shop.catalogue-buy-link{margin-top:8px;}
+@media(max-width:600px){
+  /* Ordenar en una línea (etiqueta y select juntos); con zoom de texto el select sigue bajando de línea. */
+  html.v1 .catalogue-results-controls>label:not(.sr-only){flex-direction:row;align-items:center;gap:.5rem;}
+  html.v1 .catalogue-results-controls>label select{flex:1 1 11rem;width:auto;}
+  /* Las cuatro vistas caben en 360-390 px sin cortar «Todos». */
+  html.v1 .catalogue-results-head .catalogue-views{gap:0 .8rem;font-size:.8125rem;}
+}
+/* En la pestaña «Novedades» todas lo son: la etiqueta sobre la portada se quita (revisión GPT 11/12). */
+html.v1 [data-vista="novedades"] .rl-book__meta .catalogue-novelty[data-estado="novedad"]{display:none;}
+/* Hub en escritorio: la primera fila de libros sube ~95 px (CTA de 845 a ~750 en 1366x900) sin tocar H1, columnas
+   ni botones: sin miga (Casa del Libro y Bookshop no la ponen en el hub; queda en el JSON-LD), cabecera sin raya
+   y márgenes y portada más justos (revisión GPT High 11/12). */
+@media(min-width:601px){
+  html.v1 .reading-catalogue.recommendations-hub>.book-breadcrumb{display:none;}
+  html.v1 .reading-catalogue.recommendations-hub{padding-top:.5rem;}
+  html.v1 .recommendations-hub .catalogue-hero{padding-bottom:.25rem;border-bottom:0;}
+  html.v1 .recommendations-hub .catalogue-hero>p:last-child{margin-top:.35rem;}
+  html.v1 .recommendations-hub .catalogue-layout>.catalogue-searchbar{margin:.75rem 0 .75rem;}
+  html.v1 .recommendations-hub .catalogue-count-line{margin-bottom:.5rem;}
+  html.v1 .recommendations-hub .rl-book__cover{height:208px;}html.v1 .recommendations-hub .rl-book__title{min-height:2.6em;}
+}

@@ -39,6 +39,11 @@ SITE = "https://davidportodiaz.com"
 COMMUNITIES = ROOT / "data" / "communities.json"
 
 
+
+def miles(n):
+    """Separador de miles con punto desde 5 cifras (RAE); igual que miles() en reading-catalogue.js."""
+    return f'{n:,}'.replace(',', '.') if n >= 10000 else str(n)
+
 def community_cta() -> str:
     """Llamada a unirse a Telegram o Discord, plegada junto a «Ver los próximos lanzamientos» para no empujar
     la primera tarjeta (presupuesto de qa/catalogue-mobile-discovery.mjs). Los enlaces salen de
@@ -2331,7 +2336,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, quiz=False):  # s
     # Atajos de descubrimiento (semana, test, emociones, comunidad) fuera de la barra de herramientas, tras la lista.
     discover = ('<aside class="catalogue-discover" aria-labelledby="catalogue-discover-title"><h2 id="catalogue-discover-title" class="catalogue-discover__title">'
                 'Más formas de descubrir libros</h2>' + upcoming + '</aside>') if upcoming else ''
-    static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'
+    static_count = f'Mostrando {miles(offset + 1)}–{miles(offset + len(visible_books))} de {miles(len(books))} libros' if books else '0 libros'
     catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + (HUB_SEARCH if filters else '') + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><h2 class="sr-only">El catálogo</h2><div class="catalogue-results-controls">' + views + show + sort + '</div><div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><ul class="rl-grid" data-catalogue-grid>' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + discover + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
@@ -2534,16 +2539,56 @@ def series_block(data, book):
     serie, entries = book_series(data, book)
     if not serie:
         return ''
+    target, kicker = series_pick(book, entries)
     items = []
     for n, x in entries:
         name = esc(reading_series.work(display_title(x['titulo'])))  # la obra, sin la serie ni la edición
         if x['id'] == book['id']:
             items.append(f'<li value="{n}" aria-current="page"><span class="catalogue-series__title">{name}</span> <span class="catalogue-series__here">(este libro)</span></li>')
+        elif target is x:
+            items.append(series_card(data, n, x, kicker))
         else:
             items.append(f'<li value="{n}"><a href="{url(x)}">{name}</a></li>')
     return ('<section class="catalogue-series" aria-labelledby="series-books"><h2 id="series-books">Serie en orden: '
             + esc(serie['nombre']) + '</h2><ol>' + ''.join(items) + '</ol><p class="catalogue-series__note">'
             'El número es el de la entrega; solo aparecen las que hay en el catálogo.</p></section>')
+
+
+def series_pick(book, entries):
+    """La entrega que se ofrece comprar desde la serie: la inmediatamente siguiente si está en el catálogo; en la
+    última, la 1 para quien empieza por el final. Nunca una posterior como si fuera la siguiente (GPT High 10/12)."""
+    own = next((n for n, x in entries if x['id'] == book['id']), None)
+    if own is None:
+        return None, ''
+    following = next((x for n, x in entries if n == own + 1), None)
+    if following:
+        return following, f'Siguiente · libro {own + 1}'
+    if entries[-1][0] == own and entries[0][0] == 1 and own != 1:
+        return entries[0][1], 'Empieza por el libro 1'
+    return None, ''
+
+
+def series_card(data, n, x, kicker):
+    """Una sola entrada enriquecida dentro de «Serie en orden» con portada y compra (veredicto GPT d3 y revisión
+    High 10/12: dos tarjetas aparte duplicaban la lista y doblaban la altura en móvil). El precio solo si la oferta
+    está vigente; el formato va encima, como dato, y el botón queda corto."""
+    anchor = cached(data, 'anchor', lambda: data_anchor(published_books(data)))
+    title = reading_series.work(display_title(x['titulo']))
+    href = url(x)
+    destination = amazon_destination(x)
+    offer = main_offer(x, anchor)
+    fmt = primary_format(x)
+    short = 'Amazon · ' + money(offer['precio_centimos']) if offer else 'Ver en Amazon'
+    label = 'Comprar «' + title + '» en Amazon' + buy_suffix(x, anchor)
+    buy = ('<a class="catalogue-buy-link catalogue-series__buy" href="' + esc(destination) + '" target="_blank" '
+           'rel="sponsored nofollow noopener noreferrer" aria-label="' + esc(label) + ' (otra pestaña)">'
+           + esc(short) + ' <span aria-hidden="true">↗</span></a>') if destination else ''
+    return (f'<li value="{n}" class="catalogue-series__card" data-series-offer>'
+            f'<a class="catalogue-series__cover" href="{href}" tabindex="-1" aria-hidden="true">'
+            + image(x, True, '64px', 'catalogue-series__image', '') + '</a><div>'
+            f'<p class="catalogue-series__kicker">{esc(kicker)}</p><a href="{href}">{esc(title)}</a>'
+            + (f'<p class="catalogue-series__format">{esc(FORMATS[fmt])}</p>' if fmt and destination else '')
+            + buy + '</div></li>')
 
 
 def series_mention(data, book):
@@ -3765,8 +3810,8 @@ def render_genres_index(hubs, books, template):
                  + (' · <span class="genre-upcoming">' + str(upcoming) + ' próximos</span>' if upcoming else '') + '</p></li>')
     summary = str(len(hubs)) + ' géneros con novedades y próximos lanzamientos de libros en España: fantasía, romance, thriller, novela histórica, cómic, infantil y más.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Géneros</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por género: novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'
-            '<section aria-labelledby="genres-list"><h2 id="genres-list">Géneros del catálogo</h2><ul class="catalogue-author-books">' + rows + '</ul></section>'
+            '<header class="catalogue-author-hero"><h1>Libros por género: novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'
+            '<section aria-labelledby="genres-list"><h2 id="genres-list" class="sr-only">Géneros del catálogo</h2><ul class="catalogue-author-books">' + rows + '</ul></section>'
             '<div class="catalogue-end"><a class="text-action" href="' + WEEK_URL + '">Libros que salen esta semana</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros por género', 'description': summary, 'inLanguage': 'es',
