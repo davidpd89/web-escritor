@@ -326,6 +326,9 @@ def compare_classification(p, c):
     if not isinstance(c, dict):
         return None, 'sin clasificación'
     genre, public, reason = c.get('genero'), fold(c.get('publico', '')), str(c.get('motivo') or '').strip()
+    reason = tildes.clean_generated(reason)
+    if reason is None:
+        return None, 'motivo con marcado del chat o nombres internos sin arreglo seguro'
     if fold(genre) not in {fold(g) for g in GENEROS}:
         return None, 'género fuera de la lista'
     if public not in PUBLICOS:
@@ -421,6 +424,8 @@ def validate_block(p, x):
         return ['texto: entre 80 y 650 caracteres, sin saltos de línea']
     if not isinstance(keys, list) or not keys or any(k not in p['evidencias'] for k in keys):
         return ['evidencias inexistentes']
+    if tildes.clean_generated(text) != text:
+        return ['marcado del chat o nombres internos de los datos: escribe para el lector, sin claves como formatos_disponibles']
     errors = ['más de cuatro frases'] if len(re.findall(r'[.!?](?:\s|$)', text.strip())) > 4 else []
     if meta := META.search(text):
         errors.append('habla de las fuentes en vez de informar: ' + meta.group(0).lower())
@@ -458,9 +463,18 @@ def validate_block(p, x):
     return errors
 
 
+def cleaned(x):
+    """El bloque con el texto ya sin marcado ni nombres internos; si no tiene arreglo queda igual y no valida."""
+    if isinstance(x, dict) and isinstance(x.get('texto'), str):
+        text = tildes.clean_generated(x['texto'])
+        if text is not None:
+            return {**x, 'texto': text}
+    return x
+
+
 def valid_blocks(p, blocks):
     """Bloques guardados que siguen pasando el validador vigente: endurecerlo retira lo que ya no cumple."""
-    return [x for x in blocks or [] if not validate_block(p, x)]
+    return [x for x in map(cleaned, blocks or []) if not validate_block(p, x)]
 
 
 def title_forms(title):
@@ -495,7 +509,7 @@ def validate_text(p, t):
     if not blocks:
         return [], ['sin bloques: no se admite abstenerse, escribe los módulos permitidos con lo que sí dicen las evidencias']
     accepted, errors = [], []
-    for x in blocks:
+    for x in map(cleaned, blocks):
         problems = validate_block(p, x)
         if not problems and x['modulo'] in {y['modulo'] for y in accepted}:
             problems = ['módulo repetido']

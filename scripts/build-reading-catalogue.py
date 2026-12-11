@@ -839,9 +839,9 @@ def load_own_texts(root):
             continue
         blocks = []
         for x in t.get('bloques', []):
-            texto = copy_tildes.repair_prose(x.get('texto', ''))
+            texto = publishable_prose(x.get('texto', ''))
             if texto is None:
-                print(f"::warning::{path.name}: bloque {x['modulo']} retirado (texto sin tildes que no se puede reparar)", flush=True)
+                print(f"::warning::{path.name}: bloque {x['modulo']} retirado (marcado, nombres internos o tildes sin arreglo)", flush=True)
                 continue
             blocks.append({**x, 'texto': texto})
         if blocks:
@@ -911,7 +911,7 @@ def load_author_texts(root):
             continue
         t = repair_text_record(t, titles=tuple(record_titles(t)))
         if t is None:
-            print(f'::warning::{path.name}: texto de autor ignorado (sin tildes que no se pueden reparar)', flush=True)
+            print(f'::warning::{path.name}: texto de autor ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
             continue
         texts[t['slug']] = t
     return texts
@@ -919,6 +919,12 @@ def load_author_texts(root):
 
 # Campos de las fichas de autor y de sello que son prosa propia (los títulos, nombres y URL se publican como vienen).
 PROSE_KEYS = ('intro', 'biografia', 'historia', 'motivo', 'descripcion', 'pregunta', 'respuesta')
+
+
+def publishable_prose(text, titles=()):
+    """Prosa propia sin marcado ni nombres internos y con sus tildes; None si ese texto no se puede publicar."""
+    text = copy_tildes.clean_generated(text)
+    return None if text is None else copy_tildes.repair_prose(human_dates(text), titles)
 
 
 def record_titles(node, key=''):
@@ -934,9 +940,9 @@ def record_titles(node, key=''):
 
 
 def repair_text_record(node, titles=(), key=''):
-    """El mismo registro con la prosa reparada, o None si algún texto sigue sin poder publicarse."""
+    """El mismo registro limpio (prosa y también títulos, nombres y URL), o None si algo no puede publicarse."""
     if isinstance(node, str):
-        return copy_tildes.repair_prose(node, titles) if key in PROSE_KEYS else node
+        return publishable_prose(node, titles) if key in PROSE_KEYS else copy_tildes.clean_generated(node)
     if isinstance(node, dict):
         out = {k: repair_text_record(v, titles, k) for k, v in node.items()}
         return None if any(out[k] is None and node[k] is not None for k in out) else out
@@ -976,7 +982,7 @@ def load_publisher_texts(root):
             continue
         t = repair_text_record(t)
         if t is None:
-            print(f'::warning::{path.name}: texto de editorial ignorado (sin tildes que no se pueden reparar)', flush=True)
+            print(f'::warning::{path.name}: texto de editorial ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
             continue
         texts[t['slug']] = t
     return texts
