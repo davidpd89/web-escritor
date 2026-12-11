@@ -58,10 +58,19 @@ try {
     const page = await context.newPage();
     await page.addInitScript(() => sessionStorage.setItem('dp-intro-seen', '1'));
     await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+    // La cabecera compacta (.masthead-sticky + lrb-compact) solo existe si la Home
+    // monta el masthead editorial (data-lrb-home="true"). La portada de tres caminos
+    // (D4) no lo monta: ahí solo se exige que Explorar no deje la clase enganchada.
+    const hasMasthead = await page.evaluate(() => document.documentElement.dataset.lrbHome === 'true');
+    const compactClass = (on) => page.waitForFunction(
+      (want) => document.documentElement.classList.contains('lrb-compact') === want,
+      on,
+      { timeout: hasMasthead ? 30000 : 2000 },
+    );
     for (const closeWith of ['button', 'Escape', 'backdrop']) {
       await page.locator('[data-explore-open]').click();
       await page.evaluate(() => window.scrollTo(0, 900));
-      await page.waitForFunction(() => document.documentElement.classList.contains('lrb-compact'));
+      if (hasMasthead) await compactClass(true);
       await page.evaluate(() => window.scrollTo(0, 0));
       if (closeWith === 'button') await page.locator('[data-explore-close]').click();
       else if (closeWith === 'Escape') await page.keyboard.press('Escape');
@@ -71,14 +80,14 @@ try {
         else await page.locator('[data-explore-dialog]').evaluate(el => el.dispatchEvent(new MouseEvent('click', { bubbles: true })));
       }
       await page.waitForFunction(() => !document.querySelector('[data-explore-dialog]').open);
-      await page.waitForFunction(() => !document.documentElement.classList.contains('lrb-compact'), null, { timeout: 2000 });
-      assert(await page.locator('.masthead-sticky').isVisible(), `${width}/${closeWith}: masthead must recover`);
+      await compactClass(false);
+      if (hasMasthead) assert(await page.locator('.masthead-sticky').isVisible(), `${width}/${closeWith}: masthead must recover`);
       assert(await page.locator('[data-explore-open]').isVisible(), `${width}/${closeWith}: opener must stay reachable`);
       // Continue scrolling while focus is still on the restored opener.
       await page.evaluate(() => window.scrollTo(0, 900));
-      await page.waitForFunction(() => document.documentElement.classList.contains('lrb-compact'));
+      if (hasMasthead) await compactClass(true);
       await page.evaluate(() => window.scrollTo(0, 0));
-      await page.waitForFunction(() => !document.documentElement.classList.contains('lrb-compact'), null, { timeout: 2000 });
+      await compactClass(false);
     }
     await page.evaluate(() => window.scrollTo({ top: 900, behavior: 'instant' }));
     await page.waitForFunction(() => Math.abs(window.scrollY - 900) < 4);
@@ -89,7 +98,7 @@ try {
     assert(await page.evaluate(() => Math.abs(window.scrollY - 900) < 4), `${width}: closing restores the original reading position (actual ${await page.evaluate(() => window.scrollY)})`);
     assert(await page.evaluate(() => document.activeElement.hasAttribute('data-explore-open')), `${width}: closing restores focus`);
     await page.evaluate(() => window.scrollTo(0, 0));
-    await page.waitForFunction(() => !document.documentElement.classList.contains('lrb-compact'), null, { timeout: 2000 });
+    await compactClass(false);
     await context.close();
   }
 
