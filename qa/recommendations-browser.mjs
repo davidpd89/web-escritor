@@ -128,6 +128,13 @@ const REC_GOLD = 'rgb(184, 134, 11)';
     const style=getComputedStyle(el);return {size:parseFloat(style.fontSize),transform:style.textTransform,spacing:parseFloat(style.letterSpacing)};
   });
   check(heading.size<=16 && heading.transform==='uppercase' && heading.spacing>0, 'hub: título pequeño aprobado');
+  const tabContrast=await page.locator('.catalogue-views [aria-current="true"]').evaluate(el=>{
+    const rgb=c=>(c.match(/[\d.]+/g)||[]).map(Number), lum=c=>c.slice(0,3).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;}).reduce((n,v,i)=>n+v*[.2126,.7152,.0722][i],0);
+    let bg=[255,255,255];const nodes=[];for(let p=el;p;p=p.parentElement)nodes.unshift(p);
+    for(const node of nodes){const c=rgb(getComputedStyle(node).backgroundColor),a=c[3]??1;bg=bg.map((v,i)=>c[i]*a+v*(1-a));}
+    const a=lum(rgb(getComputedStyle(el).color)),b=lum(bg);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05);
+  });
+  check(tabContrast>=4.5,`hub: contraste de pestaña activa ${tabContrast.toFixed(2)}:1`);
   for (const width of [600,601]) {
     await page.setViewportSize({width,height:1000});
     await page.evaluate(()=>document.documentElement.style.fontSize='200%');
