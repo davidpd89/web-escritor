@@ -6,10 +6,11 @@ piden consentimiento); aquí ChatGPT Instant redacta un resumen nuevo a partir d
 guarda como `sinopsis_tipo: resumen_propio`, que el generador de páginas ya sabe pintar. El texto de la fuente solo
 se lee para escribir el resumen: no se guarda en disco ni se publica, y un resumen que lo calque se rechaza.
 
-    python scripts/resumenes_propios.py generar --gsc <gsc-rendimiento.json> [--libros N]
+    python scripts/resumenes_propios.py generar [--libros N]
     python scripts/resumenes_propios.py publicar
     python scripts/resumenes_propios.py bucle          # genera, publica cada --cada y sigue hasta agotar la cola
 
+La cola se ordena con .local/resumenes-propios/gsc.json (el informe de scripts/gsc_rendimiento.py); sin él, por fecha.
 El estado (.local/resumenes-propios/estado.json) permite parar y seguir. La publicación no necesita checkout: monta
 el commit sobre origin/main con un índice temporal y abre una PR de datos con fusión automática.
 """
@@ -191,7 +192,7 @@ def generar(args, catalogo=None, consulta=None, enviar=enviar_a_chatgpt, dormir=
     catalogo = catalogo or store.from_git(ROOT, 'origin/main')
     consulta = consulta or consulta_ttl()
     estado = leer(ESTADO, {})
-    vistas = impresiones(leer(args.gsc, {}))
+    vistas = impresiones(leer(GSC, {}))
     pendientes = cola(catalogo, estado, vistas, hoy)
     print(f'Cola: {len(pendientes)} fichas ({sum(1 for b in pendientes if b["isbn13"] in vistas)} con impresiones)', flush=True)
     nuevos, lote, caidas, fallos_chat = 0, [], 0, 0
@@ -344,7 +345,6 @@ def bucle(args):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument('orden', choices=('generar', 'publicar', 'bucle'))
-    parser.add_argument('--gsc', default=str(GSC), help='informe gsc-rendimiento.json para ordenar por impresiones')
     parser.add_argument('--libros', type=int, default=0, help='parar tras N resúmenes (0 = toda la cola)')
     parser.add_argument('--cada', type=int, default=500, help='en bucle, resúmenes por PR')
     args = parser.parse_args(argv)

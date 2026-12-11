@@ -95,7 +95,8 @@ def test_generar_guarda_sin_el_texto_de_la_fuente(tmp_path, monkeypatch):
     def enviar(pregunta, seguir):
         seguir(json.dumps({'fichas': [{'id': '9780000000001', 'resumen': BUENO}]}), 1)
 
-    args = argparse.Namespace(gsc=str(tmp_path / 'no.json'), libros=0)
+    monkeypatch.setattr(rp, 'GSC', tmp_path / 'no.json')
+    args = argparse.Namespace(libros=0)
     cat = {'libros': [libro('9780000000001'), libro('9780000000002')]}
     assert rp.generar(args, cat, consulta=lambda isbn: '', enviar=enviar) == 1
     guardado = (tmp_path / 'estado.json').read_text(encoding='utf-8')
