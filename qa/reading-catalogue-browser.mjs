@@ -14,8 +14,6 @@ execFileSync(process.env.PYTHON || 'python', ['tests/test-reading-catalogue.py',
 const fixture = JSON.parse(await fs.readFile(fixturePath, 'utf8'));
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
 const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
-// El cajón móvil es modal: «Ver N libros» lo cierra y aplica (URL incluida), como haría el lector.
-const closeFilters = async page => { if (await page.evaluate(() => document.querySelector('[data-catalogue-refine-dialog]')?.open)) await page.locator('[data-catalogue-refine-apply]').click(); };
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 try {
   // Full static discovery and a failed enhancement must never hide books or
@@ -165,14 +163,9 @@ try {
     assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
     await page.waitForFunction(n => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,24), realCount);
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
-    await closeFilters(page);
-    // En móvil el envío va dentro del cajón cerrado (no visible): solo se prueba donde se ve.
-    const submit = page.getByRole('button', { name: 'Buscar libros', exact: true });
-    if (await submit.isVisible()) {
-      await submit.focus();
-      await page.keyboard.press('Enter');
-      assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
-    }
+    await page.getByRole('button', { name: 'Buscar libros', exact: true }).focus();
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
     await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo({ top: 0, behavior: 'instant' }); });
     await page.waitForFunction(() => window.scrollY === 0);
@@ -302,7 +295,6 @@ try {
   const href = await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href');
   await page.locator('input[data-facet="genero"][value="romantasy"]').uncheck(); await page.locator('input[data-facet="genero"][value="fantasia"]').check();
   assert.equal(await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href'), href);
-  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('TITULO');
   await page.locator('[data-filter="q"]').press('Enter');
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 1);
@@ -324,15 +316,12 @@ try {
   assert.equal(await page.locator('[data-catalogue-clear]').isVisible(), false);
   await openFilters(page);
   await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
-  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('a');
   assert.equal(await page.locator('.catalogue-chip').count(), 2);
   await page.getByRole('button', { name: 'Eliminar todos', exact: true }).click();
   assert.equal(await page.locator('.catalogue-chip').count(), 0);
   assert.equal(await page.locator('[data-filter="paginas"]').inputValue(), '');
-  await openFilters(page);
   await page.getByRole('button', { name: 'Restablecer' }).click();
-  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('zzzz');
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 0);
   assert(await page.locator('[data-catalogue-empty]').isVisible());

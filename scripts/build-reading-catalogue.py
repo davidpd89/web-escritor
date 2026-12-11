@@ -1949,20 +1949,8 @@ def render_filters(data, type_options, counts=None, quick=()):
     quick_links = ('<nav class="quick-genres" aria-label="Géneros más leídos">' + ''.join(
         f'<a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a>' for c in quick) + '</nav>') if quick else ''
     return ('<aside class="catalogue-sidebar"><form class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend>Encuentra tu próxima lectura</legend>' + search + quick_links + toggle
-            + REFINE_OPEN + '<div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
-            '<div class="catalogue-filter-actions"><button type="submit">Buscar libros</button><button type="reset" disabled>Restablecer</button>' + REFINE_APPLY + '</div></div>' + REFINE_DIALOG + '</fieldset></form></aside>')
-
-
-# Cajón de filtros (D1, Casa del Libro; GPT r2): en escritorio el panel va en línea; en móvil «Filtros»
-# mueve ese mismo nodo (controles y listeners intactos, dentro del mismo <form>) a un <dialog> modal a
-# pantalla completa con cabecera (título y cerrar) y pie fijo («Restablecer» y «Ver N libros»). Se filtra
-# detrás al momento; «Ver» confirma y cerrar, Escape o Atrás devuelven lo que había al abrir. El <dialog>
-# solo existe abierto en móvil: en escritorio nunca se muestra un diálogo cerrado. Sin JS no se abre.
-REFINE_OPEN = '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine>'
-REFINE_APPLY = '<button type="button" class="catalogue-refine-apply" data-catalogue-refine-apply>Ver resultados</button>'
-REFINE_DIALOG = ('<dialog class="catalogue-refine-dialog" data-catalogue-refine-dialog aria-labelledby="catalogue-refine-title">'
-                 '<div class="catalogue-refine-head"><p class="catalogue-refine-title" id="catalogue-refine-title">Filtros</p>'
-                 '<button type="button" class="catalogue-refine-close" data-catalogue-refine-close aria-label="Cerrar filtros">×</button></div></dialog>')
+            + '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine><div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
+            '<div class="catalogue-filter-actions"><button type="submit">Buscar libros</button><button type="reset" disabled>Restablecer</button></div></div></fieldset></form></aside>')
 
 
 # Tipo de libro para el selector «Todos / Novela / Cocina…» junto al catálogo.
@@ -3955,8 +3943,8 @@ def render_author_filters(data, rows, counts):
     search = '<label class="catalogue-search">Buscar por autor, título o ISBN<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="Nombre, libro o ISBN"></label>'
     toggle = '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle>Filtros <span class="catalogue-refine-count" data-catalogue-refine-count></span><span aria-hidden="true">＋</span></button>'
     return ('<aside class="catalogue-sidebar"><form id="catalogue-search-form" class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend>Encuentra a tu próximo autor</legend>' + search + toggle
-            + REFINE_OPEN + '<div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
-            '<div class="catalogue-filter-actions"><button type="submit">Buscar autores</button><button type="reset" disabled>Restablecer</button>' + REFINE_APPLY + '</div></div>' + REFINE_DIALOG + '</fieldset></form></aside>')
+            + '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine><div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
+            '<div class="catalogue-filter-actions"><button type="submit">Buscar autores</button><button type="reset" disabled>Restablecer</button></div></div></fieldset></form></aside>')
 
 
 def authors_page_url(number):
