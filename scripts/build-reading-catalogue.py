@@ -30,7 +30,6 @@ import reading_cover_store as cover_store
 import reading_author_links as third_party_links
 import site_clock
 import reading_catalogue_store as catalogue_store  # noqa: E402
-import reading_series  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://davidportodiaz.com"
@@ -2225,7 +2224,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
-    main+=details+extra+'</div></article>'+genre_channel_cta(channel,'book')+series_block(data,b)+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=details+extra+'</div></article>'+genre_channel_cta(channel,'book')+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b)
     schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]}
@@ -2302,30 +2301,6 @@ def related_reason(data, candidate, authors, weight, mine):
         return None
     best = max(shared, key=lambda c: (round(weight[c['id']], 9), c['id']))
     return f"Comparte «{best['nombre']}»"
-
-
-_SERIES = {}
-
-
-def series_block(data, book):
-    """«Serie en orden»: las entregas de la saga que hay en el catálogo, una edición por número (reading_series)."""
-    if _SERIES.get('libros') is not data['libros']:
-        _SERIES.clear()
-        _SERIES.update(libros=data['libros'], index=reading_series.build_index(
-            [x for x in data['libros'] if x['estado'] == 'publicado']))
-    serie = _SERIES['index'].get(book['id'])
-    if not serie:
-        return ''
-    items = []
-    for n, x in reading_series.ordered(serie, book):
-        name = esc(reading_series.work(display_title(x['titulo'])))  # la obra, sin la serie ni la edición
-        if x['id'] == book['id']:
-            items.append(f'<li value="{n}" aria-current="page"><span class="catalogue-series__title">{name}</span> <span class="catalogue-series__here">(este libro)</span></li>')
-        else:
-            items.append(f'<li value="{n}"><a href="{url(x)}">{name}</a></li>')
-    return ('<section class="catalogue-series" aria-labelledby="series-books"><h2 id="series-books">Serie en orden: '
-            + esc(serie['nombre']) + '</h2><ol>' + ''.join(items) + '</ol><p class="catalogue-series__note">'
-            'El número es el de la entrega; solo aparecen las que hay en el catálogo.</p></section>')
 
 
 def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
