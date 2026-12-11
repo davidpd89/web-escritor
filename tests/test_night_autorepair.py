@@ -520,6 +520,29 @@ class AgenteSinEscritura(unittest.TestCase):
                 self.fail(f'un `if` de una linea con & deja lo que sigue fuera de la condicion: {linea}')
 
     @unittest.skipUnless(os.name == 'nt', 'el lanzador es un .cmd')
+    def test_el_lanzador_no_falla_si_otra_pasada_tiene_abierto_el_log(self):
+        """11/12 (tarea con resultado 1 a las 11:20): una pasada de 4 h mantenia abierto salida.log, Windows negaba el
+        `>>` a las siguientes y la tarea salia con 1 antes de llegar al cerrojo de Python, que responde con 0."""
+        import ctypes
+        carpeta = Path(self.enterContext(tempfile.TemporaryDirectory(ignore_cleanup_errors=True)))
+        fuente = (Path(__file__).resolve().parents[1] / 'scripts/night-autorepair.cmd').read_text(encoding='utf-8')
+        cola = fuente[fuente.index('(type nul'):]
+        (carpeta / 'lanzador.cmd').write_text('@echo off\nset "DIR=' + str(carpeta) + '"\n' + cola, encoding='utf-8')
+        (carpeta / 'night-autorepair.py').write_text('print("pasada")\nimport sys\nsys.exit(7)\n', encoding='utf-8')
+        ejecutar = lambda: subprocess.run(['cmd', '/c', str(carpeta / 'lanzador.cmd')], capture_output=True)
+        self.assertEqual(ejecutar().returncode, 7)  # log libre: el codigo es el de Python
+        self.assertIn('pasada', (carpeta / 'salida.log').read_text())
+        kernel = ctypes.WinDLL('kernel32', use_last_error=True)
+        kernel.CreateFileW.restype = ctypes.c_void_p
+        asa = kernel.CreateFileW(str(carpeta / 'salida.log'), 0x40000000, 0, None, 3, 0x80, None)  # sin compartir
+        self.assertNotEqual(asa, ctypes.c_void_p(-1).value)
+        try:
+            self.assertEqual(ejecutar().returncode, 7)  # log ocupado: sigue llegando a Python, no sale con 1
+        finally:
+            kernel.CloseHandle(ctypes.c_void_p(asa))
+        self.assertIn('pasada', (carpeta / 'salida-ocupada.log').read_text())
+
+    @unittest.skipUnless(os.name == 'nt', 'el lanzador es un .cmd')
     def test_una_copia_instalada_vieja_ejecuta_el_lanzador_de_main(self):
         """18/11-30/11: la copia instalada no copiaba turno_issues ni gh_listas y la vigilancia murio cada hora."""
         base = Path(self.enterContext(tempfile.TemporaryDirectory(ignore_cleanup_errors=True)))

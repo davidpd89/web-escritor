@@ -24,4 +24,14 @@ rem falla, no frena la autorreparacion ni cambia su codigo de salida, que es el 
 git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:scripts/pulso.py > "%DIR%\pulso.py" 2>nul && git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:config/pulso.json > "%DIR%\pulso.json" 2>nul && python "%DIR%\pulso.py" >> "%DIR%\pulso.log" 2>&1
 rem Runs de commits superados que cancel-in-progress deja en cola (03/12): mismo esquema, sin tocar la salida.
 git -C "%AUTOREPAIR_REPO%" show refs/remotes/origin/main:scripts/cancelar_obsoletos.py > "%DIR%\cancelar_obsoletos.py" 2>nul && python "%DIR%\cancelar_obsoletos.py" --aplicar >> "%DIR%\obsoletos.log" 2>&1
-python "%DIR%\night-autorepair.py" %* >> "%DIR%\salida.log" 2>&1
+rem Una pasada viva mantiene abierto salida.log y Windows deniega abrirlo a otra: el `>>` fallaba con codigo 1 antes de
+rem llegar a Python y la tarea quedaba en rojo cada hora mientras durase (11/12: 4 h, 90 min por cada IA). Quien decide
+rem si hay otra pasada es el cerrojo de Python («Otra pasada sigue en marcha», codigo 0): si el log esta ocupado, esta
+rem pasada escribe en salida-ocupada.log y el cerrojo responde.
+set "OCUPADO="
+(type nul >> "%DIR%\salida.log") 2>nul || set "OCUPADO=1"
+if defined OCUPADO (
+  python "%DIR%\night-autorepair.py" %* >> "%DIR%\salida-ocupada.log" 2>&1
+) else (
+  python "%DIR%\night-autorepair.py" %* >> "%DIR%\salida.log" 2>&1
+)
