@@ -49,7 +49,7 @@ Cola autónoma aprobada por David (11/12), en orden:
 
 IA y robots (comprobado 11/12): OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot y Claude-User tienen Allow; el bloqueo no impide que nos recomienden. David quiere que nos recomienden; entrenar solo si sirve. NO se toca robots/Cloudflare (la sección del repo permite además GPTBot, ClaudeBot, Google-Extended y Applebot-Extended, que Cloudflare bloquea arriba).
 
-Cuando David quiera (solo él): altas de afiliados e IDs de seguimiento de Amazon.
+IDs de Amazon por zona y altas en otras tiendas: APLAZADO por David (11/12) hasta que no queden más mejoras. No insistir.
 
 - [x] Limpieza (11/12): 18 worktrees fuera, +7 GB (35 GB libres). .ci/limpieza-worktrees-2026-12-11.md. Falta decidir sobre los que tienen commits sin subir (mirar cajon, diurna, editoriales).
 - [~] portodiaz: SEO que no se ve (.worktrees/ia-ci).
