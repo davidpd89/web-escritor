@@ -176,7 +176,8 @@ def _text_errors(label, text, minimum, maximum):
 
 
 def clean_text(value):
-    return re.sub(r'[ \t]+', ' ', str(value or '').replace('\r', '')).strip()
+    """Sin marcado del chat ni nombres internos; lo que no se puede limpiar queda vacío y falla o se omite."""
+    return rt.tildes.clean_generated(re.sub(r'[ \t]+', ' ', str(value or '').replace('\r', '')).strip()) or ''
 
 
 def validate(p, t, year=None):

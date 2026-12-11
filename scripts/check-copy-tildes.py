@@ -266,6 +266,77 @@ def repair_prose(text: str, titles: tuple[str, ...] = ()) -> str | None:
     return "\n".join(out)
 
 
+# ---- Texto generado (ChatGPT, Meta): marcado del chat y nombres internos ------------------------------------------
+# 11/12 (#2087): «según formatos_disponibles» y «【entity-Kindle¦canonical_name=Kindle】» estaban publicados en cientos
+# de fichas. Lo usan el builder (al publicar, con el código de main) y los validadores de textos (al guardar). Vive
+# aquí y no en un módulo propio porque este fichero ya es entrada de los builders (materializar_generados.FUENTES).
+CHAT_MARKUP = tuple((re.compile(p), r) for p, r in (
+    (r'【entity-([^¦】]*)(?:¦[^】]*)?】', r'\1'),
+    (r'entity\[\s*"[^"]*"\s*,\s*"([^"]*)"[^\]]*\]', r'\1'),
+    (r'\bentity\[\s*"[^"]*"\s*,\s*"([^"]*)"[^\]]*\]', r'\1'),
+    (r'[ \t]*(?:file)?cite[^]*', ''),
+    (r'[ \t]*【\d+†[^】]*】', ''),
+    (r'[ \t]*:?contentReference\[oaicite:\d+\](?:\{index=\d+\})?', ''),
+    (r'[?&]utm_source=chatgpt\.com(?=$|[\s)\]#])', ''),
+    (r'[ \t]*\(\[[^\]]*\]\(https?://[^)\s]*\)\)', ''),
+    (r'\[([^\]]*)\]\(https?://[^)\s]*\)', r'\1'),
+    (r'\*\*(?=[^\s*])([^*\n]+?)(?<=[^\s*])\*\*', r'\1'),
+))
+# Claves y valores de las evidencias que el modelo copia en la frase: casi siempre son un inciso que sobra
+# («circula en tapa blanda según formatos_disponibles»); si la frase quedara coja, se dicen en español.
+FIELD_REWRITES = tuple((re.compile(p, re.IGNORECASE), r) for p, r in (
+    (r'((?:^|[.!?] ))En formatos_disponibles,? (\w)', lambda m: m.group(1) + m.group(2).upper()),
+    (r'\b(está|están|consta|figura|aparece)( (?:según|en|dentro de) )formatos_disponibles(?=\s*(?:[.;:]|$))',
+     r'\1\2los formatos disponibles'),
+    (r',? (?:según|en|dentro de) formatos_disponibles\b', ''),
+    (r'\b(los|estos|esos|sus|otros) formatos_disponibles\b', r'\1 formatos disponibles'),
+    (r'^formatos_disponibles\b', 'Los formatos disponibles'),
+    (r'\bformatos_disponibles\b', 'los formatos disponibles'),
+    (r',? según numero_paginas\b', ''),
+    (r' (?:y|con) formato_edicion [a-z-]+', ''),
+    (r' recogid[oa]s en afines_catalogo\b', ''),
+    (r'(?<![/\w-])tapa-(blanda|dura)(?![/\w-])', r'tapa \1'),
+))
+# Frases que hablan de la base de datos y no del libro. Solo en frases sobre formatos o edición: «el registro
+# poético» o «errores en los datos» son prosa legítima.
+FORMAT_TALK = re.compile(r'kindle|audio|tapa|formato|versi[oó]n|edici[oó]n|p[aá]ginas|digital|ISBN|opci[oó]n', re.IGNORECASE)
+_RECORD = r'(?:este registro|el registro|los datos(?: disponibles| actuales| facilitados| proporcionados)?)'
+RECORD_REWRITES = tuple((re.compile(p), r) for p, r in (
+    (rf'^En {_RECORD},? (\w)', lambda m: m.group(1).upper()),
+    (rf'(?:,? (?:registrad|recogid|listad)[oa]s?)? (?:en|para|seg[uú]n) {_RECORD}'
+     r'(?=\s*(?:[.,;:)]|$)| (?:versi[oó]n|edici[oó]n|opci[oó]n|otr[oa]s?)\b)', ''),
+    (r' del registro(?=\s*(?:[.,;:)]|$))', ''),
+    (r',? seg[uú]n (?:la )?sinopsis(?=\s*(?:[.,;:)]|$))', ''),
+))
+RECORD_LEFT = re.compile(r'\beste registro\b(?! de)|\b(?:en|para) el registro\b(?=\s*(?:[.,;:)]|$))|'
+                         r'\blos datos (?:disponibles|actuales|facilitados|proporcionados|suministrados|aportados)\b|'
+                         r'\b(?:en|seg[uú]n) los datos\b(?=\s*(?:[.,;:)]|$))', re.IGNORECASE)
+# Lo que no puede quedar: restos de marcado o claves internas que no se saben reescribir.
+INTERNAL_LEFT = re.compile(
+    r'[-【】〖〗¦]|oaicite|contentReference|canonical_name|utm_source=chatgpt|```|\*\*(?=[^\s*])[^*\n]+\*\*|'
+    r'\bturn\d+(?:search|view|news|fetch|file)\d+|\b(?:formatos_disponibles|sinopsis_editorial|afines_catalogo|'
+    r'numero_paginas|edad_recomendada|formato_edicion|fecha_publicacion|avisos_contenido|clasificacion_actual|'
+    r'modulos_permitidos|para_quien|edad_y_sensibilidad|encaje_documentado|esta_edicion|temas_y_enfoque|'
+    r'contenido_y_uso|como_se_utiliza|edad_y_formato|que_formato_elegir|lecturas_afines|genero_gpt|publico_gpt|'
+    r'libros_en_la_web|candidatos_parecidos|autores_frecuentes|generos_frecuentes|por_donde_empezar|'
+    r'fecha_revision|fuente_hash)\b|(?<![:\w])null\b')
+
+
+def clean_generated(text: str) -> str | None:
+    """El texto generado sin marcado del chat ni nombres internos, o None si no se puede limpiar sin riesgo."""
+    for pattern, new in CHAT_MARKUP + FIELD_REWRITES:
+        text = pattern.sub(new, text)
+    parts = re.split(r'((?<=[.!?])\s+)', text)
+    for i in range(0, len(parts), 2):
+        if FORMAT_TALK.search(parts[i]):
+            for pattern, new in RECORD_REWRITES:
+                parts[i] = pattern.sub(new, parts[i])
+            if RECORD_LEFT.search(parts[i]):
+                return None
+    text = "".join(parts)
+    return None if INTERNAL_LEFT.search(text) else text
+
+
 def files():
     for pattern in ("*.html", "*.js"):
         for path in sorted(ROOT.rglob(pattern)):
