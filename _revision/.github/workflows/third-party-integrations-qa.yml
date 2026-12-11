@@ -1,0 +1,63 @@
+name: Third-party integrations QA
+
+on:
+  # ADR 0003: en la PR solo si cambia su propio test; los ficheros compartidos se comprueban tras fusionar.
+  push:
+    branches: [main]
+    paths:
+      - 'data/third-party-integrations.json'
+      - 'scripts/check-third-party-integrations.py'
+      - 'tests/test-third-party-integrations.py'
+      - 'script.js'
+      - 'assets/assistant.js'
+      - 'cloudflare-worker-subscribe.js'
+      - 'cloudflare-worker-assistant.js'
+      - 'wrangler.assistant.jsonc'
+      - 'scripts/build-site-shell.py'
+      - 'privacidad.html'
+      - 'index.html'
+      - '.github/workflows/third-party-integrations-qa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
+
+concurrency:
+  # Un push nuevo cancela la CI del commit anterior, en la PR y en main (ADR 0003); los programados no se cancelan.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'push' && github.ref) || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' || github.event_name == 'push' }}
+
+jobs:
+  third-party-integrations:
+    runs-on: ubuntu-latest
+    # ADR 0003 fase 1e: en push a main, como mucho 4 QA a la vez (un job por carril, el resto en cola sin
+    # runner) para que las PR y el productor no esperen detrás. En PR y a mano, un grupo propio de este run.
+    concurrency:
+      group: ${{ github.event_name == 'push' && 'qa-main-carril-4' || format('qa-{0}-third-party-integrations', github.run_id) }}
+      queue: max
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/assets/no usadas/
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Run third-party integration unit tests
+        run: python tests/test-third-party-integrations.py
+
+      # arbol_publicado.listar materializa sin caché (~8 min) si falta lo generado: antes, la acción (con caché).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
+
+      - name: Verify integration registry, evidence, privacy and CSP
+        run: python scripts/check-third-party-integrations.py --check
