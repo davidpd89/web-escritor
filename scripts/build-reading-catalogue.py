@@ -10,6 +10,7 @@ import argparse
 import functools
 import hashlib
 import html
+import importlib.util
 import json
 import heapq
 import math
@@ -30,6 +31,10 @@ import reading_cover_store as cover_store
 import reading_author_links as third_party_links
 import site_clock
 import reading_catalogue_store as catalogue_store  # noqa: E402
+
+_tildes_spec = importlib.util.spec_from_file_location('check_copy_tildes', Path(__file__).resolve().parent / 'check-copy-tildes.py')
+copy_tildes = importlib.util.module_from_spec(_tildes_spec)
+_tildes_spec.loader.exec_module(copy_tildes)
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://davidportodiaz.com"
@@ -832,8 +837,15 @@ def load_own_texts(root):
         if t.get('id') != path.stem or not all(isinstance(x, dict) and x.get('modulo') in MODULE_TITLES for x in t.get('bloques', [])):
             print(f'::warning::{path.name}: textos propios ignorados (id distinto del fichero o módulo desconocido)', flush=True)
             continue
-        if t.get('bloques'):
-            texts[t['id']] = t
+        blocks = []
+        for x in t.get('bloques', []):
+            texto = copy_tildes.repair_prose(x.get('texto', ''))
+            if texto is None:
+                print(f"::warning::{path.name}: bloque {x['modulo']} retirado (texto sin tildes que no se puede reparar)", flush=True)
+                continue
+            blocks.append({**x, 'texto': texto})
+        if blocks:
+            texts[t['id']] = {**t, 'bloques': blocks}
     return texts
 
 
@@ -897,8 +909,41 @@ def load_author_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de autor ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
+        t = repair_text_record(t, titles=tuple(record_titles(t)))
+        if t is None:
+            print(f'::warning::{path.name}: texto de autor ignorado (sin tildes que no se pueden reparar)', flush=True)
+            continue
         texts[t['slug']] = t
     return texts
+
+
+# Campos de las fichas de autor y de sello que son prosa propia (los títulos, nombres y URL se publican como vienen).
+PROSE_KEYS = ('intro', 'biografia', 'historia', 'motivo', 'descripcion', 'pregunta', 'respuesta')
+
+
+def record_titles(node, key=''):
+    """Valores de los campos `titulo*`: los mismos que check-copy-tildes exime en las fichas de autor."""
+    if isinstance(node, dict):
+        for k, v in node.items():
+            yield from record_titles(v, k)
+    elif isinstance(node, list):
+        for v in node:
+            yield from record_titles(v, key)
+    elif isinstance(node, str) and key.startswith('titulo'):
+        yield node
+
+
+def repair_text_record(node, titles=(), key=''):
+    """El mismo registro con la prosa reparada, o None si algún texto sigue sin poder publicarse."""
+    if isinstance(node, str):
+        return copy_tildes.repair_prose(node, titles) if key in PROSE_KEYS else node
+    if isinstance(node, dict):
+        out = {k: repair_text_record(v, titles, k) for k, v in node.items()}
+        return None if any(out[k] is None and node[k] is not None for k in out) else out
+    if isinstance(node, list):
+        out = [repair_text_record(v, titles, key) for v in node]
+        return None if any(o is None and v is not None for o, v in zip(out, node)) else out
+    return node
 
 
 PUBLISHER_TEXTS_DIR = 'data/reading-publisher-texts'
@@ -928,6 +973,10 @@ def load_publisher_texts(root):
             and all(re.fullmatch(r'https://[^\s<>"]+', x['url']) for x in t['fuentes'])
         if not ok:
             print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
+            continue
+        t = repair_text_record(t)
+        if t is None:
+            print(f'::warning::{path.name}: texto de editorial ignorado (sin tildes que no se pueden reparar)', flush=True)
             continue
         texts[t['slug']] = t
     return texts

@@ -236,6 +236,36 @@ def restore_accents(text: str) -> str:
     return WORD_RE.sub(fix, text)
 
 
+QUOTED_RE = re.compile(r'«[^»]*»|"[^"]*"|“[^”]*”')
+
+
+def repair_prose(text: str, titles: tuple[str, ...] = ()) -> str | None:
+    """Prosa propia lista para una página: recupera las tildes que main() señalaría, o None si aun así la señalaría.
+
+    10/12 (#2087, run 48649594496): dos textos con «edicion» dejaron sin publicar 2598 fichas. El builder repara lo
+    reparable y retira solo el texto que no lo es. No toca lo citado ni los títulos de `titles` (obras en otro idioma,
+    que además el comprobador exime en las fichas de autor); lo que el comprobador no señala queda igual."""
+    exempt = {w.lower() for title in titles for w in re.findall(r"\w+", title)}
+    out = []
+    for line in text.split("\n"):
+        flagged = set(flagged_words(line)) - exempt
+        if flagged:
+            spans = [m.span() for m in QUOTED_RE.finditer(line)]
+            spans += [m.span() for title in titles if title for m in re.finditer(re.escape(title), line)]
+
+            def fix(m: re.Match) -> str:
+                if (m.group().lower() not in flagged or any(a <= m.start() and m.end() <= b for a, b in spans)
+                        or technical_occurrence(line, m) or surname_occurrence(line, m)):
+                    return m.group()
+                return _cased(m.group(), ACCENTED_FORM[m.group().lower()])
+
+            line = WORD_RE.sub(fix, line)
+            if set(flagged_words(line)) - exempt:
+                return None
+        out.append(line)
+    return "\n".join(out)
+
+
 def files():
     for pattern in ("*.html", "*.js"):
         for path in sorted(ROOT.rglob(pattern)):
