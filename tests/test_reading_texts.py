@@ -298,6 +298,16 @@ class ReadingTextsTest(unittest.TestCase):
             self.assertIs(texts.consult_batch([self.payload], state, args), texts.SIN_SESION)
         self.assertEqual((waits, state), ([texts.LOGIN_WAIT], {}))
 
+    def test_meta_without_session_retries_in_minutes_not_half_an_hour(self):
+        """11/12: sin sesión de Meta AI, David entra en la pestaña que queda abierta; el bucle debe notarlo pronto."""
+        from types import SimpleNamespace
+        from unittest import mock
+        SinSesion = type('SinSesion', (RuntimeError,), {'segundos': 300})
+        state, waits = {}, []
+        with mock.patch.object(texts, 'converse', side_effect=SinSesion('Meta AI sin sesión')),                 mock.patch.object(texts.time, 'sleep', waits.append):
+            self.assertIs(texts.consult_batch([self.payload], state, SimpleNamespace(port=0, wait_min=1)), texts.SIN_SESION)
+        self.assertEqual((waits, state), ([300], {}))
+
     def test_quota_exhausted_sleeps_what_the_service_says_without_parking_the_batch(self):
         """09/12: Perplexity sin cupo gratuito apartó lote tras lote; el cupo no es culpa de los libros."""
         from types import SimpleNamespace

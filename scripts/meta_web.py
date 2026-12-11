@@ -1,25 +1,41 @@
-"""Textos del catálogo con un chat web (Meta AI o Perplexity), vía CDP en un Edge propio.
+"""Textos del catálogo con el chat web de Meta AI, vía CDP en un Edge propio.
 
 Mismo contrato que `llm_api.make_send`: `send(question, port, wait_min, follow_up)` abre un chat nuevo, manda la
 pregunta, espera la respuesta y, mientras `follow_up(respuesta, turno)` devuelva texto, sigue en el mismo chat.
 Cada lote usa su propia pestaña y la cierra al acabar, aunque falle: así no se acumulan pestañas ni se pisa
 la de otro proceso.
 
-Edge con sesión iniciada en Meta AI y en Perplexity y sin extensiones: puerto 9265 por defecto (`META_PUERTO`),
+Edge con sesión iniciada en Meta AI y sin extensiones: puerto 9265 por defecto (`META_PUERTO`),
 perfil %USERPROFILE%\\.edge-meta-9265, en el menú de «Abrir Edge por puerto». Cada chat es una entrada de SITIOS:
-sumar otro es dar su URL y sus selectores, no copiar el módulo.
+sumar otro es dar su URL y sus selectores, no copiar el módulo. Perplexity se abandonó el 11/12 (18 textos en total
+y el cupo gratuito agotado): ya no hay entrada ni ejecución para él.
 
 10/12 (David: memoria): el Edge 9265 quedaba abierto (~550 MB) cuando el bucle no hacía nada. Ahora se abre bajo
 demanda si el puerto está cerrado (`abrir_edge`) y `send.reposo()` lo cierra por CDP (`Browser.close`, guarda las
 cookies; nunca un kill) cuando no queda ninguna pestaña con trabajo. reading-texts lo llama tras REPOSO_S de espera
 sin lotes, y también al salir del proceso.
+
+11/12: el Edge 9265 se cayó el 10/12 a las 18:23 y el bucle no se recuperó (1048 textos ese día, 0 al siguiente).
+Se cubre la clase, no el caso (mismo método que `chatgpt_edge` de RRSS, que ya hacía esto con el 9224):
+- Edge cerrado: se reabre (`abrir_edge`) y se repite el lote.
+- Edge colgado (puerto abierto que no responde) o con un proceso del perfil vivo sin puerto: se cierra solo ese perfil
+  por su `--user-data-dir` (`matar_perfil`) y se reabre.
+- Edge «vivo pero inútil» (clic o carga que agotan el plazo lote tras lote): tras FALLOS_REINICIO fallos seguidos se
+  reinicia (`cerrar_edge`: por CDP si responde y, si no, a la fuerza por perfil), como mucho una vez cada REINICIO_MIN_S.
+- Sesión perdida: se reponen las cookies de la última sesión buena (copia solo en memoria, nunca en un fichero) y, si
+  no basta, se avisa a David por ntfy (`avisar_login`), se deja abierta la pestaña de inicio de sesión y se sigue
+  intentando cada SIN_SESION_ESPERA_S, de modo que el bucle sigue solo en cuanto David entra.
 """
 import atexit
 import os
 import socket
 import subprocess
+import sys
+import threading
 import time
+import urllib.request
 from dataclasses import dataclass
+from pathlib import Path
 
 META_URL = 'https://www.meta.ai/'
 PUERTO = int(os.environ.get('META_PUERTO', '9265'))
@@ -36,13 +52,21 @@ LEER = '''(sel) => {
 GENERANDO = 'button[aria-label*="Detener" i], button[aria-label*="Stop" i], [data-testid*="stop" i]'
 ESTABLE_S = 6       # la respuesta no cambia durante este tiempo y no hay botón de detener: terminada
 SIN_SESION = ('Iniciar sesión', 'Log in')
-# Plan gratuito agotado (Perplexity, 09/12: «Has alcanzado tu límite de búsquedas gratuitas. Tu acceso se
-# restablecerá en unas horas»). El aviso no impide escribir pero no responde: cada lote moría tras 20 min y se
-# apartaba sin culpa del libro. «Unas horas» es todo lo que dice el servicio: se duerme ese plazo y se vuelve a mirar.
+# Sin sesión: se vuelve a mirar cada tanto; en cuanto David entra en la pestaña que se deja abierta, el bucle sigue.
+SIN_SESION_ESPERA_S = 5 * 60
+AVISO_H = 3         # un aviso de ntfy como mucho cada tantas horas mientras falte la sesión
+# Plan gratuito agotado («Has alcanzado tu límite…», visto en Perplexity el 09/12). El aviso no impide escribir pero no
+# responde: cada lote moría tras 20 min y se apartaba sin culpa del libro. «Unas horas» es todo lo que dice el servicio:
+# se duerme ese plazo y se vuelve a mirar.
 SIN_CUPO = ('alcanzado tu límite', 'alcanzado el límite', 'reached your limit', 'reached the limit')
 SIN_CUPO_ESPERA_S = 3 * 3600
 EDGE = os.environ.get('META_EDGE_EXE', r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe')
 ARRANQUE_S = 30
+FALLOS_REINICIO = 2     # fallos seguidos de infraestructura antes de reiniciar el Edge
+REINICIO_MIN_S = 600    # y como mucho un reinicio cada tanto: si no lo arregla, no se entra en bucle
+VIGILA_S = 20           # durante un lote se sondea el Edge cada tanto…
+VIGILA_FALLOS = 4       # …y a la cuarta vez seguida sin respuesta (~80 s) se cierra su perfil: está colgado
+COOKIES_S = 600         # cada cuánto se refresca la copia en memoria de las cookies
 # Error de un Edge cerrado a mitad de lote (por otro proceso que lo puso en reposo, o por David): se reconecta y se
 # repite el lote una vez en vez de contarlo como fallo del libro.
 CERRADO = ('Target page, context or browser has been closed', 'Browser has been closed', 'Connection closed',
@@ -62,14 +86,13 @@ class Sitio:
 
 SITIOS = {
     'meta': Sitio('Meta AI', META_URL, COMPOSITOR, RESPUESTA, 'meta-web'),
-    # Perplexity: editor Lexical (contenteditable) y una respuesta `.prose` por turno.
-    'perplexity': Sitio('Perplexity', 'https://www.perplexity.ai/', 'div[contenteditable="true"][role="textbox"]:visible',
-                        'div.prose', 'perplexity-web'),
 }
 
 
 class SinSesion(RuntimeError):
-    """El chat pide iniciar sesión: ningún lote saldrá hasta que alguien entre en el Edge."""
+    """El chat pide iniciar sesión: ningún lote saldrá hasta que alguien entre en el Edge. `segundos` es lo que
+    espera reading-texts antes de volver a probar (la sesión la repone David, en la pestaña que se deja abierta)."""
+    segundos = SIN_SESION_ESPERA_S
 
 
 class SinCupo(RuntimeError):
@@ -128,6 +151,8 @@ def _enviar(page, texto, sitio=SITIOS['meta']):
     caja.press('Enter')
 
 
+# ---------------------------------------------------------------- el Edge: abrir, vigilar, reiniciar
+
 def puerto_abierto(puerto, host='127.0.0.1', timeout=0.6):
     try:
         with socket.create_connection((host, puerto), timeout=timeout):
@@ -136,29 +161,125 @@ def puerto_abierto(puerto, host='127.0.0.1', timeout=0.6):
         return False
 
 
+def edge_responde(puerto, timeout=5):
+    """True si el Edge contesta a CDP (`/json/version`): un puerto abierto que no contesta es un Edge colgado."""
+    try:
+        with urllib.request.urlopen(f'http://127.0.0.1:{puerto}/json/version', timeout=timeout) as r:  # skipcq: BAN-B310
+            return r.status == 200
+    except Exception:  # noqa: BLE001 - cualquier fallo de red local = no responde
+        return False
+
+
 def perfil(puerto):
     return os.path.join(os.path.expanduser('~'), f'.edge-meta-{puerto}')
 
 
 def edge_args(puerto):
-    """Edge ligero y propio: su perfil (con la sesión de Meta AI y Perplexity), sin extensiones ni ventana inicial."""
+    """Edge ligero y propio: su perfil (con la sesión de Meta AI), sin extensiones ni ventana inicial."""
     return [f'--remote-debugging-port={puerto}', f'--user-data-dir={perfil(puerto)}', '--no-first-run',
             '--no-default-browser-check', '--disable-extensions', '--disable-sync', '--no-startup-window']
 
 
-def abrir_edge(puerto, espera_s=ARRANQUE_S, lanzar=subprocess.Popen, abierto=puerto_abierto, dormir=time.sleep):
-    """Abre el Edge del puerto si está cerrado. True si lo abrió este proceso; False si ya estaba abierto."""
+def matar_perfil(puerto, ejecutar=subprocess.run):
+    """Cierra a la fuerza los Edge cuyo `--user-data-dir` es el perfil de este puerto, y nada más (nunca un
+    `taskkill msedge`: hay otros Edge de David y de otros bucles). Devuelve los pid cerrados. Solo Windows.
+    Mismo método que `_kill_profile_orphans` de RRSS (tools/chatgpt_edge.py)."""
+    if os.name != 'nt':
+        return []
+    ruta = os.path.normcase(os.path.abspath(perfil(puerto)))
+    script = ("Get-CimInstance Win32_Process -Filter \"Name='msedge.exe'\" | Where-Object { $_.CommandLine -and "
+              "$_.CommandLine.Replace('\"','').ToLower().Contains('--user-data-dir=" + ruta + "') -and "
+              "$_.CommandLine -notmatch '--type=' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force "
+              "-ErrorAction SilentlyContinue; $_.ProcessId }")
+    try:
+        salida = ejecutar(['powershell', '-NoProfile', '-Command', script], capture_output=True, text=True,
+                          timeout=60).stdout
+    except Exception as exc:  # noqa: BLE001 - sin PowerShell no hay nada que cerrar
+        print(f'No se pudo cerrar el Edge {puerto}: {type(exc).__name__}', flush=True)
+        return []
+    return [x for x in salida.split() if x.isdigit()]
+
+
+def abrir_edge(puerto, espera_s=ARRANQUE_S, lanzar=subprocess.Popen, abierto=puerto_abierto, dormir=time.sleep,
+               responde=edge_responde, matar=matar_perfil):
+    """Abre el Edge del puerto si está cerrado. True si lo abrió este proceso; False si ya estaba abierto y vivo.
+    Si el puerto está abierto pero no contesta (Edge colgado) se cierra ese perfil y se reabre. Si tras lanzarlo no
+    abre el puerto, lo habitual es un Edge de este perfil vivo sin puerto que se queda los arranques (RRSS, 13/11):
+    se cierra solo ese y se lanza una vez más."""
     if abierto(puerto):
-        return False
+        if responde(puerto) or responde(puerto):
+            return False
+        print(f'Edge {puerto} colgado (puerto abierto sin respuesta): se cierra y se reabre', flush=True)
+        matar(puerto)
+        dormir(2)
     if not os.path.exists(EDGE):
         raise RuntimeError(f'Edge {puerto} cerrado y no se encuentra {EDGE} para abrirlo')
     flags = getattr(subprocess, 'DETACHED_PROCESS', 0) | getattr(subprocess, 'CREATE_NEW_PROCESS_GROUP', 0)
-    lanzar([EDGE, *edge_args(puerto)], creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for intento in range(2):
+        lanzar([EDGE, *edge_args(puerto)], creationflags=flags, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        for _ in range(espera_s):
+            if abierto(puerto):
+                return True
+            dormir(1)
+        if intento == 0:
+            matar(puerto)
+            dormir(2)
+    raise RuntimeError(f'el Edge {puerto} no abre el puerto en {espera_s} s')
+
+
+def _cerrar_por_cdp(navegador):
+    try:
+        navegador.new_browser_cdp_session().send('Browser.close')
+    except Exception:  # noqa: BLE001 - el navegador corta la conexión al cerrarse
+        pass
+
+
+def cerrar_edge(puerto, navegador=None, espera_s=10, dormir=time.sleep, abierto=puerto_abierto, matar=matar_perfil,
+                responde=edge_responde):
+    """Cierra el Edge del puerto: por CDP si hay conexión y el Edge contesta (guarda las cookies) y, si el puerto sigue
+    abierto tras `espera_s` (colgado), a la fuerza por perfil. True si el puerto queda cerrado. Playwright no admite
+    otro hilo: un Edge que no contesta ni se intenta cerrar por CDP."""
+    if navegador is not None and responde(puerto):
+        _cerrar_por_cdp(navegador)
     for _ in range(espera_s):
-        if abierto(puerto):
+        if not abierto(puerto):
             return True
         dormir(1)
-    raise RuntimeError(f'el Edge {puerto} no abre el puerto en {espera_s} s')
+    matar(puerto)
+    dormir(2)
+    return not abierto(puerto)
+
+
+class Vigilante:
+    """Durante un lote sondea el Edge; si no contesta VIGILA_FALLOS veces seguidas cierra su perfil. Una llamada de
+    Playwright contra un Edge colgado no tiene plazo propio y se queda esperando para siempre (probado el 11/12 con el
+    proceso suspendido); al cerrarlo, la llamada acaba con «conexión cerrada» y entra por el camino normal de
+    reapertura (`_edge_cerrado`)."""
+
+    def __init__(self, puerto, matar=matar_perfil, responde=edge_responde, sondeo_s=VIGILA_S, gracia=VIGILA_FALLOS):
+        self.puerto, self.matar, self.responde = puerto, matar, responde
+        self.sondeo_s, self.gracia = sondeo_s, gracia
+        self.disparado = False
+        self._parar = threading.Event()
+        self._hilo = threading.Thread(target=self._vigilar, daemon=True)
+
+    def _vigilar(self):
+        fallos = 0
+        while not self._parar.wait(self.sondeo_s):
+            fallos = 0 if self.responde(self.puerto) else fallos + 1
+            if fallos >= self.gracia:
+                print(f'Edge {self.puerto} sin respuesta durante el lote: se cierra su perfil', flush=True)
+                self.matar(self.puerto)
+                self.disparado, fallos = True, 0
+
+    def __enter__(self):
+        self._hilo.start()
+        return self
+
+    def __exit__(self, *_):
+        self._parar.set()
+        self._hilo.join(5)
+        return False
 
 
 def _con_trabajo(url):
@@ -173,27 +294,125 @@ def _edge_cerrado(exc):
     return any(m in str(exc) for m in CERRADO)
 
 
-def _abrir(contexto, sitio=SITIOS['meta']):
+# ---------------------------------------------------------------- la sesión
+
+def avisar_login(puerto, horas=AVISO_H, ahora=None, ntfy=None, marca=None):
+    """Aviso por ntfy de que Meta AI pide iniciar sesión: como mucho uno cada `horas` (la marca va en .local).
+    Devuelve True si se envió. Sin tema de ntfy el aviso queda solo en el registro."""
+    ahora = ahora or time.time
+    marca = marca or Path(__file__).resolve().parents[1] / '.local' / f'meta-login-aviso-{puerto}.txt'
+    try:
+        if ahora() - marca.stat().st_mtime < horas * 3600:
+            return False
+    except OSError:
+        pass
+    try:
+        if ntfy is None:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            from pulso import ntfy
+        enviado = bool(ntfy('Meta AI sin sesión', f'Meta AI pide iniciar sesión en el Edge del puerto {puerto}. '
+                                                  'Entra en la pestaña que ha quedado abierta; el bucle sigue solo.'))
+    except Exception as exc:  # noqa: BLE001 - el aviso es un extra: nunca tumba el lote
+        print(f'Aviso de sesión sin enviar: {type(exc).__name__}', flush=True)
+        enviado = False
+    try:
+        marca.parent.mkdir(parents=True, exist_ok=True)
+        marca.write_text(time.strftime('%Y-%m-%d %H:%M:%S') + (' ntfy enviado' if enviado else ' ntfy NO enviado'),
+                         encoding='utf-8')
+    except OSError:
+        pass
+    return enviado
+
+
+def _pide_sesion(page):
+    try:
+        return any(page.get_by_role('button', name=n).count() or page.get_by_role('link', name=n).count()
+                   for n in SIN_SESION)
+    except Exception:  # noqa: BLE001 - página ya cerrada: no se sabe
+        return False
+
+
+def _ir_al_chat(page, sitio):
+    page.goto(sitio.url, timeout=60000)
+    page.locator(sitio.compositor).first.wait_for(timeout=30000)
+    _cerrar_cookies(page)
+    _comprobar_cupo(page, sitio)
+
+
+def _cerrar_pestana(page):
+    try:
+        page.close()
+    except Exception:  # noqa: BLE001 - ya cerrada
+        pass
+
+
+def _guardar_cookies(estado):
+    """Copia en memoria de las cookies de la última sesión buena, para reponerlas si el Edge se reinicia sin ellas.
+    Nunca se escribe en un fichero (misma norma que `chatgpt_edge.copy_session` de RRSS)."""
+    if time.time() - estado.get('cookies_t', 0) < COOKIES_S:
+        return
+    try:
+        estado['cookies'], estado['cookies_t'] = estado['ctx'].cookies(), time.time()
+    except Exception:  # noqa: BLE001 - sin copia no se repone nada, pero el lote sigue
+        pass
+
+
+def _reponer_cookies(estado):
+    if not estado.get('cookies'):
+        return False
+    try:
+        estado['ctx'].add_cookies(estado['cookies'])
+        return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def _login_abierto(estado):
+    pagina = estado.get('login')
+    if pagina is None:
+        return False
+    try:
+        return not pagina.is_closed()
+    except Exception:  # noqa: BLE001 - Edge reiniciado: la pestaña ya no existe
+        return False
+
+
+def _abrir(contexto, sitio=SITIOS['meta'], estado=None):
+    estado = {} if estado is None else estado
+    if estado.get('login') is not None:  # la pestaña de inicio de sesión de un intento anterior
+        _cerrar_pestana(estado.pop('login'))
     page = contexto.new_page()
     try:
-        page.goto(sitio.url, timeout=60000)
-        page.locator(sitio.compositor).first.wait_for(timeout=30000)
-        _cerrar_cookies(page)
-        _comprobar_cupo(page, sitio)
+        _ir_al_chat(page, sitio)
     except SinCupo:
         page.close()
         raise
     except Exception:
-        sin_sesion = any(page.get_by_role('button', name=n).count() or page.get_by_role('link', name=n).count()
-                         for n in SIN_SESION)
-        # La pestaña es nuestra: se cierra también cuando no llega a servir (antes quedaba abierta).
+        if not _pide_sesion(page):
+            # La pestaña es nuestra: se cierra también cuando no llega a servir (antes quedaba abierta).
+            _cerrar_pestana(page)
+            raise
+        # Sesión perdida (Edge reiniciado sin las cookies de sesión): primero las de la última sesión buena.
+        if _reponer_cookies(estado):
+            try:
+                _ir_al_chat(page, sitio)
+            except SinCupo:
+                page.close()
+                raise
+            except Exception:  # noqa: BLE001 - la copia no valía: se pide a David
+                pass
+            else:
+                print('Sesión de Meta AI repuesta desde la copia en memoria', flush=True)
+                return page
+        # A David: la pestaña de inicio de sesión se queda abierta (el reposo no cierra el Edge) y se avisa.
+        estado['login'] = page
         try:
-            page.close()
-        except Exception:  # noqa: BLE001 - ya cerrada
+            page.bring_to_front()
+        except Exception:  # noqa: BLE001 - es solo comodidad
             pass
-        if sin_sesion:
-            raise SinSesion(f'{sitio.nombre} sin sesión en el Edge {PUERTO}') from None
-        raise
+        avisar_login(estado.get('puerto', PUERTO))
+        raise SinSesion(f'{sitio.nombre} sin sesión en el Edge {estado.get("puerto", PUERTO)}') from None
+    _guardar_cookies(estado)
     return page
 
 
@@ -202,7 +421,7 @@ def make_send(puerto=None, sitio='meta'):
 
     puerto = puerto or PUERTO
     sitio = SITIOS[sitio]
-    estado = {}
+    estado = {'puerto': puerto, 'fallos': 0}
 
     def contexto():
         if 'ctx' not in estado:
@@ -224,7 +443,7 @@ def make_send(puerto=None, sitio='meta'):
 
     def reposo():
         """Cierra el Edge si no queda ninguna pestaña con trabajo (de este u otro bucle). True si lo cerró."""
-        if 'ctx' not in estado:
+        if 'ctx' not in estado or _login_abierto(estado):  # con el inicio de sesión abierto, David lo necesita
             return False
         try:
             if any(_con_trabajo(p.url) for p in estado['ctx'].pages):
@@ -240,22 +459,45 @@ def make_send(puerto=None, sitio='meta'):
         finally:
             soltar()
 
+    def reiniciar():
+        """Edge «vivo pero inútil»: se cierra (por CDP o, si no contesta, por su perfil) y el siguiente lote lo reabre."""
+        estado['reinicio'] = time.time()
+        estado['fallos'] = 0
+        cerrar_edge(puerto, estado.get('nav'))
+        soltar()
+
+    def fallo():
+        estado['fallos'] += 1
+        if estado['fallos'] >= FALLOS_REINICIO and time.time() - estado.get('reinicio', 0) > REINICIO_MIN_S:
+            print(f'{estado["fallos"]} fallos seguidos con el Edge {puerto}: se reinicia', flush=True)
+            reiniciar()
+
     def send(question, _port, wait_min, follow_up):
         try:
-            return _send(question, wait_min, follow_up)
+            try:
+                with Vigilante(puerto):
+                    resultado = _send(question, wait_min, follow_up)
+            except (SinSesion, SinCupo):
+                raise
+            except Exception as exc:
+                if not _edge_cerrado(exc):
+                    raise
+                # Edge cerrado (o colgado y cerrado por el vigilante) a mitad de lote: se reabre y se repite una vez.
+                soltar()
+                with Vigilante(puerto):
+                    resultado = _send(question, wait_min, follow_up)
         except (SinSesion, SinCupo):
             raise
-        except Exception as exc:
-            if not _edge_cerrado(exc):
-                raise
-            # Edge cerrado a mitad de lote: se reabre y se repite una vez.
-            soltar()
-            return _send(question, wait_min, follow_up)
+        except Exception:
+            fallo()
+            raise
+        estado['fallos'] = 0
+        return resultado
 
     def _send(question, wait_min, follow_up):
         plazo = max(120, wait_min * 60)
         try:
-            page = _abrir(contexto(), sitio)
+            page = _abrir(contexto(), sitio, estado)
         except (SinSesion, SinCupo):
             raise
         except Exception:
@@ -278,10 +520,7 @@ def make_send(puerto=None, sitio='meta'):
                     raise RuntimeError(f'respuesta vacía de {sitio.nombre}')
                 message = follow_up(answer, n)
         finally:
-            try:
-                page.close()
-            except Exception:  # noqa: BLE001 - la pestaña ya no existe
-                pass
+            _cerrar_pestana(page)
 
     send.origen = sitio.origen
     send.reposo = reposo

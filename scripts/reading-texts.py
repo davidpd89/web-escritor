@@ -805,10 +805,11 @@ def idle_seconds(exc):
         sys.path.insert(0, str(RRSS_TOOLS))
         import quiet_hours
         return max(60, quiet_hours.seconds_until_active())
-    if type(exc).__name__ in LOGIN_ERRORS:
-        return LOGIN_WAIT
     if type(exc).__name__ == 'SinCupo':  # cupo diario de la API: lo que pida el servicio
         return exc.segundos
+    if type(exc).__name__ in LOGIN_ERRORS:
+        # Meta AI (11/12): David entra en la pestaña que deja abierta y el bucle debe seguir en minutos, no en media hora.
+        return getattr(exc, 'segundos', LOGIN_WAIT)
     return 60
 
 
@@ -836,11 +837,11 @@ def consult_batch(payloads, state, args):
         print(f'Lote {ids[0]}…: {type(exc).__name__}: {str(exc)[:300]}; espera {wait // 60:.0f} min', flush=True)
         esperar(args, wait)
         # Sin sesión o sin cupo, ningún lote podía salir: no es culpa de estos libros y no cuenta para apartarlos
-        # (09/12: Perplexity sin cupo apartó lote tras lote toda la noche).
+        # (09/12: un chat web sin cupo apartó lote tras lote toda la noche).
         return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo'} else None
 
 
-# 10/12 (David: memoria): el Edge del chat web (Meta/Perplexity, ~550 MB) quedaba abierto mientras el bucle esperaba
+# 10/12 (David: memoria): el Edge del chat web (Meta, ~550 MB) quedaba abierto mientras el bucle esperaba
 # libros nuevos o cupo. Con REPOSO_S de espera acumulada sin lotes se cierra (`send.reposo`) y el siguiente lote lo
 # reabre. Las esperas cortas sueltas no lo cierran: entre lote y lote sigue abierto.
 REPOSO_S = 5 * 60
@@ -1257,10 +1258,6 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         sys.path.insert(0, str(ROOT / 'scripts'))
         import meta_web
         args.send = meta_web.make_send(args.meta_port)
-    elif getattr(args, 'proveedor', 'chatgpt') == 'perplexity':
-        sys.path.insert(0, str(ROOT / 'scripts'))
-        import meta_web  # mismo driver de chat web, otro sitio (SITIOS['perplexity'])
-        args.send = meta_web.make_send(args.meta_port, sitio='perplexity')
     elif getattr(args, 'proveedor', 'chatgpt') != 'chatgpt':
         sys.path.insert(0, str(ROOT / 'scripts'))
         import llm_api
@@ -1348,10 +1345,10 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
-    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq', 'meta', 'perplexity'], default='chatgpt',
+    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq', 'meta'], default='chatgpt',
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
-                    'meta/perplexity = chat web por Edge (--meta-port, scripts/meta_web.py)')
-    ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI y Perplexity (por defecto META_PUERTO o 9265)')
+                    'meta = chat web por Edge (--meta-port, scripts/meta_web.py)')
+    ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI (por defecto META_PUERTO o 9265)')
     ru.add_argument('--modelo', help='modelo de la API (por defecto el de llm_api.PROVEEDORES)')
     ru.add_argument('--out', type=Path, help='carpeta de textos (por defecto .local/reading-texts/out); '
                     'la del bucle GPT para que publique también estos')
