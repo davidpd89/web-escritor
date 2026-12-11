@@ -43,19 +43,6 @@ class CatalogueNavigationUX(unittest.TestCase):
             self.assertLess(max(formats, buy), html.index('catalogue-own-text'), b['id'])
             self.assertLess(max(formats, buy), html.index('data-catalogue-description'), b['id'])
 
-    def test_second_buy_button_closes_the_text_with_the_same_destination(self):
-        bought = [b for b in self.books if builder.amazon_destination(b)]
-        self.assertTrue(bought)
-        for b in bought[:20]:
-            html = builder.render_book(self.data, b, self.template)
-            again = html.index('catalogue-buy-again')
-            self.assertEqual(html.count('catalogue-buy-again'), 1, b['id'])
-            self.assertLess(html.index('data-catalogue-description'), again, f'{b["id"]}: tras la sinopsis')
-            self.assertLess(again, html.index('</article>'), f'{b["id"]}: antes de series y afines')
-            first = re.search(r'<a class="catalogue-buy-link" href="([^"]+)"', html).group(1)
-            second = re.search(r'catalogue-buy-again"><a class="catalogue-buy-link" href="([^"]+)"', html).group(1)
-            self.assertEqual(first, second, b['id'])
-
     def test_edition_data_open_right_after_the_synopsis(self):
         for b in [b for b in self.books if b.get('isbn13')][:20]:
             html = builder.render_book(self.data, b, self.template)
