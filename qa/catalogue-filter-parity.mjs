@@ -30,9 +30,9 @@ const chance = p => rng() < p;
 const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
 const camel = s => s.replace(/-([a-z])/g, (m, c) => c.toUpperCase());
 const cardsOf = html => {
-  const start = html.indexOf(' data-catalogue-grid>');
+  const start = html.indexOf('<ul class="catalogue-grid">');
   assert.ok(start >= 0, 'página sin rejilla del catálogo');
-  return [...html.slice(start).matchAll(/<li data-catalogue-book([^>]*)>/g)].map(m => Object.fromEntries(
+  return [...html.slice(start).matchAll(/<li class="catalogue-card" data-catalogue-book([^>]*)>/g)].map(m => Object.fromEntries(
     [...m[1].matchAll(/data-([a-z][a-z0-9-]*)(?:="([^"]*)")?/g)].map(a => [camel(a[1]), decode(a[2] || '')])));
 };
 const get = async path => { const r = await fetch(origin + path); assert.equal(r.status, 200, `${path}: HTTP ${r.status}`); return r.text(); };
@@ -99,7 +99,7 @@ try {
     return {
       consulta,
       count: Number(root.querySelector('[data-catalogue-count]').textContent.match(/^\d+/)?.[0] ?? -1),
-      ids: [...root.querySelectorAll('[data-catalogue-grid] > [data-catalogue-book]')].filter(c => !c.hidden).map(c => c.dataset.bookId),
+      ids: [...root.querySelectorAll('.catalogue-grid > [data-catalogue-book]')].filter(c => !c.hidden).map(c => c.dataset.bookId),
       facetas: Object.fromEntries(['grupo', 'genero', 'edad', 'formato'].map(k => [k, Object.fromEntries([...root.querySelectorAll(`input[data-facet="${k}"]`)].map(b => [b.value, Number(b.closest('label').dataset.count || 0)]))])),
     };
   }, hash);

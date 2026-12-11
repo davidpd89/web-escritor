@@ -89,7 +89,7 @@ try {
     const active=Object.entries(state).filter(([k,v])=>!(k==='precio_formato'&&!state.precio_min&&!state.precio_max)).reduce((n,[k,v])=>n+(Array.isArray(v)?v.length:v?1:0),0);
     return {announced,expected:expected.length,edges:cards.filter(edge).length,wrong:visible.filter(c=>!ok(c)&&!edge(c)).map(c=>c.dataset.title).slice(0,3),
       // Las fichas traídas por la hidratación se rellenan al mostrarse: ninguna visible puede quedar vacía ni con «Novedad» desfasada.
-      hollow:visible.filter(c=>!c.querySelector('img.catalogue-book-cover')||!c.querySelector('.rl-book__title a')).map(c=>c.dataset.title).slice(0,3),
+      hollow:visible.filter(c=>!c.querySelector('img.catalogue-book-cover')||!c.querySelector('.catalogue-card__ficha')).map(c=>c.dataset.title).slice(0,3),
       badNovelty:visible.filter(c=>{const l=c.querySelector('[data-release-label]');if(!l||l.dataset.releaseFallback!==undefined)return false;const d=(Date.parse(today)-Date.parse(l.dataset.releaseLabel))/864e5;return l.hidden===((d>=0&&d<=30)||d<0);}).map(c=>c.dataset.title).slice(0,3),
       chips,active,clearShown:!root.querySelector('[data-catalogue-clear]').hidden,overflow:document.documentElement.scrollWidth>innerWidth+1};
   },state);

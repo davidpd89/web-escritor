@@ -35,7 +35,7 @@ const noScores = async (page, where) => {
   assert.equal(await page.locator('.catalogue-stars').count(), 0, `${where}: estrellas`);
   assert.doesNotMatch(await page.locator('main').innerText(), /★|\d,\d \(\d/, `${where}: una nota a la vista`);
 };
-const cards = page => page.locator('[data-catalogue-book]:not([hidden])').evaluateAll(list => list.map(c => ({ id: c.dataset.bookId, href: c.querySelector('.rl-book__title a')?.getAttribute('href') })));
+const cards = page => page.locator('.catalogue-card:not([hidden])').evaluateAll(list => list.map(c => ({ id: c.dataset.bookId, href: c.querySelector('.catalogue-card__ficha')?.getAttribute('href') })));
 
 try {
   const visible = await (async () => { const { context, page } = await open({ schema_version: 1, offers: [], ratings: [] }); const all = await cards(page); await context.close(); return all; })();
@@ -97,7 +97,7 @@ try {
     const { context, page } = await open(ranks);
     assert.equal(await option(page).evaluate(o => !o.disabled && !o.hidden), true, 'con puestos vigentes se ofrece «más vendidos»');
     await page.selectOption('[data-filter="orden"]', 'ventas');
-    const order = await page.locator('[data-catalogue-book]:not([hidden])').evaluateAll(list => list.slice(0, 2).map(c => c.dataset.bookId));
+    const order = await page.locator('.catalogue-card:not([hidden])').evaluateAll(list => list.slice(0, 2).map(c => c.dataset.bookId));
     assert.deepEqual(order, [top, second], 'los más vendidos van primero, del menor puesto al mayor; caducados y otras fuentes no cuentan');
     await context.close();
   }

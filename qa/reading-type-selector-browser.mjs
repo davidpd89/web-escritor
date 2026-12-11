@@ -33,7 +33,7 @@ try {
     assert.equal(types[0].value, 'novela', '«Novela» es la primera categoría');
     assert.equal(types.reduce((sum, t) => sum + t.count, 0), total, 'Cada libro pertenece a un único tipo');
     // Las casillas viven junto al catálogo (columna lateral), no encima.
-    const layout = await page.evaluate(() => { const side = document.querySelector('.catalogue-sidebar').getBoundingClientRect(), grid = document.querySelector('[data-catalogue-grid]').getBoundingClientRect(); return { sideRight: side.right, gridLeft: grid.left, sideBottom: side.bottom, gridTop: grid.top }; });
+    const layout = await page.evaluate(() => { const side = document.querySelector('.catalogue-sidebar').getBoundingClientRect(), grid = document.querySelector('.catalogue-grid').getBoundingClientRect(); return { sideRight: side.right, gridLeft: grid.left, sideBottom: side.bottom, gridTop: grid.top }; });
     if (viewport.width > 900) assert.ok(layout.sideRight <= layout.gridLeft + 1, 'En escritorio los filtros quedan al lado del catálogo');
 
     const dates = await visibleBooks().evaluateAll(cards => cards.map(c => c.dataset.published || (c.dataset.publishedMonth ? c.dataset.publishedMonth + '-01' : c.dataset.year ? c.dataset.year + '-01-01' : '')));

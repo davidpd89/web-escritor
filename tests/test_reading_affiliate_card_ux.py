@@ -89,12 +89,13 @@ class AffiliateNavigationTest(unittest.TestCase):
         for b in books:
             page = builder.url(b)
             ficha = [x for x in links if x["attrs"].get("href") == page]
-            # D9 (10/12): portada y título llevan a la ficha; Amazon es un único enlace discreto aparte.
-            self.assertEqual(len(ficha), 2, b["titulo"])
+            # «Ver ficha» lleva a la ficha; portada y título van a Amazon (contrato del punto 15).
+            self.assertGreaterEqual(len(ficha), 1, b["titulo"])
             self.assertTrue(all(x["attrs"].get("target") == "_blank" for x in ficha))
             self.assertTrue(all("noopener" in x["attrs"].get("rel", "") for x in ficha))
             buying = [x for x in links if x["attrs"].get("href") == builder.amazon_destination(b)]
-            self.assertEqual(len(buying), 1, b["titulo"])
+            # El botón de compra y la casilla de su formato en la caja de precios llevan al mismo destino.
+            self.assertGreaterEqual(len(buying), 3 if b.get("url_amazon_afiliada") else 1, b["titulo"])
             self.assertTrue(all("sponsored" in x["attrs"].get("rel", "") for x in buying))
             self.assertTrue(all(x["attrs"].get("target") == "_blank" for x in buying))
 
@@ -107,15 +108,13 @@ class AffiliateNavigationTest(unittest.TestCase):
     def test_cards_keep_categories_and_human_readable_edition_metadata(self):
         books = [self.coraline, self.imported]
         html = builder.render_hub(self.data, books, self.template)
-        # D9 (10/12): la tarjeta lleva género y fecha; etiquetas, editorial y páginas siguen en la ficha.
-        self.assertGreaterEqual(html.count('class="rl-book__meta"'), 2)
-        self.assertIn('<time class="catalogue-date" datetime="2009-06-01">1 de junio de 2009</time>', html)
+        self.assertGreaterEqual(html.count('class="catalogue-tags'), 2)
         self.assertEqual(builder.publication_date_label(self.coraline), "1 de junio de 2009")
+        self.assertIn('<p class="catalogue-byline">', html)
         self.assertNotIn('catalogue-facts', html)
-        ficha = builder.byline(self.imported)
-        self.assertIn(builder.esc(self.imported["editorial"]), ficha)
+        self.assertIn(self.imported["editorial"], html)
         if self.imported.get("numero_paginas"):
-            self.assertIn('<span class="catalogue-pages">' + str(self.imported["numero_paginas"]) + " páginas</span>", ficha)
+            self.assertIn('<span class="catalogue-pages">' + str(self.imported["numero_paginas"]) + " páginas</span>", html)
         self.assertNotIn("Edad:", html)
         if self.imported.get("fecha_publicacion"):
             self.assertIn(" de ", builder.publication_date_label(self.imported))

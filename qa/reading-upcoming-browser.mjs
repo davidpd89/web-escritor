@@ -11,7 +11,7 @@ const results = [];
 const today = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Europe/Madrid'}).format(new Date());  // el «hoy» de la página
 
 async function visible(page) {
-  return page.$$eval('[data-catalogue-grid] > [data-catalogue-book]:not([hidden])', cards => cards.map(card => ({
+  return page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', cards => cards.map(card => ({
     id: card.dataset.bookId, published: card.dataset.published || card.dataset.publishedMonth || card.dataset.year || ''})));
 }
 
