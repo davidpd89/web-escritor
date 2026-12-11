@@ -29,6 +29,12 @@ def falsa(metodo, url, token, cuerpo=None):
             'verdict': 'PASS' if indexada else 'NEUTRAL',
             'coverageState': 'Submitted and indexed' if indexada else 'Discovered - currently not indexed'}}}
     dims = cuerpo['dimensions']
+    if cuerpo.get('scope') == 'generativeAi':
+        assert cuerpo.get('type') == 'web' and 'query' not in dims, cuerpo
+        if not dims:
+            return {'rows': [{'clicks': 2, 'impressions': 70, 'ctr': 0.0286}]}
+        return {'rows': [{'keys': ['https://davidportodiaz.com/recomendaciones/libro-ia/'], 'clicks': 2,
+                          'impressions': 70, 'ctr': 0.0286}]}
     if not dims:
         return {'rows': [{'clicks': 10, 'impressions': 900, 'ctr': 0.011, 'position': 12.3}]}
     clave = 'libros | autores' if dims == ['query'] else 'https://davidportodiaz.com/recomendaciones/libro-a/'
@@ -74,6 +80,22 @@ class GscRendimientoTest(unittest.TestCase):
             self.assertIn(r'libros \| autores', texto)
             self.assertIn('Discovered - currently not indexed', texto)
             self.assertIn('/recomendaciones/libro-b/', texto)
+            self.assertIn('Funciones de IA de Google', texto)
+            self.assertIn('| /recomendaciones/libro-ia/ | 2 | 70 |', texto)
+            self.assertEqual(datos['ia']['totales'][0]['impressions'], 70)
+
+    def test_generative_ai_rechazado_no_tumba_el_informe(self):
+        def sin_ia(metodo, url, token, cuerpo=None):
+            if cuerpo and cuerpo.get('scope'):
+                raise HTTPError('u', 400, 'scope', {}, io.BytesIO(b'invalid scope'))
+            return falsa(metodo, url, token, cuerpo)
+        salida = io.StringIO()
+        with mock.patch.dict('os.environ', {'GSC_TOKEN': 'x', 'GITHUB_STEP_SUMMARY': ''}), \
+                mock.patch.object(gsc, 'llamar', sin_ia), mock.patch('sys.stdout', salida), \
+                mock.patch('sys.stderr', io.StringIO()):
+            self.assertEqual(gsc.main(['--muestra', '-1']), 0)
+        self.assertIn('Clics 10', salida.getvalue())
+        self.assertNotIn('Funciones de IA', salida.getvalue())
 
     def test_fallo_de_api_sale_con_1_y_sin_token_con_2(self):
         def rota(*_a, **_k):

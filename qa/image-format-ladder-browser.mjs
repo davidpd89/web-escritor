@@ -1,5 +1,5 @@
 // Verifica en un navegador real (Chromium, con soporte AVIF) que la
-// cubierta de Manecillas en Home carga efectivamente el AVIF, no el WebP,
+// cubierta de Manecillas en su ficha carga efectivamente el AVIF, no el WebP,
 // y que las dimensiones renderizadas no cambian (L.1, 2026-08-23).
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
@@ -34,7 +34,8 @@ try {
     if (req.resourceType() === 'image') requestedImages.push(req.url());
   });
 
-  await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+  // La Home ya no lleva la cubierta (#2075): la escalera se mide en la ficha del libro.
+  await page.goto(`${ORIGIN}/las-manecillas-del-recuerdo/`, { waitUntil: 'load' });
   await page.waitForTimeout(300);
 
   const coverAvifRequested = requestedImages.some((u) => /portada-las-manecillas-del-recuerdo-\d+\.avif/.test(u));
@@ -43,7 +44,7 @@ try {
   assert(!coverWebpRequested, 'Chromium no debe solicitar el WebP si el AVIF está disponible y es soportado');
 
   // El derivado cargado conserva las proporciones de la cubierta original.
-  const natural = await page.locator('.river-cell--lead img').evaluate((img) => ({
+  const natural = await page.locator('.book-cover picture img').evaluate((img) => ({
     width: img.naturalWidth,
     height: img.naturalHeight,
   }));

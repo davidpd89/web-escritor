@@ -5,6 +5,8 @@ Complementa a gsc_sitemaps.py con lo que dice qué hacer después:
 - Rendimiento de los últimos 28 días (Search Analytics): totales, consultas y páginas con más clics.
 - Oportunidades: consultas en posición 5-20 con impresiones, donde subir unos puestos trae clics.
 - Indexación (URL Inspection) de una muestra del sitemap: estado de cobertura por URL y recuento por estado.
+- Funciones de IA de Google (AI Overviews, AI Mode): `scope: generativeAi` de Search Analytics (12/2026). Da clics,
+  impresiones y CTR por página, sin posición ni consultas. Si la API no lo acepta, se avisa y el resto sigue.
 
 Informativo: sale con 0 aunque haya páginas sin indexar; solo un fallo de la API sale con 1 para que se vea. Deja
 el resumen en GITHUB_STEP_SUMMARY y el detalle en JSON (--salida). Solo biblioteca estándar.
@@ -48,10 +50,31 @@ def llamar(metodo, url, token, cuerpo=None):
     return json.loads(texto) if texto.strip() else {}
 
 
-def consultar(token, inicio, fin, dimensiones, filas=250):
+def consultar(token, inicio, fin, dimensiones, filas=250, alcance=None):
     url = API + quote(SITE, safe='') + '/searchAnalytics/query'
     cuerpo = {'startDate': inicio, 'endDate': fin, 'dimensions': dimensiones, 'rowLimit': filas, 'dataState': 'all'}
+    if alcance:
+        cuerpo.update(type='web', scope=alcance)
     return llamar('POST', url, token, cuerpo).get('rows') or []
+
+
+def rendimiento_ia(token, inicio, fin):
+    """Totales y páginas en las funciones de IA de Google; None si la API no lo da (no tumba el informe)."""
+    try:
+        return {'totales': consultar(token, inicio, fin, [], 1, 'generativeAi'),
+                'paginas': consultar(token, inicio, fin, ['page'], 50, 'generativeAi')}
+    except HTTPError as e:
+        print(f'Search Console (generativeAi) respondió {e.code}; sigue sin esa sección', file=sys.stderr)
+        return None
+
+
+def _tabla_ia(filas):
+    out = ['| Página | Clics | Impresiones | CTR |', '|---|---|---|---|']
+    for f in filas:
+        out.append('| {} | {} | {} | {:.1%} |'.format(
+            f['keys'][0].replace(ORIGEN, '').replace('|', '\\|'), int(f.get('clicks') or 0),
+            int(f.get('impressions') or 0), float(f.get('ctr') or 0)))
+    return out
 
 
 def urls_del_sitemap(root=None):
@@ -96,7 +119,7 @@ def _tabla(filas, cabecera, clave):
     return out
 
 
-def informe(totales, consultas, paginas, opps, inspecciones):
+def informe(totales, consultas, paginas, opps, inspecciones, ia=None):
     t = totales[0] if totales else {}
     lineas = ['## Search Console: rendimiento (28 días)', '',
               f"Clics {int(t.get('clicks') or 0)} · impresiones {int(t.get('impressions') or 0)} · "
@@ -107,6 +130,12 @@ def informe(totales, consultas, paginas, opps, inspecciones):
     lineas += _tabla(paginas[:20], 'Página', lambda f: f['keys'][0].replace(ORIGEN, ''))
     lineas += ['', '### Oportunidades (posición 5-20, por impresiones)', '']
     lineas += _tabla(opps, 'Consulta', lambda f: f['keys'][0])
+    if ia is not None:
+        ti = ia['totales'][0] if ia['totales'] else {}
+        lineas += ['', '### Funciones de IA de Google (AI Overviews, AI Mode)', '',
+                   f"Clics {int(ti.get('clicks') or 0)} · impresiones {int(ti.get('impressions') or 0)} · "
+                   f"CTR {float(ti.get('ctr') or 0):.1%} (sin posición: la API no la da en este alcance)", '']
+        lineas += _tabla_ia(ia['paginas'][:20])
     if inspecciones:
         recuento = Counter(i['cobertura'] for i in inspecciones)
         lineas += ['', f'## Indexación de una muestra ({len(inspecciones)} URL)', '', '| Estado | URL |', '|---|---|']
@@ -135,13 +164,14 @@ def main(argv=None):
         totales = consultar(token, inicio, fin, [], 1)
         consultas = consultar(token, inicio, fin, ['query'], 1000)
         paginas = consultar(token, inicio, fin, ['page'], 250)
+        ia = rendimiento_ia(token, inicio, fin)
         urls = muestra(urls_del_sitemap(), args.muestra, hoy.isocalendar()[:2]) if args.muestra >= 0 else []
         inspecciones = [inspeccionar(token, u) for u in urls]
     except HTTPError as e:
         print(f'Search Console respondió {e.code}: {e.read()[:300].decode("utf-8", "replace")}', file=sys.stderr)
         return 1
     opps = oportunidades(consultas)
-    texto = informe(totales, consultas, paginas, opps, inspecciones)
+    texto = informe(totales, consultas, paginas, opps, inspecciones, ia)
     print(texto)
     resumen = os.environ.get('GITHUB_STEP_SUMMARY')
     if resumen:
@@ -153,7 +183,8 @@ def main(argv=None):
             print(f'--salida debe quedar dentro del directorio de trabajo: {salida}', file=sys.stderr)
             return 2
         salida.write_text(json.dumps({'desde': inicio, 'hasta': fin, 'totales': totales, 'consultas': consultas,
-                                           'paginas': paginas, 'oportunidades': opps, 'inspecciones': inspecciones},
+                                           'paginas': paginas, 'oportunidades': opps, 'inspecciones': inspecciones,
+                                           'ia': ia},
                                           ensure_ascii=False, indent=1), encoding='utf-8')
     return 0
 

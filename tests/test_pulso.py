@@ -124,6 +124,37 @@ class Locales(unittest.TestCase):
     def test_sin_fichero_avisa(self):
         self.assertFalse(pulso.chequear_local({'local': 'otro'}, T, self.dir)[0])
 
+class MainRojo(unittest.TestCase):
+    """El último veredicto de cada workflow en main manda; cancelados y saltados no cuentan."""
+
+    @staticmethod
+    def r(nombre, conclusion, hora):
+        return {'workflowName': nombre, 'conclusion': conclusion, 'createdAt': f'2026-12-10T{hora}:00Z',
+                'url': f'https://x/{nombre}/{hora}'}
+
+    def chequear(self, runs, **c):
+        return pulso.chequear_main_rojo({'main_rojo': True, **c}, T, lambda *_: runs)
+
+    def test_fallo_tras_exito_avisa_con_enlace(self):
+        bien, texto = self.chequear([self.r('QA', 'success', '10'), self.r('QA', 'failure', '12')])
+        self.assertFalse(bien)
+        self.assertIn('https://x/QA/12', texto)
+
+    def test_arreglado_despues_no_avisa(self):
+        self.assertTrue(self.chequear([self.r('QA', 'failure', '10'), self.r('QA', 'success', '12')])[0])
+
+    def test_cancelado_no_tapa_el_fallo_anterior(self):
+        runs = [self.r('QA', 'failure', '10'), self.r('QA', 'cancelled', '12'), self.r('QA', 'skipped', '13')]
+        self.assertFalse(self.chequear(runs)[0])
+
+    def test_ignorados_y_gh_caido(self):
+        self.assertTrue(self.chequear([self.r('Ruidoso', 'failure', '10')], ignorar=['Ruidoso'])[0])
+
+        def caido(*_):
+            raise RuntimeError('HTTP 502')
+        self.assertIsNone(pulso.chequear_main_rojo({'main_rojo': True}, T, caido)[0])
+
+
 class Workflows(unittest.TestCase):
     def test_exito_viejo_avisa_y_gh_caido_no_cuenta(self):
         c = {'workflow': 'radar.yml', 'max_horas': 30}
@@ -235,7 +266,7 @@ class Comprobar(unittest.TestCase):
         nombres = [c['nombre'] for c in config['comprobaciones']]
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
-            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'cupo_workers')), 1, c)
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)

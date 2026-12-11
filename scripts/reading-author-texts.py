@@ -30,6 +30,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from gpt_modo import modo as gpt_modo  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-author-texts/out'
@@ -41,6 +42,7 @@ MAX_ATTEMPTS = 3
 REPAIR_TURNS = 2
 REFRESH_DAYS = 180  # el último libro y los próximos salen del catálogo; el texto se revisa dos veces al año
 MAX_BOOKS_IN_PROMPT = 40
+MIN_YEAR = -3000  # año de obra más antiguo admitido (a. C. en negativo)
 CANDIDATES = 8
 SLUG = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 
@@ -53,6 +55,7 @@ def load_module(name, rel):
 
 
 rt = load_module('reading_texts_for_authors', 'scripts/reading-texts.py')
+INSTANT_POWER = rt.instant_power  # el de reading-texts, antes de que converse lo cambie
 catalogue = rt.catalogue
 read_json, write_json = rt.read_json, rt.write_json
 
@@ -202,7 +205,8 @@ def validate(p, t, year=None):
         except (TypeError, ValueError):
             continue
         k = fold(x['titulo'])
-        if not 1000 <= anio <= year + 2 or k in keys:
+        # Clásicos (Lao-Tse, San Agustín, Homero): obras anteriores al año 1000 y a. C. en negativo; sin el año 0.
+        if not MIN_YEAR <= anio <= year + 2 or anio == 0 or k in keys:
             continue
         keys.add(k)
         w = {'titulo': clean_text(x['titulo']), 'anio': anio}
@@ -292,7 +296,8 @@ def extract(answer):
 def converse(p, port, wait_min, send=None):
     """Respuesta del autor tras hasta REPAIR_TURNS correcciones: (texto, errores) del último turno válido."""
     send = send or rt.chat
-    rt.instant_power = high_power  # rt.chat llama a instant_power al abrir la pestaña: aquí va en High
+    # rt.chat llama a instant_power al abrir la pestaña: el modo sale de config/gpt-modos.json.
+    rt.instant_power = high_power if gpt_modo('textos-autor') == 'high' else INSTANT_POWER
     result = {'text': None, 'errors': ['sin respuesta']}
 
     def follow_up(answer, n):
@@ -318,7 +323,7 @@ def save(p, text, errors, state, out=OUT):
     h = source_hash(p)
     base = entry if entry.get('hash') == h else {'hash': h, 'intentos': 0}
     if text is not None and not errors:
-        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': 'chatgpt-web-high',
+        write_json(out / (p['slug'] + '.json'), {**text, 'fuente_hash': h, 'version': VERSION, 'origen': 'chatgpt-web-' + gpt_modo('textos-autor'),
                                                   'fecha_revision': datetime.now(ZoneInfo('Europe/Madrid')).strftime('%Y-%m-%d')})
         state[p['slug']] = {'hash': h, 'intentos': 0}
         return True

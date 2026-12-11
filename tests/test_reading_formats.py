@@ -21,6 +21,19 @@ BOOK = {'id': 'lib-1', 'titulo': 'El volumen del tiempo', 'autores': ['Solvej Ba
 
 
 class FormatBoxTest(unittest.TestCase):
+    def test_audible_trial_only_with_a_checked_audiobook(self):
+        self.assertNotIn('audible-prueba-ficha', m.format_box(BOOK))
+        audio = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
+            {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]}
+        box = m.format_box(audio)
+        self.assertIn('data-gc="audible-prueba-ficha"', box)
+        self.assertIn('membership/plus?actionCode=AMSTM1450129210001&amp;tag=davidporto-21', box)
+        self.assertIn('rel="sponsored nofollow noopener noreferrer"', box)
+        self.assertNotIn('audible-prueba-ficha', m.format_box(audio, compact=True))
+        no_price = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
+            {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123')}]}
+        self.assertNotIn('audible-prueba-ficha', m.format_box(no_price))
+
     def test_four_formats_always_in_the_same_order_with_price_or_cross(self):
         box = m.format_box(BOOK)
         order = [box.index(f'data-{kind}-format="{f}"') for f, kind in
@@ -28,6 +41,9 @@ class FormatBoxTest(unittest.TestCase):
         self.assertEqual(order, sorted(order))
         self.assertIn('<span>Kindle</span> <strong>10,44 €</strong>', box)
         self.assertIn('<span>Tapa blanda</span> <strong>Ver precio</strong>', box)
+        # Ficha de producto (aunque sin precio) frente a búsqueda: cada enlace dice qué es.
+        self.assertEqual(box.count('data-format-link="ficha"'), 2)
+        self.assertNotIn('data-format-link="busqueda"', box)  # sin ISBN no hay búsqueda: guion, no enlace
         # El nombre accesible empieza por el texto visible (Lighthouse «label-in-name»): sin aria-label que lo tape.
         self.assertNotIn('aria-label="Tapa', box)
         self.assertNotIn('aria-label="Kindle', box)
@@ -65,7 +81,11 @@ class FormatBoxTest(unittest.TestCase):
         box = m.format_box(book)
         self.assertNotIn('✕', box)
         self.assertNotIn('no disponible', box)
-        self.assertIn('data-purchase-format="tapa-dura" href="https://www.amazon.es/s?k=9788410318557&amp;tag=davidporto-21', box)
+        self.assertIn('data-purchase-format="tapa-dura" data-format-link="busqueda" href="https://www.amazon.es/s?k=9788410318557&amp;tag=davidporto-21', box)
+        # 10/12: una búsqueda no se presenta como ficha con precio pendiente.
+        self.assertIn('<span>Tapa dura</span> <strong>Buscar por ISBN</strong>', box)
+        self.assertNotIn('Ver precio', box)
+        self.assertEqual(box.count('data-format-link="busqueda"'), 4)
         self.assertEqual(box.count('is-missing'), 3)
         self.assertIn('i=digital-text&amp;tag=davidporto-21', box)
         self.assertIn('i=audible', box)

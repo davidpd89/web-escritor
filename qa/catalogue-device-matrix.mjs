@@ -50,12 +50,12 @@ try {
   for (const [name, profile] of profiles) {
     const check = (ok, msg) => { if (!ok) failures.push(`${name}: ${msg}`); };
     const { context, page, errors } = await open(profile, '/recomendaciones/');
-    const cards = page.locator('.catalogue-card:visible');
+    const cards = page.locator('[data-catalogue-book]:visible');
     check(await cards.count() >= 6, 'menos de 6 tarjetas visibles');
     check(await overflow(page) <= 0, `scroll horizontal en el catálogo (${await overflow(page)} px)`);
     const state = await page.evaluate(() => {
-      const cards = [...document.querySelectorAll('.catalogue-card')];
-      const facts = document.querySelector('.catalogue-card .catalogue-byline');
+      const cards = [...document.querySelectorAll('[data-catalogue-book]')];
+      const facts = document.querySelector('.rl-book__meta');
       const first = cards.find(c => c.offsetParent);
       const small = cards.slice(0, 6).flatMap(c => [...c.querySelectorAll('a')].filter(a => a.offsetParent).map(a => a.getBoundingClientRect()).filter(r => r.height < 24 || r.width < 24));
       return {
@@ -66,7 +66,7 @@ try {
         firstTop: first ? Math.round(first.getBoundingClientRect().top + scrollY) : -1,
         smallTargets: small.length,
         bookNodes: [...document.querySelectorAll('script[type="application/ld+json"]')].reduce((n, s) => n + (s.textContent.match(/"@type":\s*"Book"/g) || []).length, 0),
-        firstHref: first?.querySelector('.catalogue-card__ficha')?.getAttribute('href') || '',
+        firstHref: first?.querySelector('.rl-book__title a')?.getAttribute('href') || '',
       };
     });
     check(state.ageTags === 0, `${state.ageTags} etiquetas de edad en tarjetas`);

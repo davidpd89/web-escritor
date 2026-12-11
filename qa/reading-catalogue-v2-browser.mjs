@@ -208,11 +208,13 @@ try {
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     await page.evaluate(()=>document.fonts.ready);
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`overflow ${width}`);
-    const links=await page.locator('.catalogue-card__cover,.catalogue-card h3 a,.catalogue-card__buy').evaluateAll(es=>es.map(e=>({target:e.target,rel:e.rel,href:e.href})));
+    const links=await page.locator('.rl-book__cover,.rl-book__title a,.rl-book__shop').evaluateAll(es=>es.map(e=>({target:e.target,rel:e.rel,href:e.href})));
     assert(links.every(a=>a.target==='_blank'&&a.rel.includes('noopener')));
     const novelty=page.locator('[data-release-label]:not([hidden])');
     if(await novelty.count()) {
-      assert((await novelty.first().evaluate(e=>getComputedStyle(e).fontFamily)).includes('CatalogueNovelty'));
+      // En la tarjeta, «Novedad» es una etiqueta en versalitas de la fuente de interfaz (#2086), no la cursiva.
+      const st=await novelty.first().evaluate(e=>{const s=getComputedStyle(e);return {font:s.fontFamily,tt:s.textTransform,vis:s.visibility};});
+      assert(!st.font.includes('CatalogueNovelty')&&st.tt==='uppercase',`novedad ${JSON.stringify(st)}`);
       assert(await page.locator('main').evaluate(e=>e.classList.contains('catalogue-fonts-ready')));
     }
     await openFilters(page);

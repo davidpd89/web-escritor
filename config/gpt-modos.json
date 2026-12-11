@@ -1,0 +1,12 @@
+{
+  "_doc": "Modo de ChatGPT web por proceso: instant (no gasta la cuota de tokens que comparte con Codex) o high (la gasta). GPT_MODO en el entorno manda sobre esto. Se ajusta por proceso midiendo calidad y consumo (Configuración → Uso), no se deja High fijo (David, 10/12/2026).",
+  "por_defecto": "high",
+  "procesos": {
+    "consulta": "high",
+    "expertos": "high",
+    "veredictos-clasificacion": "instant",
+    "veredictos-emociones": "instant",
+    "textos-autor": "instant",
+    "fichas-editorial": "high"
+  }
+}

@@ -111,6 +111,8 @@ html.v1 body:has(.assistant-widget__launcher) .dp-telegram-fab{bottom:calc(max(1
 @media (max-width:699px){
   /* El aviso de la guía ocupa casi todo el ancho abajo: mientras está abierto, el botón espera. */
   html.v1 body:has(.dp-guia-aviso) .dp-telegram-fab{visibility:hidden}
+  /* Si la página ya invita a Telegram en el contenido, el flotante solo tapa texto (ficha, género). */
+  html.v1 body:has(.catalogue-community__join--telegram) .dp-telegram-fab{display:none}
 }
 @media (prefers-reduced-motion:reduce){html.v1 .dp-telegram-fab{transition:none}html.v1 .dp-telegram-fab:hover{transform:none}}
 @media print{html.v1 .dp-telegram-fab{display:none!important}}

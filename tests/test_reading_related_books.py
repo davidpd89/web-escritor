@@ -193,6 +193,30 @@ class RelatedBooksTest(unittest.TestCase):
         self.assertNotIn('Saga (Libro 2)', html)
         self.assertIn('Suelto', html)
 
+    def test_la_ficha_dice_que_entrega_es_y_por_cual_empezar(self):
+        uno = {'id': 'a', 'titulo': 'Saga 1: El comienzo', 'slug': 'saga-1', 'isbn13': '9780000000001'}
+        dos = {'id': 'b', 'titulo': 'Saga 2: La vuelta', 'slug': 'saga-2', 'isbn13': '9780000000002'}
+        tres = {'id': 'c', 'titulo': 'Saga 3', 'slug': 'saga-3', 'isbn13': '9780000000003'}
+        serie = lambda *e: (lambda d, b: ({'nombre': 'Saga & Co'}, list(e)))  # noqa: E731
+        original = builder.book_series
+        try:
+            builder.book_series = serie((1, uno), (2, dos))
+            primera, segunda = builder.series_mention({}, uno), builder.series_mention({}, dos)
+            builder.book_series = serie((2, dos), (3, tres))
+            sin_primera = builder.series_mention({}, tres)
+            builder.book_series = lambda d, b: (None, [])
+            suelto = builder.series_mention({}, uno)
+        finally:
+            builder.book_series = original
+        self.assertIn('Libro 1 de la serie «Saga &amp; Co»', primera)
+        self.assertIn('href="#series-books"', primera)
+        self.assertNotIn('el primero es', primera)
+        self.assertIn('Libro 2 de la serie', segunda)
+        self.assertIn('el primero es <a href="' + builder.url(uno) + '">', segunda)
+        self.assertIn('Libro 3', sin_primera)
+        self.assertNotIn('el primero es', sin_primera, 'la entrega 1 no está en el catálogo: no se inventa')
+        self.assertEqual(suelto, '')
+
 
 class AboutAuthorTest(unittest.TestCase):
     BIO = ('Nació en Cartagena en 1951. Fue reportero de guerra durante veintiún años. ' + 'Palabra ' * 70 + 'final.')

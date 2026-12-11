@@ -91,7 +91,9 @@ for (const anchor of ['aviso', 'muestra', 'sinopsis-editorial', 'newsletter-mane
   assert(new RegExp(`id=["']${anchor}["']`).test(bookHtml), `ficha: se perdió anchor histórico #${anchor}`);
 }
 assert(/data-newsletter-source="manecillas"/.test(bookHtml), 'newsletter: se perdió source manecillas');
-assert(/imagesrcset=/.test(bookHtml) && /imagesizes=/.test(bookHtml), 'portada: preload no es responsive');
+// Responsive = un preload con imagesrcset+imagesizes, o varios preloads por ancho con media (#2090).
+const coverPreloadsByMedia = (bookHtml.match(/<link\b[^>]*rel="preload"[^>]*as="image"[^>]*media=/g) || []).length;
+assert((/imagesrcset=/.test(bookHtml) && /imagesizes=/.test(bookHtml)) || coverPreloadsByMedia >= 2, 'portada: preload no es responsive');
 assert(/data-book-share/.test(bookHtml), 'ficha: falta acción share/copy progresiva');
 assert(!/\bfetch\s*\(/.test(shareJs), 'share local no debe hacer fetch');
 assert(/STAGING_HOSTNAMES/.test(globalJs) && /david-porto-preview\.davidpd89\.workers\.dev/.test(globalJs), 'newsletter: se perdió safe mode de staging global');
