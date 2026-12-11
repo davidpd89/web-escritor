@@ -56,7 +56,6 @@ with tempfile.TemporaryDirectory() as tmp:
     assert len(m.validate(data, root)) == 1
     original = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     assert len(m.validate(original, ROOT)) == sum(b['estado'] == 'publicado' for b in original['libros'])
-    m.apply_moods(ROOT, original)
     template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     assert m.render_hub(original, m.validate(original, ROOT), template) == (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
     b = data['libros'][0]
