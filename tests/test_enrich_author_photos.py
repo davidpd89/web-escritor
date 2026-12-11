@@ -12,14 +12,14 @@ photos = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(photos)
 
 
-def page(image, description='escritora estadounidense', title='Ana Huang'):
-    return {'query': {'pages': [{'title': title, 'pageimage': image, 'description': description}]}}
+def page(image, description='escritora estadounidense', title='Ana Huang', extract='Autora de Twisted Love.'):
+    return {'query': {'pages': [{'title': title, 'pageimage': image, 'description': description, 'extract': extract}]}}
 
 
 class AuthorPhotoCandidateTest(unittest.TestCase):
-    def candidate(self, response):
+    def candidate(self, response, titles=('Twisted Love',)):
         with mock.patch.object(photos.base, 'get_json', return_value=response), mock.patch.object(photos.time, 'sleep'):
-            return photos.candidate('Ana Huang')
+            return photos.candidate('Ana Huang', titles)
 
     def test_retrato_aceptado(self):
         self.assertEqual(self.candidate(page('Ana_Huang_2023.jpg')), 'Ana_Huang_2023.jpg')
@@ -28,6 +28,10 @@ class AuthorPhotoCandidateTest(unittest.TestCase):
         for file in ('Signature_of_Ana_Huang.svg', 'Firma_de_Ana_Huang.png', 'Ana_Huang_logo.png', 'Twisted_Love_cover.jpg',
                      'Escudo_de_Madrid.jpg', 'Tumba_de_Ana.jpg'):
             self.assertIsNone(self.candidate(page(file)), file)
+
+    def test_homonimo_cuyo_articulo_no_nombra_ningun_libro_rechazado(self):
+        self.assertIsNone(self.candidate(page('Ana.jpg', extract='Escritora de manuales de cocina.')))
+        self.assertIsNone(self.candidate(page('Ana.jpg'), titles=()))
 
     def test_otro_articulo_o_no_escritor_rechazados(self):
         self.assertIsNone(self.candidate(page('Ana.jpg', title='Ana Huang (futbolista)')))
@@ -62,7 +66,7 @@ class AuthorPhotoRunTest(unittest.TestCase):
 
     def run_pass(self, candidate, stop=lambda: False):
         with mock.patch.object(photos.base.cover_store, 'store_dir', return_value=self.root), \
-                mock.patch.object(photos, 'candidate', side_effect=candidate), \
+                mock.patch.object(photos, 'candidate', side_effect=lambda name, titles: candidate(name)), \
                 mock.patch.object(photos.base, 'photo', return_value={'src': 'autor-ana.webp'}), \
                 mock.patch.object(photos.time, 'sleep'):
             return photos.run(self.root, stop=stop, today=self.HOY, log=lambda m: None)

@@ -5,6 +5,7 @@ Solo añade datos verificables y nunca pisa lo que ya hay:
 - Identidad: el autor se casa con un humano de Wikidata cuyo nombre (etiqueta o alias) coincide sin tildes ni
   mayúsculas. Entre varios homónimos gana el único con oficio de escritura (escritor, novelista, ilustrador...);
   si quedan dos o ninguno, el autor se deja como estaba y se apunta como ambiguo. Mejor sin datos que con los de otro.
+- La foto pide además que un libro del catálogo salga en su Wikipedia o entre sus obras en Wikidata (`same_person`).
 - Vida: P569/P570 con precisión de día (AAAA-MM-DD) o de año (AAAA); el resto se descarta.
 - Amazon: P4862 (Amazon author ID) alimenta la página de autor de Amazon con el tag de afiliado.
 - Foto: P18 o, si no tiene, la imagen principal libre de su artículo de Wikipedia (es, en, ca, gl, eu, fr, it, de,
@@ -271,6 +272,52 @@ def lead_images(entity: dict):
             yield name
 
 
+def title_keys(titles) -> set[str]:
+    """Títulos del catálogo que sirven para reconocer a su autor: sin subtítulo y lo bastante largos para no salir de
+    casualidad en un artículo ajeno («Momo» o «El mar» no prueban nada)."""
+    keys = {norm(re.split(r'[:(]| [-–—] ', title)[0]) for title in titles}
+    return {k for k in keys if len(k) >= 12 or (len(k) >= 8 and len(k.split()) >= 2)}
+
+
+def mentions(lang: str, article: str, keys: set[str]) -> bool:
+    data = get_json(f'https://{lang}.wikipedia.org/w/api.php', {'action': 'query', 'titles': article, 'redirects': 1,
+                                                                 'prop': 'extracts', 'explaintext': 1})
+    time.sleep(PAUSE)
+    pages = data.get('query', {}).get('pages', [])
+    text = f" {norm(pages[0].get('extract', ''))} " if pages else ''
+    return any(f' {key} ' in text for key in keys)
+
+
+def works(qid: str) -> set[str]:
+    """Títulos de las obras que Wikidata atribuye (P50) a esa persona."""
+    data = get_json(WD, {'action': 'query', 'list': 'search', 'srsearch': f'haswbstatement:P50={qid}', 'srlimit': 50})
+    ids = [hit['title'] for hit in data.get('query', {}).get('search', [])]
+    return {name for entity in entities(ids).values() for name in names_of(entity)} if ids else set()
+
+
+def same_person(entity: dict, titles) -> bool:
+    """El nombre no basta para publicar una cara: hace falta que un libro del catálogo aparezca en su Wikipedia o entre
+    sus obras en Wikidata. Un homónimo (otra persona, o un autor novel que se llama como uno conocido) no lo cumple."""
+    keys = title_keys(titles)
+    if not keys:
+        return False
+    sitelinks = entity.get('sitelinks', {})
+    for lang in WIKIS[:2] + tuple(w for w in WIKIS[2:] if f'{w}wiki' in sitelinks)[:2]:
+        article = sitelinks.get(f'{lang}wiki', {}).get('title')
+        if article and mentions(lang, article, keys):
+            return True
+    return bool(keys & works(entity['id']))
+
+
+def titles_by_author(root: Path) -> dict:
+    path, out = root / 'data/reading-catalogue.json', {}
+    if catalogue_store.exists(path):
+        for book in catalogue_store.load(path).get('libros', []):
+            for name in book.get('autores') or []:
+                out.setdefault(norm(name), []).append(book.get('titulo', ''))
+    return out
+
+
 def photo(entity: dict, slug: str, root: Path) -> dict | None:
     """P18 y, si falta o no vale (licencia, firma, escudo), la imagen principal libre de su Wikipedia."""
     p18 = [v for v in values(entity, 'P18') if isinstance(v, str)][:1]
@@ -357,6 +404,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     pending.sort(key=lambda a: 0 if a['slug'] not in report else 1 if report[a['slug']].get('qid') else 2)
     if limit:
         pending = pending[:limit]
+    titles = titles_by_author(root) if photos else {}
     stats = {**nuevas, 'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
     # Biografías por identidad Wikidata, antes del bucle: con cientos de altas el bucle agota el plazo de la noche y
     # las dejaría sin turno (también las de autores casados en pasadas anteriores, que el bucle ya no mira).
@@ -411,7 +459,8 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             if (amazon := amazon_id(entity)) and not author.get('amazon_autor_id'):
                 author['amazon_autor_id'] = amazon
                 stats['amazon'] += 1
-            if photos and not author.get('foto') and (found_photo := photo(entity, author['slug'], root)):
+            if (photos and not author.get('foto') and same_person(entity, titles.get(norm(author['nombre']), []))
+                    and (found_photo := photo(entity, author['slug'], root))):
                 author['foto'] = found_photo
                 stats['fotos'] += 1
             if photos:

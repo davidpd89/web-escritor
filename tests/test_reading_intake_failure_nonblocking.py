@@ -302,6 +302,26 @@ class AutoresRefresh(unittest.TestCase):
                 with self.assertRaisesRegex(refresh.reading_quarantine.build.ValidationError, 'Campos de autor'):
                     refresh.autores_refresh()
 
+    def test_autores_tiene_su_rato_aunque_precios_haya_agotado_el_plazo(self):
+        # 08/12-11/12: «plazo agotado tras 0/2627» todas las noches; ningún autor nuevo tuvo foto.
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            vistos, reloj = [], [1000.0]
+
+            def run(r, stop, log):
+                vistos.append(stop())
+                reloj[0] += refresh.AUTORES_MINIMO
+                vistos.append(stop())
+                return {}
+            with patch.object(refresh, 'ROOT', root), patch.object(refresh.authors_enrich, 'run', side_effect=run), \
+                    patch.object(refresh.author_photos, 'run', return_value={}), \
+                    patch.object(refresh.authors_enrich.third_party_links, 'check', return_value={}), \
+                    patch.object(refresh.time, 'monotonic', side_effect=lambda: reloj[0]), \
+                    patch.object(refresh.publisher.publication, 'limite_del_job', return_value=1000.0):
+                refresh.autores_refresh()
+            self.assertEqual(vistos, [False, True])
+
     def test_fotos_por_wikipedia_corren_con_el_mismo_plazo_y_su_fallo_no_para_la_fase(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
