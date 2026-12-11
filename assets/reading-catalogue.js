@@ -515,7 +515,7 @@ const readingOffers = (() => {
     let holder = empty.querySelector('.catalogue-relax');
     if (!holder) { holder = document.createElement('div'); holder.className = 'catalogue-relax'; const title = empty.querySelector('h2'); if (title) title.after(holder); else empty.prepend(holder); }
     // Si el foco estaba en una sugerencia que se va a borrar (otro apply con el botón enfocado), pasa al encabezado.
-    if (holder.contains(document.activeElement)) { const heading = root.querySelector('.catalogue-results-head h2'); if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); } }
+    if (holder.contains(document.activeElement)) { const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); } }
     holder.replaceChildren();
     const token = ++relaxToken;
     holder.hidden = true;
@@ -553,7 +553,7 @@ const readingOffers = (() => {
       button.textContent = 'Quitar ' + (item.text.startsWith('«') ? item.text : '«' + item.text + '»') + ' · ' + noun(n);
       button.addEventListener('click', () => {
         item.clear(); currentPage = 1; apply();
-        const heading = root.querySelector('.catalogue-results-head h2');
+        const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
         if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'nearest'}); }
       });
       li.append(button); list.append(li);
@@ -573,7 +573,7 @@ const readingOffers = (() => {
       const label = document.createElement('span'); label.textContent = item.text;
       const x = document.createElement('span'); x.setAttribute('aria-hidden', 'true'); x.className = 'catalogue-chip__x'; x.textContent = '×';
       chip.append(label, x);
-      chip.addEventListener('click', () => { item.clear(); currentPage = 1; apply(); (root.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2')).focus({preventScroll: true}); });
+      chip.addEventListener('click', () => { item.clear(); currentPage = 1; apply(); (root.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]')).focus({preventScroll: true}); });
       li.append(chip); list.append(li);
     }
     const all = document.createElement('button'); all.type = 'button'; all.className = 'catalogue-clear-link'; all.textContent = 'Eliminar todos';
@@ -617,7 +617,7 @@ const readingOffers = (() => {
       button.textContent = label; button.disabled = disabled;
       button.addEventListener('click', () => {
         currentPage = page; pushNext = true; apply(); pushNext = false;
-        const heading = root.querySelector('.catalogue-results-head h2');
+        const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
         heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'});
       });
       return button;
@@ -644,7 +644,7 @@ const readingOffers = (() => {
       event.preventDefault();
       const raw = input.value.trim();
       currentPage = /^\d+$/.test(raw) ? Math.max(1, Math.min(pages, Number(raw))) : currentPage; pushNext = true; apply(); pushNext = false;
-      const heading = root.querySelector('.catalogue-results-head h2');
+      const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
       heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'});
     });
     nav.append(move('← Anterior', at - 1, at === 1), numbers, move('Siguiente →', at + 1, at === pages), position, jump);
@@ -684,7 +684,7 @@ const readingOffers = (() => {
       for (const field of fields) field.value = criteria[field.dataset.filter] || (field.dataset.filter === 'orden' ? 'editorial' : '');
       for (const box of boxes) box.checked = pick(criteria[box.dataset.facet]).includes(box.value);
       currentPage = 1; apply(); done = true; render();
-      const result = root.querySelector('.catalogue-results-head h2'); result.tabIndex = -1; result.focus({preventScroll: true}); result.scrollIntoView({block: 'start'});
+      const result = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); result.tabIndex = -1; result.focus({preventScroll: true}); result.scrollIntoView({block: 'start'});
     };
     function render() {
       panel.replaceChildren();
