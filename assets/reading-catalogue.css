@@ -589,7 +589,7 @@ html.v1 .catalogue-layout>.catalogue-searchbar{margin:1.25rem 0 1.25rem;}
   html.v1 .reading-catalogue .catalogue-refine-toggle{margin-top:0!important;}
   html.v1 .catalogue-sidebar,html.v1 .catalogue-filters{margin:0;padding:0;}
 }
-@media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem;}}
+@media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem 2.5rem;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 3rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 3rem),transparent);}}
 html.v1 main.reading-catalogue .catalogue-filters{margin:0;padding:0 1.5rem 0 0;}
 html.v1 main.reading-catalogue .catalogue-results-head{padding:0;margin:0;}
 html.v1 main.reading-catalogue .catalogue-results-head .catalogue-views{padding:0;}
