@@ -29,6 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import fecha_cercana  # noqa: E402
+import gh_listas  # noqa: E402
 import reading_catalogue_store as store  # noqa: E402
 import site_clock  # noqa: E402
 import sinopsis_google_books as gb  # noqa: E402
@@ -274,8 +275,7 @@ def gh(*args):
 def publicar():
     """PR de datos con los resúmenes que aún no están en main. Solo una abierta a la vez, y ninguna mientras la carga
     tiene la suya: las dos tocan los mismos fragmentos del catálogo y la de la carga tiene preferencia."""
-    abiertas = json.loads(gh('pr', 'list', '--state', 'open', '--limit', '100',
-                             '--json', 'number,headRefName,mergeStateStatus'))
+    abiertas = gh_listas.lista(gh, 'pr', 'list', '--state', 'open', '--json', 'number,headRefName,mergeStateStatus')
     for pr in abiertas:
         propia = pr['headRefName'].startswith(PREFIJO_RAMA)
         if not propia and not pr['headRefName'].startswith(RAMA_CARGA):
