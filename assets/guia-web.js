@@ -46,7 +46,6 @@
     },
     {
       id: 'catalogo',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/(index\.html)?$/,
       pasos: [
         ['[data-filter="q"]', 'Busca lo que quieras', 'Título, autor o ISBN. Las palabras valen en cualquier orden: «allende isabel» encuentra a Isabel Allende.'],
@@ -61,7 +60,6 @@
     },
     {
       id: 'ficha',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/libros\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-book-heading', 'La ficha del libro', 'Título, autor, fecha de publicación y valoración.'],
@@ -82,7 +80,6 @@
     },
     {
       id: 'genero',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/generos\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Este género', 'Cuántos libros hay y de qué va el género en el catálogo.'],
@@ -94,7 +91,6 @@
     },
     {
       id: 'autor',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/autores\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'El autor', 'Quién es, de dónde viene y cuántos libros suyos hay en el catálogo.'],
@@ -127,7 +123,6 @@
     },
     {
       id: 'sello',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/editoriales\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Esta editorial', 'Qué publica y cuántos libros suyos hay en el catálogo.'],
@@ -165,7 +160,6 @@
     },
     {
       id: 'novedades-semana',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/novedades-de-la-semana\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Novedades de la semana', 'Los libros con fecha de salida esta semana, de lunes a domingo.'],
@@ -185,7 +179,6 @@
     },
     {
       id: 'emocion',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/emociones\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Esta emoción', 'Qué tienen en común estas lecturas y cuántas recoge el catálogo.'],
@@ -548,9 +541,7 @@
     }
     // El botón no estorba: se pone en cuanto la página está cargada.
     if (leer().todo !== 'no') setTimeout(() => { void ponerBoton(); }, 1500);
-    // Donde hay libros a la venta no se ofrece sola: taparía tarjetas y botones de compra (revisión GPT
-    // 11/12). Queda el botón «?» y el enlace del pie.
-    if (zona.aSolicitud || noOfrecer()) return;
+    if (noOfrecer()) return;
     // Primero el contenido y los avisos propios de la página; la guía, después y sin estorbar. Sin tope de
     // espera: si el banner de analítica sigue abierto, se ofrece en cuanto se cierre.
     const probar = () => {

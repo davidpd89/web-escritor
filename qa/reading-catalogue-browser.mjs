@@ -124,7 +124,7 @@ try {
     for (const threshold of [5, 10, 25, 50]) {
       await page.locator('[data-filter="descuento"]').evaluate((el, v) => { el.value = v; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); }, String(threshold));
       const expected = best.filter(pct => pct >= threshold).length;
-      await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '')) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
+      await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
       console.log(`descuento >= ${threshold} %: ${expected} libros`);
     }
     // Las ofertas se filtran solo con «Ofertas» (descuento de Amazon); no hay temporadas propias (David, 08/11).

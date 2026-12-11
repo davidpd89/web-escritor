@@ -105,9 +105,7 @@ const readingOffers = (() => {
   // Mismo motor para libros y autores: rutas, sustantivo y datos de mercado salen del HTML.
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
-  // Separador de miles con punto desde 5 cifras (norma RAE: 9999 sin punto, 10.000 con él).
-  const miles = n => n >= 10000 ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : String(n);
-  const noun = n => miles(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
+  const noun = n => n + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
   // Small, linked static pages remain usable without JS. Enhance the hub only
   // after every page of this exact catalogue snapshot has been loaded.
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
@@ -535,8 +533,6 @@ const readingOffers = (() => {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
       // Vistas (pestañas-enlace): la actual lleva aria-current y cada enlace conserva los demás filtros.
-      // data-vista en el catálogo: en «Novedades» la etiqueta «Novedad» de cada tarjeta sobra (revisión GPT 11/12).
-      if (root.dataset.vista !== effectiveView(v)) root.dataset.vista = effectiveView(v);
       for (const a of root.querySelectorAll('[data-catalogue-view]')) {
         const view = a.dataset.catalogueView, current = view === effectiveView(v);
         if (current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');

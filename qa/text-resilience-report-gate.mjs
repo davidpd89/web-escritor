@@ -10,8 +10,7 @@ export function classifyIntentionalVisualHiding(entry) {
   if (!selector) return null;
 
   // Canonical visually-hidden utility. Source: assets/v1-base.css.
-  // Matched by class too: an element with an id gets a bare `#id` selector.
-  if (selector.includes('.sr-only') || (Array.isArray(entry?.classes) && entry.classes.includes('sr-only'))) return 'sr-only-utility';
+  if (selector.includes('.sr-only')) return 'sr-only-utility';
 
   // Narrow-shell search keeps the accessible label in the DOM while the
   // visible icon becomes the compact control. Source: v1-shell-base.css.

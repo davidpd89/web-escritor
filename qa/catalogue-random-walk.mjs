@@ -77,7 +77,7 @@ try {
   const view = target => target.evaluate(() => ({
     hash: location.hash,
     pagina: new URLSearchParams(location.hash.slice(1)).get('pagina'),
-    count: Number(document.querySelector('[data-catalogue-count]')?.textContent.replace(/\./g, '').match(/^\d+/)?.[0] ?? -1),
+    count: Number(document.querySelector('[data-catalogue-count]')?.textContent.match(/^\d+/)?.[0] ?? -1),
     nav: document.querySelector('[data-catalogue-pagination]')?.textContent || '',
     ids: [...document.querySelectorAll('[data-catalogue-book]')].filter(card => card.checkVisibility()).map(card => card.dataset.bookId),
   }));
@@ -109,7 +109,7 @@ try {
     try {
       await page.waitForFunction(({ n, shown, total }) => {
         const root = document.querySelector('[data-reading-catalogue]');
-        const count = Number(document.querySelector('[data-catalogue-count]')?.textContent.replace(/\./g, '').match(/^\d+/)?.[0] ?? -1);
+        const count = Number(document.querySelector('[data-catalogue-count]')?.textContent.match(/^\d+/)?.[0] ?? -1);
         const nav = document.querySelector('[data-catalogue-pagination]')?.textContent || '';
         return !root.dataset.facetsPending && count === n && (total === 1 || nav.includes(`Página ${shown} de ${total}`));
       }, { n: expected.length, shown, total }, { timeout: 10000 });
