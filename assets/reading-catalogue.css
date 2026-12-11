@@ -622,3 +622,5 @@ html.v1 .rl-book__price+a.rl-book__shop.catalogue-buy-link{margin-top:8px;}
   /* Las cuatro vistas caben en 360-390 px sin cortar «Todos». */
   html.v1 .catalogue-results-head .catalogue-views{gap:0 .8rem;font-size:.8125rem;}
 }
+/* En la pestaña «Novedades» todas lo son: la etiqueta sobre la portada se quita (revisión GPT 11/12). */
+html.v1 [data-vista="novedades"] .rl-book__meta .catalogue-novelty[data-estado="novedad"]{display:none;}

@@ -533,6 +533,8 @@ const readingOffers = (() => {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
       // Vistas (pestañas-enlace): la actual lleva aria-current y cada enlace conserva los demás filtros.
+      // data-vista en el catálogo: en «Novedades» la etiqueta «Novedad» de cada tarjeta sobra (revisión GPT 11/12).
+      if (root.dataset.vista !== effectiveView(v)) root.dataset.vista = effectiveView(v);
       for (const a of root.querySelectorAll('[data-catalogue-view]')) {
         const view = a.dataset.catalogueView, current = view === effectiveView(v);
         if (current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
