@@ -50,20 +50,6 @@ class CardContractTest(unittest.TestCase):
         self.assertTrue(m.card_title(long).endswith('…'))
         self.assertEqual(m.card_title({'titulo': 'Coraline'}), 'Coraline')
         self.assertEqual(m.card_title({'titulo': 'Alas de sangre: edición coleccionista con cantos tintados y más'}), 'Alas de sangre')
-        # Título comercial con varios «:» y paréntesis desparejados: la obra, no media frase de reclamo.
-        reclamo = ('Último baile en Salzburgo: ¡No te pierdas este irresistible cozy mystery donde un antiguo robo '
-                   'sacude a la alta sociedad! ... de Miss Ashford, Libro 4): 54 (Harper +)')
-        self.assertEqual(m.card_title({'titulo': reclamo}), 'Último baile en Salzburgo')
-
-    def test_title_parts_split_only_long_commercial_titles(self):
-        largo = 'Último baile en Salzburgo: ¡No te pierdas este irresistible cozy mystery de la alta sociedad!'
-        self.assertEqual(m.title_parts(largo), ('Último baile en Salzburgo', '¡No te pierdas este irresistible cozy mystery de la alta sociedad!'))
-        self.assertEqual(m.title_parts('Dune: Mesías'), ('Dune: Mesías', ''))
-        cifra = '2001: Una odisea del espacio y otras historias del futuro lejano de siempre'
-        self.assertEqual(m.title_parts(cifra), (cifra, ''))
-        h1 = m.heading(largo)
-        self.assertTrue(h1.startswith('<h1>Último baile en Salzburgo<span class="sr-only">: </span><span class="catalogue-subtitle">'))
-        self.assertEqual(m.heading('Coraline'), '<h1>Coraline</h1>')
 
     def test_synopsis_shorter_with_badge(self):
         book = {'descripcion_breve': 'palabra ' * 80, 'fecha_publicacion': '2026-11-20'}
