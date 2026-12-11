@@ -227,3 +227,8 @@ Todo el rediseño del 09 al 11/12 está revertido (#2101 y #2103). Las ramas de 
 - **Descartado:** Perplexity; rama `data/fotos-autores-2026-12-09` (frente a main solo añade la marca `foto_wikipedia_probada` en 248 autores, que ningún script lee: #2064); `fix/isbn-prefijo` (ya en main, #1954); FAQ en fichas; Merge Queue; paleta o tipografía nuevas.
 - **Decisión ya tomada:** robots/Cloudflare e `ai-input` no se tocan (11/12).
 - **Duplicado o caducado:** «Resumen del traspaso», encargos nocturnos del 07 al 10/12, registros de avance, medir CI con 20 PR (lo sustituye B8), inventario histórico de procesos GPT y #1928 (cerrada).
+
+## Anotado 11/12 tarde (resúmenes, PR #2118 fusionada)
+- [ ] La carga nocturna hizo 0 peticiones de sinopsis (run 48693367783): presupuesto agotado y un error distinto de 404 para todo el lote. Encargar.
+- [ ] Comprobar que la próxima carga publica resúmenes propios; medir ediciones duplicadas y canonical.
+- [ ] David, sin prisa: uso de sinopsis de terceros (detalle en .ci/ia-sinopsis-2026-12-11.md); permisos CEGAL/DILVE, Penguin, Planeta.
