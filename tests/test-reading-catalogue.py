@@ -56,7 +56,6 @@ with tempfile.TemporaryDirectory() as tmp:
     assert len(m.validate(data, root)) == 1
     original = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     assert len(m.validate(original, ROOT)) == sum(b['estado'] == 'publicado' for b in original['libros'])
-    m.apply_moods(ROOT, original)
     template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     assert m.render_hub(original, m.validate(original, ROOT), template) == (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
     b = data['libros'][0]
@@ -192,7 +191,7 @@ with tempfile.TemporaryDirectory() as tmp:
         # Only serialize synthetic HTML for interception in a browser test.
         b['titulo'] = 'Título de prueba técnica'
         second = copy.deepcopy(b)
-        second.update(id='contrato-dos', slug='contrato-dos', titulo='Lectura clásica técnica', autores=['Otro autor'], fecha_publicacion='1990-01-01', numero_paginas=320)
+        second.update(id='contrato-dos', slug='contrato-dos', titulo='Lectura clásica técnica', autores=['Otro autor'], fecha_publicacion='1990-01-01')
         old_data = copy.deepcopy(data)
         old_data['libros'].append(second)
         old_data['libro_categorias'].append({'libro_id': 'contrato-dos', 'categoria_id': 'clasicos'})

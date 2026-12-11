@@ -138,9 +138,7 @@ self.addEventListener("fetch", (event) => {
 
   // Explicit no-store requests must bypass CacheStorage entirely.
   // Preserve the network response and rejection without stale fallback.
-  // no-cache too (09/12): the page asks for a revalidated copy (market prices, sweep date); the browser HTTP cache
-  // answers it with a conditional request (ETag -> 304), and stale-while-revalidate would hand back old data.
-  if (request.cache === "no-store" || request.cache === "no-cache") {
+  if (request.cache === "no-store") {
     event.respondWith(fetch(request));
     return;
   }

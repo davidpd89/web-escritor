@@ -8,7 +8,7 @@ const origin = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 const url = `${origin}/recomendaciones/`;
 const CARD_BUDGET = 1000; // px desde el inicio a 390×844 (presupuesto del encargo)
 const VIEWPORT_HEIGHT = 844;
-const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
+const browser = await chromium.launch({ headless: true });
 
 async function open(width, options = {}) {
   const context = await browser.newContext({ viewport: { width, height: VIEWPORT_HEIGHT }, reducedMotion: 'reduce', ...options });
@@ -40,126 +40,39 @@ try {
     await context.close();
   }
 
-  // Cajón a 390 px (D1, GPT r2): abrir con teclado, filtrar detrás, «Ver» confirma; Escape, cerrar y Atrás
-  // cancelan (vuelve lo que había al abrir); la URL no cambia hasta confirmar; restablecer desde el cajón.
+  // Recorrido de teclado a 390 px: abrir, filtrar, Escape, restablecer.
   {
     const { context, page } = await open(390);
     const toggle = page.locator('[data-catalogue-refine-toggle]');
-    const dialog = page.locator('[data-catalogue-refine-dialog]');
-    const refine = page.locator('[data-catalogue-refine]');
-    const see = page.locator('[data-catalogue-refine-apply]');
     const count = page.locator('[data-catalogue-count]');
-    const boxes = page.locator('[data-facet-group="grupo"] input[data-facet]');
     const total = await count.innerText();
     const searchTop = await top(page, '[data-filter="q"]');
-    const isOpen = () => dialog.evaluate(d => d.open && d.matches(':modal') && d.contains(document.querySelector('[data-catalogue-refine]')));
-    const focusOnToggle = () => toggle.evaluate(e => e === document.activeElement);
     await toggle.focus();
     await page.keyboard.press('Enter');
     assert.equal(await toggle.getAttribute('aria-expanded'), 'true', 'Enter no abre Filtros');
-    assert.equal(await isOpen(), true, 'Filtros no abre el cajón modal con el panel dentro');
-    assert.equal(await refine.isVisible(), true);
-    const box = await dialog.evaluate(d => { const r = d.getBoundingClientRect(); return { w: Math.round(r.width), h: Math.round(r.height) }; });
-    assert.ok(box.w >= 390 && box.h >= 844, `el cajón no ocupa la pantalla (${box.w}×${box.h})`);
-    assert.equal(await see.isVisible(), true, 'falta «Ver N» en el pie del cajón');
-    assert.equal(await page.locator('[data-catalogue-refine-close]').isVisible(), true, 'falta cerrar en la cabecera del cajón');
-    const before = page.url();
-    await boxes.first().focus();
+    assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), true);
+    assert.equal(await top(page, '[data-filter="q"]'), searchTop, 'abrir Filtros desplaza la búsqueda');
+    const box = page.locator('[data-facet-group="grupo"] input[data-facet]').first();
+    await box.focus();
     await page.keyboard.press('Space');
-    assert.equal(await boxes.first().isChecked(), true);
-    assert.notEqual(await count.innerText(), total, 'el filtro no cambia el recuento');
-    assert.match(await see.innerText(), /^ver \d/i, '«Ver» no muestra el recuento');
-    assert.equal(page.url(), before, 'la URL cambia antes de confirmar');
-    await see.click();
-    assert.equal(await toggle.getAttribute('aria-expanded'), 'false', '«Ver» no cierra el cajón');
-    assert.equal(await dialog.evaluate(d => d.open), false);
-    assert.equal(await refine.isVisible(), false, 'el panel no vuelve plegado a su sitio');
-    assert.equal(await focusOnToggle(), true, 'cerrar no devuelve el foco a Filtros');
-    assert.match(page.url(), /#grupo=/, 'el filtro confirmado no llega a la URL compartible');
+    assert.equal(await box.isChecked(), true);
     assert.match(await toggle.innerText(), /1 activo\b/, 'el botón no resume el filtro activo');
-    assert.equal(await page.locator('[data-catalogue-refine-apply]:visible').count(), 0, '«Ver» queda fuera del cajón');
-    const confirmed = page.url(), filtered = await count.innerText();
-    // Escape cancela lo cambiado desde que se abrió.
-    await page.keyboard.press('Enter');
-    await boxes.nth(1).check();
-    assert.match(await toggle.innerText(), /2 activos/);
+    assert.notEqual(await count.innerText(), total, 'el filtro no cambia el recuento');
+    assert.match(page.url(), /#grupo=/, 'el filtro no llega a la URL compartible');
     await page.keyboard.press('Escape');
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-dialog]').open);
-    assert.equal(await focusOnToggle(), true, 'Escape no devuelve el foco a Filtros');
-    assert.match(await toggle.innerText(), /1 activo\b/, 'Escape no descarta lo cambiado');
-    assert.equal(await boxes.nth(1).isChecked(), false);
-    assert.equal(page.url(), confirmed, 'Escape cambia la URL');
-    assert.equal(await count.innerText(), filtered, 'Escape no recupera el recuento');
-    // Atrás cierra el cajón y cancela, sin salir de la página.
-    await toggle.click();
-    await boxes.nth(1).check();
-    await page.goBack();
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-dialog]').open);
-    assert.equal(page.url(), confirmed, 'Atrás no vuelve a la URL confirmada');
-    assert.equal(await boxes.nth(1).isChecked(), false, 'Atrás no descarta lo cambiado');
-    assert.match(await toggle.innerText(), /1 activo\b/);
-    // Cerrar (×) también cancela.
-    await toggle.click();
-    await boxes.nth(1).check();
-    await page.locator('[data-catalogue-refine-close]').click();
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-dialog]').open);
-    assert.equal(await boxes.nth(1).isChecked(), false, 'cerrar no descarta lo cambiado');
-    // Cero resultados (GPT r2 09/12): «Ver» desactivado, motivo visible y anunciado; cerrar sigue cancelando.
-    await toggle.click();
-    await refine.locator('[data-filter="desde"]').fill('2100-12-31');
-    await page.waitForFunction(() => document.querySelector('[data-catalogue-refine-apply]').disabled);
-    assert.equal(await page.locator('[data-catalogue-refine-none]').isVisible(), true, 'cero resultados sin motivo en el cajón');
-    await page.waitForFunction(() => /Ningún/.test(document.querySelector('[data-catalogue-refine-status]').textContent));
-    await page.locator('[data-catalogue-refine-close]').click();
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-dialog]').open);
-    assert.equal(page.url(), confirmed, 'cancelar desde cero resultados cambia la URL');
-    assert.equal(await see.isDisabled(), false, '«Ver» sigue desactivado tras cancelar');
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-status]').textContent);
-    // Restablecer dentro del cajón y confirmar.
-    await toggle.click();
-    await refine.locator('button[type="reset"]').click();
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-count]').textContent.trim());
-    await see.click();
+    assert.equal(await toggle.getAttribute('aria-expanded'), 'false', 'Escape no cierra Filtros');
+    assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), false);
+    assert.equal(await toggle.evaluate(e => e === document.activeElement), true, 'Escape no devuelve el foco a Filtros');
+    assert.match(await toggle.innerText(), /1 activo\b/, 'el resumen se pierde al cerrar');
+    await page.keyboard.press('Enter');
+    await page.locator('[data-catalogue-refine] button[type="reset"]').click();
     await page.waitForFunction(() => !location.hash.includes('grupo='));
     assert.doesNotMatch(await toggle.innerText(), /activo/, 'Restablecer no limpia el resumen');
     assert.equal(await count.innerText(), total, 'Restablecer no recupera el recuento');
-    assert.equal(await top(page, '[data-filter="q"]'), searchTop, 'el cajón desplaza la búsqueda');
     // El orden sigue en la cabecera de resultados y abrir ficha no depende de los filtros.
     await page.selectOption('[data-filter="orden"]', 'fecha_asc');
     assert.match(page.url(), /orden=fecha_asc/);
     assert.ok(await page.locator('.catalogue-card:not([hidden]) .catalogue-card__ficha').first().getAttribute('href'));
-    // Pasar a escritorio con el cajón abierto: se cierra, conserva lo elegido y el panel vuelve al lateral.
-    await toggle.click();
-    await boxes.first().check();
-    await page.setViewportSize({ width: 1280, height: VIEWPORT_HEIGHT });
-    await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine-dialog]').open);
-    assert.equal(await refine.isVisible(), true, 'el panel no vuelve al lateral en escritorio');
-    assert.match(page.url(), /#.*grupo=/, 'el cambio a escritorio pierde lo elegido');
-    await context.close();
-  }
-
-  // «¿Qué te apetece sentir?» (D5): la faceta de emoción filtra como las demás casillas; el recuento de la casilla
-  // es el de «Ver N» y cada ficha visible lleva esa emoción en sus datos. Sin veredictos publicados no hay faceta.
-  {
-    const { context, page } = await open(390);
-    const group = page.locator('[data-facet-group="emocion"]');
-    if (await group.count()) {
-      await page.locator('[data-catalogue-refine-toggle]').click();
-      await group.evaluate(e => { e.open = true; });
-      assert.match(await group.locator('summary').innerText(), /apetece sentir/i);
-      const box = group.locator('input[data-facet="emocion"]').first();
-      const value = await box.getAttribute('value');
-      assert.match(value, /^emocion-[a-z]+$/);
-      const badge = Number((await box.locator('xpath=..').locator('[data-facet-count]').innerText()).replace(/\D/g, ''));
-      assert.ok(badge > 0, `${value}: la casilla sale sin libros`);
-      await box.check();
-      assert.equal(Number((await page.locator('[data-catalogue-refine-apply]').innerText()).replace(/\D/g, '')), badge, `${value}: «Ver N» no coincide con la casilla`);
-      await page.locator('[data-catalogue-refine-apply]').click();
-      assert.match(page.url(), new RegExp('emocion=' + value));
-      const cats = await page.locator('[data-catalogue-book]:visible').evaluateAll(cards => cards.map(c => c.dataset.categories.split(' ')));
-      assert.ok(cats.length > 0 && cats.every(c => c.includes(value)), `${value}: hay fichas visibles sin esa emoción`);
-      console.log(`emoción ${value}: ${badge} libros`);
-    } else console.log('sin faceta de emoción (no hay veredictos publicados)');
     await context.close();
   }
 

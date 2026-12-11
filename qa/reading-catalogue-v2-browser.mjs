@@ -20,8 +20,6 @@ async function catalogueContext(options={}) {
 }
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
 const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
-// En móvil los filtros son un cajón modal: «Ver N libros» lo cierra y aplica, como haría el lector.
-const closeFilters = async page => { if (await page.evaluate(() => document.querySelector('[data-catalogue-refine-dialog]')?.open)) await page.locator('[data-catalogue-refine-apply]').click(); };
 try {
   for(const count of [100,200]) {
     const context=await catalogueContext({viewport:{width:390,height:900},reducedMotion:'reduce'});
@@ -64,7 +62,6 @@ try {
     await page.locator('[data-filter="paginas"]').selectOption('larga');
     assert((await page.locator('[data-catalogue-book]:visible').evaluateAll(es=>es.map(e=>Number(e.dataset.pages)))).every(n=>n>=400&&n<600));
     await page.getByRole('button',{name:'Restablecer',exact:true}).click();
-    await closeFilters(page);
     await page.locator('.catalogue-quiz>summary').click();
     // Sin contador de progreso y con salida directa a los resultados desde la primera pregunta.
     assert.equal(await page.locator('.catalogue-quiz__progress:visible').count(),0);
@@ -78,10 +75,6 @@ try {
     await page.getByRole('button',{name:'← Volver',exact:true}).click();
     assert.match(await page.locator('.catalogue-quiz__panel h2').innerText(),/género/);
     await page.getByRole('button',{name:'Terror',exact:true}).click();
-    // D5: con el terror clasificado sale la emoción, con su nota y cuántos libros deja cada opción.
-    assert.match(await page.locator('.catalogue-quiz__panel h2').innerText(),/sentir/);
-    assert.match(await page.locator('.catalogue-quiz__note').innerText(),/sin emoción clasificada/);
-    assert.match(await page.locator('.catalogue-quiz__choices button').first().innerText(),/ · \d+$/);
     for(let step=0;step<12;step++) {
       if(await page.getByRole('button',{name:'Ver mis resultados',exact:true}).count()) break;
       assert(!/presupuesto/.test(await page.locator('.catalogue-quiz__panel h2').innerText()),'Skip absent prices');

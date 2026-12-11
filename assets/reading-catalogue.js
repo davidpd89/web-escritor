@@ -28,7 +28,7 @@ const readingOffers = (() => {
   api.onChange = fn => listeners.push(fn);
   const refresh = () => { api.prune(); for (const fn of listeners) fn(); };
   api.prune();
-  fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
+  fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
   return api;
 })();
@@ -168,8 +168,6 @@ const readingOffers = (() => {
   const pick = x => Array.isArray(x) ? x : x ? [x] : [];
   let market = { offers: [], ratings: [], sales_ranks: [] };
   let currentPage = 1;
-  let refineStatusTimer = 0;
-  let refineFrozen = false;  // cajón móvil abierto: la URL no cambia hasta confirmar («Ver») o cancelar
   let pushNext = false;  // paginar crea entrada de historial (Atrás vuelve a la página anterior); filtrar la reemplaza
   const pageSize = 24;
   let offersIndex = new Map(), ratingsIndex = new Map(), ranksIndex = new Map();
@@ -228,15 +226,7 @@ const readingOffers = (() => {
     for (const k of FACETS) for (const x of v[k]) hash.append(k, x);
     return hash;
   }
-  // Precio tecleado a mano (D6, 10/12): «12», «12,5» o «12.50». Lo demás no filtra y se avisa en rojo junto al campo.
-  const PRICE_RE = /^[0-9]{1,6}([.,][0-9]{1,2})?$/, PRICE_KEYS = ['precio_min', 'precio_max'];
-  const fieldValue = f => { const raw = f.disabled ? '' : f.value.trim(); return PRICE_KEYS.includes(f.dataset.filter) ? (PRICE_RE.test(raw) ? raw.replace(',', '.') : '') : raw; };
-  const markPrices = () => {
-    let bad = false;
-    for (const f of fields) if (PRICE_KEYS.includes(f.dataset.filter)) { const raw = f.value.trim(), wrong = raw !== '' && !PRICE_RE.test(raw); bad ||= wrong; if (wrong) f.setAttribute('aria-invalid', 'true'); else f.removeAttribute('aria-invalid'); }
-    const note = form?.querySelector('[data-price-error]'); if (note) note.hidden = !bad;
-  };
-  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, fieldValue(f)])),...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
+  const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : f.value.trim()])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
   const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
   // Caché por versión de mercado (renderMarket la invalida): recalcular en cada clic disparaba el INP.
   let memo = new Map();
@@ -473,13 +463,7 @@ const readingOffers = (() => {
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       renderActive(v); renderRelax(v, visible);
-      const seeButton = root.querySelector('[data-catalogue-refine-apply]'); if (seeButton) { seeButton.textContent = 'Ver ' + noun(visible); seeButton.disabled = visible === 0; }
-      const refineNone = root.querySelector('[data-catalogue-refine-none]'); if (refineNone) refineNone.hidden = visible !== 0;
-      // Lector de pantalla: el recuento del cajón se anuncia una vez parado (300 ms), no en cada casilla.
-      const refineStatus = root.querySelector('[data-catalogue-refine-status]');
-      if (refineStatus) { clearTimeout(refineStatusTimer); refineStatusTimer = setTimeout(() => { const text = refineFrozen ? (visible ? noun(visible) + '.' : refineNone?.textContent || '') : ''; if (refineStatus.textContent !== text) refineStatus.textContent = text; }, 300); }
-      markPrices();
-      if (save && !refineFrozen) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
+      if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
       else if (!held && location.hash === restoredHash) {
         // #pagina fuera de rango: se corrige sin historial ni hashchange. Solo si el hash es el que se restauró: un
         // refresh (pageshow, intervalo de 60 s) entre `location.hash = X` y su hashchange reescribía la página del
@@ -606,7 +590,7 @@ const readingOffers = (() => {
     restoredHash = location.hash;
     const params = new URLSearchParams(location.hash.slice(1));
     currentPage = pageFromHash(params.get('pagina'));
-    for (const f of fields) { if (f.type === 'date' && f === document.activeElement) continue; const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }
+    for (const f of fields) { const v = params.get(f.dataset.filter) || (f.dataset.filter === 'orden' ? 'editorial' : ''); f.value = f.tagName === 'SELECT' && ![...f.options].some(o => o.value === v) ? (f.dataset.filter === 'orden' ? 'editorial' : '') : v; }
     for (const box of boxes) box.checked = params.getAll(box.dataset.facet).includes(box.value);
     // Enlaces antiguos con #novedad=N: el filtro se quitó (09/11) y equivale a «Publicado desde» hace N días.
     const rawLegacy = params.get('novedad') || '', legacy = /^[0-9]+$/.test(rawLegacy) ? Math.min(Number(rawLegacy), 36500) : 0, since = form?.querySelector('[data-filter="desde"]');
@@ -673,29 +657,21 @@ const readingOffers = (() => {
     const optionsFrom = name => FACETS.includes(name) ? boxes.filter(b => b.dataset.facet === name && !b.value.startsWith('sin-')).map(b => ({label: b.nextElementSibling.textContent, values: {[name]: b.value}})) : [...(fields.find(f => f.dataset.filter === name)?.options || [])].filter(o => o.value && !o.disabled).map(o => ({label: o.textContent, values: {[name]: o.value}}));
     const steps = [
       {key: 'grupo', question: '¿Qué tipo de libro buscas?', options: () => optionsFrom('grupo')},
-      {key: 'novedad', question: '¿Buscas algo recién publicado?', single: true, options: () => [
+      {key: 'novedad', question: '¿Buscas algo recién publicado?', options: () => [
         {label: 'Sí, de los últimos 30 días', values: {desde: new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10)}},
         {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
       {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
-      // Emoción (GPT r1-r3 09/12): solo cubre los libros con sinopsis clasificada, así que el test la pregunta cuando al
-      // menos la mitad de lo que queda lo está (el filtro voluntario no tiene umbral) y hay dos emociones con 5 libros
-      // o más; cada opción dice cuántos deja.
-      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Al elegir, se excluyen los libros sin emoción clasificada.', coverage: 0.5, min: 5, counts: true, options: () => optionsFrom('emocion')},
       {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
       {key: 'epoca', question: '¿De qué época?', options: () => optionsFrom('epoca')},
       {key: 'paginas', question: '¿Cuánto te apetece leer?', options: () => optionsFrom('paginas')},
       {key: 'formato', question: '¿Tienes un formato en mente?', options: () => optionsFrom('formato')},
       // El presupuesto se aplica al formato elegido antes (si lo hay), nunca mezclando Kindle y papel en silencio.
-      {key: 'precio_max', single: true, question: () => criteria.formato ? '¿Qué presupuesto prefieres en ' + optionsFrom('formato').find(o => o.values.formato === criteria.formato).label.toLocaleLowerCase('es') + '?' : '¿Qué presupuesto prefieres (en cualquier formato)?', options: () => [10, 20, 30].map(price => ({label: 'Hasta ' + price + ' €', values: {precio_max: String(price)}}))}
+      {key: 'precio_max', question: () => criteria.formato ? '¿Qué presupuesto prefieres en ' + optionsFrom('formato').find(o => o.values.formato === criteria.formato).label.toLocaleLowerCase('es') + '?' : '¿Qué presupuesto prefieres (en cualquier formato)?', options: () => [10, 20, 30].map(price => ({label: 'Hasta ' + price + ' €', values: {precio_max: String(price)}}))}
     ];
-    // Adaptativo: solo opciones que acotan lo que queda. Una faceta con menos de dos opciones reales se salta sin elegir
-    // por el lector (GPT 09/12: «Adultos» + «Me da igual» solo quitaría los libros sin edad, que siguen dentro). Las
-    // preguntas de sí o no (novedad, presupuesto: «single») sí valen con una opción: acotar ya es la decisión.
+    // Adaptativo: solo opciones que acotan lo que queda; una pregunta que no cambia nada se salta.
     const usable = step => {
-      const rest = cards.filter(card => matches(card, criteria)), left = rest.length;
-      if (step.coverage && rest.filter(card => cardCategories(card).some(c => c.startsWith(step.key + '-'))).length < step.coverage * left) return [];
-      const found = step.options().map(o => ({...o, n: cards.filter(card => matches(card, {...criteria, ...o.values})).length})).filter(o => o.n >= (step.min || 1) && o.n < left);
-      return found.length < (step.single ? 1 : 2) ? [] : found;
+      const left = cards.filter(card => matches(card, criteria)).length;
+      return step.options().filter(o => { const n = cards.filter(card => matches(card, {...criteria, ...o.values})).length; return n > 0 && n < left; });
     };
     const button = (label, action) => {
       const element = document.createElement('button'); element.type = 'button'; element.textContent = label;
@@ -716,7 +692,6 @@ const readingOffers = (() => {
       while (index < steps.length && !usable(steps[index]).length) index++;
       const status = document.createElement('p'); status.className = 'catalogue-quiz__progress'; status.setAttribute('role', 'status');
       const heading = document.createElement('h2'); heading.tabIndex = -1;
-      const note = document.createElement('p'); note.className = 'catalogue-quiz__note'; note.hidden = true;
       const choices = document.createElement('div'); choices.className = 'catalogue-quiz__choices';
       if (done) {
         // El test sigue abierto con los resultados aplicados.
@@ -726,9 +701,8 @@ const readingOffers = (() => {
       } else if (index < steps.length) {
         const question = steps[index].question;
         heading.textContent = typeof question === 'function' ? question() : question;
-        if (steps[index].note) { note.textContent = steps[index].note; note.hidden = false; }
         for (const option of [...usable(steps[index]), {label: 'Me da igual, continuar', values: {}}]) {
-          choices.append(button(steps[index].counts && option.n ? option.label + ' · ' + option.n.toLocaleString('es') : option.label, () => {
+          choices.append(button(option.label, () => {
             history.push({index, criteria: {...criteria}}); criteria = {...criteria, ...option.values}; index++; render();
           }));
         }
@@ -743,7 +717,7 @@ const readingOffers = (() => {
       if (history.length) actions.append(button('← Volver', () => { const previous = history.pop(); done = false; index = previous.index; criteria = previous.criteria; render(); }));
       actions.append(button('Empezar de nuevo', reset));
       status.hidden = !status.textContent;
-      panel.append(status, heading, note, choices, actions); heading.focus({preventScroll: true});
+      panel.append(status, heading, choices, actions); heading.focus({preventScroll: true});
     }
     quiz.addEventListener('toggle', () => { if (quiz.open && !started) { started = true; render(); } });
   }
@@ -765,25 +739,9 @@ const readingOffers = (() => {
   const refresh = () => { pruneOffers(); renderNovelty(); renderMarket(); if (ready) apply(false); };
   readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
-  // no-cache y no no-store (09/12): igual de fresco (revalida con ETag), pero en cada ficha siguiente es un 304 vacío
-  // en vez de volver a bajar ~150 KB de mercado.
-  if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => { /* The static catalogue stays available. */ }); refresh();
+  if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => { /* The static catalogue stays available. */ }); refresh();
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
-  if (form) {
-    // «Ocultar filtros» (escritorio): el botón va fuera del lateral, con los filtros activos a la vista; la preferencia
-    // se guarda en localStorage y en móvil (≤900 px) no se aplica: allí manda el botón «Filtros». Se monta antes de
-    // hidratar para que la preferencia se vea al cargar; pulsarlo no descarga el catálogo.
-    const layout = root.querySelector('.catalogue-layout'), sidebar = layout?.querySelector(':scope>.catalogue-sidebar'), countLine = layout?.querySelector('.catalogue-count-line');
-    if (sidebar && countLine) {
-      const KEY = 'catalogue-filters-hidden', toggle = document.createElement('button');
-      toggle.type = 'button'; toggle.className = 'catalogue-clear-link catalogue-filters-toggle'; sidebar.id ||= 'catalogue-sidebar'; toggle.setAttribute('aria-controls', sidebar.id);
-      const show = hidden => { layout.classList.toggle('is-filters-hidden', hidden); toggle.textContent = hidden ? 'Mostrar filtros' : 'Ocultar filtros'; toggle.setAttribute('aria-expanded', String(!hidden)); };
-      let stored = false; try { stored = localStorage.getItem(KEY) === '1'; } catch { /* sin almacenamiento */ }
-      show(stored); countLine.prepend(toggle);
-      toggle.addEventListener('click', () => { const hidden = !layout.classList.contains('is-filters-hidden'); show(hidden); try { if (hidden) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch { /* sin almacenamiento */ } });
-    }
-  }
   if (!hydrated) {
     // Controles usables desde el principio: lo que el lector marque mientras carga se aplica al terminar.
     enableControls(true);
@@ -799,7 +757,6 @@ const readingOffers = (() => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
         // La caja «Ir a la página» estática navega por sí sola: si hidratara, el paginador nuevo borraría lo tecleado.
         if (event.target.closest?.('[data-catalogue-jump]')) return;
-        if (event.target.closest?.('.catalogue-filters-toggle')) return;
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();
@@ -817,58 +774,16 @@ const readingOffers = (() => {
   if (form) {
     enableControls(true);
     const refineToggle = form.querySelector('[data-catalogue-refine-toggle]'), refine = form.querySelector('[data-catalogue-refine]');
-    const refineDialog = form.querySelector('[data-catalogue-refine-dialog]'), mobile = matchMedia('(max-width: 900px)');
-    if (refineToggle && refine && refineDialog?.showModal) {
-      // Cajón móvil (GPT r2): el mismo panel pasa al <dialog> (mismo <form>: reset, submit y listeners intactos).
-      // Abrir apila una entrada con la misma URL y congela el hash; los filtros se aplican detrás al momento.
-      // «Ver N» confirma: vuelve a esa entrada y escribe ahí el hash final. Cerrar, Escape y Atrás cancelan:
-      // vuelven y restauran el hash del momento de abrir (que no cambió) con la página que había.
-      const home = refine.parentNode, anchor = refine.nextSibling;
-      let closing = '';
-      const finish = mode => {
-        refineFrozen = false;
-        if (refineDialog.open) refineDialog.close();
-        home.insertBefore(refine, anchor);
-        refineToggle.setAttribute('aria-expanded', 'false');
-        if (mode === 'confirm') apply(); else restore();
-        refineToggle.focus();
-      };
-      const close = mode => {
-        if (!refineFrozen || closing) return;
-        closing = mode;
-        if (history.state?.catalogueRefine) history.back(); else { closing = ''; finish(mode); }
-      };
-      const open = () => {
-        if (refineFrozen || !mobile.matches) return;
-        history.pushState({ ...(history.state || {}), catalogueRefine: true }, '', location.href);
-        refineFrozen = true;
-        refineDialog.append(refine);
-        refineDialog.showModal();
-        refineToggle.setAttribute('aria-expanded', 'true');
-      };
-      window.addEventListener('popstate', event => {
-        if (refineFrozen) { const mode = closing || 'cancel'; closing = ''; finish(mode); return; }
-        // Adelante hasta la entrada del cajón ya cerrado: se vuelve atrás sin reabrirlo.
-        if (event.state?.catalogueRefine) history.back();
-      });
-      refineToggle.addEventListener('click', open);
-      refineDialog.querySelector('[data-catalogue-refine-close]')?.addEventListener('click', () => close('cancel'));
-      refine.querySelector('[data-catalogue-refine-apply]')?.addEventListener('click', () => close('confirm'));
-      refineDialog.addEventListener('cancel', event => { event.preventDefault(); close('cancel'); });
-      // Si el navegador cierra el diálogo por su cuenta (Escape repetido sin activación), cuenta como cancelar.
-      refineDialog.addEventListener('close', () => close('cancel'));
-      // Pasar a escritorio con el cajón abierto: se queda lo elegido y el panel vuelve a su sitio.
-      mobile.addEventListener('change', () => { if (!mobile.matches) close('confirm'); });
+    if (refineToggle && refine) {
+      const setRefine = open => { refine.toggleAttribute('data-open', open); refineToggle.setAttribute('aria-expanded', String(open)); };
+      refineToggle.addEventListener('click', () => setRefine(!refine.hasAttribute('data-open')));
+      // Escape cierra el panel móvil y devuelve el foco.
+      refine.addEventListener('keydown', event => { if (event.key === 'Escape' && getComputedStyle(refineToggle).display !== 'none') { event.preventDefault(); setRefine(false); refineToggle.focus(); } });
     }
     // Fechas al confirmar (change); «hasta» nunca antes de «desde».
     const from = form.querySelector('[data-filter="desde"]'), to = form.querySelector('[data-filter="hasta"]');
-    // Mientras se teclea, Chrome da por válida cada cifra del año (11/12/0002…) y lanza «change»: aplicar ahí, o
-    // corregir «hasta» con «desde», reescribía el campo a medio escribir y el mes tecleado se perdía (D7, 10/12).
-    // Solo cuenta un año de cuatro cifras, y la corrección «hasta ≥ desde» espera a salir del campo.
-    const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
-    const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || '1000-01-01'; from.max = to.value || '2100-12-31'; };
-    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => { markPrices(); if (partialDate(f)) return; linkDates(document.activeElement !== f); currentPage = 1; apply(); }));
-    [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
+    const linkDates = () => { if (!from || !to) return; if (from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || '1000-01-01'; from.max = to.value || '2100-12-31'; };
+    fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => { linkDates(); currentPage = 1; apply(); }));
     boxes.forEach(b => b.addEventListener('change', () => {
       currentPage = 1; apply();
       // Al elegir tipo se abre solo «Género».

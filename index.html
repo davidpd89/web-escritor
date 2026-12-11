@@ -424,7 +424,6 @@
        al pulsar Entrar (o pasados 5s sin pulsar) la foto final se abre en
        dos mitades que se separan a los lados y aparece esa Home. -->
   <noscript><style>html.v1 .intro{display:none}</style></noscript>
-  <style>.home-paths{box-sizing:border-box;max-width:76rem;margin:1.25rem auto 1.75rem;padding-inline:clamp(1rem,4vw,2rem)}.home-paths h2{margin:0 0 .75rem;font-size:clamp(1.2rem,2.6vw,1.55rem);line-height:1.25}.home-paths__grid{display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem;margin:0;padding:0;list-style:none}.home-paths__card{position:relative;box-sizing:border-box;min-width:0;padding:.875rem 1rem;border:1px solid var(--dp-home-rule,rgba(23,20,18,.2));border-radius:.625rem;background:var(--dp-home-paper-soft,#fbf9f4);color:var(--dp-home-ink,#1b1917);overflow-wrap:anywhere}.home-paths__link{display:flex;align-items:center;max-width:100%;min-height:44px;overflow-wrap:anywhere;hyphens:auto;color:inherit;font-size:1.05rem;font-weight:700;line-height:1.3;text-decoration:underline;text-underline-offset:.2em}.home-paths__link::after{content:"";position:absolute;inset:0;border-radius:.625rem}.home-paths__card p{margin:.125rem 0 0;font-size:.9rem;line-height:1.45;color:#5f5a54}.home-paths__card:focus-within{outline:3px solid var(--dp-home-sage-ink,#3d5747);outline-offset:3px}.home-paths__link:focus-visible{outline:none}@media (hover:hover){.home-paths__card:hover{border-color:var(--dp-home-sage-ink,#3d5747);background:var(--dp-home-sage,#dfe6dc)}}@media (min-width:360px){.home-paths__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.home-paths__card{padding:.75rem}}@media (min-width:960px){.home-paths__grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media print{.home-paths{display:none}}</style>
   <div class="intro" data-intro role="region" aria-label="Introducción animada">
     <div class="intro__stage">
       <!-- Single mp4 source only, deliberately no webm fallback: confirmed
@@ -534,7 +533,7 @@
               <span class="explore-row__body"><strong>Libros recomendados</strong><small>Catálogo de libros, editoriales y concursos.</small></span>
             </a>
             <button type="button" class="explore-row__toggle" aria-expanded="false" aria-controls="explore-children-recommendations-hub" aria-label="Mostrar más de Libros recomendados"><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><use href="/assets/iconos.svg#ibd6bb5"/></svg></button>
-            <div class="explore-children" id="explore-children-recommendations-hub" hidden><a href="/recomendaciones/">Catálogo de libros</a><a href="/recomendaciones/novedades-de-la-semana/">Novedades de la semana</a><a href="/recomendaciones/generos/">Géneros</a><a href="/recomendaciones/emociones/">Por emociones</a><a href="/recomendaciones/autores/">Autores</a><a href="/editoriales/">Editoriales</a><a href="/atlas-literario/">Atlas literario</a></div>
+            <div class="explore-children" id="explore-children-recommendations-hub" hidden><a href="/recomendaciones/">Catálogo de libros</a><a href="/recomendaciones/novedades-de-la-semana/">Novedades de la semana</a><a href="/recomendaciones/generos/">Géneros</a><a href="/recomendaciones/autores/">Autores</a><a href="/editoriales/">Editoriales</a><a href="/atlas-literario/">Atlas literario</a></div>
           </div>
           <div class="explore-item">
             <a class="explore-row" href="/herramientas/" data-preview="tools-hub">
@@ -630,7 +629,6 @@
                 <a href="/recomendaciones/">Catálogo de libros</a>
                 <a href="/recomendaciones/novedades-de-la-semana/">Novedades de la semana</a>
                 <a href="/recomendaciones/generos/">Géneros</a>
-                <a href="/recomendaciones/emociones/">Por emociones</a>
                 <a href="/recomendaciones/autores/">Autores</a>
                 <a href="/editoriales/">Editoriales</a>
                 <a href="/atlas-literario/">Atlas literario</a>
@@ -671,28 +669,6 @@
         </nav>
       </div>
     </div>
-
-    <nav class="home-paths" aria-labelledby="home-paths-title" data-home-paths>
-      <h2 id="home-paths-title">¿Qué buscas?</h2>
-      <ul class="home-paths__grid">
-        <li class="home-paths__card">
-          <a class="home-paths__link" href="/recomendaciones/" data-home-path="catalogo" data-goatcounter-click="home-path-catalogo" data-goatcounter-title="Portada: catálogo" aria-describedby="home-path-catalogo">Descubrir libros</a>
-          <p id="home-path-catalogo">Catálogo con filtros, autores, editoriales y novedades.</p>
-        </li>
-        <li class="home-paths__card">
-          <a class="home-paths__link" href="/libros/" data-home-path="novelas" data-goatcounter-click="home-path-novelas" data-goatcounter-title="Portada: novelas" aria-describedby="home-path-novelas">Mis novelas</a>
-          <p id="home-path-novelas">Obras publicadas, fragmentos, premios y firmas.</p>
-        </li>
-        <li class="home-paths__card">
-          <a class="home-paths__link" href="/herramientas/" data-home-path="escritura" data-goatcounter-click="home-path-escritura" data-goatcounter-title="Portada: escritura" aria-describedby="home-path-escritura">Recursos para escritores</a>
-          <p id="home-path-escritura">Herramientas gratuitas, concursos y lectores beta.</p>
-        </li>
-        <li class="home-paths__card">
-          <a class="home-paths__link" href="/comunidad/" data-home-path="comunidad" data-goatcounter-click="home-path-comunidad" data-goatcounter-title="Portada: comunidad" aria-describedby="home-path-comunidad">Comunidad lectora</a>
-          <p id="home-path-comunidad">Telegram, Discord y boletín de lecturas.</p>
-        </li>
-      </ul>
-    </nav>
 
     <section class="river-grid" aria-labelledby="river-title" data-river>
       <h2 id="river-title" class="sr-only">En la web</h2>
@@ -843,7 +819,7 @@
     </div>
     <div class="ft__nav">
       <nav aria-label="Obra"><details class="ft-group" name="ft-nav" open><summary><h2><span class="ft-group__title">Obra</span></h2><svg class="ft-group__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/iconos.svg#i3a9f43"/></svg></summary><div class="ft-group__links"><a href="/las-manecillas-del-recuerdo/">Las manecillas del recuerdo</a><a href="/libros/samuel-entre-mundos/">Samuel entre mundos</a><a href="/libros/#memoria-tierras-norte">La memoria de las tierras del norte</a></div></details></nav>
-      <nav aria-label="Leer y recursos"><details class="ft-group" name="ft-nav"><summary><h2><span class="ft-group__title">Leer y recursos</span></h2><svg class="ft-group__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/iconos.svg#i3a9f43"/></svg></summary><div class="ft-group__links"><a href="/cuaderno/">Cuaderno</a><a href="/recomendaciones/">Libros recomendados</a><a href="/recomendaciones/novedades-de-la-semana/">Novedades de la semana</a><a href="/recomendaciones/generos/">Géneros</a><a href="/recomendaciones/emociones/">Emociones</a><a href="/recomendaciones/autores/">Autores</a><a href="/recomendaciones/editoriales/">Editoriales del catálogo</a><a href="/editoriales/">Editoriales</a><a href="/atlas-literario/">Atlas literario</a><a href="/convocatorias-escritores/">Concursos</a><a href="/herramientas/">Herramientas</a><a href="/lectores-beta/">Lectores beta</a></div></details></nav>
+      <nav aria-label="Leer y recursos"><details class="ft-group" name="ft-nav"><summary><h2><span class="ft-group__title">Leer y recursos</span></h2><svg class="ft-group__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/iconos.svg#i3a9f43"/></svg></summary><div class="ft-group__links"><a href="/cuaderno/">Cuaderno</a><a href="/recomendaciones/">Libros recomendados</a><a href="/recomendaciones/novedades-de-la-semana/">Novedades de la semana</a><a href="/recomendaciones/generos/">Géneros</a><a href="/recomendaciones/autores/">Autores</a><a href="/recomendaciones/editoriales/">Editoriales del catálogo</a><a href="/editoriales/">Editoriales</a><a href="/atlas-literario/">Atlas literario</a><a href="/convocatorias-escritores/">Concursos</a><a href="/herramientas/">Herramientas</a><a href="/lectores-beta/">Lectores beta</a></div></details></nav>
       <nav aria-label="Información"><details class="ft-group" name="ft-nav"><summary><h2><span class="ft-group__title">Información</span></h2><svg class="ft-group__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/iconos.svg#i3a9f43"/></svg></summary><div class="ft-group__links"><a href="/empieza-aqui/">Empieza aquí</a><a href="/autor">Autor</a><a href="/prensa">Prensa</a><a href="/eventos">Eventos</a><a href="/redes-sociales/">Redes sociales</a><a href="/comunidad/">Comunidad</a><a href="/apoyar/">Apoyar el proyecto</a></div></details></nav>
       <nav aria-label="Legal"><details class="ft-group" name="ft-nav"><summary><h2><span class="ft-group__title">Legal</span></h2><svg class="ft-group__chevron" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="/assets/iconos.svg#i3a9f43"/></svg></summary><div class="ft-group__links"><a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a><a href="/ai/">Información para IA</a><a href="/accesibilidad/">Accesibilidad</a><a href="/recomendaciones/politica-de-recomendaciones/">Criterio editorial y afiliación</a><a href="/metodologia-editorial/">Metodología editorial</a></div></details></nav>
     </div>

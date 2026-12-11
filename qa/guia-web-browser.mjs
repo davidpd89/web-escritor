@@ -37,8 +37,6 @@ const OBLIGATORIOS = {
   editoriales: {exacto: true, escritorio: ['Guía de editoriales', 'Filtra', 'Las editoriales']},
   // Los días y los géneros de la semana dependen de lo que salga esa semana.
   'novedades-semana': {exacto: false, escritorio: ['Novedades de la semana', 'Día a día', 'Lo que viene']},
-  emociones: {exacto: true, escritorio: ['Libros por emoción', '¿Qué te apetece sentir?', 'Cómo los elegimos']},
-  emocion: {exacto: false, escritorio: ['Esta emoción', 'Por dónde empezar']},
   herramientas: {exacto: true, escritorio: ['Herramientas gratuitas', '¿Qué necesitas hacer?', 'Antes de abrir una']},
   herramienta: {exacto: true, escritorio: ['Para qué sirve', 'Empieza aquí', 'Cómo leer el resultado']},
   obras: {exacto: true, escritorio: ['Obras publicadas', 'Las manecillas del recuerdo', 'Samuel entre mundos', 'Antologías', 'Para lectores y prensa']},
@@ -59,7 +57,6 @@ const ZONAS = {
   '/recomendaciones/': 'catalogo',
   '/recomendaciones/autores/': 'autores',
   '/recomendaciones/editoriales/': 'sellos',
-  '/recomendaciones/emociones/': 'emociones',
   '/recomendaciones/generos/': 'generos',
   '/recomendaciones/novedades-de-la-semana/': 'novedades-semana',
 };
@@ -68,7 +65,6 @@ const FICHAS = {
   autor: ['/recomendaciones/autores/', /^\/recomendaciones\/autores\/[^/]+\/$/],
   genero: ['/recomendaciones/generos/', /^\/recomendaciones\/generos\/[^/]+\/$/],
   sello: ['/recomendaciones/editoriales/', /^\/recomendaciones\/editoriales\/[^/]+\/$/],
-  emocion: ['/recomendaciones/emociones/', /^\/recomendaciones\/emociones\/[^/]+\/$/],
 };
 const filtro = (process.env.GUIA_PAGINAS || '').split(',').map(s => s.trim()).filter(Boolean);
 for (const r of filtro) {

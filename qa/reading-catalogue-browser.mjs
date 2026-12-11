@@ -14,8 +14,6 @@ execFileSync(process.env.PYTHON || 'python', ['tests/test-reading-catalogue.py',
 const fixture = JSON.parse(await fs.readFile(fixturePath, 'utf8'));
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
 const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
-// El cajón móvil es modal: «Ver N libros» lo cierra y aplica (URL incluida), como haría el lector.
-const closeFilters = async page => { if (await page.evaluate(() => document.querySelector('[data-catalogue-refine-dialog]')?.open)) await page.locator('[data-catalogue-refine-apply]').click(); };
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 try {
   // Full static discovery and a failed enhancement must never hide books or
@@ -165,14 +163,9 @@ try {
     assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
     await page.waitForFunction(n => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,24), realCount);
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
-    await closeFilters(page);
-    // En móvil el envío va dentro del cajón cerrado (no visible): solo se prueba donde se ve.
-    const submit = page.getByRole('button', { name: 'Buscar libros', exact: true });
-    if (await submit.isVisible()) {
-      await submit.focus();
-      await page.keyboard.press('Enter');
-      assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
-    }
+    await page.getByRole('button', { name: 'Buscar libros', exact: true }).focus();
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
     await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo({ top: 0, behavior: 'instant' }); });
     await page.waitForFunction(() => window.scrollY === 0);
@@ -302,7 +295,6 @@ try {
   const href = await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href');
   await page.locator('input[data-facet="genero"][value="romantasy"]').uncheck(); await page.locator('input[data-facet="genero"][value="fantasia"]').check();
   assert.equal(await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href'), href);
-  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('TITULO');
   await page.locator('[data-filter="q"]').press('Enter');
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 1);
@@ -323,39 +315,14 @@ try {
   assert.equal(await page.locator('[data-catalogue-active]').isVisible(), false);
   assert.equal(await page.locator('[data-catalogue-clear]').isVisible(), false);
   await openFilters(page);
-  // Fecha tecleada cifra a cifra (D7, 10/12): con «desde» puesto, «hasta» perdía el mes mientras se escribía el año,
-  // porque cada cifra del año (0002…) ya es una fecha válida. Día = mes: el orden del campo depende del idioma de
-  // la interfaz del navegador (no del de la página) y así vale para dd/mm y mm/dd.
-  for (const [key, typed, iso] of [['desde', '01012020', '2020-01-01'], ['hasta', '12122026', '2026-12-12']]) {
-    const field = page.locator(`[data-filter="${key}"]`);
-    await field.click(); await page.keyboard.press('Home');
-    for (const ch of typed) await page.keyboard.type(ch, { delay: 40 });
-    assert.equal(await field.inputValue(), iso, `«${key}» tecleado cifra a cifra (${typed})`);
-  }
-  for (const key of ['desde', 'hasta']) await page.locator(`[data-filter="${key}"]`).fill('');
-  // Precio a mano: «12,5» vale; lo que no es un importe avisa en rojo y no filtra (D6, 10/12).
-  const priceMax = page.locator('[data-filter="precio_max"]');
-  await priceMax.fill('abc');
-  assert(await page.locator('[data-price-error]').isVisible(), 'aviso de precio sin formato');
-  assert.equal(await priceMax.getAttribute('aria-invalid'), 'true');
-  await priceMax.fill('12,5');
-  assert.equal(await page.locator('[data-price-error]').isVisible(), false);
-  await priceMax.fill('');
-  assert.equal(await page.locator('[data-price-range]').count(), 0, 'sin tramos de precio');
-  // «Ver 0 libros» no confirma (la salida está en el cajón): el tramo elegido tiene que dejar libros.
-  for (let i = 1, n = await page.locator('[data-filter="paginas"] option').count(); i < n; i++) {
-    await page.locator('[data-filter="paginas"]').selectOption({ index: i });
-    if (await page.locator('[data-catalogue-refine-apply]').isEnabled()) break;
-  }
-  await closeFilters(page);
+  await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
   await page.locator('[data-filter="q"]').fill('a');
-  assert.equal(await page.locator('.catalogue-chip').count(), 2);
+  // Solo las etiquetas de filtros activos: con 0 resultados, las sugerencias «Quitar…» también son .catalogue-chip.
+  assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 2);
   await page.getByRole('button', { name: 'Eliminar todos', exact: true }).click();
-  assert.equal(await page.locator('.catalogue-chip').count(), 0);
+  assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 0);
   assert.equal(await page.locator('[data-filter="paginas"]').inputValue(), '');
-  await openFilters(page);
   await page.getByRole('button', { name: 'Restablecer' }).click();
-  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('zzzz');
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 0);
   assert(await page.locator('[data-catalogue-empty]').isVisible());

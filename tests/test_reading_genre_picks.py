@@ -44,16 +44,14 @@ class GenrePicksTest(unittest.TestCase):
         self.assertIn('id="genre-start"', html)
         self.assertIn('href="#genre-start"', html)
         self.assertLess(html.index('id="genre-start"'), html.index('id="genre-context"'))
-        self.assertIn('class="reading-itinerary__why">Motivo de prueba número 0', html)
+        self.assertIn('class="genre-pick-why">Motivo de prueba número 0', html)
         self.assertNotIn('isbn-no-existe', html)
         label = builder._genre_label(c)
         self.assertIn('<h1>' + builder.esc('Libros de ' + label + ' recomendados: por dónde empezar'), html)
         self.assertIn('recomendados y novedades', html[html.index('<title>'):html.index('</title>')])
         start = html.index('id="genre-start"')
         block = html[start:html.index('</section>', start)]
-        self.assertEqual(block.count('<li class="reading-itinerary__step">'), len(chosen))
-        self.assertIn('<ul class="reading-itinerary__steps">', block)  # selección: sin orden ni etiquetas de progresión
-        self.assertNotIn('reading-itinerary__label', block)
+        self.assertEqual(block.count('<li>'), len(chosen))
         latest = html.find('id="genre-latest"')
         if latest != -1:
             rest = html[latest:html.index('</section>', latest)]
