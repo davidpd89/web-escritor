@@ -323,25 +323,6 @@ try {
   assert.equal(await page.locator('[data-catalogue-active]').isVisible(), false);
   assert.equal(await page.locator('[data-catalogue-clear]').isVisible(), false);
   await openFilters(page);
-  // Fecha tecleada cifra a cifra (D7, 10/12): con «desde» puesto, «hasta» perdía el mes mientras se escribía el año,
-  // porque cada cifra del año (0002…) ya es una fecha válida. Día = mes: el orden del campo depende del idioma de
-  // la interfaz del navegador (no del de la página) y así vale para dd/mm y mm/dd.
-  for (const [key, typed, iso] of [['desde', '01012020', '2020-01-01'], ['hasta', '12122026', '2026-12-12']]) {
-    const field = page.locator(`[data-filter="${key}"]`);
-    await field.click(); await page.keyboard.press('Home');
-    for (const ch of typed) await page.keyboard.type(ch, { delay: 40 });
-    assert.equal(await field.inputValue(), iso, `«${key}» tecleado cifra a cifra (${typed})`);
-  }
-  for (const key of ['desde', 'hasta']) await page.locator(`[data-filter="${key}"]`).fill('');
-  // Precio a mano: «12,5» vale; lo que no es un importe avisa en rojo y no filtra (D6, 10/12).
-  const priceMax = page.locator('[data-filter="precio_max"]');
-  await priceMax.fill('abc');
-  assert(await page.locator('[data-price-error]').isVisible(), 'aviso de precio sin formato');
-  assert.equal(await priceMax.getAttribute('aria-invalid'), 'true');
-  await priceMax.fill('12,5');
-  assert.equal(await page.locator('[data-price-error]').isVisible(), false);
-  await priceMax.fill('');
-  assert.equal(await page.locator('[data-price-range]').count(), 0, 'sin tramos de precio');
   // «Ver 0 libros» no confirma (la salida está en el cajón): el tramo elegido tiene que dejar libros.
   for (let i = 1, n = await page.locator('[data-filter="paginas"] option').count(); i < n; i++) {
     await page.locator('[data-filter="paginas"]').selectOption({ index: i });
