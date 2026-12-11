@@ -552,6 +552,18 @@ def firmas_deterministas(repo, run_id):
     return sorted(firmas)
 
 
+def pasos_fallidos(repo, run_id):
+    """«job: paso» de cada paso fallido de la ejecución, por la lista de jobs (sin leer registros, que cambian de
+    formato con la versión de gh). El fallo de content-index-check caía varias noches sin que el registro local dijera
+    qué paso lo tumbaba; [] si no se puede consultar."""
+    try:
+        jobs = gh_listas.rest_todas(lambda ruta: json.loads(gh('api', ruta)), f'repos/{repo}/actions/runs/{run_id}/jobs', 'jobs')
+    except Exception:  # noqa: BLE001 - diagnóstico: nunca cambia el resultado
+        return []
+    return [f'{job.get("name")}: {paso.get("name")}' for job in jobs for paso in job.get('steps') or []
+            if paso.get('conclusion') == 'failure']
+
+
 def anotar_fallo(firmas, entorno=None):
     """Deja la firma del fallo determinista en $RUNNER_TEMP/carga-fallo.json para el libro de la noche
     (scripts/noche.py: con el mismo código ni el reintento ni los relojes repiten la carga). Sin RUNNER_TEMP (local)
@@ -796,7 +808,14 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                 # Si main cambió el código de CI desde esta cabeza (un arreglo de pruebas a mitad de carga), repetir el
                 # mismo commit da el mismo fallo: se trae main a la rama y se valida la cabeza nueva desde cero.
                 remaining = timeout - (time.monotonic() - started)
-                cambios = main_cambio_qa(repo, sha) if qa_refreshes > 0 and remaining > MIN_REFRESH_BUDGET else []
+                puede_refrescar = qa_refreshes > 0 and remaining > MIN_REFRESH_BUDGET
+                cambios = main_cambio_qa(repo, sha)
+                if cambios and not puede_refrescar:
+                    # Sin refrescos (o sin tiempo) repetir el commit daría el mismo fallo contra el código viejo: la
+                    # PR de textos cayó así dos noches (#2087: refresco gastado, main trajo el arreglo después, y el
+                    # reintento volvió a fallar con el mismo commit). Se regenera desde main, no se repite.
+                    raise StaleMerge(f'{workflow} falló y main cambió {", ".join(cambios[:5])} desde esta cabeza; '
+                                     f'ya no se puede poner al día #{pr["number"]}: se regenera desde main')
                 if cambios:
                     print(f'REFRESH {workflow} ({result["databaseId"]}) falló y main cambió {", ".join(cambios[:5])}; '
                           'actualizo la rama con main y repito la CI', flush=True)
@@ -844,7 +863,9 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
                 if manual:
                     for context in contexts:
                         report_job(repo, sha, context, 'failure', url)
-                raise RuntimeError(f'{workflow} failed ({result["databaseId"]}); PR left open')
+                pasos = pasos_fallidos(repo, result['databaseId'])
+                raise RuntimeError(f'{workflow} failed ({result["databaseId"]}); PR left open'
+                                   + (f' [pasos: {"; ".join(pasos[:6])}]' if pasos else ''))
             if contexts:
                 # Una matriz (reflow 8 shards, más reintentos) pasa de la página de 30: el job buscado quedaba fuera.
                 jobs = gh_listas.rest_todas(lambda ruta: json.loads(gh('api', ruta)),
