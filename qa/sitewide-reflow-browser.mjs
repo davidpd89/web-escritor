@@ -213,6 +213,30 @@ async function measureOverflow(page) {
       return false;
     }
 
+    function clippedHorizontalRect(el, style, rect) {
+      let left = rect.left;
+      let right = rect.right;
+      if (style.position === 'fixed') return { left, right };
+      let needsPositioned = style.position === 'absolute';
+      let parent = el.parentElement;
+      while (parent && parent !== document.body) {
+        const ps = window.getComputedStyle(parent);
+        const establishes = ps.position !== 'static' || ps.transform !== 'none';
+        if (!needsPositioned || establishes) {
+          if (ps.overflowX === 'hidden' || ps.overflowX === 'clip') {
+            const pr = parent.getBoundingClientRect();
+            left = Math.max(left, pr.left);
+            right = Math.min(right, pr.right);
+            if (right - left <= 0) return null;
+          }
+          if (ps.position === 'fixed') return { left, right };
+          needsPositioned = ps.position === 'absolute';
+        }
+        parent = parent.parentElement;
+      }
+      return { left, right };
+    }
+
     function selectorFor(el) {
       if (el.id) return `#${CSS.escape(el.id)}`;
       const parts = [];
@@ -246,8 +270,13 @@ async function measureOverflow(page) {
       const rect = el.getBoundingClientRect();
       if (rect.width <= 0 || rect.height <= 0) continue;
 
-      const rightOverflow = rect.right / zoom - vw;
-      const leftOverflow = -(rect.left / zoom);
+      // Lo que recorta un antecesor con overflow-x hidden/clip no crea scroll
+      // horizontal: se mide solo la parte visible (respetando el bloque
+      // contenedor de los elementos absolutos; los fijos no se recortan).
+      const visible = clippedHorizontalRect(el, style, rect);
+      if (!visible) continue;
+      const rightOverflow = visible.right / zoom - vw;
+      const leftOverflow = -(visible.left / zoom);
       const overflow = Math.max(0, rightOverflow, leftOverflow);
       if (overflow > maxOverflow) maxOverflow = overflow;
       if (overflow > 1) {
