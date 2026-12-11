@@ -759,12 +759,43 @@ def visible_meta(text):
     return text if len(text) <= 160 else text[:157].rsplit(' ', 1)[0].rstrip('.,;:') + '…'
 
 
+def has_real_synopsis(b):
+    """La editorial dio sinopsis (breve o completa). Sin ella, `synopsis` cae en la descripción base de la carga
+    («Edición de X en castellano, en tapa blanda. Consta de N páginas. La editorial la incluye en…»), que no describe el libro."""
+    return bool(b.get('sinopsis_breve') or (b.get('sinopsis_tipo') != 'resumen_propio' and b.get('sinopsis_completa')))
+
+
+def edition_meta(b):
+    """Meta de una ficha sin sinopsis (79 % del catálogo el 11/12/2026): título, autoría y datos de la edición en un
+    texto que cabe entero en 160 caracteres, sin «…», y con el ISBN, que busca quien tiene el libro delante y que hace
+    única cada ficha. Solo hechos de la ficha. Cae en etapas: sin editorial, sin páginas, título más corto, autoría
+    «y otros» y, al final, título recortado por palabra."""
+    fmt = (b.get('formato_edicion') or '').replace('-', ' ')
+    pages = f"{b['numero_paginas']} páginas" if b.get('numero_paginas') else ''
+    publisher = b.get('editorial') or ''
+    isbn = f"ISBN {b['isbn13'].strip()}"
+    authors = [', '.join(b['autores'])] + ([b['autores'][0] + ' y otros'] if len(b['autores']) > 1 else [])
+    titles = short_titles(display_title(b['titulo']))
+    text = ''
+    for who in authors:
+        for name in titles:
+            for facts in ((fmt, pages, publisher), (fmt, pages), (fmt,), ()):
+                text = f"{name}, de {who}: " + ', '.join(x for x in (*facts, isbn) if x) + '.'
+                if len(text) <= 160:
+                    return text
+    who = authors[-1]
+    room = 160 - len(f", de {who}: {isbn}.")
+    return f"{clip_words(titles[-1], max(room, 20))}, de {who}: {isbn}."
+
+
 def book_meta_description(data, b):
     """Descripción meta única: si otra ficha publicada comparte el texto editorial
     (sagas con la misma contracubierta) en lo que se ve de la meta, se antepone el título.
 
     Se compara la meta visible (visible_meta), no un prefijo fijo: el 07/12/2026 dos tomos de una saga diferían
     entre el corte en palabra y el carácter 157, salieron iguales y tumbaron la PR de datos entera (#1926)."""
+    if not has_real_synopsis(b) and b.get('autores') and (b.get('isbn13') or '').strip():
+        return edition_meta(b)
     books = published_books(data)
     key = cached(data, 'published_key', lambda: tuple(x['id'] for x in books))
     if _SHARED_META.get('key') != key:
