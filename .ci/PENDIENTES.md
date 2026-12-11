@@ -57,7 +57,7 @@ IDs de Amazon por zona y altas en otras tiendas: APLAZADO por David (11/12) hast
 Encargo 11/12 (David aprobó las cuatro):
 - [~] 1. Ningún clic perdido: formatos (caso «Sigue adelante», Cisco García, sin Kindle; Audible no mostrado), enlaces con código, enlaces de prueba/suscripción Audible y Kindle Unlimited (lo visible, propuesta para David antes de publicar). samuel, .worktrees/ia-formatos.
 - [ ] 2. Novedades a tiempo con portada y texto (tras la 1: mismo código).
-- [~] 3. Redes: que publiquen solas con enlace de afiliado (le importa el código, no las visitas a la web). davidpd.
+- [x] 3. Redes (11/12): publican solas con davidporto-21; arreglado pin del collage 05/12 y reintento de X (RRSS 8dbf9998). Quedan: David (enlace de la bio de Instagram; llevar el arreglo de X al portátil con ENVIAR_ARREGLOS_AL_PORTATIL.bat y 6_TRAER_ARREGLOS.bat; abrir en el móvil un enlace de collage). Nuestros: Discord, respuestas con enlace y fijados sin revisar; collages enlazan a búsqueda de varios ISBN que quizá no abra en la app.
 - [ ] 4. Calidad de lo publicado, corrigiendo por clase (tras la 1).
 
 - [~] codex: falso «sin sesión de GPT» en 9240 (debe recuperarse solo; ntfy solo si hace falta David) y Edge con dos pestañas de GPT ociosas.
