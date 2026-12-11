@@ -297,11 +297,11 @@ def extract(answer):
     return None
 
 
-def converse(p, port, wait_min, send=None):
-    """Respuesta del autor tras hasta REPAIR_TURNS correcciones: (texto, errores) del último turno válido."""
+def converse_with(p, port, wait_min, send, check, prompt, proceso):
+    """Ficha (autor o editorial) tras hasta REPAIR_TURNS correcciones y, en instant, una revisión: (texto, errores)."""
     send = send or rt.chat
     # rt.chat llama a instant_power al abrir la pestaña: el modo sale de config/gpt-modos.json.
-    rt.instant_power = high_power if gpt_modo('textos-autor') == 'high' else INSTANT_POWER
+    rt.instant_power = high_power if gpt_modo(proceso) == 'high' else INSTANT_POWER
     result = {'text': None, 'errors': ['sin respuesta']}
     reviewing = []
 
@@ -309,17 +309,17 @@ def converse(p, port, wait_min, send=None):
         t = extract(answer)
         if reviewing:
             # La revisión solo sustituye a la ficha ya válida si vuelve entera y sin errores.
-            text, errors = validate(p, t) if t is not None else (None, ['sin JSON'])
+            text, errors = check(p, t) if t is not None else (None, ['sin JSON'])
             if text is not None and not errors and text.get('identificado') is not False:
                 result['text'] = text
             return None
         if t is None:
             result['errors'] = ['respuesta sin JSON']
             return None if n > REPAIR_TURNS else 'Devuelve otra vez la respuesta completa en un único bloque ```json con el objeto pedido.'
-        text, errors = validate(p, t)
+        text, errors = check(p, t)
         if text is not None and (not errors or result['text'] is None or len(errors) <= len(result['errors'])):
             result.update(text=text, errors=errors)
-        if not errors and text.get('identificado') is not False and gpt_modo('textos-autor') == 'instant':
+        if not errors and text.get('identificado') is not False and gpt_modo(proceso) == 'instant':
             reviewing.append(True)
             print(f'  turno {n + 1}: revisión', flush=True)
             return REVIEW_PROMPT
@@ -329,8 +329,12 @@ def converse(p, port, wait_min, send=None):
         return ('Algunos campos no pasan el control. Corrígelos con las mismas reglas y vuelve a enviar el objeto COMPLETO '
                 'en un único bloque ```json:\n' + '\n'.join('- ' + e for e in errors))
 
-    send(build_prompt(p), port, wait_min, follow_up)
+    send(prompt, port, wait_min, follow_up)
     return result['text'], result['errors']
+
+
+def converse(p, port, wait_min, send=None):
+    return converse_with(p, port, wait_min, send, validate, build_prompt(p), 'textos-autor')
 
 
 def save(p, text, errors, state, out=OUT):
