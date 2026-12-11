@@ -62,6 +62,10 @@ Encargo 11/12 (David aprobó las cuatro):
 
 - [~] codex: falso «sin sesión de GPT» en 9240 (debe recuperarse solo; ntfy solo si hace falta David) y Edge con dos pestañas de GPT ociosas.
 
+Aprobado 11/12 (en cola, tras codex):
+- [ ] Avisos ntfy: solo lo que necesite la mano de David, una vez; lo demás se arregla solo.
+- [ ] RAM: qué se queda abierto sin hacer nada (no solo ChatGPT).
+
 Visto hoy (11/12):
 - [ ] «Content parity — Libros + Manecillas» rojo en main desde #2101 (07:57 UTC; runs 48740647786 y 48758743844):
   `qa/content-parity-manecillas.mjs:94` «portada: preload no es responsive». Causa probable: la reversión se llevó el
