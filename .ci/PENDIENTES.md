@@ -54,6 +54,12 @@ IDs de Amazon por zona y altas en otras tiendas: APLAZADO por David (11/12) hast
 - [x] Limpieza (11/12): 18 worktrees fuera, +7 GB (35 GB libres). .ci/limpieza-worktrees-2026-12-11.md. Falta decidir sobre los que tienen commits sin subir (mirar cajon, diurna, editoriales).
 - [~] portodiaz: SEO que no se ve (.worktrees/ia-ci).
 
+Encargo 11/12 (David aprobó las cuatro):
+- [~] 1. Ningún clic perdido: formatos (caso «Sigue adelante», Cisco García, sin Kindle; Audible no mostrado), enlaces con código, enlaces de prueba/suscripción Audible y Kindle Unlimited (lo visible, propuesta para David antes de publicar). samuel, .worktrees/ia-formatos.
+- [ ] 2. Novedades a tiempo con portada y texto (tras la 1: mismo código).
+- [~] 3. Redes: que publiquen solas con enlace de afiliado (le importa el código, no las visitas a la web). davidpd.
+- [ ] 4. Calidad de lo publicado, corrigiendo por clase (tras la 1).
+
 Visto hoy (11/12):
 - [ ] «Content parity — Libros + Manecillas» rojo en main desde #2101 (07:57 UTC; runs 48740647786 y 48758743844):
   `qa/content-parity-manecillas.mjs:94` «portada: preload no es responsive». Causa probable: la reversión se llevó el
