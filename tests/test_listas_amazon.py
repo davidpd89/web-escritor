@@ -52,6 +52,16 @@ class ListasAmazonTest(unittest.TestCase):
         self.assertIn('<span class="catalogue-list-buy__fmt">Tapa blanda · 15,00 €</span> en Amazon', html)
         self.assertIn('aria-label="Comprar «Prueba: un subtítulo» en Amazon · Tapa blanda · 15,00 € (otra pestaña)"', html)
 
+    def test_every_new_tab_link_names_the_new_tab(self):
+        original = m.amazon_destination
+        m.amazon_destination = lambda _b: 'https://www.amazon.es/dp/B0TEST12345?tag=davidporto-21'
+        try:
+            html = m.list_book(libro(), '2026-12-11', 'x', new_tab=True)
+        finally:
+            m.amazon_destination = original
+        for enlace in re.findall(r'<a [^>]*target="_blank"[^>]*>', html):
+            self.assertIn('otra pestaña', enlace)
+
     def test_without_amazon_link_the_title_opens_the_ficha(self):
         b = libro()
         original = m.amazon_destination

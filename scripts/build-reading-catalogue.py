@@ -3004,7 +3004,7 @@ def list_book(b, anchor, metadata, extra='', upcoming=False, new_tab=False):
         label = 'Comprar «' + b['titulo'] + '» en Amazon' + suffix + ' (otra pestaña)'
     return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(b['titulo']) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span></a><p>' + metadata + '</p>' + extra
             + '<p class="catalogue-list-actions"><a class="catalogue-list-buy" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(label) + '">' + text + ' <span aria-hidden="true">↗</span></a>'
-            + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(b['titulo']) + '">Ver ficha</a></p></li>')
+            + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(b['titulo']) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
 
 
 def _book_items(selected, notes=None, anchor=None):
