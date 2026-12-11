@@ -91,6 +91,14 @@ Visto hoy (11/12):
 - Fichas sin sinopsis (18 278 de 23 137): explicadas el 11/12, esperando su decisión. No poner noindex sin ella.
   - [ ] Antes de decidir: medir en GSC cuántas visitas reciben y cuántas sinopsis se pueden conseguir de fuentes legítimas.
 
+- 11/12 13:50, David: «vamos con 2, 3, 4 y 5». [~] portodiaz prepara el material en `C:\GIT\web-escritor\.ci\ronda-filtros\`.
+- C6 (es DENTRO de la página de cada libro): para luego, con calma.
+- [ ] C7 APROBADO («todo lo que lleve a Amazon es bueno»): título a Amazon en autor y género, formato junto al precio.
+  La portada sigue llevando a la ficha y los 4 formatos se quedan. Tras #2112; enseñar captura antes de publicar.
+- POSICIONAMIENTO DELEGADO entero (sinopsis, APIs, textos, repos públicos): decidir e implementar sin preguntar.
+  [~] davidpd (arranca 14:41), .worktrees/ia-sinopsis. Sustituye la espera de decisión sobre fichas sin sinopsis.
+- [x] C1: PR #2115 con auto-merge. [x] SEO invisible: #2108 fusionada.
+
 ## A) Se puede hacer ya sin David (por efecto en ingresos y estabilidad)
 
 - [ ] A1. `main` en rojo desde #2103 en «Recommendations browser QA»: `catalogue-mobile-discovery` (1097 px frente a 1000) y `guia-web-browser` (pasos de inicio). Ajustar las pruebas, no el aspecto. Run 48758743909.
