@@ -592,8 +592,9 @@ html.v1 .catalogue-layout>.catalogue-searchbar{margin:1.25rem 0 1.25rem;}
 /* Hub móvil: la miga «Inicio / Libros recomendados» repite la pestaña «Catálogo» de encima (Casa del Libro tampoco la
    muestra en listados móviles); el BreadcrumbList del JSON-LD se queda. Primera portada por encima de 400 px. */
 @media(max-width:600px){html.v1 .reading-catalogue.recommendations-hub>.book-breadcrumb{display:none;}html.v1 .reading-catalogue.recommendations-hub{padding-top:.75rem;}}
-/* Hub móvil: los flotantes de asistente y guía tapaban los «Ver en Amazon» de la rejilla; siguen en el menú Explorar (/asistente/) y en el pie. */
-@media(max-width:600px){html.v1:has(main.reading-catalogue.recommendations-hub) :is(.assistant-widget,.dp-guia-boton,.dp-guia-aviso){display:none;}}
+/* Hub: los flotantes de asistente, guía y Telegram tapaban los «Ver en Amazon» de la rejilla (móvil) y el filtro «Edad»
+   y la 4.ª tarjeta (escritorio). Siguen en el menú Explorar (/asistente/), en el pie y en RRSS (revisión GPT 11/12). */
+html.v1:has(main.reading-catalogue.recommendations-hub) :is(.assistant-widget,.dp-guia-boton,.dp-guia-aviso,.dp-telegram-fab){display:none;}
 @media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem 2rem;scroll-padding-inline:2rem;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 2rem),transparent);}}
 html.v1 main.reading-catalogue .catalogue-filters{margin:0;padding:0 1.5rem 0 0;}
 html.v1 main.reading-catalogue .catalogue-results-head{padding:0;margin:0;}
@@ -629,3 +630,15 @@ html.v1 .rl-book__price+a.rl-book__shop.catalogue-buy-link{margin-top:8px;}
 }
 /* En la pestaña «Novedades» todas lo son: la etiqueta sobre la portada se quita (revisión GPT 11/12). */
 html.v1 [data-vista="novedades"] .rl-book__meta .catalogue-novelty[data-estado="novedad"]{display:none;}
+/* Hub en escritorio: la primera fila de libros sube ~95 px (CTA de 845 a ~750 en 1366x900) sin tocar H1, columnas
+   ni botones: sin miga (Casa del Libro y Bookshop no la ponen en el hub; queda en el JSON-LD), cabecera sin raya
+   y márgenes y portada más justos (revisión GPT High 11/12). */
+@media(min-width:601px){
+  html.v1 .reading-catalogue.recommendations-hub>.book-breadcrumb{display:none;}
+  html.v1 .reading-catalogue.recommendations-hub{padding-top:.5rem;}
+  html.v1 .recommendations-hub .catalogue-hero{padding-bottom:.25rem;border-bottom:0;}
+  html.v1 .recommendations-hub .catalogue-hero>p:last-child{margin-top:.35rem;}
+  html.v1 .recommendations-hub .catalogue-layout>.catalogue-searchbar{margin:.75rem 0 .75rem;}
+  html.v1 .recommendations-hub .catalogue-count-line{margin-bottom:.5rem;}
+  html.v1 .recommendations-hub .rl-book__cover{height:208px;}
+}
