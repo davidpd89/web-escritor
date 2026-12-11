@@ -30,7 +30,7 @@ class Caja:
     def first(self):
         return self
 
-    def click(self):
+    def click(self, timeout=None):
         pass
 
     def wait_for(self, timeout):
@@ -96,6 +96,9 @@ class Pagina:
         self.reloj.t += ms / 1000
 
     def evaluate(self, js, sel):
+        if js == meta.VER_RAW:
+            self.raw_pedido = getattr(self, 'raw_pedido', 0) + 1
+            return 0
         if not self.visibles:
             return {'n': 0, 't': ''}
         pasos = self.visibles[-1]
@@ -158,6 +161,15 @@ class MetaWeb(unittest.TestCase):
         self.assertEqual(vistas, [(1, '{"fichas": []} uno'), (2, '{"fichas": []} dos')])
         self.assertTrue(pagina.cerrada)
         pw.chromium.connect_over_cdp.assert_called_once_with('http://127.0.0.1:9265', timeout=15000)
+
+    def test_pide_el_texto_en_bruto_del_json_que_meta_dibuja_como_arbol(self):
+        """11/12: Meta AI mostraba «JSON{"fichas":[{3 keys}]}» y todos los lotes se rechazaban como «sin respuesta»."""
+        reloj = Reloj()
+        pagina = Pagina(reloj, ['{"fichas": []}'])
+        self.correr(pagina, reloj, lambda r, n: None)
+        self.assertGreaterEqual(pagina.raw_pedido, 1)
+        self.assertIn('ur-json-tree-toolbar__button', meta.VER_RAW)
+        self.assertIn("'raw'", meta.VER_RAW)
 
     def test_respuesta_vacia_falla_y_cierra(self):
         reloj = Reloj()

@@ -49,6 +49,17 @@ LEER = '''(sel) => {
   copia.querySelectorAll('[data-testid="thinking-status"], [data-testid*="reasoning"], button').forEach(e => e.remove());
   return {n: todas.length, t: copia.innerText.trim()};
 }'''
+# 11/12: Meta AI dibuja la respuesta JSON como un árbol plegado («JSON{"fichas":[{3 keys}]}»), sin el texto: todos los lotes
+# salían «sin respuesta» y se rechazaban. El botón «Raw» de la cabecera del bloque devuelve el texto completo.
+VER_RAW = '''(sel) => {
+  const todas = document.querySelectorAll(sel);
+  if (!todas.length) return 0;
+  let n = 0;
+  todas[todas.length - 1].querySelectorAll('.ur-json-tree-toolbar__button').forEach(b => {
+    if (b.textContent.trim().toLowerCase() === 'raw' && !b.classList.contains('ur-json-tree-toolbar__button--active')) { b.click(); n++; }
+  });
+  return n;
+}'''
 GENERANDO = 'button[aria-label*="Detener" i], button[aria-label*="Stop" i], [data-testid*="stop" i]'
 ESTABLE_S = 6       # la respuesta no cambia durante este tiempo y no hay botón de detener: terminada
 SIN_SESION = ('Iniciar sesión', 'Log in')
@@ -131,6 +142,7 @@ def _esperar_respuesta(page, previas, plazo_s, sitio=SITIOS['meta']):
     texto, desde = '', time.time()
     while time.time() < fin:
         page.wait_for_timeout(1500)
+        page.evaluate(VER_RAW, sitio.respuesta)
         r = page.evaluate(LEER, sitio.respuesta)
         if r['n'] <= previas:
             continue
@@ -144,7 +156,11 @@ def _esperar_respuesta(page, previas, plazo_s, sitio=SITIOS['meta']):
 
 def _enviar(page, texto, sitio=SITIOS['meta']):
     caja = page.locator(sitio.compositor).first
-    caja.click()
+    try:
+        caja.click(timeout=15000)
+    except Exception:  # noqa: BLE001 - el compositor se cambia por el real al hidratar la página: una segunda vez basta
+        page.wait_for_timeout(3000)
+        page.locator(sitio.compositor).first.click()
     # insert_text no pasa por el portapapeles, que comparten los demás bucles del equipo.
     page.keyboard.insert_text(texto)
     page.wait_for_timeout(500)
