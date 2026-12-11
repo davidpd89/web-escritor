@@ -1664,16 +1664,21 @@ def audible_trial(b, by_format):
 
 
 def format_box(b, compact=False, anchor=None):
-    """Los cuatro formatos siempre en el mismo orden.
+    """Formatos de Amazon: primero los comprobados, después los demás.
 
     Precio de Amazon cuando el barrido lo comprobó. El formato de esta edición (ISBN) existe siempre: sin precio
     comprobado lleva a la búsqueda por ISBN. Los demás formatos sin comprobar no se marcan como «no disponible»
     (que el barrido no los encontrase no prueba que no existan): se ofrecen como búsqueda en su sección de Amazon.
+
+    11/12 (GPT High; Casa del Libro, Bookshop y Amazon no dan casilla a lo no confirmado): casillas por prioridad
+    (con precio, ficha sin precio, búsqueda por ISBN) y BOX_ORDER dentro de cada grupo; en la ficha, las búsquedas
+    genéricas bajan a una línea de texto «Buscar otros formatos» si hay al menos una casilla comprobada. Antes la
+    primera casilla en móvil podía ser «Tapa dura · Buscar» con la tapa blanda con precio detrás.
     """
     by_format = {o['formato']: o for o in purchase_formats(b)}
     main = None if compact else primary_format(b)
     own = b.get('formato_edicion')
-    cells = []
+    cells, ranks, others = [], [], []
     for f in BOX_ORDER:
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
@@ -1689,16 +1694,28 @@ def format_box(b, compact=False, anchor=None):
             badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
             said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
             cells.append(f'<li><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" data-format-link="{kind}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said}{hint}</span></a></li>')
+            ranks.append(0 if o.get('precio_centimos') else 2 if searched else 1)
         elif (search := amazon_format_search(b, f)):
+            others.append(f'<a data-missing-format="{f}" data-format-link="busqueda" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer">{FORMATS[f]}<span class="sr-only"> (otra pestaña)</span></a>')
             cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" data-format-link="busqueda" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>Buscar</strong><span class="sr-only"> en Amazon, sin precio comprobado (otra pestaña)</span></a></li>')
+            ranks.append(3)
         else:
             cells.append(f'<li><span class="catalogue-format is-missing" data-missing-format="{f}"><span>{FORMATS[f]}</span> <strong aria-hidden="true">—</strong><span class="sr-only">: sin precio comprobado en Amazon</span></span></li>')
+            ranks.append(4)
+    # sorted es estable: dentro de cada grupo se conserva BOX_ORDER.
+    cells = [c for _, c in sorted(zip(ranks, cells), key=lambda p: p[0])]
+    more = ''
+    if not compact and min(ranks) < 3:
+        # Con alguna casilla comprobada, lo no comprobado es texto secundario, no una casilla gris que compite.
+        cells = cells[:sum(r < 3 for r in ranks)]
+        if others:
+            more = '<p class="catalogue-formats__more">Buscar otros formatos en Amazon: ' + ' · '.join(others) + '</p>'
     if compact:
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' en Amazon, sin precio comprobado (otra pestaña)', ', sin precio comprobado (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
     heading = '' if compact else '<h2>Formatos y precios en Amazon</h2>'
     trial = '' if compact else audible_trial(b, by_format)
-    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial + '</section>'
+    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + more + trial + '</section>'
 
 
 MONTHS_ES = ('', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
