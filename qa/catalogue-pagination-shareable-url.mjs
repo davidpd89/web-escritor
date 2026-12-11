@@ -65,7 +65,7 @@ try {
   const relax=empty.locator('.catalogue-relax button').first();
   await relax.waitFor({state:'visible',timeout:10000}).catch(()=>{});
   assert.equal(await relax.count(),1,`${route}: cero resultados sin sugerencia de filtro que quitar`);
-  assert.match(await relax.textContent(),/^Quitar «.+» · \d{1,3}(?:\.\d{3})* \S+$/,`${route}: sugerencia con texto inesperado`);
+  assert.match(await relax.textContent(),/^Quitar «.+» · \d+ \S+$/,`${route}: sugerencia con texto inesperado`);
   // El lector de pantalla se entera por el recuento (role=status), no solo por los botones.
   assert.match(await empty.locator('[data-catalogue-count]').textContent(),/para ampliar la búsqueda$/,`${route}: las sugerencias no se anuncian`);
   await relax.click();

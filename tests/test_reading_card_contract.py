@@ -50,20 +50,6 @@ class CardContractTest(unittest.TestCase):
         self.assertTrue(m.card_title(long).endswith('…'))
         self.assertEqual(m.card_title({'titulo': 'Coraline'}), 'Coraline')
         self.assertEqual(m.card_title({'titulo': 'Alas de sangre: edición coleccionista con cantos tintados y más'}), 'Alas de sangre')
-        # Título comercial con varios «:» y paréntesis desparejados: la obra, no media frase de reclamo.
-        reclamo = ('Último baile en Salzburgo: ¡No te pierdas este irresistible cozy mystery donde un antiguo robo '
-                   'sacude a la alta sociedad! ... de Miss Ashford, Libro 4): 54 (Harper +)')
-        self.assertEqual(m.card_title({'titulo': reclamo}), 'Último baile en Salzburgo')
-
-    def test_title_parts_split_only_long_commercial_titles(self):
-        largo = 'Último baile en Salzburgo: ¡No te pierdas este irresistible cozy mystery de la alta sociedad!'
-        self.assertEqual(m.title_parts(largo), ('Último baile en Salzburgo', '¡No te pierdas este irresistible cozy mystery de la alta sociedad!'))
-        self.assertEqual(m.title_parts('Dune: Mesías'), ('Dune: Mesías', ''))
-        cifra = '2001: Una odisea del espacio y otras historias del futuro lejano de siempre'
-        self.assertEqual(m.title_parts(cifra), (cifra, ''))
-        h1 = m.heading(largo)
-        self.assertTrue(h1.startswith('<h1>Último baile en Salzburgo<span class="sr-only">: </span><span class="catalogue-subtitle">'))
-        self.assertEqual(m.heading('Coraline'), '<h1>Coraline</h1>')
 
     def test_synopsis_shorter_with_badge(self):
         book = {'descripcion_breve': 'palabra ' * 80, 'fecha_publicacion': '2026-11-20'}
@@ -76,27 +62,17 @@ class CardContractTest(unittest.TestCase):
         self.assertIn(f"isNew(label.dataset.releaseLabel, '{m.NOVELTY_DAYS}')", js)
 
     def test_published_cards_respect_the_contract(self):
-        # D9 (10/12): tarjeta de librería. Portada y título llevan a la ficha; Amazon, enlace discreto aparte.
         pages = [ROOT / 'recomendaciones/index.html', *sorted(ROOT.glob('recomendaciones/pagina/*/index.html'))]
         html = '\n'.join(page.read_text(encoding='utf-8') for page in pages)
-        cards = [c.split('</li>', 1)[0] for c in html.split('<li data-catalogue-book')[1:]]
+        cards = html.split('<li class="catalogue-card"')[1:]  # cada tarjeta lleva listas anidadas: se corta por la siguiente
         self.assertGreater(len(cards), 100)
         for card in cards:
-            self.assertIn('class="rl-book"', card.split('>', 1)[0])
-            title = re.search(r'<h3 class="rl-book__title"><a href="([^"]+)"[^>]*>(.*?)</a></h3>', card, re.S)
-            self.assertTrue(title.group(1).startswith('/recomendaciones/libros/'), title.group(1))
-            visible = re.sub(r'<span class="sr-only">.*?</span>', '', title.group(2), flags=re.S)
-            text = re.sub(r'<[^>]+>', '', visible)
-            self.assertLessEqual(len(m.html.unescape(text).strip()), m.CARD_TITLE_CHARS + 1, text)
-            cover = re.search(r'<a class="rl-book__cover" href="([^"]+)"', card)
-            self.assertEqual(cover.group(1), title.group(1))
-            author = re.search(r'<p class="rl-book__author">(.*?)</p>', card, re.S).group(1)
-            self.assertLessEqual(author.count('<a ') + author.count('rl-book__more'), 2, author)
-            shop = re.search(r'<a class="rl-book__shop catalogue-buy-link" href="[^"]+"[^>]*rel="([^"]+)"', card)
-            if shop:
-                self.assertIn('sponsored', shop.group(1))
-            for gone in ('catalogue-card__description', 'data-purchase-format=', 'catalogue-tags'):
-                self.assertNotIn(gone, card)
+            title = re.search(r'<h3><a [^>]*>(.*?)</a></h3>', card, re.S).group(1)
+            self.assertLessEqual(len(m.html.unescape(title)), m.CARD_TITLE_CHARS + 1, title)
+            tags = re.search(r'<ul class="catalogue-tags catalogue-tags--compact">(.*?)</ul>', card, re.S)
+            self.assertLessEqual(tags.group(1).count('<li>') if tags else 0, m.CARD_TAGS)
+            self.assertEqual(card.count('data-purchase-format=') + card.count('data-missing-format='), 4)
+            self.assertIn('>Ver ficha</a>', card)
 
     def test_published_detail_pages_respect_the_contract(self):
         # Antes lo hacía el navegador libro a libro (más de 15 min en CI); aquí cubre todas las fichas en segundos.

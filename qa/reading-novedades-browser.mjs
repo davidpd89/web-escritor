@@ -27,7 +27,7 @@ const extract = cards => cards.map(card => ({
   id: card.dataset.bookId, hasDates: card.dataset.dates !== undefined,
   dates: card.dataset.dates === undefined ? [card.dataset.published || ''] : card.dataset.dates.split(/\s+/).filter(Boolean),
   published: card.dataset.published || '', month: card.dataset.publishedMonth || '', year: card.dataset.year || ''}));
-const visible = page => page.$$eval('[data-catalogue-grid] > [data-catalogue-book]:not([hidden])', extract);
+const visible = page => page.$$eval('.catalogue-grid > [data-catalogue-book]:not([hidden])', extract);
 const allCards = page => page.$$eval('[data-reading-catalogue] [data-catalogue-book]', extract);
 const current = page => page.$$eval('[data-catalogue-view][aria-current="true"]', links => links.map(a => a.dataset.catalogueView));
 const count = async page => Number(((await page.locator('[data-catalogue-count]').innerText()).match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, ''));
@@ -208,7 +208,7 @@ try {
   assert.ok(entering.every(id => !firstBefore.has(id)), 'medianoche: antes ya se veían libros de mañana');
   const historyBefore = await page.evaluate(() => history.length);
   await page.clock.fastForward(61000);
-  await page.waitForFunction(n => Number((document.querySelector('[data-catalogue-count]')?.textContent.replace(/\./g, '').match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, '')) === n, expected.length, {timeout: 10000});
+  await page.waitForFunction(n => Number((document.querySelector('[data-catalogue-count]')?.textContent.match(/^[\d.\s]+/)?.[0] || '').replace(/\D/g, '')) === n, expected.length, {timeout: 10000});
   // Tras la medianoche van primero los libros con una edición de hoy (freshDate = hoy).
   const todays = expected.filter(b => weekOf(b, today) === today).map(b => b.id), todaySet = new Set(todays);
   const firstAfter = (await visible(page)).map(b => b.id);

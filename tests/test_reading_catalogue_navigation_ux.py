@@ -33,7 +33,7 @@ class CatalogueNavigationUX(unittest.TestCase):
         cls.hub = '\n'.join(builder.render_hub_pages(cls.data, cls.books, cls.template))
 
     def test_amazon_box_follows_the_heading_before_the_orientation_texts(self):
-        priced = [b for b in self.books if builder.amazon_prices(b) and 'catalogue-own-text' in builder.own_text_section(b, self.data)]
+        priced = [b for b in self.books if builder.amazon_prices(b) and builder.own_text_section(b, self.data)]
         self.assertTrue(priced)
         for b in priced[:20]:
             html = builder.render_book(self.data, b, self.template)
@@ -42,41 +42,6 @@ class CatalogueNavigationUX(unittest.TestCase):
             self.assertLess(buy, formats, f'{b["id"]}: el botón de compra va antes que «Formatos y precios» (D2)')
             self.assertLess(max(formats, buy), html.index('catalogue-own-text'), b['id'])
             self.assertLess(max(formats, buy), html.index('data-catalogue-description'), b['id'])
-
-    def test_second_buy_button_closes_the_text_with_the_same_destination(self):
-        bought = [b for b in self.books if builder.amazon_destination(b)]
-        self.assertTrue(bought)
-        for b in bought[:20]:
-            html = builder.render_book(self.data, b, self.template)
-            again = html.index('catalogue-buy-again')
-            self.assertEqual(html.count('catalogue-buy-again'), 1, b['id'])
-            self.assertLess(html.index('data-catalogue-description'), again, f'{b["id"]}: tras la sinopsis')
-            self.assertLess(again, html.index('</article>'), f'{b["id"]}: antes de series y afines')
-            first = re.search(r'<a class="catalogue-buy-link" href="([^"]+)"', html).group(1)
-            second = re.search(r'catalogue-buy-again"><a class="catalogue-buy-link" href="([^"]+)"', html).group(1)
-            self.assertEqual(first, second, b['id'])
-
-    def test_edition_data_open_right_after_the_synopsis(self):
-        for b in [b for b in self.books if b.get('isbn13')][:20]:
-            html = builder.render_book(self.data, b, self.template)
-            self.assertEqual(html.count('data-edition-data open'), 1, b['id'])
-            datos = html.index('data-edition-data')
-            self.assertLess(html.index('data-catalogue-description'), datos, b['id'])
-            self.assertLess(datos, html.index('</article>'), b['id'])
-            self.assertIn('<dt>ISBN-13</dt><dd>' + b['isbn13'] + '</dd>', html[datos:], b['id'])
-            self.assertNotIn('Más datos de la edición', html, b['id'])
-
-    def test_para_quien_goes_between_buy_and_formats_and_only_once(self):
-        led = [b for b in self.books if builder.amazon_prices(b) and builder.own_lead(b, self.data)]
-        self.assertTrue(led)
-        for b in led[:20]:
-            html = builder.render_book(self.data, b, self.template)
-            lead = html.index('catalogue-own-lead')
-            buy, formats = html.index('catalogue-buy-link'), html.index('catalogue-formats', lead)
-            self.assertLess(buy, lead, f'{b["id"]}: el botón de compra sigue primero (D2)')
-            self.assertLess(lead, formats, f'{b["id"]}: «Para quién es» antes de «Formatos y precios»')
-            self.assertEqual(html.count('>Para quién es</h'), 1, f'{b["id"]}: «Para quién es» no se repite abajo')
-            self.assertEqual(html.count('catalogue-synopsis-heading'), 1, b['id'])
 
     def test_genre_filter_ends_with_unknown_and_every_book_has_a_genre_value(self):
         group = re.search(r'data-facet-group="genero".*?</details>', self.hub, re.S).group(0)
@@ -199,9 +164,7 @@ class CatalogueDealsAndFilters(unittest.TestCase):
         anchor = builder.data_anchor(books)
         pages = [ROOT / 'recomendaciones/index.html', *sorted((ROOT / 'recomendaciones/pagina').glob('*/index.html'))]
         html = ''.join(p.read_text(encoding='utf-8') for p in pages)
-        # D9 (10/12): la tarjeta enseña solo el precio del formato al que lleva su enlace; el resto, en la ficha.
-        expected = sum(1 for b in books if (o := builder.main_offer(b, anchor)) and o.get('fecha_verificacion')
-                       and builder.price_discount(b, o, anchor))
+        expected = sum(1 for b in books for o in builder.amazon_prices(b) if builder.price_discount(b, o, anchor))
         self.assertGreater(expected, 0)
         self.assertEqual(html.count('class="catalogue-format__off"'), expected)
 

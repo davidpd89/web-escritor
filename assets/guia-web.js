@@ -37,16 +37,16 @@
       id: 'inicio',
       ruta: /^\/(index\.html)?$/,
       pasos: [
-        ['.dp-portal-intro', 'Tú decides', 'La portada reparte la web en tres caminos: mis novelas, recursos para escribir y libros para leer.'],
-        ['.dp-portal-card--author', 'Mis novelas', 'Las tres historias publicadas: de qué va cada una, fragmentos y dónde comprarlas.'],
-        ['.dp-portal-card--writers', 'Para escritores', 'Herramientas gratuitas para revisar un manuscrito, editoriales y convocatorias literarias.'],
-        ['.dp-portal-card--readers', 'Tu próxima lectura', 'Más de 21.000 libros recomendados, con filtros, novedades y lecturas por estado de ánimo.'],
-        ['nav.dp-portal-secondary', 'Más recursos', 'Quién soy, el test de lectura, los libros por emociones y la comunidad de lectores.'],
+        ['nav.masthead-nav', 'Todo empieza aquí', 'Desde este menú llegas a cada parte de la web: obras, autor, libros recomendados, herramientas, prensa y lectores beta.'],
+        ['nav.home-paths', 'Elige por dónde empezar', 'Cada botón lleva a una parte: leer las obras, buscar tu próximo libro, escribir o unirte a la comunidad.'],
+        ['section.yale-home-issue', 'La obra actual', 'El libro más reciente: de qué va, dónde comprarlo y cómo leer el principio.'],
+        ['section.yale-home-section--tools', 'Herramientas gratuitas', 'Utilidades para escribir y revisar un manuscrito, sin registro.'],
+        ['section.home-events', 'Agenda', 'Presentaciones, firmas y encuentros, con fecha y lugar.'],
+        ['section.yale-signup', 'Novedades por email', 'Solo lo importante: publicaciones, fragmentos y fechas. Te das de baja con un clic.'],
       ],
     },
     {
       id: 'catalogo',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/(index\.html)?$/,
       pasos: [
         ['[data-filter="q"]', 'Busca lo que quieras', 'Título, autor o ISBN. Las palabras valen en cualquier orden: «allende isabel» encuentra a Isabel Allende.'],
@@ -61,7 +61,6 @@
     },
     {
       id: 'ficha',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/libros\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-book-heading', 'La ficha del libro', 'Título, autor, fecha de publicación y valoración.'],
@@ -82,7 +81,6 @@
     },
     {
       id: 'genero',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/generos\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Este género', 'Cuántos libros hay y de qué va el género en el catálogo.'],
@@ -94,7 +92,6 @@
     },
     {
       id: 'autor',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/autores\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'El autor', 'Quién es, de dónde viene y cuántos libros suyos hay en el catálogo.'],
@@ -127,7 +124,6 @@
     },
     {
       id: 'sello',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/editoriales\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Esta editorial', 'Qué publica y cuántos libros suyos hay en el catálogo.'],
@@ -165,7 +161,6 @@
     },
     {
       id: 'novedades-semana',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/novedades-de-la-semana\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Novedades de la semana', 'Los libros con fecha de salida esta semana, de lunes a domingo.'],
@@ -185,7 +180,6 @@
     },
     {
       id: 'emocion',
-      aSolicitud: true,
       ruta: /^\/recomendaciones\/emociones\/[^/]+\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Esta emoción', 'Qué tienen en común estas lecturas y cuántas recoge el catálogo.'],
@@ -548,9 +542,7 @@
     }
     // El botón no estorba: se pone en cuanto la página está cargada.
     if (leer().todo !== 'no') setTimeout(() => { void ponerBoton(); }, 1500);
-    // Donde hay libros a la venta no se ofrece sola: taparía tarjetas y botones de compra (revisión GPT
-    // 11/12). Queda el botón «?» y el enlace del pie.
-    if (zona.aSolicitud || noOfrecer()) return;
+    if (noOfrecer()) return;
     // Primero el contenido y los avisos propios de la página; la guía, después y sin estorbar. Sin tope de
     // espera: si el banner de analítica sigue abierto, se ofrece en cuanto se cierre.
     const probar = () => {

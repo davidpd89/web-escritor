@@ -23,7 +23,7 @@ const top = (page, selector) => page.locator(selector).first().evaluate(e => Mat
 try {
   for (const width of [320, 390, 768]) {
     const { context, page } = await open(width);
-    const card = await top(page, '[data-catalogue-book]:not([hidden])');
+    const card = await top(page, '.catalogue-card:not([hidden])');
     assert.ok(card <= CARD_BUDGET, `${width}px: la primera tarjeta empieza a ${card} px (presupuesto ${CARD_BUDGET})`);
     const search = page.locator('[data-filter="q"]');
     assert.equal(await search.isVisible(), true, `${width}px: la búsqueda no está a la vista`);
@@ -127,7 +127,7 @@ try {
     // El orden sigue en la cabecera de resultados y abrir ficha no depende de los filtros.
     await page.selectOption('[data-filter="orden"]', 'fecha_asc');
     assert.match(page.url(), /orden=fecha_asc/);
-    assert.ok(await page.locator('[data-catalogue-book]:not([hidden]) .rl-book__title a').first().getAttribute('href'));
+    assert.ok(await page.locator('.catalogue-card:not([hidden]) .catalogue-card__ficha').first().getAttribute('href'));
     // Pasar a escritorio con el cajón abierto: se cierra, conserva lo elegido y el panel vuelve al lateral.
     await toggle.click();
     await boxes.first().check();
@@ -179,7 +179,7 @@ try {
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), true, '1280px: los filtros no se ven en escritorio');
     // Criterio: la primera tarjeta empieza dentro de la primera pantalla (alto del viewport), no un
     // número mágico que cada ajuste de cabecera/filtros (705 px tras #2011/#2015) deja atrás.
-    const desktopCard = await top(page, '[data-catalogue-book]:not([hidden])');
+    const desktopCard = await top(page, '.catalogue-card:not([hidden])');
     assert.ok(desktopCard < VIEWPORT_HEIGHT, `1280px: la primera tarjeta baja de la primera pantalla (${desktopCard} px, pantalla ${VIEWPORT_HEIGHT})`);
     await context.close();
   }
@@ -187,10 +187,10 @@ try {
   // Sin JS: libros y enlaces disponibles; Filtros no es una acción falsa.
   {
     const { context, page } = await open(390, { javaScriptEnabled: false });
-    assert.ok(await page.locator('[data-catalogue-book] .rl-book__title a[href]').count() > 0, 'sin JS no hay fichas enlazadas');
+    assert.ok(await page.locator('.catalogue-card .catalogue-card__ficha[href]').count() > 0, 'sin JS no hay fichas enlazadas');
     // La cabecera sin JS del sitio añade ~64 px; lo que importa es que los filtros (inútiles sin JS) no se interpongan.
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), false, 'sin JS los filtros deshabilitados ocupan la pantalla');
-    assert.ok(await top(page, '[data-catalogue-book]') <= CARD_BUDGET + 100, 'sin JS la primera tarjeta queda lejos');
+    assert.ok(await top(page, '.catalogue-card') <= CARD_BUDGET + 100, 'sin JS la primera tarjeta queda lejos');
     assert.equal(await page.locator('[data-catalogue-refine-toggle]').isDisabled(), true, 'sin JS Filtros parece utilizable');
     await context.close();
   }

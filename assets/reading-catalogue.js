@@ -1,59 +1,5 @@
 /* Static books and purchase links work without JS; optional market data expires. */
 'use strict';
-// Barra de compra fija en móvil (ficha de libro): aparece al pasar el botón principal hacia arriba y se esconde
-// cuando vuelve a verse o cuando asoma el pie. Es una copia del enlace (mismo destino y rel), sin estado propio.
-(() => {
-  // Barra de compra fija en móvil: copia del botón principal de la ficha (mismo enlace y etiqueta) que aparece
-  // cuando ese botón ya quedó por encima de la pantalla y desaparece con el pie, con un campo de texto activo
-  // (teclado virtual), con un diálogo abierto o si la ventana es muy baja (CSS, max-height:420px).
-  const main = document.querySelector('.catalogue-book-heading + a.catalogue-buy-link');
-  if (!main || !('IntersectionObserver' in window) || !window.matchMedia) return;
-  const mobile = matchMedia('(max-width: 699px)');
-  const bar = document.createElement('div');
-  bar.className = 'catalogue-buybar';
-  bar.hidden = true;
-  const link = main.cloneNode(true);
-  for (const el of [link, ...link.querySelectorAll('[id]')]) el.removeAttribute('id');
-  link.classList.add('catalogue-buybar__link');
-  link.dataset.gc = 'amazon-barra-ficha';
-  bar.append(link);
-  document.body.append(bar);
-  const root = document.documentElement;
-  let past = false;
-  let footer = false;
-  let typing = false;
-  const field = (el) => el && el.matches && el.matches('input:not([type=button]):not([type=submit]):not([type=checkbox]):not([type=radio]),textarea,select,[contenteditable=""],[contenteditable=true]');
-  const keyboard = () => window.visualViewport ? (innerHeight - visualViewport.height) > 150 : false;
-  // Con zoom de pellizco la barra fija tapa media pantalla (y en iOS se descoloca): se oculta.
-  const zoomed = () => (window.visualViewport?.scale ?? 1) > 1.05;
-  const sync = () => {
-    const show = mobile.matches && past && !footer && !typing && !keyboard() && !zoomed() && !document.querySelector('dialog[open]');
-    // Si la copia tenía el foco y se esconde, el foco pasa al botón original en vez de perderse.
-    if (!show && bar.contains(document.activeElement)) main.focus({ preventScroll: true });
-    bar.hidden = !show;
-    root.classList.toggle('catalogue-buybar-on', show);
-  };
-  // Por posición, no por IntersectionObserver: un salto de scroll (restaurar al volver de Amazon, un ancla, un
-  // gesto rápido en pantalla baja) que pasa de «botón debajo» a «botón encima» sin cruzarlo no dispara el observador.
-  let frame = 0;
-  const measure = () => { frame = 0; past = main.getBoundingClientRect().bottom < 0; sync(); };
-  const onScroll = () => { if (!frame) frame = requestAnimationFrame(measure); };
-  addEventListener('scroll', onScroll, { passive: true });
-  addEventListener('pageshow', onScroll);
-  measure();
-  const foot = document.querySelector('footer');
-  if (foot) new IntersectionObserver(([e]) => { footer = e.isIntersecting; sync(); }).observe(foot);
-  if ('ResizeObserver' in window) {
-    new ResizeObserver(() => {
-      if (bar.offsetHeight) root.style.setProperty('--buybar-h', bar.offsetHeight + 'px');
-    }).observe(bar);
-  }
-  document.addEventListener('focusin', (e) => { typing = field(e.target); sync(); });
-  document.addEventListener('focusout', () => { typing = false; sync(); });
-  window.visualViewport?.addEventListener('resize', sync);
-  mobile.addEventListener?.('change', sync);
-  new MutationObserver(sync).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['open'] });
-})();
 // Caja «Ir a la página» del paginador estático (todas las páginas del listado, también /pagina/N/ sin filtros).
 (() => {
   for (const jump of document.querySelectorAll('form[data-catalogue-jump]')) {
@@ -89,25 +35,10 @@ const readingOffers = (() => {
 (async () => {
   const root = document.querySelector('[data-reading-catalogue]');
   if (!root) return;
-  if (root.dataset.emotionRoutes && new URLSearchParams(location.hash.slice(1)).has('emocion')) {
-    const params = new URLSearchParams(location.hash.slice(1)), chosen = params.get('emocion');
-    params.delete('emocion');
-    if ([...params.keys()].length) history.replaceState(history.state, '', location.pathname + location.search + '#' + params);
-    else {
-      let routes = {};
-      try { routes = JSON.parse(root.dataset.emotionRoutes) || {}; } catch { /* sin mapa: índice de emociones */ }
-      const to = Object.hasOwn(routes, chosen) ? routes[chosen] : '';
-      location.replace(/^\/recomendaciones\/emociones\/[a-z0-9-]*\/?$/.test(to) ? to : '/recomendaciones/emociones/');
-      return;
-    }
-  }
-  const quizPage = root.hasAttribute('data-quiz-page');
   // Mismo motor para libros y autores: rutas, sustantivo y datos de mercado salen del HTML.
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
-  // Separador de miles con punto desde 5 cifras (norma RAE: 9999 sin punto, 10.000 con él).
-  const miles = n => n >= 10000 ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : String(n);
-  const noun = n => miles(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
+  const noun = n => n + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
   // Small, linked static pages remain usable without JS. Enhance the hub only
   // after every page of this exact catalogue snapshot has been loaded.
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
@@ -125,10 +56,10 @@ const readingOffers = (() => {
     // Sin DOMParser: analizar 23 páginas completas costaba ~3 s de CPU en un móvil al primer clic. Se cortan las fichas
     // del texto y cada una queda como <li> vacío con sus data-* (bastan para filtrar, contar y ordenar); su contenido
     // se crea al mostrarse (materialize). El generador escapa <, >, & y comillas en los atributos (html.escape).
-    const MARK = '<li data-catalogue-book';
+    const MARK = '<li class="catalogue-card" data-catalogue-book';
     const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
     const splitCards = text => {
-      const start = text.indexOf(' data-catalogue-grid>'), nav = text.indexOf('data-catalogue-static-pagination', start), end = text.lastIndexOf('</ul>', nav);
+      const start = text.indexOf('<ul class="catalogue-grid">'), nav = text.indexOf('data-catalogue-static-pagination', start), end = text.lastIndexOf('</ul>', nav);
       if (start < 0 || nav < 0 || end < start) throw new Error('Invalid catalogue page');
       const out = [];
       for (let at = text.indexOf(MARK, start); at >= 0 && at < end;) {
@@ -182,7 +113,7 @@ const readingOffers = (() => {
       if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
       const fragment = document.createDocumentFragment();
       for (const card of parts) { card.hidden = true; fragment.append(card); }
-      root.querySelector('[data-catalogue-grid]').append(fragment);
+      root.querySelector('.catalogue-grid').append(fragment);
       // Solo con el catálogo completo se pasa a la paginación de 24: si falla, sigue la página estática entera.
       localCards.slice(24).forEach(card => { card.hidden = true; });
     } catch {
@@ -196,7 +127,6 @@ const readingOffers = (() => {
   };
   if (!continuation.length && staticNav) { staticNav.hidden = true; staticNav.classList.remove('catalogue-pagination'); }
   const FACET_SEARCH_FROM = 8; // opciones a partir de las cuales el filtro lleva buscador propio
-  const FACET_LIMIT = 6; // opciones a la vista por filtro; igual que FACET_LIMIT en build-reading-catalogue.py
   const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
   // Solo los ISBN-13 completos admiten separadores y prefijos de presentación.
   const searchQuery = s => {
@@ -347,7 +277,7 @@ const readingOffers = (() => {
       if (box.dataset.ratingDone) continue;
       box.dataset.ratingDone = 'true';
       const isbn = /^\d{13}$/.test(box.dataset.isbn || '') && box.dataset.isbn;
-      box.replaceChildren(); box.hidden = Boolean(box.closest('[data-catalogue-book]')) || !isbn;
+      box.replaceChildren(); box.hidden = Boolean(box.closest('.catalogue-card')) || !isbn;
       if (box.hidden) continue;
       const ref = document.createElement('a'); ref.target = '_blank'; ref.rel = 'noopener noreferrer'; ref.className = 'catalogue-rating__ref';
       ref.href = 'https://www.goodreads.com/book/isbn/' + isbn; ref.dataset.ratingState = 'unavailable'; ref.textContent = 'Goodreads · ver opiniones';
@@ -464,18 +394,17 @@ const readingOffers = (() => {
       const rank = label => label.querySelector('input').checked ? 0 : label.classList.contains('is-empty') ? 2 : 1;
       const ordered = [...labels].sort((a, b) => rank(a) - rank(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.count - a.dataset.count) || a.dataset.order - b.dataset.order);
       if (ordered.some((label, i) => list.children[i] !== label)) list.prepend(...ordered);
-      // Seis opciones a la vista, las de más libros (Casa del Libro, ronda GPT 10/12); el resto tras «Ver todas».
-      const shown = ordered.filter(label => !label.hidden), limit = FACET_LIMIT, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      const shown = ordered.filter(label => !label.hidden), limit = 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
-      if (shown.length > limit + 1 && !more) {
-        // El clic lo atiende el delegado de [data-facet-more] (sirve también para el botón del HTML inicial).
+      if (shown.length > limit + 2 && !more) {
         more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';
+        more.addEventListener('click', () => { group.dataset.expanded = group.dataset.expanded === 'true' ? 'false' : 'true'; renderFacets(values()); });
         list.after(more);
       }
       if (more) {
-        // Las marcadas nunca se pliegan; con una sola opción de más no compensa el botón.
-        const keep = limit;
-        const collapsible = shown.length > keep + 1;
+        // Nunca se pliega una opción con libros: solo las vacías que sobran.
+        const keep = Math.max(limit, shown.filter(label => !label.classList.contains('is-empty')).length);
+        const collapsible = shown.length > keep + 2;
         more.hidden = !collapsible;
         shown.forEach((label, i) => label.classList.toggle('is-collapsed', collapsible && !expanded && i >= keep && !label.querySelector('input').checked));
         more.textContent = expanded ? 'Ver menos' : 'Ver todas (' + shown.length + ')';
@@ -515,9 +444,7 @@ const readingOffers = (() => {
       }
     };
     // Filtrar antes de ordenar: solo se ordenan los resultados.
-    const liked = card => v.preferir ? cardCategories(card).includes(v.preferir) : false;
-    const grid = root.querySelector('[data-catalogue-grid]'), found = cards.filter(card => matches(card, v)).sort((a, b) => liked(b) - liked(a) || compare(a, b) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
-    for (const card of found) card.toggleAttribute('data-mood-match', liked(card));
+    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
     // Recuentos de facetas tras el pintado (INP).
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
@@ -537,8 +464,6 @@ const readingOffers = (() => {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
       // Vistas (pestañas-enlace): la actual lleva aria-current y cada enlace conserva los demás filtros.
-      // data-vista en el catálogo: en «Novedades» la etiqueta «Novedad» de cada tarjeta sobra (revisión GPT 11/12).
-      if (root.dataset.vista !== effectiveView(v)) root.dataset.vista = effectiveView(v);
       for (const a of root.querySelectorAll('[data-catalogue-view]')) {
         const view = a.dataset.catalogueView, current = view === effectiveView(v);
         if (current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
@@ -572,7 +497,7 @@ const readingOffers = (() => {
     const out = [];
     for (const f of fields) {
       const k = f.dataset.filter, value = f.value.trim();
-      if (!value || f.disabled || k === 'orden' || k === 'preferir') continue;
+      if (!value || f.disabled || k === 'orden') continue;
       // El formato del precio solo acota junto a un mínimo o un máximo: solo, no filtra nada.
       if (k === 'precio_formato' && !v.precio_min && !v.precio_max) continue;
       const name = textOf(f.closest('label')?.firstChild || f);
@@ -698,7 +623,7 @@ const readingOffers = (() => {
     if (!nav) {
       nav = document.createElement('nav'); nav.className = 'catalogue-pagination';
       nav.dataset.cataloguePagination = ''; nav.setAttribute('aria-label', 'Páginas del catálogo');
-      root.querySelector('[data-catalogue-grid]').after(nav);
+      root.querySelector('.catalogue-grid').after(nav);
     }
     nav.replaceChildren(); nav.hidden = pages <= 1;
     const move = (label, page, disabled) => {
@@ -744,8 +669,7 @@ const readingOffers = (() => {
     if (!quiz) return;
     const panel = quiz.querySelector('.catalogue-quiz__panel');
     panel.replaceChildren();
-    let criteria = {}, index = 0, history = [], started = false, done = false, quiet = quizPage;
-    const section = quizPage ? root.querySelector('#catalogo') : null;
+    let criteria = {}, index = 0, history = [], started = false, done = false;
     const optionsFrom = name => FACETS.includes(name) ? boxes.filter(b => b.dataset.facet === name && !b.value.startsWith('sin-')).map(b => ({label: b.nextElementSibling.textContent, values: {[name]: b.value}})) : [...(fields.find(f => f.dataset.filter === name)?.options || [])].filter(o => o.value && !o.disabled).map(o => ({label: o.textContent, values: {[name]: o.value}}));
     const steps = [
       {key: 'grupo', question: '¿Qué tipo de libro buscas?', options: () => optionsFrom('grupo')},
@@ -753,9 +677,10 @@ const readingOffers = (() => {
         {label: 'Sí, de los últimos 30 días', values: {desde: new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10)}},
         {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
       {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
-      // Emoción (D5): no filtra; las fichas que coinciden salen primero y el resto sigue en los resultados. Se pregunta si
-      // hay al menos dos emociones con 5 libros o más entre lo que queda; cada opción dice cuántos coinciden.
-      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Las lecturas con esa emoción saldrán primero, sin descartar las demás.', prefer: true, min: 5, counts: true, options: () => optionsFrom('emocion').map(o => ({label: o.label, values: {preferir: o.values.emocion}}))},
+      // Emoción (GPT r1-r3 09/12): solo cubre los libros con sinopsis clasificada, así que el test la pregunta cuando al
+      // menos la mitad de lo que queda lo está (el filtro voluntario no tiene umbral) y hay dos emociones con 5 libros
+      // o más; cada opción dice cuántos deja.
+      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Al elegir, se excluyen los libros sin emoción clasificada.', coverage: 0.5, min: 5, counts: true, options: () => optionsFrom('emocion')},
       {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
       {key: 'epoca', question: '¿De qué época?', options: () => optionsFrom('epoca')},
       {key: 'paginas', question: '¿Cuánto te apetece leer?', options: () => optionsFrom('paginas')},
@@ -768,9 +693,8 @@ const readingOffers = (() => {
     // preguntas de sí o no (novedad, presupuesto: «single») sí valen con una opción: acotar ya es la decisión.
     const usable = step => {
       const rest = cards.filter(card => matches(card, criteria)), left = rest.length;
-      const found = step.prefer
-        ? step.options().map(o => ({...o, n: rest.filter(card => cardCategories(card).includes(o.values.preferir)).length})).filter(o => o.n >= step.min)
-        : step.options().map(o => ({...o, n: cards.filter(card => matches(card, {...criteria, ...o.values})).length})).filter(o => o.n >= (step.min || 1) && o.n < left);
+      if (step.coverage && rest.filter(card => cardCategories(card).some(c => c.startsWith(step.key + '-'))).length < step.coverage * left) return [];
+      const found = step.options().map(o => ({...o, n: cards.filter(card => matches(card, {...criteria, ...o.values})).length})).filter(o => o.n >= (step.min || 1) && o.n < left);
       return found.length < (step.single ? 1 : 2) ? [] : found;
     };
     const button = (label, action) => {
@@ -781,7 +705,6 @@ const readingOffers = (() => {
     const showResults = () => {
       for (const field of fields) field.value = criteria[field.dataset.filter] || (field.dataset.filter === 'orden' ? 'editorial' : '');
       for (const box of boxes) box.checked = pick(criteria[box.dataset.facet]).includes(box.value);
-      if (section) section.hidden = false;
       currentPage = 1; apply(); done = true; render();
       const result = root.querySelector('.catalogue-results-head h2'); result.tabIndex = -1; result.focus({preventScroll: true}); result.scrollIntoView({block: 'start'});
     };
@@ -797,12 +720,9 @@ const readingOffers = (() => {
       const choices = document.createElement('div'); choices.className = 'catalogue-quiz__choices';
       if (done) {
         // El test sigue abierto con los resultados aplicados.
-        const v = values(), shown = cards.filter(card => matches(card, v));
-        status.textContent = 'Resultados del test aplicados · ' + noun(shown.length);
-        heading.textContent = shown.length ? 'Estos son tus ' + NOUN[1] : 'No hemos encontrado libros con todas tus preferencias. Prueba a cambiar el género, el formato o el presupuesto.';
-        if (shown.length && v.preferir && !shown.some(card => cardCategories(card).includes(v.preferir))) { note.textContent = 'No hay coincidencias registradas con esa emoción, pero estos libros encajan con tus demás preferencias.'; note.hidden = false; }
-        if (section) choices.append(button('Cambiar mis preferencias', () => { form.reset(); section.hidden = true; reset(); if (location.hash) window.history.replaceState(window.history.state, '', location.pathname + location.search); }));
-        else choices.append(button('Restablecer filtros', () => { form.reset(); reset(); }));
+        status.textContent = 'Resultados del test aplicados · ' + noun(cards.filter(card => matches(card, values())).length);
+        heading.textContent = 'Estos son tus ' + NOUN[1];
+        choices.append(button('Restablecer filtros', () => { form.reset(); reset(); }));
       } else if (index < steps.length) {
         const question = steps[index].question;
         heading.textContent = typeof question === 'function' ? question() : question;
@@ -823,25 +743,14 @@ const readingOffers = (() => {
       if (history.length) actions.append(button('← Volver', () => { const previous = history.pop(); done = false; index = previous.index; criteria = previous.criteria; render(); }));
       actions.append(button('Empezar de nuevo', reset));
       status.hidden = !status.textContent;
-      panel.append(status, heading, note, choices, actions);
-      // En su página, la primera pregunta se pinta al cargar: sin robar el foco ni saltar.
-      if (quiet) quiet = false; else heading.focus({preventScroll: true});
-    }
-    if (quizPage) {
-      // Un enlace con estado (#genero=…) abre directamente los resultados.
-      if (location.hash.slice(1)) {
-        const v = values();
-        criteria = Object.fromEntries(Object.entries(v).filter(([k, x]) => k !== 'orden' && (Array.isArray(x) ? x.length : x)));
-        done = true; if (section) section.hidden = false;
-      }
-      started = true; render(); return;
+      panel.append(status, heading, note, choices, actions); heading.focus({preventScroll: true});
     }
     quiz.addEventListener('toggle', () => { if (quiz.open && !started) { started = true; render(); } });
   }
   const enableControls = on => {
     if (!form) return;
     form.querySelector('fieldset').disabled = !on; form.querySelector('[type="reset"]').disabled = !on;
-    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"], [data-filter="q"]')) select.disabled = !on;
+    for (const select of root.querySelectorAll('[data-filter="orden"], [data-filter="estado"]')) select.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   let hydrated = !continuation.length, ready = false, payload = null, touched = false;
@@ -866,8 +775,7 @@ const readingOffers = (() => {
     // se guarda en localStorage y en móvil (≤900 px) no se aplica: allí manda el botón «Filtros». Se monta antes de
     // hidratar para que la preferencia se vea al cargar; pulsarlo no descarga el catálogo.
     const layout = root.querySelector('.catalogue-layout'), sidebar = layout?.querySelector(':scope>.catalogue-sidebar'), countLine = layout?.querySelector('.catalogue-count-line');
-    // En la página del test no hay barra lateral a la vista (CSS): un «Ocultar filtros» no haría nada.
-    if (sidebar && countLine && !quizPage) {
+    if (sidebar && countLine) {
       const KEY = 'catalogue-filters-hidden', toggle = document.createElement('button');
       toggle.type = 'button'; toggle.className = 'catalogue-clear-link catalogue-filters-toggle'; sidebar.id ||= 'catalogue-sidebar'; toggle.setAttribute('aria-controls', sidebar.id);
       const show = hidden => { layout.classList.toggle('is-filters-hidden', hidden); toggle.textContent = hidden ? 'Mostrar filtros' : 'Ocultar filtros'; toggle.setAttribute('aria-expanded', String(!hidden)); };
@@ -875,19 +783,6 @@ const readingOffers = (() => {
       show(stored); countLine.prepend(toggle);
       toggle.addEventListener('click', () => { const hidden = !layout.classList.contains('is-filters-hidden'); show(hidden); try { if (hidden) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch { /* sin almacenamiento */ } });
     }
-    // «Ver todas»/«Ver menos»: delegado, para el botón del HTML inicial y para los que crea renderFacets. Antes de
-    // hidratar despliega las casillas estáticas sin descargar el catálogo; después repinta con los recuentos.
-    form.addEventListener('click', event => {
-      const more = event.target.closest?.('[data-facet-more]'), group = more?.closest('[data-facet-group]');
-      if (!group) return;
-      const expanded = group.dataset.expanded !== 'true';
-      group.dataset.expanded = String(expanded);
-      if (ready) { renderFacets(values()); return; }
-      more.dataset.total ||= more.textContent;
-      [...group.querySelectorAll('.catalogue-facet__options > label')].filter(label => !label.hidden).forEach((label, i) => label.classList.toggle('is-collapsed', !expanded && i >= FACET_LIMIT && !label.querySelector('input').checked));
-      more.textContent = expanded ? 'Ver menos' : more.dataset.total;
-      more.setAttribute('aria-expanded', String(expanded));
-    });
   }
   if (!hydrated) {
     // Controles usables desde el principio: lo que el lector marque mientras carga se aplica al terminar.
@@ -898,14 +793,13 @@ const readingOffers = (() => {
     root.addEventListener('change', () => { touched = true; }, true);
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch { /* opcional */ }
-    if (!location.hash.slice(1) && !resume && root.dataset.catalogueHydrate !== 'now') await new Promise(resolve => {
+    if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
       const events = ['pointerdown', 'focusin', 'keydown'], controls = 'input, select, textarea, button, summary, label';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
         // La caja «Ir a la página» estática navega por sí sola: si hidratara, el paginador nuevo borraría lo tecleado.
         if (event.target.closest?.('[data-catalogue-jump]')) return;
         if (event.target.closest?.('.catalogue-filters-toggle')) return;
-        if (event.target.closest?.('[data-facet-more]')) return;  // «Ver todas» se despliega sin descargar el catálogo
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();
@@ -915,12 +809,7 @@ const readingOffers = (() => {
     });
     const count = root.querySelector('[data-catalogue-count]');
     if (count) count.textContent = 'Preparando la búsqueda en todo el catálogo…';
-    if (!await hydrate()) {
-      enableControls(false);
-      const progress = quizPage && root.querySelector('.catalogue-quiz__progress');
-      if (progress) progress.textContent = 'No se ha podido cargar el test. Recarga la página o busca en el catálogo de libros.';
-      return;
-    }
+    if (!await hydrate()) { enableControls(false); return; }
     // Una tarea por paso: todo seguido bloqueaba el primer filtro más de un segundo en móviles.
     const pause = () => new Promise(resolve => setTimeout(resolve, 0));
     hydrated = true; await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();

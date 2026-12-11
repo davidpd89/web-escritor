@@ -65,10 +65,7 @@ try {
     assert((await page.locator('[data-catalogue-book]:visible').evaluateAll(es=>es.map(e=>Number(e.dataset.pages)))).every(n=>n>=400&&n<600));
     await page.getByRole('button',{name:'Restablecer',exact:true}).click();
     await closeFilters(page);
-    // D5: el test tiene su propia página; el catálogo solo enlaza a ella.
-    assert.equal(await page.locator('.catalogue-quiz').count(),0);
-    await page.goto(base+'/recomendaciones/test-de-lectura/',{waitUntil:'networkidle'});
-    await page.waitForFunction(() => document.querySelector('.catalogue-quiz__now'), null, { polling: 250 });
+    await page.locator('.catalogue-quiz>summary').click();
     // Sin contador de progreso y con salida directa a los resultados desde la primera pregunta.
     assert.equal(await page.locator('.catalogue-quiz__progress:visible').count(),0);
     assert.match(await page.locator('.catalogue-quiz__now').innerText(),/^Mostrar ya los resultados \(\d+ libros?\)$/);
@@ -83,8 +80,7 @@ try {
     await page.getByRole('button',{name:'Terror',exact:true}).click();
     // D5: con el terror clasificado sale la emoción, con su nota y cuántos libros deja cada opción.
     assert.match(await page.locator('.catalogue-quiz__panel h2').innerText(),/sentir/);
-    // La emoción ordena (las que coinciden, primero) y no descarta.
-    assert.match(await page.locator('.catalogue-quiz__note').innerText(),/sin descartar las demás/);
+    assert.match(await page.locator('.catalogue-quiz__note').innerText(),/sin emoción clasificada/);
     assert.match(await page.locator('.catalogue-quiz__choices button').first().innerText(),/ · \d+$/);
     for(let step=0;step<12;step++) {
       if(await page.getByRole('button',{name:'Ver mis resultados',exact:true}).count()) break;
@@ -135,7 +131,7 @@ try {
     const verify=async (groups=[],seasons=[],query='')=>{
       const wanted=expected(groups,seasons,query);
       const label=await page.locator('[data-catalogue-count]').innerText();
-      const count=Number(label.replace(/\./g,'').match(/^(\d+) libros?/)?.[1]);
+      const count=Number(label.match(/^(\d+) libros?/)?.[1]);
       assert.equal(count,wanted.length,`Incorrect results for ${JSON.stringify({groups,seasons,query})}: ${label}`);
       const displayed=await page.locator('[data-catalogue-book]:visible').evaluateAll(cards=>cards.map(c=>c.dataset.bookId));
       assert.equal(displayed.length,Math.min(24,wanted.length));
@@ -208,13 +204,11 @@ try {
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     await page.evaluate(()=>document.fonts.ready);
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`overflow ${width}`);
-    const links=await page.locator('.rl-book__cover,.rl-book__title a,.rl-book__shop').evaluateAll(es=>es.map(e=>({target:e.target,rel:e.rel,href:e.href})));
+    const links=await page.locator('.catalogue-card__cover,.catalogue-card h3 a,.catalogue-card__buy').evaluateAll(es=>es.map(e=>({target:e.target,rel:e.rel,href:e.href})));
     assert(links.every(a=>a.target==='_blank'&&a.rel.includes('noopener')));
     const novelty=page.locator('[data-release-label]:not([hidden])');
     if(await novelty.count()) {
-      // En la tarjeta, «Novedad» es una etiqueta en versalitas de la fuente de interfaz (#2086), no la cursiva.
-      const st=await novelty.first().evaluate(e=>{const s=getComputedStyle(e);return {font:s.fontFamily,tt:s.textTransform,vis:s.visibility};});
-      assert(!st.font.includes('CatalogueNovelty')&&st.tt==='uppercase',`novedad ${JSON.stringify(st)}`);
+      assert((await novelty.first().evaluate(e=>getComputedStyle(e).fontFamily)).includes('CatalogueNovelty'));
       assert(await page.locator('main').evaluate(e=>e.classList.contains('catalogue-fonts-ready')));
     }
     await openFilters(page);
@@ -234,12 +228,9 @@ try {
   const staticPage=await staticContext.newPage(); await staticPage.goto(base+'/recomendaciones/');
   const published=readCatalogue().libros.filter(b=>b.estado==='publicado').length;
   assert.equal(await staticPage.locator('[data-catalogue-book]:visible').count(),Math.min(published,96));
-  // D5: el test vive en su página; sin JS, esa página remite al catálogo y el catálogo no lo incrusta.
-  assert.equal(await staticPage.locator('.catalogue-quiz').count(),0);
-  await staticPage.goto(base+'/recomendaciones/test-de-lectura/');
   assert.equal(await staticPage.locator('.catalogue-quiz button').count(),0);
-  assert.match(await staticPage.locator('.catalogue-quiz__panel').innerText(),/El test necesita JavaScript/);
-  assert.equal(await staticPage.locator('.catalogue-quiz__panel a[href="/recomendaciones/"]').count(),1);
+  await staticPage.locator('.catalogue-quiz>summary').click();
+  assert.match(await staticPage.locator('.catalogue-quiz__panel').innerText(),/consultar todas las fichas/);
   await staticContext.close();
   const cold=await catalogueContext({viewport:{width:390,height:900}});
   const coldPage=await cold.newPage();

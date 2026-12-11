@@ -74,7 +74,7 @@ HASH_LOCK_PATH = ROOT / "scripts" / "asset-version-hashes.json"
 # that changes the given asset. Then run this checker; it will list every
 # page still on the old version, or still completely unversioned.
 TRACKED_ASSETS = {
-    "script.js": "202610-launch-37",
+    "script.js": "202610-launch-36",
     "email-reveal.js": "5",
     "styles.css": "202609-launch-1",
     "v1-fonts.css": "3",
@@ -92,8 +92,7 @@ TRACKED_ASSETS = {
     "v1-reflow-hardening-v7.css": "1",
     "v1-text-resilience-v8.css": "1",
     "v1-shell.css": "21",
-    "v1-shell.js": "48",
-    "home-portal.css": "2",
+    "v1-shell.js": "46",
     "v1-components.css": "3",
     "v1-families.css": "2",
     "newsletter-general.js": "6",
@@ -186,13 +185,13 @@ TRACKED_ASSETS = {
     "manecillas-book.js": "1",
     "v1-editorial-interior-v4.js": "16",
     # Guía por zonas: la carga v1-shell.js (GUIA_WEB_SRC) y ella carga Driver.js (DRIVER_JS/DRIVER_CSS).
-    "guia-web.js": "9",
+    "guia-web.js": "7",
     "guia-web.css": "2",
     "vendor/driver/driver.js.iife.js": "1",
     "vendor/driver/driver.css": "1",
     "reading-list.css": "2",
-    "reading-catalogue.css": "82",
-    "reading-catalogue.js": "72",
+    "reading-catalogue.css": "68",
+    "reading-catalogue.js": "67",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "2",
     "v1-samuel.css": "2",

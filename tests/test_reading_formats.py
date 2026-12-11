@@ -34,48 +34,23 @@ class FormatBoxTest(unittest.TestCase):
             {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123')}]}
         self.assertNotIn('audible-prueba-ficha', m.format_box(no_price))
 
-    def test_checked_formats_first_and_unchecked_ones_never_take_a_box(self):
-        # 11/12: con precio, luego ficha sin precio; sin comprobar, ni casilla ni guion en la ficha.
+    def test_four_formats_always_in_the_same_order_with_price_or_cross(self):
         box = m.format_box(BOOK)
-        self.assertLess(box.index('data-purchase-format="ebook"'), box.index('data-purchase-format="tapa-blanda"'))
+        order = [box.index(f'data-{kind}-format="{f}"') for f, kind in
+                 (('tapa-dura', 'missing'), ('tapa-blanda', 'purchase'), ('ebook', 'purchase'), ('audiolibro', 'missing'))]
+        self.assertEqual(order, sorted(order))
         self.assertIn('<span>Kindle</span> <strong>10,44 €</strong>', box)
         self.assertIn('<span>Tapa blanda</span> <strong>Ver precio</strong>', box)
-        self.assertEqual(box.count('<li>'), 2)
-        self.assertNotIn('is-missing', box)
-        self.assertNotIn('catalogue-formats__more', box)  # sin ISBN no hay búsqueda: nada que ofrecer
-        self.assertEqual(box.count('data-format-link="ficha"'), 2)
-        self.assertNotIn('data-format-link="busqueda"', box)
         # El nombre accesible empieza por el texto visible (Lighthouse «label-in-name»): sin aria-label que lo tape.
         self.assertNotIn('aria-label="Tapa', box)
         self.assertNotIn('aria-label="Kindle', box)
+        self.assertIn('<span class="sr-only">: sin precio comprobado', box)
         self.assertNotIn('✕', box)
         self.assertEqual(box.count('rel="sponsored nofollow noopener noreferrer"'), 2)
         self.assertIn('<h2>Formatos y precios en Amazon</h2>', box)
         card = m.format_box(BOOK, compact=True)
         self.assertIn('catalogue-formats--card', card)
         self.assertNotIn('<h2>', card)
-        # La tarjeta conserva las cuatro casillas (la CSS oculta las no comprobadas), también por prioridad.
-        self.assertEqual(card.count('<li>'), 4)
-        self.assertLess(card.index('data-purchase-format="tapa-blanda"'), card.index('data-missing-format="tapa-dura"'))
-
-    def test_unchecked_searches_go_to_a_text_line_after_the_priced_boxes(self):
-        isbn = 'https://www.amazon.es/s?k=9788433929000&tag=davidporto-21'
-        book = {**BOOK, 'amazon_busqueda_isbn': isbn, 'formatos_compra': [
-            {'formato': 'tapa-blanda', 'url': URL.replace('B0TEST1234', '8433929000'), 'precio_centimos': 1230},
-            {'formato': 'ebook', 'url': URL, 'precio_centimos': 949}]}
-        box = m.format_box(book)
-        self.assertTrue(box.index('<span>Tapa blanda</span>') < box.index('<span>Kindle</span>') < box.index('catalogue-formats__more'))
-        self.assertEqual(box.count('<li>'), 2)
-        self.assertNotIn('is-missing', box)
-        self.assertIn('Buscar otros formatos en Amazon: <a data-missing-format="tapa-dura"', box)
-        self.assertIn('data-missing-format="audiolibro"', box)
-        self.assertIn('i=audible', box)
-        self.assertEqual(box.count('rel="sponsored nofollow noopener noreferrer"'), 4)
-        # Precio antes que búsqueda por ISBN aunque el orden de formatos diga lo contrario.
-        own = {**book, 'formato_edicion': 'tapa-dura', 'formatos_compra': book['formatos_compra'][1:]}
-        box = m.format_box(own)
-        self.assertLess(box.index('data-purchase-format="ebook"'), box.index('data-purchase-format="tapa-dura"'))
-        self.assertIn('<strong>Buscar por ISBN</strong>', box)
 
     def test_main_button_names_and_highlights_the_format_it_buys(self):
         self.assertEqual(m.primary_format(BOOK), 'tapa-blanda')
@@ -103,15 +78,8 @@ class FormatBoxTest(unittest.TestCase):
         box = m.format_box(book)
         self.assertNotIn('✕', box)
         self.assertNotIn('no disponible', box)
-        # La búsqueda por ISBN es comprobada (esta edición): las demás búsquedas bajan a la línea de texto.
-        self.assertIn('data-purchase-format="tapa-dura" data-format-link="busqueda" href="https://www.amazon.es/s?k=9788410318557&amp;tag=davidporto-21', box)
-        # 10/12: una búsqueda no se presenta como ficha con precio pendiente.
-        self.assertIn('<span>Tapa dura</span> <strong>Buscar por ISBN</strong>', box)
-        self.assertNotIn('Ver precio', box)
-        self.assertEqual(box.count('data-format-link="busqueda"'), 4)
-        self.assertEqual(box.count('is-missing'), 0)
-        self.assertEqual(box.count('<li>'), 1)
-        self.assertIn('Buscar otros formatos en Amazon:', box)
+        self.assertIn('data-purchase-format="tapa-dura" href="https://www.amazon.es/s?k=9788410318557&amp;tag=davidporto-21', box)
+        self.assertEqual(box.count('is-missing'), 3)
         self.assertIn('i=digital-text&amp;tag=davidporto-21', box)
         self.assertIn('i=audible', box)
         self.assertEqual(m.primary_format(book), 'tapa-dura')

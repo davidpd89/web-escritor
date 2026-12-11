@@ -18,7 +18,7 @@ async function check(page,label){
     const hash=new URLSearchParams(location.hash.slice(1));
     const boxes=[...root.querySelectorAll('input[data-facet]')].filter(b=>b.checked).map(b=>`${b.dataset.facet}=${b.value}`).sort();
     const fromHash=[...hash.entries()].filter(([k])=>root.querySelector(`input[data-facet="${CSS.escape(k)}"]`)).map(([k,v])=>`${k}=${v}`).sort();
-    const cards=[...root.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden&&c.offsetParent!==null).length;
+    const cards=[...root.querySelectorAll('.catalogue-card')].filter(c=>!c.hidden&&c.offsetParent!==null).length;
     const text=root.querySelector('[data-catalogue-count]').textContent;
     const total=Number((text.match(/^([\d.]+)/)||[])[1]?.replace(/\./g,'')||0), pg=text.match(/página (\d+) de (\d+)/);
     return {boxes,fromHash,cards,total,page:pg?Number(pg[1]):1,pages:pg?Number(pg[2]):1,hashPage:Number(hash.get('pagina')||1),text};

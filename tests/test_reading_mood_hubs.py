@@ -62,9 +62,7 @@ class MoodHubsTest(unittest.TestCase):
     def test_book_links_to_page_or_filtered_catalogue(self):
         html = builder.mood_links(self.books[0], {'tension'})
         self.assertIn('href="/recomendaciones/emociones/tension/"', html)
-        # Sin página propia: al índice de emociones; nunca a un fragmento #emocion= (el catálogo ya no tiene esa faceta).
-        self.assertIn('href="/recomendaciones/emociones/"', html)
-        self.assertNotIn('#emocion=', html)
+        self.assertIn('href="/recomendaciones/#emocion=emocion-reir"', html)
         self.assertEqual(builder.mood_links({'id': 'sin-emocion'}, {'tension'}), '')
 
     def test_genre_links_only_hubs(self):
@@ -74,8 +72,7 @@ class MoodHubsTest(unittest.TestCase):
     def test_redirect_is_noindex(self):
         html = builder.mood_redirect('tension')
         self.assertIn('noindex', html)
-        self.assertIn('/recomendaciones/emociones/', html)
-        self.assertNotIn('#emocion=', html)
+        self.assertIn('/recomendaciones/#emocion=emocion-tension', html)
 
 
 class MoodTextsTest(unittest.TestCase):

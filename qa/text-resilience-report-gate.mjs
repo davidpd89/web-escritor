@@ -10,20 +10,12 @@ export function classifyIntentionalVisualHiding(entry) {
   if (!selector) return null;
 
   // Canonical visually-hidden utility. Source: assets/v1-base.css.
-  // Matched by class too: an element with an id gets a bare `#id` selector.
-  if (selector.includes('.sr-only') || (Array.isArray(entry?.classes) && entry.classes.includes('sr-only'))) return 'sr-only-utility';
+  if (selector.includes('.sr-only')) return 'sr-only-utility';
 
   // Narrow-shell search keeps the accessible label in the DOM while the
   // visible icon becomes the compact control. Source: v1-shell-base.css.
   if (selector.includes('button.header-search') && /\s>\s*span(?:[:.#]|$)/.test(selector)) {
     return 'compact-header-search-label';
-  }
-
-  // Narrow catalogue sidebar: the filter fieldset legend stays for screen
-  // readers while the search field (placeholder + icon) labels itself.
-  // Source: reading-catalogue.css @media(max-width:600px).
-  if (/form\.catalogue-filters\s>\s*fieldset\s>\s*legend(?:[:.#]|$)/.test(selector)) {
-    return 'compact-catalogue-filters-legend';
   }
 
   // When the masthead wordmark image is present, its text fallback stays
@@ -39,18 +31,6 @@ export function classifyIntentionalVisualHiding(entry) {
   // multi-line clamp qualifies: a nowrap/ellipsis truncation still fails.
   if (selector.includes('.catalogue-card__description') && entry?.whiteSpace !== 'nowrap') {
     return 'catalogue-card-teaser-clamp';
-  }
-
-  // D9 (10/12): the catalogue card clamps its title (3 lines) and author line
-  // (2 lines; 3+ authors are already summarised server-side). Both link to the
-  // book page, which shows the full title and every author. The related-books
-  // cards of a book page (11/12) clamp their title link the same way (3 lines)
-  // and it also leads to the book page with the full title.
-  const clampedTitle = selector.includes('.rl-book__title') || selector.includes('.rl-book__author')
-    || selector.includes('.catalogue-related__title')
-    || (Array.isArray(entry?.classes) && entry.classes.includes('catalogue-related__title'));
-  if (clampedTitle && entry?.whiteSpace !== 'nowrap') {
-    return 'catalogue-card-title-clamp';
   }
 
   return null;

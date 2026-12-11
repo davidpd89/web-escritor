@@ -124,7 +124,7 @@ try {
     for (const threshold of [5, 10, 25, 50]) {
       await page.locator('[data-filter="descuento"]').evaluate((el, v) => { el.value = v; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); }, String(threshold));
       const expected = best.filter(pct => pct >= threshold).length;
-      await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '')) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
+      await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
       console.log(`descuento >= ${threshold} %: ${expected} libros`);
     }
     // Las ofertas se filtran solo con «Ofertas» (descuento de Amazon); no hay temporadas propias (David, 08/11).
@@ -299,9 +299,9 @@ try {
   await openFilters(page);
   await page.locator('details[data-facet-group="genero"]').evaluate(d => { d.open = true; }); await page.locator('input[data-facet="genero"][value="romantasy"]').check();
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 1);
-  const href = await page.locator('[data-catalogue-book]:visible .rl-book__title a').getAttribute('href');
+  const href = await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href');
   await page.locator('input[data-facet="genero"][value="romantasy"]').uncheck(); await page.locator('input[data-facet="genero"][value="fantasia"]').check();
-  assert.equal(await page.locator('[data-catalogue-book]:visible .rl-book__title a').getAttribute('href'), href);
+  assert.equal(await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href'), href);
   await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('TITULO');
   await page.locator('[data-filter="q"]').press('Enter');
@@ -378,7 +378,7 @@ try {
   await nojs.route('**/recomendaciones/', route => route.fulfill({ contentType: 'text/html; charset=utf-8', body: fixture.hub }));
   await staticPage.reload();
   assert.equal(await staticPage.locator('[data-catalogue-book]').count(), 2);
-  assert.equal(await staticPage.locator('[data-catalogue-book] .rl-book__title a').first().getAttribute('href'), href);
+  assert.equal(await staticPage.locator('[data-catalogue-book] .catalogue-card__ficha').first().getAttribute('href'), href);
   await nojs.close();
   console.log('PASS catálogo navegador: 5 tamaños, vacío real, filtros combinados, URL única, teclado, novedades, fichas y sin JS.');
 } finally {

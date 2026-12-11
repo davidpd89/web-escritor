@@ -16,7 +16,9 @@ const grabar = process.env.GUIA_GRABAR === '1';
 // es el recorrido completo; en las de ficha (autor, libro, género, sello) y en la portada depende de los datos o
 // del diseño responsive, y solo se exige que los obligatorios salgan en este orden.
 const OBLIGATORIOS = {
-  inicio: {exacto: true, escritorio: ['Tú decides', 'Mis novelas', 'Para escritores', 'Tu próxima lectura', 'Más recursos']},
+  // «Cambia de vista» ([data-catalogue-views]) llega con la vista de novedades de 7 días: cuando esté en main, se
+  // añade aquí como obligatorio.
+  inicio: {exacto: false, escritorio: ['Elige por dónde empezar', 'La obra actual', 'Herramientas gratuitas', 'Novedades por email']},
   catalogo: {
     exacto: false,
     escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Precio y formato', 'Resultados', 'Otras formas de explorar'],
@@ -222,10 +224,7 @@ async function probarRobustez() {
     await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
     const boton = page.locator('.dp-guia-boton');
     await boton.waitFor({state: 'attached', timeout: 20000});
-    // Zona con libros a la venta: la guía es a petición y el aviso no aparece solo (se ofrecería a los 4 s).
-    await page.waitForTimeout(5000);
-    assert.equal(await page.locator('.dp-guia-aviso').count(), 0, `${etiqueta}: el aviso de la guía aparece solo y tapa las tarjetas`);
-    assert.ok(await boton.isVisible(), `${etiqueta}: sin aviso, el botón «?» debe verse`);
+    if (await boton.isHidden()) await page.locator('.dp-guia-aviso [data-guia="ahora-no"]').click();
     await page.evaluate(() => { const b = document.querySelector('.dp-guia-boton'); b.click(); b.click(); });
     await page.locator('.driver-popover-progress-text').waitFor({timeout: 15000});
     await page.waitForTimeout(500);

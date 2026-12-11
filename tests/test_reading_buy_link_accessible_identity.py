@@ -13,12 +13,12 @@ class Cards(HTMLParser):
         self.active=None
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
-        if tag=='li' and 'data-catalogue-book' in a:
+        if tag=='li' and 'catalogue-card' in a.get('class','').split():
             self.book=a.get('data-title')
             self.depth=1
         elif self.book is not None and tag=='li':
             self.depth+=1
-        if tag=='a' and self.book and 'rl-book__shop' in a.get('class','').split():
+        if tag=='a' and self.book and 'catalogue-card__buy' in a.get('class','').split():
             self.active={'book':self.book,'attrs':a,'text':''}
             self.links.append(self.active)
     def handle_data(self,data):

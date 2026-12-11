@@ -84,12 +84,12 @@ try {
     const edge=c=>bounds(c)[0]===today;
     const cards=[...root.querySelectorAll('[data-catalogue-book]')];
     const expected=cards.filter(ok), visible=cards.filter(c=>!c.hidden);
-    const announced=Number((root.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/\d+/)||[0])[0]);
+    const announced=Number((root.querySelector('[data-catalogue-count]').textContent.match(/\d+/)||[0])[0]);
     const chips=root.querySelectorAll('.catalogue-chip').length;
     const active=Object.entries(state).filter(([k,v])=>!(k==='precio_formato'&&!state.precio_min&&!state.precio_max)).reduce((n,[k,v])=>n+(Array.isArray(v)?v.length:v?1:0),0);
     return {announced,expected:expected.length,edges:cards.filter(edge).length,wrong:visible.filter(c=>!ok(c)&&!edge(c)).map(c=>c.dataset.title).slice(0,3),
       // Las fichas traídas por la hidratación se rellenan al mostrarse: ninguna visible puede quedar vacía ni con «Novedad» desfasada.
-      hollow:visible.filter(c=>!c.querySelector('img.catalogue-book-cover')||!c.querySelector('.rl-book__title a')).map(c=>c.dataset.title).slice(0,3),
+      hollow:visible.filter(c=>!c.querySelector('img.catalogue-book-cover')||!c.querySelector('.catalogue-card__ficha')).map(c=>c.dataset.title).slice(0,3),
       badNovelty:visible.filter(c=>{const l=c.querySelector('[data-release-label]');if(!l||l.dataset.releaseFallback!==undefined)return false;const d=(Date.parse(today)-Date.parse(l.dataset.releaseLabel))/864e5;return l.hidden===((d>=0&&d<=30)||d<0);}).map(c=>c.dataset.title).slice(0,3),
       chips,active,clearShown:!root.querySelector('[data-catalogue-clear]').hidden,overflow:document.documentElement.scrollWidth>innerWidth+1};
   },state);
@@ -121,7 +121,7 @@ try {
   await run({estado:'todos',paginas:'media',precio_max:'20',[scenarios.facets[0]]:[]});
   await page.getByRole('button',{name:'Eliminar todos',exact:true}).click();
   const reset=await page.evaluate(()=>{const root=document.querySelector('[data-reading-catalogue]');
-    return {announced:Number((root.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '').match(/\d+/)||[0])[0]),chips:root.querySelectorAll('.catalogue-chip').length,
+    return {announced:Number((root.querySelector('[data-catalogue-count]').textContent.match(/\d+/)||[0])[0]),chips:root.querySelectorAll('.catalogue-chip').length,
       dirty:[...document.querySelectorAll('[data-catalogue-filters] input[data-facet]:checked')].length+[...document.querySelectorAll('[data-filter]')].filter(f=>f.dataset.filter!=='orden'&&f.value).length};});
   assert.deepEqual(reset,{announced:baseline.announced,chips:0,dirty:0},'«Eliminar todos» no dejó el catálogo como al cargar');
   assert.deepEqual(errors,[],'errores de JavaScript');
