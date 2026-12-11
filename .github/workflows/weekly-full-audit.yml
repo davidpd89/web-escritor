@@ -63,7 +63,7 @@ jobs:
             if gh workflow run "$wf" --ref main; then
               echo "- \`$wf\`: lanzado" >> "$GITHUB_STEP_SUMMARY"
             else
-              echo "- \`$wf\`: NO se pudo lanzar" >> "$GITHUB_STEP_SUMMARY"; failed=1
+              echo "- \`$wf\`: NO se pudo lanzar" | tee -a "$GITHUB_STEP_SUMMARY"; failed=1
             fi
           done
           exit $failed
@@ -102,21 +102,26 @@ jobs:
             echo "$pendientes auditoría(s) sin terminar; nueva consulta en 5 min"
             sleep 300
           done
-          echo "Ejecuciones desde $desde:" >> "$GITHUB_STEP_SUMMARY"
+          # Cada veredicto va al resumen y al registro (tee): `gh run view --log-failed` no trae el resumen y la
+          # autorreparación solo veía «exit code 1» (run 48666552883). «<workflow> failed (<id>)» es el formato que
+          # scripts/night-autorepair.py sigue hasta el registro de la auditoría que falló.
+          echo "Ejecuciones desde $desde:" | tee -a "$GITHUB_STEP_SUMMARY"
           failed=0
           for wf in $WORKFLOWS; do
             row=$(gh run list --workflow "$wf" --branch main --event workflow_dispatch --limit 10 \
                     --json createdAt,status,conclusion,url \
                     --jq "[.[] | select(.createdAt >= \"$desde\")] | first // empty | [.status, (.conclusion // \"-\"), .url] | @tsv") \
-              || { echo "- \`$wf\`: no se pudo consultar" >> "$GITHUB_STEP_SUMMARY"; failed=1; continue; }
+              || { echo "- \`$wf\`: no se pudo consultar" | tee -a "$GITHUB_STEP_SUMMARY"; failed=1; continue; }
             if [ -z "$row" ]; then
-              echo "- \`$wf\`: sin ejecución desde $desde" >> "$GITHUB_STEP_SUMMARY"; failed=1; continue
+              echo "- \`$wf\`: sin ejecución desde $desde" | tee -a "$GITHUB_STEP_SUMMARY"; failed=1; continue
             fi
             IFS=$'\t' read -r status conclusion url <<< "$row"
             if [ "$status" != "completed" ]; then
-              echo "- \`$wf\`: sin terminar ($status) — $url" >> "$GITHUB_STEP_SUMMARY"; failed=1; continue
+              echo "- \`$wf\`: sin terminar ($status) — $url" | tee -a "$GITHUB_STEP_SUMMARY"; failed=1; continue
             fi
-            echo "- \`$wf\`: $conclusion — $url" >> "$GITHUB_STEP_SUMMARY"
-            [ "$conclusion" = "success" ] || failed=1
+            echo "- \`$wf\`: $conclusion — $url" | tee -a "$GITHUB_STEP_SUMMARY"
+            if [ "$conclusion" != "success" ]; then
+              echo "::error::$wf failed (${url##*/})"; failed=1
+            fi
           done
           exit $failed

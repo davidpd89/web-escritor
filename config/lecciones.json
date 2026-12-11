@@ -201,6 +201,13 @@
       "invariante": "Las fechas desde/hasta del catálogo conservan los segmentos al teclear: no restaurar el campo enfocado ni aplicar años parciales; corregir el rango al salir del campo (#2068, recuperado tras #2103).",
       "control": ["qa/lib/catalogue-date-input.mjs", "qa/reading-catalogue-browser.mjs"],
       "estado": "automatica"
+    },
+    {
+      "id": "orquestador-rojo-sin-nombrar-la-hija",
+      "clase": "CI",
+      "invariante": "Un workflow que falla por el resultado de otras ejecuciones escribe en el registro (no solo en GITHUB_STEP_SUMMARY, que `gh run view --log-failed` no trae) cada hija como «<workflow>.yml failed (<id>)», y la autorreparación la sigue. La auditoría nocturna solo decía «exit code 1» y costó cuatro intentos de reparación a ciegas (run 48666552883, 11/12).",
+      "control": ["tests/test_orquestador_nombra_el_fallo.py"],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
