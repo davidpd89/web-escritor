@@ -42,7 +42,7 @@ try {
     await page.locator('.catalogue-pagination').getByRole('button',{name:'Página 2',exact:true}).click();
     await page.reload({waitUntil:'networkidle'});
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
-    assert.match(await page.locator('[data-catalogue-count]').innerText(),/página 2/);
+    assert.equal(await page.locator('.catalogue-pagination [aria-current="page"]').innerText(),'2');
     await openFilters(page);
     const ms=await page.evaluate(() => {
       const start=performance.now(), field=document.querySelector('[data-filter="q"]');
