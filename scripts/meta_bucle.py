@@ -146,7 +146,8 @@ def main(argv=None):
         if huella(__file__) != inicial:
             log('el supervisor ha cambiado en main: se relanza con el código nuevo')
             registro.flush()
-            return subprocess.call([sys.executable, '-u', str(Path(__file__).resolve()), *(argv if argv is not None else sys.argv[1:])],
+            return subprocess.call([sys.executable, '-u', str(Path(__file__).resolve()), '--meta-port', str(args.meta_port),
+                                    '--tanda-h', str(args.tanda_h)],
                                    env={**os.environ, 'META_BUCLE_HIJO': '1'}, stdout=registro, stderr=registro,
                                    creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
         inicio = time.time()
