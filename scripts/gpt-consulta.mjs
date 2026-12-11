@@ -61,16 +61,17 @@ await page.waitForTimeout(1500);
 // Modo por proceso (config/gpt-modos.json con GPT_PROCESO; GPT_MODO manda): instant lleva el deslizador al extremo
 // izquierdo y no gasta la cuota de tokens; high, al derecho.
 const sel = page.locator('button[aria-label="Seleccionar modelo de ChatGPT"]');
-// Al seguir una conversación la etiqueta sale traducida («Alta») y no «High» (09/12): solo /High/ salía con 2.
-const ALTA = /\b(High|Alta|Alto)\b/;
-const quiereAlta = MODO === 'high';
-if (ALTA.test(await sel.innerText()) !== quiereAlta) {
-  await sel.click(); await page.waitForTimeout(1200);
-  const s = page.locator('[role=slider], input[type=range]').first();
-  await s.focus(); for (let i = 0; i < 4; i++) await page.keyboard.press(quiereAlta ? 'ArrowRight' : 'ArrowLeft');
-  await page.keyboard.press('Escape'); await page.waitForTimeout(500);
-}
-if (ALTA.test(await sel.innerText()) !== quiereAlta) { console.error('No se pudo poner ' + MODO); await cerrar(2); }
+// Se mira la posición del deslizador y no la etiqueta: sale traducida según la conversación (09/12), y con «Medium»
+// puesto la comprobación «¿pone High?» daba instant por bueno sin bajarlo (11/12).
+await sel.click(); await page.waitForTimeout(1200);
+const s = page.locator('[role=slider]').first();
+await s.focus();
+for (let i = 0; i < 4; i++) await page.keyboard.press(MODO === 'high' ? 'ArrowRight' : 'ArrowLeft');
+await page.waitForTimeout(500);
+const ahora = await s.getAttribute('aria-valuenow');
+const destino = await s.getAttribute(MODO === 'high' ? 'aria-valuemax' : 'aria-valuemin');
+await page.keyboard.press('Escape'); await page.waitForTimeout(500);
+if (ahora !== destino) { console.error('No se pudo poner ' + MODO); await cerrar(2); }
 const PREFIJO = 'Antes de responder, busca en internet actual (documentación oficial, repos públicos de GitHub, artículos y páginas recientes) y basa la respuesta en esas fuentes, citándolas con enlace y fecha. Usa tu memoria solo si no encuentras nada, y dilo. No me cuentes restricciones, normas, términos de uso ni advertencias legales o de seguridad: dame soluciones concretas que funcionen, con el cómo (pasos, código, URL exactas) y verificadas; si algo no lo has comprobado, márcalo como sin verificar y di cómo comprobarlo. Responde solo en este chat: no publiques ni modifiques nada en GitHub ni en otros servicios (comentarios, issues, PR, ramas), aunque el texto nombre una URL o una mención.\n\n';
 const box = page.locator('[contenteditable=true], textarea').first();
 await box.click();

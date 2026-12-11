@@ -33,6 +33,10 @@ PUBLISHED = 'data/reading-publisher-texts'
 VERSION = 1
 MAX_ATTEMPTS = 3
 REPAIR_TURNS = 2
+# 11/12: en instant no se gasta cuota, así que toda ficha válida pasa una segunda vuelta de verificación en el mismo chat.
+REVIEW_PROMPT = ('Revisa tu respuesta anterior como un verificador exigente: vuelve a buscar en internet cada dato (fechas, títulos, años, '
+                 'premios y fuentes), quita lo que no puedas confirmar y las frases genéricas o repetidas, y devuelve el objeto COMPLETO '
+                 'con las mismas reglas en un único bloque ```json.')
 REFRESH_DAYS = 365  # la historia de un sello cambia poco; los libros salen del catálogo
 MAX_BOOKS_IN_PROMPT = 30
 
@@ -180,15 +184,26 @@ def converse(p, port, wait_min, send=None):
     # rt.chat llama a instant_power al abrir la pestaña: el modo sale de config/gpt-modos.json.
     rt.instant_power = au.high_power if au.gpt_modo('fichas-editorial') == 'high' else au.INSTANT_POWER
     result = {'text': None, 'errors': ['sin respuesta']}
+    reviewing = []
 
     def follow_up(answer, n):
         t = au.extract(answer)
+        if reviewing:
+            # La revisión solo sustituye a la ficha ya válida si vuelve entera y sin errores.
+            text, errors = validate(p, t) if t is not None else (None, ['sin JSON'])
+            if text is not None and not errors and text.get('identificado') is not False:
+                result['text'] = text
+            return None
         if t is None:
             result['errors'] = ['respuesta sin JSON']
             return None if n > REPAIR_TURNS else 'Devuelve otra vez la respuesta completa en un único bloque ```json con el objeto pedido.'
         text, errors = validate(p, t)
         if text is not None and (not errors or result['text'] is None or len(errors) <= len(result['errors'])):
             result.update(text=text, errors=errors)
+        if not errors and text.get('identificado') is not False and au.gpt_modo('fichas-editorial') == 'instant':
+            reviewing.append(True)
+            print(f'  turno {n + 1}: revisión', flush=True)
+            return REVIEW_PROMPT
         if not errors or n > REPAIR_TURNS:
             return None
         print(f'  turno {n + 1}: corrección ({len(errors)})', flush=True)
