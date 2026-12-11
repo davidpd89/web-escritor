@@ -39,8 +39,35 @@ TEXT_EXTS = {".html", ".tmpl", ".py", ".js", ".mjs", ".json", ".yml", ".yaml", "
 VERSION_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 
 
-def tracked_files() -> list[Path]:
-    return [ROOT / rel for rel in arbol_publicado.listar(ROOT)]
+def generados_presentes(root: Path | None = None) -> bool:
+    """False en un worktree ligero: sin el testigo de lo generado, ni en disco ni versionado."""
+    from materializar_generados import TESTIGO
+    root = root or ROOT
+    return (root / TESTIGO).exists() or bool(arbol_publicado.versionados(root, TESTIGO))
+
+
+def tracked_files(ligero: bool = False) -> list[Path]:
+    # En un worktree ligero `listar` materializaría el sitio entero (minutos): basta lo versionado, porque lo
+    # generado se reconstruye desde los builders, que llevan el mismo ?v=.
+    rels = arbol_publicado.versionados(ROOT) if ligero else arbol_publicado.listar(ROOT)
+    return [ROOT / rel for rel in rels]
+
+
+def _git(*args: str, data: bytes | None = None) -> bytes:
+    return subprocess.run(["git", *args], cwd=ROOT, input=data, capture_output=True, check=True).stdout
+
+
+def patch_index_only(rel: str, pattern: re.Pattern, new_ref: bytes) -> int:
+    """Versionado pero fuera del sparse checkout (p. ej. las páginas A_MANO de recomendaciones/ en un worktree
+    ligero): no está en disco, así que se reescribe su blob en el índice. Saltárselas tumbó «Comprobaciones del
+    artefacto» en #2071 y #2079 (10/12/2026)."""
+    raw = _git("show", f":{rel}")
+    patched, hits = pattern.subn(new_ref, raw)
+    if hits:
+        blob = _git("hash-object", "-w", "--stdin", data=patched).decode().strip()
+        mode = (_git("ls-tree", "HEAD", "--", rel).decode().split() or ["100644"])[0]
+        _git("update-index", "--cacheinfo", f"{mode},{blob},{rel}")
+    return hits
 
 
 def declared_version(asset: str) -> str | None:
@@ -72,19 +99,25 @@ def main() -> int:
     # A trailing digit boundary so bumping ?v=1 never rewrites ?v=12.
     pattern = re.compile(re.escape(old_ref) + rb"(?![0-9A-Za-z._-])")
 
+    ligero = not generados_presentes()
+    versionado = set(arbol_publicado.versionados(ROOT))
     changed: list[str] = []
     total = 0
-    for path in tracked_files():
-        if path.suffix.lower() not in TEXT_EXTS or not path.is_file():
-            continue
+    for path in tracked_files(ligero):
+        rel = path.relative_to(ROOT).as_posix()
         # The hash lockfile is owned by the checker, never rewritten textually.
-        if path == ROOT / "scripts" / "asset-version-hashes.json":
+        if path.suffix.lower() not in TEXT_EXTS or rel == "scripts/asset-version-hashes.json":
             continue
-        raw = path.read_bytes()
-        patched, hits = pattern.subn(new_ref, raw)
+        if path.is_file():
+            patched, hits = pattern.subn(new_ref, path.read_bytes())
+            if hits:
+                path.write_bytes(patched)
+        elif rel in versionado:
+            hits = patch_index_only(rel, pattern, new_ref)
+        else:
+            continue
         if hits:
-            path.write_bytes(patched)
-            changed.append(path.relative_to(ROOT).as_posix())
+            changed.append(rel)
             total += hits
 
     if not changed:
@@ -104,7 +137,12 @@ def main() -> int:
     CHECKER.write_bytes(CHECKER.read_bytes().replace(b"\r\n", b"\n").replace(b"\n", b"\r\n"))
 
     print(f"{args.asset}: ?v={old} -> ?v={args.version} ({total} reference(s) in {len(changed)} file(s))")
-    for step in (["--update-hashes"], []):
+    fuera = [rel for rel in changed if not (ROOT / rel).is_file()]
+    if fuera:
+        print(f"  {len(fuera)} fuera del sparse checkout, reescritas en el índice: {', '.join(fuera)}")
+    # Sin lo generado en disco, la comprobación completa daría falsos rojos: en local solo se registra el hash y
+    # la comprobación entera la hace Actions («Comprobaciones del artefacto»).
+    for step in (["--update-hashes"],) if ligero else (["--update-hashes"], []):
         result = subprocess.run([sys.executable, str(CHECKER), *step], cwd=ROOT)
         if result.returncode != 0:
             return result.returncode
