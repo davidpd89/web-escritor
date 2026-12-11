@@ -88,6 +88,24 @@ class DigitalMatchTests(unittest.TestCase):
         graphic = digital('B0D3G7DQMJ', 'El infinito en un junco (adaptación gráfica): Nueva versión revisada y aumentada', 'Versión Kindle', amount=10.44)
         self.assertEqual(offers(results(graphic)), {})
 
+    def test_sibling_volumes_with_the_same_first_words_are_not_the_book(self):
+        sibling = digital('B000000009', 'Dune: Los hijos de Dune', 'Versión Kindle', author='Herbert, Frank')
+        self.assertEqual(offers(results(sibling), titulo='Dune: Mesías', autores=['Frank Herbert']), {})
+        same = digital('B000000010', 'Dune', 'Versión Kindle', author='Herbert, Frank')
+        self.assertEqual(list(offers(results(same), titulo='Dune: Mesías', autores=['Frank Herbert'])), ['ebook'],
+                         'Amazon omite el subtítulo: sin nada que comparar')
+
+    def test_series_order_titles_reach_the_digital_flag(self):
+        got = offers(results(digital('B000000011', 'Montando un pollo: Diario de Greg 21', 'Versión Kindle', author='Kinney, Jeff')),
+                     titulo='Diario de Greg 21 - Montando un pollo', autores=['Jeff Kinney'])
+        self.assertEqual(list(got), ['ebook'])
+
+    def test_audio_without_language_needs_a_distinctive_title(self):
+        short = digital('B000000012', 'Coraline', 'Audible Audiolibro', author='Gaiman, Neil', languages=[])
+        self.assertEqual(offers(results(short), titulo='Coraline', autores=['Neil Gaiman']), {})
+        long_ = digital('B000000013', 'El infinito en un junco', 'Audible Audiolibro', languages=[])
+        self.assertEqual(list(offers(results(long_))), ['audiolibro'])
+
     def test_the_identical_title_wins_over_a_cheaper_similar_one(self):
         exact = digital('B07VKLH7QG', 'El infinito en un junco: La invención de los libros en el mundo antiguo', 'Versión Kindle', amount=13.29)
         similar = digital('B0D3G7DQMJ', 'El infinito en un junco: La invención de los libros (Ensayo)', 'Versión Kindle', amount=9.99)

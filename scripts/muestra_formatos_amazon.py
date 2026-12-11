@@ -66,7 +66,7 @@ def main():
     catalogue = store.load(ROOT / 'data/reading-catalogue.json')
     pool = [b for b in catalogue['libros'] if b.get('estado') == 'publicado' and b.get('formatos_amazon_buscados')
             and not ({'ebook'} <= {o['formato'] for o in b.get('formatos_compra', [])})]
-    sample = random.sample(pool, n)
+    sample = random.sample(pool, min(n, len(pool)))
     tag = 'davidporto-21'
     provider = m.CreatorsPrices(os.environ['AMAZON_CREATORS_CLIENT_ID'], os.environ['AMAZON_CREATORS_CLIENT_SECRET'], tag)
     from datetime import datetime, timezone

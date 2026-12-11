@@ -209,7 +209,24 @@ def digital_title_matches(title,canonical):
     numbers=lambda t:set(re.findall(r'\d+',t))
     if numbers(title) and numbers(canonical) and not numbers(title)&numbers(canonical):
         return False
+    if not subtitles_overlap(title,canonical):
+        return False
     return same_title(title,canonical) or same_work(title,canonical)
+
+
+def subtitle_words(title):
+    parts=re.sub(r'\s*[\(\[].*?[\)\]]','',title).split(':',1)
+    return _title_words(parts[1]) if len(parts)>1 else set()
+
+
+def subtitles_overlap(title,canonical):
+    """Dos títulos con subtítulo propio solo son el mismo libro si los subtítulos se parecen: «Dune: Mesías» y «Dune: Los
+    hijos de Dune» tienen el mismo título antes de los dos puntos y son tomos distintos. Si uno no tiene subtítulo (Amazon
+    lo omite a menudo) no hay nada que comparar."""
+    a,b=subtitle_words(title),subtitle_words(canonical)
+    if not a or not b:
+        return True
+    return len(a&b)*2>=min(len(a),len(b))
 
 
 def search_title(book):
@@ -328,7 +345,10 @@ def select_offers(book,payload,tag,now,mismatches=None):
             continue
         # Audible no declara idioma (la lista llega vacía): vale el título y el autor; una edición en otro idioma lo
         # traduce en el título. El Kindle sí lo declara y debe ser español.
-        digital=fmt in DIGITAL_FORMATS and same_title(title,book['titulo']) and (in_spanish(info) or (fmt=='audiolibro' and not item_languages(info)))
+        # Un audiolibro sin idioma declarado solo vale con un título distintivo (3 palabras o más): «Coraline» sin idioma
+        # puede ser el audio en inglés; «El infinito en un junco» no existe con ese título en otro idioma.
+        unlabelled=fmt=='audiolibro' and not item_languages(info) and len(_title_words(re.sub(r'\s*[\(\[].*?[\)\]]','',title).split(':')[0]))>=3
+        digital=fmt in DIGITAL_FORMATS and (same_title(title,book['titulo']) or relaxed) and (in_spanish(info) or unlabelled)
         if not fmt or (asin not in known and not isbn_match and not digital):
             continue
         for listing in amazon_list(amazon_dict(item.get('offersV2')).get('listings')):
@@ -619,9 +639,10 @@ def release_checkpoints(book):
 # Día en que la búsqueda de formatos pasó a la consulta corta y a la búsqueda de audiolibros (11/12). Un libro buscado antes
 # de ese día sin Kindle o sin audiolibro se vuelve a buscar una vez con el método nuevo, sin esperar los 90 días.
 DISCOVERY_METHOD_DAY=date(2026,12,12)
-# Libros que se vuelven a buscar por cambio de método al día (cada uno cuesta hasta dos peticiones): lo que queda tras
-# los precios dentro de las 8640 de Amazon. Los más recientes primero.
-BACKFILL_BOOKS_PER_DAY=1800
+# Libros que se vuelven a buscar por cambio de método al día. Cada uno cuesta hasta tres peticiones (ISBN si no tiene ASIN,
+# Kindle y audio; dos en lo normal): 1200 libros son ≤3600 peticiones y dejan el resto de las 8640 de Amazon para el barrido de
+# precios. Los más recientes primero.
+BACKFILL_BOOKS_PER_DAY=1200
 
 
 def discovery_reason(book,now):

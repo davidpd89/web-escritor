@@ -55,6 +55,5 @@ if __name__ == '__main__':
     if len(sys.argv) > 3:
         print('== discover KindleStore')
         print(json.dumps(resumen(provider.discover(book)), ensure_ascii=False, indent=1))
-        book['formatos_compra'] = [{'formato': 'ebook'}]
-        print('== discover All')
-        print(json.dumps(resumen(provider.discover(book)), ensure_ascii=False, indent=1))
+        print('== discover_audio (Books + audible)')
+        print(json.dumps(resumen(provider.discover_audio(book)), ensure_ascii=False, indent=1))
