@@ -236,3 +236,7 @@ Todo el rediseño del 09 al 11/12 está revertido (#2101 y #2103). Las ramas de 
 ## Anotado 11/12 tarde (fotos, PR #2120)
 - [ ] Tras la carga nocturna contar autores con foto (11/12: 501 de 3.378).
 - [ ] Falta lo pedido por David: investigar con GPT Instant más fuentes gratis y legales de fotos. El trabajador no lo hizo; encargar.
+
+## Comprobación 11/12 ~21:40 (textos de las 21:00)
+- [x] Corrección de marcado #2119 fusionada a las 15:17Z, antes de publicar.
+- [ ] Publicación: #2087 cerrada y sustituida por #2128 (4.388 fichas, 370 de autor; creada 20:14Z). Con checks en marcha, sin auto-fusión y sin fallos a la vista. Revisar mañana que se fusionó y que no hay restos de ChatGPT en producción.
