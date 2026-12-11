@@ -1,6 +1,6 @@
 # ia-formatos — formatos y enlaces de Amazon (11/12/2026)
 
-Rama: `ia-formatos-2026-12-11`. Estado: PR #2112 abierta con auto-merge; datos y producción pendientes (ver §6).
+Rama: `ia-formatos-2026-12-11`. Estado (11/12 16:00 UTC): #2112 FUSIONADA (14:36Z). Carga de relleno lanzada (run 48804986973, `gh workflow run reading-catalogue-sync.yml --ref main`, ~3,5 h: acaba hacia las 18:10Z); su PR de datos y la comprobación en producción siguen pendientes (§6).
 
 ## 1. Causa (por clase), medida con Amazon
 
@@ -75,8 +75,9 @@ Ya puesto: prueba de Audible en la ficha (#2081, solo con audiolibro con precio,
 
 ## 6. Pendiente (en este orden)
 
-- [ ] Fusión de #2112 (auto-merge activo; `python scripts/esperar_requeridos.py 2112`). Revisión de código hecha (`/code-review high`): 4 hallazgos importantes aplicados.
-- [ ] Relanzar el relleno tras fusionar: `gh workflow run reading-catalogue-sync.yml --ref main`; PR de datos con identidad bot; medir Kindle/audio nuevos con `python scripts/formatos_perdidos.py`.
+- [x] #2112 fusionada. Revisión de código hecha (`/code-review high` + Codex): hallazgos aplicados. CI roja una vez por `test_check_reading_data_cobertura` (un test que leía el catálogo real) — arreglado; comprobar siempre ese contrato en local antes de subir.
+- [x] Carga lanzada: run 48804986973.
+- [ ] Cuando acabe el run: revisar su PR de datos (identidad bot, no tocar a mano), esperar `python scripts/esperar_requeridos.py <PR>`; medir Kindle/audio nuevos con `python scripts/formatos_perdidos.py` (hoy: Kindle 5 035, audiolibro 423, de 23 137) — el relleno son ≤1 200 libros/día, tardará semanas en pasar por todos.
 - [ ] Comprobar en producción: «Sigue adelante» (isbn-9788409905829, Kindle B0HTK9PJ4X a 7,99 €), «El infinito en un junco» (isbn-9788417860790).
 - [ ] David: aprobar o no la propuesta de ingresos.
 - [ ] Opcional: `isbn-9788409920020` (ASIN de prueba); audio de libros sin Kindle (hoy solo se busca si hay Kindle).
