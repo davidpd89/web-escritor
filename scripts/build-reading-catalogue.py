@@ -2238,7 +2238,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     # sin JS no filtran, por eso la barra queda oculta hasta que el catálogo está listo. La barra salta de línea, no se desplaza.
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
              '<a href="#" data-catalogue-view="publicados" aria-current="true">Ya publicados</a>'
-             '<a href="#estado=novedades" data-catalogue-view="novedades">Novedades · 7 días</a>'
+             '<a href="#estado=novedades" data-catalogue-view="novedades" aria-label="Novedades · 7 días" title="Publicados en los últimos 7 días">Novedades<span class="catalogue-views__long"> · 7 días</span></a>'
              '<a href="#estado=proximos" data-catalogue-view="proximos">Próximos</a>'
              '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>')
     # Sin enlace «Ver los próximos»: la pestaña «Próximos» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
