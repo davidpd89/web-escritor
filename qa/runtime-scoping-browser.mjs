@@ -232,14 +232,15 @@ try {
     await context.close();
   }
 
-  // Volver arriba en Home fue un opt-in para la portada larga (24/08/2026).
-  // La portada de tres caminos (#2075, 12/2026) es corta y no lo lleva; el
-  // contrato que queda es no duplicarlo si alguna portada vuelve a pedirlo.
+  // Home V3 es ahora un opt-in explícito de producto para volver arriba. El
+  // contrato antiguo de PR #61 prohibía este control en Home; la decisión de
+  // diseño del 24/08/2026 lo cambia deliberadamente para una portada larga.
   {
     const context = await browser.newContext();
     const page = await context.newPage();
     await page.goto(`${ORIGIN}/`, { waitUntil: 'load' });
-    assert.ok(await page.locator('.back-to-top').count() <= 1, 'Home no debe duplicar volver arriba');
+    await page.locator('.back-to-top').waitFor({ state: 'attached' });
+    assert.equal(await page.locator('.back-to-top').count(), 1, 'Home V3 debe tener una sola instancia de volver arriba');
     await context.close();
   }
 
