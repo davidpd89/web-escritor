@@ -13,6 +13,34 @@ registros de avance y vigilancia del 04-06/12 (copia en el historial de git de e
 - Fusionar no espera a la carga (#1934): auto-merge siempre y `python scripts/esperar_requeridos.py <PR>` (#1935).
   update-branch de una PR a la vez.
 
+## Encargo 11/12: ir poco a poco (manda sobre los encargos de abajo)
+
+Forma de trabajar: una cosa cada vez. Claude propone, David elige, se delega a samuel o portodiaz
+(`C:\Users\pblac\ia\ia.ps1`, Claude elige modelo y prompt), avisan con el resultado y David decide el paso siguiente.
+
+**Diseño solo a petición.** La referencia es la web anterior al 09/12 (reversiones #2101 y #2103). Los encargos de
+diseño de abajo (D1-D9, N1-N9, «Diseño PR 2», catálogo móvil, portada, menús) quedan CONGELADOS, y sus `[x]` de
+diseño ya no están publicados si los revirtió #2101 o #2103. No continuar `feat/compacta-movil` ni otras ramas de
+diseño.
+
+Visto hoy (11/12):
+- [ ] «Content parity — Libros + Manecillas» rojo en main desde #2101 (07:57 UTC; runs 48740647786 y 48758743844):
+  `qa/content-parity-manecillas.mjs:94` «portada: preload no es responsive». Causa probable: la reversión se llevó el
+  contrato de #2091. Arreglar la prueba, no el aspecto.
+- [ ] Telegram, run 48763428992 (11:25 Madrid): `needs_attention`, 87 enviados y 1 en reintento.
+
+Resumen del traspaso (el detalle está en las secciones de abajo):
+- [ ] GPT con cuota por tokens: medir calidad y consumo; `fichas-editorial` sigue en High.
+- [ ] Bucle de Perplexity (textos) parado: cupo y EPIPE.
+- [ ] Contenido automático: alta → texto → foto → clasificación.
+- [ ] Arquitectura de CI: Playwright único, un workflow de QA, build compartido e incremental, errores tipificados,
+  foto del raw, cargas pequeñas, un mes sin intervención.
+- [ ] Backlog de #2005 y gancho pre-push sin instalar.
+- [ ] SEO: hubs, puerta de indexación, «libros parecidos», orden de sagas (lo que cambie el aspecto, a petición).
+- [ ] Monetización (`.ci/monetizacion/README.md`), afiliados e IDs de Amazon por ubicación (David).
+- [ ] README y docs públicas; vídeos de YouTube por zona; asiento de CodeRabbit (David).
+- Aparcado: editoriales; portada por bloques (solo inspección).
+
 ## Encargo 10/12 tarde: GPT con cuota por tokens (ChatGPT y Codex la comparten)
 
 - [ ] Desde diciembre de 2026, ChatGPT Plus y Codex comparten una cuota medida en tokens.
