@@ -78,10 +78,6 @@ try {
     await page.getByRole('button',{name:'← Volver',exact:true}).click();
     assert.match(await page.locator('.catalogue-quiz__panel h2').innerText(),/género/);
     await page.getByRole('button',{name:'Terror',exact:true}).click();
-    // D5: con el terror clasificado sale la emoción, con su nota y cuántos libros deja cada opción.
-    assert.match(await page.locator('.catalogue-quiz__panel h2').innerText(),/sentir/);
-    assert.match(await page.locator('.catalogue-quiz__note').innerText(),/sin emoción clasificada/);
-    assert.match(await page.locator('.catalogue-quiz__choices button').first().innerText(),/ · \d+$/);
     for(let step=0;step<12;step++) {
       if(await page.getByRole('button',{name:'Ver mis resultados',exact:true}).count()) break;
       assert(!/presupuesto/.test(await page.locator('.catalogue-quiz__panel h2').innerText()),'Skip absent prices');

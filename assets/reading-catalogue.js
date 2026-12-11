@@ -28,7 +28,7 @@ const readingOffers = (() => {
   api.onChange = fn => listeners.push(fn);
   const refresh = () => { api.prune(); for (const fn of listeners) fn(); };
   api.prune();
-  fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
+  fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
   return api;
 })();
@@ -667,29 +667,21 @@ const readingOffers = (() => {
     const optionsFrom = name => FACETS.includes(name) ? boxes.filter(b => b.dataset.facet === name && !b.value.startsWith('sin-')).map(b => ({label: b.nextElementSibling.textContent, values: {[name]: b.value}})) : [...(fields.find(f => f.dataset.filter === name)?.options || [])].filter(o => o.value && !o.disabled).map(o => ({label: o.textContent, values: {[name]: o.value}}));
     const steps = [
       {key: 'grupo', question: '¿Qué tipo de libro buscas?', options: () => optionsFrom('grupo')},
-      {key: 'novedad', question: '¿Buscas algo recién publicado?', single: true, options: () => [
+      {key: 'novedad', question: '¿Buscas algo recién publicado?', options: () => [
         {label: 'Sí, de los últimos 30 días', values: {desde: new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10)}},
         {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
       {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
-      // Emoción (GPT r1-r3 09/12): solo cubre los libros con sinopsis clasificada, así que el test la pregunta cuando al
-      // menos la mitad de lo que queda lo está (el filtro voluntario no tiene umbral) y hay dos emociones con 5 libros
-      // o más; cada opción dice cuántos deja.
-      {key: 'emocion', question: '¿Qué te apetece sentir al leer?', note: 'Al elegir, se excluyen los libros sin emoción clasificada.', coverage: 0.5, min: 5, counts: true, options: () => optionsFrom('emocion')},
       {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
       {key: 'epoca', question: '¿De qué época?', options: () => optionsFrom('epoca')},
       {key: 'paginas', question: '¿Cuánto te apetece leer?', options: () => optionsFrom('paginas')},
       {key: 'formato', question: '¿Tienes un formato en mente?', options: () => optionsFrom('formato')},
       // El presupuesto se aplica al formato elegido antes (si lo hay), nunca mezclando Kindle y papel en silencio.
-      {key: 'precio_max', single: true, question: () => criteria.formato ? '¿Qué presupuesto prefieres en ' + optionsFrom('formato').find(o => o.values.formato === criteria.formato).label.toLocaleLowerCase('es') + '?' : '¿Qué presupuesto prefieres (en cualquier formato)?', options: () => [10, 20, 30].map(price => ({label: 'Hasta ' + price + ' €', values: {precio_max: String(price)}}))}
+      {key: 'precio_max', question: () => criteria.formato ? '¿Qué presupuesto prefieres en ' + optionsFrom('formato').find(o => o.values.formato === criteria.formato).label.toLocaleLowerCase('es') + '?' : '¿Qué presupuesto prefieres (en cualquier formato)?', options: () => [10, 20, 30].map(price => ({label: 'Hasta ' + price + ' €', values: {precio_max: String(price)}}))}
     ];
-    // Adaptativo: solo opciones que acotan lo que queda. Una faceta con menos de dos opciones reales se salta sin elegir
-    // por el lector (GPT 09/12: «Adultos» + «Me da igual» solo quitaría los libros sin edad, que siguen dentro). Las
-    // preguntas de sí o no (novedad, presupuesto: «single») sí valen con una opción: acotar ya es la decisión.
+    // Adaptativo: solo opciones que acotan lo que queda; una pregunta que no cambia nada se salta.
     const usable = step => {
-      const rest = cards.filter(card => matches(card, criteria)), left = rest.length;
-      if (step.coverage && rest.filter(card => cardCategories(card).some(c => c.startsWith(step.key + '-'))).length < step.coverage * left) return [];
-      const found = step.options().map(o => ({...o, n: cards.filter(card => matches(card, {...criteria, ...o.values})).length})).filter(o => o.n >= (step.min || 1) && o.n < left);
-      return found.length < (step.single ? 1 : 2) ? [] : found;
+      const left = cards.filter(card => matches(card, criteria)).length;
+      return step.options().filter(o => { const n = cards.filter(card => matches(card, {...criteria, ...o.values})).length; return n > 0 && n < left; });
     };
     const button = (label, action) => {
       const element = document.createElement('button'); element.type = 'button'; element.textContent = label;
@@ -710,7 +702,6 @@ const readingOffers = (() => {
       while (index < steps.length && !usable(steps[index]).length) index++;
       const status = document.createElement('p'); status.className = 'catalogue-quiz__progress'; status.setAttribute('role', 'status');
       const heading = document.createElement('h2'); heading.tabIndex = -1;
-      const note = document.createElement('p'); note.className = 'catalogue-quiz__note'; note.hidden = true;
       const choices = document.createElement('div'); choices.className = 'catalogue-quiz__choices';
       if (done) {
         // El test sigue abierto con los resultados aplicados.
@@ -720,9 +711,8 @@ const readingOffers = (() => {
       } else if (index < steps.length) {
         const question = steps[index].question;
         heading.textContent = typeof question === 'function' ? question() : question;
-        if (steps[index].note) { note.textContent = steps[index].note; note.hidden = false; }
         for (const option of [...usable(steps[index]), {label: 'Me da igual, continuar', values: {}}]) {
-          choices.append(button(steps[index].counts && option.n ? option.label + ' · ' + option.n.toLocaleString('es') : option.label, () => {
+          choices.append(button(option.label, () => {
             history.push({index, criteria: {...criteria}}); criteria = {...criteria, ...option.values}; index++; render();
           }));
         }
@@ -737,7 +727,7 @@ const readingOffers = (() => {
       if (history.length) actions.append(button('← Volver', () => { const previous = history.pop(); done = false; index = previous.index; criteria = previous.criteria; render(); }));
       actions.append(button('Empezar de nuevo', reset));
       status.hidden = !status.textContent;
-      panel.append(status, heading, note, choices, actions); heading.focus({preventScroll: true});
+      panel.append(status, heading, choices, actions); heading.focus({preventScroll: true});
     }
     quiz.addEventListener('toggle', () => { if (quiz.open && !started) { started = true; render(); } });
   }
@@ -759,9 +749,7 @@ const readingOffers = (() => {
   const refresh = () => { pruneOffers(); renderNovelty(); renderMarket(); if (ready) apply(false); };
   readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
-  // no-cache y no no-store (09/12): igual de fresco (revalida con ETag), pero en cada ficha siguiente es un 304 vacío
-  // en vez de volver a bajar ~150 KB de mercado.
-  if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => { /* The static catalogue stays available. */ }); refresh();
+  if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => { /* The static catalogue stays available. */ }); refresh();
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
   if (form) {

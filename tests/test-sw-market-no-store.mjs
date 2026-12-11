@@ -18,17 +18,15 @@ const sandbox={URL,Request,Response,Headers,console,
 vm.runInNewContext(readFileSync('service-worker.js','utf8'),sandbox);
 const handler=listeners.get('fetch');
 assert.equal(typeof handler,'function');
-for(const mode of ['no-store','no-cache']) {
-  let result;
-  const event={
-    request:{method:'GET',url:origin+'/assets/reading-market.json',mode:'cors',cache:mode,destination:'',headers:new Headers()},
-    respondWith(p){result=Promise.resolve(p);},
-    waitUntil(){}
-  };
-  handler(event);
-  assert.ok(result,'El Service Worker no interceptó la petición');
-  const response=await result;
-  assert.equal(response.status,200);
-  assert.deepEqual(JSON.parse(await response.text()),{version:'actual'},`cache:${mode} recibió datos antiguos`);
-}
-console.log('PASS market JSON no-store y no-cache');
+let result;
+const event={
+  request:{method:'GET',url:origin+'/assets/reading-market.json',mode:'cors',cache:'no-store',destination:'',headers:new Headers()},
+  respondWith(p){result=Promise.resolve(p);},
+  waitUntil(){}
+};
+handler(event);
+assert.ok(result,'El Service Worker no interceptó la petición');
+const response=await result;
+assert.equal(response.status,200);
+assert.deepEqual(JSON.parse(await response.text()),{version:'actual'},'cache:no-store recibió datos antiguos');
+console.log('PASS market JSON no-store');
