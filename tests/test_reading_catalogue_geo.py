@@ -115,5 +115,41 @@ class BookMetaUnique(unittest.TestCase):
         self.assertEqual(metas[2], 'Un libro distinto.')
 
 
+class EditionMetaWithoutSynopsis(unittest.TestCase):
+    """11/12/2026: el 79 % de las fichas (18 278 de 23 137) no tiene sinopsis y su meta era la descripción base de la
+    carga («Edición de X en castellano… Consta de N páginas. La editorial la incluye en…»), cortada con «…». Ahora lleva
+    título, autoría, formato, páginas, editorial e ISBN, entera y única."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.data = catalogue_store.load(ROOT / "data/reading-catalogue.json")
+        cls.books = [b for b in cls.data['libros'] if b['estado'] == 'publicado'
+                     and not builder.has_real_synopsis(b) and b.get('autores') and b.get('isbn13')]
+
+    def test_every_book_without_synopsis_gets_a_whole_unique_meta_with_isbn(self):
+        self.assertGreater(len(self.books), 1000)
+        metas = {b['id']: builder.book_meta_description(self.data, b) for b in self.books}
+        largas = {i: m for i, m in metas.items() if len(m) > 160 or not m.endswith('.')}
+        self.assertEqual(largas, {})
+        sin_isbn = [i for i, m in metas.items() if 'ISBN ' not in m]
+        self.assertEqual(sin_isbn, [])
+        self.assertEqual(len(set(metas.values())), len(metas))
+        self.assertFalse([i for i, m in metas.items() if 'La editorial la incluye' in m or 'Consta de' in m])
+
+    def test_synthetic_book_keeps_facts_and_drops_publisher_first(self):
+        b = {'id': 'x', 'titulo': 'Un libro', 'autores': ['Ana Gil'], 'formato_edicion': 'tapa-blanda',
+             'numero_paginas': 240, 'editorial': 'Editorial X', 'isbn13': '9780000000001', 'estado': 'publicado'}
+        self.assertEqual(builder.book_meta_description({'libros': [b]}, b),
+                         'Un libro, de Ana Gil: tapa blanda, 240 páginas, Editorial X, ISBN 9780000000001.')
+        largo = dict(b, editorial='E' * 150)
+        self.assertEqual(builder.book_meta_description({'libros': [largo]}, largo),
+                         'Un libro, de Ana Gil: tapa blanda, 240 páginas, ISBN 9780000000001.')
+
+    def test_books_with_synopsis_keep_the_synopsis_as_meta(self):
+        b = {'id': 'y', 'titulo': 'Otro', 'autores': ['Ana Gil'], 'isbn13': '9780000000002', 'estado': 'publicado',
+             'sinopsis_completa': 'Una historia distinta.'}
+        self.assertEqual(builder.book_meta_description({'libros': [b]}, b), 'Una historia distinta.')
+
+
 if __name__ == "__main__":
     unittest.main()
