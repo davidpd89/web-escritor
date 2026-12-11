@@ -488,4 +488,4 @@ la carga y el método.
 - [ ] Arquitectura CI (veredicto GPT High 10/12):
   - P0.2: `preflight.py --changed|--full`, y que un contrato sin su HTML falle;
   - P0.3: reflow por impacto, con shards repartidos por duración.
-- [ ] 11/12: #2101 (revert del diseño 10-11/12): verde, fusionada y producción con el aspecto del 09/12. Diseño solo a petición de David.
+- [x] 11/12: #2101 (revert del diseño 10-11/12) fusionada; superprompt en .ci/superprompt-2026-12-11.md: verde, fusionada y producción con el aspecto del 09/12. Diseño solo a petición de David.
