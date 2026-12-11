@@ -100,7 +100,7 @@ for (const vp of viewports) {
 {
   const context = await contextFor({ width: 1440, height: 1000 });
   const { page } = await openChecked(context, '/recomendaciones/');
-  check(await page.locator('h1').innerText() === 'Libros recomendados', 'hub: catalogue heading');
+  check(await page.locator('h1').innerText() === 'Catálogo', 'hub: catalogue heading');
   check(await page.locator('[data-catalogue-filters]').isVisible(), 'hub: filters must be visible');
   check(await page.locator('[data-catalogue-book]').count() >= 1, 'hub: pilot book missing');
   // Coraline está en otra página estática: el catálogo completo llega con el primer uso.
@@ -124,13 +124,22 @@ const REC_GOLD = 'rgb(184, 134, 11)';
 {
   const context = await contextFor({ width: 1440, height: 1000 });
   const { page } = await openChecked(context, '/recomendaciones/');
-  const hubColors = await page.evaluate(() => ({
-    h1: getComputedStyle(document.querySelector('.recommendations-hero h1')).color,
-    eyebrow: getComputedStyle(document.querySelector('.recommendations-hero .eyebrow')).color,
-  }));
-  check(hubColors.h1 === REC_BLUE, `hub: h1 should use editorial blue, got ${hubColors.h1}`);
-  // The small catalogue label uses the darker gold variant for text contrast.
-  check(hubColors.eyebrow === 'rgb(146, 102, 0)', `hub: eyebrow should use accessible editorial gold, got ${hubColors.eyebrow}`);
+  const heading = await page.locator('.catalogue-heading h1').evaluate(el=>{
+    const style=getComputedStyle(el);return {size:parseFloat(style.fontSize),transform:style.textTransform,spacing:parseFloat(style.letterSpacing)};
+  });
+  check(heading.size<=16 && heading.transform==='uppercase' && heading.spacing>0, 'hub: título pequeño aprobado');
+  for (const width of [600,601]) {
+    await page.setViewportSize({width,height:1000});
+    await page.evaluate(()=>document.documentElement.style.fontSize='200%');
+    const views=page.locator('.catalogue-views');
+    await views.locator('a').last().scrollIntoViewIfNeeded();
+    const accessible=await views.evaluate(nav=>{
+      const box=nav.getBoundingClientRect(),last=nav.querySelector('a:last-child').getBoundingClientRect();
+      return document.documentElement.scrollWidth<=innerWidth+1 && last.right<=box.right+1 && last.left>=box.left-1;
+    });
+    check(accessible,`hub: vistas accesibles a ${width}px con texto al 200%`);
+    await page.evaluate(()=>document.documentElement.style.removeProperty('font-size'));
+  }
   await context.close();
 }
 for (const route of ['/recomendaciones/portal-fantasy-espanol/', '/recomendaciones/magia-con-coste/', '/recomendaciones/politica-de-recomendaciones/']) {

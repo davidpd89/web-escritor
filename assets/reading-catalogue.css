@@ -395,3 +395,6 @@ html.v1 .reading-catalogue .catalogue-results-controls .catalogue-sort select{wi
   html.v1 .catalogue-sort select{max-width:12rem;}
 }
 html.v1 .reading-catalogue .catalogue-author-books .genre-pick-why{font-style:italic;color:var(--catalogue-deep);}
+
+html.v1 .catalogue-view-row .catalogue-views{max-width:100%;overflow-x:auto;}
+html.v1 .catalogue-daily .catalogue-channel{color:var(--color-accent);}
