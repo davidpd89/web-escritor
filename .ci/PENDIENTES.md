@@ -39,6 +39,18 @@ Norma 11/12 tarde: PR, pruebas, fusión, despliegue, Actions y contenido se hace
   - [ ] Quitar Codex de la autorreparación (46 intentos, 0 PR; gasta cuota): hacerlo cuando samuel acabe con la tarea de Windows, confirmando antes que el 0 no es culpa del script.
   - [ ] Durante la pausa, solo mirar: por qué las PR del radar no llegan a arrancar.
 
+Cola autónoma aprobada por David (11/12), en orden:
+1. Actions (pausa hasta el 18/12, luego de uno en uno).
+2. Contenido sin intervención y bucles que se recuperan solos.
+3. Limpieza de worktrees (disco al 95 %).
+4. SEO que no se ve (descubrimiento e indexación): es la palanca para que nos recomienden.
+5. Fichas de editorial: en la cola automática detrás de autores (decisión de Claude, 11/12).
+6. Cifras semanales: visitas (GSC), clics a Amazon y si las IA nos citan (repetir las 3 preguntas del 08/12).
+
+IA y robots (comprobado 11/12): OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot y Claude-User tienen Allow; el bloqueo no impide que nos recomienden. David quiere que nos recomienden; entrenar solo si sirve. NO se toca robots/Cloudflare (la sección del repo permite además GPTBot, ClaudeBot, Google-Extended y Applebot-Extended, que Cloudflare bloquea arriba).
+
+Cuando David quiera (solo él): altas de afiliados e IDs de seguimiento de Amazon.
+
 Visto hoy (11/12):
 - [ ] «Content parity — Libros + Manecillas» rojo en main desde #2101 (07:57 UTC; runs 48740647786 y 48758743844):
   `qa/content-parity-manecillas.mjs:94` «portada: preload no es responsive». Causa probable: la reversión se llevó el
