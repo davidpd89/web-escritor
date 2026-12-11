@@ -576,8 +576,7 @@ def instant_power(pg, _level=None):
     """Selector de ChatGPT al mínimo (Instant) para los textos de fichas.
 
     Prueba del 02/11/2026 con los mismos 5 libros: Instant tarda ~136 s por lote frente a 163-291 s en
-    High y el validador acepta los mismos bloques (88 % frente a 90 %). RRSS sigue en Alta: su consulta
-    vuelve a subir el selector en cada uso. Se lleva al extremo con flechas, sin depender del idioma.
+    High y el validador acepta los mismos bloques (88 % frente a 90 %). Se lleva al extremo con flechas, sin depender del idioma.
     """
     try:
         button = pg.locator('button[aria-label*="modelo" i], button[aria-label*="model" i]').first
@@ -585,14 +584,15 @@ def instant_power(pg, _level=None):
         button.click()
         pg.wait_for_timeout(1200)
         slider = pg.locator('[role="slider"]').first
-        if slider.count():
+        found = bool(slider.count())
+        if found:
             slider.focus()
             for _ in range(4):
                 pg.keyboard.press('ArrowLeft')
                 pg.wait_for_timeout(600)
         pg.keyboard.press('Escape')
         pg.wait_for_timeout(500)
-        return bool(slider.count())
+        return found
     except Exception:  # noqa: BLE001 - sin selector se escribe con el nivel que haya
         return False
 
@@ -674,10 +674,16 @@ def chat(question, port, wait_min, follow_up):
                     open_logged_in(pg, cc, target)
                     cc.assert_expected_project(pg.url)
                     instant_power(pg)
+                before = pg.locator(cc.ASSISTANT).count() if n else 0
                 pg.locator('[contenteditable="true"]').first.fill(message)
                 pg.wait_for_timeout(2000)
                 pg.locator(cc.SEND_BUTTON).first.click()
                 pg.wait_for_timeout(6000)
+            # En un turno posterior, sin esperar al mensaje nuevo se releería la respuesta anterior (ya es JSON válido).
+            for _ in range(20 if n else 0):
+                if pg.locator(cc.ASSISTANT).count() > before:
+                    break
+                pg.wait_for_timeout(3000)
             answer, _ = cc._wait_answer(pg, wait_min if n == 0 else max(3, min(wait_min, 10)), json_label)
             n += 1
             if n == 1 and not answer:

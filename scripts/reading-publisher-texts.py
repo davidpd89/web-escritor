@@ -32,7 +32,6 @@ PROMPT = ROOT / 'scripts/templates/reading-publisher-texts-prompt.md'
 PUBLISHED = 'data/reading-publisher-texts'
 VERSION = 1
 MAX_ATTEMPTS = 3
-REPAIR_TURNS = 2
 REFRESH_DAYS = 365  # la historia de un sello cambia poco; los libros salen del catálogo
 MAX_BOOKS_IN_PROMPT = 30
 
@@ -176,27 +175,7 @@ def publishable(p, record):
 # ---------------------------------------------------------------- consulta
 
 def converse(p, port, wait_min, send=None):
-    send = send or rt.chat
-    # rt.chat llama a instant_power al abrir la pestaña: el modo sale de config/gpt-modos.json.
-    rt.instant_power = au.high_power if au.gpt_modo('fichas-editorial') == 'high' else au.INSTANT_POWER
-    result = {'text': None, 'errors': ['sin respuesta']}
-
-    def follow_up(answer, n):
-        t = au.extract(answer)
-        if t is None:
-            result['errors'] = ['respuesta sin JSON']
-            return None if n > REPAIR_TURNS else 'Devuelve otra vez la respuesta completa en un único bloque ```json con el objeto pedido.'
-        text, errors = validate(p, t)
-        if text is not None and (not errors or result['text'] is None or len(errors) <= len(result['errors'])):
-            result.update(text=text, errors=errors)
-        if not errors or n > REPAIR_TURNS:
-            return None
-        print(f'  turno {n + 1}: corrección ({len(errors)})', flush=True)
-        return ('Algunos campos no pasan el control. Corrígelos con las mismas reglas y vuelve a enviar el objeto COMPLETO '
-                'en un único bloque ```json:\n' + '\n'.join('- ' + e for e in errors))
-
-    send(build_prompt(p), port, wait_min, follow_up)
-    return result['text'], result['errors']
+    return au.converse_with(p, port, wait_min, send, validate, build_prompt(p), 'fichas-editorial')
 
 
 def save(p, text, errors, state, out=OUT):

@@ -1,10 +1,12 @@
 """Textos propios de autor (scripts/reading-author-texts.py): validador, carga en el constructor y secciones de la ficha."""
 import importlib.util
 import json
+import os
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -73,6 +75,40 @@ class ValidateTest(unittest.TestCase):
 
     def test_extract_takes_the_fenced_json(self):
         self.assertEqual(rat.extract('Aquí va:\n```json\n{"slug": "ana-perez", "x": 1}\n```')['x'], 1)
+
+
+class ReviewTurnTest(unittest.TestCase):
+    def run_turns(self, replies, mode='instant'):
+        sent = []
+
+        def send(question, port, wait_min, follow_up):
+            for n, reply in enumerate(replies, 1):
+                message = follow_up(reply, n)
+                if not message:
+                    break
+                sent.append(message)
+
+        original = rat.rt.instant_power
+        try:
+            with mock.patch.dict(os.environ, {'GPT_MODO': mode}):
+                text, errors = rat.converse(PAYLOAD, 9261, 1, send=send)
+        finally:
+            rat.rt.instant_power = original
+        return text, errors, sent
+
+    def test_instant_pide_una_revision_y_la_usa_si_sigue_limpia(self):
+        mejor = answer(intro=INTRO.replace('cada dos años', 'cada tres años'))
+        text, errors, sent = self.run_turns([json.dumps(answer()), json.dumps(mejor)])
+        self.assertEqual((errors, sent), ([], [rat.REVIEW_PROMPT]))
+        self.assertIn('cada tres años', text['intro'])
+
+    def test_una_revision_rota_no_pisa_la_ficha_valida(self):
+        for mala in ('no he podido', json.dumps(answer(biografia='Corta')), json.dumps({'slug': 'ana-perez', 'identificado': False})):
+            text, errors, sent = self.run_turns([json.dumps(answer()), mala])
+            self.assertEqual((errors, len(sent), text['intro']), ([], 1, INTRO))
+
+    def test_high_no_gasta_un_turno_en_revisar(self):
+        self.assertEqual(self.run_turns([json.dumps(answer())], mode='high')[2], [])
 
 
 class OrigenTest(unittest.TestCase):
