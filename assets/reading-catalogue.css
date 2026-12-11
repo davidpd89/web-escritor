@@ -361,3 +361,80 @@ html.v1 .reading-catalogue [data-catalogue-count]{font-weight:700;font-variant-n
 @media (max-width:600px){html.v1 .catalogue-hero{padding:.9rem 0 1rem;}html.v1 .catalogue-hero h1{margin:.2rem 0 .5rem;font-size:2rem;line-height:1.08;}html.v1 .catalogue-hero>p:last-child{font-size:.9rem;line-height:1.45;}html.v1 .catalogue-quiz{margin-block:.5rem;}html.v1 .quick-genres{flex-wrap:nowrap;overflow-x:auto;}html.v1 .quick-genres a{flex:none;white-space:nowrap;}}
 html.v1 #genre-start+p+.catalogue-author-books li{border-top-color:var(--catalogue-gold);}
 html.v1 .reading-catalogue .catalogue-author-books .genre-pick-why{font-style:italic;color:var(--catalogue-deep);}
+
+/* ---------- Tarjeta de libro sin caja (maqueta aprobada el 11/12/2026) ----------
+   La portada manda; fecha, título, autoría, editorial, géneros (texto), sinopsis, formatos y una fila de enlaces.
+   Toda la tarjeta abre Amazon: el enlace del título se estira (::after) y los demás enlaces quedan por encima. */
+html.v1 .catalogue-grid:has(>.catalogue-card[data-card="libro"]){grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:2.75rem 1.25rem;}
+html.v1 .catalogue-card[data-card="libro"]{position:relative;display:flex;flex-direction:column;gap:0;padding:.4rem .6rem .75rem;border:0;border-top:0;background:none;box-shadow:none;contain-intrinsic-size:auto 700px;}
+html.v1 .catalogue-card[data-card="libro"]>div{flex:1;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__cover{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:flex-start;aspect-ratio:2/3;max-height:none;margin-bottom:1rem;}
+html.v1 .catalogue-cover-box{position:relative;display:inline-block;max-width:100%;max-height:100%;overflow:hidden;border-radius:2px;box-shadow:0 1px 2px rgba(23,20,18,.12),0 8px 22px rgba(23,20,18,.10);transition:transform var(--motion-state) var(--ease-standard),box-shadow var(--motion-state) var(--ease-standard);}
+html.v1 .catalogue-cover-box:has(.pcover-box){display:block;width:100%;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box img{display:block;width:auto;max-width:100%;max-height:100%;box-shadow:none;object-fit:contain;}
+html.v1 .catalogue-card[data-card="libro"]:hover .catalogue-cover-box{transform:translateY(-3px);box-shadow:0 2px 4px rgba(23,20,18,.12),0 16px 32px rgba(23,20,18,.16);}
+/* cinta «Novedad» / «Próximamente» en la esquina inferior derecha de la portada (modelo Acantilado) */
+/* El span cubre la portada (sin salirse de ella); la cinta es su ::after, con el texto según data-estado que pone el JS. */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty{position:absolute;inset:0;z-index:1;clip-path:inset(0);font-size:0;line-height:0;visibility:visible;pointer-events:none;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty[hidden]{display:none;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty::after{position:absolute;right:-34px;bottom:14px;width:120px;transform:rotate(-45deg);padding:.38rem 0;background:var(--color-accent);color:#fff;text-align:center;font:700 .56rem/1 var(--font-ui);letter-spacing:.16em;text-transform:uppercase;box-shadow:0 1px 3px rgba(0,0,0,.18);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty[data-estado="novedad"]::after{content:"Novedad";}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty[data-estado="proximo"]::after{content:"Próximamente";background:var(--dp-ink);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-when{display:block;margin:0 0 .3rem;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-date{color:var(--color-muted);font:400 var(--text-xs)/1.4 var(--font-ui);letter-spacing:.02em;}
+html.v1 .catalogue-card[data-card="libro"] h3{margin:0;color:var(--color-text);font:400 clamp(1.2rem,1.05rem + .35vw,1.42rem)/1.12 var(--font-display);letter-spacing:-.005em;}
+html.v1 .catalogue-card[data-card="libro"] h3 a{display:inline-block;min-height:24px;}
+html.v1 .catalogue-card[data-card="libro"] h3 a::after{content:"";position:absolute;inset:0;z-index:1;}
+html.v1 .catalogue-card[data-card="libro"] h3 a:focus-visible{outline:0;}
+html.v1 .catalogue-card[data-card="libro"] h3 a:focus-visible::after{outline:2px solid var(--focus-color);outline-offset:2px;border-radius:4px;}
+html.v1 .catalogue-card[data-card="libro"]:hover h3 a{color:var(--color-accent-hover);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author{margin:.4rem 0 0;color:var(--color-muted);font:400 var(--text-sm)/1.45 var(--font-ui);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author a{position:relative;z-index:2;display:inline-block;min-height:24px;padding-block:0;color:var(--color-text);text-decoration-color:rgba(23,20,18,.28);text-underline-offset:.22em;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-author a:hover{color:var(--color-accent);text-decoration-color:currentColor;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{margin:.3rem 0 0;color:var(--color-muted);font:400 var(--text-xs)/1.45 var(--font-ui);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{position:relative;z-index:2;display:inline;min-height:0;min-width:0;text-decoration-color:transparent;text-underline-offset:.22em;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a:hover{color:var(--color-text);text-decoration-color:currentColor;}
+/* géneros como texto: «Historia · Religión y espiritualidad» */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{display:flex;flex-wrap:wrap;gap:0;margin:.15rem 0 0;font:400 var(--text-xs)/1.45 var(--font-ui);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact li:not(:last-child)::after{content:"·";margin:0 .4em;color:var(--color-muted);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact a,html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact span{position:relative;z-index:2;display:inline-flex;align-items:center;min-height:24px;padding:0;border:0;border-radius:0;background:none;color:var(--dp-petrol-ink);font:inherit;text-transform:none;letter-spacing:0;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact a:hover{color:var(--color-accent);text-decoration:underline;text-underline-offset:.22em;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{margin:.65rem 0 0;color:#3c4247;font:400 var(--text-sm)/1.55 var(--font-ui);}
+/* formatos: una fila por formato, con una raya fina encima */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card{margin:.85rem 0 0;padding:.55rem 0 0;border-top:1px solid rgba(23,20,18,.12);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card ul{grid-template-columns:minmax(0,1fr);gap:.1rem;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format{position:relative;z-index:2;flex-direction:row;align-items:baseline;justify-content:flex-start;gap:.5rem;min-height:24px;padding:.18rem 0;border:0;border-radius:0;background:none;box-shadow:none;color:var(--color-muted);font:400 var(--text-xs)/1.3 var(--font-ui);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format>span:first-child{flex:1;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format strong{color:var(--color-text);font:600 var(--text-sm)/1.3 var(--font-ui);font-variant-numeric:tabular-nums;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card a.catalogue-format:hover,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card a.catalogue-format:focus-visible{background:none;color:var(--color-text);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card a.catalogue-format:hover strong{color:var(--color-accent);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format.is-missing strong{color:#8a8f94;font-size:var(--text-xs);font-weight:500;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format__off{font-size:.66rem;border-radius:3px;padding:.08rem .3rem;}
+/* enlaces de abajo: «Ver ficha» y «Comprar en Amazon», sin botón */
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem .75rem;margin-top:auto;padding-top:.8rem;font-size:var(--text-sm);}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__ficha{position:relative;z-index:2;margin:0;padding:0;min-height:24px;display:inline-flex;align-items:center;color:var(--color-text);font-weight:600;text-decoration:underline;text-decoration-color:rgba(23,20,18,.3);text-underline-offset:.3em;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__ficha:hover{color:var(--color-accent);text-decoration-color:currentColor;}
+html.v1 .catalogue-card[data-card="libro"] a.catalogue-card__buy,html.v1 .catalogue-card[data-card="libro"] a.catalogue-card__buy:hover,html.v1 .catalogue-card[data-card="libro"] a.catalogue-card__buy:focus-visible{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:flex-start;gap:.25rem;width:auto;min-height:24px;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;transform:none;color:var(--color-muted);font:400 var(--text-xs)/1.3 var(--font-ui);letter-spacing:0;text-transform:none;}
+html.v1 .catalogue-card[data-card="libro"]:hover a.catalogue-card__buy{color:var(--color-accent);}
+@media(max-width:640px){
+html.v1 .catalogue-grid:has(>.catalogue-card[data-card="libro"]){grid-template-columns:repeat(auto-fill,minmax(min(8.5rem,100%),1fr));gap:2.5rem .5rem;}
+html.v1 .catalogue-card[data-card="libro"]{padding-inline:.3rem;}
+html.v1 .catalogue-card[data-card="libro"] h3{font-size:1.2rem;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__actions{flex-direction:column;align-items:flex-start;gap:.15rem;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-novelty::after{right:-38px;bottom:10px;font-size:.5rem;}
+}
+/* ---------- Portada provisional propia (componente: scripts/portada_provisional.py) ----------
+   Variante A: papel con doble filete dorado, título en Instrument Serif, autor y sello en versalitas. 1 cqi = 1 % del ancho. */
+html.v1 .pcover-box{display:inline-block;vertical-align:top;width:100%;container-type:inline-size;}
+html.v1 .pcover{text-decoration:none;position:relative;display:flex;flex-direction:column;justify-content:space-between;width:100%;aspect-ratio:2/3;overflow:hidden;border-radius:2px 4px 4px 2px;text-align:center;background:var(--dp-paper);color:var(--dp-ink);padding:9cqi 10cqi 8cqi 13cqi;box-shadow:0 1px 2px rgba(23,20,18,.14),0 8px 22px rgba(23,20,18,.10);}
+html.v1 .catalogue-cover-box .pcover{box-shadow:none;border-radius:0;}
+html.v1 .pcover::before{content:"";position:absolute;inset:0 auto 0 0;width:7%;background:linear-gradient(90deg,rgba(0,0,0,.16),rgba(0,0,0,.04) 55%,rgba(255,255,255,.18) 75%,rgba(0,0,0,.05));z-index:2;pointer-events:none;}
+html.v1 .pcover::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.10),transparent 40%);pointer-events:none;z-index:2;}
+html.v1 .pcover__frame{position:absolute;inset:5cqi 5cqi 5cqi 8.5cqi;border:1px solid var(--dp-brass);outline:1px solid rgba(185,154,99,.55);outline-offset:-4px;pointer-events:none;}
+html.v1 .pcover__a,html.v1 .pcover__e,html.v1 .pcover__t,html.v1 .pcover__s{display:block;margin:0;overflow-wrap:break-word;}
+html.v1 .pcover__a{padding-top:5cqi;color:var(--dp-walnut);font:600 5.2cqi/1.5 var(--font-ui);text-transform:uppercase;letter-spacing:.16em;}
+html.v1 .pcover__t{font:400 12cqi/1.04 var(--font-display);letter-spacing:-.005em;}
+html.v1 .pcover__s{margin-top:3cqi;font:italic 400 6.6cqi/1.15 var(--font-display);opacity:.85;}
+html.v1 .pcover__orn{display:block;position:relative;width:22cqi;height:1px;margin:5cqi auto;background:var(--dp-brass);}
+html.v1 .pcover__orn::after{content:"";position:absolute;left:50%;top:50%;width:2.4cqi;height:2.4cqi;background:var(--dp-paper);border:1px solid var(--dp-brass);transform:translate(-50%,-50%) rotate(45deg);}
+html.v1 .pcover__e{padding:0 6cqi 8cqi;color:var(--dp-walnut);font:500 3.6cqi/1.4 var(--font-ui);text-transform:uppercase;letter-spacing:.12em;}
