@@ -4,7 +4,7 @@ import {chromium} from 'playwright';
 const BASE=(process.env.QA_ORIGIN||process.env.SITE_BASE_URL||'http://127.0.0.1:4173').replace(/\/$/,'');
 const route='/recomendaciones/';
 const browser=await chromium.launch({headless:true});
-const snapshot=page=>page.evaluate(()=>[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden).map(c=>({id:c.dataset.bookId,cover:c.querySelector('img')?.getAttribute('src')||''})));
+const snapshot=page=>page.evaluate(()=>[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden).map(c=>({id:c.dataset.bookId,cover:c.querySelector('img')?.getAttribute('src')||(c.querySelector('.pcover')?'provisional':'')})));
 try {
   const context=await browser.newContext();
   await context.addInitScript(()=>localStorage.setItem('nl-popup-ts',String(Date.now())));
