@@ -25,7 +25,7 @@ diseño.
 
 En curso (11/12 mediodía, delegado; sin PR ni fusiones; logs en C:/Users/pblac/ia/logs):
 - [x] samuel: fallos conocidos (informe .worktrees/ia-fallos/.ci/ia-fallos-2026-12-11.md). Espera a David: PR de fix/parity-preload (revisada); PR de fix/checkpoint-borrados tras /revisar-carga; rehacer chore/quitar-carga-en-curso desde main; borrar fix/isbn-prefijo (ya en main por #1954). Telegram run 48767419509: 1 uncertain:stale-claim, mirar a mano. Refresco de origin/main en bucle.py: cambio local, con el bucle parado.
-- [~] samuel (sonnet): estado de bucles y calidad de Instant, .worktrees/ia-contenido.
+- [x] samuel: contenido (informe .worktrees/ia-contenido/.ci/ia-contenido-diagnostico-2026-12-11.md). Pendiente: (a) 12/12 tras las 00:05, ver turno de revisión y libros en Instant, medir bloques y palabras; (b) Meta parado desde 10/12 18:23 (Edge 9265 caído), decidir recuperarlo; (c) autores sin parecidos 4,5 % -> 21 % con Instant; (d) rama data/fotos-autores-2026-12-09 sin fusionar; (e) tarea web-escritor-autorepair salió con 1 a las 11:20, sin mirar; (f) Perplexity: descartar.
 - [~] portodiaz (opus): auditoría de Actions solo lectura, .worktrees/ia-ci.
 - Codex solo de apoyo. Diseño, monetización y SEO visible: al final.
 
