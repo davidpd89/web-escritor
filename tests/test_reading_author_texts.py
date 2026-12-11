@@ -77,8 +77,21 @@ class ValidateTest(unittest.TestCase):
         self.assertEqual(rat.extract('Aquí va:\n```json\n{"slug": "ana-perez", "x": 1}\n```')['x'], 1)
 
 
-class ReviewTurnTest(unittest.TestCase):
-    def run_turns(self, replies, mode='instant'):
+FUERTE = {
+    'por_donde_empezar': [{'titulo': 'La niebla', 'motivo': 'Es la primera novela de la serie de la inspectora Sanz y presenta a todos los personajes principales.'},
+                          {'titulo': 'El río', 'motivo': 'Es la segunda y la más breve, se lee sola y enseña bien el tono de la autora.'}],
+    'parecidos': [{'nombre': 'Luis Gómez', 'motivo': 'También escribe novela negra en ciudades de provincia, con inspectores veteranos y tramas lentas.'},
+                  {'nombre': 'Marta Ruiz', 'motivo': 'Comparte el escenario rural y el tono sobrio de sus investigaciones policiales.'}],
+    'faq': [{'pregunta': '¿En qué orden se lee la serie de Lara Sanz?', 'respuesta': 'Empieza con La niebla, de 2012, y sigue con El río, de 2015, que cierra el primer caso.'},
+            {'pregunta': '¿Tiene adaptaciones?', 'respuesta': 'La serie se adaptó a televisión en 2020 con la cadena pública y tuvo dos temporadas.'},
+            {'pregunta': '¿Con qué editorial publica?', 'respuesta': 'Publica con Destino desde su primera novela y con otros sellos en obras sueltas.'}],
+}
+
+
+class ImprovePassTest(unittest.TestCase):
+    """11/12: Instant sigue siendo el modo; la pasada extra solo se pide si una comprobación automática detecta la parte floja."""
+
+    def run_turns(self, replies, mode='instant', payload=PAYLOAD):
         sent = []
 
         def send(question, port, wait_min, follow_up):
@@ -91,24 +104,70 @@ class ReviewTurnTest(unittest.TestCase):
         original = rat.rt.instant_power
         try:
             with mock.patch.dict(os.environ, {'GPT_MODO': mode}):
-                text, errors = rat.converse(PAYLOAD, 9261, 1, send=send)
+                text, errors = rat.converse(payload, 9261, 1, send=send)
         finally:
             rat.rt.instant_power = original
         return text, errors, sent
 
-    def test_instant_pide_una_revision_y_la_usa_si_sigue_limpia(self):
-        mejor = answer(intro=INTRO.replace('cada dos años', 'cada tres años'))
-        text, errors, sent = self.run_turns([json.dumps(answer()), json.dumps(mejor)])
-        self.assertEqual((errors, sent), ([], [rat.REVIEW_PROMPT]))
-        self.assertIn('cada tres años', text['intro'])
+    def test_ficha_completa_no_gasta_ninguna_pasada_extra(self):
+        text, errors, sent = self.run_turns([json.dumps(answer(**FUERTE))])
+        self.assertEqual((errors, sent, rat.weak_parts(PAYLOAD, text)), ([], [], []))
 
-    def test_una_revision_rota_no_pisa_la_ficha_valida(self):
-        for mala in ('no he podido', json.dumps(answer(biografia='Corta')), json.dumps({'slug': 'ana-perez', 'identificado': False})):
+    def test_autores_parecidos_cortos_o_ausentes_se_detectan(self):
+        text, _ = rat.validate(PAYLOAD, answer(), year=2026)  # un solo parecido válido de dos candidatos
+        self.assertTrue(any(w.startswith('parecidos: solo 1') and 'Marta Ruiz' in w for w in rat.weak_parts(PAYLOAD, text)))
+        corto = answer(**{**FUERTE, 'parecidos': [{'nombre': 'Luis Gómez', 'motivo': 'Novela negra de provincia.'},
+                                                  {'nombre': 'Marta Ruiz', 'motivo': 'Escenario rural muy parecido.'}]})
+        text, _ = rat.validate(PAYLOAD, corto, year=2026)
+        self.assertTrue(any(w.startswith('parecidos: hay motivos de menos') for w in rat.weak_parts(PAYLOAD, text)))
+
+    def test_pide_la_mejora_con_la_parte_floja_y_la_usa_si_mejora(self):
+        text, errors, sent = self.run_turns([json.dumps(answer()), json.dumps(answer(**FUERTE))])
+        self.assertEqual(errors, [])
+        self.assertEqual(len(sent), 1)
+        self.assertIn('parecidos: solo 1', sent[0])
+        self.assertNotIn('faq: ', sent[0].split('parecidos')[0])
+        self.assertEqual(len(text['parecidos']), 2)
+
+    def test_como_mucho_dos_pasadas_extra(self):
+        text, errors, sent = self.run_turns([json.dumps(answer())] * 6)
+        self.assertEqual((errors, len(sent)), ([], rat.IMPROVE_PASSES))
+
+    def test_una_mejora_rota_o_peor_no_pisa_la_ficha_valida(self):
+        peor = answer(parecidos=[])  # mismas partes flojas y menos completa
+        for mala in ('no he podido', json.dumps(answer(biografia='Corta')), json.dumps({'slug': 'ana-perez', 'identificado': False}),
+                     json.dumps(peor)):
             text, errors, sent = self.run_turns([json.dumps(answer()), mala])
-            self.assertEqual((errors, len(sent), text['intro']), ([], 1, INTRO))
+            self.assertEqual((errors, text['intro'], len(text['parecidos'])), ([], INTRO, 1), mala[:30])
 
-    def test_high_no_gasta_un_turno_en_revisar(self):
+    def test_no_identificado_se_reintenta_con_wikipedia_y_gana_la_ficha_identificada(self):
+        p = {**PAYLOAD, 'wikipedia': 'https://es.wikipedia.org/wiki/Ana_Perez', 'libros_en_la_web': [{'titulo': 'La niebla'}]}
+        sin = {'slug': 'ana-perez', 'identificado': False}
+        text, errors, sent = self.run_turns([json.dumps(sin), json.dumps(answer(**FUERTE))], payload=p)
+        self.assertTrue(text['identificado'])
+        self.assertIn('https://es.wikipedia.org/wiki/Ana_Perez', sent[0])
+        self.assertIn('«La niebla»', sent[0])
+        # Si sigue sin aparecer, se queda como no identificada.
+        text, _, sent = self.run_turns([json.dumps(sin)] * 4, payload=p)
+        self.assertEqual((text, len(sent)), ({'slug': 'ana-perez', 'identificado': False}, rat.IMPROVE_PASSES))
+
+    def test_high_no_gasta_pasadas_extra(self):
         self.assertEqual(self.run_turns([json.dumps(answer())], mode='high')[2], [])
+
+    def test_un_error_de_validacion_sigue_usando_la_correccion_y_despues_la_mejora(self):
+        text, errors, sent = self.run_turns([json.dumps(answer(biografia='Corta')), json.dumps(answer()), json.dumps(answer(**FUERTE))])
+        self.assertEqual(errors, [])
+        self.assertTrue(sent[0].startswith('Algunos campos no pasan el control'))
+        self.assertTrue(sent[1].startswith('La ficha pasa el control'))
+        self.assertEqual(len(text['parecidos']), 2)
+
+    def test_la_ficha_de_sello_usa_las_mismas_pasadas(self):
+        pub = importlib.util.spec_from_file_location('rpt', ROOT / 'scripts/reading-publisher-texts.py')
+        mod = importlib.util.module_from_spec(pub)
+        pub.loader.exec_module(mod)
+        self.assertEqual(mod.weak_parts({'nombre': 'Sello Norte'}, {'identificado': False})[0][:11], 'identificad')
+        flojo = {'identificado': True, 'intro': 'x ' * 60, 'historia': 'x ' * 200, 'colecciones': [], 'faq': []}
+        self.assertEqual([w.split(':')[0] for w in mod.weak_parts({'nombre': 'S'}, flojo)], ['faq', 'colecciones'])
 
 
 class OrigenTest(unittest.TestCase):

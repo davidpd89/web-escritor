@@ -174,8 +174,28 @@ def publishable(p, record):
 
 # ---------------------------------------------------------------- consulta
 
+def weak_parts(p, text):
+    """Partes de una ficha de sello que pasan el validador pero salieron flojas (11/12: pasada de mejora en instant)."""
+    if text is None:
+        return []
+    if text.get('identificado') is False:
+        return ['identificado: dices que no identificas el sello ' + p['nombre'] + '. Búscalo en internet con el nombre y con sus libros en '
+                'España; usa identificado=false solo si ni así aparece']
+    weak = []
+    faq = text.get('faq', [])
+    if len(faq) < 3 or min(au.words(x['respuesta']) for x in faq) < au.MIN_ANSWER:
+        weak.append('faq: de 3 a 5 preguntas concretas sobre este sello, cada respuesta de 15 a 50 palabras con datos')
+    if not text.get('colecciones'):
+        weak.append('colecciones: las colecciones o líneas editoriales principales, cada una con una descripción de 10 a 40 palabras')
+    if au.words(text.get('historia')) < au.MIN_BIO:
+        weak.append(f'historia: de {au.MIN_BIO} a 300 palabras con fundación, evolución, grupo editorial y líneas principales')
+    if au.words(text.get('intro')) < au.MIN_INTRO:
+        weak.append(f'intro: de {au.MIN_INTRO} a 90 palabras')
+    return weak
+
+
 def converse(p, port, wait_min, send=None):
-    return au.converse_with(p, port, wait_min, send, validate, build_prompt(p), 'fichas-editorial')
+    return au.converse_with(p, port, wait_min, send, validate, build_prompt(p), 'fichas-editorial', weak_parts)
 
 
 def save(p, text, errors, state, out=OUT):

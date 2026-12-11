@@ -362,7 +362,8 @@ class ReadingTextsTest(unittest.TestCase):
         first = {'id': self.book['id'], 'bloques': [self.block, self.others[0], self.others[1], wrong]}
         fixed = {'id': self.book['id'], 'bloques': [self.others[2]]}
         longer = {**self.others[1], 'texto': self.others[1]['texto'] + ' En tapa blanda pesa menos y se lleva mejor de viaje; en Kindle se ajusta la letra.'}
-        answers = iter([first, fixed, {'id': self.book['id'], 'bloques': [longer]}])
+        longer0 = {**self.others[0], 'texto': self.others[0]['texto'] + ' Añade el dato que falta para decidir entre formatos.'}
+        answers = iter([first, fixed, {'id': self.book['id'], 'bloques': [longer]}, {'id': self.book['id'], 'bloques': [longer0]}])
         sent = []
 
         def send(question, port, wait_min, follow_up):
@@ -377,6 +378,9 @@ class ReadingTextsTest(unittest.TestCase):
         self.assertIn('cifras sin respaldo: 1987', sent[1])
         self.assertIn('cada cifra', sent[1])
         self.assertIn('escuetos', sent[2])
+        # 11/12: queda un bloque escueto tras la primera mejora y se pide una segunda pasada; después, nada más (tope IMPROVE_PASSES).
+        self.assertIn('escuetos', sent[3])
+        self.assertEqual(len(sent), 4)
         blocks, errors = texts.validate_text(self.payload, fichas[0])
         self.assertEqual(errors, [])
         self.assertEqual(next(x for x in blocks if x['modulo'] == 'que_formato_elegir')['texto'], longer['texto'])
