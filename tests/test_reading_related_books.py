@@ -161,7 +161,7 @@ class RelatedBooksTest(unittest.TestCase):
         self.assertNotIn('Prolífica', mine)
         self.assertIn('Libros parecidos', similar)
         self.assertNotIn('Segunda', similar)
-        self.assertEqual(similar.count('Prolífica'), 2)
+        self.assertEqual(similar.count('">Prolífica'), 2)
         self.assertIn('Otra voz', similar)
 
     def test_a_igual_puntuacion_no_gana_siempre_el_alfabeto(self):
