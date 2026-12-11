@@ -99,6 +99,13 @@ Visto hoy (11/12):
   [~] davidpd (arranca 14:41), .worktrees/ia-sinopsis. Sustituye la espera de decisión sobre fichas sin sinopsis.
 - [x] C1: PR #2115 con auto-merge. [x] SEO invisible: #2108 fusionada.
 
+- TOPE: davidpd89 no pasa del 60 % semanal (David la usa en el viaje desde el móvil para dar órdenes).
+- [ ] Prioridad BAJA: que todo arranque solo tras reinicio o corte (sí, si no cuesta) y resumen semanal al móvil
+  (no gastar tokens en cifras mientras falte la base estable).
+- [ ] Filtros, cómo se trabaja: parte a parte, comparando con los mejores del mercado y copiando lo que funciona;
+  no preguntar a David sus hábitos. Cuando acabe el material de portodiaz: ronda 2 con ChatGPT mirando la web y el
+  repo (funcionamiento y contexto), en Medium si Instant no llega (el conductor solo admite instant/high: añadirlo).
+
 ## A) Se puede hacer ya sin David (por efecto en ingresos y estabilidad)
 
 - [ ] A1. `main` en rojo desde #2103 en «Recommendations browser QA»: `catalogue-mobile-discovery` (1097 px frente a 1000) y `guia-web-browser` (pasos de inicio). Ajustar las pruebas, no el aspecto. Run 48758743909.
