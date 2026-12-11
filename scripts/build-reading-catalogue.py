@@ -2011,10 +2011,6 @@ PRICE_ERROR = ('<p class="catalogue-price-range__error" id="catalogue-price-erro
                'Escribe el precio solo con números, por ejemplo 12 o 12,50.</p>')
 
 
-FACET_LIMIT = 6  # igual que «limit» en renderFacets (assets/reading-catalogue.js)
-FACET_FIXED_ORDER = ('grupo', 'edad', 'formato')  # igual que FIXED_ORDER en el JS
-
-
 def facet_group(key, label, options, opened=False, counts=None):
     def badge(v):
         return f'({counts.get((key, v), 0)})' if counts is not None else ''
@@ -2022,20 +2018,8 @@ def facet_group(key, label, options, opened=False, counts=None):
     # o el id del input se repite (pa11y, #2042) y el filtro marca dos casillas a la vez.
     seen = set()
     options = [(v, t) for v, t in options if not (v in seen or seen.add(v))]
-    # Con recuentos, el HTML inicial sale ya como lo deja el JS al hidratar (que espera a la primera interacción):
-    # las de más libros primero (salvo los grupos de orden fijo), las vacías al final y, si sobran más de una,
-    # solo FACET_LIMIT a la vista con «Ver todas» (Casa del Libro, ronda GPT 10/12).
-    more = ''
-    folded = set()
-    if counts is not None:
-        n = lambda v: counts.get((key, v), 0)
-        options = sorted(options, key=(lambda o: not n(o[0])) if key in FACET_FIXED_ORDER else (lambda o: -n(o[0])))
-        live = sum(1 for v, _ in options if n(v))
-        if live > FACET_LIMIT + 1:
-            folded = {v for v, _ in options[FACET_LIMIT:]}
-            more = f'<button type="button" class="catalogue-facet__more" data-facet-more aria-expanded="false">Ver todas ({live})</button>'
-    boxes = ''.join(f'<label class="catalogue-check' + (' is-collapsed' if v in folded else '') + f'"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>' for v, t in options)
-    return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div>{more}</details>'
+    boxes = ''.join(f'<label class="catalogue-check"><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>' for v, t in options)
+    return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
 def render_filters(data, type_options, counts=None, moods=False):

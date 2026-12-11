@@ -251,8 +251,8 @@ html.v1 .catalogue-card .catalogue-tags--compact a{min-height:24px;font-size:.68
 
 /* Filtros: las opciones vacías van al final y las largas se pliegan. */
 html.v1 .catalogue-facet__options .catalogue-check.is-collapsed{display:none!important;}
-html.v1 .reading-catalogue button.catalogue-facet__more{margin:.3rem 0 0;padding:.3rem 0;min-height:44px;background:none;border:0;color:var(--catalogue-blue);font:600 .78rem/1.4 var(--font-ui);text-transform:none;letter-spacing:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
-html.v1 .reading-catalogue button.catalogue-facet__more:hover{background:none;color:var(--catalogue-deep);}
+html.v1 .catalogue-facet__more{margin:.3rem 0 0;padding:.3rem 0;min-height:44px;background:none;border:0;color:var(--catalogue-blue);font:600 .78rem/1.4 var(--font-ui);text-transform:none;letter-spacing:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer;}
+html.v1 .catalogue-facet__more:hover{background:none;color:var(--catalogue-deep);}
 
 /* Ficha: sinopsis completa en párrafos y lecturas relacionadas con cubierta. */
 html.v1 .catalogue-synopsis p{margin:0 0 1rem;line-height:1.7;}
