@@ -438,3 +438,10 @@ html.v1 .pcover__s{margin-top:3cqi;font:italic 400 6.6cqi/1.15 var(--font-displa
 html.v1 .pcover__orn{display:block;position:relative;width:22cqi;height:1px;margin:5cqi auto;background:var(--dp-brass);}
 html.v1 .pcover__orn::after{content:"";position:absolute;left:50%;top:50%;width:2.4cqi;height:2.4cqi;background:var(--dp-paper);border:1px solid var(--dp-brass);transform:translate(-50%,-50%) rotate(45deg);}
 html.v1 .pcover__e{padding:0 6cqi 8cqi;color:var(--dp-walnut);font:500 3.6cqi/1.4 var(--font-ui);text-transform:uppercase;letter-spacing:.12em;}
+/* ---------- Listas de autor, sello y género: portada y título a Amazon, formato junto al precio ---------- */
+html.v1 .catalogue-author-books .catalogue-list-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem .75rem;margin:auto 0 0;padding-top:.6rem;font-size:var(--text-sm);}
+html.v1 .catalogue-author-books a.catalogue-list-buy{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:0 .3em;min-height:24px;color:var(--color-muted);font:400 var(--text-xs)/1.4 var(--font-ui);text-decoration:none;}
+html.v1 .catalogue-author-books .catalogue-list-buy__fmt{color:var(--color-text);font-weight:600;font-size:var(--text-sm);white-space:nowrap;font-variant-numeric:tabular-nums;}
+html.v1 .catalogue-author-books a.catalogue-list-buy:hover,html.v1 .catalogue-author-books a.catalogue-list-buy:hover .catalogue-list-buy__fmt{color:var(--color-accent);}
+html.v1 .catalogue-author-books a.catalogue-list-ficha{display:inline-flex;align-items:center;min-height:24px;color:var(--color-text);font-weight:600;text-decoration:underline;text-decoration-color:rgba(23,20,18,.3);text-underline-offset:.3em;}
+html.v1 .catalogue-author-books a.catalogue-list-ficha:hover{color:var(--color-accent);text-decoration-color:currentColor;}
