@@ -60,6 +60,8 @@ Encargo 11/12 (David aprobó las cuatro):
 - [~] 3. Redes: que publiquen solas con enlace de afiliado (le importa el código, no las visitas a la web). davidpd.
 - [ ] 4. Calidad de lo publicado, corrigiendo por clase (tras la 1).
 
+- [~] codex: falso «sin sesión de GPT» en 9240 (debe recuperarse solo; ntfy solo si hace falta David) y Edge con dos pestañas de GPT ociosas.
+
 Visto hoy (11/12):
 - [ ] «Content parity — Libros + Manecillas» rojo en main desde #2101 (07:57 UTC; runs 48740647786 y 48758743844):
   `qa/content-parity-manecillas.mjs:94` «portada: preload no es responsive». Causa probable: la reversión se llevó el
