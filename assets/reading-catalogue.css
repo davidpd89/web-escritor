@@ -592,7 +592,9 @@ html.v1 .catalogue-layout>.catalogue-searchbar{margin:1.25rem 0 1.25rem;}
 /* Hub móvil: la miga «Inicio / Libros recomendados» repite la pestaña «Catálogo» de encima (Casa del Libro tampoco la
    muestra en listados móviles); el BreadcrumbList del JSON-LD se queda. Primera portada por encima de 400 px. */
 @media(max-width:600px){html.v1 .reading-catalogue.recommendations-hub>.book-breadcrumb{display:none;}html.v1 .reading-catalogue.recommendations-hub{padding-top:.75rem;}}
-@media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem 2.5rem;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 3rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 3rem),transparent);}}
+/* Hub móvil: los flotantes de asistente y guía tapaban los «Ver en Amazon» de la rejilla; siguen en el menú Explorar (/asistente/) y en el pie. */
+@media(max-width:600px){html.v1:has(main.reading-catalogue.recommendations-hub) :is(.assistant-widget,.dp-guia-boton,.dp-guia-aviso){display:none;}}
+@media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem 2rem;scroll-padding-inline:2rem;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 2rem),transparent);}}
 html.v1 main.reading-catalogue .catalogue-filters{margin:0;padding:0 1.5rem 0 0;}
 html.v1 main.reading-catalogue .catalogue-results-head{padding:0;margin:0;}
 html.v1 main.reading-catalogue .catalogue-results-head .catalogue-views{padding:0;}
