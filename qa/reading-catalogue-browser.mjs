@@ -317,9 +317,10 @@ try {
   await openFilters(page);
   await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
   await page.locator('[data-filter="q"]').fill('a');
-  assert.equal(await page.locator('.catalogue-chip').count(), 2);
+  // Solo las etiquetas de filtros activos: con 0 resultados, las sugerencias «Quitar…» también son .catalogue-chip.
+  assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 2);
   await page.getByRole('button', { name: 'Eliminar todos', exact: true }).click();
-  assert.equal(await page.locator('.catalogue-chip').count(), 0);
+  assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 0);
   assert.equal(await page.locator('[data-filter="paginas"]').inputValue(), '');
   await page.getByRole('button', { name: 'Restablecer' }).click();
   await page.locator('[data-filter="q"]').fill('zzzz');
