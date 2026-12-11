@@ -1,0 +1,168 @@
+"""Bucle de textos con Meta AI que se mantiene solo (11/12/2026).
+
+El 10/12 a las 18:23 se cayó el Edge 9265 y el bucle de Meta no volvió a producir (1048 textos ese día, 0 al
+siguiente) hasta que alguien lo miró. Este supervisor cubre la clase de fallo, no el caso:
+
+- El Edge (cerrado, colgado o sin sesión) lo recupera `scripts/meta_web.py` dentro de cada lote; aquí se vigila lo que
+  queda fuera: que el proceso del bucle muera (como el 10/12) o se quede sin progreso.
+- Trabaja en tandas de TANDA_H horas. Entre tandas actualiza su árbol a `origin/main` (fetch + checkout desvinculado,
+  como `bucle.py`), de modo que un cambio fusionado entra sin reiniciar a mano. Si el propio supervisor cambió, se
+  relanza con el código nuevo.
+- Un proceso que muere se relanza con espera creciente (1, 2, 5 y 10 min) para no girar en vacío si algo está roto.
+- Un proceso vivo sin una sola línea nueva en el registro durante SIN_PROGRESO_S se mata (con su árbol y el Edge de su
+  perfil) y se relanza.
+- Si Meta pide iniciar sesión, `meta_web` avisa por ntfy y sigue probando cada pocos minutos; el supervisor no hace más.
+
+Escribe los textos en la carpeta del bucle de ChatGPT (`META_OUT`, por defecto la de wt-textos-bucle): la publicación de
+las 21 h de ese bucle los recoge. Los lotes se reparten con las reservas de esa carpeta, sin pisarse.
+
+Uso (tarea `web-escritor-textos-meta`): pythonw -u scripts\\meta_bucle.py
+"""
+import argparse
+import hashlib
+import os
+import subprocess
+import sys
+import time
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS = ROOT / 'scripts'
+SALIDA = Path(os.environ.get('META_OUT', r'C:\GIT\wt-textos-bucle\.local\reading-texts\out'))
+REGISTRO = ROOT / '.local/reading-texts/bucle_meta.log'
+PID = ROOT / '.local/reading-texts/bucle_meta.pid'
+TANDA_H = 1.0
+SIN_PROGRESO_S = 90 * 60   # un lote dura hasta ~1 h con sus turnos; más de 90 min sin escribir nada es un proceso colgado
+SONDEO_S = 30
+ESPERAS = (60, 120, 300, 600)
+MUERTE_RAPIDA_S = 180      # una tanda que muere antes de esto con error cuenta como fallo seguido
+
+
+def ahora():
+    return datetime.now().strftime('%Y-%m-%d %H:%M')
+
+
+def log(texto):
+    print(f'--- {ahora()} {texto}', flush=True)
+
+
+def huella(ruta):
+    try:
+        return hashlib.sha256(Path(ruta).read_bytes()).hexdigest()
+    except OSError:
+        return ''
+
+
+def espera_tras_fallo(fallos):
+    """Espera creciente tras fallos seguidos de la tanda: 1, 2, 5 y 10 min (tope)."""
+    return ESPERAS[min(max(fallos, 1), len(ESPERAS)) - 1]
+
+
+def refrescar_arbol(root=ROOT, ejecutar=subprocess.run, ahora_s=time.time):
+    """Deja el árbol en `origin/main` (los cambios fusionados entran sin reiniciar a mano). True si quedó actualizado.
+    Un `index.lock` de más de 1 h es de un git muerto y se aparta (mismo criterio que bucle.py). Un fallo de git no
+    para el bucle: sigue con el árbol que tenga."""
+    try:
+        lock = Path(ejecutar(['git', 'rev-parse', '--absolute-git-dir'], cwd=root, capture_output=True, text=True,
+                             encoding='utf-8', timeout=60).stdout.strip()) / 'index.lock'
+        if lock.exists() and ahora_s() - lock.stat().st_mtime > 3600:
+            os.replace(lock, str(lock) + '.caducado')
+            log('index.lock caducado, apartado')
+        for orden in (['git', 'fetch', '-q', 'origin', 'main'], ['git', 'checkout', '-q', '--detach', 'origin/main']):
+            ejecutar(orden, cwd=root, check=True, timeout=300, capture_output=True)
+        return True
+    except Exception as exc:  # noqa: BLE001 - sin red o con git ocupado se sigue con el árbol actual
+        log(f'árbol sin actualizar: {type(exc).__name__}')
+        return False
+
+
+def orden_tanda(horas, puerto, salida=SALIDA):
+    return [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(SCRIPTS / 'reading-texts.py'), 'run',
+            '--proveedor', 'meta', '--meta-port', str(puerto), '--out', str(salida), '--refresh-data',
+            '--hours', f'{horas:.2f}', '--wait-min', '20']
+
+
+def matar_arbol(proceso, puerto, ejecutar=subprocess.run):
+    """Mata el proceso y sus hijos y cierra el Edge de su perfil (nunca otros Edge)."""
+    ejecutar(['taskkill', '/PID', str(proceso.pid), '/T', '/F'], capture_output=True)
+    sys.path.insert(0, str(SCRIPTS))
+    import meta_web
+    meta_web.matar_perfil(puerto)
+
+
+def tanda(horas, puerto, popen=subprocess.Popen, dormir=time.sleep, reloj=time.time, mtime=None, matar=matar_arbol,
+          registro=None):
+    """Una tanda de `reading-texts.py run --proveedor meta`. Devuelve su código, o None si se mató por falta de
+    progreso (el registro no crece en SIN_PROGRESO_S)."""
+    registro = registro or REGISTRO
+    mtime = mtime or (lambda: registro.stat().st_mtime if registro.exists() else 0)
+    with open(registro, 'a', encoding='utf-8', buffering=1) as salida:
+        proceso = popen(orden_tanda(horas, puerto), cwd=ROOT, stdout=salida, stderr=salida,
+                        creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+        visto, desde = mtime(), reloj()
+        while proceso.poll() is None:
+            dormir(SONDEO_S)
+            actual = mtime()
+            if actual != visto:
+                visto, desde = actual, reloj()
+            elif reloj() - desde > SIN_PROGRESO_S:
+                log(f'sin progreso en {SIN_PROGRESO_S // 60} min: se mata y se relanza')
+                matar(proceso, puerto)
+                proceso.wait()
+                return None
+        return proceso.returncode
+
+
+def otro_vivo(pid_file=PID):
+    """True si ya hay un supervisor vivo (la tarea tiene IgnoreNew, pero un arranque a mano no)."""
+    try:
+        pid = int(pid_file.read_text(encoding='utf-8').strip())
+    except (OSError, ValueError):
+        return False
+    if pid == os.getpid():
+        return False
+    salida = subprocess.run(['tasklist', '/FI', f'PID eq {pid}', '/NH'], capture_output=True, text=True).stdout
+    return str(pid) in salida
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    ap.add_argument('--meta-port', type=int, default=int(os.environ.get('META_PUERTO', '9265')))
+    ap.add_argument('--tanda-h', type=float, default=TANDA_H)
+    ap.add_argument('--una-tanda', action='store_true', help='una sola tanda y salir (pruebas)')
+    args = ap.parse_args(argv)
+    REGISTRO.parent.mkdir(parents=True, exist_ok=True)
+    registro = open(REGISTRO, 'a', encoding='utf-8', buffering=1)  # skipcq: PTC-W6004 - vive lo que el proceso
+    sys.stdout = sys.stderr = registro
+    if not os.environ.get('META_BUCLE_HIJO') and otro_vivo():
+        log('ya hay un supervisor de Meta vivo: salgo')
+        return 0
+    PID.write_text(str(os.getpid()), encoding='utf-8')
+    inicial, fallos = huella(__file__), 0
+    log(f'supervisor de Meta (Edge {args.meta_port}, tandas de {args.tanda_h} h)')
+    while True:
+        refrescar_arbol()
+        if huella(__file__) != inicial:
+            log('el supervisor ha cambiado en main: se relanza con el código nuevo')
+            registro.flush()
+            return subprocess.call([sys.executable, '-u', str(Path(__file__).resolve()), *(argv if argv is not None else sys.argv[1:])],
+                                   env={**os.environ, 'META_BUCLE_HIJO': '1'}, stdout=registro, stderr=registro,
+                                   creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+        inicio = time.time()
+        log(f'tanda de {args.tanda_h} h')
+        codigo = tanda(args.tanda_h, args.meta_port)
+        log(f'fin de la tanda ({codigo})')
+        if args.una_tanda:
+            return 0 if codigo == 0 else 1
+        if codigo == 0 or time.time() - inicio > MUERTE_RAPIDA_S:
+            fallos = 0
+            continue
+        fallos += 1
+        pausa = espera_tras_fallo(fallos)
+        log(f'fallo {fallos} seguido: espero {pausa // 60} min')
+        time.sleep(pausa)
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
