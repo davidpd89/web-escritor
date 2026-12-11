@@ -218,6 +218,7 @@ html.v1 .catalogue-related ul{display:grid;grid-template-columns:repeat(auto-fil
 html.v1 .catalogue-related li{display:flex;flex-direction:column;gap:.3rem;min-width:0;padding:.75rem;border:1px solid var(--catalogue-rule);border-top:2px solid var(--catalogue-blue);}
 html.v1 .catalogue-related a{max-width:100%;overflow-wrap:anywhere;display:inline-flex;align-items:center;min-height:44px;color:var(--catalogue-blue);font:400 1.35rem/1.2 var(--font-display);}
 html.v1 .catalogue-related__why{margin:0;font-size:.85rem;font-style:italic;color:var(--catalogue-deep);}
+@media(min-width:701px){html.v1 .catalogue-related ul{grid-template-columns:repeat(4,minmax(0,1fr));max-width:64rem;}}
 @media(max-width:700px){html.v1 .catalogue-related ul{grid-template-columns:repeat(2,minmax(0,1fr));}}
 html.v1 .catalogue-reader-reviews article{padding-block:1rem;border-top:1px solid var(--catalogue-rule);}
 html.v1 .catalogue-reader-reviews h3{color:var(--catalogue-blue);font:400 1.4rem/1.2 var(--font-display);}
@@ -257,9 +258,10 @@ html.v1 .catalogue-facet__more:hover{background:none;color:var(--catalogue-deep)
 html.v1 .catalogue-synopsis p{margin:0 0 1rem;line-height:1.7;}
 html.v1 .catalogue-synopsis p:last-child{margin-bottom:0;}
 html.v1 a.catalogue-buy-link + .catalogue-synopsis{margin-top:1.75rem;}
-html.v1 .catalogue-related a.catalogue-related__cover{display:flex;justify-content:center;min-height:0;aspect-ratio:2/3;max-height:200px;background:var(--catalogue-pale);}
+html.v1 .catalogue-related a.catalogue-related__cover{display:flex;justify-content:center;min-height:0;aspect-ratio:2/3;max-height:200px;background:transparent;}
 html.v1 .catalogue-related__image{width:auto;max-width:100%;max-height:100%;object-fit:contain;}
-html.v1 .catalogue-related li>a:not(.catalogue-related__cover){font-size:1.1rem;min-height:44px;}
+html.v1 .catalogue-related li>a.catalogue-related__title{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:1.1rem;min-height:3.6em;}
+html.v1 .catalogue-related li>a.catalogue-related__buy{width:100%;justify-content:center;text-align:center;gap:.4rem;min-height:44px;margin-top:auto;padding:.5rem .4rem;color:#242424;font:600 .85rem/1.3 var(--font-ui);white-space:normal;overflow-wrap:normal;}
 html.v1 .catalogue-related li p{margin:0;color:#67635e;font-size:.8rem;}
 /* Fichas de autor y sello: rejilla densa y homogénea,con portada también en los índices. */
 html.v1 .catalogue-author-books li>a{display:flex;flex-direction:column;gap:.75rem;font-size:1.25rem;}
@@ -605,6 +607,8 @@ html.v1 .catalogue-layout>.catalogue-searchbar{margin:1.25rem 0 1.25rem;}
 /* Hub: los flotantes de asistente, guía y Telegram tapaban los «Ver en Amazon» de la rejilla (móvil) y el filtro «Edad»
    y la 4.ª tarjeta (escritorio). Siguen en el menú Explorar (/asistente/), en el pie y en RRSS (revisión GPT 11/12). */
 html.v1:has(main.reading-catalogue.recommendations-hub) :is(.assistant-widget,.dp-guia-boton,.dp-guia-aviso,.dp-telegram-fab){display:none;}
+/* Ficha en móvil: chat, guía y Telegram no flotan sobre las tarjetas de compra (el asistente sigue en la cabecera y Telegram tiene su panel en la ficha). */
+@media(max-width:700px){html.v1:has(main[data-reading-catalogue] .catalogue-related) :is(.assistant-widget,.dp-guia-boton,.dp-guia-aviso,.dp-telegram-fab){display:none;}}
 @media(max-width:600px){html.v1:has(main.reading-catalogue) .section-context__links{gap:0 1.25rem;padding-inline:1rem 2rem;scroll-padding-inline:2rem;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 2rem),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 2rem),transparent);}}
 html.v1 main.reading-catalogue .catalogue-filters{margin:0;padding:0 1.5rem 0 0;}
 html.v1 main.reading-catalogue .catalogue-results-head{padding:0;margin:0;}
