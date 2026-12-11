@@ -90,7 +90,6 @@ CONTENT_GLOBS = (
     'recomendaciones/generos/*/index.html',
     'recomendaciones/generos/*/feed.xml',
     'recomendaciones/emociones/index.html',
-    'recomendaciones/test-de-lectura/index.html',
     'recomendaciones/emociones/*/index.html',
     'recomendaciones/novedades.xml',
     'recomendaciones/novedades-de-la-semana/index.html',
