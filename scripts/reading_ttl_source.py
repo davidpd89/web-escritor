@@ -254,7 +254,7 @@ def typographic_cover(record: dict) -> tuple[bytes, bytes, tuple[int, int]]:
 
 
 def consulta_ttl(pausa: float = 1.0, timeout: float = 20):
-    """isbn -> HTML de su ficha en todostuslibros ('' si no existe; None si la web falla).
+    """isbn -> HTML ('' si no existe; None ante error transitorio; HTTPError 403/429 por acceso/cuota).
 
     Para las altas que llegan desde Amazon sin sinopsis (16/11: todas las 4.112 sin sinopsis venían de ahí). La ficha
     de la librería trae la sinopsis editorial: en una muestra de 15, 11 la tenían (Open Library 0 y Google sin cuota).
@@ -272,6 +272,8 @@ def consulta_ttl(pausa: float = 1.0, timeout: float = 20):
             with urlopen(Request(ttl_url(isbn), headers={'User-Agent': 'DavidPortoReadingCatalogue/1.0'}), timeout=timeout) as r:  # skipcq: BAN-B310
                 return r.read().decode('utf-8', errors='replace')
         except HTTPError as exc:
+            if exc.code in (403, 429):
+                raise  # La cuota o el acceso afectan a la fuente completa, no a una ficha.
             return '' if exc.code in (404, 410) else None
         except (OSError, SourceError):  # URLError y TimeoutError son OSError
             return None

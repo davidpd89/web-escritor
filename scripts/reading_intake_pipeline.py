@@ -637,11 +637,6 @@ def by_date(queue, refresh_urls, documents, today=None):
     return sorted(queue.items(), key=clave)
 
 
-def con_parada(consulta, parar):
-    """La consulta, o None (fuente agotada: `rellenar` para sin marcar el libro) en cuanto `parar()` sea cierto."""
-    return lambda isbn: None if parar() else consulta(isbn)
-
-
 def sinopsis_de_respaldo(catalogue, state, config, day, stats, parar=lambda: False):
     """Sinopsis para las fichas que la ficha editorial no cubre (altas de Amazon); anota en `stats` cuántas y la
     cobertura."""
@@ -653,15 +648,15 @@ def sinopsis_de_respaldo(catalogue, state, config, day, stats, parar=lambda: Fal
     vacias = {b['isbn13']: b for b in catalogue['libros'] if sinopsis_google_books.sin_sinopsis(b)}
     if red:
         stats['synopses_ttl'] = sinopsis_google_books.rellenar(
-            catalogue, con_parada(consulta_ttl(), parar), state.setdefault('sinopsis_ttl', {}), day,
-            int(config.get('max_ttl_synopsis', 1000)), extraer=ttl_sinopsis, reintento_dias=7)
+            catalogue, consulta_ttl(), state.setdefault('sinopsis_ttl', {}), day,
+            int(config.get('max_ttl_synopsis', 1000)), extraer=ttl_sinopsis, reintento_dias=7, parar=parar)
     # Respaldo para las fichas que siguen sin sinopsis: Google Books por ISBN exacto y en español (P1-11).
     # Sin clave (tests, ensayos locales) no sale a la red.
     google_key = os.getenv('GOOGLE_BOOKS_API_KEY', '').strip()
     stats['synopses_google'] = sinopsis_google_books.rellenar(
-        catalogue, con_parada(sinopsis_google_books.consulta_google(google_key), parar), state.setdefault('sinopsis_google', {}),
+        catalogue, sinopsis_google_books.consulta_google(google_key), state.setdefault('sinopsis_google', {}),
         day, int(config.get('max_google_synopsis', 120)),
-        fallos=state.setdefault('sinopsis_fallos_google', {})) if google_key and red else 0
+        fallos=state.setdefault('sinopsis_fallos_google', {}), parar=parar) if google_key and red else 0
     # También se anota el acierto: si un contrato devuelve el libro a su versión sin sinopsis, no se vuelve a pedir
     # y a apartar cada noche (arrastraría sus precios); se reintenta a la semana.
     for isbn, book in vacias.items():

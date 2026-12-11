@@ -1,12 +1,14 @@
 """Sinopsis de las altas de Amazon desde la ficha de todostuslibros, solo si la página es de ese ISBN exacto."""
 import sys
 import unittest
+from unittest.mock import patch
+from urllib.error import HTTPError
 from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import sinopsis_google_books as gb
-from reading_ttl_source import ttl_sinopsis
+from reading_ttl_source import consulta_ttl, ttl_sinopsis
 
 HOY = date(2026, 11, 16)
 TEXTO = ('<p>Una joven cartógrafa descubre que los mapas de su ciudad mienten y que alguien borra calles enteras '
@@ -24,6 +26,28 @@ def libro(isbn, fecha='2026-11-16'):
 
 
 class SinopsisTTLTest(unittest.TestCase):
+    def test_error_http_de_una_ficha_no_bloquea_las_siguientes(self):
+        for codigo in (404, 410, 500, 502):
+            with self.subTest(codigo=codigo):
+                cat = {'libros': [libro('9788491058571'), libro('9788408331148')]}
+                intentos = {}
+                with patch('urllib.request.urlopen') as red:
+                    error = HTTPError('https://www.todostuslibros.com', codigo, 'error', {}, None)
+                    red.side_effect = [error, red.return_value]
+                    red.return_value.__enter__.return_value.read.return_value = ficha('9788491058571').encode()
+                    self.assertEqual(gb.rellenar(cat, consulta_ttl(pausa=0), intentos, HOY, extraer=ttl_sinopsis), 1)
+                self.assertEqual(red.call_count, 2)
+                self.assertEqual(bool(intentos), codigo in (404, 410))
+
+    def test_cuota_o_acceso_de_ttl_paran_sin_marcar(self):
+        for codigo in (403, 429):
+            cat = {'libros': [libro('9788491058571'), libro('9788408331148')]}
+            intentos = {}
+            with patch('urllib.request.urlopen', side_effect=HTTPError('https://www.todostuslibros.com', codigo, 'error', {}, None)) as red:
+                gb.rellenar(cat, consulta_ttl(pausa=0), intentos, HOY, extraer=ttl_sinopsis)
+            self.assertEqual(red.call_count, 1)
+            self.assertEqual(intentos, {})
+
     def test_rellena_con_la_ficha_del_mismo_isbn(self):
         cat = {'libros': [libro('9788491058571')]}
         n = gb.rellenar(cat, ficha, {}, HOY, extraer=ttl_sinopsis)
