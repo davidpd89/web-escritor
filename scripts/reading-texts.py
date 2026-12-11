@@ -48,6 +48,7 @@ MIN_BLOCKS = 2
 COPY_WORDS = 8
 REPAIR_TURNS = 3  # correcciones dentro del mismo chat tras la primera respuesta
 SHORT_BLOCK = 180  # un bloque válido más corto se pide más concreto en el turno de mejora
+IMPROVE_PASSES = 2  # 11/12: en Instant se mejora lo escueto hasta dos veces en el mismo chat (solo si queda algún bloque escueto)
 AFFINES = 5
 AUDIENCES = (('infantil', {'infantil'}), ('juvenil', {'juvenil', 'fantasia-juvenil'}), ('adultos', {'adultos'}))
 MIN_AFFINITY = 2.5  # suma de log(N/df): dos etiquetas muy comunes no bastan
@@ -775,7 +776,7 @@ def converse(payloads, state, port, wait_min, send=chat):
     """Consulta de un lote en un único chat: respuesta, hasta REPAIR_TURNS correcciones con los motivos del
     validador y un turno final de mejora. Devuelve las fichas fundidas; validate_text decide al guardar."""
     by_id = {p['id']: p for p in payloads}
-    fichas, phase = {}, {'mejora': False}
+    fichas, phase = {}, {'mejora': 0}
     ids = ', '.join(by_id)
 
     def follow_up(answer, n):
@@ -783,17 +784,15 @@ def converse(payloads, state, port, wait_min, send=chat):
         if rows is None:
             return None if n > REPAIR_TURNS else (
                 'Devuelve otra vez la respuesta completa: un único bloque ```json con {"fichas": [...]} y estos id: ' + ids)
-        absorb(by_id, fichas, rows, improving=phase['mejora'])
-        if phase['mejora']:
-            return None
-        message = repair_message(by_id, fichas) if n <= REPAIR_TURNS else None
+        absorb(by_id, fichas, rows, improving=bool(phase['mejora']))
+        message = repair_message(by_id, fichas) if not phase['mejora'] and n <= REPAIR_TURNS else None
         if message:
             print(f'  turno {n + 1}: corrección', flush=True)
             return message
-        phase['mejora'] = True
-        message = improve_message(by_id, fichas)
+        message = improve_message(by_id, fichas) if phase['mejora'] < IMPROVE_PASSES else None
         if message:
-            print(f'  turno {n + 1}: mejora de bloques escuetos', flush=True)
+            phase['mejora'] += 1
+            print(f'  turno {n + 1}: mejora {phase["mejora"]}/{IMPROVE_PASSES} de bloques escuetos', flush=True)
         return message
 
     send(build_prompt(payloads, state), port, wait_min, follow_up)

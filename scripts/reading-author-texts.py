@@ -40,10 +40,13 @@ PUBLISHED = 'data/reading-author-texts'
 VERSION = 1
 MAX_ATTEMPTS = 3
 REPAIR_TURNS = 2
-# 11/12: en instant no se gasta cuota, así que toda ficha válida pasa una segunda vuelta de verificación en el mismo chat.
-REVIEW_PROMPT = ('Revisa tu respuesta anterior como un verificador exigente: vuelve a buscar en internet cada dato (fechas, títulos, años, '
-                 'premios y fuentes), quita lo que no puedas confirmar y las frases genéricas o repetidas, y devuelve el objeto COMPLETO '
-                 'con las mismas reglas en un único bloque ```json.')
+# 11/12: Instant devuelve las partes secundarias más cortas que Alta (autores parecidos 21,6 -> 15,8 palabras; fichas sin parecidos
+# 4,5 % -> 21 %). Se sigue en Instant y, en el mismo chat, se pide mejorar SOLO lo que una comprobación automática detecta flojo
+# (`weak_parts`), hasta IMPROVE_PASSES pasadas extra. Una ficha sin partes flojas no gasta ninguna.
+IMPROVE_PASSES = 2
+MIN_REASON = 10      # palabras mínimas de un motivo de «parecidos» y de «por dónde empezar» (Alta: 21,6 y 27,9 de media)
+MIN_ANSWER = 10      # y de una respuesta de preguntas frecuentes (Alta: 33,9)
+MIN_INTRO, MIN_BIO = 50, 150
 REFRESH_DAYS = 180  # el último libro y los próximos salen del catálogo; el texto se revisa dos veces al año
 MAX_BOOKS_IN_PROMPT = 40
 MIN_YEAR = -3000  # año de obra más antiguo admitido (a. C. en negativo)
@@ -252,6 +255,54 @@ def validate(p, t, year=None):
     return out, errors
 
 
+def weak_parts(p, text):
+    """Partes que pasan el validador pero salieron flojas (lista de instrucciones, vacía si ninguna).
+    Un autor «no identificado» también cuenta: Instant a veces no busca y descarta a autores con Wikipedia (Fernando Trías de Bes)."""
+    if text is None:
+        return []
+    if text.get('identificado') is False:
+        hints = ([f'su Wikipedia es {p["wikipedia"]}'] if p.get('wikipedia') else [])
+        hints += [f'su Wikidata es {p["wikidata"]}'] if p.get('wikidata') else []
+        books = ', '.join('«' + x['titulo'] + '»' for x in p.get('libros_en_la_web', [])[:3])
+        return ['identificado: dices que no identificas a ' + p['nombre'] + ' (' + '; '.join(hints + ([f'tiene en España {books}'] if books else []))
+                + '). Búscalo en internet con esos datos y con la editorial de esos libros; usa identificado=false solo si ni así aparece']
+    weak = []
+    near = p.get('candidatos_parecidos', [])
+    similar = text.get('parecidos', [])
+    if len(near) >= 2 and len(similar) < 2:
+        weak.append(f'parecidos: solo {len(similar)} válidos; elige de 2 a 4 de estos candidatos, con el nombre tal cual ({", ".join(near)}), '
+                    'cada uno con un motivo de 12 a 30 palabras sobre lo que comparten (tema, tono, público o época), sin valoraciones')
+    elif similar and min(words(x['motivo']) for x in similar) < MIN_REASON:
+        weak.append(f'parecidos: hay motivos de menos de {MIN_REASON} palabras; di en 12 a 30 qué comparten (tema, tono, público o época)')
+    faq = text.get('faq', [])
+    if len(faq) < 3 or min(words(x['respuesta']) for x in faq) < MIN_ANSWER:
+        weak.append('faq: de 3 a 5 preguntas concretas sobre este autor, cada respuesta de 15 a 50 palabras con datos (año, título, premio)')
+    start = text.get('por_donde_empezar', [])
+    if len(start) < 2 or min(words(x['motivo']) for x in start) < MIN_REASON + 2:
+        weak.append('por_donde_empezar: de 2 a 3 obras, cada motivo de 15 a 40 palabras (qué la hace buena entrada)')
+    if len(text.get('obras', [])) < min(3, len(p.get('libros_en_la_web', []))):
+        weak.append('obras: lista sus libros principales con el año de primera publicación (hay más en nuestra web)')
+    if words(text.get('intro')) < MIN_INTRO:
+        weak.append(f'intro: de {MIN_INTRO} a 90 palabras')
+    if words(text.get('biografia')) < MIN_BIO:
+        weak.append(f'biografia: de {MIN_BIO} a 250 palabras con origen, formación, obras clave y premios verificados')
+    return weak
+
+
+def richness(text):
+    """Palabras de las partes secundarias: a igual número de partes flojas, gana la ficha más completa."""
+    if not text or not text.get('identificado'):
+        return 0
+    return (sum(words(x['motivo']) for x in text.get('parecidos', [])) + sum(words(x['respuesta']) for x in text.get('faq', []))
+            + sum(words(x['motivo']) for x in text.get('por_donde_empezar', [])) + len(text.get('obras', [])))
+
+
+def improve_prompt(weak):
+    return ('La ficha pasa el control, pero estas partes han salido flojas:\n' + '\n'.join('- ' + x for x in weak)
+            + '\n\nMejóralas buscando de nuevo en internet lo que haga falta, sin inventar nada, y devuelve el objeto COMPLETO con las mismas '
+              'reglas en un único bloque ```json (conserva lo que ya estaba bien).')
+
+
 def publishable(p, record):
     """Lo que se publica: solo un texto identificado que pasa el validador vigente."""
     if not record or not record.get('identificado'):
@@ -297,33 +348,47 @@ def extract(answer):
     return None
 
 
-def converse_with(p, port, wait_min, send, check, prompt, proceso):
-    """Ficha (autor o editorial) tras hasta REPAIR_TURNS correcciones y, en instant, una revisión: (texto, errores)."""
+def converse_with(p, port, wait_min, send, check, prompt, proceso, weak=None):
+    """Ficha (autor o editorial) tras hasta REPAIR_TURNS correcciones y, en instant, hasta IMPROVE_PASSES pasadas de mejora
+    si `weak(p, texto)` detecta partes flojas: (texto, errores). La pasada de mejora solo sustituye a la ficha si vuelve
+    entera y sin errores y deja menos partes flojas (o las mismas y más completa)."""
     send = send or rt.chat
     # rt.chat llama a instant_power al abrir la pestaña: el modo sale de config/gpt-modos.json.
     rt.instant_power = high_power if gpt_modo(proceso) == 'high' else INSTANT_POWER
-    result = {'text': None, 'errors': ['sin respuesta']}
-    reviewing = []
+    instant = gpt_modo(proceso) == 'instant'
+    result = {'text': None, 'errors': ['sin respuesta'], 'weak': []}
+    passes = {'n': 0, 'active': False}
+
+    def rank(text, flaws):
+        # Identificada gana a «no identificada»; luego menos partes flojas; luego más completa.
+        return (not (text or {}).get('identificado'), len(flaws), -richness(text))
+
+    def improvement(n):
+        if not (instant and weak and result['weak'] and passes['n'] < IMPROVE_PASSES):
+            return None
+        passes['n'] += 1
+        passes['active'] = True
+        print(f'  turno {n + 1}: mejora {passes["n"]}/{IMPROVE_PASSES} ({len(result["weak"])} partes flojas)', flush=True)
+        return improve_prompt(result['weak'])
 
     def follow_up(answer, n):
         t = extract(answer)
-        if reviewing:
-            # La revisión solo sustituye a la ficha ya válida si vuelve entera y sin errores.
+        if passes['active']:
             text, errors = check(p, t) if t is not None else (None, ['sin JSON'])
-            if text is not None and not errors and text.get('identificado') is not False:
-                result['text'] = text
-            return None
+            if text is not None and not errors:
+                flaws = weak(p, text)
+                if rank(text, flaws) < rank(result['text'], result['weak']):
+                    result.update(text=text, weak=flaws)
+            return improvement(n)
         if t is None:
             result['errors'] = ['respuesta sin JSON']
             return None if n > REPAIR_TURNS else 'Devuelve otra vez la respuesta completa en un único bloque ```json con el objeto pedido.'
         text, errors = check(p, t)
         if text is not None and (not errors or result['text'] is None or len(errors) <= len(result['errors'])):
-            result.update(text=text, errors=errors)
-        if not errors and text.get('identificado') is not False and gpt_modo(proceso) == 'instant':
-            reviewing.append(True)
-            print(f'  turno {n + 1}: revisión', flush=True)
-            return REVIEW_PROMPT
-        if not errors or n > REPAIR_TURNS:
+            result.update(text=text, errors=errors, weak=weak(p, text) if weak and not errors else [])
+        if not errors:
+            return improvement(n)
+        if n > REPAIR_TURNS:
             return None
         print(f'  turno {n + 1}: corrección ({len(errors)})', flush=True)
         return ('Algunos campos no pasan el control. Corrígelos con las mismas reglas y vuelve a enviar el objeto COMPLETO '
@@ -334,7 +399,7 @@ def converse_with(p, port, wait_min, send, check, prompt, proceso):
 
 
 def converse(p, port, wait_min, send=None):
-    return converse_with(p, port, wait_min, send, validate, build_prompt(p), 'textos-autor')
+    return converse_with(p, port, wait_min, send, validate, build_prompt(p), 'textos-autor', weak_parts)
 
 
 def save(p, text, errors, state, out=OUT):
