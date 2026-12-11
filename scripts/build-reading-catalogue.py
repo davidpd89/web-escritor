@@ -2000,11 +2000,10 @@ def facet_group(key, label, options, opened=False, counts=None):
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
-def render_filters(data, type_options, counts=None, moods=False):
+def render_filters(data, type_options, counts=None, quick=(), moods=False):
     def select(key, label, options, extra=''):
         return f'<label>{label}<select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
-    # El buscador va en la zona de resultados (HUB_SEARCH, asociado al formulario con form=): aquí solo filtros.
-    search = ''
+    search = '<label class="catalogue-search">Buscar por título, autor o ISBN<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="¿Qué te apetece leer?"></label>'
     used = {r['categoria_id'] for r in data['libro_categorias']}
     facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts)
     # Emociones (D5): fuera del catálogo; solo la página del test las lleva, como opciones de su pregunta de orden.
@@ -2039,7 +2038,11 @@ def render_filters(data, type_options, counts=None, moods=False):
     # «Filtros» para que los libros aparezcan en la primera pantalla. En escritorio el panel
     # siempre está abierto y el botón no se muestra (lo decide el CSS: sin salto al cargar).
     toggle = '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle>Filtros <span class="catalogue-refine-count" data-catalogue-refine-count></span><span aria-hidden="true">＋</span></button>'
-    return ('<aside class="catalogue-sidebar"><form class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend>Filtros</legend>' + search + toggle
+    # Accesos rápidos (GPT UX r3, C3): enlaces HTML a las páginas de género más grandes, con su color; funcionan
+    # aunque el buscador aún no haya arrancado y no crean URLs combinatorias nuevas.
+    quick_links = ('<nav class="quick-genres" aria-label="Géneros más leídos">' + ''.join(
+        f'<a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a>' for c in quick) + '</nav>') if quick else ''
+    return ('<aside class="catalogue-sidebar"><form class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend>Encuentra tu próxima lectura</legend>' + search + quick_links + toggle
             + REFINE_OPEN + '<div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
             '<div class="catalogue-filter-actions"><button type="submit">Buscar libros</button><button type="reset" disabled>Restablecer</button>' + REFINE_APPLY + '</div></div>' + REFINE_DIALOG + '</fieldset></form></aside>')
 
@@ -2049,11 +2052,6 @@ def render_filters(data, type_options, counts=None, moods=False):
 # pantalla completa con cabecera (título y cerrar) y pie fijo («Restablecer» y «Ver N libros»). Se filtra
 # detrás al momento; «Ver» confirma y cerrar, Escape o Atrás devuelven lo que había al abrir. El <dialog>
 # solo existe abierto en móvil: en escritorio nunca se muestra un diálogo cerrado. Sin JS no se abre.
-# Buscador principal del catálogo (rediseño por referencias, 10/12): encima de los resultados y no en la barra lateral.
-# Pertenece al formulario de filtros con form=, como «Ordenar»: el JS lo recoge en form.elements y lo habilita al cargar.
-HUB_SEARCH = ('<div class="catalogue-searchbar"><label class="catalogue-search"><span class="sr-only">Buscar por título, autor o ISBN</span>'
-              '<input type="search" name="q" data-filter="q" form="catalogue-search-form" maxlength="200" autocomplete="off" '
-              'placeholder="Busca por título, autor o ISBN" disabled></label></div>')
 REFINE_OPEN = '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine>'
 REFINE_APPLY = ('<button type="button" class="catalogue-refine-apply" data-catalogue-refine-apply>Ver resultados</button>'
                 # Cero resultados en el cajón (GPT r2 09/12): «Ver» se desactiva y se dice cómo salir; el recuento se anuncia.
@@ -2276,7 +2274,7 @@ def library_card(b, cats, attrs, lazy, anchor):
     shop = amazon_destination(b)
     shop_link = (f'<a class="rl-book__shop catalogue-buy-link" href="{esc(shop)}" target="_blank" '
                  f'rel="sponsored nofollow noopener noreferrer" aria-label="{esc(amazon_action_label(b))}: {title} (otra pestaña)">'
-                 'Ver en Amazon</a>') if shop else ''
+                 'Amazon <span aria-hidden="true">↗</span></a>') if shop else ''
     return (f'<li {attrs} class="rl-book"><article class="rl-book__article">'
             f'<a class="rl-book__cover" {ficha} aria-label="Ver ficha de {title} (otra pestaña)" tabindex="-1">'
             f'{image(b, lazy, sizes="(max-width: 600px) 45vw, 200px")}</a>'
@@ -2308,7 +2306,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, quiz=False):  # s
         cards.append(library_card(b, cats, attrs, lazy=i > 1, anchor=anchor))
     sort = '<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Publicación · más reciente primero</option><option value="fecha_asc">Publicación · más antigua primero</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
-    show = '<label class="sr-only">Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" tabindex="-1" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select></label>'
+    show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select></label>'
     # Vistas del catálogo como enlaces (no tabs ARIA, patrón GOV.UK Service Navigation): filtran con JS y conservan los demás filtros;
     # sin JS no filtran, por eso la barra queda oculta hasta que el catálogo está listo. La barra salta de línea, no se desplaza.
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
@@ -2323,16 +2321,13 @@ def render_hub(data, books, template, page_number=1, ctx=None, quiz=False):  # s
                 + f'<a class="catalogue-test-link" href="{QUIZ_URL}">¿Qué libro leer? Haz el test</a>'
                 + f'<a class="catalogue-emotions-link" href="{MOODS_BASE}">Explorar libros por emociones</a>' + community_cta() + '</div>')
     # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
-    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor), moods=quiz).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
+    filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor), [c for c, _ in genre_hubs(data, books)[:5]], moods=quiz).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if page_number > 1:
         show = sort = upcoming = views = ''
     if quiz:
         upcoming = views = ''
-    # Atajos de descubrimiento (semana, test, emociones, comunidad) fuera de la barra de herramientas, tras la lista.
-    discover = ('<aside class="catalogue-discover" aria-labelledby="catalogue-discover-title"><h2 id="catalogue-discover-title" class="catalogue-discover__title">'
-                'Más formas de descubrir libros</h2>' + upcoming + '</aside>') if upcoming else ''
     static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'
-    catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + (HUB_SEARCH if filters else '') + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><h2 class="sr-only">El catálogo</h2><div class="catalogue-results-controls">' + views + show + sort + '</div><div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><ul class="rl-grid" data-catalogue-grid>' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + discover + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
+    catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><h2 class="sr-only">El catálogo</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + views + upcoming + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><ul class="rl-grid" data-catalogue-grid>' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
     intro = ''
@@ -3749,20 +3744,15 @@ def render_genres_index(hubs, books, template):
     canonical = SITE + GENRES_BASE
     anchor = data_anchor(books)
     rows = ''
-    used = set()
     for c, selected in hubs:
         upcoming = sum(1 for b in selected if b.get('fecha_publicacion', '') > anchor)
         released = _newest_first([b for b in selected if is_released(b, anchor)])
-        # Abanico de tres portadas, como las listas de Bookshop.org (10/12). Un libro de varios géneros salía como
-        # portada de todos ellos («Vínculos ambivalentes» en Amor y en Psicología): cada portada se usa una sola vez.
-        fan = [b for b in released if b['id'] not in used][:3] or released[:3]
-        used.update(b['id'] for b in fan)
-        cover = ('<span class="genre-fan" aria-hidden="true">' + ''.join(image(b, True, '110px', 'catalogue-index__image', '') for b in fan) + '</span>') if fan else ''
-        # Tarjeta como la de editoriales: enlace grande (portadas + nombre); una lista de enlaces sueltos de 22 px no
+        cover = image(released[0], True, '120px', 'catalogue-index__image', '') if released else ''
+        # Tarjeta como la de editoriales: enlace grande (portada + nombre); una lista de enlaces sueltos de 22 px no
         # pasaba el tamaño mínimo de objetivo táctil (sitewide-reflow).
-        rows += ('<li class="genre-card"' + genre_attr([c]) + '><a href="' + genre_url(c) + '">' + cover + '<span class="genre-card__name">' + esc(c['nombre']) + '</span></a><p class="genre-stats"><strong>'
+        rows += ('<li' + genre_attr([c]) + '><a href="' + genre_url(c) + '">' + cover + '<span>' + esc(c['nombre']) + '</span></a><p class="genre-stats"><strong>'
                  + f'{len(selected):,}'.replace(',', '.') + '</strong> libros'
-                 + (' · <span class="genre-upcoming">' + str(upcoming) + ' próximos</span>' if upcoming else '') + '</p></li>')
+                 + (' <span class="genre-upcoming">' + str(upcoming) + ' próximos</span>' if upcoming else '') + '</p></li>')
     summary = str(len(hubs)) + ' géneros con novedades y próximos lanzamientos de libros en España: fantasía, romance, thriller, novela histórica, cómic, infantil y más.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Géneros</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por género: novedades y próximos lanzamientos</h1><p>' + esc(summary) + '</p></header>'

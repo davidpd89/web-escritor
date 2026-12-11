@@ -4,7 +4,7 @@
 index.html reparte la web en tres tarjetas (autor, escritores, lectores) y una fila de enlaces secundarios. El
 contrato fija la estructura que la QA de navegador (qa/home-map-interaction.mjs) mide en pantalla: un solo h1,
 tres enlaces-tarjeta con su destino y su texto accesible, imágenes con dimensiones (sin saltos de maquetación),
-destinos que existen en el repositorio y que no vuelven los bloques retirados (home-paths,
+destinos que existen en el repositorio y que no vuelven los bloques retirados (masthead-nav, home-paths,
 river-grid, promo-band, boletín y FAQ), ni el ocultado previo al JS que dependía de ellos.
 """
 from __future__ import annotations
@@ -25,7 +25,7 @@ CARDS = [
     ("lectores", "/recomendaciones/", "Tu próxima lectura", "assets/images/home/portal-readers.webp"),
 ]
 SECONDARY = ["/autor", "/recomendaciones/test-de-lectura/", "/recomendaciones/emociones/", "/comunidad/"]
-RETIRADOS = ["data-home-paths", 'class="river-grid', 'class="promo-band', 'id="faq"',
+RETIRADOS = ['class="masthead-nav', "data-home-paths", 'class="river-grid', 'class="promo-band', 'id="faq"',
              'id="newsletter"', "newsletter-form-home"]
 
 

@@ -4,9 +4,8 @@ import path from 'node:path';
 import { chromium } from 'playwright';
 
 // Run from repository root with a local static server on port 4173.
-// Portada de tres caminos (D4, 12/2026): sustituye a nav.home-paths y al
-// flujo editorial v3. La barra de territorios (masthead-nav) se queda encima:
-// es el menú de arriba de la portada y la navegación lo comprueba. Comprueba en
+// Portada de tres caminos (D4, 12/2026): sustituye al masthead-nav de
+// territorios, a nav.home-paths y al flujo editorial v3. Comprueba en
 // escritorio, tableta y móvil, con y sin JavaScript, que las tres tarjetas
 // (autor, escritores, lectores) y los enlaces secundarios se ven, llevan a su
 // destino, se alcanzan con el teclado y no desbordan la página.
@@ -77,8 +76,7 @@ async function assertPortal(page, label) {
   assert.deepEqual(await secondary.evaluateAll(els => els.map(a => a.getAttribute('href'))), SECONDARY, `${label}: enlaces secundarios`);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   assert.ok(overflow <= 1, `${label}: desborde horizontal de ${overflow}px`);
-  assert.equal(await page.locator('.masthead-nav').count(), 1, `${label}: falta el menú de arriba (masthead-nav)`);
-  for (const gone of ['nav[data-home-paths]', '.river-grid', '.promo-band']) {
+  for (const gone of ['.masthead-nav', 'nav[data-home-paths]', '.river-grid', '.promo-band']) {
     assert.equal(await page.locator(gone).count(), 0, `${label}: ${gone} no debe volver a la portada`);
   }
 }

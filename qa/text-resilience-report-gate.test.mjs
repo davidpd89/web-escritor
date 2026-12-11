@@ -18,14 +18,6 @@ assert.equal(
   classifyIntentionalVisualHiding({ selector: 'li.catalogue-card > div > p.catalogue-card__description', whiteSpace: 'nowrap' }),
   null,
 );
-assert.equal(
-  classifyIntentionalVisualHiding({ selector: 'aside.catalogue-sidebar > form.catalogue-filters > fieldset > legend' }),
-  'compact-catalogue-filters-legend',
-);
-assert.equal(
-  classifyIntentionalVisualHiding({ selector: 'aside.catalogue-sidebar > form.catalogue-filters > fieldset > legend > span' }),
-  null,
-);
 assert.equal(classifyIntentionalVisualHiding({ selector: 'div.card > p' }), null);
 assert.equal(
   classifyIntentionalVisualHiding({ selector: 'li.rl-book > article > div > h3.rl-book__title > a', whiteSpace: 'normal' }),
