@@ -60,7 +60,7 @@ Encargo 11/12 (David aprobó las cuatro):
 - [x] 3. Redes (11/12): publican solas con davidporto-21; arreglado pin del collage 05/12 y reintento de X (RRSS 8dbf9998). Confirmado por David 11/12: bio de Instagram correcta y los collages abren bien en el móvil. Queda David: llevar el arreglo de X al portátil (ENVIAR_ARREGLOS_AL_PORTATIL.bat y 6_TRAER_ARREGLOS.bat). Nuestros: Discord, respuestas con enlace y fijados sin revisar.
 - [ ] 4. Calidad de lo publicado, corrigiendo por clase (tras la 1).
 
-- [~] codex: falso «sin sesión de GPT» en 9240 (debe recuperarse solo; ntfy solo si hace falta David) y Edge con dos pestañas de GPT ociosas.
+- [x] codex (RRSS 7274d075): 9240 daba la sesión por perdida si el editor tardaba >20 s; ahora recarga, reabre y avisa una vez. 9262 (clasificación) dejaba Edge y pestañas abiertas; cerrado. Pendiente: mirar la próxima ejecución real; no hay credenciales de ChatGPT configuradas para el login automático.
 
 Aprobado 11/12 (en cola, tras codex):
 - [ ] Avisos ntfy: solo lo que necesite la mano de David, una vez; lo demás se arregla solo.
