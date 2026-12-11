@@ -31,18 +31,31 @@ def variante(isbn: str) -> str:
     return VARIANTES[hashlib.sha256(str(isbn or '').encode()).digest()[0] % len(VARIANTES)]
 
 
+# Lo que cabe en la portada sin recortar con CSS (un texto recortado por overflow se cuenta como contenido cortado).
+MAX_TITULO, MAX_SUBTITULO, MAX_AUTORIA, MAX_SELLO = 70, 56, 48, 44
+
+
+def recortar(texto: str, limite: int) -> str:
+    """Corta por palabra y cierra con «…» si no cabe."""
+    texto = ' '.join(str(texto or '').split())
+    if len(texto) <= limite:
+        return texto
+    corte = texto[:limite].rsplit(' ', 1)[0].rstrip(' ,;:-—')
+    return (corte or texto[:limite]) + '…'
+
+
 def titulo_y_subtitulo(titulo: str) -> tuple[str, str]:
     """«Título: subtítulo (colección)» → («Título», «subtítulo»): la colección entre paréntesis no va en la portada."""
     principal, _, resto = str(titulo or '').partition(':')
     corto = principal.split('(')[0].strip() or str(titulo or '').strip()
-    return corto, resto.split('(')[0].strip()
+    return recortar(corto, MAX_TITULO), recortar(resto.split('(')[0].strip(), MAX_SUBTITULO)
 
 
 def autoria(autores: list[str]) -> str:
     autores = [a for a in (autores or []) if a]
     if len(autores) > 2:
-        return f'{autores[0]} y otros'
-    return ' y '.join(autores)
+        return recortar(f'{autores[0]} y otros', MAX_AUTORIA)
+    return recortar(' y '.join(autores), MAX_AUTORIA)
 
 
 COVER_HOSTS = ('www.todostuslibros.com',)
@@ -71,7 +84,7 @@ def html(book: dict, alt: str | None = None) -> str:
     return (f'<span class="pcover-box"><span class="pcover pcover--{variante(book.get("isbn13") or book.get("id"))}"{nombre}>'
             f'<span class="pcover__frame"></span><span class="pcover__a">{e(autoria(book.get("autores")))}</span>'
             f'<span class="pcover__mid"><span class="pcover__t">{e(titulo)}</span>{subtitulo}<span class="pcover__orn"></span></span>'
-            f'<span class="pcover__e">{e(book.get("editorial") or "")}</span></span></span>')
+            f'<span class="pcover__e">{e(recortar(book.get("editorial"), MAX_SELLO))}</span></span></span>')
 
 
 # ---------- imagen ----------
@@ -141,7 +154,7 @@ def render(record: dict) -> tuple[bytes, bytes, tuple[int, int]]:
     l_autor = _lineas(draw, autoria(record.get('autores')).upper(), f_autor, caja, 3, t_autor)
     l_titulo = _lineas(draw, titulo, f_titulo, caja, 6)
     l_sub = _lineas(draw, sub, f_sub, caja, 3) if sub else []
-    l_sello = _lineas(draw, (record.get('editorial') or '').upper(), f_sello, caja - 12 * u, 2, t_sello)
+    l_sello = _lineas(draw, recortar(record.get('editorial'), MAX_SELLO).upper(), f_sello, caja - 12 * u, 2, t_sello)
 
     h_autor = 5 * u + len(l_autor) * 5.2 * u * 1.5
     h_mid = len(l_titulo) * 12 * u * 1.04 + (3 * u + len(l_sub) * 6.6 * u * 1.15 if l_sub else 0) + 10 * u + 1

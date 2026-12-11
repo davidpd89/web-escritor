@@ -23,6 +23,14 @@ class PortadaProvisionalTest(unittest.TestCase):
         self.assertEqual(portada.titulo_y_subtitulo('Coraline'), ('Coraline', ''))
         self.assertEqual(portada.titulo_y_subtitulo('(Solo colección)'), ('(Solo colección)', ''))
 
+    def test_long_texts_are_cut_by_word_not_clipped_by_css(self):
+        largo = 'palabra ' * 40
+        corto, _ = portada.titulo_y_subtitulo(largo)
+        self.assertLessEqual(len(corto), portada.MAX_TITULO + 1)
+        self.assertTrue(corto.endswith('…'))
+        self.assertEqual(portada.recortar('Corto', 10), 'Corto')
+        self.assertNotIn('line-clamp', (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8').split('Portada provisional propia')[1])
+
     def test_authors_collapse_after_two(self):
         self.assertEqual(portada.autoria(['A', 'B']), 'A y B')
         self.assertEqual(portada.autoria(LIBRO['autores']), 'Manuel Poggio Capote y otros')
