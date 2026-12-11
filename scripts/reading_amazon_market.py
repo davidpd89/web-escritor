@@ -1331,7 +1331,12 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
         if stats['requests']>=budget:
             raise DailyLimitReached
         stats['requests']+=1
-        payload=call(*args)
+        try:
+            payload=call(*args)
+        except NotFound:
+            # Un 404 de Creators es «sin resultados» para ESTA búsqueda (un libro sin audiolibro), no una caída: el barrido sigue.
+            stats['errores_amazon']['NotFound']=stats['errores_amazon'].get('NotFound',0)+1
+            return {}
         if payload.get('errors') and not any(payload.get(key) for key in ['searchResult','itemsResult','itemResults']):
             # HTTP 200 with only errors (NoResults, an ISBN Amazon does not list) is
             # this book's miss, not an outage: count the code and keep sweeping.

@@ -117,6 +117,11 @@ class DigitalMatchTests(unittest.TestCase):
         self.assertEqual(priced('Pérez, Juan'), {}, 'otra persona')
         self.assertEqual(priced('González, Dra.Olga', title='Otro libro distinto'), {}, 'otro título')
 
+    def test_books_of_one_author_sharing_the_words_before_the_colon_are_not_each_other(self):
+        """«Objetivo: Cheesecake perfecto» y «Objetivo: Galleta perfecta» (Alma Obregón): mismo prefijo, obras distintas."""
+        cookie = digital('B000000020', 'Objetivo: Galleta perfecta', 'Versión Kindle', author='Obregón, Alma')
+        self.assertEqual(offers(results(cookie), titulo='Objetivo: Cheesecake perfecto (Cocina casera)', autores=['Alma Obregón']), {})
+
     def test_the_identical_title_wins_over_a_cheaper_similar_one(self):
         exact = digital('B07VKLH7QG', 'El infinito en un junco: La invención de los libros en el mundo antiguo', 'Versión Kindle', amount=13.29)
         similar = digital('B0D3G7DQMJ', 'El infinito en un junco: La invención de los libros (Ensayo)', 'Versión Kindle', amount=9.99)
@@ -179,6 +184,19 @@ class DiscoveryTests(unittest.TestCase):
         self.assertIn(('audio', new['id']), provider.calls, 'con Kindle encontrado se busca el audiolibro')
         self.assertEqual([o['formato'] for o in new['formatos_compra']], ['ebook'])
         self.assertEqual(new['formatos_amazon_buscados'], '2026-12-12')
+
+    def test_a_404_on_the_audio_search_is_a_miss_not_an_outage(self):
+        """Un libro sin audiolibro (404 de Creators) no puede parar el barrido ni descartar el Kindle ya encontrado."""
+        class NoAudio(Provider):
+            def discover_audio(self, b):
+                self.calls.append(('audio', b['id']))
+                raise m.NotFound('Amazon Creators HTTP 404')
+        kindle = results(digital('B0HTK9PJ4X', 'El infinito en un junco: La invención de los libros en el mundo antiguo', 'Versión Kindle', amount=7.99))
+        books = [dict(book(id=f'isbn-{i}', formatos_compra=[]), precios_amazon_revision='2026-12-11') for i in range(2)]
+        _, stats = m.refresh_offers({'libros': books}, {'offers': []}, NoAudio(kindle=kindle), TAG, NOW, sweep_days=1)
+        self.assertNotIn('status', stats)
+        self.assertEqual([[o['formato'] for o in b['formatos_compra']] for b in books], [['ebook'], ['ebook']])
+        self.assertEqual(stats['errores_amazon'], {'NotFound': 2})
 
     def test_audio_is_only_searched_when_the_book_has_a_kindle(self):
         plain = dict(book(), formatos_compra=[], precios_amazon_revision='2026-12-11')
