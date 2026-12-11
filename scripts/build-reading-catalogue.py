@@ -2243,7 +2243,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(shown)+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+itinerary_mention(data,b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))+mood_links(b, mood_hub_keys(data, published_books(data)))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(shown)+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+itinerary_mention(data,b)+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
@@ -3294,15 +3294,6 @@ def apply_moods(root, data):
     MOODS.clear()
     MOODS.update(moods)
     MOOD_OPTIONS[:] = mood_options
-    cfg = root / 'config/reading-moods.json'
-    MOOD_DEFS.clear()
-    if moods and cfg.exists():
-        MOOD_DEFS.update(json.loads(cfg.read_text(encoding='utf-8')).get('emociones') or {})
-    intros, picks = load_mood_texts(root)
-    MOOD_INTROS.clear()
-    MOOD_INTROS.update(intros)
-    MOOD_PICKS.clear()
-    MOOD_PICKS.update(picks)
 
 
 def load_moods(root, data):
@@ -3471,8 +3462,6 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
         context += '<p>Autores con más libros: ' + ', '.join(('<a href="' + author_url(profiles[n]) + '">' + esc(n) + '</a>' if n in profiles else esc(n)) + ' (' + str(k) + ')' for n, k in top_authors) + '.</p>'
     if top_publishers:
         context += '<p>Editoriales con más títulos: ' + ', '.join(esc(n) + ' (' + str(k) + ')' for n, k in top_publishers) + '.</p>'
-    if moods_here := genre_mood_links(selected, mood_hub_keys(data, books)):
-        context += '<p>Por emociones: ' + moods_here + '.</p>'
     if near_genres:
         context += '<p>Géneros cercanos: ' + ', '.join('<a href="' + genre_url(g) + '">' + esc(g['nombre']) + '</a>' for g in near_genres) + '.</p>'
     context += '<p><a href="/recomendaciones/#genero=' + esc(c['id']) + '">Ver los ' + str(count) + ' libros de ' + esc(label) + ' con filtros de formato, edad y precio</a>.</p></section>'
@@ -3568,215 +3557,6 @@ def render_genres_index(hubs, books, template):
          'dateModified': genre_modified(books, anchor), 'hasPart': [{'@id': SITE + genre_url(c)} for c, _ in hubs]},
         _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Géneros', GENRES_BASE)])]}
     return render_detail_page(template, main, canonical, 'Libros por género: novedades y próximos | David Porto Díaz', summary, schema)
-
-
-# Páginas por emoción (D5 PR4, dos rondas con GPT el 09/12). Cada emoción habilitada con al menos MOOD_HUB_MIN libros
-# publicados tiene una URL rastreable; la faceta del catálogo (#emocion=…) es un fragmento que ningún buscador indexa.
-# Una emoción que baja del mínimo deja de generarse y su URL pasa a una página noindex que vuelve al catálogo filtrado.
-MOOD_HUB_MIN = 100
-MOOD_HUB_LIST = 24
-MOOD_HUB_RECENT = 12
-MOODS_BASE = '/recomendaciones/emociones/'
-MOOD_DEFS = {}
-MOOD_INTROS = {}
-MOOD_PICKS = {}
-MOOD_PICKS_MIN = 4
-# Title y H1 por emoción (GPT r2); la que no esté aquí usa «Libros para <nombre>».
-MOOD_TITLES = {
-    'tension': ('Libros de suspense y tensión que enganchan', 'Libros que te mantienen en tensión'),
-    'pensar': ('Libros para pensar y reflexionar', 'Libros para pensar y reflexionar'),
-    'emocionarte': ('Libros para emocionarte y conmoverte', 'Libros que te emocionan'),
-    'enamorarte': ('Libros para enamorarte y sentir el amor', 'Libros para enamorarte'),
-    'reir': ('Libros para reír y divertirte', 'Libros para reír'),
-}
-MOOD_METHOD = ('Clasificamos los libros según la experiencia de lectura que sugiere su sinopsis. Cada clasificación requiere dos '
-               'análisis independientes mediante inteligencia artificial que coincidan en el resultado. Una obra puede aparecer en '
-               'varias emociones o en ninguna. La experiencia de cada lector puede ser diferente.')
-
-
-def _fold_quote(text):
-    return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', text or '')).strip().casefold()
-
-
-def load_mood_texts(root):
-    """Intro del índice y de cada emoción (data/reading-mood-intros.json) y selección «Por dónde empezar»
-    (data/reading-mood-picks.json: id, motivo y la cita literal de la sinopsis en que se apoya). Ficheros a mano."""
-    intros, picks = {}, {}
-    path = root / 'data/reading-mood-intros.json'
-    if path.exists():
-        payload = json.loads(path.read_text(encoding='utf-8'))
-        require(payload.get('schema_version') == 1 and isinstance(payload.get('emociones'), dict), 'Contrato de introducciones de emoción inválido')
-        index_text = payload.get('indice', '')
-        require(isinstance(index_text, str) and (not index_text or 120 <= len(index_text) <= 600), 'Introducción del índice de emociones inválida')
-        intros[''] = index_text
-        for key, text in payload['emociones'].items():
-            require(SLUG.fullmatch(key) and isinstance(text, str) and 120 <= len(text) <= 700, f'Introducción de emoción inválida: {key}')
-            intros[key] = text
-    path = root / 'data/reading-mood-picks.json'
-    if path.exists():
-        payload = json.loads(path.read_text(encoding='utf-8'))
-        require(payload.get('schema_version') == 1 and isinstance(payload.get('emociones'), dict), 'Contrato de selección por emoción inválido')
-        for key, items in payload['emociones'].items():
-            require(SLUG.fullmatch(key) and isinstance(items, list) and 1 <= len(items) <= 10, f'Selección de emoción inválida: {key}')
-            seen = set()
-            for item in items:
-                require(isinstance(item, dict) and isinstance(item.get('id'), str) and item['id'] not in seen
-                        and isinstance(item.get('motivo'), str) and 20 <= len(item['motivo']) <= 160
-                        and isinstance(item.get('cita'), str) and 10 <= len(item['cita']) <= 120, f'Libro de selección inválido en {key}')
-                seen.add(item['id'])
-            picks[key] = [(item['id'], item['motivo'], item['cita']) for item in items]
-    return intros, picks
-
-
-def mood_url(key):
-    return MOODS_BASE + key + '/'
-
-
-def mood_hubs(books):
-    """Emociones habilitadas con al menos MOOD_HUB_MIN libros publicados: [(clave, definición, libros)], por tamaño."""
-    members = {}
-    for b in books:
-        for m in MOODS.get(b['id'], ()):
-            if m in MOOD_DEFS:
-                members.setdefault(m, []).append(b)
-    hubs = [(k, MOOD_DEFS[k], selected) for k, selected in members.items() if len(selected) >= MOOD_HUB_MIN]
-    return sorted(hubs, key=lambda h: (-len(h[2]), h[0]))
-
-
-def mood_hub_keys(data, books):
-    return cached(data, 'mood_hub_keys', lambda: {k for k, _, _ in mood_hubs(books)})
-
-
-def mood_titles(key, e):
-    return MOOD_TITLES.get(key) or (('Libros para ' + e['nombre'].lower(),) * 2)
-
-
-def mood_picks(key, selected):
-    """Selección vigente: el libro sigue en la emoción y la cita sigue siendo literal en su sinopsis actual."""
-    by_id = {b['id']: b for b in selected}
-    chosen = [(by_id[i], why) for i, why, quote in MOOD_PICKS.get(key, ())
-              if i in by_id and _fold_quote(quote) in _fold_quote(reading_moods.sinopsis(by_id[i]))]
-    return ([b for b, _ in chosen], {b['id']: why for b, why in chosen}) if len(chosen) >= MOOD_PICKS_MIN else ([], {})
-
-
-def mood_links(b, keys):
-    """Emociones de una ficha: enlace a su página si la tiene; si no, al catálogo filtrado."""
-    moods = [m for m in MOODS.get(b['id'], ()) if m in MOOD_DEFS]
-    if not moods:
-        return ''
-    items = ''.join('<li><a href="' + (mood_url(m) if m in keys else '/recomendaciones/#emocion=' + reading_moods.PREFIJO + m) + '">'
-                    + esc(MOOD_DEFS[m]['nombre']) + '</a></li>' for m in moods)
-    return '<div class="catalogue-moods"><p class="catalogue-moods__label">Para leer si te apetece:</p><ul class="catalogue-tags">' + items + '</ul></div>'
-
-
-def genre_mood_links(selected, keys, limit=3):
-    """Las emociones más frecuentes entre los libros de un género, solo las que tienen página."""
-    counts = {}
-    for b in selected:
-        for m in MOODS.get(b['id'], ()):
-            if m in keys:
-                counts[m] = counts.get(m, 0) + 1
-    top = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:limit]
-    return ', '.join('<a href="' + mood_url(m) + '">' + esc(MOOD_DEFS[m]['nombre']) + '</a>' for m, _ in top)
-
-
-def render_mood(key, e, selected, data, books, template, genre_hubs_list, authors=()):
-    """Página de una emoción: intro, por dónde empezar, catálogo filtrado, novedades, más recientes, géneros y autores."""
-    anchor = data_anchor(books)
-    canonical = SITE + mood_url(key)
-    title_text, heading = mood_titles(key, e)
-    filter_url = '/recomendaciones/#emocion=' + reading_moods.PREFIJO + key
-    released = _newest_first([b for b in selected if is_released(b, anchor)])
-    picks, pick_notes = mood_picks(key, selected)
-    recent = [b for b in released if badge(b, anchor) == 'novedad' and b['id'] not in pick_notes][:MOOD_HUB_RECENT]
-    seen = {b['id'] for b in recent + picks}
-    latest = [b for b in released if b['id'] not in seen][:MOOD_HUB_LIST]
-    count = len(selected)
-    index = category_index(data)
-    hub_by_id = {h['id']: h for h, _ in genre_hubs_list}
-    near = {}
-    for b in selected:
-        for c in categories(data, b, index):
-            if c['tipo'] == 'genero' and c['id'] in hub_by_id:
-                near[c['id']] = near.get(c['id'], 0) + 1
-    near_genres = [hub_by_id[i] for i, _ in sorted(near.items(), key=lambda kv: (-kv[1], kv[0]))[:6]]
-    profiles = {a['nombre']: a for a in authors}
-    by_author = {}
-    for b in selected:
-        for name in b['autores']:
-            if name not in COLLECTIVE_AUTHORS:
-                by_author[name] = by_author.get(name, 0) + 1
-    top_authors = sorted(by_author.items(), key=lambda kv: (-kv[1], kv[0].casefold(), kv[0]))[:12]
-
-    def section(slot, title, intro, items):
-        return ('<section aria-labelledby="mood-' + slot + '"><h2 id="mood-' + slot + '">' + esc(title) + '</h2><p>' + esc(intro)
-                + '</p><ul class="catalogue-author-books">' + _book_items(items) + '</ul></section>') if items else ''
-
-    steps = [(b, b['titulo'], ', '.join(b['autores']), pick_notes.get(b['id'], ''), None) for b in picks]
-    summary = (heading + ': ' + f'{count:,}'.replace(',', '.') + ' libros del catálogo para ' + e['nombre'].lower()
-               + ', con novedades, géneros y autores. ' + 'Cada libro, con su ficha de edición.')
-    intro = MOOD_INTROS.get(key) or (e['nombre'] + ': ' + e['definicion'] + '.')
-    actions = ([('#mood-start', 'Por dónde empezar')] if picks else []) + [(filter_url, 'Ver todos los libros')] + ([('#mood-recent', 'Novedades')] if recent else [])
-    nav = '<nav class="genre-actions" aria-label="Explorar ' + esc(heading.lower()) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
-    related = ''
-    if near_genres:
-        related += ('<section aria-labelledby="mood-genres"><h2 id="mood-genres">Géneros relacionados</h2><p>'
-                    + ', '.join('<a href="' + genre_url(g) + '">' + esc(g['nombre']) + '</a>' for g in near_genres) + '.</p></section>')
-    if top_authors:
-        related += ('<section aria-labelledby="mood-authors"><h2 id="mood-authors">Autores con más libros para ' + esc(e['nombre'].lower()) + '</h2><p>'
-                    + ', '.join(('<a href="' + author_url(profiles[n]) + '">' + esc(n) + '</a>' if n in profiles else esc(n)) + ' (' + str(k) + ')' for n, k in top_authors) + '.</p></section>')
-    method = '<section aria-labelledby="mood-method"><h2 id="mood-method">Cómo elegimos estos libros</h2><p>' + esc(MOOD_METHOD) + '</p></section>'
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + MOODS_BASE + '">Emociones</a></li><li aria-current="page">' + esc(e['nombre']) + '</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Emociones · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(intro) + '</p>'
-            + nav + '</header>'
-            + render_reading_itinerary('mood-start', 'Por dónde empezar', steps, ordered=False, intro='Una selección de lecturas con esta emoción en el centro.')
-            + '<p class="mood-all"><a class="text-action" href="' + filter_url + '">Ver los ' + f'{count:,}'.replace(',', '.') + ' libros con filtros de género, formato, edad y precio</a></p>'
-            + section('recent', 'Novedades', 'Publicados en los últimos ' + str(NOVELTY_DAYS) + ' días.', recent)
-            + section('latest', 'Más recientes', 'Ediciones ordenadas de la más reciente a la más antigua.', latest)
-            + related + method
-            + '<div class="catalogue-end"><a class="text-action" href="' + MOODS_BASE + '">Todas las emociones</a> · <a class="text-action" href="' + GENRES_BASE + '">Libros por género</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
-    listed = picks + recent + latest
-    route = itinerary_schema(canonical, 'por-donde-empezar', 'Por dónde empezar', steps, ordered=False)
-    item_list = {'@type': 'ItemList', '@id': canonical + '#lista', 'name': heading, 'numberOfItems': len(listed),
-                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(listed)]}
-    schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': heading, 'description': summary,
-         'inLanguage': 'es', 'about': {'@type': 'Thing', 'name': e['nombre']}, 'dateModified': genre_modified(selected, anchor),
-         'mainEntity': {'@id': canonical + '#lista'}, 'isPartOf': {'@id': SITE + MOODS_BASE}},
-        item_list,
-        *([route] if route else []),
-        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Emociones', MOODS_BASE), (e['nombre'], mood_url(key))])]}
-    return render_detail_page(template, main, canonical, title_text + ' | David Porto Díaz', summary, schema, (listed or selected)[0])
-
-
-def render_moods_index(hubs, books, template):
-    canonical = SITE + MOODS_BASE
-    anchor = data_anchor(books)
-    rows = ''
-    for key, e, selected in hubs:
-        released = _newest_first([b for b in selected if is_released(b, anchor)])
-        cover = image(released[0], True, '120px', 'catalogue-index__image', '') if released else ''
-        rows += ('<li><a href="' + mood_url(key) + '">' + cover + '<span>' + esc(mood_titles(key, e)[1]) + '</span></a><p class="genre-stats"><strong>'
-                 + f'{len(selected):,}'.replace(',', '.') + '</strong> libros</p></li>')
-    summary = MOOD_INTROS.get('') or ('Libros según lo que te apetezca sentir al leer: ' + ', '.join(e['nombre'].lower() for _, e, _ in hubs) + '.')
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Emociones</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por emociones</h1><p>' + esc(summary) + '</p></header>'
-            '<section aria-labelledby="moods-list"><h2 id="moods-list">¿Qué te apetece sentir?</h2><ul class="catalogue-author-books">' + rows + '</ul></section>'
-            '<section aria-labelledby="mood-method"><h2 id="mood-method">Cómo elegimos estos libros</h2><p>' + esc(MOOD_METHOD) + '</p></section>'
-            '<div class="catalogue-end"><a class="text-action" href="' + GENRES_BASE + '">Libros por género</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
-    schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros por emociones', 'description': summary, 'inLanguage': 'es',
-         'dateModified': genre_modified([b for _, _, s in hubs for b in s], anchor), 'hasPart': [{'@id': SITE + mood_url(k)} for k, _, _ in hubs]},
-        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Emociones', MOODS_BASE)])]}
-    return render_detail_page(template, main, canonical, 'Libros según lo que quieras sentir | David Porto Díaz', summary, schema)
-
-
-def mood_redirect(key):
-    """Una emoción que ya no tiene página: noindex y vuelta al catálogo filtrado (como un género bajo el mínimo)."""
-    target = '/recomendaciones/#emocion=' + reading_moods.PREFIJO + esc(key)
-    return ('<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,follow">'
-            '<meta http-equiv="refresh" content="0; url=' + target + '">'
-            '<title>Emoción sin página propia</title></head><body><p><a href="' + target + '">Ver esta emoción en el catálogo</a></p></body></html>\n')
 
 
 WEEK_URL = '/recomendaciones/novedades-de-la-semana/'
@@ -4354,7 +4134,7 @@ def merge_registry(previous, generated):
     return merged + retired_entries(previous, merged)
 
 
-def render_map(original, books, authors=(), publishers=(), author_pages=1, genres=(), moods=()):  # skipcq: PY-R1000
+def render_map(original, books, authors=(), publishers=(), author_pages=1, genres=()):  # skipcq: PY-R1000
     """Bloque del catálogo en el mapa del sitio: listados paginados, editoriales y géneros.
 
     Ni libro a libro ni autor a autor: con 19 217 fichas el mapa pesaba 4 MB y pa11y lo agotaba en la carga del
@@ -4378,9 +4158,6 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, genre
     if genres:
         genre_links = '<li><a href="' + WEEK_URL + '">Libros que salen esta semana</a></li><li><a href="' + GENRES_BASE + '">Libros por género</a></li>' + ''.join(f'<li><a href="{genre_url(c)}">Libros de {esc(_genre_label(c))}</a></li>' for c in genres)
         block += '<details class="directory-reading-books"><summary>Ver géneros del catálogo</summary><ul class="directory-list">' + genre_links + '</ul></details>'
-    if moods:
-        mood_list = '<li><a href="' + MOODS_BASE + '">Libros por emociones</a></li>' + ''.join(f'<li><a href="{mood_url(k)}">{esc(mood_titles(k, e)[1])}</a></li>' for k, e, _ in moods)
-        block += '<details class="directory-reading-books"><summary>Ver libros por emociones</summary><ul class="directory-list">' + mood_list + '</ul></details>'
     block += '</section>' + end + '\n'
     require('</main>' in original, 'Mapa del sitio sin main')
     return original.replace('</main>', block + '</main>', 1)
@@ -4425,7 +4202,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
-        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, [c for c, _ in genre_hubs(data, books)], mood_hubs(books))
+        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, [c for c, _ in genre_hubs(data, books)])
     active_publishers = [p for p in catalogue_publishers if any(book_publisher_slug(b) == p['slug'] for b in books)]
     publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
     for p in active_publishers:
@@ -4441,14 +4218,6 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[NEWS_FEED_PATH] = render_feed('Novedades de libros · David Porto Díaz', '/recomendaciones/', 'Últimos libros publicados en el catálogo, con ficha de edición.', books, anchor_day, NEWS_FEED_PATH)
     if hubs:
         outputs[GENRES_BASE.lstrip('/') + 'index.html'] = render_genres_index(hubs, books, template)
-    moods = mood_hubs(books)
-    for key, e, selected in moods:
-        outputs[mood_url(key).lstrip('/') + 'index.html'] = render_mood(key, e, selected, data, books, template, hubs, active_authors)
-    if moods:
-        outputs[MOODS_BASE.lstrip('/') + 'index.html'] = render_moods_index(moods, books, template)
-    for stale in (root / MOODS_BASE.strip('/')).glob('*/index.html'):
-        if stale.relative_to(root).as_posix() not in outputs:
-            outputs[stale.relative_to(root).as_posix()] = mood_redirect(stale.parent.name)
     if week_page := render_week_page(books, data, template, hubs):
         outputs[WEEK_URL.lstrip('/') + 'index.html'] = week_page
     outputs[ICS_PATH] = render_release_ics(books)
@@ -4479,9 +4248,6 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id': 'reading-genre-' + c['slug'], 'url': genre_url(c), 'label': 'Libros de ' + _genre_label(c), 'shortLabel': c['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': genre_url(c).lstrip('/') + 'index.html'} for c, _ in hubs]
     if hubs:
         registry['entries'] += [{'id': 'reading-index-generos', 'url': GENRES_BASE, 'label': 'Libros por género', 'shortLabel': 'Géneros', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': GENRES_BASE.lstrip('/') + 'index.html'}]
-    registry['entries'] += [{'id': 'reading-mood-' + k, 'url': mood_url(k), 'label': mood_titles(k, e)[1], 'shortLabel': e['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': mood_url(k).lstrip('/') + 'index.html'} for k, e, _ in moods]
-    if moods:
-        registry['entries'] += [{'id': 'reading-index-emociones', 'url': MOODS_BASE, 'label': 'Libros por emociones', 'shortLabel': 'Emociones', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': MOODS_BASE.lstrip('/') + 'index.html'}]
     if week_page:
         registry['entries'] += [{'id': 'reading-index-novedades-semana', 'url': WEEK_URL, 'label': 'Libros que salen esta semana', 'shortLabel': 'Novedades de la semana', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': WEEK_URL.lstrip('/') + 'index.html'}]
     registry['entries'] += [{'id':f'reading-page-{n}','url':catalogue_page_url(n),'label':f'Libros recomendados: página {n}','shortLabel':f'Página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':catalogue_page_url(n).lstrip('/')+'index.html'} for n in range(2, max(1, math.ceil(len(books) / CATALOGUE_PAGE_SIZE)) + 1)]
