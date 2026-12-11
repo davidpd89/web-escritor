@@ -78,6 +78,19 @@ Visto hoy (11/12):
 - `fichas-editorial` ya está en Instant en `config/gpt-modos.json` (#2104). Perplexity, abandonado.
 - Del superprompt del 11/12, siguen vigentes: no fusionar #1969, #2032 ni #2088; no tocar #2087 ni los bucles de textos y fichas.
 
+## Decisiones de David sobre diseño (11/12 tarde; mandan sobre la sección C)
+
+- [~] C1 (fecha «publicado hasta»): APROBADO. codex, .worktrees/ia-fecha.
+- [ ] Ronda de filtros JUNTOS (C2+C3+C4): parte a parte (qué hay, sobra, falta, falla), referencias de las mejores webs,
+  preguntas a David, se decide todo y se cambia de golpe en toda la web. Sin parches ni cambios sueltos antes.
+- [ ] C5 paginación: la actual le parece demasiado (números, siguiente, «página 1 de 242», saltar, ir). Buscar la mejor
+  referencia, enseñársela con capturas, con su OK copiarla.
+- C6 y C7: David no sabía qué eran; explicados el 11/12, sin decidir.
+- C8 y C9 (portada y menús): al final. C10 (test por emociones): sección nueva futura, prioridad baja.
+- Monetización propia: prioridad baja, cosa a cosa cuando la web esté estable.
+- Fichas sin sinopsis (18 278 de 23 137): explicadas el 11/12, esperando su decisión. No poner noindex sin ella.
+  - [ ] Antes de decidir: medir en GSC cuántas visitas reciben y cuántas sinopsis se pueden conseguir de fuentes legítimas.
+
 ## A) Se puede hacer ya sin David (por efecto en ingresos y estabilidad)
 
 - [ ] A1. `main` en rojo desde #2103 en «Recommendations browser QA»: `catalogue-mobile-discovery` (1097 px frente a 1000) y `guia-web-browser` (pasos de inicio). Ajustar las pruebas, no el aspecto. Run 48758743909.
