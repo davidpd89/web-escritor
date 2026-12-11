@@ -343,6 +343,7 @@ async function measureClippedText(page) {
       clipped.push({
         selector: selectorFor(el),
         tag: el.tagName.toLowerCase(),
+        classes: [...el.classList],
         hiddenX: hiddenX ? Math.ceil(el.scrollWidth - el.clientWidth) : 0,
         hiddenY: hiddenY ? Math.ceil(el.scrollHeight - el.clientHeight) : 0,
         overflowX: style.overflowX,
