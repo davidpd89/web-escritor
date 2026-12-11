@@ -75,6 +75,10 @@ try {
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     assert(await page.locator('input[data-facet="genero"][value="terror"]').isChecked());
     assert.equal(await page.locator('[data-facet="temporada"], [data-facet="tematica"], [data-facet="contenido"], [data-filter="valoracion"]').count(),0,'Solo filtros de fuente fiable');
+    await page.locator('[data-catalogue-clear]').click();
+    assert.equal(await page.locator('input[data-facet]:checked').count(),0);
+    assert.equal(await page.locator('[data-filter="desde"]').inputValue(),'');
+    assert(await page.locator('[data-catalogue-count]').evaluate(el=>el===document.activeElement));
     assert.deepEqual(errors,[]);
     results.push({books:count,filter_ms:Math.round(ms),filtered_results:selected.length});
     await context.close();

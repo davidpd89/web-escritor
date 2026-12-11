@@ -584,7 +584,8 @@ const readingOffers = (() => {
     for (const f of fields) f.value = f.dataset.filter === 'orden' ? f.value : '';
     for (const box of boxes) box.checked = false;
     currentPage = 1; apply();
-    const heading = root.querySelector('.catalogue-results-head h2'); heading.tabIndex = -1; heading.focus({preventScroll: true});
+    const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+    if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); }
   }
   const pageFromHash = raw => /^\d+$/.test(raw || '') ? Math.max(1, Math.min(100000, Number(raw))) : 1;
   function restore() {
