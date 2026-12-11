@@ -120,6 +120,9 @@ Visto hoy (11/12):
   Fallos reales hallados (van en el rediseño, no como parche): botón Filtros del móvil sin respuesta ~4 s, contador
   23.137/21.258, Restablecer escondido, ventana de newsletter sobre la paginación.
 
+- [x] A1 (#2113, QA de main en verde) y A3 (#2116). [ ] Comprobar publicación de textos de las 21:00 (aviso 21:37).
+  [~] davidpd: ningún texto con marcado de ChatGPT ni nombres internos (.worktrees/ia-marcado), antes de las 21:00.
+
 ## A) Se puede hacer ya sin David (por efecto en ingresos y estabilidad)
 
 - [ ] A1. `main` en rojo desde #2103 en «Recommendations browser QA»: `catalogue-mobile-discovery` (1097 px frente a 1000) y `guia-web-browser` (pasos de inicio). Ajustar las pruebas, no el aspecto. Run 48758743909.
