@@ -19,7 +19,7 @@ spec.loader.exec_module(module)
 module.materializar.versionado = lambda *a, **k: True
 
 
-def scenario(main_files, conflict=False, workflows=('qa.yml',), cancel_race=False, traidos=()):
+def scenario(main_files, conflict=False, workflows=('qa.yml',), cancel_race=False, traidos=(), qa_refreshes=None):
     """`traidos`: lo que la puesta al día metió de verdad en la rama (main pudo avanzar tras la comparación)."""
     state = {'head': 'old', 'calls': [], 'clock': 0.0}
 
@@ -69,7 +69,8 @@ def scenario(main_files, conflict=False, workflows=('qa.yml',), cancel_race=Fals
 
     with patch.object(module, 'gh', gh), patch.object(module.time, 'sleep', lambda s: None), \
          patch.object(module, 'report_job', lambda *a, **k: None):
-        module.publish_generated('automation/x', lambda p: True, workflows, pr_wait=0)
+        module.publish_generated('automation/x', lambda p: True, workflows, pr_wait=0,
+                                 **({} if qa_refreshes is None else {'qa_refreshes': qa_refreshes}))
     return state
 
 
@@ -133,5 +134,21 @@ except module.StaleMerge as exc:
     assert 'puesta al día' in str(exc), exc
 else:
     raise AssertionError('entradas traídas por la puesta al día: debía pedir regenerar')
+
+# Refrescos agotados y main trae código de QA nuevo tras la última puesta al día: no se repite el mismo commit
+# (#2087, 10-11/12: el reintento daba el mismo fallo contra el código viejo); se regenera desde main.
+try:
+    scenario(['scripts/check-copy-tildes.py'], qa_refreshes=0)
+except module.StaleMerge as exc:
+    assert 'check-copy-tildes' in str(exc), exc
+else:
+    raise AssertionError('sin refrescos y con QA nuevo en main: debía pedir regenerar')
+# Sin cambios de QA en main y sin refrescos, el reintento único de siempre.
+try:
+    scenario([], qa_refreshes=0)
+except RuntimeError as exc:
+    assert 'failed' in str(exc) and not isinstance(exc, module.StaleMerge), exc
+else:
+    raise AssertionError('debía fallar tras el reintento')
 
 print('OK publicación: arreglos de CI en main se traen a la PR de datos')
