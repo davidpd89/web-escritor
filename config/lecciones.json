@@ -301,6 +301,16 @@
         "qa/reading-catalogue-browser.mjs"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "catalogo-cabecera-estructura-accesible",
+      "clase": "interfaz compartida",
+      "invariante": "Retirar rótulos visibles del catálogo conserva una jerarquía sin saltos y nombres accesibles de controles, en la primera página y en todas sus continuaciones.",
+      "control": [
+        "tests/test_reading_catalogue_heading_smoke.py",
+        "scripts/check-heading-structure.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
