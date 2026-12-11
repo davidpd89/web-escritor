@@ -62,27 +62,10 @@ try {
     await page.locator('[data-filter="paginas"]').selectOption('larga');
     assert((await page.locator('[data-catalogue-book]:visible').evaluateAll(es=>es.map(e=>Number(e.dataset.pages)))).every(n=>n>=400&&n<600));
     await page.getByRole('button',{name:'Restablecer',exact:true}).click();
-    await page.locator('.catalogue-quiz>summary').click();
-    // Sin contador de progreso y con salida directa a los resultados desde la primera pregunta.
-    assert.equal(await page.locator('.catalogue-quiz__progress:visible').count(),0);
-    assert.match(await page.locator('.catalogue-quiz__now').innerText(),/^Mostrar ya los resultados \(\d+ libros?\)$/);
-    if(/tipo de libro/.test(await page.locator('.catalogue-quiz__panel h2').innerText())) await page.getByRole('button',{name:'Me da igual, continuar',exact:true}).click();
-    await page.getByRole('button',{name:'Sí, de los últimos 30 días',exact:true}).click();
-    // Sin preguntas de temporada ni de temática: eran reglas propias (David, 08/11).
-    assert.match(await page.locator('.catalogue-quiz__panel h2').innerText(),/género/);
-    await page.getByRole('button',{name:'Terror',exact:true}).click();
-    assert.equal(await page.locator('.catalogue-quiz__choices').getByRole('button',{name:'Cocina',exact:true}).count(),0,'Terror must not offer unrelated cuisine');
-    await page.getByRole('button',{name:'← Volver',exact:true}).click();
-    assert.match(await page.locator('.catalogue-quiz__panel h2').innerText(),/género/);
-    await page.getByRole('button',{name:'Terror',exact:true}).click();
-    for(let step=0;step<12;step++) {
-      if(await page.getByRole('button',{name:'Ver mis resultados',exact:true}).count()) break;
-      assert(!/presupuesto/.test(await page.locator('.catalogue-quiz__panel h2').innerText()),'Skip absent prices');
-      assert(Number((await page.locator('.catalogue-quiz__now').innerText()).match(/\d+/)[0])>3,'Con tres libros o menos el test va a los resultados');
-      assert(await page.locator('.catalogue-quiz__choices button').count()>=2);
-      await page.getByRole('button',{name:'Me da igual, continuar',exact:true}).click();
-    }
-    await page.getByRole('button',{name:'Ver mis resultados',exact:true}).click();
+    assert.equal(await page.locator('.catalogue-quiz').count(),0,'El test tiene página propia');
+    await page.locator('input[data-facet="genero"][value="terror"]').check();
+    await page.locator('[data-filter="desde"]').fill('2026-09-21');
+    await page.locator('[data-filter="desde"]').dispatchEvent('change');
     assert(await page.locator('input[data-facet="genero"][value="terror"]').isChecked());
     assert.match(await page.locator('[data-filter="desde"]').inputValue(),/^\d{4}-\d\d-\d\d$/);
     assert(await page.locator('[data-catalogue-book]:visible').count()>0);
@@ -93,7 +76,7 @@ try {
     assert(await page.locator('input[data-facet="genero"][value="terror"]').isChecked());
     assert.equal(await page.locator('[data-facet="temporada"], [data-facet="tematica"], [data-facet="contenido"], [data-filter="valoracion"]').count(),0,'Solo filtros de fuente fiable');
     assert.deepEqual(errors,[]);
-    results.push({books:count,filter_ms:Math.round(ms),quiz_results:selected.length});
+    results.push({books:count,filter_ms:Math.round(ms),filtered_results:selected.length});
     await context.close();
   }
   // Metamorphic facet contract on the existing 100-book generator fixture:
@@ -222,8 +205,7 @@ try {
   const published=readCatalogue().libros.filter(b=>b.estado==='publicado').length;
   assert.equal(await staticPage.locator('[data-catalogue-book]:visible').count(),Math.min(published,96));
   assert.equal(await staticPage.locator('.catalogue-quiz button').count(),0);
-  await staticPage.locator('.catalogue-quiz>summary').click();
-  assert.match(await staticPage.locator('.catalogue-quiz__panel').innerText(),/consultar todas las fichas/);
+  assert.equal(await staticPage.locator('.catalogue-quiz').count(),0);
   await staticContext.close();
   const cold=await catalogueContext({viewport:{width:390,height:900}});
   const coldPage=await cold.newPage();
