@@ -10,3 +10,6 @@ pagefind/** -whitespace
 # en la puerta local aunque el contenido fuera idéntico (10/11, 8 «ya fallaban en main»).
 * text=auto eol=lf
 research/vendor/** -text
+# cmd interpreta mal un .cmd con LF (bloques multilinea: «"not" no se reconoce», 11/12); el lanzador de la tarea de Windows
+# lo trae `git show origin/main:` tal cual esta en el blob, asi que va guardado con CRLF.
+scripts/night-autorepair.cmd -text
