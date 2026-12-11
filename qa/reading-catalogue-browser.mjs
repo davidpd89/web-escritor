@@ -3,6 +3,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {readCatalogue} from './lib/reading-catalogue.mjs';
+import {checkCatalogueDateInput} from './lib/catalogue-date-input.mjs';
 
 const BASE = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const OUT = process.env.RECOMMENDATIONS_ARTIFACT_DIR || '.ci/reading-catalogue';
@@ -315,6 +316,12 @@ try {
   assert.equal(await page.locator('[data-catalogue-active]').isVisible(), false);
   assert.equal(await page.locator('[data-catalogue-clear]').isVisible(), false);
   await openFilters(page);
+  // Mismo contrato de entrada en escritorio y en el panel móvil, con fixture aislada.
+  for (const width of [1440, 390]) {
+    await page.setViewportSize({width, height: 1000});
+    await openFilters(page);
+    await checkCatalogueDateInput(page);
+  }
   await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
   await page.locator('[data-filter="q"]').fill('a');
   // Solo las etiquetas de filtros activos: con 0 resultados, las sugerencias «Quitar…» también son .catalogue-chip.
