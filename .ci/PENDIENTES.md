@@ -123,6 +123,21 @@ Visto hoy (11/12):
 - [x] A1 (#2113, QA de main en verde) y A3 (#2116). [ ] Comprobar publicación de textos de las 21:00 (aviso 21:37).
   [~] davidpd: ningún texto con marcado de ChatGPT ni nombres internos (.worktrees/ia-marcado), antes de las 21:00.
 
+### Fallos de filtros a arreglar (David 11/12: que no se olviden)
+- [ ] Móvil: el botón «Filtros» no responde unos 4 s al entrar.
+- [ ] El catálogo dice 23.137 libros al entrar y 21.258 al tocar algo (publicados).
+- [ ] «Restablecer» escondido al final del panel.
+- [ ] La ventana del boletín salta encima de la paginación.
+- [ ] Filtro de edad casi vacío (85 % sin dato).
+- [ ] Repetidos: formato dos veces; «Tipo» y «Género» dicen casi lo mismo.
+- [ ] Parte 1 (qué filtros se quedan) presentada el 11/12; falta respuesta de David.
+
+### Consumo (11/12 15:27: davidpd 42 % de las 5 h, 16 % semanal)
+- Causa: 4 trabajadores a la vez en davidpd más la autorreparación horaria (usa esta cuenta).
+- Desde ahora: un solo trabajador en davidpd, esfuerzo medio, encargos acotados.
+- [ ] David decide si la autorreparación se pausa durante el viaje (tarea web-escritor-autorepair).
+- [ ] Fotos: al acabar el trabajador, ampliar a fotos promocionales de editorial y web oficial del autor.
+
 ## A) Se puede hacer ya sin David (por efecto en ingresos y estabilidad)
 
 - [ ] A1. `main` en rojo desde #2103 en «Recommendations browser QA»: `catalogue-mobile-discovery` (1097 px frente a 1000) y `guia-web-browser` (pasos de inicio). Ajustar las pruebas, no el aspecto. Run 48758743909.
