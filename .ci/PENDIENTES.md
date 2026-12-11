@@ -232,3 +232,7 @@ Todo el rediseño del 09 al 11/12 está revertido (#2101 y #2103). Las ramas de 
 - [ ] La carga nocturna hizo 0 peticiones de sinopsis (run 48693367783): presupuesto agotado y un error distinto de 404 para todo el lote. Encargar.
 - [ ] Comprobar que la próxima carga publica resúmenes propios; medir ediciones duplicadas y canonical.
 - [ ] David, sin prisa: uso de sinopsis de terceros (detalle en .ci/ia-sinopsis-2026-12-11.md); permisos CEGAL/DILVE, Penguin, Planeta.
+
+## Anotado 11/12 tarde (fotos, PR #2120)
+- [ ] Tras la carga nocturna contar autores con foto (11/12: 501 de 3.378).
+- [ ] Falta lo pedido por David: investigar con GPT Instant más fuentes gratis y legales de fotos. El trabajador no lo hizo; encargar.
