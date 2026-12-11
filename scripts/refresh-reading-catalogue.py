@@ -774,6 +774,9 @@ SINOPSIS_ENSAYO = 5
 
 
 AUTORES_DATOS = ('data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-author-links.json')
+# La fase va la última y precios agota el plazo antes: del 08/12 al 11/12 salió «plazo agotado tras 0/2627» y ningún
+# autor nuevo tuvo foto. Tiene siempre este rato, aunque el plazo común ya haya vencido: sobra para las altas de un día.
+AUTORES_MINIMO = 10 * 60
 
 
 def autores_refresh():
@@ -783,7 +786,9 @@ def autores_refresh():
     paths = [ROOT / p for p in AUTORES_DATOS]
     before = [p.read_bytes() if p.exists() else None for p in paths]
     limite = publisher.publication.limite_del_job()
-    plazo = lambda: limite is not None and limite - time.monotonic() < RESERVA_PUBLICAR  # noqa: E731
+    inicio = time.monotonic()
+    plazo = lambda: (limite is not None and time.monotonic() - inicio >= AUTORES_MINIMO  # noqa: E731
+                     and limite - time.monotonic() < RESERVA_PUBLICAR)
     stats = authors_enrich.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
     try:  # los que Wikidata no casó: foto de cabecera de su Wikipedia, con el mismo plazo
         stats['fotos_wikipedia'] = author_photos.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))

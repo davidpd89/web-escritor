@@ -153,6 +153,37 @@ class Pasada(unittest.TestCase):
         self.assertEqual((self.root / 'data/reading-authors.json').read_bytes(), antes)
 
 
+class MismaPersona(unittest.TestCase):
+    """El nombre no basta: un libro del catálogo tiene que salir en su Wikipedia o entre sus obras."""
+
+    def check(self, extract, obras=(), titles=('La casa de los nombres: novela',)):
+        ent = dict(human('Q7', 'Eva Nueva'), sitelinks={'eswiki': {'title': 'Eva Nueva'}})
+        with patch.object(enrich, 'get_json', return_value={'query': {'pages': [{'extract': extract}]}}), \
+             patch.object(enrich, 'works', return_value=set(obras)), patch.object(enrich.time, 'sleep'):
+            return enrich.same_person(ent, titles)
+
+    def test_libro_en_su_wikipedia_o_entre_sus_obras(self):
+        self.assertTrue(self.check('Publicó «La casa de los nombres» en 2017.'))
+        self.assertTrue(self.check('Biografía sin obra.', obras={'la casa de los nombres'}))
+
+    def test_homonimo_o_titulo_demasiado_corto_sin_foto(self):
+        self.assertFalse(self.check('Futbolista de La casa.'))
+        self.assertFalse(self.check('Momo', titles=('Momo',)))
+
+    def test_la_pasada_no_pone_foto_a_un_homonimo(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            autor = {'slug': 'eva', 'nombre': 'Eva Nueva', 'descripcion': 'x', 'fuentes': []}
+            (root / 'data/reading-authors.json').write_text(json.dumps({'autores': [autor]}), encoding='utf-8')
+            ent = human('Q7', 'Eva Nueva', p18='Eva.jpg')
+            with patch.object(enrich, 'search', return_value=['Q7']), patch.object(enrich, 'entities', return_value={'Q7': ent}), \
+                 patch.object(enrich, 'same_person', return_value=False), patch.object(enrich, 'photo') as photo:
+                stats = enrich.run(root, only={'eva'}, photos=True, today=HOY, log=lambda m: None)
+            photo.assert_not_called()
+            self.assertEqual((stats['casados'], stats['fotos']), (1, 0))
+
+
 class FotoDeRespaldo(unittest.TestCase):
     def test_wikipedia_lead_image_when_wikidata_has_no_p18(self):
         entidad = human('Q9', 'Eva Nueva', sitelinks={'eswiki': {'title': 'Eva Nueva'}})

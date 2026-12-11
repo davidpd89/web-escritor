@@ -2,7 +2,7 @@
 """Foto libre para los autores que Wikidata no resolvió: la imagen de cabecera de su artículo en Wikipedia (es, luego en).
 
 Solo se acepta si el artículo se llama igual que el autor (tras redirecciones, sin tildes), su descripción lo da como
-escritor/ilustrador/etc. y el fichero está en Wikimedia Commons con licencia libre (la misma comprobación y el mismo
+escritor/ilustrador/etc., menciona alguno de sus libros del catálogo (un homónimo no) y el fichero está en Wikimedia Commons con licencia libre (la misma comprobación y el mismo
 guardado que `enrich-reading-authors.py`: 320 px en WebP, en el almacén externo, con crédito y licencia en la ficha).
 
 Solo mira autores que Wikidata ya buscó sin casar (entrada sin `qid` en `data/reading-authors-wikidata.json`): los
@@ -47,9 +47,11 @@ def is_portrait_file(file: str) -> bool:
     return bool(PHOTO_EXT.search(file)) and not NOT_PORTRAIT.search(file)
 
 
-def candidate(name: str) -> str | None:
+def candidate(name: str, titles=()) -> str | None:
     """Nombre del fichero de Commons de la imagen del artículo, o None."""
-    wanted = base.norm(name)
+    wanted, keys = base.norm(name), base.title_keys(titles)
+    if not keys:
+        return None
     for lang in WIKIS:
         data = base.get_json(f'https://{lang}.wikipedia.org/w/api.php', {
             'action': 'query', 'titles': name, 'redirects': 1, 'prop': 'pageimages|description', 'piprop': 'name'})
@@ -57,7 +59,7 @@ def candidate(name: str) -> str | None:
         for page in data.get('query', {}).get('pages', []):
             if page.get('missing') or base.norm(page.get('title', '')) != wanted:
                 continue
-            if page.get('pageimage') and is_portrait_file(page['pageimage']) and WRITER.search(page.get('description', '')):
+            if page.get('pageimage') and is_portrait_file(page['pageimage']) and WRITER.search(page.get('description', '')) and base.mentions(lang, page['title'], keys):
                 return page['pageimage']
     return None
 
@@ -82,13 +84,14 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
     todo = [a for a in data['autores'] if (a['slug'] in only if only else due(a, report.get(a['slug']), today))]
     stats['pendientes'] = len(todo := todo[:limit] if limit else todo)
+    titles = base.titles_by_author(root)
     for a in todo:
         if stop():
             log(f"Fotos por Wikipedia: plazo agotado tras {stats['probados']}/{len(todo)}; el resto, en la próxima pasada")
             break
         stats['probados'] += 1
         try:
-            file = candidate(a['nombre'])
+            file = candidate(a['nombre'], titles.get(base.norm(a['nombre']), []))
             if file and count:
                 log(f"candidata {a['nombre']} {file}")
                 stats['fotos'] += 1
