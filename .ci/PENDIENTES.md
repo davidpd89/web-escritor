@@ -51,6 +51,9 @@ IA y robots (comprobado 11/12): OAI-SearchBot, ChatGPT-User, PerplexityBot, Clau
 
 Cuando David quiera (solo él): altas de afiliados e IDs de seguimiento de Amazon.
 
+- [x] Limpieza (11/12): 18 worktrees fuera, +7 GB (35 GB libres). .ci/limpieza-worktrees-2026-12-11.md. Falta decidir sobre los que tienen commits sin subir (mirar cajon, diurna, editoriales).
+- [~] portodiaz: SEO que no se ve (.worktrees/ia-ci).
+
 Visto hoy (11/12):
 - [ ] «Content parity — Libros + Manecillas» rojo en main desde #2101 (07:57 UTC; runs 48740647786 y 48758743844):
   `qa/content-parity-manecillas.mjs:94` «portada: preload no es responsive». Causa probable: la reversión se llevó el
