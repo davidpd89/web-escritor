@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espacios Liminales I Mundo Superior se orienta a lectores de fantasía que también buscan elementos de aventura. Sus 401 páginas plantean una lectura de cierta extensión, menos afín a quienes prefieren relatos breves o narrativa realista.",
+      "texto": "Encaja con quien busca fantasía y aventuras en castellano firmadas por Rubén Cano Román; Espacios Liminales I Mundo Superior tiene 401 páginas. No encaja si se busca ensayo o desarrollo personal, porque la editorial lo incluye en aventuras, fantasía.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Espacios Liminales I Mundo Superior está editado en tapa blanda y cuenta con 401 páginas en castellano. Esta presentación permite leer la obra en papel y conservarla junto a otros títulos de fantasía y aventuras.",
+      "texto": "Está solo en Tapa blanda, con 401 páginas en castellano editadas por Ruben Cano Roman, con fecha 2026-11-27. Para una novela de fantasía y aventuras de esa extensión, el papel sostiene la lectura continuada y el préstamo. No hay edición en Kindle entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, Espacios Liminales I Mundo Superior comparte magia y aventuras, pero con 401 páginas y autoría de Rubén Cano Román orientada a mundo superior. Comparado con Academia Unicornio. Bajo la luna de las hadas: Cuento, de Academia Unicornio, mantiene fantasía en castellano con otro tono y con estructura de saga liminal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387972936",
+        "isbn-9788408323822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63dfb6c30c1728e6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

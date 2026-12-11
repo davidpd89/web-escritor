@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413055596",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La rama dorada: Un estudio sobre magia y religión (El velo de Isis) se dirige a lectores adultos interesados en el estudio de las creencias y las prácticas religiosas. Sus 945 páginas corresponden a una lectura extensa, alejada de los manuales breves de rituales o de la narrativa fantástica que utiliza la magia como recurso de ficción.",
+      "texto": "Se dirige a lectores que desean examinar las relaciones entre las creencias religiosas y las prácticas mágicas desde una perspectiva de estudio. Sus 945 páginas plantean una lectura extensa, alejada de lo que busca quien prefiere una introducción breve a la espiritualidad o un manual de ejercicios religiosos.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,16 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ediciones Nowtilus reúne 945 páginas, una extensión considerable para transportar y manejar en papel. Kindle permite llevar el texto en un dispositivo electrónico sin el peso del volumen impreso. La edición física resulta apropiada para conservarlo en una biblioteca; la digital facilita su transporte y consulta.",
+      "texto": "Con 945 páginas, la edición en tapa blanda permite mantener una copia física de consulta y marcar fragmentos para recuperarlos posteriormente. Kindle evita transportar un volumen de semejante extensión y facilita repartir la lectura entre sesiones en el móvil o en un lector electrónico.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor) comparte con la obra de James George Frazer el interés por las tradiciones vinculadas al conocimiento mágico. Mientras Serge Hutin centra su libro en la historia de la alquimia, James George Frazer examina la relación entre la magia y las creencias religiosas desde un ámbito temático más amplio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "036babed32d43702",
+  "fuente_hash": "abed7c8a8f25bac8",
   "origen": "chatgpt-web"
 }

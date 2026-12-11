@@ -1,33 +1,34 @@
 {
   "id": "isbn-9781291076714",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia Alteraciones leucocitarias y pruebas de laboratorio y necesita un cuaderno específico sobre leucocitos y pruebas de laboratorio. No encaja con quien busque una obra general de ciencia sin foco en laboratorio.",
+      "texto": "Encaja con quien estudia análisis clínico y necesita Alteraciones leucocitarias y pruebas de laboratorio para repasar leucocitos. Con 95 páginas en castellano y clasificación en ciencia, no encaja con quien busca divulgación general o narrativa médica.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Alteraciones leucocitarias y pruebas de laboratorio presenta 95 páginas que permiten tener a mano los protocolos de leucocitos y marcar procedimientos en mesa de laboratorio. Es el único formato disponible, edición de Lulu.com en castellano, pensado para consulta rápida y anotación directa.",
+      "texto": "En tapa blanda, Alteraciones leucocitarias y pruebas de laboratorio ofrece 95 páginas manejables para subrayar protocolos y llevar al laboratorio como apunte. Editado por Lulu.com en castellano e incluido en ciencia, es el único formato recogido en formatos_disponibles y sirve de consulta rápida entre pruebas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial",
-        "idioma"
+        "idioma",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alteraciones de los hematíes y técnicas de laboratorio y Alteraciones plaquetarias y pruebas de laboratorio comparten autora, editorial y enfoque por alteraciones concretas y técnicas. Este título se centra en leucocitos, mientras los otros abordan hematíes y plaquetas.",
+      "texto": "Comparte enfoque de laboratorio con Alteraciones de los hematíes y técnicas de laboratorio y Alteraciones plaquetarias y pruebas de laboratorio. Los tres abordan alteraciones celulares y pruebas; cambian el tipo celular analizado y las técnicas descritas.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781291081534",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4b2cd0bdccb5597",
+  "fuente_hash": "2aa3bef32e9d27b9",
   "origen": "meta-web"
 }

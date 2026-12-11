@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en las aves, su canto y las preguntas científicas sobre la comunicación animal. Su planteamiento de ensayo y divulgación lo diferencia de las guías prácticas de identificación de especies o de los libros dedicados a la observación como afición.",
+      "texto": "Se dirige a lectores interesados en la naturaleza, el comportamiento animal y la comunicación mediante sonidos. Su enfoque científico sobre el canto de las aves responde a una curiosidad diferente de la búsqueda de una guía práctica para identificar especies.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Debate se publica en tapa blanda y contiene 368 páginas en castellano. Este formato permite conservar el libro para su lectura y consulta, con una extensión propia de una obra de desarrollo amplio sobre su tema.",
+      "texto": "Las 368 páginas de esta edición en tapa blanda permiten abordar el estudio del canto de las aves mediante sesiones de lectura sucesivas. El soporte físico facilita marcar explicaciones científicas y recuperar pasajes relacionados con la comunicación animal durante una relectura.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la intención divulgativa con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén. Gabriel Mindlin centra su atención en la comunicación de las aves, mientras que Jesús C. Guillén aborda el funcionamiento cerebral humano y su relación con la vida cotidiana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ca4b6cdb4fd6a00",
+  "fuente_hash": "83edc008beb9c3cb",
   "origen": "chatgpt-web"
 }

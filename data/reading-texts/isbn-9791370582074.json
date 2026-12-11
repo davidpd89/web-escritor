@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Batman/santa claus. silent knight returns encaja con lectores interesados en cómics que reúnen personajes de distintas tradiciones narrativas. Por su presentación como narrativa gráfica, se aleja de lo que buscan quienes prefieren historias desarrolladas exclusivamente en prosa.",
+      "texto": "Está dirigido a lectores juveniles que buscan aventuras fantásticas en formato de cómic y les interesan los personajes de Panini DC. La combinación de figuras superheroicas y navideñas anunciada en el título se aleja de las historias de aventuras exclusivamente realistas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Batman/santa claus. silent knight returns se ofrece en tapa dura, con 120 páginas en castellano. La encuadernación rígida de esta edición de Panini DC aporta protección al volumen durante su conservación y permite utilizarlo como ejemplar físico de regalo.",
+      "texto": "Sus 120 páginas se presentan en una edición en tapa dura que permite conservar el cómic como volumen físico de colección. La cubierta rígida protege las páginas durante las consultas repetidas y proporciona una presentación adecuada para un regalo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse por su propuesta de narrativa gráfica con Albus cambia el mundo vol.1 y Albus cambia el mundo vol.2. Batman/santa claus. silent knight returns reúne a Jeff Parker, Lukas Ketner y Michele Bandini, mientras que ambos volúmenes de la otra colección corresponden a Akihisa Maki y Miki Yatsubo.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055478",
+        "isbn-9791388055683"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "840b601441bc3ad3",
+  "fuente_hash": "14c901bc5bb7da97",
   "origen": "chatgpt-web"
 }

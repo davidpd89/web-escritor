@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9788416449200",
+  "familia": "practico",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para quien quiere aprender cheesecakes con 【entity-Alma Obregón¦canonical_name=Alma Obregón】 y busca un libro específico de postres. Tiene 144 páginas y pertenece a Cocina casera. No es para quien busca narrativa o ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en tapa dura, lo que ayuda a que sus 144 páginas aguanten manchas y uso en cocina. Al ser de Grijalbo queda bien como regalo y se abre plano en encimera. No hay edición en Kindle ni audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a «Cuentos para minichefs: 5 cuentos con 5 recetas para los peques de la casa (Cuentos para regalar)» comparte autora, 【entity-Alma Obregón¦canonical_name=Alma Obregón】, pero este se centra solo en cheesecakes. Con «Cupcake Revolution: Las recetas más guays y fáciles del mundo mundial (No ficción ilustrados)» también de Alma Obregón, cambia el dulce protagonista y mantiene el tono casero.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408265887",
+        "isbn-9788420418681"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7fa8ec1708c4bbb0",
+  "origen": "meta-web"
+}

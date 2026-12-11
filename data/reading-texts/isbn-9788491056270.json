@@ -4,39 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crimen y castigo (edición especial conmemorativa) (Ediciones Conmemorativas) se dirige a lectores adultos de clásicos literarios interesados en el misterio y la narrativa. Sus 720 páginas plantean una lectura extensa, menos adecuada para quien busca una novela breve o una colección de relatos independientes.",
+      "texto": "Encaja con lectores interesados en los clásicos literarios y en la narrativa que incorpora elementos de misterio. Sus 720 páginas requieren una lectura prolongada, por lo que responde menos a quienes buscan una introducción breve a la literatura clásica o una intriga de corta extensión.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial conmemorativa de Crimen y castigo (edición especial conmemorativa) (Ediciones Conmemorativas) pertenece al catálogo de Penguin Clásicos. Publicada el 19 de noviembre de 2025, reúne 720 páginas en castellano y encuadernación de tapa dura, rasgos que permiten identificarla frente a otras presentaciones de la obra.",
+      "texto": "La edición especial conmemorativa de Penguin Clásicos presenta la obra en tapa dura y en castellano. Publicada en noviembre de 2025, contiene 720 páginas y combina la lectura del clásico con una presentación física destinada también a su conservación.",
       "evidencias": [
         "titulo",
         "editorial",
+        "formato_edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de Crimen y castigo (edición especial conmemorativa) (Ediciones Conmemorativas). Sus 720 páginas forman un volumen físico extenso, apropiado para conservar en una biblioteca o regalar a quien colecciona clásicos encuadernados. La lectura se realiza en papel.",
+      "texto": "La tapa dura ofrece una cubierta rígida para conservar y releer una novela de 720 páginas. Por su extensión, el ejemplar resulta más manejable durante sesiones de lectura en casa que en desplazamientos frecuentes. Su carácter conmemorativo añade un motivo de elección para regalo o colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crimen y castigo: Ediciones icónicas (Penguin Clásicos | Vintage) permite acceder a la misma novela mediante otra colección editorial. El doble comparte la autoría de Fiódor M. Dostoievski, pero constituye una obra distinta cuyo planteamiento enfrenta a un hombre con otra versión de sí mismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491057314",
+        "isbn-9788491058571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f93673ed838d30d",
+  "fuente_hash": "1b80b92783065cfb",
   "origen": "chatgpt-web"
 }

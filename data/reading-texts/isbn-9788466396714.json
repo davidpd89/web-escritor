@@ -4,20 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Dicker (contiene: La verdad sobre el caso Harry Quebert | El caso Alaska Sanders | El libro de los Baltimore) (Best Seller | Ficción) está pensado para lectores interesados en el misterio y el thriller que buscan reunir tres títulos de Joël Dicker en un mismo estuche. No es una edición de una sola novela, sino un conjunto que incluye tres obras.",
+      "texto": "Encaja con lectores de novelas de investigación que disfrutan reconstruyendo acontecimientos del pasado y examinando las contradicciones entre personajes. El estuche también contiene una historia centrada en los conflictos familiares, por lo que su contenido va más allá de la resolución de crímenes y concede espacio a las relaciones personales.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche combina investigaciones criminales con una exploración de la memoria familiar. La verdad sobre el caso Harry Quebert y El caso Alaska Sanders giran alrededor de asesinatos cuyas circunstancias deben reconstruirse. El libro de los Baltimore desplaza el interés hacia las relaciones entre distintas ramas de una familia y los acontecimientos que deterioraron sus vínculos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados), de Joël Dicker, comparte con este estuche una de las novelas incluidas y la misma autoría. La diferencia está en el contenido: aquella edición se centra en un título y presenta cantos tintados, mientras que el estuche reúne también El caso Alaska Sanders y El libro de los Baltimore.",
+      "texto": "La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) ofrece por separado una de las novelas incluidas en el estuche. La diferencia afecta tanto a la presentación física como al contenido: el conjunto incorpora otras historias vinculadas a las investigaciones y al pasado familiar de Marcus Goldman.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "formatos_disponibles"
       ],
       "enlaces": [
         "isbn-9788466353991"
@@ -26,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd8422554d53c116",
+  "fuente_hash": "bb648f61f4ffa0d8",
   "origen": "chatgpt-web"
 }

@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva está dormida se dirige a lectores adultos interesados en novelas históricas donde los conflictos políticos afectan a las relaciones familiares. Su combinación de memoria, identidad territorial y reconciliación se aleja de las aventuras históricas centradas principalmente en batallas o conquistas.",
+      "texto": "Encaja con lectores de novela histórica interesados en las relaciones familiares y los conflictos de identidad cultural. Se aleja de las historias románticas centradas exclusivamente en la pareja, pues incorpora la represión política y las tensiones territoriales.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela entrelaza el recorrido de Eva hacia el sur de Italia con recuerdos de su infancia y de la historia de su familia. La represión cultural en el Tirol del Sur, las tensiones entre comunidades y los vínculos afectivos aportan el contexto histórico y emocional de la narración.",
+      "texto": "Combina la memoria familiar con la reconstrucción de un conflicto histórico. El desplazamiento en tren de la protagonista sirve de marco para recuperar episodios de su infancia y relacionarlos con las transformaciones políticas y culturales de su tierra.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eva está dormida se ofrece en tapa blanda y Kindle. La edición impresa de Editorial Periférica reúne 408 páginas para leer y consultar en papel; Kindle permite llevar la novela en un dispositivo compatible y ajustar la presentación del texto durante la lectura.",
+      "texto": "La tapa blanda contiene 408 páginas y permite señalar los pasajes relacionados con la historia familiar y política. La versión Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez, comparte el interés por los periodos históricos conflictivos. Eva está dormida desarrolla su relato mediante la prosa narrativa y la recuperación de recuerdos familiares, frente al planteamiento gráfico del otro título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
       ]
     }
   ],

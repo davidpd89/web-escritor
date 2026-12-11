@@ -1,45 +1,46 @@
 {
   "id": "isbn-9788408326809",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Invierte en ti: Edición limitada a precio especial (Colección Especial) está orientado a adultos interesados en el desarrollo personal y la economía. La combinación de ambas materias lo diferencia de una novela o de un manual dedicado exclusivamente a una disciplina técnica.",
+      "texto": "Encaja con lectores que desean acercarse a la economía desde una perspectiva personal y relacionada con sus propias decisiones. La combinación de autoayuda y contenido económico responde a intereses distintos de los de quien busca un tratado especializado de fiscalidad o teoría económica.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica Invierte en ti: Edición limitada a precio especial (Colección Especial) en formato de bolsillo. El ejemplar contiene 240 páginas en castellano y cuenta con encuadernación en tapa blanda. La denominación de la edición identifica su carácter limitado.",
+      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, en formato de bolsillo. El volumen contiene 240 páginas en castellano y pertenece a las publicaciones de octubre de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Invierte en ti: Edición limitada a precio especial (Colección Especial) se ofrece en tapa blanda, con 240 páginas y presentación de bolsillo. Es un formato físico que permite llevar el libro en el bolso o la mochila y volver a consultar sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 240 páginas y facilita el transporte durante los desplazamientos cotidianos. El soporte impreso permite marcar conceptos económicos, añadir anotaciones y recuperar pasajes relacionados con las propias decisiones financieras.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Invierte en ti: Edición limitada a precio especial (Colección Especial) y Emprende en positivo (Empresa y Talento) son obras de Natalia de Santiago relacionadas con el ámbito económico y profesional. La primera combina economía y desarrollo personal; la segunda señala desde su título una orientación hacia el emprendimiento y la empresa.",
+      "texto": "Emprende en positivo (Empresa y Talento) comparte autoría con este libro de Natalia de Santiago y se orienta hacia el emprendimiento. La diferencia reside en el propósito de cada lectura: la iniciativa empresarial frente a la aplicación de la economía al ámbito personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -49,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "436753ef55b30bf6",
+  "fuente_hash": "fbff844d68dfc95a",
   "origen": "chatgpt-web"
 }

@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la relación entre inteligencia artificial, traducción, lectura y escritura. Por su enfoque ensayístico, encaja menos con quienes buscan un manual de herramientas digitales o una narración de ficción.",
+      "texto": "Encaja con lectores interesados en las implicaciones de la inteligencia artificial para el trabajo con textos. Su orientación ensayística se aleja de lo que busca quien necesita un manual de programación o instrucciones para utilizar herramientas digitales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Ignorancia Artificial: Traducción, lectura y escritura en tiempos de la IA: 55 (Ensayo) está publicada por Altamarea Ediciones en castellano. Tiene 144 páginas, encuadernación en tapa blanda y fecha de publicación del 17 de junio de 2026.",
+      "texto": "La edición de Altamarea Ediciones presenta el ensayo de José Francisco Ruiz Casanova en castellano y con 144 páginas. El título lo identifica como el n.º 55 de la colección Ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
-        "edicion",
-        "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, con 144 páginas en castellano. Su extensión permite llevar el ensayo en un bolso o mochila y consultar sus páginas durante la lectura sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda permite consultar y subrayar el ensayo directamente sobre el papel. Con 144 páginas, tiene una extensión manejable para transportarlo y distribuir la lectura en sesiones breves.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia) el interés por el lenguaje y los textos escritos. Se diferencian en su contexto de estudio: los textos coloniales en aquel volumen y la traducción, la lectura y la escritura ante la inteligencia artificial en este ensayo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74a5e3a59efe5b63",
+  "fuente_hash": "053ab6c66660a7ee",
   "origen": "chatgpt-web"
 }

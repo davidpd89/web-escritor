@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida nueva de Pedrito de Andía se dirige a lectores interesados en las novelas de formación, las primeras emociones y los cambios de perspectiva durante la juventud. Su ambientación en una familia vasca acomodada y su atención a las relaciones personales la alejan de las narraciones centradas en aventuras o acción constante.",
+      "texto": "Encaja con lectores interesados en las novelas de formación y el descubrimiento de la vida adulta. Su atención a las relaciones familiares y las primeras experiencias emocionales responde menos a quienes buscan aventuras o conflictos de acción.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Rafael Sánchez Mazas construye una novela de aprendizaje situada en el entorno de una familia vasca acomodada. El protagonista atraviesa un verano marcado por amistades, secretos y experiencias afectivas que alteran su percepción de aquello que consideraba estable, con una mirada centrada en el paso hacia la madurez.",
+      "texto": "La vida nueva de Pedrito de Andía pertenece a la narrativa literaria centrada en la maduración personal. El ambiente de una familia vasca acomodada sirve de marco para explorar los cambios en la percepción del protagonista durante un verano.",
       "evidencias": [
-        "autores",
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida nueva de Pedrito de Andía cuenta con una edición en tapa dura de 360 páginas, publicada por Editorial Espasa. Su encuadernación en cartoné permite conservar el ejemplar en una biblioteca personal y utilizarlo para lecturas sucesivas de esta novela de la literatura española del siglo XX.",
+      "texto": "La edición en tapa dura reúne 360 páginas en un volumen de cartoné, adecuado para conservar en la biblioteca personal o regalar. La versión Kindle permite leer la novela en dispositivos compatibles sin transportar el ejemplar físico.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida nueva de Pedrito de Andía y 25 últimos veranos (Memorias) permiten establecer una comparación alrededor de las experiencias vitales vinculadas al verano. La obra de Rafael Sánchez Mazas presenta la maduración de un personaje mediante la ficción, mientras que el segundo título se identifica con las memorias.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73f324c8e23eaeb1",
+  "fuente_hash": "cc0a31f9ea773e3f",
   "origen": "chatgpt-web"
 }

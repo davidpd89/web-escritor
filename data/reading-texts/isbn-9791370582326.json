@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bleach bestseller 35 se dirige a lectores de cómic que buscan continuar una colección numerada de Tite Kubo. Por su identificación como entrega 35, encaja menos con quienes prefieren comenzar una historia por su primera entrega.",
+      "texto": "Se dirige a lectores juveniles interesados en las aventuras fantásticas narradas mediante viñetas. El título lo identifica como el n.º 35, un dato relevante para quienes buscan comenzar una colección desde su primer volumen.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bleach bestseller 35 se presenta en tapa blanda, con encuadernación bunko y 200 páginas en castellano. Esta edición de Panini Comics permite mantener una colección física de volúmenes manejables y consultar sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda de tipo bunko contiene 200 páginas. Su presentación física facilita el transporte y permite incorporar el volumen a una colección sin recurrir a una encuadernación rígida.",
+      "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bleach bestseller 35 y Albus cambia el mundo vol.1 comparten su presentación como entregas numeradas. Se diferencian en la posición que señala cada título dentro de su colección y en la autoría: Tite Kubo frente a Akihisa Maki y Miki Yatsubo.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76bacc15a95ff5f8",
+  "fuente_hash": "c9c7a90c04112e8c",
   "origen": "chatgpt-web"
 }

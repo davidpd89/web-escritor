@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en los textos históricos sobre salud y en la transmisión de conocimientos mediante aforismos. Su contenido de traducciones, advertencias y notas lo diferencia de una guía sanitaria contemporánea o de una narración de ficción.",
+      "texto": "Se dirige a lectores interesados en la historia de la medicina, los aforismos médicos y sus traducciones. Su planteamiento textual y comentado difiere del de una guía sanitaria contemporánea destinada a resolver consultas cotidianas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,23 +13,35 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en castellano el 2023-07-18, con 310 páginas y encuadernación en tapa blanda. El título identifica traducciones sucesivas del griego al latín y al castellano, además de advertencias, notas y un capítulo añadido sobre conservación de la salud.",
+      "texto": "La edición de Legare Street Press de 2023 reúne 310 páginas en tapa blanda. Presenta aforismos trasladados del griego al latín y posteriormente al castellano, acompañados de comentarios y un apartado adicional sobre la conservación de la salud.",
       "evidencias": [
+        "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El volumen en tapa blanda contiene 310 páginas de texto en castellano. La organización mediante aforismos y notas permite distribuir la lectura en sesiones breves y utilizar el ejemplar físico para consultas puntuales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "idioma",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 310 páginas de esta recopilación de aforismos, traducciones y anotaciones. Su presentación impresa permite consultar los distintos enunciados y las notas asociadas, así como volver al capítulo dedicado a conservar la salud.",
+      "modulo": "lecturas_afines",
+      "texto": "Poema de la medicina (Malentendido) comparte con este volumen la autoría atribuida a Avicena y la temática médica. La diferencia está en la presentación: aquel adopta una forma poética, mientras este reúne aforismos traducidos y acompañados de anotaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387799441"
       ]
     }
   ],

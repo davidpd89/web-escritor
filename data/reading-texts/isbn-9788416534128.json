@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788416534128",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos que buscan una introducción técnica al drenaje biliar percutáneo. El tratamiento de un procedimiento sanitario concreto lo distancia de las lecturas sobre ciencia general y de los libros de bienestar cotidiano.",
+      "texto": "Se orienta a estudiantes y profesionales sanitarios interesados en los fundamentos del drenaje biliar percutáneo. Su especialización médica lo sitúa fuera de las lecturas sobre bienestar general o cuidados domésticos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 49 páginas en castellano y permite manejar el volumen durante el estudio o la consulta. Su extensión concentra la lectura en los principios básicos del procedimiento indicado en el título, sin exigir el manejo de un manual extenso.",
+      "texto": "La edición en tapa blanda de Diego Marín Librero Editor S.l. contiene 49 páginas centradas en los fundamentos del drenaje biliar percutáneo. Su extensión permite abordar esta técnica médica en sesiones de estudio acotadas, sin recurrir a un tratado general sobre procedimientos sanitarios. El formato en papel facilita las anotaciones y el transporte del ejemplar junto con otros materiales de formación sanitaria.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El carácter formativo permite compararlo con (ADGD349PO) Programa avanzado en transformación digital. Ambos se ocupan de conocimientos especializados, pero el primero aborda los fundamentos de una técnica sanitaria y el segundo pertenece al ámbito de la formación tecnológica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b0e3c9ab6ffd90d",
+  "fuente_hash": "ff770bb996cccb59",
   "origen": "chatgpt-web"
 }

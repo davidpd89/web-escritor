@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Microteatro. Un árbol, dos hijos y este libro: 11 se orienta a lectores adultos interesados en textos teatrales y en publicaciones vinculadas al microteatro. Sus 250 páginas lo alejan de quien busca una novela convencional o una lectura narrativa organizada exclusivamente en prosa.",
+      "texto": "Se dirige a lectores interesados en el teatro de formato breve y en la lectura de textos dramáticos. También encaja con aficionados a la interpretación, pero menos con quienes buscan una novela extensa desarrollada mediante una voz narrativa convencional.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Microteatro. Un árbol, dos hijos y este libro: 11 está disponible en tapa blanda, con 250 páginas publicadas por Microteatro Ediciones. El volumen físico permite consultar el texto, volver a pasajes concretos y utilizar marcadores durante su lectura o estudio teatral.",
+      "texto": "La tapa blanda permite manejar las 250 páginas durante la lectura individual o compartida de textos teatrales. El soporte físico facilita marcar intervenciones, señalar pasajes y volver a ellos durante una sesión de trabajo dramático.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adolescentes. Antología de obras breves teatrales el interés por los formatos dramáticos de corta duración. La diferencia está en la autoría: Microteatro. Un árbol, dos hijos y este libro: 11 corresponde a Nacho Redondo, mientras que la antología reúne aportaciones de distintos autores.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],

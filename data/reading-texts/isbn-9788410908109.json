@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de teatro clásico interesados en las obras de William Shakespeare y en los elementos fantásticos y humorísticos de la literatura dramática. La presencia de prólogo y notas también la orienta hacia quienes buscan una lectura acompañada de material editorial, más que una narración en prosa.",
+      "texto": "Encaja con lectores de teatro clásico que disfrutan de la combinación de fantasía y humor, así como con estudiantes interesados en una lectura acompañada de notas. Su naturaleza dramática lo diferencia de las novelas fantásticas convencionales.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Letra Minúscula se distingue por anunciar prólogo y notas en el propio título. Está publicada en castellano, tiene 130 páginas y se presenta en tapa dura, con fecha de publicación del 24 de septiembre de 2026.",
+      "texto": "El prólogo y las notas distinguen esta edición destinada a facilitar la lectura de la obra teatral. Editorial Letra Minúscula presenta el volumen en castellano, con 130 páginas en tapa dura y la participación de William Shakespeare y Adela Cifuentes Ordóñez.",
       "evidencias": [
         "titulo",
+        "categorias",
         "editorial",
         "idioma",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "formato_edicion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar y consultar esta obra de 130 páginas, especialmente si se utiliza para estudio o relecturas. La tapa blanda permite optar por un ejemplar de cubierta flexible, más cómodo de transportar y manejar durante la lectura.",
+      "texto": "La tapa dura contiene 130 páginas y proporciona una cubierta rígida para conservar el volumen o regalarlo. La alternativa en tapa blanda ofrece una encuadernación flexible, práctica para transportar el libro y manejarlo durante sesiones de lectura o estudio.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sueño de una noche de verano (Austral Esenciales) ofrece otra edición de la misma obra de William Shakespeare, mientras que este volumen destaca expresamente por incorporar prólogo y notas. Colección de William Shakespeare amplía el interés hacia la producción del autor en lugar de centrarse en una obra concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789361909184",
+        "isbn-9788467080117"
       ]
     }
   ],

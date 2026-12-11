@@ -4,36 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en las relaciones entre música, cerebro y comportamiento humano. La melodía de las sinapsis: Cómo la música conecta nuestro cerebro y nos une a los demás (En órbita) trata la música desde una perspectiva científica y psicológica, por lo que se aparta de los manuales de interpretación musical o de historia de compositores.",
+      "texto": "Encaja con quien busca en Psicología y Divulgación científica una lectura sobre música y cerebro firmada por Michel Habib. No encaja con quien quiere un método para tocar un instrumento o un libro de partituras, porque trata conexión cerebral y vínculo social.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Michel Habib examina la conexión entre la música, el cerebro y las relaciones humanas. El enfoque combina cuestiones de psicología y divulgación científica con un asunto artístico, la música, para tratar tanto su dimensión cerebral como su papel en los vínculos sociales. La obra tiene 312 páginas.",
+      "texto": "La melodía de las sinapsis: Cómo la música conecta nuestro cerebro y nos une a los demás plantea cómo la música conecta el cerebro y une a las personas. Está editada por Editorial Kairós SA en 312 páginas y la editorial la sitúa entre ciencia, psicología y arte y diseño.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Kairós SA contiene 312 páginas en castellano. Este formato permite leer y consultar en papel las explicaciones sobre música y cerebro, con una encuadernación flexible frente a la rigidez de una tapa dura.",
+      "texto": "En Tapa blanda, sus 312 páginas resultan ligeras para subrayar y llevar a clase o al trabajo. Al estar solo en ese formato, no hay opción Kindle ni audiolibro para escucha directa.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cerebro en equipo: Neurociencia para el desempeño y la motivación en Música (y otras Artes), de Giulia Valle, comparte el cruce entre música y neurociencia, pero La melodía de las sinapsis pone el foco en cómo nos une a los demás. Frente a Tu cerebro y la música: La ciencia que explica por qué nos emociona la música (Divulgación), de Daniel J. Levitin, coincide en explicar la emoción musical desde el cerebro, aunque con autoría y recorrido distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399083019",
+        "isbn-9788411322928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2ddb2c82b81983db",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

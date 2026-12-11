@@ -4,21 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en el arte y la historia del siglo XX durante el conflicto bélico español, centrándose en Jose arencibia gil y otros creadores canarios. No encaja con quienes busquen una narración de ficción o un análisis militar general sin relación con el ámbito artístico.",
+      "texto": "Encaja con quien busca Historia centrada en el Siglo XX y en Arte y diseño, con el enfoque de German Jimenez Martel sobre Guerra civil, Jose arencibia gil y otros artistas canarios,l (Sin coleccion). No encaja si quiere una lectura ajena a ese periodo y a ese cruce entre arte e historia que propone Mercurio Editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A pesar de todo.Otros imaginarios para una Guerra Civil 1936-1952, que examina representaciones visuales de la contienda a través de varios autores, el trabajo de German Jimenez Martel sitúa la atención en Jose arencibia gil y otros creadores del archipiélago. Ambos comparten el estudio de la producción cultural ligada a la guerra, aunque la propuesta de German Jimenez Martel acota su alcance al contexto canario.",
+      "texto": "Frente a A pesar de todo.Otros imaginarios para una Guerra Civil 1936-1952, que reúne imaginarios diversos sobre la contienda con autoría colectiva, este título de German Jimenez Martel se centra en Jose arencibia gil y otros artistas canarios. Con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 comparte el trabajo de archivo, pero uno cataloga piezas escritas entre 1853 y 1958 y el otro analiza pintura en el contexto de la guerra.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791399183030",
         "isbn-9791399084313"
       ]
     }
@@ -26,5 +29,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "9990aeb91db02f01",
-  "origen": "gemini-api:gemini-flash-latest"
+  "origen": "meta-web"
 }

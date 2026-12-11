@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Undead unluck 26 encaja con lectores que siguen colecciones de cómic por entregas y buscan continuar con la obra de Yoshifumi Tozuka. El título lo identifica como el n.º 26, una característica poco adecuada para quien prefiere empezar por una obra independiente.",
+      "texto": "Está dirigido a lectores juveniles que combinan su interés por la fantasía con las aventuras narradas mediante viñetas. El título lo identifica como el n.º 26, por lo que encaja menos con quienes buscan iniciarse en una colección desde su primera entrega.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 192 páginas se publican en tapa blanda, con encuadernación bunko y texto en castellano. Este volumen físico de Panini Comics permite mantener una colección de entregas numeradas y resulta manejable para transportarlo durante los desplazamientos.",
+      "texto": "Sus 192 páginas en tapa blanda permiten alternar la lectura en casa con los desplazamientos habituales. La encuadernación bunko resulta práctica para reunir numerosos volúmenes de una misma colección sin el espacio adicional de las cubiertas rígidas.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "edicion",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Agentes de las cuatro estaciones. la danza de la primavera 05 por su presentación en entregas numeradas. La diferencia está en la autoría: Yoshifumi Tozuka firma este volumen, mientras que la otra colección corresponde a Nappa Komatsuda y Kana Akatsuki Suoh.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370582272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e6d0c986e30585c",
+  "fuente_hash": "784f53be18d0dfc2",
   "origen": "chatgpt-web"
 }

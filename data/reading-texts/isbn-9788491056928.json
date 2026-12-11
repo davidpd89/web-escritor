@@ -1,32 +1,32 @@
 {
   "id": "isbn-9788491056928",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Mago de Oz (edición especial conmemorativa) (Ediciones Conmemorativas) se orienta a lectores de fantasía y aventuras, también dentro de la literatura clásica infantil. Su extensión de 241 páginas y su encuadernación en tapa dura lo distinguen de los libros de actividades y de las lecturas ilustradas de pocas páginas.",
+      "texto": "Se dirige a lectores infantiles interesados en las aventuras fantásticas y a quienes desean acercarse a los clásicos de la literatura. Sus 241 páginas plantean una lectura más extensa que la de un cuento breve y se alejan de las preferencias de quienes buscan historias realistas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos publicó esta edición especial conmemorativa el 21 de noviembre de 2024. El volumen contiene 241 páginas en castellano, está encuadernado en tapa dura y pertenece a la colección identificada como Ediciones Conmemorativas.",
+      "texto": "Esta edición especial conmemorativa de Penguin Clásicos presenta la obra de L. Frank Baum en tapa dura y castellano. Publicada el 21 de noviembre de 2024, tiene 241 páginas y se identifica mediante el ISBN 9788491056928.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "edicion"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Mago de Oz (edición especial conmemorativa) (Ediciones Conmemorativas) está disponible en tapa dura. Sus 241 páginas forman un volumen físico de extensión moderada, con una encuadernación rígida que favorece su conservación en una biblioteca de clásicos.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar el volumen de 241 páginas, regalarlo o utilizarlo en lecturas compartidas. Su carácter conmemorativo también responde al interés por reunir ediciones físicas de clásicos literarios.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -36,20 +36,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Mago de Oz: 1 (Desafiando a Oz) comparte título principal y autor, L. Frank Baum, con esta edición conmemorativa. La diferencia visible está en la presentación: uno se identifica mediante la numeración y la serie Desafiando a Oz, mientras que el otro pertenece a Ediciones Conmemorativas y se publica en tapa dura.",
+      "texto": "El Mago de Oz: 1 (Desafiando a Oz) comparte autoría con esta edición conmemorativa, pero su título lo identifica como el n.º 1 de una colección. Abril Abremundos 1 - El bosque susurrador (Montena) también combina fantasía y aventuras, aunque incorpora el humor dentro de una serie dirigida al público infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "edicion"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399155754"
+        "isbn-9791399155754",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "39320d12e1093189",
+  "fuente_hash": "dd99c4c5d4aa7c94",
   "origen": "chatgpt-web"
 }

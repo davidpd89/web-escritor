@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la fantasía con elementos románticos, dentro del ámbito de la romantasy. Por esa combinación de géneros, se distancia de quienes buscan una historia estrictamente realista o una novela romántica sin componentes fantásticos.",
+      "texto": "Está orientado a lectores juveniles que disfrutan de las historias románticas con componentes especulativos. La combinación de intereses sentimentales y elementos alejados del realismo cotidiano encaja menos con quienes prefieren romances estrictamente realistas.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Bajo mi piel: Edición con cantos tintados (Ficción) se distingue por los cantos tintados anunciados en el título y su encuadernación en tapa dura. Crossbooks la publica en castellano, con 528 páginas y fecha del 25 de junio de 2026.",
+      "texto": "La edición con cantos tintados de Bajo mi piel se presenta en tapa dura y contiene 528 páginas en castellano. Publicada por Crossbooks en junio de 2026, reúne características físicas propias de un ejemplar destinado también al coleccionismo.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación disponible es en tapa dura, con 528 páginas y cantos tintados. La encuadernación rígida favorece su conservación en estantería, mientras que el acabado de los cantos añade un elemento visual para quienes coleccionan ediciones físicas o compran libros para regalar.",
+      "texto": "La encuadernación en tapa dura aporta rigidez y protección a un volumen de 528 páginas. Los cantos tintados favorecen su exposición en una biblioteca personal o su uso como regalo, aunque la extensión y la encuadernación restan comodidad para transportarlo a diario.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo mi piel comparte autoría con La casa en el mar más azul (Ficción), otra obra de TJ Klune. La elección permite continuar explorando la narrativa del mismo escritor, con el componente romántico juvenil y la presentación especial con cantos tintados como características de Bajo mi piel.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408298120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44e9890b925993b2",
+  "fuente_hash": "d73187f4895c6b6d",
   "origen": "chatgpt-web"
 }

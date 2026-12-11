@@ -1,36 +1,31 @@
 {
   "id": "isbn-9788468382647",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los monstruos, el humor y las historias de amistad. Se aleja de lo que busca quien prefiere el terror centrado exclusivamente en provocar miedo.",
+      "texto": "Encaja con lectores infantiles que disfrutan de los cómics protagonizados por monstruos y de las historias sobre la amistad. El aspecto inquietante de la criatura puede incomodar a quienes prefieren evitar los personajes y escenarios propios del terror.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Edebé reúne 96 páginas en castellano y permite disfrutar de la reinterpretación del clásico mediante el lenguaje visual del cómic. Su cubierta flexible y su extensión reducida facilitan llevar el ejemplar en la mochila y alternar la lectura autónoma con momentos de lectura compartida. Incluye al final una página de curiosidades sobre Mary Shelley y la creación de la novela original, que amplía el contenido narrativo con información literaria.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor y planteamiento de reinterpretación de clásicos con Drácula: ¡De miedo! Los clásicos a nuestra manera (Cómic. Clásicos de miedo). Mientras este último presenta una ambientación inquietante de castillos y murciélagos, la criatura de Frankenstein introduce la búsqueda de amistad.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 96 páginas y permite seguir las viñetas directamente sobre el papel. También incorpora una página final dedicada a Mary Shelley y a las circunstancias que dieron origen a la novela.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Drácula: ¡De miedo! Los clásicos a nuestra manera (Cómic. Clásicos de miedo) comparte autoría con este cómic de Marco Barretta. Ambos adaptan clásicos del terror, aunque uno presenta ambientes inquietantes entre castillos y el otro aborda la búsqueda de amistad de una criatura creada en un laboratorio.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788468382630"
@@ -39,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ae8f887fea40cfc",
+  "fuente_hash": "697a236e20527077",
   "origen": "chatgpt-web"
 }

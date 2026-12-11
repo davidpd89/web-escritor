@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Devocionario (MISTICA), de Joanna Gray, se orienta a lectores adultos interesados en religión y espiritualidad. Su temática lo aleja de quienes buscan principalmente novelas de ficción, aventuras o relatos de misterio.",
+      "texto": "Está orientado a lectores interesados en la práctica devocional y la espiritualidad. Por su naturaleza religiosa, responde a una finalidad distinta de la lectura de novelas de ficción o de manuales de formación técnica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Devocionario (MISTICA) se presenta en tapa dura, con 384 páginas en castellano. La encuadernación rígida resulta práctica para conservar el volumen y mantenerlo en una biblioteca de consulta, especialmente si se utiliza con frecuencia.",
+      "texto": "La edición en tapa dura contiene 384 páginas en castellano. La rigidez de las cubiertas protege el volumen durante el uso continuado y permite conservarlo como libro de consulta personal o entregarlo como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Devocionario (MISTICA) comparte el ámbito religioso con 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana). La diferencia reside en su planteamiento: el primero se presenta como libro de devoción, mientras que el segundo aborda las perspectivas de futuro de la institución eclesiástica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],

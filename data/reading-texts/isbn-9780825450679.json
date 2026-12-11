@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientada a lectoras jóvenes interesadas en la Biblia y en una aproximación religiosa vinculada a la vida de una chica. Su contenido cristiano y su extensión la alejan de quienes buscan una novela juvenil breve o una lectura ajena a la religión.",
+      "texto": "Está dirigida a lectoras jóvenes interesadas en la lectura bíblica y la espiritualidad cristiana. Su orientación religiosa la diferencia de los libros juveniles centrados en el entretenimiento narrativo o en el desarrollo personal desde una perspectiva secular.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción de esta edición de 1632 páginas, concebida como un volumen físico de consulta y lectura continuada. Su encuadernación rígida resulta práctica para conservar una Biblia extensa y utilizarla repetidamente en casa.",
+      "texto": "La tapa dura resulta práctica para conservar un volumen de 1632 páginas destinado a consultas y lecturas recurrentes. Por su extensión, esta edición en castellano se presta más a la lectura reposada en casa que al transporte cotidiano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte temática cristiana con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte. La diferencia está en el propósito de lectura: Elizabeth George presenta una Biblia orientada al público juvenil, mientras que Clara Duarte aborda la práctica devocional y la recuperación emocional.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],

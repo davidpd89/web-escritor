@@ -4,46 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de novela histórica interesados en la pintura, las rivalidades artísticas y la política europea. Encaja menos con quienes buscan un estudio exclusivamente técnico de las obras pictóricas, puesto que integra el arte dentro de una trama histórica.",
+      "texto": "Encaja con lectores de novela histórica interesados en 1628, la Villa y Corte y la rivalidad entre Rubens y Velázquez. No encaja con quien busca fantasía romántica actual o thriller contemporáneo, porque la editorial la incluye solo en novela histórica.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cuando seamos inmortales combina ficción histórica y rivalidad artística en el entorno de la corte española de 1628. El enfrentamiento entre Rubens y Velázquez vincula la creación pictórica con los intereses políticos y la posición del reino en Europa.",
+      "texto": "Propone una lectura de novela histórica ambientada en 1628, con Velázquez y Rubens como testigos del arte y del destino de Europa. La edición es en tapa dura con sobrecubierta de Ediciones Destino y consta de 528 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta ofrece una encuadernación rígida para conservar sus 528 páginas en la biblioteca o entregarlas como regalo. Kindle permite llevar la novela completa durante los desplazamientos sin cargar con el volumen físico.",
+      "texto": "Figuran Tapa dura y Kindle. La versión en tapa dura con sobrecubierta y 528 páginas funciona mejor para regalo y relectura; en Kindle permite llevar las 528 páginas en el móvil y subrayar.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando seamos inmortales y A bordo del Destino: 347 (HQN) ofrecen conflictos narrativos vinculados a las aspiraciones de sus personajes. La obra de Tony Gratacós se centra en la rivalidad entre pintores y el contexto político, mientras que la de Maia Clark parte de una expectativa amorosa y un desplazamiento a Nueva York.",
+      "texto": "1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) comparte año cercano y enfoque histórico, pero desde cómic europeo y naufragio. Cuando seamos inmortales de Tony Gratacós se centra en Rubens y Velázquez y en la Villa y Corte de 1628.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370177010"
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3922d4c91361ed9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

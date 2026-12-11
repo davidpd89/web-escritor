@@ -4,33 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter) se dirige a lectores de fantasía interesados en los relatos vinculados al universo de Harry Potter. Su estructura de cuentos lo diferencia de una novela con una única trama continuada. La edición reúne 144 páginas.",
+      "texto": "Se dirige a lectores infantiles y juveniles que disfrutan de los cuentos de hadas y sienten curiosidad por las tradiciones del mundo de Harry Potter. La presencia de situaciones de peligro mortal puede resultar menos adecuada para niños sensibles a las amenazas contra los personajes.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Bolsillo se publica en tapa blanda, con 144 páginas en castellano. El formato de bolsillo permite transportar el volumen y consultar sus cuentos por separado, sin necesidad de llevar una edición de mayor tamaño.",
+      "texto": "La edición de bolsillo en tapa blanda reúne 144 páginas en castellano, con cuentos independientes y comentarios posteriores a cada relato. Su tamaño facilita el transporte y su estructura permite organizar la lectura por cuentos, tanto de forma individual como en sesiones de lectura compartida.",
       "evidencias": [
-        "editorial",
         "edicion",
         "numero_paginas",
         "idioma",
         "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte autoría con Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter) y pertenece a la misma biblioteca ficticia. La diferencia está en el enfoque anunciado por sus títulos: uno trata de criaturas fantásticas y el otro reúne cuentos.",
+      "texto": "Comparte universo fantástico y autoría con Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter). Frente al carácter enciclopédico de ese compendio de criaturas, este volumen ofrece cuentos de hadas acompañados de reflexiones sobre sus enseñanzas y referencias a la comunidad mágica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466395687",
@@ -40,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "315daf28c987c77c",
+  "fuente_hash": "02a765e57661f211",
   "origen": "chatgpt-web"
 }

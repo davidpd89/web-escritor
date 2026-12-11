@@ -4,35 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños interesados en Pokémon que buscan actividades relacionadas con la región de Paldea. Su propuesta se diferencia de una guía informativa o una enciclopedia, ya que el título plantea un uso centrado en realizar ejercicios y juegos.",
+      "texto": "Está dirigido a lectores infantiles aficionados a Pokémon que prefieren participar en actividades relacionadas con la región de Paldea. Su propósito es lúdico, por lo que responde a una necesidad diferente de la de quienes buscan una novela o una enciclopedia de personajes.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como un cuaderno de actividades ambientado en la región de Paldea del universo Pokémon. Sus 96 páginas ofrecen espacio editorial para trabajar con las propuestas del libro y alternar momentos de juego con la exploración de esta región.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para este libro oficial de actividades, que consta de 96 páginas. Su presentación física permite manejar las páginas durante los ejercicios y conservar el cuaderno junto a otros materiales de Pokémon.",
+      "modulo": "como_se_utiliza",
+      "texto": "El libro se utiliza como cuaderno de actividades ambientadas en la región de Paldea. Sus 96 páginas permiten distribuir el entretenimiento en distintas sesiones, realizar actividades de manera individual o compartirlas con otros aficionados a Pokémon.",
       "evidencias": [
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 96 páginas de actividades en castellano. Su encuadernación flexible facilita el manejo del cuaderno sobre una mesa y su transporte para utilizarlo durante desplazamientos o momentos de ocio.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte universo y autoría con Enciclopedia Pokémon (Colección Pokémon)-Español, de The Pokémon Company. La diferencia está en el uso: este cuaderno propone actividades vinculadas a la región de Paldea, mientras que la enciclopedia responde a una finalidad informativa y de consulta.",
+      "evidencias": [
         "titulo",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419169266",
+        "isbn-9791388222269"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1151a18e1921a3cb",
+  "fuente_hash": "f98d16dd20d9f1f3",
   "origen": "chatgpt-web"
 }

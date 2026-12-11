@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos que disfrutan de las relaciones sentimentales de desarrollo pausado, la ironía y los malentendidos sociales. Se distancia de las novelas románticas centradas en la acción inmediata, pues el conflicto avanza mediante conversaciones, encuentros y errores de interpretación.",
+      "texto": "Encaja con lectores de clásicos románticos que disfrutan de las relaciones construidas lentamente, la ironía social y las protagonistas que cometen errores de juicio. Se aleja de las historias amorosas centradas en la acción inmediata, pues el conflicto avanza mediante conversaciones, encuentros sociales y malentendidos sentimentales.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,14 +12,15 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una comedia de costumbres en la que el romance surge del contraste entre las expectativas personales y los sentimientos reales. El conflicto nace de la seguridad con que la protagonista interpreta las relaciones ajenas, mientras sus propios afectos cuestionan sus convicciones.",
+      "texto": "Es una comedia romántica de costumbres que examina la distancia entre las intenciones personales y los sentimientos ajenos. Los errores de interpretación de Emma Woodhouse permiten explorar el orgullo, la amistad y las expectativas matrimoniales a través de situaciones cotidianas.",
       "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados distinguen visualmente esta edición especial de Alianza Editorial. El acabado coloreado de los bordes de las páginas se combina con una encuadernación de tapa dura en un volumen de 540 páginas en castellano.",
+      "texto": "Esta edición especial de Alianza Editorial incorpora cantos tintados y encuadernación en tapa dura. Sus 540 páginas en castellano reúnen la novela en una presentación física diferenciada por el tratamiento decorativo de los bordes del papel.",
       "evidencias": [
         "titulo",
         "editorial",
@@ -30,29 +31,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 540 páginas en una encuadernación rígida con cantos tintados. El formato permite conservar el acabado decorativo del ejemplar y responde a un uso orientado a la lectura doméstica, el coleccionismo o el regalo.",
+      "texto": "La tapa dura aporta protección a un volumen de 540 páginas destinado a una lectura prolongada. Los cantos tintados añaden un componente decorativo que cobra importancia cuando se adquiere el libro como regalo o para conservar una colección de clásicos literarios.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lady Susan (Clásicos ilustrados) y Los Watson (Clásicos ilustrados) permiten continuar la lectura de Jane Austen mediante otras obras de la misma autora. La diferencia editorial está en que ambos títulos pertenecen a una colección identificada como ilustrada, mientras que este volumen destaca por sus cantos tintados.",
+      "texto": "Emma (Biblioteca Jane Austen) y Emma (Pocket) contienen la misma novela de Jane Austen, por lo que comparten argumento, personajes y tratamiento del cortejo. La diferencia relevante para el comprador está en la presentación: esta edición incorpora cantos tintados y encuadernación en tapa dura.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791387752132",
-        "isbn-9791387752224"
+        "isbn-9791399290813",
+        "isbn-9788408304982",
+        "isbn-9791387752606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9a002836ea98267",
+  "fuente_hash": "a0c0b9da6ec6adee",
   "origen": "chatgpt-web"
 }

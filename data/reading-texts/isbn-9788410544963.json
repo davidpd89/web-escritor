@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788410544963",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que estudian o trabajan con casos clínicos de microbiología e inmunología. Su orientación hacia microorganismos y respuestas inmunitarias lo sitúa en un ámbito especializado, distinto de las introducciones generales a la ciencia para lectores sin intereses sanitarios concretos.",
+      "texto": "Encaja con estudiantes y profesionales sanitarios interesados en aplicar conocimientos de microbiología e inmunología a situaciones clínicas. Se aleja de las lecturas destinadas al público general que busca una introducción divulgativa a estas disciplinas.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura formativa basada en casos clínicos que relacionan los microorganismos con las reacciones del sistema inmunitario. El planteamiento permite abordar ambas disciplinas desde su aplicación clínica, en lugar de estudiarlas como materias independientes.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,30 +20,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Monsalvez2007 S.l. se publica en tapa blanda y reúne 61 páginas en castellano. Su extensión facilita manejarla como material físico de consulta para el estudio de los casos clínicos que anuncia el título.",
+      "texto": "La edición en tapa blanda tiene 61 páginas, una extensión manejable para incorporarla al material de estudio sanitario. El soporte impreso permite subrayar conceptos microbiológicos y realizar anotaciones durante la consulta de los casos.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I es la comparación más directa por su temática, autoría compartida y presentación mediante casos clínicos. La diferencia identificable es la parte indicada en cada título: Parte I frente a Parte II, sin que ello establezca por sí solo un orden obligatorio de lectura.",
+      "texto": "Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I comparte equipo de autores y planteamiento clínico, mientras que esta obra corresponde a la Parte II. Bioestadística aplicada al laboratorio clínico aborda otra vertiente de la formación sanitaria, centrada en el tratamiento estadístico de los datos del laboratorio.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410544949",
         "isbn-9788410544765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79d73e1c48beeca1",
+  "fuente_hash": "c5051338a3951f4b",
   "origen": "chatgpt-web"
 }

@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791399259605",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se ajusta a quienes prefieren las biografías y memorias en volúmenes de extensión reducida. Sus 126 páginas encajan menos con lectores que buscan una narración extensa o prefieren la ficción a la literatura memorialística.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 126 páginas hacen de la edición en tapa blanda un volumen manejable para llevar fuera de casa. El ejemplar físico permite conservarlo junto a las otras entregas de Antonio González Cerezo y marcar fragmentos para futuras consultas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las burbujas del agua al cocer V pertenece al mismo conjunto de títulos de Antonio González Cerezo que Las burbujas del agua al cocer II y Las burbujas del agua al cocer IV. Comparten autoría y denominación principal, pero cada volumen lleva una numeración diferente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399101089",
+        "isbn-9791399101010"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e0c78deda431683b",
+  "origen": "chatgpt-web"
+}

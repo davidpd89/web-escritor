@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9788418056574",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de correspondencia personal que siguen a Albert Camus y María Casares y quieren leer el intercambio entre 1944 y 1959 que da título al libro. Con 1232 páginas y tapa dura, no encaja con quien busca una novela breve o una introducción rápida a los autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Correspondencia 1944-1959 (Ensayo y Pensamiento), de Albert Camus y María Casares, solo está en Tapa dura según formatos_disponibles, edición Tapa dura · Debate de Debate. Con 1232 páginas, la tapa dura sostiene el peso en lectura en mesa y evita que el lomo ceda en un volumen que se consulta durante semanas. Es el formato que mejor aguanta para regalo y para tenerlo abierto con marcapáginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Diarios de viaje (Contemporánea | Narrativa), de Albert Camus, ambos son textos personales de Albert Camus, pero allí es diario y aquí es epistolario con María Casares. Con Crónicas argelinas (Contemporánea | Narrativa), de Albert Camus, comparte autor y fondo histórico y se diferencia en que uno es crónica periodística y el otro cartas íntimas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466355773",
+        "isbn-9788466355575",
+        "isbn-9788466355568"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f2e84f48195bed75",
+  "origen": "meta-web"
+}

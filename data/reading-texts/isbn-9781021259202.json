@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en documentos históricos, controversias escritas y textos de respuesta entre figuras del pasado. Sus 32 páginas y su carácter de contestación lo alejan de las biografías extensas y de los estudios históricos generales.",
+      "texto": "Interesa a lectores que buscan documentos históricos vinculados al debate político y al intercambio de argumentos entre autores. Con 32 páginas y un contenido centrado en una contestación concreta, se aleja de las obras que ofrecen una visión panorámica de un periodo histórico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El texto gira alrededor de una contestación de Lorenzo Montúfar dirigida a Antonio José de Irisarri. El título sitúa su publicación en Londres en 1863, por lo que su enfoque corresponde al de un documento de respuesta vinculado a un contexto histórico concreto.",
+      "texto": "El texto recoge la respuesta de Lorenzo Montúfar a Antonio José de Irisarri, publicada en 1863. Su planteamiento se centra en una contestación individual de interés histórico y político, en lugar de desarrollar una exposición general sobre acontecimientos de la época.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,18 +22,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 32 páginas de esta edición en castellano publicada por Legare Street Press. Su extensión permite leer la contestación en un volumen breve y conservarla para consultas sobre el intercambio entre sus protagonistas.",
+      "texto": "La tapa blanda contiene un texto de apenas 32 páginas, adecuado por su extensión para una sesión breve de lectura. El ejemplar físico permite conservar la contestación como documento de consulta y marcar fragmentos para examinar los argumentos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al pueblo y congreso norteamericanos: 213 (Historia), de Apolinario Mabini, comparte el interés por los textos de contenido histórico y político. Mientras aquel se dirige a un destinatario colectivo, el escrito de Lorenzo Montúfar constituye una respuesta dirigida específicamente a Antonio José de Irisarri.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788498167030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3deb8fada118285b",
+  "fuente_hash": "cbb9d8b6cd1d4f26",
   "origen": "chatgpt-web"
 }

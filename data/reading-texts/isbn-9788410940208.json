@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en la investigación histórica sobre la muerte de García Lorca. El libro se concentra en las circunstancias de sus últimas horas, por lo que se aleja de una biografía que recorra toda su trayectoria literaria y personal.",
+      "texto": "Encaja con lectores de biografías y memorias e historia interesados en las últimas horas de García Lorca. No encaja con quien busca novela o un recorrido completo de su obra, porque el foco es un informe sobre su muerte.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La investigación se centra en las trece últimas horas de García Lorca y en las incógnitas relacionadas con su muerte. Miguel Caballero Perez plantea el asunto mediante un informe que busca esclarecer quién ordenó su muerte y dónde se encuentra su cuerpo.",
+      "texto": "Trata las trece últimas horas en la vida de García Lorca y plantea quién ordenó su muerte y dónde está su cuerpo. Lo aborda como informe que da respuesta a incógnitas, editado por La Esfera de los Libros dentro de HISTORIA.",
       "evidencias": [
         "titulo",
-        "autores"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La Esfera de los Libros se presenta en tapa blanda y contiene 232 páginas. Es una opción de lectura física para quien quiera consultar el informe, conservar el volumen o marcar los pasajes relacionados con la investigación histórica.",
+      "texto": "Está disponible en tapa blanda, con 232 páginas que se leen en pocas sesiones y se transportan fácil. Ese formato en rústica encaja con lectura de ensayo breve y consulta en movilidad.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, comparte el retrato biográfico centrado en un tramo concreto de un autor, pero este de Miguel Caballero Perez se centra en las últimas horas y en la incógnita de la muerte. Respecto a Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.), de Laura María Ballarín Bescós, ambos cruzan biografía con contexto cultural, aunque aquí el contexto es histórico y no moda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388032813",
+        "isbn-9791387960377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "86e29cc508088ed1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

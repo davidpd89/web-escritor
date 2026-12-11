@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lata Dostoievski: Ediciones icónicas (Penguin Clásicos | Vintage) se dirige a lectores interesados en los clásicos de Fiódor M. Dostoievski y en las ediciones de bolsillo en castellano. Por su clasificación editorial, encaja menos con quienes buscan cómic o novela gráfica que con quienes prefieren narrativa literaria.",
+      "texto": "Está destinado a lectores de clásicos literarios interesados tanto en los conflictos psicológicos como en las relaciones sentimentales marcadas por la melancolía. Su presentación conjunta responde también a quienes buscan una edición física de colección, frente a quienes únicamente desean adquirir una obra por separado.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche reúne dos experiencias narrativas independientes de Fiódor M. Dostoievski. Crimen y castigo aporta el componente psicológico, mientras que Noches blancas aborda el sentimiento amoroso desde una perspectiva melancólica. La presentación permite alternar ambas vertientes literarias sin seguir una historia común.",
+      "evidencias": [
         "autores",
-        "categorias",
-        "edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cocodrilo (Austral Esenciales) y Los hermanos Karamázov (Penguin Clásicos | Vintage) comparten con Lata Dostoievski: Ediciones icónicas (Penguin Clásicos | Vintage) la autoría de Fiódor M. Dostoievski. La diferencia identificable está en las denominaciones editoriales: la primera obra pertenece a Austral Esenciales, mientras que la segunda comparte el sello Penguin Clásicos | Vintage con el título comparado. Así, la comparación permite distinguir propuestas editoriales de un mismo autor sin atribuirles contenidos equivalentes.",
+      "texto": "Crimen y castigo: Ediciones icónicas (Penguin Clásicos | Vintage) permite adquirir por separado una de las obras reunidas en este estuche. El idiota: Ediciones icónicas (Penguin Clásicos | Vintage) amplía la colección con otra novela de Fiódor M. Dostoievski. El rasgo diferencial del estuche es la combinación de Crimen y castigo con Noches blancas en una presentación conjunta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "editorial"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408331629",
-        "isbn-9788491058731",
-        "isbn-9788491056287"
+        "isbn-9788491056270",
+        "isbn-9788491057314",
+        "isbn-9788491058175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fffc93436fe86321",
+  "fuente_hash": "ee14e71575b3133b",
   "origen": "chatgpt-web"
 }

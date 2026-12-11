@@ -4,32 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos de poesía clásica y obras de aventuras escritas en verso. Su presentación como traducción poética al castellano la distingue de las narraciones en prosa y puede no ajustarse a quien busque una novela contemporánea.",
+      "texto": "Se dirige a lectores interesados en la poesía clásica, la literatura de aventuras y el estudio del verso castellano. Su naturaleza poética responde menos a los intereses de quienes prefieren relatos de aventuras escritos en prosa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Legare Street Press presenta La Eneida De Virgilio, Traducida En Verso Castellano Por Gregorio Hernández De Velasco ...... en tapa blanda. Publicada el 2023-07-18, contiene 492 páginas y mantiene el castellano como lengua de lectura.",
+      "texto": "Esta edición de Legare Street Press, publicada en 2023, contiene 492 páginas en tapa blanda. Su rasgo distintivo es la traducción en verso castellano realizada por Gregorio Hernández De Velasco.",
       "evidencias": [
         "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 492 páginas de esta traducción en verso castellano en un volumen físico. Permite recorrer el poema de principio a fin y regresar a pasajes concretos sin depender de un dispositivo de lectura.",
+      "texto": "La tapa blanda permite abordar las 492 páginas mediante sesiones de lectura o estudio literario. El ejemplar impreso facilita marcar versos, comparar fragmentos y añadir anotaciones sobre las particularidades del lenguaje poético.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "ENEIDA Liberada (Clásicos Liberados) comparte con este volumen la obra literaria de partida. La particularidad de esta edición es la versión en verso castellano de Gregorio Hernández De Velasco, mientras que Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne otras obras de la tradición clásica y presenta un componente ornamental.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388154690",
+        "isbn-9788408322610"
       ]
     }
   ],

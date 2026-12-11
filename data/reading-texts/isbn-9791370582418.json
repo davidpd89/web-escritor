@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de cómics interesados en la serie I hate fairyland y en el trabajo de Skottie Young y Brett Bean. El título identifica esta entrega como el n.º 07, de modo que quienes prefieran iniciar una serie desde su comienzo pueden tener en cuenta su posición en la colección.",
+      "texto": "Está dirigido a lectores que disfrutan de la fantasía combinada con el humor en formato de cómic. Encaja menos con quienes buscan una narración fantástica exclusivamente seria o prefieren historias desarrolladas mediante prosa en lugar de viñetas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa dura, con 128 páginas en castellano publicadas por Panini Comics. La encuadernación rígida proporciona una cubierta resistente para conservar el volumen y colocarlo junto a otras entregas de la colección.",
+      "texto": "La edición en tapa dura reúne 128 páginas en un volumen de extensión moderada. La cubierta rígida protege el interior durante las relecturas y favorece su conservación junto a las demás entregas de la colección.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Babs nº 01: 1 (Humor) el componente humorístico y su presentación como parte de una colección numerada. La diferencia está en el equipo creativo y en el punto de entrada a cada serie, pues el título de Babs identifica su primera entrega y el de Skottie Young y Brett Bean una posterior.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d1727567cdb588c",
+  "fuente_hash": "c7b9c09464b7babc",
   "origen": "chatgpt-web"
 }

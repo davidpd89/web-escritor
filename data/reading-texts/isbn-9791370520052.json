@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en el cómic, las aventuras y la fantasía. Su clasificación también lo sitúa dentro de la narrativa juvenil, por lo que responde menos a quienes buscan una novela convencional en prosa o una lectura de carácter documental.",
+      "texto": "Encaja con lectores juveniles que disfrutan del misterio, la ambientación histórica y las aventuras contadas mediante viñetas. Su formato de cómic ofrece una experiencia de lectura gráfica, diferente de la que buscan quienes prefieren las novelas escritas íntegramente en prosa.",
       "evidencias": [
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los diarios de la boticaria núm. 01 Edición Aniversario: 1 se identifica expresamente como una edición aniversario. Devir la publica en castellano, en tapa blanda, con 184 páginas; el título identifica el volumen como el n.º 01.",
+      "texto": "Devir publica esta edición conmemorativa en castellano, con 184 páginas y encuadernación flexible. El título la identifica como el n.º 01, por lo que corresponde al volumen inicial de la numeración y permite comenzar la colección por esta edición de aniversario.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición aniversario de 184 páginas. Permite conservar el volumen físico de la colección y manejarlo durante la lectura sin el peso habitual de una encuadernación rígida.",
+      "texto": "La tapa blanda reúne 184 páginas de narración gráfica en un volumen físico de cubierta flexible. Este formato permite seguir la distribución de las viñetas sobre el papel y facilita la incorporación del volumen a una colección de cómics.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de la boticaria (la novela original) 1, de Touko Shino y Hyuganatsu, ofrece la historia en formato narrativo en prosa. Frente a esa versión, la edición de aniversario presenta la obra mediante viñetas, una diferencia que permite elegir entre la lectura de la novela original y la narración gráfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962821"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2145616a8f8bba89",
+  "fuente_hash": "ea456f9b068378c1",
   "origen": "chatgpt-web"
 }

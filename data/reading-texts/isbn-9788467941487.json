@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788467941487",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica interesados en historias publicadas por 【entity-Norma Editorial¦canonical_name=Norma Editorial】 en formato visual largo. No encaja con quien busca una novela solo en texto o un manual práctico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa dura con 192 páginas, según la edición de 【entity-Norma Editorial¦canonical_name=Norma Editorial】 del 2020-09-03. La tapa dura sostiene mejor la relectura y conserva el dibujo si se deja a la vista.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Antes del Incal (Reservoir Gráfica), de 【entity-Alejandro Jodorowsky¦canonical_name=Alejandro Jodorowsky】, Zoran Janjetov, ambos son cómic en tapa dura, pero La noche es mi reino es obra de autora única, Claire Fauvel. Frente a AMORes: Algunas cosas que aprendí y otras que me costó olvidar (Ilustración), de 【entity-Alfonso Casas¦canonical_name=Alfonso Casas】, comparte el peso de la parte gráfica y el sello de arte y diseño, con enfoque distinto en autoría y tema.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417858438",
+        "isbn-9788418052613"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "e05766cc20ac004c",
+  "origen": "meta-web"
+}

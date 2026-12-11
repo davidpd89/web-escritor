@@ -4,41 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mistborn - Trilogía original (edición especial limitada): (contiene: Nacidos de la Bruma | El Pozo de la Ascensión | El Héroe de las Eras): 1;2;3 (Campaña | Edición con cantos tintados) está dirigida a lectores de fantasía que quieren reunir una trilogía completa. Sus 2216 páginas requieren una lectura extensa y continuada. No corresponde a quien busca una novela independiente y breve.",
+      "texto": "Se dirige a lectores de fantasía y aventuras que buscan completar una trilogía sin adquirir sus novelas por separado. La extensión conjunta de 2216 páginas encaja menos con quienes prefieren historias independientes, compromisos de lectura breves o narraciones alejadas de la fantasía.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada reúne Nacidos de la Bruma, El Pozo de la Ascensión y El Héroe de las Eras, identificados en el título como 1;2;3. Penguin Bolsillo la publicó el 20 de noviembre de 2025 en tapa dura, con cantos tintados y 2216 páginas en castellano. Su principal diferencia frente a los volúmenes individuales es que agrupa las tres entregas de la trilogía original.",
+      "texto": "La edición especial limitada reúne Nacidos de la Bruma, El Pozo de la Ascensión y El Héroe de las Eras. El conjunto suma 2216 páginas en castellano, con encuadernación en tapa dura y cantos tintados, bajo el sello Penguin Bolsillo.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "edicion",
         "numero_paginas",
         "idioma",
-        "afines_catalogo"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de esta edición especial limitada de Brandon Sanderson, que reúne 2216 páginas. Es una opción física para conservar juntas las tres novelas de la trilogía original, con el acabado de cantos tintados anunciado en el título. Por su extensión, resulta menos manejable para transportarla diariamente que un volumen individual.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar las novelas que componen la trilogía y sus 2216 páginas totales. Los cantos tintados aportan un acabado ornamental al conjunto, especialmente relevante cuando la compra responde al interés por coleccionar ediciones físicas o hacer un regalo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y contenido narrativo con El Héroe de las Eras (Trilogía Original Mistborn: edición ilustrada 3): . (Nova). La diferencia reside en el alcance de cada edición: aquella presenta una novela ilustrada por separado, mientras que este conjunto reúne la trilogía original completa con cantos tintados.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418037290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "022b97eb8e8b48ad",
+  "fuente_hash": "c9e8756ee26082bd",
   "origen": "chatgpt-web"
 }

@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Kraus desconocido se sitúa entre las lecturas biográficas relacionadas con el ámbito artístico. Sus 158 páginas ofrecen una extensión contenida para quienes buscan este tipo de obras, frente a lectores interesados en novelas de ficción o manuales técnicos.",
+      "texto": "Está dirigido a lectores interesados en las biografías vinculadas al ámbito artístico y en la faceta menos conocida de una figura concreta. Su planteamiento personal encaja menos con quienes buscan manuales de técnica artística o panorámicas generales sobre historia del arte.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Kraus desconocido se edita en tapa blanda y tiene 158 páginas en castellano. Esta presentación de Isis Hathor Publishing permite disponer de un ejemplar físico de extensión relativamente breve para su lectura y consulta.",
+      "texto": "Las 158 páginas en tapa blanda permiten abordar esta lectura biográfica sin recurrir a un volumen de gran extensión. La edición en castellano resulta manejable para alternar su lectura con otras obras dedicadas a figuras del ámbito artístico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Kraus desconocido comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por la dimensión personal de las figuras vinculadas al arte. El título de Octavio Kraus plantea una aproximación biográfica a una faceta desconocida, mientras que el segundo organiza su propuesta alrededor de las enseñanzas vitales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],

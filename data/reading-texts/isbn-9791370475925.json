@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la historia social y política del País Vasco-Navarro contemporáneo. Su enfoque en la sociabilidad y las culturas políticas responde a una lectura de estudio, más que a quien busque una narración de acontecimientos históricos o una guía turística.",
+      "texto": "Se dirige a lectores interesados en la historia contemporánea del ámbito vasco-navarro y en las relaciones entre sociedad y política. Su enfoque de ensayo se aleja de la ficción histórica y de las lecturas centradas exclusivamente en acontecimientos políticos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la dimensión social de la historia contemporánea del País Vasco-Navarro. El estudio relaciona las prácticas de la vida diaria y las formas de sociabilidad con el desarrollo de las culturas políticas.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Estudia la relación entre las formas de sociabilidad, las prácticas cotidianas y las culturas políticas en el País Vasco-Navarro contemporáneo. El planteamiento reúne la dimensión social y la política para examinar cómo se relacionan los espacios de convivencia con las ideas y prácticas colectivas.",
-      "evidencias": [
-        "titulo"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 332 páginas y permite consultar físicamente los apartados dedicados a la vida cotidiana y las culturas políticas. Su extensión ofrece un volumen de estudio que puede utilizarse para lecturas continuadas o consultas sobre el ámbito histórico y territorial tratado.",
+      "texto": "La edición en tapa blanda reúne 332 páginas en castellano. La encuadernación flexible facilita su transporte y permite utilizar el volumen como material de estudio, con anotaciones y marcas durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, el interés por la historia desde una perspectiva cultural. El trabajo de Leyre Arrieta Alberdi y Santiago de Pablo concede especial atención a las relaciones sociales cotidianas y su dimensión política en el País Vasco-Navarro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f52fc27165d6657",
+  "fuente_hash": "91bd736b01b33d72",
   "origen": "chatgpt-web"
 }

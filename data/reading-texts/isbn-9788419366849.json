@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuphead 1 - Lío en la feria (Jóvenes lectores) se dirige a un público infantil y juvenil que busca aventuras vinculadas al cómic. Sus 272 páginas lo alejan de los libros breves para quienes prefieren lecturas de poca extensión.",
+      "texto": "Para lectores jóvenes que conocen el universo Cuphead y buscan aventuras con humor. Cuphead 1 - Lío en la feria (Jóvenes lectores), de Ron Bates, funciona como inicio de serie; no encaja si buscas novela sin referencia a videojuego.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 272 páginas de Cuphead 1 - Lío en la feria (Jóvenes lectores) en un volumen de cubierta rígida. Es una presentación que permite guardar el libro en una colección y conservarlo para posteriores lecturas.",
+      "texto": "Solo está en tapa dura, con 272 páginas de Alfaguara que resisten el uso infantil y el préstamo. Ese formato facilita la lectura a dos manos y que el libro aguante en la mochila del cole.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuphead 2 - Una montaña de problemas (Jóvenes lectores) es la comparación más directa por su autoría compartida con Ron Bates y su orientación hacia las aventuras juveniles. El título de este libro lo identifica como el n.º 1 y sitúa la feria como escenario, mientras que el otro señala el n.º 2 y una montaña. Los dos pertenecen al ámbito infantil y juvenil.",
+      "texto": "Respecto a Cuphead 2 - Una montaña de problemas (Jóvenes lectores), de Ron Bates, es la entrega previa con los mismos protagonistas, con menos páginas. Frente a Astérix y los normandos. Edición especial, de René Goscinny, comparte humor y aventura en formato de colección, pero con autoría y universo distintos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419366863"
+        "isbn-9788419366863",
+        "isbn-9788469646472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1d1a0cbf4d8b085",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8bd401cad37d1564",
+  "origen": "meta-web"
 }

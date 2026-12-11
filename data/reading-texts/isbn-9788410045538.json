@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788410045538",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial se dirige a lectores interesados en la música industrial y sus conexiones con la provocación cultural. Su enfoque en el ruido y la subversión lo distancia de las lecturas centradas en técnicas de dibujo, pintura o diseño aplicado.",
+      "texto": "Encaja con quien busca un ensayo de 528 páginas sobre ruido, subversión y terrorismo cultural en la música industrial firmado por Daniel Sedcontra. No encaja con quien busca ficción, manual práctico o historia general de la música sin ese foco.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial se presenta en tapa blanda y contiene 528 páginas. El volumen de Contra está publicado en castellano y permite consultar sus contenidos en papel. Por su extensión, puede dividirse la lectura en sesiones dedicadas a distintos aspectos de la música industrial.",
+      "texto": "En Tapa blanda, las 528 páginas de la edición de Contra en castellano facilitan la lectura seguida y el marcado. En Kindle, el mismo All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial se lleva completo sin sumar peso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
         "editorial",
+        "titulo",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1966. El año del nacimiento del rock / 1966. The Year Rock Was Born comparte el interés por la historia musical, centrado en un año concreto, mientras All You Need Is Hate: Ruido, subversión y terrorismo cultural en la música industrial se centra en la música industrial. A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) aborda creatividad y música desde la reflexión personal, frente al enfoque de ensayo de Daniel Sedcontra sobre ruido y subversión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073842242",
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "642b0efc9951631d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c6410dcd13093857",
+  "origen": "meta-web"
 }

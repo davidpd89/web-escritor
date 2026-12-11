@@ -1,31 +1,41 @@
 {
   "id": "isbn-9791388409219",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en derecho público, ciencia política y políticas de movilidad humana. Su planteamiento sobre gobernanza global encaja menos con quien busca una guía práctica para emigrar o un relato personal sobre desplazamientos.",
+      "texto": "Se dirige a estudiantes, investigadores y profesionales interesados en la regulación de la movilidad humana y sus implicaciones políticas. Su orientación jurídica y académica resulta menos adecuada para quienes buscan testimonios personales sobre migración o una introducción breve al fenómeno.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura especializada sobre la gobernanza internacional de los desplazamientos humanos desde perspectivas jurídicas y políticas. La autoría colectiva y su pertenencia a la Colección Derecho Público y Ciencia Política sitúan el volumen en un contexto de estudio interdisciplinar.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 466 páginas y está publicada en castellano por J.m. Bosch Editor. Su extensión permite dedicar sesiones de lectura separadas a una materia amplia y conservar el ejemplar para posteriores consultas académicas.",
+      "texto": "La edición en tapa blanda contiene 466 páginas y está orientada a una lectura de estudio o consulta prolongada. La cubierta flexible facilita su transporte entre espacios de trabajo y permite incorporar anotaciones durante la lectura en papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Atlas del mañana comparte con Pensar la disrupción: Derecho, tecnología y sociedad en clave interdisciplinar: 6 (Colección Observatorio de Investigación de ESERP) el interés por analizar cambios sociales desde el derecho y otras disciplinas. El primero se concentra en la gobernanza de la movilidad humana; el segundo relaciona derecho, tecnología y sociedad.",
+      "texto": "Comparte con Pensar la disrupción: Derecho, tecnología y sociedad en clave interdisciplinar: 6 (Colección Observatorio de Investigación de ESERP) la perspectiva jurídica y la participación de Tomás Gil Márquez. Mientras ese volumen relaciona el derecho con los cambios tecnológicos, esta obra centra su atención en la gobernanza de la movilidad humana.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -35,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6572d6fdde1898c2",
+  "fuente_hash": "b0b25b7264bb2fc9",
   "origen": "chatgpt-web"
 }

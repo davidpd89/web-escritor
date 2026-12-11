@@ -1,32 +1,40 @@
 {
   "id": "isbn-9791388522062",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Fantasía y amistad, de Laura Fernandez, se dirige a quienes buscan una publicación vinculada al ensayo y a los temas que anuncia su título: fantasía y amistad. Su clasificación editorial lo diferencia de una novela de fantasía convencional, por lo que encaja menos con lectores que buscan específicamente ficción narrativa.",
+      "texto": "Pack Fantasía y amistad encaja con lectores interesados en el ensayo breve, las relaciones personales y el origen de las leyendas populares. Se aleja de quienes buscan novelas fantásticas o manuales prácticos para afrontar problemas de amistad, pues reúne reflexiones personales sobre ambos asuntos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El conjunto examina el duelo por una amistad perdida y la necesidad humana de construir mitos. La amiga que me dejó, de Nuria Labari, parte de una experiencia afectiva personal, mientras que Hay un monstruo en el lago, de Laura Fernández, combina la crónica de viaje con una reflexión sobre las fronteras entre realidad y ficción.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pack Fantasía y amistad puede compararse con (A)típicas por tratarse de propuestas de autoría contemporánea con títulos que apuntan a asuntos diferentes. Laura Fernandez reúne fantasía y amistad en el título de una publicación clasificada como ensayo, mientras que Laura Távora de la Riva y Paula Domínguez Domínguez firman (A)típicas. La diferencia comprobable está en la autoría y en el planteamiento anunciado por cada título.",
+      "texto": "Pack Fantasía y amistad comparte la participación de Laura Fernández con El show de Grossman (Best Seller | Ficción). La diferencia reside en el planteamiento literario: el estuche reúne ensayos sobre experiencias personales y creencias populares, mientras que El show de Grossman (Best Seller | Ficción) pertenece a la ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9788466371568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88a5f25d29f96344",
+  "fuente_hash": "58852ed82391571b",
   "origen": "chatgpt-web"
 }

@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de terror literario interesados en su combinación con la ciencia ficción. Por su orientación temática, encaja menos con quienes buscan una lectura centrada en las relaciones sentimentales o una historia de carácter humorístico.",
+      "texto": "Se dirige a lectores interesados en los clásicos del terror que incorporan elementos de ciencia ficción. Sus 160 páginas permiten abordar una obra de extensión contenida, frente a las novelas de género más largas o las recopilaciones amplias de relatos.",
       "evidencias": [
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial conmemorativa de Penguin Clásicos presenta la obra en castellano, con encuadernación en tapa dura y una extensión de 160 páginas. Pertenece a Ediciones Conmemorativas, una presentación diferenciada de las ediciones de otras colecciones.",
+      "texto": "Penguin Clásicos presenta una edición especial conmemorativa de 160 páginas, encuadernada en tapa dura y publicada en castellano. Su extensión contenida y su presentación conmemorativa permiten distinguirla de otras ediciones del mismo título.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una cubierta rígida que protege las 160 páginas del volumen. Es una presentación adecuada para conservar el ejemplar en una biblioteca personal, regalarlo o recuperarlo en sucesivas relecturas.",
+      "texto": "La tapa dura protege las 160 páginas de esta edición conmemorativa sin convertirla en un volumen de gran extensión. Su encuadernación resulta funcional para conservar el ejemplar, releerlo o entregarlo como regalo a un lector de terror clásico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En las montañas de la locura (Biblioteca Austral de Terror) y En las montañas de la locura (Austral Singular) contienen la misma obra que esta edición conmemorativa. La diferencia para el lector reside en la colección editorial y la presentación del ejemplar, que en esta edición consta de 160 páginas en tapa dura.",
+      "texto": "En las montañas de la locura (Biblioteca Austral de Terror) permite acceder a la misma obra en otra colección editorial. Ambas comparten título y autoría, pero esta edición de Penguin Clásicos se distingue por su carácter conmemorativo y su encuadernación en tapa dura.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788432251337",
-        "isbn-9788432237676"
+        "isbn-9788432251337"
       ]
     }
   ],

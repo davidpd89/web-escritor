@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399336283",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos que necesitan estudiar la preparación y el servicio de bebidas y comidas rápidas en un bar. El contenido se centra en esas tareas de restauración, por lo que queda fuera de las búsquedas de recetarios domésticos o lecturas generales sobre alimentación.",
+      "texto": "Encaja con personas que estudian las tareas propias del servicio de bar, incluida la preparación de bebidas y alimentos de elaboración rápida. Su orientación profesional lo diferencia de los libros de cocina destinados al ámbito doméstico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,31 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 112 páginas se presentan en tapa blanda, una edición física de Liberial escrita en castellano. Puede utilizarse como material de consulta para estudiar las operaciones de preparación y servicio que identifica el título.",
+      "texto": "Las 112 páginas de la edición en tapa blanda permiten estudiar en papel las operaciones de preparación y atención propias del bar. Durante la formación, el lector puede señalar los contenidos relativos a las bebidas y distinguirlos de los dedicados a la elaboración de comidas rápidas. El ejemplar físico también admite anotaciones personales sobre las tareas realizadas durante las prácticas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "titulo"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía del docente UF0061. Preparación y servicio de bebidas y comidas rápidas en el bar aborda la misma unidad de Manuel Liberal García desde una publicación identificada como guía docente. Guía del docente UF0060. Aprovisionamiento y almacenaje de alimentos y bebidas en el bar se diferencia por centrarse en el abastecimiento y la conservación, en lugar de la preparación y el servicio.",
+      "texto": "Aborda la misma materia que Guía del docente UF0061. Preparación y servicio de bebidas y comidas rápidas en el bar. Ambos volúmenes pertenecen a Manuel Liberal García, aunque la guía está destinada a quienes imparten esa formación.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399336276",
         "isbn-9791399336290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b15b4b105e286701",
+  "fuente_hash": "723c0d407ba0c95e",
   "origen": "chatgpt-web"
 }

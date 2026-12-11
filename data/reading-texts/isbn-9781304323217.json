@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781304323217",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita un texto práctico sobre construcción firmado por Jose Adolfo Herrera A. No encaja con quien busca memorias personales o divulgación general sin base técnica.",
+      "texto": "Encaja con quien busca un manual de Manuales y formación centrado en Evaluación de Proyectos de Construcción, de Jose Adolfo Herrera A. No encaja con quien espera ficción o un ensayo general, porque el enfoque es técnico y aplicado al sector construcción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en tapa blanda, con 200 páginas, formato útil para tener a mano en obra o despacho y hacer anotaciones. La edición de Lulu.com en tapa blanda facilita el transporte entre reuniones.",
+      "texto": "Está solo en Tapa blanda, edición de Lulu.com en castellano con 200 páginas. Ese formato de Evaluación de Proyectos de Construcción, de Jose Adolfo Herrera A, permite subrayar, hacer anotaciones al margen y tenerlo abierto sobre la mesa de trabajo.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "titulo",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Administración de La Empresa Constructora, de Jose Adolfo Herrera A coincide en autor y ámbito profesional con Evaluación de Proyectos de Construcción, ambos enfocados a gestión de construcción. Al hilo de Moszkowski... Einstein. Berlin, 1920 / Conversaciones con Einstein: 2 (Libros del Rescate), de Alexander Moszkowski se separa por tema y autoría.",
+      "texto": "Comparado con Administración de La Empresa Constructora, del mismo Jose Adolfo Herrera A, comparte autor y ámbito de la empresa constructora. Se diferencia en que Evaluación de Proyectos de Construcción se centra en evaluar proyectos, mientras el otro aborda la administración general.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781300341628",
-        "isbn-9788494643514"
+        "isbn-9781300341628"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8238ec1e11ab07fc",
+  "fuente_hash": "717e658f2ede89a3",
   "origen": "meta-web"
 }

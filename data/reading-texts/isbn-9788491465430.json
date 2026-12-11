@@ -1,0 +1,46 @@
+{
+  "id": "isbn-9788491465430",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para lectores de cómic y novela gráfica de humor que quieren el arranque de Charles M. Schulz. 【entity-Snoopy¦canonical_name=Snoopy】 y Carlitos 1950-1952 nº 01/25: 1 reúne 368 páginas de tiras originales, así que encaja menos con quien busca novela histórica o relato de fantasía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa dura en formatos_disponibles, con 368 páginas de 【entity-Editorial Planeta¦canonical_name=Editorial Planeta】. La tapa dura protege la relectura y la conservación de la colección Cómics Clásicos, y aguanta el uso en estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y colección con How to be a Grrrrrl (Cómics Clásicos) y con Snoopy y Carlitos 1957-1958 nº 04/25: 4 (Cómics Clásicos), ambos de Charles M. Schulz. Este volumen, Snoopy y Carlitos 1950-1952 nº 01/25: 1, recoge el tramo inicial 1950-1952 en 368 páginas de Editorial Planeta, mientras los otros corresponden a etapas posteriores de la tira.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491737414",
+        "isbn-9788491465461"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "736d635b7a32f602",
+  "origen": "meta-web"
+}

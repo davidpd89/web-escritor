@@ -3,6 +3,34 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien quiere entender el patrimonio artístico del país y por qué sigue presente en plazas, palacios, monasterios y calles. No encaja con quien busca solo arte internacional reciente o una guía práctica de exposiciones temporales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, sus 384 páginas permiten lectura por capítulos y consulta de estilos; en Kindle, del listado de formatos_disponibles, se lleva entero en el móvil para visitas a museos y calles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, centrado en imágenes icónicas de historia contemporánea, este libro recorre arquitectura y pintura vinculadas a España. Con A pesar de todo.Otros imaginarios para una Guerra Civil 1936-1952, comparte el interés por revisar relatos culturales, uno desde la guerra y otro desde catedrales, mezquitas y museos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9791399084313"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
       "texto": "Sara Rubayo examina la evolución de las artes en España desde sus primeras manifestaciones hasta comienzos del siglo XX. El contenido revisa la representación de la sociedad a través de sus creaciones y amplía la perspectiva histórica mediante la incorporación de mujeres artistas al relato del patrimonio cultural.",
       "evidencias": [
@@ -10,34 +38,13 @@
         "autores",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 384 páginas en un volumen físico para consultar las explicaciones y volver sobre sus contenidos. Kindle permite acceder a la misma obra en formato digital, una alternativa para leerla en dispositivos electrónicos y llevarla sin transportar el ejemplar.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "para_quien",
-      "texto": "El libro de Sara Rubayo está dirigido a lectores adultos interesados en el patrimonio artístico y la historia cultural española. Aborda distintas manifestaciones artísticas desde una perspectiva histórica y social, por lo que su contenido no corresponde a un manual práctico de dibujo, pintura o creación artística.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
     }
   ],
   "descartados": [
-    "para_quien: muletilla: descubre; copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: para_quien"
+    "temas_y_enfoque: copia 8 palabras seguidas de la sinopsis",
+    "faltan módulos: temas_y_enfoque"
   ],
   "version": 3,
   "fuente_hash": "b268c5c31611c7f3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

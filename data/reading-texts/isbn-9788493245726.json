@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788493245726",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sabor en la ruta de Hernán Cortés se dirige a quienes buscan lecturas vinculadas al ocio y las aficiones, con interés por el recorrido mencionado en el título. Por su clasificación temática, queda fuera de una búsqueda centrada específicamente en novelas de ficción.",
+      "texto": "Encaja con lectores de cocina y viajes que quieren seguir la ruta de Hernán Cortés a través de Montserrat Clavé Jové. No encaja con quien busca solo recetario urbano actual, porque el libro se presenta como El sabor en la ruta de Hernán Cortés en tapa dura con enfoque de tiempo libre.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El sabor en la ruta de Hernán Cortés está disponible en tapa dura, con 248 páginas en castellano. Esta edición de Proveedores Varios permite conservar el volumen en formato físico y consultarlo por partes, sin depender de un dispositivo de lectura.",
+      "texto": "Solo consta en Tapa dura con 248 páginas, edición de Proveedores Varios del 13 de abril de 2022. Ese formato sostiene mejor el uso en cocina y el regalo, y aguanta el manejo de un volumen de 248 páginas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Mesa para tres: Una ruta gastronómica por la provincia de Huelva porque ambos cuentan una ruta con hosteleros y fogones de la mano de sus autores, aunque uno se centra en Huelva y este en la ruta de Hernán Cortés de Montserrat Clavé Jové. Frente a 101 platos de pescado y marisco (SABORES), comparte el tema de cocina, pero aquel reúne 101 elaboraciones concretas y este desarrolla 248 páginas de cocina ligada a territorio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399248555",
+        "isbn-9788425342295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07455e1c37191b8b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e8d3c94c1653479b",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en las implicaciones filosóficas y éticas de la inteligencia artificial. Su enfoque sobre la verdad y la simulación tecnológica lo aleja de los manuales de programación o las guías prácticas de herramientas digitales.",
+      "texto": "Se orienta a lectores interesados en las implicaciones filosóficas y éticas de la inteligencia artificial. Encaja menos con quienes buscan aprender programación, configurar herramientas digitales o resolver problemas informáticos mediante instrucciones prácticas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra examina la relación entre inteligencia artificial, ética, verdad y simulación tecnológica desde una perspectiva filosófica. El contraste entre IA y SPI que anuncia el título sitúa la reflexión en torno a las tecnologías y su interpretación, en lugar de centrarse en instrucciones de uso.",
+      "texto": "Examina la inteligencia artificial desde cuestiones relacionadas con la ética, la verdad y la simulación tecnológica. Su planteamiento pertenece al ámbito de la reflexión filosófica sobre la tecnología, frente a una aproximación centrada exclusivamente en su funcionamiento técnico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -20,12 +20,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Denes Editorial reúne 270 páginas en un volumen físico de cubierta rígida. Es una opción para conservar el ensayo en una biblioteca personal y volver a consultar sus cuestiones filosóficas durante posteriores lecturas.",
+      "texto": "La tapa dura contiene 270 páginas y proporciona una encuadernación rígida para conservar el ensayo. Es un formato que permite alternar sesiones de lectura reflexiva con consultas posteriores de los pasajes que susciten mayor interés.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El interés por la reflexión filosófica aproxima este libro a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera. Se distingue por delimitar su objeto de estudio alrededor de la inteligencia artificial, la simulación y las cuestiones éticas asociadas a la tecnología.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],

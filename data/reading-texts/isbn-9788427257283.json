@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abre el misterio 2 - ¡Esto huele a trampa!: Con páginas selladas (Ficción Kids), de Carlos G. Gurpegui, está dirigido a lectores infantiles interesados en aventuras y misterios. Sus páginas selladas añaden un componente físico a la lectura; encaja menos con quienes buscan una narración adulta o un libro exclusivamente informativo.",
+      "texto": "Encaja con lectores infantiles que disfrutan resolviendo acertijos, examinando pistas y tomando decisiones durante la lectura. La investigación de unas competiciones escolares exige participar en la resolución del misterio, por lo que se ajusta menos a quienes prefieren seguir una historia lineal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 200 páginas e incorpora páginas selladas, una característica destacada en el propio título. El formato físico permite manipular directamente esas páginas durante la lectura, algo especialmente relevante en un libro infantil construido alrededor de un misterio.",
+      "texto": "La edición en tapa blanda contiene 200 páginas y convierte el soporte físico en parte del juego mediante capítulos sellados. Resolver cada enigma permite determinar qué capítulo abrir a continuación, una dinámica que combina la lectura con la manipulación del libro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abre el misterio 1 - El robo de las croquetas comparte autor y serie con Abre el misterio 2 - ¡Esto huele a trampa!: Con páginas selladas (Ficción Kids), ambas obras de Carlos G. Gurpegui. Los títulos distinguen sus respectivos misterios: la desaparición de unas croquetas y una posible trampa, con páginas selladas expresamente anunciadas en la segunda obra.",
+      "texto": "Abre el misterio 1 - El robo de las croquetas comparte con este libro el planteamiento detectivesco y la autoría. Mientras el primero gira en torno a la desaparición de unas croquetas, esta segunda entrega propone investigar las irregularidades de una competición escolar mediante enigmas y capítulos sellados.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427256644"
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d1ef6953950c9bb",
+  "fuente_hash": "977cff862e2939ff",
   "origen": "chatgpt-web"
 }

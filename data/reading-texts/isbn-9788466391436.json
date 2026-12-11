@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos) está orientado a lectores adultos que buscan ficción histórica con aventuras y componentes románticos. Su combinación de géneros se distancia tanto del romance exclusivamente sentimental como de la narrativa contemporánea sin ambientación histórica.",
+      "texto": "Encaja con lectores de novela histórica y aventuras que busquen Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos) de Santiago Díaz. No encaja con quien evite la novela histórica de largo recorrido.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada de verano pertenece a Penguin Bolsillo y está encuadernada en tapa blanda. Conserva una extensión de 576 páginas en castellano dentro de una presentación de bolsillo.",
+      "texto": "Esta edición es Libro de bolsillo · Penguin Bolsillo en tapa blanda, con 576 páginas y publicación editorial el 2026-06-04. Se presenta como edición especial limitada Verano dentro de la Campaña Ahora por menos de Penguin Bolsillo.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
         "formato_edicion",
-        "idioma"
+        "numero_paginas",
+        "fecha_publicacion",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 576 páginas de Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos) en formato de bolsillo. Permite conservar una novela extensa de Santiago Díaz en papel y transportarla sin recurrir a una edición de tapa dura, aunque su número de páginas supone un volumen considerable.",
+      "texto": "En Tapa blanda, sus 576 páginas pesan pero se llevan en mochila y aguantan la lectura continuada de Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos). Es el único formato disponible para esta referencia.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El amo (Jotadé 2) (Alfaguara Negra), de Santiago Díaz, que pertenece a la serie Jotadé de Alfaguara Negra, Los nueve reinos (edición especial limitada Verano) (Campaña | Ahora por menos) se mueve en novela histórica y aventuras. Con Talión (Autores Españoles e Iberoamericanos), del mismo autor, comparte autoría de Santiago Díaz pero cambia de época y marco.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788420479286",
+        "isbn-9788408186076"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fba6c2aab65c0e6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5fddbaa3d1f2def1",
+  "origen": "meta-web"
 }

@@ -4,23 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La voz se nos expande: 25 (MÍNIMA) se dirige a lectores adultos interesados en la poesía contemporánea en castellano. Sus 96 páginas permiten acercarse a una obra breve del género, mientras que quien busque una novela con una trama extensa encontrará una propuesta de lectura diferente.",
+      "texto": "Encaja con lectores interesados en la poesía en castellano y en obras de extensión reducida. Sus 96 páginas ofrecen una alternativa a la lectura de novelas, aunque pertenecen a un género distinto del que busca quien prefiere una narración extensa.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La voz se nos expande: 25 (MÍNIMA) está disponible en tapa blanda, en una edición de 96 páginas publicada por Sabina Editorial S.l. Su extensión facilita llevar el libro en papel y releerlo por partes, una forma de uso compatible con la lectura de poesía.",
+      "texto": "La edición en tapa blanda de Sabina Editorial S.l. reúne 96 páginas de poesía en castellano. Su extensión permite llevar el volumen en el bolso o la mochila y leerlo en sesiones breves durante los desplazamientos. El formato en papel también facilita marcar versos, realizar anotaciones y recuperar fragmentos concretos durante la relectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el género poético con 100 poemas para matar el tiempo, de Manuel Vivanco. Este último presenta una selección de cien composiciones, mientras que la obra de María Gómez Lara ocupa 96 páginas.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],

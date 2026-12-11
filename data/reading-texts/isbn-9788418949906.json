@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan novelas románticas con elementos de aventura y narrativa contemporánea. Su combinación de géneros se aleja tanto del romance exclusivamente adulto como de las historias centradas únicamente en la acción.",
+      "texto": "Está dirigido a lectores juveniles que buscan una historia romántica con elementos de aventura y continuidad entre entregas. El título lo identifica como el n.º 1 de una trilogía, una característica relevante para quienes prefieren novelas independientes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 496 páginas en castellano, una extensión que permite dedicar varias sesiones a la lectura. El formato físico facilita llevar la novela y conservar el primer volumen de la trilogía identificado en el título.",
+      "texto": "La edición en tapa blanda contiene 496 páginas y corresponde al comienzo de una trilogía. Su encuadernación flexible permite manejar un volumen extenso y conservarlo junto a las demás entregas de la serie en una biblioteca personal.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mortal. Libro 1 (Trilogía Mortal 1) (Wattpad) comparte la temática romántica con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain. Ambas propuestas se orientan al público juvenil, pero la primera inicia una trilogía que incorpora aventuras, mientras que la segunda plantea una estructura basada en cartas diarias.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aded8014ad37d9c7",
+  "fuente_hash": "735380492dab399a",
   "origen": "chatgpt-web"
 }

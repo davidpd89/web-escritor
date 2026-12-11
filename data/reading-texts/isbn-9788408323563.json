@@ -4,50 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Acelerando en rojo: Edición limitada a precio especial (Colección Especial) está orientado al público juvenil interesado en historias románticas. Su clasificación como romance y narrativa juvenil lo diferencia de las novelas de fantasía o de los relatos de suspense criminal dirigidos a otros gustos lectores.",
+      "texto": "Se dirige al público juvenil interesado en las novelas románticas de extensión considerable, con 576 páginas de lectura. Responde a una preferencia distinta de la de quienes buscan relatos sentimentales breves o ficción centrada en conflictos ajenos al romance.",
       "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Booket publica Acelerando en rojo: Edición limitada a precio especial (Colección Especial) como libro de bolsillo en castellano. Esta edición limitada reúne 576 páginas y se identifica mediante el ISBN 9788408323563. El título señala su pertenencia a una colección especial y una presentación diferenciada por su precio.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo es el formato disponible de Acelerando en rojo: Edición limitada a precio especial (Colección Especial). Sus 576 páginas ofrecen una lectura extensa en un volumen flexible, que puede transportarse y guardarse con mayor facilidad que una encuadernación rígida.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Acelerando en rojo: Edición limitada a precio especial (Colección Especial) puede compararse directamente con Acelerando en rojo. Edición especial: Edición con cantos tintados (Ficción), de Iryna Zubkova. ir_zu. Ambas corresponden a la misma obra y autoría; la primera se presenta como edición limitada de bolsillo y la segunda destaca por sus cantos tintados.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición limitada pertenece a la Colección Especial de Booket y presenta la novela en formato de bolsillo. Publicada en julio de 2026, contiene 576 páginas en castellano y emplea una encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de bolsillo permite transportar una novela juvenil de 576 páginas en un formato compacto. Su extensión favorece una lectura repartida entre varias sesiones, tanto en casa como durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acelerando en rojo. Edición especial: Edición con cantos tintados (Ficción) ofrece la misma novela con un acabado decorativo, frente a la presentación de bolsillo de esta edición. Dentro del romance juvenil, 31 días para enamorarte: Cada día, una carta (Destino Juvenil) plantea una estructura de lectura organizada alrededor de cartas diarias.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "edicion",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408316572"
+        "isbn-9788408316572",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1a07405dfc143e1",
+  "fuente_hash": "5014f893508a4d4e",
   "origen": "chatgpt-web"
 }

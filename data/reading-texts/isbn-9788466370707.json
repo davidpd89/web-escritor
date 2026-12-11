@@ -1,0 +1,48 @@
+{
+  "id": "isbn-9788466370707",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para quien busca Terror de 【entity-Stephen King¦canonical_name=Stephen King】 con desarrollo largo, porque El misterio de Salem's Lot (Best Seller | Ficción) suma 608 páginas. No encaja con quien quiere lecturas breves o fuera del terror, ya que exige continuidad en un solo volumen de libro de bolsillo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda conserva las 608 páginas en formato libro de bolsillo de Penguin Bolsillo, útil para relectura. En 【entity-Kindle¦canonical_name=Kindle】, de formatos_disponibles, lleva esas mismas 608 páginas en el móvil sin añadir peso.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carrie (edición serie), de 【entity-Stephen King¦canonical_name=Stephen King】 coincide en autoría, 【entity-Stephen King¦canonical_name=Stephen King】, y en Terror, pero condensa la historia en menos páginas que El misterio de Salem's Lot (Best Seller | Ficción). Casa Negra (El Talismán 2) (Éxitos), de Stephen King, Peter Straub introduce coautoría con Peter Straub y se apoya en un universo compartido, distinto del foco cerrado de Salem's Lot.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788466396806",
+        "isbn-9788401040290",
+        "isbn-9788401034541"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8d00896416140267",
+  "origen": "meta-web"
+}

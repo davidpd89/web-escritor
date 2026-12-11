@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en ordenar su casa y trasladar esa organización a su vida cotidiana. Su enfoque pertenece al desarrollo personal y al aprovechamiento del tiempo libre, por lo que se aleja de la narrativa de ficción y de los manuales centrados en una actividad profesional.",
+      "texto": "Está dirigido a quienes desean mejorar la organización doméstica y trasladar ese cambio a su vida cotidiana. Su enfoque pertenece al desarrollo personal, por lo que responde a una necesidad diferente de la de quienes buscan un manual de decoración o reformas del hogar.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,10 +13,10 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de una edición limitada en formato de bolsillo publicada por Debolsillo. Contiene 200 páginas en castellano, con encuadernación en tapa blanda, y el título la identifica como el n.º 1 de La magia del orden.",
+      "texto": "Esta edición limitada de Marie Kondo se presenta en formato de bolsillo, con 200 páginas en castellano y tapa blanda. Publicada por Debolsillo, el título la identifica como el n.º 1 de La magia del orden.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "edicion",
         "numero_paginas",
         "idioma",
@@ -25,12 +25,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 200 páginas. Al tratarse de un libro de bolsillo, permite llevar las indicaciones de organización durante desplazamientos o consultarlas en distintas habitaciones de la casa, sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda de bolsillo facilita consultar el libro mientras se organizan distintas zonas de la casa. Sus 200 páginas ofrecen una presentación manejable para alternar la lectura con la aplicación de las herramientas de organización doméstica.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La felicidad en el trabajo (Best Seller | No Ficción), de Marie Kondo y Scott Sonenshein, comparte el interés por la mejora de la vida cotidiana desde el desarrollo personal. Mientras esta obra se centra en la organización doméstica y personal, el otro título traslada el interés por el bienestar al entorno laboral e incorpora una segunda autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466391030"
       ]
     }
   ],

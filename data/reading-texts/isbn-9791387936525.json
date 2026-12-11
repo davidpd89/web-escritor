@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Te vas a morir y todavía no has empezado a vivir (edición especial): 29 principios para vivir mejor (y con más sentido) (Psicología) está dirigido a adultos interesados en el desarrollo personal y la reflexión sobre cómo vivir. Su orientación práctica lo distingue de los tratados exclusivamente académicos de filosofía o psicología.",
+      "texto": "Se dirige a lectores interesados en revisar sus prioridades y reflexionar sobre el sentido que conceden a su vida. Su planteamiento pertenece al crecimiento personal y la reflexión filosófica, por lo que responde a una búsqueda distinta de la formación académica especializada en psicología.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición especial de Tenos se presenta en tapa dura, con 288 páginas y texto en castellano. Mantiene el planteamiento anunciado en el subtítulo, que articula la reflexión sobre el sentido de la existencia mediante 29 principios de crecimiento personal.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece una edición de 288 páginas adecuada para conservar el ejemplar y volver a consultar sus 29 principios. La encuadernación rígida favorece el uso continuado de un libro de desarrollo personal que puede leerse por etapas, intercalando momentos de reflexión.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La edición especial de Tenos se presenta en tapa dura y contiene 288 páginas en castellano. Publicada en octubre de 2026, recoge la propuesta de Laura Falces y Uli Moreno Montana articulada en torno a 29 principios para mejorar la vida cotidiana.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia) el interés por mejorar la experiencia vital mediante orientaciones personales. Laura Falces y Uli Moreno Montana ponen el acento en el sentido de la existencia, mientras que Dick Van Dyke aborda la longevidad desde el optimismo y el humor.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen físico de 288 páginas para leer y volver a consultar sus principios sobre la vida cotidiana. Esta presentación de Tenos permite conservar el libro en una biblioteca personal y utilizarlo como lectura de consulta.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a69f7a6e25b7dbe",
+  "fuente_hash": "a23e4b40eed35562",
   "origen": "chatgpt-web"
 }

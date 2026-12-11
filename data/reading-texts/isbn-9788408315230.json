@@ -4,55 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos que buscan Cumbres borrascosas en una edición de colección con cantos decorados. Su presentación en tapa dura y su carácter limitado la diferencian de las versiones de bolsillo orientadas a una lectura más transportable.",
+      "texto": "Está dirigida a lectores que buscan una novela romántica perteneciente a la tradición literaria clásica. Por su extensión de 416 páginas, encaja menos con quienes prefieren historias amorosas breves.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos decorados distinguen esta edición limitada de Cumbres borrascosas publicada por Austral Editorial. El volumen contiene 416 páginas en castellano y cuenta con encuadernación de tapa dura.",
+      "texto": "Los cantos tintados distinguen visualmente esta edición limitada de la novela de Emily Brontë. Austral Editorial la publica en castellano, con 416 páginas y encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "numero_paginas",
         "idioma",
-        "edicion"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición limitada de 416 páginas. Su encuadernación y sus cantos decorados la orientan a quienes desean conservar el ejemplar físico o regalar una presentación especial de Cumbres borrascosas.",
+      "texto": "La encuadernación en tapa dura aporta rigidez a un volumen de 416 páginas pensado para la lectura en papel. Su acabado con cantos decorados añade un componente estético para el regalo y la conservación en una colección de clásicos.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres borrascosas (edición especial conmemorativa) (Ediciones Conmemorativas) comparte obra y autora con esta edición limitada de Austral Editorial. Ambas ofrecen una presentación especial de Cumbres borrascosas, pero la edición de Austral Editorial se identifica expresamente por sus cantos decorados y su carácter limitado.",
+      "texto": "Cumbres borrascosas (Clásicos románticos) y Cumbres borrascosas (edición especial conmemorativa) (Ediciones Conmemorativas) contienen la misma novela de Emily Brontë. La diferencia entre estas opciones reside en su presentación editorial, con una edición limitada de cantos decorados en este caso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791399060812",
+        "isbn-9791370311360",
         "isbn-9788491057819",
         "isbn-9788491056645",
-        "isbn-9788466391139",
-        "isbn-9791370311360"
+        "isbn-9788466391139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15a0c5b9bf4b3539",
+  "fuente_hash": "5b90dc5a9960b76a",
   "origen": "chatgpt-web"
 }

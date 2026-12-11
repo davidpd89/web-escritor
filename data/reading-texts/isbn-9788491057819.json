@@ -4,55 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cumbres borrascosas (edición especial con cantos pintados): Edición Con Cantos Tintados (Campaña edición con cantos tintados) encaja con lectores de clásicos literarios y narrativa de orientación romántica. Aunque figura también entre las lecturas juveniles, sus 416 páginas y su condición de clásico la sitúan igualmente entre las opciones de lectura adulta. No es una novela breve.",
+      "texto": "Encaja con lectores interesados en los clásicos literarios de temática amorosa y en las ediciones especiales. Se aleja de lo que busca quien prefiere una novela romántica de publicación reciente o un ejemplar de bolsillo.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta presentación de Cumbres borrascosas (edición especial con cantos pintados): Edición Con Cantos Tintados (Campaña edición con cantos tintados) se distingue por los cantos decorados anunciados en el título. Penguin Clásicos la publicó en tapa dura, en castellano, el 19 de noviembre de 2025. El volumen tiene 416 páginas.",
+      "texto": "La particularidad de esta edición reside en la decoración de los cantos de las páginas y su encuadernación en tapa dura. Penguin Clásicos publica el texto de Emily Brontë en castellano, con una extensión de 416 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "autores",
+        "numero_paginas",
         "idioma",
-        "fecha_publicacion",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible de Cumbres borrascosas (edición especial con cantos pintados): Edición Con Cantos Tintados (Campaña edición con cantos tintados). Sus 416 páginas se reúnen en un ejemplar con cantos decorados, una característica física relevante para quienes coleccionan ediciones de clásicos o buscan un libro para regalar.",
+      "texto": "La tapa dura reúne las 416 páginas en un volumen con cantos pintados. Su encuadernación y acabado decorativo responden a un uso orientado al regalo, la conservación en biblioteca y las sucesivas relecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cumbres borrascosas (edición especial conmemorativa) (Ediciones Conmemorativas) ofrece otra presentación de la misma obra de Emily Brontë, mientras que esta edición destaca por sus cantos pintados. Cumbres borrascosas (Clásicos románticos) pertenece a una colección identificada con el romance; la diferencia de esta edición reside en su encuadernación de tapa dura y su tratamiento decorativo.",
+      "texto": "Cumbres borrascosas (CLASICOS) y Cumbres borrascosas (Clásicos románticos) comparten obra y autoría con esta edición. La diferencia identificable está en la presentación del ejemplar, que aquí incorpora cantos pintados y encuadernación rígida.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "edicion"
+        "formato_edicion"
       ],
       "enlaces": [
+        "isbn-9791399060812",
+        "isbn-9791370311360",
         "isbn-9788491056645",
         "isbn-9788466391139",
-        "isbn-9791370311360"
+        "isbn-9788491055280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d4e1f0abeca3919",
+  "fuente_hash": "978f9190901f0e4b",
   "origen": "chatgpt-web"
 }

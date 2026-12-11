@@ -4,49 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novela de Jane Austen encaja con lectores juveniles interesados en las historias románticas y los clásicos literarios. Queda fuera de las preferencias de quienes buscan géneros como la fantasía o el thriller.",
+      "texto": "Encaja con lectores interesados en el romance clásico y con jóvenes que desean acercarse a la narrativa de Jane Austen. Sus 432 páginas y su condición de clásico la alejan de las lecturas infantiles breves, mientras que las ilustraciones aportan un componente visual a la edición.",
       "evidencias": [
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición coleccionista de Molino incorpora un prólogo e ilustraciones originales junto al texto de Jane Austen. Se publicó en castellano el 2024-11-28 y se identifica mediante el ISBN 9788427246348.",
+      "texto": "La edición coleccionista de Molino incorpora un prólogo y las ilustraciones originales de la obra. Publicada el 28 de noviembre de 2024, reúne 432 páginas en castellano, presenta una encuadernación en tapa dura y se identifica mediante el ISBN 9788427246348.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "idioma",
         "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para un volumen de 432 páginas. Su presentación física responde a usos como la conservación en una biblioteca personal, la relectura o el regalo.",
+      "texto": "La tapa dura responde al carácter coleccionista de esta edición de 432 páginas, que incorpora ilustraciones originales y un prólogo. Su presentación física permite apreciar el contenido gráfico y conservar el volumen como parte de una biblioteca de clásicos o destinarlo a un regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma (Pocket) comparte autoría con esta novela de Jane Austen, pero corresponde a otra obra presentada bajo una denominación editorial de bolsillo. Frente a esa presentación, la edición coleccionista de Molino incorpora materiales complementarios como el prólogo y las ilustraciones originales.",
+      "texto": "Emma: Edición especial con cantos tintados (Alianza Clásicos) comparte autoría y temática romántica con esta obra. Ambas publicaciones ofrecen elementos propios de una edición de colección, aunque aquella distingue su presentación mediante los cantos tintados y esta incorpora un prólogo y las ilustraciones originales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "categorias",
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387752606",
-        "isbn-9788491057345"
+        "isbn-9791399290813",
+        "isbn-9791370094430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "448176a0cee88719",
+  "fuente_hash": "05669ae0d55ab071",
   "origen": "chatgpt-web"
 }

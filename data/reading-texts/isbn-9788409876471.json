@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ingrediente secreto está dirigido al público infantil y se presenta en un volumen de 32 páginas. Por su extensión, se presta a sesiones de lectura cortas, mientras que quienes buscan novelas juveniles largas encontrarán aquí una propuesta de dimensiones distintas.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El ingrediente secreto se publica en tapa dura, con 32 páginas en castellano. La encuadernación rígida facilita conservar el libro en una biblioteca infantil y manejarlo en lecturas compartidas, además de ofrecer una presentación física para regalar.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El ingrediente secreto y 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, se sitúan en el ámbito de las lecturas infantiles. El primero tiene 32 páginas y está firmado por Saioa López Rico y Agustina Mattar, mientras que el segundo anuncia historias breves de humor y tiene una autoría diferente.",
+      "texto": "El ingrediente secreto encaja con lectores de Infantil y juvenil que buscan un álbum corto para leer acompañado. Con 32 páginas en tapa dura, de Saioa López Rico y Agustina Mattar, pide lectura pausada y no encaja si se busca capítulo largo o trama autónoma.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "afines_catalogo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El ingrediente secreto solo está en Tapa dura, con 32 páginas y edición de Saioa López Rico publicada el 2026-12-19. La tapa dura aguanta la lectura repetida y el préstamo en casa, mantiene plano el álbum para ver la ilustración y funciona bien como regalo para Infantil y juvenil.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si compara con 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, ambos están en infantil pero aquel explica porqués y este de Saioa López Rico y Agustina Mattar narra con título propio. Frente a 100 juegos divertidos - el fútbol, de BALLON, comparte franja infantil y formato breve, pero aquel es actividad y este es álbum de ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788427256774"
+        "isbn-9788353755235",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7876bc002f4c1089",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

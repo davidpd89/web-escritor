@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cóbraselo caro / Make Him Pay Dearly se dirige a lectores adultos que buscan narrativa contemporánea de extensión breve. La obra de Élmer Mendoza tiene 96 páginas, por lo que se diferencia de las novelas largas y no responde a la búsqueda de un ensayo o una lectura infantil.",
+      "texto": "Se dirige a lectores de narrativa contemporánea que prefieren obras de extensión reducida. Sus 96 páginas ofrecen una alternativa a las novelas largas para quienes disponen de poco tiempo de lectura o desean alternar títulos de diferente extensión.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cóbraselo caro / Make Him Pay Dearly puede leerse en tapa blanda o Kindle, y también está disponible como audiolibro. Sus 96 páginas hacen que la edición física sea manejable, mientras que Kindle permite llevar la lectura en el móvil y el audiolibro ofrece la alternativa de escucharla.",
+      "texto": "La tapa blanda reúne 96 páginas en castellano, una extensión que facilita transportar el ejemplar físico. La edición Kindle permite leer desde dispositivos compatibles sin llevar el volumen encima. El audiolibro ofrece la posibilidad de seguir la narración durante desplazamientos o actividades que dificultan la lectura visual.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sirena y el jubilado (Hispánica) comparte autoría con Cóbraselo caro / Make Him Pay Dearly. Ambas obras pertenecen a la producción narrativa de Élmer Mendoza, pero la primera desarrolla expresamente una intriga política relacionada con los feminicidios en México, mientras que la segunda ofrece una lectura de 96 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387975777"
       ]
     }
   ],

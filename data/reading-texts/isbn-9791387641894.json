@@ -4,22 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aviarium (EL CHICO AMARILLO) se orienta al público infantil interesado en libros de divulgación científica. Su clasificación combina contenidos infantiles y ciencia, de modo que se aparta de las novelas juveniles centradas en conflictos de ficción y de los manuales especializados para adultos.",
+      "texto": "Encaja con lectores infantiles que disfrutan del cómic y sienten curiosidad por las ciencias naturales. Su combinación de divulgación científica y formato gráfico responde menos a quienes buscan una novela escrita íntegramente en prosa o un manual científico especializado.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aviarium (EL CHICO AMARILLO) está disponible en tapa dura, con 96 páginas en castellano. La edición de Impedimenta reúne el contenido en un volumen de cubierta rígida que puede guardarse y consultarse repetidamente sin recurrir a una pantalla.",
+      "texto": "La encuadernación en tapa dura aporta rigidez y protección a las 96 páginas de esta obra gráfica. Es un formato adecuado para conservar el ejemplar en una biblioteca infantil, compartirlo en casa o entregarlo como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aviarium (EL CHICO AMARILLO) comparte la orientación hacia la divulgación infantil con Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros). La diferencia está en la presentación: Dominic Couzens emplea el formato de novela gráfica, mientras que el libro de Hélène Druvert incorpora troquelados.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387664763"
       ]
     }
   ],

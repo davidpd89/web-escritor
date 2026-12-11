@@ -4,46 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles y adultos interesados en el manga fantástico, las leyendas japonesas y los romances sobrenaturales. Su estructura de cuentos independientes se ajusta menos a quienes buscan una única aventura desarrollada a lo largo de todo el volumen.",
+      "texto": "Encaja con quien disfruta de la fantasía y del cómic en manga a todo color con historias cortas. El amante de la flor del ciruelo, de OKU, presenta romances con seres inhumanos y viajes de monjes por paraísos, en una recopilación de cuentos con alegría, tristeza y amor. No encaja si se busca una novela extensa, son 164 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El amante de la flor del ciruelo propone una lectura episódica de fantasía basada en la tradición narrativa japonesa. Reúne historias en las que las relaciones sentimentales, los seres sobrenaturales y los espacios extraordinarios adquieren forma mediante el lenguaje visual del manga.",
+      "texto": "Propone una lectura de cómic y novela gráfica y fantasía en formato manga a todo color. OKU, autor de Samura, traslada historias transmitidas entre generaciones a imágenes fabulosas. La obra funciona como recopilación de cuentos donde alegría, tristeza y amor aparecen en episodios independientes.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 164 páginas de manga a todo color. El soporte físico permite apreciar la composición de las viñetas y distribuir la lectura según los distintos cuentos que integran la recopilación.",
+      "texto": "Solo está en tapa blanda, con 164 páginas. El formato blando deja ver bien el color de Kibook Ediciones y facilita leer un cuento cada vez. Al ser corto, cabe entero en una mochila y se lee en una tarde.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Blancanieves y otros cuentos (Austral Intrépida) el interés por los cuentos tradicionales y la fantasía. El amante de la flor del ciruelo se distingue por reunir relatos de origen japonés presentados mediante el manga en color.",
+      "texto": "Se puede comparar con Antología de la literatura fantástica: 45 (Pocket) y con Atelier OF Witch hat special stories. La primera también reúne relatos fantásticos de varios autores, pero es texto sin ilustración y El amante de la flor del ciruelo es manga a todo color; la segunda comparte formato de cómic y fantasía, pero es una serie continuada y este título ofrece cuentos independientes.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788408299837"
+        "isbn-9788435017947",
+        "isbn-9791388495236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "025ab59e73286df8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

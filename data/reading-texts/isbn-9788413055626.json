@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413055626",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que buscan conocer los símbolos y las creencias mitológicas de los pueblos indígenas de América. Su enfoque temático encaja menos con quienes prefieren relatos de ficción protagonizados por personajes mitológicos o manuales de prácticas espirituales.",
+      "texto": "Encaja con lectores interesados en interpretar los símbolos y las creencias presentes en las tradiciones indígenas de América. Su enfoque mitológico responde a una curiosidad cultural y religiosa, distinta de la búsqueda de una narración fantástica inspirada en leyendas indígenas o de una cronología histórica del continente.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 215 páginas en una edición física para leer y consultar los temas de simbolismo y mitología. Kindle permite acceder al libro desde el móvil o un lector electrónico, sin necesidad de llevar el ejemplar en papel.",
+      "texto": "La edición en tapa blanda contiene 215 páginas y permite realizar anotaciones al margen durante el estudio de los símbolos mitológicos. En Kindle, los marcadores digitales facilitan recuperar pasajes para comparar conceptos, mientras que el tamaño de letra ajustable permite adaptar la lectura a distintas pantallas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas ofrece otro acercamiento cultural a las manifestaciones religiosas. Frente al interés de Daniel G. Brinton por los símbolos y mitos indígenas americanos, Fernando Galtier Martí y Francisco José Galante Gómez centran su obra en las expresiones artísticas y festivas de la tradición cristiana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484654650"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1786f97c224c021",
+  "fuente_hash": "72cc92e99ff8c386",
   "origen": "chatgpt-web"
 }

@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que siguen a Soledad Morillo Belloso y buscan una lectura breve en castellano. No encaja con quien busca poesía, ensayo o una novela extensa de cientos de páginas.",
+      "texto": "La Mantuana de Soledad Morillo Belloso encaja con quien busca Novela histórica en castellano y quiere una lectura breve de 96 páginas de Lulu Press, Inc., publicada el 18 de mayo de 2010. No encaja con quien quiere otro género distinto de Novela histórica o necesita una novela extensa de varios cientos de páginas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, La Mantuana ocupa 96 páginas y se lee de una sentada, fácil de guardar en el bolso y de prestar. Al ser la única presentación disponible, no hay que decidir entre digital o tapa dura.",
+      "texto": "En Tapa blanda, La Mantuana reúne sus 96 páginas en un formato ligero que cabe en cualquier bolso. En 【entity-Kindle¦canonical_name=Kindle】 se lee entero en el móvil y se puede consultar sin peso.",
       "evidencias": [
-        "formatos_disponibles",
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bitácora de una escribidora, de Soledad Morillo Belloso, coincide en autoría con La Mantuana, por lo que mantiene voz y enfoque, pero con distinto título y proyecto. Más que amor, frenesí, de Soledad Morillo Belloso, también del mismo autor, se distingue por ser otra obra de su catálogo y no esta historia de 96 páginas.",
+      "texto": "Con Bitácora de una escribidora comparte autora, Soledad Morillo Belloso, pero La Mantuana se mueve en Novela histórica mientras la otra es obra de la misma autora con otro enfoque. Respecto a Más que amor, frenesí, también de Soledad Morillo Belloso, la coincidencia es de autoría, la diferencia está en el tema y el tono que cada título propone.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9780557781805",
@@ -38,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afe38a1515f56b7d",
+  "fuente_hash": "64cdd614b4b2879d",
   "origen": "meta-web"
 }

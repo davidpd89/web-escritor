@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788410647329",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Narnia: El sobrino del mago (el libro de la película) se dirige a lectores interesados en la fantasía y en relatos que incorporan cuestiones de religión y espiritualidad. Su clasificación también incluye el terror, por lo que encaja menos con quienes buscan exclusivamente historias realistas y ajenas a lo sobrenatural.",
+      "texto": "Encaja con quien quiere empezar Las crónicas de Narnia por el primer libro, con un anillo mágico, una hechicera y la creación de Narnia por Aslan. No encaja con quien busca realismo contemporáneo sin magia ni con quien evita relatos con trasfondo de religión y espiritualidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Narnia: El sobrino del mago (el libro de la película) está disponible en tapa blanda, con 192 páginas en castellano. Esta edición permite leerlo en papel, llevarlo en una mochila y conservar el ejemplar en una biblioteca personal.",
+      "texto": "Solo está en Tapa blanda, con 192 páginas en la edición de Harperkids en castellano, ligero para llevar y para leer por entregas. Ese acabado en rústica encaja con el uso escolar y con la relectura del Libro 1 antes de seguir la serie.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
         "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cómo orar: Reflexiones y ensayos comparte autor con Narnia: El sobrino del mago (el libro de la película) pero es un ensayo breve sobre oración y no un relato fantástico. La abolición del hombre: El peligro del progreso sin principios también es del mismo autor y discute ideas, frente a este origen de Narnia con dos amigos y un león que despierta un mundo nuevo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9781400233427",
+        "isbn-9781400351466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "004d0d64616e3226",
-  "origen": "chatgpt-web"
+  "fuente_hash": "721fb5066bdc3366",
+  "origen": "meta-web"
 }

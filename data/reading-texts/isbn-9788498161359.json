@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o consulta textos de derecho, historia y poder y política y necesita la letra de Constitución de las Provincias Unidas del Centro de América: 37 (Leyes), de Varios autores. No encaja con quien busque novela, ensayo comentado o guía didáctica, porque son 68 páginas de articulado.",
+      "texto": "Encaja con lectores de Constitución de las Provincias Unidas del Centro de América: 37 (Leyes), de Varios autores, interesados en derecho, historia y poder y política. Con 68 páginas en tapa blanda de Linkgua Ediciones, es manejable para consulta y estudio; no encaja con quien busque novela o relato de ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda en Linkgua Ediciones, con 68 páginas en castellano, un volumen fino que se subraya y transporta sin peso. Ese formato de Constitución de las Provincias Unidas del Centro de América: 37 (Leyes) permite tener a mano el texto de derecho, historia y poder y política para consulta rápida en clase o biblioteca.",
+      "texto": "En esta ficha figura solo Tapa blanda en formatos_disponibles, edición de Linkgua Ediciones de Constitución de las Provincias Unidas del Centro de América: 37 (Leyes), de Varios autores. Con 68 páginas y encuadernación blanda, se lleva en bolsa y permite subrayado y anotaciones sin cuidado especial. Al ser breve, sirve como volumen de consulta en mesa y no exige atril.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
         "titulo",
-        "categorias"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Constituciones fundacionales del Perú: 49 (Leyes), de Varios autores, y a Constitución de La Gran Colombia de 1821: 36 (Leyes), de Varios autores, en ser constituciones americanas en la misma colección Leyes de Linkgua Ediciones. Se diferencia en el ámbito territorial centroamericano frente al peruano y grancolombiano.",
+      "texto": "Frente a Constitución de La Gran Colombia de 1821: 36 (Leyes), comparte autoría de Varios autores y colección de Linkgua Ediciones, pero cambia de ámbito centroamericano a grancolombiano. Frente a Constituciones fundacionales del Perú: 49 (Leyes), también reúne textos normativos históricos, con otro territorio y periodo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788498161427",
@@ -40,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0888e4ba5bc4ae49",
+  "fuente_hash": "dc0cd908628d158e",
   "origen": "meta-web"
 }

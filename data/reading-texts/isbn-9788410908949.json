@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ritual de vida se sitúa en la narrativa contemporánea y se dirige a lectores que buscan obras de este género. Su clasificación lo diferencia de los libros concebidos principalmente como manuales prácticos, ensayos históricos o relatos de fantasía.",
+      "texto": "Ritual de vida encaja con lectores que buscan narrativa contemporánea en castellano y disponen de tiempo para una lectura extensa. Sus 478 páginas se ajustan menos a quienes prefieren relatos breves o libros que puedan terminar en pocas sesiones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ritual de vida se publica en tapa blanda, con 478 páginas reunidas en un único volumen. La edición de Editorial Letra Minúscula permite leer la obra en papel y conservarla en una biblioteca personal, con una encuadernación flexible frente a las cubiertas rígidas.",
+      "texto": "La versión Kindle evita transportar un volumen de 478 páginas y permite adaptar el tamaño de letra durante sesiones prolongadas. La tapa blanda ofrece una alternativa física para quienes prefieren utilizar marcapáginas y realizar anotaciones directamente sobre el papel.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ritual de vida y (A)típicas ofrecen alternativas dentro de la narrativa contemporánea en español. Una diferencia entre ambas obras es su autoría: la primera está firmada por Lázaro García, mientras que la segunda reúne a Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7651f6c5340c0299",
+  "fuente_hash": "83331dd73073a428",
   "origen": "chatgpt-web"
 }

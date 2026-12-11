@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791388364266",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Crash (Literaturas) encaja con lectores de misterio que prefieren dedicar varias sesiones a una misma obra. Sus 600 páginas se alejan de lo que busca quien prefiere relatos breves o lecturas de una tarde.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 600 páginas en un único volumen. La cubierta flexible favorece una lectura prolongada en casa, aunque su extensión merece tenerse en cuenta si se pretende llevar el libro a diario.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) comparte autor y género con Crash (Literaturas). La diferencia editorial está en el acabado de los cantos del primero frente a la presentación en tapa blanda del segundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788466353991"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f1535c2aa591346d",
+  "origen": "chatgpt-web"
+}

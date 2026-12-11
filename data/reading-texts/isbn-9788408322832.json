@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles que buscan fantasía con romance y aventuras, Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción) combina esos géneros en una misma obra. Su orientación fantástica lo aleja de las novelas centradas exclusivamente en relaciones románticas realistas.",
+      "texto": "Encaja con lectores juveniles interesados en novelas que combinan fantasía, aventuras y relaciones románticas. Su pertenencia al romantasy la diferencia tanto de las historias sentimentales realistas como de las novelas fantásticas en las que el componente amoroso carece de protagonismo.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Crossbooks se presenta en tapa dura con cantos tintados, un acabado destacado en el propio título. Reúne 560 páginas en castellano y lleva el ISBN 9788408322832, que permite identificar esta presentación concreta frente a otras versiones de la obra.",
+      "texto": "La edición de Crossbooks combina la encuadernación en tapa dura con cantos tintados, un acabado decorativo que aporta color a los bordes exteriores de las páginas. Contiene 560 páginas en castellano y fue publicada en julio de 2026. El título identifica esta entrega como el n.º 2 de Fuego y metal.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
         "idioma",
-        "isbn13"
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de Fuego y metal 2. Light Wielder: Edición con cantos tintados (Ficción). Sus 560 páginas forman un volumen físico de cierta extensión, mientras que los cantos tintados aportan un detalle exterior relevante para quienes conservan o regalan libros.",
+      "texto": "La tapa dura reúne 560 páginas y conserva los cantos tintados como parte del acabado físico del ejemplar. La encuadernación rígida protege el bloque de páginas durante su conservación en la estantería, mientras que la extensión y el tipo de cubierta condicionan su transporte frente a formatos más ligeros.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde nace la noche (Romantasy) y El fin del amanecer: Etérlume libro 1 (Romantasy) comparten con la novela de Rachel Schneider la combinación de fantasía y romance. La obra de Mei Segura se identifica en su título como el inicio de Etérlume, mientras que la de Rachel Schneider corresponde al n.º 2 de Fuego y metal y presenta un acabado con cantos tintados.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445018798",
+        "isbn-9791387739409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a24137197fde17a2",
+  "fuente_hash": "52407a72819c9168",
   "origen": "chatgpt-web"
 }

@@ -4,48 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro infantil de temática navideña para niños y niñas que disfrutan de los cuentos con elementos desplegables. Papá Noel y las figuras pop-up concentran la experiencia de lectura; por su extensión de 8 páginas, no está orientado a quienes buscan una narración larga.",
+      "texto": "Encaja con quien busca un libro de Navidad en castellano para niños y niñas muy pequeños, con 8 páginas y lectura en voz alta. No encaja con quien quiera un cuento largo o una novela, porque es un pop-up breve incluido en poesía, infantil.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee pasando las páginas y observando los elementos pop-up que aparecen en cada una. Las 8 páginas permiten recorrer el cuento en una sesión breve, detenerse en los desplegables y volver a abrirlos durante posteriores lecturas.",
+      "texto": "Se juega abriendo cada página para desplegar el Pop-Up que anuncia el título, con Papá Noel como motivo central. Con 8 páginas en tapa dura, la interacción es levantar, mirar y volver a cerrar en cada escena.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Kids es de tapa dura y contiene 8 páginas con elementos pop-up en cada una. Su formato físico permite desplegar las figuras durante la lectura y conservar el cuento como objeto para compartir, especialmente en las fechas navideñas.",
+      "texto": "En tapa dura, las 8 páginas con Pop-Up en cada página resisten mejor la manipulación y se sostienen de pie al abrirse. Es el único formato, pensado para uso en mesa y no para lectura en móvil.",
       "evidencias": [
-        "edicion",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) también propone lecturas infantiles breves, pero se centra en historias de humor. El libro de Dania Florino se distingue por su temática navideña y por incorporar elementos pop-up en todas sus páginas.",
+      "texto": "Frente a 100 juegos divertidos - el fútbol y 100 juegos divertidos- princesas y unicornios, que proponen actividades con una temática concreta, este título es un cuento navideño con Pop-Up en cada página y 8 páginas en total. Coincide en público infantil y tapa dura, pero difiere en que no es un libro de juegos, sino un relato breve de Dania Florino.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788427256774"
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8f0631a1549ab9b0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

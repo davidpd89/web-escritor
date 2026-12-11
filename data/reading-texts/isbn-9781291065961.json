@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de biografías y memorias que siguen relatos personales en primera persona firmados por Nuria Garcia Cuevas. No encaja con quien busque un manual o una obra de divulgación científica.",
+      "texto": "Encaja con quien busca relatos de vida publicados en castellano en tapa blanda. Delamalaz, de Nuria Garcia Cuevas, se presenta con 206 páginas dentro de biografías y memorias. No encaja con quien quiere narrativa de ficción o manuales de empresa.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 206 páginas ofrecen un volumen de longitud media, cómodo para lectura continuada y para guardar en estantería. Es el único formato disponible, con edición de Lulu.com en castellano.",
+      "texto": "La edición disponible es tapa blanda, de Lulu.com, con 206 páginas. Ese formato facilita la lectura seguida y el préstamo entre lectores de memorias.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "\"Saben que lo sé todo\": Mi vida en \"Françafrique\" y 1 de 700. Mi historia comparten con delamalaz el encuadre de biografías y memorias centrado en vivencias propias. Difieren en protagonistas y contexto, manteniendo el mismo tipo de relato autobiográfico.",
+      "texto": "Frente a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", ambos son memorias, pero Delamalaz, de Nuria Garcia Cuevas, es un testimonio firmado por una sola autora. Comparado con 1 de 700. Mi historia, coincide en el enfoque autobiográfico y se diferencia en ámbito y extensión, con 206 páginas en este caso.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9782315023707",
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9952bcf7281f3a73",
+  "fuente_hash": "8298b679abd6edc5",
   "origen": "meta-web"
 }

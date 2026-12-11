@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición de Peter Pan (edición especial con cantos tintados) (Literatura ilustrada) se dirige a lectores de clásicos infantiles que también aprecian el diseño del libro. Por su orientación literaria e ilustrada, encaja menos con quienes buscan actividades prácticas o libros de aprendizaje musical.",
+      "texto": "Se dirige a lectores infantiles interesados en las aventuras fantásticas y en los clásicos acompañados de ilustraciones. Sus 248 páginas corresponden a una lectura más extensa que la de un cuento breve pensado para una sola sesión.",
       "evidencias": [
+        "categorias",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos tintados, las ilustraciones y la encuadernación en tapa dura distinguen esta edición especial. Publicada por Lunwerg Editores en julio de 2026, reúne 248 páginas en castellano y acredita a J. M. Barrie y Lady Desidia.",
+      "evidencias": [
+        "titulo",
+        "formato_edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura protege las 248 páginas de esta edición ilustrada durante su manipulación y conservación. Los cantos tintados añaden un elemento visual al ejemplar físico, tanto para regalarlo como para incorporarlo a una colección de clásicos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La edición de Lunwerg Editores combina tapa dura, cantos tintados y una presentación vinculada a la literatura ilustrada. Publicada en castellano, reúne 248 páginas y acredita a J. M. Barrie y Lady Desidia, rasgos que permiten identificar esta versión concreta.",
+      "modulo": "lecturas_afines",
+      "texto": "Cornelia Circus 1 - Escuela de Acrobacias: Aventuras y volteretas a la luz de las estrellas (Circo Mágico) comparte el componente de aventura y fantasía. Mientras esta obra de Alena Pons sitúa su propuesta alrededor del circo y las acrobacias, Peter Pan (edición especial con cantos tintados) (Literatura ilustrada) recupera un clásico infantil mediante una presentación ilustrada.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de Peter Pan (edición especial con cantos tintados) (Literatura ilustrada). Sus 248 páginas, los cantos tintados y la orientación ilustrada hacen que esta presentación física tenga interés tanto para conservarla en la biblioteca como para regalarla.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419688392"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "381b566a022d0725",
+  "fuente_hash": "ea21fe726315e24a",
   "origen": "chatgpt-web"
 }

@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niño de hojalata está dirigido al público infantil y trata el valor de los objetos desechados a través de una historia de ficción. Sus 32 páginas permiten abordar la reutilización y las segundas oportunidades de las cosas mediante una narración breve. No responde al planteamiento de un manual de reciclaje con instrucciones prácticas.",
+      "texto": "Para quien busca un álbum de 32 páginas sobre un niño nacido en un vertedero que encuentra tesoros donde otros ven basura. De Andrea Longarela, encaja con lectores de infantil que disfrutan historias de objetos olvidados y segundas vidas, y no con quien espera novela juvenil por capítulos.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias",
         "sinopsis_editorial"
@@ -14,34 +15,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Niño de hojalata está disponible en tapa dura y Kindle. La edición física de Destino Infantil & Juvenil reúne 32 páginas en cartoné, una presentación que facilita conservar el libro y compartir su lectura en papel. Kindle permite acceder a la misma obra desde un dispositivo compatible sin llevar el ejemplar físico.",
+      "texto": "Está en Tapa dura y Kindle, con 32 páginas en la edición de Destino Infantil & Juvenil. La tapa dura sin s/cub. (cartoné) resiste la manipulación y el regalo; el Kindle permite llevar las 32 páginas en el móvil.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Niño de hojalata y La chica que lanzaba versos al aire (Nube de Tinta) comparten la autoría de Andrea Longarela. Niño de hojalata es una historia infantil de 32 páginas sobre el valor de los objetos olvidados, mientras que el título de La chica que lanzaba versos al aire (Nube de Tinta) remite a los versos. Frente a Aprender a leer en la Escuela de Monstruos 24 - Dos artistas muy solistas, centrado en personajes que disfrutan cantando y actuando, Niño de hojalata trata la reutilización.",
+      "texto": "Frente a Cuando despierten las flores: Edición limitada a precio especial (Colección Especial), comparte autoría de Andrea Longarela pero cambia el público y la extensión. Frente a La chica que lanzaba versos al aire (Nube de Tinta), se diferencia por ser un álbum de 32 páginas en tapa dura centrado en un vertedero y no una novela juvenil.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788418050527",
-        "isbn-9791387724184"
+        "isbn-9788408320197",
+        "isbn-9788418050527"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c3de761e7810874",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

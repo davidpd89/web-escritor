@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413055589",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mitos de Babilonia y Asiria: Dioses, héroes y reyes entre el Tigris y el Éufrates (El velo de Isis) está orientado a lectores adultos interesados en las tradiciones mitológicas de estas civilizaciones. Su atención a las figuras divinas y heroicas lo diferencia de los libros centrados exclusivamente en la historia política o en las aventuras de personajes ficticios.",
+      "texto": "Encaja con lectores interesados en la mitología de Babilonia y Asiria, especialmente en sus divinidades, héroes y figuras de poder. Su perspectiva histórica y religiosa se ajusta menos a quienes buscan una novela de fantasía o una narración de aventuras protagonizada por personajes mitológicos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,28 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 452 páginas de la edición de Ediciones Nowtilus y permite leerlas en un volumen físico. Kindle evita transportar ese volumen y facilita la lectura desde dispositivos electrónicos compatibles. Para conservarlo en una estantería corresponde la edición impresa; para llevarlo en formato digital, Kindle.",
+      "texto": "La tapa blanda reúne 452 páginas y permite señalar pasajes o consultar nombres de personajes mitológicos durante la lectura. La edición Kindle facilita el transporte de una obra de esta extensión y permite ajustar el tamaño de letra para leer en dispositivos electrónicos.",
       "evidencias": [
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mitos de China y Japón: Dragones, dioses y paraísos del Extremo Oriente (El velo de Isis) comparte autor, Donald A. Mackenzie, y temática mitológica con Mitos de Babilonia y Asiria: Dioses, héroes y reyes entre el Tigris y el Éufrates (El velo de Isis). El primero se ocupa de tradiciones de China y Japón; el segundo, de Babilonia y Asiria. La comparación permite elegir según la civilización que interese estudiar.",
+      "texto": "Comparte autor y temática mitológica con Mitos de China y Japón: Dragones, dioses y paraísos del Extremo Oriente (El velo de Isis) y Mitos y leyendas de la India: Dioses védicos, el Mahabharata y el Ramayana (El velo de Isis). Las tres obras de Donald A. Mackenzie se distinguen por las tradiciones religiosas y culturales que estudian, con Babilonia y Asiria como protagonistas del presente volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413055633"
+        "isbn-9788413055633",
+        "isbn-9788413055640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "750b52c692c3ff84",
+  "fuente_hash": "7440a2c3d2ee39d8",
   "origen": "chatgpt-web"
 }

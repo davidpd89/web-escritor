@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791387969639",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En lugar de un lugar: 6 (Paragrafies) se dirige a lectores interesados en publicaciones relacionadas con el arte y el diseño. La obra de Constanza Brnčić encaja menos con quienes buscan manuales de economía o narraciones clasificadas como fantasía, pues su ámbito editorial es artístico.",
+      "texto": "Se dirige a lectores interesados en el ensayo vinculado al arte y al diseño que buscan una lectura de extensión reducida. Sus 136 páginas pertenecen a la colección Paragrafies y responden a un interés por la reflexión artística antes que por la ficción narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En lugar de un lugar: 6 (Paragrafies) se ofrece en tapa blanda, con 136 páginas en castellano. Su extensión facilita transportarlo y consultarlo en papel, mientras que la encuadernación flexible permite guardarlo junto a otras publicaciones de arte y diseño sin ocupar tanto espacio como una edición rígida equivalente.",
+      "texto": "La edición en tapa blanda reúne 136 páginas en castellano, una extensión que permite transportarla con facilidad. La encuadernación flexible resulta práctica para quienes acostumbran a subrayar pasajes de ensayo, incorporar anotaciones personales o alternar la lectura con otras obras sobre arte.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) el interés por la reflexión vinculada a las artes. El título de Richard Wagner y Miguel Ángel González Barrio delimita su atención a la creatividad musical, mientras que la obra de Constanza Brnčić se sitúa en el ámbito del ensayo sobre arte y diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea22b35acc0b8676",
+  "fuente_hash": "448d71f1adecbf93",
   "origen": "chatgpt-web"
 }

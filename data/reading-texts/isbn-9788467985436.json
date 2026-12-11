@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sweet home 07 está dirigido a lectores de cómic de terror interesados en historias de supervivencia, transformaciones monstruosas y amenazas dentro de espacios cerrados. Su combinación de ansiedad, escasez de recursos y peligro físico puede resultar inadecuada para lectores sensibles al horror.",
+      "texto": "Sweet home 07 encaja con lectores de cómic de terror interesados en la supervivencia colectiva y las transformaciones monstruosas. Se aleja de las historias de miedo más ligeras al incorporar la escasez de recursos y la desconfianza entre supervivientes.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,22 +13,33 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este volumen desarrolla un conflicto de supervivencia en Green Home, donde algunos residentes empiezan a transformarse y las provisiones disminuyen. Eunhyuk considera organizar una salida para conseguir suministros, una decisión que enfrenta el riesgo exterior con el deterioro de las condiciones dentro del edificio.",
+      "texto": "El terror combina la amenaza física de la monstruolización con la presión psicológica del aislamiento. La necesidad de conseguir alimentos y agua obliga a los personajes a reconsiderar la seguridad del edificio que les sirve de refugio.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sweet home 07 se presenta en tapa blanda, con 424 páginas en castellano publicadas por Norma Editorial. El formato permite leer físicamente las secuencias gráficas de este webtoon de terror y conservar el volumen junto a otros ejemplares de la colección.",
+      "texto": "La edición en tapa blanda reúne 424 páginas de narrativa gráfica. Su encuadernación flexible permite manejar un volumen extenso durante sesiones de lectura prolongadas y conservarlo junto a otras entregas del cómic.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "sinopsis_editorial"
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sweet home 03: 3 y Bastard vol.1 comparten la autoría de Carnby Kim y Youngchan Hwang con Sweet home 07. El primero permite acercarse a una entrega anterior de Sweet home, mientras que el segundo ofrece una obra distinta de la misma pareja creativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399071337",
+        "isbn-9788467978070"
       ]
     }
   ],

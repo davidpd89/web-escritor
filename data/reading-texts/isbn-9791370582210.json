@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de Marvel interesados en continuar una colección numerada y leer historias planteadas como preludio de otros acontecimientos. El título identifica el volumen como el n.º 03, un dato relevante para quienes prefieren comenzar las colecciones desde su primera entrega.",
+      "texto": "Encaja con lectores de cómics de ciencia ficción interesados en seguir colecciones numeradas y conocer los acontecimientos previos a un conflicto. Su planteamiento como preludio se ajusta menos a quienes buscan una historia completamente independiente.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,18 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda bunko, con 168 páginas en castellano. Su extensión permite leer esta entrega de Marvel premiere en un único tomo físico, con cubierta flexible para guardarlo junto a los demás volúmenes de la línea.",
+      "texto": "La tapa blanda en formato bunko reúne 168 páginas en castellano. La combinación de una extensión moderada y una cubierta flexible facilita transportar el volumen y alternar su lectura con otras entregas de la colección.",
       "evidencias": [
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
         "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Godzilla destruye el universo marvel comparte con este volumen la participación de Gerry Duggan. Hombre maravilla: luces, camara, accion también cuenta con este autor, aunque ambas obras presentan protagonistas distintos de los identificados en el título de esta entrega.",
+      "texto": "Comparte con Godzilla destruye el universo marvel y Hombre maravilla: luces, camara, accion la participación de Gerry Duggan. Frente a las historias centradas en los personajes que identifican esos títulos, este volumen se presenta como el preludio de un acontecimiento dentro de una colección numerada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -37,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "763c9458f5744421",
+  "fuente_hash": "3015765a2aaa6909",
   "origen": "chatgpt-web"
 }

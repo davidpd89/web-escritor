@@ -4,7 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esa lluvia que amansa y escuece encaja con lectores adultos interesados en historias de mujeres, desigualdad social y experiencias de vida marcadas por decisiones ajenas. La maternidad en solitario, la vocación religiosa y el desamparo forman parte de sus temas; no se dirige a quien busca una trama ligera o una narración centrada en el entretenimiento romántico.",
+      "texto": "Encaja con lector de narrativa contemporánea interesado en relatos de mujeres apoyados en entrevistas reales. Esa lluvia que amansa y escuece (Amarillo), de Andrea Mateos, con 166 páginas, resulta breve y directa para ese perfil. No encaja con quien busque fantasía, romance ligero o ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Esa lluvia que amansa y escuece (Amarillo) propone una lectura de narrativa contemporánea centrada en Luz Elena, madre abandonada con un niño, y María Juana, que ingresa en una orden religiosa. Andrea Mateos construye el relato a partir de entrevistas con protagonistas reales y del retrato de mujeres utilizadas como trofeo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,42 +25,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 166 páginas de Esa lluvia que amansa y escuece en un volumen físico ligero y manejable. Es la opción disponible para quien prefiere leer en papel, llevar el libro consigo o conservarlo en su biblioteca sin recurrir a un dispositivo electrónico.",
+      "texto": "En tapa blanda, Esa lluvia que amansa y escuece (Amarillo) ofrece 166 páginas fáciles de llevar y de leer del tirón. Es el formato disponible y se adapta a lectura en trayectos y a anotaciones rápidas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esa lluvia que amansa y escuece puede ponerse en relación con (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, dentro de la narrativa de autoría femenina presente en el catálogo. La diferencia documentada está en la autoría: Andrea Mateos firma esta novela, construida a partir de entrevistas con sus protagonistas, mientras que el otro título está firmado por dos autoras. También figura 13 Elefantes Rosados, de Gaba Agudo Adriani, como otra referencia de lectura dentro de este catálogo.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que también retrata experiencias femeninas, Esa lluvia que amansa y escuece (Amarillo) sitúa la acción en un contexto colombiano de mitad de siglo. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, comparte sello de narrativa contemporánea, pero con base documental diferente.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9789801883333"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Esa lluvia que amansa y escuece presenta una narración social construida mediante testimonios de mujeres reales. Las experiencias de sus protagonistas permiten abordar la maternidad en solitario, la elección de una vocación religiosa y las desigualdades que atraviesan la vida femenina en la sociedad colombiana de la segunda mitad del siglo XX.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "isbn-9791388058615"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "796c4020cc5c8a0e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

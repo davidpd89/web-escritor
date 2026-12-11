@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788426402035",
+  "familia": "practico",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca cómic y novela gráfica de 【entity-Agustina Guerrero¦canonical_name=Agustina Guerrero】 sobre biografías y memorias y familia y crianza, contado en primera persona. No encaja con quien quiere novela extensa o ensayo sin dibujo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa blanda según formatos_disponibles, en la edición Tapa blanda · Lumen de 160 páginas en castellano. Con 160 páginas y formato tapa-blanda ilustrado, se hojea con una mano, ocupa poco en bolso y conserva el dibujo en papel. Al pertenecer a cómic y novela gráfica, biografías y memorias y familia y crianza, la edición en papel permite ver las páginas a doble vista y el préstamo entre dos lectoras.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "formato_edicion",
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El viaje (La Volátil) (Lumen Gráfica), comparte autora, formato Lumen Gráfica y enfoque autobiográfico de La Volátil. Con La compañera (La Volátil) (Lumen Gráfica) coincide en tono y en el universo de la misma serie, aunque cada volumen aborda una etapa distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788426407559",
+        "isbn-9788426411013"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "059d28b745a982d0",
+  "origen": "meta-web"
+}

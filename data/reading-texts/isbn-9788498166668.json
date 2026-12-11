@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788498166668",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Constitución cubana de 2019: 166 (Leyes), de Varios autores, encaja con quien necesita el texto legal en 128 páginas para consulta o estudio comparativo. No encaja con quien espera memorias personales, aunque la editorial la incluye también en biografías y memorias.",
+      "texto": "Para quien necesita el texto de Constitución cubana de 2019: 166 (Leyes), de Varios autores, para consulta o estudio. Entra en Derecho y su lectura es normativa, con 128 páginas de articulado, no una biografía al uso; no encaja con quien busca relato o ensayo divulgativo.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible solo en Tapa blanda, en la edición de Linkgua Ediciones en castellano. Con 128 páginas, se maneja como cuaderno de referencia rápida y se archiva junto a otros títulos de Leyes.",
+      "texto": "Solo consta Tapa blanda en formatos_disponibles. Con 128 páginas, es un volumen ligero para subrayar y llevar a clase, y la edición de Linkgua Ediciones en tapa blanda facilita el manejo del texto legal.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si comparas con Constitucion Español, La.:Version Lectura Facil, de Varios autores, ambos recogen constituciones pero este último ofrece versión en lectura fácil. Frente a Constitución de La Gran Colombia de 1821: 36 (Leyes), de Varios autores, cambian país y momento histórico, aunque comparten autoría de Varios autores y colección de Leyes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410167360",
+        "isbn-9788498161342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b70814b43518431",
+  "fuente_hash": "a2e8d84690a3baa4",
   "origen": "meta-web"
 }

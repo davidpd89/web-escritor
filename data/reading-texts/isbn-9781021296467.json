@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la historia de las instituciones religiosas y las acusaciones formuladas contra ellas. Su atención a adulterios, asesinatos, regicidios y envenenamientos lo aleja de una lectura devocional o de una introducción general a las creencias religiosas.",
+      "texto": "Se dirige a lectores interesados en las controversias históricas relacionadas con los jesuitas y las posturas críticas hacia las instituciones religiosas. Su perspectiva acusatoria se aleja de los intereses de quienes buscan una lectura devocional o una introducción a la espiritualidad cristiana.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la historia de una orden religiosa desde una perspectiva acusatoria, centrada en presuntas conductas inmorales y criminales. El planteamiento recorre su trayectoria desde la fundación y concede especial atención a los adulterios, asesinatos, regicidios y envenenamientos que le atribuye.",
+      "texto": "Examina la trayectoria de los jesuitas desde su fundación mediante un planteamiento abiertamente acusatorio. El título atribuye a la institución conductas delictivas y transgresiones morales, elementos que definen el carácter polémico de la obra y deben distinguirse de los hechos históricos acreditados.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -20,17 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 210 páginas en castellano publicadas por Legare Street Press. Su extensión permite abordar el texto por apartados y volver a los episodios históricos mencionados sin manejar un volumen especialmente largo.",
+      "texto": "La edición física en tapa blanda tiene 210 páginas y está escrita en castellano. Su extensión permite abordar el contenido en varias sesiones y utilizar el ejemplar para señalar los pasajes dedicados a las acusaciones contra la institución religiosa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el estudio histórico de organizaciones religiosas con A Cristo por María: Cofradía del Descendimiento de la Cruz y Lágrimas de Nuestra Señora (1939-2014). La diferencia reside en el objeto de estudio: Ignacio De Lozoya adopta una postura acusatoria hacia los jesuitas, mientras que el otro libro delimita su contenido a la trayectoria de una cofradía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788484654629"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d072dceb111dfccf",
+  "fuente_hash": "88a7e94cdadabd62",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Regalo del mar / Gift from the Sea se dirige a lectores adultos interesados en obras vinculadas a las memorias y la escritura personal. Su clasificación editorial lo sitúa fuera de la novela de ficción y de los relatos de aventuras, por lo que responde a una expectativa de lectura diferente.",
+      "texto": "Encaja con lectores interesados en el ensayo de carácter personal y en la literatura vinculada a las memorias. Su extensión de 120 páginas responde a quienes buscan una obra breve de no ficción, frente a quienes prefieren una novela con una trama desarrollada.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Regalo del mar / Gift from the Sea se publica en tapa blanda y tiene 120 páginas. La edición en castellano de Penguin Random House Grupo Editorial ofrece un volumen físico de extensión breve, adecuado para transportarlo y retomar la lectura sin depender de dispositivos.",
+      "texto": "La edición en tapa blanda reúne 120 páginas en castellano, una extensión que permite llevar el ejemplar durante desplazamientos sin cargar con un volumen extenso. El soporte impreso también facilita marcar fragmentos y recuperarlos posteriormente para una segunda lectura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias breves sobre diseño, de Cristóbal Páez, comparte con la obra de Anne Morrow Lindbergh su pertenencia a la literatura de no ficción. Sus intereses son distintos: el primero se centra en el diseño, mientras que Regalo del mar / Gift from the Sea se sitúa entre el ensayo y la escritura de carácter personal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b635d38395d53ea2",
+  "fuente_hash": "61ad88ced51eacb2",
   "origen": "chatgpt-web"
 }

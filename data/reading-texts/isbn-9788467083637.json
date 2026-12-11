@@ -4,47 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo solo quería escribir algunos domingos encaja con lectores que disfrutan de los textos personales sobre experiencias cotidianas y prefieren un lenguaje cercano. Su origen en la correspondencia electrónica lo acerca menos a quienes buscan una novela de acción o una trama de suspense.",
+      "texto": "Para quien sigue newsletters y quiere leer textos breves del día a día sin vocabulario académico. No encaja con quien espere una novela con trama continua o un manual sobre cómo escribir.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Marco Junca propone una lectura vinculada a la escritura personal y al intercambio de textos por correo electrónico. El interés recae en la observación de lo cotidiano desde una voz que prescinde del registro académico y establece una relación cercana con el lector.",
+      "texto": "Es una colección de textos breves nacidos de newsletters, de 240 páginas en tapa dura sin sobrecubierta editada por Editorial Espasa. Marco Junca parte de un correo de domingo por la mañana dirigido a poca gente y sigue con apuntes de lo cotidiano, sin vocabulario académico ni pretensiones intelectuales.",
       "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en cartoné, sin sobrecubierta, reúne 240 páginas y ofrece una encuadernación rígida para conservar el volumen o regalarlo. Kindle permite trasladar al dispositivo electrónico una lectura cuyo origen está precisamente en la comunicación escrita digital.",
+      "texto": "Está en tapa dura y Kindle, con 240 páginas. La tapa dura sin sobrecubierta resiste la lectura por entregas y queda bien como regalo; en Kindle los textos breves se leen en ratos cortos en el móvil.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "40 microrrelatos covidianos: Cuarentena de microrrelatos, de Hernan Eliseo Becerra Salazar, permite comparar distintas formas de abordar experiencias cotidianas mediante textos literarios. Mientras esta obra delimita su temática a la cuarentena, Marco Junca parte de una correspondencia electrónica dominical centrada en asuntos del día a día.",
+      "texto": "Comparado con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, ambos son colecciones de relatos, pero Yo solo quería escribir algunos domingos parte de correos cotidianos y no de temática navideña. Uno busca lo estacional, el otro lo habitual del domingo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9781304312587"
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f16d7943ff069d69",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

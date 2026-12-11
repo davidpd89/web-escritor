@@ -4,39 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta novela de Alejandra Beneyto se orienta a lectores de romance y narrativa contemporánea que buscan una obra extensa. Sus 536 páginas y su clasificación romántica la diferencian de las lecturas centradas en fantasía, investigación criminal o aventuras.",
+      "texto": "Encaja con lectores que buscan narrativa romántica contemporánea de extensión considerable. Sus 536 páginas se ajustan menos a quienes prefieren historias de amor breves o lecturas que puedan terminar en una tarde.",
       "evidencias": [
-        "autores",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Crossbooks se caracteriza por sus cantos tintados, un acabado decorativo señalado en el propio título. Se publica en tapa blanda, con 536 páginas en castellano y fecha editorial del 23 de septiembre de 2026.",
+      "texto": "El elemento distintivo de esta edición de Crossbooks son los cantos tintados, que aportan un acabado decorativo a los bordes de las páginas. El volumen tiene 536 páginas y está encuadernado en tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta novela de 536 páginas. Permite conservar el acabado de cantos tintados de la edición física y ofrece una encuadernación flexible, aunque la extensión hace que no sea un libro especialmente ligero para transportar.",
+      "texto": "La tapa blanda permite disfrutar del acabado de los cantos tintados y conservar el ejemplar como objeto de colección. Por sus 536 páginas, resulta más apropiada para leer en casa que para llevar un libro ligero en desplazamientos diarios.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las relaciones amorosas con 9 de noviembre (Bestseller), de Colleen Hoover, cuya historia gira alrededor de un escritor y su musa. Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, la diferencia está en la propuesta de relatos vinculados a las fiestas navideñas.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "decca792dc77f3be",
+  "fuente_hash": "315c52f1842e1187",
   "origen": "chatgpt-web"
 }

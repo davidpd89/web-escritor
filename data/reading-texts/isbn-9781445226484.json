@@ -1,32 +1,32 @@
 {
   "id": "isbn-9781445226484",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Relatos de un viaje al centro del aula de Nerea Saura Parra encaja con profesorado que prepara Lengua en primero y busca material de aula y no encaja con quien quiere novela o ensayo general.",
+      "texto": "Encaja con quien prepara Lengua Castellana y Literatura y necesita Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Relatos de un viaje al centro del aula de Nerea Saura Parra y no encaja con quien busca novela.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 90 páginas sirven como cuaderno de trabajo que se lleva al aula y se anota. Al estar solo en ese formato, el uso es directo en papel.",
+      "texto": "Está disponible en Tapa blanda, con 90 páginas en edición de Lulu.com. Ese formato permite subrayar, fotocopiar actividades y llevarlo al centro, sin depender de dispositivos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Próxima parada: la comunicación comparte autora y curso con la obra de Nerea Saura Parra y cambia de bloque temático.",
+      "texto": "Comparte autora y curso con Unidad didáctica. Lengua Castellana y Literatura. Primero de E.S.O. Próxima parada: la comunicación de Nerea Saura Parra pero se diferencia en que una se centra en relatos de un viaje al centro del aula y la otra en comunicación",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781445226460"
@@ -35,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78284477e7b90f9f",
+  "fuente_hash": "89752bacc2ae7025",
   "origen": "meta-web"
 }

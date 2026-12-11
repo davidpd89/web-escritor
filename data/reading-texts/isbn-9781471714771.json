@@ -4,42 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Cryptshow Festival Festival y quiere terror en formato corto de 102 páginas, en castellano y en tapa blanda. No encaja si busca novela extensa o no ficción, porque Cryptonomikon 5 está incluido por la editorial en terror.",
+      "texto": "Encaja con quien busca relatos de terror en castellano y quiere una lectura breve de 102 páginas. No encaja con quien evita las antologías o el terror como género principal, que es donde la editorial sitúa a Cryptonomikon 5.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "titulo",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Cryptonomikon 5 suma 102 páginas, ligero para leer de una sentada y para llevar al festival o al transporte. Es el único formato recogido, por lo que concentra la compra, la firma y la conservación.",
+      "texto": "Solo está en Tapa blanda, edición de Lulu.com para Cryptonomikon 5, de Cryptshow Festival Festival. Con 102 páginas en castellano, es un volumen corto que cabe en mano y ocupa poco en estantería de terror. En tapa blanda permite llevarlo a proyecciones y subrayar relatos sin miedo a estropear una edición de coleccionista.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede ponerse al lado de A ciegas: 51 (Noches Negras), de Josh Malerman y de #drcl midnight children, vol.7, de Sakamoto Shin'ichi, ambos vinculados al terror en el catálogo. Cryptonomikon 5 mantiene autoría de Cryptshow Festival Festival y extensión breve, mientras los afines pertenecen a sagas o a líneas de terror más largas.",
+      "texto": "Ahí fuera gritando (Terror) comparte el enfoque en terror con Cryptonomikon 5, pero reúne autores distintos como 【entity-Jordan Peele¦canonical_name=Jordan Peele】 frente a Cryptshow Festival Festival. Anatomía del miedo también parte de cuentos donde la normalidad se rompe ante lo macabro, con más de 80 relatos, frente a las 102 páginas de esta entrega.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
+        "numero_paginas",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388495007",
-        "isbn-9791387690458"
+        "isbn-9788445018347",
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "419645e2634346be",
+  "fuente_hash": "4104e1ba56dadc13",
   "origen": "meta-web"
 }

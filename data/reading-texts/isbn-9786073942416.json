@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Años Oscuros (Memorias) / The Dark Years (a Political Memoir) se dirige a lectores adultos interesados en memorias vinculadas a la política. Su clasificación combina el relato personal y los asuntos de poder; no corresponde a una novela de ficción política.",
+      "texto": "Se dirige a lectores interesados en las memorias políticas y en la dimensión histórica del poder. Su naturaleza testimonial responde a intereses distintos de los de quienes buscan una novela de ficción política o un manual académico sobre instituciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las memorias de Rafael Pérez Gay en un ejemplar flexible de 352 páginas. El formato facilita llevar el libro durante los desplazamientos y retomar la lectura en distintos momentos.",
+      "texto": "La edición en tapa blanda contiene 352 páginas en castellano y ofrece una encuadernación flexible para una lectura prolongada. El soporte impreso permite marcar pasajes y recuperar fragmentos de las memorias durante consultas posteriores.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la perspectiva personal sobre la política con Antes de irme (Espasa Actualidad), de Miguel Ángel Revilla. Ambos permiten acercarse a cuestiones relacionadas con el poder desde una dimensión personal, aunque corresponden a autores distintos y el libro de Rafael Pérez Gay se presenta expresamente como unas memorias políticas.",
+      "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467085044"
       ]
     }
   ],

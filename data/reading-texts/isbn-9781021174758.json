@@ -1,41 +1,50 @@
 {
   "id": "isbn-9781021174758",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la Biblia, las traducciones de la Vulgata y la interpretación católica de los textos religiosos. Su carácter anotado y su presentación como volumen de una obra extensa la alejan de las introducciones breves y de las lecturas de ficción.",
+      "texto": "Encaja con lectores interesados en el estudio bíblico, las traducciones religiosas y la interpretación católica de los textos sagrados. Se aleja de las lecturas destinadas al entretenimiento narrativo o a la divulgación religiosa infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en castellano el 2023-07-18, en tapa blanda y con 430 páginas. El título la identifica como Volume 1 y señala que la traducción de la Vulgata Latina incorpora anotaciones vinculadas a los Santos Padres y a expositores católicos.",
+      "texto": "Legare Street Press publicó en 2023 esta edición de 430 páginas en castellano. El título la identifica como el primer volumen de una traducción bíblica acompañada de anotaciones basadas en la tradición interpretativa católica.",
       "evidencias": [
+        "titulo",
         "editorial",
         "fecha_publicacion",
-        "idioma",
-        "edicion",
         "numero_paginas",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para este volumen de 430 páginas. Su presentación impresa facilita la consulta de los pasajes bíblicos junto a las anotaciones y permite conservarlo como parte de una colección de textos religiosos.",
+      "texto": "La tapa blanda ofrece un volumen físico de 430 páginas para consultar tanto el texto bíblico como sus anotaciones. Su uso permite combinar la lectura continuada con sesiones de estudio centradas en fragmentos concretos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Curso Superior De Religion el interés por la materia religiosa y la autoría anónima. Este volumen se centra en la traducción bíblica comentada, frente al planteamiento formativo que identifica al otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e9fcf138c356ee5",
+  "fuente_hash": "ba04601dbee9fd46",
   "origen": "chatgpt-web"
 }

@@ -4,34 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Plaza spñ8: Espacio cultural y social de la Fundación mutua madrileña se orienta a lectores adultos interesados en la historia de espacios culturales e instituciones sociales. Su enfoque temático resulta menos adecuado para quienes buscan una historia general de grandes acontecimientos o una narración de ficción.",
+      "texto": "Encaja con quien sigue historia cultural y espacios de la Fundación mutua madrileña y quiere un recorrido por Plaza spñ8. No encaja con quien busca manual técnico o ficción, porque Plaza spñ8: Espacio cultural y social de la Fundación mutua madrileña de Almudena Dato, Pedro Corral, Miguel Ángel García Vega, Fernando Espinosa de los Monteros, Txema Ybarra es una obra documental.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El asunto central es Plaza spñ8 como espacio cultural y social de la Fundación mutua madrileña. Su adscripción a historia sitúa la publicación en una perspectiva histórica sobre ese ámbito institucional, más delimitada que una panorámica general de la cultura.",
+      "texto": "Trata un espacio cultural y social vinculado a la Fundación mutua madrileña, con enfoque histórico. La editorial Ediciones Ingobernables SL lo incluye en historia y lo presenta en tapa dura con 228 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Ingobernables SL se presenta en tapa dura, con 228 páginas en castellano. La encuadernación rígida facilita conservar el volumen en una biblioteca y utilizarlo como libro de consulta, además de ofrecer una presentación apropiada para regalar.",
+      "texto": "Solo consta en Tapa dura según formatos_disponibles, con 228 páginas en edición de Ediciones Ingobernables SL. La tapa dura protege mejor un libro de carácter documental pensado para conservar y regalar.",
       "evidencias": [
-        "edicion",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte encuadre histórico con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, pero uno trata un espacio cultural de fundación y el otro un club de fútbol. Frente a 100 fotografías que remueven la conciencia, de Varios autores, que reúne imágenes de historia contemporánea, Plaza spñ8: Espacio cultural y social de la Fundación mutua madrileña se centra en un único espacio cultural y social.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d3b874cf7c8fea1b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

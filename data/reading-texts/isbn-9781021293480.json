@@ -4,33 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra está dirigida a lectores interesados en las vidas de santos y en la tradición religiosa vinculada a su veneración. Su organización para cada día del año la diferencia de una historia general y la hace menos adecuada para quien busca un estudio histórico desligado de la religión.",
+      "texto": "La obra de José Palau se dirige a lectores interesados en las biografías de santos y la tradición religiosa. Su planteamiento colectivo se distingue del de unas memorias personales centradas en una única trayectoria vital.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El contenido aborda las vidas de los santos venerados por la Iglesia desde una perspectiva religiosa y biográfica. El título vincula estas semblanzas con los días del año, lo que permite plantear su lectura alrededor del calendario.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro reúne vidas de santos venerados por la Iglesia y las organiza en relación con los días del año. Su título también señala la incorporación de materiales relacionados con Ribadeneyra y noticias de otras fuentes nombradas en la propia obra, dentro de una recopilación de carácter religioso.",
+      "modulo": "que_formato_elegir",
+      "texto": "La presentación en tapa blanda reúne 490 páginas en un volumen físico. Por su extensión y temática, admite tanto una lectura continuada como consultas puntuales de las vidas de los santos.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press ofrece 490 páginas en castellano y se presenta en tapa blanda. Este soporte permite consultar físicamente las vidas de los santos y seguir la organización diaria indicada en el título, con una extensión considerable para su manejo.",
+      "modulo": "lecturas_afines",
+      "texto": "Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección) comparte con la obra de José Palau el interés por las figuras vinculadas a la religión. El primero se centra en una persona concreta, mientras que el segundo reúne vidas de distintos santos.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425439919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9605490f1dde7208",
+  "fuente_hash": "ee950aa05255900b",
   "origen": "chatgpt-web"
 }

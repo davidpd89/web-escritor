@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El universo amarillo (edición limitada): La luz siempre vuelve si esperas lo suficiente (Campaña | Libros firmados) se orienta a lectores adultos interesados en el desarrollo personal y la autoayuda. Su planteamiento gira alrededor de la esperanza y la espera, por lo que se aleja de quienes buscan una novela de aventuras o una narración de misterio.",
+      "texto": "Se dirige a lectores interesados en establecer vínculos afectivos y aprender a afrontar la pérdida de personas importantes. Su enfoque pertenece al desarrollo personal, por lo que responde a inquietudes emocionales antes que a la búsqueda de una historia de ficción.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de El universo amarillo (edición limitada): La luz siempre vuelve si esperas lo suficiente (Campaña | Libros firmados) se identifica como limitada y pertenece a una campaña de libros firmados. Penguin Bolsillo la publica en castellano y tapa dura, con fecha editorial del 11 de marzo de 2027. Estas características permiten distinguirla de otras presentaciones de la obra.",
+      "texto": "La edición limitada de Penguin Bolsillo se presenta en tapa dura y en castellano. El título identifica su pertenencia a una campaña de libros firmados, una característica relevante para quienes buscan ediciones especiales o ejemplares destinados a regalo.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
-        "fecha_publicacion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mundo amarillo, de Albert Espinosa, constituye el antecedente directo de este libro y presenta su concepción de los vínculos situados entre la amistad y el amor. La continuación amplía ese planteamiento con reflexiones sobre cómo establecer esas relaciones y afrontar su pérdida.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788483469071",
+        "isbn-9788466357821"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1645e79e2feb00ac",
+  "fuente_hash": "b47ac582bbac6fc4",
   "origen": "chatgpt-web"
 }

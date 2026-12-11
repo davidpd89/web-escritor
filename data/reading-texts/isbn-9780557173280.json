@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien prepara en castellano Biologìa Para El Examen De Admisiûn, de Edmundo Llamas, como material de estudio. No encaja con quien busca ficción, porque la editorial lo incluye en ciencia y es manual de repaso.",
+      "texto": "Biologìa Para El Examen De Admisiûn, de Edmundo Llamas, encaja con lectores que preparan un examen de admisión y necesitan biología en castellano en 234 páginas. No encaja con quien busca narrativa o poesía.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Biologìa Para El Examen De Admisiûn, de Edmundo Llamas, consta solo en Tapa blanda, edición de Lulu.com en castellano con 234 páginas y publicación de 29 de mayo de 2011. Con 234 páginas, la tapa blanda deja subrayar, hacer esquemas al margen y tener el temario a mano para repasar sin pantalla.",
+      "texto": "Biologìa Para El Examen De Admisiûn circula en Tapa blanda según formatos_disponibles, con 234 páginas que permiten subrayar y hacer esquemas a mano. La edición de Lulu.com en tapa blanda facilita tenerlo abierto sobre la mesa de estudio.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, comparte autor y editorial Lulu.com, pero Biologìa Para El Examen De Admisiûn es manual de biología para examen. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, ambos son manuales de estudio, con materias distintas.",
+      "texto": "Frente a \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, Biologìa Para El Examen De Admisiûn comparte autoría de Edmundo Llamas, editorial Lulu.com y edición en tapa blanda en castellano. Se diferencia en el contenido y en la extensión de 234 páginas centrada en biología para examen de admisión.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
         "autores",
-        "editorial"
+        "afines_catalogo",
+        "editorial",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781716131264",
-        "isbn-9788434440869"
+        "isbn-9781716131264"
       ]
     }
   ],

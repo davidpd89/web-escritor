@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espejos: 1 (Biblioteca Eduardo Galeano) se dirige a lectores adultos interesados en los relatos de Eduardo Galeano. Su clasificación como colección de relatos lo diferencia de una novela concebida como una única narración extensa, aunque el volumen alcanza las 376 páginas.",
+      "texto": "Es una lectura orientada a quienes prefieren los relatos frente a las novelas de argumento continuado. Sus 376 páginas ofrecen una extensión considerable para lectores que buscan un volumen narrativo que puedan abordar en distintas sesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Espejos: 1 (Biblioteca Eduardo Galeano) está disponible en tapa blanda y reúne 376 páginas en castellano. El formato permite conservar el volumen en una biblioteca personal y volver a sus textos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 376 páginas y permite disponer de la obra en un ejemplar físico. Este tipo de encuadernación facilita transportarlo y alternar sesiones de lectura en casa con otras fuera de ella.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Espejos: 1 (Biblioteca Eduardo Galeano) comparte con Cuentos y Reflexión... por la radio el interés por las formas narrativas breves. El primero pertenece a la biblioteca dedicada a Eduardo Galeano, mientras que el segundo vincula los cuentos y la reflexión con el medio radiofónico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789870539223"
       ]
     }
   ],

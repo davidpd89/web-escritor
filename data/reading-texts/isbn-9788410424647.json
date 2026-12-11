@@ -1,31 +1,49 @@
 {
   "id": "isbn-9788410424647",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global (PRINCIPAL DE LOS LIBROS) se dirige a lectores interesados en las relaciones entre economía y poder político. Laleh Khalili aborda una cuestión vinculada a las materias primas y su influencia económica. Por su enfoque temático, queda fuera de las lecturas centradas en ficción o entretenimiento narrativo.",
+      "texto": "Encaja con lectores interesados en la economía política y en la relación entre los recursos naturales y las estructuras de poder. Su planteamiento se aleja de los manuales de inversión, las guías de finanzas personales y los libros centrados en la gestión empresarial cotidiana.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El eje temático es la relación entre la explotación de materias primas, el favoritismo y el funcionamiento de la economía mundial. La obra aborda estas cuestiones desde la conexión entre los intereses económicos y el ejercicio del poder político.",
+      "evidencias": [
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global (PRINCIPAL DE LOS LIBROS) está disponible en tapa blanda, con 192 páginas en castellano. Esta edición de Principal de los Libros permite consultar y señalar pasajes sobre economía y política en papel, además de transportarla para leer fuera de casa.",
+      "texto": "La edición en tapa blanda reúne 192 páginas en castellano. Su extensión permite distribuir el ensayo económico en varias sesiones de lectura, mientras que el papel facilita señalar argumentos sobre los recursos naturales y las relaciones de poder para revisarlos posteriormente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
+        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Escapar del capitalismo: Una intervención (Ensayo) el interés por el funcionamiento del sistema capitalista. Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global (PRINCIPAL DE LOS LIBROS) delimita su objeto de estudio mediante los recursos naturales y el favoritismo, mientras que el otro ensayo plantea una intervención sobre el propio sistema económico.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399229981"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5571691fe46063e2",
+  "fuente_hash": "dab158a347a99605",
   "origen": "chatgpt-web"
 }

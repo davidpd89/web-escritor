@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "This is Macarena (MEMORIA), de José de León, se dirige a lectores adultos interesados en historia y tiempo libre. Por su clasificación temática, encaja menos con quienes buscan una novela de ficción o una narración de aventuras.",
+      "texto": "Se orienta a lectores interesados en obras de historia y memoria destinadas a la lectura de ocio. Su planteamiento temático responde a intereses distintos de los propios de una novela de ficción o un manual de formación profesional.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "This is Macarena (MEMORIA) está disponible en tapa blanda, con 192 páginas en castellano. Esta edición de El Paseo Editorial permite consultar el volumen en papel y guardarlo sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "La edición en tapa blanda consta de 192 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y llevar el volumen durante desplazamientos sin recurrir a un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "This is Macarena (MEMORIA) y 95 Temporadas del Real Betis Balompié en la Liga comparten su orientación hacia la historia. El primero se presenta bajo la denominación de memoria, mientras que el segundo delimita expresamente su contenido al recorrido de un club de fútbol en la competición liguera.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388049668",
+        "isbn-9791388049583"
       ]
     }
   ],

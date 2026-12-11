@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano y quiere una novela breve. No encaja con quien busca infantil o guía, porque Sentido y Sensibilidad de lirienne Barjavel se incluye en narrativa contemporánea y consta de 244 páginas.",
+      "texto": "Encaja con quien busca Sentido y Sensibilidad de lirienne Barjavel y quiere romance en castellano de 244 páginas. No encaja con quien busca ciencia ficción o ensayo, porque la editorial lo incluye en narrativa contemporánea dentro de romance.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sentido y Sensibilidad de lirienne Barjavel solo está en Tapa blanda, edición de Lulu Press en castellano con 244 páginas. En tapa blanda se lee en pocos días, se marca y se presta sin depender de cargador. Con 244 páginas, queda ligero para llevar y ocupa poco en estantería.",
+      "texto": "Solo figura Tapa blanda entre los formatos_disponibles para Sentido y Sensibilidad. Con 244 páginas, resulta manejable para lectura continuada y cabe en bolso sin añadir peso.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "formato_edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, comparte encuadre en narrativa contemporánea, pero con autoría distinta y sin el título clásico. Frente a 13 Elefantes Rosados, también narrativa contemporánea, este usa un título de larga tradición literaria y aquel un planteamiento propio.",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte el eje de romance, pero Sentido y Sensibilidad es novela de 244 páginas de lirienne Barjavel y no antología de relatos. Con 9 de noviembre (Bestseller), de Colleen Hoover, coincide en romance en castellano, con distinta autoría y época.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo",
-        "categorias"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9789801883333"
+        "isbn-9788409929177",
+        "isbn-9788408328100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8178b3b1ff053ac1",
+  "fuente_hash": "cb31bc7689772567",
   "origen": "meta-web"
 }

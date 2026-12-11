@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791388597039",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en obras de historia y en textos relacionados con la interpretación de la palabra. Su clasificación histórica lo separa de las novelas de ficción y de los manuales prácticos de comunicación, por lo que responde a una búsqueda distinta.",
+      "texto": "Se orienta a lectores interesados en obras de temática histórica y de extensión moderada. Sus 204 páginas permiten distinguirlo de los grandes volúmenes históricos, mientras que su orientación temática responde a intereses distintos de los de quien busca exclusivamente ficción romántica.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ulzama Ediciones tiene 204 páginas en castellano y se presenta en tapa blanda. Su extensión permite abordar el volumen en varias sesiones y mantenerlo como ejemplar físico para consultas posteriores.",
+      "texto": "La tapa blanda ofrece una edición manejable para alternar la lectura en casa con los desplazamientos. Con 204 páginas, resulta más fácil de transportar que un volumen histórico de gran extensión.",
       "evidencias": [
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 25 últimos veranos (Memorias) por el interés que ambas obras pueden suscitar entre lectores de textos relacionados con el pasado. La diferencia está en su orientación: Intérpretes de la palabra: 1 se vincula a la historia, mientras que el otro título se presenta expresamente como unas memorias.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50bc78d259dc9389",
+  "fuente_hash": "cfe2e82a141722bf",
   "origen": "chatgpt-web"
 }

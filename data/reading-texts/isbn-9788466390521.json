@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mito de Sísifo (edición especial en tapa dura) (edición especial) (Best Seller | Ediciones Conmemorativas), de Albert Camus, se dirige a lectores adultos interesados en el ensayo filosófico. Sus 152 páginas concentran una lectura de reflexión y análisis, distinta de una novela centrada en personajes y acontecimientos. También encaja con quienes buscan una edición física especial de un texto filosófico.",
+      "texto": "Se dirige a lectores interesados en el ensayo filosófico y el pensamiento absurdista de Albert Camus. Su naturaleza reflexiva se distancia de las expectativas de quienes buscan una narración de ficción centrada en personajes y acontecimientos.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta publicación de El mito de Sísifo (edición especial en tapa dura) (edición especial) (Best Seller | Ediciones Conmemorativas) se distingue por su presentación especial en tapa dura. Penguin Bolsillo la publicó el 17 de marzo de 2026, con 152 páginas en castellano. El ISBN 9788466390521 permite identificar esta edición concreta frente a otras presentaciones de la obra.",
+      "texto": "Penguin Bolsillo presenta una edición especial en tapa dura, publicada el 17 de marzo de 2026. Sus 152 páginas en castellano reúnen el ensayo filosófico en una presentación conmemorativa de cubierta rígida.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
         "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "isbn13",
-        "edicion"
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición especial de El mito de Sísifo (edición especial en tapa dura) (edición especial) (Best Seller | Ediciones Conmemorativas). Sus 152 páginas forman un volumen de extensión contenida, adecuado para mantenerlo en una biblioteca personal y volver a consultar pasajes. La encuadernación rígida también permite elegirlo como regalo en papel.",
+      "texto": "La tapa dura ofrece una cubierta rígida que protege las 152 páginas del volumen durante su conservación y relectura. Su extensión contenida y su condición de edición especial permiten destinar el ejemplar tanto a una biblioteca personal como a un regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mito de Sísifo (Contemporánea | Narrativa) ofrece el mismo título de Albert Camus en otra presentación editorial. La diferencia identificable de esta edición especial reside en su encuadernación en tapa dura y su carácter conmemorativo, aspectos relevantes para quienes buscan conservar o regalar la obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466356145"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en K-Pop Demon Hunters y en los libros de actividades relacionados con sus personajes y su universo. No responde a la búsqueda de una novela de aventuras convencional, ya que se presenta expresamente como un libro de actividades.",
+      "texto": "Está dirigido al público infantil que disfruta del entretenimiento basado en K-Pop Demon Hunters. Su planteamiento como libro de actividades encaja menos con quienes buscan una historia para leer de principio a fin.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,39 +13,42 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de actividades vinculado a K-Pop Demon Hunters, en lugar de seguir una narración continua. Sus 48 páginas permiten trabajar con el volumen por partes, dedicando distintas sesiones a las actividades que contiene.",
+      "texto": "Está concebido para realizar actividades relacionadas con K-Pop Demon Hunters, en lugar de seguir una narración continua. Sus 48 páginas permiten repartir el entretenimiento en varias sesiones.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda, con 48 páginas y texto en castellano. La edición física permite manejar el libro durante las actividades y conservarlo junto a otras publicaciones de K-Pop Demon Hunters.",
+      "texto": "La edición en tapa blanda de Montena reúne 48 páginas de actividades en castellano dirigidas al público infantil. La cubierta flexible y su extensión reducida facilitan que los niños manejen el ejemplar y lo transporten en la mochila. Su formato físico permite trabajar directamente sobre las páginas cuando las actividades lo requieren, tanto en casa como durante los desplazamientos.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte universo y autoría acreditada a Netflix con KPop Demon Hunters - Fan Book oficial: Edición OFICIAL en español (Montena). La diferencia está en la función: K-Pop Demon Hunters: Libro Oficial de Actividades / K-Pop Demon Hunters: Official Activity Book propone un formato de actividades, mientras el otro se presenta como un libro para seguidores.",
+      "texto": "KPop Demon Hunters - Fan Book oficial: Edición OFICIAL en español (Montena) comparte temática y autoría con este volumen de Netflix. Ambos se dirigen a aficionados del mismo universo, pero este libro se distingue por su planteamiento participativo mediante actividades.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388222283",
         "isbn-9791387804084",
-        "isbn-9791387924638"
+        "isbn-9791387924638",
+        "isbn-9791387973353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e97b9d3937ac41d1",
+  "fuente_hash": "12c20cc50316fb2a",
   "origen": "chatgpt-web"
 }

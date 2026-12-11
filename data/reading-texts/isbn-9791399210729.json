@@ -4,21 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde callan los niños (Imágica Intriga) se orienta a lectores de misterio y thriller que buscan una novela de extensión considerable. Sus 390 páginas la sitúan lejos de las lecturas breves, y su clasificación temática no corresponde a una novela romántica ni a una aventura fantástica.",
+      "texto": "Se dirige a lectores que buscan narrativa de misterio en castellano y prefieren dedicar varias sesiones a una misma lectura. Sus 390 páginas encajan menos con quienes buscan resolver enigmas breves o prefieren historias de corta extensión.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Donde callan los niños (Imágica Intriga) se presenta en tapa blanda, con 390 páginas en castellano. Es una edición física que permite leer y retomar la novela sin utilizar una pantalla, aunque su extensión supone llevar un libro de tamaño considerable.",
+      "texto": "La edición en tapa blanda reúne 390 páginas en un volumen físico adecuado para repartir la lectura entre casa y los desplazamientos. Su encuadernación flexible resulta práctica para quienes acostumbran a transportar el libro durante varios días.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la intriga con 25 días hasta Navidad, de Per Jacobsen. Este último adopta la fórmula del thriller de adviento, mientras que Donde callan los niños (Imágica Intriga) se presenta como una obra de misterio de 390 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],

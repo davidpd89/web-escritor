@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para el Portafolio del Docente encaja con docentes que necesitan organizar su portafolio profesional. No es una lectura de ensayo generalista, sino un material centrado en la práctica docente firmado por Carlos del Salto.",
+      "texto": "Para el Portafolio del Docente, de Carlos del Salto, encaja con quien prepara documentación docente y trabaja con portafolio profesional. La editorial la incluye en ensayo y consta de 163 páginas centradas en esa tarea, por lo que queda lejos de quien busca narrativa o poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para el Portafolio del Docente solo está en Tapa blanda, edición de Lulu.com en castellano. Con 163 páginas, cabe en carpeta de trabajo y deja margen para anotaciones y subrayado. Al ser tapa blanda, se maneja con una mano durante reuniones y se archiva junto a otros materiales del docente.",
+      "texto": "Para el Portafolio del Docente, de Carlos del Salto, el único formato en formatos_disponibles es Tapa blanda, en la edición de Lulu.com en castellano. Con 163 páginas, es un volumen que se abre bien para rellenar apartados y llevar al centro. La tapa blanda facilita subrayar y guardar fotocopias entre páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "edicion",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, coincide en el formato breve de ensayo y se diferencia por objeto: uno aborda diseño y el de Carlos del Salto, el portafolio docente. Con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, comparte la intención expositiva y se distancia por tema histórico mexicano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419555601",
+        "isbn-9786073848442"
       ]
     }
   ],

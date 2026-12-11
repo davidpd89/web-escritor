@@ -4,35 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los hijos del médico se dirige a lectores adultos interesados en las relaciones familiares, el duelo y las huellas que dejan los padres en sus hijos. El humor y los aspectos desconcertantes de una herencia forman parte del conflicto; encaja menos con quienes buscan aventuras o una trama centrada en la acción.",
+      "texto": "Para lectores de narrativa contemporánea que disfrutan de historias familiares contadas con humor y emoción. Encaja con quien quiere seguir a Itziar Miranda y Jorge Miranda en una novela sobre lo que queda de los padres dentro de los hijos tras una muerte. No encaja con quien busca un thriller o una trama de acción sostenida.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela contemporánea sobre dos hermanos que deben afrontar el legado de su padre fallecido. La herencia contiene elementos contradictorios, silencios y pistas engañosas, mientras el recuerdo de un médico rural condiciona la relación de sus hijos con el pasado familiar.",
+      "texto": "Propone una novela contemporánea sobre memoria familiar y duelo. Parte de la muerte del padre y de una herencia fragmentaria que deja a dos hermanos ante silencios y pistas incompletas. La historia gira en torno a la figura de un médico rural recordado como culto y excesivo y a lo que permanece de él en sus hijos.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los hijos del médico está disponible en tapa blanda, con una edición rústica con solapas de Editorial Espasa. Sus 304 páginas permiten leer la novela en un volumen físico manejable; las solapas añaden protección a la cubierta durante el uso y el transporte.",
+      "texto": "La edición disponible es tapa blanda en rústica con solapas, de 【entity-Editorial Espasa¦canonical_name=Editorial Espasa】, con 304 páginas. Ese formato resulta cómodo para lectura seguida y para llevar, sin el peso de la tapa dura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse al lado de (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que también explora vínculos personales desde la narrativa contemporánea, pero con autoría y enfoque distintos. Respecto a 25 últimos veranos (Memorias), de Stephan Schäfer, comparte el tema del recuerdo familiar, aunque uno es novela y el otro se presenta como memorias.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e208a6c49d7ce5c3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

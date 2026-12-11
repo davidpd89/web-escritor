@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788410544895",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en farmacología, inmunología y enfermedades infecciosas desde una perspectiva especializada. Su tema resulta menos adecuado para quien busca una introducción general a la ciencia o explicaciones sobre medicamentos de uso cotidiano.",
+      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en la relación entre los tratamientos inmunomoduladores y las infecciones. Su especialización temática lo aleja de las lecturas introductorias sobre salud destinadas al público general.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura científica centrada en las consecuencias de la inmunomodulación farmacológica sobre los procesos infecciosos. Sus 63 páginas delimitan una materia concreta dentro del estudio de los medicamentos y la respuesta inmunitaria.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 63 páginas en castellano, una extensión manejable para consultar una materia médica delimitada. El formato físico permite señalar pasajes y conservar el volumen como material de estudio o referencia.",
+      "texto": "La edición en tapa blanda contiene 63 páginas y permite manejar un volumen de extensión reducida. Su formato físico facilita las anotaciones y la consulta durante sesiones de estudio sobre farmacología e infección.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito de la inmunología con Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I, aunque este último plantea el estudio mediante casos clínicos. Efecto de los nuevos fármacos inmunomoduladores en la infección concentra la atención en los tratamientos farmacológicos y su relación con las infecciones.",
+      "texto": "Comparte equipo de autores y ámbito sanitario con Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I. Mientras este último plantea el estudio mediante casos clínicos, Efecto de los nuevos fármacos inmunomoduladores en la infección concentra su atención en la intervención farmacológica.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57da94121db4edd7",
+  "fuente_hash": "a36bab2af5f31922",
   "origen": "chatgpt-web"
 }

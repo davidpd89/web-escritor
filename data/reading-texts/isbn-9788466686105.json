@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la arqueología funeraria y las formas históricas de entender la muerte. Su atención a ritos, mitos y memoria lo diferencia de las memorias personales y de las narraciones de ficción sobre el duelo.",
+      "texto": "Está dirigido a lectores interesados en la arqueología y en las manifestaciones culturales relacionadas con la muerte. Su perspectiva histórica permite abordar los rituales funerarios, las creencias y la memoria desde un enfoque distinto al de los libros de acompañamiento emocional durante el duelo.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda de Ediciones B consta de 256 páginas en castellano. Su extensión permite distribuir la lectura arqueológica e histórica en varias sesiones, mientras que el soporte físico facilita marcar pasajes relacionados con los ritos, los mitos y la memoria.",
+      "evidencias": [
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones B consta de 256 páginas en tapa blanda y está escrita en castellano. Su extensión permite abordar el contenido histórico y arqueológico en un volumen físico relativamente breve.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años, de Jared Diamond, el interés por comprender el pasado humano. Frente a la amplitud histórica de este último, la obra de Lidia G. Merenciano delimita su estudio a la muerte y sus manifestaciones culturales desde la arqueología.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388387692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca77a02028deeaa4",
+  "fuente_hash": "ece30c897fe2e3af",
   "origen": "chatgpt-web"
 }

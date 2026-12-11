@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791388501005",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos con interés sanitario o formativo en el tratamiento del asma y la función de la vía aérea pequeña. Su enfoque específico resulta menos adecuado para quienes buscan una introducción general a las enfermedades respiratorias o un relato personal sobre la experiencia de enfermar.",
+      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en el tratamiento del asma, especialmente en la función de la vía aérea pequeña. Su enfoque especializado se aleja de los libros de divulgación general sobre enfermedades respiratorias.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Permanyer consta de 40 páginas en castellano y se presenta en tapa blanda. Su extensión breve y la organización mediante preguntas permiten localizar cuestiones específicas y consultar el contenido sin seguir necesariamente una lectura continua.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica organizada alrededor de 50 preguntas sobre el tratamiento del asma. Sus 40 páginas delimitan una obra de consulta breve centrada en la incorporación de la vía aérea pequeña al abordaje terapéutico.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 40 páginas en castellano. Su extensión permite transportarla durante la jornada de estudio o trabajo y consultar cuestiones concretas sobre el tratamiento del asma sin recurrir a un manual de mayor volumen.",
+      "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital su orientación hacia la adquisición de conocimientos especializados. La diferencia reside en el ámbito profesional: este manual aborda cuestiones terapéuticas respiratorias, mientras que el otro título se centra en la formación tecnológica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9caf099953ba9a57",
+  "fuente_hash": "73cdfbc60974520e",
   "origen": "chatgpt-web"
 }

@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ánforas se dirige a lectores adultos que buscan narrativa contemporánea en un volumen breve. Con 72 páginas, ofrece una extensión distinta a la de las novelas largas y encaja menos con quienes prefieren obras extensas o libros de consulta y formación.",
+      "texto": "Se ajusta a lectores de narrativa contemporánea que prefieren concentrar su lectura en pocas sesiones. Con 72 páginas, ofrece una extensión reducida frente a las novelas largas que buscan quienes desean permanecer durante semanas en una misma obra.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ánforas está publicado en tapa blanda, con 72 páginas en castellano, por Editorial Nazari S.l. Su extensión reducida facilita llevarlo en el bolso o la mochila y leerlo en sesiones cortas, mientras que la encuadernación permite conservarlo como libro físico.",
+      "texto": "La tapa blanda y las 72 páginas hacen de esta edición un volumen fácil de transportar. Su escaso grosor permite llevarlo en un bolso o una mochila sin ocupar el espacio habitual de una novela extensa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ánforas y (A)típicas ofrecen alternativas dentro de la narrativa contemporánea. La diferencia comprobable reside en la autoría: el volumen de 72 páginas está firmado únicamente por Nacho Acevedo Ruz, mientras que la otra obra reúne a Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],

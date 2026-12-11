@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las noches todas / All the Nights, de Tomás González, pertenece a la narrativa contemporánea y se orienta a lectores adultos de ficción literaria. Su edición de 224 páginas plantea una extensión más contenida que la de una novela larga, por lo que encaja menos con quienes buscan lecturas especialmente extensas.",
+      "texto": "Se ajusta a lectores de narrativa contemporánea en castellano que prefieren obras de extensión moderada. Con 224 páginas, responde menos a quienes buscan una lectura de gran recorrido o se decantan específicamente por los manuales y los libros de consulta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las noches todas / All the Nights cuenta con una edición en tapa blanda de 224 páginas, publicada por Alfaguara. Su extensión permite llevar el volumen en papel sin el grosor de una obra de muchas páginas, y la encuadernación flexible facilita sujetarlo durante la lectura.",
+      "texto": "La edición en tapa blanda reúne 224 páginas en un formato flexible para alternar la lectura doméstica con los desplazamientos. Su extensión permite distribuir la lectura en varias sesiones sin tener que transportar un volumen especialmente largo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las noches todas / All the Nights y (In) esperado (Colección Titania NOVELA) permiten acercarse a la narrativa contemporánea desde autores distintos. La obra de Tomás González también se diferencia de (A)típicas por su autoría individual, frente a la escritura compartida de Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388058615"
       ]
     }
   ],

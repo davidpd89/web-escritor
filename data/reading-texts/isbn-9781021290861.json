@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021290861",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en poesía de temática pastoral y en obras literarias de Alexander Pope. Su planteamiento en forma de cantos se distancia de las novelas narrativas y de los estudios históricos desarrollados en prosa.",
+      "texto": "Cantos Pastorales... encaja con lectores interesados en la poesía de temática pastoril y en la obra de Alexander Pope. Su género se aleja de las preferencias de quienes buscan una novela con una trama narrativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,30 +13,39 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Cantos Pastorales... está publicada en castellano por Legare Street Press y consta de 112 páginas. Apareció el 2023-07-18 en tapa blanda, una presentación física de extensión relativamente breve dentro del catálogo de poesía.",
+      "texto": "La edición de Legare Street Press está publicada en castellano y tiene 112 páginas. Se comercializa en tapa blanda con el ISBN 9781021290861, que permite identificar esta presentación concreta.",
       "evidencias": [
-        "titulo",
         "editorial",
         "idioma",
         "numero_paginas",
-        "fecha_publicacion",
         "formato_edicion",
-        "categorias"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 112 páginas de Cantos Pastorales... en un ejemplar físico que permite marcar y consultar los poemas. Kindle ofrece una alternativa digital para leer los cantos desde un dispositivo compatible y mantenerlos disponibles sin llevar el libro en papel.",
+      "texto": "La tapa blanda permite disponer de un ejemplar físico de 112 páginas para leer y realizar anotaciones sobre el papel. El formato Kindle facilita la lectura desde dispositivos compatibles sin transportar el volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cantos Pastorales... comparte con 100 poemas para matar el tiempo el interés por la expresión poética. Se diferencian por la temática pastoril del libro de Alexander Pope y por la autoría de Manuel Vivanco en el otro volumen.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0100818e30cd15b3",
+  "fuente_hash": "3eae12624581c670",
   "origen": "chatgpt-web"
 }

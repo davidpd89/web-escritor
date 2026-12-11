@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El informante se dirige a lectores adultos que buscan una obra breve de temática histórica. Sheila Fitzpatrick firma este volumen de 104 páginas, cuya extensión lo diferencia de estudios históricos más largos; no está clasificado como novela de espionaje ni como ficción de misterio.",
+      "texto": "El informante encaja con lectores interesados en obras de historia de extensión reducida. Sus 104 páginas permiten abordar una lectura histórica sin dedicarle el tiempo que requiere un volumen extenso; responde menos a quienes buscan una narración de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 104 páginas de El informante en un ejemplar físico de extensión reducida, apropiado para conservar y consultar. Kindle permite llevar el mismo título en un lector electrónico o en el móvil, sin necesidad de transportar el libro impreso.",
+      "texto": "La edición en tapa blanda de 104 páginas resulta manejable para leer fuera de casa y realizar anotaciones sobre el papel. El formato Kindle permite consultar el texto desde dispositivos electrónicos y ajustar el tamaño de letra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El informante comparte el interés por la historia con 100 fotografías que remueven la conciencia. La diferencia está en el planteamiento: el volumen de Sheila Fitzpatrick tiene 104 páginas, mientras que la segunda obra reúne fotografías representativas de la historia contemporánea.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],

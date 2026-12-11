@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan un cómic de Batman, Green Arrow y The Question dentro de la línea DC Black Label. Su propuesta se aleja de las novelas en prosa y de las lecturas que no giran alrededor de personajes de superhéroes.",
+      "texto": "Encaja con lectores interesados en los cómics de superhéroes que incorporan elementos de misterio y suspense. Se aleja de las preferencias de quienes buscan exclusivamente aventuras fantásticas o novelas de investigación escritas en prosa.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 152 páginas en castellano, publicadas por Panini DC. Esta encuadernación proporciona una cubierta rígida para conservar el volumen en la estantería y resulta apropiada para quienes prefieren una edición física resistente a la manipulación frecuente.",
+      "texto": "La tapa dura protege las 152 páginas del volumen durante su conservación y las consultas posteriores. Su extensión permite disponer de una edición física relativamente manejable, aunque la cubierta rígida añade peso frente a una encuadernación flexible.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Amber Blake. Edición integral (Súper BD) la orientación hacia el suspense dentro de la narrativa gráfica. Mientras Gabriel Hardman trabaja con personajes del universo superheroico, la obra de Lagardère Jade y Guice Butch aborda los abusos y la explotación ocultos en una institución.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388003592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e82f9500166ea895",
+  "fuente_hash": "9e31b48712b9a6d2",
   "origen": "chatgpt-web"
 }

@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en obras gráficas que también se relacionan con el ensayo y el arte. Su orientación editorial lo distancia de quienes buscan exclusivamente una novela de ficción convencional o un manual práctico.",
+      "texto": "Encaja con lectores adultos interesados en las publicaciones gráficas de carácter ensayístico y las obras de autoría colectiva. Su combinación de expresión artística y reflexión social se distancia de las preferencias de quienes buscan exclusivamente una novela convencional.",
       "evidencias": [
-        "sinopsis_editorial",
+        "autores",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Pecadoras capitales (Random Cómics) se sitúa entre el cómic, el ensayo y la narrativa contemporánea, según su descripción editorial. Reúne numerosas firmas y combina esa dimensión colectiva con una presentación vinculada al arte y al debate de actualidad.",
+      "texto": "La obra combina la reflexión ensayística sobre cuestiones sociales con recursos propios del cómic y la narrativa contemporánea. Su carácter colectivo permite abordar la materia desde distintas autorías dentro de una misma publicación gráfica.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen físico de 160 páginas, apropiado para conservar o regalar una obra vinculada al cómic y al arte. Kindle permite llevar la misma lectura en un dispositivo compatible y prescindir del ejemplar impreso.",
+      "texto": "La edición en tapa dura reúne 160 páginas en castellano y ofrece un soporte físico para consultar y conservar una publicación gráfica. La versión Kindle evita transportar el volumen, aunque una pantalla de mayor tamaño puede facilitar la apreciación de los elementos visuales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "idioma",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Juegos reunidos feministas (temas de hoy) comparte la participación de Ana Galvañ y presenta una autoría compartida. A calzón quitado (La Volátil) (Lumen Gráfica) establece otra conexión mediante Agustina Guerrero. Este último título se distingue por su autoría individual frente a la composición colectiva del presente volumen.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499987149",
+        "isbn-9788426403377"
       ]
     }
   ],

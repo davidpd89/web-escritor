@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la fantasía y en la historia de los Targaryen anterior a Juego de Tronos. Su enfoque en el pasado de ese universo encaja menos con quien busca una aventura independiente de Canción de Hielo y Fuego.",
+      "texto": "Encaja con lectores de fantasía interesados en los antecedentes históricos de Juego de Tronos y en la trayectoria de los Targaryen. Sus 888 páginas responden a una búsqueda de contexto dinástico más que a la de una aventura fantástica breve e independiente.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica esta edición especial vinculada a la serie HBO, identificada con el ISBN 9788466395168. El título destaca su relación con la historia de los Targaryen anterior a Juego de Tronos.",
+      "texto": "La edición especial vinculada a la serie HBO se publica en formato de bolsillo bajo el sello Penguin Bolsillo. Contiene 888 páginas en castellano y presenta una encuadernación en tapa blanda, que distingue este ejemplar de las presentaciones en tapa dura.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "isbn13"
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, presentada como libro de bolsillo por Penguin Bolsillo. Sus 888 páginas permiten consultar una historia extensa en un solo volumen físico, aunque su grosor puede resultar menos cómodo para llevarlo a diario.",
+      "texto": "El formato de bolsillo en tapa blanda reduce la rigidez de la encuadernación y facilita el transporte respecto a una presentación en tapa dura. No obstante, sus 888 páginas hacen que siga siendo un volumen de considerable grosor, incluso en este formato.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El caballero de los Siete Reinos (Canción de Hielo y Fuego) (Best Seller | Ficción) comparte autor y universo con esta historia de los Targaryen, pero no presenta en su título el mismo enfoque histórico. Juego de tronos (Canción de Hielo y Fuego 1) (edición especial con cantos pintados): Los libros que inspiraron la serie Juego de Tronos de HBO (Campaña | Edición con cantos tintados) se identifica como el inicio numerado de la saga, mientras que Fuego y Sangre sitúa su contenido 300 años antes.",
+      "texto": "Comparte universo narrativo y autoría con El caballero de los Siete Reinos (Canción de Hielo y Fuego) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). Mientras este último reúne varias precuelas, el presente volumen aborda específicamente la historia de los Targaryen.",
       "evidencias": [
         "titulo",
         "autores",
@@ -38,13 +41,12 @@
       ],
       "enlaces": [
         "isbn-9788466392679",
-        "isbn-9788466396516",
-        "isbn-9788466387866"
+        "isbn-9788466396516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f86bab9a18cc030",
+  "fuente_hash": "786fcf682e3bcfcb",
   "origen": "chatgpt-web"
 }

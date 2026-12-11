@@ -4,35 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la novela histórica y los clásicos de la literatura. Su pertenencia a la narrativa de ficción lo diferencia de los libros de historia documental y de los manuales académicos.",
+      "texto": "Está orientado a lectores de novela histórica y de clásicos de la literatura española. Sus 448 páginas corresponden a una lectura de extensión considerable, alejada de los relatos breves y de los textos históricos de consulta.",
       "evidencias": [
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición es la incorporación de un prólogo de Víctor del Árbol al texto de Miguel Delibes. Austral Editorial publicó el volumen en castellano en septiembre de 2023.",
+      "texto": "Esta edición de la novela de Miguel Delibes incluye un prólogo de Víctor del Árbol. Publicada por Austral Editorial en septiembre de 2023, reúne 448 páginas en castellano y presenta una encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 448 páginas en un volumen de encuadernación rígida. Este formato facilita la conservación del ejemplar durante sucesivas lecturas y su almacenamiento en una biblioteca personal.",
+      "texto": "La encuadernación en tapa dura favorece la conservación de un volumen de 448 páginas destinado a la lectura prolongada. Su presentación física también permite incorporar esta edición con prólogo a una colección de clásicos literarios.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sombra del ciprés es alargada (Áncora & Delfín) comparte autoría con esta novela histórica. Aquella obra permite acercarse a los comienzos literarios de Miguel Delibes, mientras que esta edición ofrece una lectura de su narrativa histórica acompañada por un prólogo de Víctor del Árbol.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423371129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62c9953f26b275ac",
+  "fuente_hash": "22e772509c15f2d5",
   "origen": "chatgpt-web"
 }

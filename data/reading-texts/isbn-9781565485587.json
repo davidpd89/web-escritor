@@ -1,40 +1,41 @@
 {
   "id": "isbn-9781565485587",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a parejas casadas que buscan integrar la psicología con la espiritualidad en su relación. No encaja con lectores que busquen técnicas estrictamente laicas o literatura sobre crianza sin componente religioso, dado que el enfoque es claramente confesional y de pareja establecida.",
+      "texto": "Es para parejas que buscan una guía breve de psicología y espiritualidad aplicada a la relación. Casados y Felices: Guía de psicología y espiritualidad para las relaciones de pareja, de John Yzaguirre, Claire Frazier-Yzaguirre, con 144 páginas, encaja con lectores de familia y crianza y religión y espiritualidad; no encaja con quien busca novela o estudio jurídico extenso.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en tapa blanda y Kindle. La versión física de 144 páginas es apropiada para leer en mano o regalar, mientras que el formato digital permite tenerlo a mano en el móvil o tablet para consultas rápidas sin ocupar espacio en la estantería.",
+      "texto": "Está en tapa blanda y en Kindle. En tapa blanda, sus 144 páginas se llevan y consultan como manual breve de pareja; en Kindle permite tenerlo en el móvil y buscar pasajes.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con «Amigos mejores: Construye amistades sanas, suelta las que no lo son y cura las heridas del pasado (GROU)», de Alicia González, ya que ambos abordan la salud de las relaciones interpersonales. A diferencia de este, que se centra en la amistad y el autocuidado, Casados y Felices se especifica para la relación de pareja y desde una perspectiva de espiritualidad, no solo de gestión emocional.",
+      "texto": "Frente a Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis), de Julia Kristeva, que cruza psicoanálisis y fe, este se centra en pareja desde psicología y espiritualidad. Con La presencia ignorada de Dios: Psicoterapia y religión (fuera de colección), de Viktor Frankl, comparte el cruce de psicoterapia y religión, pero aquel es de Frankl y este de John Yzaguirre, Claire Frazier-Yzaguirre.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419501820"
+        "isbn-9788425454462",
+        "isbn-9788425454745"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8d2ab0478df0446",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "ebfe3dfa775bed3e",
+  "origen": "meta-web"
 }

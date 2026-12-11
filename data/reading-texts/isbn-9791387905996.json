@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hechizo de espinas (Novela) se dirige a lectores de fantasía con elementos románticos, especialmente a quienes buscan obras del ámbito romantasy. Su clasificación combina fantasía, romance y aventuras, por lo que se aparta de las novelas realistas centradas únicamente en relaciones sentimentales.",
+      "texto": "Hechizo de espinas (Novela) encaja con lectores que buscan combinar fantasía, aventuras y relaciones románticas dentro de una misma historia. Se aparta de las preferencias de quienes buscan narrativa realista o novelas sentimentales sin componentes fantásticos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,14 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hechizo de espinas (Novela) está disponible en tapa blanda, en una edición de 400 páginas publicada por Roca Editorial. El ejemplar en castellano permite leer la novela en papel y conservarla junto a otras obras de fantasía y romance.",
+      "texto": "La edición en tapa blanda contiene 400 páginas en castellano. Su encuadernación flexible facilita llevar la novela durante desplazamientos y alternar sesiones de lectura fuera de casa con otras más prolongadas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hechizo de espinas (Novela) y A una traición de perdernos (SIREN FANTASY) pertenecen al ámbito de la fantasía. Ofrecen dos propuestas de autoría diferente: la primera está escrita por Sofía Rhei y la segunda por Lidia Castillo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],

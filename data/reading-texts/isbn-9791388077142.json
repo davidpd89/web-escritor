@@ -1,10 +1,18 @@
 {
   "id": "isbn-9791388077142",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en tratamientos farmacológicos del VIH y en la comparación de pautas terapéuticas. Su atención a combinaciones concretas de medicamentos lo aleja de una explicación introductoria sobre la infección y de los textos generales sobre salud.",
+      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en el tratamiento farmacológico del VIH. Su atención a combinaciones concretas de medicamentos responde a una consulta clínica especializada, no a una introducción general sobre la infección.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura gira alrededor de una comparación entre pautas farmacológicas para adultos con VIH. Examina el cambio a abacavir/lamivudina/efavirenz frente a la continuidad del tratamiento previo con tenofovir/emtricitabina/efavirenz.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,7 +20,7 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta el estudio en 32 páginas, una extensión que facilita su consulta física sin manejar un manual voluminoso. Puede conservarse como referencia en papel para revisar las combinaciones farmacológicas que aparecen en el título y distinguir la pauta alternativa de la mantenida.",
+      "texto": "Con 32 páginas en tapa blanda, la publicación ocupa poco espacio entre otros materiales de consulta sanitaria. El formato impreso permite señalar las combinaciones farmacológicas estudiadas y añadir notas durante su revisión.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -21,7 +29,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y orientación sanitaria con Niveles séricos de vitamina D en pacientes con esclerosis múltiple y población sana. La diferencia está en la cuestión examinada: aquí se comparan pautas farmacológicas en adultos con VIH, mientras que el otro título se centra en niveles séricos de vitamina D y distingue pacientes con esclerosis múltiple de población sana.",
+      "texto": "Niveles séricos de vitamina D en pacientes con esclerosis múltiple y población sana pertenece al mismo equipo de autores y aborda igualmente una cuestión clínica delimitada. Mientras aquel texto estudia un parámetro biológico relacionado con la esclerosis múltiple, esta publicación compara alternativas farmacológicas para el tratamiento del VIH.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c039b0cea27d0679",
+  "fuente_hash": "a5a021a73693f2e1",
   "origen": "chatgpt-web"
 }

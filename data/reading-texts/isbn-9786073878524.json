@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de Terror / Horror Stories se dirige a lectores adultos interesados en el terror clásico y las colecciones de relatos. Su estructura de cuentos se aparta de la novela de argumento continuo, por lo que responde a una forma de lectura distinta de la narrativa extensa.",
+      "texto": "Encaja con lectores adultos interesados en los clásicos del terror y en la narrativa breve. La estructura de cuentos permite alternar historias independientes, frente a la experiencia de quienes prefieren seguir una única trama novelesca durante todo el volumen.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 512 páginas de Cuentos de Terror / Horror Stories en un volumen físico que puede consultarse y retomarse entre relatos. Kindle permite leer la colección en un dispositivo electrónico o en el móvil, con la posibilidad de ajustar el tamaño de letra.",
+      "texto": "La edición en tapa blanda reúne 512 páginas de relatos en castellano y permite conservar la recopilación como volumen físico de consulta y relectura. El formato Kindle evita transportar un ejemplar de esa extensión y permite ajustar el tamaño de letra durante las sesiones de lectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estuche Abismo Lovecraft (Minotauro Ilustrados) comparte con Cuentos de Terror / Horror Stories el universo literario de H. P. Lovecraft y su relación con el terror. La diferencia editorial reside en la presentación: el estuche incorpora el trabajo artístico de Tomás Hijo, mientras que esta recopilación de cuentos se presenta en un volumen de 512 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788445022856"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "326f83f1dccdb281",
+  "fuente_hash": "43f53a3acfe378f5",
   "origen": "chatgpt-web"
 }

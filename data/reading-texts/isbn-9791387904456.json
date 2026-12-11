@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la conciencia, la filosofía de la mente y las preguntas sobre cómo experimentamos la realidad. También puede interesar a quienes siguen los avances de la neurociencia; encaja menos con quien busca un manual práctico de psicología o una introducción científica centrada exclusivamente en el funcionamiento del cerebro.",
+      "texto": "Para quien sigue a 【entity-Michael Pollan¦canonical_name=Michael Pollan】 y busca una exploración de la conciencia que combine ciencia y filosofía. Encaja con lectores de filosofía, psicología y divulgación científica que disfrutan de un recorrido que va de laboratorios a encuentros con novelistas y monjes budistas. No encaja con quien quiere un manual breve de técnicas o un texto centrado solo en datos de laboratorio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,36 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la relación entre la actividad cerebral y la experiencia subjetiva desde perspectivas científicas y filosóficas. Michael Pollan aborda las investigaciones sobre las bases neuronales, las propuestas del panpsiquismo y los límites de la observación objetiva, incorporando encuentros con filósofos, novelistas y monjes budistas.",
+      "texto": "Aborda el misterio de cómo la materia gris genera un punto de vista subjetivo, el nacimiento en los noventa de una ciencia de la conciencia centrada en la actividad cerebral y el giro hacia teorías como el panpsiquismo. El enfoque es narrativo y de viaje, desde un laboratorio en Seattle hasta una cueva en Nuevo México, preguntándose si la ciencia objetiva tiene herramientas para la experiencia en primera persona.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 352 páginas en una edición física de Debate, manejable para leer y consultar sus planteamientos. Es el formato disponible de Aparece un mundo, de Michael Pollan, publicado en castellano.",
+      "texto": "Solo está disponible en tapa blanda, en una edición de Debate de 352 páginas. Ese formato facilita subrayar y llevarlo en mochila, con un tamaño manejable para una lectura que alterna ciencia y filosofía.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con El yo digital: En qué nos estamos convirtiendo en la era del algoritmo, de Vittorio Gallese, que también interroga qué le ocurre al yo bajo sistemas técnicos, pero desde el algoritmo y no desde la conciencia. Con Inteligencia Natural Y La Lógica de la Consciencia / Natural Intelligence and the Logic of Consciousness, de Antonio Damasio, comparte el interés por cómo el cerebro genera sentimientos e ideas, aunque Damasio parte de la neurobiología y Pollan de un viaje entre laboratorios y tradiciones contemplativas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788417951726",
+        "isbn-9786076393338"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "157ec351de4b42be",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

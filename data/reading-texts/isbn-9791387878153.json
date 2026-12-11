@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791387878153",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan a interesarse por la naturaleza y sienten curiosidad por las plantas de su entorno cotidiano. La combinación de ilustraciones y explicaciones accesibles responde mejor a una primera aproximación al mundo vegetal que a una búsqueda de formación botánica especializada.",
+      "texto": "Está dirigido a lectores infantiles interesados en la naturaleza y el funcionamiento de las plantas. Las ilustraciones acompañan explicaciones sobre la comunicación vegetal, el movimiento y la respuesta a la luz, por lo que responde a una curiosidad científica más que a la búsqueda de una historia de ficción.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura contiene 52 páginas ilustradas en castellano. La encuadernación rígida facilita la conservación del álbum durante las consultas repetidas y las sesiones de lectura compartida entre adultos y niños.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 52 páginas de divulgación ilustrada. La cubierta rígida protege el álbum durante las consultas repetidas y facilita su conservación como libro de lectura compartida o de observación de imágenes.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros) el interés por los seres vivos. Mientras este último se centra en los animales y emplea troquelados, Tan cerca y tan desconocidas aborda mediante ilustraciones y explicaciones científicas el comportamiento de las plantas del entorno cotidiano.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387664763"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8fc3e607bbf2b5d7",
+  "fuente_hash": "39daee826c9e153c",
   "origen": "chatgpt-web"
 }

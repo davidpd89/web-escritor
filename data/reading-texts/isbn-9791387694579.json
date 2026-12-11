@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Terra incognita (N.Histórica) se dirige a lectores adultos que buscan ficción encuadrada en la novela histórica. Sus 356 páginas ofrecen una lectura de extensión media dentro del género; no corresponde a quien necesita un estudio académico de historia ni una guía de consulta sobre un periodo concreto.",
+      "texto": "Terra incognita (N.Histórica) encaja con lectores que prefieren acercarse al pasado mediante la ficción narrativa. Sus 356 páginas plantean una lectura de extensión media, distinta de lo que busca quien prefiere consultar estudios históricos o textos documentales.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,13 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Terra incognita (N.Histórica) se publica en tapa blanda, con 356 páginas en castellano. La edición de Sílex Ediciones permite leer la novela en papel y guardarla en una estantería sin el volumen adicional de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda reúne las 356 páginas de la novela en un ejemplar pensado para la lectura en papel. Este formato facilita su transporte y permite utilizar marcadores físicos para retomar la narración entre sesiones de lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Terra incognita (N.Histórica) comparte autoría con Las murallas de Cetina: Análisis de las fortificaciones cetineras y una hipótesis sobre su origen (Sílex Historia). Ambas obras de José Manuel Lechado se relacionan con el pasado, pero la primera pertenece a la ficción histórica y la segunda estudia unas fortificaciones y su posible origen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205712"
       ]
     }
   ],

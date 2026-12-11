@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores infantiles interesados en la fantasía y en las historias del Universo Unicornia de Ana Punset. Sus 128 páginas y su cubierta con purpurina lo sitúan entre las lecturas de ficción de extensión contenida, no entre los libros de actividades o de consulta.",
+      "texto": "Está pensado para lectores infantiles que empiezan a leer de forma autónoma y disfrutan de los unicornios, la magia y las aventuras navideñas. El lenguaje accesible y las ilustraciones presentes en todas las páginas lo orientan hacia las primeras lecturas, más que hacia quienes buscan novelas de fantasía de mayor complejidad.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Montena permite tener físicamente las 128 páginas y la cubierta con purpurina anunciada en el título. Kindle ofrece una alternativa digital para leerlo en un dispositivo compatible, aunque sin el acabado material de la cubierta impresa.",
+      "texto": "La tapa blanda conserva la cubierta con purpurina y presenta las 128 páginas en un ejemplar físico que también puede utilizarse como regalo navideño. Kindle permite llevar la historia en un dispositivo electrónico, aunque prescinde del acabado material de la cubierta.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magicornia 5 - El libro extraordinario (Universo Unicornia) comparte autora y universo narrativo con esta aventura. Ambas obras pertenecen al mundo literario de Ana Punset, pero la presente entrega centra su conflicto en una celebración navideña y en la colaboración entre amigas para recuperar la luz de una planta mágica.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387809546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7903d29b57e03652",
+  "fuente_hash": "f50b8bd2e5489d63",
   "origen": "chatgpt-web"
 }

@@ -1,45 +1,53 @@
 {
   "id": "isbn-9788466389082",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Supervivir. Vuelve al origen y recupera tu salud (edición limitada): Reconecta con la naturaleza y aleja la enfermedad (Campaña | Ahora por menos) se dirige a lectores adultos interesados en salud, naturaleza y hábitos de vida. El planteamiento de Carlos Stro y Ricardo Stro relaciona el bienestar con el retorno al entorno natural. No corresponde a una novela ni a un manual profesional de formación sanitaria.",
+      "texto": "Se dirige a lectores interesados en el bienestar desde la relación entre la salud y el entorno natural. Su planteamiento es más amplio que el de un recetario o un programa de ejercicio centrado exclusivamente en la condición física.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Supervivir. Vuelve al origen y recupera tu salud (edición limitada): Reconecta con la naturaleza y aleja la enfermedad (Campaña | Ahora por menos) se publica en la colección Debolsillo. Es un libro de bolsillo en castellano, con 296 páginas y encuadernación de tapa blanda. El título la identifica como edición limitada vinculada a una campaña editorial.",
+      "texto": "Debolsillo publica esta edición limitada en formato de bolsillo y en castellano. Con 296 páginas y encuadernación en tapa blanda, constituye una presentación compacta de la obra de Carlos Stro y Ricardo Stro.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "numero_paginas",
         "idioma",
-        "formato_edicion"
+        "numero_paginas",
+        "formato_edicion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo reúne las 296 páginas de esta edición de Debolsillo. Es una presentación física flexible para leer durante desplazamientos o mantener a mano cuando se quieran consultar las cuestiones de salud y naturaleza que aborda.",
+      "texto": "La edición en tapa blanda permite transportar sus 296 páginas con facilidad. El tamaño de bolsillo resulta práctico para alternar la lectura fuera de casa con sesiones de consulta y anotación sobre cuestiones relacionadas con el bienestar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
-        "editorial",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 alimentos para mantenerse joven: 100 remedios para detener la edad (VIVIR MEJOR), de Sarah Merson, el interés por el cuidado de la salud. Mientras este último se centra en la alimentación y el envejecimiento, Carlos Stro y Ricardo Stro abordan el bienestar desde la conexión con la naturaleza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425340796"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "f72cc8050548608b",
+  "fuente_hash": "63add6716a410b06",
   "origen": "chatgpt-web"
 }

@@ -1,0 +1,56 @@
+{
+  "id": "isbn-9791387600860",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue a Alan Weisman y quiere reportajes largos sobre ciencia y poder y política desde el terreno. No encaja con quien busca un ensayo breve, porque Lo último que se pierde: Visionarios alrededor del mundo luchando por un futuro mejor (Ciencia y Tecnología) consta de 608 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda las 608 páginas se llevan mejor en mano para una lectura larga de Debate. Entre los formatos disponibles solo figura Tapa blanda, edición en castellano de 14 de mayo de 2026.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El mundo sin nosotros (Sociedad), de Alan Weisman, que recorre una tierra sin humanos, este mantiene al autor pero pasa de la hipótesis al trabajo de visionarios actuales. La ciudad de los 15 minutos: Una solución para recuperar nuestro tiempo y nuestro planeta (Pensamiento), de Carlos Moreno, comparte el enfoque en soluciones, pero se centra en ciudad y tiempo, no en un recorrido global.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388387913",
+        "isbn-9788430628346"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda las perspectivas de mejora del futuro desde la ciencia, la tecnología y la política. El enfoque concede protagonismo a personas de distintos lugares del mundo que trabajan para transformar la sociedad, frente a una aproximación exclusivamente teórica al progreso.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    }
+  ],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
+  "version": 3,
+  "fuente_hash": "424e309b7f042f1f",
+  "origen": "meta-web"
+}

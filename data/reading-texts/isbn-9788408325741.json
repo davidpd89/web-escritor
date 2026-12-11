@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788408325741",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ego y Supraconciencia: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos interesados en la conciencia, el ego y la espiritualidad. Su orientación temática corresponde a la reflexión y la divulgación, no a una narración de ficción ni a una guía de actividades prácticas.",
+      "texto": "Encaja con lectores interesados en la espiritualidad, el conocimiento personal y las cuestiones relacionadas con el ego y la conciencia. Su orientación temática resulta menos afín a quienes buscan un manual académico de psicología clínica.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,34 +12,33 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Ego y Supraconciencia: Edición limitada a precio especial (Colección Especial) pertenece a la colección especial de Booket y se presenta como libro de bolsillo. Tiene 240 páginas en castellano y su publicación está fechada el 26 de agosto de 2026.",
+      "texto": "Se trata de una edición limitada en libro de bolsillo publicada por Booket dentro de Colección Especial. Contiene 240 páginas en castellano y corresponde a la publicación del 26 de agosto de 2026.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ego y Supraconciencia: Edición limitada a precio especial (Colección Especial) se ofrece en tapa blanda, dentro de una edición de bolsillo de 240 páginas. Este formato permite transportarlo y retomar la lectura de sus cuestiones sobre conciencia y espiritualidad sin depender de un dispositivo electrónico.",
+      "texto": "La presentación en tapa blanda de bolsillo favorece el transporte del ejemplar durante desplazamientos y lecturas fuera de casa. Sus 240 páginas también permiten realizar anotaciones personales directamente sobre el texto.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ego y Supraconciencia: Edición limitada a precio especial (Colección Especial) comparte con La Supraconciencia existe: Edición limitada a precio especial (Colección Especial) el interés por la supraconciencia y la autoría de Dr. Manuel Sans Segarra y Juan Carlos Cebrián. El primero incorpora el ego al planteamiento de su título; el segundo se concentra en afirmar la existencia de la supraconciencia.",
+      "texto": "La Supraconciencia existe: Edición limitada a precio especial (Colección Especial) comparte temática y parte de la autoría. Mientras ese título pone el énfasis en la existencia de la supraconciencia, Ego y Supraconciencia: Edición limitada a precio especial (Colección Especial) incorpora expresamente el ego como otro eje de reflexión.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408319856"
@@ -48,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eef762315f472938",
+  "fuente_hash": "6ba92ef363a3b7a1",
   "origen": "chatgpt-web"
 }

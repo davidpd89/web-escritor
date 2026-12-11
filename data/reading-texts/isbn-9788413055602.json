@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788413055602",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el sufismo y en las figuras religiosas del islam. El enfoque en las vidas y enseñanzas de maestros espirituales lo aleja de la narrativa de ficción y de las guías prácticas de iniciación religiosa.",
+      "texto": "Responde al interés por el sufismo y por las experiencias vitales de sus maestros espirituales. Su enfoque biográfico permite acercarse a una tradición religiosa a través de sus representantes, frente a las lecturas centradas en la historia política del islam o en la ficción de temática religiosa.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 166 páginas en un volumen físico que permite consultar y releer los pasajes sobre los maestros sufíes. Kindle ofrece el mismo título en formato digital para llevar la lectura en el móvil o en un lector electrónico.",
+      "texto": "Las 166 páginas de la edición en tapa blanda permiten abordar las biografías y enseñanzas en un volumen de extensión reducida, con posibilidad de realizar anotaciones sobre el papel. Kindle ofrece una alternativa para consultar los pasajes de contenido espiritual desde el móvil y adaptar el tamaño de letra.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), de Emilia Robles, comparte con la obra de Claud Field el acercamiento a la espiritualidad mediante figuras religiosas. La diferencia reside en el enfoque biográfico individual del primero frente al tratamiento de distintos maestros vinculados a la tradición sufí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425439919"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6af735443a98818b",
+  "fuente_hash": "c6796e7885712547",
   "origen": "chatgpt-web"
 }

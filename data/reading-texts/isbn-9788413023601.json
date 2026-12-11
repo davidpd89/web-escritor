@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos interesados en biología marina, biodiversidad y conservación de especies en aguas de la Comunidad Valenciana. Su delimitación geográfica y científica la aleja de quienes buscan una guía turística de playas o un relato de viajes marítimos.",
+      "texto": "Está dirigida a lectores interesados en la biodiversidad marina, el medio ambiente y la protección de especies. Su delimitación a las aguas de la Comunidad Valenciana la diferencia de las introducciones generales a los ecosistemas oceánicos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,24 +12,35 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La guía se ocupa de especies marinas que tienen interés para la conservación en aguas de la Comunidad Valenciana. Su planteamiento combina un ámbito geográfico definido con un criterio ambiental, de manera que la conservación determina qué organismos constituyen el objeto de atención.",
+      "texto": "Aborda la biodiversidad marina desde la perspectiva de la conservación de especies. El ámbito geográfico se circunscribe a la Comunidad Valenciana, por lo que su enfoque combina el estudio del medio marino con una delimitación territorial concreta.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda cuenta con 242 páginas en castellano y reúne el contenido en un volumen físico. Este formato permite utilizarla como libro de consulta y regresar a sus páginas durante el estudio de las especies marinas de su ámbito geográfico.",
+      "texto": "La tapa blanda reúne 242 páginas en un volumen de consulta sobre biodiversidad marina. La encuadernación flexible favorece su manejo durante el estudio y permite incorporar anotaciones personales relacionadas con las especies y su conservación.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) comparte el interés por las especies naturales de un territorio delimitado. La diferencia reside en el medio estudiado: la flora de montaña frente a la biodiversidad marina y su conservación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ccdb5e524c43ab3c",
+  "fuente_hash": "a43f75aae404a5fd",
   "origen": "chatgpt-web"
 }

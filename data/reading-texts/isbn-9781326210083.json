@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca tiempo libre de Juan Pedro Cuéllar Aza, con un volumen de 304 páginas en castellano. Quien espere poesía, novela histórica o un ensayo académico no encontrará aquí ese enfoque.",
+      "texto": "Encaja con quien busca humor en castellano y lecturas de tiempo libre, con una extensión media de 304 páginas. No encaja con quien quiere terror o relato breve, porque la editorial lo incluye en tiempo libre y humor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "titulo",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está listado en Tapa blanda dentro de formatos disponibles. Con 304 páginas y edición de Lulu.com, ofrece cuerpo suficiente para consulta pausada en papel.",
+      "texto": "Solo está en Tapa blanda, edición de Lulu.com para Cien años después (2.092 Humortopía 1), de Juan Pedro Cuéllar Aza. Con 304 páginas en castellano, da para varias sesiones y se sujeta bien en mano para lecturas largas. En tapa blanda permite marcar chistes y llevarlo sin cuidado de edición delicada.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), de Foro De Opinión El Caballo Español, que se centra en equitación, Cien años después (2.092 Humortopía 1) se mueve en tiempo libre con otro tema. Respecto a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, comparte el ámbito del ocio, pero aquel se orienta a dinámicas de grupo.",
+      "texto": "Cómo domesticar a un humano (Lumen Gráfica) comparte el humor cotidiano con Cien años después (2.092 Humortopía 1), pero desde la narración gráfica y con autoría de BABAS. 50 sombras de mami: Ser mujer, amiga, amante... y la madre que los parió (Guías ilustradas) también tira de humor sobre la vida diaria, con formato de guías ilustradas y autoría de Mamen Jiménez.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788493189631",
-        "isbn-9791399267525"
+        "isbn-9788417858001",
+        "isbn-9788426425553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2cacc7d08c73a48",
+  "fuente_hash": "a96049599a0df9e3",
   "origen": "meta-web"
 }

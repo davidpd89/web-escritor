@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788433877109",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Proyectos de cooperación internacional al desarrollo en el ámbito de la infancia y adolescencia: Una orientación solidaria de la investigación científica (Periferias) se dirige a adultos interesados en la cooperación y la investigación aplicada. Su enfoque académico lo aleja de los libros de actividades infantiles y de las lecturas recreativas.",
+      "texto": "Se orienta a estudiantes universitarios, investigadores y profesionales interesados en la cooperación internacional relacionada con menores y adolescentes. Su especialización temática lo aleja de los libros de crianza destinados a resolver situaciones familiares cotidianas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,17 +12,39 @@
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura especializada sobre la aplicación de la investigación científica a iniciativas solidarias de cooperación. El ámbito de actuación se concentra en la población infantil y adolescente, dentro del contexto del desarrollo internacional.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La obra está disponible en tapa blanda y tiene 281 páginas, publicadas por Editorial Universidad de Granada. El soporte impreso permite consultar sus contenidos durante el estudio y realizar anotaciones, tanto en una lectura continuada como en consultas posteriores.",
+      "texto": "La edición universitaria en tapa blanda contiene 281 páginas en castellano. El formato físico facilita el subrayado, la incorporación de anotaciones y la consulta durante sesiones de estudio relacionadas con la cooperación internacional.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación hacia ámbitos profesionales especializados con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. La diferencia reside en el campo de aplicación: la gestión del talento frente al desarrollo internacional y la investigación vinculada a menores y adolescentes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f91df06b361e824",
+  "fuente_hash": "c584c22f57dcdd1f",
   "origen": "chatgpt-web"
 }

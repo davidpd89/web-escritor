@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Odisea. Nueva Edición Portátil / The Odyssey: New Pocket Edition se dirige a lectores interesados en las aventuras narradas mediante poesía épica. La obra de Homero combina ambos ámbitos literarios y, con 352 páginas, exige una lectura más prolongada que la de un relato breve en prosa.",
+      "texto": "Está dirigida a lectores interesados en los clásicos literarios que combinan poesía y aventuras. Encaja menos con quienes buscan una novela de acción contemporánea y prefieren alejarse de la tradición poética.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Odisea. Nueva Edición Portátil / The Odyssey: New Pocket Edition se ofrece en tapa blanda y reúne 352 páginas. Su denominación de edición portátil la distingue de otras presentaciones de la obra, mientras que el formato físico permite leer y consultar el texto sin pantalla.",
+      "texto": "Esta edición portátil en tapa blanda reúne 352 páginas y está orientada a la lectura fuera de casa. Frente a los ejemplares destinados al coleccionismo, su presentación prioriza la posibilidad de transportar el libro durante los desplazamientos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte obra y autoría con Odisea. Edición limitada con cantos decorados, cuya presentación incorpora un acabado ornamental frente al planteamiento portátil de esta edición. Estuche Ilíada & Odisea. Edición limitada con cantos decorados amplía la lectura al reunir ambas obras de Homero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322610",
+        "isbn-9788408322108"
       ]
     }
   ],

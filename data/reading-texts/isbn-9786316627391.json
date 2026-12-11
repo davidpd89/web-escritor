@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el psicoanálisis y en el estudio de la obra de D. W. Winnicott. Su enfoque psicológico y sus 240 páginas lo sitúan en el ámbito del estudio especializado, no en el de la narrativa de ficción ni en el de las guías generales de bienestar.",
+      "texto": "Encaja con estudiantes de psicología y lectores familiarizados con el pensamiento psicoanalítico que desean profundizar en una obra concreta. Su planteamiento especializado se aleja de los libros de desarrollo personal centrados en consejos cotidianos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una obra de psicología centrada en exploraciones contemporáneas del pensamiento psicoanalítico de D. W. Winnicott. Reúne las aportaciones de diez autores y se presenta como un volumen de estudio sobre una figura concreta del psicoanálisis, con una extensión de 240 páginas.",
+      "texto": "Propone una lectura teórica de psicología centrada en interpretaciones contemporáneas del pensamiento psicoanalítico. La participación de diversos autores permite abordar la obra de D. W. Winnicott desde una autoría colectiva a lo largo de 240 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,12 +23,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 240 páginas en un volumen físico que permite consultar y señalar pasajes durante el estudio. La edición Kindle ofrece el mismo título en formato digital, para llevar la lectura en un dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda permite trabajar sobre las 240 páginas con anotaciones manuscritas y marcas de lectura. Kindle facilita la consulta desde dispositivos compatibles y permite ajustar el tamaño de letra durante las sesiones de estudio.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito psicológico con Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales). Mientras este último se orienta a la intervención con cuidadores, el volumen colectivo examina el pensamiento psicoanalítico desde una perspectiva contemporánea.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370384241"
       ]
     }
   ],

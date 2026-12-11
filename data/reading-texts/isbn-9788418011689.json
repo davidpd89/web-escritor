@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el liderazgo y el crecimiento personal. Capitán: La conquista del liderazgo (Crecimiento personal), de Jaime Nava, se sitúa en el ámbito de la autoayuda, por lo que responde menos a quien busca una biografía centrada en acontecimientos vitales.",
+      "texto": "Es para lectores que siguen el rugby y quieren la historia de Jaime Nava contada por él mismo, desde una adolescencia difícil hasta la selección española. No encaja con quien busca un manual de liderazgo abstracto, porque la base es una biografía personal de 192 páginas editada por Diëresis.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 192 páginas de Capitán: La conquista del liderazgo (Crecimiento personal) en un volumen físico. El formato permite consultar y releer sus contenidos sobre liderazgo sin depender de un dispositivo electrónico.",
+      "texto": "Solo está en tapa blanda en esta edición de Diëresis, con 192 páginas que se abren bien para subrayar y volver a pasajes de partido. Al ser tapa blanda, pesa poco para llevar a entrenamientos o viajes.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 1 de 700. Mi historia, que también es un relato en primera persona centrado en una trayectoria personal, Capitán: La conquista del liderazgo (Crecimiento personal) se apoya en el rugby y en la disciplina de equipo como eje. Con 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), comparte el enfoque de crecimiento personal, pero aquí el punto de partida es la biografía deportiva de Jaime Nava y no el consejo general.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a53608c8a79b909",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9fe56c4c42771e24",
+  "origen": "meta-web"
 }

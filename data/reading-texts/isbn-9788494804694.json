@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la filosofía griega y en aproximaciones a esta disciplina mediante historietas. Por su temática, se distancia de quienes buscan una narración de aventuras sin contenido filosófico o una obra centrada en cuestiones de actualidad.",
+      "texto": "Está dirigido a lectores jóvenes interesados en acercarse al pensamiento filosófico griego. Su temática encaja menos con quienes buscan ficción de entretenimiento o lecturas centradas en problemas cotidianos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Historietas de la filosofía griega (SIN COLECCION) toma la filosofía griega como materia central y la presenta bajo el formato anunciado de historietas. La obra está firmada por Juan Antonio Negrete Alcudia y Víctor Bermúdez Torres, y se encuadra editorialmente entre filosofía y ensayo.",
+      "texto": "El libro aborda la filosofía griega mediante un planteamiento basado en historietas. La autoría compartida y su orientación juvenil enmarcan una propuesta de acercamiento al pensamiento filosófico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,17 +22,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en castellano, una extensión manejable para la lectura y la consulta. El formato físico permite volver a las historietas y revisar los contenidos filosóficos directamente sobre el papel.",
+      "texto": "La edición en tapa blanda y en castellano reúne 192 páginas dedicadas a la filosofía griega desde un planteamiento basado en historietas. Su encuadernación flexible facilita llevarla al instituto o utilizarla como lectura complementaria para estudiantes interesados en filosofía. El ejemplar físico permite subrayar conceptos, anotar dudas y recuperar pasajes durante el estudio.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por el pensamiento filosófico con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto). El libro de Frédéric Lenoir aborda la incertidumbre cotidiana, mientras que las historietas se centran en la filosofía griega.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2b94cc4f0c949e4",
+  "fuente_hash": "1cdaa47d46186518",
   "origen": "chatgpt-web"
 }

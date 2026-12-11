@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa del callejón, de Maria Messina, se dirige a lectores adultos interesados en las relaciones familiares marcadas por el autoritarismo y la falta de autonomía femenina. El control doméstico, los celos y la dependencia emocional la alejan de las narraciones familiares de tono ligero.",
+      "texto": "Se dirige a lectores adultos interesados en las relaciones familiares, la dependencia emocional y la representación literaria de la opresión femenina. Encaja menos con quienes buscan una trama de acción constante, pues el conflicto nace de la convivencia doméstica y sus tensiones psicológicas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La casa del callejón desarrolla un conflicto doméstico centrado en el poder que don Lùcio ejerce sobre Antonietta y Nicolina. Maria Messina utiliza una narración de estilo verista, con atención a los silencios, las rutinas impuestas y la tensión entre obediencia y deseo de libertad.",
+      "texto": "La casa del callejón propone una lectura intimista centrada en las consecuencias del autoritarismo dentro del hogar. Maria Messina construye el conflicto mediante las rutinas domésticas, los silencios y el deterioro de la relación entre Antonietta y Nicolina, con una prosa de orientación verista.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,12 +21,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa del callejón cuenta con 136 páginas y se ofrece en tapa blanda y Kindle. La edición de Editorial Periférica permite una lectura en papel de extensión breve, mientras que Kindle facilita llevar el texto en un lector electrónico o dispositivo compatible.",
+      "texto": "La tapa blanda reúne las 136 páginas de la novela en un volumen breve y manejable, adecuado para transportar o conservar en una biblioteca personal. Kindle permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles sin llevar el ejemplar físico.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa del callejón y 25 últimos veranos (Memorias), de Stephan Schäfer, son opciones dentro de la narrativa de autor. La diferencia identificable está en el planteamiento: Maria Messina desarrolla una ficción sobre la subordinación familiar, mientras que el otro título incorpora una referencia explícita a las memorias.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],

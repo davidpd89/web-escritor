@@ -1,19 +1,19 @@
 {
   "id": "isbn-9788413055657",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la demonología, los dragones y las leyendas relacionadas con el diablo. Moncure Daniel Conway aborda estos asuntos en una obra de religión y espiritualidad, por lo que encaja menos con quien busca una novela de fantasía protagonizada por criaturas sobrenaturales.",
+      "texto": "Se dirige a lectores interesados en las creencias religiosas, la demonología y las leyendas sobre criaturas sobrenaturales. Su enfoque pertenece a la no ficción religiosa e histórica, por lo que responde a intereses distintos de quienes buscan novelas fantásticas protagonizadas por demonios y dragones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 366 páginas de Demonología y leyendas del diablo I: Demonios y dragones (El velo de Isis) en un volumen físico que permite consultar y marcar pasajes. Kindle ofrece una alternativa digital para leerlo en el móvil o en un lector electrónico sin transportar el ejemplar impreso.",
+      "texto": "La edición en tapa blanda reúne 366 páginas y permite consultar el contenido en papel, marcar pasajes y realizar anotaciones. La versión Kindle facilita la búsqueda de términos relacionados con la demonología y permite ajustar el tamaño de letra durante la lectura.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -22,19 +22,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Demonología y leyendas del diablo II: El diablo. De Ahriman a Mefistófeles (El velo de Isis) comparte autor y temática religiosa con este volumen. La diferencia está en el asunto anunciado por cada título: el primero se centra en demonios y dragones, mientras que el segundo dirige la atención hacia el diablo y las figuras mencionadas en su subtítulo.",
+      "texto": "Comparte autor y temática con Demonología y leyendas del diablo II: El diablo. De Ahriman a Mefistófeles (El velo de Isis), aunque este volumen centra su atención en los demonios y los dragones. También guarda relación temática con Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), que aborda las tradiciones alquímicas en lugar de la demonología.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413055664"
+        "isbn-9788413055664",
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf6592085cf46069",
+  "fuente_hash": "ebfeff3dff97ae34",
   "origen": "chatgpt-web"
 }

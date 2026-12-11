@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corazón de sílex se dirige a lectores adultos interesados en el misterio, los secretos del pasado y las relaciones de poder. La pérdida de memoria de una joven y el silencio de otras mujeres apuntan a conflictos inquietantes, alejados de una lectura centrada exclusivamente en el romance.",
+      "texto": "Encaja con lectores adultos interesados en el suspense psicológico, los recuerdos incompletos y los secretos que permanecen ocultos durante años. El ambiente de la moda y las relaciones de poder ofrecen un contexto distinto al de una intriga policial convencional.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La incertidumbre sobre el pasado constituye el núcleo del misterio de Corazón de sílex. La falta de recuerdos de Arri Martín introduce una intriga relacionada con el silencio de otras mujeres y un entorno profesional marcado por la influencia social.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,27 +20,31 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Corazón de sílex combina el misterio de una noche olvidada con las consecuencias de acontecimientos que otras mujeres mantuvieron ocultos durante años. El ambiente de la moda, las fiestas exclusivas y los personajes influyentes sitúa el conflicto en un entorno contemporáneo marcado por diferencias de poder.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Corazón de sílex puede leerse en tapa blanda o en Kindle. La edición impresa, de 296 páginas y con solapas, permite conservar el volumen en papel; Kindle facilita continuar la lectura en un dispositivo compatible sin transportar el libro físico.",
+      "texto": "La edición física contiene 296 páginas y presenta una encuadernación en rústica con solapas, que pueden utilizarse como marcadores. Kindle permite ajustar el tamaño de letra y continuar la lectura durante los desplazamientos sin transportar el ejemplar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corazón de sílex comparte el género de suspense con 25 días hasta Navidad, de Per Jacobsen. La diferencia está en el planteamiento: el thriller de adviento utiliza un marco navideño, mientras que Emilia Landaluce y Rosa Belmonte construyen su intriga alrededor de la memoria y los secretos del pasado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0982e2960101d918",
+  "fuente_hash": "0343b455fa510eda",
   "origen": "chatgpt-web"
 }

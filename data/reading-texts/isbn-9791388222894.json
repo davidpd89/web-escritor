@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ensimismados (GROU), de Denisa Praje (Psidenisa), se dirige a lectores adultos interesados en psicología y en cuestiones relacionadas con el poder y la política. Su clasificación como ensayo lo distingue de una novela psicológica o de una historia de ficción centrada en personajes.",
+      "texto": "Se dirige a lectores interesados en el ensayo, la psicología y las cuestiones relacionadas con el poder político. Su combinación temática encaja menos con quienes buscan una lectura de ficción o un manual centrado exclusivamente en el bienestar emocional.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ensimismados (GROU) se publica en tapa blanda, con 224 páginas en castellano. La edición de Montena ofrece una extensión que permite distribuir la lectura del ensayo en varias sesiones y volver a sus apartados en papel.",
+      "texto": "La edición en tapa blanda reúne 224 páginas en castellano. Su extensión y encuadernación facilitan el transporte y permiten incorporar anotaciones o subrayados durante la lectura del ensayo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la psicología y el poder con La mente de los justos: Por qué la política y la religión dividen a la gente sensata (Ciencias Humanas y Sociales), de Jonathan Haidt, y El dominio mental: La geopolítica de la mente. Edición limitada (Colección Especial), de Pedro Baños. El primero aborda las divisiones políticas y religiosas, mientras que el segundo vincula la dimensión mental con la geopolítica.",
+      "evidencias": [
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440924",
+        "isbn-9788408278528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "368d9ba08084155a",
+  "fuente_hash": "9e3d97093deebfdb",
   "origen": "chatgpt-web"
 }
