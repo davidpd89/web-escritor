@@ -1664,16 +1664,21 @@ def audible_trial(b, by_format):
 
 
 def format_box(b, compact=False, anchor=None):
-    """Los cuatro formatos siempre en el mismo orden.
+    """Formatos de Amazon: primero los comprobados, después los demás.
 
     Precio de Amazon cuando el barrido lo comprobó. El formato de esta edición (ISBN) existe siempre: sin precio
     comprobado lleva a la búsqueda por ISBN. Los demás formatos sin comprobar no se marcan como «no disponible»
     (que el barrido no los encontrase no prueba que no existan): se ofrecen como búsqueda en su sección de Amazon.
+
+    11/12 (GPT High; Casa del Libro, Bookshop y Amazon no dan casilla a lo no confirmado): casillas por prioridad
+    (con precio, ficha sin precio, búsqueda por ISBN) y BOX_ORDER dentro de cada grupo; en la ficha, las búsquedas
+    genéricas bajan a una línea de texto «Buscar otros formatos» si hay al menos una casilla comprobada. Antes la
+    primera casilla en móvil podía ser «Tapa dura · Buscar» con la tapa blanda con precio detrás.
     """
     by_format = {o['formato']: o for o in purchase_formats(b)}
     main = None if compact else primary_format(b)
     own = b.get('formato_edicion')
-    cells = []
+    cells, ranks, others = [], [], []
     for f in BOX_ORDER:
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
@@ -1689,16 +1694,28 @@ def format_box(b, compact=False, anchor=None):
             badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
             said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
             cells.append(f'<li><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" data-format-link="{kind}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said}{hint}</span></a></li>')
+            ranks.append(0 if o.get('precio_centimos') else 2 if searched else 1)
         elif (search := amazon_format_search(b, f)):
+            others.append(f'<a data-missing-format="{f}" data-format-link="busqueda" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer">{FORMATS[f]}<span class="sr-only"> (otra pestaña)</span></a>')
             cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" data-format-link="busqueda" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>Buscar</strong><span class="sr-only"> en Amazon, sin precio comprobado (otra pestaña)</span></a></li>')
+            ranks.append(3)
         else:
             cells.append(f'<li><span class="catalogue-format is-missing" data-missing-format="{f}"><span>{FORMATS[f]}</span> <strong aria-hidden="true">—</strong><span class="sr-only">: sin precio comprobado en Amazon</span></span></li>')
+            ranks.append(4)
+    # sorted es estable: dentro de cada grupo se conserva BOX_ORDER.
+    cells = [c for _, c in sorted(zip(ranks, cells), key=lambda p: p[0])]
+    more = ''
+    if not compact and min(ranks) < 3:
+        # Con alguna casilla comprobada, lo no comprobado es texto secundario, no una casilla gris que compite.
+        cells = cells[:sum(r < 3 for r in ranks)]
+        if others:
+            more = '<p class="catalogue-formats__more">Buscar otros formatos en Amazon: ' + ' · '.join(others) + '</p>'
     if compact:
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' en Amazon, sin precio comprobado (otra pestaña)', ', sin precio comprobado (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
     heading = '' if compact else '<h2>Formatos y precios en Amazon</h2>'
     trial = '' if compact else audible_trial(b, by_format)
-    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial + '</section>'
+    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + more + trial + '</section>'
 
 
 MONTHS_ES = ('', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
@@ -2429,7 +2446,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
-    main+=extra+'</div></article>'+genre_channel_cta(channel,'book')+about_author(b)+series_block(data,b)+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=extra+'</div></article>'+series_block(data,b)+related_books(data,b)+about_author(b)+genre_channel_cta(channel,'book')+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b)
     schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]}
@@ -2687,15 +2704,16 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         similar.append((related_reason(data,candidate,authors,weight,mine),candidate))
     pick_ranked(other_rows,books_,take_similar,lambda:len(similar)>=RELATED_PER_BLOCK)
     out=''
+    price_anchor=cached(data,'anchor',lambda:data_anchor(published_books(data))) if mine_picked or similar else None
     if mine_picked:
         names=[a for a in book['autores'] if a not in COLLECTIVE_AUTHORS]
         record=author_index(author_records()).get(names[0]) if len(names)==1 else None
         # Con varios autores, «sus autores»: «Más libros de A y B» sugeriría que todas las obras son conjuntas.
         heading='Más libros de '+(names[0] if len(names)==1 else 'sus autores')
         more=('<p class="catalogue-related__more"><a class="text-action" href="'+esc(author_url(record))+'">Ver todos los libros de '+esc(names[0])+'</a></p>') if record else ''
-        out+=related_section('author-books',heading,[(None,c) for c in mine_picked],more)
+        out+=related_section('author-books',heading,[(None,c) for c in mine_picked],more,price_anchor)
     if similar:
-        out+=related_section('related-books','Libros parecidos',similar)
+        out+=related_section('related-books','Libros parecidos',similar,'',price_anchor)
     return out
 
 
@@ -2717,16 +2735,32 @@ def pick_ranked(rows, books, take, full):
             return
 
 
-def related_card(candidate, why=None):
-    """Tarjeta de libro recomendado, la misma en todos los bloques de la ficha; el motivo es opcional."""
+def related_card(candidate, why=None, price_anchor=None):
+    """Tarjeta de libro recomendado, la misma en todos los bloques de la ficha; el motivo es opcional.
+
+    Tarjeta comercial (veredicto GPT d3, 10/12; como Casa del Libro, Bookshop o Penguin): debajo del autor, la compra
+    directa con el mismo botón corto que la tarjeta de «Serie en orden». El precio solo si la oferta está vigente."""
     href=url(candidate)
-    return ('<li><a class="catalogue-related__cover" href="'+href+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+href+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'
-            +(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>')
+    destination=amazon_destination(candidate)
+    buy=fmt_line=''
+    if destination:
+        fmt=primary_format(candidate)
+        fmt_line=f'<p class="catalogue-related__format">{esc(FORMATS[fmt])}</p>' if fmt else ''
+        title=display_title(candidate['titulo'])
+        offer=main_offer(candidate,price_anchor) if price_anchor else None
+        # Espacio duro: el precio y el € nunca quedan en líneas distintas.
+        short='Amazon · '+money(offer['precio_centimos']).replace(' €',' €') if offer else 'Ver en Amazon'
+        label='Comprar «'+title+'» en Amazon'+(buy_suffix(candidate,price_anchor) if price_anchor else '')
+        buy=('<a class="catalogue-buy-link catalogue-related__buy" href="'+esc(destination)+'" target="_blank" '
+             'rel="sponsored nofollow noopener noreferrer" aria-label="'+esc(label)+' (otra pestaña)">'
+             +esc(short)+' <span aria-hidden="true">↗</span></a>')
+    return ('<li><a class="catalogue-related__cover" href="'+href+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a class="catalogue-related__title" href="'+href+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'
+            +(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+fmt_line+buy+'</li>')
 
 
-def related_section(anchor, heading, cards, after=''):
+def related_section(anchor, heading, cards, after='', price_anchor=None):
     return ('<section class="catalogue-related" aria-labelledby="'+anchor+'"><h2 id="'+anchor+'">'+esc(heading)+'</h2><ul>'
-            +''.join(related_card(c,why) for why,c in cards)+'</ul>'+after+'</section>')
+            +''.join(related_card(c,why,price_anchor) for why,c in cards)+'</ul>'+after+'</section>')
 
 
 ABOUT_AUTHOR_WORDS = 60
