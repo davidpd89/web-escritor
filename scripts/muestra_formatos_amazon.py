@@ -1,6 +1,6 @@
 """Muestra real contra Amazon: ¿qué formatos digitales tiene un libro que la web no enseña?
 
-Uso: python scripts/muestra_formatos_amazon.py <n> [semilla] [salida.json]
+Uso: python scripts/muestra_formatos_amazon.py <n> [semilla] > salida.json
 Elige n libros publicados sin ebook (o sin audiolibro) y repite la búsqueda de discover() con select_offers,
 anotando por qué se descarta cada resultado digital. Credenciales: entorno o .env.local.
 """
@@ -62,7 +62,6 @@ def main():
     import os
     n = int(sys.argv[1])
     random.seed(int(sys.argv[2]) if len(sys.argv) > 2 else 1)
-    out = Path(sys.argv[3]) if len(sys.argv) > 3 else None
     catalogue = store.load(ROOT / 'data/reading-catalogue.json')
     pool = [b for b in catalogue['libros'] if b.get('estado') == 'publicado' and b.get('formatos_amazon_buscados')
             and not ({'ebook'} <= {o['formato'] for o in b.get('formatos_compra', [])})]
@@ -89,10 +88,7 @@ def main():
                      'select_offers': [o['formato'] for o in found], 'digital_en_respuesta': digital,
                      'n_items': len(((payload.get('searchResult') or {}).get('items')) or [])})
     text = json.dumps(rows, ensure_ascii=False, indent=1)
-    if out:
-        out.write_text(text, encoding='utf-8')
-    else:
-        print(text)
+    print(text)
 
 
 if __name__ == '__main__':
