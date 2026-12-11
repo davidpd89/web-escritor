@@ -806,18 +806,12 @@ def discover_page_formats(catalogue,fetch,tag,now,limit=60):
     return stats
 
 
-COVER_HOSTS=('www.todostuslibros.com',)
-GENERATED_BASIS='Portada tipográfica propia'
+from portada_provisional import COVER_HOSTS, GENERATED_BASIS  # noqa: E402 - la regla de la portada propia vive con su componente
 AMAZON_COVER_BASIS='Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica'
 
 
-def generated_cover(book):
-    """Portada tipográfica nuestra aún sin sustituir: la de todostuslibros y la de la ingesta de Amazon, que no trae
-    imagen y la guarda con la URL de la ficha (www.amazon.es/dp/…). Mirar solo el host dejaba fuera estas últimas:
-    el 08/11 eran 1398 libros con portada predefinida que nunca se cambiaban por la real."""
-    if book.get('portada_sustituida'):
-        return False
-    return urlsplit(book.get('portada_fuente_url') or '').hostname in COVER_HOSTS or         (book.get('autorizacion_o_base_uso') or '').startswith(GENERATED_BASIS)
+from portada_provisional import es_provisional as generated_cover  # noqa: E402,F401
+
 
 
 def cover_image_id(url):

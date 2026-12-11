@@ -16,6 +16,7 @@ import hashlib
 import html as _html
 import io
 from pathlib import Path
+from urllib.parse import urlsplit
 
 VARIANTES = ('a',)
 FONTS = Path(__file__).resolve().parents[1] / 'assets' / 'fonts'
@@ -44,10 +45,18 @@ def autoria(autores: list[str]) -> str:
     return ' y '.join(autores)
 
 
+COVER_HOSTS = ('www.todostuslibros.com',)
+GENERATED_BASIS = 'Portada tipográfica propia'
+
+
 def es_provisional(book: dict) -> bool:
-    """Misma regla que la carga (`generated_cover`): la portada es la nuestra y aún no la sustituyó la editorial."""
-    from reading_amazon_market import generated_cover
-    return bool(generated_cover(book))
+    """Portada tipográfica nuestra aún sin sustituir: la de todostuslibros y la de la ingesta de Amazon, que no trae
+    imagen y la guarda con la URL de la ficha (www.amazon.es/dp/…). Mirar solo el host dejaba fuera estas últimas:
+    el 08/11 eran 1398 libros con portada predefinida que nunca se cambiaban por la real. La carga la importa como
+    `generated_cover`; vive aquí porque el builder de la web la necesita sin traer el código de la carga."""
+    if book.get('portada_sustituida'):
+        return False
+    return urlsplit(book.get('portada_fuente_url') or '').hostname in COVER_HOSTS or (book.get('autorizacion_o_base_uso') or '').startswith(GENERATED_BASIS)
 
 
 def html(book: dict, alt: str | None = None) -> str:
