@@ -111,6 +111,10 @@ Visto hoy (11/12):
   no se puede identificar; no se reenvía. B5: volver a medir Codex en autorreparación tras unos días funcionando, antes
   de quitarlo (el lanzador estaba roto). Rama remota fix/checkpoint-borrados ya en main, borrable.
 
+- [~] FOTOS DE AUTOR (David: importante que todos tengan, gratis y automático): davidpd, .worktrees/ia-fotos.
+- [ ] SEGUIMIENTO 18/12 (David lo pidió anotado): autorreparación tras arreglar el lanzador: cuántas pasadas, cuántas
+  PR salen de Codex y cuánta cuota gasta; con eso, quitar Codex o dejarlo. Hacer junto a la medida de Actions (B8).
+
 ## A) Se puede hacer ya sin David (por efecto en ingresos y estabilidad)
 
 - [ ] A1. `main` en rojo desde #2103 en «Recommendations browser QA»: `catalogue-mobile-discovery` (1097 px frente a 1000) y `guia-web-browser` (pasos de inicio). Ajustar las pruebas, no el aspecto. Run 48758743909.
