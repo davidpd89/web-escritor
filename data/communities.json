@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "_comment": "Grupos públicos de la página /comunidad/. Solo enlaces públicos de unión (t.me, t.me/addlist, discord.gg); nunca tokens, chat_id ni webhooks. status: active (con invite muestra botón; sin invite, 'Enlace muy pronto', salvo en Discord, donde se entra por la invitación del servidor) o planned ('Próximamente'). categories reutiliza los slugs de data/reading-catalogue.json, igual que la configuración del bot. Horario de publicación: todos los días a las 11:30 (Europe/Madrid); Próximos lanzamientos, los lunes a las 11:30. Si un día no hay libros nuevos, no se publica nada.",
+  "_comment": "Grupos públicos de la página /comunidad/. Solo enlaces públicos de unión (t.me, t.me/addlist, discord.gg); nunca tokens, chat_id ni webhooks. status: active (con invite muestra botón; sin invite, 'Enlace muy pronto', salvo en Discord, donde se entra por la invitación del servidor) o planned ('Próximamente'). categories reutiliza los slugs de data/reading-catalogue.json, igual que la configuración del bot. Horario de publicación: todos los días a las 11:30 (Europe/Madrid); Próximos lanzamientos, los lunes a las 11:30. Si un día no hay libros nuevos, no se publica nada. discord_invite (opcional, solo grupos «temas»): invitación permanente de discord.gg al canal del mismo género del servidor; si falta, se usa la del servidor.",
   "platforms": {
     "telegram": {
       "name": "Telegram",
@@ -69,7 +69,8 @@
         "misterio",
         "tema-novela-negra",
         "tema-thriller-juvenil"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/MRC9xdFAJb"
     },
     {
       "id": "romantica",
@@ -85,7 +86,8 @@
         "romance",
         "romantasy",
         "tema-amor-y-pareja"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/KrENBABKRh"
     },
     {
       "id": "fantasia",
@@ -103,7 +105,8 @@
         "fantasia-oscura",
         "romantasy",
         "tema-novela-fantastica-juvenil"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/TCfXwERean"
     },
     {
       "id": "terror",
@@ -117,7 +120,8 @@
       "avatar": "/assets/community-avatars/terror.webp",
       "categories": [
         "terror"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/mgtbNBV7kd"
     },
     {
       "id": "ciencia-ficcion",
@@ -131,7 +135,8 @@
       "avatar": "/assets/community-avatars/ciencia-ficcion.webp",
       "categories": [
         "ciencia-ficcion"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/kvB9GqZRtH"
     },
     {
       "id": "historica",
@@ -146,7 +151,8 @@
       "categories": [
         "novela-historica",
         "historia"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/dWRZSC9y6E"
     },
     {
       "id": "infantil-juvenil",
@@ -164,7 +170,8 @@
         "fantasia-juvenil",
         "narrativa-juvenil",
         "tema-novelas-juveniles"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/nHQHNgc9Ds"
     },
     {
       "id": "ensayo",
@@ -186,7 +193,8 @@
         "tema-economia-politica-sociedad-y-actualidad",
         "tema-naturaleza",
         "tema-ciencia-y-tecnologia"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/vAM8xwJu6n"
     },
     {
       "id": "cocina",
@@ -202,7 +210,8 @@
         "cocina",
         "nutricion-y-bienestar",
         "tema-cocina-vegetal"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/3UcSGbs7wK"
     },
     {
       "id": "comic",
@@ -216,7 +225,8 @@
       "avatar": "/assets/community-avatars/comic.webp",
       "categories": [
         "comic-y-novela-grafica"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/Ft4fMwSYvW"
     },
     {
       "id": "poesia",
@@ -230,7 +240,8 @@
       "avatar": "/assets/community-avatars/poesia.webp",
       "categories": [
         "poesia"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/2V5FpntskH"
     },
     {
       "id": "religion",
@@ -246,7 +257,8 @@
         "tema-religion-y-espiritualidad",
         "tema-religion",
         "tema-esoterismo"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/mSbRbX3gFM"
     },
     {
       "id": "narrativa",
@@ -262,7 +274,8 @@
         "narrativa",
         "relatos",
         "clasicos"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/MD9hcq54TP"
     },
     {
       "id": "desarrollo-personal",
@@ -279,7 +292,8 @@
         "psicologia",
         "familia-y-crianza",
         "tema-superacion-y-duelo"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/UQn7KBPd9z"
     },
     {
       "id": "aventuras",
@@ -293,7 +307,8 @@
       "avatar": "/assets/community-avatars/aventuras.webp",
       "categories": [
         "aventuras"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/zBMZgetHEy"
     },
     {
       "id": "biografias",
@@ -309,7 +324,8 @@
         "biografias-y-memorias",
         "tema-memoria",
         "tema-cronica"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/9xzctVbwsQ"
     },
     {
       "id": "humor",
@@ -323,7 +339,8 @@
       "avatar": "/assets/community-avatars/humor.webp",
       "categories": [
         "humor"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/4fapUpw7Z3"
     },
     {
       "id": "economia",
@@ -338,7 +355,8 @@
       "categories": [
         "tema-economia-y-empresa",
         "tema-derecho"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/Zp7mR4qa8P"
     },
     {
       "id": "arte-ocio",
@@ -359,7 +377,8 @@
         "tema-deporte",
         "tema-peliculas-y-series",
         "tema-estilo-de-vida"
-      ]
+      ],
+      "discord_invite": "https://discord.gg/NjrPzFgAWb"
     },
     {
       "id": "discord-avisos",

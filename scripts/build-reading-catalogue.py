@@ -133,9 +133,12 @@ def genre_channel_cta(group, source="book", config=None):
     invite = resolve_invite(group, source)
     if not valid_telegram_invite(invite):
         return ""
-    discord = str(((config.get("platforms") or {}).get("discord") or {}).get("invite") or "")
+    # El canal del mismo género en Discord si tiene invitación propia; si no, el servidor entero.
+    propio = str(group.get("discord_invite") or "")
+    discord = propio or str(((config.get("platforms") or {}).get("discord") or {}).get("invite") or "")
     title_id = html.escape("genre-channel-" + str(group["id"]), quote=True)
-    discord_link = (f'<a class="text-action" href="{html.escape(discord, quote=True)}" rel="noopener">Comunidad en Discord</a>'
+    discord_text = "Mismo canal en Discord" if propio.startswith("https://discord.gg/") else "Comunidad en Discord"
+    discord_link = (f'<a class="text-action" href="{html.escape(discord, quote=True)}" rel="noopener">{discord_text}</a>'
                     if discord.startswith("https://") else "")
     return (
         f'<aside class="catalogue-community__panel catalogue-genre-channel" aria-labelledby="{title_id}" data-pagefind-ignore="all">'

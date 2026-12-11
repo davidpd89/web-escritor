@@ -38,7 +38,9 @@ def main() -> int:
     if page != builder.render(config):
         failures.append("comunidad/index.html desactualizado")
     invites = [g for g in config["groups"] if g.get("invite")]
-    if page.count('class="community-join ') != len(invites) + sum(
+    # Un botón por grupo con enlace, otro de Discord por grupo activo con discord_invite y uno por plataforma.
+    discord_extra = sum(1 for g in invites if g.get("discord_invite") and g.get("status", "active") == "active")
+    if page.count('class="community-join ') != len(invites) + discord_extra + sum(
         1 for p in config["platforms"].values() if p.get("invite")
     ):
         failures.append("hay botones de unión sin enlace público")

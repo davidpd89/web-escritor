@@ -90,6 +90,10 @@ def validate(config: dict) -> list[str]:
         if group.get("status") == "planned" and group.get("invite"):
             errors.append(f"{gid}: un grupo previsto no puede tener enlace")
         errors += check_invite(group.get("platform", ""), group.get("invite", ""), gid)
+        if group.get("discord_invite"):
+            if group.get("section") != "temas":
+                errors.append(f"{gid}: discord_invite solo vale en los grupos «temas»")
+            errors += check_invite("discord", group["discord_invite"], f"{gid} (discord_invite)")
     return errors
 
 
@@ -119,6 +123,8 @@ def render_group(group: dict, platform_name: str) -> str:
         action = '<span class="community-soon">Enlace muy pronto</span>'
     else:
         action = '<span class="community-soon">Próximamente</span>'
+    if group.get("discord_invite") and status == "active":
+        action += join_button("discord", "Discord", group["discord_invite"], "Mismo canal en Discord")
     return (
         f'<li class="community-card" id="{esc(group["id"])}" data-status="{status}">'
         f'<div class="community-card__head">{avatar(group)}<h4>{esc(group["name"])}</h4>'
