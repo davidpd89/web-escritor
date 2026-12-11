@@ -4518,6 +4518,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
             outputs[stale.relative_to(root).as_posix()] = genre_redirect(stale.parent.name)
             outputs[stale.parent.relative_to(root).as_posix() + '/feed.xml'] = render_feed('Género sin página propia', '/recomendaciones/', 'Este género ya no tiene página propia.', [], data_anchor(books), stale.parent.relative_to(root).as_posix() + '/feed.xml')
     require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')
+    # El registro versionado no entra en la huella de materializar: si solo cambia él, la caché de generados
+    # devuelve el registro anterior. Un cambio a mano en el registro necesita tocar también una fuente.
     registry = json.loads((root / 'data/content-registry.json').read_text(encoding='utf-8'))
     previous = list(registry['entries'])
     registry['entries'] = registry_entries(books)
