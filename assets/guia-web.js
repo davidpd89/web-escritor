@@ -37,11 +37,12 @@
       id: 'inicio',
       ruta: /^\/(index\.html)?$/,
       pasos: [
-        ['.dp-portal-intro', 'Tú decides', 'La portada reparte la web en tres caminos: mis novelas, recursos para escribir y libros para leer.'],
-        ['.dp-portal-card--author', 'Mis novelas', 'Las tres historias publicadas: de qué va cada una, fragmentos y dónde comprarlas.'],
-        ['.dp-portal-card--writers', 'Para escritores', 'Herramientas gratuitas para revisar un manuscrito, editoriales y convocatorias literarias.'],
-        ['.dp-portal-card--readers', 'Tu próxima lectura', 'Más de 21.000 libros recomendados, con filtros, novedades y lecturas por estado de ánimo.'],
-        ['nav.dp-portal-secondary', 'Más recursos', 'Quién soy, el test de lectura, los libros por emociones y la comunidad de lectores.'],
+        ['nav.masthead-nav', 'Todo empieza aquí', 'Desde este menú llegas a cada parte de la web: obras, autor, libros recomendados, herramientas, prensa y lectores beta.'],
+        ['nav.home-paths', 'Elige por dónde empezar', 'Cada botón lleva a una parte: leer las obras, buscar tu próximo libro, escribir o unirte a la comunidad.'],
+        ['section.yale-home-issue', 'La obra actual', 'El libro más reciente: de qué va, dónde comprarlo y cómo leer el principio.'],
+        ['section.yale-home-section--tools', 'Herramientas gratuitas', 'Utilidades para escribir y revisar un manuscrito, sin registro.'],
+        ['section.home-events', 'Agenda', 'Presentaciones, firmas y encuentros, con fecha y lugar.'],
+        ['section.yale-signup', 'Novedades por email', 'Solo lo importante: publicaciones, fragmentos y fechas. Te das de baja con un clic.'],
       ],
     },
     {

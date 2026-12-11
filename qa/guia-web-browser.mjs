@@ -16,7 +16,9 @@ const grabar = process.env.GUIA_GRABAR === '1';
 // es el recorrido completo; en las de ficha (autor, libro, género, sello) y en la portada depende de los datos o
 // del diseño responsive, y solo se exige que los obligatorios salgan en este orden.
 const OBLIGATORIOS = {
-  inicio: {exacto: true, escritorio: ['Tú decides', 'Mis novelas', 'Para escritores', 'Tu próxima lectura', 'Más recursos']},
+  // «Cambia de vista» ([data-catalogue-views]) llega con la vista de novedades de 7 días: cuando esté en main, se
+  // añade aquí como obligatorio.
+  inicio: {exacto: false, escritorio: ['Elige por dónde empezar', 'La obra actual', 'Herramientas gratuitas', 'Novedades por email']},
   catalogo: {
     exacto: false,
     escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Precio y formato', 'Resultados', 'Otras formas de explorar'],

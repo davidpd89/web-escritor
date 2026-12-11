@@ -151,7 +151,7 @@
       "id": "testing-funcional",
       "nombre": "Testing funcional",
       "mision": "Que cada sección de la web haga lo que promete en un navegador de verdad.",
-      "workflows": ["autor-browser-qa", "convocatorias-browser-qa", "cuaderno-browser-qa", "cuaderno-topics-browser-qa", "editoriales-browser-qa", "eventos-browser-qa", "ferias-browser-qa", "ferias-archive-parity-qa", "premios-browser-qa", "prensa-browser-qa", "metodologia-editorial-browser-qa", "identity-public-browser-qa", "samuel-ecosystem-browser-qa", "explore-territories-qa", "home-map-interaction-qa", "pro-resources-qa", "tools-browser-qa", "tools-events-memory-browser-qa", "tools-publishing-browser-qa", "tools-structure-browser-qa", "manecillas-buy-cta-qa", "manecillas-fragments-nav-qa", "manecillas-funnel-qa", "pwa-offline-qa", "sitewide-console-errors-qa", "assistant-copy-qa"],
+      "workflows": ["autor-browser-qa", "convocatorias-browser-qa", "cuaderno-browser-qa", "cuaderno-topics-browser-qa", "editoriales-browser-qa", "eventos-browser-qa", "ferias-browser-qa", "ferias-archive-parity-qa", "premios-browser-qa", "prensa-browser-qa", "metodologia-editorial-browser-qa", "identity-public-browser-qa", "samuel-ecosystem-browser-qa", "explore-territories-qa", "home-editorial-fallback-qa", "home-map-interaction-qa", "pro-resources-qa", "tools-browser-qa", "tools-events-memory-browser-qa", "tools-publishing-browser-qa", "tools-structure-browser-qa", "manecillas-buy-cta-qa", "manecillas-fragments-nav-qa", "manecillas-funnel-qa", "pwa-offline-qa", "sitewide-console-errors-qa", "assistant-copy-qa"],
       "descartados": [
         {"herramienta": "MSW", "motivo": "Playwright ya intercepta la red en las pruebas; no hace falta otra capa."}
       ]
