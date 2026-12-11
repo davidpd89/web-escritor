@@ -51,6 +51,30 @@ class FacetCountTests(unittest.TestCase):
         self.assertIn('<span>Poesía</span><small data-facet-count>(0)</small>', html)
 
 
+    def test_html_inicial_sale_plegado_como_lo_deja_el_js(self):
+        # 11/12: el JS no hidrata hasta la primera interacción, así que el pliegue a FACET_LIMIT opciones tiene que venir
+        # en el HTML: las de más libros primero, el resto con is-collapsed y el botón «Ver todas».
+        opts = [(f'g{i}', f'G{i}') for i in range(10)]
+        counts = {('genero', f'g{i}'): i * 10 for i in range(10)}
+        html = m.facet_group('genero', 'Género', opts, counts=counts)
+        order = re.findall(r'value="(g\d)"', html)
+        self.assertEqual(order, [f'g{i}' for i in range(9, -1, -1)])
+        folded = re.findall(r'<label class="catalogue-check is-collapsed"><input[^>]*value="(g\d)"', html)
+        self.assertEqual(folded, order[m.FACET_LIMIT:])
+        self.assertIn('data-facet-more aria-expanded="false">Ver todas (9)</button></details>', html)
+
+    def test_con_una_de_mas_no_hay_boton(self):
+        opts = [(f'g{i}', f'G{i}') for i in range(m.FACET_LIMIT + 1)]
+        html = m.facet_group('genero', 'Género', opts, counts={('genero', v): 1 for v, _ in opts})
+        self.assertNotIn('is-collapsed', html)
+        self.assertNotIn('data-facet-more', html)
+
+    def test_orden_fijo_solo_manda_vacias_al_final(self):
+        opts = [('a', 'A'), ('b', 'B'), ('c', 'C')]
+        html = m.facet_group('formato', 'Formato', opts, counts={('formato', 'a'): 0, ('formato', 'b'): 1, ('formato', 'c'): 9})
+        self.assertEqual(re.findall(r'value="(\w)"', html), ['b', 'c', 'a'])
+
+
 class BuiltHubTests(unittest.TestCase):
     def test_built_hub_has_every_facet_counted(self):
         html = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')

@@ -196,6 +196,7 @@ const readingOffers = (() => {
   };
   if (!continuation.length && staticNav) { staticNav.hidden = true; staticNav.classList.remove('catalogue-pagination'); }
   const FACET_SEARCH_FROM = 8; // opciones a partir de las cuales el filtro lleva buscador propio
+  const FACET_LIMIT = 6; // opciones a la vista por filtro; igual que FACET_LIMIT en build-reading-catalogue.py
   const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
   // Solo los ISBN-13 completos admiten separadores y prefijos de presentación.
   const searchQuery = s => {
@@ -463,17 +464,18 @@ const readingOffers = (() => {
       const rank = label => label.querySelector('input').checked ? 0 : label.classList.contains('is-empty') ? 2 : 1;
       const ordered = [...labels].sort((a, b) => rank(a) - rank(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.count - a.dataset.count) || a.dataset.order - b.dataset.order);
       if (ordered.some((label, i) => list.children[i] !== label)) list.prepend(...ordered);
-      const shown = ordered.filter(label => !label.hidden), limit = 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
+      // Seis opciones a la vista, las de más libros (Casa del Libro, ronda GPT 10/12); el resto tras «Ver todas».
+      const shown = ordered.filter(label => !label.hidden), limit = FACET_LIMIT, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
-      if (shown.length > limit + 2 && !more) {
+      if (shown.length > limit + 1 && !more) {
+        // El clic lo atiende el delegado de [data-facet-more] (sirve también para el botón del HTML inicial).
         more = document.createElement('button'); more.type = 'button'; more.className = 'catalogue-facet__more'; more.dataset.facetMore = '';
-        more.addEventListener('click', () => { group.dataset.expanded = group.dataset.expanded === 'true' ? 'false' : 'true'; renderFacets(values()); });
         list.after(more);
       }
       if (more) {
-        // Nunca se pliega una opción con libros: solo las vacías que sobran.
-        const keep = Math.max(limit, shown.filter(label => !label.classList.contains('is-empty')).length);
-        const collapsible = shown.length > keep + 2;
+        // Las marcadas nunca se pliegan; con una sola opción de más no compensa el botón.
+        const keep = limit;
+        const collapsible = shown.length > keep + 1;
         more.hidden = !collapsible;
         shown.forEach((label, i) => label.classList.toggle('is-collapsed', collapsible && !expanded && i >= keep && !label.querySelector('input').checked));
         more.textContent = expanded ? 'Ver menos' : 'Ver todas (' + shown.length + ')';
@@ -873,6 +875,19 @@ const readingOffers = (() => {
       show(stored); countLine.prepend(toggle);
       toggle.addEventListener('click', () => { const hidden = !layout.classList.contains('is-filters-hidden'); show(hidden); try { if (hidden) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch { /* sin almacenamiento */ } });
     }
+    // «Ver todas»/«Ver menos»: delegado, para el botón del HTML inicial y para los que crea renderFacets. Antes de
+    // hidratar despliega las casillas estáticas sin descargar el catálogo; después repinta con los recuentos.
+    form.addEventListener('click', event => {
+      const more = event.target.closest?.('[data-facet-more]'), group = more?.closest('[data-facet-group]');
+      if (!group) return;
+      const expanded = group.dataset.expanded !== 'true';
+      group.dataset.expanded = String(expanded);
+      if (ready) { renderFacets(values()); return; }
+      more.dataset.total ||= more.textContent;
+      [...group.querySelectorAll('.catalogue-facet__options > label')].filter(label => !label.hidden).forEach((label, i) => label.classList.toggle('is-collapsed', !expanded && i >= FACET_LIMIT && !label.querySelector('input').checked));
+      more.textContent = expanded ? 'Ver menos' : more.dataset.total;
+      more.setAttribute('aria-expanded', String(expanded));
+    });
   }
   if (!hydrated) {
     // Controles usables desde el principio: lo que el lector marque mientras carga se aplica al terminar.
@@ -890,6 +905,7 @@ const readingOffers = (() => {
         // La caja «Ir a la página» estática navega por sí sola: si hidratara, el paginador nuevo borraría lo tecleado.
         if (event.target.closest?.('[data-catalogue-jump]')) return;
         if (event.target.closest?.('.catalogue-filters-toggle')) return;
+        if (event.target.closest?.('[data-facet-more]')) return;  // «Ver todas» se despliega sin descargar el catálogo
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();
