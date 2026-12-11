@@ -1,29 +1,38 @@
 {
   "id": "isbn-9788499267876",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos interesados en cuestiones generales sobre el cáncer de mama y en materiales breves de consulta sanitaria. Su especialización temática lo diferencia de una introducción a la ciencia en conjunto o de un libro sobre hábitos de bienestar.",
+      "texto": "Se dirige a lectores interesados en adquirir conocimientos generales sobre el cáncer de mama desde una perspectiva sanitaria. Su planteamiento mediante preguntas lo distingue de los testimonios personales sobre la enfermedad y de las lecturas de ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta 12 páginas en castellano, con una extensión reducida para una consulta centrada en el cáncer de mama. El volumen físico puede guardarse junto a otros materiales médicos y utilizarse para revisiones puntuales del tema.",
+      "texto": "La publicación tiene 12 páginas y está encuadernada en tapa dura. Combina una extensión reducida con una cubierta rígida que protege el ejemplar durante su almacenamiento y consulta.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la finalidad formativa con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. Sus contenidos pertenecen a campos distintos: uno trata cuestiones generales sobre el cáncer de mama y el otro aborda la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a83bd164638c317f",
+  "fuente_hash": "0aaa1acf4b00ca76",
   "origen": "chatgpt-web"
 }

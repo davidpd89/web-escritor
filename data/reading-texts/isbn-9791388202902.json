@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la fantasía de trasfondo religioso y las reflexiones sobre la condición humana. Su protagonista, Lucifer, observa distintas épocas históricas con una mirada sarcástica y melancólica; encaja menos con quien busca fantasía centrada en combates o aventuras de acción.",
+      "texto": "Encaja con lectores de fantasía que disfrutan de las reinterpretaciones de figuras religiosas y las reflexiones sobre la condición humana. Se aleja de las historias centradas en combates mágicos o enfrentamientos convencionales entre héroes y villanos, pues su protagonista cuestiona el origen del mal desde su propia experiencia.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Diario del Ángel Caído combina fantasía y reflexión filosófica mediante las anotaciones de Lucifer a lo largo de la historia humana. La perspectiva del protagonista introduce cuestiones relacionadas con la responsabilidad moral y las consecuencias de adquirir conocimiento, con una voz marcada por el sarcasmo y la melancolía.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,24 +20,26 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Diario del Ángel Caído adopta la perspectiva de Lucifer, que recorre la historia humana después de su expulsión del Paraíso. La narración combina encuentros con personajes históricos, observaciones irónicas y preguntas sobre la libertad, el conocimiento y la responsabilidad moral, en lugar de construir su conflicto alrededor de una lucha física.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 152 páginas de Diario del Ángel Caído en castellano, dentro de una edición de Editorial Cuadranta. Su extensión permite manejar la obra en un solo volumen flexible y transportarla para leerla en distintos momentos, sin necesitar una encuadernación rígida.",
+      "texto": "La edición en tapa blanda reúne 152 páginas en castellano. Su extensión permite distribuir la lectura en sesiones breves y recuperar posteriormente pasajes relacionados con las cuestiones filosóficas que plantea el protagonista.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A bailar 6: Coppélia y el brujo comparte con Diario del Ángel Caído la presencia de figuras vinculadas a lo sobrenatural. La obra de María Menéndez-Ponte introduce la figura del brujo, mientras que Asier Pitillas Pascual convierte a Lucifer en narrador de una reflexión sobre la libertad y el comportamiento humano.",
+      "evidencias": [
         "titulo",
-        "editorial",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410558595"
       ]
     }
   ],

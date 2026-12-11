@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños y niñas interesados en los videojuegos que buscan entretenimiento fuera de las pantallas. Su planteamiento se aleja de la lectura de ficción continuada y se centra en el ocio infantil relacionado con esa afición.",
+      "texto": "Encaja con niños aficionados a los videojuegos y con familias que buscan alternativas de entretenimiento alejadas de las pantallas. Su finalidad recreativa lo distingue de las guías destinadas a aprender a programar o mejorar el rendimiento en videojuegos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,26 +12,39 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se plantea como una alternativa de entretenimiento sin pantallas para niños y niñas aficionados a los videojuegos. El tema permite utilizarlo como actividad de ocio independiente de los dispositivos electrónicos, dentro de una propuesta infantil de 160 páginas.",
+      "texto": "El libro propone trasladar el interés por los videojuegos al entretenimiento en papel. Sus páginas pueden utilizarse durante los ratos de ocio, en casa o durante desplazamientos, como alternativa al uso de dispositivos electrónicos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y contiene 160 páginas en castellano. Este formato permite llevar el libro a distintos lugares y utilizarlo como entretenimiento sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda reúne 160 páginas de entretenimiento infantil relacionado con los videojuegos. El soporte físico permite llevar el libro durante viajes o tiempos de espera y utilizarlo sin recurrir al móvil ni a una consola.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "250 Actividades vol.2 (Colección Pokémon): Retos y juegos para maestros Pokémon comparte la propuesta de entretenimiento infantil vinculada a los videojuegos, aunque centra sus actividades en una colección concreta. 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) ofrece otra modalidad de ocio en papel, basada en la resolución de enigmas breves en lugar de la temática de los videojuegos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419982919",
+        "isbn-9791388322945"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07399024321e8ca3",
+  "fuente_hash": "0718dff43db18653",
   "origen": "chatgpt-web"
 }

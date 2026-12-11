@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia eclesiástica y en la evolución de las instituciones religiosas. Su extensión y organización cronológica encajan con una lectura de estudio, mientras que quien busque únicamente meditaciones o enseñanzas devocionales encontrará un enfoque diferente.",
+      "texto": "Está dirigido a lectores interesados en la evolución histórica de las instituciones cristianas, los concilios y las iglesias orientales y occidentales. Su planteamiento cronológico responde a una búsqueda distinta de la lectura devocional o de los ejercicios de meditación religiosa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro examina cronológicamente la historia de las iglesias de Oriente y Occidente, con atención a los concilios, los autores y las cuestiones monásticas. El enfoque es histórico y eclesiástico, organizado alrededor de acontecimientos e instituciones religiosas.",
+      "texto": "Aborda la historia eclesiástica desde una perspectiva cronológica que incorpora tanto las iglesias orientales como las occidentales. Los concilios forman parte de su contenido, lo que sitúa el estudio en el terreno de la evolución institucional del cristianismo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -21,18 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Legare Street Press reúne 686 páginas en castellano. Por su extensión y contenido cronológico, el volumen impreso permite consultar periodos, concilios y cuestiones eclesiásticas concretas, además de seguir una lectura continuada.",
+      "texto": "La edición en tapa blanda contiene 686 páginas en castellano. Por su extensión y organización cronológica, admite tanto una lectura consecutiva como consultas centradas en determinados acontecimientos de la historia eclesiástica.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
         "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la historia cristiana con Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas. Este último delimita su estudio a una celebración religiosa y sus manifestaciones artísticas, mientras que Philippe Mácquer aborda la evolución cronológica de las instituciones eclesiásticas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788484654650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "916cd7cf3e9f6fbb",
+  "fuente_hash": "0fd8797af4c9df15",
   "origen": "chatgpt-web"
 }

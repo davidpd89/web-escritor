@@ -4,51 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Sherlock Holmes (edición especial conmemorativa) (Ediciones Conmemorativas) se dirige a lectores de misterios, clásicos y aventuras protagonizadas por Sherlock Holmes. Su clasificación literaria la distingue de la narrativa centrada exclusivamente en la acción y de los libros divulgativos sobre investigación criminal.",
+      "texto": "Encaja con lectores de narrativa detectivesca clásica que prefieren abordar el misterio mediante relatos independientes. Su estructura resulta menos adecuada para quienes buscan una novela extensa centrada en una única investigación.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos presenta Las aventuras de Sherlock Holmes como una edición especial conmemorativa de tapa dura. El volumen contiene 368 páginas en castellano y fue publicado el 17 de marzo de 2026 dentro de Ediciones Conmemorativas, lo que permite identificar esta versión frente a otras publicaciones de la obra.",
+      "texto": "Penguin Clásicos publica esta edición especial conmemorativa en castellano el 17 de marzo de 2026. El volumen reúne 368 páginas encuadernadas en tapa dura, con una presentación orientada también a la conservación en una biblioteca personal.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Las aventuras de Sherlock Holmes está disponible en tapa dura, con 368 páginas. La cubierta rígida permite conservar el ejemplar para futuras lecturas y encaja con su presentación conmemorativa, especialmente cuando se busca una edición física para biblioteca o regalo.",
+      "texto": "La encuadernación en tapa dura protege las 368 páginas durante las sucesivas consultas y relecturas. Su condición de edición conmemorativa también permite plantearla como regalo o ejemplar de colección, frente a la prioridad de llevar un libro ligero durante los desplazamientos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El perro de los Baskerville (edición especial en tapa dura) (Ediciones Conmemorativas) comparte autoría con Las aventuras de Sherlock Holmes (edición especial conmemorativa) (Ediciones Conmemorativas): ambas obras son de Sir Arthur Conan Doyle. Las dos pertenecen a la misma colección conmemorativa y se presentan en tapa dura, aunque corresponden a títulos distintos de su producción literaria.",
+      "texto": "Las memorias de Sherlock Holmes (edición ilustrada): 4 (Penguin Clásicos) comparte protagonista y autoría, pero incorpora una presentación ilustrada. Estuche Sherlock Holmes: Ediciones icónicas (Penguin Clásicos | Vintage) amplía el alcance al reunir el canon completo, frente a la selección de relatos de este volumen conmemorativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491055389"
+        "isbn-9788491056850",
+        "isbn-9788491058878",
+        "isbn-9788491055143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e435cc3b67c687ba",
+  "fuente_hash": "a7ad8b69f5ac6761",
   "origen": "chatgpt-web"
 }

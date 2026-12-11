@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la figura de Franco y en los libros de carácter biográfico. Sus 704 páginas plantean una lectura extensa, distinta de una introducción breve a la historia o de una novela de ficción.",
+      "texto": "Se dirige a lectores interesados en la figura histórica de Franco desde una perspectiva biográfica. Su extensión de 704 páginas responde a una lectura prolongada, distinta de la consulta rápida que ofrece un manual introductorio de historia.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,34 +13,33 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad anunciada de Franco confidencial: Con nuevo prólogo de la autora (Imago Mundi) es la incorporación de un nuevo prólogo de Pilar Eyre. Ediciones Destino publicó esta versión en tapa dura, con 704 páginas en castellano, el 11 de junio de 2025.",
+      "texto": "Esta edición incorpora un nuevo prólogo de Pilar Eyre, que añade un texto introductorio de la propia autora. Ediciones Destino la publicó el 11 de junio de 2025 en castellano, con encuadernación en tapa dura y 704 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "formato_edicion",
-        "numero_paginas",
+        "fecha_publicacion",
         "idioma",
-        "fecha_publicacion"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece un volumen físico de 704 páginas, apropiado para conservarlo en una biblioteca y volver a consultar pasajes. La versión Kindle permite llevar esa misma extensión de lectura en un dispositivo electrónico sin transportar el peso de un libro encuadernado.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar y consultar un volumen de 704 páginas. Kindle evita transportar un ejemplar de esa extensión y permite localizar términos concretos mediante la búsqueda digital.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sucesión (BIOGRAFIAS Y MEMORIAS) comparte con Franco confidencial: Con nuevo prólogo de la autora (Imago Mundi) la autoría de Pilar Eyre y el ámbito biográfico. La diferencia visible está en el asunto anunciado por cada título: uno se presenta alrededor de la sucesión y el otro identifica expresamente a Franco como figura central.",
+      "texto": "Sucesión (BIOGRAFIAS Y MEMORIAS) comparte autoría con esta biografía de Franco. Ambas obras permiten acercarse a la producción biográfica de Pilar Eyre, aunque aquí el interés se concentra expresamente en una figura histórica concreta.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410943872"
@@ -49,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "842e9a958b957864",
+  "fuente_hash": "5bebdde08abb1562",
   "origen": "chatgpt-web"
 }

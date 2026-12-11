@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Papá, por favor consígueme la luna (edición especial por el 40º aniversario) (Eric Carle): Edición especial 40 aniversario (Cuentos infantiles) está dirigido a lectores infantiles y a quienes comparten cuentos con ellos. Su propuesta narrativa sobre una petición familiar se distingue de los libros infantiles de preguntas, conocimientos o actividades.",
+      "texto": "Encaja con lectores que buscan un cuento infantil breve de Eric Carle para leer en voz alta. No encaja con quien espera una novela o un libro de actividades, porque la obra se encuadra en Infantil y juvenil y tiene formato de álbum.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta publicación de Beascoa se identifica expresamente como una edición especial conmemorativa del 40º aniversario. Está editada en castellano, tiene 34 páginas y se presenta en tapa dura, con fecha de publicación del 17 de septiembre de 2026.",
+      "texto": "Esta edición es la edición especial por el 40º aniversario de Beascoa en tapa dura. Consta de 34 páginas y mantiene el título Papá, por favor consígueme la luna (edición especial por el 40º aniversario) (Eric Carle): Edición especial 40 aniversario. Se publicó el 2026-09-17.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición especial de 34 páginas. Permite conservar el volumen como edición conmemorativa y utilizarlo en lecturas compartidas, además de resultar una opción física para regalar.",
+      "texto": "Solo está disponible en tapa dura, con 34 páginas de cartón que resisten el uso repetido con niños pequeños. Ese soporte favorece la lectura compartida y el regalo, frente a una lectura en móvil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) comparte el público infantil, pero aborda las vidas de mujeres reales. El cuento de Eric Carle pertenece a la ficción infantil y parte de una petición relacionada con la luna.",
+      "texto": "Comparado con 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal: ¿Por qué late mi corazón?, ambos son infantil para primeros lectores, pero este es un cuento narrativo de Eric Carle y aquel es de preguntas y respuestas. Frente a 100 juegos divertidos - el fútbol, de BALLON, coincide en público infantil y en formato breve, pero aquel propone juego y este propone relato.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788427215023"
+        "isbn-9788353755235",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5f8764d60a146f09",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

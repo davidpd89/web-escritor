@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El árbitro / The Referee está orientado a lectores de ensayo interesados en cuestiones relacionadas con el tiempo libre y las aficiones. Por su clasificación editorial y sus 232 páginas, se sitúa fuera de la narrativa de ficción y de los libros infantiles de actividades.",
+      "texto": "Encaja con lectores que buscan ensayos relacionados con el ocio y el tiempo libre. Su planteamiento de no ficción se ajusta menos a quienes prefieren una novela de temática deportiva.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El árbitro / The Referee se presenta en tapa blanda, con 232 páginas en castellano. Esta edición de Penguin Random House Grupo Editorial permite leerlo en papel y volver a apartados concretos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 232 páginas en castellano. Es un formato que permite alternar la lectura en casa con los desplazamientos y consultar pasajes concretos sin recurrir a un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Del boxeo (Contemporánea | Narrativa), de Joyce Carol Oates, por su proximidad temática al deporte. Mientras el título de Augusto Cruz sitúa el foco en la figura del árbitro, el de Joyce Carol Oates identifica el boxeo como asunto central.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466330237"
       ]
     }
   ],

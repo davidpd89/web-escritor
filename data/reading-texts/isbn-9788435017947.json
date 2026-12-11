@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una antología amplia de literatura fantástica en castellano curada por Adolfo Bioy Casares, J.L. Borges, Silvia Ocampo. No encaja con quien busque una novela única de un solo autor, porque Antología de la literatura fantástica: 45 (Pocket) reúne piezas diversas en 512 páginas.",
+      "texto": "Encaja con lectores que buscan relatos fantásticos en castellano reunidos por Adolfo Bioy Casares, J.L. Borges y Silvia Ocampo. No encaja con quien quiere novela larga de un solo autor, porque consta de 512 páginas de antología en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 512 páginas ofrecen volumen de bolsillo para llevar y releer por partes. Es el formato listado, más cómodo que un tomo rígido para una antología extensa.",
+      "texto": "Figura en Tapa blanda en formatos_disponibles, con 512 páginas. Ese bloque de relatos se lleva mejor en blanda para lectura por partes, subrayado y transporte sin el peso de una edición rígida.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con La invención de Morel (Contemporánea | Narrativa), de Adolfo Bioy Casares; ambos pertenecen al mismo universo de Bioy Casares. Se diferencia porque Antología de la literatura fantástica: 45 (Pocket) es una selección colectiva de textos fantásticos, mientras La invención de Morel es una novela singular del autor.",
+      "texto": "La invención de Morel; El gran Serafín (Letras Hispánicas) comparte a Adolfo Bioy Casares y la veta fantástica, pero es novela y no antología coral. El sueño de los héroes (Contemporánea | Narrativa) también es del mismo autor y mantiene el tono fantástico, con narración extensa frente a los relatos breves de esta antología.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788466360272",
-        "isbn-9788420638393"
+        "isbn-9788437603391",
+        "isbn-9788466360241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f6edd995787f559",
+  "fuente_hash": "62bbe8ae57ca1328",
   "origen": "meta-web"
 }

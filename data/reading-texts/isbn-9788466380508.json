@@ -4,35 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El niño con el pijama de rayas (edición limitada) (Campaña | Libros firmados) se dirige a lectores de novela histórica y narrativa contemporánea. Su clasificación también incluye aventuras, aunque quienes busquen una obra centrada exclusivamente en ese género encontrarán aquí una combinación de enfoques narrativos.",
+      "texto": "Se dirige a lectores juveniles interesados en la ficción histórica y a adultos que prefieren novelas de extensión contenida. Encaja menos con quienes buscan una reconstrucción histórica de carácter documental o académico.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de Penguin Bolsillo presenta 224 páginas en castellano y encuadernación en tapa dura. Su denominación incluye una referencia a la campaña de libros firmados, que permite identificar esta presentación editorial frente a otras ediciones de la obra.",
+      "texto": "Penguin Bolsillo publicó esta edición limitada en abril de 2025, dentro de una campaña de libros firmados. Presenta la novela de John Boyne en castellano, con encuadernación rígida y 224 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "autores",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 224 páginas. Su encuadernación rígida resulta práctica para conservar el ejemplar y colocarlo en una biblioteca personal; también permite regalar una presentación distinta de la habitual tapa blanda de bolsillo.",
+      "texto": "La tapa dura resulta adecuada para conservar el ejemplar, regalarlo o incorporarlo a una colección personal. Sus 224 páginas mantienen una extensión moderada pese a la encuadernación rígida.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja comparte con la novela de John Boyne el interés por la ficción ambientada en el pasado. Mientras que aquella presenta una historia de naufragio y supervivencia en una segunda entrega, esta obra se dirige al público juvenil.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abf7e28f2958361f",
+  "fuente_hash": "296fd6a5d5efde4d",
   "origen": "chatgpt-web"
 }

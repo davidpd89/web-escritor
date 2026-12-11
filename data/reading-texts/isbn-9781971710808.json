@@ -4,11 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que buscan aventuras vinculadas al crecimiento personal, la amistad y la construcción de la identidad. El peso emocional del duelo lo distancia de las historias centradas exclusivamente en la acción y el entretenimiento ligero.",
+      "texto": "Encaja con lectores juveniles que buscan aventuras sobre amistad, duelo y búsqueda de identidad. Lolo y la Escuela del Alma: Una novela juvenil de aventuras sobre la amistad, el duelo y la búsqueda de identidad, de Fernando Flores Fernández, sitúa a Lolo entre minas, pérdidas y preguntas en una escuela sin pupitres. No encaja si se espera una guía con ejercicios, es una novela de 158 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, con 158 páginas. Es un volumen ligero que se lee en pocos ratos y se guarda fácil en la mochila del instituto. La edición de Editorial Musa en castellano mantiene el texto corrido sin extras, pensado para lectura seguida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., que también es aventura juvenil con protagonista joven y búsqueda personal, pero Adria forma parte de una trilogía de esferas y Lolo es una novela autoconclusiva de escuela interior. Frente a As the Gods will 1 (Shônen): Universo Manga, de Muneyuki Kaneshiro, Akeji Fujimura, que es manga de supervivencia con pruebas externas, Lolo y la Escuela del Alma pone el conflicto en el duelo y la identidad, no en el juego mortal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781953540522",
+        "isbn-9788410305717"
       ]
     },
     {
@@ -19,33 +44,13 @@
         "categorias",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 158 páginas, una extensión que permite distribuir la lectura en sesiones breves. El formato físico resulta manejable para llevar la novela durante desplazamientos o leerla fuera de casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Capitanes intrépidos (Zenda-Edhasa), de Rudyard Kipling, su orientación hacia la aventura. La novela de Fernando Flores Fernández distingue su propuesta mediante el protagonismo del duelo, los vínculos de amistad y la búsqueda de identidad.",
-      "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788435055840"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: repite otro bloque",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "fuente_hash": "3eff9d7a989e3e4c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

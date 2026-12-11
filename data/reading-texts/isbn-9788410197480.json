@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este estuche está pensado para lectores que buscan libros de ocio y tiempo libre, con dos títulos reunidos en una misma edición. No encaja con quien busca una novela de ficción convencional o un libro centrado en una temática especializada como la gastronomía o el vino.",
+      "texto": "Encaja con personas que disfrutan resolviendo enigmas cotidianos o participando en juegos de cultura popular durante reuniones con amigos y familiares. No responde a la búsqueda de una novela policiaca convencional, pues propone casos independientes, preguntas y actividades que requieren la participación del lector.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura interactiva que puede repartirse en sesiones independientes. Los casos detectivescos requieren buscar explicaciones alternativas mediante pistas y comprobar después las soluciones. El otro componente del estuche reúne actividades sobre música, cine, televisión y actualidad que admiten la participación colectiva.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "800 stickers sweet and cosy (Prácticos) comparte el enfoque de entretenimiento mediante actividades con este estuche de Hellofun!. Sin embargo, son propuestas diferentes: el estuche reúne La última (página) y nos vamos y ¿Quién robó el fuet?, mientras que el otro título se presenta como una colección de 800 stickers.",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) comparte el planteamiento de resolver misterios, aunque se dirige expresamente al público joven. El estuche de Hellofun! amplía las actividades de deducción con preguntas culturales y juegos pensados también para reuniones sociales.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448049737"
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b44604a34d8e1c4f",
+  "fuente_hash": "8beff92b80ebf25f",
   "origen": "chatgpt-web"
 }

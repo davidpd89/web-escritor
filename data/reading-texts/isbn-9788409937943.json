@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres procesos de demolición se dirige a lectores adultos que buscan narrativa contemporánea en un volumen de extensión contenida. Su clasificación literaria lo diferencia de los manuales prácticos y de los libros de consulta, orientados a resolver cuestiones concretas.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano firmada por Daniel Cid; Tres procesos de demolición tiene 151 páginas y edición en tapa blanda. No encaja si se busca un ensayo o una lectura de desarrollo personal, porque la editorial la incluye en narrativa contemporánea.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tres procesos de demolición está disponible en tapa blanda, con 151 páginas en castellano. Esta edición física permite llevar la obra en papel y conservarla en una biblioteca de narrativa contemporánea sin recurrir a un volumen especialmente extenso.",
+      "texto": "En tapa blanda, sus 151 páginas de La Flauta del Artificiero se manejan como libro breve para anotar y prestar. En Kindle, el mismo texto se lleva entero en el móvil sin añadir bulto, útil para leer fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Tres procesos de demolición mantiene la narrativa contemporánea pero con autoría individual de Daniel Cid en lugar de doble autoría. Comparado con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, comparte castellano y formato breve, con distinto enfoque dentro del mismo anaquel.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83e2003c2fd8034b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "71a7d412377a4b0b",
+  "origen": "meta-web"
 }

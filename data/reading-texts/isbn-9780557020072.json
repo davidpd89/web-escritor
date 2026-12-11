@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llama insomne de Sally Rodríguez encaja con quien busca narrativa contemporánea breve en castellano. Son 68 páginas, así que avanza rápido, y no encaja con quien espere ciencia ficción o un desarrollo largo.",
+      "texto": "Encaja con quien busca poesía breve en castellano firmada por Sally Rodríguez. No encaja con quien espera novela o relato largo, porque consta de 68 páginas en formato de poemario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La llama insomne de Sally Rodríguez circula en Tapa blanda. Con 68 páginas, ese formato se lleva fácil, permite subrayar y guardar en estantería sin ocupar mucho.",
+      "texto": "La única opción listada es tapa blanda, en edición de Lulu.com en castellano con 68 páginas. Publicado el 17 de octubre de 2008, su extensión corta cabe en un bolsillo y permite subrayar versos sin pantalla. Al ser tapa blanda, pesa poco para llevarlo a recitales o a clase.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, La llama insomne de Sally Rodríguez comparte la edición en castellano y la adscripción a narrativa contemporánea con autoría individual. Se diferencia porque (A)típicas suma dos autoras y plantea otra propuesta, mientras este título de Sally Rodríguez concentra la voz en un solo autor.",
+      "texto": "Con 100 poemas para matar el tiempo comparte el formato de poemario breve en castellano, aunque aquel reúne cien piezas y este es más corto. Con (B)andadas coincide en la adscripción a poesía, pero con autoría distinta y planteamiento propio de cada autor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "categorias",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad1a4928e61a8482",
+  "fuente_hash": "6e2b0df16da27ef7",
   "origen": "meta-web"
 }

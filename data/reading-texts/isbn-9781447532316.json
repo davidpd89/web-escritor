@@ -1,37 +1,38 @@
 {
   "id": "isbn-9781447532316",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entrenamiento y evaluación de los procesos de lectoescritura, de José Ramón Núñez Roca, es para docentes, orientadores o estudiantes de educación que necesitan pautas concretas de lectoescritura. Quien espere una novela o un ensayo amplio sobre literatura no lo encontrará aquí.",
+      "texto": "Entrenamiento y evaluación de los procesos de lectoescritura de José Ramón Núñez Roca encaja con docentes y estudiantes que necesitan un manual breve de 46 páginas sobre lectoescritura. No encaja con quien busque novela o ensayo generalista, porque el libro se incluye en Manuales y formación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entrenamiento y evaluación de los procesos de lectoescritura, de José Ramón Núñez Roca, se presenta en Tapa blanda, edición de Lulu Press, Inc. en castellano con 46 páginas. Con esa extensión, publicada el 2011-07-05, se lee en una tarde y queda como cuadernillo de consulta en mesa. Solo consta en tapa blanda, que basta para llevar a clase sin peso.",
+      "texto": "Entrenamiento y evaluación de los procesos de lectoescritura solo figura en Tapa blanda dentro de formatos_disponibles, con 46 páginas que se consultan rápido entre clases. Esa edición de Lulu Press, Inc. del 2011-07-05 resulta práctica para fotocopiar ejercicios y llevar en carpeta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "formatos_disponibles"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Deficiencia auditiva y visual: Intervención educativa, del mismo José Ramón Núñez Roca, coincide en autor y en enfoque de intervención educativa, pero aquí el foco es lectoescritura y allí la deficiencia sensorial. Ambos son materiales cortos de uso profesional.",
+      "texto": "Frente a Deficiencia auditiva y visual: Intervención educativa de José Ramón Núñez Roca, Entrenamiento y evaluación de los procesos de lectoescritura comparte autor y editorial Lulu Press, Inc. y el mismo tipo de lector docente. El primero aborda intervención en dificultades sensoriales y el segundo se centra en procesos de lectoescritura, ambos con extensión breve de 46 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781447548102"
@@ -40,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "822fa44ccc077cac",
+  "fuente_hash": "6724312b9335ae5b",
   "origen": "meta-web"
 }

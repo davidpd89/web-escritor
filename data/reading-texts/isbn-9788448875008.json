@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aventura Total 7 - Blastofia (Primeras lecturas) se orienta a lectores infantiles interesados en las aventuras y la ciencia ficción. Su pertenencia a una colección de primeras lecturas lo diferencia de las novelas de ciencia ficción dirigidas a un público adulto.",
+      "texto": "Aventura Total 7 - Blastofia (Primeras lecturas) encaja con niños que disfrutan de las misiones de rescate, las expediciones espaciales y el humor. Al tratarse de la séptima entrega de la colección, resulta menos adecuado para quienes prefieren comenzar una historia desde su origen o buscan situaciones realistas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,16 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Beascoa tiene 128 páginas y está disponible en tapa dura y Kindle. La tapa dura permite conservar el volumen físico para sucesivas lecturas, mientras que Kindle facilita llevarlo en un lector electrónico o dispositivo compatible.",
+      "texto": "La tapa dura ofrece una encuadernación resistente para las 128 páginas de esta aventura infantil, especialmente útil en lecturas repetidas o como regalo. La edición Kindle permite continuar la historia en dispositivos compatibles sin transportar el ejemplar físico.",
       "evidencias": [
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aventura Total 7 - Blastofia (Primeras lecturas) comparte el componente de aventura fantástica con Antoine y su aventura en el tiempo: Libro 1. La diferencia está en el escenario y el punto de entrada: una misión de rescate submarino en la séptima entrega de una colección frente a una primera entrega centrada en una aventura temporal.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409806065",
+        "isbn-9791399267556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "300f3a2e3aeda318",
+  "fuente_hash": "f46c203241fe2009",
   "origen": "chatgpt-web"
 }

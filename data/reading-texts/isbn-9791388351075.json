@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791388351075",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a profesionales que supervisan prácticas y participan en procesos de formación. Sus 508 páginas y su enfoque en la tutoría profesional responden a intereses educativos especializados, más que a quienes buscan una lectura narrativa o de entretenimiento.",
+      "texto": "Se dirige a profesionales interesados en ejercer la tutoría de prácticas y mejorar el acompañamiento durante la formación. Su enfoque especializado encaja menos con quienes buscan una introducción general a la educación o una lectura de entretenimiento.",
       "evidencias": [
         "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura especializada sobre la función del tutor durante las prácticas profesionales, con especial atención a la calidad del acompañamiento formativo. Es una obra de autoría colectiva cuya extensión de 508 páginas permite plantear una lectura de estudio y consulta, más que una aproximación breve al tema.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 508 páginas en castellano, publicadas por Editorial Sanz y Torres, S.l. Es una presentación física que permite consultar y marcar pasajes durante el trabajo con contenidos de tutoría y formación.",
+      "texto": "La edición en tapa blanda permite disponer de las 508 páginas en un volumen físico de consulta profesional. Este formato facilita la incorporación de anotaciones y marcadores durante el estudio de la tutoría de prácticas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital el interés por la formación en contextos profesionales. Mientras este último aborda el desarrollo de habilidades y la transformación digital, la obra sobre tutoría centra su atención en el acompañamiento de quienes realizan prácticas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cadefd27ba512e33",
+  "fuente_hash": "f3c444cbb6538b74",
   "origen": "chatgpt-web"
 }

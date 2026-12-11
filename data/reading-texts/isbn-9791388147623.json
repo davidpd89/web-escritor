@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio interesados en descubrir verdades incómodas y cuestionar sus propias certezas durante la lectura. Su planteamiento deliberadamente enigmático se aleja de quienes prefieren conocer de antemano el conflicto central de una novela.",
+      "texto": "Encaja con lectores que disfrutan del misterio acompañado de preguntas sobre la realidad y las consecuencias de conocer determinadas verdades. Su planteamiento resulta menos afín a quienes prefieren conocer de antemano el conflicto principal y las circunstancias concretas que desencadenan la historia.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de misterio con un componente reflexivo, donde la búsqueda de respuestas tiene consecuencias sobre la percepción de la realidad. La incertidumbre forma parte del planteamiento narrativo y convierte el descubrimiento progresivo de la información en un elemento central.",
+      "texto": "Combina el misterio con una dimensión reflexiva centrada en las verdades que pueden alterar la percepción de la realidad. La incertidumbre forma parte de su planteamiento narrativo, de modo que conocer anticipadamente las revelaciones centrales puede modificar la experiencia de lectura.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,36 +20,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Penguin Bolsillo distingue el volumen mediante la encuadernación en tapa dura y el acabado de los cantos tintados. Publicada el 19 de noviembre de 2026, contiene 544 páginas en castellano.",
+      "texto": "El rasgo distintivo de esta edición limitada es la combinación de tapa dura y cantos tintados, un acabado que afecta a los bordes visibles de las páginas. Penguin Bolsillo publica este volumen de 544 páginas en castellano el 19 de noviembre de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "sinopsis_editorial",
         "formato_edicion",
-        "fecha_publicacion",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con cantos tintados ofrece una presentación física orientada a la conservación y al regalo. Por sus 544 páginas y su encuadernación rígida, resulta más apropiada para disponer de un ejemplar de biblioteca personal que para priorizar la ligereza durante los desplazamientos.",
+      "texto": "La tapa dura protege mediante cubiertas rígidas un volumen de 544 páginas y proporciona mayor estabilidad al colocarlo en una estantería. Los cantos tintados añaden un componente decorativo al ejemplar físico, relevante para quienes buscan una edición destinada al regalo o a una colección personal.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
         "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El viaje, también de Eloy Moreno, una presentación que preserva deliberadamente el descubrimiento de la historia. En este volumen, el misterio se vincula expresamente con la búsqueda de verdades difíciles de aceptar y con preguntas que invitan a reconsiderar la realidad.",
+      "texto": "Diferente (edición limitada · Verano) (Campaña | Ahora por menos) comparte con esta obra la autoría de Eloy Moreno y su presentación como edición limitada. El elemento específico de este título es su planteamiento de misterio alrededor de verdades incómodas, junto con una presentación física en tapa dura y cantos tintados.",
       "evidencias": [
         "autores",
         "afines_catalogo",
+        "titulo",
+        "categorias",
         "sinopsis_editorial",
-        "categorias"
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788466685382"
+        "isbn-9791387652296"
       ]
     }
   ],

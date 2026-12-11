@@ -4,36 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Steam Reverie in Amber (Edición Especial) (Manga Artbooks) se dirige a lectores juveniles interesados en la fantasía y las publicaciones vinculadas al manga. Su identificación como artbook lo diferencia de una novela juvenil convencional, por lo que encaja menos con quienes buscan principalmente narrativa en prosa.",
+      "texto": "Encaja con lectores juveniles interesados en la ilustración manga, la fantasía y los libros de arte. Su pertenencia a una colección de artbooks responde a un interés por la creación visual distinto del de quienes buscan exclusivamente una historia narrada mediante viñetas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Steam Reverie in Amber (Edición Especial) (Manga Artbooks) se identifica como una edición especial perteneciente a la colección Manga Artbooks. Planeta Cómic publica este volumen en castellano, con 128 páginas y encuadernación en tapa blanda.",
+      "texto": "Planeta Cómic publica este volumen de Kuroimori dentro de la colección Manga Artbooks, identificado en el título como Edición Especial. Publicado en 2025, reúne 128 páginas en castellano con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para Steam Reverie in Amber (Edición Especial) (Manga Artbooks), con 128 páginas. Su extensión permite manejarlo como volumen físico de consulta y conservarlo junto a otras publicaciones de manga o fantasía.",
+      "texto": "La edición en tapa blanda contiene 128 páginas y permite consultar la obra artística en papel. Su encuadernación flexible facilita el manejo del volumen durante el visionado de las ilustraciones y su consulta como referencia visual.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Erio y la muñeca eléctrica, vol. 05 comparte la participación de Kuroimori, aunque su autoría incluye también a Shimazaki Mujirushi y pertenece a una serie numerada. AMORes: Algunas cosas que aprendí y otras que me costó olvidar (Ilustración) comparte el interés por la creación visual, pero corresponde a Alfonso Casas y presenta una temática vinculada a las experiencias personales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055928",
+        "isbn-9788417858438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e444ce7fffca36f3",
+  "fuente_hash": "ba3fd5d07c18f542",
   "origen": "chatgpt-web"
 }

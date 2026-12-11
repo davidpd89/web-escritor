@@ -4,38 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de fantasía que buscan una obra de Patricia A Mckillip en edición ilustrada. Quienes prefieran narrativa realista o libros sin componentes fantásticos encontrarán aquí una propuesta de otro género.",
+      "texto": "Encaja con lectores de fantasía y aventuras que también conceden importancia a la presentación visual de una obra literaria. La combinación de ficción fantástica e ilustraciones responde a intereses distintos de los de quien prefiere relatos estrictamente realistas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Las bestias olvidadas de eld: Edición ilustrada (La otra fantasia) se distingue por su presentación ilustrada y su encuadernación en tapa dura. Duermevela Ediciones la publica en castellano, con 224 páginas y fecha de publicación del 23 de marzo de 2026.",
+      "texto": "La incorporación de ilustraciones distingue esta edición de la obra de Patricia A Mckillip. Duermevela Ediciones la publica en castellano en 2026, con 224 páginas y encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "fecha_publicacion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 224 páginas de esta edición ilustrada en un volumen físico de cubierta rígida. Permite consultar las ilustraciones sobre papel y conservar el ejemplar en una estantería, además de utilizarlo como regalo.",
+      "texto": "La tapa dura favorece la conservación de las 224 páginas de esta edición ilustrada. La presencia de imágenes convierte la presentación física en un aspecto relevante para quienes adquieren el libro como regalo o desean conservarlo después de la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La obra de Patricia A Mckillip comparte con A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, la presencia de elementos fantásticos. Mientras este último vincula la magia con la danza, el primero se presenta como una obra de fantasía y aventuras que incorpora ilustraciones en una edición en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4fad3157c3a2bfea",
+  "fuente_hash": "4722c042fab2df94",
   "origen": "chatgpt-web"
 }

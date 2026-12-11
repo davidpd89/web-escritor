@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CRÓNICAS DE SANGRE: Metamorfosis se dirige a lectores que buscan narrativa de misterio con elementos de aventuras. Es una obra de Sr Iván Maraver Martin de 194 páginas, por lo que se diferencia de los libros centrados en el humor, la divulgación o el aprendizaje de técnicas prácticas.",
+      "texto": "Para quien busca misterio y aventuras en edición corta en castellano. CRÓNICAS DE SANGRE: Metamorfosis, de Sr Iván Maraver Martin, con 194 páginas, encaja con lectores que quieren intriga sin saga interminable; no encaja con quien busque cómic o libro ilustrado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,35 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "CRÓNICAS DE SANGRE: Metamorfosis se ofrece en tapa blanda, con 194 páginas en castellano. La edición física publicada por Iván Maraver Martín permite leer la obra en papel y conservarla en la biblioteca, con una encuadernación flexible que facilita llevarla fuera de casa.",
+      "texto": "CRÓNICAS DE SANGRE: Metamorfosis, de Sr Iván Maraver Martin, está solo en tapa blanda, con 194 páginas en edición de Iván Maraver Martín. Ese volumen intermedio da para varias sesiones sin alargarse y se sostiene cómodo para anotar. Al ser tapa blanda, pesa menos para llevar en bolsa y deja margen para subrayar.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes, que inicia serie juvenil de misterio con coautoría, CRÓNICAS DE SANGRE: Metamorfosis es título único de autor individual en 194 páginas. Frente a Agente Stitch 4. Doble desafío: Narrativa (Disney. Lilo & Stitch), de Disney, que tira de franquicia conocida, este apuesta por trama propia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387901493",
+        "isbn-9788410269064",
+        "isbn-9788419048172",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "98db985063d5c405",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

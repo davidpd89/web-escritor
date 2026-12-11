@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de novela negra interesados en investigaciones criminales, asesinos en serie y protagonistas con conflictos personales. La presencia de homicidios violentos lo distancia del misterio de carácter amable o centrado únicamente en resolver enigmas.",
+      "texto": "Encaja con lectores adultos de misterio y thriller que siguen la serie Harry Hole y quieren acompañar a Oleg Fauke en sus primeros casos en Oslo. No encaja con quien prefiera investigaciones sin brutalidad ni asesinos que diseñan escenas elaboradas.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -13,38 +14,39 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la investigación policial con un conflicto personal que implica a un antiguo investigador y a su hijastro. Las referencias cinematográficas funcionan como pistas para establecer conexiones entre los asesinatos. El título lo identifica como el n.º 14.",
+      "texto": "Propone thriller con dos hilos: Oleg Fauke en Homicidios ante crímenes que imitan cine clásico, y Harry Hole revisando fraudes en seguros mientras orienta a su hijastro. Reservoir Books lo presenta como novela negra, misterio y thriller y entrega 14 donde un autor de crímenes prepara su obra maestra.",
       "evidencias": [
         "titulo",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas reúne 488 páginas y permite seguir la investigación en papel. Kindle facilita llevar la novela completa en un dispositivo electrónico sin cargar con el volumen físico. El audiolibro permite continuar la historia durante desplazamientos o actividades compatibles con la escucha.",
+      "texto": "Está en tapa blanda, Kindle y audiolibro, con 488 páginas. La tapa blanda con solapas sirve para lectura lineal; Kindle permite llevar las 488 páginas en el móvil y audiolibro para escucha alterna.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 días hasta Navidad el género del thriller y la importancia de la tensión narrativa. Se distinguen por su planteamiento: una investigación de asesinatos relacionados con escenas cinematográficas frente a una propuesta de suspense vinculada al calendario de Adviento.",
+      "texto": "Comparte protagonista y autor con El reino (Serie Reino 1) (Best Seller | Ficción) y El rey de Os (Serie Reino 2) (Best Seller | Ficción), de Jo Nesbo. A diferencia de esos títulos centrados en otra serie, Sin piedad (Harry Hole 14) retoma a Harry Hole y a Oleg Fauke en Oslo y vincula los crímenes a películas clásicas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9788466359900",
+        "isbn-9788466388559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cdfdb1d8cd463649",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

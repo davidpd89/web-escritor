@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las colecciones de cómics de Panini DC y en seguir personajes a través de entregas numeradas. La numeración 04 del título orienta la elección hacia quienes siguen la colección, frente a quienes buscan comenzar por su primera entrega o leer una novela en prosa.",
+      "texto": "Encaja con lectores de Cómic y novela gráfica que siguen la línea de Panini 【entity-DC¦canonical_name=DC】 y quieren la entrega de Titanes. No encaja con quien no lea cómic de superhéroes, porque consta en Aventuras y cómic y novela gráfica y tiene 144 páginas.",
       "evidencias": [
+        "categorias",
         "titulo",
         "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda bunko reúne 144 páginas en castellano con una encuadernación flexible. Su extensión facilita el transporte del ejemplar y su conservación junto a otros volúmenes de la colección.",
+      "texto": "Solo aparece Tapa blanda en formatos_disponibles, en formato Tapa blanda (Bunko) de Panini 【entity-DC¦canonical_name=DC】. Con 144 páginas, esa blanda es manejable para lectura por entregas y para guardar en colección de grapas y tomos.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dc premiere. amanecer de dc. titanes 04. resentimientos es ficción de superhéroes de 144 páginas frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) que es historia de revista y frente a Ace of Spades que es cómic de otro equipo",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9791370520021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92c714cbbe5d558a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "383402b1bc58dcb7",
+  "origen": "meta-web"
 }

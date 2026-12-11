@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a estudiantes o docentes de historia contemporánea que buscan un material de apoyo de extensión reducida. No encaja con lectores que busquen narraciones literarias, poesía o divulgación popular ligera, dado que su enfoque es académico.",
+      "texto": "Encaja con quien estudia Historia y necesita un material de apoyo para Historia del Mundo Contemporáneo 1, de Jorge González González Jurado, en 80 páginas. No encaja con quien busca un ensayo largo o una obra de divulgación general, porque se presenta como manual breve editado por Lulu Press, Inc.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, una opción práctica para llevar apuntes o manual en el aula. Sus 80 páginas lo convierten en un volumen compacto y fácil de manejar para consulta rápida.",
+      "texto": "Solo está disponible en Tapa blanda según formatos_disponibles, en edición de Lulu Press, Inc. de 80 páginas. Ese formato permite subrayar y transportarlo a clase sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia claramente de «100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1», de Francisco Martín Moreno, por su enfoque específico en el mundo contemporáneo en lugar de la historia mexicana. También contrasta con la obra de poesía y prosa de Federico García Lorca, ya que carece de estructura literaria.",
+      "texto": "Frente a Administración romana y lucha contra la piratería: del hostis humani generis a la jurisdicción universal contemporánea: COLECCIÓN «ROMA, DERECHO Y GLOBALIZACIÓN» (monografico), de José Luis Zamora Manzano, este título de Jorge González González Jurado se centra en mundo contemporáneo y no en Roma antigua. Comparte con Afroespañolidad: Colonialismos y disidencias en los siglos XX y XXI: 1 (Serie Biblioteca Hispanoafricana) el enfoque en historia reciente, pero aquel es un estudio cultural y este es material de apoyo.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073848442"
+        "isbn-9791370650148",
+        "isbn-9791370182601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad4b0b1f546f0fdd",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "f2f057dbba169480",
+  "origen": "meta-web"
 }

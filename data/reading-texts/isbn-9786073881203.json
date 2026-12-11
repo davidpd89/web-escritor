@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oaxaca sitiada / Oaxaca Under Siege se dirige a lectores adultos interesados en la historia y el ensayo sobre territorios concretos. Su enfoque histórico lo diferencia de una novela de aventuras o de una guía turística, por lo que encaja menos con quienes buscan ficción o indicaciones para viajar.",
+      "texto": "Está dirigido a lectores interesados en la historia y la política de Oaxaca desde una perspectiva ensayística. Su ámbito geográfico concreto lo distingue de las obras que ofrecen una introducción general a la historia o al pensamiento político.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oaxaca sitiada / Oaxaca Under Siege está disponible en tapa blanda, con 312 páginas en castellano. Esta edición de Penguin Random House Grupo Editorial permite consultar el contenido histórico en papel y transportarlo sin el peso habitual de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda tiene 312 páginas y está escrita en castellano. La encuadernación flexible permite alternar la lectura continuada con la consulta de pasajes concretos y realizar anotaciones durante el estudio de su temática histórica y política.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cártel de Sinaloa / The Sinaloa Cartel permite comparar dos obras del mismo autor, Diego Enrique Osorno, con distintos centros de interés. Una aborda específicamente un cártel, mientras que Oaxaca sitiada / Oaxaca Under Siege sitúa el foco geográfico en Oaxaca desde una perspectiva histórica y ensayística.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890986672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cec92f311a9a02af",
+  "fuente_hash": "ebee424f830969a1",
   "origen": "chatgpt-web"
 }

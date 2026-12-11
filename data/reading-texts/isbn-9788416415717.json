@@ -1,26 +1,28 @@
 {
   "id": "isbn-9788416415717",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a estudiantes y profesionales del ámbito sanitario y sociosanitario interesados en las condiciones de empleo y la prevención de riesgos laborales. Encaja menos con quienes buscan formación clínica, tratamientos médicos o procedimientos asistenciales.",
+      "texto": "Está dirigido a estudiantes y profesionales del ámbito sanitario y sociosanitario que necesitan formación sobre las condiciones de empleo y la seguridad laboral. Su contenido se centra en el entorno profesional, por lo que responde menos a quienes buscan formación clínica o conocimientos sobre tratamientos médicos.",
       "evidencias": [
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda las condiciones laborales y la seguridad en el entorno profesional sanitario y sociosanitario. Trata cuestiones relacionadas con la jornada, la remuneración, la Seguridad Social, la negociación y los conflictos entre trabajadores, además de la organización empresarial de la prevención de riesgos.",
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de formación laboral aplicado al sector sanitario y sociosanitario. Combina cuestiones relacionadas con la jornada, los salarios y la protección social con contenidos sobre negociación, trabajo en equipo y prevención de riesgos profesionales.",
       "evidencias": [
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda distribuye los contenidos formativos en 264 páginas. El soporte físico facilita el subrayado de conceptos laborales, la incorporación de anotaciones y el repaso de las materias relacionadas con la prevención.",
+      "texto": "La tapa blanda contiene 264 páginas de material formativo. Permite subrayar conceptos laborales, marcar apartados de prevención de riesgos y consultar físicamente los contenidos durante las sesiones de estudio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -29,19 +31,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte su orientación formativa con Electrotecnia (CFGM INSTALACIONES ELECTRICAS Y AUTOMATICAS), de Altamar. Ambos se ocupan de conocimientos vinculados al entorno profesional, aunque uno desarrolla fundamentos de electrotecnia y el otro aborda las relaciones laborales y la seguridad del personal sanitario y sociosanitario.",
+      "texto": "Anatomofisiología y patología básicas (MODULOS TRANSVERSALES - SANIDAD) comparte con este manual su orientación hacia la formación sanitaria. La diferencia está en la materia estudiada: el primero se ocupa del organismo y sus patologías, mientras que este volumen aborda las obligaciones laborales y la seguridad profesional.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416415755"
+        "isbn-9788417872007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b67dc60c30985281",
+  "fuente_hash": "3a4bd1a2e8221041",
   "origen": "chatgpt-web"
 }

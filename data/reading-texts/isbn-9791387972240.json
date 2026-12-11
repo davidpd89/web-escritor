@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que siente curiosidad por los dinosaurios, los fósiles y la paleontología. Francesc Gascó aborda estos temas mediante la divulgación científica ilustrada, un planteamiento distinto al de los cuentos y las aventuras de ficción con animales prehistóricos.",
+      "texto": "Está dirigido a lectores infantiles interesados en los dinosaurios, los fósiles y el estudio de la vida del pasado. Su planteamiento de divulgación científica ilustrada responde a la curiosidad por la paleontología, frente a las historias de ficción protagonizadas por animales prehistóricos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Montena tiene 160 páginas en tapa blanda y está publicada en castellano. Este formato permite manejar en papel un libro ilustrado sobre paleontología y volver a consultar sus contenidos sobre dinosaurios y fósiles durante la lectura.",
+      "texto": "La edición en tapa blanda reúne 160 páginas de divulgación científica ilustrada en castellano. El formato físico permite alternar la lectura autónoma con la observación compartida de las ilustraciones y volver a consultar los contenidos sobre dinosaurios y fósiles.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon) comparte el propósito de acercar conocimientos científicos al lector, pero se ocupa de la anatomía humana. Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros) aborda el mundo animal mediante troquelados, mientras que el libro de Francesc Gascó centra la atención en los fósiles y los dinosaurios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387664763",
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "827713d02423cc74",
+  "fuente_hash": "c91ed59f01024931",
   "origen": "chatgpt-web"
 }

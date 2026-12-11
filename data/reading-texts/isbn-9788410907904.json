@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LA FELICIDAD CONYUGAL: Edición con prólogo y notas se orienta a lectores adultos interesados en los clásicos literarios y las relaciones familiares. Sus 150 páginas y el material introductorio permiten abordar una obra breve de Lev Tolstói, aunque su carácter literario la aleja de los manuales prácticos sobre convivencia matrimonial.",
+      "texto": "Encaja con lectores de narrativa clásica interesados en el matrimonio y las relaciones familiares. Por su temática y extensión de 150 páginas, responde a una búsqueda distinta de la de quienes prefieren novelas centradas en grandes aventuras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de LA FELICIDAD CONYUGAL: Edición con prólogo y notas incorpora los dos elementos complementarios anunciados en el título: un prólogo y notas. Editorial Letra Minúscula la publica en castellano, en tapa blanda y con 150 páginas, características que permiten distinguir esta presentación editorial de otras versiones de la obra.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "idioma",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "LA FELICIDAD CONYUGAL: Edición con prólogo y notas se ofrece en tapa blanda, con una extensión de 150 páginas. El formato impreso permite consultar las notas durante la lectura y regresar al prólogo, mientras que su extensión facilita llevar el volumen en desplazamientos o conservarlo junto a otras obras de Lev Tolstói.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Editorial Letra Minúscula incorpora un prólogo y notas como complemento al texto de Lev Tolstói. El volumen en castellano tiene 150 páginas y está encuadernado en tapa blanda.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda y sus 150 páginas permiten disponer de un volumen manejable para leer fuera de casa. El soporte impreso también facilita consultar las notas y regresar al prólogo durante la lectura.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) comparte con esta obra la autoría de Lev Tolstói y el interés por las relaciones sentimentales. En aquella, el adulterio constituye un asunto central, mientras que aquí la felicidad dentro del matrimonio define el eje temático.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788491058397",
+        "isbn-9791388015878"
       ]
     }
   ],

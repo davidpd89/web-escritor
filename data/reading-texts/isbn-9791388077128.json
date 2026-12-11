@@ -1,28 +1,37 @@
 {
   "id": "isbn-9791388077128",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la investigación clínica sobre el ictus y los anticuerpos antifosfolípido. Por su asunto específico y su extensión de 40 páginas, encaja más con una consulta centrada en neurología y análisis clínicos que con la búsqueda de una introducción general a la medicina.",
+      "texto": "Está orientado a profesionales sanitarios y estudiantes de ciencias de la salud interesados en el estudio del ictus. La atención a determinados anticuerpos en pacientes hospitalizados responde a una necesidad de formación clínica más que de divulgación general.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura científica centrada en la presencia de anticuerpos antifosfolípido en pacientes atendidos por ictus. Su ámbito de estudio se circunscribe a la actividad asistencial de un hospital de tercer nivel.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 40 páginas del trabajo en un volumen físico de extensión reducida. Este formato permite consultar el texto en papel y conservarlo junto a otras publicaciones sanitarias, especialmente cuando interesa revisar su asunto clínico de manera puntual.",
+      "texto": "La edición en tapa blanda tiene 40 páginas, una extensión que facilita su transporte junto con otros materiales de formación sanitaria. El soporte impreso permite marcar terminología clínica y conservar anotaciones para consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Niveles séricos de vitamina D en pacientes con esclerosis múltiple y población sana, firmado por el mismo equipo de autores. Ambos se centran en cuestiones clínicas concretas, pero el primero aborda los anticuerpos antifosfolípido en pacientes con ictus y el segundo contrapone pacientes con esclerosis múltiple y población sana mediante una variable sérica.",
+      "texto": "Niveles séricos de vitamina D en pacientes con esclerosis múltiple y población sana comparte equipo de autores y el interés por parámetros biológicos en el ámbito neurológico. La diferencia reside en las patologías y los parámetros examinados: esclerosis múltiple y vitamina D frente a ictus y anticuerpos antifosfolípido.",
       "evidencias": [
         "titulo",
         "autores",
@@ -35,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44e9ac10cb11eb91",
+  "fuente_hash": "cec3be31c1ad7d89",
   "origen": "chatgpt-web"
 }

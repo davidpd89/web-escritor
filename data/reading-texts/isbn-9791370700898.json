@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9791370700898",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con opositores a Auxiliares Administrativos de la Comunidad de Madrid en turno libre que necesitan el temario 3. No encaja con quien busque lectura divulgativa sobre política, porque consta de 334 páginas de temario específico de Adams.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura Tapa blanda en formatos_disponibles para Temario 3 Auxiliares Administrativos de la Comunidad de Madrid. Turno libre. Con 334 páginas en tapa blanda de Centro de Estudios Adams resulta manejable para subrayar, hacer esquemas y llevarlo a clase o a la biblioteca.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Temario 1 Administrativos de la Comunidad de Madrid. Turno libre, del mismo Adams., este es el volumen 3 para Auxiliares, no el 1 para Administrativos. Con Temario Común Grupo profesional E1. Personal laboral fijo del Estado, también de Adams., comparte editorial y formato de temario, pero aquel es para personal laboral del Estado, no para la Comunidad de Madrid.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370700140",
+        "isbn-9788410779822"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "cd88a29d6946cab8",
+  "origen": "meta-web"
+}

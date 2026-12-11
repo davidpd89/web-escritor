@@ -4,34 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeña Biblioteca Disney. Grogu quiere a su papá (Star Wars) está dirigido al público infantil y a quienes buscan una lectura breve relacionada con Star Wars. Sus 32 páginas y su presentación como parte de una pequeña biblioteca lo distinguen de los libros extensos de consulta sobre este universo.",
+      "texto": "Está dirigido a niños a partir de 3 años que disfrutan de las aventuras espaciales y los cuentos sobre relaciones familiares. El vínculo entre padre e hijo ocupa el centro de la historia, frente a las batallas galácticas que pueden buscar los lectores de mayor edad.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Pequeña Biblioteca Disney. Grogu quiere a su papá (Star Wars) se publica en tapa dura, con 32 páginas en castellano. La encuadernación rígida permite mantener el cuento en una biblioteca infantil y utilizarlo para lecturas compartidas o repetidas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Star Wars. Enciclopedia júnior de personajes comparte autoría y universo narrativo con este libro infantil. La diferencia está en su finalidad: la enciclopedia sirve para consultar personajes, mientras que el volumen de 32 páginas se centra en la relación de Grogu con su papá.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura reúne 32 páginas que permiten organizar la lectura compartida en sesiones breves. La cubierta rígida protege el cuento durante las sucesivas lecturas y su manipulación por parte de los pequeños.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "formatos_disponibles",
         "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte universo y autoría con Star Wars. Enciclopedia júnior de personajes, centrada en los protagonistas de la galaxia. Este cuento aborda las relaciones familiares mediante una aventura dirigida a niños a partir de 3 años.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408271055"
@@ -40,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06122d7de69a51be",
+  "fuente_hash": "620f627688a3ab1a",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren libros cortos en castellano. Sólo hay que empezar en el principio tiene 114 páginas y autoría de Jose Luis Leon Fontelos. No encaja con quien busca poesía o un manual técnico.",
+      "texto": "Va para quien busca relatos breves en castellano para una lectura de una sentada. Sólo hay que empezar en el principio, de Jose Luis Leon Fontelos, consta de 114 páginas y la editorial la incluye en narrativa contemporánea dentro de Relatos. No es para quien busque una novela larga o un ensayo.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Sólo hay que empezar en el principio ofrece 114 páginas ligeras para leer en un par de sesiones. Es el único formato disponible en esta edición de Lulu Press, Inc., pensado para llevar encima.",
+      "texto": "Está en Tapa blanda según formatos_disponibles, en edición de Lulu Press, Inc.. Con 114 páginas, la tapa blanda pesa poco y se guarda en cualquier mochila. No hay en la ficha otra presentación que valorar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez y 13 Elefantes Rosados, de Gaba Agudo Adriani, títulos de narrativa breve del catálogo. Coincide en el carácter contemporáneo y en extensión contenida, pero se diferencia por autoría única de Jose Luis Leon Fontelos y por ser una obra individual.",
+      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), que son historias cortas de humor para leer en 5 minutos, este título es de Jose Luis Leon Fontelos y apunta a narrativa contemporánea adulta. Frente a 13 Elefantes Rosados, de Gaba Agudo Adriani, ambos son relatos breves, pero el segundo es de otra autoría y no comparte el planteamiento de empezar en el principio.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399148749",
+        "isbn-9788427256774",
         "isbn-9789801883333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9723a622772b0bb5",
+  "fuente_hash": "6b2cc076f7692ba9",
   "origen": "meta-web"
 }

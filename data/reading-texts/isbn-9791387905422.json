@@ -4,23 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lenguaje de los hilos (Novela), de Mara Costa, se dirige a lectores adultos interesados en narrativa contemporánea. Sus 592 páginas plantean una lectura extensa, menos ajustada a quien busca una novela breve o un libro de otro género.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela extensa y disponen de tiempo para una lectura prolongada. Sus 592 páginas se alejan de las preferencias de quienes buscan ficción breve para terminar en pocas sesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El lenguaje de los hilos (Novela) está disponible en tapa blanda, con 592 páginas en castellano. Es una edición física de Roca Editorial que permite consultar y retomar el texto en papel, aunque su extensión supone un volumen considerable para transportar.",
+      "texto": "La tapa blanda permite manejar las 592 páginas de esta novela sin añadir la rigidez de una cubierta dura. Por su extensión, resulta un formato adecuado para repartir la lectura entre varias jornadas y utilizar un marcapáginas durante las interrupciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El lenguaje de los hilos (Novela) comparte con (In) esperado (Colección Titania NOVELA) su presentación como obra novelística. Frente a 25 últimos veranos (Memorias), que se presenta bajo la denominación de memorias, la obra de Mara Costa se identifica expresamente como novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9791388136023"
       ]
     }
   ],

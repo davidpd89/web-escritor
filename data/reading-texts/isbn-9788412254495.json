@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Querida Amalia, de Carmen Amil Vena, encaja con lectores interesados en novelas de romance. Su clasificación la aleja de las preferencias de quienes buscan principalmente misterio, thriller o ensayo.",
+      "texto": "Encaja con quien busca romance contemporáneo en castellano de la mano de Carmen Amil Vena. No encaja con quien quiere otro género, porque Querida Amalia se incluye en romance y no en aventura o misterio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Querida Amalia se presenta en tapa blanda, con 192 páginas en castellano. Esta edición de LiterUp Ediciones ofrece una lectura en papel de extensión relativamente breve, que puede transportarse sin recurrir a un dispositivo electrónico.",
+      "texto": "Solo está en Tapa blanda, con 192 páginas que se leen en dos o tres tardes y no abultan en el bolso. Para Querida Amalia, de Carmen Amil Vena, ese formato de LiterUp Ediciones facilita subrayar y prestar sin miedo al peso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "autores",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet comparte el foco en romance, pero en formato de relatos cortos frente a la novela de 192 páginas. 25 citas y un café (ACTUAL), de Laura Alonso también es romance actual en castellano, con otra autora y planteamiento distinto al de Carmen Amil Vena.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e9ddfe5be0da277",
-  "origen": "chatgpt-web"
+  "fuente_hash": "523ee80f2513c9de",
+  "origen": "meta-web"
 }

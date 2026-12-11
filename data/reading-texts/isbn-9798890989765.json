@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Junie B. Jones Espía Un Poquitín (El Cómic) / Junie B. Jones and Some Sneaky Peeky Spying: The Graphic Novel está dirigido al público infantil que busca historias de humor en formato de cómic. Por su presentación gráfica y su orientación infantil, no responde a la búsqueda de una novela adulta ni de una lectura exclusivamente en prosa.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Junie B. Jones Espía Un Poquitín (El Cómic) / Junie B. Jones and Some Sneaky Peeky Spying: The Graphic Novel contiene 160 páginas. Permite leer la historia en papel y consultar las viñetas directamente, con una encuadernación flexible para llevarla fuera de casa.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el formato de cómic y el humor infantil con Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) (Blackie Little Books). Barbara Park presenta una situación de espionaje, mientras que el título de Anouk Ricard apunta a las peripecias de una pandilla.",
+      "texto": "Para quien busca un cómic en castellano con Junie B. Jones como protagonista, de Barbara Park. Con 160 páginas en tapa blanda y etiqueta de humor y cómic y novela gráfica, pide lector de viñetas y no de novela solo en texto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 160 páginas en la edición de Beascoa. Ese formato aligera el tomo para lectura seguida y transporte en mochila.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Junie B. Jones de vacaciones (Castellano - A PARTIR DE 6 AÑOS - PERSONAJES Y SERIES - Junie B. Jones), comparte personaje y autoría de Barbara Park pero cambia el episodio escolar. Mantiene las 160 páginas en tapa blanda como lectura de viñetas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791388154355"
+        "isbn-9788421689707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0149afb68c9c9547",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

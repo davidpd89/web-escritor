@@ -4,48 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta antología está orientada a lectores de poesía que buscan una selección de textos acompañados de ilustraciones. No responde a quien prefiere una novela de argumento continuo, ya que su propuesta se articula alrededor de la creación poética y visual.",
+      "texto": "Está dirigida a lectores interesados en la poesía de Julia Uceda y en su presentación mediante una edición ilustrada. Su carácter antológico permite alternar la lectura de poemas con la contemplación de las imágenes, en lugar de seguir una narración continua.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Fundación José Manuel Lara reúne una antología poética ilustrada por Francisco Uceda en 160 páginas. Publicada el 22 de octubre de 2025, aparece en tapa blanda y forma parte de la línea identificada como Fuera de colección.",
+      "texto": "Esta antología reúne poesía de Julia Uceda acompañada de ilustraciones de Francisco Uceda. La Fundación José Manuel Lara publicó el volumen en octubre de 2025, con 160 páginas en castellano y encuadernación flexible.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
         "fecha_publicacion",
-        "edicion"
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta antología de 160 páginas. Permite consultar conjuntamente los poemas y las ilustraciones de Francisco Uceda en un ejemplar físico, algo relevante para una obra que combina expresión escrita y visual.",
+      "texto": "La tapa blanda ofrece una edición física de 160 páginas que permite hojear los poemas y detenerse en las ilustraciones. El formato Kindle facilita la lectura digital en dispositivos compatibles y permite retomar los textos sin transportar el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "12 sones para 12 poetas comparte con A todo lo que pase y se borre y se pierda: Antología poética ilustrada por Francisco Uceda (Fuera de colección) su relación con la poesía. La diferencia visible está en la propuesta editorial: la segunda se presenta expresamente como una antología ilustrada, mientras que la primera anuncia sones dedicados a poetas.",
+      "texto": "Vientos verdes Genias de la poesía Antología ilustrada (PINTAR-PINTAR) también combina poesía e ilustración e incluye a Julia Uceda entre sus autoras. Mientras aquella antología reúne distintas voces poéticas, este volumen se centra en Julia Uceda y cuenta con ilustraciones de Francisco Uceda.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387753689"
+        "isbn-9791399026931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82597e66fbc3777d",
+  "fuente_hash": "48712b58e6f927de",
   "origen": "chatgpt-web"
 }

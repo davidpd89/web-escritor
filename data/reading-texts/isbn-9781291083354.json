@@ -1,47 +1,42 @@
 {
   "id": "isbn-9781291083354",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un apunte breve sobre Cuidados en el recien nacido sano de Victor Manuel Ayala Milla para estudio o apoyo en planta. No encaja con quien busque una guía extensa de crianza para familias.",
+      "texto": "Encaja con quien necesita Cuidados en el recien nacido sano dentro de Manuales y formación y quiere un manual de 33 páginas para consulta puntual. No encaja con quien busca un tratado de hemodiálisis o de enfermería nefrológica general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuidados en el recien nacido sano de Victor Manuel Ayala Milla se ofrece en Tapa blanda, edición Tapa blanda · Lulu.com, con 33 páginas en castellano. El papel de 33 páginas permite subrayar protocolos y llevarlo en el turno sin depender del móvil. Es la única presentación disponible de Lulu.com desde el 2012-09-19, en tapa blanda ligera.",
+      "texto": "Está disponible en Tapa blanda según formatos_disponibles, con edición en tapa blanda y 33 páginas según numero_paginas y edicion. El formato impreso corto resulta práctico para tener a mano en formación básica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compendio de enfermeria nefrologica tomo I:, de Victor Manuel Ayala Milla, y Compendio de enfermeria nefrologica tomo III, de Victor Manuel Ayala Milla, comparten autor y estructura breve en tapa blanda, pero se centran en nefrología. Este título se separa por tratar cuidados neonatales.",
+      "texto": "Comparte autor Victor Manuel Ayala Milla con Antropologia y cuidados enfermeros en hemodialisis, de Victor Manuel Ayala Milla, aunque uno se centra en el recién nacido sano y el otro en hemodiálisis. Frente a Compendio de enfermeria nefrologica tomo I:, de Victor Manuel Ayala Milla, este es un apunte independiente y aquel abre una serie por tomos.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9781291062717",
-        "isbn-9781291063257",
-        "isbn-9781291064124"
+        "isbn-9781291083309",
+        "isbn-9781291062717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f441c95d553743dc",
+  "fuente_hash": "2fa794570a811cd2",
   "origen": "meta-web"
 }

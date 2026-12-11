@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788467943221",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de Corto Maltés que buscan este episodio en color. No encaja si quieres la versión en blanco y negro o una novela sin viñetas, porque este es el volumen Color de 104 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa dura de 【entity-Norma Editorial¦canonical_name=Norma Editorial】, con 104 páginas. El color se aprecia mejor en ese cartoné y queda bien en estantería junto a otros títulos de Hugo Pratt.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corto Maltés. Las Etiópicas. B/N contiene la misma historia de Hugo Pratt, con acabado en blanco y negro en lugar de color. Frente a Corto Maltés: Bajo El Signo de capricornio (Color): Edición en color, comparte personaje y serie, pero es otra aventura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467943238",
+        "isbn-9788467938098"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "4c4be5d388f87b18",
+  "origen": "meta-web"
+}

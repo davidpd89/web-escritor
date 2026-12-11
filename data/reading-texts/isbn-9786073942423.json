@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientada a lectores adultos interesados en la ficción histórica y en novelas de extensión media. Sus 344 páginas y su identificación como novela histórica la distinguen de los manuales de historia y de los textos documentales.",
+      "texto": "Se dirige a lectores adultos que buscan ficción histórica dentro de la narrativa contemporánea. Su propuesta resulta distinta de la de quienes prefieren conocer el pasado mediante ensayos documentales o estudios académicos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y contiene 344 páginas en castellano. Es una opción de lectura física para quien prefiere conservar el volumen en papel, sin recurrir a un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 344 páginas en castellano. La encuadernación flexible facilita llevar la novela durante los desplazamientos y su extensión permite repartir la lectura entre varias sesiones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con (In) esperado (Colección Titania NOVELA) por su pertenencia al ámbito de la narrativa contemporánea. El rasgo diferencial de la obra de Pedro Ángel Palou es su identificación expresa como novela histórica, un criterio relevante para quienes eligen ficción por su ambientación temporal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615"
       ]
     }
   ],

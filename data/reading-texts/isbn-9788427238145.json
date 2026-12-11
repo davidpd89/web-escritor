@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público juvenil interesado en los superhéroes y en cuestiones relacionadas con los personajes que llevan capa. Su enfoque de no ficción encaja menos con quienes buscan una aventura protagonizada por superhéroes o una narración de ficción continuada.",
+      "texto": "Está dirigido a jóvenes interesados en los superhéroes y las particularidades de sus universos ficticios. Su planteamiento de no ficción lo diferencia de las novelas de aventuras y de los cómics que cuentan historias de estos personajes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Paco Hernández plantea preguntas sobre los superhéroes, incluida la situación económica de Spiderman, dentro de una obra presentada como manual de bolsillo. El enfoque combina cuestiones vinculadas al universo superheroico con un tratamiento de no ficción dirigido a lectores juveniles.",
+      "texto": "El libro examina cuestiones relacionadas con los superhéroes, entre ellas la situación económica de Spiderman. Paco Hernández adopta el planteamiento de un manual divulgativo juvenil centrado en estos personajes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,16 +22,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 192 páginas en un volumen físico que puede transportarse y consultarse sin pantalla. La versión Kindle permite leer el mismo título en un dispositivo compatible o en el móvil, sin necesidad de llevar el ejemplar impreso.",
+      "texto": "La edición en tapa blanda reúne 192 páginas en un volumen pensado para la lectura física. El formato Kindle permite consultar el contenido desde un dispositivo compatible sin necesidad de transportar el ejemplar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Dungeons & Dragons. El libro de los dragones en su interés por explicar elementos de universos ficticios. Paco Hernández se ocupa de los superhéroes, mientras que Michael Witwer dedica su guía ilustrada a los dragones.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9780241838099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f19b1ab343a5e587",
+  "fuente_hash": "d15bb9e867323198",
   "origen": "chatgpt-web"
 }

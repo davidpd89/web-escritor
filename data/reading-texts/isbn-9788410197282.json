@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en el espionaje, las operaciones encubiertas y los conflictos de lealtad. El libro de Fernando Rueda se centra en una operación relacionada con Mikel Lejarza, por lo que se aleja de las memorias personales de carácter general.",
+      "texto": "Encaja con lectores interesados en el espionaje real, las operaciones de riesgo y los conflictos de lealtad. Su condición de obra de no ficción lo diferencia de las novelas de agentes secretos y de los thrillers construidos alrededor de acontecimientos inventados.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Fernando Rueda aborda el espionaje a través de una operación especialmente arriesgada de Mikel Lejarza. El enfoque reúne cuestiones relacionadas con la fidelidad, la traición y el engaño dentro de una actividad vinculada al poder y la política.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,25 +20,31 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El eje del libro es una operación de espionaje vinculada a Mikel Lejarza. Las lealtades enfrentadas, las traiciones y los engaños delimitan su enfoque, situado entre el relato de una operación peligrosa y las cuestiones relacionadas con el poder.",
+      "modulo": "que_formato_elegir",
+      "texto": "Roca Bolsillo publica esta obra en tapa blanda, con 368 páginas en castellano. La presentación de bolsillo facilita llevar el volumen durante desplazamientos y distribuir la lectura en sesiones fuera de casa.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda, en formato de bolsillo, con 368 páginas. Su tamaño editorial facilita llevar la lectura fuera de casa y consultar distintos pasajes sin depender de un dispositivo electrónico.",
+      "modulo": "lecturas_afines",
+      "texto": "No me llames traidor (HARPERCOLLINS) comparte autoría con este volumen y presenta también la traición como elemento temático. En esta ocasión, Fernando Rueda delimita el asunto alrededor de una operación de espionaje protagonizada por Mikel Lejarza.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410645639"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e437232d4f6a6599",
+  "fuente_hash": "c562c19245f4302e",
   "origen": "chatgpt-web"
 }

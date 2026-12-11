@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las crónicas de Riley se orienta a lectores adultos de novelas de aventuras que también se interesan por el misterio y los escenarios históricos. Sus 541 páginas corresponden a una narración extensa, alejada de los relatos breves y de las obras divulgativas sobre historia.",
+      "texto": "Las crónicas de Riley encaja con lectores que buscan aventuras con componentes históricos y de misterio. Sus 541 páginas responden a una preferencia por la narrativa extensa, frente a quienes buscan una historia breve que puedan terminar en pocas sesiones.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Las crónicas de Riley contiene 541 páginas y permite conservar la novela en formato físico. Kindle ofrece una alternativa digital para transportar y leer esa extensión sin llevar el volumen impreso, especialmente durante desplazamientos.",
+      "texto": "La tapa blanda ofrece una edición física de 541 páginas en castellano. Kindle permite llevar la obra en un lector electrónico o en el móvil, una diferencia práctica para quienes leen durante los desplazamientos y quieren evitar transportar un volumen de esa extensión.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las crónicas de Riley comparte autoría con Redención: 3 (Serie Nuria Badal), también de Fernando Gamboa. Ambas obras coinciden en el interés por el misterio, aunque la primera se sitúa principalmente en la narrativa de aventuras y la segunda pertenece al thriller.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387840068"
       ]
     }
   ],

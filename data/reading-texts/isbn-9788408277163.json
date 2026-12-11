@@ -1,47 +1,45 @@
 {
   "id": "isbn-9788408277163",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en la fantasía clásica y en ediciones ilustradas de obras literarias. Su orientación fantástica la diferencia de la narrativa contemporánea realista, mientras que la presentación en tapa dura puede interesar también a quienes coleccionan clásicos.",
+      "texto": "Se ajusta a lectores infantiles interesados en la fantasía y a quienes disfrutan de los clásicos literarios ilustrados. Su naturaleza fantástica lo aleja de las historias infantiles centradas exclusivamente en situaciones cotidianas y realistas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Austral Editorial presenta Alicia en el país de las maravillas. Edición ilustrada (Austral Ilustrados) en tapa dura, con 160 páginas en castellano. La pertenencia a Austral Ilustrados y la inclusión de ilustraciones son sus rasgos editoriales más reconocibles frente a otras ediciones del texto de Lewis Carroll.",
+      "texto": "Austral Editorial presenta la obra de Lewis Carroll en una edición ilustrada perteneciente a Austral Ilustrados. El ejemplar reúne 160 páginas en castellano, encuadernadas en tapa dura.",
       "evidencias": [
         "titulo",
         "editorial",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "idioma",
-        "autores"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 160 páginas de la edición ilustrada de Austral Editorial y permite conservarla como volumen de colección o regalo. Kindle ofrece una alternativa digital para llevar la obra en un lector electrónico o dispositivo compatible, sin transportar el libro físico.",
+      "texto": "La tapa dura permite conservar las 160 páginas de la edición ilustrada y facilita la lectura compartida con niños. Kindle ofrece una alternativa digital para leer desde un dispositivo compatible sin llevar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alicia en el País de las Maravillas (VINTAGE) comparte obra y autoría con Alicia en el país de las maravillas. Edición ilustrada (Austral Ilustrados). La diferencia más visible está en la presentación editorial: la edición de Austral Editorial destaca las ilustraciones y la tapa dura, mientras que la otra se identifica por su denominación VINTAGE.",
+      "texto": "Alicia en el País de las Maravillas (VINTAGE) recoge la misma obra de Lewis Carroll bajo otra presentación editorial. La edición de Austral Editorial se distingue por pertenecer a Austral Ilustrados y por incorporar ilustraciones como parte de su propuesta de lectura.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial",
-        "formatos_disponibles"
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791387788773"
@@ -50,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d729f5c692968d3",
+  "fuente_hash": "044a51fc262d734a",
   "origen": "chatgpt-web"
 }

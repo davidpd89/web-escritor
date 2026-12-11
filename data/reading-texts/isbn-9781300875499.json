@@ -1,43 +1,45 @@
 {
   "id": "isbn-9781300875499",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corresponde a lectores adultos que busquen una obra en castellano sobre el Kama Sutra firmada por Luis Antonio Rodriguez Vázquez. Con 536 páginas en tapa blanda, se plantea como volumen extenso de consulta; no encaja con quien busque un libro infantil o una guía de crianza de primera infancia.",
+      "texto": "Para quien busca una guía extensa sobre el Kama Sutra firmada por Luis Antonio Rodriguez Vázquez. El Kama Sutra de Luis Antonio cuenta con 536 páginas y se encuadra en Guías y referencia, por lo que no encaja con quien espera ficción narrativa o lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda y alcanza 536 páginas, por lo que pesa y ocupa, pero permite consulta con marcadores y subrayado. El Kama Sutra de Luis Antonio en esta edición de Lulu.com se presenta en ese único formato disponible.",
+      "texto": "La edición listada es Tapa blanda · Lulu.com, en castellano, con 536 páginas. Ese volumen en tapa blanda aguanta subrayado y consulta repetida en casa, aunque abulta en mochila. Al ser la única opción en formatos_disponibles, no hay alternativa en tapa dura o digital para este título.",
       "evidencias": [
-        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "titulo",
-        "editorial"
+        "idioma",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 actividades Montessori (Educación), de Sylvie D´Esclaibes, Noémie D´Esclaibes, y 100 propuestas sensoriales más allá de las pantallas: Para niños de 3-6 años (Parenting), de Judit González Martín, comparten con este título la etiqueta editorial de familia, pero se dirigen a la infancia y a la crianza. El Kama Sutra de Luis Antonio, en cambio, trata la sexualidad adulta y propone otro tipo de consulta.",
+      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, este título no se dirige a infancia y trata sexualidad adulta. Con 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) comparte el formato de guía, pero cambia la montaña por el ámbito íntimo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788418956225",
-        "isbn-9791387775490"
+        "isbn-9788353755235",
+        "isbn-9788418735967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb8dd1b89374a429",
+  "fuente_hash": "61e732af0167d727",
   "origen": "meta-web"
 }

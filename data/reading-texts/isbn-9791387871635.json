@@ -4,21 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles interesados en la ciencia ficción, la fantasía y las aventuras de Suzanne Collins. Su extensión de 592 páginas y su pertenencia a Los Juegos del Hambre lo alejan de quienes buscan una lectura breve o ajena a las sagas.",
+      "texto": "Se dirige a lectores juveniles interesados en la ciencia ficción distópica y las aventuras desarrolladas dentro de un universo ficticio compartido. Sus 592 páginas también encajan con quienes disfrutan de novelas extensas, frente a quienes prefieren relatos breves o historias de carácter realista.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada Verano de Los Juegos del Hambre 4 - Balada de pájaros cantores y serpientes pertenece al sello Penguin Bolsillo. Publicada el 4 de junio de 2026, reúne 592 páginas en castellano y se presenta como libro de bolsillo de tapa blanda.",
+      "texto": "Penguin Bolsillo publica esta edición especial limitada de verano en junio de 2026, con 592 páginas en castellano y encuadernación en tapa blanda. El título lo identifica como el n.º 4 de la serie, una referencia que permite localizar este volumen dentro del conjunto de publicaciones.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "fecha_publicacion",
         "numero_paginas",
         "idioma",
@@ -27,17 +26,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda de bolsillo, con 592 páginas en castellano. Este formato permite transportar el volumen sin recurrir a una encuadernación rígida, aunque su extensión exige reservar espacio en el bolso o la mochila.",
+      "texto": "El formato de bolsillo en tapa blanda facilita el transporte de las 592 páginas de esta novela juvenil. Aunque su extensión implica una lectura prolongada, la encuadernación flexible permite llevar el ejemplar durante las vacaciones sin el volumen adicional de unas cubiertas rígidas.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los Juegos del Hambre 5 - Amanecer en la cosecha (edición especial) pertenece al mismo universo distópico creado por Suzanne Collins. Además de tratarse de novelas diferentes, sus presentaciones se distinguen por la encuadernación: aquella edición incorpora tapa dura y cantos tintados, frente al formato de bolsillo en tapa blanda de este volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "edicion",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788427257702",
+        "isbn-9791387871642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0a7e3041738b92d",
+  "fuente_hash": "b7af7a412ed3492f",
   "origen": "chatgpt-web"
 }

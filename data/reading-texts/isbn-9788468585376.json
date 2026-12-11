@@ -1,10 +1,19 @@
 {
   "id": "isbn-9788468585376",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el agotamiento profesional dentro de los equipos de Atención Primaria. Su delimitación a un centro de salud de la Región de Murcia lo aleja de una lectura general sobre bienestar personal o de una guía de hábitos cotidianos.",
+      "texto": "Se dirige principalmente a profesionales sanitarios, estudiantes de ciencias de la salud y lectores interesados en el desgaste psicológico asociado al trabajo asistencial. Su delimitación a un equipo de atención primaria de un centro concreto responde a un interés especializado, distinto del de quien busca orientaciones generales de autocuidado.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura especializada sobre el desgaste profesional dentro del ámbito sanitario. El objeto de estudio se circunscribe al personal de atención primaria de un centro situado en la Región de Murcia, lo que permite abordar el problema desde un contexto laboral delimitado.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +21,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 72 páginas y permite consultar el trabajo en papel sin manejar un volumen extenso. Publicada por Bubok Publishing en castellano, resulta manejable para revisar sus contenidos sobre el burnout en Atención Primaria.",
+      "texto": "Las 72 páginas de la edición en tapa blanda permiten abordar el estudio en un volumen físico de extensión reducida. Su encuadernación flexible facilita incorporarlo a materiales de formación sanitaria, transportarlo al centro de trabajo y realizar anotaciones durante la lectura.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adicciones en el trabajo: Guía práctica. Alcohol, fármacos, drogas, juego y pantallas: prevenir, detectar y actuar en la empresa sin estigmatizar comparte el interés por los problemas de salud vinculados al entorno laboral. La diferencia reside en el fenómeno abordado y su contexto: las adicciones en la empresa frente al desgaste profesional en un equipo sanitario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399320756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "923f4021a3e13f17",
+  "fuente_hash": "c37e1ed5d91e4b9c",
   "origen": "chatgpt-web"
 }

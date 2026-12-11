@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "KEPA, bilbainismo ilustrado de un ilustre bilbaíno (SER DE BILBAO) se dirige a lectores interesados en cómic e identidad cultural bilbaína. Su temática local encaja menos con quienes buscan una historieta de aventuras fantásticas o una narración centrada en personajes de ficción ajenos a ese contexto.",
+      "texto": "Encaja con lectores de cómic humorístico interesados en la identidad bilbaína y el humor de carácter local. Su planteamiento se aleja de los intereses de quienes buscan una novela convencional sin ilustraciones.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "KEPA, bilbainismo ilustrado de un ilustre bilbaíno (SER DE BILBAO) está disponible en tapa blanda, con 140 páginas en castellano. La edición física permite leer y conservar el volumen dentro de una colección de cómics, sin necesidad de recurrir a una pantalla.",
+      "texto": "La edición en tapa blanda reúne 140 páginas de cómic humorístico. La encuadernación flexible facilita su transporte y permite disfrutar de las ilustraciones directamente sobre el papel.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito del cómic humorístico con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), de Francisco Ibáñez. Eneko Liceranzu y Jasone Merino Ibarra aportan una temática específicamente bilbaína, frente al universo humorístico de Francisco Ibáñez.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402431790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "425bd1cca8bf7383",
+  "fuente_hash": "0ad8a1541f04aece",
   "origen": "chatgpt-web"
 }

@@ -1,37 +1,39 @@
 {
   "id": "isbn-9788469647431",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren comprender conceptos económicos cotidianos mediante ejemplos humorísticos y personajes conocidos. Se aleja de quienes buscan exclusivamente una aventura de Astérix o una formación económica especializada.",
+      "texto": "Se dirige a lectores interesados en comprender la economía cotidiana mediante referencias al universo de Astérix y explicaciones humorísticas. Su contenido responde menos a quienes buscan una aventura protagonizada por los galos o un manual especializado en teoría económica.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Explica cómo funcionan los mercados, qué determina los salarios y por qué suben los precios mediante ejemplos protagonizados por personajes de la aldea gala. Combina el humor con una perspectiva histórica de la economía, desde las primeras sociedades agrícolas hasta los desafíos del trabajo digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una introducción divulgativa a la economía que relaciona situaciones de la aldea gala con fenómenos históricos y financieros. Combina explicaciones sobre productividad, inflación y empleo con acontecimientos como la Revolución Industrial y la crisis de las hipotecas subprime.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 144 páginas de divulgación económica. Su encuadernación rígida facilita conservar el volumen para volver a consultar conceptos concretos después de la primera lectura.",
+      "texto": "La edición en tapa dura de Editorial Bruño reúne 144 páginas en un volumen físico destinado a la lectura y la consulta posterior. La versión Kindle permite acceder al contenido desde dispositivos compatibles sin transportar el ejemplar impreso.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los normandos. Edición especial comparte universo de personajes y la autoría de René Goscinny con este volumen. La diferencia está en la finalidad de la lectura: aquí los personajes sirven para explicar el funcionamiento de la economía.",
+      "texto": "Astérix y los normandos. Edición especial comparte el universo de personajes galos y la autoría de René Goscinny. Frente a las aventuras de ese título, este volumen emplea situaciones de la aldea gala para explicar conceptos económicos como la inflación, la productividad y el funcionamiento de los mercados.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -41,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a0bae2ab16a3387",
+  "fuente_hash": "6fae32eb7b2e4955",
   "origen": "chatgpt-web"
 }

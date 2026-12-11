@@ -4,20 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este pack se dirige a lectores de misterio, thriller y novela histórica que buscan dos obras reunidas de Frederick Forsyth. Pack Forsyth (contiene: Odessa | La venganza de Odessa) (Best Seller | Ficción) agrupa ambos títulos en una edición de bolsillo; no está orientado a quienes buscan narrativa contemporánea ajena al suspense.",
+      "texto": "Reúne ficción de espionaje para lectores adultos interesados en las conspiraciones políticas, las investigaciones periodísticas y las consecuencias históricas del nazismo. Su conflicto gira alrededor de organizaciones clandestinas y amenazas internacionales, más que de la resolución de un crimen aislado.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de suspense político desarrollada en dos generaciones de una misma familia. La investigación inicial comienza en 1963 y su continuación recupera la amenaza de una organización clandestina cincuenta años después, trasladando el conflicto al periodismo digital y a la política contemporánea.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La venganza de Odessa (Best Seller | Ficción) comparte título y autoría de Frederick Forsyth con una de las obras incluidas en Pack Forsyth (contiene: Odessa | La venganza de Odessa) (Best Seller | Ficción). La diferencia es que el pack reúne Odessa y La venganza de Odessa, mientras que el título afín figura como obra individual y acredita también a Tony Kent.",
+      "texto": "La venganza de Odessa (Best Seller | Ficción), de Frederick Forsyth, Tony Kent, corresponde a la continuación incluida en este pack. La diferencia entre ambas opciones reside en el alcance de la lectura: el pack reúne la investigación original y su continuación, mientras que la edición independiente se concentra en el conflicto posterior.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -27,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f3deaa76107ff51",
+  "fuente_hash": "a51d7162c6153a3a",
   "origen": "chatgpt-web"
 }

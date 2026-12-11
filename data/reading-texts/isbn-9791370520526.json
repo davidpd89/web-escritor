@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hombre integral (José Ortiz): 1 se dirige a lectores juveniles interesados en la ciencia ficción narrada mediante cómic. Sus 576 páginas lo convierten en una lectura gráfica extensa, menos adecuada para quienes buscan un volumen breve o prefieren novelas de ciencia ficción sin ilustraciones.",
+      "texto": "Está dirigido a lectores juveniles y aficionados a la ciencia ficción narrada mediante viñetas que buscan una lectura extensa. Sus 576 páginas lo alejan de quienes prefieren cómics breves o novelas de ciencia ficción escritas exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial",
         "numero_paginas"
@@ -14,13 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hombre integral (José Ortiz): 1 se presenta en tapa dura, con 576 páginas en castellano. Esta encuadernación resulta apropiada para conservar un cómic extenso en la biblioteca y consultarlo repetidamente; por su volumen, se presta más a la lectura en casa que al transporte cotidiano.",
+      "texto": "La edición en tapa dura reúne 576 páginas de cómic en un único volumen. La encuadernación rígida favorece su conservación durante las relecturas y su almacenamiento en una colección, aunque la extensión hace más cómoda la lectura sobre una superficie de apoyo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Burton & Cyb (Cómic Gold) y Kraken permiten ampliar la lectura de la obra de Antonio Segura desde títulos distintos. Frente a estas alternativas del mismo autor, Hombre integral (José Ortiz): 1 ofrece una edición de ciencia ficción de 576 páginas en tapa dura, un rasgo relevante para quienes buscan volúmenes extensos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791370520144",
+        "isbn-9791388003042"
       ]
     }
   ],

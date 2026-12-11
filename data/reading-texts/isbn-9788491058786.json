@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas (Penguin Clásicos | Vintage), de Homero, está dirigida a lectores de clásicos que quieren reunir ambas obras en una misma presentación. Encaja menos con quien busca únicamente una de las dos o prefiere narrativa contemporánea independiente de los textos clásicos.",
+      "texto": "Encaja con lectores interesados en la mitología clásica, las aventuras heroicas y la tradición literaria occidental. Quienes busquen una novela contemporánea en prosa encontrarán aquí una propuesta diferente, centrada en la poesía épica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El estuche reúne dos poemas épicos atribuidos a Homero que presentan distintas facetas del heroísmo. La Ilíada aborda la guerra y la figura de Aquiles, mientras que la Odisea desarrolla una aventura de regreso al hogar marcada por obstáculos sobrenaturales.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lata vintage Odisea (contiene: Odisea | Iliada): Ediciones icónicas (Penguin Clásicos | Vintage) reúne obras que también aparecen por separado como Ilíada: Ediciones icónicas (Penguin Clásicos | Vintage) y Odisea: Ediciones icónicas (Penguin Clásicos | Vintage). Las tres opciones comparten autor, Homero, pero la lata agrupa los dos títulos y las otras ediciones permiten elegir cada obra individualmente.",
+      "texto": "Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne los mismos poemas épicos de Homero, con una presentación que incorpora cantos decorados. Odisea: Ediciones icónicas (Penguin Clásicos | Vintage) pertenece a la misma colección editorial, pero contiene únicamente el poema sobre el regreso de Ulises.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491058779",
+        "isbn-9788408322610",
+        "isbn-9788408322108",
         "isbn-9788491058762"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e73a9395e017672",
+  "fuente_hash": "438af3d0dd3cc324",
   "origen": "chatgpt-web"
 }

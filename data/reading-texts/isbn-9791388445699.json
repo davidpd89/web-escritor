@@ -1,32 +1,41 @@
 {
   "id": "isbn-9791388445699",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1000 seeds of wisdom está dirigido a lectores adultos interesados en reflexiones breves, aforismos y consejos relacionados con la vida cotidiana. Su planteamiento reúne pensamientos de distintas procedencias y no corresponde a quien busca un tratado filosófico sistemático o una guía especializada sobre una disciplina concreta.",
+      "texto": "1000 seeds of wisdom encaja con lectores que prefieren reflexiones breves y consejos que puedan consultar de manera independiente. Su estructura de aforismos y citas se ajusta menos a quienes buscan una exposición filosófica extensa o el desarrollo detallado de una teoría.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 126 páginas de 1000 seeds of wisdom en una edición física de Exlibric. Es el formato disponible para consultar sus aforismos, citas y consejos en papel, con la recopilación reunida en un único volumen.",
+      "texto": "La tapa blanda reúne en 126 páginas una colección de aforismos, citas y consejos. El formato físico permite subrayar las reflexiones, marcar fragmentos y volver a ellos sin necesidad de seguir una lectura consecutiva.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1000 seeds of wisdom y 100 fábulas para despertar (Vergara), de Borja Vilaseca, comparten el propósito de transmitir enseñanzas sobre la vida mediante textos breves. La diferencia está en el recurso empleado: Joel Gorrera López reúne aforismos, citas y consejos, mientras que Borja Vilaseca recurre a las fábulas.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388038556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4560c6e0de522678",
+  "fuente_hash": "0f19b71569016d08",
   "origen": "chatgpt-web"
 }

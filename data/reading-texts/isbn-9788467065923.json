@@ -4,37 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que buscan una novela de misterio con elementos de narrativa contemporánea. Su clasificación temática la distingue de las lecturas centradas exclusivamente en el romance o la aventura, y su extensión de 448 páginas supone una lectura prolongada.",
+      "texto": "Encaja con lectores adultos interesados en el misterio dentro de la narrativa contemporánea. Sus 448 páginas plantean una lectura extensa, alejada de quienes buscan relatos breves de intriga.",
       "evidencias": [
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Austral Editorial incluye un prólogo de Eva García Sáenz de Urturi, además del texto de Torcuato Luca de Tena. Publicada en 2022, consta de 448 páginas en castellano y se presenta en tapa dura.",
+      "texto": "Esta edición de Austral Editorial incorpora un prólogo de Eva García Sáenz de Urturi. Publicada en 2022, reúne 448 páginas en castellano con encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa dura, con 448 páginas y el prólogo anunciado de Eva García Sáenz de Urturi. Este formato permite conservar el volumen como ejemplar físico de biblioteca y resulta apropiado para quien prefiere leer una novela extensa en papel.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar sus 448 páginas y protegerlas durante sucesivas lecturas. Es un formato orientado a la biblioteca personal o al regalo, con menos flexibilidad para el transporte.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la intriga con 25 días hasta Navidad, de Per Jacobsen. Mientras este último plantea un thriller de adviento, la obra de Torcuato Luca de Tena se sitúa en el terreno del misterio y la narrativa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fac6fa61f302cd80",
+  "fuente_hash": "38432a75f4186913",
   "origen": "chatgpt-web"
 }

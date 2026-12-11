@@ -4,30 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El color invisible encaja con lectores adultos interesados en investigaciones criminales que incorporan enigmas históricos. El asesinato de una mujer siria y la búsqueda de objetos vinculados a la realeza castellana sostienen la trama; no responde a quien busca una novela centrada en relaciones cotidianas.",
+      "texto": "Encaja con lectores de novelas policiales que disfrutan reconstruyendo acontecimientos históricos a partir de pistas materiales. El asesinato, las venganzas y la codicia determinan el conflicto, por lo que se aleja de las lecturas centradas en relaciones sentimentales o situaciones cotidianas.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El color invisible plantea un misterio policial conectado con acontecimientos de varios siglos atrás. El inspector Roma investiga un asesinato pese a no tener asignado el caso, y sus pesquisas lo llevan hasta tres objetos relacionados con Tamorlán y Enrique III. La codicia y las venganzas enlazan el crimen con ese pasado.",
+      "texto": "Propone una investigación criminal contemporánea con una dimensión de misterio histórico. Los objetos que relacionan a Tamorlán con Enrique III introducen una búsqueda en la que comprender el pasado resulta relevante para esclarecer un asesinato del presente.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El color invisible está disponible en tapa blanda, con 190 páginas publicadas por Exlibric. Esta edición física permite consultar los detalles de la investigación y volver a los pasajes relacionados con los objetos históricos sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda concentra en 190 páginas una investigación policial con conexiones históricas. Su extensión facilita llevar el volumen fuera de casa, mientras que el soporte impreso permite regresar a los pasajes donde aparecen los objetos y las pistas relacionadas con el crimen.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El color invisible y 25 últimos veranos (Memorias) permiten comparar distintas formas narrativas de acercarse al pasado. En el primero, ese pasado funciona como pieza de una investigación criminal, mientras que el segundo presenta desde su título una perspectiva vinculada a la memoria.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],

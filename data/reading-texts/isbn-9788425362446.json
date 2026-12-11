@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Teresa Jarrín Rodríguez se dirige a quienes sienten curiosidad por la cultura coreana y sus formas de vida. Su carácter introductorio encaja menos con lectores que buscan una investigación académica especializada o una historia de ficción.",
+      "texto": "Encaja con quienes desean adquirir conocimientos iniciales sobre la sociedad y las costumbres coreanas. Su orientación para principiantes y sus 128 páginas responden mejor a una primera aproximación cultural que a una búsqueda de especialización académica.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Teresa Jarrín Rodríguez aborda la cultura coreana y su estilo de vida desde una perspectiva de iniciación. El título sitúa la obra en el ámbito del ocio, el entretenimiento y los viajes, con un enfoque general sobre Corea en lugar de limitarse a una disciplina especializada.",
+      "texto": "La obra aborda la cultura coreana y los hábitos que caracterizan su vida cotidiana. Teresa Jarrín Rodríguez plantea estos asuntos desde una perspectiva introductoria, destinada a lectores que comienzan a familiarizarse con el país.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,17 +22,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Grijalbo está disponible en tapa blanda y contiene 128 páginas. Su extensión reducida facilita el transporte durante desplazamientos y permite consultar sus contenidos culturales sin recurrir a dispositivos electrónicos.",
+      "texto": "Sus 128 páginas en tapa blanda permiten disponer de una introducción cultural de extensión reducida. La cubierta flexible favorece el transporte y la consulta del ejemplar durante desplazamientos o momentos de ocio.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas mundial del café: Exploración, comprensión y disfrute del café, del grano a la preparación (BEBIDAS) comparte el propósito de acercar conocimientos sobre costumbres y hábitos de consumo. La diferencia reside en su especialización en el café, frente a la perspectiva general sobre la cultura y la vida cotidiana coreanas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387934064",
+        "isbn-9788419043559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57bef110248b4ff1",
+  "fuente_hash": "2385113495e6bc41",
   "origen": "chatgpt-web"
 }

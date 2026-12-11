@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las consecuencias íntimas de los acontecimientos históricos y en las historias protagonizadas por distintas generaciones. Se aleja de la novela histórica centrada exclusivamente en campañas militares o grandes figuras políticas.",
+      "texto": "Encaja con quien sigue a Jenny Erpenbeck y busca novela histórica centrada en una casa que cambia de manos a lo largo del siglo XX. No encaja con quien quiere una intriga con protagonista único, porque la estructura es coral y ligada a un lugar.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una casa en Brandemburgo propone una lectura coral en la que el espacio físico da continuidad a las distintas historias personales. Los cambios de propietarios permiten observar cómo las guerras, las migraciones forzadas y las fronteras modifican el significado de pertenecer a un lugar.",
+      "texto": "Una casa en Brandemburgo propone una lectura sobre permanencia y pérdida a partir de un terreno junto a un lago. La novela articula doce existencias sucesivas en ese mismo sitio mientras se suceden guerras, exilios y revoluciones.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial"
@@ -20,29 +22,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne sus 208 páginas en un volumen manejable para leer y conservar en papel. Kindle permite ajustar el tamaño de letra y retomar las diferentes historias desde un dispositivo móvil.",
+      "texto": "En tapa blanda, las 208 páginas de Una casa en Brandemburgo se sostienen bien para la lectura continuada de Editorial Anagrama. En Kindle, el mismo texto se lleva entero en el móvil para consultas breves.",
       "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una casa en Brandemburgo y A bordo del Destino: 347 (HQN) incorporan los vínculos amorosos a sus historias. Mientras Maia Clark parte de un desplazamiento motivado por el amor, Jenny Erpenbeck examina la relación entre el arraigo, los afectos y los cambios históricos.",
+      "texto": "Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, comparte el peso de la historia pero aquí el foco es doméstico y en un solo lugar, no una travesía marítima. Frente a 36-39: Malos tiempos: Edición total (Reservoir Gráfica), también recorre el siglo XX, pero Una casa en Brandemburgo lo hace como novela y no como cómic.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370177010"
+        "isbn-9788467985542",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4587288e7d4a7a2e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

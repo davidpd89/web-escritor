@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Serafín (Spanish Edition) está dirigido a lectores adultos que buscan narrativa contemporánea de Daniel Samper Ospina. Con 192 páginas en castellano, tiene una extensión contenida frente a novelas más largas. No corresponde a una obra de formación técnica ni a una lectura específicamente infantil.",
+      "texto": "Se orienta a lectores adultos que prefieren obras de narrativa contemporánea de extensión contenida. Con 192 páginas, responde a la búsqueda de una lectura literaria relativamente breve, frente a intereses más especializados como el ensayo o la divulgación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Alfaguara presenta Serafín (Spanish Edition) en un volumen físico de 192 páginas, manejable para transportar. Kindle permite leerlo en el móvil o en un dispositivo electrónico sin llevar el ejemplar impreso. El audiolibro ofrece una tercera vía para seguir la obra mediante la escucha.",
+      "texto": "La tapa blanda reúne 192 páginas y permite leer la obra en papel o incorporarla a una biblioteca personal. Kindle facilita la lectura durante desplazamientos y el audiolibro permite seguir el texto mientras se realizan actividades compatibles con la escucha.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Serafín (Spanish Edition) puede compararse con 25 últimos veranos (Memorias) dentro de las propuestas de lectura literaria contemporánea. La obra de Daniel Samper Ospina pertenece a la narrativa contemporánea, mientras que el título de Stephan Schäfer incorpora una referencia explícita a las memorias.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],

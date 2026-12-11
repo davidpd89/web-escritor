@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9789874830272",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien lee poesía centrada en reparación y quiere un libro breve de Claudia Masin. No encaja con quien busca narrativa larga, pues consta de 102 páginas y la editorial lo incluye en poesía.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 102 páginas de Curar y ser curados: Poesía y reparación se subrayan y se llevan a un taller. En 【entity-Kindle¦canonical_name=Kindle】 se consulta rápido y se lleva entero en el móvil, ambos dentro de los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora con La materia sensible (POESIA) y con La mujer maravilla y yo, ambos de Claudia Masin. Los tres se mueven en poesía, pero Curar y ser curados: Poesía y reparación pone el foco en poesía y reparación; mantiene 102 páginas y la edición en tapa blanda de Las Furias Editora.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412145809",
+        "isbn-9788412976199"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7da66a59d40b5516",
+  "origen": "meta-web"
+}

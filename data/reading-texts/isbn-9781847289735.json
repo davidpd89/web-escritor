@@ -4,17 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos que buscan un texto de ensayo de extensión contenida, con 138 páginas. No ofrece elementos de ficción ni espacios para lectura juvenil, por lo que no encaja con quien busque narrativa de entretenimiento o contentos infantiles.",
+      "texto": "Para quien trabaja con Los Contenidos como Herramientas para la Expansión, de Gastón Enrique Sepúlveda Espinoza, desde la perspectiva de Ensayo y Manuales y formación. Son 138 páginas en castellano, más útil para consulta formativa que para quien busca ficción o relato personal.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El único formato disponible es la tapa blanda, editada por Lulu Press. Es la opción para leer las 138 páginas en un libro físico convencional, sin alternativas digitales o en audio en este catálogo.",
+      "texto": "Consta únicamente Tapa blanda en formatos_disponibles. Con 138 páginas, la tapa blanda de Lulu Press permite subrayar y transportar el manual sin depender de dispositivos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -24,19 +25,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con «100 historias breves sobre diseño», de Cristóbal Páez, el formato de textos discontinuos, aunque este último se centra en diseño y no en la estrategia expandida aquí. Diffiere de «100 preguntas sobre el amor: La Revolución Amorosa para jóvenes: 946 (Mayor)», de Coral Herrera, por su tono más técnico y la ausencia de una orientación específica hacia la juventud.",
+      "texto": "Atrapados por la prehistoria: Investigación sobre el arte y los tiempos modernos (PIGMALION), de Maria Stavrinaki, coincide en el enfoque ensayístico pero sobre arte y tiempos modernos. Co-crear desde los márgenes: Saberes, cuidados y resistencias urbanas: 207 (Akademeia), de Anna Clua Infante, Núria Benach, también explora saberes y ciudad desde los márgenes, con autoría compartida y foco urbano distinto al de Gastón Enrique Sepúlveda Espinoza.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419555601",
-        "isbn-9788413527352"
+        "isbn-9791399236422",
+        "isbn-9791387991500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f3aaad8e88b3ea6",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "b5e14a3e72a38e87",
+  "origen": "meta-web"
 }

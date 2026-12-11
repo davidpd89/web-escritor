@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las aventuras protagonizadas por personajes de moral ambigua y ambientadas en la industria cinematográfica. Su atención a los trabajos clandestinos del protagonista lo aleja de las lecturas centradas en el heroísmo convencional.",
+      "texto": "Encaja con lectores de aventuras y de cine que quieran seguir a Cliff Booth más allá de la pantalla. No es para quien busque una historia autoconclusiva sin relación con personajes ya conocidos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela de aventuras ambientada en Hollywood en 1977, donde el entorno cinematográfico convive con actividades clandestinas. La experiencia del protagonista como veterano de guerra y especialista de acción proporciona un marco narrativo vinculado al riesgo y a los ambientes profesionales del cine.",
+      "texto": "Propone una novela de aventuras ambientada en Hollywood en 1977 con un protagonista todoterreno. Las aventuras de Cliff Booth (Reservoir Narrativa), de Quentin Tarantino, lo presenta como héroe de guerra, doble de acción, barman y proyeccionista que ofrece servicios clandestinos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 256 páginas, una extensión manejable para quienes prefieren leer en papel y llevar el libro consigo. La versión Kindle permite ajustar el tamaño de letra y continuar la lectura desde dispositivos compatibles sin transportar el ejemplar físico.",
+      "texto": "Está en tapa blanda y en Kindle. La tapa blanda, con 256 páginas, funciona para lectura seguida; el Kindle permite llevar la novela corta en el móvil y buscar nombres propios de la época.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena) comparte con esta novela el componente de aventuras, aunque se dirige a un público infantil e incorpora magia y humor. Quentin Tarantino sitúa su historia en el entorno cinematográfico de Hollywood, con un protagonista adulto implicado en actividades clandestinas.",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, que repasa una cabecera desde dentro, Las aventuras de Cliff Booth (Reservoir Narrativa) sigue a un solo personaje en Hollywood en 1977. Con 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, comparte la etiqueta de aventuras, pero aquí desde el oficio de doble de acción, barman y proyeccionista en los setenta.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387972936"
+        "isbn-9788402425171",
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b92065d637fc13f7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

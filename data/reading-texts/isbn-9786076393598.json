@@ -4,49 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los antecedentes históricos del narcotráfico y en la evolución del conflicto asociado a su persecución. Su orientación hacia la historia y el ensayo responde a intereses distintos de los de quien busca una novela policíaca de ficción.",
+      "texto": "Encaja con lectores de Historia y Ensayo que siguen en castellano el trabajo de Jorge Fernández Menéndez sobre la guerra contra el narco desde sus orígenes. No encaja con quien busca novela o un testimonio personal único, porque se mueve en biografías y memorias, historia y ensayo.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda los antecedentes y la evolución de la lucha contra el narcotráfico desde una perspectiva histórica. El recorrido anunciado en el título sitúa los orígenes del conflicto en relación con su desarrollo posterior, dentro de un planteamiento de ensayo.",
+      "texto": "Aborda el origen y el desarrollo de la guerra contra el narco, desde la perspectiva que indica su propio título. Lo hace dentro de Historia y Ensayo, en la edición en tapa blanda de Editorial Planeta con 336 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Planeta contiene 336 páginas en castellano y se presenta en tapa blanda. El formato físico permite alternar la lectura continuada con la consulta de pasajes concretos y tomar anotaciones sobre el desarrollo histórico del conflicto.",
+      "texto": "Solo consta en Tapa blanda, en edición de Editorial Planeta. Sus 336 páginas en tapa blanda facilitan la lectura seguida y el transporte, sin variantes en tapa dura o Kindle.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "idioma",
-        "titulo"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la criminalidad con Crímenes - Siete historias de oscuridad: Incluye el crimen de la Guardia Urbana: 1 (Reservoir Narrativa). La diferencia está en el alcance temático: Carles Porta reúne historias criminales concretas, mientras que Jorge Fernández Menéndez aborda la evolución histórica de la guerra contra el narcotráfico.",
+      "texto": "Frente a Antropología, historia y género: un homenaje a Beatriz Moncó (Plural), que es una obra coral sobre antropología e historia, aquí la autoría es solo de Jorge Fernández Menéndez y el foco es la guerra contra el narco. Bobi (Nuevos cuadernos Anagrama) comparte el encuadre de ensayo, pero no trata el mismo conflicto ni el mismo arco temporal.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788419437617"
+        "isbn-9788410819573",
+        "isbn-9788433949264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0435a45ebfc5daf9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

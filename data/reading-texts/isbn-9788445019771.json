@@ -4,45 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los tarots temáticos y los objetos vinculados a la literatura fantástica. Su naturaleza lo diferencia de las novelas destinadas a quienes buscan seguir una historia de aventuras.",
+      "texto": "Se dirige a personas interesadas en el tarot de temática fantástica y en las ediciones especiales de carácter coleccionable. Su naturaleza responde a intereses distintos de los de quien busca una novela de aventuras para leer de principio a fin.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Minotauro publicó esta edición especial en castellano en junio de 2025. La referencia reúne a Tomás Hijo y al autor literario de la colección, con una presentación diferenciada por su temática de tarot.",
+      "texto": "Esta edición especial de tarot cuenta con la participación de Tomás Hijo y pertenece a una colección de temática literaria. Minotauro la publicó en junio de 2025, en castellano y con encuadernación en tapa dura.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "idioma",
         "fecha_publicacion",
-        "autores"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa dura ofrece una cubierta rígida para proteger el contenido durante su conservación. El formato físico permite incorporarlo a una colección temática o entregarlo como regalo.",
+      "texto": "La edición en tapa dura proporciona una cubierta rígida para conservar esta publicación de tarot. El formato físico resulta adecuado para incorporarla a una colección temática o entregarla como regalo relacionado con el universo literario del autor.",
       "evidencias": [
+        "formatos_disponibles",
         "titulo",
-        "formatos_disponibles"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Calendario Tolkien 2027 (Biblioteca J. R. R. Tolkien) comparte la temática literaria del tarot, pero ofrece una organización del año por fechas frente al uso propio de un tarot temático.",
+      "texto": "Comparte la temática del tarot y la participación de Tomás Hijo con Tarot La casa del dragón. La diferencia está en el referente fantástico de cada publicación, pues esta edición pertenece a la biblioteca dedicada a Tolkien y la otra se vincula a La casa del dragón.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445021651"
+        "isbn-9788445019597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "164b5815c49e79e7",
+  "fuente_hash": "c2621db8ca4c6ffa",
   "origen": "chatgpt-web"
 }

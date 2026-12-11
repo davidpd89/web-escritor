@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aventura de sofia en el spotify camp nou se orienta a lectores que buscan una aventura breve con un estadio como referencia. Sus 48 páginas en castellano la distinguen de una novela extensa; encaja menos con quien prefiere relatos históricos o libros de consulta.",
+      "texto": "Encaja con quien busca La aventura de sofia en el spotify camp nou, de Fans Legacy B V, en formato breve y de temática infantil y juvenil. No encaja con quien evita los libros centrados en un estadio concreto y en una protagonista infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La aventura de sofia en el spotify camp nou se presenta en tapa dura, con 48 páginas. La encuadernación rígida permite conservarla como libro físico o regalarla, mientras que su extensión facilita una lectura breve sin manejar un volumen de muchas páginas.",
+      "texto": "La aventura de sofia en el spotify camp nou, de Fans Legacy B V, solo está en Tapa dura, con 48 páginas. La tapa dura de Fans Legacy B V protege mejor el uso repetido y el préstamo entre niños, y ocupa poco en la estantería por su extensión corta.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si lo comparas con 100 juegos divertidos - el fútbol, de BALLON, ambos parten del fútbol pero este se centra en la aventura de Sofia en el spotify camp nou. Frente a 100 juegos divertidos- princesas y unicornios, de BALLON, comparte el público de Infantil y juvenil y el formato de juego, pero cambia el universo temático.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c22d20e043556c49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4e19cd59fef8ec6e",
+  "origen": "meta-web"
 }

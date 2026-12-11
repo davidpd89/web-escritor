@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patrulla en Vietnam: Librojuego en solitario se dirige a quienes buscan una actividad individual con temática histórica. Su condición de librojuego lo diferencia de las obras de historia concebidas únicamente para la lectura expositiva.",
+      "texto": "Se dirige a aficionados a los juegos individuales de ambientación histórica que buscan una actividad sin necesidad de otros participantes. Su planteamiento como librojuego responde menos a quienes desean una lectura histórica convencional o una actividad colectiva.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,21 +12,21 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Patrulla en Vietnam: Librojuego en solitario está disponible en una edición física de 60 páginas, presentada como grapada por Draco Ideas. Su formato de tapa blanda permite utilizar el librojuego directamente en papel, sin necesitar un lector electrónico para consultar sus páginas.",
+      "texto": "La edición de cubierta blanda y encuadernación grapada consta de 60 páginas. Este formato facilita manejar el ejemplar sobre una mesa y consultar sus páginas durante las sesiones de juego individual.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
+        "formatos_disponibles",
         "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Patrulla en Vietnam: Librojuego en solitario se relaciona directamente con U-Boot Solitario: Librojuego en solitario, también de Mike Lambo. Ambos títulos anuncian una experiencia de librojuego individual, pero se distinguen por el escenario indicado en sus nombres: Vietnam en uno y U-Boot en el otro.",
+      "texto": "Patrulla en Vietnam: Librojuego en solitario comparte autor y modalidad de juego individual con U-Boot Solitario: Librojuego en solitario. Ambos títulos de Mike Lambo se diferencian por su ambientación militar, centrada respectivamente en las patrullas terrestres y los submarinos.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b030b79a784c3b5f",
+  "fuente_hash": "4a737055dabc77a9",
   "origen": "chatgpt-web"
 }

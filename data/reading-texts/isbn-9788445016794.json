@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en mundos fantásticos y en la lectura de relatos. Queda fuera de las preferencias de quienes buscan historias realistas o textos centrados en experiencias cotidianas.",
+      "texto": "Encaja con lectores que disfrutan de la fantasía, las aventuras y las obras ilustradas. Sus 538 páginas se ajustan menos a quienes buscan una lectura breve o prefieren historias alejadas de lo fantástico.",
       "evidencias": [
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta publicación de Minotauro combina dibujos del propio autor con un acabado de cantos tintados. El ejemplar reúne 538 páginas en castellano dentro de una colección dedicada a su producción literaria.",
-      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura aporta rigidez a un volumen de considerable extensión. Su cubierta protege el contenido durante las consultas y relecturas, aunque resulta menos flexible para transportarlo.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Cartas de Papá Noel (edición de lujo) (Biblioteca J. R. R. Tolkien) permite acercarse al mismo escritor mediante textos epistolares, en contraste con los relatos fantásticos de este volumen.",
+      "modulo": "esta_edicion",
+      "texto": "Esta edición combina ilustraciones del propio autor con cantos tintados y encuadernación en tapa dura. Minotauro publicó el volumen en castellano, con una extensión de 538 páginas.",
       "evidencias": [
+        "titulo",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura protege mejor un volumen de 538 páginas durante su conservación y las sucesivas lecturas. Los cantos tintados y las ilustraciones del autor aportan interés al ejemplar como objeto de colección o regalo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con El hobbit (Nueva edición), que cuenta también con la participación de Chuck Dixon y David Wenzel. Esta edición se distingue por incorporar ilustraciones del propio autor y presentar el volumen con cantos tintados.",
+      "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788445008911"
+        "isbn-9788467909227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "107b4c6cb4c1c8d3",
+  "fuente_hash": "64e7ea8519b07517",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doce Cuentos Anodinos y uno más encaja con lectores de relato breve que buscan misterio en formato corto. Quien prefiera una novela larga con un único caso central no lo encontrará aquí, porque el libro reúne trece piezas.",
+      "texto": "Para quien busca cuentos con componente de misterio de Rafael Feria Añez. Doce Cuentos Anodinos y uno más, con 170 páginas, encaja con lectores de Relatos y de Misterio y thriller en castellano; no encaja con quien busca novela histórica o poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Doce Cuentos Anodinos y uno más solo está en Tapa blanda, edición de Lulu Press, Inc. en castellano de 31 de julio de 2011. Con 170 páginas, se lee bien a ratos por cuentos y se lleva en mano sin bulto. El formato tapa blanda facilita marcar páginas y prestarlo sin miedo a roces.",
+      "texto": "Está en Tapa blanda y Kindle. En Tapa blanda, Doce Cuentos Anodinos y uno más, de Rafael Feria Añez, ofrece 170 páginas de Lulu Press, Inc. en castellano, útil para leer cuento a cuento y dejar marcapáginas. En Kindle, los trece textos viajan en el móvil sin peso y permiten ajustar letra y buscar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "fecha_publicacion"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, que se presenta como thriller de adviento con estructura de calendario, Doce Cuentos Anodinos y uno más reúne trece relatos breves. Con 4 mentiras, de Francesca Cala, comparte el formato corto y la autoría única de Rafael Feria Añez frente a Francesca Cala, pero aquel se centra en cuatro engaños y este en una antología más amplia.",
+      "texto": "Frente a Arsène Lupin, ladrón y caballero (Clásicos), de Maurice Leblanc, que articula sus relatos alrededor de un ladrón recurrente, Doce Cuentos Anodinos y uno más propone trece piezas independientes. Con Cuentos completos de Arsène Lupin: 16 (Clásicos) comparte la estructura en cuentos, pero difiere en autoría y época, al ser una obra de Rafael Feria Añez editada en 2011.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "fecha_publicacion"
       ],
       "enlaces": [
-        "isbn-9788427055063",
-        "isbn-9788419074409"
+        "isbn-9788412633603",
+        "isbn-9791387624736"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a6a912492e71805",
+  "fuente_hash": "4d0194987f203264",
   "origen": "meta-web"
 }

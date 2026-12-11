@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en libros de inspiración y desarrollo personal. Su ubicación temática lo separa de las novelas de ficción y de los manuales centrados en una disciplina técnica o profesional.",
+      "texto": "Se dirige a lectores interesados en el desarrollo personal y la psicología desde el ámbito de la autoayuda. Su orientación temática es distinta de la de quienes buscan ficción narrativa o entretenimiento novelesco.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 240 páginas en castellano y ofrece una lectura física de extensión media. El volumen puede transportarse para leer por sesiones y conservarse después como parte de una colección de desarrollo personal.",
+      "texto": "La edición en tapa blanda de Aguilar contiene 240 páginas en castellano dedicadas al ámbito del desarrollo personal y la psicología. El soporte físico permite alternar la lectura con anotaciones sobre las propias reflexiones, señalar fragmentos y volver a ellos sin depender de un dispositivo electrónico. Su extensión permite repartir la lectura en sesiones de pocas páginas y reservar tiempo entre ellas para reflexionar sobre lo leído.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, comparte el ámbito del desarrollo personal. Este último delimita su contenido al desarrollo de la inteligencia, mientras que Controversial book (Inspiración) se presenta dentro de la autoayuda con un enfoque temático más general.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43efc2fc81dfa4f7",
+  "fuente_hash": "7c9eaf1ed9f1c804",
   "origen": "chatgpt-web"
 }

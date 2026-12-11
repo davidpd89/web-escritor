@@ -4,36 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados (Montena) está orientado al público juvenil que lee fantasía con romance y aventuras. Su combinación de elementos románticos y fantásticos lo aleja de quienes prefieren historias realistas sin componentes sobrenaturales.",
+      "texto": "Encaja con lectores juveniles que buscan historias donde la fantasía comparte protagonismo con las relaciones románticas. Su combinación de géneros se aleja tanto de la narrativa realista como de la fantasía centrada exclusivamente en la aventura.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Piel de cuervo son sus cantos pintados, señalados expresamente en el título. Montena la publicó en tapa dura, en castellano y con 528 páginas, por lo que se distingue como una presentación física de carácter especial.",
+      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial de Montena. Sus 528 páginas en castellano forman un volumen que combina la lectura de la obra con el interés por conservar una edición decorativa en la biblioteca personal.",
       "evidencias": [
         "titulo",
         "editorial",
+        "numero_paginas",
         "formato_edicion",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar la edición especial de Piel de cuervo con sus cantos pintados y utilizarla como ejemplar físico de colección. Kindle ofrece una alternativa digital para leer sus 528 páginas en un dispositivo compatible, sin necesidad de transportar el volumen encuadernado.",
+      "texto": "Kindle facilita la lectura fuera de casa sin transportar un volumen de 528 páginas y permite ajustar el tamaño de la letra. La tapa dura responde mejor a quienes prefieren conservar sus novelas en papel, consultarlas de nuevo o entregarlas como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sangre de cuervo (Serie Infinita) comparte autoría con esta novela de Nía Blanco y permite explorar otras obras de la misma escritora. Donde nace la noche (Romantasy), de Emily Rath, ofrece otra opción dentro de la combinación de fantasía y romance, pero con una autoría diferente.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972639",
+        "isbn-9788445018798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b6ef25b20de0b5b",
+  "fuente_hash": "89dde52dd3753fe2",
   "origen": "chatgpt-web"
 }

@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que prefieren el misterio y el thriller dentro de la narrativa contemporánea. Sus 416 páginas ofrecen una lectura de extensión media, menos ajustada a quienes buscan fantasía, romance como género principal o ficción infantil.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan una historia de misterio y suspense. Sus 416 páginas ofrecen una lectura de extensión considerable para quienes prefieren desarrollar una misma intriga durante varias sesiones, frente a quienes buscan relatos breves.",
       "evidencias": [
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket presenta esta versión de No le dejes entrar como una edición limitada a precio especial de su Colección Especial. Se publica en castellano el 26 de agosto de 2026, con 416 páginas y encuadernación de bolsillo en tapa blanda.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 416 páginas de esta edición de bolsillo, una opción física que puede llevarse en el bolso o la mochila. Su encuadernación flexible facilita manejar el volumen durante la lectura, sin necesidad de un soporte electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "No le dejes entrar (Ficción) corresponde a la misma obra de Lisa Jewell, pero con una presentación editorial diferente. Podría haber sido ella (Ficción) permite continuar leyendo a la misma autora con una novela distinta, mientras que esta edición de bolsillo pertenece a la Colección Especial de Booket.",
+      "texto": "La edición limitada de la Colección Especial de Booket presenta el thriller de Lisa Jewell en tapa blanda y formato de bolsillo, con 416 páginas en castellano. Su principal diferencia frente a No le dejes entrar (Ficción) es la presentación editorial de bolsillo, comercializada a precio especial. Publicada el 26 de agosto de 2026, puede identificarse al comprarla mediante el ISBN 9788408325611.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "edicion",
-        "afines_catalogo"
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "afines_catalogo",
+        "fecha_publicacion",
+        "isbn13"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de bolsillo permite transportar la novela con comodidad y continuar la lectura fuera de casa. Sus 416 páginas hacen que el formato resulte especialmente práctico para repartir la lectura entre distintos momentos del día.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No le dejes entrar (Ficción) permite comparar otra edición de la misma novela de Lisa Jewell con esta publicación de bolsillo. Podría haber sido ella (Ficción) ofrece una historia de suspense diferente para quienes desean continuar leyendo a la misma autora.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "edicion",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788408308621",
@@ -51,6 +55,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "530bf230d8140c14",
+  "fuente_hash": "af5e30b17eee5b4f",
   "origen": "chatgpt-web"
 }

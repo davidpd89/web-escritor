@@ -4,24 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arta Game. Máximo aventuras 3 - en México (Lo más visto), de Arta Game, se dirige al público infantil que busca historias de aventuras. El título sitúa la propuesta en México y la identifica con el número 3. No responde a la búsqueda de una lectura adulta de ensayo o de una novela centrada en el romance.",
+      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras ambientadas en distintos países y con quienes siguen los libros de Arta Game. La ambientación mexicana forma parte de una propuesta de entretenimiento narrativo, distinta de una guía turística o un libro escolar sobre el país.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arta Game. Máximo aventuras 3 - en México (Lo más visto) se presenta en tapa dura, con 160 páginas y edición de Montena. La encuadernación rígida protege el volumen durante el uso repetido y resulta práctica para conservarlo en una colección infantil. Su extensión permite repartir la lectura en varias sesiones sin manejar un libro demasiado voluminoso.",
+      "texto": "La edición en tapa dura contiene 160 páginas de aventuras infantiles. La cubierta rígida resulta práctica para proteger el ejemplar durante el uso frecuente, conservarlo junto a otros libros de Arta Game o entregarlo como regalo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Arta Game. Máximo aventuras - en Japón (Lo más visto) comparte autor y denominación de aventuras con esta obra. La diferencia más concreta entre ambos títulos es geográfica: uno sitúa la acción en Japón y el otro en México.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972202"
       ]
     }
   ],

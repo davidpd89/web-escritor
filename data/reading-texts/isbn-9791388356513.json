@@ -4,26 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corte/frecuencia: 652 (Colección Valparaíso de Poesía) está dirigido a lectores adultos que buscan poesía contemporánea en castellano. Roberto Vudoyra firma este volumen de 98 páginas de Valparaíso Ediciones, una propuesta de lectura poética que no corresponde a una novela ni a un manual divulgativo.",
+      "texto": "Está dirigido a quienes buscan una obra poética de extensión reducida y prefieren alternar la lectura con pausas. Sus 98 páginas corresponden a un libro de poesía, no a una novela con una trama continuada.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 98 páginas en tapa blanda permiten disponer de un volumen de extensión reducida para llevar fuera de casa. El soporte impreso también permite marcar poemas y volver sobre determinados versos durante la relectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Corte/frecuencia: 652 (Colección Valparaíso de Poesía) comparte con 100 poemas para matar el tiempo el género poético. Son obras de autores distintos: Roberto Vudoyra presenta un volumen de 98 páginas, mientras que Manuel Vivanco identifica su libro mediante el número de poemas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Corte/frecuencia: 652 (Colección Valparaíso de Poesía) reúne 98 páginas en castellano. Su extensión permite transportar el volumen con facilidad y regresar a poemas concretos sin necesidad de seguir una lectura continuada; Valparaíso Ediciones lo publica dentro de su colección de poesía.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],

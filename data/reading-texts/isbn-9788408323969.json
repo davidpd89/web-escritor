@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El secreto de los unicornios: Especial Unicornios 2 (Tea Stilton) se dirige a lectores infantiles interesados en la fantasía y los unicornios. Su planteamiento se aleja de las historias realistas y de las lecturas centradas en conflictos adultos.",
+      "texto": "Encaja con quien sigue a Tea Stilton y quiere una aventura de fantasía con las chicas del Club de Tea y animales fantásticos amenazados por un hielo invernal. No encaja con quien busca ensayo, terror adulto o una historia sin componente fantástico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de El secreto de los unicornios: Especial Unicornios 2 (Tea Stilton) reúne sus 288 páginas en un volumen físico, apropiado para conservarlo en una colección o regalarlo. La edición Kindle permite leer el mismo título en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "En Tapa dura, sus 288 páginas de la edición de Destino Infantil & Juvenil resisten mejor el uso infantil y el préstamo. En Kindle, El secreto de los unicornios: Especial Unicornios 2 (Tea Stilton) se lee en el móvil sin llevar el tomo encima.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ladrón de la isla azul: Tea Stilton 50 comparte autora y colección, pero lleva la acción a la isla azul en lugar del reino cubierto por hielo invernal. A bailar 6: Coppélia y el brujo también es infantil y juvenil, con foco en danza, frente al foco en animales fantásticos de este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408275930",
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9a5104e990ade67",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d303250324b72a3e",
+  "origen": "meta-web"
 }

@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Años de amor y odio encaja con quien busca una lectura de historia de 234 páginas firmada por Edmundo Laborde. No encaja con quien quiere ficción contemporánea ligera o un relato breve, porque propone un recorrido histórico de mayor extensión.",
+      "texto": "Encaja con quien busca una novela de Edmundo Laborde titulada Años de amor y odio, con trama enmarcada en historia. No encaja con quien quiere un manual breve o poesía, porque el libro consta de 234 páginas y se mueve en la novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se encuentra en tapa blanda, con 234 páginas que permiten una lectura seguida sin el peso de una edición voluminosa. Ese formato facilita marcar páginas y llevarlo en mochila para consulta.",
+      "texto": "En formatos_disponibles solo figura Tapa blanda, que es la edición de Lulu.com de Años de amor y odio, de Edmundo Laborde, con 234 páginas. Esa paginación en tapa blanda pesa poco en mochila y permite subrayar sin funda rígida. No hay opción en tapa dura, Kindle o audiolibro según lo listado.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "titulo",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), de Álvaro Adot Lerga, Óscar Villarroel González, que analiza diplomacia medieval, Años de amor y odio aborda otro periodo y enfoque dentro de historia. Con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín comparte la etiqueta de historia, pero aquel se centra en un club deportivo.",
+      "texto": "Comparado con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) y con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, comparte fondo histórico de naufragios que sugieren los títulos, pero aquellos se presentan como cómic europeo y este es novela en tapa blanda de 234 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9791387694982",
-        "isbn-9788418735479"
+        "isbn-9788467985542",
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5125b41d5ee9f1c1",
+  "fuente_hash": "e760e0612970d175",
   "origen": "meta-web"
 }

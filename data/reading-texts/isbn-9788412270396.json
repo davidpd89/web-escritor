@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el mismo cielo se dirige a lectores adultos interesados en publicaciones relacionadas con el arte y el diseño. La obra de Alberto García-Alix pertenece a ese ámbito editorial, por lo que responde a una búsqueda distinta de la novela de ficción o del manual de formación profesional.",
+      "texto": "Bajo el mismo cielo se dirige a lectores interesados en las publicaciones artísticas y en la obra de Alberto García-Alix. Sus 208 páginas ofrecen una lectura de extensión intermedia dentro del ámbito del arte, frente a quienes buscan una novela o un manual de formación técnica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bajo el mismo cielo está editado en tapa blanda y cuenta con 208 páginas en castellano. El volumen permite una consulta física y una lectura por sesiones, sin necesidad de utilizar dispositivos electrónicos.",
+      "texto": "La edición de Cabeza de Chorlito reúne 208 páginas en tapa blanda. Este formato permite incorporar el volumen a una biblioteca personal de arte, transportarlo para su consulta y señalar páginas concretas mediante marcapáginas.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bajo el mismo cielo y 100 fotografías que remueven la conciencia coinciden en su orientación hacia el público interesado en el arte. El volumen de Alberto García-Alix presenta una autoría individual, mientras que el segundo reúne una selección de fotografías históricas bajo una autoría colectiva.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],

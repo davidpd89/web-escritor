@@ -4,65 +4,62 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las raíces familiares, la identidad cultural y las tradiciones filosóficas orientales. Su atención a la vida cotidiana y al pasado de una familia resulta menos adecuada para quienes buscan aventuras dominadas por la acción.",
+      "texto": "Encaja con quien busca narrativa contemporánea sobre identidad, familia barcelonesa y vínculo entre Barcelona y Shanghái a través de una traductora de castellano-chino. No encaja con quien quiere fantasía o thriller sin componente familiar y de retorno al hogar.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela contemporánea que relaciona la memoria familiar con la búsqueda de pertenencia cultural. La profesión de traductora de María y su actividad en una escuela filosófica permiten abordar el contacto entre culturas, mientras que el conflicto familiar introduce una dimensión de recuperación del pasado.",
+      "texto": "Los regresos de María, de Carmina Roura Dalmau, propone una lectura de narrativa contemporánea centrada en la vida cotidiana y los viajes. La trama sigue a María, nieta de una ciudadana de Shanghái emigrada a Barcelona, entre trabajo empresarial, voluntariado filosófico y prácticas de silencio.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Exlibric, publicada el 23 de noviembre de 2026, presenta la novela de Carmina Roura Dalmau en castellano y tapa blanda. Sus 246 páginas reúnen una historia familiar marcada por la emigración, la recuperación de las raíces culturales y la búsqueda espiritual. La combinación de una extensión moderada y una cubierta flexible favorece la lectura durante desplazamientos y su manejo en sesiones prolongadas. El ISBN 9791388445729 permite identificar esta presentación editorial concreta.",
+      "texto": "Esta edición es de Exlibric en castellano, en tapa blanda, con 246 páginas. Publicación editorial: 2026-11-23, incluida por la editorial en narrativa contemporánea.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "fecha_publicacion",
-        "autores",
-        "idioma",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa contemporánea puede compararse con (A)típicas y 13 Elefantes Rosados como opciones de distinta autoría. El rasgo particular de la novela de Carmina Roura Dalmau es la relación entre la herencia cultural china, la emigración familiar y la recuperación de los orígenes.",
-      "evidencias": [
-        "autores",
-        "categorias",
-        "afines_catalogo",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9789801883333"
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 246 páginas de Los regresos de María en un volumen físico de lectura. Este formato permite manejar el libro y transportarlo con facilidad, sin necesidad de un dispositivo electrónico. Es la edición disponible para este título.",
+      "texto": "En formatos_disponibles figura Tapa blanda. Con 246 páginas, es una edición ligera que cabe en bolso y permite lectura en trayectos cortos y anotación a mano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, comparte el foco en protagonistas contemporáneas, pero Los regresos de María se centra en traducción castellano-chino y tradiciones ancestrales. Frente a 25 últimos veranos (Memorias), ambos exploran memoria familiar, uno desde la ficción contemporánea y otro desde memorias.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "10f5b2a3257bc116",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan contenidos de desarrollo personal relacionados con la psicología y el bienestar emocional. Su orientación hacia la autoayuda lo diferencia de los manuales académicos de psicología y de los ensayos centrados en investigación especializada.",
+      "texto": "Encaja con lectores interesados en acercarse a la psicología desde el desarrollo personal y la autoayuda. Su orientación temática responde a intereses distintos de los de quien busca formación académica especializada en psicología clínica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Montena se distingue por sus cantos pintados y su encuadernación en tapa dura. Publicada el 24 de marzo de 2026, contiene 256 páginas en castellano y presenta una característica decorativa identificada expresamente en el título.",
+      "texto": "Los cantos pintados constituyen el rasgo ornamental que distingue esta edición especial de Montena. Publicada en castellano en 2026, combina una encuadernación en tapa dura con una extensión de 256 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "fecha_publicacion",
         "numero_paginas",
+        "formato_edicion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de 256 páginas. Los cantos pintados añaden un elemento visual al ejemplar físico, relevante para quien desea conservarlo o regalarlo, mientras que la encuadernación rígida facilita su colocación en una estantería.",
+      "texto": "La tapa dura protege las 256 páginas durante las consultas y relecturas propias de un libro de desarrollo personal. Los cantos pintados aportan un elemento decorativo que puede influir en la elección cuando se adquiere como regalo o para una biblioteca personal.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abraza a tu niño interior: Nunca es tarde para sanar tu infancia, de Victoria Cadarso, comparte con la obra de Ana Prez el interés por la psicología personal. La diferencia temática reside en que el primero centra su atención en la influencia de las experiencias infantiles sobre las emociones y el comportamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410944206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86a7e36b0962bff9",
+  "fuente_hash": "2b39ba38efd4a230",
   "origen": "chatgpt-web"
 }

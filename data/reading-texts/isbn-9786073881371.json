@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los 7 hábitos de los adolescentes altamente efectivos (Novela gráfica) / The 7 Habits of Highly Effective Teens: A Graphic Novel, de Sean Covey, se dirige al público juvenil interesado en los hábitos personales mediante una novela gráfica. Combina la temática de desarrollo personal con el lenguaje del cómic. No corresponde a un manual exclusivamente textual ni a una novela de aventuras.",
+      "texto": "Está dirigido a adolescentes interesados en el desarrollo personal y la adquisición de hábitos mediante la lectura de novelas gráficas. Su finalidad formativa lo distingue tanto de los cómics destinados exclusivamente al entretenimiento como de los manuales de autoayuda escritos para adultos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los 7 hábitos de los adolescentes altamente efectivos (Novela gráfica) / The 7 Habits of Highly Effective Teens: A Graphic Novel se publica en tapa blanda. La edición de Penguin Random House Grupo Editorial contiene 240 páginas y presenta el contenido en formato de novela gráfica. El papel permite consultar directamente la composición visual de las páginas y regresar a secciones anteriores.",
+      "texto": "La edición en tapa blanda contiene 240 páginas en castellano y presenta los contenidos de desarrollo personal mediante el formato de novela gráfica. El ejemplar físico permite seguir las secuencias visuales, detenerse en ellas y volver a consultar los pasajes dedicados a los hábitos personales.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con En busca de la felicidad perdida: Una novela gráfica para aprender a ser feliz (Bruguera Contemporánea) el uso de la narrativa gráfica para abordar cuestiones de desarrollo personal. La diferencia está en el objetivo: la obra de Sean Covey se centra en los hábitos durante la adolescencia, mientras que el otro título aborda el aprendizaje de la felicidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402431394"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a49e1365b551dd05",
+  "fuente_hash": "db007354d0dc0590",
   "origen": "chatgpt-web"
 }

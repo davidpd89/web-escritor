@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las canteras de igueldo (Arquitectura) se orienta a lectores adultos interesados en arquitectura, historia y el estudio de espacios vinculados a las canteras. Sus 132 páginas plantean una lectura especializada por su temática, distinta de una guía turística general o de un manual práctico de construcción.",
+      "texto": "Se dirige a lectores interesados en la arquitectura, la historia y el estudio de las canteras. Su objeto de estudio concreto lo distingue de los libros que ofrecen una introducción general al diseño arquitectónico o a la historia del arte.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 132 páginas de Las canteras de igueldo (Arquitectura), de Óscar Cruz García, en un volumen físico. Este formato permite consultar el libro y conservarlo junto a otras publicaciones de arquitectura e historia, sin necesidad de utilizar una pantalla.",
+      "texto": "La edición en tapa blanda ofrece un volumen de 132 páginas dedicado a las canteras desde el ámbito arquitectónico. Su extensión permite utilizarlo como lectura temática independiente o incorporarlo a una colección de consulta sobre arquitectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la historia y sus manifestaciones culturales con 100 fotografías que remueven la conciencia. Mientras este último aborda la historia contemporánea mediante fotografías, la obra de Óscar Cruz García centra su atención en las canteras desde la arquitectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],

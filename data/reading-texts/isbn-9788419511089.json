@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Se llama pene! (mini Menstruita): Mi primer libro de educación sexual, de Anna Salvia y Cristina Torrón (Menstruita), está dirigido al público infantil que comienza a conocer la educación sexual. Su planteamiento introductorio se diferencia de los materiales orientados a lectores que buscan contenidos especializados para adultos.",
+      "texto": "Encaja con lectores de Infantil y juvenil que necesitan un primer acercamiento a la educación sexual; ¡Se llama pene! (mini Menstruita): Mi primer libro de educación sexual es de Anna Salvia, Cristina Torrón (Menstruita). No encaja con quien busca aventura o fantasía, porque su foco es informativo y corporal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Se llama pene! (mini Menstruita): Mi primer libro de educación sexual está editado en tapa dura y tiene 48 páginas en castellano. La encuadernación rígida permite manipularlo durante lecturas compartidas y conservarlo para volver a consultar sus contenidos de educación sexual infantil.",
+      "texto": "Está en Tapa dura y en Kindle, con 48 páginas ilustradas. La Tapa dura de Penguin Kids aguanta mejor el uso compartido y el regalo; el Kindle permite consultarlo en el móvil con letra ampliable.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte colección y autoría con Estrellitas: Un cuento sobre los placeres y la intimidad (Mini Menstruita), de Cristina Torrón (Menstruita), que aborda otro aspecto de la educación afectiva. Frente a Tu cuerpo mola: Aprende a descubrirlo (Menstruita), de Cristina Torrón (Menstruita), Marta Torrón, mantiene el enfoque infantil pero cambia de tema y de coautora.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410318809",
+        "isbn-9788418318931"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28a82bd7cafa0722",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1819c952fe3b647f",
+  "origen": "meta-web"
 }

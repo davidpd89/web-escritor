@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro infantil para quienes disfrutan buscando elementos escondidos y realizando actividades con temática de terror. Su propuesta de búsqueda y juego se diferencia de una narración convencional, por lo que encaja menos con quienes prefieren leer una historia seguida.",
+      "texto": "Está dirigido a niños que disfrutan buscando objetos y resolviendo actividades con ambientación de terror. Encaja menos con quienes prefieren escuchar cuentos completos o evitan los motivos terroríficos durante el juego.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,21 +13,31 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en localizar más de 40 elementos terroríficos mediante actividades de búsqueda y observación. Sus 36 páginas permiten alternar la exploración de los elementos con las actividades propuestas, en lugar de seguir una lectura exclusivamente narrativa.",
+      "texto": "La actividad principal consiste en localizar más de 40 elementos de temática terrorífica. Se puede jugar de manera individual o compartir la búsqueda con un adulto, alternando la observación con las actividades propuestas.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Beascoa se presenta en tapa dura, con 36 páginas destinadas a búsquedas y actividades. La encuadernación rígida facilita manejar el libro durante el juego y conservarlo para repetir las búsquedas.",
+      "texto": "La tapa dura facilita apoyar el libro sobre una mesa o las rodillas mientras se buscan los más de 40 elementos terroríficos. Sus 36 páginas permiten repartir las búsquedas y actividades en sesiones cortas de juego. La cubierta rígida ofrece mayor resistencia al manejo repetido por parte de los pequeños lectores.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 250 Actividades vol.2 (Colección Pokémon): Retos y juegos para maestros Pokémon el planteamiento de entretenimiento infantil mediante actividades. El libro de Fede Pazos se centra en localizar elementos terroríficos, mientras que el otro reúne juegos relacionados con Pokémon.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388322945"
       ]
     }
   ],

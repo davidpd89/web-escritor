@@ -1,38 +1,52 @@
 {
   "id": "isbn-9788408171072",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) se dirige a lectores que están próximos al comienzo de la ESO o reconocen esa etapa escolar. Su planteamiento en forma de diario ilustrado queda lejos de una obra académica sobre el sistema educativo o de una novela para adultos.",
+      "texto": "Encaja con lectores que empiezan la ESO y buscan una historia en castellano sobre ese paso, con ilustraciones de Kim Amate. Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios), de María Menéndez-Ponte Cruzat, Kim Amate, con 224 páginas, no encaja si se busca un libro para prelectores.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) está publicada por Editorial Planeta en castellano y tapa dura. Reúne 224 páginas y presenta las ilustraciones de Kim Amate como parte de su identidad editorial.",
+      "texto": "Esta edición es de Editorial Planeta en tapa dura, con 224 páginas y con ilustraciones de Kim Amate acreditadas en portada. Se distingue por presentar la obra como Diarios dentro del catálogo de la editorial.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
         "numero_paginas",
-        "idioma"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Empieza la ESO. ¡Sálvese quien pueda!: Ilustraciones de Kim Amate (Diarios) se ofrece en tapa dura y Kindle. El volumen físico tiene 224 páginas y permite conservar las ilustraciones en un libro encuadernado; Kindle facilita la lectura digital sin transportar el ejemplar impreso.",
+      "texto": "Está en tapa dura y en Kindle. La tapa dura de Editorial Planeta aguanta mochila y préstamo; en Kindle se lleva completo en el móvil y permite ajustar letra para lecturas de 224 páginas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, ambos están en infantil y juvenil pero uno es diario de ficción sobre la ESO y el otro recorre hechos históricos. Con 100 juegos divertidos - el fútbol, de BALLON, comparte público infantil, con enfoque de actividades frente a narrativa con autoría de María Menéndez-Ponte Cruzat y Kim Amate.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e08b9b575223e5f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2788117b6bb51dff",
+  "origen": "meta-web"
 }

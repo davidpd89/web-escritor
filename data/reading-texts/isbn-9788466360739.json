@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la combinación de cuentos, cocina y afrodisíacos que propone Isabel Allende. Quien busque exclusivamente una novela de ficción continua o un recetario centrado únicamente en instrucciones culinarias encontrará aquí una mezcla de contenidos diferente.",
+      "texto": "Encaja con lectores interesados en la relación entre gastronomía, sensualidad y literatura. Su combinación de cuentos y recetas se aparta tanto del recetario exclusivamente práctico como de la novela convencional.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Isabel Allende reúne contenidos literarios y gastronómicos alrededor de los afrodisíacos. La combinación de cuentos y recetas permite alternar la lectura recreativa con la consulta de propuestas culinarias.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,40 +20,30 @@
       ]
     },
     {
-      "modulo": "contenido_y_uso",
-      "texto": "Afrodita: Cuentos, recetas y otros afrodisíacos (Best Seller | Ficción) reúne tres tipos de contenido anunciados en su subtítulo: cuentos, recetas y materiales relacionados con los afrodisíacos. Sus 336 páginas permiten alternar la lectura literaria con la consulta de las recetas, en lugar de abordar el volumen únicamente como una narración.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de bolsillo permite consultar sus 336 páginas y colocar marcadores físicos en las recetas. Kindle facilita la búsqueda de contenidos y la consulta desde el móvil durante la preparación de alimentos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda corresponde a una edición de bolsillo de 336 páginas, adecuada para tener el libro físicamente a mano al consultar las recetas. Kindle permite llevar ese mismo contenido en un lector electrónico o en el móvil, sin cargar con el volumen impreso.",
-      "evidencias": [
-        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hija de la fortuna (Best Seller | Ficción) e Inés del alma mía (Best Seller | Ficción) comparten con Afrodita: Cuentos, recetas y otros afrodisíacos (Best Seller | Ficción) la autoría de Isabel Allende. La diferencia está en el planteamiento anunciado: Afrodita combina cuentos y recetas con afrodisíacos, mientras los otros títulos no se presentan como recopilaciones culinarias.",
+      "texto": "Comparte autoría con La casa de los espíritus, de Isabel Allende, pero presenta una estructura literaria diferente. Frente a la narración familiar de esa novela, esta obra combina piezas narrativas y contenidos gastronómicos relacionados con los afrodisíacos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466360685",
-        "isbn-9788466357609"
+        "isbn-9788401042751"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59e6874116d8e59e",
+  "fuente_hash": "662d08ddc1db263e",
   "origen": "chatgpt-web"
 }

@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Milan, la otra guia (L' altra guida), de Margherita Devalle, encaja con lectores interesados en el turismo urbano y la preparación de escapadas. Su orientación hacia los viajes y el ocio responde a necesidades prácticas, distintas de las de quien busca una novela.",
+      "texto": "Milan, la otra guia (L' altra guida) se dirige a viajeros que desean conocer la ciudad desde una perspectiva alternativa. Su ámbito geográfico concreto responde a necesidades distintas de las de quienes buscan una guía general de varios destinos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Milan, la otra guia (L' altra guida) se publica en tapa blanda, con 128 páginas en castellano. Este formato permite llevar la guía durante un desplazamiento y consultar el volumen en papel mientras se recorre el destino.",
+      "texto": "La edición en tapa blanda reúne 128 páginas en castellano. Su extensión contenida facilita llevar el ejemplar durante los desplazamientos, consultarlo sin utilizar dispositivos electrónicos y realizar anotaciones durante la preparación de la visita.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adónde y cuándo - Senderismo (Viaje y aventura), de Sarah Baxter y Paul Bloomfield, la orientación hacia el turismo y las actividades fuera de casa. La diferencia está en el propósito de la consulta: Margherita Devalle centra su guía en una ciudad concreta, mientras que el otro título aborda los desplazamientos vinculados al senderismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408310594"
       ]
     }
   ],

@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere cuentos de miedo en dosis cortas. Relatos de horror, de Walter Luis Katz, figura en misterio y thriller por su tensión, pero su núcleo es el horror; no encaja con quien busca novela negra de investigación larga.",
+      "texto": "Relatos de horror, de Walter Luis Katz, encaja con quien busca cuentos breves de terror en castellano y quiere una lectura de 114 páginas. No encaja con quien evita el misterio o espera novela larga y desarrollo extenso de personajes.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Relatos de horror está en Tapa blanda, con 114 páginas y edición de Lulu Press en castellano. Con esa extensión se termina en un par de sesiones y el papel permite subrayar sin reflejos de pantalla.",
+      "texto": "Relatos de horror consta en Tapa blanda, edición de Lulu Press en castellano con 114 páginas. Esa edición en papel de Walter Luis Katz recoge el libro incluido por la editorial en misterio. Al ser una antología breve, el formato físico facilita leer un cuento suelto y prestarlo sin cuenta ni batería.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En el catálogo está cerca de Valenti, una familia en exilio, del mismo Walter Luis Katz, y de 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja. Con el primero comparte autoría y tono narrativo; con el segundo comparte el elemento horrible, aunque aquel es relato histórico en cómic y este es antología de cuentos.",
+      "texto": "Comparado con Valenti, una familia en exilio, del mismo Walter Luis Katz, comparte autoría pero cambia terror por exilio familiar. Frente a Ahí fuera gritando (Terror), de 【entity-Jordan Peele¦canonical_name=Jordan Peele】, coincide en el género de terror y difiere en que uno es antología de relatos y el otro reúne historias de otro autor.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9780359802777",
-        "isbn-9788467985542"
+        "isbn-9788445018347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38369306d621562c",
+  "fuente_hash": "156126cc75f53c28",
   "origen": "meta-web"
 }

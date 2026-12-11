@@ -4,10 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de thrillers centrados en la supervivencia, las estrategias de fuga y los vínculos familiares. La violencia física y el peligro inmediato tienen más peso en su planteamiento que la investigación detectivesca tradicional.",
+      "texto": "Encaja con quien sigue a Juan Gómez-Jurado y quiere saber qué le ocurre a Aura Reyes tras Todo arde. Todo vuelve (Todo arde 2) (Best Seller | Ficción) sitúa a la protagonista acorralada en el patio de la cárcel con un plan de diez minutos para recuperar a sus hijas y a sus amigas. No encaja si se busca una historia autoconclusiva, porque continúa una saga en curso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 608 páginas aguantan mejor la relectura y el préstamo entre lectores de la saga. En tapa blanda, edición de Penguin Bolsillo, resulta más manejable para llevar. En Kindle se lleva entero en el móvil y en audiolibro permite seguir el tramo de la cárcel sin tener el libro delante.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Amanda Black - Escape Book: El castillo del Vizconde: ¡Un libro lleno de enigmas y acertijos para resolver! (Juan Gómez-Jurado y Bárbara Montes) y con Amanda Black 1 - Una herencia peligrosa, ambos de Juan Gómez-Jurado y Bárbara Montes. Se parecen en la autoría y en el gusto por el enigma, pero Todo vuelve (Todo arde 2) (Best Seller | Ficción) es un thriller de 608 páginas con una protagonista adulta en prisión, mientras los títulos de Amanda Black plantean misterios para resolver en formato de aventura juvenil.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410269064",
+        "isbn-9788419048172",
+        "isbn-9788417921378"
       ]
     },
     {
@@ -17,30 +44,13 @@
         "categorias",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Para una novela de 608 páginas, la tapa dura ofrece una encuadernación rígida destinada a conservar el ejemplar, mientras que la tapa blanda resulta más manejable durante los desplazamientos. Kindle permite ajustar el tamaño de letra y el audiolibro facilita seguir la historia durante otras actividades.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Su comparación más directa es Todo arde (edición limitada): 1 (Campaña | Ahora por menos), por pertenecer a la misma saga de Juan Gómez-Jurado. La continuación concentra su conflicto inicial en la supervivencia de Aura Reyes, mientras que el volumen anterior presenta la historia de tres mujeres.",
-      "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788410381773"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: repite otro bloque",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "fuente_hash": "6650db5878167271",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

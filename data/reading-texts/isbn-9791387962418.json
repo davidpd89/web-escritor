@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tougen Anki: La leyenda de la sangre maldita 6 (Shônen): La leyenda de la sangre maldita encaja con lectores juveniles que buscan manga fantástico con enfrentamientos sobrenaturales y organizaciones enfrentadas. Su planteamiento gira alrededor de demonios, cazademonios y grupos con objetivos radicales, por lo que no es una historia centrada en el romance o la vida cotidiana.",
+      "texto": "Encaja con quien sigue shônen de acción con clanes enfrentados y quiere continuar la saga tras el volumen cinco, con la entrada del escuadrón Kikoku. No encaja con quien busque una historia autoconclusiva o no conozca la serie de Yura Urushibara; es un tomo de 376 páginas de Distrito Manga.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este volumen desarrolla un conflicto fantástico entre clanes y organizaciones enfrentadas por el destino de los Momotarô. La incorporación del escuadrón Kikoku introduce una nueva fuerza radical, ajena al clan Oni, que amplía el enfrentamiento entre demonios y cazademonios.",
+      "texto": "Propone lectura serializada de fantasía con acción, dentro de cómic y novela gráfica y juvenil. Tougen Anki: La leyenda de la sangre maldita 6 (Shônen): La leyenda de la sangre maldita de Yura Urushibara continúa la batalla, introduce el escuadrón Kikoku y abre nuevo arco, con 376 páginas en edición de Distrito Manga.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece sus 376 páginas en un tomo físico, pensado para conservar la colección en papel. Kindle permite leer el volumen en formato digital y llevarlo en el móvil o en otro dispositivo compatible.",
+      "texto": "En tapa blanda, sus 376 páginas se leen como tomo de manga manejable para llevar y coleccionar junto a los anteriores. En 【entity-Kindle¦canonical_name=Kindle】 mantiene el mismo contenido de Distrito Manga y permite tenerlo en el móvil sin ocupar sitio en estantería.",
       "evidencias": [
         "numero_paginas",
-        "formato_edicion",
-        "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "titulo"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "eb26f145a9558716",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

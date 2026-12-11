@@ -4,33 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a primeros lectores que se acercan a los libros infantiles y sienten curiosidad por los animales y sus madrigueras. Con solo 4 páginas, se diferencia de los cuentos extensos destinados a niños que ya leen narraciones largas de forma autónoma.",
+      "texto": "Encaja con niños pequeños que empiezan a reconocer animales y disfrutan adivinando dónde viven durante la lectura acompañada. Su dinámica de preguntas y descubrimientos resulta menos adecuada para lectores que buscan una historia extensa con personajes y argumento.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece una cubierta rígida para proteger el libro durante las sesiones de lectura compartida. Sus 4 páginas permiten completar la actividad en poco tiempo y repetir las preguntas sobre los refugios de los animales.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa dura, con 4 páginas en castellano, dentro de la colección PRIMEROS LECTORES. La encuadernación rígida permite manejarlo como un pequeño libro físico y su extensión favorece las sesiones de lectura muy breves.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "¿Quién es mi cachorro? (PRIMEROS LECTORES) es la comparación más directa: ambos títulos pertenecen a la misma colección infantil y están firmados por Dami Editore. La diferencia está en la pregunta que plantea cada uno: ¿Quién hay en la madriguera? (PRIMEROS LECTORES) se centra en una madriguera, mientras que el otro dirige la atención hacia un cachorro.",
+      "texto": "Comparte autoría y temática animal con ¿Quién es mi cachorro? (PRIMEROS LECTORES), también de Dami Editore. La diferencia está en lo que debe identificar el niño: los animales a partir de sus refugios o las crías a partir de sus progenitores.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491459651"
@@ -39,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69ee69e9eed32625",
+  "fuente_hash": "94a4017bd80609fe",
   "origen": "chatgpt-web"
 }

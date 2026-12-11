@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cultura o barbarie, de J.l. Rodriguez Garcia, Luis Beltran, encaja con quien lee ensayo, filosofía e historia y prefiere volúmenes sintéticos. Con 217 páginas, propone una lectura que pide atención a ideas, no a trama. No encaja con quien busca novela o relato con personajes.",
+      "texto": "Para quien busca ensayo y filosofía en formato breve. Cultura o barbarie, de J.l. Rodriguez Garcia, Luis Beltran, tiene 217 páginas y entra en ese ámbito, por lo que no encaja con quien espera novela o manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En este catálogo figura en Tapa blanda, con 217 páginas que se leen en pocas sesiones y se prestan al subrayado. Ese formato de Mira Editores, S.a. resulta cómodo para llevar y consultar. No constan aquí Kindle ni audiolibro para este título.",
+      "texto": "Edición en Tapa blanda · Mira Editores, S.a., en castellano, con 217 páginas. Con esa extensión, la tapa blanda se lee en pocas sesiones y ocupa poco en estantería junto a otros ensayos. No aparece en formatos_disponibles otra presentación distinta de la tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Breve historia de la esperanza (GATOPARDO), comparte la base de ensayo y filosofía, pero Cultura o barbarie está firmado por J.l. Rodriguez Garcia, Luis Beltran a dos manos. Respecto a De Physis a Polis: La evolución del pensamiento filosófico griego desde Tales a Sócrates, ambos se mueven entre filosofía e historia, con distinto recorte y autoral.",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) coincide en el encuadre de ensayo y filosofía, pero con autor y enfoque propios. Ante la libertad también se mueve en el mismo terreno reflexivo que Cultura o barbarie, y se diferencia por su autoría y planteamiento.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791399185881",
-        "isbn-9798329101850"
+        "isbn-9791399263213",
+        "isbn-9788409942176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2bc75a5bc11575b0",
+  "fuente_hash": "579c7c722522a8e5",
   "origen": "meta-web"
 }

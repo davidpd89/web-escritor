@@ -4,49 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las siete hermanas (Las Siete Hermanas 1) (edición especial con cantos pintados): La historia de Maia (Campaña | Edición con cantos tintados) se dirige a lectores adultos de novela histórica y narrativa familiar. Su extensión y su pertenencia a una serie la alejan de quienes prefieren relatos breves y autoconclusivos.",
+      "texto": "Se dirige a lectores adultos interesados en las novelas que combinan relaciones sentimentales, historias familiares y elementos históricos. Sus 560 páginas y su pertenencia a una serie encajan menos con quienes buscan una lectura breve o prefieren el romance sin componentes históricos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición de Las siete hermanas es el acabado de cantos pintados indicado en el título. Penguin Bolsillo la publicó el 26 de marzo de 2025, en castellano y con ISBN 9788466381178. El título también la identifica como Las Siete Hermanas 1 y señala que está dedicada a Maia.",
+      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial de la historia de Maia. Penguin Bolsillo la publicó en castellano el 26 de marzo de 2025, con 560 páginas e ISBN 9788466381178. El título la identifica como el n.º 1 de Las Siete Hermanas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
         "idioma",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición de Las siete hermanas, de Lucinda Riley. Reúne 560 páginas y presenta cantos pintados, un acabado que influye en su aspecto como objeto de colección o regalo. La encuadernación rígida facilita conservar el volumen en una biblioteca personal.",
+      "texto": "La tapa dura y los cantos pintados aportan a este volumen de 560 páginas un componente decorativo además de su función de lectura. La encuadernación rígida favorece su conservación en la biblioteca personal, aunque su extensión hace que resulte menos manejable para llevarlo a diario.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hermana luna (edición limitada · Verano) (Las Siete Hermanas 5): La historia de Tiggy (Campaña | Ahora por menos) comparte serie y autora con esta historia de Maia. El título identifica a Maia con la entrega 1 y a Tiggy con la 5, lo que permite distinguir su posición dentro de Las Siete Hermanas. Ambas pertenecen a la narrativa de Lucinda Riley.",
+      "texto": "Las siete hermanas (edición limitada) (Las Siete Hermanas 1): La historia de Maia (Campaña | Ahora por menos) presenta la misma historia en otra edición. La hermana sombra (edición limitada) (Las Siete Hermanas 3): La historia de Star (Campaña | Ahora por menos) pertenece a la misma serie de Lucinda Riley, pero centra la narración en otra hermana.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466388818"
+        "isbn-9788466381147",
+        "isbn-9788466396493",
+        "isbn-9788466396486"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "755a4318474efac2",
+  "fuente_hash": "99a57d18f425207c",
   "origen": "chatgpt-web"
 }

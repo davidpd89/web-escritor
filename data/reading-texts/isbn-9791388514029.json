@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388514029",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que estudian los fundamentos de la ecografía y necesitan una obra de consulta técnica. Por su enfoque especializado, se aleja de las lecturas generales sobre ciencia y de los libros dedicados a cuestiones médicas sin relación con las técnicas de imagen.",
+      "texto": "Encaja con estudiantes y profesionales sanitarios interesados en adquirir conocimientos fundamentales sobre ecografía. Su orientación técnica responde a necesidades formativas, más que a las de quienes buscan información general sobre una prueba médica.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,40 +13,41 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Bases de la ecografía. Edición especial: Volúmenes 1 y 2 reúne los volúmenes indicados en el título en una edición especial. Playformación Editorial Docente la publica en castellano, en tapa dura y con una extensión total de 324 páginas.",
+      "texto": "La edición especial reúne los volúmenes 1 y 2 de Bases de la ecografía en una publicación de 324 páginas. Playformación Editorial Docente presenta el conjunto en castellano y con encuadernación rígida, frente a la posibilidad de adquirir los volúmenes por separado.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "editorial",
         "idioma",
-        "edicion",
-        "numero_paginas"
+        "formato_edicion",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible para esta edición especial de 324 páginas. Su encuadernación rígida favorece la conservación de un manual destinado a consultas repetidas, mientras que la reunión de los volúmenes permite mantener el material en un mismo libro.",
+      "texto": "La tapa dura protege las 324 páginas de esta edición conjunta durante las consultas habituales. Su encuadernación rígida resulta especialmente funcional para el estudio en escritorio y la conservación del material de formación sanitaria.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bases de la ecografía. Volumen 1: Historia y evolución · Principios físicos · Formación de la imagen · Seguridad aborda fundamentos concretos de la técnica y comparte autoría con la edición especial. ECOGRAFÍA DE GENITALES MASCULINOS: Protocolo de exploración (PROTOCOLOS DE ECOGRAFIA) se concentra en una exploración específica, mientras que la edición especial reúne los volúmenes de bases generales.",
+      "texto": "Esta edición conjunta comparte materia con Bases de la ecografía. Volumen 1: Historia y evolución · Principios físicos · Formación de la imagen · Seguridad y Bases de la ecografía. Volumen 2: Sala · Ecógrafo · Técnica · Física Doppler · Hemodinámica. Los títulos independientes permiten concentrar el estudio en los fundamentos físicos o en los aspectos técnicos del procedimiento, respectivamente.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388514005",
-        "isbn-9791388514173"
+        "isbn-9791388514012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee675650539b4b9b",
+  "fuente_hash": "a58fadc97847e43d",
   "origen": "chatgpt-web"
 }

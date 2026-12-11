@@ -1,43 +1,44 @@
 {
   "id": "isbn-9781446772447",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa juvenil que buscan una historia corta de 50 páginas ambientada en vacaciones. No encaja con quien espera una novela larga de Narrativa contemporánea para adultos, porque Vacaciones en mallorca de yolanda campillo es una narración juvenil breve.",
+      "texto": "Encaja con lectores de Infantil y juvenil que buscan un misterio breve de 50 páginas. No encaja con quien quiera una novela larga o fuera de Misterio y thriller, porque Vacaciones en mallorca se mueve en ese género.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 50 páginas de Vacaciones en mallorca se leen en una tarde y caben en cualquier bolsillo. Es el único formato entre los formatos disponibles para esta edición en tapa blanda, sin edición en tapa dura, Kindle o audiolibro.",
+      "texto": "Vacaciones en mallorca solo consta en Tapa blanda según formatos_disponibles, en edición de Lulu Press, Inc. de 50 páginas, manejable para llevar de vacaciones y guardar tras la lectura.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A dos metros de ti (Best Seller | Ficción), de Rachael Lippincott, que desarrolla un romance juvenil en contexto hospitalario, Vacaciones en mallorca de yolanda campillo se centra en el periodo vacacional. Comparado con Alicia En El Pais De Las Maravillas N/e (Aula de Literatura) - 9788468200392, de Luis Maristany Del Rayo, Lewis Carroll, Agustín Sánchez Aguilar, que es una edición clásica con aparato didáctico, este título propone una historia contemporánea corta.",
+      "texto": "Frente a Abre el misterio 1 - El robo de las croquetas, de Carlos G. Gurpegui, comparte el enfoque de misterio para lectores jóvenes, pero Vacaciones en mallorca de yolanda campillo es una historia independiente de 50 páginas y no una serie de investigación por entregas. Con Abre el misterio 2 - ¡Esto huele a trampa!: Con páginas selladas (Ficción Kids), coincide en público infantil y juvenil, aunque el segundo propone pruebas y equipos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387871673",
-        "isbn-9788468200392"
+        "isbn-9788427256644",
+        "isbn-9788427257283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dc9ff1c3d031732",
+  "fuente_hash": "66708e3522196e0a",
   "origen": "meta-web"
 }

@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la novela histórica y la narrativa contemporánea de Mario Vargas Llosa. Su orientación literaria e histórica se aleja de las lecturas centradas en la fantasía o el romance como género principal.",
+      "texto": "Se dirige a lectores interesados en la ficción histórica y en la narrativa contemporánea de Mario Vargas Llosa. La extensión de 528 páginas encaja menos con quienes buscan una lectura corta o una aproximación a la historia mediante textos exclusivamente documentales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial conmemorativa de La Fiesta del Chivo está publicada por Penguin Bolsillo en tapa dura. Reúne 528 páginas en castellano y lleva fecha editorial de 2025-11-12, datos que permiten identificarla frente a otras presentaciones de la obra.",
+      "texto": "Se trata de una edición especial conmemorativa publicada por Penguin Bolsillo. Su presentación en tapa dura reúne 528 páginas en castellano, con una encuadernación orientada a la conservación del ejemplar.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 528 páginas en un volumen físico adecuado para conservar en la biblioteca o regalar. Kindle permite llevar esa misma lectura en un dispositivo electrónico sin transportar el ejemplar impreso.",
+      "texto": "La tapa dura permite conservar la edición conmemorativa de 528 páginas en una biblioteca personal o entregarla como regalo. Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de letra sin transportar el volumen físico.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cinco Esquinas (Contemporánea | Narrativa) comparte con La Fiesta del Chivo la autoría de Mario Vargas Llosa y su vinculación con la narrativa contemporánea. La Fiesta del Chivo aparece además identificada como novela histórica, mientras que Cinco Esquinas figura aquí como narrativa contemporánea.",
+      "texto": "Comparte autoría con Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica), aunque aquí Mario Vargas Llosa escribe ficción histórica en lugar de conversar sobre literatura. El país de las mil caras: Escritos sobre el Perú (Obra periodística Vargas Llosa II): Obra periodística II (Hispánica) ofrece otra aproximación a su escritura, desde el periodismo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466343121"
+        "isbn-9788420454160",
+        "isbn-9788420460406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fced9d9107067d3b",
+  "fuente_hash": "fa6752dd0547e10b",
   "origen": "chatgpt-web"
 }

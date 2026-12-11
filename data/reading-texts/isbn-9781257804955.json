@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Narrativa contemporánea breve en castellano como Tú siempre crees que viene una guagua de Miguel Ángel Fornerín. No encaja con quien quiere otro género que no sea narrativa contemporánea o espera un ensayo sobre el cuento dominicano.",
+      "texto": "Encaja con quien busca narrativa contemporánea breve en castellano, con Tú siempre crees que viene una guagua de Miguel Ángel Fornerín. No encaja con quien espere misterio, romance o un libro extenso, porque son 158 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, con 158 páginas en formato tapa blanda. Ese volumen delgado se guarda en cualquier bolsa y deja espacio para anotaciones en los márgenes.",
+      "texto": "En tapa blanda, las 158 páginas de Tú siempre crees que viene una guagua ocupan poco en la estantería y permiten anotar. En Kindle, esa misma edición de Lulu.com se lee entera en el móvil sin cargar peso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a El cuento dominicano y la generación del ochenta, de Miguel Ángel Fornerín por compartir autoría de Miguel Ángel Fornerín, pero Tú siempre crees que viene una guagua se presenta como narrativa contemporánea y no como estudio literario. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, cambia de voces autorales y de planteamiento.",
+      "texto": "Con El cuento dominicano y la generación del ochenta, de Miguel Ángel Fornerín, comparte autoría, pero uno es estudio sobre el cuento y el otro es una obra de narrativa contemporánea de 158 páginas. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide en narrativa contemporánea, aunque la autoría y el enfoque cambian al ser dos autoras y no Fornerín.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9780557059652",
@@ -36,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c4c98ceed8aac4f",
+  "fuente_hash": "d16753baaec8a869",
   "origen": "meta-web"
 }

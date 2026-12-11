@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388139307",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pelota es nuestra: El estilo del Barça: un siglo construyendo una manera de jugar (No ficción) se dirige a lectores interesados en el fútbol y en la evolución de una identidad deportiva. Su enfoque en la manera de jugar del Barça encaja menos con quienes buscan una guía general de entrenamiento o un libro centrado en economía empresarial.",
+      "texto": "Se dirige a aficionados al fútbol interesados en la evolución histórica de la identidad deportiva del Barça. El planteamiento de Martí Perarnau abarca un siglo de desarrollo de su estilo de juego, frente a las preferencias de quienes buscan exclusivamente resultados o información sobre la temporada actual.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La pelota es nuestra: El estilo del Barça: un siglo construyendo una manera de jugar (No ficción) cuenta con una edición en tapa blanda de 192 páginas. El formato permite leer en papel un volumen relativamente breve y volver a consultar sus apartados sobre el estilo futbolístico del Barça.",
+      "texto": "Roca Editorial presenta el libro en tapa blanda, con 192 páginas en castellano. Su extensión facilita una lectura repartida en varias sesiones y permite conservarlo junto a otras obras dedicadas a la historia del fútbol sin ocupar demasiado espacio.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la historia futbolística con La forja de la gloria: Breve historia del Real Madrid contada por un filósofo aficionado al fútbol (NO FICCIÓN). La diferencia reside en el objeto de estudio: Martí Perarnau centra su obra en la evolución de la manera de jugar del Barça, mientras el otro título aborda la trayectoria histórica del Real Madrid.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467064001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8eb79f9b41ab51cb",
+  "fuente_hash": "f76a9e01166df012",
   "origen": "chatgpt-web"
 }

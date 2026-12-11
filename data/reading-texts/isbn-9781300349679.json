@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bocan, de Osvaldo Torres Santiago, encaja con quien busca romance en castellano y una lectura muy corta de 94 páginas, publicada por Lulu Press. No encaja con quien busca otro género distinto a romance o una obra extensa de otro autor y otra editorial.",
+      "texto": "Bocan, de Osvaldo Torres Santiago, encaja con quien busca romance en castellano y una lectura muy corta de 94 páginas según numero_paginas, publicada por Lulu Press. No encaja con quien busca otro género distinto a romance o una obra extensa de otro autor y otra editorial.",
       "evidencias": [
         "titulo",
         "autores",
@@ -16,7 +16,7 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bocan está en Tapa blanda, con 94 páginas, en edición de Lulu Press de 2012-10-28. Esa brevedad en tapa blanda permite llevarlo en el bolso, leerlo en una tarde y guardarlo sin ocupar estante.",
+      "texto": "Bocan está en Tapa blanda dentro de formatos_disponibles, con 94 páginas según numero_paginas, en edición de Lulu Press de 2012-10-28. Esa brevedad en tapa blanda permite llevarlo en el bolso, leerlo en una tarde y guardarlo sin ocupar estante.",
       "evidencias": [
         "titulo",
         "numero_paginas",

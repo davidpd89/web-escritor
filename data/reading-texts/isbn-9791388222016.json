@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Así nace la vida (GROU), de Laura Pinillas, se dirige a lectores interesados en la divulgación científica y los ensayos relacionados con la ciencia. Sus 256 páginas plantean una lectura de no ficción, alejada de las novelas de aventuras y de los manuales de formación profesional.",
+      "texto": "Encaja con lectores interesados en comprender el nacimiento de la vida desde una perspectiva científica. Su planteamiento pertenece al ensayo divulgativo, por lo que responde a una búsqueda de conocimiento antes que al interés por una historia de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Así nace la vida (GROU) está disponible en tapa blanda, con 256 páginas en castellano. Este formato permite consultar el contenido en papel, marcar pasajes y conservar el volumen en una biblioteca dedicada a la ciencia y el ensayo.",
+      "texto": "Las 256 páginas de la edición en tapa blanda permiten abordar el ensayo científico mediante sesiones de lectura repartidas. El soporte físico facilita subrayar conceptos, incorporar anotaciones personales y recuperar pasajes durante una consulta posterior.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el enfoque divulgativo con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara). La diferencia reside en el objeto de estudio: el libro de Jesús C. Guillén se centra en el cerebro y su relación con la actividad cotidiana, mientras que Laura Pinillas aborda el nacimiento de la vida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16d388ab1b961fdb",
+  "fuente_hash": "d13328b7584ef2eb",
   "origen": "chatgpt-web"
 }

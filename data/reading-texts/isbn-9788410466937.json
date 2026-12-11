@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la fantasía que mezcla acontecimientos históricos, desplazamientos temporales y hechicería. Las referencias al romanticismo inglés y los episodios de experimentación macabra ofrecen un planteamiento distinto al de las aventuras históricas realistas o la fantasía de tono amable.",
+      "texto": "Está orientado a lectores de fantasía que disfrutan de los desplazamientos temporales, las ambientaciones históricas y las aventuras sobrenaturales. Los experimentos sobre víctimas y las amenazas físicas pueden resultar incómodos para quienes buscan historias fantásticas alejadas de la violencia.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina aventuras temporales con fantasía sobrenatural en un escenario histórico. El Londres de 1810 sirve de marco para una trama donde la posibilidad de modificar el pasado convive con la suplantación de identidades, la magia y las conspiraciones.",
+      "texto": "Combina aventuras históricas y fantasía mediante una alteración temporal que sitúa al protagonista en el Londres de 1810. La hechicería y la posibilidad de modificar acontecimientos del pasado convierten la historia en parte activa del conflicto narrativo.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,10 +20,11 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Nova incorpora 10 ilustraciones realizadas por David Palumbo. El volumen contiene 560 páginas en castellano y presenta una encuadernación rígida que reúne el texto de Tim Powers y el trabajo gráfico del ilustrador.",
+      "texto": "La particularidad de esta edición de Nova es la incorporación de 10 ilustraciones de David Palumbo al texto de Tim Powers. El volumen, de 560 páginas en castellano y encuadernado en tapa dura, combina la lectura de la novela con el componente visual de su ambientación fantástica e histórica. Frente a una edición convencional sin ilustraciones, ofrece un formato físico orientado también al coleccionismo, al regalo y a la conservación en la biblioteca personal.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
         "idioma",
         "formato_edicion",
@@ -38,22 +39,12 @@
         "numero_paginas",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Antología de la literatura fantástica: 45 (Pocket) comparte el interés por situaciones ajenas a las leyes de la realidad, pero reúne textos de distintos autores en lugar de desarrollar una sola novela. Frente a esa estructura antológica, Tim Powers articula la fantasía alrededor de un protagonista atrapado en otra época.",
-      "evidencias": [
-        "autores",
-        "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788435017947"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "f1dfae52fdbf817e",
   "origen": "chatgpt-web"

@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Unicornia 19 - Una primavera dormida: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) se dirige a lectores infantiles interesados en fantasía y aventuras. Su ambientación mágica y su presentación con purpurina lo separan de los relatos realistas y de las lecturas centradas en conflictos cotidianos sin elementos fantásticos.",
+      "texto": "Está dirigido a niños que empiezan a leer de forma autónoma y disfrutan de los unicornios, los acertijos y las aventuras entre amigos. Las ilustraciones presentes en todas las páginas y el lenguaje sencillo responden a esa etapa lectora, frente a quienes buscan novelas fantásticas de mayor complejidad.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Unicornia 19 - Una primavera dormida: ¡Un libro mágico con purpurina en la cubierta! (Universo Unicornia) tiene 128 páginas en tapa blanda. La cubierta incorpora purpurina, un detalle físico que forma parte de la presentación del libro y se aprecia al manipularlo. Montena lo publica en castellano.",
+      "texto": "La edición en tapa blanda reúne 128 páginas ilustradas y presenta una cubierta con purpurina. El formato permite alternar la lectura autónoma con sesiones compartidas en familia, durante las cuales los niños pueden detenerse en las imágenes y participar en la resolución de los acertijos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Magicornia 5 - El libro extraordinario (Universo Unicornia) comparte autora y universo fantástico con esta aventura de Ana Punset. La diferencia está en el conflicto de Una primavera dormida, donde los acertijos y la colaboración entre amigos sirven para combatir un invierno que impide el cambio de estación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387809546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "155f1b0b13e46f5f",
+  "fuente_hash": "3dee891c92b7ac35",
   "origen": "chatgpt-web"
 }

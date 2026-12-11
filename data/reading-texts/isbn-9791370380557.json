@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la administración del patrimonio cultural y en las relaciones entre instituciones públicas y entidades privadas. Por su orientación hacia el derecho, la política y la gestión cultural, encaja menos con quienes buscan una historia novelada sobre obras de arte o monumentos.",
+      "texto": "Se dirige a estudiantes, investigadores y profesionales interesados en la gestión del patrimonio cultural y en la participación de los sectores público y privado. Su orientación hacia el derecho, la política y el arte encaja menos con quienes buscan una guía turística de monumentos o una introducción exclusivamente artística.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +12,31 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una obra de estudio sobre los desafíos de organizar y gestionar el patrimonio cultural mediante la colaboración entre los sectores público y privado. Su planteamiento conecta cuestiones de política, derecho y cultura, con una perspectiva centrada en los problemas de gestión del siglo XXI.",
+      "texto": "Propone una lectura especializada de carácter colectivo sobre los desafíos contemporáneos de la gestión del patrimonio cultural. Su enfoque reúne cuestiones jurídicas, políticas y artísticas alrededor de la intervención pública y privada, por lo que corresponde a una obra de estudio antes que a una narración literaria.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tirant Humanidades se presenta en tapa blanda y reúne 442 páginas en castellano. Es un formato físico que permite consultar distintos apartados, marcar pasajes y volver a ellos durante el estudio de cuestiones relacionadas con la gestión cultural.",
+      "texto": "La edición en tapa blanda reúne 442 páginas en castellano sobre gestión patrimonial. Su extensión y temática especializada permiten utilizar el ejemplar como material de estudio, marcar cuestiones jurídicas o administrativas y recuperar argumentos durante consultas académicas y profesionales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Técnicas y Herramientas para la Planificación y Gestión Económica de Destinos Turísticos (Estudios de economia y sociologia) comparte el interés por la planificación y la gestión, pero se centra en los destinos turísticos y su dimensión económica. Retos de la gestión público-privada del Patrimonio Cultural en el siglo XXI (Plural) desplaza la atención hacia el patrimonio cultural y la colaboración institucional.",
+      "texto": "Comparte la autoría colectiva y el interés por la gestión especializada con Técnicas y Herramientas para la Planificación y Gestión Económica de Destinos Turísticos (Estudios de economia y sociologia). Ambos volúmenes cuentan con la participación de José Luis Sánchez Ollero y Francisco Sánchez del Cubo, aunque uno aborda la planificación turística y el otro se centra en el patrimonio cultural y su gestión pública y privada.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370386382"
@@ -43,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9774e905810c6688",
+  "fuente_hash": "ddefef86ffa58b91",
   "origen": "chatgpt-web"
 }

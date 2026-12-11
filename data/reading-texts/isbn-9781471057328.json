@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781471057328",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Divulgación científica centrados en cardiología y en la franja entre 70 y 79 años. Intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años, de Eladio Sánchez Domínguez, no encaja con quien busca una guía general de salud o ficción médica.",
+      "texto": "Intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años, de Eladio Sánchez Domínguez, encaja con quien busca Manuales y formación sobre cirugía coronaria en un tramo de edad concreto. Quien busque novela, relato o divulgación general no lo encontrará aquí, porque el texto se centra en intervencionismo percutáneo y cirugía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años solo está en Tapa blanda, la edición de Lulu.com en castellano recogida como tapa blanda. Con 143 páginas, se lleva a consulta sin ocupar mucho y admite notas al margen. No consta como Kindle o audiolibro, así que no hay versión para móvil ni para escuchar.",
+      "texto": "Está disponible en tapa blanda según formatos_disponibles, con 143 páginas en la edición de Lulu.com. Ese formato permite consultar Intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años en mesa de trabajo y llevar anotaciones al margen.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Afectación cerebral en cirugía cardiaca, del mismo Eladio Sánchez Domínguez, comparte autor y área de cirugía cardiaca pero desplaza el foco a la afectación neurológica. Intervencionismo percutáneo y cirugía coronaria en mayores de 80 años, también del mismo autor, mantiene tema y enfoque y cambia la población de 70 y 79 años a mayores de 80.",
+      "texto": "Forma serie con Afectación cerebral en cirugía cardiaca y con Controversias en cirugia coronaria, ambos de Eladio Sánchez Domínguez y listados en afines_catalogo. Intervencionismo percutáneo y cirugía coronaria entre 70 y 79 años acota la franja 70 y 79 años, mientras aquellos abordan otras complicaciones y controversias del mismo campo.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781471084546",
-        "isbn-9781471057410"
+        "isbn-9781471647178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e161b17c2ce5f27",
+  "fuente_hash": "6ab06abdfc09c22f",
   "origen": "meta-web"
 }

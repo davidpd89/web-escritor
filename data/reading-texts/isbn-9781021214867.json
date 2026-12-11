@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia política y en el estudio de cuestiones relacionadas con el descubrimiento. Sus 482 páginas y su organización en seis libros responden a una búsqueda de documentación histórica, no de ficción ni de introducciones breves.",
+      "texto": "Se dirige a lectores interesados en la historia del derecho y las cuestiones políticas relacionadas con el descubrimiento. Su organización en libros y su extensión encajan menos con quienes buscan una introducción histórica breve.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra examina cuestiones históricas relacionadas con el descubrimiento mediante la exposición y resolución de distintas materias. Su división en seis libros y la presencia de dos índices configuran una estructura orientada tanto al estudio continuado como a la consulta temática.",
+      "texto": "Examina cuestiones políticas y jurídicas vinculadas al descubrimiento desde una perspectiva de estudio y resolución. La estructura en seis libros y la incorporación de dos índices facilitan la consulta temática de la obra.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -21,23 +21,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Legare Street Press está disponible en tapa blanda y contiene 482 páginas en castellano. El volumen físico permite trabajar por libros y consultar los índices mencionados en el título para regresar a cuestiones concretas.",
+      "texto": "La edición en tapa blanda reúne 482 páginas en un volumen físico. Este formato permite incorporar anotaciones al margen y utilizar marcadores para localizar pasajes durante las consultas.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Politica Indiana, Volume 2... comparte con Politica Indiana la materia histórica y la autoría de Juan de Solórzano Pereira, aunque presenta una identificación de volumen diferente. La obra de 482 páginas se anuncia dividida en seis libros y con índices, mientras que el título afín destaca expresamente su condición de segundo volumen.",
+      "texto": "Comparte con Politica Indiana, Volume 2... la materia de estudio y la autoría de Juan de Solórzano Pereira. Frente a ese volumen numerado, esta edición presenta una organización temática en seis libros.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9781021246721"
@@ -46,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f37c51f425567f44",
+  "fuente_hash": "b7372c525d0dc7d3",
   "origen": "chatgpt-web"
 }

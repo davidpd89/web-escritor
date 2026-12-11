@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una holandesa en América / A Dutch Woman in America se orienta a lectores adultos interesados en la narrativa literaria y la novela histórica. Su clasificación editorial la sitúa en esos ámbitos, por lo que se distancia de las lecturas centradas en la fantasía o la divulgación práctica.",
+      "texto": "Se orienta a lectores de narrativa literaria interesados en historias con una dimensión histórica y ambientación americana. Su condición de novela la diferencia de los libros destinados al estudio documental de la historia o a la consulta de acontecimientos históricos.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 304 páginas de narrativa en castellano. Su cubierta flexible permite transportar el ejemplar y continuar la lectura en distintos lugares sin depender de dispositivos electrónicos.",
+      "texto": "La edición en castellano se presenta en tapa blanda y tiene 304 páginas. Su encuadernación flexible facilita llevar la novela durante desplazamientos y alternar sesiones de lectura prolongadas con otras más breves.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una holandesa en América / A Dutch Woman in America y 1+1 Clásicos POP comparten su orientación hacia la lectura literaria. La diferencia está en la autoría: la primera corresponde exclusivamente a Soledad Acosta De Samper y presenta una vertiente histórica, mientras que la segunda reúne a varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],

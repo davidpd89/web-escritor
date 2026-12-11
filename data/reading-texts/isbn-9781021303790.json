@@ -1,40 +1,50 @@
 {
   "id": "isbn-9781021303790",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que desean consultar textos bíblicos en castellano procedentes de la Vulgata latina. La reunión de salmos, proverbios, literatura sapiencial y profecía responde a un interés religioso o de estudio textual, más que a la búsqueda de una historia general de las religiones.",
+      "texto": "Está dirigido a lectores interesados en los textos bíblicos, la espiritualidad y las traducciones religiosas procedentes del latín. Su contenido encaja menos con quienes buscan ficción o ejercicios contemporáneos de desarrollo personal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Legare Street Press, publicada en 2023, reúne 462 páginas en castellano y se presenta en tapa blanda. Se distingue por agrupar salmos, proverbios y otros textos sagrados traducidos a partir de la Vulgata latina.",
+      "texto": "La edición de Legare Street Press, publicada en 2023, reúne 462 páginas en castellano. Su rasgo distintivo es la selección de libros bíblicos traducidos a partir de la tradición textual latina.",
       "evidencias": [
+        "titulo",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 462 páginas en un volumen que puede manejarse para la lectura continuada o la consulta de libros bíblicos concretos. Al contener varias obras traducidas, el ejemplar físico permite mantenerlas juntas y volver a los distintos textos durante el estudio.",
+      "texto": "La tapa blanda reúne las 462 páginas en un soporte físico para la lectura religiosa y la consulta de pasajes. Permite distribuir la lectura en sesiones dedicadas a los distintos textos incluidos en el volumen.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Curso Superior De Religion la temática religiosa y la autoría anónima. Mientras este volumen reúne traducciones de escritos sagrados, el otro título presenta su materia bajo la estructura de un curso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781021250063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44429319cb4978aa",
+  "fuente_hash": "ca6408adbc5f13e2",
   "origen": "chatgpt-web"
 }

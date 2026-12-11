@@ -4,34 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores adultos que estudian la enseñanza histórica de la geografía y los manuales escolares de organización territorial. Aunque el título indica su destino original para escuelas y colegios, su tratamiento de divisiones políticas corresponde al marco descrito por la propia obra y no a una guía geográfica actual.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Expone la geografía universal mediante un compendio concebido para su utilización en escuelas y colegios. Juan Nicasio Gallego organiza el contenido atendiendo a una nueva división geográfica y al estado político mencionado en el título, con una finalidad de enseñanza y consulta.",
+      "texto": "El manual de Juan Nicasio Gallego encaja con lectores interesados en la enseñanza de la geografía y sus contenidos políticos. Su propósito didáctico lo distingue de las guías destinadas a organizar desplazamientos turísticos.",
       "evidencias": [
         "titulo",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El contenido ofrece una exposición de la geografía universal concebida para el ámbito escolar. Su enfoque incorpora la división territorial y la situación política correspondientes al contexto en el que se redactó el manual.",
+      "evidencias": [
+        "titulo"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se ofrece en tapa blanda, con 214 páginas en castellano, bajo el sello Legare Street Press. El volumen físico permite consultar sus apartados geográficos durante el estudio de los métodos escolares y las divisiones territoriales recogidas en el manual.",
+      "texto": "El formato en tapa blanda reúne las 214 páginas del manual geográfico en un ejemplar físico. Permite alternar la lectura continuada con consultas concretas y realizar anotaciones durante el estudio.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "321 curiosidades que todo el mundo debería conocer sobre la historia (Ilustrados) comparte con el manual de Juan Nicasio Gallego una finalidad divulgativa. El libro de Mathilda Masters presenta conocimientos históricos mediante curiosidades, mientras que el manual se centra en la enseñanza de la geografía universal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408324775"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e706f3aad580d26a",
+  "fuente_hash": "e5185e05eb44985a",
   "origen": "chatgpt-web"
 }

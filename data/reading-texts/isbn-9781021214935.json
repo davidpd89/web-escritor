@@ -1,10 +1,18 @@
 {
   "id": "isbn-9781021214935",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la meditación cristiana y la literatura devocional. Su orientación espiritual responde a una búsqueda de reflexión religiosa, frente a quienes prefieren una introducción histórica o divulgativa a las religiones.",
+      "texto": "Se dirige a lectores adultos interesados en la meditación cristiana y las reflexiones religiosas sobre la predicación. Su contenido espiritual responde a intereses distintos de los de quienes buscan una narración de ficción o un manual de desarrollo personal.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura religiosa organizada en torno a meditaciones sobre la predicación. El título identifica el contenido como la continuación de una parte anterior de la obra espiritual, lo que permite situarlo dentro de un conjunto más amplio de reflexiones.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 516 páginas en castellano, publicadas por Legare Street Press. Es una opción física para leer las meditaciones por partes, consultar pasajes concretos y conservar el volumen junto a otras obras religiosas.",
+      "texto": "La edición en tapa blanda reúne 516 páginas en castellano. Su extensión permite plantear la lectura en sesiones sucesivas de meditación y reservar el ejemplar físico para consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la temática religiosa con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones. La diferencia está en el enfoque: este último se ocupa del estudio doctrinal, mientras que la obra de Luis de la Puente ((S I )) desarrolla meditaciones centradas en la predicación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdba7f4d9560168e",
+  "fuente_hash": "d33dd5fe22d6938a",
   "origen": "chatgpt-web"
 }

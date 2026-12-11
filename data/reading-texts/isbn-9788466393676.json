@@ -1,42 +1,56 @@
 {
   "id": "isbn-9788466393676",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles que siguen las aventuras fantásticas de Harry Potter y buscan una entrega avanzada de la serie. Su extensión de 704 páginas y la identificación como n.º 7 la hacen menos apropiada para quienes desean empezar con un libro corto e independiente.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las sagas de fantasía y aventuras de larga extensión. Sus 704 páginas y su posición avanzada dentro de la serie se alejan de lo que busca quien prefiere iniciarse en una historia mediante una novela corta.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La versión de Penguin Bolsillo lleva cubierta ilustrada por Jonny Duddle y un marcapáginas de regalo. Reúne 704 páginas en castellano, con tapa blanda y presentación de bolsillo; el título señala el n.º 7 de Harry Potter.",
+      "texto": "La cubierta ilustrada por Jonny Duddle y el marcapáginas incluido distinguen esta presentación de bolsillo. Publicada por Penguin Bolsillo el 16 de julio de 2026, contiene 704 páginas en castellano. El título lo identifica como el n.º 7 de la saga.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 704 páginas en papel, dentro de la colección de bolsillo de Penguin Bolsillo. Por su extensión, requiere más espacio al transportarlo que un volumen breve; el marcapáginas incluido permite señalar dónde continuar.",
+      "texto": "La tapa blanda presenta las 704 páginas en formato de bolsillo, con una encuadernación flexible para llevar el volumen fuera de casa. Su extensión permite distribuir la lectura en numerosas sesiones y utilizar el marcapáginas que acompaña a esta edición.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Harry Potter Envío especial - Correo por Lechuza (estuche con la SAGA COMPLETA) (Harry Potter [edición con la portada ilustrada por Jonny Duddle]) reúne la misma saga fantástica de J.K. Rowling y comparte ilustrador de cubierta con esta edición. La diferencia está en la presentación: el estuche contiene toda la serie, mientras que este volumen corresponde a una entrega individual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418796746",
+        "isbn-9788466393614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4a97ef479eb2022",
+  "fuente_hash": "7192c6444ef51d9b",
   "origen": "chatgpt-web"
 }

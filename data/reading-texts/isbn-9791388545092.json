@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de manga deportivo interesados en el fútbol, la rivalidad individual y los procesos de selección competitiva. Su argumento parte de los resultados de una competición anterior, por lo que se dirige a quienes conocen la historia y no a quienes buscan una aventura independiente.",
+      "texto": "Blue Lock nº 34 (Manga Shonen) encaja con lectores de cómic y novela gráfica que siguen la Liga Neoegoísta y el ranquin de ofertas. No es el punto de entrada si no se ha seguido el recorrido de Isagi y los 23 jugadores supervivientes.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,39 +13,39 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un manga deportivo centrado en las consecuencias de una competición y en la selección de futbolistas. La clasificación salarial y las eliminaciones trasladan el conflicto desde el resultado de los partidos hasta la continuidad profesional de los jugadores ante una nueva competición internacional.",
+      "texto": "Es un tomo de cómic y novela gráfica que cierra la Liga Neoegoísta. La historia se articula alrededor del gol decisivo de Isagi con Alemania, el ranquin de ofertas anuales y la lista de eliminados antes del Mundial Sub-20.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 192 páginas de manga en castellano. El formato físico permite incorporar este volumen a una colección y conservarlo junto a las entregas anteriores.",
+      "texto": "Solo está disponible en tapa blanda, con 192 páginas, formato habitual de Planeta Cómic para llevar en mochila y leer por capítulos. Al ser manga shonen en papel, se hojea y se guarda sin depender de batería.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Blue Lock nº 33 (Manga Shonen) comparte autores y competición futbolística con este volumen, pero se centra en el encuentro decisivo contra Francia. En esta entrega, el conflicto pasa a las consecuencias de la competición, las ofertas económicas y la selección de jugadores.",
+      "texto": "Comparado con As the Gods will 1 (Shônen): Universo Manga, coincide en autoría de Muneyuki Kaneshiro y en público shonen con competición extrema, pero Blue Lock nº 34 (Manga Shonen) es fútbol táctico y ránquines salariales. As the Gods will 2 (Shônen) mantiene el mismo equipo creativo y el tono de supervivencia, mientras este tomo cierra liga y abre el Mundial Sub-20.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388101991"
+        "isbn-9788410305717",
+        "isbn-9788419290168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1b65da3b79ca3b91",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

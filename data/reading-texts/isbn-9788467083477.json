@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La protegida: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos de novela histórica. Rafael Tarradas Bultó firma una obra de 624 páginas, adecuada para quienes buscan una lectura extensa dentro de ese género. Quien prefiera novelas breves o relatos situados expresamente en el presente encontrará una propuesta diferente.",
+      "texto": "Está dirigida a lectores que disfrutan de la ficción histórica combinada con elementos de misterio. Sus 624 páginas encajan con quienes prefieren novelas extensas, más que con lectores que buscan una intriga breve o una obra de historia estrictamente documental.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de La protegida: Edición limitada a precio especial (Colección Especial) pertenece a la Colección Especial de Booket y se presenta como edición limitada. Está publicada en formato de bolsillo, en castellano, con 624 páginas. Su fecha editorial es el 26 de agosto de 2026 y el ISBN 9788467083477 identifica este ejemplar.",
+      "texto": "La particularidad de esta publicación es su presentación de bolsillo dentro de la Colección Especial de Booket. Se trata de una edición limitada publicada el 26 de agosto de 2026, con 624 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La protegida: Edición limitada a precio especial (Colección Especial) está disponible en tapa blanda, concretamente como libro de bolsillo de Booket. Sus 624 páginas ofrecen una lectura extensa en un formato pensado para llevar el volumen en una bolsa o mochila. También permite conservar una edición física de la Colección Especial.",
+      "texto": "Para una novela de 624 páginas, la tapa blanda de bolsillo ofrece una presentación compacta que facilita su transporte. Permite conservar la obra en papel y alternar sesiones de lectura doméstica con otras fuera de casa.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, por su pertenencia a la misma colección editorial. La diferencia reside en la autoría y en la elección de una obra distinta, frente a la propuesta de ficción histórica y misterio de Rafael Tarradas Bultó.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92e4d1e3ddef6914",
+  "fuente_hash": "37c766a073f31435",
   "origen": "chatgpt-web"
 }

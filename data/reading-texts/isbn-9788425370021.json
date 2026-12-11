@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788425370021",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El profeta (edición ilustrada) (Crecimiento personal) se dirige a lectores adultos interesados en poesía, espiritualidad y reflexión personal. Su clasificación temática lo diferencia de los manuales centrados en ejercicios prácticos o instrucciones profesionales. La edición ilustrada incorpora además un componente visual a la lectura.",
+      "texto": "Se dirige a lectores que buscan una aproximación poética a la espiritualidad y al crecimiento personal. Su propuesta se distingue de la narrativa centrada en una trama de acción y de los manuales prácticos de desarrollo personal.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,43 +12,42 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El profeta (edición ilustrada) (Crecimiento personal) se presenta en una edición ilustrada de Grijalbo, publicada el 13 de noviembre de 2025. Tiene 128 páginas en castellano y encuadernación de tapa dura. La identificación como edición ilustrada permite distinguirla de otras versiones de la misma obra.",
+      "texto": "La incorporación de ilustraciones distingue esta edición de la obra de Khalil Gibran. Grijalbo presenta el texto en castellano, con encuadernación rígida y una extensión de 128 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
         "idioma",
-        "edicion"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 128 páginas de El profeta (edición ilustrada) (Crecimiento personal) en una edición física con ilustraciones. Este formato permite consultar el contenido visual directamente sobre papel y conservar el ejemplar en una biblioteca personal. También resulta una presentación diferenciada para regalar.",
+      "texto": "La tapa dura reúne el contenido poético y las ilustraciones en un volumen de 128 páginas. Su extensión permite realizar lecturas breves y volver sobre distintos pasajes, mientras que la encuadernación protege el ejemplar durante las consultas sucesivas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El profeta (Best Seller | Ficción) comparte obra y autoría con El profeta (edición ilustrada) (Crecimiento personal), pero esta última se identifica expresamente como ilustrada y en tapa dura. El profeta (Austral Esenciales) es otra edición de la misma obra, vinculada a una colección diferente. La elección entre ellas puede centrarse en la presentación editorial.",
+      "texto": "Gitánjali (ofrenda de poemas): 45 (Litteraria) comparte con la obra de Khalil Gibran el componente poético. La diferencia reside en la autoría y en la presentación: el volumen de Rabindranath Tagore se identifica como una ofrenda de poemas, mientras que esta edición incorpora ilustraciones y se vincula al crecimiento personal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion"
+        "autores",
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388147357",
-        "isbn-9788411191296"
+        "isbn-9788427152090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd5b9f06d025f97d",
+  "fuente_hash": "a43f6d482cbd8315",
   "origen": "chatgpt-web"
 }

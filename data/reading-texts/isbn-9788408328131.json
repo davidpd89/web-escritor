@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animalize 21 3. Animalize 21 y el misterioso show de teatro (Jóvenes influencers) se dirige a lectores infantiles interesados en aventuras con elementos de misterio. Sus 144 páginas y su vinculación con los jóvenes influencers lo diferencian de los thrillers para adultos y de las novelas extensas.",
+      "texto": "Encaja con lectores que buscan Aventuras y Misterio y thriller con humor, obra de teatro en el Gran Teatro Imperial, retos y cinco olores. No encaja si quiere novela histórica para adultos, porque Animalize 21 3. Animalize 21 y el misterioso show de teatro (Jóvenes influencers), de 【entity-Animalize21¦canonical_name=Animalize21】, es ficción para niños y libro interactivo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Animalize 21 3. Animalize 21 y el misterioso show de teatro (Jóvenes influencers) se publica en tapa dura, con 144 páginas. Esta presentación permite conservar el ejemplar junto a otros libros de la colección y utilizarlo en lecturas sucesivas sin depender de un dispositivo electrónico.",
+      "texto": "En Tapa dura están las 144 páginas de Animalize 21 3. Animalize 21 y el misterioso show de teatro (Jóvenes influencers), de 【entity-Animalize21¦canonical_name=Animalize21】, que resiste mejor el uso con olores y acertijos. Es el único de formatos_disponibles y lo publica Destino Infantil & Juvenil.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animalize 21 3. Animalize 21 y el misterioso show de teatro (Jóvenes influencers) comparte autoría con Estuche Animalize 21 1 + El Rulas 1 (Jóvenes influencers), de Animalize21. El primero es un volumen individual que el título identifica como el n.º 3, mientras que el segundo reúne dos obras en un estuche.",
+      "texto": "Animalize 21 1. Animalize 21 y el misterio de la Fantasy House (Jóvenes influencers), de 【entity-Animalize21¦canonical_name=Animalize21】, tiene la misma autoría y el mismo tono de misterio con humor para público infantil, aunque la historia ocurre en la Fantasy House y no en el Gran Teatro Imperial. Animalize 21 2. Animalize 21 y el misterio en el zoo: Libro con olores (Jóvenes influencers), de 【entity-Animalize21¦canonical_name=Animalize21】, comparte también olores, retos y acertijos, con el zoo como escenario en lugar del teatro.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408328957"
+        "isbn-9788408295426",
+        "isbn-9788408310815"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6707d52e654ae77",
-  "origen": "chatgpt-web"
+  "fuente_hash": "90a7c5d84f0dd6fb",
+  "origen": "meta-web"
 }

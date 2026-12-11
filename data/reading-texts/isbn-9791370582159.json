@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de cómics de superhéroes que siguen las aventuras de Thor y las colecciones clásicas de Marvel. El título identifica esta entrega como la 16 del personaje dentro de Biblioteca marvel, por lo que encaja menos con quien busca una historia independiente o una novela en prosa.",
+      "texto": "Encaja con lectores interesados en los cómics de fantasía de Panini Marvel y en el trabajo de Stan Lee y John Buscema. Su pertenencia a una colección numerada responde a intereses distintos de los de quien busca una novela fantástica en prosa y autoconclusiva.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Biblioteca marvel 146. el poderoso thor 16 reúne 160 páginas en formato bunko y está publicada en castellano. Es una opción física para colocar junto a otros tomos de la colección, con una encuadernación flexible que facilita su transporte.",
+      "texto": "El formato bunko en tapa blanda contiene 160 páginas y permite transportar el cómic en un volumen de extensión moderada. La encuadernación flexible resulta práctica para reunir distintas entregas de la colección y alternar la lectura en casa con los desplazamientos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "idioma"
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca marvel 144. los 4 fantasticos 20 comparte colección y la participación de Stan Lee, aunque está dedicado a otros personajes. Biblioteca conan. conan el barbaro 24 coincide en la participación de John Buscema, pero pertenece a una colección diferente.",
+      "texto": "Comparte la participación de John Buscema con Biblioteca conan. conan el barbaro 24, que reúne varias entregas de las aventuras del personaje. Ambos títulos presentan protagonistas diferentes dentro de la fantasía gráfica y cuentan con equipos creativos distintos.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370580544",
-        "isbn-9791370582135"
+        "isbn-9791370580544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a0a8a3779ddd474",
+  "fuente_hash": "a563db6e0dc9a6e1",
   "origen": "chatgpt-web"
 }

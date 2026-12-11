@@ -4,40 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por qué soy comunista: Edición actualizada con nuevo prólogo (Ciencias Humanas y Sociales) se dirige a lectores interesados en el pensamiento político, la economía y la filosofía. El enfoque ensayístico de Alberto Garzón encaja menos con quienes buscan una exposición narrativa de acontecimientos históricos o una introducción desligada de una posición ideológica concreta.",
+      "texto": "Encaja con lectores interesados en el pensamiento comunista, la economía y los fundamentos filosóficos de las posiciones políticas. Su planteamiento se aleja de quienes buscan un manual práctico de economía doméstica o gestión empresarial.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publicó Por qué soy comunista: Edición actualizada con nuevo prólogo (Ciencias Humanas y Sociales) el 19 de marzo de 2025 en formato de bolsillo. Esta versión incorpora un nuevo prólogo, según indica el título, y reúne 384 páginas en castellano, una combinación que permite distinguirla de presentaciones anteriores.",
+      "texto": "Esta edición actualizada incorpora un nuevo prólogo y se presenta en formato de bolsillo. Booket la publicó el 19 de marzo de 2025, en castellano, con 384 páginas y el ISBN 9788411003469.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
         "edicion",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda facilita transportar Por qué soy comunista: Edición actualizada con nuevo prólogo (Ciencias Humanas y Sociales) y consultarlo fuera de casa. Sus 384 páginas ofrecen una lectura ensayística de cierta extensión en un volumen flexible, adecuado para alternar capítulos y volver a los argumentos durante la lectura.",
+      "texto": "La tapa blanda de bolsillo permite transportar las 384 páginas en un volumen pensado para la lectura fuera de casa. Su encuadernación también facilita una lectura de estudio con subrayados y anotaciones personales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por los sistemas económicos con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global (PRINCIPAL DE LOS LIBROS), de Laleh Khalili. Mientras Alberto Garzón parte de una posición ideológica personal, el otro título centra su atención en los recursos naturales y las relaciones de poder económico.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9e7db53ac3952d6f",
+  "fuente_hash": "aba73f72b1170540",
   "origen": "chatgpt-web"
 }

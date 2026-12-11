@@ -4,41 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nacidos de la bruma (Trilogía Original Mistborn 1) (edición especial con cantos pintados): El Imperio Final (Campaña | Edición con cantos tintados) está orientado a lectores de fantasía interesados en comenzar una serie extensa. El título identifica esta novela como la entrega 1 de la trilogía original. Sus 680 páginas la alejan de las lecturas breves y autoconclusivas.",
+      "texto": "Encaja con lectores de fantasía y aventuras que quieren comenzar una trilogía de Brandon Sanderson, pues el título identifica esta novela como el n.º 1. Sus 680 páginas requieren una dedicación mayor que una lectura breve y se ajustan menos a quienes prefieren historias ajenas al género fantástico.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial de Brandon Sanderson. Publicada por Penguin Bolsillo, contiene 680 páginas en castellano. El título identifica la obra como el n.º 1 de la Trilogía Original Mistborn, por lo que corresponde a una entrega individual y no al conjunto completo.",
+      "texto": "Esta edición especial combina una cubierta rígida con cantos pintados, que decoran los bordes del bloque de páginas. Penguin Bolsillo publicó en noviembre de 2025 esta versión en castellano de 680 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
+        "formato_edicion",
         "editorial",
-        "edicion",
-        "numero_paginas",
+        "fecha_publicacion",
         "idioma",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de esta edición de 680 páginas de Brandon Sanderson. Los cantos pintados forman parte de su presentación física y la distinguen de una edición de bolsillo convencional. Para quien quiera conservar esta entrega por separado, permite tener el volumen inicial de la trilogía sin adquirir el conjunto completo.",
+      "texto": "La encuadernación en tapa dura proporciona protección exterior a una novela de 680 páginas, especialmente durante su conservación y relectura. Los cantos pintados distinguen el ejemplar como objeto de colección, mientras que su extensión favorece la lectura en casa frente al transporte frecuente.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "afines_catalogo"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pertenece a la misma trilogía y comparte autor con El Héroe de las Eras (Trilogía Original Mistborn: edición ilustrada 3): . (Nova). Para distinguir su posición dentro de la colección, el título identifica esta novela como el n.º 1, mientras que el otro volumen lleva el n.º 3 en su denominación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788418037290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bbbfa2723177409",
+  "fuente_hash": "8c118664dce7d20a",
   "origen": "chatgpt-web"
 }

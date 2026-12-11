@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Historia de un Tesoro, de Ángel R. Maldonado Núñez, encaja con quien busca ensayo en castellano con 260 páginas. No encaja con quien espera manual técnico o guía práctica, porque su encuadre es ensayístico.",
+      "texto": "La Historia de un Tesoro, de Ángel R. Maldonado Núñez, encaja con quien busca ensayo en castellano con una extensión media. No encaja con quien evita los textos de 260 páginas que mezclan ensayo, relatos y ciencia ficción según la editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en tapa blanda, con 260 páginas, por lo que resulta cómodo para lectura con anotaciones. En La Historia de un Tesoro ese formato facilita llevarlo y retomarlo por capítulos.",
+      "texto": "Solo está en tapa blanda, el formato de su edición de Lulu.com en castellano. Con 260 páginas, da para lectura seguida de ensayo, relatos y ciencia ficción sin resultar pesado y deja margen para anotaciones.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, ambos son ensayo pero uno se centra en diseño y el otro en la historia de un tesoro. Respecto a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, comparten la etiqueta de ensayo histórico y difieren en ámbito geográfico y objeto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419555601",
+        "isbn-9786073848442"
       ]
     }
   ],

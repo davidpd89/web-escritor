@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Astrosniks está orientado al público infantil y juvenil interesado en los cómics de humor y ciencia ficción. Sus 208 páginas ofrecen una lectura gráfica de Carlos Fresno, Luis Fresno y Jaume Ribera, distinta de una novela convencional en prosa o de un libro de divulgación científica.",
+      "texto": "Se dirige a lectores infantiles y juveniles que disfrutan del cómic de humor, las aventuras espaciales y los personajes extraterrestres, así como a adultos interesados en recuperar historietas de su infancia. Encaja menos con quienes buscan ciencia ficción centrada en cuestiones científicas o tecnológicas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Fuera Borda reúne 208 páginas y permite mantener el cómic en una colección física. El volumen impreso facilita compartir la lectura y volver a consultar sus páginas, sin utilizar dispositivos electrónicos.",
+      "texto": "La edición en tapa dura reúne 208 páginas de historietas restauradas con una nueva aplicación del color. La cubierta rígida facilita la conservación de un volumen que también incorpora material adicional sobre la trayectoria de sus personajes.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Benito boniato: Héroe del cómic comparte con Astrosniks la vinculación a Carlos y Luis Fresno y su orientación hacia el cómic, aunque se presenta bajo otro título y personaje. Doraemon nº 07/15: 7 (Manga Kodomo) ofrece otra referencia de lectura gráfica infantil, pero corresponde a un manga de Fujiko F. Fujio y a una serie diferente.",
+      "texto": "Astrosniks comparte autores con Benito boniato: Héroe del cómic, aunque incorpora la participación de Jaume Ribera y sitúa sus aventuras en escenarios extraterrestres. También presenta afinidad con Doraemon nº 07/15 (català): 7 (Manga Kodomo) por sus elementos de ciencia ficción, pero reúne historietas restauradas y material complementario en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9791388074158",
         "isbn-9791387689681",
-        "isbn-9791388102103",
-        "isbn-9791388102080"
+        "isbn-9791388074158",
+        "isbn-9791388102103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d44307201c0ed8dd",
+  "fuente_hash": "fb82ff301629c7bb",
   "origen": "chatgpt-web"
 }

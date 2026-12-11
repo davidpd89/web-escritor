@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en la filosofía del lenguaje y en los problemas que surgen al formular ideas mediante palabras. Su planteamiento conceptual lo distingue de una guía de comunicación cotidiana o de un manual de escritura.",
+      "texto": "Se dirige a lectores interesados en la filosofía del lenguaje y en cómo las palabras condicionan el razonamiento. Queda fuera de las lecturas orientadas al aprendizaje de idiomas o a la mejora de la expresión escrita.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,24 +12,37 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Cantos de sirena: Cómo el lenguaje nos crea trampas filosóficas está publicada por Editorial Rosamerón en castellano y tapa blanda. Consta de 304 páginas y tiene fecha de publicación del 23 de septiembre de 2026.",
+      "texto": "La edición de Editorial Rosamerón, publicada el 23 de septiembre de 2026, presenta en castellano el ensayo de Alejandro Villamor Iglesias sobre los problemas filosóficos que genera el lenguaje. Sus 304 páginas en tapa blanda permiten distinguirla, por extensión, de una introducción breve a esta materia. La encuadernación facilita el manejo del ejemplar durante una lectura de estudio que combine anotaciones, subrayados y relecturas.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "idioma",
         "numero_paginas",
-        "fecha_publicacion"
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta obra de 304 páginas. Permite conservar el texto en papel y consultar de nuevo los argumentos sobre lenguaje y filosofía, con una extensión propia de un ensayo desarrollado.",
+      "texto": "La tapa blanda permite trabajar sobre las 304 páginas del ensayo mediante subrayados y anotaciones. Es un formato adecuado para detenerse en los argumentos y recuperar pasajes durante la relectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, comparte con este libro el interés por las cuestiones filosóficas. La diferencia reside en el objeto de reflexión: el alma en el primero y los problemas que genera el lenguaje en el segundo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788424939397"
       ]
     }
   ],

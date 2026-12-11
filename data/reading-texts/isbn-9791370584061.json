@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mermaid prince 01 se dirige a lectores de cómic interesados en comenzar una obra de Tanaka Ogerutsu. El título identifica el volumen como el n.º 01, por lo que encaja con quien prefiere acceder a una serie desde su inicio y menos con quien busca una lectura independiente.",
+      "texto": "Encaja con lectores interesados en las historias románticas que incorporan elementos fantásticos y se desarrollan mediante narrativa gráfica. Se aleja de las preferencias de quienes buscan romances realistas o novelas de fantasía sin componente sentimental.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mermaid prince 01 está disponible en tapa blanda, en edición bunko de Panini Comics y con 210 páginas. La encuadernación flexible permite manejarlo durante la lectura y colocarlo junto a otros volúmenes de tamaño similar, mientras que su extensión facilita repartir la lectura en varias sesiones.",
+      "texto": "La edición en tapa blanda y formato Bunko contiene 210 páginas. Su encuadernación facilita llevar el cómic fuera de casa, mientras que su extensión permite distribuir la lectura entre varias sesiones sin depender de un dispositivo electrónico.",
+      "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El dios de la muerte no puede matar (BL) y Castillos en el mar, volumen 2 (Hachette COMICS - JUVENIL - Romantasy) la combinación de fantasía y romance. El primero plantea una relación amorosa vinculada a la muerte, mientras que el segundo presenta una orientación juvenil. Mermaid prince 01 se distingue por la autoría de Tanaka Ogerutsu.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388034633",
+        "isbn-9791387962470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6b1661f63db9e35",
+  "fuente_hash": "4213e7e78e21f49a",
   "origen": "chatgpt-web"
 }

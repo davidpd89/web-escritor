@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inteligencia artificial generativa (QUE SABEMOS DE?) está dirigido a quienes buscan una lectura de divulgación científica centrada en la inteligencia artificial generativa. Por su tema y clasificación, se diferencia de una novela de ciencia ficción y de un manual profesional orientado a ejercicios técnicos.",
+      "texto": "Inteligencia artificial generativa (QUE SABEMOS DE?) encaja con lectores interesados en comprender esta tecnología desde una perspectiva científica. Su orientación divulgativa responde a intereses distintos de los de quien busca exclusivamente una lectura de ficción.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,12 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Inteligencia artificial generativa (QUE SABEMOS DE?) se publica en tapa blanda, con 144 páginas, bajo el sello Los Libros de la Catarata. Esta edición permite consultar el contenido en papel y ofrece una extensión concreta para quien busca una obra de divulgación sobre inteligencia artificial generativa.",
+      "texto": "La tapa blanda ofrece una edición física de 144 páginas sobre inteligencia artificial generativa. Su extensión facilita alternar la lectura continuada con sesiones breves y permite subrayar conceptos para consultarlos posteriormente.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inteligencia artificial generativa (QUE SABEMOS DE?) y 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara) comparten una orientación hacia el conocimiento científico. El primero aborda la tecnología generativa; el segundo centra su atención en el cerebro humano y la vida cotidiana.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788400116699",
+        "isbn-9791388038129"
       ]
     }
   ],

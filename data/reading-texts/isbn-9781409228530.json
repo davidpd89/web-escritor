@@ -1,31 +1,46 @@
 {
   "id": "isbn-9781409228530",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano el ensayo Educación para la ciudadanía de Jose María García-Mauriño y quiere una lectura corta sobre la materia. No encaja si espera novela o relato, porque la editorial lo incluye en ensayo y consta de 104 páginas.",
+      "texto": "Encaja con lectores de Juvenil interesados en Política y actualidad que buscan un texto corto de 104 páginas sobre Educación para la ciudadanía, de Jose María García-Mauriño. No encaja con quien espera una novela o un tratado extenso, porque la edición es de Lulu Press en tapa blanda y se incluye en ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Educación para la ciudadanía reúne 104 páginas y resulta manejable para subrayar y llevar en la mochila. Al estar solo en Tapa blanda, es la opción para lectura, préstamo y trabajo con el texto en la edición de Lulu Press.",
+      "texto": "Está en Tapa blanda dentro de formatos_disponibles, con 104 páginas según la edición de Lulu Press. Ese soporte sirve para anotar y llevar a clase, al no haber otras opciones digitales o sonoras listadas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Construir un enemigo. Discursos e imaginarios sociales de legitimación de la violencia (Plural), que analiza discursos que legitiman violencia, Educación para la ciudadanía de Jose María García-Mauriño es un manual de 104 páginas centrado en ciudadanía. Con Consultoría Política. El marco jurídico de los procesos electorales en España (SIN COLECCION) comparte el ámbito de Política y actualidad, pero aquel trata procesos electorales y este es material de apoyo de Lulu Press.",
       "evidencias": [
         "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370384289",
+        "isbn-9788494417979"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "782bd65610c486ed",
+  "fuente_hash": "28f6698a32ce705d",
   "origen": "meta-web"
 }

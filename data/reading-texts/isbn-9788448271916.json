@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El narciso en su opinión, de Guillén de Castro, se dirige a lectores adultos interesados en textos teatrales. Su clasificación como teatro lo diferencia de la narrativa en prosa y de los estudios generales sobre arte, aunque también aparece relacionado con el ámbito artístico.",
+      "texto": "El narciso en su opinión encaja con lectores interesados en la literatura dramática y en la obra de Guillén de Castro. Su naturaleza teatral lo distingue de las lecturas destinadas a quienes prefieren la narración en prosa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,15 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El narciso en su opinión se publica en tapa blanda, con 128 páginas en castellano. La edición de Generalitat Valenciana ofrece un volumen físico de extensión reducida para la lectura y consulta del texto teatral de Guillén de Castro.",
+      "texto": "La edición en tapa blanda reúne 128 páginas en un volumen de extensión reducida. Este formato facilita el transporte y permite realizar anotaciones durante la lectura o el estudio de la obra teatral.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El narciso en su opinión comparte con 1936: 278 (Teatro) su pertenencia a la literatura dramática. Se diferencian en la autoría: Guillén de Castro firma individualmente su obra, mientras que el otro título reúne a varios dramaturgos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410060739"
       ]
     }
   ],

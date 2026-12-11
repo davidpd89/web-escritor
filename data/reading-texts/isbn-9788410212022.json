@@ -4,32 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en obras colectivas de poesía y relatos, con distintas firmas reunidas en un mismo volumen. Su composición se aleja de quienes buscan una novela de autor único y una historia continuada.",
+      "texto": "Se ajusta a lectores que alternan los poemas con la narrativa breve y disfrutan explorando distintas voces literarias dentro de un mismo volumen. Su combinación de géneros y su autoría colectiva encajan menos con quienes buscan una novela de argumento continuo o una obra dedicada exclusivamente a la producción de un escritor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Comienzos: Libro abierto reúne textos de poesía y relatos firmados por numerosos autores. La combinación de ambas formas literarias propone una lectura de piezas diferenciadas, en lugar de una única narración extensa.",
+      "texto": "Propone una lectura colectiva que combina poesía y relatos a lo largo de 170 páginas. La participación de numerosos autores permite acercarse a diferentes voces mediante piezas literarias breves, con una dinámica de lectura distinta a la de una novela desarrollada alrededor de una única trama.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Consentida Editorial presenta Comienzos: Libro abierto en tapa blanda, con 170 páginas en castellano. Esta extensión permite alternar la lectura de los distintos textos y regresar a piezas concretas dentro del volumen.",
+      "texto": "La edición en tapa blanda de 170 páginas ofrece un volumen manejable para alternar la lectura de poemas y relatos en distintos momentos del día. Su extensión facilita llevarlo fuera de casa y recuperar posteriormente aquellas piezas que el lector quiera releer.",
       "evidencias": [
-        "editorial",
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Almenara: Antología contemporánea de la poesía andaluza y marroquí: 2 (Colección Azul Poéticas) la reunión de diferentes autores en un mismo volumen. Mientras esa antología delimita su contenido mediante una tradición poética y geográfica concreta, Comienzos: Libro abierto combina poesía y relatos, ampliando la variedad de formas literarias que encuentra el lector.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410073951"
       ]
     }
   ],

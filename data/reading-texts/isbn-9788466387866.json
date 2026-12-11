@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juego de tronos (Canción de Hielo y Fuego 1) (edición especial con cantos pintados): Los libros que inspiraron la serie Juego de Tronos de HBO (Campaña | Edición con cantos tintados) se dirige a lectores adultos de fantasía y sagas extensas. El título lo identifica como el n.º 1 de Canción de Hielo y Fuego. Sus 800 páginas no responden a la búsqueda de una lectura breve o de una historia independiente.",
+      "texto": "Está dirigido a lectores de fantasía que disfrutan de las aventuras extensas y quieren comenzar una saga. Sus 800 páginas pueden resultar excesivas para quienes prefieren novelas breves o buscan una lectura independiente de una serie.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Juego de tronos se distingue por la tapa dura y los cantos pintados, además de su identificación con los libros que inspiraron la serie de HBO. Penguin Bolsillo la publicó el 20 de noviembre de 2025, con 800 páginas en castellano. El título la señala como el n.º 1 de Canción de Hielo y Fuego, frente al estuche que reúne varias entregas de la saga.",
+      "texto": "La edición especial de Penguin Bolsillo combina la encuadernación en tapa dura con los cantos pintados. Publicada en noviembre de 2025, reúne 800 páginas en castellano y el título lo identifica como el n.º 1 de Canción de Hielo y Fuego.",
       "evidencias": [
         "titulo",
         "editorial",
+        "formato_edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "edicion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de esta edición especial de Juego de tronos, con 800 páginas. Su encuadernación rígida y los cantos pintados están pensados para conservar el volumen como objeto físico. Por su extensión, ocupa más espacio que una lectura digital y resulta más adecuado para una biblioteca personal que para llevarlo a diario.",
+      "texto": "La tapa dura responde tanto al uso de lectura como al interés por conservar una edición decorada. Las 800 páginas hacen que el volumen resulte menos manejable durante los desplazamientos que una novela de menor extensión. Los cantos pintados aportan un elemento ornamental al ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y universo narrativo con El caballero de los Siete Reinos (Canción de Hielo y Fuego) (edición especial con cantos pintados) (Campaña | Edición con cantos tintados). Mientras este último reúne precuelas oficiales, el título del presente volumen lo identifica como el n.º 1 de la saga principal.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466392679",
+        "isbn-9788466396516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b75c1fe669d9c8c1",
+  "fuente_hash": "cf0a2bea3b2ef94d",
   "origen": "chatgpt-web"
 }

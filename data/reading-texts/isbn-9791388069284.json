@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientada a lectores de Secundaria interesados en la mitología griega, las aventuras y la reinterpretación de los clásicos. Su relación con la Cultura Clásica resulta especialmente pertinente para estudiantes de esa materia; no es una reproducción literal del poema de Homero.",
+      "texto": "La Odisea que Homero nunca escribió, de Socorro Natal Rego, encaja con alumnado de Secundaria y con quien disfruta de adaptaciones que trasladan el mito a la actualidad. Quien busque traducción literal de Homero o estudio filológico sin cambios de roles no encontrará aquí ese enfoque.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La Odisea que Homero nunca escribió traslada personajes y conflictos homéricos a un contexto contemporáneo, con una desaparición, intereses empresariales y dioses que intervienen en los asuntos humanos. Conserva la narración no lineal de la obra clásica, pero modifica identidades, funciones y acontecimientos para construir otra historia.",
+      "texto": "Propone una lectura de Aventuras y Narrativa juvenil que mantiene la estructura no lineal del poema y nombres de personajes, pero cambia roles e incorpora situaciones nuevas. Plantea a Odiseo como médico tras una misión en Lesbos, a los pretendientes como gestores de ferris y a Telémaco como Irene, con dioses del Olimpo activos bajo Zeus.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Everest se publica en tapa blanda, con 142 páginas en castellano. Su extensión permite trabajar la adaptación en sesiones de lectura escolares y volver a los episodios para compararlos con la tradición homérica.",
+      "texto": "En Tapa blanda, con 142 páginas, La Odisea que Homero nunca escribió se lee en pocas sesiones y cabe en la carpeta de clase. La edición de Editorial Everest en tapa blanda facilita anotar valores como amistad, lealtad o perdón que la autora destaca.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en tono juvenil con Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., aunque este último parte de un mundo inventado y no de Homero. Se diferencia de As the Gods will 1 (Shônen): Universo Manga, de Muneyuki Kaneshiro, Akeji Fujimura, que usa dioses desde el manga shônen y no desde la adaptación clásica para Secundaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781953540522",
+        "isbn-9788410305717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "248b613d591a3483",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

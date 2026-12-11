@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aventura de hugo en el camp de mestalla, de Varios autores, encaja con lectores que buscan una historia de aventuras de extensión corta. Sus 48 páginas y su título vinculado a un escenario concreto la distinguen de los ensayos históricos y las obras extensas de no ficción.",
+      "texto": "Está dirigido a pequeños lectores interesados en las aventuras relacionadas con el fútbol y sus estadios. Sus 48 páginas permiten plantear sesiones de lectura breves, frente a quienes prefieren novelas infantiles extensas o historias alejadas de los escenarios deportivos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La aventura de hugo en el camp de mestalla se presenta en tapa dura, con 48 páginas en castellano. Esta edición de Fans Legacy B V ofrece un libro físico breve, con cubiertas rígidas que facilitan su conservación y su uso como ejemplar de regalo.",
+      "texto": "La edición en tapa dura reúne 48 páginas en castellano. La cubierta rígida protege el interior durante las lecturas compartidas con adultos y las consultas repetidas, además de ofrecer una presentación física apropiada para regalar a un pequeño aficionado al fútbol.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La aventura de hugo en el camp de mestalla comparte público infantil y autoría colectiva con Atrápame si puedes (Libro interactivo). La primera sitúa su aventura en un recinto futbolístico, mientras que la segunda propone una participación activa mediante la búsqueda de pistas y la identificación de sospechosos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388220500"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ef17d8e867bfe69",
+  "fuente_hash": "3088cd9fa38ac78b",
   "origen": "chatgpt-web"
 }

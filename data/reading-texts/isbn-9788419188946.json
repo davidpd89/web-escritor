@@ -4,21 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientada a lectores adultos de narrativa contemporánea interesados en obras centradas en un personaje y su experiencia vital. La vida perra de Juanita Narboni (NARRATIVA), de Ángel Vázquez, tiene 272 páginas y se distancia de las lecturas que buscan una trama identificada expresamente como fantasía, romance o thriller.",
+      "texto": "Encaja con lectores de narrativa contemporánea en castellano que prefieren obras de extensión intermedia. Sus 272 páginas permiten distribuir la lectura en varias sesiones, frente a quienes buscan relatos breves para terminar de una sentada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y conservar físicamente las 272 páginas de La vida perra de Juanita Narboni (NARRATIVA). La versión Kindle ofrece el mismo título como alternativa digital para llevar la lectura en un dispositivo compatible, sin transportar el volumen de papel.",
+      "texto": "La tapa blanda ofrece una edición física de 272 páginas para leer en casa o incorporar a una biblioteca personal. La versión Kindle permite alternar la lectura entre dispositivos compatibles y ajustar el tamaño de la letra sin transportar el ejemplar impreso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida perra de Juanita Narboni (NARRATIVA) puede compararse con (A)típicas y (In) esperado (Colección Titania NOVELA) por su pertenencia a la narrativa contemporánea. La obra de Ángel Vázquez tiene autoría individual, a diferencia de (A)típicas, firmada por Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388058615"
       ]
     }
   ],

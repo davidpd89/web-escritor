@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Dónde está tu papá?: 0 (TRICERATOPS) se dirige al público infantil y plantea desde el título una pregunta relacionada con la figura paterna. Sus 36 páginas lo diferencian de los libros extensos destinados a lectores que buscan narraciones largas.",
+      "texto": "¿Dónde está tu papá?: 0 (TRICERATOPS) encaja con lectores de Infantil y juvenil que buscan un álbum sobre ausencia paterna en formato corto. Con 36 páginas en tapa dura, de Brenda Casiano, y encuadre en psicología y tiempo libre, no encaja si se espera aventura de dinosaurios larga o manual extenso.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¿Dónde está tu papá?: 0 (TRICERATOPS) se presenta en tapa dura, con 36 páginas en castellano. Su extensión permite organizar lecturas breves, mientras que la encuadernación rígida resulta práctica para conservar el ejemplar y manejarlo durante lecturas compartidas.",
+      "texto": "¿Dónde está tu papá?: 0 (TRICERATOPS) solo está en Tapa dura, con 36 páginas y edición de Editorial Rimpompante. Con esa extensión corta, la tapa dura protege el ejemplar en la mochila y en lecturas compartidas, y deja pasar página sin doblar ni marcar.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), ambos van a jóvenes lectores, pero aquel plantea casos para resolver y este de Brenda Casiano plantea pregunta familiar en 36 páginas. Frente a 25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas), de María Mañeru Cámara, comparte ocio y tiempo libre, pero aquel es recetario y este es álbum narrativo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419982919",
+        "isbn-9788466244671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3fc8fdc4f9427bf3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nueve novísimos poetas españoles (Contemporánea) está orientado a lectores adultos interesados en la poesía española y en obras que reúnen distintas voces literarias. Su naturaleza poética lo aleja de las novelas con una trama continua y de los relatos organizados alrededor de un único argumento.",
+      "texto": "Encaja con lectores interesados en la poesía española que prefieren explorar distintas voces literarias dentro de un mismo volumen. Su planteamiento colectivo responde menos a quienes buscan profundizar exclusivamente en la trayectoria de un poeta o prefieren una novela con argumento continuo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra propone una lectura de poesía española a través de una selección de autores, entre ellos Manuel Vázquez Montalbán, Pere Gimferrer y Ana María Moix. La pluralidad de firmas permite acercarse a diferentes voces poéticas dentro de un mismo volumen, en lugar de seguir la producción individual de un solo escritor.",
+      "texto": "Propone una lectura poética que permite alternar entre autores como Pere Gimferrer, Guillermo Carnero y Ana María Moix. La presencia de distintas firmas facilita una aproximación comparativa a la escritura poética española, tanto mediante una lectura consecutiva como mediante consultas individuales.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,19 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Austral Editorial ofrece Nueve novísimos poetas españoles (Contemporánea) en tapa blanda, con 320 páginas en castellano. El soporte impreso permite alternar entre los textos de los distintos autores y volver a poemas concretos sin necesidad de seguir una lectura lineal.",
+      "texto": "La edición en tapa blanda contiene 320 páginas en castellano. El soporte impreso permite marcar poemas, incorporar anotaciones y regresar a las composiciones de cada autor durante una lectura comparativa.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "autores"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Poesía completa, de Ana María Moix, comparte con este volumen el género poético y una de sus autoras. Mientras aquel título permite concentrarse en la producción individual de Ana María Moix, Nueve novísimos poetas españoles (Contemporánea) amplía la lectura a otras voces de la poesía española.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426425881"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "556ba251d79cb3e5",
+  "fuente_hash": "dfca5cae01a7a429",
   "origen": "chatgpt-web"
 }

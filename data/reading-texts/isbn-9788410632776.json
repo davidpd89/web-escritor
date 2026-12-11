@@ -1,29 +1,48 @@
 {
   "id": "isbn-9788410632776",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La expansión del cristianismo de los orígenes (Ágora) se dirige a lectores interesados en la historia del cristianismo y los estudios religiosos. Su planteamiento temático se aleja de la novela de aventuras y de las obras centradas en una trama de ficción.",
+      "texto": "Se dirige a lectores interesados en la historia de las religiones y la difusión del cristianismo primitivo. Su temática encaja menos con quienes buscan una lectura centrada en la práctica espiritual cotidiana.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La expansión del cristianismo de los orígenes (Ágora) está disponible en tapa blanda, con 256 páginas en castellano. Esta presentación permite consultar y señalar pasajes en papel, además de conservar el volumen junto a otras obras de estudio religioso.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El asunto central es la propagación del cristianismo durante sus primeras etapas. La obra reúne a varios autores en torno a una cuestión que vincula la historia con el estudio de la religión.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 256 páginas y permite alternar la lectura continuada con las consultas puntuales. La encuadernación flexible facilita su transporte y el manejo durante las sesiones de estudio.",
+      "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte temática histórica y religiosa con Asia Menor en tiempos de Pablo, Lucas y Juan: Aspectos sociales y económicos para la comprensión del Nuevo Testamento (Colección el Almendro). Mientras este último profundiza en las circunstancias sociales y económicas de un territorio concreto, La expansión del cristianismo de los orígenes (Ágora) sitúa la difusión de la religión en el centro de su estudio.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425455346"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77e38b2a36b93aec",
+  "fuente_hash": "448073a512d42c5b",
   "origen": "chatgpt-web"
 }

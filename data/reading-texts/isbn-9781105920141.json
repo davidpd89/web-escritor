@@ -1,32 +1,37 @@
 {
   "id": "isbn-9781105920141",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estructuras y Fundamentos de Datos. Guía de ejercicios prácticos es para quien estudia bases de la programación y necesita practicar con ejercicios, de la mano de Ernesto Alexander Calderon Peraza. No encaja con quien busca una novela o una introducción divulgativa sin ejercicios, porque la edición se centra en práctica.",
+      "texto": "Encaja con quien necesita una guía de ejercicios prácticos sobre Estructuras y Fundamentos de Datos y estudia con material en castellano. No encaja con quien busca narrativa o ensayo general, porque el libro está incluido en manuales y formación.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estructuras y Fundamentos de Datos. Guía de ejercicios prácticos se ofrece en Tapa blanda, con 105 páginas. Ese formato permite tenerlo abierto junto al teclado y anotar soluciones a mano.",
+      "texto": "Solo está en Tapa blanda, edición de Lulu.com para Estructuras y Fundamentos de Datos. Guía de ejercicios prácticos, de Ernesto Alexander Calderon Peraza. Con 105 páginas en castellano, se presta a tenerlo abierto al lado del ordenador, subrayar y hacer anotaciones en los ejercicios. En tapa blanda resulta más práctico que leer código en pantalla de móvil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bases de Datos y Lenguaje SQL. Guía de ejercicios en Oracle® Database comparte autor, Ernesto Alexander Calderon Peraza, y el mismo planteamiento de guía práctica, pero aplicado a SQL y Oracle. Estructuras y Fundamentos de Datos. Guía de ejercicios prácticos se centra en estructuras y fundamentos, por lo que uno complementa al otro según la materia.",
+      "texto": "Bases de Datos y Lenguaje SQL. Guía de ejercicios en Oracle® Database es del mismo autor, Ernesto Alexander Calderon Peraza, y mantiene el formato de guía de ejercicios. Se diferencia por centrarse en SQL y Oracle, mientras este título se centra en Estructuras y Fundamentos de Datos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781291005646"
@@ -35,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "562cf33a73776838",
+  "fuente_hash": "09f79da47382cc74",
   "origen": "meta-web"
 }

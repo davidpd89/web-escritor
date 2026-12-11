@@ -4,52 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en los relatos y la narrativa contemporánea de autoría colectiva. Sus 193 páginas reúnen aportaciones de distintos escritores, de modo que se diferencia de una novela extensa construida alrededor de una sola voz narrativa.",
+      "texto": "Encaja con lectores que disfrutan de los relatos y de las publicaciones que reúnen distintas voces literarias. Su carácter colectivo lo diferencia de las novelas centradas en una única historia y escritas por una sola persona.",
       "evidencias": [
         "categorias",
-        "autores",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Cudernos de medusa volumen III propone una lectura vinculada a los relatos y la narrativa contemporánea, con una autoría compartida entre diez nombres. El título identifica esta entrega como volumen III y sus 193 páginas permiten abordar un conjunto de textos de diferentes autores dentro de una misma publicación.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Amor de Madre Editoras está disponible en tapa blanda, con 193 páginas en castellano. Su extensión permite transportar el volumen y consultar sus textos en papel, manteniendo reunidas las aportaciones de los distintos autores.",
-      "evidencias": [
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Susana y los viejos (Compactos) y Amarilla (La Bella Varsovia) comparten con Cudernos de medusa volumen III la presencia de Marta Sanz en la autoría. La diferencia principal está en la composición: este volumen reúne textos de varios autores, mientras que los otros títulos aparecen vinculados individualmente a Marta Sanz.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura colectiva vinculada al relato, la narrativa contemporánea y el ensayo. Entre las firmas reunidas en el volumen figuran Alana Portero, Lucía Mbomio y Marta Sanz, por lo que la lectura permite acercarse a diferentes autorías dentro de una misma publicación.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Publicado en tapa blanda y en castellano, el volumen reúne 193 páginas de autoría colectiva. Su extensión y su adscripción al relato permiten alternar la lectura con otros libros o repartirla en sesiones independientes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "idioma",
+        "numero_paginas",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Susana y los viejos (Compactos) comparte con este volumen la firma de Marta Sanz. La diferencia está en la estructura y la autoría: aquella obra es una novela coral sobre las relaciones familiares y el deseo, mientras que este volumen reúne relatos de diferentes autores.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788433952011",
-        "isbn-9788433947727"
+        "isbn-9788433952011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10179bef297abc4e",
+  "fuente_hash": "d9bda12ceb77636c",
   "origen": "chatgpt-web"
 }

@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la arquitectura de Madrid durante el siglo XXI. Sus 400 páginas sitúan la obra en el ámbito de las publicaciones sobre arquitectura y diseño, por lo que responde a un interés documental o profesional más que a la búsqueda de ficción ambientada en la ciudad.",
+      "texto": "Está dirigido a lectores interesados en la arquitectura contemporánea de Madrid y en el diseño de su entorno construido. Su enfoque arquitectónico responde a una curiosidad distinta de la de quien busca una novela ambientada en la ciudad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Arquitectura de Madrid. Siglo XXI se presenta en tapa blanda, con 400 páginas en castellano publicadas por Ayuntamiento de Madrid. Es una edición física que permite consultar el volumen por partes, conservarlo en una biblioteca dedicada a la arquitectura o utilizarlo como referencia de lectura.",
+      "texto": "La edición en tapa blanda reúne 400 páginas dedicadas a la arquitectura madrileña contemporánea. Por su extensión, el ejemplar físico permite repartir la lectura en distintas sesiones, señalar pasajes de interés y conservarlo como material de consulta sobre la ciudad.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por manifestaciones de la cultura visual contemporánea. El libro de arquitectura delimita su atención al entorno construido de Madrid, mientras la obra fotográfica reúne imágenes vinculadas a la historia contemporánea.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],

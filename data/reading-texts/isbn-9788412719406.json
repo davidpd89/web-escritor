@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788412719406",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de romance que buscan una novela de 252 páginas en castellano publicada por Fabula Nova. No encaja con quien busca misterio, relato o narrativa contemporánea fuera del romance donde la incluye la editorial.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 252 páginas de Maldito Corazón resultan manejables para llevar y para anotar. En Kindle, el mismo texto de Francine L. Zapater se guarda entero en el móvil y permite ajustar letra para lectura nocturna.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante de romance con 9 de noviembre (Bestseller), de 【entity-Colleen Hoover¦canonical_name=Colleen Hoover】, aunque Maldito Corazón es de Francine L. Zapater y no una historia entre escritor y musa. Frente a 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, aquí la propuesta es novela en tapa blanda de 252 páginas, no un epistolario juvenil por días.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408312604",
+        "isbn-9788408328100"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "5a245c77e7551af8",
+  "origen": "meta-web"
+}

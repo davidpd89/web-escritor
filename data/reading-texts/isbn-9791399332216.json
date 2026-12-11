@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jubilado del amor se dirige a lectores interesados en el cómic y la novela gráfica en ediciones breves. Sus 60 páginas permiten abordar la obra en sesiones cortas, mientras que quienes buscan lecturas extensas encontrarán una propuesta de menor recorrido.",
+      "texto": "Jubilado del amor, de Alberto José Sobrino Romero, encaja con quien busca cómic y novela gráfica en formato corto. No encaja con quien espera una novela extensa o un ensayo, por su enfoque gráfico y su brevedad.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Jubilado del amor está disponible en tapa blanda, con 60 páginas en castellano. Esta edición de Ediciones Tal Cual permite conservar la obra en papel y manejarla sin el volumen de una publicación extensa.",
+      "texto": "Jubilado del amor, de Alberto José Sobrino Romero, está solo en Tapa blanda según formatos_disponibles, con edición de Ediciones Tal Cual en castellano y formato_edicion tapa-blanda. Consta de 60 páginas, un cuaderno corto que se lee en una sentada, se guarda en cualquier bolsillo y pesa poco para llevar. La tapa blanda lo hace práctico para prestar y releer sin cuidado de archivo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Jubilado del amor comparte su ámbito de cómic y novela gráfica con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). La diferencia identificable está en la autoría: Alberto José Sobrino Romero firma el primero, mientras que el segundo reúne a George Orwell, Jean-Christophe Derrien y Rémi Torregrossa.",
+      "texto": "Comparado con #drcl midnight children, vol.7, de 【entity-Sakamoto Shin'ichi¦canonical_name=Sakamoto Shin'ichi】, ambos son cómic y novela gráfica, pero uno es obra de autor español autoconclusiva y el otro es volumen 7 de una serie japonesa. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, comparte el medio del cómic y se diferencia porque uno es historieta actual y el otro es recorrido histórico de una revista.",
       "evidencias": [
         "titulo",
-        "categorias",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411615327"
+        "isbn-9791388495007",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1aafc9925adaf6cf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

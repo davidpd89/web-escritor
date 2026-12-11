@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La niña del sombrero azul (edición limitada) (Campaña Ahora por menos) se dirige a lectores adultos de novela histórica y narrativa contemporánea. Su extensión de 672 páginas la aleja de quienes buscan una lectura breve o un libro infantil.",
+      "texto": "Encaja con lectores de novela histórica interesados en las relaciones familiares y en la narrativa contemporánea. Sus 672 páginas requieren una disposición distinta a la de quienes buscan relatos breves o ficción de poca extensión.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Debolsillo publica esta edición limitada dentro de la campaña Ahora por menos. El volumen contiene 672 páginas en castellano y se identifica mediante el ISBN 9788466377256, que permite distinguirlo de otras ediciones de la misma obra.",
+      "texto": "Debolsillo publicó esta edición limitada de bolsillo en enero de 2025, dentro de la campaña Ahora por menos. El volumen contiene 672 páginas en castellano, está encuadernado en tapa blanda y se identifica mediante el ISBN 9788466377256.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
         "idioma",
+        "formato_edicion",
         "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de La niña del sombrero azul (edición limitada) (Campaña Ahora por menos). El volumen de bolsillo reúne 672 páginas y permite transportarlo sin la rigidez de una encuadernación en tapa dura, aunque su extensión añade peso al ejemplar.",
+      "texto": "La tapa blanda de bolsillo permite transportar una novela de 672 páginas en un formato compacto. Su encuadernación resulta práctica para quienes alternan la lectura en casa con los desplazamientos, aunque la extensión sigue siendo considerable.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas"
@@ -34,20 +36,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La niña del sombrero azul (Best Seller | Ficción) comparte obra y autoría con esta edición limitada de Ana Lena Rivera; la diferencia identificable está en la denominación editorial. Las herederas de la Singer (edición limitada) (Campaña | Ahora por menos) también pertenece a Ana Lena Rivera y comparte la identificación de edición limitada, pero corresponde a otro título.",
+      "texto": "Las herederas de la Singer (edición limitada) (Campaña | Ahora por menos) comparte autoría con esta novela y el interés por las relaciones familiares. En aquella obra, una máquina de coser y un secreto transmitido entre generaciones constituyen el núcleo de la historia.",
       "evidencias": [
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466379403",
         "isbn-9788466377249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89fc9dbaf8c6dd15",
+  "fuente_hash": "1cabb33fee349ee6",
   "origen": "chatgpt-web"
 }

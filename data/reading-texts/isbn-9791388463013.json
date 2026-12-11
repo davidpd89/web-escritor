@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la vida de Lord Byron, la poesía romántica y la historia literaria. Su atención a las relaciones personales, los conflictos biográficos y el análisis de la obra lo distingue de una antología de poemas o de una novela histórica.",
+      "texto": "Se dirige a lectores interesados en las biografías de escritores y en la influencia de las experiencias personales sobre la creación poética. Encaja menos con quienes buscan una antología de poemas, pues combina la reconstrucción de una trayectoria vital con el análisis de su producción literaria.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la trayectoria personal y literaria de George Gordon Byron desde una perspectiva biográfica y crítica. Examina la influencia de su formación, sus relaciones personales y el exilio sobre su producción poética. El estudio final sitúa al escritor dentro de la tradición literaria inglesa y su repercusión cultural europea.",
+      "evidencias": [
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Karl Elze examina la trayectoria de George Gordon Byron desde su infancia hasta su muerte, relacionando sus experiencias personales con su evolución literaria. El estudio aborda los viajes, el matrimonio, el exilio y obras como Don Juan, Manfred y Caín, y termina con una valoración de su influencia en la literatura inglesa y europea.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura contiene 408 páginas y permite conservar el volumen como obra de consulta literaria. Su extensión y la combinación de biografía y análisis poético favorecen una lectura por etapas, con posibilidad de regresar a los pasajes dedicados a cada obra.",
       "evidencias": [
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa dura, con 408 páginas en castellano publicadas por El Desvelo. El volumen físico reúne la narración biográfica y el ensayo crítico final, y permite consultar de nuevo los episodios vitales y los comentarios sobre las obras del poeta.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las experiencias personales con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop). Frente al planteamiento centrado en las enseñanzas vitales de ese título, Karl Elze reconstruye la trayectoria de otra persona y dedica parte del volumen al estudio de su producción poética.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],

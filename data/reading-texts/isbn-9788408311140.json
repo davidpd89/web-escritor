@@ -4,51 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de ser nosotros (edición especial) (Planeta) se dirige a lectores juveniles interesados en el romance y las relaciones personales dentro de la narrativa contemporánea. Su orientación romántica lo aleja de quienes buscan principalmente fantasía, aventuras o intriga.",
+      "texto": "Se dirige a lectores de narrativa romántica juvenil que disfrutan de las historias sentimentales contemporáneas. Su orientación hacia el romance responde a gustos distintos de los de quienes prefieren relatos centrados en el misterio o la aventura.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de El arte de ser nosotros (edición especial) (Planeta) está publicada por Editorial Planeta en castellano y tiene 576 páginas. Salió el 26 de noviembre de 2025 y se presenta en tapa dura, una característica que permite identificar esta versión editorial.",
+      "texto": "La edición especial de Editorial Planeta se presenta en tapa dura y contiene 576 páginas. Está publicada en castellano y se distingue por su encuadernación respecto a la edición de bolsillo de la misma novela.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
+        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción de compra de El arte de ser nosotros (edición especial) (Planeta) recogida en el catálogo. Su encuadernación rígida resulta práctica para conservar el ejemplar en una estantería y manipularlo durante sucesivas lecturas, aunque ocupa más espacio que una edición de bolsillo.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "idioma",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El arte de ser nosotros. Edición de bolsillo con cantos decorados (Colección Especial) comparte con este libro la obra de Inma Rubiales, pero se presenta como edición de bolsillo en lugar de tapa dura. Hasta que nos quedemos sin estrellas (edición especial) también pertenece a la bibliografía de Inma Rubiales, aunque es otra novela y su edición incorpora ilustraciones de Vero Navarro.",
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura protege las 576 páginas mediante cubiertas rígidas. Es una presentación pensada para conservar el ejemplar físico, incorporarlo a una colección personal o entregarlo como regalo.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de ser nosotros. Edición de bolsillo con cantos decorados (Colección Especial) contiene la misma novela de Inma Rubiales en otra presentación. La diferencia para el lector reside en el formato de bolsillo con cantos decorados frente a la encuadernación en tapa dura de esta edición especial.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "edicion"
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788408326830",
-        "isbn-9788408326632"
+        "isbn-9788408326830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c86c50679d0aa760",
+  "fuente_hash": "a247e273921df04f",
   "origen": "chatgpt-web"
 }

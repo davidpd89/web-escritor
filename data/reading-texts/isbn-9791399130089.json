@@ -4,51 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ladrón de gallinas está dirigido al público infantil y se presenta en un libro de cartón de 24 páginas. Por su extensión y soporte físico, permite compartir sesiones breves de lectura con niños. No responde a la búsqueda de una novela extensa destinada a lectores adultos.",
+      "texto": "Encaja con prelectores que disfrutan de álbumes sin texto o con poco texto para interpretar con imágenes. No encaja con quien busca novela infantil con capítulos, porque Ladrón de gallinas, de Béatrice Rodriguez, consta de 24 páginas en libro de cartón.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Ladrón de gallinas puede utilizarse en sesiones de lectura compartida, pasando sus páginas de cartón junto al niño. Sus 24 páginas permiten recorrer el libro de principio a fin en una actividad breve o detenerse en distintas páginas. El soporte de cartón facilita su manipulación durante la lectura.",
+      "texto": "Se utiliza mirando y contando la historia a partir de las ilustraciones, pasando páginas de cartón resistentes. Ladrón de gallinas, de Béatrice Rodriguez, editado por Libros del Zorro Rojo en libro de cartón, se presta a la lectura compartida y a volver atrás para seguir detalles.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ladrón de gallinas está disponible en tapa dura, con una presentación editorial descrita como libro de cartón. Sus 24 páginas ofrecen un objeto físico que puede manipularse durante la lectura compartida. Esta encuadernación resulta relevante cuando se busca un libro infantil para utilizar directamente con las manos.",
+      "texto": "En tapa dura de cartón aguanta el uso de manos pequeñas y la relectura frecuente. Entre los formatos disponibles figura Tapa dura y su edición es Libro de cartón · Libros del Zorro Rojo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ladrón de gallinas comparte su orientación infantil con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert. Mientras que el primero ofrece una lectura breve en cartón, el segundo aborda figuras femeninas que han tenido relevancia histórica desde la no ficción.",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, que repasa una revista, Ladrón de gallinas propone narración visual sin aparato histórico. 100 juegos divertidos - el fútbol, de BALLON, es libro de actividades con reglas, mientras este es álbum para interpretar.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "edicion",
-        "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788427215023"
+        "isbn-9788402425171",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e2873d7bb8830645",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

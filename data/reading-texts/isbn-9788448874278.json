@@ -4,20 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta caja de cuentos está dirigida al público infantil que disfruta de historias breves con animales como protagonistas. Incluye cinco relatos de la colección La ovejita que vino a cenar, por lo que responde a una lectura por cuentos independientes y no a la búsqueda de una novela extensa.",
+      "texto": "La colección se dirige a pequeños lectores que disfrutan de las aventuras de animales con personajes recurrentes y a familias que leen cuentos juntos. Su estructura de historias individuales permite retomar a los protagonistas en distintas sesiones, en lugar de seguir una única narración extensa.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Los cuentos se presentan en tapa blanda dentro de una caja de metal y suman 160 páginas. Esta presentación permite sacar únicamente el cuento que se vaya a leer y guardar después la colección completa en su recipiente, tanto para conservarla en casa como para regalarla.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mono que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) pertenece a la misma colección y comparte la autoría de Steve Smallman. Frente a ese título centrado en un cuento, esta caja reúne cinco historias con distintos animales y añade una presentación metálica para conservarlas juntas.",
+      "texto": "El mono que vino a cenar (La ovejita que vino a cenar) (Cuentos infantiles) comparte con esta colección los protagonistas animales y la participación de Steve Smallman. La caja reúne las aventuras iniciales de la serie, mientras que el cuento del mono introduce otro compañero y aborda el miedo mediante el encuentro con ese personaje.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788448874056"
@@ -26,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fedc2b6bae985e33",
+  "fuente_hash": "7a2581cd0bf45718",
   "origen": "chatgpt-web"
 }

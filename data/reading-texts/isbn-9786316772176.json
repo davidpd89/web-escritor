@@ -4,34 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en la espiritualidad, la pobreza y el desapego como cuestiones religiosas. Su carácter de traducción de un texto identificado como parte de una obra mayor lo diferencia de una novela y de una guía práctica de bienestar.",
+      "texto": "Se dirige a lectores interesados en la espiritualidad y en la reflexión sobre el desapego material. Su enfoque religioso lo distingue de los libros sobre gestión financiera o reducción de gastos domésticos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Yerrahi presenta en castellano La pobreza y el desapego (traducción): Libro 34 del Ihya `ulum ad-din, de Abu Hamid Muhammad Al-Gazzali. El título lo identifica como el libro 34 de la obra y el volumen consta de 224 páginas en tapa blanda, con fecha de publicación del 10 de octubre de 2026.",
+      "texto": "Editorial Yerrahi publicó esta traducción al castellano en octubre de 2026. La edición tiene 224 páginas y el título identifica la obra como el libro 34 del conjunto al que pertenece.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 224 páginas en castellano. Su presentación física permite marcar pasajes sobre la pobreza y el desapego y consultar de nuevo el contenido de este libro identificado en el título como el número 34 de la obra.",
+      "texto": "La traducción al castellano publicada por Editorial Yerrahi en tapa blanda tiene 224 páginas y permite alternar la lectura continuada con sesiones de reflexión sobre la pobreza y el desapego. El soporte impreso facilita subrayar conceptos, anotar interpretaciones personales y volver a pasajes concretos. Al corresponder al libro 34 de la obra, también permite incorporar un volumen independiente a una biblioteca dedicada al pensamiento religioso de Abu Hamid Muhammad Al-Gazzali.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "editorial",
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y orientación espiritual con El perjuicio de la ira, el rencor y la envidia (traducción): Libro 25 del Ihya ulum ad-din. La diferencia temática reside en que este último aborda determinadas emociones, mientras que el primero se ocupa de la pobreza y el desapego.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786316772060"
       ]
     }
   ],
