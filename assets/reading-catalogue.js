@@ -149,7 +149,6 @@ const readingOffers = (() => {
   // Filtros con varias opciones a la vez (OR dentro de cada uno, AND entre ellos), como casillas.
   // Solo filtros de fuente fiable (David, 08/11): temática, temporada y contenido eran reglas propias.
   const boxes = form ? [...form.querySelectorAll('input[data-facet]')] : [];
-  const priceChips = form ? [...form.querySelectorAll('[data-price-range]')] : [];
   const KNOWN_FACETS = ['grupo', 'genero', 'edad', 'formato'], pageFacets = new Set(boxes.map(b => b.dataset.facet));
   const FACETS = [...KNOWN_FACETS.filter(k => pageFacets.has(k) || !boxes.length), ...[...pageFacets].filter(k => !KNOWN_FACETS.includes(k))];
   // Formulario enviado sin JS o antes de cargar (?q=el+camino&…): se pasa al hash, que es lo que leen la hidratación y
@@ -464,8 +463,6 @@ const readingOffers = (() => {
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && f.value && !f.disabled).length + boxes.filter(b => b.checked).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
       root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (pages > 1 ? ' · página ' + shownPage + ' de ' + pages : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       renderActive(v); renderRelax(v, visible);
-      // Tramos: pulsado solo si los campos coinciden exactamente (edición a mano, reset, hash y atrás pasan por aquí).
-      for (const b of priceChips) b.setAttribute('aria-pressed', String((v.precio_min || '') === b.dataset.min && (v.precio_max || '') === b.dataset.max));
       if (save) { const hash = stateHash(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = location.pathname + location.search + (hash.size ? '#' + hash : ''); if (pushNext && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; }
       else if (!held && location.hash === restoredHash) {
         // #pagina fuera de rango: se corrige sin historial ni hashchange. Solo si el hash es el que se restauró: un
@@ -745,26 +742,6 @@ const readingOffers = (() => {
   if (root.dataset.catalogueMarket !== 'off') fetch('/assets/reading-market.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); renderMarket(); if (ready) restore(); } }).catch(() => { /* The static catalogue stays available. */ }); refresh();
   if (document.fonts) document.fonts.load('1em "CatalogueNovelty"').then(faces => { root.classList.add(faces.length ? 'catalogue-fonts-ready' : 'catalogue-fonts-failed'); }).catch(() => root.classList.add('catalogue-fonts-failed'));
   else root.classList.add('catalogue-fonts-failed');
-  if (form) {
-    // Tramos de precio: rellenan «Desde»/«Hasta». Pulsado antes de hidratar cuenta como lo tecleado mientras carga.
-    for (const chip of priceChips) chip.addEventListener('click', () => {
-      const on = chip.getAttribute('aria-pressed') !== 'true', set = (k, x) => { const f = form.querySelector('[data-filter="' + k + '"]'); if (f) f.value = x; };
-      set('precio_min', on ? chip.dataset.min : ''); set('precio_max', on ? chip.dataset.max : '');
-      if (ready) { currentPage = 1; apply(); } else { touched = true; priceChips.forEach(b => b.setAttribute('aria-pressed', String(b === chip && on))); }
-    });
-    // «Ocultar filtros» (escritorio): el botón va fuera del lateral, con los filtros activos a la vista; la preferencia
-    // se guarda en localStorage y en móvil (≤900 px) no se aplica: allí manda el botón «Filtros». Se monta antes de
-    // hidratar para que la preferencia se vea al cargar; pulsarlo no descarga el catálogo.
-    const layout = root.querySelector('.catalogue-layout'), sidebar = layout?.querySelector(':scope>.catalogue-sidebar'), countLine = layout?.querySelector('.catalogue-count-line');
-    if (sidebar && countLine) {
-      const KEY = 'catalogue-filters-hidden', toggle = document.createElement('button');
-      toggle.type = 'button'; toggle.className = 'catalogue-clear-link catalogue-filters-toggle'; sidebar.id ||= 'catalogue-sidebar'; toggle.setAttribute('aria-controls', sidebar.id);
-      const show = hidden => { layout.classList.toggle('is-filters-hidden', hidden); toggle.textContent = hidden ? 'Mostrar filtros' : 'Ocultar filtros'; toggle.setAttribute('aria-expanded', String(!hidden)); };
-      let stored = false; try { stored = localStorage.getItem(KEY) === '1'; } catch { /* sin almacenamiento */ }
-      show(stored); countLine.prepend(toggle);
-      toggle.addEventListener('click', () => { const hidden = !layout.classList.contains('is-filters-hidden'); show(hidden); try { if (hidden) localStorage.setItem(KEY, '1'); else localStorage.removeItem(KEY); } catch { /* sin almacenamiento */ } });
-    }
-  }
   if (!hydrated) {
     // Controles usables desde el principio: lo que el lector marque mientras carga se aplica al terminar.
     enableControls(true);
@@ -780,7 +757,6 @@ const readingOffers = (() => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
         // La caja «Ir a la página» estática navega por sí sola: si hidratara, el paginador nuevo borraría lo tecleado.
         if (event.target.closest?.('[data-catalogue-jump]')) return;
-        if (event.target.closest?.('.catalogue-filters-toggle')) return;
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();

@@ -361,32 +361,3 @@ html.v1 .reading-catalogue [data-catalogue-count]{font-weight:700;font-variant-n
 @media (max-width:600px){html.v1 .catalogue-hero{padding:.9rem 0 1rem;}html.v1 .catalogue-hero h1{margin:.2rem 0 .5rem;font-size:2rem;line-height:1.08;}html.v1 .catalogue-hero>p:last-child{font-size:.9rem;line-height:1.45;}html.v1 .catalogue-quiz{margin-block:.5rem;}html.v1 .quick-genres{flex-wrap:nowrap;overflow-x:auto;}html.v1 .quick-genres a{flex:none;white-space:nowrap;}}
 html.v1 #genre-start+p+.catalogue-author-books li{border-top-color:var(--catalogue-gold);}
 html.v1 .reading-catalogue .catalogue-author-books .genre-pick-why{font-style:italic;color:var(--catalogue-deep);}
-/* D1 (09/12): referencias Casa del Libro con nuestros colores. Cabeceras de faceta en caja, tarjeta compacta
-   (sinopsis a 3 líneas, sin celdas «Buscar», compra abajo), tramos de precio y «Ocultar filtros» en escritorio. */
-html.v1 .catalogue-facets{gap:.45rem;}
-html.v1 .catalogue-facet{border:1px solid var(--catalogue-rule);border-radius:6px;background:#fff;}
-html.v1 .catalogue-facet>summary{padding:0 .75rem;}
-html.v1 .catalogue-facet[open]>summary{border-bottom:1px solid var(--catalogue-rule);background:var(--catalogue-pale);}
-html.v1 .catalogue-facet>summary:focus-visible{outline:3px solid var(--catalogue-blue);outline-offset:-3px;}
-html.v1 .catalogue-facet__options{padding:.35rem .55rem .6rem;}
-html.v1 .catalogue-facet>.catalogue-facet__search,html.v1 .catalogue-facet>.catalogue-facet__more{margin-inline:.55rem;}
-html.v1 .catalogue-price-range{padding:.6rem .75rem .75rem;}
-html.v1 .catalogue-price-range .catalogue-facet__title{margin:0 0 .35rem;color:var(--catalogue-deep);font:700 .82rem/1.4 var(--font-ui);letter-spacing:.04em;text-transform:uppercase;}
-html.v1 .catalogue-price-range__quick{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .6rem;}
-html.v1 .reading-catalogue .catalogue-price-chip{min-height:32px;padding:.2rem .7rem;border:1px solid var(--catalogue-rule);border-radius:999px;background:#fff;color:var(--catalogue-deep);font:600 .8rem/1.3 var(--font-ui);letter-spacing:normal;text-transform:none;white-space:nowrap;}
-html.v1 .reading-catalogue .catalogue-price-chip:hover{border-color:var(--catalogue-blue);background:#eef3fa;color:var(--catalogue-deep);}
-html.v1 .reading-catalogue .catalogue-price-chip[aria-pressed="true"]{border-color:var(--catalogue-blue);background:var(--catalogue-blue);color:#fff;}
-html.v1 .catalogue-card__description{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;}
-@supports not ((-webkit-line-clamp:3) or (line-clamp:3)){html.v1 .catalogue-card__description{display:block;max-height:4.5em;}}
-html.v1 .catalogue-formats--card li:has(>.catalogue-format.is-missing){display:none;}
-html.v1 .catalogue-formats--card:not(:has(.catalogue-format:not(.is-missing))){display:none;}
-html.v1 .catalogue-card>div>.catalogue-formats--card{margin-top:auto;padding-top:.35rem;}
-html.v1 .catalogue-card>div>.catalogue-formats--card~.catalogue-card__ficha{margin-top:.35rem;}
-html.v1 .catalogue-card>div>.catalogue-formats--card:not(:has(.catalogue-format:not(.is-missing)))~.catalogue-card__ficha{margin-top:auto;}
-html.v1 .reading-catalogue .catalogue-filters-toggle{order:-1;}
-html.v1 .reading-catalogue .catalogue-filters-toggle[hidden]{display:none;}
-@media (max-width:900px){html.v1 .reading-catalogue .catalogue-filters-toggle{display:none;}}
-@media (min-width:901px){
-  html.v1 .catalogue-layout.is-filters-hidden{grid-template-columns:minmax(0,1fr);}
-  html.v1 .catalogue-layout.is-filters-hidden>.catalogue-sidebar{display:none;}
-}
