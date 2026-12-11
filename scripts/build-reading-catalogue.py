@@ -2461,6 +2461,10 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
+    # Segundo botón tras sinopsis y reseñas (Penguin y Casa del Libro repiten la compra al final del texto):
+    # quien termina de leer no tiene que volver arriba. Mismo destino y etiqueta que el principal.
+    if destination:
+        extra+=('<p class="catalogue-author-cta catalogue-buy-again"><a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a></p>')
     channel=genre_channel(cats)
     main+=extra+'</div></article>'+series_block(data,b)+related_books(data,b)+about_author(b)+genre_channel_cta(channel,'book')+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
