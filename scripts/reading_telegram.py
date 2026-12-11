@@ -673,6 +673,7 @@ def send_discord(
                     delay = max(1, math.ceil(float(response.json().get("retry_after", 900))))
                 except (ValueError, TypeError, AttributeError):
                     delay = 900
+                failure_reason("Discord", "webhook", 429, f"retry_after {delay}s")
                 return f"retry:{int(time.time()) + delay}", None
             failure_reason("Discord", "webhook", response.status_code, None)
             if 400 <= response.status_code < 500:
@@ -684,6 +685,7 @@ def send_discord(
             # Part of the message is already public: never resend the whole digest.
             failure_reason("Discord", "webhook", None, "partial digest before connection error")
             return "uncertain", first_id
+        failure_reason("Discord", "request", None, f"retry: {type(exc).__name__}")
         return f"retry:{int(time.time()) + CONNECTION_RETRY_DELAY}", None
     except (requests.RequestException, ValueError, AttributeError, TypeError) as exc:
         failure_reason("Discord", "request", None, type(exc).__name__)
@@ -763,11 +765,13 @@ def send(
                 delay = max(1, int(data.get("parameters", {}).get("retry_after", 900)))
             except (ValueError, TypeError, AttributeError):
                 delay = 900
+            failure_reason("Telegram", method, 429, f"retry_after {delay}s")
             return f"retry:{int(time.time()) + delay}", None
         failure_reason("Telegram", method, response.status_code, data.get("description"))
         if 400 <= response.status_code < 500 and data.get("ok") is False:
             return "rejected", None
-    except requests.ConnectionError:
+    except requests.ConnectionError as exc:
+        failure_reason("Telegram", "request", None, f"retry: {type(exc).__name__}")
         return f"retry:{int(time.time()) + CONNECTION_RETRY_DELAY}", None
     except (requests.RequestException, ValueError, AttributeError, TypeError) as exc:
         failure_reason("Telegram", "request", None, type(exc).__name__)
@@ -945,6 +949,9 @@ def run(
         db.execute(
             "CREATE TABLE IF NOT EXISTS deliveries (chat TEXT, asin TEXT, status TEXT, message_id INTEGER, PRIMARY KEY(chat, asin))"
         )
+        # Claims soltados sin enviar: el checkpoint los retira también del historial remoto (sin esto quedaban en
+        # 'sending' y el ciclo siguiente los marcaba 'uncertain': un mensaje que nunca salió y nunca saldría).
+        db.execute("CREATE TABLE IF NOT EXISTS released (chat TEXT, asin TEXT, PRIMARY KEY(chat, asin))")
         stale = False
         day = today.isoformat()
         prefix = member_key(day, "")
@@ -1028,6 +1035,7 @@ def run(
                     # The channel hit a rate limit earlier in this batch: release the claim
                     # (nothing was sent) so a later cycle sends it.
                     db.execute("DELETE FROM deliveries WHERE chat=? AND asin=?", key)
+                    db.execute("INSERT OR REPLACE INTO released VALUES (?, ?)", key)
                     db.commit()
                     continue
                 discord = channel.get("platform") == "discord"

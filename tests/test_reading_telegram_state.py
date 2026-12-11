@@ -287,5 +287,26 @@ class RemoteTelegramStateTests(unittest.TestCase):
         self.assertEqual(list(self.session.data["deliveries"].values()), ["uncertain"])
         sender.assert_not_called()
 
+    def test_claim_released_by_rate_limit_leaves_no_sending_row_and_is_sent_next_cycle(self):
+        """Run 48767419509: el límite de un canal soltaba el claim del resto del lote solo en local; el 'sending'
+        remoto lo convertía en 'uncertain:stale-claim' y el mensaje, que nunca salió, ya no salía."""
+        self.catalog["books"].append({"asin": "B0SECOND00", "release_date": "2026-11-01",
+                                      "title": "Second", "author": "Author"})
+        self.store.restore(self.db, self.catalog)
+        sender = Mock(return_value=("retry:9999999999", None))
+        with patch.dict("os.environ", {"TEST_TOKEN": "test"}), patch("reading_telegram.time.sleep"):
+            run(self.catalog, date(2026, 11, 1), self.db, True, sender=sender, checkpoint=self.store.checkpoint)
+        self.assertEqual(sender.call_count, 1)
+        self.assertEqual(sorted(v.split(":")[0] for v in self.session.data["deliveries"].values()), ["retry"])
+        restarted = GitHubState("owner/repo", "github", "private-stable-key-" * 3, session=self.session).load()
+        fresh = self.db.with_name("next-cycle.db")
+        restarted.restore(fresh, self.catalog)
+        sender = Mock(return_value=("sent", 5))
+        with patch.dict("os.environ", {"TEST_TOKEN": "test"}), patch("reading_telegram.time.sleep"):
+            results = run(self.catalog, date(2026, 11, 1), fresh, True, sender=sender, checkpoint=restarted.checkpoint)
+        self.assertNotIn("uncertain:stale-claim", [r["status"] for r in results])
+        self.assertEqual(sender.call_count, 1)  # el segundo libro sale; el primero espera su retry
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -124,6 +124,14 @@ class GitHubState:
                 "SELECT chat, asin, status FROM deliveries"
             ):
                 updated[self.key(chat, asin)] = status
+            # Claims soltados sin enviar (canal con límite): nada salió, así que el 'sending' remoto se retira.
+            # Solo si sigue en 'sending' y la fila local ya no existe; un estado final nunca se borra.
+            held = {self.key(c, a) for c, a, _ in db.execute("SELECT chat, asin, status FROM deliveries")}
+            has_table = db.execute("SELECT 1 FROM sqlite_master WHERE name='released'").fetchone()
+            for chat, asin in db.execute("SELECT chat, asin FROM released") if has_table else ():
+                key = self.key(chat, asin)
+                if key not in held and updated.get(key) == "sending":
+                    del updated[key]
         if updated == self.entries:
             return
         content = base64.b64encode(
