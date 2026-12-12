@@ -128,6 +128,38 @@ class RelatedBooksTest(unittest.TestCase):
         self.assertEqual(motivos.get('Romance 0'), 'Comparte «Romance»')
         self.assertNotIn('<a', ''.join(re.findall(r'catalogue-related__why">(.*?)</p>', html)))
 
+    def test_reciprocos_suben_entrantes_sin_dejar_huerfanos(self):
+        pool = builder.related_pool(self.data)
+        final = builder.related_reciprocal(self.data, pool)
+        base = pool['base']
+
+        def entrantes(listas):
+            n = {b['id']: 0 for b in self.books}
+            for picks in listas:
+                for c in picks:
+                    n[c['id']] += 1
+            return n
+        antes, despues = entrantes(base.values()), entrantes(p for p, _ in final.values())
+        for b in self.books:
+            picks = final[b['id']][0]
+            ids = [c['id'] for c in picks]
+            self.assertLessEqual(len(ids), builder.RELATED_LIMIT, b['id'])
+            self.assertEqual(len(ids), len(set(ids)), b['id'])
+            self.assertNotIn(b['id'], ids)
+            self.assertEqual(len(ids), len(base[b['id']]), 'los reciprocos sustituyen, no amplian ni vacian')
+        huerfanos = [i for i in antes if antes[i] > 0 and despues[i] == 0]
+        self.assertEqual(huerfanos, [], 'la reciprocidad no puede dejar un libro sin entrantes')
+        debiles = lambda n: sum(1 for v in n.values() if v <= 1)
+        self.assertLessEqual(debiles(despues), debiles(antes))
+
+    def test_reciprocidad_a_relaciona_b_entonces_b_relaciona_a(self):
+        pool = builder.related_pool(self.data)
+        final = builder.related_reciprocal(self.data, pool)
+        base = {i: {c['id'] for c in picks} for i, picks in pool['base'].items()}
+        nuevos = [(a, c['id']) for a, (picks, _) in final.items() for c in picks if c['id'] not in base[a]]
+        for a, b in nuevos:
+            self.assertIn(a, base[b], f'{a} recomienda a {b} sin que {b} lo recomiende')
+
 
 if __name__ == '__main__':
     unittest.main()
