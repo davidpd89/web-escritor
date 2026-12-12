@@ -84,6 +84,17 @@ class LectorUnicoTests(unittest.TestCase):
         self.assertTrue(all(sitemap_urls.CHILD_NAME.fullmatch(n) for n in partes))
         self.assertEqual(sum(len(v) for v in partes.values()), len(urls))
 
+    def test_lotes_de_a_lo_sumo_2000_y_el_indice_lleva_el_lastmod_real(self):
+        self.assertLessEqual(build_sitemap.MAX_URLS, 2000)
+        base = 'https://davidportodiaz.com/recomendaciones/libros/l-'
+        urls = {f'{base}{i}/': ('2026-12-10' if i == 4500 else '2026-11-01') for i in range(4500 + 1)}
+        partes = build_sitemap.split_groups(urls)
+        self.assertEqual(sorted(partes), ['sitemap-libros-l-2.xml', 'sitemap-libros-l-3.xml', 'sitemap-libros-l.xml'])
+        self.assertTrue(all(len(v) <= 2000 for v in partes.values()))
+        indice = build_sitemap.render_index(partes)
+        self.assertEqual(indice.count('<lastmod>2026-12-10</lastmod>'), 1)  # solo el hijo que tiene la fecha nueva
+        self.assertEqual(indice.count('<lastmod>2026-11-01</lastmod>'), 2)
+
     def test_ida_y_vuelta_generador_lector(self):
         urls = {f'https://davidportodiaz.com/recomendaciones/libros/{c}-{i}/': '2026-11-30'
                 for c in 'ab9' for i in range(4)}

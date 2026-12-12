@@ -46,7 +46,8 @@ def _publisher():
 DOMAIN = "https://davidportodiaz.com"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 # Well under the protocol limits (50,000 URLs, 50 MB per file): splitting is automatic, never an error.
-MAX_URLS = 40_000
+# Lotes de 2.000 URLs (decisión 12/12/2026: 1.000-2.000 por hijo); el índice lleva el lastmod más reciente de cada hijo.
+MAX_URLS = 2_000
 MAX_BYTES = 40 * 1024 * 1024
 CHILD_GLOB = "sitemap-*.xml"
 
