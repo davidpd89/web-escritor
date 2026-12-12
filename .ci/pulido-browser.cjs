@@ -15,6 +15,9 @@ const server=http.createServer((req,res)=>{
  if(stage==='01-antes' && rel==='assets/reading-catalogue.css'){
   res.writeHead(200,{'Content-Type':'text/css'});res.end(fs.readFileSync(path.join(root,'.local/pulido-antes.css')));return;
  }
+ if(stage==='04-antes' && rel==='assets/reading-catalogue.css'){
+  res.writeHead(200,{'Content-Type':'text/css'});res.end(fs.readFileSync(path.join(root,'.local/pulido-04-antes.css')));return;
+ }
  if(!path.extname(rel))rel=rel.replace(/\/$/,'')+'/index.html';
  for(const base of [preview,root,main]){
   const file=path.resolve(base,rel);
@@ -83,6 +86,42 @@ const results={stage,viewports:[],errors:[]};
      const row=metrics.caseCards.filter(c=>Math.abs(c.top-metrics.caseCards[0].top)<1);
      assert(Math.max(...row.map(c=>c.formatsTop))-Math.min(...row.map(c=>c.formatsTop))<1,'Pies no alineados');
     }
+   }
+   if(stage.startsWith('03-')){
+    await page.locator('[data-filter="q"]').fill('Pago');
+    await page.locator('.catalogue-chip').first().waitFor({state:'visible'});
+    const helpers=await import(require('node:url').pathToFileURL(path.join(root,'qa/lib/catalogue-panel.mjs')).href);
+    const box=page.locator('.catalogue-refine input[type="checkbox"]').first();
+    await helpers.revealFilter(page,'.catalogue-refine input[type="checkbox"]');
+    await box.check();await helpers.closeFilters(page);
+    const active=page.locator('[data-catalogue-view][aria-current="true"]');await active.focus();await page.keyboard.press('Tab');await page.keyboard.press('Shift+Tab');
+    metrics.colors=await page.evaluate(()=>{
+     const style=s=>{const e=document.querySelector(s);const c=getComputedStyle(e);return {color:c.color,background:c.backgroundColor,border:c.borderColor,outline:c.outlineColor,outlineWidth:c.outlineWidth,focusVisible:e.matches(':focus-visible')};};
+     return {active:style('[data-catalogue-view][aria-current="true"]'),chip:style('.catalogue-chip'),missing:style('.catalogue-format.is-missing strong'),checkbox:getComputedStyle(document.querySelector('.catalogue-refine input:checked')).accentColor};
+    });
+    const luminance=color=>{
+     const rgb=color.match(/[\d.]+/g).slice(0,3).map(Number).map(x=>{x/=255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4;});return rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722;
+    };
+    const ratio=(a,b)=>{const [lo,hi]=[luminance(a),luminance(b)].sort((a,b)=>a-b);return (hi+.05)/(lo+.05);};
+    metrics.contrast={active:ratio(metrics.colors.active.color,metrics.colors.active.background),chip:ratio(metrics.colors.chip.color,metrics.colors.chip.background),missing:ratio(metrics.colors.missing.color,'rgb(255,255,255)'),checkbox:ratio(metrics.colors.checkbox,'rgb(255,255,255)')};
+    if(stage.endsWith('despues')){
+     for(const [name,value] of Object.entries(metrics.contrast))assert(value>=4.5,`Contraste ${name}: ${value}`);
+     assert(metrics.colors.active.focusVisible);assert(parseFloat(metrics.colors.active.outlineWidth)>=2);
+     assert.equal(metrics.colors.active.outline,metrics.colors.checkbox,'Foco sin azul del sitio');
+    }
+    await page.screenshot({path:path.join(out,`interaccion-${width}.png`)});
+   }
+   if(stage.startsWith('04-')){
+    metrics.buttons=await page.locator('[data-title^="Cada noche te escribo"] .catalogue-card__actions a').evaluateAll(es=>es.map(e=>{const s=getComputedStyle(e);const r=e.getBoundingClientRect();return {text:e.textContent.trim(),height:r.height,radius:s.borderRadius,color:s.color,background:s.backgroundColor,border:s.borderColor,href:e.getAttribute('href'),rel:e.rel,target:e.target};}));
+    if(stage.endsWith('despues')){
+     for(const button of metrics.buttons){assert(button.height>=(width===390?44:40));assert.equal(button.radius,'6px');assert.equal(button.target,'_blank');}
+     assert(metrics.buttons[1].rel.includes('sponsored'));
+     const popupPromise=browser.waitForEvent('page');await page.locator('[data-title^="Cada noche te escribo"] .catalogue-card__ficha').click();
+     const popup=await popupPromise;await popup.waitForLoadState('domcontentloaded');assert(popup.url().includes('/recomendaciones/libros/cada-noche-te-escribo'));await popup.close();
+    }
+    const manifest=JSON.parse(fs.readFileSync(path.join(preview,'manifest.json')));
+    await page.goto('http://127.0.0.1:4177'+manifest.detail,{waitUntil:'networkidle'});
+    await page.screenshot({path:path.join(out,`ficha-${width}.png`)});
    }
    results.viewports.push({width,...metrics});await page.close();
   }
