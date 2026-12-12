@@ -46,9 +46,24 @@ const results={stage,viewports:[],errors:[]};
    await page.screenshot({path:path.join(out,`catalogo-${width}.png`)});
    const metrics=await page.evaluate(()=>({...window.__perf,overflow:document.documentElement.scrollWidth>innerWidth,h1:document.querySelector('h1')?.textContent,cards:document.querySelectorAll('[data-card="libro"]').length}));
    metrics.htmlBytes=(await response.body()).length;
+   metrics.seo=await page.evaluate(()=>({title:document.title,h1:document.querySelector('h1')?.textContent,description:document.querySelector('meta[name="description"]')?.content,canonical:document.querySelector('link[rel="canonical"]')?.href}));
+   if(stage.startsWith('02-')&&stage.endsWith('despues')){
+    metrics.toolbar=await page.evaluate(()=>{
+     const nav=document.querySelector('[data-catalogue-views]');const r=nav.getBoundingClientRect();const count=document.querySelector('[data-catalogue-count]').getBoundingClientRect();const sort=document.querySelector('.catalogue-sort').getBoundingClientRect();
+     return {inside:nav.parentElement.classList.contains('catalogue-results-head'),width:r.width,overflow:nav.scrollWidth-nav.clientWidth,top:r.top,countTop:count.top,sortTop:sort.top,heights:[...nav.children].map(a=>a.getBoundingClientRect().height),hrefs:[...nav.children].map(a=>a.getAttribute('href'))};
+    });
+    assert(metrics.toolbar.inside);assert(metrics.toolbar.overflow<2);assert(metrics.toolbar.heights.every(h=>h>=44));
+    if(width===1440)assert(Math.abs(metrics.toolbar.countTop-metrics.toolbar.sortTop)<20,'Orden fuera de la barra');
+   }
    assert.equal(metrics.overflow,false,`Desbordamiento a ${width}`);
    await page.goto('http://127.0.0.1:4177/casos/',{waitUntil:'networkidle'});
    const cards=page.locator('[data-card="libro"]');
+   if(stage.startsWith('02-')&&stage.endsWith('despues')){
+    for(const view of ['proximos','todos','novedades','publicados']){
+     const link=page.locator(`[data-catalogue-view="${view}"]`);await link.focus();await page.keyboard.press('Enter');
+     await page.waitForFunction(v=>document.querySelector(`[data-catalogue-view="${v}"]`)?.getAttribute('aria-current')==='true',view);
+    }
+   }
    for(const [name,title] of [['ultimo-pago','El Último Pago'],['cada-noche','Cada noche te escribo']]){
     await page.locator(`[data-card="libro"][data-title^="${title}"]`).screenshot({path:path.join(out,`${name}-${width}.png`)});
    }
