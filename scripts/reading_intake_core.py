@@ -136,13 +136,25 @@ def _drop_concatenated(name: str) -> str:
 
 # Autor corporativo con enumeración propia: «Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad» es una
 # entidad, no «Área de Gobierno de Urbanismo» + «Medio Ambiente y Movilidad». Entidad + «de» + lista que acaba en «y X».
+_ENTITY_HEAD = (r"(?:área|area|ministerio|consejería|consejeria|departamento|secretaría|secretaria|dirección general|"
+                r"concejalía|concejalia|delegación|delegacion|vicerrectorado|facultad)")
 _ENTITY_ENUMERATION = re.compile(
-    r"^(?:área|area|ministerio|consejería|consejeria|departamento|secretaría|secretaria|dirección general|"
-    r"concejalía|concejalia|delegación|delegacion|vicerrectorado|facultad)\s+de\s+[^,]+(?:,\s+[^,]+)*\s+y\s+[^,]+$",
-    re.IGNORECASE)
+    rf"^{_ENTITY_HEAD}\s+de\s+[^,]+(?:,\s+[^,]+)*\s+y\s+[^,]+$", re.IGNORECASE)
+# Enumeración cerrada por la institución matriz: sus comas son internas; las personas que siguen no.
+_ENTITY_WITH_PEOPLE = re.compile(
+    rf"^(?P<entity>{_ENTITY_HEAD}\s+de\s+[^,]+(?:,\s+[^,]+)*?\.\s+"
+    r"(?:ayuntamiento|gobierno|diputación|diputacion|universidad|cabildo|consejo|consell)\s+(?:de|del)\s+[^,]+)"
+    r"(?:,\s+(?P<people>.+))?$", re.IGNORECASE)
 
 
 def _split_pair(name: str, pattern: str) -> list[str]:
+    institution = _ENTITY_WITH_PEOPLE.fullmatch(name)
+    if institution:
+        # La conjunción se procesa antes que las comas: proteger aquí la entidad y dejar la cola para después.
+        if not pattern.startswith(r"\s*,"):
+            return [name]
+        people = institution['people']
+        return [institution['entity']] + (split_authors([people]) if people else [])
     # «Itziar Miranda y Jorge Miranda» son dos personas; «Santiago Ramón y Cajal» u
     # «Ortega y Gasset» (un apellido tras la conjunción) son un solo nombre.
     parts = re.split(pattern, name)
