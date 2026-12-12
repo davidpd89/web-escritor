@@ -1,5 +1,8 @@
 {
  "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions; main_rojo: último veredicto de cada workflow en main (ignorar = nombres). max_horas = horas sin correr o sin avanzar antes de avisar.",
+ "avisos": {
+  "recuperaciones": false
+ },
  "comprobaciones": [
   {
    "nombre": "tarea web-escritor-autorepair",
@@ -115,6 +118,8 @@
   },
   {
    "nombre": "main en rojo",
+   "avisar": false,
+   "_motivo": "Lo atienden los trabajadores; se conserva en registro y estado, sin aviso a David.",
    "main_rojo": true,
    "ventana": 200,
    "ignorar": []

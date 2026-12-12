@@ -16,7 +16,8 @@ no el código de salida:
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
   cayó así sin aviso. Credenciales: CLOUDFLARE_ANALYTICS_TOKEN o la sesión OAuth de wrangler (`wrangler login`).
 
-Avisa por ntfy solo al cambiar de estado (bien → mal, mal → bien) y repite cada `RECORDATORIO_H` mientras siga mal,
+Avisa por ntfy al caer y repite cada `RECORDATORIO_H` mientras siga mal; la configuración permite silenciar
+comprobaciones internas (`avisar: false`) y recuperaciones (`avisos.recuperaciones: false`), conservando el estado,
 para no acostumbrar a ignorarlo. Si existe `HEALTHCHECKS_PULSO_URL` hace ping al acabar: es el aviso externo de que el
 propio pulso (o el PC) dejó de correr. Lo lanza `night-autorepair.cmd` cada hora, aparte de la autorreparación.
 
@@ -348,7 +349,7 @@ def ntfy(titulo, texto, prioridad='high'):
         return False
 
 
-def decidir_avisos(resultados, estado, t):
+def decidir_avisos(resultados, estado, t, silenciosos=()):
     """Qué avisar: cambios de estado y recordatorios. Devuelve (caídos, recuperados, estado nuevo)."""
     caidos, recuperados, nuevo = [], [], {}
     for nombre, (bien, texto) in resultados.items():
@@ -359,12 +360,12 @@ def decidir_avisos(resultados, estado, t):
         e = {**prev, 'bien': bien, 'texto': texto}
         if not bien:
             ultimo = _fecha(prev.get('avisado'))
-            if prev.get('bien', True) or not ultimo or horas(ultimo, t) >= RECORDATORIO_H:
+            if nombre not in silenciosos and (prev.get('bien', True) or not ultimo or horas(ultimo, t) >= RECORDATORIO_H):
                 caidos.append((nombre, texto))
                 e['avisado'] = t.isoformat()
             e.setdefault('caido_desde', t.isoformat())
         else:
-            if prev.get('bien') is False:
+            if nombre not in silenciosos and prev.get('bien') is False:
                 recuperados.append((nombre, texto))
             e.pop('avisado', None); e.pop('caido_desde', None)
         nuevo[nombre] = e
@@ -415,10 +416,18 @@ def main(argv=None):
     mal = sum(1 for b, _ in resultados.values() if b is False)
     if a.sin_avisos:
         return int(bool(mal))
-    caidos, recuperados, nuevo = decidir_avisos(resultados, {k: v for k, v in estado.items() if k != '_logs'}, t)
+    silenciosos = {c['nombre'] for c in config['comprobaciones'] if c.get('avisar') is False}
+    caidos, recuperados, nuevo = decidir_avisos(
+        resultados, {k: v for k, v in estado.items() if k != '_logs'}, t, silenciosos)
     if caidos:
-        ntfy(f'Pulso: {len(caidos)} proceso(s) parados', '\n'.join(f'• {n}: {x}' for n, x in caidos))
-    if recuperados:
+        enviado = ntfy(f'Pulso: {len(caidos)} proceso(s) parados', '\n'.join(f'• {n}: {x}' for n, x in caidos))
+        if enviado is False:  # no dar por entregado un fallo de red: reintentar en la siguiente pasada
+            for nombre, _ in caidos:
+                if estado.get(nombre, {}).get('avisado'):
+                    nuevo[nombre]['avisado'] = estado[nombre]['avisado']
+                else:
+                    nuevo[nombre].pop('avisado', None)
+    if recuperados and config.get('avisos', {}).get('recuperaciones', True):
         ntfy('Pulso: recuperado', '\n'.join(f'• {n}: {x}' for n, x in recuperados), prioridad='default')
     ESTADO_DIR.mkdir(parents=True, exist_ok=True)
     tmp = ruta_estado.with_suffix('.tmp')
