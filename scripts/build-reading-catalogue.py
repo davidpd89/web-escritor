@@ -2446,22 +2446,23 @@ def isbn_facts_block(data, b):
     own = [x for x in (kind and 'formato: ' + kind.lower(), b.get('numero_paginas') and f"{b['numero_paginas']} páginas",
                        b.get('fecha_publicacion') and 'publicada el ' + fecha_es(b['fecha_publicacion'])) if x]
     if own:
-        facts.append('<p>Esta edición: ' + esc('; '.join(own)) + '.</p>')
+        who = ' de ' + ' y '.join(b['autores'][:2]) if b.get('autores') else ''
+        facts.append('<p>' + esc(display_title(b['titulo']) + who) + ', esta edición: ' + esc('; '.join(own)) + '.</p>')
     key = edition_key(b['titulo'])
     others = [x for x in same_author_books(data, b) if x['id'] != b['id'] and edition_key(x['titulo']) == key][:4]
     if others:
-        facts.append('<p>Otras ediciones de este título: ' + '; '.join(
+        facts.append('<p>' + esc(display_title(b['titulo'])) + ' también se publica en: ' + '; '.join(
             '<a href="' + url(x) + '">' + esc((x.get('edicion') or 'otra edición') + (f" ({x['anio_publicacion']})" if x.get('anio_publicacion') else '')) + '</a>' for x in others) + '.</p>')
     saga = book_saga(b, author_records())
     if saga:
         titles = [edition_key(t) for t in saga['libros']]
         if key in titles:
-            facts.append(f"<p>Orden de lectura: libro {titles.index(key) + 1} de {len(titles)} en la saga «{esc(saga['nombre'])}».</p>")
+            facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {titles.index(key) + 1} de {len(titles)} de la saga «{esc(saga['nombre'])}».</p>")
     pool = related_pool(data)
     if CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and b['id'] in pool['cats']:
         near = related_reciprocal(data, pool)[b['id']][0][:2]
         if len(near) == 2:
-            facts.append('<p>Parecidos: ' + ' y '.join('<a href="' + url(x) + '">' + esc(display_title(x['titulo'])) + '</a>' for x in near) + '.</p>')
+            facts.append('<p>Si te gusta ' + esc(display_title(b['titulo'])) + ', compara con ' + ' y '.join('<a href="' + url(x) + '">' + esc(display_title(x['titulo'])) + '</a>' for x in near) + '.</p>')
     return ('<section class="catalogue-own-text catalogue-isbn-facts"><h2>Esta edición en datos</h2>' + ''.join(facts) + '</section>') if len(facts) >= 2 else ''
 
 
