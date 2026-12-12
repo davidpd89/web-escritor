@@ -475,8 +475,8 @@ html.v1 .reading-catalogue .catalogue-results-controls .catalogue-sort select{wi
 html.v1 .reading-catalogue .catalogue-author-books .genre-pick-why{font-style:italic;color:var(--catalogue-deep);}
 
 @media(max-width:900px){
-  html.v1 .catalogue-results-head>.catalogue-views{order:0;flex-basis:100%;margin:0;}
-  html.v1 .catalogue-results-head>.catalogue-views a{flex:1;padding:.4rem .3rem;font-size:.75rem;}
+  html.v1 .catalogue-results-head>.catalogue-views{order:0;flex-basis:100%;flex-wrap:wrap;margin:0;}
+  html.v1 .catalogue-results-head>.catalogue-views a{flex:1 1 auto;min-width:0;padding:.4rem .3rem;font-size:.75rem;white-space:normal;text-align:center;}
   html.v1 .catalogue-layout .catalogue-results-head .catalogue-results-controls .catalogue-sort{display:block;}
 }
 @media(max-width:359px){html.v1 .catalogue-results-head>.catalogue-views{flex-wrap:wrap;}}
