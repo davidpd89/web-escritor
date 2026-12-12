@@ -1,0 +1,202 @@
+{
+  "groq_initial_403": {
+    "provider": "groq",
+    "started_utc": "2026-12-12T22:14:50.202307+00:00",
+    "requests_ok": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "useful_completion_tokens": 0,
+    "saved": 0,
+    "rejected": 0,
+    "http_429": 0,
+    "first_429": null,
+    "daily_429": null,
+    "token_usefulness": "completion_tokens de respuestas con al menos un bloque validado; no tokens de bloques aislados",
+    "status": "http_error",
+    "http_status": 403,
+    "ended_utc": "2026-12-12T22:16:37.380794+00:00"
+  },
+  "groq_413": {
+    "provider": "groq",
+    "started_utc": "2026-12-12T22:17:13.858365+00:00",
+    "requests_ok": 1,
+    "prompt_tokens": 6253,
+    "completion_tokens": 3015,
+    "total_tokens": 9268,
+    "useful_completion_tokens": 3015,
+    "saved": 0,
+    "rejected": 0,
+    "http_429": 0,
+    "first_429": null,
+    "daily_429": null,
+    "token_usefulness": "completion_tokens de respuestas con al menos un bloque validado; no tokens de bloques aislados",
+    "status": "http_error",
+    "last_headers": {
+      "x-ratelimit-limit-requests": "1000",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "999",
+      "x-ratelimit-remaining-tokens": "1541",
+      "x-ratelimit-reset-requests": "1m26.4s",
+      "x-ratelimit-reset-tokens": "48.442s"
+    },
+    "http_status": 413,
+    "error_flags": {
+      "cloudflare": false,
+      "blocked": false,
+      "invalid_key": false,
+      "access_denied": false
+    },
+    "ended_utc": "2026-12-12T22:19:09.932990+00:00"
+  },
+  "groq_daily": {
+    "provider": "groq",
+    "started_utc": "2026-12-12T22:20:57.998925+00:00",
+    "requests_ok": 89,
+    "prompt_tokens": 256240,
+    "completion_tokens": 57018,
+    "total_tokens": 313258,
+    "useful_completion_tokens": 46487,
+    "saved": 35,
+    "rejected": 0,
+    "http_429": 93,
+    "first_429": {
+      "utc": "2026-12-12T22:21:02.647641+00:00",
+      "headers": {
+        "retry-after": "7",
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "999",
+        "x-ratelimit-remaining-tokens": "5121",
+        "x-ratelimit-reset-requests": "1m26.4s",
+        "x-ratelimit-reset-tokens": "21.592s"
+      },
+      "daily": false,
+      "violations": [],
+      "wait_seconds": 7.0,
+      "requests_ok": 1,
+      "total_tokens": 3169,
+      "useful_completion_tokens": 844
+    },
+    "daily_429": {
+      "utc": "2026-12-12T22:44:16.921383+00:00",
+      "headers": {
+        "retry-after": "849",
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "911",
+        "x-ratelimit-remaining-tokens": "2970",
+        "x-ratelimit-reset-requests": "2h8m9.599s",
+        "x-ratelimit-reset-tokens": "37.725s"
+      },
+      "daily": true,
+      "violations": [],
+      "dimension": "TPD",
+      "limit": 200000,
+      "used": 196998,
+      "requested": 4965,
+      "wait_seconds": 849.0,
+      "requests_ok": 89,
+      "total_tokens": 313258,
+      "useful_completion_tokens": 46487
+    },
+    "token_usefulness": "completion_tokens de respuestas con al menos un bloque validado; no tokens de bloques aislados",
+    "status": "daily_429",
+    "last_headers": {
+      "x-ratelimit-limit-requests": "1000",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "911",
+      "x-ratelimit-remaining-tokens": "122",
+      "x-ratelimit-reset-requests": "2h8m9.599s",
+      "x-ratelimit-reset-tokens": "59.085s"
+    },
+    "last_429": {
+      "utc": "2026-12-12T22:44:08.689668+00:00",
+      "headers": {
+        "retry-after": "7",
+        "x-ratelimit-limit-requests": "1000",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "912",
+        "x-ratelimit-remaining-tokens": "3207",
+        "x-ratelimit-reset-requests": "2h6m43.2s",
+        "x-ratelimit-reset-tokens": "35.947s"
+      },
+      "daily": false,
+      "violations": [],
+      "wait_seconds": 7.0,
+      "requests_ok": 88,
+      "total_tokens": 309621,
+      "useful_completion_tokens": 46487
+    },
+    "ended_utc": "2026-12-12T22:44:16.933350+00:00"
+  },
+  "groq_validation": {
+    "files": 35,
+    "valid_blocks": 142,
+    "invalid_blocks": 0,
+    "complete": 34,
+    "partial": 1
+  },
+  "gemini_daily": {
+    "provider": "gemini",
+    "started_utc": "2026-12-12T22:15:21.012076+00:00",
+    "requests_ok": 21,
+    "prompt_tokens": 185642,
+    "completion_tokens": 24067,
+    "total_tokens": 237798,
+    "useful_completion_tokens": 20756,
+    "saved": 35,
+    "rejected": 0,
+    "http_429": 1,
+    "first_429": {
+      "utc": "2026-12-12T22:27:52.473729+00:00",
+      "headers": {},
+      "daily": true,
+      "violations": [
+        {
+          "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+          "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+          "quotaValue": "20"
+        }
+      ],
+      "wait_seconds": 34328.0,
+      "requests_ok": 21,
+      "total_tokens": 237798,
+      "useful_completion_tokens": 20756
+    },
+    "daily_429": {
+      "utc": "2026-12-12T22:27:52.473729+00:00",
+      "headers": {},
+      "daily": true,
+      "violations": [
+        {
+          "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+          "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+          "quotaValue": "20"
+        }
+      ],
+      "wait_seconds": 34328.0,
+      "requests_ok": 21,
+      "total_tokens": 237798,
+      "useful_completion_tokens": 20756
+    },
+    "token_usefulness": "completion_tokens de respuestas con al menos un bloque validado; no tokens de bloques aislados",
+    "status": "daily_429",
+    "last_headers": {},
+    "ended_utc": "2026-12-12T22:27:52.476721+00:00"
+  },
+  "gemini_validation": {
+    "files": 35,
+    "valid_blocks": 182,
+    "invalid_blocks": 0,
+    "complete": 35,
+    "partial": 0
+  },
+  "models": {
+    "groq": "openai/gpt-oss-120b",
+    "gemini": "gemini-flash-latest"
+  },
+  "groq_all_attempts_total_tokens": 322526,
+  "overlapping_book_ids_count": 0,
+  "distinct_saved_books": 70
+}
