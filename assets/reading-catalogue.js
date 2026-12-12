@@ -128,6 +128,8 @@ const readingOffers = (() => {
   if (!continuation.length && staticNav) { staticNav.hidden = true; staticNav.classList.remove('catalogue-pagination'); }
   const FACET_SEARCH_FROM = 8; // opciones a partir de las cuales el filtro lleva buscador propio
   const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
+  // Forma compacta: solo letras y cifras, sin tildes (J.K., J. K. y JK coinciden; O'Connor, O Connor y Jean-Paul también).
+  const compact = s => normalize(s).replace(/[^\p{L}\p{N}]+/gu, '');
   // Solo los ISBN-13 completos admiten separadores y prefijos de presentación.
   const searchQuery = s => {
     const candidate = s.trim().replace(/^ISBN(?:-13)?\s*:?\s*/i, '');
@@ -136,11 +138,12 @@ const readingOffers = (() => {
     return normalize(s).split(' ').map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
   };
   const form = root.querySelector('[data-catalogue-filters]');
-  let cards, searchIndex, originalOrder, hasDiscounts;
+  let cards, searchIndex, compactIndex, originalOrder, hasDiscounts;
   const indexCards = () => {
     cards = [...root.querySelectorAll('[data-catalogue-book]')];
     // Reuse full title, authors and ISBN. Support cached HTML with data-search.
     searchIndex = new Map(cards.map(card => [card, normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.isbn || card.querySelector('[data-isbn]')?.dataset.isbn || ''}`)]));
+    compactIndex = new Map([...searchIndex].map(([card, text]) => [card, compact(text)]));
     originalOrder = new Map(cards.map((card, i) => [card, i]));
     hasDiscounts = cards.some(card => card.dataset.formatDiscounts);
   };
@@ -309,12 +312,12 @@ const readingOffers = (() => {
 
   }
   let lastQuery = null, lastNormalized = [''];
-  const queryOf = v => { const q = v.q || ''; if (q !== lastQuery) { lastQuery = q; lastNormalized = searchQuery(q).split(' '); } return lastNormalized; };
+  const queryOf = v => { const q = v.q || ''; if (q !== lastQuery) { lastQuery = q; lastNormalized = searchQuery(q).split(' ').map(term => [term, compact(term)]); } return lastNormalized; };
   const boundsOf = card => { const m = memoFor(card); if (m.lower == null) { const published = card.dataset.published, month = card.dataset.publishedMonth, year = card.dataset.year; m.lower = published || (month ? month + '-01' : year ? year + '-01-01' : ''); m.upper = published || (month ? new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10) : year ? year + '-12-31' : ''); } return m; };
   const lowerOf = card => boundsOf(card).lower;
   const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
   // Condiciones que no son casillas: búsqueda, estado, extensión, fechas, nota, precio y descuento.
-  const baseMatch = (card, v) => queryOf(v).every(term => searchIndex.get(card).includes(term)) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  const baseMatch = (card, v) => queryOf(v).every(([term, flat]) => searchIndex.get(card).includes(term) || (flat && compactIndex.get(card).includes(flat))) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -362,13 +365,13 @@ const readingOffers = (() => {
         finder.addEventListener('keydown', e => { if (e.key === 'Enter') e.preventDefault(); });
         group.querySelector('.catalogue-facet__options').before(finder);
       }
-      const query = finder ? normalize(finder.value) : '';
+      const query = finder ? normalize(finder.value) : '', queryFlat = finder ? compact(finder.value) : '';
       const totals = totalsBy.get(k), counts = countsBy.get(k);
       for (const box of own) {
         const total = totals.has(box.value);
         const count = counts.get(box.value) || 0, label = box.closest('label');
         // Con un tipo de libro elegido solo quedan las opciones de ese tipo (Novela → sus géneros).
-        const hide = (!total || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query))) && !box.checked;
+        const hide = (!total || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
         if (label.hidden !== hide) label.hidden = hide;
         const badge = label.querySelector('[data-facet-count]'), text = '(' + count + ')';
         if (badge.textContent !== text) badge.textContent = text;

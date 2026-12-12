@@ -3498,6 +3498,7 @@ def first_sentence(text, limit=160):
 
 
 AUTHORS_ASSET_VERSION = '2'
+AUTHORS_JS_VERSION = '3'
 
 
 AUTHOR_TAG = 'davidporto-21'
@@ -3910,7 +3911,7 @@ def render_publishers_index(catalogue_publishers, books, template, data=None):
                                                   _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Editoriales del catálogo', '/recomendaciones/editoriales/')])]}
     page = render_detail_page(template, main, canonical, 'Editoriales de los libros recomendados | David Porto Díaz', summary, schema, None)
     page = page.replace('</head>', '<link rel="stylesheet" href="/assets/catalogue-authors.css?v=' + AUTHORS_ASSET_VERSION + '">\n</head>', 1)
-    return page.replace('</body>', '<script defer src="/assets/catalogue-authors.js?v=' + AUTHORS_ASSET_VERSION + '"></script>\n</body>', 1)
+    return page.replace('</body>', '<script defer src="/assets/catalogue-authors.js?v=' + AUTHORS_JS_VERSION + '"></script>\n</body>', 1)
 
 
 def registry_entries(books):
