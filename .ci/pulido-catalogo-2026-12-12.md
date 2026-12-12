@@ -30,6 +30,18 @@ Worktree propio: `C:/GIT/web-escritor/.worktrees/ia-pulido`, creado con el scrip
 
 ## Continuación
 
+## 3. Acentos interactivos
+
+- Se reutilizan `--color-accent` (#0075b8), `--color-accent-hover` (#004f73) y `--dp-sky` (#e3f1f6); separadores #e5e7eb. Selección, borde de chips/casillas, subrayados y foco azules; sin nuevos fondos grandes. Los textos «Buscar» recuperan contraste suficiente.
+- Navegador 1440/390 px: filtros reales y teclado; selección/chips 7,68:1, texto sin precio 7,44:1, casillas 4,96:1. Cero desbordamientos/errores JS. [Antes](pulido-capturas/03-antes/resultados.json) / [después](pulido-capturas/03-despues/resultados.json).
+- CSS 82 → 84 (83 fue versión local intermedia). PR sin abrir hasta fusionar las anteriores.
+
+## Consulta de afiliación (sin implementación)
+
+- Instant respondió inicialmente que el tag habitual serviría para Kindle Unlimited/Audible, pero en la segunda ronda retiró la confirmación de Audible y los importes: [respuesta corregida](pulido-gpt-fuentes-respuesta.txt).
+- Verificación directa de los enlaces oficiales facilitados: [promoción KU](https://afiliados.amazon.es/promotion/kindleunlimited) y [Audible](https://afiliados.amazon.es/promotion/audible) no exponen condiciones sin sesión; [tabla de recompensas](https://afiliados.amazon.es/help/operating/promotions?ld=AZXXSOADirect) devuelve «UK Bounties», incluso con ese parámetro. No valida las condiciones españolas ni los importes iniciales.
+- Conclusión comprobada: no hay evidencia suficiente para dar por válida una recompensa española con un enlace ordinario de libro. Compatibilidad del tag y plantillas promocionales de la cuenta pendientes de verificar dentro de Central de Afiliados España. No se implementa ni se promete comisión.
+
 Orden restante autorizado: 2 selector dentro de barra; 3 acentos interactivos; 4 botones; 5 carrusel solo en fichas; 6 ensayo medido de cargar más, conservar enlaces. Después 7 enlace a Autores filtrado, 8 decidir rama de wt-textos-meta sin borrar .local, 9 respuesta GPT sobre afiliación sin implementar.
 
 Consulta GPT Instant iniciada en puerto 9263: [conversación](https://chatgpt.com/c/6b1ceb05-17ec-83eb-a3f6-39ccbbdd091c), [respuesta](pulido-gpt-respuesta.txt). Afirmaciones de afiliación pendientes de verificación con fuentes oficiales; no se han usado para cambiar código.
