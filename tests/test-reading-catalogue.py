@@ -215,4 +215,10 @@ with tempfile.TemporaryDirectory() as tmp:
     html_separado = m.own_block_html(separados, live_afines)
     assert html_separado.count('<a ') == 2
     assert html_separado.index('afin-corto') < html_separado.index('afin-largo')
+    # Señales editoriales (SEO P1, 12/12): fecha real del precio, método y afiliación; sin fecha no se afirma ninguna.
+    assert m.fecha_es('2026-12-12') == '12 de diciembre de 2026' and m.fecha_es('basura') == ''
+    con_fecha = m.editorial_signals({'id': 'x', 'pvp_fecha_verificacion': '2026-10-21'})
+    assert '21 de octubre de 2026' in con_fecha and 'rel="sponsored"' in con_fecha and '#afiliacion' in con_fecha
+    sin_fecha = m.editorial_signals({'id': 'y'})
+    assert 'comprobado por última vez' not in sin_fecha and 'No mostramos precio actualizado' in sin_fecha
 print('PASS catálogo: validación, estados, duplicados, metadatos, afiliación y HTML estático.')
