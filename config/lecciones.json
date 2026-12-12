@@ -2,6 +2,13 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "meta-login-publico-sin-editor",
+      "clase": "sesion web no reconocida",
+      "invariante": "Una portada de Meta con acceso visible al login pero sin compositor se trata como falta de sesion aunque get_by_role no encuentre el acceso; conserva la pestana y no reinicia Edge por fallos del libro.",
+      "control": ["tests/test_meta_web.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "meta-trabajadores-comparten-control-no-estado",
       "clase": "concurrencia entre procesos",
       "invariante": "Cada trabajador de Meta guarda su estado; las opiniones se fusionan bajo bloqueo. Reinicio, reposo y watchdog respetan otros lotes activos. Un HTTP 429 fija una pausa global que no se acorta por otro trabajador ni provoca un reinicio por inactividad.",
