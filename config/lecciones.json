@@ -352,6 +352,13 @@
       "estado": "automatica"
     },
     {
+      "id": "autoria-institucional-con-comas-y-personas",
+      "clase": "normalizacion bibliografica",
+      "invariante": "Una enumeracion institucional cerrada por su organismo matriz conserva sus comas; los autores personales que siguen se separan sin absorberlos en la entidad ni romper apellidos invertidos.",
+      "control": ["tests/test_reading_author_split.py", "tests/test_reading_institution_authors_smoke.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "catalogo-cabecera-estructura-accesible",
       "clase": "interfaz compartida",
       "invariante": "Retirar rótulos visibles del catálogo conserva una jerarquía sin saltos y nombres accesibles de controles, en la primera página y en todas sus continuaciones.",

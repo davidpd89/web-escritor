@@ -15,6 +15,17 @@ from reading_intake_core import author_index, canonical_authors, split_authors  
 
 
 class AuthorSplitTest(unittest.TestCase):
+    def test_institution_with_commas_and_people(self):
+        entity = "Área de Gobierno de Urbanismo, Medio Ambiente, Movilidad. Ayuntamiento de Madrid."
+        people = ["Francisco Muñoz García", "Nuria Bautista Carrascosa", "Raquel Bravo Rubio", "Julián Briz Escribano"]
+        for institution in (entity, entity.replace(", Movilidad", " y Movilidad"),
+                            "Departamento de Cultura, Educación, Deportes. Gobierno de Navarra."):
+            for tail in ([], people, ["Ana Gil y Luis Paz"], ["García Márquez, Gabriel"]):
+                raw = ", ".join([institution] + tail)
+                expected = [institution] + (["Ana Gil", "Luis Paz"] if tail == ["Ana Gil y Luis Paz"] else tail)
+                self.assertEqual(split_authors([raw]), expected)
+                self.assertEqual(split_authors(expected), expected)
+
     def test_several_people_in_one_string(self):
         self.assertEqual(split_authors(["Cristian Morales / Javier González Alcázar"]), ["Cristian Morales", "Javier González Alcázar"])
         self.assertEqual(split_authors(["Itziar Miranda y Jorge Miranda"]), ["Itziar Miranda", "Jorge Miranda"])
