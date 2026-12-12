@@ -600,6 +600,42 @@ def published_books(data):
     return cached(data, 'published', lambda: [x for x in data['libros'] if x['estado'] == 'publicado'])
 
 
+HEADING_FORMATS = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'ebook': 'ebook', 'audiolibro': 'audiolibro'}
+
+
+def book_headings(data):
+    """{id: H1}. El título limpio de siempre; si otra ficha publicada lo comparte (ediciones, homónimos de otro autor),
+    se le añade lo que las distingue y solo lo que varía dentro del grupo: autor, editorial, formato y, si no
+    basta, el ISBN. El <title> y la meta ya eran únicos; el H1 repetía el título en 255 grupos (577 fichas)."""
+    def compute():
+        groups = {}
+        for x in published_books(data):
+            groups.setdefault(display_title(x['titulo']).casefold(), []).append(x)
+        out = {}
+        for group in groups.values():
+            if len(group) < 2:
+                continue
+            attrs = (lambda x: ', '.join(x['autores']),
+                     lambda x: x.get('editorial') or '',
+                     lambda x: HEADING_FORMATS.get(x.get('formato_edicion'), ''),
+                     lambda x: x.get('isbn13') or x['id'])
+            varying = [f for f in attrs if len({f(x) for x in group}) > 1]
+            labels = {}
+            for k in range(1, len(varying) + 1):
+                labels = {x['id']: ' · '.join([display_title(x['titulo'])] + [v for f in varying[:k] if (v := f(x))]) for x in group}
+                if len(set(labels.values())) == len(group):
+                    break
+            else:
+                labels = {x['id']: display_title(x['titulo']) + ' · ' + (x.get('isbn13') or x['id']) for x in group}
+            out.update(labels)
+        return out
+    return cached(data, 'book_headings', compute)
+
+
+def book_heading(data, b):
+    return book_headings(data).get(b['id']) or display_title(b['titulo'])
+
+
 def category_index(data):
     """Índice libro → categorías: el de main() si está activo para `data`; si no, uno nuevo para esta llamada.
 
@@ -2369,7 +2405,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(shown)+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):

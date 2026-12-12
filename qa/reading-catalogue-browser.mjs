@@ -248,7 +248,7 @@ try {
     const context = await browser.newContext({ viewport: { width: 390, height: 900 } });
     const page = await context.newPage();
     await page.goto(`${BASE}/recomendaciones/libros/coraline/`);
-    assert.equal(await page.locator('main h1').innerText(), 'Coraline');
+    assert.match(await page.locator('main h1').innerText(), /^Coraline( · .+)?$/); // homónimo: el H1 añade el autor
     await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     const coverLink = page.locator('.catalogue-cover-panel > a');
     assert.equal(await coverLink.getAttribute('href'), await page.locator('a[data-purchase-format="tapa-blanda"]').getAttribute('href'));
