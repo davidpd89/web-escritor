@@ -41,7 +41,7 @@ try {
     assert.deepEqual(dates, [...dates].sort(), 'del más cercano al más lejano');
     assert.match(page.url(), /estado=proximos/);
     // Avanzar: otra página, más lejana y con la URL al día.
-    const next = page.locator('[data-catalogue-pagination] button', {hasText: /Siguiente/});
+    const next = page.locator('[data-catalogue-pagination] a', {hasText: /Siguiente/});
     await next.click();
     await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '2');
     const second = await visible(page);
@@ -54,7 +54,7 @@ try {
     await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '2', null, {timeout: 60000});
     assert.deepEqual((await visible(page)).map(b => b.id), second.map(b => b.id), 'recargar enseña la misma página 2');
     // Última página: el resto, sin huecos.
-    const last = page.locator(`[data-catalogue-pagination] button[aria-label="Página ${pages}"]`);
+    const last = page.locator(`[data-catalogue-pagination] a[aria-label="Página ${pages}"]`);
     if (await last.count()) {
       await last.click();
       await page.waitForFunction(p => document.querySelector('.catalogue-pagination [aria-current="page"]')?.textContent === String(p), pages);

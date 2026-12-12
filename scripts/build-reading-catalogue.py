@@ -42,6 +42,7 @@ SITE = "https://davidportodiaz.com"
 COMMUNITIES = ROOT / "data" / "communities.json"
 
 
+@functools.lru_cache(maxsize=1)
 def catalogue_channels():
     """Canales oficiales compartidos con /comunidad/, sin duplicar invitaciones."""
     config = json.loads(COMMUNITIES.read_text(encoding='utf-8'))
@@ -2188,18 +2189,18 @@ def catalogue_pager(number, pages, base='/recomendaciones/'):
                       f'<span aria-current="page">{page}</span>' if page == number else
                       link(page, str(page), f' aria-label="Página {page}"')
                       for page in pager_window(number, pages))
-    prev = link(number - 1, '← Anterior', ' rel="prev"') if number > 1 else ''
-    nxt = link(number + 1, 'Siguiente →', ' rel="next"') if number < pages else ''
+    prev = link(number - 1, '← Anterior', ' rel="prev" class="catalogue-pagination__step"') if number > 1 else '<span class="catalogue-pagination__step" aria-disabled="true">← Anterior</span>'
+    nxt = link(number + 1, 'Siguiente →', ' rel="next" class="catalogue-pagination__step"') if number < pages else '<span class="catalogue-pagination__step" aria-disabled="true">Siguiente →</span>'
     jump = (f'<form class="catalogue-pagination__jump" data-catalogue-jump hidden><label>Ir a la página '
             f'<input type="number" name="pagina" min="1" max="{pages}" value="{number}" inputmode="numeric" required></label> '
-            '<button type="submit">Ir</button></form>')
+            f'<span>de {pages}</span><button type="submit" aria-label="Ir a la página indicada">→</button></form>')
     jumps = pager_jumps(number, pages)
     ranges = ('<span class="catalogue-pagination__ranges">Saltar a la página '
               + ' '.join(f'<a href="{catalogue_page_url(page, base)}" target="_self" aria-label="Página {page}">{page}</a>'
                          for page in jumps) + '</span>') if jumps else ''
     return (f'<nav class="catalogue-pagination catalogue-static-pagination" data-catalogue-static-pagination data-catalogue-page-count="{pages}" aria-label="Páginas del catálogo">'
             + prev + '<span class="catalogue-pagination__pages">' + numbers + '</span>' + nxt
-            + f'<span class="catalogue-pagination__position">Página {number} de {pages}</span>' + ranges + jump + '</nav>')
+            + f'<span class="catalogue-pagination__position sr-only">Página {number} de {pages}</span>' + ('<noscript>' + ranges + '</noscript>' if ranges else '') + jump + '</nav>')
 
 
 def hub_context(data, books):
@@ -2231,6 +2232,7 @@ def render_hub_pages(data, books, template):
 
 
 def render_hub(data, books, template, page_number=1, ctx=None):
+    template = template.replace('{{reading_channels}}', esc(json.dumps(catalogue_channels(), ensure_ascii=False)))
     ctx = ctx or hub_context(data, books)
     cards = []
     books, anchor, index, groups = ctx['books'], ctx['anchor'], ctx['index'], ctx['groups']
@@ -2495,6 +2497,7 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
 
 
 def render_detail_page(template,main,canonical,title,description,schema,b=None):
+    template = template.replace('{{reading_channels}}', esc(json.dumps(catalogue_channels(), ensure_ascii=False)))
     if len(title) > 75:
         title = title[:63].rsplit(' ', 1)[0] + ' · ' + hashlib.sha256(canonical.encode()).hexdigest()[:8]
     page=template.replace('{{catalogue}}','')

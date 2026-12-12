@@ -673,9 +673,14 @@ const readingOffers = (() => {
     }
     nav.replaceChildren(); nav.hidden = pages <= 1;
     const move = (label, page, disabled) => {
-      const button = document.createElement('button'); button.type = 'button';
-      button.textContent = label; button.disabled = disabled;
-      button.addEventListener('click', () => {
+      const button = document.createElement(disabled ? 'span' : 'a');
+      button.textContent = label;
+      if (/Anterior|Siguiente/.test(label)) button.className = 'catalogue-pagination__step';
+      if (disabled) button.setAttribute('aria-disabled', 'true');
+      else { const hash = stateHash(values()); if (page > 1) hash.set('pagina', String(page)); button.href = BASE + (hash.size ? '#' + hash : ''); }
+      button.addEventListener('click', event => {
+        if (disabled || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
         currentPage = page; pushNext = true; apply(); pushNext = false;
         const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
         heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'});
@@ -692,14 +697,14 @@ const readingOffers = (() => {
       if (page === at) number.setAttribute('aria-current', 'page');
       numbers.append(number); last = page;
     }
-    const position = document.createElement('span'); position.className = 'catalogue-pagination__position'; position.textContent = 'Página ' + at + ' de ' + pages;
-
+    const position = document.createElement('span'); position.className = 'catalogue-pagination__position sr-only'; position.textContent = 'Página ' + at + ' de ' + pages;
+    // Caja «Ir a la página»: con cientos de páginas no se imprimen todos los números.
     const jump = document.createElement('form'); jump.className = 'catalogue-pagination__jump';
     const label = document.createElement('label'); label.textContent = 'Ir a la página ';
     const input = document.createElement('input'); Object.assign(input, {type: 'number', min: 1, max: pages, value: at, required: true});
     input.inputMode = 'numeric'; label.append(input);
-    const go = document.createElement('button'); go.type = 'submit'; go.textContent = 'Ir';
-    jump.append(label, ' ', go);
+    const go = document.createElement('button'); go.type = 'submit'; go.textContent = '→'; go.setAttribute('aria-label', 'Ir a la página indicada');
+    jump.append(label, ' de ' + pages + ' ', go);
     jump.addEventListener('submit', event => {
       event.preventDefault();
       const raw = input.value.trim();
