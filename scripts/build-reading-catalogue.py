@@ -1721,22 +1721,36 @@ def amazon_format_search(b, f):
 AUDIBLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/membership/plus?actionCode=AMSTM1450129210001'
 
 
-def audible_trial(b, by_format):
-    """Enlace a la prueba de Audible solo si el audiolibro de este libro está comprobado (con precio), con la etiqueta
-    de sus enlaces de compra. Sin audiolibro o sin etiqueta no se ofrece: no se promete un audio que no existe."""
-    o = by_format.get('audiolibro')
-    if not o or not o.get('precio_centimos'):
-        return ''
-    tag = (parse_qs(urlparse(o.get('url') or '').query).get('tag') or [''])[0]
-    if not tag:
-        return ''
-    href = AUDIBLE_TRIAL + '&tag=' + quote_plus(tag)
-    return ('<p class="catalogue-formats__audible"><a href="' + esc(href) + '" target="_blank" '
-            'rel="sponsored nofollow noopener noreferrer" data-gc="audible-prueba-ficha">'
-            'Escúchalo con la prueba gratis de Audible<span class="sr-only"> (otra pestaña)</span></a></p>')
+# Prueba gratis de Kindle Unlimited (3 € por alta en la tabla de comisiones, 12/12/2026).
+KINDLE_UNLIMITED_TRIAL = 'https://www.amazon.es/kindleunlimited'
+TRIAL_NOTICE = ('Enlaces de afiliado: si te das de alta, Amazon nos paga una comisión sin coste extra para ti. '
+                'Son pruebas gratuitas que después se renuevan de pago hasta que las canceles.')
 
 
-def format_box(b, compact=False, anchor=None):
+def _trial_tag(o):
+    return (parse_qs(urlparse(o.get('url') or '').query).get('tag') or [''])[0]
+
+
+def trial_links(b, by_format):
+    """Enlaces secundarios, discretos, bajo los formatos: «Prueba Kindle Unlimited» solo si el libro tiene versión
+    Kindle y «Prueba Audible» solo si su audiolibro está comprobado (con precio). Llevan la etiqueta de afiliado de los
+    enlaces de compra del propio libro; sin etiqueta no se ofrece nada. El aviso dice que son pruebas que se renuevan."""
+    links = []
+    ebook, audio = by_format.get('ebook'), by_format.get('audiolibro')
+    if ebook and ebook.get('precio_centimos') and _trial_tag(ebook):
+        links.append(('kindle-unlimited-prueba-ficha', KINDLE_UNLIMITED_TRIAL + '?tag=' + quote_plus(_trial_tag(ebook)),
+                      'Prueba Kindle Unlimited'))
+    if audio and audio.get('precio_centimos') and _trial_tag(audio):
+        links.append(('audible-prueba-ficha', AUDIBLE_TRIAL + '&tag=' + quote_plus(_trial_tag(audio)), 'Prueba Audible'))
+    if not links:
+        return ''
+    anchors = ' · '.join('<a href="' + esc(href) + '" target="_blank" rel="sponsored nofollow noopener noreferrer" '
+                         'data-gc="' + gc + '">' + label + '<span class="sr-only"> (otra pestaña)</span></a>'
+                         for gc, href, label in links)
+    return '<p class="catalogue-formats__audible"><small>' + anchors + ' · ' + TRIAL_NOTICE + '</small></p>'
+
+
+def format_box(b, compact=False, anchor=None, trial=True):
     """Los cuatro formatos siempre en el mismo orden.
 
     Precio de Amazon cuando el barrido lo comprobó. El formato de esta edición (ISBN) existe siempre: sin precio
@@ -1766,8 +1780,8 @@ def format_box(b, compact=False, anchor=None):
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' en Amazon, sin precio comprobado (otra pestaña)', ', sin precio comprobado (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
     heading = '' if compact else '<h2>Formatos y precios en Amazon</h2>'
-    trial = '' if compact else audible_trial(b, by_format)
-    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial + '</section>'
+    trial_html = '' if compact or not trial else trial_links(b, by_format)
+    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + '</section>'
 
 
 MONTHS_ES = ('', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
@@ -2396,7 +2410,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     anchor=cached(data,'anchor',lambda:data_anchor(published_books(data)))
     offer=main_offer(b, anchor)
     buy_label=amazon_action_label(b)+buy_suffix(b, anchor)
-    buy=format_box(b, anchor=anchor)+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')
+    buy=format_box(b, anchor=anchor, trial=False)+(('<a class="catalogue-buy-link" href="'+esc(destination)+'" target="_blank" aria-label="'+esc(buy_label)+' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">'+esc(buy_label)+' <span aria-hidden="true">↗</span></a>') if destination else '')
+    buy+=trial_links(b, {o['formato']: o for o in purchase_formats(b)})  # bajo «Comprar»: no lo empuja fuera de la primera pantalla
     cover=image(b, sizes='(max-width: 700px) 32vw, 400px')
     amazon_href = amazon_destination(b)
     if amazon_href:
