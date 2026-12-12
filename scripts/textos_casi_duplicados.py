@@ -14,6 +14,7 @@ import glob
 import json
 import re
 import sys
+import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -68,6 +69,14 @@ def cargar_bloques(raiz=ROOT):
     return grupos
 
 
+def _acotar(ruta, *bases):
+    """Ruta de argv dentro de una base permitida (Sonar S8707: ruta de argv sin acotar)."""
+    real = Path(ruta).resolve()
+    if any(real.is_relative_to(Path(b).resolve()) for b in bases):
+        return real
+    raise SystemExit(f'textos_casi_duplicados: {ruta} fuera del repo y del directorio temporal')
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--umbral', type=float, default=0.5)
@@ -84,7 +93,7 @@ def main(argv=None):
         total += len(pares)
         print(f'{nombre}: {n} textos, {len(pares)} parejas >= {a.umbral}, {len(fichas)} fichas implicadas')
     if a.json:
-        Path(a.json).write_text(json.dumps(informe, ensure_ascii=False, indent=1), encoding='utf-8')
+        _acotar(a.json, ROOT, tempfile.gettempdir()).write_text(json.dumps(informe, ensure_ascii=False, indent=1), encoding='utf-8')
     return 1 if (a.estricto and total) else 0
 
 
