@@ -9,6 +9,13 @@
       "estado": "automatica"
     },
     {
+      "id": "textos-reencolado-valida-la-prosa-limpia",
+      "clase": "reintentos sin progreso",
+      "invariante": "La cola valida los bloques tras la misma limpieza segura que el guardado; una reparación completa elimina descartes previos aunque conserve el número de bloques, sin sustituir una ficha por una reparación peor.",
+      "control": ["tests/test_reading_texts_reencolado.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "meta-trabajadores-comparten-control-no-estado",
       "clase": "concurrencia entre procesos",
       "invariante": "Cada trabajador de Meta guarda su estado; las opiniones se fusionan bajo bloqueo. Reinicio, reposo y watchdog respetan otros lotes activos. Un HTTP 429 fija una pausa global que no se acorta por otro trabajador ni provoca un reinicio por inactividad.",
