@@ -23,3 +23,7 @@ Fecha de despliegue: la de fusión de la PR (anotarla aquí). Comparar en GSC, a
 ## Verificaciones
 - tests/test_reading_catalogue_geo.py (3 nuevos) y editorial_shouting, amazon_published_copy_smoke: verdes en local.
 - test_reading_card_contract (2) y test_reading_full_synopsis_taxonomy (1) fallan en local solo porque leen HTML generado que no está en git (ADR 0002); la CI de la PR los ejecuta con la generación.
+
+## Estado 11/12 12:55
+- PR #2108 fusionada el 11/12/2026 12:31 UTC (10 obligatorios verdes). Fecha base para medir en GSC: 11/12/2026 (comparar a 28 días).
+- Despliegue: «Generados en main» en curso y «Deploy Pages» pendiente; producción aún con la meta antigua (ficha de prueba tres-dias-y-tres-noches-9787525225712). Falta verificar que sale «… ISBN 9787525225712.».
