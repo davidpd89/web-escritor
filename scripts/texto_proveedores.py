@@ -102,8 +102,11 @@ def _openai_compat(url, clave, modelo, prompt, maximo, extra=None):
     cuerpo = {'model': modelo, 'messages': [{'role': 'user', 'content': prompt}], 'max_tokens': maximo, 'temperature': 0.4, **(extra or {})}
     d, cab = _post(url, cuerpo, {'Authorization': f'Bearer {clave}'})
     try:
-        return d['choices'][0]['message']['content'] or '', d.get('usage', {}), cab
-    except (KeyError, IndexError):
+        uso = d.get('usage') or {}
+        if not isinstance(uso, dict):
+            raise Fallo('uso inválido')
+        return d['choices'][0]['message']['content'] or '', uso, cab
+    except (KeyError, IndexError, TypeError, AttributeError):
         raise Fallo('respuesta sin contenido') from None
 
 
@@ -125,10 +128,15 @@ def gemini(env, prompt, maximo):
     d, cab = _post(f'https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent', cuerpo,
                    {'x-goog-api-key': env['GEMINI_API_KEY']})
     try:
-        texto = ''.join(p.get('text', '') for p in d['candidates'][0]['content']['parts'])
-    except (KeyError, IndexError):
+        parts = d['candidates'][0]['content']['parts']
+        if not isinstance(parts, list) or not all(isinstance(p, dict) for p in parts):
+            raise Fallo('partes inválidas')
+        texto = ''.join(p.get('text', '') for p in parts)
+    except (KeyError, IndexError, TypeError, AttributeError):
         raise Fallo('respuesta sin contenido') from None
-    u = d.get('usageMetadata', {})
+    u = d.get('usageMetadata') or {}
+    if not isinstance(u, dict):
+        raise Fallo('uso inválido')
     return texto, {'prompt_tokens': u.get('promptTokenCount'), 'completion_tokens': u.get('candidatesTokenCount')}, cab
 
 
@@ -143,6 +151,8 @@ def ollama(env, prompt, maximo):
     cuerpo = {'model': env.get('OLLAMA_MODEL', 'qwen3:4b'), 'prompt': prompt, 'stream': False, 'think': False,
               'options': {'num_predict': maximo, 'temperature': 0.4}}
     d, cab = _post(base + '/api/generate', cuerpo, {}, timeout=1800)
+    if not isinstance(d, dict):
+        raise Fallo('respuesta inválida')
     return d.get('response', ''), {'completion_tokens': d.get('eval_count'), 'eval_duration_ns': d.get('eval_duration')}, cab
 
 

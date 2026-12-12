@@ -158,6 +158,45 @@ def test_pausa_solo_usa_retryinfo_estructurado():
     assert tp._espera({}, json.dumps({'retryDelay': '200s'})) == 60
 
 
+@pytest.mark.parametrize('funcion,cuerpo,env', [
+    (tp.gemini, {'candidates': [{'content': {'parts': [None]}}]}, {'GEMINI_API_KEY': 'prueba'}),
+    (tp.ollama, None, {}),
+    (tp.groq, {'choices': [{'message': {'content': 'bien'}}], 'usage': ['inválido']}, {'GROQ_API_KEY': 'prueba'}),
+])
+def test_json_malformado_rota_al_siguiente(monkeypatch, tmp_path, funcion, cuerpo, env):
+    monkeypatch.setattr(tp, '_post', lambda *_a, **_kw: (cuerpo, {}))
+    monkeypatch.setattr(tp, 'PROVEEDORES', {'a': (funcion, ()), 'b': (lambda *_: ('bien', {}, {}), ())})
+    with closing(tp.abrir(tmp_path / 'cola.db')) as con:
+        tp.encolar(con, 'uno', 'consulta')
+        assert tp.procesar(con, env) == 1
+        assert con.execute('SELECT estado, proveedor FROM trabajos').fetchone() == ('hecho', 'b')
+
+
+def test_diagnostico_principal_conserva_http_sin_cuerpo(monkeypatch, capsys):
+    import io
+    import urllib.error
+    primary = mock.Mock()
+    primary.origen = 'groq-api'
+    fallback = mock.Mock()
+    fallback.origen = 'enrutador-api'
+    args = SimpleNamespace(send=primary, respaldo_send=fallback, port=0, wait_min=1)
+
+    def converse(*_a, send):
+        if send is primary:
+            try:
+                raise urllib.error.HTTPError('u', 413, 'SECRETO', {}, io.BytesIO(b'SECRETO'))
+            except urllib.error.HTTPError as exc:
+                raise RuntimeError('SECRETO') from exc
+        return []
+
+    monkeypatch.setattr(texts, 'converse', converse)
+    assert texts.consult_with_fallback([{'id': 'a'}], {}, args) == []
+    salida = capsys.readouterr().out
+    assert 'RuntimeError' in salida
+    assert 'HTTP 413' in salida
+    assert 'SECRETO' not in salida
+
+
 @pytest.mark.parametrize('falla,respaldo,esperado', [(False, True, 0), (True, False, 0), (True, True, 1)])
 def test_respaldo_solo_tras_fallo_y_si_esta_activado(monkeypatch, falla, respaldo, esperado):
     primary = mock.Mock()

@@ -882,10 +882,15 @@ def consult_with_fallback(payloads, state, args):
         if primary:
             return converse(payloads, state, args.port, args.wait_min, send=primary)
         return converse(payloads, state, args.port, args.wait_min)
-    except Exception:  # noqa: BLE001 - respaldo solo ante fallo, nunca ante rechazo del validador
+    except Exception as exc:  # noqa: BLE001 - respaldo solo ante fallo, nunca ante rechazo del validador
         fallback = getattr(args, 'respaldo_send', None)
         if fallback is None:
             raise
+        if type(exc).__name__ not in LOGIN_ERRORS | {'SinCupo', 'ChatGPTUnusualActivity', 'QuietHoursError'}:
+            causa = exc.__cause__ or exc
+            codigo = getattr(causa, 'code', None)
+            estado_http = f'; HTTP {codigo}' if isinstance(codigo, int) else ''
+            print(f'Fallo principal: {type(exc).__name__}; causa {type(causa).__name__}{estado_http}', flush=True)
         print('Proveedor principal falló; respaldo API con las mismas reservas', flush=True)
         args.origen_lote = fallback.origen
         # Conversación nueva: no mezcla respuestas parciales del proveedor fallido.
