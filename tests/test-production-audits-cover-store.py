@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 node = shutil.which("node")
 if node:
-    for script in ("qa/cover-store-view-test.mjs", "qa/cover-store-route-test.mjs"):
+    for script in ("qa/cover-store-view-test.mjs", "qa/cover-store-route-test.mjs", "qa/published-fingerprint-test.mjs"):
         done = subprocess.run([node, script], cwd=ROOT, capture_output=True, text=True)
         assert done.returncode == 0, done.stdout + done.stderr
 # Clase: la QA de navegador sobre el dist (portadas con URL del almacén) no depende de la red de Pages.

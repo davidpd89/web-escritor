@@ -2,6 +2,13 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "paridad-produccion-incluye-huellas-transitivas",
+      "clase": "auditorias de produccion",
+      "invariante": "La vista publicada aplica las huellas transitivas de CSS y JS despues de reescribir portadas, igual que el dist (ADR 0006); no compara las versiones numericas del fuente con las huellas de produccion.",
+      "control": ["qa/published-fingerprint-test.mjs", "tests/test-production-audits-cover-store.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "catalogo-controles-y-contratos-compartidos",
       "clase": "interfaz compartida",
       "invariante": "Al cambiar controles del panel, los contratos localizan el envío por su formulario y función, prueban marcar, desmarcar y restaurar enlaces antiguos mediante el control nuevo; no dependen del rótulo antiguo ni asignan value a una casilla sin marcarla.",
