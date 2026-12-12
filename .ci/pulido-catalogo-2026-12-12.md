@@ -38,6 +38,14 @@ Worktree propio: `C:/GIT/web-escritor/.worktrees/ia-pulido`, creado con el scrip
 
 ## Consulta de afiliación (sin implementación)
 
+## 4. Botones
+
+- «Ver ficha» contorneado azul; compra con fondo azul oscuro del sitio. Radio 6 px, altura comprobada 40 px escritorio y 44 px móvil. El botón de compra de la ficha usa también azul.
+- [Antes](pulido-capturas/04-antes/resultados.json) / [después](pulido-capturas/04-despues/resultados.json): Edge 1440/390 px, dimensiones/colores medidos; clic real en «Ver ficha» abre la ficha correcta en otra pestaña. URL Amazon, tag y `rel="sponsored nofollow noopener noreferrer"` idénticos al antes. Cero errores JS/desbordamientos. Capturas de ficha incluidas.
+- CSS 84 → 85, hashes actualizados. PR local pendiente de turno.
+
+## 9. Consulta de afiliación (sin implementación)
+
 - Instant respondió inicialmente que el tag habitual serviría para Kindle Unlimited/Audible, pero en la segunda ronda retiró la confirmación de Audible y los importes: [respuesta corregida](pulido-gpt-fuentes-respuesta.txt).
 - Verificación directa de los enlaces oficiales facilitados: [promoción KU](https://afiliados.amazon.es/promotion/kindleunlimited) y [Audible](https://afiliados.amazon.es/promotion/audible) no exponen condiciones sin sesión; [tabla de recompensas](https://afiliados.amazon.es/help/operating/promotions?ld=AZXXSOADirect) devuelve «UK Bounties», incluso con ese parámetro. No valida las condiciones españolas ni los importes iniciales.
 - Conclusión comprobada: no hay evidencia suficiente para dar por válida una recompensa española con un enlace ordinario de libro. Compatibilidad del tag y plantillas promocionales de la cuenta pendientes de verificar dentro de Central de Afiliados España. No se implementa ni se promete comisión.

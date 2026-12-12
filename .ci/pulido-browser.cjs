@@ -15,6 +15,9 @@ const server=http.createServer((req,res)=>{
  if(stage==='01-antes' && rel==='assets/reading-catalogue.css'){
   res.writeHead(200,{'Content-Type':'text/css'});res.end(fs.readFileSync(path.join(root,'.local/pulido-antes.css')));return;
  }
+ if(stage==='04-antes' && rel==='assets/reading-catalogue.css'){
+  res.writeHead(200,{'Content-Type':'text/css'});res.end(fs.readFileSync(path.join(root,'.local/pulido-04-antes.css')));return;
+ }
  if(!path.extname(rel))rel=rel.replace(/\/$/,'')+'/index.html';
  for(const base of [preview,root,main]){
   const file=path.resolve(base,rel);
@@ -107,6 +110,18 @@ const results={stage,viewports:[],errors:[]};
      assert.equal(metrics.colors.active.outline,metrics.colors.checkbox,'Foco sin azul del sitio');
     }
     await page.screenshot({path:path.join(out,`interaccion-${width}.png`)});
+   }
+   if(stage.startsWith('04-')){
+    metrics.buttons=await page.locator('[data-title^="Cada noche te escribo"] .catalogue-card__actions a').evaluateAll(es=>es.map(e=>{const s=getComputedStyle(e);const r=e.getBoundingClientRect();return {text:e.textContent.trim(),height:r.height,radius:s.borderRadius,color:s.color,background:s.backgroundColor,border:s.borderColor,href:e.getAttribute('href'),rel:e.rel,target:e.target};}));
+    if(stage.endsWith('despues')){
+     for(const button of metrics.buttons){assert(button.height>=(width===390?44:40));assert.equal(button.radius,'6px');assert.equal(button.target,'_blank');}
+     assert(metrics.buttons[1].rel.includes('sponsored'));
+     const popupPromise=browser.waitForEvent('page');await page.locator('[data-title^="Cada noche te escribo"] .catalogue-card__ficha').click();
+     const popup=await popupPromise;await popup.waitForLoadState('domcontentloaded');assert(popup.url().includes('/recomendaciones/libros/cada-noche-te-escribo'));await popup.close();
+    }
+    const manifest=JSON.parse(fs.readFileSync(path.join(preview,'manifest.json')));
+    await page.goto('http://127.0.0.1:4177'+manifest.detail,{waitUntil:'networkidle'});
+    await page.screenshot({path:path.join(out,`ficha-${width}.png`)});
    }
    results.viewports.push({width,...metrics});await page.close();
   }
