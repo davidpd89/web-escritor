@@ -2422,6 +2422,48 @@ def editorial_signals(b=None, selected=None):
             f'<p>Los enlaces de compra son de afiliado (<code>rel="sponsored"</code>): si compras, Amazon nos paga una comisión sin coste extra para ti. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>'
             '</details>')
 
+PILOT_LIMIT = 1500  # piloto SEO P0 (12/12): las fichas con menos texto propio; el resto queda igual
+
+
+def pilot_ids(data):
+    """Fichas del piloto: publicadas, sin textos propios y con la sinopsis más corta (límite fijo, orden estable)."""
+    def pick():
+        pool = [x for x in published_books(data) if x['id'] not in OWN_TEXTS]
+        pool.sort(key=lambda x: (len(x.get('sinopsis_completa') or x.get('descripcion_breve') or ''), x['id']))
+        return {x['id'] for x in pool[:PILOT_LIMIT]}
+    return cached(data, 'pilot_ids', pick) if catalogue_cache(data) is not None else pick()
+
+
+def isbn_facts_block(data, b):
+    """«Esta edición en datos» (piloto): solo hechos que ya constan en la ficha, sin reformular la sinopsis.
+
+    Formato, páginas y fecha; otras ediciones del mismo título; lugar en la saga y en su orden de lectura; dos libros
+    parecidos con el motivo que ya usa el carrusel. Cada frase se omite si falta su dato; sin dos datos no hay bloque."""
+    if b['id'] not in pilot_ids(data):
+        return ''
+    facts = []
+    kind = (b.get('edicion') or '').split(' · ')[0]
+    own = [x for x in (kind and 'formato: ' + kind.lower(), b.get('numero_paginas') and f"{b['numero_paginas']} páginas",
+                       b.get('fecha_publicacion') and 'publicada el ' + fecha_es(b['fecha_publicacion'])) if x]
+    if own:
+        facts.append('<p>Esta edición: ' + esc('; '.join(own)) + '.</p>')
+    key = edition_key(b['titulo'])
+    others = [x for x in same_author_books(data, b) if x['id'] != b['id'] and edition_key(x['titulo']) == key][:4]
+    if others:
+        facts.append('<p>Otras ediciones de este título: ' + '; '.join(
+            '<a href="' + url(x) + '">' + esc((x.get('edicion') or 'otra edición') + (f" ({x['anio_publicacion']})" if x.get('anio_publicacion') else '')) + '</a>' for x in others) + '.</p>')
+    saga = book_saga(b, author_records())
+    if saga:
+        titles = [edition_key(t) for t in saga['libros']]
+        if key in titles:
+            facts.append(f"<p>Orden de lectura: libro {titles.index(key) + 1} de {len(titles)} en la saga «{esc(saga['nombre'])}».</p>")
+    pool = related_pool(data)
+    if CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and b['id'] in pool['cats']:
+        near = related_reciprocal(data, pool)[b['id']][0][:2]
+        if len(near) == 2:
+            facts.append('<p>Parecidos: ' + ' y '.join('<a href="' + url(x) + '">' + esc(display_title(x['titulo'])) + '</a>' for x in near) + '.</p>')
+    return ('<section class="catalogue-own-text catalogue-isbn-facts"><h2>Esta edición en datos</h2>' + ''.join(facts) + '</section>') if len(facts) >= 2 else ''
+
 
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
@@ -2452,7 +2494,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     # Título visible sin el paréntesis de colección/sello/campaña de Amazon (siempre un prefijo del original, que
     # sigue en los datos y en alternateName del JSON-LD): el mismo que ya usan los relacionados.
     shown=display_title(b['titulo'])
-    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))
+    main='<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones" data-reading-catalogue><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">'+esc(shown)+'</li></ol></nav><article class="catalogue-book-layout"><div class="catalogue-cover-panel">'+cover+'</div><div><header class="catalogue-book-heading"><p class="eyebrow catalogue-when">'+release_line(b,upcoming)+'</p><h1>'+esc(book_heading(data,b))+'</h1><p class="catalogue-author">'+author_links(b)+'</p>'+byline(b)+more_author_link(data,b)+'<div class="catalogue-rating" data-rating-book="'+esc(b['id'])+'" data-isbn="'+esc(b.get('isbn13',''))+'"></div></header>'+buy+own_before+'<div class="catalogue-synopsis" data-catalogue-description>'+''.join('<p>'+esc(p)+'</p>' for p in synopsis_paragraphs(b))+'</div>'+isbn_facts_block(data,b)+tags(cats, limit=DETAIL_TAGS, hubs=genre_hub_ids(data, published_books(data)))
     if b.get('autoria_propia'):
         main+='<p>Obra de David Porto Díaz.</p>'
     if b.get('avisos_contenido'):
