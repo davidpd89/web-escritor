@@ -36,7 +36,7 @@ class AuthorCountTest(unittest.TestCase):
             self.assertIn(': ' + found.group(2) + (' libro disponible' if found.group(2) == '1' else ' libros disponibles'), html)
 
             # Las ediciones agrupadas en «Otras ediciones» no llevan botón: basta con que salga alguno de los precios.
-            prices = [' · ' + builder.money(o['precio_centimos']) + ' <span aria-hidden="true">↗</span>' for b in books
+            prices = [' · ' + builder.money(o['precio_centimos']) + '</span> en Amazon <span aria-hidden="true">↗</span>' for b in books
                       if a['nombre'] in b['autores'] and (o := builder.main_offer(b, builder.data_anchor(books)))]
             if prices:
                 self.assertTrue(any(p in html for p in prices), a['nombre'])

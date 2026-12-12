@@ -2884,18 +2884,12 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     items=''
     for b,others in groups:
         metadata=' · '.join(v for v in (edition_date_html(b),esc(b.get('editorial') or ''),(str(b['numero_paginas'])+' páginas') if b.get('numero_paginas') else '') if v)
-        buy=amazon_destination(b)
-        # Formato y precio vigente del enlace del botón: lo mismo que dice el botón de la ficha del libro.
-        price=buy_suffix(b, anchor)
         more=('<p>Otras ediciones: '+', '.join('<a href="'+url(o)+'">'+esc(' · '.join(str(v) for v in (o.get('editorial'),publication_date_label(o)) if v) or o['titulo'])+'</a>' for o in others)+'</p>') if others else ''
-        items+=('<li><a href="'+url(b)+'">'+image(b,True)+'<span>'+esc(b['titulo'])+'</span></a><p>'+metadata+'</p>'+more
-                +('<a class="catalogue-buy-link" href="'+esc(buy)+'"'+sponsored+' aria-label="Comprar «'+esc(b['titulo'])+'» en Amazon'+price+' (otra pestaña)">'+amazon_action_label(b)+price+' <span aria-hidden="true">↗</span></a>' if buy else '')+'</li>')
+        items+=list_book(b, anchor, metadata, more)
     coming=''
     for b in upcoming:
-        buy=amazon_destination(b)
         metadata=' · '.join(v for v in ('Salida prevista: '+edition_date_html(b),esc(b.get('editorial') or '')) if v)
-        coming+=('<li><a href="'+url(b)+'">'+image(b,True)+'<span>'+esc(b['titulo'])+'</span></a><p>'+metadata+'</p>'
-                 +('<a class="catalogue-buy-link" href="'+esc(buy)+'"'+sponsored+' aria-label="Ver «'+esc(b['titulo'])+'» en Amazon (otra pestaña)">Ver en Amazon <span aria-hidden="true">↗</span></a>' if buy else '')+'</li>')
+        coming+=list_book(b, anchor, metadata, upcoming=True)
     upcoming_html=('<section aria-labelledby="author-upcoming"><h2 id="author-upcoming">Próximas ediciones</h2><p>Por fecha de salida prevista, de la más cercana a la más lejana.</p><ul class="catalogue-author-books">'+coming+'</ul></section>') if coming else ''
     works=len(group_editions(selected))
     count_text=(str(count)+(' libro' if count==1 else ' libros')+' en el catálogo') if works==count else (str(count)+' ediciones · '+str(works)+(' obra' if works==1 else ' obras'))
@@ -2992,14 +2986,34 @@ def _newest_first(books):
     return sorted(books, key=lambda b: (b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial') or str(b.get('anio_publicacion', '')), b['titulo']), reverse=True)
 
 
-def _book_items(selected, notes=None):
+def list_book(b, anchor, metadata, extra='', upcoming=False, new_tab=False):
+    """Libro en una lista de autor, sello, género o semana. Portada y título abren Amazon (con la etiqueta de afiliado);
+    el formato va junto al precio («Tapa blanda · 15,00 € en Amazon»); «Ver ficha» lleva a la ficha propia.
+    Sin enlace de Amazon comprobado, portada y título abren la ficha. `metadata` ya viene escapado."""
+    buy = amazon_destination(b)
+    ficha_attrs = ' target="_blank" rel="noopener noreferrer"' if new_tab else ''
+    ficha_tab = NEW_TAB if new_tab else ''
+    if not buy:
+        return ('<li><a href="' + url(b) + '"' + ficha_attrs + '>' + image(b, True) + '<span>' + esc(b['titulo']) + '</span>' + ficha_tab + '</a><p>' + metadata + '</p>' + extra + '</li>')
+    amazon = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
+    suffix = '' if upcoming else buy_suffix(b, anchor)
+    if upcoming:
+        text, label = 'Ver en Amazon', 'Ver «' + b['titulo'] + '» en Amazon (otra pestaña)'
+    else:
+        text = ('<span class="catalogue-list-buy__fmt">' + esc(suffix[3:]) + '</span> en Amazon') if suffix else 'Comprar en Amazon'
+        label = 'Comprar «' + b['titulo'] + '» en Amazon' + suffix + ' (otra pestaña)'
+    return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(b['titulo']) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span></a><p>' + metadata + '</p>' + extra
+            + '<p class="catalogue-list-actions"><a class="catalogue-list-buy" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(label) + '">' + text + ' <span aria-hidden="true">↗</span></a>'
+            + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(b['titulo']) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
+
+
+def _book_items(selected, notes=None, anchor=None):
     """Lista de libros; notes ({id: texto}) añade una línea editorial bajo los datos de la edición."""
     items = ''
     for b in selected:
         metadata = ' · '.join(str(v) for v in (publication_date_label(b), b.get('editorial'), (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if v)
         note = (notes or {}).get(b['id'])
-        items += ('<li><a href="' + url(b) + '" target="_blank" rel="noopener noreferrer">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span>' + NEW_TAB + '</a><p>' + esc(metadata) + '</p>'
-                  + ('<p class="genre-pick-why">' + esc(note) + '</p>' if note else '') + '</li>')
+        items += list_book(b, anchor, esc(metadata), ('<p class="genre-pick-why">' + esc(note) + '</p>') if note else '', new_tab=True)
     return items
 
 
@@ -3047,9 +3061,9 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     coming, recent = publisher_release_blocks(every, data_anchor(books))
     releases = ''
     if coming:
-        releases += '<section aria-labelledby="publisher-upcoming"><h2 id="publisher-upcoming">Próximos lanzamientos</h2><ul class="catalogue-author-books">' + _book_items(coming) + '</ul></section>'
+        releases += '<section aria-labelledby="publisher-upcoming"><h2 id="publisher-upcoming">Próximos lanzamientos</h2><ul class="catalogue-author-books">' + _book_items(coming, anchor=data_anchor(books)) + '</ul></section>'
     if recent:
-        releases += '<section aria-labelledby="publisher-recent"><h2 id="publisher-recent">Novedades de los últimos ' + str(PUBLISHER_RECENT_DAYS) + ' días</h2><ul class="catalogue-author-books">' + _book_items(recent) + '</ul></section>'
+        releases += '<section aria-labelledby="publisher-recent"><h2 id="publisher-recent">Novedades de los últimos ' + str(PUBLISHER_RECENT_DAYS) + ' días</h2><ul class="catalogue-author-books">' + _book_items(recent, anchor=data_anchor(books)) + '</ul></section>'
     if not first:
         trail.append(('Página ' + str(page_number), publisher_page_url(p, page_number)))
         own_before = own_after = context = releases = ''
@@ -3063,7 +3077,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
     cuerpo = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Editoriales · Libros recomendados</p><h1>' + heading + '</h1>' + lead + (release_milestones(every, data_anchor(books)) + publisher_amazon_cta(p) if first else '') + '</header>' + toc + releases + own_before + context
-            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + '<ul class="catalogue-author-books">' + _book_items(selected) + '</ul>'
+            + '<section aria-labelledby="publisher-books"><h2 id="publisher-books">Libros de ' + esc(p['nombre']) + ' en el catálogo</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p>' + position + '<ul class="catalogue-author-books">' + _book_items(selected, anchor=data_anchor(books)) + '</ul>'
             + catalogue_pager(page_number, pages, publisher_url(p)) + '</section>' + own_after + sources
             + '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
     # Un sello que comparte nombre con un autor (p. ej. «DK») se distingue para no mezclar entidades.
@@ -3235,7 +3249,7 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
 
     def section(key, title, intro, items, notes=None):
         return ('<section aria-labelledby="genre-' + key + '"><h2 id="genre-' + key + '">' + esc(title) + '</h2><p>' + esc(intro)
-                + '</p><ul class="catalogue-author-books">' + _book_items(items, notes) + '</ul></section>') if items else ''
+                + '</p><ul class="catalogue-author-books">' + _book_items(items, notes, anchor) + '</ul></section>') if items else ''
 
     summary = (c['nombre'] + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo'
                + (' (' + str(len(released)) + ' ya publicados y ' + str(len(upcoming)) + (' próximo lanzamiento' if len(upcoming) == 1 else ' próximos lanzamientos') + ')' if upcoming else '')
@@ -3433,7 +3447,7 @@ def render_week_page(books, data, template, hubs):
         state = 'hoy' if day == today else ('ya a la venta' if day < today else 'próximamente')
         more = ('<p><a href="' + esc(catalogue_range_url(day, day)) + '">Ver los ' + str(len(selected)) + ' libros del ' + esc(DAYS_ES[offset]) + '</a></p>') if len(selected) > len(visible) else ''
         days += ('<section aria-labelledby="week-' + day.isoformat() + '"><h2 id="week-' + day.isoformat() + '">' + esc(name) + ' · ' + str(len(selected))
-                 + (' libro' if len(selected) == 1 else ' libros') + '</h2><p>' + esc(state.capitalize()) + '.</p><ul class="catalogue-author-books">' + _book_items(visible) + '</ul>' + more + '</section>')
+                 + (' libro' if len(selected) == 1 else ' libros') + '</h2><p>' + esc(state.capitalize()) + '.</p><ul class="catalogue-author-books">' + _book_items(visible, anchor=anchor) + '</ul>' + more + '</section>')
     genres = top_genres(week, 10)
     context = ''
     if genres:
