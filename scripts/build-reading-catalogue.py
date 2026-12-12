@@ -2391,6 +2391,38 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     return inject_shell_auto(page)
 
 
+POLICY_URL = '/recomendaciones/politica-de-recomendaciones/'
+_MESES = ('enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
+
+
+def fecha_es(iso):
+    """«2026-12-12» -> «12 de diciembre de 2026»; vacío si no es una fecha ISO."""
+    m = re.fullmatch(r'(\d{4})-(\d{2})-(\d{2})', str(iso or ''))
+    return f'{int(m[3])} de {_MESES[int(m[2]) - 1]} de {m[1]}' if m and 1 <= int(m[2]) <= 12 else ''
+
+
+def editorial_signals(b=None, selected=None):
+    """Bloque breve de señales editoriales (SEO P1, 12/12): método, procedencia, fecha real del precio y afiliación.
+
+    Solo datos presentes en la ficha: la fecha sale de la verificación más reciente de un precio de Amazon (o del PVP
+    de la editorial) y, si no hay ninguna, no se afirma ninguna. Sin IA ni frases inventadas. Estilos ya existentes."""
+    books = [b] if b else list(selected or [])
+    dates = [o['fecha_verificacion'] for x in books for o in amazon_prices(x) if o.get('fecha_verificacion')]
+    dates = dates or [x['pvp_fecha_verificacion'] for x in books if x.get('pvp_fecha_verificacion')]
+    when = fecha_es(max(dates)) if dates else ''
+    if b:
+        origin = ('Los datos de la edición (título, autor, ISBN-13, editorial y páginas) vienen de la ficha de la editorial o de la fuente bibliográfica enlazada; '
+                  'formatos y precios, de Amazon.es.')
+    else:
+        origin = 'Los datos de cada edición (título, ISBN-13, editorial y páginas) vienen de la ficha de la editorial o de la fuente bibliográfica; formatos y precios, de Amazon.es.'
+    price = f' Precio comprobado por última vez el {when}; puede haber cambiado desde entonces.' if when else ' No mostramos precio actualizado de esta ficha.'
+    return ('<details class="catalogue-details catalogue-signals"><summary>Cómo recomendamos y de dónde salen los datos</summary>'
+            f'<p>Los libros relacionados se ordenan por categorías compartidas, autor y edad lectora; la afiliación no decide qué obras se incluyen ni en qué orden. <a href="{POLICY_URL}#como-se-verifica">Metodología</a>.</p>'
+            f'<p>{esc(origin)}{esc(price)}</p>'
+            f'<p>Los enlaces de compra son de afiliado (<code>rel="sponsored"</code>): si compras, Amazon nos paga una comisión sin coste extra para ti. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>'
+            '</details>')
+
+
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
     title=book_title(b,same_author_books(data,b))
@@ -2426,7 +2458,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     if b.get('avisos_contenido'):
         main+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     channel=genre_channel(cats)
-    main+=details+extra+'</div></article>'+genre_channel_cta(channel,'book')+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
+    main+=details+editorial_signals(b)+extra+'</div></article>'+genre_channel_cta(channel,'book')+related_books(data,b)+'<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Volver al catálogo</a></div></main>'
     authors=author_records()
     work_props=work_schema(b)
     saga=book_saga(b,authors)
@@ -3118,7 +3150,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
           +('<p class="catalogue-author-life">'+esc(life)+'</p>' if life else '')+'<p class="catalogue-author-count">'+count_html+breakdown_html+'</p>'+release_milestones(selected,anchor)+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
           +'<p>'+esc(bio)+'</p>'+biography_source+links+cta+'</div></header>'+toc+before
           +upcoming_html+('<section aria-labelledby="author-books"><h2 id="author-books">Libros de '+esc(a['nombre'])+'</h2><p>Ediciones ordenadas de la más reciente a la más antigua.</p><ul class="catalogue-author-books">'+items+'</ul></section>' if items else '')
-          +after+(author_atlas_places(a) if person_like else '')+context+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
+          +after+(author_atlas_places(a) if person_like else '')+context+editorial_signals(selected=selected)+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
           +(('<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>') if photo and a.get('foto') else '')+'</main>')
     person={'@type':'Person' if person_like else 'Organization','@id':canonical+'#person','name':a['nombre'],'url':canonical,'description':bio}
     if a.get('nacimiento'):
