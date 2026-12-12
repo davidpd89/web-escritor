@@ -34,6 +34,13 @@ class Proceso:
 
 
 class Supervisor(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        env = mock.patch.dict(bucle.os.environ, {'META_CONTROL_DIR': tmp.name})
+        env.start()
+        self.addCleanup(env.stop)
+
     def test_espera_creciente_con_tope(self):
         self.assertEqual([bucle.espera_tras_fallo(n) for n in (1, 2, 3, 4, 9)], [60, 120, 300, 600, 600])
 
@@ -112,6 +119,23 @@ class Supervisor(unittest.TestCase):
             sys.modules['meta_web'].matar_perfil.assert_called_once_with(9265)
         self.assertEqual(ejecutar.call_args.args[0][:2], ['taskkill', '/PID'])
         self.assertIn('/T', ejecutar.call_args.args[0])
+
+    def test_watchdog_no_cierra_perfil_con_otro_trabajador_activo(self):
+        with bucle.Control(9265).worker(), mock.patch.dict(sys.modules, {'meta_web': mock.Mock()}):
+            bucle.matar_arbol(Proceso(0), 9265, ejecutar=mock.Mock())
+            sys.modules['meta_web'].matar_perfil.assert_not_called()
+
+    def test_pausa_global_no_se_confunde_con_proceso_colgado(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            clock = [0]
+            process, kill = Proceso(8), mock.Mock()
+            def sleep(seconds):
+                clock[0] += 3000
+            with mock.patch.object(bucle.Control, 'remaining', return_value=7200):
+                self.assertEqual(bucle.tanda(1, 9265, popen=mock.Mock(return_value=process), dormir=sleep,
+                                            reloj=lambda: clock[0], mtime=lambda: 0, matar=kill,
+                                            registro=Path(tmp) / 'log'), 0)
+            kill.assert_not_called()
 
 
 if __name__ == '__main__':

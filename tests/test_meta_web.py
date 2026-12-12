@@ -4,10 +4,16 @@ import importlib.util
 import sys
 import time
 import types
+import os
+import tempfile
+import uuid
 import unittest
 from unittest import mock
 
 RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RAIZ / 'scripts'))
+TEMP = tempfile.TemporaryDirectory()
+unittest.addModuleCleanup(TEMP.cleanup)
 spec = importlib.util.spec_from_file_location('meta_web', RAIZ / 'scripts/meta_web.py')
 meta = importlib.util.module_from_spec(spec)
 sys.modules['meta_web'] = meta
@@ -72,6 +78,9 @@ class Pagina:
     def goto(self, url, timeout):
         self.url = url
 
+    def on(self, event, callback):
+        pass
+
     def locator(self, sel):
         return Caja(self)
 
@@ -125,7 +134,8 @@ def preparar(pagina, reloj, pestanas=()):
     sync = mock.Mock(return_value=mock.Mock(start=mock.Mock(return_value=pw)))
     modulo = types.ModuleType('playwright.sync_api')
     modulo.sync_playwright = sync
-    parches = [mock.patch.dict(sys.modules, {'playwright': types.ModuleType('playwright'),
+    parches = [mock.patch.dict(os.environ, {'META_CONTROL_DIR': str(Path(TEMP.name) / uuid.uuid4().hex)}),
+               mock.patch.dict(sys.modules, {'playwright': types.ModuleType('playwright'),
                                              'playwright.sync_api': modulo}),
                mock.patch.object(meta.time, 'time', reloj.time),
                mock.patch.object(meta, 'abrir_edge', mock.Mock(return_value=False)),
@@ -377,6 +387,20 @@ class RecuperacionDelEdge(unittest.TestCase):
                 with self.assertRaises(TimeoutError):
                     send('pregunta', None, 3, lambda r, n: None)
             self.assertEqual(cerrar.call_count, 1)
+
+    def test_fallos_y_reposo_no_cierran_el_edge_con_otro_trabajador_activo(self):
+        reloj = Reloj()
+        reloj.t = 10000.0
+        pagina = Pagina(reloj, [])
+        pagina.locator = mock.Mock(side_effect=TimeoutError('clic'))
+        send, _pw = self._enviar_con(pagina, reloj)
+        with meta.Control(9265).worker(), mock.patch.object(meta, 'edge_responde', return_value=True), \
+                mock.patch.object(meta, 'cerrar_edge') as cerrar:
+            for _ in range(2):
+                with self.assertRaises(TimeoutError):
+                    send('pregunta', None, 3, lambda *_: None)
+            self.assertFalse(send.reposo())
+            cerrar.assert_not_called()
 
     def test_un_lote_bueno_pone_a_cero_los_fallos(self):
         reloj = Reloj()
