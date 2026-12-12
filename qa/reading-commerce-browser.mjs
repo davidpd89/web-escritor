@@ -4,6 +4,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { auditTargetSizes } from './target-size-audit.mjs';
+import { openFilterSections } from './lib/catalogue-panel.mjs';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const fixturePath = process.env.READING_COMMERCE_FIXTURE_PATH || '.ci/reading-commerce/fixture.json';
@@ -81,6 +82,8 @@ try {
   await monthPage.route('**/recomendaciones/', route => route.fulfill({ contentType: 'text/html', body: fixture.hub.replace('data-published="1990-01-01"', 'data-published-month="1990-06"') }));
   await monthPage.route('**/assets/reading-market.json', route => route.fulfill({ json: { schema_version: 1, offers: [], ratings: [] } }));
   await monthPage.goto(`${base}/recomendaciones/`);
+  await monthPage.waitForFunction(() => !document.querySelector('[data-filter="desde"]').disabled);
+  await openFilterSections(monthPage);
   await monthPage.locator('[data-filter="desde"]').fill('1990-07-01');
   assert.equal(await monthPage.locator('[data-book-id="contrato-dos"]').isVisible(), false, 'June edition must not match a July lower bound');
   await monthPage.locator('[data-filter="desde"]').fill('');

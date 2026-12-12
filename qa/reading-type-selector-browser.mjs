@@ -3,8 +3,7 @@ import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || process.env.QA_BASE_URL || 'http://127.0.0.1:4173';
-// En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
-const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
+import { openFilters, setFacet } from './lib/catalogue-panel.mjs';
 const browser = await chromium.launch(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {});
 try {
   for (const viewport of [{ width: 1280, height: 900 }, { width: 390, height: 844 }]) {
@@ -50,10 +49,10 @@ try {
 
     // Varias opciones dentro de un mismo filtro suman (O); cruzar filtros distintos restringe (Y).
     await page.locator('details[data-facet-group="genero"]').evaluate(el => { el.open = true; });
-    await box('genero', 'fantasia').check();
+    await setFacet(page, 'genero', 'fantasia');
     await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
     const fantasy = await visibleBooks().count();
-    await box('genero', 'terror').check();
+    await setFacet(page, 'genero', 'terror');
     await page.waitForFunction(() => !document.querySelector('[data-facets-pending]'));
     const either = await visibleBooks().count();
     assert.ok(either >= fantasy, 'Fantasía O Terror muestra al menos los de Fantasía');

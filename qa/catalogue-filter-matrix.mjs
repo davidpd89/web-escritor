@@ -122,7 +122,7 @@ try {
   await page.getByRole('button',{name:'Eliminar todos',exact:true}).click();
   const reset=await page.evaluate(()=>{const root=document.querySelector('[data-reading-catalogue]');
     return {announced:Number((root.querySelector('[data-catalogue-count]').textContent.match(/\d+/)||[0])[0]),chips:root.querySelectorAll('.catalogue-chip').length,
-      dirty:[...document.querySelectorAll('[data-catalogue-filters] input[data-facet]:checked')].length+[...document.querySelectorAll('[data-filter]')].filter(f=>f.dataset.filter!=='orden'&&f.value).length};});
+      dirty:[...document.querySelectorAll('[data-catalogue-filters] input[data-facet]:checked')].length+[...document.querySelectorAll('[data-filter]')].filter(f=>f.dataset.filter!=='orden'&&(f.type==='checkbox'?f.checked:f.value)).length};});
   assert.deepEqual(reset,{announced:baseline.announced,chips:0,dirty:0},'«Eliminar todos» no dejó el catálogo como al cargar');
   assert.deepEqual(errors,[],'errores de JavaScript');
   console.log(`PASS matriz de filtros: ${checked} combinaciones (${scenarios.single.length} opciones sueltas), orden lógico, etiquetas y «Eliminar todos».`);
