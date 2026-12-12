@@ -20,11 +20,13 @@ import os
 import re
 import subprocess
 import sys
+import threading
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
+from contextlib import contextmanager
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # módulos hermanos también al cargarlo con importlib
 import git_estado
@@ -860,9 +862,7 @@ def consult_batch(payloads, state, args):
     SIN_SESION si el chat pide iniciar sesión o se agotó el cupo: entonces el lote tampoco cuenta como atascado."""
     ids = [p['id'] for p in payloads]
     try:
-        if getattr(args, 'send', None):
-            return converse(payloads, state, args.port, args.wait_min, send=args.send)
-        return converse(payloads, state, args.port, args.wait_min)
+        return consult_with_fallback(payloads, state, args)
     except Exception as exc:  # noqa: BLE001 - un lote fallido no para el bucle
         if type(exc).__name__ == 'ErrorConfiguracion':  # clave o modelo malos: ningún lote saldrá, se para
             raise
@@ -873,6 +873,28 @@ def consult_batch(payloads, state, args):
         # Sin sesión o sin cupo, ningún lote podía salir: no es culpa de estos libros y no cuenta para apartarlos
         # (09/12: un chat web sin cupo apartó lote tras lote toda la noche).
         return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo', 'ChatGPTUnusualActivity'} else None
+
+
+def consult_with_fallback(payloads, state, args):
+    primary = getattr(args, 'send', None)
+    args.origen_lote = getattr(primary, 'origen', 'chatgpt-web')
+    try:
+        if primary:
+            return converse(payloads, state, args.port, args.wait_min, send=primary)
+        return converse(payloads, state, args.port, args.wait_min)
+    except Exception as exc:  # noqa: BLE001 - respaldo solo ante fallo, nunca ante rechazo del validador
+        fallback = getattr(args, 'respaldo_send', None)
+        if fallback is None:
+            raise
+        if type(exc).__name__ not in LOGIN_ERRORS | {'SinCupo', 'ChatGPTUnusualActivity', 'QuietHoursError'}:
+            causa = exc.__cause__ or exc
+            codigo = getattr(causa, 'code', None)
+            estado_http = f'; HTTP {codigo}' if isinstance(codigo, int) else ''
+            print(f'Fallo principal: {type(exc).__name__}; causa {type(causa).__name__}{estado_http}', flush=True)
+        print('Proveedor principal falló; respaldo API con las mismas reservas', flush=True)
+        args.origen_lote = fallback.origen
+        # Conversación nueva: no mezcla respuestas parciales del proveedor fallido.
+        return converse(payloads, state, args.port, args.wait_min, send=fallback)
 
 
 # 10/12 (David: memoria): el Edge del chat web (Meta, ~550 MB) quedaba abierto mientras el bucle esperaba
@@ -940,6 +962,28 @@ def reservar(out, book_id):
 def liberar(out, ids):
     for book_id in ids:
         (Path(out) / '.reservas' / book_id).unlink(missing_ok=True)
+
+
+@contextmanager
+def mantener_reservas(out, ids, intervalo=60):
+    """Una consulta larga del enrutador no deja caducar sus libros ante otro bucle Meta."""
+    parar = threading.Event()
+
+    def renovar():
+        while not parar.wait(intervalo):
+            for book_id in ids:
+                try:
+                    os.utime(Path(out) / '.reservas' / book_id, None)
+                except FileNotFoundError:
+                    pass
+
+    hilo = threading.Thread(target=renovar, name='reservas-proveedores', daemon=True)
+    hilo.start()
+    try:
+        yield
+    finally:
+        parar.set()
+        hilo.join()
 
 
 def note_failure(ids, streak, parked):
@@ -1281,7 +1325,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     provider = getattr(args, 'proveedor', 'chatgpt')
     state_path = getattr(args, 'estado', None) or (
         worker_state(STATE, provider, getattr(args, 'worker_id', None) or os.getpid())
-        if provider == 'meta' or getattr(args, 'worker_id', None) is not None else STATE)
+        if provider in ('meta', 'enrutador') or getattr(args, 'worker_id', None) is not None else STATE)
     state = read_json(state_path, None)
     if state is None:
         state = read_json(STATE, {})
@@ -1294,11 +1338,19 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     streak, parked = {}, set()
     out = getattr(args, 'out', None) or OUT
     args.send = None
-    if getattr(args, 'proveedor', 'chatgpt') == 'meta':
+    args.respaldo_send = None
+    if provider == 'enrutador' or getattr(args, 'respaldo_proveedores', False):
+        import texto_proveedores
+        router = texto_proveedores.make_send(db=Path(out) / '.proveedores/cola.sqlite3')
+        if provider == 'enrutador':
+            args.send = router
+        else:
+            args.respaldo_send = router
+    if provider == 'meta':
         sys.path.insert(0, str(ROOT / 'scripts'))
         import meta_web
         args.send = meta_web.make_send(args.meta_port)
-    elif getattr(args, 'proveedor', 'chatgpt') != 'chatgpt':
+    elif provider not in ('chatgpt', 'enrutador'):
         sys.path.insert(0, str(ROOT / 'scripts'))
         import llm_api
         args.send = llm_api.make_send(args.proveedor, args.modelo)
@@ -1326,13 +1378,21 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         cola = de_mi_parte(cola, getattr(args, 'parte', None))
         books = next_batch(cola, parked, args.batch, out=out)
         if books:
-            payloads = [payload(data, b) for b in books]
+            reserved_ids = [b['id'] for b in books]
             try:
-                rows = consult_batch(payloads, state, args)
-                if rows is not SIN_SESION and rows is not None:
-                    saved, rejected = save_results(payloads, rows, state, out=out, origen=origen)
+                with mantener_reservas(out, reserved_ids):
+                    # Otro bucle pudo guardar entre el cálculo de cola y nuestra reserva.
+                    still_pending = {b['id'] for b in pending(data, out=out, state=state, only=set(reserved_ids))}
+                    books = [b for b in books if b['id'] in still_pending]
+                    if not books:
+                        continue
+                    payloads = [payload(data, b) for b in books]
+                    rows = consult_batch(payloads, state, args)
+                    if rows is not SIN_SESION and rows is not None:
+                        saved, rejected = save_results(payloads, rows, state, out=out,
+                                                       origen=getattr(args, 'origen_lote', origen))
             finally:
-                liberar(out, [b['id'] for b in books])
+                liberar(out, reserved_ids)
             if rows is SIN_SESION:
                 continue
             if rows is None:
@@ -1385,9 +1445,11 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
-    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq', 'meta'], default='chatgpt',
+    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq', 'meta', 'enrutador'], default='chatgpt',
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
-                    'meta = chat web por Edge (--meta-port, scripts/meta_web.py)')
+                    'meta = chat web por Edge (--meta-port, scripts/meta_web.py); enrutador = API optativa con cola')
+    ru.add_argument('--respaldo-proveedores', action='store_true',
+                    help='activar enrutador API solo si falla la consulta principal (desactivado por defecto)')
     ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI (por defecto META_PUERTO o 9265)')
     ru.add_argument('--worker-id', type=int, help='identificador estable del trabajador (por defecto PID)')
     ru.add_argument('--estado', type=Path, help='JSON de estado exclusivo de este trabajador')

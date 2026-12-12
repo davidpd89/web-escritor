@@ -149,6 +149,23 @@ class ReadingTextsTest(unittest.TestCase):
                  'texto': 'Cuenta con una serie de televisión y se lee junto a Televisión, que mira el mismo medio desde otro punto de partida.'}
         self.assertIn('afirmaciones sin respaldo: serie de televisi', texts.validate_block(p, block))
 
+    def test_router_converse_validates_and_saves_with_real_payload(self):
+        import texto_proveedores as tp
+
+        def proveedor(_env, _prompt, _maximo):
+            return json.dumps({'fichas': [self.good]}), {'completion_tokens': 100}, {}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp)
+            with mock.patch.object(tp, 'PROVEEDORES', {'prueba': (proveedor, ('K',))}):
+                send = tp.make_send(out / 'cola.db', {'K': 'prueba'})
+                state = {}
+                rows = texts.converse([self.payload], state, 0, 1, send=send)
+                self.assertEqual(texts.save_results([self.payload], rows, state, out=out, origen=send.origen), (1, 0))
+            record = json.loads((out / (self.book['id'] + '.json')).read_text(encoding='utf-8'))
+            self.assertEqual(texts.validate_text(self.payload, record)[1], [])
+            self.assertEqual(record['origen'], 'enrutador-api')
+
     def test_valid_blocks_pass_and_affines_are_linked(self):
         blocks, errors = self.check()
         self.assertEqual(errors, [])

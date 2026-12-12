@@ -2,6 +2,14 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "respaldo-textos-reclama-bajo-reserva",
+      "clase": "concurrencia de proveedores y cola persistente",
+      "invariante": "El enrutador reclama SQLite antes de red, solo despacha sus turnos privados bajo las reservas del bucle y los cancela sin transición reclamable antes de liberarlas. No roba trabajos en curso ni activa respaldo por rechazos del validador. Las pausas usan metadatos estructurados, nunca prosa de errores. JSON malformado permite rotar; el respaldo conserva diagnóstico saneado del principal.",
+      "control": ["tests/test_texto_proveedores_integracion.py", "tests/test_reading_texts.py"],
+      "estado": "automatica",
+      "adr": "docs/decisiones/0007-respaldo-textos-bajo-reserva.md"
+    },
+    {
       "id": "gemini-pausa-observada-durante-cdp",
       "clase": "429 recibido durante operaciones del navegador",
       "invariante": "Una pausa HTTP 429 observada durante navegación, preparación o escritura se propaga como SinCupo con segundos antes de enviar Enter o devolver un error de UI. Sin pausa se conserva el error original y siempre se cierra la pestaña del lote.",
