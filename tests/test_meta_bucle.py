@@ -2,6 +2,7 @@
 from pathlib import Path
 import importlib.util
 import sys
+import subprocess
 import tempfile
 import types
 import unittest
@@ -74,6 +75,51 @@ class Supervisor(unittest.TestCase):
                 bucle.refrescar_arbol(Path(tmp), ejecutar=ejecutar, ahora_s=lambda: lock.stat().st_mtime + 3601)
             self.assertFalse(lock.exists())
             self.assertTrue((Path(tmp) / 'index.lock.caducado').exists())
+
+    def test_actualiza_arbol_sucio_con_respaldo_y_conserva_salida_no_versionada(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            def git(*args):
+                return subprocess.run(['git', *args], cwd=root, check=True, capture_output=True,
+                                      text=True, encoding='utf-8').stdout.strip()
+            git('init', '-q')
+            git('config', 'user.email', 'test@example.invalid')
+            git('config', 'user.name', 'Test')
+            source = root / 'script.py'
+            source.write_text('anterior')
+            git('add', '.')
+            git('commit', '-qm', 'base')
+            git('branch', 'origin/main')
+            source.write_text('fusionado')
+            git('commit', '-qam', 'main nuevo')
+            git('branch', '-f', 'origin/main')
+            git('checkout', '-q', '--detach', 'HEAD~1')
+            source.write_text('cambio local')
+            output = root / 'salida.json'
+            output.write_text('resultado no versionado')
+            def ejecutar(cmd, **kw):
+                if cmd[1] == 'fetch':
+                    return subprocess.CompletedProcess(cmd, 0, stdout='')
+                return subprocess.run(cmd, **kw)
+            with mock.patch.object(bucle, 'log') as log:
+                self.assertTrue(bucle.refrescar_arbol(root, ejecutar=ejecutar))
+            self.assertEqual(source.read_text(), 'fusionado')
+            self.assertEqual(output.read_text(), 'resultado no versionado')
+            backup = git('for-each-ref', '--format=%(refname)', 'refs/heads/respaldo/meta-*')
+            self.assertTrue(backup)
+            self.assertEqual(git('show', f'{backup}:script.py'), 'cambio local')
+            self.assertEqual(git('rev-parse', 'HEAD'), git('rev-parse', 'origin/main'))
+            self.assertTrue(any('árbol actualizado' in c.args[0] for c in log.call_args_list))
+
+    def test_fallo_de_fetch_no_toca_cambios_y_registra_la_fase(self):
+        def ejecutar(cmd, **kw):
+            if cmd[1] == 'fetch':
+                raise subprocess.CalledProcessError(1, cmd, stderr=b'credencial-secreta')
+            return types.SimpleNamespace(stdout='noexiste')
+        with mock.patch.object(bucle, 'log') as log:
+            self.assertFalse(bucle.refrescar_arbol(RAIZ, ejecutar=ejecutar))
+        self.assertIn('fetch', log.call_args.args[0])
+        self.assertNotIn('credencial', log.call_args.args[0])
 
     def test_tanda_que_acaba_devuelve_su_codigo(self):
         with tempfile.TemporaryDirectory() as tmp:
