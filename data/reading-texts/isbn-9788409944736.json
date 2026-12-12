@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788409944736",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en el liderazgo desde una perspectiva cristiana y en las enseñanzas atribuidas a Jesús en los Evangelios. Su planteamiento religioso lo distingue de los manuales de liderazgo empresarial y de las novelas juveniles, aunque también aparece clasificado dentro de la literatura juvenil.",
+      "texto": "Encaja con quien quiere leer sobre liderazgo desde los Evangelios de la Biblia con enfoque cristiano. JESUCRISTO LÍDER!!!: El liderazgo de Jesús: Principios Cristianos, Cualidades y Valores para seguir su Ejemplo a través de los Evangelios de la Biblia, de Manolo Cámara, con 225 páginas, no encaja con quien busca novela de fantasía o thriller.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 225 páginas en castellano y está publicada por Manolo Cámara. Permite consultar en papel los contenidos dedicados al liderazgo cristiano, con una extensión intermedia para una lectura continuada o para volver a cuestiones concretas.",
+      "texto": "En Tapa blanda, sus 225 páginas sirven para subrayar principios y tenerlo a mano para consulta. En Kindle, el mismo texto de Manolo Cámara se puede llevar en el móvil y releer por bloques cortos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminando con Dios: Rompa los ciclos. Construya un legado Camine con determinación. comparte el enfoque en la vida cristiana y el seguimiento de principios, con tono más centrado en el camino personal. Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, en cambio, aborda la compasión desde el budismo, no desde los Evangelios.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9786073864572",
+        "isbn-9781968508296"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6de6cfc36843ad1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2e7aabcea209b3c4",
+  "origen": "meta-web"
 }

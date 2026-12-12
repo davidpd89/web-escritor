@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en conocer personajes históricos mediante el lenguaje del cómic. Su enfoque biográfico y gráfico responde a intereses distintos de los de quien busca una novela de ficción o un tratado histórico extenso.",
+      "texto": "Encaja con lectores que quieren acercarse a Cisneros en 64 páginas de tapa dura, con guion de Gol. Jota y dibujo de Juan Alvarez. No encaja con quien busca novela sin viñetas o un volumen largo de historia sin formato gráfico.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar este cómic de 64 páginas. Su extensión permite manejarlo durante sesiones breves de lectura y guardarlo como parte de una colección de temática histórica.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formato_edicion",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Cisneros está en Tapa dura, con 64 páginas que ganan en protección y apertura plana para viñeta. Ese acabado de Cascaborra Ediciones funciona bien para regalo y para conservar en estantería.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con El Dorado: El delirio de Lope de Aguirre (Sillón Orejero) en el interés por las figuras históricas. Ambos títulos centran la atención en personajes diferentes y cuentan con equipos de autores distintos.",
+      "texto": "Comparte formato biográfico dibujado con Diario de Anne Frank (edición ilustrada) (Lumen Gráfica), que también cuenta una vida en viñetas, mientras Cisneros de Gol. Jota y Juan Alvarez aborda otra figura en 64 páginas. Frente a Danubio rojo, que es relato de ficción histórica, este título de Cascaborra Ediciones es cómic en tapa dura centrado en biografía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791387927127"
+        "isbn-9791399175837",
+        "isbn-9788426432315",
+        "isbn-9788466374217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0d4fa366b6743927",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

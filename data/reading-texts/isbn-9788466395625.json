@@ -4,35 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de los misterios cotidianos, la gastronomía japonesa y las historias sobre vínculos familiares. Se aleja de las expectativas de quienes buscan investigaciones criminales, persecuciones o suspense de alta intensidad.",
+      "texto": "Encaja con lectores que quieren misterio ligero con comida japonesa, Kioto y recetas perdidas reconstruidas por Nagare Kamogawa y Koishi a partir de recuerdos borrosos. No encaja con quien espera thriller duro o investigación policial convencional sin componente gastronómico y nostálgico.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de misterio gastronómico organizada en seis casos que relacionan sabores y recuerdos personales. La investigación consiste en reconstruir recetas mediante pistas aportadas por los clientes. Es la tercera entrega de una serie ambientada en una taberna de Kioto.",
+      "texto": "Propone seis casos en una taberna disimulada en Kioto donde cada cliente busca un plato que marcó su vida, como kake-soba, arroz con curry o yakisoba. Es el tercer libro de la serie Taberna Kamogawa y el título lo identifica como el n.º 3, con estructura de investigación gastronómica más que de crimen.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo reúne 224 páginas en una edición manejable para desplazamientos y sesiones breves de lectura. Kindle permite ajustar el tamaño de letra y alternar los casos de la novela con otras lecturas desde un dispositivo electrónico.",
+      "texto": "En tapa blanda, sus 224 páginas se leen en dos sentadas y caben en bolso para llevar la taberna en papel. En Kindle viaja en el móvil para consultar entre fogones y en audiolibro funciona para escuchar los seis casos mientras se cocina.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las deliciosas historias de la taberna Kamogawa (Taberna Kamogawa 2) (Best Seller | Ficción) comparte autor y serie con esta novela. Los misterios de la taberna Kamogawa (edición limitada · Verano) (Taberna Kamogawa 1) (Campaña Ahora por menos) corresponde al comienzo de la colección, mientras que esta tercera entrega incorpora seis investigaciones gastronómicas.",
+      "texto": "Comparte serie con Las deliciosas historias de la taberna Kamogawa (Taberna Kamogawa 2) (Best Seller | Ficción) y con Los misterios de la taberna Kamogawa (edición limitada · Verano) (Taberna Kamogawa 1) (Campaña Ahora por menos), ambos de Hisashi Kashiwai. Las recetas perdidas de la taberna Kamogawa (Taberna Kamogawa 3) (Best Seller | Ficción) aporta seis casos nuevos de platos marcados por la nostalgia, en la misma línea de investigadores gastronómicos.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ],
@@ -44,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33faf72739082c32",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea299f4a287ef33b",
+  "origen": "meta-web"
 }

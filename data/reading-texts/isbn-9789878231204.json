@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789878231204",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La nueva oligarquía tecnológica (HISTORIA URGENTE), de Ariel Alejandro Goldstein, se dirige a lectores interesados en el poder asociado a la tecnología y en cuestiones de divulgación. Sus 152 páginas y su enfoque temático lo separan de los manuales de programación, las novelas de ficción y las guías de actividades prácticas.",
+      "texto": "Encaja con lectores de Economía y empresa y Política y actualidad que quieren una aproximación breve a la oligarquía tecnológica; La nueva oligarquía tecnológica (HISTORIA URGENTE) es de Ariel Alejandro Goldstein. Con 152 páginas, no encaja con quien busque una novela o un manual técnico extenso.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La nueva oligarquía tecnológica (HISTORIA URGENTE) está editado en tapa blanda y reúne 152 páginas en castellano. La extensión contenida y la cubierta flexible permiten transportarlo para leerlo durante desplazamientos o conservarlo como volumen de consulta sobre cuestiones tecnológicas.",
+      "texto": "En tapa blanda, sus 152 páginas de Marea se leen en pocas sentadas y se llevan fácil. Al estar solo Tapa blanda entre los formatos disponibles, es la opción para anotar y prestar sin depender de dispositivos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a 99 fraudes: Así nos engañan, coincide en el análisis de poder y engaño contemporáneo, pero se centra en la tecnología y no en el consumo. Frente a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), comparte el foco económico-político, con autoría distinta de Ariel Alejandro Goldstein.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28ce75c7595273db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a1815ff28d5a25af",
+  "origen": "meta-web"
 }

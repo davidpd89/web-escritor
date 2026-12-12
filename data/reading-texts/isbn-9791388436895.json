@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791388436895",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El deseo de Dios, el pétalo invisible y otros cuentos divino (WOOOBOOKS) se dirige a lectores interesados en la psicología, el desarrollo personal y los relatos vinculados con lo divino. Sus 40 páginas plantean una lectura breve; quien busque un ensayo psicológico extenso encontrará una propuesta de dimensiones diferentes.",
+      "texto": "Se orienta a lectores infantiles y familias interesadas en abordar cuestiones espirituales mediante cuentos. Su temática vinculada a la religión encaja menos con quienes buscan relatos infantiles centrados exclusivamente en la aventura o el entretenimiento sin contenido religioso.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 40 páginas de El deseo de Dios, el pétalo invisible y otros cuentos divino (WOOOBOOKS) en un volumen breve. Es el formato disponible para leerlo en papel y conservarlo; su encuadernación permite incorporarlo también a una colección de libros físicos.",
+      "texto": "La edición en tapa dura contiene 40 páginas en castellano. Su extensión permite organizar momentos breves de lectura en familia y reservar tiempo para conversar sobre los temas espirituales de los cuentos, mientras que la cubierta rígida facilita su conservación.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento) comparte la orientación infantil y religiosa. La diferencia está en el planteamiento: el libro de Papa Francisco acerca su palabra a los menores, mientras que José Antonio Illán Albert recurre al formato de cuento para abordar la espiritualidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408204299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb977caddfb336b4",
+  "fuente_hash": "d08fc047d6fa4800",
   "origen": "chatgpt-web"
 }

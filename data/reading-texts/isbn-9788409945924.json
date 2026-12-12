@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta la Muerte: Usque ad mortem, Menorca 1558 se dirige a lectores de narrativa con interés por las referencias históricas. El título sitúa su marco en Menorca y en 1558, por lo que se distancia de las novelas centradas en escenarios contemporáneos sin referencias al pasado.",
+      "texto": "Encaja con quien busca Novela histórica centrada en Menorca 1558, como indica Hasta la Muerte: Usque ad mortem, Menorca 1558 de Sr. Josep Bosch. Con 232 páginas en tapa blanda, pide lector con tiempo para contexto histórico; quien no disfrute de la narrativa ambientada en el pasado reciente no encontrará aquí su lectura.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hasta la Muerte: Usque ad mortem, Menorca 1558 se presenta en tapa blanda, con 232 páginas en castellano. Es una edición impresa de Voyage Of Discovery que permite leer y consultar el texto en papel, sin depender de un dispositivo electrónico.",
+      "texto": "Solo está en Tapa blanda, y esa edición reúne las 232 páginas de Voyage Of Discovery. Ese formato se guarda bien en estantería y se transporta sin funda rígida; no hay edición en Kindle ni en tapa dura para elegir.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, comparte el anclaje histórico pero se distancia por autoría de Sr. Josep Bosch y por el marco de Menorca 1558. Con 36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez, coincide en memoria histórica, aunque aquel figura como gráfica y este es Hasta la Muerte: Usque ad mortem, Menorca 1558 en Novela histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798951264879",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba333db2566f65d1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8bbb464a274d04b1",
+  "origen": "meta-web"
 }

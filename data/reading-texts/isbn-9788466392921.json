@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de lectores que disfrutan de las investigaciones policiales vinculadas con enigmas históricos y descubrimientos arqueológicos. Quienes prefieren una novela criminal desarrollada íntegramente en el presente encontrarán aquí una trama que también concede espacio al pasado.",
+      "texto": "Encaja con quien disfruta de misterio y thriller con tesoro oculto en la ría de Vigo y un secreto guardado desde hace más de tres siglos. No encaja con quien prefiera una trama sin muertes inexplicables ni investigación patrimonial y de buceo.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La estructura narrativa combina una investigación policial contemporánea con acontecimientos históricos relacionados con la navegación y la ciencia. El misterio conecta varias muertes con la búsqueda de un tesoro naval y con los sucesos de la batalla de Rande, en 1702.",
+      "texto": "Propone una investigación sobre la muerte de Lucía Pascal, historiadora naval, y la pista de un tesoro de la batalla de Rande de 1702, con Pietro Rivas y Nagore Freire. Alterna Vigo actual con la historia de Miranda de Quiroga en 1700 y el galeón Albatros Negro.",
       "evidencias": [
         "sinopsis_editorial",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial de Penguin Bolsillo presenta la novela en tapa dura y con la firma de María Oruña. La encuadernación rígida y la firma de la autora aportan características físicas relevantes para quienes compran ejemplares de colección o destinados a regalo.",
+      "texto": "Esta es la edición especial firmada por la autora de El albatros negro (edición especial firmada por la autora) (Campaña | Libros firmados), en tapa dura de Penguin Bolsillo. Fecha de publicación editorial 2027-03-11, en castellano, incluida en historia, misterio y novela histórica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles"
+        "edicion",
+        "fecha_publicacion",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura se maneja mejor para consulta de detalles del caso y regalo a lectores de misterio; en Kindle se lleva entero para leer a ratos. El audiolibro permite seguir la investigación de Pietro y Nagore sin tener el libro a mano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El albatros negro (Best Seller | Ficción) recoge la misma novela de María Oruña, mientras que esta edición incorpora la firma de la autora y una encuadernación en tapa dura. El camino del fuego: Los libros del Puerto Escondido 5 (Crimen y misterio) comparte autora y género, pero pertenece a otra serie narrativa.",
+      "texto": "El albatros negro (Best Seller | Ficción), de María Oruña, es el mismo texto con otra presentación, por lo que mantiene la investigación del tesoro de la batalla de Rande y el galeón Albatros Negro. El camino del fuego: Los libros del Puerto Escondido 5 (Crimen y misterio), de la misma autora, conserva el crimen y misterio pero dentro de la serie del Puerto Escondido, con otro caso y equipo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "formatos_disponibles",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466388740",
@@ -46,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2f4b3288ff1c3a1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c556281a4602ef20",
+  "origen": "meta-web"
 }

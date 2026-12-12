@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La teoria del bosque oscuro de internet, de Bogna Konior, se dirige a lectores de ensayo interesados en cuestiones relacionadas con internet. Sus 120 páginas ofrecen una extensión breve dentro de la no ficción; no está orientado a quienes buscan una novela de ficción o una historia protagonizada por personajes.",
+      "texto": "Encaja con quien busca en La teoria del bosque oscuro de internet de Bogna Konior un ensayo breve de 120 páginas sobre internet. No encaja con quien busca ficción o manual técnico extenso, porque la obra se edita en tapa blanda dentro de Ensayo y Filosofía.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La teoria del bosque oscuro de internet tiene una edición en tapa blanda de 120 páginas, publicada por Caja Negra. Su extensión facilita llevar el ensayo en papel y retomarlo para consultar pasajes concretos, sin necesidad de una pantalla. El texto está editado en castellano.",
+      "texto": "La teoria del bosque oscuro de internet de Bogna Konior se presenta en Tapa blanda con 120 páginas, manejable para lectura seguida y anotación. Al figurar solo Tapa blanda, es una edición de bolsillo sin alternativa en tapa dura o audiolibro en esta ficha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Acerca del alma: 027 (Biblioteca Clásica Gredos) de Aristóteles, La teoria del bosque oscuro de internet de Bogna Konior comparte formato de ensayo breve de 120 páginas en tapa blanda. Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) de Pablo Gianera también se presenta como ensayo, pero con otro objeto de estudio distinto a internet.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788424939397",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b49ad3b105ea39b3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4ca68333e450c378",
+  "origen": "meta-web"
 }

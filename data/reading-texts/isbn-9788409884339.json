@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La incomodidad te hace libre: Un ensayo sobre libertad, disciplina e identidad para dejar de obedecer a la comodidad se dirige a lectores interesados en el desarrollo personal desde una perspectiva filosófica. Por su enfoque en la disciplina y la identidad, encaja menos con quienes buscan ficción o una lectura centrada en personajes y tramas.",
+      "texto": "Encaja con lectores que buscan un ensayo de desarrollo personal sobre libertad, disciplina e identidad a partir de la incomodidad. No es para quien espera ficción o manual técnico, porque La incomodidad te hace libre: Un ensayo sobre libertad, disciplina e identidad para dejar de obedecer a la comodidad se presenta como ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y releer en papel las 211 páginas del ensayo de Sebastián Romero, con espacio para incorporar notas propias. Kindle ofrece el mismo título en formato digital, una alternativa para llevar la lectura en el móvil o cambiar el tamaño de letra.",
+      "texto": "La incomodidad te hace libre: Un ensayo sobre libertad, disciplina e identidad para dejar de obedecer a la comodidad de Sebastián Romero está en tapa blanda y Kindle, con 211 páginas de Sebastián Romero Jiménez. La tapa blanda deja anotar en margen y tenerlo a mano para consulta; el Kindle guarda las 211 páginas en el móvil y permite buscar términos y releer fragmentos marcados.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 preguntas sobre el amor: La Revolución Amorosa para jóvenes: 946 (Mayor) trata también cuestiones personales, pero centrado en el amor joven, mientras La incomodidad te hace libre: Un ensayo sobre libertad, disciplina e identidad para dejar de obedecer a la comodidad gira en torno a libertad y disciplina. 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial) coincide en desarrollo personal, con un enfoque más breve en consejos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413527352",
+        "isbn-9788467082128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d78ac2b86c72bb9e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d405bda1c5a8d940",
+  "origen": "meta-web"
 }

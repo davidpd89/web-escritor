@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Salamanca contada a los niños (Monumentos y ciudades contados a los niños), de José Luis Puerto, se dirige al público infantil interesado en conocer ciudades y monumentos. Por su enfoque geográfico, se aleja de las lecturas centradas en aventuras de ficción; sus 46 páginas permiten abordar el tema en una extensión breve.",
+      "texto": "Está pensado para niños interesados en conocer Salamanca y acercarse al patrimonio de la ciudad. Su orientación hacia la historia local y los monumentos lo diferencia de los cuentos infantiles de ficción y de las guías turísticas dirigidas a adultos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Salamanca contada a los niños (Monumentos y ciudades contados a los niños) se presenta en tapa blanda, con 46 páginas en castellano. Es una edición física de Ediciones Miguel Sánchez que puede guardarse junto a otros libros sobre ciudades y monumentos y consultarse de nuevo sin depender de una pantalla.",
+      "texto": "Las 46 páginas en tapa blanda forman un volumen manejable para la lectura infantil, tanto individual como acompañada. Su extensión facilita llevarlo durante una visita a Salamanca y combinar la lectura con la observación directa de la ciudad.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Antigua Roma (Civilizaciones antiguas para niños) el acercamiento a la historia desde una perspectiva infantil. La obra de DK se ocupa de la vida en un antiguo imperio, mientras que José Luis Puerto concentra la atención en una ciudad concreta: Salamanca.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241839362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d91ed9a2f17b8413",
+  "fuente_hash": "09b7b55b897a3f50",
   "origen": "chatgpt-web"
 }

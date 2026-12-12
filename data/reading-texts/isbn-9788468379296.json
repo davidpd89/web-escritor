@@ -4,42 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un poco Lola. Más miedosa que un caballero: 3 pertenece a la literatura infantil y se dirige a lectores interesados en la colección de Kiah Thomas. Sus 96 páginas ofrecen una extensión breve frente a las novelas largas, por lo que se ajusta menos a quienes buscan lecturas extensas para adultos.",
+      "texto": "Para niñas y niños que empiezan a leer solos y reconocen miedos cotidianos como hacer volteretas en la cama elástica. Un poco Lola. Más miedosa que un caballero: 3, de Kiah Thomas, trabaja el superar el miedo cuando viene su prima a jugar; no es para quien busca misterio con amenaza prolongada.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un poco Lola. Más miedosa que un caballero: 3 se ofrece en tapa blanda, con 96 páginas en castellano. La edición de Edebé permite manejar un volumen breve, transportarlo en una mochila y conservarlo junto a los demás títulos de la colección.",
+      "texto": "Solo consta en Tapa blanda, edición de Edebé. Con 96 páginas en tapa blanda, es un libro corto que cabe en la mochila y aguanta el uso diario en casa o en el colegio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "editorial",
         "formatos_disponibles",
-        "afines_catalogo"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un poco Lola. Más miedosa que un caballero: 3 pertenece a la misma colección que Un poco Lola. Más pequeña que un gigante: 2, de Kiah Thomas. Ambas obras comparten autora y protagonista en el título, pero sus subtítulos plantean comparaciones diferentes y las identifican como las entregas 3 y 2, respectivamente.",
+      "texto": "Un poco Lola. Más desastre que una princesa: 4 continúa con Lola como protagonista de Kiah Thomas, pero cambia el miedo en la cama elástica por el deseo de disfrazarse para una fiesta. Un poco Lola. Más grande que un hada: 1 también pertenece a la misma serie de Edebé y plantea otro objetivo cotidiano, conseguir unos patines, manteniendo el tono de humor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788468378855"
+        "isbn-9788468379302",
+        "isbn-9788468378848"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57e0c8c954e5a02c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "708a5bdbc3dbc792",
+  "origen": "meta-web"
 }

@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca narrativa contemporánea en castellano firmada por Daniel Cid; Tres procesos de demolición tiene 151 páginas y edición en tapa blanda. No encaja si se busca un ensayo o una lectura de desarrollo personal, porque la editorial la incluye en narrativa contemporánea.",
+      "texto": "Tres procesos de demolición, de Daniel Cid, se sitúa en narrativa contemporánea y suma 151 páginas. Encaja con quien busca en castellano una lectura breve publicada por La Flauta del Artificiero el 2026-11-27. Quien espera una saga larga o un ensayo no lo encontrará aquí.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 151 páginas de La Flauta del Artificiero se manejan como libro breve para anotar y prestar. En Kindle, el mismo texto se lleva entero en el móvil sin añadir bulto, útil para leer fuera de casa.",
+      "texto": "En tapa blanda, sus 151 páginas de la edición de La Flauta del Artificiero se sostienen como libro corto de fondo de armario. En Kindle, el mismo texto en castellano viaja entero en el móvil para ratos sueltos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
         "editorial",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Tres procesos de demolición mantiene la narrativa contemporánea pero con autoría individual de Daniel Cid en lugar de doble autoría. Comparado con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, comparte castellano y formato breve, con distinto enfoque dentro del mismo anaquel.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Tres procesos de demolición presenta autoría individual de Daniel Cid y no doble firma. Frente a 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, mantiene la estructura de narrativa contemporánea en 151 páginas en lugar de planteamiento enciclopédico numerado.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9788412983401"
       ]
     }
   ],

@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788409929665",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía que buscan un libro breve en castellano de 104 páginas. No encaja con quien busca novela, ensayo o manual práctico, porque Una veta en la madera de Carlos Olmo Bau es un poemario en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 104 páginas hacen un volumen ligero para llevar y regalar y para lectura en ratos cortos. Al estar solo en tapa blanda, no hay edición en tapa dura, Kindle o audiolibro; el papel es la forma de leerlo y conservarlo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en poesía con (B)andadas, aunque son poemarios de autoría distinta y Una veta en la madera es de Carlos Olmo Bau. Frente a 100 poemas para matar el tiempo, ambos son poesía breve en tapa blanda, pero aquel reúne cien piezas y este presenta un conjunto propio de 104 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7b2807e3ccce53d7",
+  "origen": "meta-web"
+}

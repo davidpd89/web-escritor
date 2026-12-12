@@ -1,30 +1,41 @@
 {
   "id": "isbn-9789878231365",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo que nos queda: El legado político y social del papa Francisco (HISTORIA URGENTE) se dirige a quienes buscan una lectura biográfica sobre la dimensión política y social del papa Francisco. Su enfoque temático lo distingue de las memorias personales y de las obras centradas exclusivamente en experiencias individuales.",
+      "texto": "Encaja con lectores interesados en la influencia de la religión sobre la sociedad y la política contemporánea. Su atención al legado del papa Francisco responde a una curiosidad histórica y social más que a la búsqueda de lecturas devocionales o de ficción religiosa.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mundo que nos queda: El legado político y social del papa Francisco (HISTORIA URGENTE) se ofrece en tapa blanda, con 192 páginas en castellano. La edición de Marea reúne el contenido en un volumen físico que puede transportarse y consultarse sin dispositivos electrónicos.",
+      "texto": "La tapa blanda permite abordar sus 192 páginas en una edición flexible y manejable. El formato facilita la lectura continuada y permite consultar de nuevo determinados pasajes relacionados con la dimensión política y social del pontificado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Compromiso cristiano y democracia: Una lectura humanista desde la doctrina social de la Iglesia (GP Actualidad) el interés por las relaciones entre religión, sociedad y política. Gustavo Fabián Sylvestre centra su libro en el legado del papa Francisco, mientras que Ángel Galindo García aborda la convivencia democrática desde el pensamiento social cristiano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788428844024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "157fc9919503c184",
+  "fuente_hash": "577f4d361ecbe9fb",
   "origen": "chatgpt-web"
 }

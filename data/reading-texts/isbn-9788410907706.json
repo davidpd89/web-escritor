@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CONVERSACIONES CON EL MONJE SABIO: El secreto de la salud se dirige a lectores interesados en relacionar el bienestar con el desarrollo personal. Su planteamiento centrado en la salud y la figura de un monje sabio encaja menos con quien busca exclusivamente un tratado clínico o una guía de nutrición técnica.",
+      "texto": "Se dirige a lectores interesados en relacionar el cuidado de la salud con la reflexión espiritual y el desarrollo personal. La figura del monje anunciada en el título sitúa la propuesta en un ámbito diferente del que busca quien necesita un manual clínico o una guía especializada en nutrición.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 92 páginas de CONVERSACIONES CON EL MONJE SABIO: El secreto de la salud en un volumen físico manejable para leer o conservar. Kindle permite llevar el mismo título en un dispositivo compatible y consultarlo sin transportar el ejemplar de papel, una diferencia práctica para lecturas fuera de casa.",
+      "texto": "La tapa blanda reúne 92 páginas en castellano y permite realizar anotaciones directamente sobre el papel durante la lectura. La edición Kindle facilita llevar el contenido en el móvil o en un lector electrónico, así como ajustar el tamaño de letra según las preferencias personales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la salud con Activa tus mitocondrias: El secreto para una vida más longeva (Alienta). Farah Riovach Hammu aproxima el bienestar a la reflexión espiritual mediante la figura del monje, mientras que Antonio Valenzuela centra su propuesta en las mitocondrias y su relación con la longevidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413442747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad7437fe9a0adab6",
+  "fuente_hash": "b3da68a203636202",
   "origen": "chatgpt-web"
 }

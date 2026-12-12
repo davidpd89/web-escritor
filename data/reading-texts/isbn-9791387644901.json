@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manual de la buena esposa: 142 (VdB Teatro S.XXI) se dirige a lectores interesados en textos teatrales y en publicaciones vinculadas a las artes escénicas. Su pertenencia a una colección de teatro lo aleja de las expectativas de quien busca un manual doméstico de consejos matrimoniales. El título lo identifica como el n.º 142.",
+      "texto": "Encaja con lectores interesados en el teatro humorístico y las cuestiones relacionadas con el matrimonio. Se aleja de las preferencias de quienes buscan una novela convencional o un manual práctico sobre las relaciones de pareja.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manual de la buena esposa: 142 (VdB Teatro S.XXI) se publica en tapa blanda y reúne 160 páginas en castellano. Este formato permite llevar el texto a ensayos, clases o sesiones de lectura teatral, además de consultar fragmentos sobre papel. La edición corresponde a Uvedebe.",
+      "texto": "La tapa blanda reúne el texto teatral en 160 páginas. Su extensión y cubierta flexible facilitan tanto la lectura individual como el manejo del ejemplar durante una lectura compartida en voz alta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con El sueño de una noche de verano: Edición con prólogo y notas por su naturaleza teatral. La diferencia está en la autoría colectiva de El manual de la buena esposa: 142 (VdB Teatro S.XXI) frente a una edición de la obra de William Shakespeare que incorpora material introductorio y anotaciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410908109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ac2a7031c4cbe73",
+  "fuente_hash": "2fd8bf38ed04f080",
   "origen": "chatgpt-web"
 }

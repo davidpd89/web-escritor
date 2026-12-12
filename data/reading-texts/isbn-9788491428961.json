@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¨que Pasa En Un Hormiguero? (Descubriendo el mundo en castellano), de Stepánka Sekaninová, se encuadra en la lectura infantil y juvenil. Su título sitúa el hormiguero como asunto central y sus 32 páginas ofrecen una extensión breve; no responde a quien busque una novela extensa para adultos.",
+      "texto": "Para infancia curiosa por la divulgación sobre insectos sociales contada por una hormiga que guía la visita. ¨que Pasa En Un Hormiguero? (Descubriendo el mundo en castellano), de Stepánka Sekaninová, encaja con quien quiere asomarse al interior del nido y conocer oficios, comida y aposentos; no encaja con quien busque ficción sin base natural.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¨que Pasa En Un Hormiguero? (Descubriendo el mundo en castellano) está editado en tapa dura y tiene 32 páginas. La cubierta rígida protege el libro durante las consultas repetidas, mientras que su extensión permite organizar sesiones de lectura breves en castellano.",
+      "texto": "Está en Tapa dura, con 32 páginas, pensada para manos pequeñas y lectura compartida. Ese formato en tapa dura de Algar aguanta el uso repetido y el paso de páginas con ilustraciones a doble vista.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason comparte con ¨que Pasa En Un Hormiguero? (Descubriendo el mundo en castellano) el enfoque de divulgación para infancia con protagonista que explica. Se diferencia en el tema: el cuerpo humano frente a la vida dentro del hormiguero, con 32 páginas centradas en pulgones, invitados y aposentos reales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2e0ccf9515417eb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c4572b3276532d1b",
+  "origen": "meta-web"
 }

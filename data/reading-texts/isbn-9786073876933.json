@@ -4,36 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión contenida. Sus 184 páginas permiten abordar una lectura relativamente breve frente a quienes prefieren novelas de gran recorrido.",
+      "texto": "Demasiado al norte (Premio Mauricio Achar) / Too Far North, de Emiliano Pérez Grovas, encaja con quien busca narrativa contemporánea en castellano y lecturas breves de 184 páginas. No encaja con quien quiere historia o ensayo, porque la editorial lo sitúa en narrativa contemporánea.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 184 páginas, manejable para llevar fuera de casa. La versión Kindle permite leer la obra en dispositivos compatibles y ajustar el tamaño de la letra según las preferencias del lector.",
+      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Penguin Random House Grupo Editorial con 184 páginas funciona para regalo y estantería; en Kindle se lleva entero en el móvil y permite lectura nocturna sin luz.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa contemporánea, comparte espacio de lectura con (A)típicas y (In) esperado (Colección Titania NOVELA). La primera se distingue por su autoría compartida, mientras que la segunda y la obra de Emiliano Pérez Grovas están firmadas individualmente.",
+      "texto": "Comparado con (A)típicas, Demasiado al norte (Premio Mauricio Achar) / Too Far North coincide en la etiqueta de narrativa contemporánea y en la edición en castellano, pero difiere en autoría, pues es de Emiliano Pérez Grovas. Frente a 25 últimos veranos (Memorias), uno se mueve en ficción contemporánea y el otro en memorias, lo que cambia el pacto de lectura aunque ambos tengan 184 y 25 en su enunciado editorial.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "idioma"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8103e8552a336b07",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

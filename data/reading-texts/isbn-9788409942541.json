@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La piel del duelo se orienta a lectores interesados en el duelo y en cuestiones relacionadas con el bienestar personal. Su título señala una temática vinculada a la pérdida, por lo que se distancia de las lecturas centradas específicamente en nutrición, ejercicio o longevidad.",
+      "texto": "La piel del duelo de Esther Ramirez Matos encaja con quien busca un texto breve sobre duelo desde el ámbito de salud. No encaja con quien espera novela o biografía extensa, porque son 120 páginas centradas en un proceso psicológico concreto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La piel del duelo se presenta en tapa blanda, con 120 páginas en castellano. Su extensión permite transportarlo en formato físico y la cubierta flexible facilita guardarlo en un bolso o mochila; la edición figura a nombre de Esther Ramirez Matos.",
+      "texto": "La edición disponible es Tapa blanda, de 120 páginas, publicada por Esther Ramirez Matos. Ese formato permite subrayar y volver a pasajes cortos, útil en un libro de apoyo que se consulta en momentos distintos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología) también está en psicología, pero aborda violencia vicaria en infancia y adolescencia, no el duelo como proceso central de La piel del duelo. 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara) comparte la divulgación sobre mente, aunque con enfoque cotidiano y no centrado en duelo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388038129",
+        "isbn-9788425455070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07fe6e2342922c10",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5949cb4399124147",
+  "origen": "meta-web"
 }

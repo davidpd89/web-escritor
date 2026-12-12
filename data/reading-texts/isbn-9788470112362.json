@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788470112362",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes tienen interés por el relieve de Catalunya y la geología del paisaje, dentro de las lecturas relacionadas con el tiempo libre. No está planteado para quien busque una novela de ficción o un libro de pasatiempos: su tema es el territorio y sus formas geológicas.",
+      "texto": "Descobrint el relleu de catalunya: Geologia del paisatge encaja con personas interesadas en comprender el relieve y la composición geológica del paisaje. Su enfoque temático se aleja de las lecturas recreativas centradas en la ficción o de las dedicadas exclusivamente a la fauna.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Descobrint el relleu de catalunya: Geologia del paisatge se presenta en tapa blanda, con 288 páginas publicadas por Editorial Alpina, SL. El ejemplar impreso permite consultar distintas partes del volumen y llevarlo durante una salida dedicada a observar el paisaje.",
+      "texto": "La tapa blanda ofrece un volumen de 288 páginas para leer en casa o llevar durante una salida al entorno natural. El formato físico permite señalar los pasajes sobre geología que se quieran consultar de nuevo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descobrint el relleu de catalunya: Geologia del paisatge y Al encuentro del zorro: Rastros y leyendas de un animal esquivo (Colección Naturaleza Salvaje) comparten el interés por el medio natural. El primero aborda el paisaje desde la geología, mientras que el segundo centra su atención en un animal y sus rastros.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399115949"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a02dde32f0145f",
+  "fuente_hash": "eb29ad070abbd7fb",
   "origen": "chatgpt-web"
 }

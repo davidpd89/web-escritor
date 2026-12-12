@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga interesados en la naturaleza, las acampadas y las relaciones cotidianas entre personajes. Se distancia de las historias de acción constante al construir sus situaciones alrededor de actividades al aire libre, cambios de estación y encuentros personales.",
+      "texto": "Encaja con lectores de manga que siguen acampadas tranquilas y la vida cotidiana de Rin, Nadeshiko, Ena, Chiaki y Aoi. No encaja con quien busca acción continua o conflicto intenso. La historia se sitúa en una cálida primavera con cerezos en flor.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura costumbrista en formato manga, con la primavera como marco de las actividades de sus personajes. Las experiencias individuales, las salidas familiares y los cambios en sus rutinas sustituyen los grandes enfrentamientos como motores narrativos. El título lo identifica como el n.º 13.",
+      "texto": "Propone manga de vida cotidiana centrado en acampadas y salidas para ver cerezos en flor. El planteamiento alterna planes en solitario, rutas en coche y encuentros tranquilos propios de la nueva estación. El título lo identifica como el n.º 13.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,31 +22,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 178 páginas en castellano. Su extensión y encuadernación flexible permiten llevar el volumen durante una escapada o leerlo en sesiones breves, en consonancia con su temática de ocio al aire libre.",
+      "texto": "Solo está en tapa blanda, con 178 páginas, formato habitual de Planeta Cómic para esta serie. El tomo se guarda y se transporta sin ocupar mucho y mantiene las ilustraciones a buen tamaño para la lectura pausada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yuru Camp nº 12 comparte la autoría de Afro y el interés por las salidas recreativas, aunque presta atención a los contratiempos que alteran los planes de los personajes. Yuru Camp nº 11 (Manga Seinen) pertenece a la misma colección, mientras que esta entrega sitúa sus experiencias cotidianas en el comienzo de la primavera.",
+      "texto": "Comparte serie y autora con Yuru Camp nº 10 (Manga Seinen) y Yuru Camp nº 11 (Manga Seinen). Aquellos recogen entregas previas del mismo conjunto, este mantiene el mismo tono de acampada y primavera como entrega posterior.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387921989",
-        "isbn-9791388101304"
+        "isbn-9791387781668",
+        "isbn-9791387921989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f17a9e08eeff8333",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

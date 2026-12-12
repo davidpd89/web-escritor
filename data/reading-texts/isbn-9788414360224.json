@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Metty Jones y la brújula sombría: Libro 2 (LITERATURA JUVENIL - Narrativa juvenil) se dirige a lectores de fantasía y aventuras juveniles. Su propuesta se aleja de la narrativa realista y de quienes buscan historias sin elementos fantásticos.",
+      "texto": "Encaja con lectores jóvenes que disfrutan de las aventuras sobrenaturales, las sociedades secretas y los conflictos familiares. La presencia de amenazas y decisiones con consecuencias graves puede resultar menos adecuada para quienes buscan una fantasía ligera y desenfadada.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 312 páginas de esta aventura en un volumen físico, adecuado para conservarlo en una estantería o regalarlo. La edición Kindle permite leer el mismo título en un dispositivo compatible y llevarlo sin cargar con el libro impreso.",
+      "texto": "La tapa dura ofrece una encuadernación resistente para conservar y releer sus 312 páginas. La edición Kindle facilita continuar la aventura durante los desplazamientos sin cargar con el volumen físico.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena) comparte con la obra de Philippa Leathley la combinación de magia y aventuras. La diferencia está en el tono: la propuesta de Mar Benegas incorpora el humor, mientras que Philippa Leathley desarrolla un conflicto marcado por las deudas mágicas y el peligro familiar.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2897cc4fe607f97d",
+  "fuente_hash": "ee3e01488b6e55f6",
   "origen": "chatgpt-web"
 }

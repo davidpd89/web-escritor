@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores que alternan los poemas con la narrativa breve y disfrutan explorando distintas voces literarias dentro de un mismo volumen. Su combinación de géneros y su autoría colectiva encajan menos con quienes buscan una novela de argumento continuo o una obra dedicada exclusivamente a la producción de un escritor.",
+      "texto": "Comienzos: Libro abierto está dirigido a lectores interesados en la poesía y los relatos reunidos en una obra colectiva. La participación de numerosos autores permite acercarse a distintas firmas dentro de un mismo volumen; no corresponde a quien busque una novela con un único protagonista o una historia desarrollada por una sola voz.",
       "evidencias": [
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura colectiva que combina poesía y relatos a lo largo de 170 páginas. La participación de numerosos autores permite acercarse a diferentes voces mediante piezas literarias breves, con una dinámica de lectura distinta a la de una novela desarrollada alrededor de una única trama.",
-      "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 170 páginas ofrece un volumen manejable para alternar la lectura de poemas y relatos en distintos momentos del día. Su extensión facilita llevarlo fuera de casa y recuperar posteriormente aquellas piezas que el lector quiera releer.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Almenara: Antología contemporánea de la poesía andaluza y marroquí: 2 (Colección Azul Poéticas) la reunión de diferentes autores en un mismo volumen. Mientras esa antología delimita su contenido mediante una tradición poética y geográfica concreta, Comienzos: Libro abierto combina poesía y relatos, ampliando la variedad de formas literarias que encuentra el lector.",
+      "modulo": "encaje_documentado",
+      "texto": "Comienzos: Libro abierto propone una lectura colectiva vinculada a la poesía y los relatos. Reúne textos firmados por Vanessa Montañés, Gloria Gil, Leandro Birri, Águeda Barrón Serra y otros autores, en un volumen que reúne numerosas firmas en lugar de desarrollar una única obra de autoría individual.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 170 páginas en un volumen físico de lectura. Es el formato disponible para consultar los textos en papel, volver sobre distintas aportaciones y conservar la obra colectiva en una biblioteca personal.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología Mundial de poesía y narrativa: 2026, de Leo Zelada, comparte con Comienzos: Libro abierto la reunión de distintas formas de escritura en un mismo volumen. Ambos títulos relacionan poesía y narrativa, aunque Comienzos: Libro abierto cuenta con una extensa relación de autores, mientras que Antología Mundial de poesía y narrativa: 2026 aparece firmada por Leo Zelada.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410073951"
+        "isbn-9791399134087"
       ]
     }
   ],

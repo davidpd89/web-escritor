@@ -1,33 +1,46 @@
 {
   "id": "isbn-9788416827978",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La isla del tesoro: 92 (NUEVA FONTANA) encaja con lectores interesados en las obras de Robert Louis Stevenson que buscan una edición en castellano de extensión moderada. Sus 196 páginas en tapa blanda responden a quienes prefieren leer en papel, pero no a quienes buscan específicamente una novela gráfica o un libro de mayor extensión.",
+      "texto": "Se dirige a lectores juveniles que disfrutan de las aventuras relacionadas con piratas, mapas secretos y búsquedas de tesoros. Sus 196 páginas responden mejor a ese interés que a la búsqueda de una historia centrada en las relaciones románticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "idioma",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La isla del tesoro: 92 (NUEVA FONTANA) se ofrece en tapa blanda, con 196 páginas en castellano. Esta edición de Olmak Trade, S.l. permite llevar la obra en papel y conservarla en una estantería sin el volumen propio de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda contiene 196 páginas en castellano y permite repartir la aventura en varias sesiones de lectura. El formato físico facilita señalar fragmentos y retomar la historia sin depender de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Isla del Tesoro (cómic) (Austral Cómic) traslada la misma aventura al lenguaje de las viñetas. La isla del tesoro (Platino Clásicos Ilustrados) ofrece otra presentación de la obra de Robert Louis Stevenson, con el componente visual propio de una edición ilustrada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789361904639",
+        "isbn-9788408270898",
+        "isbn-9788410043992",
+        "isbn-9791387952853"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a28e3e6972167000",
+  "fuente_hash": "de5b9455e8cfad28",
   "origen": "chatgpt-web"
 }

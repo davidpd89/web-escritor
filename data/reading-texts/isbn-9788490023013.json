@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esto es todo, de Juan Cobos Wilkins, encaja con lectores que buscan poesía en castellano en un volumen de extensión reducida. Sus 80 páginas permiten abordar el libro en sesiones breves y regresar a sus textos; no responde a la búsqueda de una novela con una trama narrativa extensa.",
+      "texto": "Encaja con lectores de poesía en castellano que buscan un volumen de extensión reducida. Sus 80 páginas permiten distribuir la lectura en sesiones breves, frente a quienes prefieren una narración extensa con personajes y una trama continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esto es todo se presenta en tapa blanda, en una edición de Hiperion, Ediciones. Con 80 páginas, el volumen resulta manejable para llevarlo en el bolso o consultar sus textos durante desplazamientos; el formato físico también permite marcar páginas para posteriores lecturas.",
+      "texto": "La edición en tapa blanda reúne 80 páginas en un volumen fácil de transportar. Su extensión permite llevarlo durante los desplazamientos y alternar su lectura con obras más largas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esto es todo comparte espacio con 100 poemas para matar el tiempo entre las lecturas destinadas al público interesado en la poesía. El primero pertenece a Juan Cobos Wilkins, mientras que el segundo reúne poemas de Manuel Vivanco y presenta una cantidad concreta de composiciones desde su título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "555a4eff746c92e7",
+  "fuente_hash": "78739c98c2aec9bf",
   "origen": "chatgpt-web"
 }

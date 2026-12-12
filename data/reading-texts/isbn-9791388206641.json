@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia familiar, los linajes y su relación con un lugar concreto: Almagro. Su objeto de estudio es la familia de la Rubia, por lo que no está orientado a quienes buscan una historia política general o un recorrido por distintas genealogías.",
+      "texto": "Entre piedras y linajes: historia de la familia de la Rubia en Almagro, de Adrián Martín de la Rubia, es un trabajo de historia en castellano. Encaja con quien indaga en linajes y en Almagro a partir de una lectura breve de 62 páginas; no encaja con quien busca una novela o un ensayo sobre literatura peruana.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Avant Editorial consta de 62 páginas. Es un volumen breve en papel, centrado en la trayectoria histórica de la familia de la Rubia en Almagro, que puede conservarse y consultarse como lectura de historia familiar.",
+      "texto": "Está en tapa blanda de Avant Editorial, con 62 páginas publicadas el 2026-11-04. El formato permite llevarlo a archivo o a una visita y consultarlo rápido, sin necesidad de pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), de Álvaro Adot Lerga, Óscar Villarroel González, que aborda diplomacia medieval, este libro se centra en un linaje concreto de Almagro. Frente a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), de José Antonio Munita Loinaz, Agurtzane Paz Moro, Ismael García Gómez, José Rodríguez Fernández, Ana Galdós Monfort, ambos son historia en tapa blanda pero uno edita actas y el otro narra una familia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6d14247cd3a7ed4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "704e770b514b8fee",
+  "origen": "meta-web"
 }

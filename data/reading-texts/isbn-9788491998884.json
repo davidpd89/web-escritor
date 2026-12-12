@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la historia española del siglo XX y en episodios del franquismo menos conocidos. Su delimitación temporal responde a intereses más específicos que los de quien busca una introducción general a la historia de España.",
+      "texto": "Para quien sigue la historia de España entre 1939 y 1975 y busca historias enterradas más allá del relato general. No encaja con quien espera ficción o biografía de una sola persona.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la España franquista entre 1939 y 1975 desde la recuperación de historias enterradas. El planteamiento reúne la dimensión histórica del periodo y el interés por la memoria de quienes lo vivieron.",
+      "texto": "Aborda la España franquista de 1939 a 1975 a partir de historias enterradas. El título País en ruinas: Historias enterradas de la España franquista (1939-1975) (Tiempo de Historia) lo sitúa en el periodo franquista y en la colección Tiempo de Historia de Editorial Crítica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 384 páginas. Su encuadernación flexible permite manejar el volumen durante sesiones de lectura prolongadas y consultar distintos pasajes sin recurrir a una pantalla.",
+      "texto": "En tapa blanda, son 384 páginas en edición de Editorial Crítica del 29 de abril de 2026, con cuerpo suficiente para subrayar y llevar a clase o archivo. En Kindle, el mismo texto de País en ruinas: Historias enterradas de la España franquista (1939-1975) (Tiempo de Historia) se lleva entero en el móvil y permite buscar nombres y lugares.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la recuperación de la memoria histórica con Algo quedará de mí: Historia de diez heroínas de la Resistencia en el campo de Ravensbrück (Ensayo), de Mercedes Monmany. Mientras este último se centra en unas protagonistas concretas, Alfredo González Ruibal delimita su estudio por el periodo franquista español.",
+      "texto": "100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) también está en biografías y memorias, pero condensa perfiles breves para público infantil. 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) se centra en un año de la vida de Shakespeare, mientras País en ruinas: Historias enterradas de la España franquista (1939-1975) (Tiempo de Historia) abarca el periodo franquista completo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387605735"
+        "isbn-9788427215023",
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75051e1e21e26303",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d4ac4f3740fb3ede",
+  "origen": "meta-web"
 }

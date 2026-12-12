@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tristes del Paseo, de Antonio Canalejo Santaella, encaja con lectores que buscan poesía en un volumen breve y prefieren alternar la lectura con pausas. Sus 59 páginas lo diferencian de obras poéticas extensas y de las narraciones en prosa que desarrollan una trama a lo largo de varios capítulos.",
+      "texto": "Encaja con lectores que buscan poesía breve en castellano, con un libro de 59 páginas para una lectura concentrada en una tarde. No encaja con quien busca narrativa larga o ensayo, porque Los tristes del Paseo de Antonio Canalejo Santaella lo incluye Editorial Tleo en poesía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los tristes del Paseo se publica en tapa blanda y reúne 59 páginas en castellano. Su extensión permite llevar el volumen en papel para lecturas breves, conservarlo en una biblioteca personal o regalar una edición física de poesía.",
+      "texto": "Está en tapa blanda con 59 páginas, un formato ligero que se abre bien para leer poemas sueltos y llevarlo encima. Esa extensión de Editorial Tleo ocupa poco y permite releer sin peso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (B)andadas, de David Rejas Plazas, coincide en la brevedad poética, pero Los tristes del Paseo mantiene autoría única de Antonio Canalejo Santaella. Con 100 poemas para matar el tiempo, de Manuel Vivanco, comparte la adscripción a poesía, aunque cada título propone un recorte temático distinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c2ce207a2945bda",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7573ef94e8f1142f",
+  "origen": "meta-web"
 }

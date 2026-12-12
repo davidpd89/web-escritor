@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estrecho, de Manuel Alejandro Del Rosario, encaja con lectores que buscan poesía en un volumen de extensión reducida. Sus 68 páginas permiten abordar la lectura en sesiones cortas, mientras que quienes prefieren novelas extensas o una narración continuada encontrarán un formato literario diferente.",
+      "texto": "Encaja con lectores de Manuel Alejandro Del Rosario que buscan Estrecho en Poesía y aceptan 68 páginas de lectura breve. No encaja con quien necesita novela extensa o desarrollo argumental largo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estrecho se ofrece en tapa blanda, con 68 páginas en castellano. Esta edición de Hiperion, Ediciones tiene una extensión breve y resulta manejable para llevar el libro en papel, leerlo por partes o volver a determinados pasajes.",
+      "texto": "Está en Tapa blanda, con 68 páginas en tapa blanda. Ese tamaño cabe en bolsillo y se lee de una sentada. Edición de Hiperion, Ediciones en castellano de 2026-11-05.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
         "idioma",
-        "editorial"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con (B)andadas, otro título breve de poesía en tapa blanda del catálogo, aunque con autoría distinta. Frente a 100 poemas para matar el tiempo, Estrecho es más corto, 68 páginas, y se presenta como libro unitario de Manuel Alejandro Del Rosario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abeb658e3ce88b9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "84f910095a90ce0a",
+  "origen": "meta-web"
 }

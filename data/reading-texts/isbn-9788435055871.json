@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a las novelas de capa y espada que disfrutan de las intrigas cortesanas y los conflictos de honor. Se distancia de la novela histórica centrada principalmente en explicar acontecimientos políticos o sociales documentados.",
+      "texto": "Encaja con lectores de aventuras históricas que disfrutan de los enfrentamientos entre espadachines, las intrigas cortesanas y las venganzas aplazadas durante años. Quienes prefieran una reconstrucción histórica centrada en acontecimientos políticos reales encontrarán aquí una trama dominada por conflictos personales.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,27 +12,29 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una aventura de ambientación histórica construida alrededor de una deuda de honor. El enfrentamiento entre personajes se desarrolla mediante engaños, disputas sucesorias y combates, con la identidad secreta como recurso de intriga.",
+      "texto": "Propone una novela de capa y espada en la que una promesa de venganza determina las decisiones del protagonista. La acción combina enfrentamientos físicos con engaños relacionados con la identidad, las disputas hereditarias y las relaciones sentimentales dentro del entorno cortesano.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 704 páginas, una extensión propia de una lectura prolongada. La cubierta flexible reduce la rigidez del volumen y facilita su manejo durante las sesiones de lectura.",
+      "texto": "La edición en tapa blanda reúne 704 páginas, una extensión que supone llevar un volumen considerable durante los desplazamientos. Kindle permite continuar la novela en un lector electrónico o en el móvil, ajustar el tamaño de letra y conservar el punto de lectura entre sesiones.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, comparte con esta obra la ambientación en épocas alejadas del presente. Mientras aquella novela sitúa su relato en la prehistoria, La estocada de Nevers: El jorobado (Zenda-Edhasa) desarrolla una aventura de espadachines e intrigas palaciegas.",
+      "texto": "Comparte con Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, la ambientación narrativa en épocas alejadas del presente. La diferencia está en el contexto: Juan Luis Arsuaga sitúa su relato en la prehistoria, mientras Paul Féval desarrolla una aventura de espadachines marcada por las rivalidades cortesanas y las disputas familiares.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788423370849"
@@ -41,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f441bb74af11a61",
+  "fuente_hash": "46f1248620ee7475",
   "origen": "chatgpt-web"
 }

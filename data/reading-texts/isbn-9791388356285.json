@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rito (POESIA), de Carlota Roby, se dirige a lectores que buscan poesía contemporánea en castellano. Sus 98 páginas lo sitúan entre los volúmenes de extensión breve, frente a quienes prefieren novelas de trama extensa o libros de consulta práctica.",
+      "texto": "Para quien busca poesía en castellano de Carlota Roby y dispone de poco tiempo. El rito (POESIA), editado por Valparaiso Ediciones con 98 páginas, ofrece una lectura breve y concentrada; no encaja si se espera narrativa o un libro extenso de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rito (POESIA) está disponible en tapa blanda, en una edición de 98 páginas publicada por Valparaiso Ediciones. Este formato permite llevar el poemario en papel y consultar sus textos durante distintas sesiones de lectura, sin depender de un dispositivo electrónico.",
+      "texto": "Solo figura en Tapa blanda. Las 98 páginas de la edición de Valparaiso Ediciones de 2026-11-09 se sostienen bien para subrayar y releer poemas sueltos sin depender de pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, que también está en verso, El rito (POESIA) comparte sello poético pero se presenta como título unitario de Carlota Roby en Valparaiso Ediciones. Con (B)andadas, de David Rejas Plazas, coincide en la brevedad y el enfoque lírico, aunque cada uno parte de autoría distinta y de un proyecto editorial propio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9781716131264",
+        "isbn-9791388532122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ca87ae18a3d5e5e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4cf37a75993bae52",
+  "origen": "meta-web"
 }

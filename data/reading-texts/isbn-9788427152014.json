@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los recuerdos de Mary Ward: 47 (Litteraria), de Isabel Gómez-Acebo, se orienta a lectores interesados en Mary Ward y en obras vinculadas a la religión y la espiritualidad. Por su temática, resulta menos afín a quienes buscan relatos de aventuras, ficción fantástica o lecturas centradas en asuntos ajenos a la experiencia religiosa.",
+      "texto": "Encaja con quien busca novela histórica con base en religión y espiritualidad, en edición de 256 páginas de Isabel Gómez-Acebo. No encaja con quien quiere fantasía actual o thriller contemporáneo, porque Los recuerdos de Mary Ward: 47 (Litteraria) se incluye en novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los recuerdos de Mary Ward: 47 (Litteraria) tiene una edición en tapa blanda de 256 páginas, publicada en castellano por Ediciones Mensajero. El volumen puede leerse por sesiones y conservarse para consultar pasajes relacionados con Mary Ward; su encuadernación flexible facilita llevarlo en una bolsa.",
+      "texto": "En tapa blanda, las 256 páginas de Los recuerdos de Mary Ward: 47 (Litteraria) de Ediciones Mensajero resultan manejables para subrayado y lectura en mesa. Al ser el único formato, es el que contiene la edición completa en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El hijo de David: La vida de San José novelada, de El peregrino de Ezcaba, coincide en novela con trasfondo religioso en castellano, aunque Los recuerdos de Mary Ward: 47 (Litteraria), de Isabel Gómez-Acebo, se centra en otra figura y época. Frente a Doña Gracia: La mujer que le recordó el camino a su pueblo, de Aaron Nommaz, comparte la reconstrucción histórica de una vida, con la diferencia de que el de Gómez-Acebo consta de 256 páginas en tapa blanda de Ediciones Mensajero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9789659335961",
+        "isbn-9788409955701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "087e1a0db8914c3a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9d7eb2d9212093e5",
+  "origen": "meta-web"
 }

@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack El vendedor más grande del mundo: contiene: El vendedor más grande del mundo I | El vendedor más grande del mundo II (Best Seller | No Ficción), de Og Mandino, se dirige a lectores interesados en el desarrollo personal y la economía de empresa. No encaja con quien busca ficción narrativa o lecturas de entretenimiento basadas en personajes y tramas.",
+      "texto": "Encaja con quien quiere leer a Og Mandino en libro de bolsillo de Penguin Bolsillo y seguir la historia de Hafid, el joven camellero en Jerusalén que encuentra diez pergaminos. No encaja con quien busque un manual técnico de ventas con datos actuales o rechazo a la fábula moral, porque el libro se presenta como clásico de autoayuda y economía en forma de relato.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "formato_edicion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Construye un negocio atómico / Build an Atomic Business, de Oso Trava, comparte con el pack de Og Mandino el interés por el ámbito empresarial, reconocible en ambos títulos. La diferencia está en el planteamiento editorial: el pack reúne dos entregas de El vendedor más grande del mundo, mientras que el libro de Oso Trava aparece como una obra individual.",
+      "texto": "ACTIVA desde tu liderazgo consciente: Método DAS - El método que ha acompañado a miles de líderes a impulsar el cambio evolutivo en sus vidas y empresas., de Nona Martín Falcon, también trabaja liderazgo y cambio, pero desde un método propio para empresas, mientras este pack de Og Mandino lo hace a través de la historia de Hafid y los pergaminos. Con Capital Trascendente: El capital sin sentido carece de valor, de Keko Martínez comparte la mirada a economía y propósito, aunque aquel se centra en el capital con sentido y este en dos libros que contienen El vendedor más grande del mundo I y II.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073880336"
+        "isbn-9788409907786",
+        "isbn-9791388080043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd37131752eef2e5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4fa196526caa8d62",
+  "origen": "meta-web"
 }

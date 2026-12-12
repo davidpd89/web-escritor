@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Azul celeste se dirige a lectores que buscan relatos en castellano en lugar de una novela extensa. La obra de Cristian Nicolás Guijarro tiene 148 páginas y está clasificada como relatos, por lo que no responde a la búsqueda de un ensayo o de una novela de gran extensión.",
+      "texto": "Encaja con quien busca relatos breves en castellano de Cristian Nicolás Guijarro. No encaja con quien espera novela larga o infantil ilustrada, porque la editorial lo incluye en relatos y consta de 148 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Azul celeste ofrece dos formatos: tapa blanda y Kindle. La edición impresa reúne 148 páginas para quienes prefieren leer en papel, mientras que Kindle permite llevar el libro en un lector electrónico o en la aplicación del móvil sin transportar el volumen físico.",
+      "texto": "Azul celeste, de Cristian Nicolás Guijarro, está en tapa blanda y en Kindle, con 148 páginas en castellano. La tapa blanda, edición del propio autor, sirve para regalo y lectura sin pantalla. En Kindle se lleva entero en el móvil, con búsqueda y tamaño de letra ajustable para ratos cortos.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, Azul celeste comparte el formato corto de relatos pero sin anclaje navideño. Con 13 Elefantes Rosados, de Gaba Agudo Adriani coincide en relatos breves y se diferencia por autoría y tema.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789801883333",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce790691472548de",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47a6a5c0d7b49fa9",
+  "origen": "meta-web"
 }

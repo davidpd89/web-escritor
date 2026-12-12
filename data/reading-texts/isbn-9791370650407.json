@@ -1,48 +1,50 @@
 {
   "id": "isbn-9791370650407",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales del derecho y estudiantes que necesitan consultar e interpretar la normativa procesal penal. Su contenido especializado, que combina legislación y jurisprudencia, responde a necesidades distintas de las de quien busca una introducción general al funcionamiento de la justicia.",
+      "texto": "Encaja con quien necesita trabajar con la ley procesal penal comentada con jurisprudencia y legislación complementaria, obra de Jacobo Barja de Quiroga López y otros cinco autores. No encaja con quien busca divulgación breve, porque el volumen alcanza 1970 páginas y está pensado para uso jurídico profesional.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es una obra jurídica de consulta centrada en la legislación procesal penal y su interpretación. Incorpora anotaciones al código, referencias entre disposiciones, jurisprudencia y normativa adicional, además de un índice analítico para localizar materias concretas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la Ley de Enjuiciamiento Criminal desde comentarios, concordancias, jurisprudencia, legislación complementaria e índice analítico. El enfoque es de código comentado, con autores especialistas en derecho, editado por Colex.",
       "evidencias": [
         "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 1970 páginas en castellano, una extensión propia de un volumen destinado principalmente a la consulta de escritorio. El índice analítico permite localizar cuestiones jurídicas concretas sin necesidad de recorrer el código completo, mientras que el soporte físico admite anotaciones y marcadores.",
+      "texto": "Está en Tapa blanda, con 1970 páginas. Ese formato en un volumen de 1970 páginas está pensado para consulta en despacho y biblioteca, con apertura plana para concordancias e índice. No hay edición en tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Abogacía Internacional: Nuevos horizontes de una profesión global su orientación hacia lectores del ámbito jurídico. La obra de Ana Fernández Pérez aborda la dimensión internacional de la profesión, mientras que este código comentado concentra su contenido en la normativa procesal penal y su interpretación jurisprudencial.",
+      "texto": "Frente a Breviario Jurisprudencial de la prueba en la Justicia Administrativa (LIBRO JURIDICO DE CONSULTA), de José Ramón Chaves García, que trata prueba en la justicia administrativa, este libro cubre la Ley de Enjuiciamiento Criminal con legislación complementaria. Con Formularios Prácticos Social 2027, de Lefebvre, comparte utilidad profesional en derecho, pero aquel se orienta a formularios de ámbito social.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388078644"
+        "isbn-9788412357363",
+        "isbn-9791388366253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3bace073c6b8999",
-  "origen": "chatgpt-web"
+  "fuente_hash": "801a911442eb38ce",
+  "origen": "meta-web"
 }

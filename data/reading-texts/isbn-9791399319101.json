@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carretera y memoria se orienta a lectores interesados en publicaciones vinculadas al arte y el diseño. Sus 180 páginas permiten abordar una obra de extensión intermedia, aunque su clasificación temática la aleja de quienes buscan específicamente manuales técnicos de otras disciplinas.",
+      "texto": "Se dirige a lectores interesados en el ámbito artístico y en temas relacionados con la carretera y la memoria. Su orientación hacia el arte y el diseño responde a intereses distintos de los de quien busca instrucciones de conducción o información práctica sobre desplazamientos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carretera y memoria se publica en tapa blanda, con 180 páginas en castellano. Esta presentación permite llevar el ejemplar en una bolsa y conservarlo en una estantería sin el volumen añadido de una encuadernación rígida.",
+      "texto": "La edición en tapa blanda reúne 180 páginas en castellano. La cubierta flexible permite transportar el volumen y consultarlo fuera de casa, además de incorporarlo a una colección personal de publicaciones sobre arte y diseño.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 100 fotografías que remueven la conciencia por su relación con el ámbito artístico y la memoria. Mientras este título reúne fotografías conocidas de la historia contemporánea, Carretera y memoria, de Miguel Conejero Lladró, vincula el recuerdo con la carretera desde su propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad63c1fa311d3862",
+  "fuente_hash": "f19853eb96c7367a",
   "origen": "chatgpt-web"
 }

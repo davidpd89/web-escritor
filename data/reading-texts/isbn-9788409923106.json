@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788409923106",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camino a la felicidad, de Maria de los Angeles De Leon Mesa, se sitúa entre las biografías y memorias y los libros relacionados con la familia y la crianza. Puede interesar a quienes buscan lecturas vinculadas a experiencias personales y cuestiones familiares, más que a lectores de fantasía, misterio o ficción de aventuras. Su extensión es de 177 páginas.",
+      "texto": "Encaja con quien busca una historia de vida vinculada a la búsqueda espiritual y a la familia. Camino a la felicidad, de Maria de los Angeles De Leon Mesa, con 177 páginas y encuadre en biografías y memorias, no encaja con quien busque manual práctico o ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Camino a la felicidad se publica en tapa blanda, con 177 páginas en castellano. Este formato permite leer el volumen sin utilizar dispositivos electrónicos y volver directamente a las páginas que se quieran consultar. También facilita conservarlo en una biblioteca personal o entregarlo como ejemplar físico.",
+      "texto": "Solo está disponible en tapa blanda, con 177 páginas que se prestan a la lectura pausada y al préstamo. Al ser la única edición de Asociación Alenda, no hay alternativa en Kindle o audiolibro para este título.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), coincide en el trasfondo de fe y testimonio personal, con distinto protagonista. Frente a Atrévete a vivir: Un viaje espiritual para renacer sin miedo (Primera persona), comparte el eje espiritual, pero Camino a la felicidad se presenta como memoria biográfica más que como propuesta de sanación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425439919",
+        "isbn-9788403527140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4aa30575ff71630",
-  "origen": "chatgpt-web"
+  "fuente_hash": "813c27e557424279",
+  "origen": "meta-web"
 }

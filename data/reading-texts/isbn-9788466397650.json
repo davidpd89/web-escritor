@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la memoria de la infancia, las diferencias sociales y la vida cotidiana del Madrid de principios del siglo XX. Se distancia de las novelas orientadas a la acción constante, pues concede especial importancia a las emociones y al entorno doméstico.",
+      "texto": "Encaja con quien busca una novela sobre la infancia en el Madrid de principios del siglo XX contada desde una niña. No encaja con quien espera una trama de acción o un retrato contemporáneo.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura intimista que incorpora elementos autobiográficos dentro de una construcción novelesca. La amistad infantil y las diferencias entre los hogares permiten explorar la pertenencia social, mientras que el barrio funciona como espacio de transformación colectiva.",
+      "texto": "Propone una lectura de narrativa contemporánea con base autobiográfica: una niña quitando hilos de un paño de lino en un caserón del barrio. El barrio entero funciona como personaje del Madrid de principios del siglo XX.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,34 +21,30 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial conmemorativa de Penguin Bolsillo presenta en tapa dura la novela en la que Rosa Chacel recrea sus recuerdos de infancia mediante la ficción. Sus 288 páginas en castellano retratan la vida doméstica y las transformaciones sociales del Madrid de principios del siglo XX. La encuadernación rígida y el carácter conmemorativo distinguen esta presentación para quienes buscan conservar la obra en su biblioteca personal.",
+      "texto": "Esta edición se distingue como edición especial conmemorativa de la colección Best Seller | Ediciones Conmemorativas, en tapa dura de Penguin Bolsillo. Consta de 288 páginas, en castellano, y su publicación editorial es 2027-03-04. No es una reimpresión básica, sino una edición conmemorativa identificada como tal en el título.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "autores",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta una estructura rígida a este volumen de 288 páginas. Su carácter conmemorativo y la resistencia de la encuadernación favorecen la conservación en una biblioteca personal o su presentación como regalo.",
+      "texto": "En tapa dura, sus 288 páginas aguantan mejor la relectura y el regalo de una edición conmemorativa. En Kindle se lleva entero en el móvil para lectura en cualquier sitio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El vínculo con Teresa (Narrativa) es la autoría compartida de Rosa Chacel. El rasgo diferencial de este volumen es su reconstrucción de la infancia madrileña a partir de recuerdos personales, convertidos en materia novelesca, junto con su presentación como edición especial conmemorativa.",
+      "texto": "Frente a Teresa (Narrativa), de Rosa Chacel, comparte autora y sello de narrativa literaria. Barrio de Maravillas se centra en la infancia en un caserón y su barrio madrileño, mientras Teresa aborda otra figura y periodo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788426434579"
@@ -56,6 +53,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62221d690807a112",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fbb36c3b297cd1ae",
+  "origen": "meta-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doraemon nº 07/15: 7 (Manga Kodomo) está dirigido a lectores de manga infantil que prefieren historias contadas mediante viñetas. Sus 568 páginas lo alejan de las lecturas breves y de quienes buscan una novela convencional en prosa.",
+      "texto": "Encaja con lectores desde primaria que buscan humor y ciencia ficción en formato manga corto. Doraemon nº 07/15: 7 (Manga Kodomo), de Fujiko F. Fujio, no encaja con quien quiera novela sin dibujos o historias sin inventos y situaciones cotidianas transformadas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Doraemon nº 07/15: 7 (Manga Kodomo) se ofrece en tapa blanda, con 568 páginas en castellano. Esta edición de Planeta Cómic permite leer y conservar el volumen en papel, aunque su extensión supone un libro más voluminoso que un cómic breve.",
+      "texto": "Solo consta en Tapa blanda en este catálogo, con 568 páginas que recopilan varios volúmenes originales. Ese grosor funciona bien en papel para lectura por episodios y para compartir entre hermanos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Doraemon 05/15 (Manga Kodomo), de Fujiko F. Fujio, este Doraemon nº 07/15: 7 (Manga Kodomo) sigue la misma serie del gato robot con inventos del bolsillo mágico. Con Doraemon nº 08/15: 8 (Manga Kodomo), de Fujiko F. Fujio, comparte autoría y recopilación de volúmenes originales, pero cambia las aventuras concretas incluidas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387919764",
+        "isbn-9791387919498",
+        "isbn-9791388102103",
+        "isbn-9791388103957"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a00e3d71c6699314",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cdd12cb9319a7d50",
+  "origen": "meta-web"
 }

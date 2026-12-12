@@ -1,46 +1,46 @@
 {
   "id": "isbn-9791387921675",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de manga shonen que ya siguen Blue Lock y quieren continuar la colección. No encaja con quien busca una primera toma de contacto con el cómic infantil sin continuidad, porque el título lo identifica como el n.º 30.",
+      "texto": "Encaja con lectores de Yusuke Nomura y Muneyuki Kaneshiro que siguen Blue Lock y la línea Manga Shonen. No encaja con quien busca una obra autoconclusiva, porque es el nº 30 y continúa trama previa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Este ejemplar corresponde al nº 30 en edición especial de Planeta Cómic. Son 192 páginas en tapa blanda y en castellano, con el sello de edición especial que lo diferencia de una entrega ordinaria.",
+      "texto": "Esta edición figura como edición especial del nº 30, en tapa blanda de Planeta Cómic, con 192 páginas y fecha de 2026-04-29. Esa marca de edición especial la distingue de la edición estándar del mismo número.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Aquí solo figura Tapa blanda, en la edición de Planeta Cómic del nº 30 como edición especial. Con 192 páginas en formato manga, es ligero para llevar en la mochila, guardar junto a los otros tomos de Blue Lock y leer a ratos por capítulos, sin el volumen de una tapa dura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
+        "fecha_publicacion",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Con As the Gods will 1 (Shônen): Universo Manga, de Muneyuki Kaneshiro, Akeji Fujimura, comparte autor, Muneyuki Kaneshiro, y sello shonen. Con As the Gods will 2 (Shônen), del mismo equipo, la diferencia es de serie y de punto de entrada: este es el nº 30 de una colección larga, aquellos son inicios.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece en Tapa blanda, con 192 páginas en el formato habitual de Planeta Cómic. El tomo en papel facilita la lectura de viñetas a doble página y el coleccionismo en estantería.",
       "evidencias": [
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "As the Gods will 1 (Shônen): Universo Manga comparte con Blue Lock nº 30 (edición especial) (Manga Shonen) la autoría de Muneyuki Kaneshiro y el tono de competición shonen para público juvenil, uno desde juegos de supervivencia y el otro desde el fútbol. As the Gods will 2 (Shônen) sigue esa misma línea del mismo autor, lo que permite comparar dos series por autoría y tipo de conflicto dentro del mismo formato de tapa blanda.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "formato_edicion"
       ],
       "enlaces": [
         "isbn-9788410305717",
@@ -50,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f892ca70e38d992b",
+  "fuente_hash": "159fa34f755c0fc9",
   "origen": "meta-web"
 }

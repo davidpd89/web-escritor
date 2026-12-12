@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Después del naufragio encaja con lectores que buscan narrativa contemporánea de Albert Sánchez Piñol y prefieren una obra de extensión intermedia. Sus 304 páginas requieren más tiempo que una lectura breve; por su género, no está orientado a quien busca específicamente ensayo o novela gráfica.",
+      "texto": "Encaja con lectores de Aventuras que siguen a Albert Sánchez Piñol y buscan Después del naufragio, 304 páginas en castellano de Navona Editorial publicada el 17 de noviembre de 2026. No encaja con quien evita relatos de naufragio y supervivencia o prefiere ensayo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Después del naufragio puede leerse en tapa blanda o en Kindle, según se prefiera el papel o la pantalla. La edición física reúne 304 páginas y permite leer sin dispositivo electrónico; Kindle facilita llevar la obra en un lector compatible o en el móvil, sin transportar el volumen impreso.",
+      "texto": "En Tapa blanda son 304 páginas de Navona Editorial para lectura en papel y anotación; en Kindle el mismo texto en castellano ocupa menos y se lleva entero en el móvil. El primero sirve para conservar y prestar, el segundo para avanzar en trayectos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La piel fría (Hispánica), de Albert Sánchez Piñol: La piel fría (Hispánica), de Albert Sánchez Piñol, comparte autor, Albert Sánchez Piñol, y tono de Aventuras con aislamiento. Frente a Victus (edición en castellano) (edición actualizada): Barcelona 1714 (Narrativa), de Albert Sánchez Piñol: Victus (edición en castellano) (edición actualizada): Barcelona 1714 (Narrativa), de Albert Sánchez Piñol, coincide en autoría y se diferencia en escenario histórico y extensión narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420412139",
+        "isbn-9788419245021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9770390124cb7f0f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a1e74c78902f97bf",
+  "origen": "meta-web"
 }

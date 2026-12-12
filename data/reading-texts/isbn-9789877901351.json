@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kwaidan: Historias y estudios de cosas extrañas (ZONA ESTE) se orienta a quienes buscan historias y estudios sobre asuntos extraños, tal como anuncia su título. Con 160 páginas, ofrece una extensión breve frente a las novelas largas; por su planteamiento, queda más alejado de quien busca exclusivamente una narración extensa.",
+      "texto": "Encaja con quien lee relatos de terror y fantasía con ambientación japonesa y busca volumen corto. Kwaidan: Historias y estudios de cosas extrañas (ZONA ESTE), de Lafcadio Hearn, tiene 160 páginas y la editorial la incluye en narrativa contemporánea; quien busque novela larga actual no encaja con esta propuesta de historias.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kwaidan: Historias y estudios de cosas extrañas (ZONA ESTE) se presenta en tapa blanda, con 160 páginas en castellano. La edición de Interzona reúne en un volumen físico de extensión reducida las historias y estudios anunciados en el título, una opción manejable para transportarlo y consultar sus textos.",
+      "texto": "Está en Tapa blanda, con 160 páginas que se leen por piezas y se prestan a relectura por relatos. Es la edición de Interzona del 2026-11-16, fácil de llevar y de abrir por cualquier historia.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Cuentos góticos (Álbumes ilustrados), de Johann Wolfgang von Goethe, Jane Austin, Washington Irving, Mary Shelley, Frederick Marryat, Alfred Tennyson, Edgar Allan Poe, Emily Brontë, Gustavo Adolfo Bécquer, Christina Georgina Rossetti, Charles Dickens, Guy de Maupassant, Lafcadio Hearn, Grace James, Bram Stoker, comparte la presencia de Lafcadio Hearn y el tono gótico, pero Kwaidan reúne solo a Hearn. Frente a El romance de la vía láctea (Clasicos satori), de Lafcadio Hearn, ambos son del mismo autor y de relatos, aunque uno se centra en lo extraño y el otro en lo amoroso según sus títulos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788414073575",
+        "isbn-9788410404250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1918929b953b9da9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "75f429916a4c56f0",
+  "origen": "meta-web"
 }

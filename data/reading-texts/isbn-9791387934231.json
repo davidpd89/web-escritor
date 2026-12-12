@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el vino desde una perspectiva gastronómica y de ocio. Escoge un buen vino: 100 botellas para cambiar tu forma de beber (GASTRONOMIA), de Dan Keeling, centra su propuesta en una selección de botellas, por lo que se aleja de los recetarios de cocina y de las novelas.",
+      "texto": "Se dirige a adultos que desean elegir vinos con mayor criterio sin limitarse a las botellas más caras. Reúne 100 referencias, principalmente de pequeños productores, con datos sobre procedencia, graduación y maridajes. Su enfoque es la elección de botellas, no la elaboración técnica del vino.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 256 páginas de Escoge un buen vino: 100 botellas para cambiar tu forma de beber (GASTRONOMIA). Este formato permite conservar el volumen como libro de consulta en casa y resulta adecuado para regalar una obra gastronómica centrada en el vino.",
+      "texto": "La edición en tapa dura reúne 256 páginas concebidas para la consulta independiente de cada vino. La organización alfabética por bodegas permite localizar productores concretos sin seguir una lectura consecutiva. La cubierta rígida favorece su conservación como libro de consulta gastronómica.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés gastronómico de 101 platos de pescado y marisco (SABORES) y 101 recetas de pasta (SABORES). Los libros de Jeni Wright se centran en preparar platos, mientras que Dan Keeling aborda la selección de vinos y proporciona sugerencias para combinarlos con la comida.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e9bc9baa07bf564",
+  "fuente_hash": "70f7a57b50b4062c",
   "origen": "chatgpt-web"
 }

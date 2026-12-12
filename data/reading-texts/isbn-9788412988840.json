@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un libro para lectores de poesía que prefieren volúmenes breves en castellano. Sus 56 páginas lo sitúan lejos de las novelas extensas y de los ensayos argumentativos; el título lo identifica con el n.º 17 de La garza roja.",
+      "texto": "Se dirige a lectores que buscan poesía en un volumen breve de 56 páginas. Su propuesta pertenece a la lectura lírica y responde a expectativas diferentes de las de quienes prefieren una narración extensa o un argumento novelesco.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La noche a solas: 17 (La garza roja) tiene una edición en tapa blanda de 56 páginas, publicada por Aflera. Su extensión facilita llevar el volumen en el bolso o consultar poemas concretos sin cargar con un libro grueso; el papel permite anotar versos y señalar páginas.",
+      "texto": "La edición en tapa blanda reúne 56 páginas de poesía en castellano. Su extensión reducida y encuadernación flexible facilitan el transporte, la lectura en sesiones breves y la relectura de fragmentos seleccionados.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte el género poético con La noche a solas: 17 (La garza roja). El libro de Manuel Vivanco presenta una selección cuya cantidad de poemas figura en el título, mientras que el volumen de Alfredo Buxán ofrece una extensión total de 56 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "226ac245b87c9d6b",
+  "fuente_hash": "1f7ad5290f0b182d",
   "origen": "chatgpt-web"
 }

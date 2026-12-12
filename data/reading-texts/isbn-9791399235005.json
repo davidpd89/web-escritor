@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En el Ártico no hay pingüinos (LIBRE ALBEDRIO), de Hilo Moreno, se sitúa en el ámbito de la lectura infantil y juvenil, con una referencia geográfica y animal en el título. Puede interesar a lectores que buscan temas relacionados con el mundo natural; se aparta de las obras orientadas exclusivamente al público adulto.",
+      "texto": "En el Ártico no hay pingüinos (LIBRE ALBEDRIO), de Hilo Moreno, encaja con quien busca un libro infantil de 48 páginas sobre polo norte y polo sur con guía polar. No encaja con quien busca una novela, porque su objetivo es explicar diferencias entre Ártico y Antártida con enfoque divulgativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En el Ártico no hay pingüinos (LIBRE ALBEDRIO) se publica en tapa dura y cuenta con 48 páginas. Esta extensión permite organizar la lectura en sesiones breves, mientras que la encuadernación rígida facilita conservar el ejemplar y utilizarlo en lecturas compartidas. La edición está publicada por Www.editoriallibrealbedrio.com.",
+      "texto": "En este catálogo consta solo en Tapa dura, edición de Www.editoriallibrealbedrio.com con 48 páginas en castellano de En el Ártico no hay pingüinos (LIBRE ALBEDRIO), de Hilo Moreno. La tapa dura de 48 páginas permite abrir el libro plano sobre mesa para comparar polo norte y polo sur y seguir la ruta de Hilo. El cartoné soporta la consulta repetida propia de un libro infantil con contenido divulgativo sobre osos polares y pingüinos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason, En el Ártico no hay pingüinos (LIBRE ALBEDRIO) comparte el propósito divulgativo para infantil y se diferencia en el tema polar frente al cuerpo humano. Con Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros), de Hélène Druvert, coincide en el interés por fauna y se separa por formato y por autoría de Hilo Moreno.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387664763",
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "45fc3689b449f1fc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7ca4b895c9345679",
+  "origen": "meta-web"
 }

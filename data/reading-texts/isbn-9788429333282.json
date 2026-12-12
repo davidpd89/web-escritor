@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788429333282",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mínima theologica: Huellas de lo sagrado en la actualidad: 506 (El Pozo de Siquén) encaja con lectores interesados en la reflexión religiosa y en la presencia de lo sagrado en el mundo actual. Por su orientación temática y sus 280 páginas, se aleja de las preferencias de quienes buscan ficción narrativa o una lectura centrada en cuestiones ajenas a la espiritualidad.",
+      "texto": "Encaja con quien busca ensayo en religión y espiritualidad con 280 páginas de Jan-Heiner Tück para lectura reflexiva. No encaja con quien quiere novela histórica o fantasía, porque Mínima theologica: Huellas de lo sagrado en la actualidad: 506 (El Pozo de Siquén) se incluye en ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Mínima theologica: Huellas de lo sagrado en la actualidad: 506 (El Pozo de Siquén) es de tapa blanda y contiene 280 páginas. Publicada por Editorial SAL Terrae en castellano, permite una lectura física continuada y la consulta posterior de apartados sin depender de un dispositivo electrónico.",
+      "texto": "En tapa blanda, las 280 páginas de Mínima theologica: Huellas de lo sagrado en la actualidad: 506 (El Pozo de Siquén) de Editorial SAL Terrae facilitan la consulta y el subrayado. Al figurar solo tapa blanda, es el soporte que reúne la edición en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Al servicio de la dignidad humana: Claves de lectura de 'Magnifica humanitas': 508 (El Pozo de Siquén), de Julio Luis Martínez Martínez SJ, comparte colección y temática de religión y espiritualidad, aunque Mínima theologica: Huellas de lo sagrado en la actualidad: 506 (El Pozo de Siquén), de Jan-Heiner Tück, consta de 280 páginas con otro enfoque. Frente a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, coincide en ser ensayo, con la diferencia de que el de Tück se centra en huellas de lo sagrado en la actualidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788429333343",
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "290b0fadf287b49e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fcbac7469c2dcfcb",
+  "origen": "meta-web"
 }

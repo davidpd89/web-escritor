@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9791388148958",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien lee poesía en castellano y sigue a Manuel Villena Ortega, con preferencia por libros breves. No encaja con quien busca narrativa con trama o un ensayo argumentativo, porque es un poemario de 54 páginas.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en Tapa blanda, en edición de Uno Editorial, con 54 páginas. Ese formato ligero permite leerlo de una sentada y llevarlo en el bolso sin añadir peso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en poesía en tapa blanda, pero cambia de autor. Frente a (B)andadas, de David Rejas Plazas, ambos son poemarios breves en castellano, con distinta voz autoral.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "ad21de1bfe0c617e",
+  "origen": "meta-web"
+}

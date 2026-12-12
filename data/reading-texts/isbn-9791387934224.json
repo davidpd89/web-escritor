@@ -4,53 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores adultos interesados en la gastronomía, la historia de los platos y las recetas tradicionales. Su contenido también encaja con quienes buscan conocer el origen de las preparaciones culinarias, mientras que no se centra en técnicas profesionales ni en una planificación nutricional.",
+      "texto": "Para quien disfruta de la cocina y de la historia detrás de cada plato, con curiosidad por el origen de nombres y combinaciones. No encaja con quien busca solo recetario sin contexto, porque el libro de James Winter dedica espacio a quién ideó cada receta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Reúne 50 recetas clásicas acompañadas de información sobre su origen, las personas relacionadas con su creación y las razones de sus combinaciones de ingredientes. Incluye versiones originales de las preparaciones, curiosidades y consejos para elaborarlas, con ejemplos de platos, postres y cócteles conocidos internacionalmente.",
+      "texto": "Incluye 50 recetas clásicas con su versión original, desde pastel Battenberg o ensalada César hasta pollo Kiev y cóctel Tom Collins. Cada entrada explica qué inspiró la receta, quién la ideó y añade curiosidades y consejos para su elaboración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 224 páginas en un volumen físico adecuado para consultar las recetas mientras se cocina y conservarlo junto a otros libros gastronómicos. Es el formato disponible de esta edición de Cinco Tintas, publicada en castellano.",
+      "texto": "En tapa dura, con 224 páginas, es un volumen de Cinco Tintas pensado para consulta en cocina y para regalo. El soporte rígido aguanta mejor el uso junto a fogones y la relectura por capítulos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
         "formato_edicion",
-        "formatos_disponibles",
-        "idioma",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Champán: Una historia burbujeante comparte el interés por la historia de la gastronomía, aunque concentra su atención en una bebida concreta. Recetas de la Transición: España a través de su gastronomía también relaciona cocina e historia, pero sitúa el foco en un periodo y un contexto español, mientras que James Winter reúne recetas clásicas de distintas procedencias.",
+      "texto": "Para comparar, Champán: Una historia burbujeante: 466 (Libros del Tiempo) se centra en una sola bebida y su contexto cultural. El libro del salmorejo: Historia de un viaje milenario (Gastronomía) comparte el interés por el origen de una receta y su recorrido histórico. Recetas con historia aporta un repertorio más amplio con versiones originales y curiosidades de cada elaboración.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387534264"
+        "isbn-9791388032783",
+        "isbn-9788492924479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a201dd7d79df9bf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

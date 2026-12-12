@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran Gatsby (edición especial con cantos pintados) (Campaña edición con cantos tintados), de Francis Scott Fitzgerald, encaja con lectores interesados en la literatura clásica y en las historias ambientadas en los años veinte. Su trasfondo gira alrededor del sueño americano, las aspiraciones personales y el contraste entre el triunfo y la decadencia.",
+      "texto": "Se dirige a lectores adultos interesados en los clásicos literarios que examinan la ambición social y el desencanto sentimental. Encaja menos con quienes buscan una historia centrada en la acción o una visión optimista del éxito personal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela aborda el sueño americano desde la trayectoria de Jay Gatsby y el ambiente social de los años veinte. Francis Scott Fitzgerald sitúa la historia entre las aspiraciones de una generación marcada por la Primera Guerra Mundial y la posterior caída de sus ideales.",
+      "texto": "Francis Scott Fitzgerald plantea una lectura literaria del sueño americano a través del contraste entre prosperidad y fracaso. La ambientación de los años veinte permite examinar las aspiraciones de una generación marcada por la distancia entre sus deseos y sus experiencias.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de El gran Gatsby (edición especial con cantos pintados) (Campaña edición con cantos tintados), de Francis Scott Fitzgerald, se presenta en tapa dura con cantos pintados. Penguin Clásicos publica esta versión en castellano como parte de su campaña de ediciones con cantos tintados.",
+      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial de Penguin Clásicos. El volumen recupera en castellano una novela publicada originalmente en 1925.",
       "evidencias": [
         "titulo",
-        "autores",
-        "edicion",
         "editorial",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura incorpora el acabado decorativo de los cantos pintados, relevante para quien busca un ejemplar de colección o un regalo. Kindle facilita la lectura en dispositivos electrónicos y el audiolibro permite acceder a la novela mediante la escucha.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos selectos (Edhasa Literaria), de Francis Scott Fitzgerald, permite acercarse al mismo autor mediante una recopilación de relatos. El gran Gatsby (edición especial con cantos pintados) (Campaña edición con cantos tintados), en cambio, presenta una novela completa centrada en Jay Gatsby y el contexto social de los años veinte.",
+      "texto": "Cuentos selectos (Edhasa Literaria) permite acercarse a otra faceta de la producción literaria de Francis Scott Fitzgerald. Ambos títulos comparten autoría, pero ofrecen experiencias distintas: una selección de narraciones breves frente a una novela centrada en la ambición y el desencanto.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
         "afines_catalogo"
@@ -48,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54942888da3c5145",
+  "fuente_hash": "948691bfe07101c5",
   "origen": "chatgpt-web"
 }

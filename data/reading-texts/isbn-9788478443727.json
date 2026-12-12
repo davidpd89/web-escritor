@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles que siguen la obra de Ana Rossetti dentro de la colección Las Tres Edades. Encaja con quienes prefieren la narrativa contemporánea en formato corto ya que la edición contiene 112 páginas que se leen en una sola sesión. Quien busque novelas extensas o fantasía no encontrará aquí esa estructura.",
+      "texto": "Encaja con lector juvenil que sigue a Ana Rossetti y busca relatos breves, pues Una mano de santos: 55 (Las Tres Edades) tiene 112 páginas y se mueve entre narrativa contemporánea y relatos. No encaja si espera novela larga o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible para esta obra es la tapa blanda de Ediciones Siruela. Con 112 páginas, el libro es compacto y resulta sencillo de manejar para lectura en transporte o recreo. Al no existir versión digital ni audiolibro, el papel es el único canal de acceso al texto.",
+      "texto": "Solo consta como Tapa blanda, en edición tapa blanda de Ediciones Siruela con 112 páginas. Ese formato ligero se lee de una sentada y se guarda bien en mochila; para regalo de colección Las Tres Edades funciona mejor que una edición digital suelta.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y colección con El libro de las ciudades: 312 (Las Tres Edades) y Rase otra vez: 346 (Las Tres Edades). Mientras que estos últimos exploran otros argumentos, todas ellos comparten el tono narrativo de Ana Rossetti en ficción breve o media. Si el lector prefiere verso, el catálogo ofrece también Punto umbrío (Poesía) de la misma autora.",
+      "texto": "Frente a El libro de las ciudades: 312 (Las Tres Edades), comparte autora, Ana Rossetti, y colección Las Tres Edades, con otro conjunto de relatos centrado en ciudades. Respecto a Las aventuras de Viela Calamares (SERIE MORADA(+8)), coincide en público juvenil y autoría de Ana Rossetti, pero cambia el registro hacia aventura juvenil.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788418708602",
-        "isbn-9788494880018",
-        "isbn-9791388032554"
+        "isbn-9788491222101"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f6944cc0d36d27f",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "b013d3160c5ca91f",
+  "origen": "meta-web"
 }

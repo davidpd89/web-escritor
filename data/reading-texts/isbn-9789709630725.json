@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buscando lo Invisible está orientado a lectores de narrativa juvenil que prefieren obras de extensión contenida. Con 164 páginas, se ajusta a quienes buscan una novela juvenil relativamente breve, frente a quienes desean un ensayo o una lectura extensa de no ficción.",
+      "texto": "Buscando lo Invisible se dirige a lectores adolescentes que disfrutan de las novelas de misterio y suspense. Su orientación juvenil y sus 164 páginas encajan con quienes prefieren historias de intriga de extensión contenida, frente a quienes buscan novelas policiales extensas destinadas al público adulto.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Buscando lo Invisible puede leerse en tapa blanda o en Kindle. Sus 164 páginas permiten optar por un ejemplar físico manejable para prestar o conservar, mientras que la edición digital facilita llevar la novela en el móvil o en un lector electrónico.",
+      "texto": "Con 164 páginas, la edición en tapa blanda de Buscando lo Invisible ofrece una novela juvenil de extensión manejable para llevar en la mochila. La alternativa Kindle permite leer durante los desplazamientos, adaptar el tamaño de letra y retomar la historia desde un dispositivo compatible.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Buscando lo Invisible y As the Gods will 1 (Shônen): Universo Manga permiten comparar dos propuestas de lectura juvenil vinculadas a la intriga. Alondra Chavarría presenta su historia en forma de novela, mientras que Muneyuki Kaneshiro y Akeji Fujimura recurren al lenguaje visual del manga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410305717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "595ae7fb30e693b0",
+  "fuente_hash": "1be6aaead2c23fcc",
   "origen": "chatgpt-web"
 }

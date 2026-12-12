@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Españoles excesivos (Dragón Colección Historia) encaja con lectores interesados en la historia española y su dimensión humana. Su planteamiento temático se aleja de las lecturas centradas exclusivamente en acontecimientos internacionales o en la historia de otros países.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 336 páginas en tapa blanda permiten distribuir la lectura en varias sesiones y transportar el ejemplar con facilidad. El formato también admite anotaciones y marcadores para recuperar pasajes durante consultas posteriores.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la historia nacional con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno. La diferencia temática reside en el ámbito español del libro de Julián Moreiro Prieto frente al estudio de los mitos históricos mexicanos del otro título.",
+      "texto": "Encaja con quien busca Biografías y memorias e Historia sobre figuras españolas, en castellano y en formato de ensayo histórico. No encaja con quien espera novela o relato de ficción, porque Españoles excesivos (Dragón Colección Historia) de Julián Moreiro Prieto se presenta como historia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 336 páginas según la edición de Dragón Colección. Ese volumen se maneja bien para lectura continuada y para subrayar, sin el peso de una edición de gran formato.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert, que reúne cien perfiles breves, Españoles excesivos (Dragón Colección Historia) de Julián Moreiro Prieto concentra el foco en españoles. Con 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) comparte el anclaje histórico, pero aquel gira en torno a un solo autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073848442"
+        "isbn-9788427215023",
+        "isbn-9791388032813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b51dacca6a788bce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ce2f8ecd2cf64b98",
+  "origen": "meta-web"
 }

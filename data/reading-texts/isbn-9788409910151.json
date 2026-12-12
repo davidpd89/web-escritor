@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Reliquia Escarlata, de Rocío JM, se dirige a lectores que buscan fantasía y aventuras en una obra de extensión considerable. Sus 532 páginas encajan con quienes prefieren dedicar varias sesiones a un mismo libro, mientras que quienes buscan lecturas breves o historias realistas encontrarán una propuesta distinta.",
+      "texto": "Encaja con lectores de fantasía y aventuras que buscan una novela extensa de 532 páginas en castellano. No encaja con quien quiere ensayo o poesía, porque La Reliquia Escarlata de Rocío JM la incluye la editorial en aventuras, fantasía y juvenil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Reliquia Escarlata está disponible en tapa dura, tapa blanda y Kindle. Para sus 532 páginas, la tapa dura ofrece una encuadernación rígida apropiada para conservar o regalar, mientras que la tapa blanda permite manejar el volumen con una cubierta flexible. Kindle facilita llevar la obra completa en un dispositivo compatible sin cargar con el ejemplar impreso.",
+      "texto": "En tapa dura, sus 532 páginas resisten mejor el uso intensivo propio de una saga fantástica y funcionan como ejemplar de estantería. En tapa blanda aligera el peso para transportarlo, y en Kindle permite llevar las 532 páginas en el móvil y ajustar letra.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., comparte la pertenencia a fantasía con estructura de trilogía, pero La Reliquia Escarlata presenta otra autoría y mundo. Frente a Adversis, de Jorge López Algarra, ambos se mueven en fantasía, aunque Adversis no se vincula a la etiqueta juvenil que sí recoge La Reliquia Escarlata.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781953540522",
+        "isbn-9788409941735"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c49682022e8033bc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4a977a092d7ff6fc",
+  "origen": "meta-web"
 }

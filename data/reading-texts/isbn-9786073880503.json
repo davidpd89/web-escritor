@@ -4,11 +4,14 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el ensayo de carácter personal y en la literatura vinculada a las memorias. Su extensión de 120 páginas responde a quienes buscan una obra breve de no ficción, frente a quienes prefieren una novela con una trama desarrollada.",
+      "texto": "Encaja con quien busca ensayo breve en castellano y encuentra en Regalo del mar / Gift from the Sea de Anne Morrow Lindbergh 120 páginas en tapa blanda de Penguin Random House Grupo Editorial. No encaja con quien espera novela extensa, porque su extensión y su adscripción a biografías y memorias apuntan a lectura reflexiva.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "categorias"
       ]
     },
     {
@@ -19,24 +22,13 @@
         "formatos_disponibles",
         "idioma"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "100 historias breves sobre diseño, de Cristóbal Páez, comparte con la obra de Anne Morrow Lindbergh su pertenencia a la literatura de no ficción. Sus intereses son distintos: el primero se centra en el diseño, mientras que Regalo del mar / Gift from the Sea se sitúa entre el ensayo y la escritura de carácter personal.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788419555601"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "61ad88ced51eacb2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

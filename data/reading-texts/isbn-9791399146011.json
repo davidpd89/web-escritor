@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sabores y memoria. La comida dominicana en Madrid: 1, de Alessandra Galimberti Prince, se dirige a lectores interesados en la gastronomía dominicana y su relación con Madrid. Sus 146 páginas ofrecen una extensión moderada; su enfoque resulta menos afín a quien busca exclusivamente técnicas culinarias de otras tradiciones.",
+      "texto": "Para quien quiere conocer la comida dominicana en Madrid a través de 146 páginas que cruzan cocina y tiempo libre. No es un recetario extenso ni un ensayo académico general sobre gastronomía.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sabores y memoria. La comida dominicana en Madrid: 1 está disponible en tapa blanda y tiene 146 páginas. La edición en castellano de Anfibia Ediciones permite llevar el libro en papel y consultar sus contenidos sobre gastronomía dominicana sin manejar un volumen especialmente extenso.",
+      "texto": "Se ofrece en tapa blanda de 146 páginas, editado por Anfibia Ediciones en castellano. Al ser corto y en rústica, se consulta con facilidad en la cocina y se guarda sin ocupar apenas, a diferencia de un libro extenso de cocina general.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
-        "editorial"
+        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de Bajar el soufflé: Esto no es un libro de cocina, es el libro de un cocinero (Ensayo), de Diego Guerrero, que parte de la mirada de un cocinero, Sabores y memoria. La comida dominicana en Madrid: 1 se centra en una cocina concreta en Madrid. Frente a De Lentejas y caviar: Apuntes sobre las tensiones en la gastronomía contemporánea (Hojas de col), de Jorge Guitián, este es más breve y localizado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408327172",
+        "isbn-9788419483812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cad8ed9eca8b71c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "339dd6227a7faf2c",
+  "origen": "meta-web"
 }

@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El nombre y la voz: Para una filosofía del himno (ENSAYO Y TEORIA_FILOSOFIA) se dirige a lectores interesados en la reflexión filosófica sobre el himno, el nombre y la voz. El enfoque ensayístico de Nicoletta Di Vita se aleja de la narrativa de ficción y de los manuales prácticos.",
+      "texto": "Encaja con quien sigue a Nicoletta Di Vita y busca filosofía en castellano sobre el himno, con edición de Adriana Hidalgo Editora. No encaja con quien evita el ensayo teórico ni con quien quiere ficción breve, porque son 324 páginas de reflexión.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "titulo",
+        "categorias",
+        "idioma",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar las 324 páginas de El nombre y la voz: Para una filosofía del himno (ENSAYO Y TEORIA_FILOSOFIA) en papel. La edición Kindle ofrece el mismo título en formato digital, para llevarlo en un lector electrónico o consultarlo desde el móvil.",
+      "texto": "En Tapa blanda, sus 324 páginas se prestan a subrayar y volver atrás. En Kindle se lleva entero en el móvil para consultas rápidas sin cargar peso.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a (L.P. XXXIX) Ética para empresarios (Obras Completas de Leonardo Polo) por compartir el trabajo filosófico de fondo, pero aquel se centra en empresa y este en el himno. Con Acerca del alma: 027 (Biblioteca Clásica Gredos) comparte la tradición filosófica, aunque Aristóteles parte del texto clásico y Nicoletta Di Vita de un objeto contemporáneo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431341497",
+        "isbn-9788424939397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1364e0400d35cef6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "60aa87f12b855874",
+  "origen": "meta-web"
 }

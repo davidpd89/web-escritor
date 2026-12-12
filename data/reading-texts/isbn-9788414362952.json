@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Levísima (LITERATURA INFANTIL - Premio Ciudad de Málaga) se dirige a lectores de literatura infantil interesados en el terror. Por su temática, se aleja de las lecturas infantiles centradas exclusivamente en el humor o las aventuras sin elementos inquietantes.",
+      "texto": "Encaja con lectores infantiles que disfrutan de los misterios disparatados y las situaciones cómicas con elementos inquietantes. La ambientación en un cementerio y la desaparición de un cadáver pueden incomodar a quienes prefieren historias alejadas de la muerte y los sustos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 104 páginas de Levísima (LITERATURA INFANTIL - Premio Ciudad de Málaga) en un volumen físico que puede guardarse y prestarse. La edición Kindle permite leer el mismo título en un dispositivo compatible sin llevar el libro impreso.",
+      "texto": "La tapa dura protege las 104 páginas durante las relecturas y resulta adecuada para conservar el libro en una biblioteca infantil. Kindle permite ajustar la letra y llevar la historia en un dispositivo electrónico sin añadir peso a la mochila.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto), de Maddie Frost, el protagonismo femenino y el humor dirigido a lectores jóvenes. Miguel Rojo combina situaciones cómicas con un misterio funerario, mientras que Maddie Frost utiliza el formato de diario y la experiencia de un campamento.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388222757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15d7d1354431add2",
+  "fuente_hash": "8564d009c0d9c984",
   "origen": "chatgpt-web"
 }

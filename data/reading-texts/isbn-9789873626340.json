@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Persuasiva y poética (DARK ROMANCE), de Pamela Stupia, se dirige a lectores interesados en el romance de orientación oscura. Su identificación como DARK ROMANCE la diferencia de las propuestas románticas de tono más ligero, por lo que encaja menos con quienes buscan historias amorosas alejadas de esa vertiente.",
+      "texto": "Persuasiva y poética (DARK ROMANCE) se dirige a lectores adultos interesados en la vertiente oscura de la narrativa romántica. Su combinación de romance y misterio encaja menos con quienes buscan exclusivamente historias sentimentales ligeras.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Persuasiva y poética (DARK ROMANCE) puede leerse en tapa blanda o en Kindle. La edición física reúne 360 páginas para quienes prefieren el papel, mientras que Kindle permite llevar la lectura en un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "La tapa blanda reúne las 360 páginas en un volumen flexible para quienes prefieren leer en papel y conservar sus novelas. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las relaciones sentimentales con Amor Eterno nº 03: 3 (Thriller), de Tom King y Elsa Charretier. Mientras este último desarrolla el tema del amor eterno dentro de una serie, la obra de Pamela Stupia se identifica expresamente con el romance oscuro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388103483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f97f67a084d915a3",
+  "fuente_hash": "9507700754a3d6d4",
   "origen": "chatgpt-web"
 }

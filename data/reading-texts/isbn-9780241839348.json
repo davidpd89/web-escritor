@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una enciclopedia visual juvenil para lectores interesados en las formas que aparecen en la naturaleza. Su enfoque temático y visual se aleja de las novelas con personajes y una trama continuada, por lo que encaja menos con quienes buscan una historia de ficción.",
+      "texto": "Encaja con lectores jóvenes que quieren explorar fotografías de escarabajos, ranas de colores, conchas marinas, cristales, hongos y plumas. Las formas de la naturaleza: Un caleidoscopio del mundo natural (Enciclopedia visual juvenil), de Ben Hoare, reúne 96 páginas con textos entretenidos y sencillos en tapa dura. Quien busque una historia con protagonista y capítulos de ficción no encuentra ese planteamiento aquí.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las formas de la naturaleza: Un caleidoscopio del mundo natural (Enciclopedia visual juvenil) puede elegirse en tapa dura o Kindle. La edición física tiene 96 páginas y permite consultar el contenido visual en papel; Kindle ofrece la alternativa digital para llevar la obra en un dispositivo compatible sin transportar el volumen.",
+      "texto": "En tapa dura, sus 96 páginas con fotografías a gran formato se abren planas y aguantan la consulta repetida en familia. En Kindle, el mismo contenido se lleva entero en el móvil para revisar detalles, aunque la experiencia visual es menor que en papel.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atlas de la noche (¡incluye un póster que brilla en la oscuridad!): Explora las constelaciones y las historias de las estrellas (Cuentos que cuentan), de Davide Cenadelli, que también es atlas visual para jóvenes, este título deja las constelaciones y se centra en formas de la naturaleza con escarabajos y ranas. Con Enciclopedia del océano, de Camilla de la Bedoyere, comparte el formato enciclopedia visual juvenil, pero uno recorta el tema al océano y el otro al caleidoscopio de conchas, cristales y plumas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410318823",
+        "isbn-9788410553903"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc13f40b5227d054",
-  "origen": "chatgpt-web"
+  "fuente_hash": "22857204aca6dc6e",
+  "origen": "meta-web"
 }

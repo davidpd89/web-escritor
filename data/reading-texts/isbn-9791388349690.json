@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791388349690",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la modernización agrícola, la adopción de tecnología y la actividad de las regiones exportadoras. Su delimitación territorial en los valles de Maneadero y San Quintín lo aleja de una introducción general a la agricultura o de un manual de cultivo doméstico.",
+      "texto": "Encaja con quien necesita manuales y formación sobre tecnificación agrícola y adopción tecnológica en Maneadero y San Quintín. No encaja con quien busca narrativa o un ensayo general sin enfoque técnico y con otro idioma distinto al español.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 142 páginas en castellano y corresponde a una edición de Liberlibro.com A.c. Su extensión permite trabajar con un volumen físico relativamente breve, útil para consultar el tema de la adopción tecnológica agrícola sin manejar una obra de gran tamaño.",
+      "texto": "Se presenta en tapa blanda, con 142 páginas, en edición de Liberlibro.com A.c. Ese volumen breve en papel permite consultar en campo y marcar pasajes sobre adopción tecnológica en los valles de Maneadero y San Quintín.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas comparte la etiqueta de manuales y formación, pero Tecnificación agrícola en regiones exportadoras: adopción tecnológica en los valles de Maneadero y San Quintín trata agricultura exportadora y tiene autoría de Óscar Mendez García, Lizzette Velasco Aulcy. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, cambia de materia y de autores, manteniendo el formato de tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e84d7e3a0343dcaf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c555f3fef00d0724",
+  "origen": "meta-web"
 }

@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a profesionales y lectores que necesitan consultar cuestiones de derecho fiscal correspondientes a la edición de 2027. Sus 2290 páginas responden a un uso especializado y encajan menos con quienes buscan una introducción breve a la fiscalidad.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda concentra 2290 páginas de contenido especializado en fiscalidad. Por su extensión, resulta más funcional como volumen de consulta en un despacho o puesto de trabajo que como libro de transporte diario, y permite señalar apartados para futuras consultas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Memento Administrativo 2027 y Formularios Prácticos Concursales 2027 comparten autoría con Memento Fiscal 2027 y se orientan a necesidades jurídicas especializadas. El primero aborda el régimen jurídico de las administraciones públicas y el segundo proporciona documentación para procedimientos concursales, frente a la especialización tributaria del volumen fiscal.",
+      "texto": "Encaja con quien necesita Memento Fiscal 2027 de Lefebvre para consulta de derecho en castellano. No encaja con quien busca narrativa o ensayo breve, porque consta de 2290 páginas y la editorial la incluye en derecho.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura Tapa blanda entre los formatos disponibles para Memento Fiscal 2027. Con 2290 páginas en tapa blanda de Editorial, el volumen concentra toda la materia en un solo tomo de consulta.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Memento Administrativo 2027, Memento Fiscal 2027 de Lefebvre comparte autor, Lefebvre, y formato de memento en tapa blanda, y se diferencia por materia, régimen jurídico de las Administraciones Públicas frente a fiscal. Frente a Claves Prácticas Venta de unidades productivas: Claves Prácticas, coincide en sello práctico de Lefebvre y se separa en alcance, venta de unidades productivas frente a fiscal 2027.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388366154",
+        "isbn-9791387925130",
         "isbn-9791388366048"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a0404a0488ee750",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b39f96b2b7850cf5",
+  "origen": "meta-web"
 }

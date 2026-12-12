@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791399148749",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "(A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, se dirige a lectores que buscan textos relacionados con el desarrollo personal, la historia y el ensayo. Sus 92 páginas ofrecen una extensión contenida, distinta de la que busca quien prefiere un estudio histórico de varios centenares de páginas.",
+      "texto": "(A)típicas de Laura Távora de la Riva, Paula Domínguez Domínguez encaja con lectores de narrativa contemporánea que buscan textos breves de 92 páginas sobre experiencias personales. Con rasgos de autoayuda, ensayo e historia, resulta menos afín para quien busca novela extensa sin componente autobiográfico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "(A)típicas está disponible en tapa blanda y Kindle, con una edición física de 92 páginas publicada por Dodo Editorial. El papel permite conservar y consultar el libro directamente; Kindle facilita su lectura desde el móvil o un lector electrónico sin necesidad de llevar el ejemplar físico.",
+      "texto": "(A)típicas de Laura Távora de la Riva, Paula Domínguez Domínguez está en Tapa blanda y Kindle en este catálogo. La Tapa blanda de Dodo Editorial, con 92 páginas, funciona para regalo y lectura rápida; el Kindle permite llevarla en el móvil y retomar fragmentos.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A)típicas de Laura Távora de la Riva, Paula Domínguez Domínguez comparte formato breve con 25 últimos veranos (Memorias) al moverse entre memoria y relato contemporáneo. Frente a A la luz del amanecer (Literaturas), mantiene las 92 páginas y la doble autoría de Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388136023",
+        "isbn-9788420437996"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "251ccc0e751233eb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "86c9f48f52ca8a13",
+  "origen": "meta-web"
 }

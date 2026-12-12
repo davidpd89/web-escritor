@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los clásicos que examinan la violencia política y la responsabilidad moral. Sus conflictos ideológicos y las consecuencias de la obediencia colectiva se alejan de una lectura centrada exclusivamente en resolver un crimen.",
+      "texto": "Se orienta a lectores adultos de clásicos literarios interesados en el fanatismo político, la manipulación colectiva y los dilemas morales. Sus 880 páginas y su atención a las consecuencias de las convicciones ideológicas la alejan de quienes buscan una intriga criminal breve.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina novela política y análisis psicológico a partir de un asesinato inspirado en hechos reales. El conflicto examina cómo la adhesión a determinadas ideas puede transformar la lealtad entre compañeros en una forma de sometimiento y complicidad criminal.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La novela propone una reflexión política y moral mediante un conflicto inspirado en hechos reales. El interés narrativo reside en los mecanismos de manipulación que convierten la adhesión a una causa en una justificación de la violencia.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial publica una edición especial de 880 páginas con encuadernación en tapa dura y cantos tintados. El acabado exterior distingue este volumen en castellano dentro de las ediciones de clásicos.",
+      "texto": "Los cantos tintados y la encuadernación en tapa dura distinguen esta edición especial de Alianza Editorial. Sus 880 páginas en castellano reúnen la novela en un volumen de la colección Alianza Clásicos, con un acabado exterior orientado también a quienes coleccionan clásicos literarios.",
       "evidencias": [
         "titulo",
         "editorial",
-        "numero_paginas",
         "formato_edicion",
-        "idioma",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una estructura rígida para conservar un volumen de 880 páginas destinado a una lectura prolongada. Por su extensión, resulta más apropiado para leer en casa con un apoyo estable que para llevarlo durante desplazamientos diarios.",
+      "texto": "La tapa dura incorpora cantos tintados y ofrece una presentación física destinada a la conservación del ejemplar. Kindle evita transportar un volumen de 880 páginas y permite localizar referencias a personajes o acontecimientos durante una lectura prolongada.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El doble comparte con esta novela la autoría de Fiódor Dostoyevski y el interés por las relaciones de poder entre personas. Mientras El doble aborda la inseguridad y el aislamiento de un funcionario, esta obra examina la subordinación del individuo a una causa política.",
+      "texto": "El doble comparte la autoría de Fiódor Dostoyevski y el interés por los mecanismos psicológicos que condicionan la conducta. Mientras aquella novela se concentra en la inseguridad y la desconfianza de un funcionario solitario, esta aborda la presión del grupo, el extremismo ideológico y la complicidad en un crimen.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -52,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a55935a352825be1",
+  "fuente_hash": "e32ed5596b3bf615",
   "origen": "chatgpt-web"
 }

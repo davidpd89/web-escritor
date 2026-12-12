@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Karina Zegers de Beijl se dirige a personas interesadas en comprender la alta sensibilidad y su gestión cotidiana. Aborda las relaciones personales, el trabajo y la convivencia con los hijos desde el desarrollo personal; no está orientado a quienes buscan una novela de ficción.",
+      "texto": "Encaja con quien quiere entender la alta sensibilidad como rasgo neutro y cómo influye en relaciones, trabajo y crianza, con el 15-20 por ciento de la población como referencia. No encaja con quien espera un protocolo clínico o un test diagnóstico, porque el libro de Karina Zegers de Beijl, de La Esfera de los Libros, es tapa blanda de 328 páginas incluido en autoayuda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra de Karina Zegers de Beijl está disponible en tapa blanda, Kindle y audiolibro. La edición física de La Esfera de los Libros tiene 328 páginas para leer y consultar en papel; Kindle permite acceder al contenido digitalmente y el audiolibro ofrece una alternativa de escucha.",
+      "texto": "En Tapa blanda, sus 328 páginas permiten subrayar y volver a capítulos sobre relaciones, trabajo e hijos. En Kindle ocupa poco en el móvil y en Audiolibro se escucha mientras se camina, ambos disponibles para este título de La Esfera de los Libros.",
       "evidencias": [
-        "autores",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque de autoayuda emocional con Abecedario emocional (Serendipity): 252, de Leila Nomen Martín, aunque aquel recorre el alfabeto afectivo y este se centra en el rasgo PAS y sus límites. Frente a Abraza a tu niño interior: Nunca es tarde para sanar tu infancia, de Victoria Cadarso, que vincula el presente con la infancia, este título explica sobrecarga, emocionalidad a flor de piel y gestión diaria en trabajo e hijos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433039699",
+        "isbn-9788410944206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aae1304af7897042",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9a68957491816a28",
+  "origen": "meta-web"
 }

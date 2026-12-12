@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin altar: Trilogía del Altar · Libro III se orienta a lectores de biografías y memorias interesados en continuar una trilogía de Santiago Daniel Blázquez Rozalén. El título lo identifica como el Libro III, de modo que encaja menos con quienes buscan empezar una serie desde su primera entrega.",
+      "texto": "Para quien sigue Sin altar: Trilogía del Altar · Libro III de Santiago Daniel Blázquez Rozalén y lee biografías y memorias en orden de serie. No encaja con quien quiere empezar sin conocer los volúmenes anteriores de la Trilogía del Altar.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,21 +13,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sin altar: Trilogía del Altar · Libro III está disponible en tapa blanda, con 206 páginas en castellano. Esta edición permite conservar la obra en papel y reunirla físicamente con las demás entregas de la trilogía.",
+      "texto": "Está disponible en Tapa blanda, con 206 páginas. Ese formato facilita llevar el cierre de la trilogía y conservarlo junto a los otros dos volúmenes en la misma edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sin altar: Trilogía del Altar · Libro III se relaciona directamente con El altar de los irrecuperables: Trilogía del Altar · Libro I y El altar de los vivos: Trilogía del Altar · Libro II. Las tres obras pertenecen a la misma trilogía y están firmadas por Santiago Daniel Blázquez Rozalén; sus títulos las diferencian por el lugar que ocupan en ella.",
+      "texto": "El altar de los irrecuperables: Trilogía del Altar · Libro I abre la trilogía del mismo autor, Santiago Daniel Blázquez Rozalén, mientras este título es el cierre. El altar de los vivos: Trilogía del Altar · Libro II es el volumen inmediatamente anterior, con el mismo autor y editorial @sdblazquez, por lo que comparten continuidad directa.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788409927432",
@@ -37,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00f8156c01fb16ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eba0c04f8206d7da",
+  "origen": "meta-web"
 }

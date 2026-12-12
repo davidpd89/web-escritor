@@ -4,10 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de derecho y lectores interesados en la repercusión de las transformaciones legislativas sobre la sociedad mexicana. Su orientación hacia la doctrina jurídica lo aleja de las lecturas destinadas a obtener una panorámica histórica general sin profundizar en cuestiones legales.",
+      "texto": "Encaja con quien estudia derecho e historia y quiere profundizar en las Leyes de Reforma en la sociedad mexicana. No encaja con quien busca ficción o síntesis breve, porque La impronta de las Leyes de Reforma en la sociedad mexicana: 1045 (Doctrina Jurídica), de José Luis Soberanes Fernández y Carmen-José Alejos Grau, tiene 660 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, con 660 páginas, un volumen denso de Instituto de Investigaciones Juridicas pensado para mesa de trabajo. Ese formato permite subrayar, anotar y consultar capítulos con calma.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Administración romana y lucha contra la piratería: del hostis humani generis a la jurisdicción universal contemporánea: COLECCIÓN «ROMA, DERECHO Y GLOBALIZACIÓN» (monografico), de José Luis Zamora Manzano, que aborda piratería y jurisdicción universal, este título se centra en la impronta de las Leyes de Reforma. Con Breve historia del Derecho Romano (LIBROS TECNICOS Y DE CONSULTA), de Fernando Gil González, comparte el encuadre en derecho, pero con otro corpus y otro periodo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370650148",
+        "isbn-9788412474770"
       ]
     },
     {
@@ -17,34 +40,13 @@
         "titulo",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 660 páginas, una extensión que favorece organizar la lectura en varias sesiones de estudio. Por su volumen y temática jurídica, el ejemplar físico también puede utilizarse como material de consulta en el escritorio, con anotaciones y referencias señaladas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Coincide con Constituciones fundacionales del Perú: 49 (Leyes) y Constitución de La Gran Colombia de 1821: 36 (Leyes) en el interés por la historia jurídica. Mientras estos títulos se centran en textos constitucionales, José Luis Soberanes Fernández y Carmen-José Alejos Grau abordan la repercusión de unas reformas legislativas sobre la sociedad mexicana.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788498161427",
-        "isbn-9788498161342"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "0338919f55b902a9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

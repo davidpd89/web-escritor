@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público infantil y a familias interesadas en cuentos relacionados con la crianza y los vínculos familiares. Mamá y papá sueñan con un bichito de luz: 2 (Los libros del viaje del Bichito de Luz), de Judit Franch, tiene 36 páginas. Por su enfoque familiar e infantil, se diferencia de las lecturas de desarrollo personal destinadas exclusivamente a adultos.",
+      "texto": "Encaja con familias que buscan una lectura infantil relacionada con los deseos de los padres y la crianza. Sus 36 páginas permiten compartirla en casa sin recurrir a un manual extenso sobre educación familiar.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mamá y papá sueñan con un bichito de luz: 2 (Los libros del viaje del Bichito de Luz) está disponible en tapa dura, en una edición de Liberum Vox Books. Sus 36 páginas en castellano permiten leerlo en sesiones breves y compartirlo en familia. La encuadernación rígida resulta práctica para conservarlo y repetir las lecturas.",
+      "texto": "La edición en tapa dura tiene 36 páginas y ofrece una cubierta resistente para el uso familiar. Su extensión facilita compartir la lectura en una sesión y conservar el ejemplar para futuras relecturas.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 juegos divertidos- princesas y unicornios comparte con el libro de Judit Franch su orientación hacia el público infantil. La diferencia está en el propósito de la lectura: el primero se centra en actividades lúdicas, mientras que la obra de Judit Franch aborda una temática familiar vinculada a la crianza.",
+      "evidencias": [
+        "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a704fa1d301ac463",
+  "fuente_hash": "93f7ea94468cb0dd",
   "origen": "chatgpt-web"
 }

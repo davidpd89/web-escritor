@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "365 citas para progresar.: Una frase diaria con ciencia y casos reales., de José Vicente Martínez, está dirigido a quienes prefieren reflexiones de desarrollo personal organizadas alrededor de una frase cotidiana. Su propuesta combina filosofía, ensayo y referencias científicas, por lo que se aleja de la ficción y de los libros centrados en una única narración.",
+      "texto": "Encaja con quien quiere una frase al día con respaldo en ciencia y casos reales para avanzar, como plantea 365 citas para progresar.: Una frase diaria con ciencia y casos reales. de José Vicente Martínez. No encaja con quien busca novela o manual técnico extenso, porque son 394 páginas pensadas para lectura breve diaria dentro de autoayuda, filosofía y ensayo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 394 páginas y permite consultar las citas en papel, subrayarlas o volver a ellas en distintos momentos. Por su estructura de una frase diaria, puede mantenerse a mano como lectura de consulta habitual, sin necesidad de abordar todo el volumen de una sola vez.",
+      "texto": "Solo está en Tapa blanda entre los formatos disponibles, con 394 páginas que permiten tener a mano las 365 citas y subrayar. Al ser tapa blanda en la edición, resulta manejable para la lectura diaria en casa o en el trabajo sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recuerda a #Quiérete Mucho: Y otros clichés y a 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito. Los tres trabajan autoayuda y bienestar, pero 365 citas para progresar.: Una frase diaria con ciencia y casos reales. organiza el contenido en una idea por día apoyada en ciencia y casos reales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789561238459",
+        "isbn-9798890981776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2db8a85dafc9243f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "35773501ab65832d",
+  "origen": "meta-web"
 }

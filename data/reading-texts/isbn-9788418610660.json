@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Spidey y su superequipo. Cine en casa: Cuento y proyector se dirige al público infantil interesado en los personajes de Marvel y en los libros vinculados a sus aventuras. Sus 32 páginas y su planteamiento de cuento lo distinguen de las novelas juveniles extensas y de las lecturas destinadas a adultos.",
+      "texto": "Encaja con pequeños lectores de Marvel que disfrutan del equipo con Spidey, Spider Fantasma y Spin. Spidey y su superequipo. Cine en casa: Cuento y proyector, de Marvel, combina cuento breve y proyector con discos e imágenes. No encaja con quien busca novela extensa sin elemento interactivo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Spidey y su superequipo. Cine en casa: Cuento y proyector se presenta en tapa dura, con 32 páginas en castellano. Este formato permite conservar el cuento como libro físico y resulta práctico para consultarlo repetidamente; el título identifica también un proyector como parte de su propuesta.",
+      "texto": "Solo está en Tapa dura, como edición de Libros Disney con cuento y proyector. Sus 32 páginas incluyen 5 discos y 20 imágenes para proyectar mientras se lee. No hay versión Kindle o audiolibro que conserve el proyector.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte universo Marvel con Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete, de Marvel. Este título aporta proyector con 5 discos y 20 imágenes y 5 historias, mientras el otro aporta figuritas y tapete sin proyector.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788415343806"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6c01bb1f1860282",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f29255ad603feeee",
+  "origen": "meta-web"
 }

@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La antigua Grecia en cincuenta monumentos está dirigida a lectores interesados en la historia y el arte. Su enfoque a través de monumentos permite acercarse al mundo griego desde su patrimonio, en lugar de hacerlo mediante una narración de ficción.",
+      "texto": "Encaja con lectores interesados en la historia antigua, el patrimonio monumental y sus manifestaciones artísticas. Su enfoque en la antigua Grecia responde a una búsqueda más específica que la de una historia general de las civilizaciones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 256 páginas de La antigua Grecia en cincuenta monumentos en una edición ilustrada de Desperta Ferro Ediciones. Es el formato disponible para consultar el contenido en papel y conservar el volumen como libro de referencia.",
+      "texto": "La tapa dura favorece la conservación de una obra destinada a consultas y relecturas sobre patrimonio histórico. Sus 256 páginas hacen que resulte práctica como volumen de biblioteca personal o como regalo relacionado con la historia y el arte.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La antigua Grecia en cincuenta monumentos (Ilustrados) comparte con 100 fotografías que remueven la conciencia el interés por conocer el pasado mediante referencias visuales y materiales. David Stuttard centra su obra en el patrimonio monumental griego, mientras que el otro volumen aborda la historia contemporánea mediante fotografías.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79bed14631da6f30",
+  "fuente_hash": "b0d32b99ee7d735e",
   "origen": "chatgpt-web"
 }

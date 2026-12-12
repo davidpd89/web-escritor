@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea y novela histórica que busquen La trenza (edición especial limitada Verano) (Campaña | Ahora por menos) de Laetitia Colombani. No encaja con quien busque solo thriller o ensayo, al estar incluida en narrativa contemporánea.",
+      "texto": "Está dirigida a lectores adultos que buscan ficción literaria de extensión contenida. Sus 208 páginas encajan con quienes prefieren novelas relativamente breves, frente a lectores interesados en obras narrativas de mayor extensión o en textos de divulgación histórica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Libro de bolsillo · Penguin Bolsillo en tapa blanda, con 208 páginas y fecha 2026-06-04. Se presenta como edición especial limitada Verano de la Campaña Ahora por menos.",
+      "texto": "Esta edición especial limitada de verano de la novela de Laetitia Colombani pertenece a Penguin Bolsillo y forma parte de una campaña editorial. Sus 208 páginas en castellano se presentan en tapa blanda y formato de bolsillo. La combinación de una extensión contenida y una encuadernación flexible permite llevar el ejemplar en el bolso o la mochila y distribuir la lectura en sesiones breves.",
       "evidencias": [
-        "edicion",
-        "formato_edicion",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "titulo"
+        "idioma",
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, La trenza (edición especial limitada Verano) (Campaña | Ahora por menos) se lee a una mano, se subraya y se presta sin depender de batería ni de funda. Al ser el formato recogido, resuelve el uso en playa, tren y bolso.",
+      "texto": "Con 208 páginas, la edición en tapa blanda ofrece un volumen de bolsillo que ocupa poco espacio en el equipaje. Kindle permite leer la novela en dispositivos electrónicos, modificar el tamaño de letra y prescindir del ejemplar físico durante los desplazamientos.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "formato_edicion"
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El vuelo de la cometa (Best Seller | Ficción), de Laetitia Colombani, coincide en autora y en la adscripción a narrativa contemporánea, pero con historia distinta. Respecto a La trenza (Best Seller | Ficción), de Laetitia Colombani, es la misma obra de la misma autora en otra presentación de libro de bolsillo.",
+      "texto": "La trenza (Best Seller | Ficción) corresponde a otra presentación de la misma novela de Laetitia Colombani, frente a esta edición especial de verano. El vuelo de la cometa (Best Seller | Ficción) permite continuar con una obra distinta de la misma autora dentro de la ficción literaria.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
@@ -48,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a584732e78e1ef6",
-  "origen": "meta-web"
+  "fuente_hash": "3eef69505a599b5e",
+  "origen": "chatgpt-web"
 }

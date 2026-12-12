@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El peso de la abulia, de Ismael Rojas Pozo, se encuadra en la narrativa contemporánea y se dirige a quienes buscan ficción de ese género en castellano. No responde a una búsqueda centrada en las convenciones del thriller o de la fantasía.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano y sigue a Ismael Rojas Pozo. No encaja con quien busca fantasía, romance o lecturas infantiles, porque la editorial lo incluye en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El peso de la abulia se publica en tapa blanda y reúne 254 páginas. La edición de Anantes ofrece una lectura en papel con cubierta flexible, que facilita llevar el volumen y retomarlo en distintas sesiones.",
+      "texto": "El peso de la abulia, de Ismael Rojas Pozo, solo está en tapa blanda en castellano, edición de Anantes con 254 páginas. Ese volumen medio permite subrayar, prestar y conservar sin batería ni app. Al no estar en Kindle ni audiolibro, no hay versión de texto ajustable para móvil.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
+        "idioma",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que firma a dos autoras, El peso de la abulia mantiene una sola autoría. Con 25 últimos veranos (Memorias), de Stephan Schäfer comparte el sello de narrativa contemporánea, pero uno es memoria y el otro novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cbd32d65db67624d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "45142bb5d6a7c835",
+  "origen": "meta-web"
 }

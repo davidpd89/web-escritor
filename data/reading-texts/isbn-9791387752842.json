@@ -4,53 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores interesados en los cuentos tradicionales, las aventuras sobrenaturales y la literatura clásica de transmisión popular. Quienes prefieran una novela con un único conflicto desarrollado de principio a fin encontrarán una estructura diferente, formada por historias enlazadas.",
+      "texto": "Encaja con lectores que buscan relatos de aventuras y fantasía con mercaderes, marinos, genios y princesas, estructurados en cuentos dentro de cuentos. No encaja con quien evita las recopilaciones fragmentarias, porque Las mil y una noches (Panorama) funciona por noches y desenlaces en suspenso.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura se organiza alrededor de cuentos sucesivos unidos por una situación de peligro que convierte la narración en una estrategia de supervivencia. Dentro de ese marco alternan aventuras marítimas, personajes vinculados al poder y episodios sobrenaturales, con el suspense como recurso para mantener abierta la historia principal.",
+      "texto": "Propone lectura de relatos donde una joven cuenta un cuento cada noche y deja el final en suspenso para aplazar su ejecución. Reúne mercaderes, marinos, genios, califas y princesas en aventuras de fantasía y sabiduría popular.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Alma presenta una selección de cuentos en tapa dura, con 480 páginas e ilustraciones de Madalina Andronic. El texto toma como base la versión castellana de Vicente Blasco Ibáñez, elaborada a partir del trabajo de traducción de J. C. Mardrus.",
+      "texto": "Esta edición es Tapa dura de Editorial Alma con 480 páginas, publicada el 2026-11-11, dentro de la colección Panorama. Indica ilustraciones de Madalina Andronic y versión basada en Vicente Blasco Ibáñez sobre la traducción de J. C. Mardrus.",
       "evidencias": [
-        "editorial",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de este volumen ilustrado de 480 páginas, especialmente si se destina a una biblioteca personal. La organización en cuentos permite distribuir la lectura en sesiones independientes y regresar a determinados episodios sin recorrer nuevamente toda la colección.",
+      "texto": "En Tapa dura, sus 480 páginas se sostienen mejor para la relectura de cuentos sueltos; en Kindle se lleva completa en el móvil. Los dos formatos están para esta selección de Las mil y una noches (Panorama).",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Mil Y Un Dias: Cuentos Persas, Indios, Turcos Y Chinos. Ed., Ilustrada... comparte el planteamiento de recopilación ilustrada de narraciones tradicionales. Frente a la diversidad geográfica anunciada en aquel título, este volumen organiza sus cuentos alrededor de la amenaza que pesa sobre la narradora y de su necesidad de mantener interesado al sultán.",
+      "texto": "Frente a Los Mil Y Un Dias: Cuentos Persas, Indios, Turcos Y Chinos. Ed., Ilustrada..., que recopila cuentos de varias procedencias, este título se ciñe al marco de Las mil y una noches (Panorama). Comparado con El lazarillo de Tormes (edición adaptada para jóvenes) (Alfaguara Clásicos), ambos figuran con autoría Anónimo pero uno es de tradición oriental y el otro de tradición castellana adaptada.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781021230836"
+        "isbn-9781021230836",
+        "isbn-9791387741365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8b21cd2030db343",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e92405210791ee8c",
+  "origen": "meta-web"
 }

@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ricardo y Quena Creadores de ilusiones, de Sara Ferreruela Ramírez, se dirige al público infantil y juvenil. Sus 103 páginas ofrecen una extensión relativamente breve; quien busque narrativa adulta o un estudio especializado encontrará aquí una orientación editorial diferente.",
+      "texto": "Para quien busca lectura infantil de 103 páginas sobre creadores de ilusiones. Encaja con lectores que empiezan con capítulos cortos firmados por Sara Ferreruela Ramírez; no encaja con quien necesite novela juvenil extensa o manual.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ricardo y Quena Creadores de ilusiones cuenta con una edición en tapa blanda de 103 páginas, publicada por Carázter Romaní. El formato permite leerlo en papel, guardarlo en una mochila y conservarlo en una estantería infantil.",
+      "texto": "Solo está en tapa blanda, con 103 páginas fáciles de manejar para manos pequeñas y para lectura compartida. El formato en papel de Carázter Romaní facilita el subrayado y la conservación en estantería infantil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 juegos divertidos - el fútbol es infantil de actividades y no narrativa de personajes como Ricardo y Quena Creadores de ilusiones. 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) comparte público infantil y mirada a la creación, pero desde historia de revista y no desde historia de ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b66608a57b3dd4a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e44303f435e2a2fe",
+  "origen": "meta-web"
 }

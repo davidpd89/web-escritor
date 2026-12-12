@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción interesados en las consecuencias sociales del conocimiento científico y en las relaciones geopolíticas. Su planteamiento responde menos a quien busca una aventura fantástica centrada exclusivamente en la acción.",
+      "texto": "Se ajusta a lectores adultos que buscan ciencia ficción vinculada al pensamiento científico y sus consecuencias sociales. Su dimensión geopolítica la aleja de las historias orientadas exclusivamente a la aventura o al entretenimiento sin reflexión sobre la sociedad.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,31 +12,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ciencia ficción con una dimensión social y política. La reflexión sobre la influencia de la ciencia en la sociedad se relaciona con la evolución histórica de China y su posición en el contexto internacional. Es el primer volumen de la Trilogía de los Tres Cuerpos.",
+      "texto": "Es una novela de ciencia ficción que aborda la influencia del conocimiento científico en la organización de las sociedades. Incorpora una dimensión histórica y geopolítica relacionada con China y abre la Trilogía de los Tres Cuerpos.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial de Penguin Bolsillo combina la encuadernación en tapa dura con los cantos pintados. Este acabado decorativo distingue físicamente el ejemplar y añade un elemento visual al volumen en castellano.",
+      "texto": "Esta edición especial combina la encuadernación en tapa dura con el acabado de los cantos pintados. Penguin Bolsillo publica en castellano la novela que inicia la Trilogía de los Tres Cuerpos.",
       "evidencias": [
         "titulo",
         "editorial",
         "formato_edicion",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Para conservar físicamente el comienzo de la trilogía, la tapa dura ofrece una presentación con cantos pintados. Kindle facilita la lectura y la consulta de pasajes en dispositivos electrónicos, mientras que el audiolibro permite continuar la narración mediante la escucha.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984 (edición especial limitada con cantos tintados), de George Orwell, comparte con la novela de Cixin Liu el interés por las estructuras sociales y políticas. Mientras la primera aborda la vigilancia y el control de la población, la segunda examina la influencia social del conocimiento científico. Ambas ediciones incorporan cantos decorados.",
+      "texto": "1984 (edición especial limitada con cantos tintados) comparte con esta novela el interés por las estructuras sociales y sus consecuencias colectivas. George Orwell aborda el control de la población mediante la vigilancia del pensamiento, mientras que Cixin Liu centra su reflexión en la influencia de la ciencia sobre la sociedad.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491058298"
@@ -45,6 +54,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a46250e427bc77a0",
+  "fuente_hash": "f6cdf95af7de970d",
   "origen": "chatgpt-web"
 }

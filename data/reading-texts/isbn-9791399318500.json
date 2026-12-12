@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La noche de los sustos, de Servando Martínez Huici, pertenece a la literatura infantil y juvenil y tiene 34 páginas. Por su extensión, permite abordar la lectura en sesiones breves; el título introduce la idea de los sustos, por lo que no es la opción más ajustada para quien busque una lectura infantil alejada de ese motivo.",
+      "texto": "La noche de los sustos se dirige al público infantil y, por su título, puede despertar el interés de quienes sienten curiosidad por los sobresaltos nocturnos. Sus 34 páginas permiten plantear sesiones breves de lectura compartida, frente a las necesidades de quienes buscan obras juveniles de mayor extensión.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La noche de los sustos está editado en tapa blanda y reúne 34 páginas en castellano. El formato físico permite pasar las páginas durante una lectura compartida y su extensión hace posible leerlo en pocas sesiones. La edición corresponde a Lirula.",
+      "texto": "La edición en tapa blanda tiene 34 páginas, una extensión que permite manejar un ejemplar de poco grosor durante la lectura infantil. El soporte físico facilita compartir el libro entre adultos y niños, llevarlo fuera de casa o incorporarlo a una rutina de lectura breve.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La noche de los sustos comparte público infantil con 100 juegos divertidos - el fútbol y 100 juegos divertidos- princesas y unicornios, ambos de BALLON. Estos últimos se orientan al entretenimiento mediante juegos de temática deportiva o fantástica, mientras que el título de Servando Martínez Huici sitúa el interés en los sustos nocturnos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4e152ce7f882a73",
+  "fuente_hash": "44935da9814a54da",
   "origen": "chatgpt-web"
 }

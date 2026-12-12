@@ -4,52 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige al público juvenil interesado en las novelas románticas de extensión considerable, con 576 páginas de lectura. Responde a una preferencia distinta de la de quienes buscan relatos sentimentales breves o ficción centrada en conflictos ajenos al romance.",
+      "texto": "Encaja con lectores de romance y novela juvenil que siguen historias en formato de bolsillo. No encaja con quien busca ensayo o narrativa sin foco amoroso, porque la editorial la sitúa en romance y juvenil.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada pertenece a la Colección Especial de Booket y presenta la novela en formato de bolsillo. Publicada en julio de 2026, contiene 576 páginas en castellano y emplea una encuadernación en tapa blanda.",
+      "texto": "Esta edición es libro de bolsillo de Booket y se presenta como Edición limitada a precio especial (Colección Especial). Consta de 576 páginas y su publicación editorial es 2026-07-01.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "sinopsis_editorial",
+        "formato_edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 576 páginas en formato bolsillo resultan manejables para llevar y releer. Es el único formato listado para este título, pensado para lectura continuada fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo permite transportar una novela juvenil de 576 páginas en un formato compacto. Su extensión favorece una lectura repartida entre varias sesiones, tanto en casa como durante los desplazamientos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Acelerando en rojo. Edición especial: Edición con cantos tintados (Ficción) ofrece la misma novela con un acabado decorativo, frente a la presentación de bolsillo de esta edición. Dentro del romance juvenil, 31 días para enamorarte: Cada día, una carta (Destino Juvenil) plantea una estructura de lectura organizada alrededor de cartas diarias.",
+      "texto": "Con 10 citas a ciegas (Ficción) comparte el público juvenil y el eje romántico, aunque Acelerando en rojo mantiene su propio universo narrativo. Frente a 24 historias para enamorarte en navidad: Relatos navideños, que agrupa relatos, este título de Iryna Zubkova ir_zu se desarrolla como novela larga en formato bolsillo.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "edicion",
+        "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788408316572",
-        "isbn-9788408312604"
+        "isbn-9788408234401",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5014f893508a4d4e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

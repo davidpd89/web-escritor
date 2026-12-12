@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa breve interesados en personajes marcados por la violencia, las adicciones y el desgaste emocional. Se aleja de las historias optimistas en las que los protagonistas encuentran consuelo o redención.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Púgil en reposo reúne relatos centrados en la resistencia humana ante la adversidad. Los escenarios deportivos, militares y universitarios sirven para explorar la dificultad de aceptar el fracaso y las consecuencias del agotamiento personal.",
+      "texto": "Encaja con quien busca relatos con púgiles retirados, consumo de alcohol y veteranos de guerra en universidades de Nueva Inglaterra y en el frente. No encaja con quien espera romance o una novela larga de trama única.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -20,17 +12,29 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 264 páginas. La estructura de relatos permite distribuir la lectura en distintas sesiones y el formato facilita llevar el ejemplar durante los desplazamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone relatos sin piedad ni redención donde personajes física y moralmente exhaustos no admiten su derrota. Púgil en reposo, de Tom Jones, publicado en 1993 y ambientado entre universidades de Nueva Inglaterra y el frente, se presenta como clásico del género.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda, con 264 páginas de Malas Tierras Editorial que se abren bien para leer un relato por sesión. Al ser una sola edición disponible, la elección es entre llevarlo en papel o no leerlo en otros soportes.",
+      "evidencias": [
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la narrativa breve con 24 historias para enamorarte en navidad: Relatos navideños y 40 microrrelatos covidianos: Cuarentena de microrrelatos. Frente a las historias de temática navideña y los textos breves sobre la cuarentena, Púgil en reposo aborda la violencia, las adicciones y la resistencia ante la derrota.",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, que agrupa romance navideño, Púgil en reposo reúne historias duras de derrota y campo de batalla. Con 29 minutos y medio (AMARANTE NARRATIVA), de Ana Francés De Velasco, comparte la etiqueta de narrativa contemporánea breve, pero aquí el tono es seco y el escenario es Nueva Inglaterra y Vietnam.",
       "evidencias": [
         "titulo",
         "afines_catalogo",
@@ -39,12 +43,12 @@
       ],
       "enlaces": [
         "isbn-9788409929177",
-        "isbn-9781304312587"
+        "isbn-9788412445268"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "aa515200b9b564fe",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

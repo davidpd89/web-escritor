@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791387628611",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La excursión: Las aventuras de Mar: 30 (Bressol de lletres) encaja con lectores que buscan aventuras en una obra de extensión reducida. Sus 40 páginas permiten una lectura breve; quien prefiera novelas largas o ensayos encontrará aquí un planteamiento editorial distinto.",
+      "texto": "Encaja con lectores infantiles, familias y educadores interesados en acercarse a la discapacidad auditiva desde las experiencias cotidianas de una niña. La presencia del implante coclear permite introducir conversaciones sobre la diversidad auditiva, aunque su planteamiento narrativo es distinto del de un manual médico.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La excursión: Las aventuras de Mar: 30 (Bressol de lletres) se presenta en tapa blanda y tiene 40 páginas. Su extensión facilita transportarlo, leerlo en sesiones cortas y guardarlo sin ocupar demasiado espacio, tanto para uso personal como para regalar un libro físico.",
+      "texto": "La tapa blanda reúne 40 páginas, una extensión que permite organizar la lectura compartida en casa o en el aula. El volumen de cubierta flexible facilita su traslado entre ambos espacios y permite retomar determinados pasajes para conversar sobre las experiencias de Mar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, la posibilidad de ampliar el conocimiento del mundo durante la infancia. La diferencia reside en el enfoque: las aventuras de Mar acercan al lector a la experiencia cotidiana de la sordera, mientras el otro título aborda acontecimientos históricos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a9486c97d77eb7e",
+  "fuente_hash": "0741a4d342398044",
   "origen": "chatgpt-web"
 }

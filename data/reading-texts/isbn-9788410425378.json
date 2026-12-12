@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en historias que combinan fantasía, aventuras y relaciones románticas. Su pertenencia al romantasy y al romance con criaturas fantásticas lo distancia de las novelas sentimentales ambientadas exclusivamente en escenarios realistas.",
+      "texto": "Encaja con lectores de fantasía romántica interesados en las convenciones del monster romance y las aventuras. Se aleja de los gustos de quienes buscan historias sentimentales ambientadas exclusivamente en entornos realistas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,48 +13,49 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta combina fantasía de aventuras y romance dentro del romantasy. El componente de romance con criaturas fantásticas distingue su planteamiento de las historias amorosas convencionales y de la fantasía centrada exclusivamente en la aventura.",
+      "texto": "La novela de Grace Draven pertenece al romantasy, una modalidad narrativa que combina fantasía y relaciones sentimentales. Su adscripción al monster romance sitúa el componente amoroso dentro de una ficción con seres no humanos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Wonderbooks presenta una edición especial limitada en castellano, con 336 páginas, encuadernación en tapa dura y cantos pintados. El tratamiento decorativo de los bordes de las páginas constituye uno de sus rasgos distintivos como objeto de colección.",
+      "texto": "Esta edición especial limitada incorpora una encuadernación en tapa dura y cantos pintados. Publicada por Wonderbooks, reúne 336 páginas en castellano y se distingue por el tratamiento decorativo de los bordes del papel.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con cantos pintados combina la lectura de sus 336 páginas con una presentación destinada al coleccionismo. La encuadernación rígida protege el volumen durante su conservación y los acabados decorativos aportan un elemento físico relevante cuando se adquiere como regalo.",
+      "texto": "La tapa dura protege las 336 páginas mediante cubiertas rígidas y proporciona estabilidad al volumen durante su conservación. Los cantos pintados añaden un componente ornamental relevante para quienes buscan una edición física de colección o regalo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donde nace la noche (Romantasy), de Emily Rath, comparte con esta obra la combinación de fantasía y romance. La particularidad de la novela de Grace Draven es su adscripción al romance con criaturas fantásticas y su presentación en una edición limitada con cantos pintados.",
+      "texto": "Los reyes de las sombras. Eidolon: El best seller internacional de romantasy y monster romance que arrasa entre los lectores de todo el mundo (WonderFantasy) corresponde a la misma obra de Grace Draven. La diferencia de esta edición reside en su presentación especial limitada, con cubiertas rígidas y cantos pintados.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788445018798"
+        "isbn-9788410425361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01cae1b0952ad20d",
+  "fuente_hash": "5169a817402a8307",
   "origen": "chatgpt-web"
 }

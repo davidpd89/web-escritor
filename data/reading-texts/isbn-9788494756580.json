@@ -1,46 +1,51 @@
 {
   "id": "isbn-9788494756580",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una antología en castellano sobre familia y crianza y ensayo, con 204 páginas y varios autores encabezados por Alfredo Álamo Marzo. No encaja si quiere una novela de un solo autor o un tema ajeno a Valores familiares (Tar).",
+      "texto": "Valores familiares está dirigido a lectores adultos interesados en relatos de terror y fantasía escritos por distintos autores. No corresponde a quien busca una novela de trama continuada, literatura infantil o una obra de carácter familiar y educativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Valores familiares reúne relatos de diez autores y combina el terror con la fantasía. Su formato colectivo permite encontrar distintas autorías dentro de un mismo volumen, en lugar de seguir una única voz narrativa durante toda la lectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 204 páginas de Valores familiares (Tar) permiten marcar relatos y compartir el volumen. Es el formato que recoge la edición de Orciny Press del 20 de enero de 2019.",
+      "texto": "La tapa blanda reúne los relatos de Valores familiares en un volumen de 204 páginas. Es el formato disponible para leer la colección en papel y alternar entre sus diferentes autores sin recurrir a un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "formato_edicion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El detective que tenía mariposas en el estómago (Midian) comparte con Valores familiares (Tar) a Alfredo Álamo Marzo y el sello Orciny Press, aunque uno se centra en aventuras y fantasía y el otro en familia y crianza. Bicho hambriento comparte autoría de Carlton Mellick III y la lógica de antología, con un enfoque distinto dentro del mismo catálogo.",
+      "texto": "La vieja sangre: 17 (Tar) comparte con Valores familiares la autoría de Alfredo Álamo Marzo y la indicación Tar en el título. Caníbales de caramelandia también figura entre las obras de Carlton Mellick III, que participa en Valores familiares junto a otros nueve autores.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412604207",
-        "isbn-9788494756542"
+        "isbn-9788412604221",
+        "isbn-9788412837278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "162cf6e0a741207e",
-  "origen": "meta-web"
+  "fuente_hash": "96e31fd35b66d3e9",
+  "origen": "chatgpt-web"
 }

@@ -1,27 +1,40 @@
 {
   "id": "isbn-9791399265422",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flora de Cabrera hierbas, cultivos y saberes Tomo I: Plantas medicinales se dirige a quienes buscan información sobre plantas medicinales y su relación con el bienestar. Por su temática, se aleja de los libros centrados en hábitos generales de salud o consejos de longevidad.",
+      "texto": "Encaja con lectores interesados en las plantas medicinales y los conocimientos asociados a la vegetación y los cultivos de Cabrera. Su delimitación geográfica y temática responde a un interés más específico que el de quienes buscan una introducción general a la botánica.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El volumen de 262 páginas se presenta en tapa blanda y está dedicado a las plantas medicinales. La edición física permite marcar referencias botánicas y volver a ellas durante consultas puntuales, sin necesidad de realizar una lectura consecutiva de todo el libro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 262 páginas de Flora de Cabrera hierbas, cultivos y saberes Tomo I: Plantas medicinales en un volumen físico. Este formato permite consultar el contenido sobre plantas medicinales y volver a sus páginas sin depender de una pantalla.",
+      "modulo": "lecturas_afines",
+      "texto": "105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) comparte con Flora de Cabrera hierbas, cultivos y saberes Tomo I: Plantas medicinales el interés por la vegetación de un territorio concreto. La diferencia está en la selección botánica: flores de alta montaña frente a plantas de interés medicinal.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebb2d8c0d9065f7f",
+  "fuente_hash": "9370323142300502",
   "origen": "chatgpt-web"
 }

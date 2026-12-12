@@ -4,58 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zodiakids 3. El Gran Torneo de Zooikos se dirige a lectores de 9 a 12 años interesados en aventuras fantásticas, competiciones y criaturas mágicas. El torneo y los entrenamientos forman parte del conflicto; encaja menos con quienes buscan historias realistas alejadas de la magia.",
+      "texto": "Encaja con lectores de 9 a 12 años interesados en las criaturas mágicas, las competiciones y los misterios relacionados con el cosmos. Se aleja de los gustos de quienes prefieren aventuras realistas sin elementos sobrenaturales.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Destino Infantil & Juvenil publica Zodiakids 3. El Gran Torneo de Zooikos en castellano y encuadernación cartoné, sin sobrecubierta. Esta edición de 160 páginas incorpora ilustraciones de Guille Rancel y tiene fecha editorial de publicación del 27 de enero de 2027.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "La franja recomendada para Zodiakids 3. El Gran Torneo de Zooikos es de 9 a 12 años. Sus 160 páginas se presentan en tapa dura e incluyen ilustraciones de Guille Rancel, que acompañan una historia de fantasía y aventuras centrada en un torneo de criaturas mágicas.",
-      "evidencias": [
-        "titulo",
-        "edad_recomendada",
-        "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Zodiakids 3. El Gran Torneo de Zooikos está disponible en tapa dura, con una encuadernación rígida adecuada para conservar el volumen y sus ilustraciones. Sus 160 páginas permiten manejarlo como libro físico de lectura infantil y guardarlo junto a los demás títulos de la serie.",
+      "modulo": "esta_edicion",
+      "texto": "La edición de Destino Infantil & Juvenil reúne 160 páginas en castellano, con texto de Ledicia Costas e ilustraciones de Guille Rancel. Se presenta en cartoné sin sobrecubierta, una encuadernación rígida que facilita su conservación y protege las páginas durante el uso habitual. Está destinada a lectores de 9 a 12 años y el título lo identifica como el n.º 3 de la serie Zodiakids, centrado en el torneo de zooikos.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "sinopsis_editorial",
         "edicion",
+        "edad_recomendada",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada abarca de 9 a 12 años. Sus 160 páginas, acompañadas de ilustraciones, permiten distribuir la lectura en varias sesiones, mientras que la encuadernación rígida facilita su conservación.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa dura ofrece una encuadernación resistente para conservar las 160 páginas en una biblioteca infantil o regalar el libro. Kindle permite llevar la aventura en un dispositivo electrónico sin ocupar espacio en la mochila.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edad_recomendada",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Zodiakids 1. El poder de las estrellas y Zodiakids 2. La luna de sangre comparten la autoría de Ledicia Costas y Guille Rancel con este libro. Los títulos anteriores remiten a motivos astrales, mientras que la nueva entrega sitúa una competición entre criaturas mágicas en el centro de la aventura.",
+      "texto": "Zodiakids 1. El poder de las estrellas y Zodiakids 2. La luna de sangre comparten serie, autora e ilustrador con este volumen. Sus títulos identifican entregas anteriores, mientras que esta aventura sitúa una competición entre criaturas mágicas en el centro de su propuesta.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -66,6 +62,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8a46f7b55b1f34e",
+  "fuente_hash": "26aa92445f10cb32",
   "origen": "chatgpt-web"
 }

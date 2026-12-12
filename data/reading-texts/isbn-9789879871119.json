@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "All Black Cuaderno (LIBRETAS ARTÖSTICAS), de Varios autores, se orienta a quienes buscan un cuaderno vinculado al ámbito del arte y el diseño. Su condición de libreta lo diferencia de los ensayos sobre artistas y de las publicaciones dedicadas a analizar obras concretas.",
+      "texto": "Para quien busca un cuaderno de trabajo vinculado a arte y diseño y ocio y aficiones. All Black Cuaderno (LIBRETAS ARTÖSTICAS), de Varios autores, son 128 páginas en tapa dura, así que no encaja con quien espera novela o manual extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "All Black Cuaderno (LIBRETAS ARTÖSTICAS) se presenta en tapa dura, en una edición de Interzona. Sus 128 páginas ofrecen un soporte físico para utilizar como cuaderno, mientras que la encuadernación rígida facilita su conservación y manejo habitual.",
+      "texto": "Solo está en Tapa dura. Con sus 128 páginas, esa encuadernación resiste mejor el uso continuo, el transporte en mochila y el regalo.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cortázar fotolúdico (ASUNTO IMPRESO), que también firma Varios autores y se mueve en torno a lo visual y lo lúdico, este cuaderno es herramienta en blanco y no lectura. Con Mi diario de lecturas: Un rincón para rememorar tus historias favoritas (Bruguera Tendencias) comparte la idea de cuaderno, pero uno registra lecturas y el otro propone soporte artístico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789505330423",
+        "isbn-9788402431530"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93838962ada63fee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "01f967aab9e984bc",
+  "origen": "meta-web"
 }

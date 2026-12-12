@@ -1,45 +1,50 @@
 {
   "id": "isbn-9788430995257",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en comprender cómo los hábitos de consumo reflejan el funcionamiento de la sociedad contemporánea. Su perspectiva sociológica lo aleja de los manuales prácticos de ahorro o administración doméstica.",
+      "texto": "Encaja con quien estudia o trabaja con consumo, sociedad de consumo y construcción del sujeto consumidor, y necesita claves sobre necesidades, deseos y estilos de vida. No encaja con quien busque narrativa de ficción o un ensayo ligero sin aparato académico.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de manual que plantea el consumo como vía para comprender la sociedad actual, desde la formación de la sociedad de consumo hasta las lógicas de simulación. Sus 208 páginas articulan un recorrido por sujeto consumidor, prácticas y estilos de vida.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Estudia el consumo como comportamiento condicionado por el entorno social. Examina la evolución de la sociedad de consumo, la formación de la identidad del consumidor y la influencia de los deseos y las necesidades sobre sus decisiones.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 208 páginas y permite conservar el volumen como material de consulta sociológica. El formato Kindle facilita la lectura y la revisión de sus contenidos desde dispositivos electrónicos.",
+      "texto": "En tapa dura, sus 208 páginas aguantan el uso como texto de consulta y subrayado en biblioteca. En Kindle se lleva entero en el móvil para revisión y búsqueda de conceptos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 historias breves sobre diseño, de Cristóbal Páez, el interés por aspectos de la cultura material. Mientras este último organiza su contenido alrededor del diseño, el estudio sociológico examina las motivaciones y circunstancias sociales del consumo.",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), que aborda materia fiscal, este libro se centra en la lectura sociológica del consumo. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, comparte enfoque de manual formativo pero cambia empresa y transformación digital por sociedad de consumo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419555601"
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "606e78d38112663c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c636d24be42467e8",
+  "origen": "meta-web"
 }

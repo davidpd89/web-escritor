@@ -1,31 +1,27 @@
 {
   "id": "isbn-9791370632878",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No son rutinas, es un acto de amor: 01 (Biografía), de Carol Ëgea, está dirigido a lectores de biografías y memorias. Su título plantea una relación entre las rutinas y el cuidado, dentro de una obra de 326 páginas; no corresponde a quienes buscan ficción de aventuras o ciencia ficción.",
+      "texto": "Se dirige a lectores interesados en las biografías y su relación con el desarrollo personal. Su planteamiento biográfico se aleja de las lecturas que buscan entretenimiento mediante historias de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No son rutinas, es un acto de amor: 01 (Biografía) se ofrece en tapa blanda, con 326 páginas en castellano. Esta edición de Letrame S.l. permite conservar el libro en papel y repartir su lectura entre distintas sesiones, sin necesidad de abordar todo el volumen de una vez.",
+      "texto": "La edición en tapa blanda permite leer sus 326 páginas en papel sin añadir la rigidez de una cubierta dura. Es un formato que facilita alternar la lectura en casa con las sesiones fuera de ella.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No son rutinas, es un acto de amor: 01 (Biografía) puede compararse con 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), de Dick Van Dyke, por su relación temática con la vida cotidiana. La obra de Carol Ëgea figura entre las biografías y memorias, mientras que el título de Dick Van Dyke anuncia consejos sobre longevidad y bienestar.",
+      "texto": "Comparte el enfoque personal de 1 de 700. Mi historia, de Rocío Ortega López. Mientras Carol Ëgea vincula las rutinas con el amor desde el título de su biografía, Rocío Ortega López presenta su obra como una historia propia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,12 +29,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387852290"
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5f6922ab2c70131",
+  "fuente_hash": "5bcbc3af12e55022",
   "origen": "chatgpt-web"
 }

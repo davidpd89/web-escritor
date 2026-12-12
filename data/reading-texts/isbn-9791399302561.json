@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El vientre que persigue a dios está dirigido a lectores de poesía en castellano interesados en un volumen de 296 páginas. Su clasificación poética lo separa de las obras narrativas que desarrollan una historia mediante capítulos de novela.",
+      "texto": "Encaja con quien lee poesía en castellano y busca un volumen extenso. El vientre que persigue a dios, de Antonino Nieto Rodríguez, consta de 296 páginas y la editorial la incluye en poesía; quien espere una novela con capítulos no lo encontrará aquí.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El vientre que persigue a dios se presenta en tapa blanda, con 296 páginas publicadas por Ondina Ediciones. El ejemplar físico permite señalar poemas, regresar a páginas concretas y mantener la lectura reunida en un solo volumen.",
+      "texto": "Solo está en Tapa blanda, formato en el que sus 296 páginas quedan en un tomo manejable para anotar. Es la edición de Ondina Ediciones publicada el 2026-11-16, que se sostiene bien en lectura continuada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (B)andadas, de David Rejas Plazas, ambos son libros de poesía en castellano, pero El vientre que persigue a dios tiene 296 páginas y firma de Antonino Nieto Rodríguez. Respecto a 100 poemas para matar el tiempo, de Manuel Vivanco, comparten género, aunque el de Ondina Ediciones es más extenso y con enfoque propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "352e1f1261c47f36",
-  "origen": "chatgpt-web"
+  "fuente_hash": "234553cca867d20a",
+  "origen": "meta-web"
 }

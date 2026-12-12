@@ -4,48 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chile y la Isla de Pascua 9 está pensada para viajeros adultos que quieren organizar recorridos por Chile y la Isla de Pascua con apoyo de mapas e itinerarios. Incluye propuestas para desplazarse andando o en coche y localizar lugares donde comer. Resulta menos adecuada para quien busca una novela ambientada en esos destinos o un relato autobiográfico de viaje.",
+      "texto": "Encaja con quien prepara visita a Chile y la Isla de Pascua y busca experiencias seleccionadas por expertos locales, itinerarios flexibles y mapas detallados. No encaja con quien busca una novela o un ensayo sobre el país, porque propone guía práctica con rutas en coche y a pie.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una guía de viajes orientada a la planificación y la consulta durante los desplazamientos. Reúne recorridos adaptables, mapas detallados y propuestas de experiencias seleccionadas por especialistas locales. Su contenido permite combinar visitas, trayectos por carretera y exploración a pie según las preferencias del viajero.",
+      "texto": "Propone una lectura de consulta y planificación, no una narración corrida: contenidos e itinerarios flexibles, rutas en coche y a pie, y recomendaciones de lugares auténticos. El título lo identifica como el n.º 9 de la serie y cuenta con 432 páginas en rústica sin solapas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Chile y la Isla de Pascua 9 reúne 432 páginas en rústica sin solapas, con mapas e itinerarios para consultar durante el recorrido. Kindle permite llevar la guía en formato digital y acceder a sus contenidos desde un dispositivo compatible. La edición física facilita la consulta en papel; la digital evita cargar con el volumen.",
+      "texto": "Chile y la Isla de Pascua 9, de Mark Johanson, Isabel Albiston, Kevin Raub, Wendy Yanagihara, suma 432 páginas en rústica sin solapas de Geoplaneta. En tapa blanda aguanta el uso en mochila y deja consultar mapas detallados, rutas en coche y a pie y recomendaciones de lugares auténticos. En Kindle, incluido en los formatos disponibles, permite llevar la guía completa en el móvil y revisar itinerarios flexibles y contenidos actualizados sobre la marcha.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
+        "formato_edicion",
+        "editorial",
         "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Chile y la Isla de Pascua 9 puede compararse con Irlanda 7, de Catherine Le Nevez, Isabel Albiston, Fionn Davenport y Neil Wilson, por su orientación hacia destinos turísticos. La primera proporciona itinerarios, mapas y rutas por Chile, mientras que la segunda presenta la cultura de Irlanda mediante su música, sus castillos y sus tradiciones. Ambas comparten además la autoría de Isabel Albiston.",
+      "texto": "Comparado con Chile y la isla de Pascua 8: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), de Isabel Albiston, Ashley Harrell, Mark Johanson, Kevin Raub, Shafik Meghji, Chile y la Isla de Pascua 9 es la edición posterior y totalmente actualizada. Frente a Argentina y Uruguay 7 (Guías de País Lonely Planet), de Isabel Albiston, Cathy Brown, Gregor Clark, Alex Egerton, Michael Grosberg, Anna Kaminski, Carolyn McCarthy, Anja Mutic, Adam Skolnick, cambia de territorio pero mantiene estructura de experiencias, itinerarios y mapas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408319238"
+        "isbn-9788408193678",
+        "isbn-9788408277798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fdef7a1c6b409d65",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

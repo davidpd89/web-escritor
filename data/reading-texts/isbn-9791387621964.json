@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El encanto de Foxglove Cottage Bed & Breakfast se dirige a lectores de fantasía que buscan una novela extensa en castellano. Con 464 páginas, encaja menos con quienes prefieren relatos breves o lecturas centradas en géneros ajenos a la fantasía.",
+      "texto": "Encaja con quien busca fantasía acogedora con alojamiento con encanto como eje, en la línea de Bed & Breakfast. El encanto de Foxglove Cottage Bed & Breakfast, de Audrey Rose, suma 464 páginas en edición de Entre Libros. No encaja con quien evita fantasía o prefiere relato corto y urbano sin componente mágico.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La novela de Audrey Rose se ofrece en tapa blanda y Kindle. La edición física de Entre Libros reúne 464 páginas en un volumen de papel, mientras que Kindle permite leer la obra en formato digital desde un dispositivo compatible. La elección depende de si se prefiere conservar el libro en la estantería o llevarlo sin cargar con el ejemplar impreso.",
+      "texto": "En tapa blanda, sus 464 páginas se leen con calma y quedan bien como regalo para lector de fantasía. En Kindle se lleva entero en el móvil y permite retomar la historia entre desplazamientos. Ambos formatos recogen la misma edición de Entre Libros del 2026-11-12.",
       "evidencias": [
-        "autores",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte fantasía con A donde te lleve el tiempo / Wherever Time Takes You, ambos en la órbita de viajes y tiempo, pero El encanto de Foxglove Cottage Bed & Breakfast ancla la trama en un alojamiento concreto de 464 páginas. Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), que recorre historia de revista, este propone narrativa de fantasía en tapa blanda de Entre Libros.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9786073862240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43690c271ac96456",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1f94d97a930c67ca",
+  "origen": "meta-web"
 }

@@ -1,30 +1,39 @@
 {
   "id": "isbn-9791387634483",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fin de temporada (Arquitectura) se dirige a lectores interesados en la arquitectura y las publicaciones sobre arte y diseño. La obra de Leonor Martín Taibo y Aida Navarro Redón pertenece a ese ámbito temático, por lo que se distancia de las novelas de ficción y de los manuales de materias ajenas a la arquitectura.",
+      "texto": "Se dirige a lectores interesados en la arquitectura desde el ámbito del ensayo y el diseño. Queda fuera de las preferencias de quienes buscan una lectura de ficción o entretenimiento narrativo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fin de temporada (Arquitectura) se publica en tapa blanda, con 148 páginas en castellano. La edición de Ediciones Asimetricas,s.l ofrece un volumen físico que puede consultarse por separado de otros materiales de estudio sobre arquitectura.",
+      "texto": "La edición en tapa blanda tiene 148 páginas, una extensión manejable para alternar la lectura con otras publicaciones sobre arquitectura. El formato permite transportar el volumen y realizar anotaciones durante la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) el interés por las disciplinas artísticas desde la reflexión escrita. La diferencia temática reside en la arquitectura frente a la creatividad musical.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e105f1c3a4670f6f",
+  "fuente_hash": "357482b6e87dc461",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ventisca se dirige a lectores que buscan fantasía en un libro de extensión breve. Con 114 páginas, ofrece una alternativa a los volúmenes extensos del género, pero encaja menos con quienes prefieren narrativa realista o lecturas centradas en asuntos profesionales.",
+      "texto": "Encaja con quien busca fantasía juvenil de aventuras en edición corta de Mariluz Santalla Soto, con 114 páginas. No encaja con quien espera misterio realista o una novela centrada en adultos, porque Ventisca se incluye en fantasía, juvenil y aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ventisca se publica en tapa blanda, con 114 páginas en castellano y edición de Ediciones CON M de Mujer. Su extensión facilita transportarlo y leerlo en pocas sesiones, mientras que la encuadernación flexible permite guardarlo en una mochila o bolso sin ocupar demasiado espacio.",
+      "texto": "En tapa blanda, sus 114 páginas de Ventisca se sostienen como ejemplar físico de Ediciones CON M de Mujer y se guardan sin ocupar mucho. Al ser el único formato, concentra toda la lectura en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Ace of Spades, de David Rubín, Benja Amorín, comparte la etiqueta de fantasía pero Ventisca, de Mariluz Santalla Soto, no es cómic y figura como aventuras juveniles. Frente a Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., coincide en fantasía con búsqueda, aunque Ventisca es un volumen único de 114 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791370520021",
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c25a17318e7d3995",
-  "origen": "chatgpt-web"
+  "fuente_hash": "65d77dbda0f9c132",
+  "origen": "meta-web"
 }

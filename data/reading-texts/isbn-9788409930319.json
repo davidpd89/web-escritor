@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788409930319",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas que quieren iniciarse en la inteligencia artificial y utilizarla para crear, automatizar tareas o explorar oportunidades sin conocimientos de programación. Su planteamiento introductorio y práctico se distancia de los textos centrados exclusivamente en teoría informática o desarrollo de software avanzado.",
+      "texto": "Para quien quiere empezar en inteligencia artificial sin programar y busca una guía práctica para aprender, crear y automatizar, como indica el título completo de Jean Pierre Nono. Su extensión de 554 páginas apunta a consulta pausada, no a lectura rápida; no encaja con quien busca código o teoría académica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y señalar apartados de esta guía de 554 páginas mientras se trabaja con el ordenador. Kindle ofrece el mismo título en formato digital para llevarlo en el móvil o acceder a él sin transportar un volumen físico extenso.",
+      "texto": "En Tapa blanda, las 554 páginas permiten tener el manual a mano para prácticas; en Kindle se lleva entero en el móvil y permite búsquedas rápidas del contenido.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, que trata talento y transformación digital en clave organizativa, Inteligencia Artificial Desde Cero: Guía práctica para aprender, crear, automatizar y generar oportunidades con IA sin necesidad de programar se centra en el uso práctico de la IA sin programar. Comparten el eje de transformación digital, pero difieren en autoría, enfoque y público de aplicación.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ab4890c4e600ced",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f635bef2d104fab6",
+  "origen": "meta-web"
 }

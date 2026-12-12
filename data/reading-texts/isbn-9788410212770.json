@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo Frankestein, de Elisa Cano, se sitúa en el ámbito del arte y el diseño, por lo que encaja con lectores interesados en estas materias. Sus 88 páginas lo distinguen de los estudios de gran extensión y lo alejan de quienes buscan específicamente un ensayo histórico.",
+      "texto": "Yo Frankestein de Elisa Cano encaja con lectores que siguen teatro con elementos de fantasía y con interés por arte y diseño. Con 88 páginas y estructura dramática, resulta menos afín para quien busca novela larga de fantasía sin texto teatral.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo Frankestein cuenta con una edición en tapa blanda de 88 páginas, publicada por La Consentida Editorial. Su extensión permite manejar el libro en papel sin el volumen de una obra extensa, tanto para leerlo como para guardarlo en una biblioteca dedicada al arte y el diseño.",
+      "texto": "En este catálogo Yo Frankestein de Elisa Cano figura en Tapa blanda, el único de los formatos disponibles, con 88 páginas que se manejan como libreto breve. La edición de La Consentida Editorial en tapa blanda conserva el texto para lectura en mesa y préstamo.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Yo Frankestein de Elisa Cano comparte cartel con El sueño de una noche de verano: Edición con prólogo y notas por su adscripción a teatro y su vínculo con fantasía. Frente a Ondina, mantiene las 88 páginas y la inclusión en arte y diseño que señala La Consentida Editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410908109",
+        "isbn-9791399308303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae80d1987d634f75",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8491f220cf0d9652",
+  "origen": "meta-web"
 }

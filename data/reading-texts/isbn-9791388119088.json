@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Urgencias en atencion primaria 2ª ED se orienta a lectores interesados en las urgencias sanitarias dentro del ámbito de la atención primaria. El libro de Susana Ubierna se sitúa en la divulgación científica y trata un campo sanitario concreto, por lo que se aleja de las lecturas de ciencia centradas en tecnología, energía u otras disciplinas.",
+      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en las urgencias de atención primaria. Por su orientación formativa y su especialización temática, responde menos a los intereses de quienes buscan divulgación general sobre salud.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Urgencias en atencion primaria 2ª ED está disponible en tapa blanda, con 245 páginas en castellano. El formato físico permite consultar apartados y volver a ellos durante el estudio de un tema sanitario, además de transportar el libro sin depender de una pantalla.",
+      "texto": "Sus 245 páginas en tapa blanda permiten utilizar el volumen como material físico de estudio y consulta. La encuadernación flexible resulta práctica para trasladarlo entre distintos espacios de trabajo o formación.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Urgencias en atencion primaria 2ª ED comparte su orientación formativa con (ADGD349PO) Programa avanzado en transformación digital. Ambos abordan ámbitos profesionales específicos, aunque Susana Ubierna se centra en las urgencias sanitarias y María José Rivas en la transformación digital.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a9bd1adbaa64447",
+  "fuente_hash": "ca08d43c6cfbb46d",
   "origen": "chatgpt-web"
 }

@@ -4,30 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Te cuento un secreto?: El momento ha llegado. se dirige a quienes buscan una lectura infantil relacionada con la familia y la crianza. Sus 50 páginas permiten abordar este ámbito en un libro breve; por su temática, queda fuera de las preferencias centradas en aventuras o fantasía juvenil.",
+      "texto": "Encaja con familias que quieren un libro de 50 páginas en castellano sobre crianza compartida con tramo infantil, firmado por Isabel Muñiz Ordieres. No encaja si se busca una novela juvenil extensa o un tema fuera de Familia e Infantil y juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Te cuento un secreto?: El momento ha llegado. está disponible en tapa blanda, con 50 páginas en castellano. Esta edición permite manejar y consultar el libro en papel sin ocupar el espacio de un volumen extenso, tanto en casa como durante los desplazamientos.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "categorias",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "¿Te cuento un secreto?: El momento ha llegado. comparte el ámbito familiar con Abuelas Y Abuelos (Álbumes Ilustrados castellano), de Helene Delforge, aunque este último se centra en los abuelos. También puede compararse con Bienvenido, bebé: Un libro muy tierno para dar la bienvenida a un nuevo bebé y celebrar el amor que lo rodea: 15 (Álbumes ilustrados), de Jane Chapman, cuyo título sitúa el nacimiento de un bebé en el centro.",
+      "modulo": "que_formato_elegir",
+      "texto": "¿Te cuento un secreto?: El momento ha llegado. está en Tapa blanda, con 50 páginas en la edición de Isabel Muñiz. Ese formato ligero se presta a la lectura en voz alta y a guardarlo para releer en momentos concretos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abuelas Y Abuelos (Álbumes Ilustrados castellano), que explora los roles de abuela y abuelo, ¿Te cuento un secreto?: El momento ha llegado. de Isabel Muñiz Ordieres aborda también Familia desde un relato de 50 páginas. Con Bienvenido, bebé: Un libro muy tierno para dar la bienvenida a un nuevo bebé y celebrar el amor que lo rodea: 15 (Álbumes ilustrados) comparte el tono de celebración familiar, pero el de Muñiz Ordieres se encuadra en familia y crianza con lector infantil y juvenil.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788491429586",
@@ -37,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6f85148494aa5bc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "84e5b6c6edd82e26",
+  "origen": "meta-web"
 }

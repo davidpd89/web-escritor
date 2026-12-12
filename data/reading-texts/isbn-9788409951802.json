@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estrategia clásica en la China del siglo XXI encaja con lectores interesados en las relaciones entre estrategia, pensamiento político y filosofía, con China como referencia geográfica. Sus 118 páginas corresponden a un ensayo; no está planteado como una novela de aventuras ni como una narración romántica.",
+      "texto": "Encaja con quien busca Estrategia clásica en la China del siglo XXI, de Enrique Villalba Díez, y sigue ensayo sobre poder y política. Con 118 páginas en tapa blanda, no encaja con quien espera ficción o un tratado extenso de historia general.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estrategia clásica en la China del siglo XXI se ofrece en tapa blanda, con 118 páginas en castellano. Esta edición física permite consultar el texto en papel y volver a sus apartados durante la lectura, sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 118 páginas en idioma es, publicada el 2026-11-13 por Autoedición. Ese volumen corto facilita la lectura seguida, el marcado de ideas y el transporte en mochila para quien sigue poder y política.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "editorial",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte mirada política con 99 fraudes: Así nos engañan, de Rubén Sánchez, aunque aquel parte de fraudes actuales y este de estrategia clásica aplicada a China. Difiere de Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción), de Brais Cedeira, que narra un caso policial concreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9788408319054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "393728591b311b40",
-  "origen": "chatgpt-web"
+  "fuente_hash": "61dedc8af3ddce63",
+  "origen": "meta-web"
 }

@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una lectura de extensión media, con 352 páginas. Por género y extensión, se aleja de quienes prefieren los relatos breves, la poesía o los libros de consulta.",
+      "texto": "Muerte de una decepción interesa a quien sigue la narrativa contemporánea en castellano y la edición en tapa blanda de Amazon de 352 páginas. No encaja con quien busca no ficción o cómic, porque el libro de SR Daniel Mico Bonora se incluye en narrativa contemporánea.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite distribuir sus 352 páginas entre varias jornadas sin recurrir a una edición de cubierta rígida. Es un formato pensado para la lectura continuada en papel, tanto en casa como durante desplazamientos.",
+      "texto": "El único formato disponible es Tapa blanda. Con 352 páginas, es un ejemplar que se abre con facilidad y se puede transportar sin peso extra. La edición es de Amazon en tapa blanda.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con (A)típicas y (In) esperado (Colección Titania NOVELA) como opciones de narrativa contemporánea. La diferencia comprobable está en la autoría: SR Daniel Mico Bonora y Asier Olaizola Bermejo firman obras individuales, mientras que Laura Távora de la Riva y Paula Domínguez Domínguez comparten la autoría de (A)típicas.",
+      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte con Muerte de una decepción la etiqueta de narrativa contemporánea, pero con doble autoría frente a la autoría única de SR Daniel Mico Bonora. 25 últimos veranos (Memorias), de Stephan Schäfer, se sitúa en el terreno de las memorias, mientras Muerte de una decepción permanece en ficción contemporánea.",
       "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "categorias",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e4a037e7c38fcfe5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

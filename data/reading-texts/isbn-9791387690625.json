@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El imperio del amanecer: 56 (Noches Negras) se orienta a lectores interesados en fantasía, terror y aventuras de larga extensión. Con 980 páginas, requiere más tiempo de lectura que una novela breve y se aleja de las historias realistas o de los libros infantiles de iniciación lectora.",
+      "texto": "Encaja con lectores de Terror y Fantasía que siguen la serie de Jay Kristoff; el título lo identifica como el n.º 56. Con 980 páginas en tapa blanda, no encaja con quien busque una novela breve o una entrada autoconclusiva a la saga.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El imperio del amanecer: 56 (Noches Negras) cuenta con una edición en tapa blanda de 980 páginas publicada por Nocturna Ediciones. Su extensión convierte el tamaño y el peso del volumen en aspectos relevantes para quienes leen durante los desplazamientos o prefieren sostener el libro durante sesiones prolongadas.",
+      "texto": "En tapa blanda, sus 980 páginas de Nocturna Ediciones permiten subrayar y transportar un tomo extenso. Al figurar solo Tapa blanda entre los formatos disponibles, la decisión es esa edición para lectura seguida en casa o fuera.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a After God 7 (Shônen), de Sumi Eno, comparte el escenario apocalíptico y la amenaza constante, pero cambia la autoría a Jay Kristoff y la extensión de novela. Con After God 8 (Shônen) coincide en la progresión de saga, mientras El imperio del amanecer: 56 (Noches Negras) mantiene el marco de fantasía y terror de Nocturna Ediciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387962388",
+        "isbn-9791387962647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2bd8eb8210eaa91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6e14fe69fe22bbf1",
+  "origen": "meta-web"
 }

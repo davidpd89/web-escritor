@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798998430305",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MADAME IVONNE: Poesía popular, de Alberto Julián Pérez, se dirige a lectores interesados en la poesía y en obras vinculadas también al ensayo. Sus 184 páginas ofrecen una extensión intermedia; quienes busquen específicamente una novela narrativa encontrarán aquí una propuesta de otro género.",
+      "texto": "Va para quien lee Poesía y busca una colección breve de autor único, MADAME IVONNE: Poesía popular de Alberto Julián Pérez. Con 184 páginas, es lectura que se retoma por poemas sueltos; quien espere trama novelada o ensayo argumentativo no encaja aquí.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 184 páginas de MADAME IVONNE: Poesía popular en un volumen físico que permite consultar y releer pasajes sobre papel. Kindle facilita llevar el título en un lector electrónico o en el móvil y acceder a él sin cargar con el ejemplar impreso.",
+      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de Editorial Letra Minúscula deja las 184 páginas a mano para subrayar; en Kindle se lleva entero en el móvil y permite buscar verso.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en formato breve de poesía en castellano, pero este lleva firma de Alberto Julián Pérez y título propio. Respecto a (B)andadas, de David Rejas Plazas, ambos son poesía en tapa blanda, aunque MADAME IVONNE: Poesía popular declara en su título el enfoque en lo popular.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a6e1f3d1387ed7ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "58374349770a8568",
+  "origen": "meta-web"
 }

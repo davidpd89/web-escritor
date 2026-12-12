@@ -1,29 +1,39 @@
 {
   "id": "isbn-9788416415236",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Análisis Bioquímico (CFGS LABORATORIO CLÍNICO Y BIOMÉDICO) se dirige a lectores interesados en la formación técnica sobre análisis bioquímico y laboratorio clínico. Su orientación académica lo aleja de las obras de divulgación científica general y de las lecturas centradas en descubrimientos o biografías.",
+      "texto": "Está orientado al alumnado del ciclo formativo de grado superior de Laboratorio Clínico y Biomédico que necesita estudiar análisis bioquímico. Su vinculación con una titulación concreta lo diferencia de los libros de divulgación sobre bioquímica destinados a lectores con curiosidad científica general.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Análisis Bioquímico (CFGS LABORATORIO CLÍNICO Y BIOMÉDICO) contiene 240 páginas en castellano. Este formato permite trabajar con el volumen físico, señalar apartados y mantenerlo como material de consulta durante el estudio.",
+      "texto": "La edición en tapa blanda consta de 240 páginas y ofrece un soporte físico para trabajar los contenidos de análisis bioquímico durante el curso. Permite subrayar conceptos, incorporar anotaciones personales y mantener el material de consulta junto a los apuntes durante las sesiones de estudio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa con (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas. La diferencia es disciplinar: este último aborda la digitalización, mientras que Análisis Bioquímico (CFGS LABORATORIO CLÍNICO Y BIOMÉDICO) se vincula a la formación técnica especializada en el ámbito del laboratorio sanitario.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3653f2d281b148a",
+  "fuente_hash": "1acc0d106e6e4506",
   "origen": "chatgpt-web"
 }

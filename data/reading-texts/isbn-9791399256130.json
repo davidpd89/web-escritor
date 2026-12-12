@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónicas de Duniya (El hueco al final del mundo), de Rodolfo Martínez, se dirige a lectores que buscan aventuras y ciencia ficción. Sus 298 páginas se encuadran en esos dos géneros, por lo que no corresponde a una novela juvenil identificada como tal ni a narrativa contemporánea.",
+      "texto": "Crónicas de Duniya (El hueco al final del mundo), de Rodolfo Martínez, encaja con quien busca ciencia ficción y aventuras en una entrega de 298 páginas. La editorial lo incluye en ciencia ficción y aventuras, en castellano. Quien no siga ficción especulativa con trasfondo de serie no es su lector natural.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crónicas de Duniya (El hueco al final del mundo), de Rodolfo Martínez, se publica en tapa dura y reúne 298 páginas. Este formato físico ofrece una cubierta rígida para proteger el ejemplar y conservarlo; su extensión permite leer una novela completa en papel.",
+      "texto": "Figura en Tapa dura y en la edición de Spórtula, con 298 páginas. La tapa dura le da cuerpo en estantería y aguanta el uso continuado. No constan otras opciones en tapa blanda, Kindle o audiolibro para este título.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crónicas de Duniya (El hueco al final del mundo), de Rodolfo Martínez, comparte autor y denominación de serie con Deberes cortesanos (El hueco al final del mundo), también de Rodolfo Martínez. Ambos títulos pertenecen a la misma línea editorial identificada en sus nombres; se distinguen por el título de cada obra, por lo que permiten localizar otras publicaciones del mismo autor dentro de esa serie.",
+      "texto": "Deberes cortesanos (El hueco al final del mundo) y Crónicas de Duniya (El hueco al final del mundo) comparten autor y la marca El hueco al final del mundo, ambos en ciencia ficción y aventuras. El cazador es la presa (El hueco al final del mundo) sigue en la misma línea de serie, por lo que la diferencia está en qué entrega se quiere leer dentro del mismo universo.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399256123"
+        "isbn-9791399256123",
+        "isbn-9791399256109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3b6d71d72b7f656",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5a5d5f430c5a7910",
+  "origen": "meta-web"
 }

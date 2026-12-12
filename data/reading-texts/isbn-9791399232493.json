@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de poesía en castellano que buscan un libro breve de Luis García Montero. Sus 74 páginas encajan con una lectura de extensión reducida, pero no con quien busca una novela de aventuras o una obra extensa.",
+      "texto": "Encaja con lectores interesados en la poesía de Luis García Montero y en obras literarias de extensión reducida. Sus 74 páginas ofrecen una lectura poética, distinta de la experiencia narrativa que busca quien prefiere una novela con una trama desarrollada.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 74 páginas, la edición en tapa blanda resulta manejable para llevarla durante desplazamientos. El soporte impreso permite marcar versos y recuperar fragmentos concretos en sucesivas relecturas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología personal (Poesía) permite acercarse a una selección de la producción poética de Luis García Montero. Frente a esa perspectiva antológica, Y ahora ya eres el dueño del puente de Brooklyn: 48 (Diástole) ofrece una publicación concreta del mismo autor en 74 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Y ahora ya eres el dueño del puente de Brooklyn: 48 (Diástole) se presenta en tapa blanda. Sus 74 páginas permiten llevar el ejemplar en papel y volver a distintos pasajes sin manejar un volumen extenso.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788437508535"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6990d124a6ef89e3",
+  "fuente_hash": "223d560b3721644c",
   "origen": "chatgpt-web"
 }

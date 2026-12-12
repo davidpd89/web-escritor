@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Despertar, de Raúl Pablos Pastor, se dirige a lectores de narrativa juvenil que buscan historias vinculadas al misterio y al thriller. Su clasificación lo aleja de las lecturas puramente divulgativas o de quienes prefieren novelas ajenas a la intriga.",
+      "texto": "El Despertar encaja con lectores juveniles interesados en las novelas de misterio. Por su género y sus 349 páginas, se aleja de lo que buscan quienes prefieren cuentos infantiles breves o lecturas de carácter informativo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Despertar está disponible en tapa dura y tapa blanda, con una edición de 349 páginas en castellano. La tapa dura ofrece una encuadernación más rígida para conservarlo o regalarlo; la tapa blanda resulta más flexible para transportarlo y leerlo fuera de casa.",
+      "texto": "La tapa blanda facilita el transporte de una novela de 349 páginas y resulta práctica para leer fuera de casa. La tapa dura ofrece mayor protección exterior para conservar el ejemplar o entregarlo como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Despertar puede compararse con As the Gods will 1 (Shônen): Universo Manga por su orientación hacia el público juvenil. La diferencia está en el medio narrativo: Raúl Pablos Pastor firma una novela, mientras que el otro título pertenece al manga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410305717"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bd56af643ab05b6",
+  "fuente_hash": "b83745787bb27bca",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LOS RECOVECOS DEL CORAZÓN: y otros relatos: 214 (CENTELLAS), de Natsume Soseki, se dirige a lectores de narrativa contemporánea interesados en una colección de relatos. Sus 118 páginas permiten abordar una lectura breve; por su extensión y género, encaja menos con quien busca una novela larga de fantasía o aventuras.",
+      "texto": "Encaja con quien quiere relatos cortos de Natsume Soseki en castellano, sin meterse en una novela larga. No encaja con quien busca narrativa contemporánea extensa, porque LOS RECOVECOS DEL CORAZÓN: y otros relatos: 214 (CENTELLAS) es tapa blanda de 118 páginas incluida en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de LOS RECOVECOS DEL CORAZÓN: y otros relatos: 214 (CENTELLAS) está disponible en tapa blanda, con 118 páginas en castellano. Este formato permite transportar el volumen con facilidad y guardarlo en una estantería sin ocupar tanto espacio como una obra más extensa. La edición corresponde a Olañeta Ediciones.",
+      "texto": "Solo consta en Tapa blanda, de Olañeta Ediciones, con 118 páginas que se leen en ratos breves. Ese formato permite llevarlo entero en la mano y prestarlo sin depender de dispositivos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Sanshiro (N.Ed.) (Los Aerolitos), de Natsume Soseki, y con Soy un gato, de Natsume Soseki; los tres son de Natsume Soseki en castellano. Sanshiro es novela y LOS RECOVECOS DEL CORAZÓN: y otros relatos: 214 (CENTELLAS) reúne relatos, por lo que la extensión y la estructura cambian para quien lee.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387641511",
+        "isbn-9791399290844"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2963ca356613b74e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9132a6118e00b626",
+  "origen": "meta-web"
 }

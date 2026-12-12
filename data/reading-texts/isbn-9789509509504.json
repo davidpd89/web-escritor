@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS), de Varios autores, se dirige a lectores interesados en el arte y el diseño, especialmente en publicaciones vinculadas a creadores concretos. Por su temática artística, se diferencia de las novelas centradas en personajes y conflictos de ficción.",
+      "texto": "Encaja con quien sigue a Varios autores y busca libros de Arte y diseño reunidos en un volumen breve. No encaja con quien busca novela o ensayo extenso, porque Banksy: I want to be what you saw in me (MISCELANEAS) se presenta en 128 páginas centradas en lo visual.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS) está disponible en tapa blanda, con 128 páginas. Su extensión permite consultar la publicación por partes o recorrerla completa en varias sesiones; la encuadernación flexible facilita transportarla. La edición en castellano corresponde a La Marca Editora.",
+      "texto": "En Tapa blanda, Banksy: I want to be what you saw in me (MISCELANEAS) ofrece 128 páginas fáciles de llevar y hojear. Al ser el único formato disponible, resulta manejable para consulta visual y transporte.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, comparte autoría coral y formato visual, pero este se centra en arte urbano y no en fotografía histórica. Con Charlotte Perriand. La libertad de repensar el mundo, de Varios autores, coincide en Arte y diseño y en autoría de Varios autores, mientras aquel trata diseño y arquitectura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788416411993"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "361bec853b753849",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0365ec1a2efda346",
+  "origen": "meta-web"
 }

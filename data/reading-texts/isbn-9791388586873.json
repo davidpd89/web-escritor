@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791388586873",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Riesgos de crédito-ADGN098PO está orientado a lectores que buscan contenidos sobre el riesgo crediticio desde una perspectiva económica y empresarial. Su materia lo diferencia de los manuales técnicos de instalaciones industriales y de las obras de ficción, dirigidas a otros intereses de lectura.",
+      "texto": "Para quien cursa o imparte el módulo ADGN098PO y necesita una base sobre riesgos de crédito. Encaja con lectores de economía y empresa en formación profesional; no encaja con quien espere narrativa o introducción divulgativa general.",
       "evidencias": [
         "titulo",
         "categorias",
-        "afines_catalogo"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Riesgos de crédito-ADGN098PO se presenta en tapa blanda y reúne 258 páginas en castellano. El volumen publicado por Ediciones Playa Blanca ofrece un soporte físico para estudiar el tema, subrayar conceptos y volver a consultar los apartados relacionados con el crédito.",
+      "texto": "Está en tapa blanda, con 258 páginas que permiten trabajar el temario con marcas y esquemas. El volumen se presta a uso en aula y a consulta en el puesto, sin versión en Kindle o audiolibro en lo disponible.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Riesgo en el segmento de empresas-ADGN097PO, de Beatriz Coronado García, es del mismo ámbito de crédito y de la misma autora, centrado en empresas. Detección, prevención y gestión del fraude-ADGN132PO, de Beatriz Coronado García, aborda fraude y no crédito, manteniendo el formato de manual de economía y empresa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586521",
+        "isbn-9791388586668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5cdb65925912a263",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8e1b0d3df91fda32",
+  "origen": "meta-web"
 }

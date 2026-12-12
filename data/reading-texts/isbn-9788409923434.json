@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mirada verde, de Esteban Vilches, se sitúa en el ámbito del misterio y el thriller. Con 322 páginas, responde a quienes buscan una lectura de intriga de extensión media, mientras que su clasificación la aleja de las obras centradas en el ensayo o la divulgación.",
+      "texto": "Para quien busca misterio en castellano con desarrollo en 322 páginas. La mirada verde, de Esteban Vilches, entra en misterio y thriller; no encaja con quien espera guía práctica o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mirada verde cuenta con una edición en tapa blanda de 322 páginas, publicada por Esteban Vilches Lozano. Es una opción de lectura física en castellano para quienes prefieren avanzar por una novela de misterio en papel y conservarla después en su biblioteca.",
+      "texto": "Solo está en tapa blanda, en edición de Esteban Vilches Lozano. Sus 322 páginas piden marcapáginas y lectura en mesa, sin versión Kindle ni audiolibro en los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, que se presenta como thriller de adviento, La mirada verde, de Esteban Vilches, no se organiza por calendario. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, comparte estantería de novela, pero difiere en tono al moverse el primero en misterio.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e369d36e219f2399",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0f892a36ffe36cc1",
+  "origen": "meta-web"
 }

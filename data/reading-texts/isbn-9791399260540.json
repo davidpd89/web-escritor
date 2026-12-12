@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Joaquim Vital: Retrato de un editor: 46 (Tipos móviles) se orienta a lectores interesados en el mundo editorial, las figuras vinculadas a los libros y el ensayo. Con 176 páginas, resulta más afín a quien busca un retrato relacionado con la edición que a quien prefiere una novela de ficción o un manual práctico de gestión empresarial.",
+      "texto": "Está dirigido a lectores interesados en las figuras profesionales del mundo del libro y la actividad editorial. Su enfoque biográfico se distancia de los manuales destinados a enseñar procedimientos de edición o gestión empresarial.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Joaquim Vital: Retrato de un editor: 46 (Tipos móviles) cuenta con una edición en tapa blanda de 176 páginas, publicada por Trama Editorial, S.l. Su extensión facilita llevar el volumen en papel y consultarlo por partes, tanto durante la lectura como al regresar a cuestiones relacionadas con el ámbito editorial.",
+      "texto": "La edición en tapa blanda contiene 176 páginas en castellano. Por su extensión, resulta manejable para alternar la lectura continuada con consultas puntuales relacionadas con el ámbito editorial.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Buffett: La construcción de un capitalista (IMPULSA) el interés por retratar una figura vinculada a una actividad profesional. La diferencia reside en el ámbito abordado: el oficio editorial en el primer libro y la inversión financiera en la obra de Roger Lowenstein.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411005630"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4821b92eb6e11ef",
+  "fuente_hash": "a7ecd70a956a4a20",
   "origen": "chatgpt-web"
 }

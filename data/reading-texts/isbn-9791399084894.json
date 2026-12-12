@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde que era un crío, de Locus, se sitúa entre las biografías y memorias y las publicaciones de arte y diseño. Encaja con lectores interesados en esos ámbitos de no ficción, pero no con quienes buscan una novela de fantasía o una historia romántica.",
+      "texto": "Para quien sigue la trayectoria de Locus y quiere un relato en primera persona sobre arte y diseño en 156 páginas. Desde que era un crío reúne biografías y memorias y arte y diseño en tapa blanda; quien busque ficción o un manual técnico no encaja.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desde que era un crío se publica en tapa blanda, con 156 páginas en castellano. Esta edición de Ediciones Fatcap permite conservar el ejemplar en una biblioteca, prestarlo o consultarlo en papel; su extensión facilita distinguirlo de obras de mayor volumen.",
+      "texto": "En tapa blanda, sus 156 páginas se llevan fácil y se subrayan sin miedo, útil para repasar bocetos o notas. Es el único formato, sin edición en tapa dura ni Kindle listada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, que articula una memoria en torno a lecciones, Desde que era un crío se centra en el recorrido de Locus desde la infancia vinculado al arte. Con Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción), de Fernando Navarro, comparte el enfoque biográfico sobre músicos y creadores, pero aquí la voz es la del propio autor y el marco es arte y diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcd6612723127407",
-  "origen": "chatgpt-web"
+  "fuente_hash": "33c78cdca8bf3672",
+  "origen": "meta-web"
 }

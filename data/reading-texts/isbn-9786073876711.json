@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo, Elena Garro / I, Elena Garro se dirige a quienes leen biografías, memorias y ensayos sobre figuras concretas. Su planteamiento biográfico lo diferencia de las novelas de ficción y de los manuales de desarrollo personal, por lo que responde a un interés más documental.",
+      "texto": "Encaja con quien quiere acercarse a Elena Garro a través de la mirada de Carlos Landeros. Yo, Elena Garro / I, Elena Garro, de Carlos Landeros, no encaja con quien busca novela histórica inventada o manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar físicamente las 184 páginas de Yo, Elena Garro / I, Elena Garro. Kindle ofrece la lectura digital en dispositivos compatibles, mientras que el audiolibro permite escuchar la obra sin mantener la atención en una página impresa.",
+      "texto": "Consta en Tapa blanda, Kindle y Audiolibro, con 184 páginas en la edición de Lumen. La Tapa blanda sirve para lectura anotada y regalo; Kindle permite llevar las 184 páginas en el móvil; Audiolibro permite escucharlo sin sostener el libro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a 1 de 700. Mi historia y a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) por ser relatos centrados en una vida. Se diferencia porque Yo, Elena Garro / I, Elena Garro aborda la figura de Elena Garro desde la autoría de Carlos Landeros, no una autobiografía en primera persona del propio protagonista.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a40e18eeab3aff8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5e0a6363592adf22",
+  "origen": "meta-web"
 }

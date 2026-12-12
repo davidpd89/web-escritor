@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías vinculadas al arte, la falsificación y la historia. Se aleja de los intereses de quienes buscan un manual de técnicas pictóricas o una introducción práctica a la pintura.",
+      "texto": "Encaja con quien busca en castellano la historia del pintor que falsificó obra bajo el franquismo contada por Juan-Carlos Arias. No encaja con quien quiere un manual de técnica pictórica o una historia general del arte sin eje biográfico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La falsificación artística constituye el asunto central de la obra. El enfoque biográfico sitúa la figura del pintor y su actividad dentro de un relato de carácter histórico relacionado con el engaño en el mundo del arte.",
+      "texto": "Aborda la trayectoria del falsificador que engañó al mundo del arte durante el franquismo y el entramado que lo hizo posible. El enfoque combina biografía, historia y arte y diseño a partir de un caso concreto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 342 páginas en un volumen físico que permite recorrerlas y volver a ellas con facilidad. La edición Kindle permite llevar la obra en un dispositivo compatible y prescindir del ejemplar impreso.",
+      "texto": "En tapa blanda de Editorial Samarcanda, con 342 páginas, El falsificador de Franco: La historia del pintor que engañó al mundo del arte de Juan-Carlos Arias se presta a subrayado y a préstamo como biografía de historia y arte y diseño. En Kindle esas 342 páginas se llevan completas en el móvil y permiten buscar nombres y términos sin cargar el volumen.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El Dorado: El delirio de Lope de Aguirre (Sillón Orejero) el interés por figuras individuales vinculadas a la historia. La diferencia temática reside en que la obra de Juan-Carlos Arias se centra en la falsificación artística.",
+      "texto": "Comparte el eje de biografía vinculada al arte con Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.), pero este último gira en torno a la alta costura en Barcelona y no a la falsificación. Con El palazzo inacabado: Arte, amor y vida en Venecia: 112 (El Ojo del Tiempo) coincide en cruzar vida y arte, aunque aquel se sitúa en Venecia y en un arco temporal y geográfico distinto.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387927127"
+        "isbn-9791387960377",
+        "isbn-9788417860967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0abb6dcf29a36db2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5066ae91def3d712",
+  "origen": "meta-web"
 }

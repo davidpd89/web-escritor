@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de quienes buscan narrativa contemporánea sin optar por una obra extensa. Con 170 páginas, encaja menos con lectores que prefieren dedicar varias semanas a libros de gran extensión.",
+      "texto": "Encaja con lectores de Los seres lentos (Contemporánea), de Luis Miguel Morales Peinado, que buscan narrativa contemporánea breve en castellano. No encaja con quien quiere novela histórica, romance o lecturas muy extensas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 170 páginas en castellano y permite conservar el ejemplar físico o entregarlo como regalo. La edición Kindle facilita la lectura durante los desplazamientos desde un dispositivo compatible y permite ajustar el tamaño de la letra.",
+      "texto": "Los seres lentos (Contemporánea), de Luis Miguel Morales Peinado, está en Tapa blanda y en Kindle. La tapa blanda de 170 páginas de Durii Editorial, en castellano, facilita anotar y regalar. El Kindle reúne esas 170 páginas en el móvil para trayectos, con diccionario integrado y control de tipografía.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los seres lentos (Contemporánea) puede ponerse en relación con (In) esperado (Colección Titania NOVELA) por su presentación dentro de colecciones narrativas. Son propuestas de autores diferentes: Luis Miguel Morales Peinado firma la primera obra y Asier Olaizola Bermejo, la segunda.",
+      "texto": "Comparado con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Los seres lentos comparte idioma y edición en tapa blanda pero cambia de temática y autoría. Frente a 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, coincide en formato breve y contemporáneo, con tono y planteamiento distintos por autor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388058615"
+        "isbn-9791399148749",
+        "isbn-9788412983401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "465cfa7cc92cfe88",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

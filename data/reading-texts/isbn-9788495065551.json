@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todos somos Ulises, de Salvador de Anta, se dirige a lectores que buscan poesía en castellano y prefieren un volumen de extensión reducida. Sus 55 páginas lo separan de las recopilaciones poéticas extensas y de las novelas narrativas, por lo que responde a un interés específico por la lectura de poesía.",
+      "texto": "Todos somos Ulises encaja con lectores interesados en la expresión poética y en títulos con referencias a la tradición clásica. Sus 55 páginas permiten una lectura pausada y sucesivas relecturas, frente a quienes buscan una narración extensa con una trama continuada.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Todos somos Ulises está disponible en tapa blanda, con 55 páginas en castellano. Es un volumen físico breve que puede transportarse sin ocupar demasiado espacio y conservarse para posteriores lecturas, una opción distinta de la consulta en pantalla.",
+      "texto": "La tapa blanda de Todos somos Ulises contiene 55 páginas en castellano. Su reducida extensión facilita transportar el ejemplar, alternar la lectura con otras obras y regresar a determinados pasajes sin recorrer un volumen extenso.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Todos somos Ulises comparte el interés por la poesía con 100 poemas para matar el tiempo, de Manuel Vivanco. Salvador de Anta presenta un volumen de 55 páginas cuyo título remite a la tradición clásica, mientras que la obra de Manuel Vivanco anuncia expresamente una colección numerada de poemas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f53849378bc0b07e",
+  "fuente_hash": "ddb5eb7431045cb6",
   "origen": "chatgpt-web"
 }

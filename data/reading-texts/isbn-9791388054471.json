@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los ojos tras la máscara (La Cruz del Sur) está dirigido a lectores de poesía que prefieren este género frente a la narrativa convencional. Sus 120 páginas lo sitúan entre los volúmenes de extensión contenida; encaja menos con quienes buscan una novela de aventuras o una trama desarrollada en prosa.",
+      "texto": "Encaja con lectores que buscan poesía en castellano y prefieren detenerse en el lenguaje antes que seguir una trama narrativa. Sus 120 páginas permiten distribuir la lectura en sesiones breves, frente a la continuidad que suele exigir una novela.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los ojos tras la máscara (La Cruz del Sur) se publica en tapa blanda y reúne 120 páginas. La edición de Editorial Pre-Textos permite leer los poemas en papel, regresar a textos concretos y conservar el libro como volumen físico de extensión breve.",
+      "texto": "Sus 120 páginas en tapa blanda permiten disponer de un volumen de extensión reducida para llevar durante los desplazamientos. La edición impresa también facilita señalar pasajes y regresar a ellos en sucesivas lecturas.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 100 poemas para matar el tiempo, de Manuel Vivanco, por su orientación hacia el lector de poesía. La diferencia comprobable reside en la autoría y en la presentación: Alejandro Bekes firma un volumen de 120 páginas, mientras que el título de Manuel Vivanco anuncia 100 poemas.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10f8f1ee65bcf7cb",
+  "fuente_hash": "d97a25aaa52f6aca",
   "origen": "chatgpt-web"
 }

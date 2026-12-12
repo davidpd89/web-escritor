@@ -4,52 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en Concha Espina y en las publicaciones universitarias de carácter ensayístico. Encaja menos con quienes buscan una novela de la autora o una lectura de ficción.",
+      "texto": "Encaja con lectores de Biografías y memorias y de Ensayo interesados en Concha Espina y en la figura resumida como Querer, saber, poder. No encaja con quien busca novela histórica, porque es un estudio editado por Ediciones Universidad de Cantabria.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "editorial",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El ensayo toma a Concha Espina como figura central y reúne las aportaciones de varias firmas. Su publicación en una colección universitaria sitúa la obra en el ámbito del estudio literario, frente a la lectura directa de sus creaciones.",
+      "texto": "Aborda la figura de Concha Espina bajo el lema Querer, saber, poder. Trata su trayectoria desde el ensayo, con 224 páginas en castellano editado por Ediciones Universidad de Cantabria, incluido en ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Universidad de Cantabria contiene 224 páginas en castellano. Al tratarse de un ensayo colectivo sobre Concha Espina, el formato impreso permite señalar pasajes y anotar referencias durante el estudio de las distintas aportaciones. Su extensión y encuadernación flexible facilitan el transporte entre casa, biblioteca y universidad.",
+      "texto": "En Tapa blanda, sus 224 páginas editadas por Ediciones Universidad de Cantabria se llevan cómodas a clase o a biblioteca y permiten subrayar. El volumen Concha Espina: \"Querer, saber, poder\": 287 (Difunde) conserva en este soporte el contenido de ensayo y de biografías y memorias sin añadir peso.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia) el interés por los estudios literarios. Ambos reúnen aportaciones de varios autores, aunque uno se centra en los textos coloniales y el otro tiene como figura central a Concha Espina.",
+      "texto": "Frente a A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento), ambos son ensayo, pero este se centra en una biografía concreta y aquel en la soledad. Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), comparte el interés por perfiles inconformistas, con foco aquí en Concha Espina y autoría académica.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
         "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788491925422"
+        "isbn-9788418967931",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4856ab3df36ee570",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5752cb1cdd8ce23a",
+  "origen": "meta-web"
 }

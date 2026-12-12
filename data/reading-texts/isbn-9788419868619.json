@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La fiesta de la primavera (La pequeña Salamandra) se dirige al público infantil interesado en historias de aventuras relacionadas con la primavera. Sus 48 páginas ofrecen una extensión breve, distinta de la que busca un lector de novelas juveniles largas o de narrativa adulta.",
+      "texto": "Está dirigido a niños que disfrutan de las aventuras protagonizadas por animales y de los pequeños misterios cotidianos. La preparación de una celebración en el bosque constituye el conflicto principal, frente a las aventuras de mayor complejidad que pueden buscar lectores infantiles más experimentados.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La fiesta de la primavera (La pequeña Salamandra) está disponible en tapa dura y Kindle, con 48 páginas en castellano. La tapa dura permite conservar el libro físico y utilizarlo en lecturas compartidas, mientras que Kindle facilita llevarlo en un dispositivo compatible y leerlo sin transportar otro volumen.",
+      "texto": "La tapa dura reúne 48 páginas y ofrece una cubierta rígida para las sesiones de lectura compartida y el uso frecuente. La edición Kindle permite llevar el cuento en un dispositivo electrónico y leerlo fuera de casa sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y temática de aventuras con Abril Abremundos 1 - El bosque susurrador (Montena), también de Mar Benegas. La fiesta de la primavera (La pequeña Salamandra) presenta una historia infantil sobre los preparativos de una celebración, mientras que el otro título pertenece a una serie de aventuras mágicas destinada a lectores de mayor edad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a7e2103b5c1bd81",
+  "fuente_hash": "1daf64ea47ea3af2",
   "origen": "chatgpt-web"
 }

@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788410033030",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Xavi Forcadell Drago se relaciona con la lectura familiar, la crianza y la psicología, con el circo como motivo de su título. Sus 40 páginas ofrecen una extensión breve; no responde a quien busca un manual extenso de psicología o una obra de consulta especializada.",
+      "texto": "Encaja con quien busca álbum ilustrado de 40 páginas sobre la magia del circo con protagonista animal, de Xavi Forcadell Drago. No encaja con quien quiere novela larga o texto de crianza para adultos, aunque la editorial lo incluye en familia y crianza.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Germinar se presenta en tapa dura y contiene 40 páginas en castellano. La cubierta rígida permite conservar el libro para sucesivas lecturas y manejarlo durante sesiones compartidas en familia. Su extensión facilita guardarlo y transportarlo sin ocupar tanto espacio como un volumen de mayor tamaño.",
+      "texto": "Solo está en Tapa dura, con 40 páginas en Editorial Germinar. La tapa dura aguanta manos pequeñas y lecturas repetidas, y el formato cuadrado se hojea bien en regazo.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abuelas Y Abuelos (Álbumes Ilustrados castellano) ambos son álbumes ilustrados en castellano, pero este trata sobre circo con 40 páginas en tapa dura. Frente a Casi familia / Almost Family comparte enfoque de familia y crianza, aunque este es ficción infantil con protagonista animal de Xavi Forcadell Drago.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491429586",
+        "isbn-9786073875011"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfba3bf6c6b6fda4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "288e6980d26ab03a",
+  "origen": "meta-web"
 }

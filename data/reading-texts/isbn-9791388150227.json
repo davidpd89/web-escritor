@@ -1,31 +1,40 @@
 {
   "id": "isbn-9791388150227",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Candy: 0 (El gato León), de Ana Lojo Chan, se sitúa en el ámbito de la psicología, el ensayo y el desarrollo personal. Sus 48 páginas ofrecen una extensión breve para quien busca una lectura de ese ámbito, frente a quienes prefieren tratados extensos o novelas largas.",
+      "texto": "Por su orientación infantil y su extensión de 48 páginas, encaja con lectores que buscan una aventura breve. Se ajusta menos a quienes prefieren novelas extensas que requieren varias sesiones de lectura.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Candy: 0 (El gato León) se presenta en tapa dura y tiene 48 páginas en castellano. La edición de Editorial Rimpompante reúne una extensión reducida en un volumen de cubierta rígida, adecuado para guardar en una estantería o transportar como libro físico.",
+      "texto": "La edición en tapa dura reúne 48 páginas en un volumen breve con una cubierta resistente. Este formato facilita su conservación entre lecturas compartidas y su incorporación a una biblioteca infantil.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, su orientación hacia el público infantil interesado en las aventuras. Candy: 0 (El gato León) ofrece una lectura de 48 páginas, mientras que la propuesta de Mar Benegas se dirige a lectores de narrativa infantil intermedia mediante una serie de aventuras con magia y humor.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28abdeeaea6824cb",
+  "fuente_hash": "4d04e83c7f7db8e8",
   "origen": "chatgpt-web"
 }

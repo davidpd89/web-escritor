@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cartero simpático (Baobab), de Janet Ahlberg y Allan Ahlberg, está orientado al público infantil y a quienes buscan libros de este ámbito para compartir en familia. Sus 72 páginas en castellano lo diferencian de las novelas extensas destinadas a lectores adultos.",
+      "texto": "Encaja con lectores pequeños que disfrutan de los cuentos de siempre contados después del colorín colorado y de abrir cartas de verdad. No encaja con quien busca una novela juvenil extensa, porque El cartero simpático de Janet Ahlberg y Allan Ahlberg reparte misivas a los tres osos, Cenicienta y la bruja malvada en 72 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El cartero simpático (Baobab) se presenta en tapa dura, con 72 páginas en castellano. La encuadernación rígida de esta edición de Destino Infantil & Juvenil facilita conservar el libro en una biblioteca infantil y manipularlo durante lecturas compartidas.",
+      "texto": "Está en Tapa dura, con 72 páginas en edición de Destino Infantil & Juvenil, con estructura de libro móvil que incluye cartas de verdad. La cubierta rígida soporta mejor la apertura repetida de sobres y la lectura compartida en casa o en el aula.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
         "editorial",
-        "categorias"
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con El cartero simpático en Navidad (Baobab), de Allan Ahlberg, Janet Ahlberg en autoría, formato de cartas y protagonistas, pero El cartero simpático (Baobab) es el título original que reparte el correo de los cuentos clásicos. Frente a Noche de golpes (Clásicos contemporáneos), de Allan Ahlberg, comparten autor y sello infantil, aunque uno es libro juego interactivo y el otro pertenece a Clásicos contemporáneos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413433752",
+        "isbn-9788408261544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "300ecf1d8a4eb422",
-  "origen": "chatgpt-web"
+  "fuente_hash": "37ae2b5bb818b4b2",
+  "origen": "meta-web"
 }

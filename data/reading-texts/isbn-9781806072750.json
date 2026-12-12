@@ -4,51 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil y gira en torno al momento de acostarse. Sus 10 páginas y su edición en cartón lo sitúan entre los libros breves para compartir, más que entre las lecturas extensas para lectores autónomos.",
+      "texto": "Encaja con lectores de primera infancia que empiezan con rutinas de noche y con familias que buscan un libro de cartón corto para leer antes de dormir. No encaja con quien busca una historia larga o con capítulos, por estructura y extensión.",
       "evidencias": [
         "titulo",
         "categorias",
         "numero_paginas",
-        "edicion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede incorporarse a la rutina de antes de dormir mediante una lectura compartida sobre el descanso de Ratoncito. El libro de cartón tiene 10 páginas, por lo que permite recorrerlo entero en una sesión breve y volver a sus páginas en otras ocasiones.",
+      "texto": "Se utiliza como libro de cartón de 10 páginas para acompañar la rutina de ir a dormir de Ratoncito se va a dormir. Anna MILBOURNE plantea una lectura breve, de manipulación directa, propia de la serie Ratoncito y su día a día.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa dura, presentada como libro de cartón de 10 páginas. Es un formato físico que permite pasar las páginas durante la lectura compartida y conservar el ejemplar para repetir la rutina de acostarse.",
+      "texto": "Ratoncito se va a dormir (Ratoncito y su día a día), de Anna MILBOURNE, está solo en Tapa dura como libro de cartón de Ediciones Usborne, con 10 páginas. Ese cartón de tapa dura resiste la manipulación diaria y el formato corto se lee en pocos minutos en la rutina de noche.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "edicion",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, centrado en preguntas sobre el mundo, este libro aborda una situación cotidiana: acostarse. Ambos pertenecen al ámbito infantil, pero el de Anna MILBOURNE presenta esa rutina en solo 10 páginas de cartón.",
+      "texto": "Buenas noches, Conejito (Llena de luz tus sueños), de Anna MILBOURNE comparte autora y temática de hora de dormir, pero añade el juego de luz a través de troqueles. Una granja (Mi primer POP-UP), de Anna MILBOURNE también es de la misma autora y formato breve, centrado en descubrir animales con desplegables en vez de rutina nocturna.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas",
-        "edicion",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788353755235"
+        "isbn-9781806072798",
+        "isbn-9781806070329"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17c256341249ddb6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

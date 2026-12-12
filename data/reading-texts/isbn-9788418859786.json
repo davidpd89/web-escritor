@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en comprender las motivaciones que condicionan el comportamiento de quienes ejercen el poder. Su planteamiento analítico encaja menos con quienes buscan una novela sobre dictaduras o una biografía política.",
+      "texto": "Para quien sigue temas de poder y política y quiere entender la lógica del gobierno desde el enfoque de ensayo. No encaja con quien busca ficción o manual práctico, porque el libro se presenta como Biblioteca de Ensayo / Serie mayor.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Bruce Bueno de Mesquita y Alastair Smith examinan la relación entre el comportamiento de los dirigentes y la conveniencia política de sus decisiones. El enfoque del ensayo parte del contraste entre lo moralmente cuestionable y lo políticamente beneficioso.",
+      "texto": "Aborda por qué la mala conducta es casi siempre buena política, según plantea su propio título. Lo hace desde el análisis de poder y política que recoge Ediciones Siruela, en formato de ensayo de 368 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 368 páginas en papel para subrayar argumentos y volver sobre pasajes concretos. La edición Kindle facilita la lectura en dispositivos electrónicos y permite ajustar el tamaño de letra durante sesiones prolongadas.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, con 368 páginas, sirve para lectura continuada y anotaciones. En Kindle, el mismo texto de Bruce Bueno de Mesquita y Alastair Smith se lleva entero en el móvil y permite búsquedas rápidas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por los mecanismos del poder con Asalto evangélico. Una religión al servicio del poder: 6 (A fondo), de Alejandro Pérez Polo. La diferencia temática reside en que este último aborda la relación entre religión y poder, mientras Bruce Bueno de Mesquita y Alastair Smith examinan la conducta política desde una perspectiva más general.",
+      "texto": "Comparado con 99 fraudes: Así nos engañan, coincide en tratar engaños y poder en clave de actualidad, pero este de Bruce Bueno de Mesquita y Alastair Smith lo enfoca en la lógica de gobernar. Frente a Algoritmos de resistencia (Ensayo), ambos son ensayo sobre poder, uno desde la política institucional y otro desde la tecnología.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788446059202"
+        "isbn-9788409929818",
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "169b502e3bad6b1f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

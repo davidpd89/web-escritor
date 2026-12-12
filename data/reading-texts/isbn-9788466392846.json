@@ -4,50 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Daré el cielo por ti (Best Seller | Ficción), de Jorge Molist, está dirigido a lectores adultos que disfrutan de relatos ambientados en épocas históricas, con vínculos afectivos y enigmas por resolver. La trama reúne la desaparición de un mundo medieval, las obligaciones familiares y un romance juvenil, por lo que puede resultar menos adecuado para quien busca una reconstrucción histórica sin componentes sentimentales.",
+      "texto": "Encaja con lectores de novela histórica que buscan intriga en Tierra Santa a finales del siglo XIII y un protagonista joven que debe dejar el frente para volver a casa. No encaja con quien evita tramas donde fe, secretos de familia y un primer amor ponen a prueba lo que significa ser caballero.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone intriga histórica en 1291 con la caída del último bastión cruzado en Tierra Santa y el mandato del gran maestre del Temple a Artal para volver a orillas del Ebro. Combina huida, misterio por resolver y agravio por vengar, con el amor como compromiso del alma frente a secretos de familia.",
+      "evidencias": [
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Daré el cielo por ti (Best Seller | Ficción) combina novela histórica, misterio familiar y romance en el contexto de la caída de San Juan de Acre en 1291. Artal, un joven de dieciséis años vinculado a la Orden del Temple, debe abandonar el combate y regresar a su hogar, donde le esperan secretos familiares, enemigos y un conflicto relacionado con la lealtad y la fe.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Daré el cielo por ti (Best Seller | Ficción), de Jorge Molist, está disponible en tapa blanda y Kindle. El libro de bolsillo permite llevar su historia en papel, mientras que Kindle facilita la lectura en dispositivos electrónicos y el transporte de la novela sin ocupar espacio físico.",
+      "texto": "En tapa blanda, en libro de bolsillo, es cómodo para llevar una novela histórica de largo recorrido y para releer pasajes de la huida. En Kindle se transporta sin peso y en audiolibro acompaña la intriga mientras se hace otra tarea.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
-        "edicion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El español (Best Seller | Ficción), de Jorge Molist, y Daré el cielo por ti (Best Seller | Ficción) comparten autor y su presencia en el catálogo de ficción del escritor. Otro título para establecer una comparación es Prométeme que serás libre (edición limitada) (Campaña | Ahora por menos), también de Jorge Molist, cuya descripción destaca la lucha por la libertad y el poder de los libros; Daré el cielo por ti añade el contexto de la Orden del Temple, el primer amor y un misterio familiar.",
+      "texto": "Comparte autor y colección con El español (Best Seller | Ficción) y con Prométeme que serás libre (Novela histórica), ambos de Jorge Molist en novela histórica. Daré el cielo por ti (Best Seller | Ficción) se centra en el final cruzado en Tierra Santa y el regreso a orillas del Ebro, mientras los otros títulos del autor exploran distintos episodios históricos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466388016",
-        "isbn-9788466381529"
+        "isbn-9788466381529",
+        "isbn-9788425371387"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83210be62b5f67bd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4ff141ea76c397f2",
+  "origen": "meta-web"
 }

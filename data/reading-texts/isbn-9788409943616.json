@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Que no te engañen!: La IA y los engaños de internet: 40 trampas digitales para detectar y desenmascarar, de A. M. Martin y Paw & Compass Books, está dirigido al público infantil y juvenil interesado en reconocer engaños digitales. Su enfoque sobre internet y la inteligencia artificial lo diferencia de los libros infantiles centrados en aventuras de ficción.",
+      "texto": "Encaja con lectores desde primaria que quieren entender ¡Que no te engañen!: La IA y los engaños de internet: 40 trampas digitales para detectar y desenmascarar y que disfrutan con el formato divulgativo de 40 casos. La editorial lo incluye en infantil, así que no encaja con quien busca un manual técnico para adultos sobre IA.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 109 páginas de ¡Que no te engañen!: La IA y los engaños de internet: 40 trampas digitales para detectar y desenmascarar. El papel permite volver a consultar las trampas digitales tratadas y revisar sus contenidos sin depender de una pantalla.",
+      "texto": "Solo figura en Tapa blanda entre los formatos disponibles, con 109 páginas. Ese volumen corto funciona para lectura en mesa y para compartir ejemplos en casa o en clase.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), que recorre hechos históricos, ¡Que no te engañen!: La IA y los engaños de internet: 40 trampas digitales para detectar y desenmascarar se centra en engaños digitales y en IA. Con 100 juegos divertidos - el fútbol comparte el público infantil, pero uno es juego y el otro es detección de trampas con 40 ejemplos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51fcb1582a4205f9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "50ad5888d76da54d",
+  "origen": "meta-web"
 }

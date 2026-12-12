@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798163680597",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en conocer el planteamiento de Mariana Maffia sobre el organismo y los diagnósticos crónicos a partir de un caso real. No es una guía clínica validada por el mero hecho de presentar propuestas de desintoxicación, alcalinización y mineralización, ni debe utilizarse para sustituir la atención sanitaria.",
+      "texto": "Encaja con lectores que buscan el testimonio de Mariana Maffia sobre Lucas, desde una encefalitis posvacunal no tratada a tiempo hasta un diagnóstico de autismo severo y epilepsia. No encaja con quien espera una guía clínica reglada, porque el libro se presenta como reedición ampliada de Mamá, Ayúdame y relato de trabajo metódico familiar.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar en papel las 260 páginas de esta guía y señalar los apartados que interese revisar. Kindle ofrece una alternativa digital para leer el mismo título en dispositivos compatibles, con búsqueda de texto y ajustes de visualización según las funciones del lector.",
+      "texto": "En Tapa blanda sus 260 páginas de Independently Published permiten leer y marcar el recorrido de desintoxicar, alcalinizar y mineralizar con calma. En Kindle, también, se lleva entero en el móvil para consultas rápidas y búsquedas dentro del texto.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en el eje autismo y nutrición con Cocinando con José Miguel: Autismo, cocina, nutrición y transformación desde dentro (Colección Qimadiet), pero aquel se centra en cocina y este en el testimonio de Mariana Maffia como guía basada en un caso real. Frente a De Diabetes a DiabeStars, ambos parten de experiencias crónicas familiares, pero este aborda autismo adquirido y epilepsia, no diabetes.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409957491",
+        "isbn-9788409946945"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "408f89b2ce62cead",
-  "origen": "chatgpt-web"
+  "fuente_hash": "24362d45a9b63a52",
+  "origen": "meta-web"
 }

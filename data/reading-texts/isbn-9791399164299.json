@@ -4,38 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa breve y en obras vinculadas al ensayo. Su planteamiento se aleja de las preferencias de quienes buscan específicamente una novela extensa o una lectura infantil.",
+      "texto": "Encaja con quien busca Relatos en castellano, con piezas breves reunidas en 220 páginas de César Rodríguez de Sepúlveda. No encaja con quien espera una novela larga de trama única.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 220 páginas. Su extensión permite distribuir la lectura en varias sesiones y disponer de un ejemplar físico en el que señalar fragmentos para futuras relecturas.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito de la narrativa breve con 24 historias para enamorarte en navidad: Relatos navideños y 40 microrrelatos covidianos: Cuarentena de microrrelatos. Estos títulos se distinguen por delimitar sus respectivas propuestas en torno a la Navidad y la cuarentena, mientras que Artes de naufragar: 13 (Narrativa) también presenta una vinculación con el ensayo.",
+      "modulo": "que_formato_elegir",
+      "texto": "Artes de naufragar: 13 (Narrativa) de César Rodríguez de Sepúlveda solo está en Tapa blanda, de Mahalta Ediciones, con 220 páginas en castellano del 1 de diciembre de 2026. El papel de Mahalta Ediciones permite leer un relato, cerrar y retomar sin batería, y marcar los 13 que indica el título. La editorial lo incluye en ensayo y la ficha en Relatos, y las 220 páginas forman un volumen breve para llevar.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma",
         "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, Artes de naufragar: 13 (Narrativa) no gira en torno al romance navideño y mantiene un solo autor. Con 30 relatos de amor y 1 poema desesperado coincide en el formato de recopilación breve, pero se diferencia por el enfoque en el naufragio que indica su propio título.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788409929177",
-        "isbn-9781304312587"
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ab955d0a6d0e1f8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

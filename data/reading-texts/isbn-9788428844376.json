@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788428844376",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un cuento para ti (Fuera de Colección) se dirige a lectores de narrativa juvenil que buscan una obra breve en castellano. Sus 36 páginas lo diferencian de las novelas extensas, por lo que no responde a quien prefiera una lectura de varios cientos de páginas.",
+      "texto": "Un cuento para ti (Fuera de Colección) encaja con familias que buscan una lectura infantil personalizada y de orientación cristiana. La participación de quien prepara el regalo forma parte de la experiencia, por lo que se aleja de los cuentos convencionales y de las lecturas sin contenido religioso.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de PPC Editorial es de tapa blanda y contiene 36 páginas, una extensión reducida para una lectura en papel. Su formato permite guardarla y transportarla sin el volumen habitual de una novela larga, además de conservarla como ejemplar físico.",
+      "texto": "La edición en tapa blanda tiene 36 páginas y está concebida para personalizarse por escrito antes de regalarla. El ejemplar permite incorporar el nombre de su destinatario tanto en la cubierta como en el interior y adaptar determinados adjetivos.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un cuento para ti (Fuera de Colección) y 100 juegos divertidos- princesas y unicornios comparten la orientación infantil y el componente participativo. El primero propone personalizar una narración de contenido religioso, mientras que el segundo se centra en actividades lúdicas relacionadas con princesas y unicornios.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0dbfb3f7b133c10c",
+  "fuente_hash": "2cd83de7c05e0675",
   "origen": "chatgpt-web"
 }

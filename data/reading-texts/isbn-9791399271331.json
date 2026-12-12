@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791399271331",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Neonomía: Un nuevo marco moral, social y político se orienta a lectores interesados en las ideas políticas, el poder y la organización social. Su planteamiento temático encaja menos con quien busca una historia de aventuras o una novela centrada en personajes y conflictos de ficción.",
+      "texto": "Neonomía: Un nuevo marco moral, social y político de Pablo Rivera Rodríguez encaja con quien sigue temas de Poder y política, Filosofía y Política y actualidad. No encaja con quien busque ficción o un manual práctico breve, porque propone un marco en 385 páginas en tapa blanda. Está editado por Última Línea en castellano.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Neonomía: Un nuevo marco moral, social y político se presenta en tapa blanda, con 385 páginas publicadas por Última Línea. Es una edición física para leer y consultar sus planteamientos sobre moral, sociedad y política, con una extensión que permite distribuir la lectura en varias sesiones.",
+      "texto": "Neonomía: Un nuevo marco moral, social y político solo consta en Tapa blanda según los formatos disponibles, con 385 páginas de edición de Última Línea. Ese formato facilita el subrayado y la consulta continua del marco moral, social y político. No hay edición en Kindle ni audiolibro listada para elegir alternativa.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) coincide en poder y política y en plantear una filosofía política, pero se centra en el anarcocapitalismo y no en proponer un nuevo marco llamado Neonomía. Cómo funciona la propaganda: 16 (meta·polis) también trata política y actualidad, aunque aborda propaganda y no la construcción de un marco moral y social.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388182457",
+        "isbn-9791399152142"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f627b023c5c9ef05",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1fa5e7cc097c7f98",
+  "origen": "meta-web"
 }

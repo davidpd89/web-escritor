@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por qué escuchamos a Iggy Pop, de Vera Land, se orienta a lectores interesados en figuras musicales y en libros relacionados con las biografías y las artes. Sus 96 páginas se sitúan en el terreno de la no ficción cultural, lejos de las novelas de argumento inventado.",
+      "texto": "Para quien escucha a Iggy Pop y busca una aproximación breve desde el ensayo musical. No encaja con quien espera biografía extensa o cancionero, porque el libro se sitúa en Ensayo y Arte y diseño y tiene 96 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Por qué escuchamos a Iggy Pop está editado en tapa blanda y consta de 96 páginas. La publicación de Gourmet Musical Ediciones ofrece una lectura en papel de extensión breve, apropiada para consultar el volumen físicamente o incorporarlo a una colección de libros musicales.",
+      "texto": "Solo en Tapa blanda. Con 96 páginas, la edición de Gourmet Musical Ediciones de Por qué escuchamos a Iggy Pop es un volumen breve de Vera Land que cabe en mochila o bolso y deja subrayar sin reflejos de pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante de música con 1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, de Alberto Blanco, que mira un año clave del rock, mientras Por qué escuchamos a Iggy Pop se centra en una figura. Frente a A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos), de Richard Wagner, Miguel Ángel González Barrio, este título parte de un intérprete concreto, no de reflexiones generales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073842242",
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "287745f60259aefa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "51d96a4a5eef45cc",
+  "origen": "meta-web"
 }

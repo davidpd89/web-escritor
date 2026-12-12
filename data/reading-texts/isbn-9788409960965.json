@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caos: (Libro 2: La Saga de Orden y Caos) encaja con lectores que disfrutan de la combinación de fantasía y terror en obras extensas. El título lo identifica como el n.º 2 y sus 514 páginas pueden resultar menos adecuadas para quienes buscan una lectura breve o prefieren evitar el terror.",
+      "texto": "El título lo identifica como el n.º 2 de La Saga de Orden y Caos, por lo que encaja con quien ya sigue esa serie y busca fantasía y terror en una entrega larga de 514 páginas. No encaja con quien quiere empezar la saga desde el inicio o una historia autoconclusiva breve.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,29 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 514 páginas de esta obra en castellano. Frente a la rigidez de una encuadernación en tapa dura, ofrece una cubierta flexible para una lectura prolongada, aunque la extensión del volumen debe tenerse en cuenta si se pretende transportarlo habitualmente.",
+      "texto": "En el catálogo figura solo en Tapa blanda, con 514 páginas, un formato que pesa menos para una lectura prolongada y ocupa menos en estantería que la tapa dura. La edición es de Javier Fernández Rodríguez en tapa blanda.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caos: (Libro 2: La Saga de Orden y Caos) y Casa Negra (El Talismán 2) (Éxitos) presentan una numeración vinculada a sus respectivas sagas en el título. La diferencia reside en la autoría: Javier F. Rodríguez firma individualmente su obra de fantasía y terror, mientras que Casa Negra (El Talismán 2) (Éxitos) está escrita por Stephen King y Peter Straub.",
+      "texto": "Antes de que los cuelguen (Runas) comparte con Caos: (Libro 2: La Saga de Orden y Caos) el terreno de la fantasía con elementos oscuros, aunque el primero pertenece a una saga distinta de Joe Abercrombie y el segundo continúa Orden y Caos con Javier F. Rodríguez. After God 7 (Shônen) también se mueve en distopía y supervivencia, pero en formato manga y ambientado en Tokio, frente al enfoque de terror y fantasía del libro de Javier F. Rodríguez.",
       "evidencias": [
         "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788401040290"
+        "isbn-9791387962388",
+        "isbn-9791370094218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "67dde2720bcb7c7d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relatos de un laberinto encaja con quienes buscan relatos de fantasía vinculados a la narrativa contemporánea. Sus 174 páginas permiten abordar una lectura de extensión moderada; no responde a quien prefiera un ensayo o un manual práctico.",
+      "texto": "Para lectores de fantasía y relatos que prefieren volumen corto. Relatos de un laberinto, de Jerónimo Cambero, son 174 páginas, así que encaja con quien quiere lecturas fragmentadas y no con quien busca novela larga unitaria.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Relatos de un laberinto está disponible en tapa blanda y Kindle. La edición física reúne 174 páginas y permite conservar el volumen en papel; Kindle facilita llevar la lectura en un dispositivo electrónico sin transportar el libro.",
+      "texto": "Está en Tapa blanda y Kindle. En tapa blanda, las 174 páginas se manejan bien para anotar; en Kindle se lleva completo en el móvil y permite búsqueda de términos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Antología de la literatura fantástica: 45 (Pocket) comparte la forma breve y el género fantástico, pero aquella reúne a Adolfo Bioy Casares, J.L. Borges y Silvia Ocampo y esta es obra de un solo autor. Frente a Adviento Fantástico, también de fantasía, Relatos de un laberinto no está ligado a calendario y mantiene su propio laberinto como eje.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798298825436",
+        "isbn-9788435017947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a8f36127418eaa18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a7a3d796c4a2ee70",
+  "origen": "meta-web"
 }

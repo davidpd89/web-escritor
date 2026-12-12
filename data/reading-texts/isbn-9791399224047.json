@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399224047",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segovia Callada. Volumen III: 109 rincones escondidos. El final del viaje: 3 se orienta a lectores interesados en lugares de Segovia y publicaciones de ocio. Sus 256 páginas lo sitúan en una propuesta distinta de la novela de ficción, centrada aquí en rincones escondidos.",
+      "texto": "Encaja con quien sigue la serie Segovia Callada y quiere conocer 109 rincones escondidos del volumen III. No encaja con quien busca ficción, porque la editorial lo incluye en historia, ocio y tiempo libre y viajes y consta de 256 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,16 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Segovia Callada. Volumen III: 109 rincones escondidos. El final del viaje: 3 está disponible en tapa dura y reúne 256 páginas. La encuadernación rígida permite consultarlo repetidamente y conservarlo como volumen físico dedicado a Segovia.",
+      "texto": "Solo está disponible en tapa dura, con 256 páginas que aguantan el uso en ruta y la consulta como libro de mesa. Ese formato en tapa dura resulta más resistente para llevar de paseo por Segovia y para regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Recuerdos Y Bellezas De España: Valladolid, Palencia Y Zamora..., de José María Quadrado, ambos recorren patrimonio español, pero este se concentra en 109 rincones de Segovia y no en varias provincias. Frente a Crónicas desde el sur de África: Segunda edición revisada y ampliada, de Francesc Castanyer Castellví, coincide en relato de viaje, pero cambia el continente por un final de viaje local en Segovia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420307404",
+        "isbn-9781021258083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e02bc36e2ce0ad21",
-  "origen": "chatgpt-web"
+  "fuente_hash": "400f7b19f1e2a183",
+  "origen": "meta-web"
 }

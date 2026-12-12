@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista) se dirige a lectores de ensayo interesados en publicaciones vinculadas a exposiciones y a la temática feminista indicada en el título. La obra de Oliva Blanco Corujo tiene 72 páginas y se diferencia de una novela de ficción por su carácter de catálogo.",
+      "texto": "Encaja con quien busca ensayo vinculado a historia y catálogos de exposición; Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista), de Oliva Blanco Corujo, tiene 72 páginas en tapa blanda. No encaja con quien quiere ficción o un volumen extenso.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato de Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista). Sus 72 páginas permiten manejar el catálogo en papel y conservarlo como referencia física de la exposición. El volumen, publicado por Almud Ediciones de Castilla-la Mancha, también puede prestarse o regalarse.",
+      "texto": "En Tapa blanda, las 72 páginas publicadas por Almud Ediciones de Castilla-la Mancha se llevan fácil y se guardan como catálogo. Al estar solo ese formato, no hay versión en tapa dura, Kindle o audiolibro para este título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad5ebe0e7dd8d4c8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c4be4f453042dd62",
+  "origen": "meta-web"
 }

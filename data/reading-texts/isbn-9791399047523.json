@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue fantasía y aventuras con toque de narrativa contemporánea y quiere una lectura de 212 páginas. No encaja con quien busca solo ensayo o manual, porque Eúpclidon: Intervida se presenta como relato de ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 212 páginas que se llevan fácil en mochila y se abren con comodidad. Mondriana, S.l.u. lo edita en tapa blanda para Eúpclidon: Intervida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Tiene aire común con El detective que tenía mariposas en el estómago (Midian), ambos mezclan fantasía y narrativa contemporánea desde autor único como Eduardo Guillén Tarín. Frente a El Hijo del Traidor (El Sendero del Guardabosques, Libro 1) (JUVENIL), aquel se dirige a lector juvenil de saga larga, mientras Eúpclidon: Intervida es un volumen independiente de 212 páginas.",
+      "texto": "Encaja con quien busca Fantasía y Aventuras en castellano, con una novela corta. No encaja con quien espera ensayo histórico o no ficción, porque Eúpclidon: Intervida de Eduardo Guillén Tarín se incluye en aventuras, fantasía, narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en Tapa blanda, con 212 páginas en la edición de Mondriana, S.l.u. Esa extensión cabe en una mochila y permite una lectura en pocos ratos.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, que abre una serie middle grade, Eúpclidon: Intervida de Eduardo Guillén Tarín se presenta como título único. Con Academia Unicornio. El Lago Destellos: Narrativa 2 comparte la etiqueta de fantasía, pero aquel pertenece a una saga escolar.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788494756542",
-        "isbn-9788410646889"
+        "isbn-9791387972936",
+        "isbn-9788408314684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7fe752eff300e41",
+  "fuente_hash": "44105a58aab98c66",
   "origen": "meta-web"
 }

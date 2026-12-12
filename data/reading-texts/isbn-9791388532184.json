@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En cualquier parte del corazón está orientado a lectores de poesía en castellano que prefieren obras de extensión breve. Con 82 páginas, se distancia de las novelas largas y de quienes buscan una trama de aventuras como eje de la lectura.",
+      "texto": "En cualquier parte del corazón encaja con lectores de poesía que buscan un volumen de extensión reducida. Sus 82 páginas permiten una lectura pausada, distinta de la experiencia de quienes prefieren seguir una trama novelesca extensa.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de En cualquier parte del corazón se ofrece en tapa blanda por Editorial Autografía. Sus 82 páginas forman un volumen físico breve que permite leerlo por sesiones cortas y recuperar pasajes sin recurrir a una pantalla.",
+      "texto": "Las 82 páginas de En cualquier parte del corazón se presentan en tapa blanda, un formato de extensión reducida y fácil de transportar. Permite llevar el poemario consigo y retomarlo en distintos momentos del día.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo comparte con En cualquier parte del corazón el interés por la expresión poética. El primero anuncia una colección de extensión determinada por el número de poemas, mientras que el segundo presenta un título de resonancia afectiva.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21af7da3ae62e866",
+  "fuente_hash": "588d2eeffa51624c",
   "origen": "chatgpt-web"
 }

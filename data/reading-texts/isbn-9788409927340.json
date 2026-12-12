@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casi Perdidos (Serie Estaciones), de Virginia Kim, encaja con lectores de romance y narrativa contemporánea. Sus 360 páginas se sitúan en esos géneros, por lo que no responde a una búsqueda centrada en fantasía épica, terror o manuales prácticos.",
+      "texto": "Para quien busca una historia de romance de Virginia Kim con continuidad de serie, como marca el título Casi Perdidos (Serie Estaciones). Encaja con lector que quiere una trama amorosa de 360 páginas para seguir varios capítulos; no encaja si busca un manual práctico o un relato breve cerrado.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 360 páginas de Casi Perdidos (Serie Estaciones) en un ejemplar físico, apropiado para conservarlo o regalarlo. Kindle permite leer la misma obra en formato digital desde un dispositivo compatible, sin llevar el libro impreso.",
+      "texto": "Elige entre Tapa blanda y Kindle. Casi Perdidos (Serie Estaciones), de Virginia Kim, suma 360 páginas: en Tapa blanda permite subrayar y dejar marcapáginas para una serie; en Kindle llevas las 360 páginas en el móvil y ajustas letra para leer en trayectos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, ambos trabajan el romance, pero Casi Perdidos (Serie Estaciones) se presenta como una entrega de serie con arco continuo, mientras el otro reúne relatos independientes. Uno avanza por estaciones, el otro por historias cortas de ambientación navideña.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4b600a6cf96cf0a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "866c373d177a7ef1",
+  "origen": "meta-web"
 }

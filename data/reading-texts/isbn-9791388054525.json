@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En la noche mediante (Poesía) está dirigido a quienes buscan poesía en castellano y prefieren un volumen de extensión breve. Sus 92 páginas y su clasificación poética lo distinguen de una novela extensa o de una obra de divulgación.",
+      "texto": "Está pensado para lectores de poesía contemporánea que buscan un volumen breve. En la noche mediante (Poesía), de Juan Antonio Bernier, consta de 92 páginas en tapa blanda. No encaja con quien busque narrativa, ensayo o divulgación en prosa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En la noche mediante (Poesía) se publica en tapa blanda, con 92 páginas, bajo el sello Editorial Pre-Textos. La extensión permite leer el volumen en papel o volver a pasajes concretos sin manejar un libro de gran tamaño.",
+      "texto": "En la noche mediante (Poesía), de Juan Antonio Bernier, solo está en Tapa blanda y consta de 92 páginas, por lo que se lee de una sentada y cabe en bolsillo o bolso para anotar. Al ser la edición de Editorial Pre-Textos en tapa blanda, mantiene el formato habitual de poesía de la casa, sin solapas rígidas ni peso extra.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Así procede el pájaro (El pájaro solitario), de Juan Antonio Bernier, comparte autoría y género, por lo que mantiene voz y forma poética; se diferencia por ser un título distinto dentro del mismo catálogo, con su propia extensión y edición. Frente a otros poemarios del listado, la coincidencia es solo de género, no de propuesta concreta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388054037"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a601134b303efe26",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa0aa28cf109a1d4",
+  "origen": "meta-web"
 }

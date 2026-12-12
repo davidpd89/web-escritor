@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los jacobinos negros: La novela gráfica (GENERAL) se dirige a quienes buscan historia y biografías narradas mediante el lenguaje del cómic. La obra de CLR James, Sakina Karimjee y Nick Watts se aleja de la novela histórica escrita únicamente en prosa y se presenta como una novela gráfica de 276 páginas.",
+      "texto": "Los jacobinos negros: La novela gráfica (GENERAL) encaja con lectores interesados en la historia presentada mediante el lenguaje del cómic. Su planteamiento se aleja de las preferencias de quienes buscan exclusivamente estudios históricos desarrollados en prosa o historietas centradas en el entretenimiento.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Los jacobinos negros: La novela gráfica (GENERAL) es en tapa blanda y reúne 276 páginas en castellano. Este formato permite consultar sus páginas y volver a pasajes concretos en papel, con una encuadernación flexible frente a la rigidez de una tapa dura.",
+      "texto": "La edición en tapa blanda contiene 276 páginas de novela gráfica en castellano. El soporte impreso permite seguir la distribución de las viñetas y detenerse en los detalles visuales, con una encuadernación flexible para transportar el volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diario de Anne Frank (edición ilustrada) (Lumen Gráfica) comparte con Los jacobinos negros: La novela gráfica (GENERAL) la combinación de contenido histórico y recursos visuales. La diferencia reside en el planteamiento: el primero parte de un diario personal, mientras que el segundo adopta expresamente la estructura de una novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426432315",
+        "isbn-9788466374217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "010d265fec5fea2f",
+  "fuente_hash": "31eded05e9df1a6e",
   "origen": "chatgpt-web"
 }

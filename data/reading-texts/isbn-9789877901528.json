@@ -4,30 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Otra vida (ZONA DE FICCIONES), de Gustavo Dessal, se dirige a lectores de narrativa contemporánea en castellano. Sus 264 páginas permiten distinguirla de obras de mayor extensión, aunque no está orientada específicamente a quienes buscan fantasía, terror o ciencia ficción.",
+      "texto": "Otra vida (ZONA DE FICCIONES), de Gustavo Dessal, encaja con quien busca Misterio y thriller dentro de narrativa contemporánea en castellano. No encaja con quien busca una lectura infantil o una guía práctica, porque su planteamiento es de ficción para lector adulto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Otra vida (ZONA DE FICCIONES) está disponible en tapa blanda, con 264 páginas en castellano. La edición de Interzona ofrece un volumen físico que puede transportarse y guardarse en una estantería, sin la rigidez de una cubierta dura.",
+      "texto": "En este catálogo solo consta en Tapa blanda, edición de Interzona de 264 páginas en castellano de Otra vida (ZONA DE FICCIONES), de Gustavo Dessal. Ese volumen de 264 páginas cabe en mochila y admite subrayado y notas a mano para una lectura de Misterio y thriller seguida. La tapa blanda prioriza la lectura cotidiana frente al cartoné de vitrina.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, Otra vida (ZONA DE FICCIONES) comparte el foco en narrativa de ficción para adultos pero se separa por autoría y por sello. Con 25 días hasta Navidad, de Per Jacobsen, coincide en la adscripción a thriller y se diferencia en extensión y en el punto de partida que propone cada historia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fb3f9f1cf7ddf0af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1456959084edcdac",
+  "origen": "meta-web"
 }

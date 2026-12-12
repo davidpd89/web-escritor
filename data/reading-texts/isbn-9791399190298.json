@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "EL NIÑO PERDIDO DE LYCHFORD: Las brujas de Lychford 2 (FANTASIA BREVE) se dirige a lectores de fantasía y aventuras que buscan una obra de extensión contenida. Sus 190 páginas plantean una lectura distinta de la narrativa realista o de los libros centrados en cuestiones prácticas.",
+      "texto": "Encaja con lectores de Fantasía que siguen Las brujas de Lychford. No es una entrada independiente para quien no conozca la serie, porque el título lo identifica como Las brujas de Lychford 2.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de EL NIÑO PERDIDO DE LYCHFORD: Las brujas de Lychford 2 (FANTASIA BREVE) está disponible en tapa blanda. Reúne 190 páginas en un volumen físico de Duermevela Ediciones, una opción para quien prefiere leer en papel y transportar el libro sin la rigidez de una cubierta dura.",
+      "texto": "Solo en Tapa blanda, con 190 páginas en castellano de Duermevela Ediciones, del 16 de noviembre de 2026. Al ser breve entra en bolsillo grande, se lee en dos tardes y deja espacio para anotar la continuidad como segunda entrega de Las brujas de Lychford.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Las brujas de Lychford (Fantasía Breve) comparte autor y universo, siendo este volumen la segunda entrega de la serie. Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) se separa por tema y enfoque, al centrarse en brujas en un pueblo y no en historia de revistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399190267",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6be290fc1eb86f7a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3cd5e9706ef81211",
+  "origen": "meta-web"
 }

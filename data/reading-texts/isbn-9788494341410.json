@@ -4,38 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los guardianes de lo efímero se dirige a lectores interesados en el ensayo. Su extensión de 140 páginas encaja con quienes buscan una obra de no ficción relativamente breve, en lugar de una novela o un tratado extenso.",
+      "texto": "Encaja con quien busca Ensayo breve en castellano y sigue a Francisco Giménez Gracia en Los guardianes de lo efímero. No encaja con quien quiere novela extensa, porque son 140 páginas de ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 140 páginas y permite llevar el ensayo durante los desplazamientos cotidianos. El formato impreso facilita incorporar anotaciones personales y marcar fragmentos para futuras consultas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Los guardianes de lo efímero y 100 historias breves sobre diseño ofrecen opciones de lectura de no ficción. El primero se presenta como un ensayo de Francisco Giménez Gracia, mientras que el segundo identifica el diseño como su asunto central y anuncia una estructura de historias breves.",
+      "texto": "En Tapa blanda, sus 140 páginas se leen de una sentada y pesan poco para llevar. Es el único de los formatos disponibles para Los guardianes de lo efímero de Francisco Giménez Gracia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788419555601"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e662a95fa1431a94",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

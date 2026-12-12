@@ -1,31 +1,39 @@
 {
   "id": "isbn-9791388436727",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A bordo de un diario sin fin (CUENTOS PARA ALARGAR-LA-VIDA), de Marcos Corzo Fernández, se dirige a quienes buscan lecturas breves relacionadas con las memorias y la reflexión personal. Sus 40 páginas lo alejan de los ensayos extensos y de las biografías que desarrollan una trayectoria a lo largo de varios cientos de páginas.",
+      "texto": "Se dirige a lectores infantiles y juveniles interesados en acercarse a la poesía mediante libros breves. Sus 40 páginas ofrecen una extensión reducida frente a las obras destinadas a quienes prefieren lecturas largas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de A bordo de un diario sin fin (CUENTOS PARA ALARGAR-LA-VIDA) está disponible en tapa dura, con 40 páginas en castellano. Su encuadernación rígida permite conservar el volumen en una estantería y manejarlo en papel durante lecturas breves; también puede elegirse como regalo físico.",
+      "texto": "La tapa dura protege las 40 páginas de esta edición durante su manipulación habitual. Su extensión permite realizar lecturas breves y recuperar fragmentos sin necesidad de recorrer un volumen largo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antonio Machado. Poemas (La aventura de LEER con Susaeta - nivel 3) ofrece otro acercamiento a la poesía para lectores en formación. Frente a esa propuesta centrada en los poemas de Antonio Machado, A bordo de un diario sin fin (CUENTOS PARA ALARGAR-LA-VIDA) presenta una obra de Marcos Corzo Fernández.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467760149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82331be5616cdd36",
+  "fuente_hash": "8c2acaef24a8f57c",
   "origen": "chatgpt-web"
 }

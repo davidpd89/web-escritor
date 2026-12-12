@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este volumen de cartas de H. P. Lovecraft se dirige a lectores interesados en su correspondencia y en los aspectos biográficos de su obra. Sus 544 páginas ofrecen una lectura documental y ensayística, distinta de la ficción de terror que puede buscar quien prefiere relatos y novelas.",
+      "texto": "Encaja con lectores de Biografías y memorias y Ensayo interesados en las cartas de H. P. Lovecraft y su contexto. No encaja con quien busque ficción de terror narrativa, porque es un volumen de correspondencia en castellano.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una encuadernación flexible para consultar las 544 páginas de cartas del autor. La tapa dura incorpora una cubierta rígida que facilita conservar el volumen en una biblioteca o entregarlo como regalo. Ambas versiones permiten leer la correspondencia en papel y consultar pasajes concretos.",
+      "texto": "Está en Tapa dura y Tapa blanda y consta de 544 páginas. En tapa dura aguanta mejor la consulta y el regalo; en tapa blanda pesa menos para leer por bloques largos de cartas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El terror sobrenatural en la literatura (Novelas de Terror), que analiza el género en conjunto, este volumen de 544 páginas reúne correspondencia directa en tapa blanda y tapa dura. Comparte origen con Cuentos de Terror / Horror Stories, pero cambia los relatos por cartas personales.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791370314088",
+        "isbn-9786073878524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b78d17e0a329101",
-  "origen": "chatgpt-web"
+  "fuente_hash": "76f4fb7272fcaa08",
+  "origen": "meta-web"
 }

@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791388396397",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El código de Dios: La ley del universo para que las cosas sucedan (Enigma) se orienta a lectores interesados en la espiritualidad y en las relaciones entre las creencias religiosas y el universo. Por su planteamiento temático, encaja menos con quienes buscan una explicación científica del cosmos o una narración de ficción.",
+      "texto": "Encaja con quien busca Desarrollo personal desde Religión y espiritualidad y quiere una lectura sobre un código bíblico aplicado a la vida cotidiana. No encaja con quien espera novela o un manual sin componente espiritual.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 336 páginas de El código de Dios: La ley del universo para que las cosas sucedan (Enigma). Este formato permite leer el contenido en papel y volver a los pasajes que interesen, con una encuadernación flexible para transportarlo o consultarlo en casa.",
+      "texto": "Está disponible en Tapa blanda, con 336 páginas en la edición de Arcopress. Ese formato permite consulta pausada y marcas en las cuatro letras y los cuatro principios.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El código de Dios: 40 días para crear tu nueva realidad: El método bíblico para reconectar con Dios y transformar tu vida (Enigma), comparte autor, Jorge Muñoz Parral, y enfoque bíblico, pero este es de 336 páginas y el otro articula un itinerario de cuarenta días. La coincidencia es temática y la diferencia está en la estructura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788410354944"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e2ddfc5f09db436",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ced5af8bc71bbe17",
+  "origen": "meta-web"
 }

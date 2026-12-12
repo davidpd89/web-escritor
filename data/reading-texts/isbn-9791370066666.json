@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el patrimonio bibliográfico, la historia del libro y las bibliotecas religiosas. Su atención a una colección institucional del siglo XVII encaja menos con quienes buscan una panorámica de la historia religiosa o de la literatura de aquella época.",
+      "texto": "Encaja con quien trabaja con fondos bibliográficos antiguos, como Obras impresas del siglo XVII de la Biblioteca del seminario San Atón de Badajoz de Agustín Vivas Moreno, Guadalupe Pérez Ortiz, Sonia López Ortiz. No encaja con quien busca historia narrativa del siglo XVII, porque el objeto son las obras impresas conservadas en una biblioteca concreta.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El objeto de estudio son los impresos del siglo XVII pertenecientes a la biblioteca del seminario San Atón de Badajoz. El enfoque reúne historia bibliográfica y patrimonio religioso mediante la atención a los fondos de una institución concreta.",
+      "texto": "Trata las obras impresas del siglo XVII de la Biblioteca del seminario San Atón de Badajoz. El enfoque es de inventario y estudio de fondo histórico, editado por Editorial Dykinson, S.l. y encuadrado en historia.",
       "evidencias": [
         "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La publicación consta de 336 páginas en castellano y se presenta en tapa blanda. La encuadernación flexible permite manejar el volumen durante sesiones de consulta bibliográfica, tanto para una lectura continuada como para revisar pasajes concretos.",
+      "texto": "Está en Tapa blanda, con 336 páginas. Las 336 páginas en tapa blanda lo hacen consultable en archivo y biblioteca, con buen soporte para listados y descripciones. Solo figura Tapa blanda.",
       "evidencias": [
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría e interés por el patrimonio religioso con El fondo documental de la Orden de Alcántara en los Archivos Eclesiásticos de Mérida-Badajoz: clasificación y descripción. La diferencia reside en el material estudiado: las publicaciones impresas de una biblioteca de seminario frente a la documentación conservada en archivos eclesiásticos.",
+      "texto": "Frente a Contenidos y líneas de investigación en archivos eclesiásticos: El ejemplo de los archivos de los Seminarios, de Francisco González Lozano, Guadalupe Pérez Ortiz, Agustín Vivas Moreno, que propone líneas de trabajo en archivos de seminarios, este libro cataloga impresos del siglo XVII de la Biblioteca del seminario San Atón de Badajoz. Con El Archivo de la Catedral de Badajoz: Clasificación y descripción del fondo capitular (Ciencias y técnicas de la cultura), de Jesús Blázquez Ruiz, Agustín Vivas Moreno, Guadalupe Pérez Ortiz, comparte ámbito pacense y tarea descriptiva, pero aquel se centra en el fondo capitular catedralicio.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410066373"
+        "isbn-9783659068898",
+        "isbn-9788410263505"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aaa2c3aef50ea509",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a355f94b5acb3964",
+  "origen": "meta-web"
 }

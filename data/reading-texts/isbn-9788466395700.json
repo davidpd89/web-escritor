@@ -4,18 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles que sienten curiosidad por los deportes imaginarios y la cultura del mundo mágico. Está menos orientado a quienes buscan una novela de aventuras, pues su contenido gira alrededor de la historia y las peculiaridades del quidditch.",
+      "texto": "Encaja con lectores de fantasía que ya conocen Hogwarts y quieren saber de dónde proviene la snitch dorada o cómo adquieren vida las bludgers. No encaja con quien busca una novela de Harry Potter con capítulos y arco; esto es un libro de biblioteca sobre quidditch.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Penguin Bolsillo presenta 144 páginas en castellano y formato de bolsillo. El contenido reproduce un libro ficticio de la biblioteca de Hogwarts, dedicado a los orígenes y las particularidades del quidditch.",
+      "texto": "Esta edición figura como libro de bolsillo de Penguin Bolsillo en castellano, con 144 páginas. Presenta el contenido como volumen de la biblioteca de Hogwarts que consultan los seguidores del quidditch, con explicación sobre la snitch dorada, las bludgers y los Wigtown Wanderers.",
       "evidencias": [
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
         "idioma",
         "sinopsis_editorial"
@@ -23,30 +24,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 144 páginas permite llevar este volumen de consulta en una mochila. Su extensión y temática facilitan alternar la lectura continuada con consultas puntuales sobre los elementos del deporte mágico.",
+      "texto": "En tapa blanda, las 144 páginas se guardan fácil como complemento de la saga y para préstamo. En Kindle se consulta rápido y en audiolibro se escucha como compendio breve, útil cuando no hay libro a mano.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte con este volumen la autoría de J.K. Rowling y el planteamiento de libro perteneciente al mundo mágico. La diferencia está en su objeto de estudio: las criaturas fantásticas frente a la historia y las peculiaridades de un deporte imaginario.",
+      "texto": "Comparado con Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), ambos son libros de la biblioteca de Hogwarts, pero este explica quidditch y aquel compendio de animales del magizoólogo Newt Scamander. Frente a Biblioteca Hogwarts (Un libro de la biblioteca de Hogwarts): (edición estuche con: Animales fantásticos y dónde encontrarlos | El Quidditch a través ... cuentos de Beedle el bardo) (Harry Potter), este título es solo uno de los tres volúmenes.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466395687",
+        "isbn-9788418796395",
         "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c18c187effc628e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3872afed05b56fa5",
+  "origen": "meta-web"
 }

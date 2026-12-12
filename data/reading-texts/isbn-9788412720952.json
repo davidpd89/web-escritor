@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las aventuras de piratas y los personajes procedentes de otras obras literarias. Se aleja de quienes buscan narrativa realista centrada en situaciones cotidianas.",
+      "texto": "Encaja con lectores juveniles interesados en la fantasía, las aventuras de piratas y el universo de «La princesa prometida». Queda fuera de las preferencias de quienes buscan una narración realista o una obra histórica sobre la piratería.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de aventuras centrada en el personaje del Pirata Roberts, procedente de «La princesa prometida». La autoría colectiva distingue este volumen de una obra escrita por una única persona.",
+      "texto": "Ofrece una colección de relatos fantásticos vinculados al pirata de «La princesa prometida». La participación de distintos autores define su carácter colectivo, mientras que las aventuras constituyen el eje temático de la obra.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,21 +22,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 285 páginas en castellano. Es un formato pensado para la lectura en papel que facilita llevar el volumen fuera de casa y guardarlo junto a otros libros de aventuras.",
+      "texto": "La edición en tapa blanda contiene 285 páginas y permite transportar el volumen durante los desplazamientos. Su organización en relatos facilita alternar sesiones de lectura sin abordar necesariamente toda la obra de una vez.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El origen del País de las Maravillas comparte con este volumen la autoría de Cassandra Ripoll y Josué Ramos, entre otros escritores. Ambos títulos remiten a universos literarios diferentes: uno al País de las Maravillas y el otro a las aventuras del Pirata Roberts.",
+      "texto": "El origen del País de las Maravillas comparte con esta colección su carácter colectivo y la participación de Cassandra Ripoll, Josué Ramos y Óscar Navas. La diferencia temática está en el referente literario: las aventuras del pirata de «La princesa prometida» frente al origen del País de las Maravillas.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412720914"
@@ -44,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ec439b87f4888de",
+  "fuente_hash": "619c6e70d8eca481",
   "origen": "chatgpt-web"
 }

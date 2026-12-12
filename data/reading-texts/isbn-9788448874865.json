@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peppa Pig. Un cuento - Navidad en familia se dirige al público infantil que disfruta de las historias de Peppa Pig y de los temas familiares y navideños. Sus 40 páginas ofrecen una extensión breve; no responde a quien busca una novela juvenil larga.",
+      "texto": "Peppa Pig. Un cuento - Navidad en familia de Hasbro encaja con lectores pequeños que siguen a Peppa Pig y buscan una historia de Navidad en familia. No encaja con quien quiera un relato largo o sin personajes licenciados, porque son 40 páginas centradas en preparativos y tradiciones. La protagonista quiere que la primera Navidad de Evie salga perfecta.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 40 páginas de Peppa Pig. Un cuento - Navidad en familia en un volumen físico adecuado para conservar y regalar. Kindle permite leer el mismo título en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "En Tapa dura, Peppa Pig. Un cuento - Navidad en familia aguanta mejor el uso repetido con 40 páginas y queda bien para lectura compartida y regalo. En Kindle se lleva en el móvil para viajes y permite lectura en pantalla sin volumen. Ambos formatos recogen la misma historia publicada por Beascoa.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Peppa Pig. Un cuento - Navidad en familia comparte protagonista y autoría con Peppa Pig. Libro juguete - ¿Dónde está Peppa? Busca y encuentra en España, de Hasbro; el primero trata la Navidad en familia y el segundo propone buscar personajes en escenarios españoles.",
+      "texto": "Peppa Pig. Libro juguete - El cuento mágico de Peppa comparte autor Hasbro y formato breve en castellano, pero no trata la Navidad en familia. Peppa Pig. Libro juguete - Un día con Peppa: Evie va al parque - El castillo de arena de Peppa - La casita de juegos - Un paseo por el bosque también es de Hasbro y gira en torno a Evie, aunque reúne cuatro historias y no una sola navideña.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788448873219",
+        "isbn-9788448873417",
         "isbn-9788448872915"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4c6feb8035378fe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "837aa18f780b71e5",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Jaula del Cuatro y Medio, de Hilario Jiménez Gómez, se orienta a lectores que buscan una obra de misterio en castellano. Sus 304 páginas permiten abordar una lectura de extensión media dentro del género; quienes prefieran una historia romántica o un libro práctico encontrarán aquí un enfoque diferente.",
+      "texto": "Encaja con quien sigue Misterio y thriller en castellano y quiere una novela autoconclusiva de 304 páginas como La Jaula del Cuatro y Medio de Hilario Jiménez Gómez. No encaja con quien busca infantil o guía práctica.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,16 +15,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Jaula del Cuatro y Medio puede leerse en tapa blanda o en Kindle. La edición física reúne sus 304 páginas en un volumen que permite avanzar y retroceder sobre el papel; Kindle facilita llevar la lectura en un dispositivo compatible, cambiar el tamaño de letra y continuar sin transportar el ejemplar impreso.",
+      "texto": "Está en Tapa blanda y en Kindle. En tapa blanda, sus 304 páginas sirven para lectura continuada y préstamo; en Kindle, el mismo texto se lleva entero en el móvil y permite búsquedas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, ambos se encuadran en Misterio y thriller, con La Jaula del Cuatro y Medio de Hilario Jiménez Gómez en 304 páginas en tapa blanda y Kindle. Respecto a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, uno es misterio y el otro figura como novela, con autoría y planteamiento distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "203cff43bde4d4d3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "03f44d4dcb965d6a",
+  "origen": "meta-web"
 }

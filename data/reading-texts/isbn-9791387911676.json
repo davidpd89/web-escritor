@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la literatura de viajes y en las estampas de lugares y culturas. Estampas japonesas: 37 (Arrayanes), de Josefina Martos Peregrín, tiene 189 páginas y pertenece al ámbito de los viajes; no está orientado a quienes buscan una novela de fantasía o una guía de economía.",
+      "texto": "Encaja con lectores que buscan crónicas de viaje en formato breve. Estampas japonesas: 37 (Arrayanes), de Josefina Martos Peregrín, consta de 189 páginas en tapa blanda y la editorial la incluye en viajes. No encaja con quien busque novela, poesía o una guía práctica de horarios y mapas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
+        "formato_edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estampas japonesas: 37 (Arrayanes) tiene una edición en tapa blanda de 189 páginas, publicada por Editorial Nazarí S.l. Su extensión permite llevar el volumen físico durante desplazamientos y consultar sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "Estampas japonesas: 37 (Arrayanes), de Josefina Martos Peregrín, solo está en Tapa blanda y consta de 189 páginas, un volumen medio que permite leer por estampas sin cargar. La edición de Editorial Nazarí S.l. en tapa blanda facilita llevarlo en desplazamientos y subrayar, frente a una tapa dura más pesada para este tipo de crónica.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Ejemplares vivos a la luz de la luna (AMARANTE NARRATIVA), de Josefina Martos Peregrín, comparte autora, pero cambia de viajes a narrativa, por lo que varía enfoque y uso lector. Frente a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), coincide en el cajón de viajes, pero uno es lista de planes urbanos y el otro estampas de un país.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412408065",
+        "isbn-9791388015946"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f8b6f146288b005",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5a5bec4d8f92044a",
+  "origen": "meta-web"
 }

@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio breve y quiere Donde ya no existes, de Raquel Montiel; la editorial lo incluye en clásicos, narrativa contemporánea y tiene 166 páginas. No encaja con quien busque ensayo o manual, porque es una narración de intriga contenida.",
+      "texto": "Donde ya no existes encaja con lectores de narrativa contemporánea que buscan una obra de extensión contenida. Sus 166 páginas se ajustan menos a quienes prefieren novelas largas o buscan específicamente una lectura de no ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Donde ya no existes ofrece 166 páginas fáciles de llevar y de releer para seguir pistas. Al ser el formato disponible, cubre la lectura en casa y el desplazamiento sin necesidad de otro soporte.",
+      "texto": "La tapa blanda contiene 166 páginas, una extensión que permite llevar el libro durante los desplazamientos cotidianos. La cubierta flexible favorece el manejo de un volumen relativamente breve durante sesiones de lectura fuera de casa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 25 días hasta Navidad, de Per Jacobsen, Donde ya no existes comparte el registro de thriller, pero el primero se presenta como thriller de adviento y el segundo con el título Donde ya no existes. Frente a 4 mentiras, de Francesca Cala, ambos se incluyen en misterio y thriller, aunque difieren en autoría y planteamiento.",
+      "texto": "Donde ya no existes y (In) esperado (Colección Titania NOVELA) comparten la autoría individual dentro de la narrativa. Frente a estas obras, 25 días hasta Navidad presenta una propuesta de suspense vinculada al calendario de adviento, mientras que la obra de Raquel Montiel se sitúa en la narrativa contemporánea.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427055063",
-        "isbn-9788419074409"
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6ee07ab349424ba4",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

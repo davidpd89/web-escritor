@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan localizando elementos en imágenes y realizando actividades visuales. Su planteamiento encaja menos con quienes buscan una historia para leer de principio a fin.",
+      "texto": "Encaja con lectores de infantil que conocen a Vaiana y disfrutan buscando detalles en ilustraciones. No encaja con quien busca un cuento para leer de principio a fin sin componente de actividad.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +12,38 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego propone recorrer las escenas de Vaiana con las lentes incluidas y localizar visualmente los elementos que aparecen en ellas. Las imágenes tridimensionales convierten la observación en parte de la actividad, en lugar de limitarla a la lectura. Sus 20 páginas en tapa dura permiten alternar momentos de juego autónomo con sesiones de búsqueda compartidas entre niños y adultos.",
+      "texto": "Se juega como busca y encuentra con escenas en 3d que incluye lentes, dentro de Disney vaiana - busca y encuentra - libro de actividad con escenas en 3d - incluye lentes - PI kids. Con 20 páginas, se avanza observando cada lámina y localizando elementos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 20 páginas de actividades visuales e incluye las lentes necesarias para observar las escenas en 3d. La cubierta rígida facilita mantener el libro apoyado mientras el niño utiliza las lentes y realiza las búsquedas.",
+      "texto": "Está en Tapa dura, con 20 páginas, en edición de PI Kids. Ese soporte mantiene planas las escenas en 3d y protege las lentes guardadas en el libro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte lógica de retos con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), de Varios autores, aunque aquel propone casos para descifrar y este, búsqueda visual. Se parece en formato actividad a 250 Actividades vol.2 (Colección Pokémon): Retos y juegos para maestros Pokémon, pero aquel parte de Pokémon y este de Princesas Disney y de escenas en 3d.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419982919",
+        "isbn-9791388322945"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "0efe24cf067c2699",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f96090fcbf3906a9",
+  "origen": "meta-web"
 }

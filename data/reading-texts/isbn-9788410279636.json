@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luna en el cuenco roto: 6 (Artemisa de poesía) está dirigida a lectores de poesía que prefieren un volumen breve en castellano. Sus 88 páginas la distinguen de las novelas extensas y de las lecturas centradas en una trama narrativa.",
+      "texto": "Encaja con quien busca poesía contemporánea en castellano en formato breve. La luna en el cuenco roto: 6 (Artemisa de poesía), de Gregorio Dávila de Tena, consta de 88 páginas; no encaja con quien quiera novela o ensayo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
+        "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luna en el cuenco roto: 6 (Artemisa de poesía) se ofrece en tapa blanda, con 88 páginas. Su extensión facilita llevar el ejemplar en papel, consultar pasajes concretos y regresar a ellos durante distintas sesiones de lectura.",
+      "texto": "Solo está en tapa blanda. La luna en el cuenco roto: 6 (Artemisa de poesía), de Gregorio Dávila de Tena, consta de 88 páginas, así que cabe en bolsillo y se lee en trayectos cortos. La edición de Calixto Torres Perales en castellano facilita la relectura y el préstamo entre lectores de poesía.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, ambos son de poesía, pero La luna en el cuenco roto es de Gregorio Dávila de Tena y forma parte de la colección Artemisa de poesía. Comparado con (B)andadas, de David Rejas Plazas, coincide en género poético y se diferencia por autor y por número de páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57c8a0e3299816d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ccf44365e19fa184",
+  "origen": "meta-web"
 }

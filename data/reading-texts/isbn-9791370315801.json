@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela negra que buscan investigaciones criminales vinculadas a acontecimientos históricos. Su tratamiento de los crímenes nazis y la ocultación de responsabilidades se distancia de los misterios detectivescos de temática ligera.",
+      "texto": "Encaja con lectores de novela negra interesados en investigaciones criminales vinculadas a acontecimientos históricos y a las consecuencias de la guerra. Su tratamiento de los crímenes del nazismo y de las maniobras para ocultarlos se distancia del misterio ligero centrado únicamente en resolver un enigma.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina una investigación detectivesca con el contexto histórico de la posguerra europea. La acción transcurre en la Viena de 1947 y plantea un conflicto en el que descubrir identidades falsas implica enfrentarse a las consecuencias de los crímenes del régimen nazi.",
+      "texto": "Propone una investigación detectivesca ambientada en la Viena de 1947, donde el contexto histórico determina la naturaleza del delito. El conflicto gira alrededor de la falsificación de identidades y los intentos de antiguos responsables nazis por eludir las consecuencias de sus actos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,21 +20,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 384 páginas de narrativa criminal e histórica. Su cubierta flexible permite transportar el volumen durante desplazamientos y distribuir la investigación en varias sesiones de lectura.",
+      "texto": "La edición en tapa blanda tiene 384 páginas y permite retroceder físicamente para revisar nombres, pistas y conexiones de la investigación. En Kindle, la búsqueda de palabras facilita localizar referencias anteriores y continuar la novela desde distintos dispositivos compatibles.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y colección con Pálido criminal (Serie Negra), también de Philip Kerr. El rasgo particular de esta novela es su ambientación en la Viena de 1947, donde la investigación criminal gira alrededor de la falsificación de identidades de antiguos responsables nazis.",
+      "texto": "Pálido criminal (Serie Negra) comparte autor y colección con Réquiem alemán (Serie Negra), ambos escritos por Philip Kerr. La particularidad de Réquiem alemán (Serie Negra) es su investigación sobre la falsificación de identidades en la Viena de 1947, con especial atención a la ocultación de responsabilidades tras la guerra.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -45,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51cdaa65249f86bd",
+  "fuente_hash": "b6d52b2f52684ccf",
   "origen": "chatgpt-web"
 }

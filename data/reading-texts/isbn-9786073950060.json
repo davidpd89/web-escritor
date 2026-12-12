@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños y niñas aficionados al manga que buscan actividades para ocupar su tiempo libre. Su planteamiento como libro de entretenimiento activo responde a una necesidad diferente de la de quienes prefieren seguir una historia narrada mediante viñetas.",
+      "texto": "Encaja con lectores que buscan cómic y novela gráfica e infantil y juvenil con actividades de manga en castellano. No encaja con quien busca una historia larga de manga al uso, porque son 160 páginas de libro antiaburrimiento de Luke Clover.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 160 páginas de entretenimiento relacionado con el manga. El formato físico permite utilizar el libro durante viajes, vacaciones o ratos de ocio en casa sin depender de un dispositivo electrónico.",
+      "texto": "Solo figura en Tapa blanda. Son 160 páginas en castellano, con cubierta flexible pensada para usar sobre mesa. Ocupa poco y se abre bien para actividades.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte público infantil e interés por el cómic con 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS), de Artur Laperla. La diferencia reside en el tipo de entretenimiento: el libro de Luke Clover propone actividades relacionadas con el manga, mientras que el de Artur Laperla presenta una aventura protagonizada por cobayas mutantes.",
+      "texto": "Se puede poner al lado de AO ashi 38, de Yugo Kobayashi, que es manga narrativo frente a libro de actividades con base manga de Luke Clover. También de Pokémon Comictivity - Región Galar: Cómics y actividades para convertirte en entrenador Pokémon, de The Pokémon Company, que comparte mezcla de cómic y novela gráfica con ocio y aficiones y cambia la franquicia.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788418279614"
+        "isbn-9788419169617",
+        "isbn-9788467979046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88dc5d9228c1f088",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56648247bc82752f",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Babilonia (Histórica), de Robert Fabbri, encaja con lectores que buscan una novela histórica de extensión considerable. Sus 432 páginas permiten dedicar varias sesiones a la lectura de una obra ambientada en el pasado. No responde a la búsqueda de un ensayo histórico ni a la de un libro de consulta sobre acontecimientos reales.",
+      "texto": "Babilonia (Histórica) encaja con lectores interesados en la ficción ambientada en el pasado y en la narrativa de Robert Fabbri. Sus 432 páginas plantean una lectura de cierta extensión, alejada de lo que busca quien prefiere relatos breves o estudios históricos de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Babilonia (Histórica) se publica en tapa blanda, con 432 páginas en castellano. La edición de Ediciones Pàmies ofrece una lectura física de largo recorrido en una encuadernación flexible, más manejable que un volumen rígido de extensión semejante. Es una opción para quienes prefieren avanzar por una novela histórica en papel.",
+      "texto": "La edición en tapa blanda contiene 432 páginas en castellano. La encuadernación flexible favorece el transporte de una novela de esta extensión y permite repartir la lectura entre sesiones en casa y desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y género histórico con El trono vacío: El legado de Alejandro Magno III (Histórica) y Los Tres Paraísos: El legado de Alejandro Magno II (Histórica). Mientras estos títulos identifican expresamente su posición dentro de una serie, Babilonia (Histórica) presenta un título centrado en un referente geográfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387787516",
+        "isbn-9791387787547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f78f004c48ecc680",
+  "fuente_hash": "8e98f6022b12a4b6",
   "origen": "chatgpt-web"
 }

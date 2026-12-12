@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en el arte, el diseño y las publicaciones dedicadas a figuras del ámbito artístico. Carlos Franco: Por el lomo de un paisaje con patas, de Liliana Ang, se aleja de la narrativa de ficción y cuenta con 124 páginas.",
+      "texto": "Se orienta a lectores interesados en las publicaciones artísticas y, concretamente, en Carlos Franco. Su carácter monográfico responde a intereses distintos de los de quienes buscan una introducción general al arte o una lectura de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se publica en tapa blanda, en una edición de 124 páginas en castellano. El formato físico permite mantener el volumen a mano para consultar sus contenidos sobre arte y diseño sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda contiene 124 páginas en castellano. Su extensión y encuadernación facilitan manejar el ejemplar durante la lectura y conservarlo junto a otras publicaciones dedicadas al arte.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias breves sobre diseño comparte el interés por las disciplinas creativas. Frente al planteamiento temático y plural de la obra de Cristóbal Páez, Carlos Franco: Por el lomo de un paisaje con patas centra su título en una figura concreta.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3bb35367538d89b",
+  "fuente_hash": "8cd589e1912b7fb6",
   "origen": "chatgpt-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casi rocanrol, de Paul Alonso Pachas, se dirige a lectores de narrativa contemporánea en castellano. Sus 372 páginas corresponden a una obra de extensión media; por su clasificación editorial, no está orientada a quienes buscan específicamente ensayo o literatura infantil.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan aventuras con componentes humorísticos. Sus 372 páginas plantean una lectura más extensa que la de una recopilación breve de textos cómicos.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Casi rocanrol se presenta en tapa blanda, con 372 páginas en castellano. La encuadernación flexible reduce el peso añadido por la cubierta en una lectura de esta extensión, tanto para llevar el libro fuera de casa como para leerlo durante varias sesiones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Casi rocanrol se presenta en tapa blanda, con 372 páginas en castellano. Esta encuadernación permite manejar el volumen durante la lectura y transportarlo sin la rigidez de una cubierta dura. Es la edición publicada por Esto No Es Berlín Ediciones.",
+      "modulo": "lecturas_afines",
+      "texto": "Casi rocanrol comparte la combinación de aventuras y humor con Astérix. El reino de Nubia. El álbum de la película. La diferencia está en el planteamiento narrativo: Paul Alonso Pachas escribe narrativa contemporánea, mientras que René Goscinny y Olivier Gay presentan una aventura ilustrada con elementos mágicos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788469646571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44d38c0c6022056f",
+  "fuente_hash": "5250d43f76199263",
   "origen": "chatgpt-web"
 }

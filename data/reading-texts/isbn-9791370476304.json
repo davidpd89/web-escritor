@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791370476304",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos vinculados a la educación artística, la docencia o la investigación sobre ansiedad escénica. Su perspectiva educativa lo distancia de las obras de autoayuda sobre ansiedad general y de los manuales destinados únicamente a practicar una disciplina artística.",
+      "texto": "Encaja con quien busca La ansiedad escénica en la educación artística: retos para la docencia y la investigación, de Paula Hernández Dionis, David Pérez-Jorge, Ana Isabel González-Herrera, y trabaja en psicología o formación docente. Con 158 páginas en tapa blanda, no encaja con quien busca novela o divulgación general sin foco educativo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Dykinson, S.l. está publicada en tapa blanda y contiene 158 páginas en castellano. Su extensión y encuadernación permiten utilizarla como material físico de consulta para preparar clases, revisar cuestiones de investigación o trabajar sobre el texto con anotaciones.",
+      "texto": "La edición en tapa blanda suma 158 páginas en idioma es, publicada el 2026-11-13 por Editorial Dykinson, S.l. El papel permite subrayar ejercicios, anotar retos de docencia y llevarlo a clase o tutorías de educación artística.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "editorial",
+        "titulo",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque clínico con 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia, de Emmanuel Isaías Sarmiento Hernández, centrado en infancia y adolescencia. Se diferencia de Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales), que aborda intervención con cuidadores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388501142",
+        "isbn-9791370384241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a2fa0f403cde3f0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "88548ce68559d1dd",
+  "origen": "meta-web"
 }

@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con el sudor de tu frente (3ra ed) (ZONA DE ENSAYOS), de Osvaldo Baigorria, está dirigido a lectores que buscan ensayo en castellano y prefieren una obra de extensión intermedia. Tiene 216 páginas y el título identifica una tercera edición. No corresponde a quienes buscan una novela de ficción o un manual práctico de instrucciones.",
+      "texto": "Para lectores de ensayo que quieran el texto de Osvaldo Baigorria en ZONA DE ENSAYOS. Con el sudor de tu frente (3ra ed) (ZONA DE ENSAYOS), de Osvaldo Baigorria, consta de 216 páginas y la editorial lo incluye en ensayo, así que no encaja con quien busque ficción o manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con el sudor de tu frente (3ra ed) (ZONA DE ENSAYOS) está disponible en tapa blanda, con 216 páginas en castellano. Este formato permite llevar el ensayo durante los desplazamientos y consultar sus páginas en papel sin utilizar un dispositivo electrónico. La edición está publicada por Interzona.",
+      "texto": "Está disponible en Tapa blanda, en edición de Interzona. Con 216 páginas, la tapa blanda resulta manejable para lectura continuada y anotaciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, ambos se inscriben en reflexión filosófica, pero Con el sudor de tu frente (3ra ed) (ZONA DE ENSAYOS) es un ensayo contemporáneo de Osvaldo Baigorria. Frente a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el formato de ensayo breve en tapa blanda y se diferencia por autor y enfoque temático.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788424939397",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d68bd38008d8c23",
-  "origen": "chatgpt-web"
+  "fuente_hash": "97061bcfc5a839bb",
+  "origen": "meta-web"
 }

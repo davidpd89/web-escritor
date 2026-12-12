@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que disfrutan de la ficción sobrenatural empleada para plantear dilemas morales y cuestiones sociales. Se distancia de la fantasía centrada en sistemas de magia, aventuras heroicas o mundos imaginarios.",
+      "texto": "Encaja con quien busca en George Saunders una novela de fantasía con humor negro sobre el más allá y la codicia corporativa, con Jill Blaine acompañando almas. No encaja con quien espera realismo estricto o manual de temas ambientales, porque la trama se mueve entre este mundo y el otro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina ficción sobrenatural, humor y crítica social alrededor de la muerte de un empresario petrolero. El conflicto enfrenta la ausencia de arrepentimiento con la posibilidad del perdón, mientras cuestiona las consecuencias humanas y ambientales de la actividad empresarial.",
+      "texto": "Vigilia (Biblioteca Formentor) propone una novela que sigue la última noche de K. J. Boone, magnate del petróleo, mientras Jill Blaine intenta darle consuelo. El libro combina elementos de fantasía con radiografía de capitalismo y progreso, abarcando vida y muerte y la cuestión del perdón en 248 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 248 páginas, la edición en tapa blanda ofrece un volumen de extensión moderada para quienes prefieren leer en papel. Kindle permite llevar la novela completa en el móvil o en un lector electrónico.",
+      "texto": "En tapa blanda, sus 248 páginas de Seix Barral permiten lectura continua con margen para anotaciones. En Kindle, el mismo texto de 248 páginas queda en el móvil para retomar la última noche del magnate sin cargar el volumen.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS) la presencia de elementos fantásticos. La novela de George Saunders orienta la ficción sobrenatural hacia cuestiones éticas y sociales desde una perspectiva adulta.",
+      "texto": "Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) comparte formato editorial de volumen recopilatorio, pero aquel repasa historia de revista y Vigilia (Biblioteca Formentor) es novela de fantasía con personajes de este mundo y del otro. Frente a A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, la diferencia es de público y género: uno es narrativa infantil de danza y el otro ficción adulta sobre codicia y perdón.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788418279614"
+        "isbn-9788402425171",
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8d16c3af532e311b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

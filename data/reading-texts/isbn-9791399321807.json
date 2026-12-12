@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hombres de frontera: Especial Gran Oeste: 0 (Colección Gran Oeste), de Joao Mottini, se dirige a lectores de cómic y novela gráfica. Sus 258 páginas ofrecen una extensión superior a la de muchos volúmenes breves, mientras que su clasificación lo aleja de las novelas convencionales escritas únicamente en prosa. El título lo identifica como el n.º 0.",
+      "texto": "Encaja con lectores interesados en las aventuras del Oeste narradas mediante viñetas. Se distingue de las novelas convencionales de temática fronteriza por utilizar la imagen como parte del relato, en lugar de depender exclusivamente de la prosa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hombres de frontera: Especial Gran Oeste: 0 (Colección Gran Oeste) se publica en tapa blanda por Laramie Ediciones. La edición contiene 258 páginas y utiliza una cubierta flexible, por lo que permite leer y conservar el volumen en papel sin recurrir a una encuadernación rígida.",
+      "texto": "La edición en tapa blanda contiene 258 páginas de narrativa gráfica en castellano. La cubierta flexible permite transportar un volumen de esta extensión sin añadir el peso de una encuadernación rígida y conservarlo junto a otros ejemplares de la Colección Gran Oeste.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito de las aventuras gráficas con 6. Corto Maltés En Siberia (B/N). La diferencia temática se encuentra en sus respectivos escenarios: Joao Mottini se sitúa en la tradición narrativa del Oeste, mientras que el volumen de Hugo Pratt y Álvaro Pons remite a una ambientación siberiana.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467944372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8abbb4ba85395046",
+  "fuente_hash": "aadaa8d3ae29611d",
   "origen": "chatgpt-web"
 }

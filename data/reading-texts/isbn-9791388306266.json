@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores interesados en conocer las vidas de escritores mediante semblanzas breves acompañadas de ilustraciones. Su planteamiento se distancia de las biografías exhaustivas dedicadas íntegramente a una sola figura literaria.",
+      "texto": "Encaja con lectores interesados en conocer las trayectorias personales de escritores mediante biografías breves acompañadas de ilustraciones. Su estructura de retratos individuales responde menos a quienes buscan una investigación extensa sobre la vida de un único autor.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Nórdica Libros reúne en un volumen las diez biografías literarias escritas por Jesús Marchamalo e ilustradas por Antonio Santos durante una década. La edición consta de 352 páginas e incorpora un prólogo de Luis Landero.",
+      "texto": "Nórdica Libros reúne en un volumen de 352 páginas las diez biografías elaboradas durante una década por Jesús Marchamalo y Antonio Santos. La edición en tapa blanda incorpora los grabados de Antonio Santos y un prólogo firmado por Luis Landero.",
       "evidencias": [
         "editorial",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda las trayectorias personales de escritores y escritoras mediante el retrato biográfico de extensión reducida. La combinación de textos y grabados ofrece una aproximación a cada figura literaria desde la escritura y la representación visual.",
+      "texto": "Retratos literarios aborda las vidas de escritores mediante semblanzas biográficas que combinan texto e imagen. Jesús Marchamalo selecciona episodios de sus trayectorias, mientras que los grabados de Antonio Santos aportan una dimensión visual a cada retrato.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las semblanzas biográficas y sus ilustraciones en un volumen de 352 páginas. El soporte impreso permite alternar la lectura de los textos con la observación de los grabados y consultar cada retrato por separado.",
+      "texto": "La tapa blanda permite consultar los textos y grabados en un volumen físico de 352 páginas. Kindle facilita llevar la recopilación completa en un dispositivo compatible y distribuir la lectura entre sesiones dedicadas a distintas figuras literarias.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -37,10 +39,10 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por las experiencias personales. Frente al planteamiento centrado en una trayectoria vital que anuncia ese título, Jesús Marchamalo reúne semblanzas de diferentes figuras literarias.",
+      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por las experiencias personales. Mientras ese título plantea su contenido alrededor de aprendizajes vitales, Retratos literarios reúne semblanzas de distintos escritores e incorpora grabados a su tratamiento biográfico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -50,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "74b4f0c87872b0a7",
+  "fuente_hash": "621bc58c166b6d39",
   "origen": "chatgpt-web"
 }

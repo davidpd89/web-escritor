@@ -1,46 +1,41 @@
 {
   "id": "isbn-9788416827855",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jugador: 86 (NUEVA FONTANA), de Fiódor Dostoyevski, se dirige a lectores que buscan este título concreto del autor en una edición en castellano. Con 192 páginas y tapa blanda, ofrece una alternativa de menor extensión que una recopilación de varias obras; no está planteado como un manual sobre la historia del juego.",
+      "texto": "Encaja con lectores adultos que desean acercarse a la narrativa de Fiódor Dostoyevski mediante un volumen de extensión moderada. Sus 192 páginas permiten abordar una obra individual del autor, frente a quienes buscan específicamente una recopilación de textos o una lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El jugador: 86 (NUEVA FONTANA) tiene una edición en tapa blanda de 192 páginas. Este formato permite llevar el volumen de Fiódor Dostoyevski durante los desplazamientos y conservarlo en papel para posteriores consultas, sin depender de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda presenta la obra en castellano a lo largo de 192 páginas. Su extensión facilita llevar el ejemplar durante los desplazamientos, mientras que el papel permite subrayar fragmentos y recuperar pasajes concretos durante una relectura.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos) es una lectura afín a El jugador: 86 (NUEVA FONTANA) por su autoría compartida: Fiódor Dostoyevski. Son obras con títulos distintos y presentaciones editoriales diferentes. Crimen y castigo destaca por sus cantos tintados, mientras que El jugador se ofrece en una edición de 192 páginas en tapa blanda.",
+      "texto": "El doble comparte autoría con este volumen y centra su argumento en las inseguridades de un funcionario solitario. El pequeño héroe ofrece otra aproximación a Fiódor Dostoyevski mediante un relato protagonizado por un niño, cuya experiencia transcurre durante una reunión en una propiedad aristocrática.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370093303"
+        "isbn-9791388472152",
+        "isbn-9791388472176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a06057f37ecd786d",
+  "fuente_hash": "d31532e6333ecbbd",
   "origen": "chatgpt-web"
 }

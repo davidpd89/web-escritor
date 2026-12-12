@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela gráfica interesados en investigaciones criminales relacionadas con sectas y desapariciones. La presencia de violencia contra menores y rituales homicidas lo aleja de quienes buscan un misterio de contenido poco perturbador.",
+      "texto": "Está dirigido a lectores de cómic criminal interesados en investigaciones relacionadas con sectas y delitos violentos. La presencia de violencia contra menores lo aleja de quienes buscan misterios ligeros o lecturas infantiles.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la investigación policial con el suspense asociado a una organización criminal de carácter sectario. La intervención de un detective privado introduce una colaboración profesional marcada por la desconfianza, mientras la posibilidad de nuevos delitos añade urgencia a la investigación.",
+      "texto": "Combina la investigación policial con elementos de suspense vinculados a una organización criminal de carácter ritual. La intervención de un detective privado introduce una perspectiva ajena a la oficina del sheriff, mientras la posibilidad de nuevos delitos añade urgencia al caso.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,24 +20,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de 184 páginas está encuadernada en cartoné sin sobrecubierta y publicada en castellano. La rigidez de las cubiertas favorece la conservación del ejemplar durante sucesivas consultas de las viñetas y su almacenamiento junto a otros volúmenes.",
+      "texto": "La edición en cartoné protege las 184 páginas del cómic durante sucesivas consultas y relecturas. Kindle permite prescindir del volumen físico, aunque una pantalla amplia facilita la apreciación de las viñetas.",
       "evidencias": [
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "idioma",
+        "edicion",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "That Texas Blood nº 01: 1 (Thriller) comparte con este volumen la autoría de Chris Condon y Jacob Phillips, además del enfoque de suspense. El título del presente libro lo identifica como el n.º 02 y su conflicto concreto se centra en la investigación de una secta homicida.",
+      "texto": "That Texas Blood nº 01: 1 (Thriller) comparte autores y orientación criminal con That Texas Blood nº 02. La diferencia concreta de este volumen reside en una investigación relacionada con una secta homicida y un ritual fallido.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788411612906"
@@ -46,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fb3593a67e1085a",
+  "fuente_hash": "c9bd787319773753",
   "origen": "chatgpt-web"
 }

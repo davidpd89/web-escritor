@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abuelas Y Abuelos (Álbumes Ilustrados castellano) está dirigido al público infantil y a quienes buscan lecturas relacionadas con la familia y la crianza. Sus 64 páginas y su identificación como álbum ilustrado lo sitúan en un tipo de libro distinto de las novelas juveniles extensas o los manuales de educación familiar.",
+      "texto": "Se dirige a niños y familias que buscan una lectura compartida sobre el afecto entre abuelos y nietos. El álbum ilustrado pone el acento en los cuidados, la transmisión de recuerdos y las enseñanzas familiares, en lugar de centrarse en una aventura o en la resolución de un misterio.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Abuelas Y Abuelos (Álbumes Ilustrados castellano) se presenta en tapa dura y reúne 64 páginas en castellano. El formato físico permite compartir la lectura y conservar el álbum entre los libros familiares, con una encuadernación rígida apropiada para manejarlo en sucesivas ocasiones.",
+      "texto": "Las 64 páginas en tapa dura permiten alternar la lectura compartida con la observación de las ilustraciones. La cubierta rígida favorece la conservación del álbum cuando se utiliza con frecuencia en familia o se guarda como recuerdo de un regalo entre generaciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abuelas Y Abuelos (Álbumes Ilustrados castellano) comparte el ámbito familiar y el formato de álbum ilustrado con Bienvenido, bebé: Un libro muy tierno para dar la bienvenida a un nuevo bebé y celebrar el amor que lo rodea: 15 (Álbumes ilustrados). El libro de Helene Delforge se centra en los abuelos, mientras que el de Jane Chapman aborda la llegada de un bebé. Ambos tratan vínculos familiares desde perspectivas generacionales diferentes.",
+      "texto": "Comparte con Bienvenido, bebé: Un libro muy tierno para dar la bienvenida a un nuevo bebé y celebrar el amor que lo rodea: 15 (Álbumes ilustrados) el tratamiento del afecto familiar mediante el álbum ilustrado. La diferencia está en el vínculo que explora cada obra: la llegada de un bebé frente a la relación entre los abuelos y sus nietos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387948160"
@@ -38,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ee9174f0c8ba5dd",
+  "fuente_hash": "33f866311df50290",
   "origen": "chatgpt-web"
 }

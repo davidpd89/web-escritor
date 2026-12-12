@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Halloween: Origen, mitología y evolución de la fiesta de difuntos está orientado a lectores interesados en la historia de las celebraciones y sus tradiciones. Su enfoque histórico y mitológico se diferencia de una novela de terror o de una recopilación de relatos sobrenaturales.",
+      "texto": "Se dirige a lectores interesados en comprender el origen de las celebraciones relacionadas con los difuntos y su transformación a lo largo del tiempo. Su perspectiva histórica y mitológica responde a una curiosidad cultural distinta de la que satisface una novela de terror o un manual de decoración festiva.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de Halloween: Origen, mitología y evolución de la fiesta de difuntos se presenta en tapa dura, con 185 páginas. La encuadernación rígida favorece su conservación en una biblioteca doméstica y su presentación como regalo; la extensión permite manejarlo como un volumen independiente de consulta histórica.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar sus 185 páginas en castellano. Es un formato que favorece las consultas periódicas sobre el origen de la festividad y la conservación del ejemplar en una biblioteca dedicada a las tradiciones culturales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El interés por conocer el pasado aproxima esta obra a 100 fotografías que remueven la conciencia. La diferencia reside en el objeto de estudio: Sra Ruth Edna Kelley aborda la evolución de una festividad y su mitología, mientras que el otro volumen recurre a imágenes de la historia contemporánea.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d461abb65fd1d949",
+  "fuente_hash": "fa02dc37afe48a9a",
   "origen": "chatgpt-web"
 }

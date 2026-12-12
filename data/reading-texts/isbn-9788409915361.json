@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788409915361",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a adultos interesados en la atención al paciente y la comunicación durante la primera visita dental. Su planteamiento profesional encaja con quienes buscan procedimientos de observación y explicación, pero no con lectores que prefieren una introducción general a la odontología.",
+      "texto": "Se dirige a profesionales del ámbito dental interesados en mejorar la comunicación y el acompañamiento durante la primera visita. Su planteamiento aborda la observación, el diálogo y el aprendizaje en ese contexto profesional, en lugar de centrarse exclusivamente en los procedimientos clínicos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 308 páginas en un volumen físico que permite consultar y señalar apartados durante el trabajo o el estudio. La edición Kindle ofrece el mismo título en formato digital, una alternativa para llevar la lectura en el móvil o utilizarla sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda reúne 308 páginas y permite incorporar anotaciones durante la formación o la consulta profesional. Kindle facilita el acceso al contenido desde dispositivos electrónicos y la búsqueda de términos concretos cuando se necesita revisar algún aspecto relacionado con la primera visita dental.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital la orientación hacia el aprendizaje profesional. David González Zamora concentra su propuesta en la interacción durante la primera visita dental, mientras que María José Rivas aborda las competencias vinculadas a la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c5e74225ff73e48",
+  "fuente_hash": "f7985e4363f4cab0",
   "origen": "chatgpt-web"
 }

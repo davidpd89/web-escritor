@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rostros del Vino de Chiclana: Fotografías de Juan Antonio Guerrero se dirige a lectores interesados en la fotografía, el arte y su relación con el vino de Chiclana. La obra de Juan Antonio Guerrero Escobar se sitúa en el ámbito visual, por lo que encaja menos con quien busca una novela de ficción o una narración centrada en una trama.",
+      "texto": "Encaja con quien busca arte y diseño en torno al vino de Chiclana y el trabajo fotográfico. Rostros del Vino de Chiclana: Fotografías de Juan Antonio Guerrero, de Juan Antonio Guerrero Escobar, tiene 72 páginas y está en tapa blanda; quien busque novela o poesía no encaja con este enfoque.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rostros del Vino de Chiclana: Fotografías de Juan Antonio Guerrero está disponible en tapa blanda, con 72 páginas en castellano. Esta edición de Editorial Palitroque0 permite consultar el volumen físico y volver a sus contenidos fotográficos sin depender de una pantalla.",
+      "texto": "Está disponible en Tapa blanda, con 72 páginas que se hojean como álbum breve. Es la edición de Editorial Palitroque0 del 2026-11-16, cómoda para mostrar fotografías y llevar a catas o visitas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, ambos son libros centrados en fotografía, pero Rostros del Vino de Chiclana se centra en rostros vinculados al vino de Chiclana según su título. Respecto a 100 historias breves sobre diseño, de Cristóbal Páez, comparten la inclusión en arte y diseño, aunque uno es fotográfico y el otro es de relatos sobre diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c29d4c6ae3fa58e3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "800d9b7823068707",
+  "origen": "meta-web"
 }

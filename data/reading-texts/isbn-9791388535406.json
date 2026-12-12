@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791388535406",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual práctico de programación Ladder. Subtítulo: Control combinacional, secuencial y analógico con problemas resueltos. está dirigido a lectores adultos que estudian programación de sistemas de control y automatización. Su contenido técnico y sus ejercicios lo alejan de quienes buscan una introducción divulgativa a la tecnología.",
+      "texto": "Para quien necesita Manuales y formación sobre programación Ladder y trabaja con control combinacional, secuencial y analógico. Manual práctico de programación Ladder. Subtítulo: Control combinacional, secuencial y analógico con problemas resueltos., de María Desamparados Hernáiz Pérez, con 128 páginas, no encaja con quien busca ficción o ensayo generalista.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 128 páginas y permite trabajar con el manual junto a apuntes o ejercicios de programación. El formato físico resulta útil para consultar los problemas resueltos mientras se desarrollan actividades de control y automatización.",
+      "texto": "Solo aparece Tapa blanda. Con 128 páginas, la tapa blanda de Palmito Books, S.l. resulta práctica para tener al lado del ordenador y consultar los problemas resueltos.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial, también de María Desamparados Hernáiz Pérez, comparte el trabajo con problemas de automatización. La diferencia está en la herramienta principal: aquel título se centra en GRAFCET y la seguridad, mientras que el manual de programación Ladder aborda controles combinacionales, secuenciales y analógicos.",
+      "texto": "Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial y Guia para la elaboración de la documentación técnica de un sistema automatizado son del mismo autor, María Desamparados Hernáiz Pérez. El primero cambia Ladder por GRAFCET, el segundo pasa de programación a documentación técnica, manteniendo el enfoque de formación industrial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388608025"
+        "isbn-9791388608025",
+        "isbn-9791388535031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b397c12261bfaec4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fd5e86ed0c8b5f67",
+  "origen": "meta-web"
 }

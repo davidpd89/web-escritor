@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personas sobresalientes en los programas de cine (Otium) se orienta a quienes buscan un ensayo relacionado con el cine y sus protagonistas. Por su clasificación en arte y diseño, también puede interesar a lectores que estudian las manifestaciones culturales. No responde a la búsqueda de una novela cinematográfica ni de un manual técnico de producción audiovisual.",
+      "texto": "Encaja con quien investiga cine desde el ensayo y el arte y diseño, con interés por economía, de la mano de Carlos R. Vide. No encaja con quien busca romance o fantasía, porque el libro se encuadra en ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato de Personas sobresalientes en los programas de cine (Otium), una obra de 124 páginas publicada por Editorial Reus S.a. Su extensión permite llevarla en el bolso o la mochila y consultar apartados durante desplazamientos. El volumen está escrito en castellano y conserva las ventajas de una edición física para subrayar o anotar referencias.",
+      "texto": "Personas sobresalientes en los programas de cine (Otium), de Carlos R. Vide, circula en Tapa blanda y consta de 124 páginas. Ese formato y extensión facilitan la consulta y el subrayado sin peso extra.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cine-máquinas de guerra y Personas sobresalientes en los programas de cine (Otium) comparten el interés por el cine, pero el primero se centra en máquinas de guerra y el segundo en programas de cine y personas sobresalientes. Con La pantalla erógena coincide en el enfoque de ensayo sobre imagen, con distinta autoría y recorte.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789566426349",
+        "isbn-9789566426400"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8285dad3926c7d8e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1d1cee50e9f86f7c",
+  "origen": "meta-web"
 }

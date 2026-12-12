@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788413393025",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Robert Barron se dirige a lectores interesados en la persecución de los cristianos en la actualidad, desde una perspectiva histórica y ensayística. Sus 118 páginas abordan una cuestión religiosa contemporánea, por lo que se aleja de quienes buscan ficción juvenil o relatos de aventuras.",
+      "texto": "¿Qué nos exigen sus muertes?: La persecución de los cristianos en nuestros días: 174, de Robert Barron, encaja con quien busca un ensayo de 118 páginas sobre persecución religiosa actual. No encaja con quien espera una novela juvenil de ficción, porque trata un hecho real y no una trama inventada.",
       "evidencias": [
-        "autores",
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Encuentro reúne las 118 páginas de la obra de Robert Barron en un volumen físico, apropiado para consultar y releer pasajes. La versión Kindle permite llevar el texto en formato digital y leerlo desde dispositivos compatibles sin transportar el ejemplar impreso.",
+      "texto": "¿Qué nos exigen sus muertes?: La persecución de los cristianos en nuestros días: 174, de Robert Barron, está en Tapa blanda y en Kindle. La edición en Tapa blanda, de 118 páginas, permite subrayar y prestar, mientras que Kindle lleva el texto en el móvil para búsquedas rápidas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En comparación con Asalto evangélico. Una religión al servicio del poder: 6 (A fondo), de Alejandro Pérez Polo, ¿Qué nos exigen sus muertes? aborda también religión y poder pero desde la persecución de cristianos hoy. Frente a Colón y la divina providencia (Ocultura), de Ruggero Marino, comparte la mirada religiosa, pero uno mira al pasado histórico y el otro a la actualidad recogida en 118 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788446059202",
+        "isbn-9791387667887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "675c1e6f989bce8b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bbaffb1dde27440b",
+  "origen": "meta-web"
 }

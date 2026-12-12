@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack ¡Va-va-vampiro en los baños! vol. 4 y 5, de Hiromasa Okujima, se dirige a lectores de cómic y novela gráfica que buscan reunir los volúmenes indicados en el título. El propio título identifica los volúmenes 4 y 5, por lo que resulta menos adecuado para quien quiera empezar una colección desde su primera entrega.",
+      "texto": "Pack ¡Va-va-vampiro en los baños! vol. 4 y 5 encaja con lectores de cómic y novela gráfica que siguen la serie de Hiromasa Okujima y quieren dos entregas juntas, reúne 400 páginas en un solo tomo y no encaja con quien evita recopilatorios de vampiros en tono cómico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack ¡Va-va-vampiro en los baños! vol. 4 y 5 está disponible en tapa blanda, con una extensión total de 400 páginas. Esta edición en castellano de Tomodomo reúne los volúmenes identificados en el título en una compra conjunta, dirigida a quienes prefieren conservar sus cómics en papel.",
+      "texto": "Pack ¡Va-va-vampiro en los baños! vol. 4 y 5 está disponible en Tapa blanda en la edición de Tomodomo y consta de 400 páginas, ese formato permite llevar los dos volúmenes juntos y con esa extensión ocupa menos que dos tomos sueltos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), Pack ¡Va-va-vampiro en los baños! vol. 4 y 5 comparte tono de humor sobrenatural pero concentra dos volúmenes en un pack. Comparado con Babs nº 01: 1 (Humor), el título de Hiromasa Okujima sigue la continuidad de su propia serie y no una historia independiente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399305517",
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cff87be423d599ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d4274e70b20eaf2c",
+  "origen": "meta-web"
 }

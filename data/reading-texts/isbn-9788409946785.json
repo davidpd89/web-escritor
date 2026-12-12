@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Kronos, de Rafael Godecasa, encaja con lectores que buscan ciencia ficción en una extensión contenida. Con 142 páginas, se aleja de las novelas especialmente largas y de las lecturas centradas en el ensayo o la divulgación científica.",
+      "texto": "Encaja con quien busque ciencia ficción breve en castellano, con Kronos de Rafael Godecasa en 142 páginas editadas por Rafael Godecasa. No encaja con quien evite la ciencia ficción en tapa blanda o prefiera ensayo y filosofía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kronos puede leerse en tapa blanda o en Kindle, según se prefiera un ejemplar físico o la lectura digital. La edición de 142 páginas en papel resulta manejable para transportarla, mientras que Kindle permite llevar el libro en un lector electrónico o en el móvil.",
+      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de 142 páginas sirve para préstamo y estantería; Kindle permite llevar Kronos de Rafael Godecasa en el móvil y ajustar tipografía.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984 (Austral Mínima), de George Orwell, Kronos de Rafael Godecasa comparte la ciencia ficción distópica pero con autoría actual y extensión de 142 páginas. Con 1984 (edición especial limitada con cantos tintados), de George Orwell, coincide en el género, pero Kronos ofrece una edición reciente en tapa blanda y Kindle.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "428be8bdf5a19838",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f4a0897495b70eab",
+  "origen": "meta-web"
 }

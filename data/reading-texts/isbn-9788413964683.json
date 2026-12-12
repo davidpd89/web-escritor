@@ -1,28 +1,28 @@
 {
   "id": "isbn-9788413964683",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la arquitectura, la historia constructiva y el desarrollo de su estudio como disciplina. Su orientación histórica e institucional encaja menos con quienes buscan instrucciones prácticas para realizar reformas domésticas o proyectos de decoración.",
+      "texto": "Está dirigido a lectores interesados en la historia de la construcción y su desarrollo como campo de estudio. Por su orientación especializada y sus 666 páginas, encaja menos con quienes buscan una introducción breve a la arquitectura.",
       "evidencias": [
         "titulo",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El asunto central es la formación de la historia de la construcción como disciplina y su posterior consolidación. La obra adopta el marco de un homenaje académico al profesor Santiago Huerta, con la participación de varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura histórica sobre la formación y el desarrollo de la construcción como campo de estudio. El volumen incorpora una dimensión académica e institucional al plantearse como homenaje al profesor Santiago Huerta.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 666 páginas, una extensión que favorece su uso como volumen de consulta en una mesa de estudio. El soporte impreso permite incorporar anotaciones y marcadores para recuperar pasajes relacionados con la evolución histórica de la disciplina constructiva.",
+      "texto": "La edición en tapa blanda contiene 666 páginas, una extensión que favorece la lectura por sesiones y la consulta en escritorio. El formato físico permite señalar pasajes y conservar el volumen como material de consulta especializada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -31,18 +31,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958 el interés por el estudio histórico de una disciplina. La obra de Juan Antonio Prieto aborda la producción musical de un periodo concreto, mientras que este volumen examina el origen y la consolidación de la construcción como campo de estudio.",
+      "texto": "Comparte con ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA) el interés histórico por la arquitectura y la construcción. Mientras ese título se concentra en las relaciones internacionales de una revista concreta, este volumen estudia la evolución de una disciplina.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399183030"
+        "isbn-9791387634728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a4314bc9aca0ebb",
+  "fuente_hash": "a09a31aa9047e7f5",
   "origen": "chatgpt-web"
 }

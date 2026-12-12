@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leira, de Juan José Berenguer, pertenece a la fantasía y se orienta a quienes buscan lecturas de ese género. Con 143 páginas, ofrece una extensión relativamente breve; no responde a la búsqueda de una novela realista ni a la de un volumen de fantasía de muchas cientos de páginas.",
+      "texto": "Encaja con quien busca fantasía breve en castellano firmada por Juan José Berenguer. No encaja con quien quiere saga extensa o ensayo, porque Leira es una obra de 143 páginas incluida por su editorial en fantasía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Leira se presenta en tapa blanda, con 143 páginas en castellano. La edición de Juan José Berenguer permite leerla y conservarla en papel, con una cubierta flexible y una extensión que facilita llevar el volumen en una bolsa o mochila.",
+      "texto": "Solo en Tapa blanda, con 143 páginas que caben en mochila y se leen en un par de tardes. Es la edición de Juan José Berenguer para lectura directa, sin versión Kindle ni audiolibro listados.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "formato_edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) de Sergio Sánchez Morán, que es entrega numerada de escuela mágica, Leira se presenta como título único de fantasía. Con A bailar 6: Coppélia y el brujo de María Menéndez-Ponte comparte la raíz de fantasía, pero con danza como eje en lugar de mundo propio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410558595",
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a60da82137551cf9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ec5a57eb5ab123ce",
+  "origen": "meta-web"
 }

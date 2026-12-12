@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía en castellano y en la escritura de autoras de distintas épocas. Su carácter colectivo se aleja de lo que busca quien prefiere conocer exclusivamente la producción poética de una escritora.",
+      "texto": "Quien busca una antología de poesía escrita por mujeres hispanohablantes reunida en un volumen breve. No encaja con quien quiere novela, biografía extensa o la obra completa de una sola autora.",
       "evidencias": [
         "titulo",
-        "autores",
-        "idioma",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura poética que abarca varios siglos de creación literaria femenina en lengua española. Entre las autoras reunidas figuran Alfonsina Storni, Sor Juana Inés de la Cruz y Rosalía de Castro, lo que permite alternar entre distintas voces.",
+      "texto": "Tú me quieres alba: POESÍA DE MUJERES HISPANOHABLANTES (SXVI – SXX) propone una lectura antológica, con poemas reunidos de Alfonsina Storni, Sor Juana Inés de la Cruz, Delmira Agustini, Dolores Guerrero y otras autoras. Son 156 páginas que recorren varios siglos en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 156 páginas en tapa blanda permiten llevar el volumen durante desplazamientos y dedicar momentos breves a la lectura. El soporte impreso también facilita marcar poemas y volver a ellos en posteriores consultas.",
+      "texto": "Tú me quieres alba: POESÍA DE MUJERES HISPANOHABLANTES (SXVI – SXX) está en tapa blanda y en Kindle, con 156 páginas de Independently Published. La tapa blanda de Varios autores funciona para regalo y para lectura marcada; el Kindle permite llevar entera la antología de 156 páginas en el móvil y localizar versos y autoras.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antes de los dieciocho. Antología de cuentos (Contemporánea) comparte con este volumen el carácter colectivo de su autoría. La diferencia está en la forma literaria: aquella obra reúne cuentos, mientras que esta se centra en la poesía escrita por mujeres.",
+      "texto": "Al lado de El libro de los Fandanguillos (OTRAS COLECCIONES), ambos son recopilaciones de Varios autores en tapa blanda, uno centrado en poesía de mujeres hispanohablantes y otro en fandanguillos. Con Antes de los dieciocho. Antología de cuentos (Contemporánea) coincide en formato antológico, cambiando el género de poesía a cuento y el criterio de selección.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791399042245",
         "isbn-9788408309819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "122b7e1e82313fa9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c6fc19492df7bb9a",
+  "origen": "meta-web"
 }

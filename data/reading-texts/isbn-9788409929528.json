@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788409929528",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "EL SENDERO DEL MONJE SABIO: Historias zen para encontrar la paz en un mundo que no se detiene, de J.a. M.v., se dirige a lectores interesados en relatos zen y espiritualidad. Su planteamiento centrado en la búsqueda de paz lo diferencia de los libros orientados a la acción, la intriga o el aprendizaje de técnicas profesionales.",
+      "texto": "Encaja con quien lee en castellano relatos de tradición zen para la vida cotidiana. EL SENDERO DEL MONJE SABIO: Historias zen para encontrar la paz en un mundo que no se detiene, de J.a. M.v., con 326 páginas, no es para quien busca ficción de misterio o manual académico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "EL SENDERO DEL MONJE SABIO: Historias zen para encontrar la paz en un mundo que no se detiene ofrece tres opciones: tapa dura, tapa blanda y Kindle. Las 326 páginas pueden conservarse en una edición física, con tapa dura para mayor protección o tapa blanda para un manejo más ligero, mientras que Kindle permite leerlas en formato digital.",
+      "texto": "En tapa dura, sus 326 páginas resisten la relectura frecuente; en tapa blanda pesa menos para llevar. En Kindle, EL SENDERO DEL MONJE SABIO: Historias zen para encontrar la paz en un mundo que no se detiene se lleva entero en el móvil para lecturas cortas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, de Thupten Jinpa, comparte con EL SENDERO DEL MONJE SABIO: Historias zen para encontrar la paz en un mundo que no se detiene la raíz budista, y se diferencia por centrarse en compasión. Auténtico: El Viaje Hacia Tu Verdadero Ser, de Yoelvin Andres Molina, coincide en desarrollo personal y búsqueda interior, pero no es de tradición zen.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073864572",
+        "isbn-9781735229089"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bf2d6c3cc48ac3f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "57e08d56ee43f768",
+  "origen": "meta-web"
 }

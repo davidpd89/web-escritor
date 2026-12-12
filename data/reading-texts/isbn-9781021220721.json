@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia militar europea y los conflictos de la época de Alejandro Farnese. Sus 596 páginas se ajustan menos a quienes buscan una aproximación introductoria y breve a estos acontecimientos.",
+      "texto": "Guerras De Flandes Y Francia En Tiempo De Alejandro Farnese ...: Ahora Por Primera Vez Dadas Á Luz Por El Marqués De La Fuensanta Del Valle Y D. José Sancho Rayon ...... se dirige a lectores interesados en historia militar y conflictos históricos. Sus 596 páginas corresponden a una obra histórica extensa, alejada de la ficción bélica y de los relatos de aventuras.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,11 +13,22 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El contenido se centra en los enfrentamientos militares de Flandes y Francia durante la época de Alejandro Farnese. La obra aborda estos acontecimientos desde la perspectiva histórica de un autor identificado como capitán.",
+      "texto": "La obra se ocupa de las guerras de Flandes y Francia durante el tiempo de Alejandro Farnese. El título presenta un estudio histórico centrado en los conflictos de ese periodo y atribuye la autoría a Alonso Vazquez (Capitan).",
       "evidencias": [
         "titulo",
         "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), que estudia la actividad diplomática en otro contexto histórico. Ambos títulos abordan asuntos de la historia europea, pero Guerras De Flandes Y Francia En Tiempo De Alejandro Farnese ...: Ahora Por Primera Vez Dadas Á Luz Por El Marqués De La Fuensanta Del Valle Y D. José Sancho Rayon ...... se centra en los conflictos militares.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     },
     {
@@ -28,21 +39,12 @@
         "numero_paginas",
         "idioma"
       ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el pasado con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1. Mientras ese título aborda mitos históricos mexicanos, la obra de Alonso Vazquez (Capitan) se concentra en conflictos militares europeos.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
-      ],
-      "enlaces": [
-        "isbn-9786073848442"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "que_formato_elegir: repite otro bloque",
+    "faltan módulos: que_formato_elegir"
+  ],
   "version": 3,
   "fuente_hash": "492916ecfee950e9",
   "origen": "chatgpt-web"

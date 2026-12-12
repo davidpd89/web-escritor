@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de narrativa contemporánea que buscan una obra de extensión contenida. Sus 174 páginas encajan con quienes prefieren alternar distintos títulos literarios, antes que dedicar sus sesiones de lectura a obras de varios centenares de páginas.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano de Martín Lombardo. La grieta en el muro: 1 (Narrativa) tiene 174 páginas y el título lo identifica como el n.º 1; no encaja con quien no quiere iniciar una serie.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 174 páginas de esta edición en castellano permiten llevar el libro durante los desplazamientos habituales. La encuadernación flexible también facilita su manejo durante sesiones de lectura fuera de casa.",
+      "texto": "Solo está disponible en tapa blanda, con 174 páginas manejables para leer y transportar. La edición de Sr. Scott Libros en tapa blanda facilita el subrayado y el préstamo sin necesidad de dispositivo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La grieta en el muro: 1 (Narrativa) comparte el ámbito de la narrativa contemporánea con (A)típicas y (In) esperado (Colección Titania NOVELA). La diferencia comprobable entre el primero y (A)típicas reside en la autoría: Martín Lombardo firma su obra individualmente, mientras que Laura Távora de la Riva y Paula Domínguez Domínguez comparten la firma del otro título.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez: (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez., que firma a dos autoras, La grieta en el muro: 1 (Narrativa) es de un solo autor, Martín Lombardo. Con 25 últimos veranos (Memorias), de Stephan Schäfer: 25 últimos veranos (Memorias), de Stephan Schäfer. comparte la extensión breve, pero este último se presenta como memorias y aquel como narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4323de0b85bc5fd8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

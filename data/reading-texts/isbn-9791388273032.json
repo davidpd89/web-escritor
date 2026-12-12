@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novelas policiales que disfrutan de investigaciones criminales vinculadas al pasado personal del detective. Se distancia del misterio ligero por la gravedad del delito investigado y el peligro que supone esclarecerlo.",
+      "texto": "Encaja con quien sigue thrillers de detective con casos familiares y regreso a la ciudad natal para investigar un crimen. No encaja con quien busca fantasía o romance, porque la trama se centra en perseguir a un asesino de corazón frío y en el pasado del protagonista.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un thriller policial en el que la investigación criminal tiene consecuencias personales para el protagonista. El parentesco entre Alex Cross y el acusado introduce un conflicto entre los vínculos familiares, la búsqueda de respuestas y la responsabilidad profesional del detective.",
+      "texto": "Propone un misterio con el detective Alex Cross, que vuelve a Starksville tras más de treinta años en Washington para investigar el caso de su primo. Cada paso lo acerca a un asesino y a la verdad sobre su pasado, con el afán de justicia como motor.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Duomo Ediciones en tapa blanda reúne 496 páginas dentro de su línea de bolsillo. Combina una extensión propia de una novela larga con una cubierta flexible que facilita llevar el ejemplar durante desplazamientos y repartir la lectura entre distintas sesiones.",
+      "texto": "En tapa blanda, sus 496 páginas pesan poco y se llevan bien para leer seguido y prestar. En Kindle, Vias cruzadas (DUOMO BOLSILLO) cabe entero en el móvil y deja buscar nombres y pistas sin cargar el bolso.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hora de la araña (Duomo bolsillo) comparte autoría con esta novela y también parte de un delito grave. James Patterson aborda allí el secuestro de la hija de una actriz, mientras que en esta obra la investigación gira alrededor de una acusación criminal que afecta directamente a la familia del detective.",
+      "texto": "Frente a La hora de la araña (Duomo bolsillo), también de James Patterson, Vias cruzadas (DUOMO BOLSILLO) mantiene al mismo detective, pero con un caso vinculado a su primo y a su ciudad natal. Con Los juegos más peligrosos (HARPERCOLLINS), de MrBeast, James Patterson comparte autoría, aunque el foco y el tipo de caso son distintos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388273001"
+        "isbn-9791388273001",
+        "isbn-9788410646230",
+        "isbn-9788410648104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1daa979a46c61e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "73e884009c1cf466",
+  "origen": "meta-web"
 }

@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ephemeris Insani está dirigido a lectores de poesía, más que a quienes buscan una novela de desarrollo narrativo continuo. Daniel Jimena González firma esta publicación de 158 páginas en castellano. Su clasificación poética permite distinguirla de los libros centrados en una trama de aventuras o romance.",
+      "texto": "Ephemeris Insani encaja con lectores interesados en la poesía escrita en castellano. Sus 158 páginas ofrecen una extensión intermedia para quienes buscan acercarse a la obra poética de Daniel Jimena González, en lugar de una novela o un libro de carácter práctico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ephemeris Insani cuenta con una edición en tapa blanda de 158 páginas. El volumen en castellano, publicado por Daniel Jimena González, permite leer y consultar los textos poéticos en papel, así como regresar a páginas concretas durante la lectura.",
+      "texto": "Ephemeris Insani cuenta con una edición en tapa blanda de 158 páginas. El soporte impreso permite marcar fragmentos, realizar anotaciones personales y regresar a composiciones concretas sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ephemeris Insani comparte el género poético con 100 poemas para matar el tiempo, de Manuel Vivanco, cuyo título anuncia una cantidad concreta de composiciones. También se diferencia por su autoría individual de 12 sones para 12 poetas, firmado por Anthony Geist y Paco Díez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d0d8b651802ff9c",
+  "fuente_hash": "0860826dc890f0f4",
   "origen": "chatgpt-web"
 }

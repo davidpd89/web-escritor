@@ -4,45 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela negra interesados en la historia reciente de España y en los conflictos personales de los investigadores. Se distancia del misterio centrado exclusivamente en resolver un delito, pues concede espacio a la incertidumbre política y a los problemas familiares.",
+      "texto": "Va para quien quiere novela negra ambientada en los primeros años 80 en España, con inspector y contexto de terrorismo, golpismo y Movida. No encaja si busca romance ligero o fantasía sin referencia histórica.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Trilogía de los 80 combina ficción policial, reconstrucción histórica e introspección personal. Las investigaciones de Luis Mainar permiten abordar las tensiones sociales y políticas de una época marcada por la violencia y la consolidación de la democracia.",
+      "texto": "Reúne tres novelas con el mismo inspector, Luis Mainar, en los primeros ochenta en España. Combina investigación policial con contexto de terrorismo, 23F y Movida, y la editorial la incluye en narrativa contemporánea dentro de Pregunta Ediciones.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra en un volumen de 610 páginas las tres novelas protagonizadas por Luis Mainar. Esta presentación permite seguir las distintas investigaciones sin adquirir cada obra por separado y conservar la trilogía completa en un único ejemplar.",
+      "texto": "Solo en tapa blanda, las 610 páginas de Trilogía de los 80 piden un tomo resistente para lectura prolongada y relectura. Como volumen único de Pregunta Ediciones, reúne las tres novelas sin necesidad de dispositivo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Trilogía de los 80 comparte con 25 días hasta Navidad su pertenencia a la narrativa de suspense. La diferencia está en el planteamiento: una trilogía de investigaciones policiales con trasfondo histórico frente a un thriller vinculado al calendario de adviento.",
+      "texto": "Frente a Una nube de periodistas, también de Miguel Mena, que se centra en periodismo, esta Trilogía de los 80 de Miguel Mena sigue a un inspector de policía en los primeros ochenta. Con (In) esperado (Colección Titania NOVELA), que propone romance contemporáneo, comparte sello de novela, pero aquí el eje es la investigación y el contexto histórico de ETA y 23F.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9791388386008",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9dd96822b94748c3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

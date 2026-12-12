@@ -4,53 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de cómic de terror interesados en recopilaciones de historias macabras y en obras realizadas por distintos autores. No está orientado a quienes buscan una única novela de desarrollo continuo ni a lectores que prefieren evitar contenidos inquietantes.",
+      "texto": "Encaja con lectores que buscan Terror en formato de Cómic y novela gráfica y siguen la serie Creepy nº 11/29 de Varios autores. No encaja con quien evita las antologías de relatos macabros con varios autores y dibujantes distintos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
         "titulo",
-        "autores"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Creepy nº 11/29 reúne material de una serie vinculada a la Editorial Warren, con participación de varios creadores del cómic de terror. Su enfoque es antológico y macabro, con una selección de trabajos que permite recorrer distintas aportaciones dentro de una misma publicación.",
+      "texto": "Propone una recopilación de historietas de terror de la Editorial Warren, con talentos como Richard Corben, Esteban Maroto y Doug Moench hurgando en lo macabro. Creepy nº 11/29 funciona como entrega suelta dentro de una colección larga de Planeta Cómic.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece 256 páginas en cartoné, una presentación física para conservar esta entrega junto a otros volúmenes de la colección. Kindle permite acceder a la edición digital y leerla sin llevar el ejemplar impreso, aunque la experiencia visual dependerá del dispositivo utilizado.",
+      "texto": "En Tapa dura, sus 256 páginas en cartoné aguantan mejor la relectura y la conservación de las páginas ilustradas. En Kindle se lleva entero en el móvil para consulta rápida.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 25/29 pertenece a la misma serie que Creepy nº 11/29 y mantiene una orientación hacia el terror. Eerie nº 10/27 (Terror) ofrece otra referencia del género con autoría colectiva, pero corresponde a una colección distinta; la elección depende de qué serie se quiera seguir.",
+      "texto": "Frente a Creepy nº 09/29: 9 (Terror), comparte sello, autoría colectiva de Varios autores y planteamiento de recopilación de la misma cabecera. Frente a Creepy nº 23/29 (Terror), mantiene el género y el formato de antología, pero cambia los contenidos concretos de este volumen.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788411406277",
-        "isbn-9788411406413"
+        "isbn-9788411406116",
+        "isbn-9788411406253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "928ffc0ef4a6cbea",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

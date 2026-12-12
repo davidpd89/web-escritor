@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo personal es político: 16 (NARRATIVA) se dirige a lectores interesados en la relación entre las experiencias personales y las cuestiones políticas, desde una perspectiva vinculada al ensayo y la historia. Encaja menos con quienes buscan una obra centrada en procedimientos administrativos o un manual práctico de participación política.",
+      "texto": "Encaja con quien busca en castellano Lo personal es político: 16 (NARRATIVA), de Carol Hanisch, situado en Ensayo y Política y actualidad. No encaja con quien busca una novela larga o una crónica histórica extensa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo personal es político: 16 (NARRATIVA) cuenta con una edición en tapa blanda de 130 páginas, publicada en castellano por Sabina Editorial S.l. Su extensión permite abordar el volumen en pocas sesiones y conservarlo en papel para consultar o releer determinados pasajes.",
+      "texto": "Solo aparece en tapa blanda, 130 páginas, edición de Sabina Editorial S.l. de Lo personal es político: 16 (NARRATIVA), de Carol Hanisch. Ese volumen fino en castellano cabe en bolso, se subraya cómodo y se presta bien para lectura de ensayo entre trayectos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
         "idioma",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 99 fraudes: Así nos engañan, de Rubén Sánchez, que expone fraudes actuales, Lo personal es político: 16 (NARRATIVA) aborda la relación entre lo personal y lo político desde ensayo con 130 páginas. Con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, comparte la mirada sobre el presente, pero uno es conversación coral y el otro es un texto breve de una sola autora en tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788419132697",
+        "isbn-9788409929818"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "052c68a0cc988172",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f9763e07c54f859b",
+  "origen": "meta-web"
 }

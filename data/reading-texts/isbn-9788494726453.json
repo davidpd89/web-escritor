@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El regreso de Hermes se dirige a lectores interesados en libros del ámbito del bienestar y la salud. Sus 304 páginas permiten dedicarle una lectura prolongada; encaja menos con quien busque una obra breve o una novela de aventuras.",
+      "texto": "Para quien busca ensayo sobre imaginario hermético y espiritualidad y lee a Andrés Zuzunaga. No encaja con quien busca salud en sentido clínico, aunque la editorial lo sitúe cerca, porque el libro se presenta como El regreso de Hermes con 304 páginas de reflexión.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El regreso de Hermes está disponible en tapa blanda, con 304 páginas en castellano. Esta edición de Cosmograma Ediciones permite consultar el contenido en papel y transportarlo sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "Solo existe en tapa blanda. Sus 304 páginas permiten lectura con marcas y notas al margen. La edición es de Cosmograma Ediciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, que recorre la alquimia como ciencia secreta, El regreso de Hermes, de Andrés Zuzunaga, retoma la figura de Hermes desde otro ángulo. Con Al servicio de la dignidad humana: Claves de lectura de 'Magnifica humanitas': 508 (El Pozo de Siquén) comparte la preocupación por lecturas de fondo, pero uno mira a tradición hermética y el otro a humanitas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429333343",
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92390d4de0fd084c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "400fc25bb92e610c",
+  "origen": "meta-web"
 }

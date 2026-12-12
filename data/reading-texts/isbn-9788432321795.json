@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias de amor: 1 (Biblioteca clásica siglo XXI), de Julia Kristeva, se dirige a lectores interesados en el ensayo y la psicología, especialmente en el amor como materia de reflexión. Sus 352 páginas plantean una lectura de no ficción con espacio para desarrollar el tema. No corresponde a quien busca una novela romántica o una historia de ficción centrada en una pareja.",
+      "texto": "Está orientado a lectores interesados en examinar el amor desde la psicología y la reflexión filosófica. Pese a lo que podría sugerir su título, pertenece al ensayo y responde a intereses distintos de los de una novela romántica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para Historias de amor: 1 (Biblioteca clásica siglo XXI). El ejemplar reúne 352 páginas, una extensión que permite subrayar conceptos y consultar pasajes durante el estudio del ensayo psicológico de Julia Kristeva. Esta presentación física facilita conservar anotaciones y retomar apartados concretos sin depender de un dispositivo electrónico.",
+      "texto": "Sus 352 páginas en tapa blanda permiten trabajar con el texto mediante anotaciones y marcas de lectura. La edición física resulta funcional para quienes acostumbran a regresar a determinados pasajes de un ensayo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene en común con Al comienzo era el amor: Psicoanálisis y fe (Biblioteca de Psicoanálisis) la autoría de Julia Kristeva y el interés por el amor. El segundo título delimita expresamente su enfoque hacia la relación entre el psicoanálisis y la fe.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "categorias",
-        "autores"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454462"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92f28af3f766df4b",
+  "fuente_hash": "ef5d280ba8ea82d5",
   "origen": "chatgpt-web"
 }

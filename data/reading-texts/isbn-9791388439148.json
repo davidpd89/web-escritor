@@ -1,44 +1,47 @@
 {
   "id": "isbn-9791388439148",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes buscan historia y memorias personales contadas mediante cómic o novela gráfica. Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques, de Vincent Dugomier, reúne estos ámbitos en 56 páginas; no responde a la búsqueda de una novela histórica extensa en prosa.",
+      "texto": "Encaja con quien busca en cómic historias reales de la Segunda Guerra Mundial contadas desde la mirada infantil. Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques presenta a Josette, de 13 años, y a Jean-Jacques, de 12 años, en acciones de la Resistencia; no encaja con quien quiera ficción inventada o aventuras sin contexto histórico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 56 páginas de Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques en un volumen físico. Su encuadernación rígida resulta práctica para conservarlo y volver a consultar sus páginas; también permite regalarlo sin depender de un dispositivo de lectura.",
+      "texto": "Solo está en tapa dura. Con 56 páginas, la edición de Editorial Base (es) en castellano resiste mejor el uso escolar, el préstamo y la lectura compartida de Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques. El cartoné protege el dibujo y aguanta bien como regalo o fondo de biblioteca.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "idioma",
+        "titulo",
+        "formato_edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los niños de la Resistencia 10. La guerra no ha acabado comparte con Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques la autoría de Vincent Dugomier y la referencia a la Resistencia, aunque el primero también está firmado por Benoît Ers. Los jacobinos negros: La novela gráfica (GENERAL) ofrece otra aproximación a la historia mediante la narración gráfica, pero con un asunto histórico distinto.",
+      "texto": "Comparado con Los niños de la Resistencia 10. La guerra no ha acabado, de Benoît Ers, Vincent Dugomier, comparte autores y serie, pero este volumen abre la colección Memorias vivas con dos casos reales concretos. Frente a Diario de Anne Frank (edición ilustrada) (Lumen Gráfica), de Anne Frank, María Hesse, ambos narran experiencias infantiles en la guerra, uno en cómic documental y otro en diario ilustrado.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388439254",
-        "isbn-9788410344433"
+        "isbn-9788426432315",
+        "isbn-9788466374217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c499843566f1ba90",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fa7c16044034952c",
+  "origen": "meta-web"
 }

@@ -1,29 +1,36 @@
 {
   "id": "isbn-9791387675295",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobre la música: Escritos de musicología (MUSICA), de Benito Jerónimo Feijoo, se orienta a quienes buscan textos sobre música desde una perspectiva de estudio. Por su materia, se distancia de las novelas y de los libros dedicados a actividades prácticas de ocio.",
+      "texto": "Encaja con quien busca en castellano los escritos sobre música de Benito Jerónimo Feijoo reunidos bajo el título Sobre la música: Escritos de musicología (MUSICA). No encaja con quien espera una novela o una guía práctica de interpretación, porque la edición se incluye en ensayo y arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobre la música: Escritos de musicología (MUSICA) se publica en tapa blanda y tiene 104 páginas. La edición de Casimiro reúne estos escritos en un volumen físico de extensión contenida, que puede consultarse y guardarse junto a otros libros sobre música.",
+      "texto": "Sobre la música: Escritos de musicología (MUSICA) de Benito Jerónimo Feijoo solo está en tapa blanda, con 104 páginas en castellano editadas por Casimiro el 2026-11-09. Ese volumen breve de 104 páginas se lleva sin peso, se abre bien para consulta de los escritos de musicología y permite subrayado directo en papel. La edición en tapa blanda de Casimiro ocupa poco en estantería junto a otros títulos de arte y diseño y no requiere dispositivo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "formato_edicion",
+        "categorias",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "daef0dccf3ec6f01",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6eaad98f38ad96ae",
+  "origen": "meta-web"
 }

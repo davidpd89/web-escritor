@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de Maynard (PANICO BOOKS), de Herman Raucher, se dirige a lectores de terror que buscan una novela de extensión media. Por su clasificación temática, no encaja con quienes prefieren el romance o las lecturas ajenas al terror.",
+      "texto": "Encaja con lectores de terror en castellano que buscan a Herman Raucher y una historia de 296 páginas publicada por Panico Books el 2026-11-09. No encaja con quien rechace el terror ni con quien prefiera antologías de relatos cortos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La casa de Maynard (PANICO BOOKS) reúne 296 páginas en un volumen físico que puede prestarse o colocarse en la biblioteca. La versión Kindle permite leer el mismo título en un dispositivo electrónico sin transportar el ejemplar impreso.",
+      "texto": "En Tapa blanda, edición de Panico Books del 2026-11-09, sus 296 páginas de La casa de Maynard (PANICO BOOKS) aguantan lectura seguida en casa y marcan bien las pausas. En Kindle, disponible también, ocupa poco en el móvil y permite leer en castellano sin luz adicional.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La casa de Maynard (PANICO BOOKS) puede compararse con 25 días hasta Navidad, de Per Jacobsen, por su proximidad al suspense y al terror. La diferencia está en el enfoque anunciado: el libro de Herman Raucher se clasifica como terror, mientras que el de Per Jacobsen se presenta como un thriller de adviento.",
+      "texto": "Comparte estantería de terror con A ciegas: 51 (Noches Negras) de Josh Malerman, aunque este último plantea supervivencia sensorial y La casa de Maynard se centra en una casa. Con #drcl midnight children, vol.7 de Sakamoto Shin'ichi coincide en la atmósfera inquietante, pero aquel es manga y este es narrativa en prosa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788427055063"
+        "isbn-9791388495007",
+        "isbn-9791387690458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "763937d7a762de34",
-  "origen": "chatgpt-web"
+  "fuente_hash": "336b57282cf2fe7c",
+  "origen": "meta-web"
 }

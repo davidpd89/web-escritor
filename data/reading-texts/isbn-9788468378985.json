@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños peluches (Libro guante con títeres de dedo) (Libros para bebés) se dirige a la primera infancia mediante un libro de tela con títeres de dedo. Sus 6 páginas y su formato manipulable lo distinguen de las narraciones infantiles extensas y de los libros destinados a la lectura autónoma.",
+      "texto": "Para bebés que empiezan con libros de tela y títeres de dedo, con texto sencillo y peluches suaves en cada dedo. Encaja con lectura compartida en regazo; no encaja con quien busca historia con trama o cómic largo.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible figura en tapa dura, aunque su descripción editorial la identifica como libro de tela. Sus 6 páginas y los títeres de dedo permiten combinar el contacto físico con el libro y la representación de personajes durante la lectura compartida.",
+      "texto": "La ficha indica libro de tela y 6 páginas, aunque en formatos disponibles figura como tapa dura. El guante permite meter los dedos y convertir cada uno en peluche mientras se lee el texto breve.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La familia conejito (Libro guante con títeres de dedo) (Libros para bebés) comparte con Pequeños peluches (Libro guante con títeres de dedo) (Libros para bebés) la autoría de Rettore y el formato de libro guante con títeres de dedo. La diferencia está en los personajes anunciados: una familia de conejitos frente a pequeños peluches.",
+      "texto": "Comparado con La familia conejito (Libro guante con títeres de dedo) (Libros para bebés), de Rettore, es el mismo formato de libro-guante de tela de Rettore, pero cambia familia conejito por pequeños peluches. Ambos tienen ilustraciones tiernas y texto sencillo para leer al bebé, en 6 páginas cada uno.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788468379005"
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e92fd1906dfaa36",
-  "origen": "chatgpt-web"
+  "fuente_hash": "104e56e920003554",
+  "origen": "meta-web"
 }

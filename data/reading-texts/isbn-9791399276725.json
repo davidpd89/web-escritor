@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ahorcados, de Miguel Ávila Cabezas, se sitúa en el ámbito del arte y el diseño, por lo que encaja con lectores que exploran publicaciones de esa temática. Quien busque específicamente una novela de aventuras o una historia de fantasía encontrará una orientación temática distinta.",
+      "texto": "Cuadra con quien busca teatro en castellano y quiere leer Ahorcados, de Miguel Ávila Cabezas, incluido por la editorial en arte y diseño. No cuadra con quien espera narrativa contemporánea extensa, novela histórica o un manual técnico, porque el texto es dramático y breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ahorcados se presenta en tapa blanda, con 190 páginas en castellano. Esta encuadernación permite manejar el volumen sin una cubierta rígida y facilita guardarlo junto a otras publicaciones de arte y diseño; también sirve para consultarlo en papel sin depender de una pantalla.",
+      "texto": "Solo consta en tapa blanda entre los formatos disponibles, con 190 páginas en la edición de Alhulia S.l Artes Graficas. Para Ahorcados, de Miguel Ávila Cabezas, ese soporte facilita el ensayo, las marcas de escena y la lectura en voz alta sin depender de pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany, Juan Mayorga, ambos teatro en castellano, pero aquel aborda 1936 con cuatro firmas y este es obra de Miguel Ávila Cabezas. Frente a 25 de noviembre o el comportamiento de las Mariposas, de Jimena Coppolino, comparte formato teatral y cambia época y enfoque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9791388282782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6843bc08c9eebf3e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c8c7d4ac8bb1996a",
+  "origen": "meta-web"
 }

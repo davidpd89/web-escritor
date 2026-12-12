@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡No te asustes, solo soy un dinosaurio! (Miau), de Ben Lerwill, está dirigido al público infantil y sitúa al dinosaurio en el centro de su propuesta. Sus 40 páginas corresponden a una lectura breve, frente a las novelas juveniles de mayor extensión. Por su orientación infantil, se aleja de quienes buscan narrativa adulta.",
+      "texto": "Encaja con lectores que buscan a Ben Lerwill y libros de infantil en formato corto. No encaja con quien quiere novela extensa o ensayo, porque ¡No te asustes, solo soy un dinosaurio! (Miau) tiene 40 páginas y está pensado para lectura compartida.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡No te asustes, solo soy un dinosaurio! (Miau) se publica en tapa dura, con 40 páginas en castellano. La encuadernación rígida ofrece una cubierta más resistente para manipularlo y guardarlo después de cada lectura, una característica práctica en un libro infantil. La edición pertenece a Ediciones Jaguar.",
+      "texto": "En Tapa dura, ¡No te asustes, solo soy un dinosaurio! (Miau) ofrece 40 páginas resistentes al uso repetido y a manos pequeñas. Al ser el único formato disponible, resulta estable para biblioteca y regalo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La vuelta al mundo en 80 árboles (Fuera de Colección), de Ben Lerwill, comparte autor y enfoque infantil, pero este se centra en dinosaurios y no en árboles del mundo. Con Los animales cuentan: 50 seres extraordinarios que hicieron historia (CONOCIMIENTO), de Ben Lerwill, coincide en autor y en formato breve, mientras aquel trata animales con relevancia histórica y no un personaje que habla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788411206457",
+        "isbn-9788413184005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62b1530ce22adaff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9ddbcc38124e3d06",
+  "origen": "meta-web"
 }

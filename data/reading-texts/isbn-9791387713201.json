@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan ensayos de filosofía y reflexión crítica; el estilo de Jorge Burón en Yo. ¿Quién?: 9 (bastardilla) favorece a quienes disfrutan de argumentos estructurados. Puede no resultar atractivo para quienes prefieren ficción o narrativas más ligeras.",
+      "texto": "Yo. ¿Quién?: 9 (bastardilla), de Jorge Burón, encaja con lectores interesados en ensayo y en filosofía sobre la identidad. No encaja con quien busca novela, manual práctico o biografía, porque la obra se presenta como ensayo editado por Bastardilla.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) de Pablo Gianera porque ambos son ensayos filosóficos que exploran conceptos abstractos, pero el primero se centra en la relación entre lenguaje y pensamiento mientras que Yo. ¿Quién?: 9 (bastardilla) aborda la identidad personal. También guarda parentesco con Allegro ma non troppo de Carlo M. Cipolla, otro ensayo, aunque allí el enfoque es histórico‑cultural y el tono es más anecdótico que el de Burón.",
+      "texto": "Frente a Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, Yo. ¿Quién?: 9 (bastardilla) comparte el interés por la cuestión del yo, pero desde una autoría contemporánea y un sello de ensayo actual. Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, coincide en el tono ensayístico y se distancia en el objeto, centrado aquí en la pregunta por la identidad.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399263213",
-        "isbn-9788484329077"
+        "isbn-9788424939397",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a202c7dd7b3089f9",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "meta-web"
 }

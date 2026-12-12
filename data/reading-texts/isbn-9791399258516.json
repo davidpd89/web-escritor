@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399258516",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "DISIDENCIAS EN PSIQUIATRÍA Y PSICOTERAPIA: Acompañar el sufrimiento psíquico: 9 (Líneas de fuga) se dirige a lectores interesados en el ensayo sobre psiquiatría, psicoterapia y sufrimiento psíquico. Por su enfoque temático, se aleja de las lecturas de ficción y de quienes buscan una narración novelesca.",
+      "texto": "Encaja con profesionales, estudiantes y lectores interesados en perspectivas críticas sobre la atención a la salud mental. Su planteamiento se centra en el acompañamiento del malestar psicológico desde la psiquiatría y la psicoterapia, frente a la búsqueda de ejercicios de autoayuda inmediata.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de DISIDENCIAS EN PSIQUIATRÍA Y PSICOTERAPIA: Acompañar el sufrimiento psíquico: 9 (Líneas de fuga) es de tapa blanda y contiene 330 páginas en castellano. Este formato permite consultar distintos pasajes del ensayo en papel y utilizar marcadores físicos para localizar apartados durante su lectura.",
+      "texto": "La tapa blanda reúne 330 páginas dedicadas a la reflexión sobre la práctica psiquiátrica y psicoterapéutica. Su encuadernación flexible permite alternar la lectura continuada con sesiones de consulta, subrayado y anotación de cuestiones relacionadas con el acompañamiento psicológico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la intervención psicológica con Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar). Este último delimita su enfoque a la terapia breve con adolescentes, mientras que Alberto Fernández Liria aborda el acompañamiento del sufrimiento desde perspectivas disidentes de la psiquiatría y la psicoterapia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da618454005f0c81",
+  "fuente_hash": "305606870e68345f",
   "origen": "chatgpt-web"
 }

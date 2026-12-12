@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791388608209",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en los derechos del paciente y en las obligaciones relacionadas con la información clínica. Su contenido jurídico y sanitario encaja con la consulta profesional o el estudio de estas materias, pero no con quien busque consejos generales sobre tratamientos médicos.",
+      "texto": "Encaja con estudiantes y profesionales que necesitan una guía rápida de la Ley básica reguladora de la autonomía del paciente. No encaja con quien busca narrativa o divulgación general, porque Guía y análisis de la Ley básica reguladora de la autonomía del paciente: Derechos y obligaciones en materia de información y documentación clínica se incluye en manuales y formación y derecho.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 32 páginas y está escrita en castellano. Su extensión permite consultar el análisis de la autonomía del paciente y de la documentación clínica en un volumen breve, que puede utilizarse como material físico de estudio o referencia.",
+      "texto": "Solo existe en tapa blanda y consta de 32 páginas, por lo que se lee y consulta en una sentada. Ese formato de Palmito Books, S.l. sirve para llevarlo a clase o guardarlo junto a apuntes.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), ambos son manuales de referencia normativa pero uno aborda fiscalidad y el otro derechos del paciente. Frente a Abogacía Internacional: Nuevos horizontes de una profesión global, comparte el enfoque jurídico práctico, aunque Guía y análisis de la Ley básica reguladora de la autonomía del paciente: Derechos y obligaciones en materia de información y documentación clínica se centra en información y documentación clínica con 32 páginas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1239377f2dda518",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee8e2f4b1fdd0d89",
+  "origen": "meta-web"
 }

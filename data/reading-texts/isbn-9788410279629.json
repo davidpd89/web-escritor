@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788410279629",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "PECES VOLADORES: Aforismos y notas para una filosofía mínima: 6 (ARTEMISA DE AFORISMOS) se orienta a lectores interesados en los aforismos, las reflexiones breves y la escritura vinculada a la filosofía. Sus 50 páginas y su propuesta de notas lo alejan de quienes buscan un tratado filosófico extenso o una narración de largo recorrido.",
+      "texto": "Encaja con lectores interesados en la reflexión filosófica mediante aforismos y anotaciones breves. Su planteamiento se distancia de las preferencias de quienes buscan una exposición académica extensa o un relato con personajes y argumento.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "PECES VOLADORES: Aforismos y notas para una filosofía mínima: 6 (ARTEMISA DE AFORISMOS) tiene una edición en tapa blanda de 50 páginas. Su extensión permite llevar el volumen en el bolso y consultar aforismos concretos, además de subrayar o anotar las reflexiones directamente en papel.",
+      "texto": "La edición en tapa blanda reúne 50 páginas de aforismos y notas filosóficas. Su extensión permite llevar el volumen con facilidad y dedicar momentos breves a la lectura, además de señalar aquellos pasajes que susciten nuevas reflexiones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto) el interés por la reflexión filosófica. Frédéric Lenoir aborda la sabiduría aplicada a la vida y la incertidumbre, mientras que José Antonio Fernández Sánchez adopta la forma del aforismo y la nota breve.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c7d199c45e6fe1f",
+  "fuente_hash": "18542147ecb1e9cd",
   "origen": "chatgpt-web"
 }

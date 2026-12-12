@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791388526114",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en comprender el espectro del autismo desde la diversidad, la inclusión y la participación social. Su vinculación con la logopedia y la intervención lo sitúa lejos de la narrativa testimonial o de los libros infantiles de iniciación.",
+      "texto": "Comprender el espectro del autismo: Diversidad, inclusión y participación a lo largo del ciclo vital (Logopedia e intervención) de Carmen Carpio de los Pinos, Gema de las Heras Mínguez, Natalia Simón Medina encaja con profesionales y estudiantes de logopedia que necesitan un texto de Manuales y formación. No encaja con quien busca relato de ficción, porque el subtítulo indica enfoque de intervención.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 176 páginas en castellano y permite consultar sus apartados en papel. Por su extensión y orientación temática, puede utilizarse para una lectura seguida o para volver a cuestiones concretas relacionadas con la inclusión y la intervención.",
+      "texto": "Figura solo Tapa blanda, con 176 páginas que permiten subrayar y llevar a prácticas. Ese soporte de Nau Llibres funciona para estudio y consulta en centro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores es también un manual, pero de fiscalidad y no de logopedia e intervención como Comprender el espectro del autismo. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte formato de Manuales y formación, aunque trata empresa y no diversidad e inclusión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5a3e8f1b72b6316",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7395dd5f4dba0334",
+  "origen": "meta-web"
 }

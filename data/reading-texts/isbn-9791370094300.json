@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de teatro que buscan conflictos familiares relacionados con la autoridad, las convenciones sociales y la libertad individual. El encierro doméstico y la violencia convierten su temática en una propuesta distinta de la comedia teatral o las historias románticas centradas en relaciones satisfactorias.",
+      "texto": "Encaja con quien busca teatro de Federico García Lorca sobre autoridad materna y deseo encerrado. No encaja con quien evita tragedias de encierro, luto de ocho años y rivalidad entre cinco hijas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una tragedia teatral construida alrededor del enfrentamiento entre la autoridad familiar y la autonomía de las mujeres. Escrita en 1936, concentra el conflicto en un espacio doméstico donde el luto obligatorio, las apariencias sociales y el deseo condicionan las decisiones de los personajes.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Alianza Editorial presenta la obra teatral en un volumen de 208 páginas, adecuado para conservar y consultar en una biblioteca personal. Kindle permite ajustar la presentación del texto y localizar pasajes concretos durante una lectura de estudio.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura teatral de 208 páginas centrada en una madre que impone encierro tras una muerte. La obra sigue a cinco hijas y a Pepe el Romano como detonante de rivalidad bajo norma estricta.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 208 páginas aguantan ensayo, clase y anotaciones; edición de Alianza Editorial. En Kindle cabe en el bolsillo para relectura de escenas y en audiolibro deja escuchar diálogos y acotaciones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Bodas de sangre. Edición ilustrada (Austral Ilustrados) comparte con esta tragedia de Federico García Lorca el enfrentamiento entre el deseo y las restricciones sociales. En aquella obra, el conflicto surge de una relación amorosa imposible; en esta, la autoridad materna y el confinamiento familiar determinan las posibilidades de sus protagonistas.",
+      "texto": "Frente a Bodas de sangre (Contemporánea | Narrativa), comparte autor y tragedia rural, pero La casa de Bernarda Alba se centra en cinco hijas y ocho años de luto. Frente a La casa de Bernarda Alba (Contemporánea | Narrativa), es el mismo texto con distinta edición, útil para comparar formato.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466337878",
-        "isbn-9788408328148",
-        "isbn-9791370093549"
+        "isbn-9791370093549",
+        "isbn-9788466337854"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2dbc34a7f790bd0d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "672d22a0d4335cf0",
+  "origen": "meta-web"
 }

@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La hermosura entra por el pico se sitúa en el ámbito del arte y el diseño, por lo que encaja con lectores interesados en esas materias. Es una obra de 190 páginas de Sebas Martín, menos orientada a quien busca específicamente una guía de salud o desarrollo personal.",
+      "texto": "Encaja con lectores que disfrutan del cómic romántico con elementos de humor y prestan atención al componente gráfico de sus lecturas. Se aleja de las preferencias de quienes buscan narrativa exclusivamente en prosa o historias centradas en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La hermosura entra por el pico se presenta en tapa blanda, con 190 páginas en castellano. Esta edición de Editorial Siete Islas permite leer el volumen en papel y transportarlo sin la rigidez de una cubierta dura.",
+      "texto": "La edición en tapa blanda contiene 190 páginas en castellano y permite disfrutar de la obra en soporte impreso. Su extensión facilita alternar sesiones breves de lectura con otras más largas y llevar el ejemplar durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito del cómic romántico con A Business Proposal nº 10 (Manhwa). La diferencia está en la autoría y la presentación: la obra de Sebas Martín incorpora el humor entre sus rasgos, mientras que el otro título se identifica expresamente como una entrega de manhwa.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cf71ff2b1e0ae38",
+  "fuente_hash": "21a03929b0f5c137",
   "origen": "chatgpt-web"
 }

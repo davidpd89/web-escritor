@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de extensión contenida. Sus 156 páginas responden a una preferencia de lectura diferente de la de quienes buscan novelas extensas para repartir durante varias semanas.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano firmada por Kimberly Mamany. Atando huevos tiene 156 páginas de lectura corta; no encaja con quien prefiere volúmenes extensos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 156 páginas, la edición en tapa blanda ofrece un volumen físico de extensión reducida para transportar o conservar en una biblioteca personal. Kindle permite leer la obra en el móvil o en un lector electrónico, con ajustes de tipografía y recuperación automática del punto de lectura.",
+      "texto": "Atando huevos está en tapa blanda y en Kindle. La tapa blanda de Acen, con 156 páginas en castellano, funciona para subrayar, prestar y tener a mano en mesilla. En Kindle las 156 páginas se llevan enteras en el móvil, con ajuste de letra y búsqueda de texto sin peso añadido.",
       "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con (A)típicas y (In) esperado (Colección Titania NOVELA) como propuestas de narrativa contemporánea. Atando huevos comparte con la obra de Asier Olaizola Bermejo la autoría individual, frente a la autoría compartida de Laura Távora de la Riva y Paula Domínguez Domínguez en (A)típicas.",
+      "texto": "Respecto a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez: (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez., ambas son narrativa contemporánea, pero aquella con dos autoras y esta con una sola, Kimberly Mamany. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer: 25 últimos veranos (Memorias), de Stephan Schäfer., la diferencia está en el pacto de lectura: memorias frente a Atando huevos como ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "08c026f5e5dcee03",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil interesado en las princesas de Disney y en las historias de aventuras. Princesas. Obras maestras (Disney. Princesas), de Disney, reúne 304 páginas; su temática se diferencia de las lecturas infantiles centradas en personajes ajenos al universo de las princesas.",
+      "texto": "Encaja con lectores de infantil y juvenil que buscan diez cuentos de Princesas Disney en un mismo tomo. Princesas. Obras maestras (Disney. Princesas), de Disney, reúne 304 páginas con Blancanieves, Cenicienta, Aurora y otras siete protagonistas y no encaja con quien quiere una sola historia larga.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Princesas. Obras maestras (Disney. Princesas) reúne 304 páginas en un volumen físico que puede conservarse o regalarse. Kindle permite acceder al título en formato digital desde un dispositivo compatible, sin necesidad de llevar el libro impreso.",
+      "texto": "Está en Tapa dura y Kindle. En tapa dura, sus 304 páginas sostienen mejor la relectura de diez cuentos y el regalo; la edición de Libros Disney es de lujo. En Kindle se lleva entero en el móvil sin cargar el volumen físico.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Princesas. Obras maestras y Princesas. Unicorn Wish 1 comparten la autoría de Disney y el protagonismo de las princesas, aunque el segundo reúne tres cuentos sobre magia, aventuras y amistad. Agente Stitch 5 presenta otro tipo de aventura de Disney, centrada en un misterio intergaláctico y en el trabajo en equipo, en lugar de las historias de princesas.",
+      "texto": "Comparte autoría con Princesas. Unicorn Wish 1, de Disney, ambos con cuentos de princesas, magia y amistad. Este tomo reúne diez historias en 304 páginas en tapa dura, mientras Unicorn Wish 1 reúne tres.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
         "isbn-9791387901967"
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "001cae4220e6fe79",
-  "origen": "chatgpt-web"
+  "fuente_hash": "58d6e3daa982db71",
+  "origen": "meta-web"
 }

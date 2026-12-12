@@ -1,39 +1,43 @@
 {
   "id": "isbn-9791399250336",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre el poder, la política y el universo de Star Wars. Su orientación jurídica lo aleja de quienes buscan exclusivamente una aventura de ficción ambientada en ese universo.",
+      "texto": "Encaja con quien sigue el ensayo sobre política y actualidad y quiere ver ese enfoque aplicado a Star Wars, como indica La fuerza está contigo. Poder y política en Star Wars: 44 (Dagobah). La editorial lo incluye en derecho y lo firman Rubén Martínez Dalmau y Adoración Guamán Hernández. No encaja con quien busca novela o relato dentro del universo, sino lectura de análisis.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 202 páginas y ofrece una cubierta rígida para proteger el volumen durante las consultas. Su extensión permite alternar la lectura continuada con sesiones de estudio y anotación.",
+      "texto": "Solo está en Tapa dura, con 202 páginas según la edición de Pireo Editorial. Ese formato de tapa dura conserva mejor el ejemplar para consulta y para tenerlo a mano en estantería. Al ser un volumen breve, se maneja con comodidad en esa encuadernación.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por las cuestiones jurídicas con Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez. Mientras esta obra aborda la dimensión internacional de la profesión jurídica, Rubén Martínez Dalmau y Adoración Guamán Hernández centran su atención en el poder y la política dentro de Star Wars.",
+      "texto": "Ceuta: Crónica de una avalancha y de una farsa soberana: 206 (Investigación) comparte el interés por poder y soberanía, pero desde un caso contemporáneo y no desde ficción; La fuerza está contigo. Poder y política en Star Wars: 44 (Dagobah) lo hace desde cultura popular. Construccion politica de la nacion amazigh. trata también construcción política, con otro territorio y sin el anclaje en Star Wars de este libro de Rubén Martínez Dalmau y Adoración Guamán Hernández.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388078644"
+        "isbn-9791399081848",
+        "isbn-9791370331962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dbda3c1bdc990dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c9f265ce390c053d",
+  "origen": "meta-web"
 }

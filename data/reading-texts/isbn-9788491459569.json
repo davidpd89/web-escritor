@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuentacuentos: Caperucita roja: Cuentos para leer y escuchar (ÁLBUMES ILUSTRADOS) está orientado al público infantil y a quienes buscan cuentos tradicionales en formato ilustrado. Sus 24 páginas favorecen las sesiones de lectura breves; no responde a la búsqueda de una novela juvenil extensa.",
+      "texto": "Encaja con niños que están familiarizándose con la lectura y disfrutan escuchando cuentos mientras observan las ilustraciones. El encuentro con el lobo introduce momentos de tensión, mientras que las consecuencias de confiar en desconocidos ofrecen materia de conversación en familia.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura de Picarona reúne las 24 páginas de este cuento infantil en un volumen físico. Es una opción para conservarlo en una biblioteca infantil, compartir la lectura sobre papel o entregarlo como regalo; la encuadernación rígida protege las cubiertas durante su manipulación.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 24 páginas en tapa dura permiten completar el cuento en una sesión breve de lectura familiar. El audio incorporado mediante un botón facilita que el niño vuelva a escuchar la narración y relacione lo que oye con las imágenes sin depender constantemente de un adulto.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El cuentacuentos: Blancanieves: Cuentos para leer y escuchar (ÁLBUMES ILUSTRADOS) comparte con este libro la autoría de Francesca Rossi y la propuesta de cuentos para leer y escuchar. La diferencia está en el relato tradicional anunciado por cada título: uno presenta a Blancanieves y el otro a Caperucita roja.",
+      "texto": "El cuentacuentos: Blancanieves: Cuentos para leer y escuchar (ÁLBUMES ILUSTRADOS) pertenece a la misma propuesta de cuentos tradicionales de Francesca Rossi que combinan lectura y escucha. Frente al componente fantástico anunciado en Blancanieves, este volumen centra su conflicto en el peligro de confiar demasiado y desviarse del camino.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7c6ffec4d65ea69",
+  "fuente_hash": "51d01641d2667f51",
   "origen": "chatgpt-web"
 }

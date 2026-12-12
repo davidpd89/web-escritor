@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Exquisita supplicia: Libido moriendi (POESIA) se dirige a lectores de poesía en castellano que buscan una obra de César Antonio Molina. Por su género y sus 104 páginas, se diferencia de una novela extensa o de un manual práctico, por lo que no responde a esas preferencias de lectura.",
+      "texto": "Encaja con quien lee poesía en castellano y sigue a César Antonio Molina, con un volumen de 104 páginas en Vaso Roto Ediciones. No encaja con quien busque novela con capítulos y argumento lineal.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Exquisita supplicia: Libido moriendi (POESIA) está disponible en tapa blanda y reúne 104 páginas. Es una edición física de Vaso Roto Ediciones que permite transportar el volumen y regresar a sus páginas durante distintas sesiones de lectura.",
+      "texto": "Solo está en Tapa blanda, edición de Vaso Roto Ediciones, y son 104 páginas que se leen en una tarde y caben en bolso. Ese formato conserva el corte de verso y facilita la relectura marcada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene en común con 100 poemas para matar el tiempo de Manuel Vivanco el hecho de ser poesía breve en castellano, aunque aquel reúne cien piezas y este es un título unitario. Con (B)andadas de David Rejas Plazas comparte la edición poética contemporánea, con autor y voz distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54c1229ada692f26",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9ca7435567f1a61c",
+  "origen": "meta-web"
 }

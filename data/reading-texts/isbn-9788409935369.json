@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marimé encaja con lectores de narrativa contemporánea que buscan una obra extensa en castellano, más que una lectura breve o un ensayo. Sus 440 páginas requieren mayor dedicación que una novela corta y permiten repartir la lectura en numerosas sesiones.",
+      "texto": "Encaja con quien lee narrativa contemporánea en castellano y quiere una historia larga de 440 páginas. No encaja con quien busca teatro, ensayo o manual breve, porque la edición la sitúa en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marimé puede elegirse en tapa blanda o Kindle, según se prefiera leer en papel o en formato digital. La edición física de Mercedes F. Jorge tiene 440 páginas; Kindle permite llevar la lectura en un dispositivo compatible sin transportar ese volumen de papel.",
+      "texto": "En Tapa blanda, las 440 páginas dan cuerpo para lectura continuada en casa; en Kindle se lleva entero en el móvil y permite búsquedas. Los dos formatos recogen la misma edición de Mercedes Fernández Jorge del 2026-11-06.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "autores"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, que figura en el catálogo como obra de Laura Távora de la Riva, Paula Domínguez Domínguez, Marimé comparte el encuadre de narrativa contemporánea pero con autoría individual de Mercedes F. Jorge. Respecto a 25 últimos veranos (Memorias), de Stephan Schäfer, se diferencia porque Marimé no se presenta como memorias sino como narrativa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0c5ea8ca00078d4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d54c69080eac199",
+  "origen": "meta-web"
 }

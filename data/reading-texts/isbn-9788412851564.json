@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de cómic y novela gráfica interesados en el terror. El Pacto de Goya. Tomo 2, de Sergio Bleda y Bel Carrillo, pertenece a ese ámbito y no responde a quien busque narrativa romántica o un ensayo; el título identifica este volumen como tomo 2.",
+      "texto": "Está dirigido a lectores que buscan historias de terror narradas mediante viñetas y prefieren entregas de extensión reducida. Sus 72 páginas ofrecen una lectura más breve que la de una novela extensa, por lo que responde a gustos distintos de quienes buscan narrativa exclusivamente en prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Dawn Entertainment tiene 72 páginas en castellano, una extensión breve dentro de la lectura en papel. Su formato permite guardar el tomo junto a otros cómics y consultar sus páginas sin pantalla, manteniendo una colección física de narrativa gráfica de terror.",
+      "texto": "La edición en tapa blanda reúne 72 páginas en un volumen manejable para leer fuera de casa. El soporte impreso permite recorrer las viñetas y apreciar su distribución en cada página sin depender de una pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "After God 7 (Shônen), de Sumi Eno, comparte con El Pacto de Goya. Tomo 2 el formato de narrativa gráfica publicada por entregas. Mientras la obra de Sergio Bleda y Bel Carrillo pertenece al terror, la de Sumi Eno desarrolla una distopía centrada en la supervivencia humana.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fdc3a3e6045f86b3",
+  "fuente_hash": "1e928d2dc298934e",
   "origen": "chatgpt-web"
 }

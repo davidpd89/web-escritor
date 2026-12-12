@@ -4,17 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que disfrutan del manga de fantasía, las batallas entre ejércitos y las historias de entrenamiento y enfrentamiento colectivo. Puede interesar a quienes siguen las aventuras de Dai, pero no a quienes buscan una novela independiente o una lectura sin continuidad entre volúmenes.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Este volumen combina fantasía de combate y preparación para una confrontación decisiva. La alianza de los distintos reinos organiza un ataque contra la base del Ejército Oscuro, mientras los discípulos de Aván afrontan un periodo de entrenamiento antes del enfrentamiento.",
+      "texto": "Encaja con lector juvenil que sigue la fantasía de aventuras en manga y conoce a Liona y a los discípulos de Aván. No encaja con quien busca historia cerrada, porque Dragon Quest: The Adventure of Dai nº 12/25 narra el asalto a la Tierra de Muerte y la batalla contra el Ejército Oscuro en plena serie.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -22,32 +12,44 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en rústica sin solapas reúne 328 páginas en un volumen físico para conservar junto a los demás tomos de la colección. Es el único formato disponible para esta edición, por lo que no hay una alternativa Kindle para leerlo en pantalla.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone lectura de manga shonen de fantasía y aventuras, con preparación para combate decisivo. El título lo identifica como el n.º 12/25 y suma 328 páginas centradas en el ataque a la base secreta del enemigo y el entrenamiento previo de los protagonistas.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles",
-        "titulo"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, rústica sin solapas con s/cub. de Planeta Cómic, las 328 páginas se manejan bien para lectura seguida de viñetas. En Kindle permite llevar la serie en el móvil y ampliar detalle gráfico. Para colección y lectura en casa, la tapa blanda; para viajes, el Kindle.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Quest: The Adventure of Dai nº 11/25 (Manga Shonen), de Koji Inada, es el volumen inmediatamente anterior y permite situar la continuidad de la historia. Dragon Quest The Adventure of Dai nº 09/25: 9 (Manga Shonen), de Koji Inada, pertenece también a la misma colección, aunque corresponde a una entrega anterior; los tres comparten el universo de Dai y su desarrollo en formato manga.",
+      "texto": "Frente a Dragon Quest The Adventure of Dai nº 09/25: 9 (Manga Shonen), de Koji Inada, comparte autor y universo, pero este nº 12/25 avanza hacia el asalto final a la Tierra de Muerte. Frente a Dragon Quest: The Adventure of Dai nº 11/25 (Manga Shonen), de Koji Inada, ambos de Koji Inada y trama continua, el 11 se centra en la trampa a Dai y Popp y el 12 en la ofensiva coral con Liona y los líderes de los reinos.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411613286",
         "isbn-9791387780906",
-        "isbn-9791387920838",
-        "isbn-9788411613286"
+        "isbn-9791387920838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f5e067c223a09c8f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d4f615dedbc9651",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas de intriga criminal que disfrutan de los secretos familiares y la revisión de delitos antiguos. El asesinato, el suicidio y sus consecuencias emocionales lo distancian de quienes prefieren misterios de contenido ligero.",
+      "texto": "Encaja con lectores de intriga criminal interesados en investigaciones relacionadas con el pasado familiar y la posibilidad de una acusación equivocada. El asesinato, el suicidio y sus consecuencias emocionales lo alejan de los misterios ligeros destinados a quienes prefieren conflictos menos dramáticos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea un thriller de investigación retrospectiva en el que las dudas sobre un crimen cuestionan la identidad familiar del protagonista. La tensión narrativa surge del contraste entre los acontecimientos de 1975 y su reinterpretación desde la vida adulta de Daniel.",
+      "texto": "Propone una intriga retrospectiva en la que esclarecer un crimen también implica revisar la identidad del protagonista. El asesinato ocurrido en 1975 establece el origen del conflicto, mientras que el regreso de Daniel a Reinosa permite cuestionar la versión aceptada de los acontecimientos. La incertidumbre afecta tanto a la culpabilidad de su padre como a su propia historia familiar.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,16 +20,17 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda presenta las 400 páginas de la novela en formato de bolsillo. Sus dimensiones propias de este tipo de edición favorecen el transporte del ejemplar durante desplazamientos y la lectura fuera de casa.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 400 páginas y permite recorrer la investigación en papel, con la posibilidad de marcar los pasajes relacionados con el crimen. Kindle reduce el espacio necesario para transportar la novela y facilita localizar referencias a personajes o acontecimientos anteriores.",
       "evidencias": [
-        "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La doble víctima (Novela de intriga) comparte autoría con esta novela de Pablo Alaña y pertenece también a la ficción de suspense. En este caso, el conflicto gira alrededor de una antigua acusación de asesinato y del efecto que tiene sobre la identidad del hijo del acusado.",
+      "texto": "Comparte autoría y género con La doble víctima (Novela de intriga), de Pablo Alaña. Dentro de esa línea de intriga, esta novela presenta un conflicto específico: la revisión de un asesinato antiguo por parte del hijo del hombre que confesó haberlo cometido, con implicaciones directas para su identidad familiar.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -43,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e76490daf666a27c",
+  "fuente_hash": "20abe7b04a842914",
   "origen": "chatgpt-web"
 }

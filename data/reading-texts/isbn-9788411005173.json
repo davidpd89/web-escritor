@@ -4,46 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de historia de la ciencia contada a través de personajes excéntricos y del hallazgo de unos fósiles. No encaja con quien busca memorias personales actuales, aunque la editorial lo sitúe en biografías y memorias, porque el foco es colectivo y divulgativo.",
+      "texto": "Para quien disfruta de la historia de la ciencia contada a través de personajes excéntricos y del hallazgo de fósiles. No encaja con quien busque un manual técnico sobre dinosaurios.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda cómo un grupo de personajes excéntricos puso el mundo patas arriba con el hallazgo de unos fósiles. El enfoque es divulgativo y histórico, centrado en el contexto y las consecuencias del descubrimiento, más que en teoría técnica.",
+      "texto": "Trata cómo un grupo de personajes excéntricos puso el mundo patas arriba con el hallazgo de unos fósiles. Lo hace desde la divulgación, con 424 páginas en edición de Ediciones Península.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda en formatos disponibles, con 424 páginas en edición de Ediciones Península. Ese volumen en rústica permite subrayar y transportarlo mejor que un cartoné grueso para una lectura larga.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 424 páginas de Dinosaurios en la cena: Cómo un grupo de personajes excéntricos puso el mundo patas arriba con el hallazgo de unos fósiles (DIVULGACIÓN) dan para lectura reposada. En Kindle se lleva completo para consultar en cualquier sitio.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con La escritura de los dioses: Descifrando la piedra de Rosetta: 142 (Biblioteca de Ensayo / Serie mayor), de Edward Dolnick, comparte autor y mirada divulgativa sobre descubrimientos históricos. La diferencia está en el objeto: aquí dinosaurios y fósiles, allí la piedra de Rosetta y la escritura.",
+      "texto": "La escritura de los dioses: Descifrando la piedra de Rosetta: 142 (Biblioteca de Ensayo / Serie mayor) comparte autor, Edward Dolnick, y el enfoque de contar un descubrimiento histórico. 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) también está en biografías y memorias, pero reúne perfiles breves para público infantil.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419942289"
+        "isbn-9788419942289",
+        "isbn-9788427215023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee55c780faef770d",
+  "fuente_hash": "f9a55d347e9eae67",
   "origen": "meta-web"
 }

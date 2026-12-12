@@ -4,33 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Semillas de naranjo, de Daniel Bolmart, encaja con lectores de Narrativa contemporánea que buscan una novela en castellano de extensión media. No encaja con quien busque relato de aventuras en la naturaleza o manual práctico, porque la editorial la sitúa en narrativa contemporánea.",
+      "texto": "Encaja con quien busca Narrativa contemporánea en castellano de Daniel Bolmart, con 266 páginas. No encaja con quien quiere manual técnico o libro infantil, porque Semillas de naranjo se incluye en ensayo, narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 266 páginas dan para varios ratos de lectura con buen agarre en mano y margen para notas. Al ser el único formato disponible entre los recogidos, concentra tanto la lectura seguida como el préstamo.",
+      "texto": "La única opción listada es Tapa blanda, con 266 páginas. Ese ejemplar en tapa blanda del sello Bifizz Books - Biluda Human Tech, S.l. se maneja con una mano y admite marcas y notas al margen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte encuadre en narrativa contemporánea y se diferencia en autoría y en número de voces autorales. Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, coincide en la etiqueta de novela y cambia el sello editorial y el autor.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, las dos obras aparecen bajo Narrativa contemporánea en castellano, pero Semillas de naranjo tiene como único autor a Daniel Bolmart. Con 25 últimos veranos (Memorias), de Stephan Schäfer coincide en el terreno de la memoria personal, mientras que Semillas de naranjo figura con 266 páginas y editorial Bifizz Books - Biluda Human Tech, S.l., no como Memorias.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9791388136023"
       ]
     }
   ],

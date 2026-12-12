@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El luchador del palo largo está dirigido a quienes leen novela histórica y buscan una historia de ficción vinculada a ese género. La obra de Bernardo Ruiz López se distingue de los ensayos y estudios documentales sobre el pasado, por lo que no responde a una búsqueda de historia académica.",
+      "texto": "Encaja con lectores de novela histórica que buscan completar una historia iniciada en otro libro. Su condición de segunda y última parte puede resultar menos adecuada para quienes prefieren comenzar una narración desde su origen.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El luchador del palo largo cuenta con una edición en tapa blanda de 356 páginas en castellano. Es un volumen físico para seguir una novela histórica, llevarla durante los desplazamientos y conservarla después de la lectura, sin necesidad de un lector electrónico.",
+      "texto": "El luchador del palo largo se publica en tapa blanda, con 356 páginas en castellano, bajo el sello Punto Didot. Su cubierta flexible facilita el transporte para quienes alternan la lectura en casa con los desplazamientos habituales. Al tratarse de la segunda y última parte de una novela histórica, el formato físico también permite conservar el desenlace junto al volumen anterior.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "categorias"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El luchador del palo largo comparte con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja su condición de continuación narrativa. La diferencia es que Bernardo Ruiz López plantea expresamente su novela como el cierre de la historia, mientras que el otro título identifica una segunda entrega centrada en unos náufragos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64c70ef47cd88965",
+  "fuente_hash": "58b4afd1f0dab686",
   "origen": "chatgpt-web"
 }

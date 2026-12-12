@@ -4,39 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro se dirige a lectores adultos interesados en la historia cultural y en el estudio de épocas concretas. Su enfoque histórico y ensayístico se aleja de la ficción ambientada en el pasado y de las guías prácticas sobre arte.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Taurus publica esta obra en tapa blanda, con 320 páginas en castellano. El formato permite mantener una edición física de extensión media para leer el estudio histórico y consultar sus distintos pasajes.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "1927: La revolución de la cultura (Historia) puede compararse con Adiós, Europa del Este: Una historia íntima de una tierra dividida (La espuma de los días) por su interés histórico. José-Carlos Mainer aborda la cultura vinculada a un año concreto, mientras que la obra de Jacob Mikanowski plantea una perspectiva territorial e histórica.",
+      "texto": "1927: La revolución de la cultura (Historia), de José-Carlos Mainer, encaja con quien lee Historia y Ensayo y quiere una aproximación a un año concreto. No encaja con quien busca ficción ni con quien evita los ensayos de 320 páginas sobre cultura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791399165142"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición está en Tapa blanda, con 320 páginas que permiten subrayar y llevar en bolsa. Ese soporte de Taurus concentra la edición disponible y simplifica la decisión de formato.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b65e80a1531ee7a6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patologías: La caía de Johan van Vere de With, de Jacob Israël de Haan, se dirige a lectores de narrativa contemporánea en castellano. Sus 236 páginas ofrecen una extensión intermedia; por su clasificación editorial, encaja menos con quienes buscan específicamente literatura infantil o cómic.",
+      "texto": "Encaja con lectores de Narrativa contemporánea que buscan edición en castellano de autoría clásica recuperada. Patologías: La caía de Johan van Vere de With, de Jacob Israël de Haan, consta de 236 páginas en tapa blanda; quien espere infantil, aventura ligera o manual práctico no encaja con lo que propone.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Patologías: La caía de Johan van Vere de With se presenta en tapa blanda, con 236 páginas. Esta encuadernación permite llevar el ejemplar en una bolsa y leerlo sin depender de dispositivos electrónicos; su extensión admite repartir la lectura entre varias sesiones.",
+      "texto": "Está disponible en Tapa blanda, con 236 páginas, un formato cómodo para lectura seguida y subrayado. Al ser tapa blanda, se transporta bien y no carga la mochila; no hay tapa dura, Kindle ni audiolibro en los formatos disponibles para este título.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide con Patologías: La caía de Johan van Vere de With en la misma sección de narrativa contemporánea y en tapa blanda. Se parecen en dirigirse a lectores de ficción actual en castellano; se diferencian en autoría, con una propuesta de dos autoras frente a una obra firmada por Jacob Israël de Haan.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eebc9fc1dcfabb36",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83f8a415df41203c",
+  "origen": "meta-web"
 }

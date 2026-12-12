@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791388191121",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en las diferencias culturales, la convivencia escolar y las relaciones familiares. Se aleja de las aventuras centradas en peligros físicos o enfrentamientos con enemigos, pues el conflicto nace de una cuestión de identidad.",
+      "texto": "Encaja con lectores de Infantil y juvenil que buscan una historia sobre identidad cultural en el colegio, con dos niños ante el Día Internacional. Las Aventuras de Thero y Grace, de Thato Koketso Mohuba y Faustina Asumu Nchama, no encaja con quien espera aventuras de acción, porque su conflicto es la pertenencia con raíces en Limpopo, Bilbao y Malabo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 150 páginas en un volumen que puede transportarse entre casa y el colegio. Su extensión permite repartir la historia en varias sesiones de lectura autónoma o acompañada por adultos, con pausas para conversar sobre la identidad cultural.",
+      "texto": "En tapa blanda, Las Aventuras de Thero y Grace tiene 150 páginas fáciles de llevar al colegio y de compartir en lectura acompañada. Solo consta Tapa blanda entre los formatos disponibles, útil para manos pequeñas y mochila.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, Las Aventuras de Thero y Grace comparte público infantil pero deja las preguntas de conocimiento para contar una historia de pertenencia. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, coincide en mirar a la infancia desde la cultura y se diferencia en que aquí la autoría es de Thato Koketso Mohuba y Faustina Asumu Nchama y el foco es multicultural.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1641720ada567d6d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38d9188bd20a1d1c",
+  "origen": "meta-web"
 }

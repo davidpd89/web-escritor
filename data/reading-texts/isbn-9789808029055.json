@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Geodesia: 50 años de ciencia y vivencia se dirige a lectores interesados en la divulgación científica y, en particular, en la geodesia. Su enfoque combina una disciplina científica con una perspectiva de experiencia acumulada durante 50 años; encaja menos con quien busca una novela de ficción.",
+      "texto": "Se dirige a lectores interesados en la geodesia y su dimensión histórica y científica. El enfoque anunciado en el título, que combina 50 años de ciencia y experiencia, se aleja de los libros de historia general y de las lecturas de entretenimiento.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Geodesia: 50 años de ciencia y vivencia se publica en tapa blanda y tiene 263 páginas. Es una edición física que permite consultar y volver a localizar pasajes sobre geodesia sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 263 páginas en castellano. Su extensión permite abordar la trayectoria científica anunciada en el título mediante una lectura continuada o distribuirla en varias sesiones de estudio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX (Sociedad y Ciencias Sociales) el interés por materias científicas desde una perspectiva histórica. Mientras este último estudia la explotación de acuíferos y su relación con las instituciones públicas y la tecnología, Geodesia: 50 años de ciencia y vivencia centra su atención en la geodesia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491597582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79b084c7d6051be8",
+  "fuente_hash": "663e02a38d64c205",
   "origen": "chatgpt-web"
 }

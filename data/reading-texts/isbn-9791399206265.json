@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatrocientos conejos encaja con lectores de novela histórica interesados en manuscritos antiguos, patrimonio cultural y conflictos relacionados con su apropiación. Su combinación de acontecimientos documentados, persecuciones y referencias a la mitología mexica se aleja de la novela histórica centrada exclusivamente en relaciones personales.",
+      "texto": "Para lectores que buscan novela histórica con misterio alrededor de manuscritos perseguidos. No encaja con quien espera una historia centrada solo en 1982 o solo en mitología mexica, porque combina varias épocas.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cuatrocientos conejos desarrolla una ficción histórica a partir de la sustracción de un códice mesoamericano en 1982. La narración relaciona el tráfico de manuscritos, las disputas por su propiedad y las creencias mexicas, con una trama que atraviesa distintas épocas y reúne a personajes vinculados a la conservación y recuperación de libros antiguos.",
+      "texto": "Propone una lectura de novela histórica y misterio con base documental. Parte del sustrato real de 1982 en la Biblioteca Nacional de Francia con el Códice Tonalámatl de Aubin y recorre hogueras de códices mayas, coleccionistas, falsificadores y policías.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuatrocientos conejos está disponible en tapa blanda y cuenta con 288 páginas. Esta presentación permite leer en papel una novela que combina episodios históricos, investigaciones sobre manuscritos y conflictos alrededor de su posesión, con una extensión inferior a las trescientas páginas.",
+      "texto": "La edición en tapa blanda de Editorial Rosamerón reúne las 288 páginas para seguir la trama de bibliotecas saqueadas, coleccionistas y falsificadores. En Kindle conserva el mismo texto sobre el Códice Tonalámatl de Aubin y permite buscar nombres y fechas sin cargar el volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aquitania: Edición limitada a precio especial (Colección Especial) y Cuatrocientos conejos pueden compararse desde el interés por la ficción histórica. La novela de José Ramón Jouve Martín concreta su argumento en la recuperación de manuscritos mesoamericanos y los conflictos por su propiedad; el título de Eva García Sáenz de Urturi apunta a otro referente geográfico e histórico.",
+      "texto": "Se acerca a Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, por compartir novela histórica. Cuatrocientos conejos, de José Ramón Jouve Martín, se distingue por centrarse en el robo del Códice Tonalámatl de Aubin en la Biblioteca Nacional de Francia y en manuscritos perseguidos durante siglos.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788408326649"
@@ -47,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "808497098062785e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0a29981c29220a51",
+  "origen": "meta-web"
 }

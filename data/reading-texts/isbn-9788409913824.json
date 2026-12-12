@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antes del si se orienta a lectores de romance que buscan una obra de extensión contenida. Con 141 páginas en castellano, se diferencia de las novelas románticas de varios cientos de páginas; por su género, queda fuera de las búsquedas centradas exclusivamente en misterio o ciencia ficción.",
+      "texto": "Antes del si de Nix Shade encaja con quien busca romance en formato corto y directo. Con 141 páginas, su lectura es rápida; no es para quien quiere una novela extensa con trama secundaria larga o con otro género central.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antes del si se publica en tapa blanda, con 141 páginas en castellano. Esta edición de Nix Shade permite llevar el libro en el bolso o la mochila y leerlo en sesiones cortas; su menor extensión también reduce el espacio necesario para guardarlo frente a novelas más voluminosas.",
+      "texto": "Antes del si ofrece Tapa blanda y Kindle. En tapa blanda sus 141 páginas se prestan al regalo y a la lectura sin pantalla; en Kindle se lleva entero en el móvil para ratos cortos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, Antes del si de Nix Shade coincide en el eje romance pero se diferencia en estructura. Uno es antología de relatos navideños; el otro es una historia única de 141 páginas firmada por Nix Shade.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1df4fe053c946771",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9340ef81f1632fef",
+  "origen": "meta-web"
 }

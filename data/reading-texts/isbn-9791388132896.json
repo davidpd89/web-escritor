@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791388132896",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escuela de humanitos (NUBEOCHO) está dirigido al público infantil y juvenil, especialmente a quienes buscan libros de extensión reducida. Con 52 páginas, se distancia de las novelas juveniles largas y de las lecturas orientadas exclusivamente a adultos.",
+      "texto": "Encaja con quien busque en Escuela de humanitos (NUBEOCHO) un álbum de 52 páginas para primeras edades sobre rutinas como dormir, dibujar o comer. Su propuesta con QR de canción y trucos de la profe-niña Lila no encaja con quien necesite cuento de ficción larga o libro de texto escolar.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Escuela de humanitos (NUBEOCHO) cuenta con una edición en tapa dura de 52 páginas, publicada por Nubeocho. La encuadernación rígida protege las cubiertas durante la manipulación y resulta práctica para conservar el ejemplar o regalarlo.",
+      "texto": "La edición en Tapa dura de 52 páginas de Jimena Ruiz Echazú resiste el manejo diario y deja espacio para ilustraciones a doble página con QR para la canción. Escuela de humanitos (NUBEOCHO) se consulta por partes, no como lectura corrida en móvil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en público infantil con 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal y con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat. Escuela de humanitos (NUBEOCHO) comparte el formato de álbum ilustrado, pero plantea una escuela para recién llegados al mundo con aprendizaje a través del juego.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f33b498c1f612f47",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f61935b75ba06ce4",
+  "origen": "meta-web"
 }

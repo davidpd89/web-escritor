@@ -1,40 +1,45 @@
 {
   "id": "isbn-9788408327677",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la dimensión espiritual de la existencia y su relación con el crecimiento personal. El planteamiento de Master Oh, centrado en el Universo y el potencial individual, se aleja de los intereses de quienes buscan una biografía estrictamente histórica o una explicación científica.",
+      "texto": "Encaja con lectores que buscan a Master Oh en 224 páginas dentro de Desarrollo personal y Religión y espiritualidad. No encaja con quien quiere novela o estudio académico extenso, porque el volumen de Editorial Planeta trabaja Universo y potencial desde lo biográfico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 224 páginas permite repartir la lectura en sesiones y retomarla con facilidad. El formato también admite el uso de marcadores y anotaciones personales para recuperar pasajes relacionados con el crecimiento individual.",
+      "texto": "En Tapa blanda, el libro de 224 páginas de Editorial Planeta se subraya y transporta sin peso. Al aparecer solo ese soporte, funciona para lectura en casa y para préstamo, sin versión aquí en tapa dura o audiolibro.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por cuestiones relacionadas con la experiencia vital y el desarrollo individual. Mientras Kent Nagano e Inge Kloepfer presentan su obra alrededor de las enseñanzas de una vida, Master Oh vincula el potencial personal con una perspectiva espiritual del Universo.",
+      "texto": "Coincide con A ti que rompes el ciclo: Sabiduría y magia práctica para recuperar la salvaje y divina naturaleza femenina, de Dusah Wiseman, por el foco en Desarrollo personal y en prácticas de transformación, aunque uno parte de Master Oh y el otro de lo femenino. Con Afirmaciones Diarias para la Transformación Espiritual para Diabéticos, de Janice M Mann, comparte el eje de Religión y espiritualidad, pero el primero suma 224 páginas en tapa blanda y el segundo propone afirmaciones.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9791387974411",
+        "isbn-9798182753531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c254f442750566d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eac42e0bf5222e84",
+  "origen": "meta-web"
 }

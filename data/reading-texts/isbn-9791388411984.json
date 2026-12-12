@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de vida encaja con lectores de narrativa contemporánea interesados en el cuento como forma literaria. Su planteamiento, anunciado desde el título, responde a una preferencia distinta de la de quienes buscan una novela extensa o una lectura especializada de no ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 174 páginas y una extensión manejable para alternar la lectura con otras actividades. La encuadernación flexible facilita llevar el volumen en desplazamientos cotidianos y retomarlo durante sesiones breves.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cuentos de vida puede compararse con (In) esperado (Colección Titania NOVELA) por su pertenencia al ámbito narrativo. La diferencia que anuncian sus títulos está en la forma literaria: el cuento en la obra de Javier Bru Peral frente a la novela en la de Asier Olaizola Bermejo.",
+      "texto": "Cuentos de vida, de Javier Bru Peral, encaja con lectores que buscan relatos breves en castellano y disfrutan con la forma de colección de piezas. No encaja tanto con quien quiere una novela larga de un solo arco, porque el libro se presenta como relatos y consta de 174 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Este título está disponible en tapa blanda. Con 174 páginas, la edición en tapa blanda de Editorial Adarve resulta manejable para lectura continuada y para guardar en estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), Cuentos de vida, de Javier Bru Peral, comparte el formato breve de historias sueltas, aunque aquel apunta al humor infantil en 5 minutos y este se sitúa en relatos. Con 13 Elefantes Rosados, de Gaba Agudo Adriani, coincide en la estructura de colección, con autoría y enfoque distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388058615"
+        "isbn-9788427256774",
+        "isbn-9789801883333"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "226ecc08b8c54124",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0e8629dd486d15eb",
+  "origen": "meta-web"
 }

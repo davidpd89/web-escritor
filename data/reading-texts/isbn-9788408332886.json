@@ -4,46 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de misterio que disfrutan siguiendo historias desarrolladas en varias entregas y ambientadas en lugares enigmáticos. Al tratarse del tercer volumen de una saga, encaja menos con quienes prefieren comenzar una serie desde su primera entrega o leer únicamente novelas independientes.",
+      "texto": "Para quien sigue sagas de misterio donde nada es lo que parece y quiere continuar con Victor Dixen en Eversand. No encaja con quien busca novela autoconclusiva, porque el título lo identifica como el n.º 3.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de misterio en la que el propio escenario genera incertidumbre y la dificultad para abandonarlo introduce una amenaza. La condición de tercer volumen sitúa la novela dentro de una historia más extensa, desarrollada mediante sucesivas entregas.",
+      "texto": "Propone lectura de saga por entregas ambientada en un lugar donde entrar es fácil y salir no. El título lo identifica como el n.º 3 de Los misterios de Eversand, de Victor Dixen, con estructura de misterio y thriller y continuidad respecto a los volúmenes anteriores.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Planeta contiene 448 páginas. Su encuadernación flexible facilita llevar el volumen durante desplazamientos y continuar en papel la lectura de la saga.",
+      "texto": "En Tapa blanda, con 448 páginas, resulta manejable para lectura seguida de la saga. En Kindle permite llevar el volumen y continuar la trama sin cargar peso, útil si se releen los anteriores antes.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los misterios de Eversand 2. La prometida (Planeta Internacional) precede a esta novela dentro de la misma saga de Victor Dixen. Los misterios de Eversand 4. La hereje (Planeta Internacional) continúa la historia y constituye su cierre, por lo que la diferencia entre ambos títulos reside en su posición dentro del recorrido narrativo.",
+      "texto": "Los misterios de Eversand 1. La doncella, de Victor Dixen abre la saga y presenta el lugar; este tercer volumen, La esposa, avanza la historia ya dentro de Eversand. Los misterios de Eversand 2. La prometida (Planeta Internacional), de Victor Dixen es el segundo volumen y mantiene el mismo tono magnético, pero deja la trama antes de este episodio.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408332862",
-        "isbn-9788408332909"
+        "isbn-9788408331506",
+        "isbn-9788408332862"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c166628b8bc16fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac64732f75486057",
+  "origen": "meta-web"
 }
