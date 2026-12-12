@@ -580,3 +580,5 @@ html.v1 .catalogue-author-books .catalogue-list-buy__fmt{color:var(--color-text)
 html.v1 .catalogue-author-books a.catalogue-list-buy:hover,html.v1 .catalogue-author-books a.catalogue-list-buy:hover .catalogue-list-buy__fmt{color:var(--color-accent);}
 html.v1 .catalogue-author-books a.catalogue-list-ficha{max-width:100%;overflow-wrap:anywhere;display:inline-flex;align-items:center;min-height:24px;color:var(--color-text);font-weight:600;text-decoration:underline;text-decoration-color:rgba(23,20,18,.3);text-underline-offset:.3em;}
 html.v1 .catalogue-author-books a.catalogue-list-ficha:hover{color:var(--color-accent);text-decoration-color:currentColor;}
+html.v1 .catalogue-more-author{margin:0 0 .75rem;font:600 .85rem/1.5 var(--font-ui);}
+html.v1 .catalogue-more-author a{display:inline-block;padding-block:.5rem;color:var(--color-accent-hover);text-underline-offset:3px;}
