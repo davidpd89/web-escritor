@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {fillSearch} from './lib/catalogue-panel.mjs';
 
 // Cada opción de filtro publicada promete un número de libros en su etiqueta: al elegirla sola,
 // el contador, las tarjetas visibles y el enlace compartible tienen que cumplir esa promesa.
@@ -43,7 +44,7 @@ try {
   await box.evaluate(b=>{const d=b.closest('details'); if (d) d.open=true;});
   await box.check();
   await page.waitForFunction(({facet,value})=>new URLSearchParams(location.hash.slice(1)).getAll(facet).includes(value),first);
-  await page.fill('[data-catalogue-filters] [data-filter="q"]','zzqxwyv');
+  await fillSearch(page,'zzqxwyv');
   await page.waitForFunction(()=>!document.querySelector('[data-catalogue-empty]').hidden&&document.querySelector('[data-catalogue-count]').textContent.startsWith('0'));
   assert.deepEqual(errors,[],`${route}: errores de JavaScript`);
   console.log(`PASS catalogue-facet-count-parity (${options.length} opciones)`);
