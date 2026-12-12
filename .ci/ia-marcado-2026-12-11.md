@@ -12,12 +12,17 @@
 - Antes: entidades como `【entity-Kindle¦canonical_name=Kindle】` y `formatos_disponibles` en la prosa de main, reproducidos con datos reales y fixtures.
 - Después de corregir: inventario sin hallazgos (`{}`). `git diff --check` correcto.
 - Primera batería dirigida: 88 aprobadas; 2 pruebas de renderizado de editoriales no ejecutables aquí porque falta `recomendaciones/index.html`.
-- Contrato ampliado y registro de lecciones: 8 pruebas aprobadas; se añade después la comprobación de todos los bloques publicados, con el id en el fallo.
+- Contrato ampliado y registro de lecciones: 8 pruebas aprobadas. Contrato final, incluida la comprobación de todos los bloques publicados con el id en el fallo: **9 aprobadas**.
 - `check-reading-data.py --fallos ...` iniciado y detenido al confirmar que faltan portadas/páginas/sitemap en este worktree ligero. No aprobado; no se repite sin artefactos.
-- Pendientes al redactar: última prueba ampliada, CI de PR, revisión y fusión. Actualizar con los resultados definitivos.
+- Lectura de los dos casos de #2087, sin modificarla: el builder limpia 1 bloque de `isbn-9788466667289` y 2 de `isbn-9788467940923`; ninguno apartado. El recuento de 277 fichas/321 fragmentos se contrasta con los ids actualmente publicados del catálogo.
+- PR: [#2119](https://github.com/davidpd89/web-escritor/pull/2119), commit bot `16f443b4f04`. Fusión automática squash activada.
+- Codex completado sin hallazgos; comentarios de revisión vacíos. CodeRabbit omite por superar su límite de 100 archivos. Revisión existente #2088: hallazgos sobre calendarios/social, ajenos a este cambio.
+- Última consulta: PR abierta, 9 checks aprobados, 12 pendientes, 6 omitidos, 0 rojos. Construcción de generados y SonarCloud en curso. **La CI completa y la fusión no están confirmadas.**
+- Pendiente remoto: completar CI y fusión automática de #2119, confirmar despliegue y posteriormente la publicación de textos de las 21:00. No se toca #2087.
 
 ## Procesos
-- Comprobación general temporal y sus hijos detenidos. Ningún bucle del usuario tocado.
+- Comprobación general temporal y sus hijos detenidos. Vigilante local de fusión detenido al cerrar; GitHub conserva la fusión automática y las ejecuciones remotas de CI. Ningún bucle del usuario tocado.
+- Este informe se actualiza localmente al cerrar; no se hace un segundo push de documentación que reinicie los checks.
 
 ## Continuar
 > Lee `.ci/ia-marcado-2026-12-11.md` en este worktree. Comprueba la PR `fix/textos-sin-marcado-2026-12-11`, resuelve solo fallos confirmados y fusiona al pasar los obligatorios. No toques #2087, workflows ni los bucles. Verifica después el despliegue y la publicación de textos de las 21:00.
