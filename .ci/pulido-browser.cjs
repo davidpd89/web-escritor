@@ -12,6 +12,9 @@ fs.mkdirSync(out,{recursive:true});
 const types={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript','.json':'application/json','.svg':'image/svg+xml','.woff2':'font/woff2','.jpg':'image/jpeg','.webp':'image/webp','.png':'image/png','.avif':'image/avif'};
 const server=http.createServer((req,res)=>{
  let rel=decodeURIComponent(new URL(req.url,'http://localhost').pathname).replace(/^\//,'');
+ if(stage==='05-antes' && ['assets/reading-catalogue.css','assets/reading-catalogue.js'].includes(rel)){
+  const ext=path.extname(rel);res.writeHead(200,{'Content-Type':types[ext]});res.end(fs.readFileSync(path.join(root,'.local/pulido-05-antes'+ext)));return;
+ }
  if(stage==='01-antes' && rel==='assets/reading-catalogue.css'){
   res.writeHead(200,{'Content-Type':'text/css'});res.end(fs.readFileSync(path.join(root,'.local/pulido-antes.css')));return;
  }
@@ -44,6 +47,7 @@ const results={stage,viewports:[],errors:[]};
   });
   for(const width of [1440,390]){
    const page=await browser.newPage();await page.setViewportSize({width,height:1000});
+   await page.emulateMedia({reducedMotion:'reduce'});
    page.on('pageerror',e=>results.errors.push(e.message));
    const response=await page.goto('http://127.0.0.1:4177/recomendaciones/',{waitUntil:'networkidle'});
    await page.screenshot({path:path.join(out,`catalogo-${width}.png`)});
@@ -59,6 +63,7 @@ const results={stage,viewports:[],errors:[]};
     if(width===1440)assert(Math.abs(metrics.toolbar.countTop-metrics.toolbar.sortTop)<20,'Orden fuera de la barra');
    }
    assert.equal(metrics.overflow,false,`Desbordamiento a ${width}`);
+   assert.equal(await page.locator('[data-related-carousel]').count(),0,'Carrusel en catálogo');
    await page.goto('http://127.0.0.1:4177/casos/',{waitUntil:'networkidle'});
    const cards=page.locator('[data-card="libro"]');
    if(stage.startsWith('02-')&&stage.endsWith('despues')){
@@ -122,6 +127,32 @@ const results={stage,viewports:[],errors:[]};
     const manifest=JSON.parse(fs.readFileSync(path.join(preview,'manifest.json')));
     await page.goto('http://127.0.0.1:4177'+manifest.detail,{waitUntil:'networkidle'});
     await page.screenshot({path:path.join(out,`ficha-${width}.png`)});
+   }
+   if(stage.startsWith('05-')){
+    const manifest=JSON.parse(fs.readFileSync(path.join(preview,'manifest.json')));
+    await page.goto('http://127.0.0.1:4177'+manifest.detail,{waitUntil:'networkidle'});
+    const section=page.locator('.catalogue-related');const list=section.locator('ul');
+    await section.scrollIntoViewIfNeeded();
+    metrics.related=await section.locator('li>a:not(.catalogue-related__cover)').evaluateAll(es=>es.map(e=>({title:e.textContent,href:e.getAttribute('href')})));
+    assert.equal(metrics.related.length,6);
+    await section.screenshot({path:path.join(out,`relacionados-${width}.png`)});
+    if(stage.endsWith('despues')){
+     const next=page.getByRole('button',{name:'Ver libros relacionados siguientes',exact:true});const previous=page.getByRole('button',{name:'Ver libros relacionados anteriores',exact:true});
+     assert(await previous.isDisabled());await next.click();await page.waitForFunction(()=>document.querySelector('#related-books-list').scrollLeft>0);
+     await list.focus();await page.keyboard.press('End');await page.waitForFunction(()=>{const e=document.querySelector('#related-books-list');return e.scrollLeft+e.clientWidth>=e.scrollWidth-2;});
+     assert(await next.isDisabled());await page.keyboard.press('Home');await page.waitForFunction(()=>document.querySelector('#related-books-list').scrollLeft<2);
+     await page.keyboard.press('ArrowRight');await page.waitForFunction(()=>document.querySelector('#related-books-list').scrollLeft>0);
+     assert.equal(await list.evaluate(e=>getComputedStyle(e).scrollSnapType),'x mandatory');
+     const nojs=await browser.newPage();await nojs.setViewportSize({width,height:1000});const session=await browser.newCDPSession(nojs);await session.send('Emulation.setScriptExecutionDisabled',{value:true});
+     await nojs.goto('http://127.0.0.1:4177'+manifest.detail,{waitUntil:'networkidle'});
+     const nativeList=nojs.locator('.catalogue-related ul');await nativeList.scrollIntoViewIfNeeded();
+     assert.equal(await nativeList.locator('li>a:not(.catalogue-related__cover)').count(),6);assert(await nojs.locator('[data-related-controls]').isHidden());
+     await nativeList.hover();await nojs.mouse.wheel(700,0);await nojs.waitForTimeout(600);
+     const nativeScroll=await nativeList.evaluate(e=>({left:e.scrollLeft,width:e.clientWidth,total:e.scrollWidth}));
+     assert(nativeScroll.left>0,`Scroll nativo sin JS: ${JSON.stringify(nativeScroll)}`);
+     await nojs.locator('.catalogue-related').screenshot({path:path.join(out,`relacionados-sin-js-${width}.png`)});
+     metrics.relatedNoJs=true;await nojs.close();
+    }
    }
    results.viewports.push({width,...metrics});await page.close();
   }

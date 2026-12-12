@@ -46,6 +46,15 @@ Worktree propio: `C:/GIT/web-escritor/.worktrees/ia-pulido`, creado con el scrip
 
 ## 9. Consulta de afiliación (sin implementación)
 
+## 5. Relacionados en la ficha
+
+- Lista HTML desplazable con scroll-snap; seis enlaces y ranking intactos. Flechas con nombre accesible y `aria-controls`, estado desactivado en extremos; Home/End y flechas sobre la lista. Respeta movimiento reducido. No se añade carrusel al catálogo.
+- [Antes](pulido-capturas/05-antes/resultados.json) / [después](pulido-capturas/05-despues/resultados.json): Edge 1440/390 px; clic, teclado, extremos y seis destinos idénticos. Con ejecución de JavaScript desactivada, los seis libros siguen en HTML y el desplazamiento horizontal nativo funciona; controles JS ocultos. Capturas con y sin JS.
+- Dos contratos dirigidos de relacionados pasan; sintaxis JS válida. CSS 85 → 86; JS 76 → 77; hashes actualizados. PR local pendiente de turno.
+- Fallos de preparación corregidos: resolución de recursos del builder antiguo y una ejecución de pruebas solapada; los resultados enlazados son de la ejecución final secuencial aprobada.
+
+## 9. Consulta de afiliación (sin implementación)
+
 - Instant respondió inicialmente que el tag habitual serviría para Kindle Unlimited/Audible, pero en la segunda ronda retiró la confirmación de Audible y los importes: [respuesta corregida](pulido-gpt-fuentes-respuesta.txt).
 - Verificación directa de los enlaces oficiales facilitados: [promoción KU](https://afiliados.amazon.es/promotion/kindleunlimited) y [Audible](https://afiliados.amazon.es/promotion/audible) no exponen condiciones sin sesión; [tabla de recompensas](https://afiliados.amazon.es/help/operating/promotions?ld=AZXXSOADirect) devuelve «UK Bounties», incluso con ese parámetro. No valida las condiciones españolas ni los importes iniciales.
 - Conclusión comprobada: no hay evidencia suficiente para dar por válida una recompensa española con un enlace ordinario de libro. Compatibilidad del tag y plantillas promocionales de la cuenta pendientes de verificar dentro de Central de Afiliados España. No se implementa ni se promete comisión.

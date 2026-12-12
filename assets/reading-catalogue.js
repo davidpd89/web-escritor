@@ -1,6 +1,38 @@
 
 'use strict';
 
+// Mejora progresiva solo de los relacionados en fichas; la lista y sus enlaces ya son HTML.
+(() => {
+  for (const section of document.querySelectorAll('[data-related-carousel]')) {
+    const list = section.querySelector('ul'), controls = section.querySelector('[data-related-controls]');
+    const previous = section.querySelector('[data-related-prev]'), next = section.querySelector('[data-related-next]');
+    if (!list || !controls || !previous || !next) continue;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => {
+      controls.hidden = list.scrollWidth <= list.clientWidth + 2;
+      previous.disabled = list.scrollLeft <= 2;
+      next.disabled = list.scrollLeft + list.clientWidth >= list.scrollWidth - 2;
+    };
+    const move = left => list.scrollTo({left, behavior: reduced.matches ? 'instant' : 'smooth'});
+    previous.addEventListener('click', () => move(list.scrollLeft - list.clientWidth));
+    next.addEventListener('click', () => move(list.scrollLeft + list.clientWidth));
+    list.addEventListener('keydown', event => {
+      if (event.target !== list || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      if (event.key === 'Home') move(0);
+      else if (event.key === 'End') move(list.scrollWidth);
+      else {
+        const step = (list.firstElementChild?.getBoundingClientRect().width || 160) + parseFloat(getComputedStyle(list).columnGap || '0');
+        move(list.scrollLeft + (event.key === 'ArrowRight' ? step : -step));
+      }
+    });
+    list.addEventListener('scroll', update, {passive: true});
+    if (typeof ResizeObserver === 'function') new ResizeObserver(update).observe(list);
+    else window.addEventListener('resize', update);
+    update();
+  }
+})();
+
 (() => {
   for (const layout of document.querySelectorAll('.catalogue-layout')) {
     let panel = layout.querySelector('[data-catalogue-refine]');
