@@ -33,10 +33,14 @@ def test_header_keeps_breadcrumb_schema_and_moves_intro_below_catalogue():
         assert removed not in page
 
 
-def test_views_and_channels_share_row_with_real_invitations():
+def test_views_are_in_results_bar_and_channels_keep_real_invitations():
     page = hub()
     row = re.search(r'<div class="catalogue-view-row">(.*?)</div></div>', page).group(1)
-    assert re.findall('data-catalogue-view="([^"]+)"', row) == ['publicados', 'novedades', 'proximos', 'todos']
+    assert 'data-catalogue-view=' not in row
+    bar = page.split('<div class="catalogue-results-head">', 1)[1].split('<ul class="catalogue-grid">', 1)[0]
+    assert re.findall('data-catalogue-view="([^"]+)"', bar) == ['publicados', 'novedades', 'proximos', 'todos']
+    assert 'data-catalogue-count' in bar
+    assert 'Más recientes' in bar
     assert 'Resumen de la semana' in row
     assert 'Sigue las novedades' not in row
     for url in builder.catalogue_channels().values():

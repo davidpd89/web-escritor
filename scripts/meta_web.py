@@ -36,6 +36,7 @@ import time
 import urllib.request
 from dataclasses import dataclass
 from pathlib import Path
+from meta_control import Control, file_lock, retry_after
 
 META_URL = 'https://www.meta.ai/'
 PUERTO = int(os.environ.get('META_PUERTO', '9265'))
@@ -63,6 +64,9 @@ VER_RAW = '''(sel) => {
 GENERANDO = 'button[aria-label*="Detener" i], button[aria-label*="Stop" i], [data-testid*="stop" i]'
 ESTABLE_S = 6       # la respuesta no cambia durante este tiempo y no hay botón de detener: terminada
 SIN_SESION = ('Iniciar sesión', 'Log in')
+# La portada pública sirve botones visibles dentro de un árbol excluido de accesibilidad.
+# get_by_role no los encuentra aunque el DOM y el texto estén presentes.
+ACCESO_SESION = '[data-testid="login-button"]:visible'
 # Sin sesión: se vuelve a mirar cada tanto; en cuanto David entra en la pestaña que se deja abierta, el bucle sigue.
 SIN_SESION_ESPERA_S = 5 * 60
 AVISO_H = 3         # un aviso de ntfy como mucho cada tantas horas mientras falte la sesión
@@ -136,12 +140,14 @@ def _cerrar_cookies(page):
             return
 
 
-def _esperar_respuesta(page, previas, plazo_s, sitio=SITIOS['meta']):
+def _esperar_respuesta(page, previas, plazo_s, sitio=SITIOS['meta'], control=None):
     """Espera a que aparezca una respuesta nueva (más de `previas`) y deje de crecer."""
     fin = time.time() + plazo_s
     texto, desde = '', time.time()
     while time.time() < fin:
         page.wait_for_timeout(1500)
+        if control:
+            _comprobar_pausa(control)
         page.evaluate(VER_RAW, sitio.respuesta)
         r = page.evaluate(LEER, sitio.respuesta)
         if r['n'] <= previas:
@@ -343,7 +349,7 @@ def avisar_login(puerto, horas=AVISO_H, ahora=None, ntfy=None, marca=None):
 def _pide_sesion(page):
     try:
         return any(page.get_by_role('button', name=n).count() or page.get_by_role('link', name=n).count()
-                   for n in SIN_SESION)
+                   for n in SIN_SESION) or bool(page.locator(ACCESO_SESION).count())
     except Exception:  # noqa: BLE001 - página ya cerrada: no se sabe
         return False
 
@@ -399,11 +405,16 @@ def _abrir(contexto, sitio=SITIOS['meta'], estado=None):
         _cerrar_pestana(estado.pop('login'))
     page = contexto.new_page()
     try:
+        if estado.get('control'):
+            page.on('response', lambda response: _limite_http(response, estado['control']))
         _ir_al_chat(page, sitio)
     except SinCupo:
         page.close()
         raise
     except Exception:
+        if estado.get('control') and estado['control'].remaining() > 0:
+            _cerrar_pestana(page)
+            _comprobar_pausa(estado['control'])
         if not _pide_sesion(page):
             # La pestaña es nuestra: se cierra también cuando no llega a servir (antes quedaba abierta).
             _cerrar_pestana(page)
@@ -432,16 +443,37 @@ def _abrir(contexto, sitio=SITIOS['meta'], estado=None):
     return page
 
 
+def _comprobar_pausa(control):
+    remaining = control.remaining()
+    if remaining > 0:
+        raise SinCupo(remaining, 'Meta AI: pausa global del servicio')
+
+
+def _limite_http(response, control):
+    if response.status == 429:
+        control.pause(retry_after(response.all_headers().get('retry-after')))
+
+
 def make_send(puerto=None, sitio='meta'):
     from playwright.sync_api import sync_playwright
 
     puerto = puerto or PUERTO
     sitio = SITIOS[sitio]
-    estado = {'puerto': puerto, 'fallos': 0}
+    control = Control(puerto)
+    estado = {'puerto': puerto, 'fallos': 0, 'control': control}
+
+    def preparar_edge():
+        _comprobar_pausa(control)
+        if control.busy(estado.get('lease')):
+            if not edge_responde(puerto):
+                raise RuntimeError('Edge ocupado por otro trabajador y sin respuesta')
+        else:
+            abrir_edge(puerto)
 
     def contexto():
         if 'ctx' not in estado:
-            abrir_edge(puerto)
+            with file_lock(control.mutex):
+                preparar_edge()
             estado['pw'] = sync_playwright().start()
             navegador = estado['pw'].chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=15000)
             estado['nav'], estado['ctx'] = navegador, navegador.contexts[0]
@@ -457,7 +489,7 @@ def make_send(puerto=None, sitio='meta'):
             except Exception:  # noqa: BLE001 - conexión ya caída
                 pass
 
-    def reposo():
+    def _reposo():
         """Cierra el Edge si no queda ninguna pestaña con trabajo (de este u otro bucle). True si lo cerró."""
         if 'ctx' not in estado or _login_abierto(estado):  # con el inicio de sesión abierto, David lo necesita
             return False
@@ -475,12 +507,18 @@ def make_send(puerto=None, sitio='meta'):
         finally:
             soltar()
 
+    def reposo():
+        return control.when_idle(_reposo)
+
     def reiniciar():
         """Edge «vivo pero inútil»: se cierra (por CDP o, si no contesta, por su perfil) y el siguiente lote lo reabre."""
-        estado['reinicio'] = time.time()
-        estado['fallos'] = 0
-        cerrar_edge(puerto, estado.get('nav'))
-        soltar()
+        def cerrar():
+            estado['reinicio'] = time.time()
+            estado['fallos'] = 0
+            cerrar_edge(puerto, estado.get('nav'))
+            soltar()
+            return True
+        return control.when_idle(cerrar, exclude=estado.get('lease'))
 
     def fallo():
         estado['fallos'] += 1
@@ -488,10 +526,12 @@ def make_send(puerto=None, sitio='meta'):
             print(f'{estado["fallos"]} fallos seguidos con el Edge {puerto}: se reinicia', flush=True)
             reiniciar()
 
-    def send(question, _port, wait_min, follow_up):
+    def intento(question, _port, wait_min, follow_up):
+        def matar_si_solo(p):
+            return control.when_idle(lambda: matar_perfil(p), exclude=estado.get('lease'))
         try:
             try:
-                with Vigilante(puerto):
+                with Vigilante(puerto, matar=matar_si_solo):
                     resultado = _send(question, wait_min, follow_up)
             except (SinSesion, SinCupo):
                 raise
@@ -500,7 +540,7 @@ def make_send(puerto=None, sitio='meta'):
                     raise
                 # Edge cerrado (o colgado y cerrado por el vigilante) a mitad de lote: se reabre y se repite una vez.
                 soltar()
-                with Vigilante(puerto):
+                with Vigilante(puerto, matar=matar_si_solo):
                     resultado = _send(question, wait_min, follow_up)
         except (SinSesion, SinCupo):
             raise
@@ -509,6 +549,19 @@ def make_send(puerto=None, sitio='meta'):
             raise
         estado['fallos'] = 0
         return resultado
+
+    def send(question, _port, wait_min, follow_up):
+        _comprobar_pausa(control)
+        with control.worker(start=preparar_edge) as lease:
+            estado['lease'] = lease
+            try:
+                _comprobar_pausa(control)
+                return intento(question, _port, wait_min, follow_up)
+            except SinCupo as exc:
+                control.pause(exc.segundos)
+                raise
+            finally:
+                estado.pop('lease', None)
 
     def _send(question, wait_min, follow_up):
         plazo = max(120, wait_min * 60)
@@ -523,10 +576,11 @@ def make_send(puerto=None, sitio='meta'):
         try:
             message, n = question, 0
             while message:
+                _comprobar_pausa(control)
                 previas = page.evaluate(LEER, sitio.respuesta)['n']
                 try:
                     _enviar(page, message, sitio)
-                    answer = _esperar_respuesta(page, previas, plazo, sitio)
+                    answer = _esperar_respuesta(page, previas, plazo, sitio, control=control)
                 except Exception:
                     # Clic que no entra o respuesta que no llega: si el motivo es el cupo, que se diga así.
                     _comprobar_cupo(page, sitio)

@@ -2,6 +2,7 @@
 from pathlib import Path
 import importlib.util
 import sys
+import subprocess
 import tempfile
 import types
 import unittest
@@ -34,6 +35,13 @@ class Proceso:
 
 
 class Supervisor(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        env = mock.patch.dict(bucle.os.environ, {'META_CONTROL_DIR': tmp.name})
+        env.start()
+        self.addCleanup(env.stop)
+
     def test_espera_creciente_con_tope(self):
         self.assertEqual([bucle.espera_tras_fallo(n) for n in (1, 2, 3, 4, 9)], [60, 120, 300, 600, 600])
 
@@ -67,6 +75,66 @@ class Supervisor(unittest.TestCase):
                 bucle.refrescar_arbol(Path(tmp), ejecutar=ejecutar, ahora_s=lambda: lock.stat().st_mtime + 3601)
             self.assertFalse(lock.exists())
             self.assertTrue((Path(tmp) / 'index.lock.caducado').exists())
+
+    def test_actualiza_arbol_sucio_con_respaldo_y_conserva_salida_no_versionada(self):
+        self.actualizar_sucio()
+
+    def test_respalda_indice_y_arbol_aunque_este_ultimo_coincida_con_head(self):
+        self.actualizar_sucio(staged='preparado', working='anterior')
+
+    def test_respalda_cambios_solo_preparados_sin_commit_vacio(self):
+        self.actualizar_sucio(staged='preparado', working='preparado')
+
+    def actualizar_sucio(self, staged=None, working='cambio local'):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            def git(*args):
+                return subprocess.run(['git', *args], cwd=root, check=True, capture_output=True,
+                                      text=True, encoding='utf-8').stdout.strip()
+            git('init', '-q')
+            git('config', 'user.email', 'test@example.invalid')
+            git('config', 'user.name', 'Test')
+            source = root / 'script.py'
+            source.write_text('anterior')
+            git('add', '.')
+            git('commit', '-qm', 'base')
+            git('branch', 'origin/main')
+            source.write_text('fusionado')
+            git('commit', '-qam', 'main nuevo')
+            git('branch', '-f', 'origin/main')
+            git('checkout', '-q', '--detach', 'HEAD~1')
+            if staged is not None:
+                source.write_text(staged)
+                git('add', 'script.py')
+            source.write_text(working)
+            output = root / 'salida.json'
+            output.write_text('resultado no versionado')
+            def ejecutar(cmd, **kw):
+                if cmd[1] == 'fetch':
+                    return subprocess.CompletedProcess(cmd, 0, stdout='')
+                return subprocess.run(cmd, **kw)
+            with mock.patch.object(bucle, 'log') as log:
+                self.assertTrue(bucle.refrescar_arbol(root, ejecutar=ejecutar))
+            self.assertEqual(source.read_text(), 'fusionado')
+            self.assertEqual(output.read_text(), 'resultado no versionado')
+            backup = git('for-each-ref', '--format=%(refname)', 'refs/heads/respaldo/meta-*')
+            self.assertTrue(backup)
+            self.assertEqual(git('show', f'{backup}:script.py'), working)
+            if staged is not None and staged != working:
+                self.assertEqual(git('show', f'{backup}~1:script.py'), staged)
+            self.assertEqual(git('rev-parse', 'HEAD'), git('rev-parse', 'origin/main'))
+            self.assertTrue(any('árbol actualizado' in c.args[0] for c in log.call_args_list))
+            self.assertTrue(any(backup.removeprefix('refs/heads/') in c.args[0] for c in log.call_args_list))
+
+    def test_fallo_de_fetch_no_toca_cambios_y_registra_la_fase(self):
+        def ejecutar(cmd, **kw):
+            if cmd[1] == 'fetch':
+                raise subprocess.CalledProcessError(1, cmd, stderr=b'credencial-secreta')
+            return types.SimpleNamespace(stdout='noexiste')
+        with mock.patch.object(bucle, 'log') as log:
+            self.assertFalse(bucle.refrescar_arbol(RAIZ, ejecutar=ejecutar))
+        self.assertIn('fetch', log.call_args.args[0])
+        self.assertNotIn('credencial', log.call_args.args[0])
 
     def test_tanda_que_acaba_devuelve_su_codigo(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -112,6 +180,23 @@ class Supervisor(unittest.TestCase):
             sys.modules['meta_web'].matar_perfil.assert_called_once_with(9265)
         self.assertEqual(ejecutar.call_args.args[0][:2], ['taskkill', '/PID'])
         self.assertIn('/T', ejecutar.call_args.args[0])
+
+    def test_watchdog_no_cierra_perfil_con_otro_trabajador_activo(self):
+        with bucle.Control(9265).worker(), mock.patch.dict(sys.modules, {'meta_web': mock.Mock()}):
+            bucle.matar_arbol(Proceso(0), 9265, ejecutar=mock.Mock())
+            sys.modules['meta_web'].matar_perfil.assert_not_called()
+
+    def test_pausa_global_no_se_confunde_con_proceso_colgado(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            clock = [0]
+            process, kill = Proceso(8), mock.Mock()
+            def sleep(seconds):
+                clock[0] += 3000
+            with mock.patch.object(bucle.Control, 'remaining', return_value=7200):
+                self.assertEqual(bucle.tanda(1, 9265, popen=mock.Mock(return_value=process), dormir=sleep,
+                                            reloj=lambda: clock[0], mtime=lambda: 0, matar=kill,
+                                            registro=Path(tmp) / 'log'), 0)
+            kill.assert_not_called()
 
 
 if __name__ == '__main__':

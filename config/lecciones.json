@@ -2,6 +2,41 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "meta-actualizacion-con-respaldo-local",
+      "clase": "actualizacion bloqueada por cambios operativos",
+      "invariante": "Antes de adoptar main, el supervisor conserva índice y árbol versionados en commits separados de una rama local identificada en el log, omitiendo commits vacíos; no fuerza checkout, no usa stash y no retira salidas sin seguimiento. Registra la fase del fallo o el commit adoptado.",
+      "control": ["tests/test_meta_bucle.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "meta-login-publico-sin-editor",
+      "clase": "sesion web no reconocida",
+      "invariante": "Una portada de Meta con acceso visible al login pero sin compositor se trata como falta de sesion aunque get_by_role no encuentre el acceso; conserva la pestana y no reinicia Edge por fallos del libro.",
+      "control": ["tests/test_meta_web.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "chatgpt-actividad-inusual-pausa-persistente",
+      "clase": "bloqueo temporal del proveedor",
+      "invariante": "Un aviso explícito de actividad inusual de ChatGPT impone al menos tres horas de pausa compartida entre fichas y textos, persistente ante reinicios, con reanudación automática sin gastar intentos ni apartar libros.",
+      "control": ["tests/test_chatgpt_pausa.py", "tests/test_reading_texts_chat_tab.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "textos-reencolado-valida-la-prosa-limpia",
+      "clase": "reintentos sin progreso",
+      "invariante": "La cola valida los bloques tras la misma limpieza segura que el guardado; una reparación completa elimina descartes previos aunque conserve el número de bloques, sin sustituir una ficha por una reparación peor.",
+      "control": ["tests/test_reading_texts_reencolado.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "meta-trabajadores-comparten-control-no-estado",
+      "clase": "concurrencia entre procesos",
+      "invariante": "Cada trabajador de Meta guarda su estado; las opiniones se fusionan bajo bloqueo. Reinicio, reposo y watchdog respetan otros lotes activos. Un HTTP 429 fija una pausa global que no se acorta por otro trabajador ni provoca un reinicio por inactividad.",
+      "control": ["tests/test_meta_control.py", "tests/test_meta_web.py", "tests/test_meta_bucle.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "paridad-produccion-incluye-huellas-transitivas",
       "clase": "auditorias de produccion",
       "invariante": "La vista publicada aplica las huellas transitivas de CSS y JS despues de reescribir portadas, igual que el dist (ADR 0006); no compara las versiones numericas del fuente con las huellas de produccion.",
@@ -356,6 +391,13 @@
         "qa/lib/catalogue-date-input.mjs",
         "qa/reading-catalogue-browser.mjs"
       ],
+      "estado": "automatica"
+    },
+    {
+      "id": "autoria-institucional-con-comas-y-personas",
+      "clase": "normalizacion bibliografica",
+      "invariante": "Una enumeracion institucional cerrada por su organismo matriz conserva sus comas; los autores personales que siguen se separan sin absorberlos en la entidad ni romper apellidos invertidos.",
+      "control": ["tests/test_reading_author_split.py", "tests/test_reading_institution_authors_smoke.py"],
       "estado": "automatica"
     },
     {

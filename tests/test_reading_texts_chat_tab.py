@@ -5,7 +5,9 @@ a media respuesta (02/12: autores con TargetClosedError en bucle). No abre naveg
 """
 import contextlib
 import importlib.util
+import os
 import sys
+import tempfile
 import types
 import unittest
 from pathlib import Path
@@ -44,6 +46,10 @@ def fakes(log, login=False, recover=None):
 
 
 class ChatTabOwnershipTest(unittest.TestCase):
+    def setUp(self):
+        tmp = self.enterContext(tempfile.TemporaryDirectory())
+        self.enterContext(mock.patch.dict(os.environ, {'CHATGPT_PAUSA_DIR': tmp}))
+
     def run_chat(self, login=False, recover=None):
         log = []
         state = {'login': login}
@@ -68,6 +74,47 @@ class ChatTabOwnershipTest(unittest.TestCase):
         # 03/12: sesión perdida al reiniciar el Edge; otro Edge vivo la tiene: se copia, se recarga y no se aparta el lote
         log = self.run_chat(login=True, recover=lambda state: state.update(login=False) or True)
         self.assertEqual(log, [('register', 9261), ('copia', 9261, True), ('forget', 'T1'), 'close_if_idle'])
+
+    def test_unusual_activity_libera_pestana_y_no_pide_otro_turno(self):
+        log = []
+        cc, modules = fakes(log, lambda: False)
+        cc._wait_answer = lambda *_: ("We've detected unusual activity from your device. Try again later.", None)
+        follow = mock.Mock()
+        with mock.patch.dict(sys.modules, modules), mock.patch.object(texts, 'rrss', return_value=cc), \
+             mock.patch.object(texts, 'instant_power'), self.assertRaises(texts.chatgpt_pausa.ChatGPTUnusualActivity):
+            texts.chat('pregunta', 0, 1, follow)
+        follow.assert_not_called()
+        self.assertEqual(log, [('register', 9261), ('forget', 'T1'), 'close_if_idle'])
+
+    def test_timeout_con_aviso_visible_tambien_activa_pausa_larga(self):
+        log = []
+        cc, modules = fakes(log, lambda: False)
+        page = modules['browser_common'].connect_cdp(None, '').contexts[0].new_page()
+        page.is_closed.return_value = False
+
+        def wait(*_):
+            page.get_by_text.return_value.all.return_value = [mock.Mock(**{
+                'is_visible.return_value': True,
+                'inner_text.return_value': 'Unusual activity has been detected from your device.'})]
+            raise RuntimeError('fin de plazo')
+
+        cc._wait_answer = wait
+        with mock.patch.dict(sys.modules, modules), mock.patch.object(texts, 'rrss', return_value=cc), \
+             mock.patch.object(texts, 'instant_power'), self.assertRaises(texts.chatgpt_pausa.ChatGPTUnusualActivity):
+            texts.chat('pregunta', 0, 1, lambda *_: None)
+        self.assertEqual(log, [('register', 9261), ('forget', 'T1'), 'close_if_idle'])
+
+    def test_texto_de_excepcion_sin_aviso_visible_no_activa_pausa(self):
+        log = []
+        cc, modules = fakes(log, lambda: False)
+        page = modules['browser_common'].connect_cdp(None, '').contexts[0].new_page()
+        page.is_closed.return_value = False
+        cc._wait_answer = mock.Mock(side_effect=RuntimeError('Diagnostic: unusual activity has been detected'))
+        with mock.patch.dict(sys.modules, modules), mock.patch.object(texts, 'rrss', return_value=cc), \
+             mock.patch.object(texts, 'instant_power'), self.assertRaises(RuntimeError) as caught:
+            texts.chat('pregunta', 0, 1, lambda *_: None)
+        self.assertNotIsInstance(caught.exception, texts.chatgpt_pausa.ChatGPTUnusualActivity)
+        self.assertEqual(texts.chatgpt_pausa.control().remaining(), 0)
 
 
 class StuckBatchTest(unittest.TestCase):

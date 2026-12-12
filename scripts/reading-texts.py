@@ -32,6 +32,8 @@ import gh_listas
 import push_rama
 import reading_taxonomy
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import chatgpt_pausa
+from meta_control import atomic_json, merge_json, worker_state
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-texts/out'
@@ -137,10 +139,7 @@ def read_json(path, default=None):
 
 def write_json(path, value):
     """Escritura atómica: la publicación en segundo plano lee las fichas mientras el bucle escribe otras."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_name(path.name + '.tmp')
-    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    os.replace(tmp, path)
+    atomic_json(path, value)
 
 
 def published(data):
@@ -370,7 +369,8 @@ def pending(data, out=OUT, state=None, only=None):
         if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:
             continue
         # Un texto vigente vuelve a la cola mientras le falten bloques que se descartaron o que el validador ya no acepta.
-        stale = [f"{x.get('modulo')}: " + '; '.join(validate_block(p, x)) for x in (saved or {}).get('bloques', []) if validate_block(p, x)]
+        stale = [f"{x.get('modulo')}: " + '; '.join(errors)
+                 for x in map(cleaned, (saved or {}).get('bloques', [])) if (errors := validate_block(p, x))]
         if saved and saved.get('fuente_hash') == h and saved.get('version') == VERSION and not saved.get('descartados') and not stale:
             continue
         if stale:  # el motivo llega al prompt como «corregir»
@@ -569,14 +569,15 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
             record, _why = compare_classification(p, t.get('clasificacion'))
             if record:
                 where = CLASIFICACION if out is OUT else out / 'clasificacion.opiniones'  # fuera de *.json: publish copia solo textos
-                write_json(where, {**read_json(where, {}), p['id']: record})
+                merge_json(where, {p['id']: record})
         blocks, errors = ([], ['sin respuesta']) if t is None else validate_text(p, t)
         entry['errores'] = errors
         old = read_json(out / (p['id'] + '.json'))
         kept = valid_blocks(p, old.get('bloques')) if old and old.get('fuente_hash') == h else []
         # Una reparación completa lo guardado (puede traer solo el módulo que faltaba); una peor no lo sustituye.
         merged = blocks + [x for x in kept if x['modulo'] not in {y['modulo'] for y in blocks}]
-        blocks = merged if blocks and len(merged) > len(kept) else []
+        repaired = old and old.get('fuente_hash') == h and old.get('descartados') and not errors
+        blocks = merged if blocks and (len(merged) > len(kept) or repaired) else []
         if not blocks:  # se reintenta con los motivos hasta MAX_ATTEMPTS
             rejected += 1
             continue
@@ -628,6 +629,7 @@ def json_label(answer):
 
 def needs_login(pg, cc):
     """ChatGPT sin sesión útil: pantalla de login o sin editor (cookie caducada que ya no abre el chat)."""
+    chatgpt_pausa.comprobar_pagina(pg)
     if 'auth' in pg.url or 'login' in pg.url or cc._login_button_visible(pg):
         return True
     try:
@@ -663,6 +665,7 @@ def open_logged_in(pg, cc, port):
 def chat(question, port, wait_min, follow_up):
     """Un chat nuevo con varios turnos: tras cada respuesta, `follow_up(respuesta, turno)` da el siguiente mensaje
     o None. El turno del navegador se toma solo para escribir; la espera de cada respuesta va sin él."""
+    chatgpt_pausa.comprobar_pausa()
     os.environ['RRSS_CHATGPT_CDP_PORT'] = str(port)
     # 01/12: el Edge de libros (9240) compartia perfil con el 9224 de RRSS; dos Edge con el mismo --user-data-dir no conviven y cada
     # arranque cerraba el del otro (respuestas de RRSS con TargetClosedError todo el dia). Perfil propio: chatgpt_edge copia las cookies del 9223.
@@ -678,6 +681,7 @@ def chat(question, port, wait_min, follow_up):
         message, n = question, 0
         while message:
             with al.browser_session(wait_minutes=40, name=turn):
+                chatgpt_pausa.comprobar_pausa()
                 if pg is None:
                     browser = bc.connect_cdp(p.chromium, f'http://127.0.0.1:{target}')
                     if not browser.contexts:
@@ -689,6 +693,7 @@ def chat(question, port, wait_min, follow_up):
                     open_logged_in(pg, cc, target)
                     cc.assert_expected_project(pg.url)
                     instant_power(pg)
+                chatgpt_pausa.comprobar_pagina(pg)
                 before = pg.locator(cc.ASSISTANT).count() if n else 0
                 pg.locator('[contenteditable="true"]').first.fill(message)
                 pg.wait_for_timeout(2000)
@@ -699,7 +704,22 @@ def chat(question, port, wait_min, follow_up):
                 if pg.locator(cc.ASSISTANT).count() > before:
                     break
                 pg.wait_for_timeout(3000)
-            answer, _ = cc._wait_answer(pg, wait_min if n == 0 else max(3, min(wait_min, 10)), json_label)
+            def label(answer):
+                chatgpt_pausa.comprobar_texto(answer)
+                chatgpt_pausa.comprobar_pagina(pg)
+                return json_label(answer)
+
+            chatgpt_pausa.comprobar_pagina(pg)
+            try:
+                answer, _ = cc._wait_answer(pg, wait_min if n == 0 else max(3, min(wait_min, 10)), label)
+            except Exception as exc:
+                if isinstance(exc, chatgpt_pausa.ChatGPTUnusualActivity):
+                    raise
+                if not pg.is_closed():
+                    chatgpt_pausa.comprobar_pagina(pg)
+                raise
+            chatgpt_pausa.comprobar_texto(answer)
+            chatgpt_pausa.comprobar_pagina(pg)
             n += 1
             if n == 1 and not answer:
                 raise RuntimeError('respuesta no confirmada de ChatGPT: fin de plazo')
@@ -819,7 +839,7 @@ def idle_seconds(exc):
         sys.path.insert(0, str(RRSS_TOOLS))
         import quiet_hours
         return max(60, quiet_hours.seconds_until_active())
-    if type(exc).__name__ == 'SinCupo':  # cupo diario de la API: lo que pida el servicio
+    if type(exc).__name__ in {'SinCupo', 'ChatGPTUnusualActivity'}:
         return exc.segundos
     if type(exc).__name__ in LOGIN_ERRORS:
         # Meta AI (11/12): David entra en la pestaña que deja abierta y el bucle debe seguir en minutos, no en media hora.
@@ -852,7 +872,7 @@ def consult_batch(payloads, state, args):
         esperar(args, wait)
         # Sin sesión o sin cupo, ningún lote podía salir: no es culpa de estos libros y no cuenta para apartarlos
         # (09/12: un chat web sin cupo apartó lote tras lote toda la noche).
-        return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo'} else None
+        return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo', 'ChatGPTUnusualActivity'} else None
 
 
 # 10/12 (David: memoria): el Edge del chat web (Meta, ~550 MB) quedaba abierto mientras el bucle esperaba
@@ -1258,7 +1278,12 @@ def start_publish():
 
 
 def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
-    state = read_json(STATE, {})
+    provider = getattr(args, 'proveedor', 'chatgpt')
+    state_path = (worker_state(STATE, provider, getattr(args, 'worker_id', None) or os.getpid())
+                  if provider == 'meta' or getattr(args, 'worker_id', None) is not None else STATE)
+    state = read_json(state_path, None)
+    if state is None:
+        state = read_json(STATE, {})
     data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     seen = None  # id del catálogo de main ya leído
     catalogue.index_categories(data)
@@ -1313,7 +1338,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 streak = note_failure([b['id'] for b in books], streak, parked)
                 continue
             streak, args.ocioso = {}, 0
-            write_json(STATE, state)
+            write_json(state_path, state)
             done += len(books)
             since_publish += saved
             print(f'Lote de {len(books)}: {saved} guardados, {rejected} rechazados', flush=True)
@@ -1363,6 +1388,7 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
                     'meta = chat web por Edge (--meta-port, scripts/meta_web.py)')
     ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI (por defecto META_PUERTO o 9265)')
+    ru.add_argument('--worker-id', type=int, help='identificador estable del trabajador (por defecto PID)')
     ru.add_argument('--modelo', help='modelo de la API (por defecto el de llm_api.PROVEEDORES)')
     ru.add_argument('--out', type=Path, help='carpeta de textos (por defecto .local/reading-texts/out); '
                     'la del bucle GPT para que publique también estos')
