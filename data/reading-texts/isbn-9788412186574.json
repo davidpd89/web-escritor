@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en la reflexión teológica y sus relaciones con la filosofía y el arte. Es una obra ensayística de Rafael Gómez Miranda, por lo que se aparta de las lecturas narrativas y de los manuales de práctica religiosa.",
+      "texto": "Se dirige a lectores adultos interesados en la reflexión teológica y sus conexiones con la filosofía. El planteamiento ensayístico responde a una búsqueda de pensamiento religioso distinta de la lectura recreativa o de la consulta de instrucciones prácticas.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Plantea una reflexión sobre la mirada y el amor desde una perspectiva teológica. Rafael Gómez Miranda sitúa estas cuestiones en un ámbito donde confluyen el pensamiento filosófico, la espiritualidad y la dimensión artística.",
       "evidencias": [
         "titulo",
         "autores",
@@ -12,31 +20,23 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Mirar amando: pinceladas teológicas (ENSAYO) aborda cuestiones de pensamiento religioso desde un planteamiento ensayístico. La combinación de teología, filosofía y arte que refleja su clasificación editorial sitúa la obra en el terreno de la reflexión conceptual, con Rafael Gómez Miranda como autor.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y anotar las reflexiones teológicas directamente sobre el papel. Con 220 páginas, el volumen resulta manejable para alternar la lectura continuada con la revisión de pasajes concretos.",
+      "texto": "La edición en tapa blanda contiene 220 páginas en castellano. El ejemplar físico permite subrayar las reflexiones teológicas, incorporar anotaciones al margen y recuperar determinados pasajes durante posteriores sesiones de lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La obediencia como ética de la verdad: La relación sujeto-verdad a la luz del pensamiento de Joseph Ratzinger y de Michel Foucault (SIN COLECCION) comparte con Mirar amando: pinceladas teológicas (ENSAYO) la autoría de Rafael Gómez Miranda y el interés por cuestiones filosóficas y religiosas. El primero delimita su estudio a la obediencia y la relación entre sujeto y verdad, mientras que el segundo plantea reflexiones teológicas de alcance más general.",
+      "texto": "Comparte autoría e interés por el pensamiento religioso con La obediencia como ética de la verdad: La relación sujeto-verdad a la luz del pensamiento de Joseph Ratzinger y de Michel Foucault (SIN COLECCION). Mientras esa obra estudia la relación entre el sujeto y la verdad, este ensayo sitúa la mirada y el amor en el centro de su planteamiento teológico.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788494804632"
@@ -45,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33875403f13f831f",
+  "fuente_hash": "5e058b13f98f284d",
   "origen": "chatgpt-web"
 }

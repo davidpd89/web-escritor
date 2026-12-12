@@ -4,35 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado al público infantil que prefiere las aventuras contadas mediante viñetas y disfruta del universo de Ice Age. Ice Age. El cómic, de Disney, tiene 32 páginas y se presenta como cómic, no como una novela extensa en prosa. Su formato responde a una lectura visual y breve.",
+      "texto": "Está dirigido a niños a partir de 5 años que disfrutan de las aventuras humorísticas protagonizadas por animales prehistóricos. Encaja menos con quienes buscan una narración extensa en prosa, pues reúne varias historias en formato cómic.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ice Age. El cómic está disponible en tapa dura, con 32 páginas en castellano. La encuadernación rígida permite conservar el volumen y utilizarlo en lecturas repetidas, mientras que su extensión facilita leerlo en sesiones cortas. Es una edición física de Libros Disney.",
+      "texto": "La edición en tapa dura reúne 32 páginas de cómic en un volumen breve. La cubierta rígida facilita su conservación cuando los pequeños lectores lo consultan repetidamente o lo comparten durante la lectura familiar.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Toy Story 5. La novela gráfica (DISNEY. TOY STORY 5) comparte con este libro la autoría de Disney y la narración mediante viñetas. La diferencia reside en el universo de ficción en el que transcurren sus respectivas historias.",
+      "texto": "Comparte con Toy Story 5. La novela gráfica (DISNEY. TOY STORY 5) la narrativa gráfica basada en personajes cinematográficos de Disney. La diferencia está en la estructura: el primero reúne varias aventuras inéditas de animales prehistóricos, mientras que el segundo traslada al cómic la historia de una película.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387902285"
@@ -41,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21723911981e7d0b",
+  "fuente_hash": "19de4495d2801bb3",
   "origen": "chatgpt-web"
 }

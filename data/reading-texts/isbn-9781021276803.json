@@ -1,30 +1,49 @@
 {
   "id": "isbn-9781021276803",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en tratados religiosos, doctrina y escritos vinculados a la espiritualidad cristiana. La extensión de 694 páginas y la presencia de varios tratados lo alejan de quienes buscan una introducción breve o una narración histórica convencional.",
+      "texto": "Se dirige a lectores interesados en el pensamiento religioso cristiano y la lectura de tratados espirituales. Su extensión y organización en textos religiosos encajan menos con quienes buscan una novela o una introducción breve a la espiritualidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura religiosa organizada en tratados, con atención específica al Espíritu Santo. La división en textos diferenciados permite abordar el contenido por materias y distribuir la lectura según los intereses del lector.",
+      "evidencias": [
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Legare Street Press publica esta edición en tapa blanda, con 694 páginas en castellano. Por su extensión y la organización anunciada en tratados, el volumen físico permite alternar la lectura continuada con la consulta de textos concretos.",
+      "texto": "La edición en tapa blanda reúne 694 páginas en castellano. El ejemplar físico permite utilizar marcadores para separar los tratados y recuperar fragmentos durante las sesiones de lectura o estudio.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la temática religiosa cristiana con 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana). Mientras este último título plantea perspectivas sobre la Iglesia, la recopilación reúne tratados espirituales con atención particular al Espíritu Santo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2fbc8b4a0ff88d2",
+  "fuente_hash": "639e4c050da652ea",
   "origen": "chatgpt-web"
 }

@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en testimonios históricos sobre Napoleón y su estancia en la isla de Santa Elena. El carácter de diario y sus 466 páginas lo distinguen de una biografía breve o una novela histórica.",
+      "texto": "Se dirige a lectores interesados en la figura histórica de Napoleón y en los testimonios sobre su vida en Santa Elena. Su estructura de diario responde a una búsqueda distinta de la de una biografía que abarque toda su trayectoria.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El diario recoge palabras y actuaciones de Napoleón durante un periodo de dieciocho meses en la isla de Santa Elena. Su enfoque biográfico se articula alrededor de lo dicho y hecho por una figura histórica, con la organización testimonial propia de un diario.",
+      "texto": "El diario recoge las palabras y actuaciones de Napoleón durante su estancia en Santa Elena. El enfoque biográfico se concentra en un periodo delimitado de su vida, con atención a lo que hizo y expresó durante aquel tiempo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -21,13 +20,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Legare Street Press tiene 466 páginas en castellano. El título identifica este ejemplar como Volume 5, por lo que su elección resulta relevante para quien quiera localizar ese volumen dentro de la obra.",
+      "texto": "La versión en tapa blanda contiene 466 páginas en castellano. El ejemplar físico permite marcar pasajes del diario y distribuir la lectura en sesiones dedicadas a diferentes fragmentos.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
         "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) el interés por una etapa delimitada de la vida de una figura histórica. La diferencia reside en el protagonista y en el planteamiento de diario centrado en Napoleón.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813"
       ]
     }
   ],

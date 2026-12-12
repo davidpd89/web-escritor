@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la historia política y los movimientos comunistas de Europa y Sudamérica. Su delimitación al periodo 1934-1943 lo aleja de las introducciones generales a la historia contemporánea y de las lecturas centradas en la actualidad política.",
+      "texto": "Se dirige a lectores interesados en la historia del comunismo y las relaciones políticas entre continentes. Su delimitación cronológica entre 1934 y 1943 responde a una búsqueda histórica específica, más que al interés por la política de actualidad.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,25 +12,36 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "José Puigsech Farrás estudia el frentepopulismo comunista desde una perspectiva transnacional. El marco comprende Europa y Sudamérica entre 1934 y 1943, por lo que el asunto central es un fenómeno político situado en distintos espacios geográficos durante un periodo histórico delimitado.",
+      "texto": "Aborda el frentepopulismo comunista desde una perspectiva transnacional durante el periodo 1934-1943. El enfoque relaciona la historia política europea y sudamericana, en lugar de circunscribir el fenómeno a un único país.",
       "evidencias": [
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Marcial Pons Ediciones de Historia se presenta en tapa blanda y contiene 304 páginas. Es un volumen físico que permite consultar distintos pasajes y volver a ellos durante el estudio de las relaciones políticas entre Europa y Sudamérica.",
+      "texto": "La edición en tapa blanda reúne 304 páginas en castellano. El formato permite manejar el volumen durante sesiones de estudio, realizar anotaciones y consultar pasajes concretos en papel.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aportaciones del exilio español a la esfera pública francesa (Ciencia Política - Semilla y Surco) comparte la perspectiva transnacional, aunque estudia el exilio y su dimensión pública. Argelia y Cuba: Ecos de revolución: 1 (Biblioteca América Dixital) también examina relaciones políticas entre territorios, pero se ocupa de un contexto revolucionario posterior al periodo 1934-1943.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430995233",
+        "isbn-9791388118029"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3adeb8dea71c5dcd",
+  "fuente_hash": "d1a0b7771ece892e",
   "origen": "chatgpt-web"
 }

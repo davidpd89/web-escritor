@@ -4,33 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hombre maravilla: luces, camara, accion encaja con lectores que prefieren historias en formato cómic y volúmenes de extensión moderada. Con 120 páginas, se diferencia de las novelas largas en prosa y de las recopilaciones gráficas de mayor tamaño.",
+      "texto": "Encaja con aficionados a las aventuras narradas mediante viñetas y con lectores interesados en las obras de Gerry Duggan y Mark Buckingham. Se aparta de las preferencias de quienes buscan una novela convencional en prosa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Hombre maravilla: luces, camara, accion es una tapa blanda bunko publicada por Panini Marvel. Reúne 120 páginas en castellano y permite incorporar la obra a una colección física sin recurrir a un volumen de tapa dura.",
+      "texto": "Sus 120 páginas se presentan en tapa blanda y formato bunko. Es una edición de extensión reducida que facilita el transporte y permite incorporar la lectura del cómic a trayectos o descansos breves.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Godzilla destruye el universo marvel comparte con Hombre maravilla: luces, camara, accion la participación de Gerry Duggan. Ambos títulos presentan protagonistas distintos y cuentan con equipos creativos diferentes, por lo que permiten explorar otras obras del mismo autor.",
+      "texto": "Tiene en común con Godzilla destruye el universo marvel la participación de Gerry Duggan. Hombre maravilla: luces, camara, accion cuenta también con Mark Buckingham, mientras que la otra obra reúne un equipo creativo más amplio y recopila varios números de su colección.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370580780"
@@ -39,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d95aa10b19bcc8f0",
+  "fuente_hash": "2e60ccf70330715b",
   "origen": "chatgpt-web"
 }

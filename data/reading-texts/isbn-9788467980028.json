@@ -1,33 +1,38 @@
 {
   "id": "isbn-9788467980028",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "*** the legend OF zelda perfect edition Box (Sin derecho a devolu se dirige a lectores de cómic y novela gráfica interesados en obras de Akira Himekawa. Su edición en castellano y tapa blanda responde a la lectura de narrativa gráfica en papel, no a quien busca una novela de texto convencional.",
+      "texto": "Está dirigido a lectores de cualquier edad que disfrutan del manga de aventuras, la fantasía y los videojuegos de The Legend of Zelda. Encaja menos con quienes prefieren historias realistas o buscan una experiencia de juego interactiva en lugar de una narración ilustrada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El cofre se utiliza como colección de lectura y reúne los cinco primeros volúmenes del manga. Permite recorrer las aventuras de Link mediante historias ilustradas y conservar los ejemplares juntos, además de incluir un póster exclusivo que puede utilizarse como elemento decorativo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kamudo 01: 1 comparte con *** the legend OF zelda perfect edition Box (Sin derecho a devolu la autoría de Akira Himekawa. La diferencia identificable está en las obras: una lleva Kamudo en el título y la otra se presenta como una edición Perfect Edition en caja; la coincidencia de autor permite compararlas sin atribuirles argumentos semejantes.",
+      "texto": "Comparte universo y autoría con The legend OF zelda perfect edition 1: Ocarina OF Time (Nuevo pvp), de Akira Himekawa. Frente a ese volumen dedicado a una aventura concreta, The legend OF zelda perfect edition Box reúne cinco volúmenes en un cofre acompañado de un póster.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467984903"
+        "isbn-9788467965650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3e2e907f43cbbca",
+  "fuente_hash": "5efde5c5f12b848b",
   "origen": "chatgpt-web"
 }

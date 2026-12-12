@@ -1,31 +1,41 @@
 {
   "id": "isbn-9791370581220",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jape y botwaii: aprende a dibujar mascotas kawaii está dirigido a quienes quieren practicar el dibujo de mascotas con estética kawaii. Su planteamiento de aprendizaje gráfico encaja menos con lectores que busquen una biografía o una historia de cómic para seguir de principio a fin.",
+      "texto": "Se dirige a niños interesados en aprender a dibujar mascotas con estética kawaii y practicar actividades creativas. Su temática se concentra en la representación de animales mediante ese estilo, frente a los libros dedicados al dibujo realista o a la enseñanza artística general.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Panini Comics publica este título de JAPE en tapa blanda, con 80 páginas y presentación bunko. La edición impresa permite tener el libro a mano durante las sesiones de dibujo y consultar sus páginas mientras se practica en otro soporte.",
+      "texto": "La edición en tapa blanda y formato Bunko reúne 80 páginas en castellano. Su tamaño compacto facilita tener el libro junto al papel y los materiales de dibujo durante las sesiones de práctica, además de transportarlo entre distintos espacios de trabajo.",
       "evidencias": [
-        "editorial",
-        "autores",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
+        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el aprendizaje artístico con Arte para niños y no tan niños: Una guía práctica para descubrir el mundo del color y técnicas para aplicarlo. Mirian Picón aborda el uso del color y sus técnicas, mientras que JAPE delimita la práctica del dibujo a las mascotas de estética kawaii.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498748161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a76d54f78cd695e0",
+  "fuente_hash": "4c8baf97541c08e0",
   "origen": "chatgpt-web"
 }

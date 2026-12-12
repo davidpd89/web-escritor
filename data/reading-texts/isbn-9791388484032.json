@@ -4,20 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mighty Morphin Power Rangers/Teenage Mutant Ninja Turtles III está orientado al público juvenil que busca cómics de aventuras y ciencia ficción. Su propuesta de personajes compartidos entre franquicias se diferencia de la narrativa realista y de las novelas sin componente gráfico.",
+      "texto": "Se dirige a lectores juveniles aficionados a las aventuras de ciencia ficción narradas mediante cómic y a los encuentros entre personajes de distintas series. Encaja menos con quienes prefieren novelas en prosa o buscan historias alejadas de los universos fantásticos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Mighty Morphin Power Rangers/Teenage Mutant Ninja Turtles III tiene 144 páginas y se publica en tapa dura. La encuadernación rígida permite conservar el volumen como parte de una colección de cómics y facilita su uso como regalo físico.",
+      "texto": "La edición en tapa dura reúne 144 páginas de narrativa gráfica. La cubierta rígida ofrece protección durante las relecturas y facilita conservar el volumen en una colección de cómics, además de resultar adecuada para regalar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Batman/Juez Dredd comparte con este cómic la fórmula de reunir personajes de distintas series en una misma obra. Biblioteca superman 18 ofrece otra modalidad de lectura: recopila entregas de publicaciones protagonizadas por un mismo personaje, en lugar de presentar un encuentro entre franquicias desde el título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418225925",
+        "isbn-9791370581237"
       ]
     }
   ],

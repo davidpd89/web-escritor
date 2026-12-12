@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781021289759",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en el Apocalipsis, la tradición bíblica y la interpretación religiosa de los textos sagrados. Las anotaciones históricas, dogmáticas y morales lo distinguen de una lectura de ficción y de una exposición general de historia sin contenido doctrinal.",
+      "texto": "Responde a los intereses de lectores que desean estudiar el Apocalipsis desde perspectivas históricas, doctrinales y morales. Su carácter de texto bíblico comentado lo distingue tanto de una novela sobre el fin del mundo como de una introducción general a la religión.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +12,39 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Legare Street Press contiene 286 páginas en castellano y se publicó el 2023-07-18. Se presenta en tapa blanda y conserva en su título la referencia a la traducción según la Vulgata y a las anotaciones de D. Antonio Pereira De Figueiredo.",
+      "texto": "Publicada por Legare Street Press en 2023, esta edición en castellano tiene 286 páginas y encuadernación en tapa blanda. Reúne una traducción del texto bíblico basada en la Vulgata y anotaciones de carácter histórico, doctrinal y moral.",
       "evidencias": [
         "editorial",
-        "numero_paginas",
-        "idioma",
         "fecha_publicacion",
-        "edicion",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
         "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición se ofrece en tapa blanda, con 286 páginas impresas en castellano. El soporte en papel permite alternar la lectura del texto bíblico con la consulta de las anotaciones históricas, dogmáticas y morales mencionadas en el título.",
+      "texto": "La tapa blanda ofrece un volumen de 286 páginas para leer el texto bíblico y consultar sus anotaciones en papel. Permite señalar pasajes, incorporar apuntes manuscritos y volver a los comentarios durante sucesivas lecturas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley el interés por el estudio de cuestiones religiosas y doctrinales. La diferencia reside en el objeto de lectura: esta obra comenta un texto bíblico concreto, mientras que la otra sirve de guía para estudiar las obras de un autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a304eba26c2ac03",
+  "fuente_hash": "7cb1eb2222ec06f7",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores infantiles interesados en criaturas mitológicas, leyendas y tradiciones vinculadas a León. La gran enciclopedia de las criaturas mitológicas de León (Caraid), de Víctor Fuertes Melón, aborda una temática específica y no responde a la búsqueda de un atlas general de animales o geografía.",
+      "texto": "Está dirigido a lectores infantiles y juveniles interesados en los seres legendarios, el folclore y las tradiciones populares de León. Su contenido combina la documentación obtenida mediante entrevistas con más de 500 ilustraciones, por lo que responde a una lectura de consulta antes que a la búsqueda de una aventura de ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Eolas Ediciones contiene 204 páginas en castellano. Su formato físico permite recorrer y volver a consultar el contenido enciclopédico dedicado a las criaturas mitológicas de León, tanto durante la lectura como en búsquedas posteriores.",
+      "texto": "La edición en tapa blanda contiene 204 páginas y más de 500 ilustraciones dedicadas a las criaturas del imaginario leonés. El formato impreso permite hojear las representaciones de los seres mitológicos, comparar sus características y volver a consultar las entradas durante sucesivas lecturas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Atlas de mitos (Myth Atlas - Spanish Edition) comparte el interés por la mitología, mientras que Atlas de animales con solapas (Atlas con solapas) se ocupa del mundo animal. La obra de Víctor Fuertes Melón se distingue por su ámbito geográfico: reúne más de 115 seres legendarios de León y recoge testimonios sobre las tradiciones locales.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410693111",
+        "isbn-9788417222208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f1c5ba3dfc500ef",
+  "fuente_hash": "fe0bedb677f338e5",
   "origen": "chatgpt-web"
 }

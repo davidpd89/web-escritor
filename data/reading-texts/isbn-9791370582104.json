@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de cómic que buscan una entrega numerada de hiedra venenosa en castellano, publicada por Panini DC. Sus 192 páginas corresponden a una obra de narrativa gráfica, no a una novela escrita exclusivamente en prosa.",
+      "texto": "Encaja con lectores interesados en la fantasía gráfica y en las publicaciones de Panini DC dedicadas a personajes concretos. Su propuesta se aleja de lo que busca quien prefiere la fantasía desarrollada exclusivamente mediante prosa o las historias de corte realista.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda bunko reúne 192 páginas en castellano. Su cubierta flexible facilita el transporte y permite incorporar el volumen a una colección física de cómics sin recurrir a dispositivos electrónicos.",
+      "texto": "Las 192 páginas se presentan en tapa blanda y formato Bunko, una combinación que facilita transportar el cómic y leerlo fuera de casa. La encuadernación flexible también permite almacenarlo junto a otras entregas sin el volumen adicional de una cubierta rígida.",
       "evidencias": [
-        "edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hombre maravilla: luces, camara, accion comparte con este volumen la participación de Mark Buckingham. La diferencia reside en el equipo creativo, pues este cómic cuenta también con Mike Perkins, Marcio Takara y Davide Gianfelice, mientras que el otro título incorpora a Gerry Duggan.",
+      "texto": "Hombre maravilla: luces, camara, accion comparte la participación de Mark Buckingham con el cómic protagonizado por Hiedra Venenosa. Ambas obras se diferencian por sus personajes y equipos creativos, con Gerry Duggan y Mark Buckingham en la primera y una autoría colectiva más amplia en la segunda.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d05d7a87e9d66223",
+  "fuente_hash": "9d131a47ca5952e7",
   "origen": "chatgpt-web"
 }

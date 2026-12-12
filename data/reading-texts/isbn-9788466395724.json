@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788466395724",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Biblioteca de Hogwarts: contiene: Animales fantásticos | Los cuentos de Beedle el bardo | Quidditch a través de los tiempos (Harry Potter) encaja con lectores interesados en el universo fantástico de Harry Potter y en ampliar sus lecturas con relatos y contenidos relacionados con la naturaleza. Reúne tres títulos de J.K. Rowling; puede interesar menos a quien busque una novela independiente o narrativa alejada de la fantasía.",
+      "texto": "Encaja con lectores infantiles y juveniles interesados en ampliar sus conocimientos sobre el universo de Harry Potter mediante cuentos, criaturas imaginarias y deportes mágicos. Quienes busquen una novela con una trama continuada encontrarán una colección de textos independientes con distintas estructuras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición de Penguin Bolsillo presenta en un estuche tres obras en castellano y tapa blanda. Reúne un repertorio de criaturas mágicas actualizado con nuevas especies, un volumen dedicado a la historia del quidditch y una colección de cuentos con comentarios, notas e ilustraciones.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los cuentos de Beedle el bardo (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling y Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling son las dos referencias más directas: ambos títulos forman parte del contenido del estuche. La diferencia está en que esta edición reúne también Quidditch a través de los tiempos en un único conjunto.",
+      "texto": "Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter) comparte autoría y universo ficticio con este estuche. La edición individual se concentra en las criaturas mágicas, mientras que la colección añade cuentos tradicionales de ese mundo y contenidos sobre su deporte característico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466395694",
-        "isbn-9788466395687"
+        "isbn-9788466395687",
+        "isbn-9788418796746"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d84805cb2bc07efa",
+  "fuente_hash": "a2e244a0ece8a1db",
   "origen": "chatgpt-web"
 }

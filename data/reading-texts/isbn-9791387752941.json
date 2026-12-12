@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al misterio de ambiente acogedor que disfrutan de las investigaciones protagonizadas por animales y del humor en las historias detectivescas. Se aleja del policial estrictamente realista por su comunidad de habitantes del bosque con profesiones e instituciones humanas.",
+      "texto": "Encaja con lectores de misterio que disfrutan de las investigaciones en comunidades pequeñas, las identidades dudosas y el humor. La presencia de animales antropomorfos y una reportera como investigadora lo distingue de las novelas policiales de ambientación realista.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina una investigación detectivesca con elementos fantásticos y humor. La aparente contradicción entre un asesinato denunciado y la presencia del supuesto fallecido convierte la identidad de los implicados en el centro del enigma, mientras las disputas electorales dificultan la investigación.",
+      "texto": "Propone un misterio de investigación en el que una denuncia de asesinato entra en contradicción con la aparente presencia de la víctima. La búsqueda de respuestas combina sospechas de suplantación, disputas electorales y secretos vecinales dentro de una comunidad habitada por animales del bosque.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -21,29 +20,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 272 páginas en castellano. Su encuadernación flexible facilita llevar la novela durante desplazamientos y distribuir la resolución del misterio entre distintas sesiones de lectura.",
+      "texto": "La edición de Editorial Alma consta de 272 páginas en tapa blanda y castellano. Su encuadernación flexible permite transportarla durante desplazamientos o incorporarla a una colección física de novelas de misterio.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cold Clay (Cozy Mystery): 2 comparte autoría y modalidad detectivesca con este libro. Los títulos distinguen ambos volúmenes mediante su numeración, mientras que el rasgo particular de esta investigación es la denuncia de un asesinato cuya presunta víctima continúa aparentemente viva.",
+      "texto": "Cold Clay (Cozy Mystery): 2 comparte autoría y modalidad de misterio con Mirror Lake (Cozy Mystery): 3. Frente a la investigación con animales antropomorfos de este último, 25 días hasta Navidad, de Per Jacobsen, presenta una propuesta de suspense vinculada al calendario de adviento.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387752262"
+        "isbn-9791387752262",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c67ab9d71e00c62b",
+  "fuente_hash": "f02361b238b8e49e",
   "origen": "chatgpt-web"
 }

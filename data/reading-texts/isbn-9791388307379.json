@@ -1,31 +1,47 @@
 {
   "id": "isbn-9791388307379",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Slow IA: Seis pilares para una escuela consciente: 371 (Graó Educación) se dirige a lectores interesados en la inteligencia artificial y su relación con la educación. Su planteamiento de ensayo sobre una escuela consciente lo diferencia de una novela y de un manual dedicado exclusivamente al funcionamiento técnico de herramientas informáticas.",
+      "texto": "Se dirige a docentes y lectores interesados en incorporar la inteligencia artificial a la enseñanza sin comprometer el razonamiento autónomo. Su enfoque pedagógico lo distingue de los manuales centrados en el funcionamiento técnico de estas herramientas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Combina la reflexión pedagógica sobre la inteligencia artificial con propuestas aplicables al entorno educativo. Su estructura de seis pilares aborda el equilibrio entre la asistencia tecnológica, el juicio personal y la autonomía en el aprendizaje.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Slow IA: Seis pilares para una escuela consciente: 371 (Graó Educación) está publicado en tapa blanda, con 144 páginas en castellano. Este formato permite llevar el ensayo en papel, marcar pasajes y consultar sus contenidos durante el trabajo o el estudio. La edición corresponde a Editorial Grao.",
+      "texto": "La edición en tapa blanda tiene 144 páginas y permite consultar las propuestas pedagógicas en sesiones de lectura separadas. El soporte impreso facilita marcar los apartados relacionados con situaciones concretas del aula.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital el interés por la incorporación de tecnología a contextos profesionales. Àngels Soriano Sánchez delimita ese interés al ámbito escolar y examina cómo preservar el criterio propio al utilizar inteligencia artificial.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1051d1b3ff8b99dd",
+  "fuente_hash": "965eabcec9e4e42d",
   "origen": "chatgpt-web"
 }

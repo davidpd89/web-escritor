@@ -1,31 +1,41 @@
 {
   "id": "isbn-9791399295283",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las heroinas de martos se dirige a lectores de publicaciones gráficas relacionadas con la biografía y el ensayo. La edición de 64 páginas de Cascaborra Ediciones ofrece una extensión breve y no corresponde a la búsqueda de un estudio histórico largo presentado únicamente en texto.",
+      "texto": "Encaja con quienes buscan historias de ambientación histórica narradas mediante viñetas. Sus 64 páginas ofrecen una extensión más reducida que la habitual en una novela histórica en prosa, por lo que responde a otro tipo de experiencia lectora.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las heroinas de martos está disponible en tapa dura, con 64 páginas en castellano. Esta edición de Cascaborra Ediciones combina una extensión reducida con cubierta rígida, una característica práctica para guardarla, consultarla o entregarla como regalo.",
+      "texto": "La edición en tapa dura combina una encuadernación rígida con una extensión de 64 páginas. Es un formato físico pensado para conservar el volumen, volver a consultar sus viñetas o entregarlo como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 36-39: Malos tiempos: Edición total (Reservoir Gráfica) el interés por la narración gráfica de temática histórica. La diferencia reside en la autoría y en la presentación editorial, pues Las heroinas de martos ocupa 64 páginas y el otro título se presenta como una edición total.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dca0cb57295880b0",
+  "fuente_hash": "1977e259d45142db",
   "origen": "chatgpt-web"
 }

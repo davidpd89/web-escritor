@@ -1,42 +1,45 @@
 {
   "id": "isbn-9781257833795",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Peste Loca encaja con quien busca biografías y memorias firmadas por Jorge García Tamayo. Quien no lea relatos de vida personal encontrará poco aquí, porque la editorial lo incluye en biografías y memorias.",
+      "texto": "Para quien busca Narrativa contemporánea en castellano de Jorge García Tamayo. La Peste Loca, con 362 páginas, encaja con quien quiere una lectura extensa en tapa blanda; no encaja con quien busca poesía o relato corto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Peste Loca solo está en Tapa blanda, en la edición de Lulu Press, Inc. en castellano. Con 362 páginas, es un volumen de grosor medio que permite subrayar y abrir plano sin forzar el lomo. Al ser tapa blanda, pesa menos en mochila y ocupa menos balda que una tapa dura del mismo número de páginas.",
+      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Lulu Press, Inc. sostiene mejor las 362 páginas para anotar; el Kindle permite llevar el texto completo en el móvil y ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Saben que lo sé todo: Mi vida en Françafrique, de Robert Bourgi, Frédéric Lejeal, que gira en torno a redes políticas franco-africanas, La Peste Loca se mueve en otro ámbito biográfico. Con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, comparte el enfoque memorialístico, pero este último está planteado como lecciones vitales desde la música.",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, que propone un recuento personal en forma de memoria, La Peste Loca comparte el tono de evocación y el foco en la vida vivida, pero con autoría única de Jorge García Tamayo. Con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, la diferencia está en la firma a dos autoras y en un relato coral, mientras La Peste Loca sostiene una sola voz a lo largo de 362 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73be7123266fa086",
+  "fuente_hash": "9d8f1d04871c6d4d",
   "origen": "meta-web"
 }

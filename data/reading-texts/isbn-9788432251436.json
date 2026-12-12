@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cosamala se dirige a lectores adultos interesados en el terror gótico vinculado a acontecimientos históricos y elementos de brujería. La violencia de la guerra civil y el trasfondo de un crimen real pueden resultar incómodos para quienes buscan fantasía desligada de conflictos históricos o relatos de tono ligero.",
+      "texto": "Cosamala encaja con lectores adultos interesados en el terror gótico y la ficción ambientada en la guerra civil. Se aleja de las preferencias de quienes buscan una reconstrucción histórica sin componentes sobrenaturales.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,20 +13,33 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina terror gótico, brujería y violencia histórica en Andalucía durante 1937. Su punto de partida es un crimen real de la guerra civil, transformado en ficción mediante una trama en la que intervienen mujeres y fuerzas represivas que avanzan por el territorio.",
+      "texto": "Alana S. Portero combina la ficción gótica con un episodio de violencia histórica ocurrido en Andalucía en 1937. La brujería sirve como elemento narrativo para abordar un conflicto arraigado en la guerra civil.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cosamala cuenta con 272 páginas en tapa blanda con solapas, una opción para conservar la novela en papel. Kindle permite leerla en un dispositivo compatible, mientras que el audiolibro ofrece la posibilidad de seguir la narración mediante escucha, sin necesidad de mantener la vista sobre el texto.",
+      "texto": "La tapa blanda con solapas ofrece una edición física de 272 páginas que puede conservarse en la biblioteca personal. Kindle permite ajustar el tamaño de letra y continuar la lectura en dispositivos compatibles. El audiolibro ofrece una alternativa para escuchar la novela durante los desplazamientos.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Brujas. (FOTOGRAFIA), de Judith Prat y Alana S. Portero, comparte con Cosamala la presencia temática de la brujería y parte de la autoría. La diferencia reside en el medio expresivo: la fotografía frente a una novela gótica construida alrededor de un crimen histórico.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410024298"
       ]
     }
   ],

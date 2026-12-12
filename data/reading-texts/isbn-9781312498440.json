@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a lectores que quieren narrativa contemporánea en formato corto, con cuentos de ficción de Servando Santos. No conecta tanto con quien busca ensayo histórico o novela larga, porque son 98 páginas articuladas como tetralogía de cuentos.",
+      "texto": "Encaja con quien quiere relatos cortos de ficción para leer en ratos sueltos; Tetralogia de cuentos de ficción de Servando Santos suma 98 páginas. No encaja con quien busca novela larga; al ser cuatro cuentos, la lectura avanza por piezas independientes.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 98 páginas se leen de una sentada y se transportan sin peso. No hay constancia de Kindle o audiolibro, así que la edición de Lulu.com es la vía disponible.",
+      "texto": "Solo está en tapa blanda, con 98 páginas en la edición de Lulu.com. Al ser tapa blanda y breve, se lleva en bolsa y se lee del tirón; no requiere formato de escucha o de pantalla grande.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez coincide en ser narrativa contemporánea breve de autoría compartida, mientras Tetralogia de cuentos de ficción es de un solo autor. 13 Elefantes Rosados, de Gaba Agudo Adriani también se mueve en relatos, pero su propuesta no se presenta como tetralogía estructurada en cuatro piezas.",
+      "texto": "40 microrrelatos covidianos: Cuarentena de microrrelatos comparte el formato breve y la estructura en relatos, aunque parte de un contexto temático distinto al de Servando Santos. 24 historias para enamorarte en navidad: Relatos navideños también reúne relatos, pero ligados a una ocasión concreta, mientras Tetralogia de cuentos de ficción se presenta como ficción general.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9789801883333"
+        "isbn-9788409929177",
+        "isbn-9781304312587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51318c5f7a756ec0",
+  "fuente_hash": "81274f0aff684d50",
   "origen": "meta-web"
 }

@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las negritas de Antonieta se dirige a lectores adultos que buscan narrativa contemporánea en castellano. Por su clasificación editorial, se sitúa fuera de los manuales prácticos y de los libros de consulta, aunque el título no permite atribuirle un conflicto narrativo concreto.",
+      "texto": "Se dirige a lectores interesados en la narrativa contemporánea y en la producción literaria de María Antonia García de León. Responde menos a quienes buscan una lectura centrada en la divulgación científica, la formación profesional o la consulta práctica.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "idioma",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las negritas de Antonieta está editado en tapa blanda y cuenta con 232 páginas en castellano. El volumen de Ondina Ediciones permite una lectura continuada en papel y puede conservarse para posteriores relecturas.",
+      "texto": "Las negritas de Antonieta se presenta en tapa blanda con 232 páginas. Es un formato de cubierta flexible que facilita su transporte y permite distribuir la lectura entre varias sesiones.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa, Las negritas de Antonieta puede compararse con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo. Son obras de distinta autoría, con María Antonia García de León al frente de la primera y una identificación expresa como novela en el título de la segunda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615"
       ]
     }
   ],

@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía que buscan una publicación breve en castellano, dentro de una colección literaria. Ropa heredada: 105 (Colección Literatura Breve/ Col·lecció Literatura Breu), de Pedro Jesús Moriche Hermoso, tiene 20 páginas y se distancia por género y extensión de quienes prefieren novelas largas con desarrollo narrativo continuado.",
+      "texto": "Está dirigido a lectores que disfrutan de la poesía en castellano y prefieren publicaciones de extensión reducida. Sus 20 páginas responden a un formato de lectura breve, alejado de las antologías extensas o de la narrativa de largo recorrido.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ajuntament de Mislata se publica en tapa blanda y contiene 20 páginas en castellano. Su extensión permite leer el volumen en una sesión breve y facilita transportarlo, mientras que el formato impreso conserva la presentación física de esta entrega de la colección.",
+      "texto": "La tapa blanda contiene 20 páginas, una extensión que permite completar la lectura en una sesión. Su reducido volumen facilita el transporte y la relectura pausada de los textos.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la poesía con 100 poemas para matar el tiempo, de Manuel Vivanco. La diferencia está en la extensión y el planteamiento editorial: Pedro Jesús Moriche Hermoso presenta una publicación de 20 páginas, frente a una recopilación cuyo título anuncia 100 poemas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],

@@ -4,29 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maxton Hall 3 (Edición especial): Save Us (Planeta Internacional) está orientado a lectores juveniles de romance contemporáneo. El título lo identifica como el n.º 3, una posición relevante para quienes siguen los libros de Mona Kasten y menos adecuada para quienes desean comenzar una serie por su primera entrega.",
+      "texto": "Encaja con lectores de romance juvenil que disfrutan de las historias sentimentales desarrolladas a lo largo de varios libros. Por su pertenencia a una serie, resulta menos adecuado para quienes buscan una novela romántica independiente o prefieren empezar una historia desde el principio.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Planeta publicó Maxton Hall 3 (Edición especial): Save Us (Planeta Internacional) el 26 de marzo de 2025. Esta edición especial está encuadernada en tapa dura, contiene 400 páginas en castellano y se identifica en el título como el n.º 3 de la serie.",
+      "texto": "Editorial Planeta publicó esta edición especial en castellano el 26 de marzo de 2025, con 400 páginas y encuadernación en tapa dura. El título la identifica como el n.º 3 de Maxton Hall y su ISBN es 9788408300557, datos que permiten distinguirla de otras ediciones de la serie.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "idioma",
         "fecha_publicacion",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Maxton Hall 3 (Edición especial): Save Us (Planeta Internacional) es de tapa dura. Con 400 páginas, permite mantener una presentación física uniforme junto a las otras ediciones especiales de la serie y conservar el ejemplar para futuras relecturas.",
+      "texto": "La tapa dura ofrece una encuadernación rígida para conservar las 400 páginas de esta edición especial. Su formato responde tanto a la lectura doméstica como al interés por reunir los volúmenes de Maxton Hall en una colección física.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
@@ -36,7 +36,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maxton Hall 1 (Edición especial): Save Me (Planeta Internacional) y Maxton Hall 2 (Edición especial): Save You (Planeta Internacional) son las comparaciones directas por serie, autora y orientación romántica juvenil. Sus títulos los identifican como los números 1 y 2, mientras que Maxton Hall 3 (Edición especial): Save Us (Planeta Internacional) ocupa el n.º 3 según su título.",
+      "texto": "Maxton Hall 1 (Edición especial): Save Me (Planeta Internacional) y Maxton Hall 2 (Edición especial): Save You (Planeta Internacional) comparten autora y serie con este libro. Los títulos permiten distinguir su posición dentro de Maxton Hall, una diferencia relevante para quienes desean seguir el romance juvenil de Mona Kasten en orden.",
       "evidencias": [
         "titulo",
         "autores",
@@ -51,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1185238ad316ee6d",
+  "fuente_hash": "189d67eb8ed68e0f",
   "origen": "chatgpt-web"
 }

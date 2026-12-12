@@ -1,41 +1,53 @@
 {
   "id": "isbn-9781021173331",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en traducciones bíblicas al castellano acompañadas de comentarios de tradición católica. Su orientación textual y religiosa encaja menos con quien busque una historia general de las religiones sin interpretación doctrinal.",
+      "texto": "Encaja con lectores interesados en el estudio de los textos bíblicos en castellano desde la tradición interpretativa católica. Su carácter anotado responde a una búsqueda diferente de la de quienes prefieren relatos bíblicos infantiles o lecturas religiosas de iniciación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en tapa blanda el 18 de julio de 2023, con 452 páginas en castellano. El título la identifica como el volumen 3 de la traducción anotada de la Vulgata Latina atribuida a Felipe Scio De San Miguel.",
+      "texto": "Legare Street Press publicó esta edición en tapa blanda el 18 de julio de 2023, con 452 páginas en castellano. El título lo identifica como el n.º 3 de una obra bíblica que incorpora anotaciones basadas en la tradición interpretativa católica.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 452 páginas de este volumen en un ejemplar físico. Para estudiar o consultar las anotaciones, el papel permite localizar pasajes y colocar señales de lectura sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda permite disponer de las 452 páginas en un ejemplar físico para el estudio bíblico. El carácter anotado del texto favorece una lectura pausada, alternando los pasajes religiosos con sus correspondientes comentarios interpretativos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Su enfoque religioso coincide con el de Los Seis Libros De S. Juan Crysóstomo Sobre El Sacerdocio, también vinculado a Felipe Scio De San Miguel. Ambos permiten acercarse a la tradición católica, aunque uno se ocupa específicamente del sacerdocio y el otro presenta un volumen de textos bíblicos con anotaciones interpretativas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021228291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3b084c3d56d3ad3",
+  "fuente_hash": "ace98b3cf4e8c346",
   "origen": "chatgpt-web"
 }

@@ -4,34 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oncomecum 2026 se orienta a lectores adultos que buscan una publicación científica de consulta y formación. Por su clasificación como manual y su extensión de 576 páginas, se distancia de las lecturas narrativas y de los libros de divulgación breve.",
+      "texto": "Está dirigido a lectores que buscan material científico con una orientación formativa y de consulta. Su extensión de 576 páginas y su autoría colectiva lo sitúan fuera de la lectura de ficción o entretenimiento narrativo.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Oncomecum 2026 es una publicación científica de Permanyer presentada como manual de formación. Sus 576 páginas y su autoría colectiva la sitúan en el ámbito de las obras especializadas, no en el de la ficción narrativa.",
+      "texto": "Oncomecum 2026 propone una lectura de carácter científico y formativo. Es una publicación colectiva de 576 páginas, concebida para un tipo de lectura más próximo a la consulta que al seguimiento de una trama.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oncomecum 2026 está disponible en tapa blanda, con 576 páginas en castellano. La edición física permite mantener el volumen a mano para consultas y anotaciones durante el estudio, aunque su extensión puede resultar menos cómoda para transportarlo a diario.",
+      "texto": "La tapa blanda permite disponer de las 576 páginas del manual en soporte físico. Por su extensión, resulta más apropiado para consultas en una mesa de trabajo que para llevarlo habitualmente durante desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oncomecum 2026 comparte con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) su carácter formativo y su autoría colectiva. Ambos pertenecen a ámbitos especializados diferentes: el primero se inscribe en el campo científico y el segundo aborda la fiscalidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788490453162",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Investigación Emergente En Traducción E Interpretación se dirige a lectores adultos interesados en el estudio especializado de estas disciplinas. Su orientación investigadora lo diferencia de los libros de aprendizaje básico de idiomas y de las obras literarias traducidas destinadas a la lectura recreativa.",
+      "texto": "Se dirige a estudiantes universitarios, investigadores y profesionales interesados en el estudio de la traducción y la interpretación. Su orientación académica responde a necesidades distintas de las de quien busca aprender un idioma mediante ejercicios de vocabulario o gramática.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,30 +12,42 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Comares publicó Investigación Emergente En Traducción E Interpretación en 2015. Esta edición en castellano, firmada por Raquel Lázaro Gutiérrez y otros, contiene 164 páginas y se presenta en tapa blanda.",
+      "texto": "La edición de Editorial Comares reúne 164 páginas en castellano y se presenta en tapa blanda. Su autoría colectiva y su atención a la investigación emergente en traducción e interpretación sitúan el volumen en el ámbito de las publicaciones académicas especializadas.",
       "evidencias": [
         "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "idioma",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "edicion",
+        "autores",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se ofrece en tapa blanda, con 164 páginas editadas por Editorial Comares. El ejemplar en papel permite marcar apartados y consultar el contenido durante trabajos relacionados con la investigación en traducción e interpretación.",
+      "texto": "El volumen está disponible en tapa blanda y tiene 164 páginas. Su presentación física permite incorporar anotaciones durante el estudio, señalar pasajes especializados y consultar el texto junto con otros materiales académicos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación hacia el conocimiento especializado con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. Sus campos de aplicación son distintos: la investigación sobre traducción e interpretación frente al desarrollo de competencias relacionadas con la gestión del talento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d465fdfaa19bac9c",
+  "fuente_hash": "3c663b13911905e9",
   "origen": "chatgpt-web"
 }

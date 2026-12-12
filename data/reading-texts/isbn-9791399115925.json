@@ -4,45 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la literatura del Oeste, la naturaleza y las condiciones de vida en territorios fronterizos. Su estructura de relatos favorece a quienes prefieren historias independientes, mientras que la violencia y los conflictos territoriales lo alejan de las aventuras de tono ligero.",
+      "texto": "Encaja con quien busca relatos de frontera del Viejo Oeste narrados por un cronista que documentó la vida en la frontera. No encaja con quien espera novela con trama única o guía práctica; es Soldados, Tribus y Forajidos: Relatos de Frederic Remington en el Lejano Oeste de Frederic Remington, recopilación de 402 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reúne relatos y crónicas del Oeste con una escritura descriptiva vinculada a la faceta artística de Frederic Remington. La lectura alterna perspectivas sobre la actividad militar, la vida de los vaqueros y la resistencia de las comunidades indígenas ante la transformación de sus territorios.",
+      "texto": "Propone lectura de relatos sobre soldados, tribus, vaqueros y naturaleza salvaje en la frontera, con estilo directo y visual. Soldados, Tribus y Forajidos: Relatos de Frederic Remington en el Lejano Oeste de Frederic Remington reúne lo mejor de su obra literaria como cronista del Viejo Oeste y documenta la vida en territorios hostiles.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 402 páginas de relatos y crónicas sobre el Oeste. Su estructura permite distribuir la lectura en sesiones independientes, sin necesidad de mantener el seguimiento argumental propio de una novela extensa. La cubierta flexible facilita el manejo del volumen.",
+      "texto": "Solo consta tapa blanda, con 402 páginas que se prestan a lectura por relatos independientes y a anotar. Al ser una edición de Editorial Carbrame en tapa blanda, resulta ligera para llevar y guardar junto a otros títulos de Colección Clásicos de la Naturaleza.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "formato_edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Conan: Las Crónicas Nemedias I: Nacerá una bruja y otros relatos la presentación de varias narraciones en un mismo volumen. La diferencia reside en el enfoque temático: Frederic Remington retrata la frontera estadounidense, sus habitantes y sus conflictos, mientras que el título de Robert Ervin Howard reúne historias vinculadas a Conan.",
+      "texto": "Frente a El otro Melville (Colección Clásicos de la Naturaleza), de Herman Melville, que también pertenece a Colección Clásicos de la Naturaleza y rescata crónicas clásicas, Soldados, Tribus y Forajidos se centra en el Oeste con soldados, tribus y vaqueros. Respecto a Cuentos y Reflexión... por la radio, de José Ricardo Lucks, ambos son recopilaciones de relatos, pero el de Frederic Remington documenta la frontera americana con enfoque histórico.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418878022"
+        "isbn-9789870539223",
+        "isbn-9791399115901"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af56906e1a1bfec8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

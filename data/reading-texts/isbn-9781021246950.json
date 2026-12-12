@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que buscan estudiar la historia religiosa vinculada a un templo y a una advocación mariana concreta. Su planteamiento crítico y apologético se aleja tanto de la narrativa de ficción como de una guía turística centrada en visitar monumentos.",
+      "texto": "Se dirige a lectores interesados en la historia de las devociones religiosas y del patrimonio vinculado a ellas. Su planteamiento crítico y apologético lo diferencia de una guía turística o de un manual general de prácticas religiosas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,26 +12,38 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Combina la investigación histórica de una advocación mariana con la defensa de su tradición religiosa desde una perspectiva crítica y apologética. El estudio comprende también el templo y su tabernáculo, vinculando la evolución del lugar de culto con su significado religioso.",
+      "texto": "Mariano Nougués Secall estudia la tradición religiosa del Pilar de Zaragoza y los espacios de culto asociados a ella. El enfoque combina la investigación histórica con la dimensión apologética, entendida como defensa argumentada de esa tradición religiosa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Legare Street Press contiene 446 páginas en castellano. Es una edición física de extensión considerable, apropiada para seguir el desarrollo histórico por sesiones de lectura o volver a consultar pasajes sobre el templo y su tradición.",
+      "texto": "La presentación en tapa blanda contiene 446 páginas en castellano. Su extensión permite plantear una lectura repartida en varias sesiones, con marcadores físicos para recuperar los pasajes dedicados a la tradición religiosa y al templo.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el estudio histórico de las tradiciones religiosas con Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas. La diferencia está en el objeto de estudio: la celebración religiosa y las cofradías frente a una advocación concreta y su templo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484654650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13c2258293523087",
+  "fuente_hash": "a09b9cea17c24707",
   "origen": "chatgpt-web"
 }

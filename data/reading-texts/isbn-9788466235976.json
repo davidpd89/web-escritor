@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788466235976",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca viajes y tiempo libre centrado en islas del mundo. El libro de Carla Nieto Martinez tiene 192 páginas y está en tapa dura. No encaja con quien quiere novela o con quien evita los libros de fotografías y destinos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece tapa dura en formatos_disponibles, con 192 páginas. Ese formato en tapa dura muestra mejor las fotos y sirve como libro de mesa. No hay Kindle ni audiolibro listados para este título.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las 100 Islas más Bellas del Mundo (Los 100...más Bellos), de Carla Nieto Martinez, comparte autora con el libro de 192 páginas de Carla Nieto Martinez y mantiene el foco en islas. Mujeres con historia: 1 (Personajes Extraordinarios), de Carla Nieto Martinez, conserva la misma autora pero se mueve a personajes. Uno sigue en viajes y el otro cambia de tema.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466219129",
+        "isbn-9788466216128"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "dfab7dd219e0a01b",
+  "origen": "meta-web"
+}

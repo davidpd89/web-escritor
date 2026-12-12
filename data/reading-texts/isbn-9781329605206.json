@@ -1,41 +1,41 @@
 {
   "id": "isbn-9781329605206",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de biografías y memorias que quieren un testimonio en primera persona. Campo de Batalla, de Ramiro Rivas, no encaja con quien busca ficción o un ensayo académico sobre historia militar.",
+      "texto": "Encaja con quien busca Campo de Batalla, de Ramiro Rivas, en narrativa contemporánea en castellano y acepta un relato breve de 232 páginas. No encaja con quien espere un manual o un ensayo académico, porque la ficha lo sitúa en narrativa y biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda en Lulu.com, con 232 páginas. Ese volumen se maneja con facilidad para lectura seguida y para anotaciones; al ser edición en castellano resulta cómodo para llevar y releer.",
+      "texto": "Entre los formatos disponibles están Tapa blanda y 【entity-Kindle¦canonical_name=Kindle】. La tapa blanda de 232 páginas sirve para lectura lineal; el 【entity-Kindle¦canonical_name=Kindle】 permite llevarlo entero en el móvil y ajustar tipografía.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1 de 700. Mi historia, de Rocío Ortega López comparte el formato de memoria personal, pero se diferencia por centrarse en una experiencia individual distinta a la de Campo de Batalla. 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer coincide en biografías y memorias, aunque su tono se orienta a lecciones vitales desde la música y no a un campo de batalla.",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, Campo de Batalla comparte el anclaje en memorias pero no el enfoque estacional ni familiar. Con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide en la edición en castellano de narrativa contemporánea, aunque la autoría y el punto de partida son distintos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82c62b78209e2407",
+  "fuente_hash": "0d2b5ad5543a8ba6",
   "origen": "meta-web"
 }

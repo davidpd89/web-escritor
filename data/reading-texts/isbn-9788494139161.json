@@ -1,46 +1,43 @@
 {
   "id": "isbn-9788494139161",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias firmadas por David Jiménez y editadas por Kailas Editorial. Sus 228 páginas en tapa blanda se leen como no ficción testimonial; quien espere una novela no encontrará ese registro aquí.",
+      "texto": "Encaja con lectores de Viajes y de Política y actualidad que sigan a 【entity-David Jiménez¦canonical_name=David Jiménez】 y busquen una crónica de no ficción. No encaja con quien espere una novela inventada, porque El lugar más feliz del mundo (No Ficción) parte de hechos y lugares reales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Circula en Tapa blanda, con 228 páginas de extensión contenida que se lleva bien en mochila y permite subrayar. El lugar más feliz del mundo (No Ficción) en esta edición de Kailas Editorial no presenta por ahora otras presentaciones.",
+      "texto": "En Tapa blanda, edición de Kailas Editorial, son 228 páginas en castellano fáciles de llevar en mochila. En Kindle está el mismo texto de El lugar más feliz del mundo (No Ficción), de David Jiménez, con 228 páginas que se leen en el móvil sin añadir peso.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "titulo",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los diarios del opio: Tras las huellas de Orwell, Conrad, Kipling y otros grandes escritores que encontraron la perdición en Oriente (Viajes), también de David Jiménez, comparte autor y mirada viajera, pero se centra en la ruta literaria por Oriente. Días salvajes (Novela), del mismo autor, se aleja de la no ficción y propone ficción narrativa, con otro pacto de lectura.",
+      "texto": "Frente a Los diarios del opio: Tras las huellas de Orwell, Conrad, 【entity-Kipling¦canonical_name=Kipling】 y otros grandes escritores que encontraron la perdición en Oriente (Viajes), del mismo 【entity-David Jiménez¦canonical_name=David Jiménez】, ambos comparten viajes y mirada periodística. El lugar más feliz del mundo (No Ficción) se centra en otro destino y contexto, mientras Los diarios del opio sigue huellas literarias en Oriente.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788408321941",
-        "isbn-9788408287322",
-        "isbn-9788408304487"
+        "isbn-9788408321941"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff48d312e030b968",
+  "fuente_hash": "066c454239ddbed4",
   "origen": "meta-web"
 }

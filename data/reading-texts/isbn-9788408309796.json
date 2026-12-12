@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La saga de los longevos 1. La Vieja Familia: Edición limitada a precio especial (Colección Especial) se dirige a lectores de fantasía con interés por el misterio y las aventuras. No responde a la búsqueda de una novela realista ni de una lectura centrada exclusivamente en la investigación criminal.",
+      "texto": "Se dirige a lectores que disfrutan de las sagas donde coinciden la fantasía, el misterio y las aventuras. Por esa combinación, se aparta de las preferencias de quienes buscan una narración exclusivamente realista o una historia centrada únicamente en la investigación de un delito.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta publicación pertenece a la Colección Especial de Booket y lleva en su título la indicación de edición limitada a precio especial. Su fecha editorial es el 2025-10-01 y el ISBN 9788408309796 permite identificarla frente a otras publicaciones de la misma obra.",
+      "texto": "Esta edición limitada de Booket reúne 480 páginas en tapa dura y pertenece a una colección especial. Publicada en octubre de 2025, el título la identifica como el n.º 1 de la saga, un dato que permite situarla al elegir los volúmenes.",
       "evidencias": [
         "titulo",
         "editorial",
-        "fecha_publicacion",
-        "isbn13"
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de esta edición de 480 páginas, pensada para conservarse en una biblioteca física o entregarse como regalo. Quien prefiera leer en un dispositivo electrónico tendrá que buscar otra presentación de la obra.",
+      "texto": "La encuadernación en tapa dura proporciona soporte y protección exterior a las 480 páginas. Al tratarse de una edición limitada, su presentación física también resulta relevante para quienes reúnen los volúmenes de una saga en su biblioteca o buscan un ejemplar para regalar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche La saga de los longevos (Novela) comparte con esta edición la saga y la autoría de Eva García Sáenz de Urturi, pero se presenta como estuche y no como volumen individual. Aquitania: Edición limitada a precio especial (Colección Especial) coincide en autora y colección editorial, aunque corresponde a otro título.",
+      "texto": "Estuche La saga de los longevos (Novela) comparte autoría y universo narrativo con este volumen, pero presenta la saga en formato de estuche frente al ejemplar individual. Aquitania: Edición limitada a precio especial (Colección Especial) comparte autora y tipo de presentación editorial, aunque corresponde a una obra distinta.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788408322603",
@@ -45,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b84ebc4dbe45f3a6",
+  "fuente_hash": "d2f3d88ef39a61bc",
   "origen": "chatgpt-web"
 }

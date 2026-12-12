@@ -4,50 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La chica del verano: Edición limitada a precio especial (Colección Especial) se orienta a lectores adultos que buscan ficción romántica contemporánea. Su clasificación combina romance y narrativa contemporánea, por lo que se aparta de las historias de fantasía, las novelas históricas y los textos de no ficción.",
+      "texto": "Encaja con lectores interesados en las novelas románticas contemporáneas de La Vecina Rubia. Por sus 432 páginas y su género, se aleja de lo que buscan quienes prefieren historias amorosas breves o colecciones de relatos independientes.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La chica del verano: Edición limitada a precio especial (Colección Especial) aparece en una edición limitada de Booket identificada como Colección Especial. Se publica en castellano, en libro de bolsillo de 432 páginas, con una presentación editorial diferenciada por la campaña indicada en el título.",
+      "texto": "Esta edición limitada forma parte de una colección especial publicada por Booket en julio de 2026. Reúne 432 páginas en castellano bajo una encuadernación de bolsillo en tapa blanda, que distingue su presentación física.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "edicion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Booket está disponible en tapa blanda y formato de bolsillo. Sus 432 páginas permiten leer la novela completa en un volumen flexible, que puede transportarse con mayor comodidad que una encuadernación rígida de dimensiones equivalentes.",
+      "texto": "La presentación en tapa blanda de bolsillo está orientada a la lectura en papel fuera de casa. Sus 432 páginas permiten repartir la novela entre varias sesiones de lectura sin recurrir a una edición física de mayor tamaño.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi querida Lucía: Edición limitada a precio especial (Colección Especial) comparte con La chica del verano: Edición limitada a precio especial (Colección Especial) la autoría de La Vecina Rubia y la colección editorial. El hombre ideal, también de La Vecina Rubia, aborda el tema de los secretos ocultos, mientras que La chica del verano se sitúa dentro de la ficción romántica contemporánea.",
+      "texto": "Mi querida Lucía: Edición limitada a precio especial (Colección Especial) comparte autora y tipo de edición con esta novela de La Vecina Rubia. Frente a ambas, 24 historias para enamorarte en navidad: Relatos navideños reúne historias amorosas vinculadas a las fiestas en lugar de presentar una única novela.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788448049591",
-        "isbn-9788448049638"
+        "isbn-9788448049638",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4add1401bb7b807",
+  "fuente_hash": "e2e1aa25a5192708",
   "origen": "chatgpt-web"
 }

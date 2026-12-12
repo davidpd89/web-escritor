@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jaadugar - una bruja en mongolia 05 se dirige a lectores de cómic que buscan continuar una serie de Tomato Soup. El título identifica esta entrega como la n.º 05, por lo que encaja menos con quien prefiere empezar una historia desde su primera entrega.",
+      "texto": "Está orientado a lectores que disfrutan de la ficción histórica contada mediante viñetas. Su ambientación en Mongolia puede interesar a quienes buscan escenarios históricos distintos de los europeos, más que a quienes prefieren relatos contemporáneos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Jaadugar - una bruja en mongolia 05 se publica en tapa blanda, con encuadernación bunko y 176 páginas. Este formato permite manejar el volumen durante la lectura y guardarlo junto a otras entregas de la colección, sin recurrir a un libro de tapa dura.",
+      "texto": "Sus 176 páginas se presentan en tapa blanda y formato Bunko, una encuadernación práctica para transportar el volumen. El formato físico permite seguir la composición de las viñetas directamente sobre el papel.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Asesinatos en el Harem Imperial 04 el interés por escenarios vinculados al pasado. Jaadugar - una bruja en mongolia 05 sitúa su referencia geográfica en Mongolia, mientras que el título de la obra de Tabasa Iori señala los asesinatos en un entorno imperial.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487347"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8cdc4a225a940686",
+  "fuente_hash": "964447041be9f7ec",
   "origen": "chatgpt-web"
 }

@@ -4,36 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la vida de los escritores, la correspondencia personal y la relación entre literatura y experiencia íntima. Por su enfoque biográfico y sus 456 páginas, encaja menos con quien busca una antología breve de poemas o una introducción general a la poesía.",
+      "texto": "Encaja con lectores interesados en las biografías literarias y en conocer a los escritores mediante su correspondencia personal. Sus 456 páginas responden a una búsqueda de profundidad biográfica más que al interés exclusivo por leer poesía.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra se aproxima a Giacomo Leopardi mediante sus cartas, con la correspondencia como vía para conocer su dimensión personal. Diego Garrido sitúa este material en un libro relacionado con la biografía, la memoria y la poesía, más centrado en una figura literaria concreta que en una panorámica histórica del género.",
+      "texto": "Diego Garrido aborda la figura de Giacomo Leopardi tomando su correspondencia como eje de la obra. El planteamiento reúne elementos biográficos, ensayísticos y poéticos, con las cartas como vía de aproximación al escritor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Editorial Anagrama en castellano. Sus 456 páginas permiten una lectura prolongada en papel y la consulta de pasajes durante el estudio de la correspondencia literaria.",
+      "texto": "La tapa blanda reúne 456 páginas en un volumen físico que permite alternar la lectura continuada con la consulta de pasajes concretos. Su encuadernación flexible facilita el manejo durante sesiones prolongadas de lectura y anotación.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la trayectoria personal con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop). Mientras este último organiza su propuesta alrededor de aprendizajes vitales, Diego Garrido utiliza la correspondencia de Giacomo Leopardi para construir una aproximación biográfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba2359466f14c167",
+  "fuente_hash": "9a36dbb27b6ee72c",
   "origen": "chatgpt-web"
 }

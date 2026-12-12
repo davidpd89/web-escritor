@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sapiens (edición limitada): Breve historia de la humanidad (Campaña Ahora por menos) se dirige a lectores adultos interesados en la historia humana y su divulgación. Su enfoque histórico y ensayístico se aleja de la narrativa de ficción y de los manuales de consulta rápida.",
+      "texto": "Encaja con lectores que buscan una perspectiva amplia sobre la historia de la especie humana desde el ensayo y la divulgación científica. Su alcance general responde a una necesidad diferente de la de quienes buscan estudiar exclusivamente un periodo histórico o una civilización concreta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Debolsillo pertenece a la campaña Ahora por menos y se presenta como libro de bolsillo. Publicada el 2025-03-05, reúne 496 páginas en castellano y tapa blanda, con el ISBN 9788466380461 para identificarla frente a otras ediciones.",
+      "texto": "Esta edición limitada de bolsillo fue publicada por Debolsillo en marzo de 2025. Contiene 496 páginas en castellano, presenta una encuadernación en tapa blanda y se identifica con el ISBN 9788466380461.",
       "evidencias": [
         "titulo",
         "editorial",
@@ -26,11 +27,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, en formato de bolsillo. Sus 496 páginas permiten consultar distintos pasajes durante la lectura y el tamaño de bolsillo facilita transportarlo sin recurrir a una edición de mayor formato.",
+      "texto": "La tapa blanda de bolsillo favorece el transporte de una obra de 496 páginas sin recurrir a una encuadernación rígida. Permite distribuir una lectura extensa entre distintas sesiones y señalar pasajes para recuperar posteriormente las reflexiones históricas y científicas.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Homo Deus (edición limitada · Verano): Breve historia del mañana (Campaña | Ahora por menos) comparte autoría con este volumen de Yuval Noah Harari. Ambos adoptan una perspectiva amplia sobre la humanidad, pero se distinguen por su orientación temporal: la trayectoria histórica de la especie frente a una reflexión centrada en el futuro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466391658"
       ]
     }
   ],

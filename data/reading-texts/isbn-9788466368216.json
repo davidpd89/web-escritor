@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos interesados en interpretar la realidad mediante números y explicaciones de carácter divulgativo. 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, relaciona ese enfoque con cuestiones científicas y económicas. No responde a la búsqueda de una novela ni de un manual especializado en una profesión.",
+      "texto": "Encaja con lectores interesados en interpretar la realidad mediante datos numéricos y razonamientos vinculados con la ciencia y la economía. Su planteamiento divulgativo responde menos a quienes buscan una obra de ficción o un manual dedicado exclusivamente a la gestión empresarial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje del libro es la utilización de los números para comprender lo que sucede y examinar cómo podría mejorarse. Su planteamiento se organiza alrededor de diez reglas, según indica el título, y se encuadra en la divulgación científica y la economía. El enfoque es explicativo, orientado a interpretar cuestiones del mundo real.",
+      "texto": "Tim Harford organiza su propuesta alrededor de 10 reglas destinadas a interpretar la realidad mediante información cuantitativa. El enfoque relaciona ciencia y economía para abordar la utilidad de los números tanto en la comprensión de los acontecimientos como en la búsqueda de mejoras.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y pertenece a la colección de bolsillo de Penguin Bolsillo. Sus 336 páginas permiten una lectura prolongada en papel, con la ventaja de un formato pensado para transportar el volumen. También permite volver a consultar las reglas expuestas sin depender de un dispositivo electrónico.",
+      "texto": "La edición de bolsillo en tapa blanda contiene 336 páginas y facilita llevar el libro durante los desplazamientos. El formato impreso permite marcar las reglas, añadir observaciones propias y recuperar argumentos concretos sin necesidad de utilizar un dispositivo electrónico.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cálculo aplicado a la empresa y los negocios comparte con la obra de Tim Harford el interés por la aplicación práctica del razonamiento numérico. La diferencia está en su alcance: aquel título se centra en el ámbito empresarial, mientras que este plantea el uso de los números para interpretar la realidad desde una perspectiva más amplia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410409767"
       ]
     }
   ],

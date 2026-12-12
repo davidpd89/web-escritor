@@ -1,44 +1,54 @@
 {
   "id": "isbn-9788408322610",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores adultos que quieran reunir Ilíada y Odisea, de Homero, en una misma presentación. Sus 960 páginas y su encuadernación en tapa dura responden mejor a una lectura extensa o de consulta que a quien busca un volumen breve y ligero.",
+      "texto": "Se dirige a lectores interesados en la poesía épica, las aventuras clásicas y las obras de Homero. Su extensión de 960 páginas y su naturaleza poética encajan menos con quienes buscan una novela breve de estructura contemporánea.",
       "evidencias": [
-        "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "edicion",
-        "formato_edicion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de este estuche es que reúne Ilíada y Odisea en una edición limitada con cantos decorados. Austral Editorial lo publica en castellano, con encuadernación de tapa dura y 960 páginas, bajo el ISBN 9788408322610.",
+      "texto": "Austral Editorial reúne la Ilíada y la Odisea en un estuche de edición limitada con cantos decorados. La edición está publicada en castellano, presenta encuadernación en tapa dura y suma 960 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "idioma",
         "edicion",
+        "idioma",
         "numero_paginas",
-        "isbn13"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El estuche se ofrece en tapa dura, una presentación apropiada para conservar juntas las obras de Homero o entregarlas como regalo. Con 960 páginas, está más orientado a la lectura en casa y a la biblioteca personal que al transporte cotidiano de un libro de bolsillo.",
+      "texto": "La tapa dura protege los volúmenes durante su conservación y las sucesivas consultas. Con 960 páginas, un estuche y cantos decorados, esta presentación tiene una orientación física hacia la biblioteca personal y el regalo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Odisea. Edición limitada con cantos decorados comparte autoría y acabado decorativo con este estuche. La diferencia reside en el contenido: aquella edición se centra en la Odisea, mientras que el estuche reúne también la Ilíada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408322108",
+        "isbn-9788427255982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c2f570672df3ead",
+  "fuente_hash": "f645e994db9a0da8",
   "origen": "chatgpt-web"
 }

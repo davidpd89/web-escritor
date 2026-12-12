@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El asesino del metro se dirige a lectores de misterio y thriller, con una orientación juvenil recogida en su descripción editorial. Sus 400 páginas plantean una lectura de extensión considerable, por lo que encaja menos con quienes buscan una novela corta. El género también lo distancia de las historias centradas en el humor o la fantasía.",
+      "texto": "Está dirigido a lectores juveniles interesados en las novelas de misterio y suspense con temática criminal. Sus 400 páginas plantean una lectura de mayor extensión que los pasatiempos de investigación o las recopilaciones breves de enigmas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -14,13 +14,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El asesino del metro puede leerse en tapa blanda o en Kindle. La edición física de Motus Thriller tiene 400 páginas y permite conservar o prestar el ejemplar; Kindle evita cargar con ese volumen y facilita continuar la lectura desde el móvil. Ambos formatos corresponden a la obra de Andrew Reid.",
+      "texto": "La tapa blanda permite leer las 400 páginas en papel y conservar el ejemplar en una biblioteca personal. La edición Kindle reduce el espacio necesario para transportarlo y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El asesino del metro comparte con 25 días hasta Navidad su pertenencia al thriller, aunque este último adopta una propuesta vinculada al calendario de adviento. Frente a ese planteamiento estacional, el título de Andrew Reid presenta el crimen asociado al transporte urbano.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],

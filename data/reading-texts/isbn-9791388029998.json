@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perros atados vol. 03 se orienta a lectores de cómic que buscan una entrega identificada en el título como volumen 03. Con 152 páginas y edición bunko, se diferencia de una novela en prosa y de una obra presentada como volumen único independiente.",
+      "texto": "Encaja con lectores que disfrutan de la ciencia ficción contada mediante viñetas. El título lo identifica como el n.º 03, un detalle relevante para quienes prefieren comenzar una colección desde su primer volumen.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perros atados vol. 03 se publica en tapa blanda, con encuadernación bunko y 152 páginas en castellano. Es una edición de papel relativamente breve, manejable para transportarla y guardarla junto a otros volúmenes de una colección.",
+      "texto": "La edición en tapa blanda (Bunko) facilita el transporte y la lectura fuera de casa. Sus 152 páginas permiten disponer de un volumen físico de extensión moderada para incorporar a una colección de cómics.",
+      "evidencias": [
+        "edicion",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Perros atados vol. 03 comparte con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) la narración gráfica de ciencia ficción. Se diferencian en la autoría: el primero es obra de IRRA, mientras que el segundo reúne a George Orwell, Jean-Christophe Derrien y Rémi Torregrossa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ed5760d958ca38e",
+  "fuente_hash": "aa0bdc9b926d64fa",
   "origen": "chatgpt-web"
 }

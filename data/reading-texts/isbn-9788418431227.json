@@ -4,37 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en la fantasía épica con componentes románticos y aventuras. Su extensión de 672 páginas requiere disposición para una lectura larga; encaja menos con quienes buscan una historia breve o ajena a los elementos fantásticos.",
+      "texto": "Encaja con quien busca fantasía épica con misterio y con querencia por novela juvenil y romance. No encaja con quien quiere novela breve y realista, porque The Raven Scholar (edición especial limitada en tapa dura con cantos pintados): La novela épica de fantasía que se ha convertido en un fenómeno internacional (Oz Editorial) es una novela extensa de fantasía.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Oz Editorial se presenta como limitada, con tapa dura y cantos pintados. Publicada el 23 de marzo de 2026, contiene 672 páginas en castellano; sus acabados exteriores son el principal rasgo que permite distinguirla de una presentación convencional.",
+      "texto": "Esta es la edición especial limitada en tapa dura con cantos pintados de Oz Editorial, en castellano. Tiene 672 páginas y se identifica por su encuadernación en tapa dura, distinta de otras rústicas del mismo título.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
-        "fecha_publicacion",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 672 páginas de esta novela de fantasía en un volumen físico con cantos pintados. Es una opción orientada a conservar una edición limitada o regalarla, aunque su extensión hace menos cómodo transportarla que una lectura digital.",
+      "texto": "La ficha recoge un único formato: Tapa dura, en la edición especial limitada en tapa dura con cantos pintados de Oz Editorial. Son 672 páginas, así que la tapa dura de The Raven Scholar (edición especial limitada en tapa dura con cantos pintados): La novela épica de fantasía que se ha convertido en un fenómeno internacional (Oz Editorial) sostiene mejor el bloque y protege los cantos pintados en balda y como regalo. Para llevar en mochila a diario, esas 672 páginas en tapa dura pesan y ocupan más que una rústica.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Amanda Black 1 - Una herencia peligrosa, ambos son aventuras con misterio, pero The Raven Scholar (edición especial limitada en tapa dura con cantos pintados): La novela épica de fantasía que se ha convertido en un fenómeno internacional (Oz Editorial), de Antonia Hodgson, es fantasía épica en tapa dura de 672 páginas. Comparado con Amanda Black 10 - La película maldita (Juan Gómez-Jurado y Bárbara Montes), uno es inicio de universo épico para público juvenil-adulto y el otro es entrega avanzada de serie juvenil de enigmas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788419048172",
+        "isbn-9788417921378",
+        "isbn-9788419910547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42105368ac3a68b6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "70691ccf71e92980",
+  "origen": "meta-web"
 }

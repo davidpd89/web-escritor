@@ -1,10 +1,10 @@
 {
   "id": "isbn-9781471058585",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita datos sobre intervencionismo percutáneo y cirugía coronaria en mujeres como grupo de análisis diferenciado. No encaja con quien busca una visión panorámica sin segmentación por sexo o un manual de práctica clínica general.",
+      "texto": "Intervencionismo percutáneo y cirugía coronaria en mujeres, de Eladio Sánchez Domínguez, encaja con quien estudia o trabaja en cardiología y busca un texto centrado en mujeres. Su enfoque de Manuales y formación deja fuera al lector que quiere divulgación general o narrativa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,32 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Intervencionismo percutáneo y cirugía coronaria en mujeres, de Eladio Sánchez Domínguez, solo está en tapa blanda. Con 143 páginas en edición de Lulu.com del 15 de enero de 2012, cabe en bolso y deja subrayar y doblar esquina para volver a los apartados sobre mujeres.",
+      "texto": "Intervencionismo percutáneo y cirugía coronaria en mujeres está en Tapa blanda, edición de Lulu.com en castellano con 143 páginas. Al ser la única opción de formatos_disponibles, no hay versión digital o audiolibro entre los que consta. El papel de ese volumen corto de Eladio Sánchez Domínguez permite marcar protocolos y llevarlo en bata.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
+        "edicion",
+        "idioma",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Controversias en cirugia coronaria, de Eladio Sánchez Domínguez, este libro no plantea debate entre opciones, sino el foco en mujeres. Frente a Intervencionismo percutáneo y cirugía coronaria en mayores de 80 años, de Eladio Sánchez Domínguez, cambia el criterio de agrupación: aquí el sexo, allí la edad superior a 80.",
+      "texto": "Frente a Afectación cerebral en cirugía cardiaca, del mismo Eladio Sánchez Domínguez, comparte autor y ámbito quirúrgico pero cambia el foco cerebral por el coronario en mujeres. Respecto a Intervencionismo percutáneo y cirugía coronaria en mayores de 80 años, mantiene el tema del intervencionismo y varía la población de estudio.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9781471647178",
+        "isbn-9781471084546",
         "isbn-9781471057410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bace8ed9bc20b6eb",
+  "fuente_hash": "ce5414772c89e32c",
   "origen": "meta-web"
 }

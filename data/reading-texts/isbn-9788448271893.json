@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Silvia Martí Marí: Un vacío en NY se dirige a lectores interesados en publicaciones de arte y diseño centradas en una figura identificada en el título. Su orientación es distinta de la novela de ficción y de las guías prácticas de creación artística.",
+      "texto": "Se dirige a lectores interesados en publicaciones artísticas vinculadas a creadores concretos. La participación de Silvia Martí Marí y Agustín Pérez Rubio sitúa el interés en una propuesta de autor, más que en una lectura de ficción convencional.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,14 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Silvia Martí Marí: Un vacío en NY cuenta con una edición en tapa blanda de 122 páginas. Publicada por Generalitat Valenciana en castellano, permite consultar el volumen en papel y conservarlo como parte de una colección de publicaciones artísticas.",
+      "texto": "Sus 122 páginas se presentan en tapa blanda, una encuadernación flexible para la lectura y la consulta. La extensión permite incorporarlo a una colección de publicaciones artísticas sin recurrir a un volumen de gran número de páginas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito artístico con 100 fotografías que remueven la conciencia, aunque sus enfoques son distintos. Mientras este último reúne fotografías de relevancia histórica, Silvia Martí Marí: Un vacío en NY identifica en su propio título a una creadora concreta que también figura entre sus autoras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],

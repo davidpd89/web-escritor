@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9788408242864",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca una guía de personajes de 【entity-Star Wars¦canonical_name=Star Wars】. The Clone Wars, de 【entity-Star Wars¦canonical_name=Star Wars】, para consultar y no solo leer de principio a fin. No encaja con quien quiere una novela con trama seguida, porque es una enciclopedia de 176 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa dura, según formatos_disponibles. Con 176 páginas en tapa dura aguanta bien el uso repetido y la consulta con imágenes, y se presta al regalo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Star Wars. Enciclopedia júnior de personajes comparte autoría de Star Wars y el enfoque en personajes como guía de referencia. La afín se centra en un repertorio júnior más amplio, mientras esta enciclopedia se centra en The Clone Wars y suma 176 páginas en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "numero_paginas",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788408271055"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "104f2949f325d9e1",
+  "origen": "meta-web"
+}

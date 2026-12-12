@@ -1,40 +1,53 @@
 {
   "id": "isbn-9788411005364",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en libros que relacionan la ciencia con el desarrollo personal. Su clasificación editorial combina autoayuda, ciencia y ensayo, por lo que se aleja de la ficción y de los manuales centrados exclusivamente en ejercicios prácticos.",
+      "texto": "Se dirige a lectores interesados en comprender la dopamina desde una perspectiva que combina ciencia y psicología. Su orientación divulgativa encaja menos con quienes buscan exclusivamente ejercicios de desarrollo personal o formación científica especializada.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Dopamina: Edición limitada a precio especial (Colección Especial) pertenece a la colección especial de Booket y se presenta como libro de bolsillo. Publicada el 26 de agosto de 2026, reúne 384 páginas en castellano y se identifica por el ISBN 9788411005364.",
+      "texto": "La edición limitada de la Colección Especial recupera la obra en una presentación de bolsillo publicada por Booket. Con fecha de publicación del 26 de agosto de 2026, reúne 384 páginas en castellano.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 384 páginas. Su presentación de bolsillo permite transportarla en una bolsa y consultar distintos pasajes sin depender de un dispositivo electrónico.",
+      "texto": "El formato de bolsillo en tapa blanda facilita llevar sus 384 páginas durante desplazamientos o leerlas en sesiones repartidas a lo largo del día. El soporte físico también permite subrayar conceptos y regresar a pasajes concretos durante la relectura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por el funcionamiento cerebral con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara). Mientras este último plantea cuestiones relacionadas con los hábitos cotidianos, la obra de Daniel Z. Lieberman y Michael E. Long centra su atención en la dopamina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9f26feebcdda65e",
+  "fuente_hash": "fea2117515927b5c",
   "origen": "chatgpt-web"
 }

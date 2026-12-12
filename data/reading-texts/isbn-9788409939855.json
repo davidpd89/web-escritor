@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las aventuras espaciales, la modificación genética y los conflictos de identidad. La presencia de enfrentamientos bélicos y tecnología avanzada lo distancia de las historias juveniles centradas exclusivamente en las relaciones cotidianas.",
+      "texto": "Encaja con lectores juveniles que buscan ciencia ficción con naves de combate y un protagonista que quiere ser piloto como su padre. No encaja con quien busca novela histórica biográfica o un libro de cartón para bebés.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una aventura de ciencia ficción espacial que combina el conflicto bélico con un misterio biológico. Yeswoki aspira a ser piloto en una sociedad que determina las características de sus habitantes antes del nacimiento. La novela abre la Saga Yekarión y plantea un conflicto entre la identidad individual y el destino impuesto.",
+      "texto": "El heredero de cenizas: 1 (Saga Yekarión), de Jonnhy Vega, propone ciencia ficción espacial en Yekar, un mundo donde nadie nace por azar y cada individuo es seleccionado antes de nacer. El título lo identifica como el n.º 1 de la Saga Yekarión y sigue a Yeswoki, marcado por cambios en su cuerpo y por una antigua nave llamada Yekarión.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 402 páginas y abre la Saga Yekarión. Su extensión permite organizar la lectura en varias sesiones, mientras que el soporte físico ofrece la posibilidad de conservar el volumen como inicio de la colección.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el género de ciencia ficción con Afectófono: Cuentos de ciencia ficción sobre dramas relacionales: 225 (Narrativa). Jordi Brandia Lluis presenta historias breves centradas en conflictos relacionales, mientras que Jonnhy Vega desarrolla una aventura espacial de mayor recorrido narrativo alrededor de la identidad de Yeswoki.",
+      "modulo": "que_formato_elegir",
+      "texto": "Consta en Tapa blanda con 402 páginas. El formato en rústica permite subrayar y transportar una novela de longitud media, y al ser inicio de saga facilita continuar con el siguiente volumen.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se asemeja a Adria y la esfera en el espejo (La trilogía de las esferas) por pertenecer a una trilogía juvenil con elementos fantásticos, aunque aquí el marco es galáctico y no de esferas. Frente a La Erupción Zafiro (La Decisión de la Espada - Fantasía juvenil de acción y aventuras) (HARPER FICCIÓN), comparte aventura juvenil, pero El heredero de cenizas: 1 (Saga Yekarión) centra el conflicto en la ingeniería genética y las naves.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388263439"
+        "isbn-9781953540522",
+        "isbn-9788410646100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7d281f861f6fc032",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

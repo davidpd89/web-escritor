@@ -239,7 +239,7 @@ try {
     const page = await context.newPage();
     await page.goto(`${BASE}/recomendaciones/libros/coraline/`);
     assert.equal(await page.locator('main h1').innerText(), 'Coraline');
-    await page.locator('.catalogue-book-cover').evaluate(img => img.decode());
+    await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     const coverLink = page.locator('.catalogue-cover-panel > a');
     assert.equal(await coverLink.getAttribute('href'), await page.locator('a[data-purchase-format="tapa-blanda"]').getAttribute('href'));
     assert.match(await coverLink.getAttribute('rel'), /sponsored/);
@@ -336,7 +336,7 @@ try {
   await page.goto(`${BASE}${href}`);
   assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), `https://davidportodiaz.com${href}`);
   assert.equal(await page.locator('main h1').innerText(), 'Título de prueba técnica');
-  await page.locator('.catalogue-book-cover').evaluate(img => img.decode());
+  await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
   assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
   await page.screenshot({ path: `${OUT}/book-fixture-mobile.png`, fullPage: true });
   await page.setViewportSize({ width: 1440, height: 1000 });

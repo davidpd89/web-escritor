@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta entrega se orienta a quienes siguen la colección Biblioteca green lantern de geoff johns y quieren llegar a su cierre. El título la identifica como el n.º 18 y añade fin, por lo que no responde tan directamente a quien busca comenzar una colección desde su primera entrega.",
+      "texto": "Se orienta a lectores de cómics de superhéroes interesados en la ciencia ficción y en completar colecciones. El título lo identifica como el n.º 18 y señala el cierre de la colección, por lo que resulta menos adecuado como primer acercamiento a esta etapa.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,32 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Panini DC presenta 264 páginas en tapa blanda bunko y está escrita en castellano. Su encuadernación flexible permite colocarla junto a los anteriores volúmenes de la colección y facilita transportarla sin el peso añadido de una cubierta rígida.",
+      "texto": "Con 264 páginas, la edición en tapa blanda reúne una extensión considerable de lectura gráfica sin incorporar cubiertas rígidas. La encuadernación bunko facilita su colocación en una estantería junto a las entregas anteriores.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
         "edicion",
-        "idioma",
-        "editorial",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca green lantern de geoff johns 17. la venganza de mano negra pertenece a la misma colección y el título la sitúa inmediatamente antes de esta entrega identificada como final. Dc compact. shazam de geoff johns también incluye a Geoff Johns entre sus autores, pero se centra en otro personaje y no se presenta como el cierre numerado de Biblioteca green lantern.",
+      "texto": "Su comparación más directa es Biblioteca green lantern de geoff johns 17. la venganza de mano negra, con la que comparte la colección y la participación de Geoff Johns y Ethan van Sciver. La diferencia está en su posición dentro de la serie: este volumen lleva la indicación de cierre en el título.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370581169",
-        "isbn-9791370582067"
+        "isbn-9791370581169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a344a44e86164bb0",
+  "fuente_hash": "06b702d7028392c3",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "EL PAPIRO (Primer libro de la trilogía EL PAPIRO)., de Diego Fortunato, encaja con quien sigue narrativa contemporánea y quiere empezar una trilogía desde el inicio. El propio título lo señala como Primer libro de la trilogía. No encaja con quien busca un volumen autoconclusivo.",
+      "texto": "Para quien quiere iniciar una trilogía de misterio y aventuras con un primer volumen autoconclusivo. EL PAPIRO (Primer libro de la trilogía EL PAPIRO). de Diego Fortunato reúne 276 páginas en esa línea y no encaja con quien busca ensayo o relato breve sin continuidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aquí aparece en Tapa blanda, con 276 páginas, un tamaño manejable para lectura seguida y para llevar en mochila. La edición de Lulu Press en tapa blanda facilita subrayar y doblar esquinas. No hay otros formatos listados para este título.",
+      "texto": "Se presenta como Tapa blanda · Lulu Press, en castellano, con 276 páginas. Ese formato en tapa blanda facilita llevar EL PAPIRO (Primer libro de la trilogía EL PAPIRO). en mano y marcar pistas sin miedo al peso. No consta en otros soportes dentro de formatos_disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "formato_edicion",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Caricias al tiempo, comparte autor Diego Fortunato, pero uno es narrativa contemporánea de inicio de trilogía y el otro es poesía breve. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, cambia la autoría, al ser obra individual frente a obra a dos manos.",
+      "texto": "Caricias al tiempo comparte autor con EL PAPIRO (Primer libro de la trilogía EL PAPIRO)., de Diego Fortunato, pero es otro proyecto distinto dentro de su bibliografía. Mientras Caricias al tiempo va por otro camino, este volumen se presenta como primer libro de su trilogía y se mueve entre misterio y aventuras.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9781304741264",
-        "isbn-9791399148749"
+        "isbn-9781304741264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c2f8159f5a78f71",
+  "fuente_hash": "be383a012bb45d0e",
   "origen": "meta-web"
 }

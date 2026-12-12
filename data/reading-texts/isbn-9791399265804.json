@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El club de los asesinos de letras (Narrativa), de Sigismund Krzyzanowski, está clasificado como narrativa contemporánea. Con 204 páginas, se ajusta a una búsqueda de narrativa de extensión moderada, pero no a una centrada específicamente en cómic o novela gráfica.",
+      "texto": "Encaja con lectores interesados en la narrativa fantástica desde una perspectiva literaria. Por su vinculación con la fantasía y la narrativa contemporánea, se aleja de las preferencias de quienes buscan exclusivamente historias realistas o textos de carácter documental.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El club de los asesinos de letras (Narrativa) cuenta con una edición en tapa blanda de 204 páginas. Ediciones del Subsuelo lo publica en castellano con cubierta flexible, un formato físico que facilita sostener el volumen durante la lectura y guardarlo en una estantería.",
+      "texto": "Las 204 páginas de la edición en tapa blanda permiten distribuir la lectura entre varias sesiones sin transportar un volumen demasiado extenso. El texto está en castellano y su presentación en papel permite señalar pasajes o incorporar anotaciones durante la lectura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El club de los asesinos de letras (Narrativa) comparte con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) su vinculación con la fantasía. La obra de Sigismund Krzyzanowski se presenta como narrativa contemporánea, mientras que el título de Sergio Sánchez Morán remite a la enseñanza de la magia y se identifica como el n.º 9.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6441040a04539e2c",
+  "fuente_hash": "f7da7feb6c454c29",
   "origen": "chatgpt-web"
 }

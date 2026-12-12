@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores juveniles interesados en la ciencia ficción con componentes románticos. Su clasificación también incluye narrativa juvenil, por lo que encaja menos con quien busca una novela exclusivamente romántica para adultos.",
+      "texto": "Se dirige a lectores juveniles interesados en historias que combinan ciencia ficción y romance, así como a quienes coleccionan ediciones especiales. Sus 512 páginas plantean una lectura extensa, menos ajustada a quienes buscan una novela breve o exclusivamente romántica.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial publicada por Molino. El volumen contiene 512 páginas en castellano y se identifica mediante el ISBN 9788427257757.",
+      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial publicada por Molino. El volumen contiene 512 páginas en castellano y el título lo identifica como el n.º 1, un dato útil para situarlo dentro de la colección.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "isbn13"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa dura de Molino, con 512 páginas y cantos pintados. Esta presentación permite conservar la edición especial en una estantería o elegirla como regalo físico, aunque su extensión hace menos cómodo transportarla que un volumen breve.",
+      "texto": "La tapa dura favorece la conservación de un volumen de 512 páginas destinado a sucesivas lecturas. Los cantos pintados añaden un componente decorativo para quienes quieren exponer el ejemplar en una estantería o entregarlo como regalo, aunque la encuadernación resulta menos práctica para transportarlo a diario.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sexta facción 1 - La sexta facción (edición especial limitada con cantos tintados) comparte la autoría de Veronica Roth y la presentación con cantos decorados. Ambas publicaciones cuentan con una edición especial, aunque sus títulos emplean denominaciones diferentes para identificar las obras.",
+      "texto": "Divergente 1 - Divergente (Best Seller | Ficción) permite comparar otra edición del mismo título de Veronica Roth con esta presentación de cantos pintados. Divergente - Cuatro. Un libro de la saga Divergente (Best Seller | Ficción) pertenece al mismo universo narrativo, pero constituye otro libro de la saga en lugar de una edición del volumen inicial.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427257672",
-        "isbn-9788427257627"
+        "isbn-9791388147999",
+        "isbn-9791388147920",
+        "isbn-9791388147937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d877a3f7f3d70c55",
+  "fuente_hash": "cfddf867a0152a37",
   "origen": "chatgpt-web"
 }

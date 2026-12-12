@@ -4,39 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De la familia al cielo: Un camino de santidad para cada hogar (Libros del barquero) está dirigido a adultos interesados en la espiritualidad cristiana aplicada al matrimonio y la educación familiar. Su contenido gira alrededor de la convivencia conyugal, la relación con los hijos y la fe en la vida cotidiana, por lo que no corresponde a una guía general de crianza desvinculada de la religión.",
+      "texto": "Encaja con lectores que buscan una mirada al matrimonio y la educación desde la fe católica en el hogar. No encaja con quien espera un ensayo teológico académico, porque De la familia al cielo: Un camino de santidad para cada hogar (Libros del barquero) de Colum Power se apoya en vivencias familiares y pasajes bíblicos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "De la familia al cielo: Un camino de santidad para cada hogar (Libros del barquero) propone una lectura cercana sobre matrimonio y educación desde la fe. Colum Power parte de la vida de sus padres en Cork, familia numerosa de nueve chicos, y une anécdotas, pasajes bíblicos y pautas sobre humildad, perdón y constancia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 148 páginas de De la familia al cielo: Un camino de santidad para cada hogar (Libros del barquero) en una edición física. Kindle ofrece una alternativa digital para leer el contenido en dispositivos electrónicos, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "En tapa blanda, las 148 páginas de Ediciones Rialp S.a. se leen de una sentada y se prestan con facilidad. En Kindle, De la familia al cielo: Un camino de santidad para cada hogar (Libros del barquero) queda a mano en el móvil para consulta rápida.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "De la familia al cielo: Un camino de santidad para cada hogar (Libros del barquero) combina reflexión religiosa y experiencias familiares para tratar la vida cristiana dentro del hogar. Colum Power aborda las relaciones matrimoniales, la educación de los hijos y la dimensión espiritual de situaciones cotidianas mediante referencias bíblicas y recuerdos de su propia familia.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana), de Cardenal Robert Sarah, que mira al futuro institucional de la Iglesia, De la familia al cielo: Un camino de santidad para cada hogar (Libros del barquero) de Colum Power se centra en el hogar concreto. Con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, comparte el tono devocional, pero aquí desde el matrimonio y la familia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349",
+        "isbn-9798190512571"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: módulo no permitido"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "785c797df96ed52f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

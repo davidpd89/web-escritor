@@ -4,39 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Érase una vez (Recopilatorio de cuentos) está destinado al público infantil que busca una colección de relatos en un mismo libro. Sus 256 páginas permiten abordar distintas lecturas dentro de un volumen, frente a quienes prefieren una novela de argumento único o un manual de actividades.",
+      "texto": "Está dirigido a niños que disfrutan escuchando o leyendo cuentos tradicionales, especialmente en sesiones de lectura compartida con adultos. Su estructura de recopilación encaja menos con quienes prefieren una novela protagonizada por los mismos personajes de principio a fin.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Érase una vez (Recopilatorio de cuentos) se presenta en tapa dura, con 256 páginas y edición de Yoyo. La cubierta rígida facilita conservar el recopilatorio para sucesivas sesiones de lectura y permite mantener reunidos los cuentos en un único libro físico.",
+      "texto": "La edición en tapa dura reúne 256 páginas de cuentos clásicos y permite repartir la lectura en distintas sesiones. La cubierta rígida resulta práctica para conservar el volumen, consultarlo con frecuencia o regalarlo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Érase una vez (Recopilatorio de cuentos) comparte su carácter de colección de relatos y la firma de Varios autores con Antes de los dieciocho. Antología de cuentos (Contemporánea). El primero pertenece al ámbito infantil, mientras que el segundo se presenta como una antología de cuentos contemporáneos. Ambos reúnen textos bajo una autoría colectiva.",
+      "texto": "Érase una vez (Recopilatorio de cuentos) comparte con Cuéntame un cuento espeluznante (que me dé un poquito de miedo) la autoría colectiva y el formato de recopilación narrativa. El primero reúne historias tradicionales, mientras que el segundo orienta la lectura hacia relatos que buscan provocar miedo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408309819"
+        "isbn-9786313075041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d960145cf2546c3",
+  "fuente_hash": "ff3038cdf324c132",
   "origen": "chatgpt-web"
 }

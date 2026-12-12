@@ -37,7 +37,7 @@ try {
     // El H1 es el título limpio (display_title): un prefijo no vacío del original, sin el paréntesis de colección.
     const h1 = await page.locator('main h1').innerText();
     assert.ok(h1 && b.titulo.startsWith(h1), `${b.slug}: «${h1}» no es prefijo de «${b.titulo}»`);
-    await page.locator('.catalogue-book-cover').evaluate(img => img.decode());
+    await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     // The main button names the edition it sells: «Comprar en Amazon · Tapa dura».
     const search = page.locator('a.catalogue-buy-link');
     assert.match(await search.textContent(), /^Comprar en Amazon(\s|$)/);
@@ -79,7 +79,7 @@ try {
     const dates = [0, 30, 31, -1].map(n => new Date(Date.parse(today + 'T00:00:00Z') - n * 86400000).toISOString().slice(0, 10));
     const boundary = await browser.newPage();
     await boundary.clock.setFixedTime(new Date(now));
-    await boundary.route('**/novelty-test/', route => route.fulfill({ contentType: 'text/html', body: '<main data-reading-catalogue>' + [...dates, '2026-10', '2026', ''].map(s => '<p><span data-release-label="' + s + '" data-release-fallback="Libros recomendados">Libros recomendados</span></p>').join('') + '</main><script src="/assets/reading-catalogue.js?v=6"></script>' }));
+    await boundary.route('**/novelty-test/', route => route.fulfill({ contentType: 'text/html', body: '<main data-reading-catalogue>' + [...dates, '2026-10', '2026', ''].map(s => '<p><span data-release-label="' + s + '" data-release-fallback="Libros recomendados">Libros recomendados</span></p>').join('') + '</main><script src="/assets/reading-catalogue.js?v=74"></script>' }));
     await boundary.goto(base + '/novelty-test/');
     assert.deepEqual(await boundary.locator('[data-release-label]').allTextContents(), ['Novedad', 'Novedad', 'Libros recomendados', 'Próximamente', 'Libros recomendados', 'Libros recomendados', 'Libros recomendados']);
     await boundary.close();

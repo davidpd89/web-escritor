@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños y niñas a partir de 9 años que disfrutan resolviendo misterios y realizando actividades de deducción. Sus 40 casos ofrecen una propuesta de entretenimiento basada en investigar y encontrar soluciones, distinta de la lectura de una novela con una historia continua.",
+      "texto": "Está dirigido a niños y niñas a partir de 9 años interesados en los acertijos, la deducción y las investigaciones detectivescas. Su planteamiento exige participar en la resolución de los misterios, por lo que encaja menos con quienes prefieren una historia que puedan leer sin realizar actividades.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Alfaguara reúne 240 páginas y 40 misterios para resolver. El formato físico permite consultar las páginas, volver a los casos anteriores y trabajar con el libro durante las sesiones de resolución de enigmas.",
+      "texto": "La edición en tapa blanda permite trabajar directamente sobre las páginas con un lápiz. Sus 240 páginas contienen actividades de investigación y deducción que pueden repartirse entre distintas sesiones, sin necesidad de completar todos los misterios de una vez.",
       "evidencias": [
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y planteamiento detectivesco con Murdle JUNIOR - Pack con 2 libros: Casos curiosos para mentes curiosas y Preparados, listos... ¡A investigar!: 80 misterios para niñas y niños a partir de 9 años. Mientras el pack reúne las primeras entregas, este volumen centra sus investigaciones en la desaparición de animales de un zoológico.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388277986"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57f3e5199ec02a04",
+  "fuente_hash": "e66a40cbf99c8684",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que necesitan consultar conceptos relacionados con la paz, la criminología y el derecho. Por su carácter de diccionario, responde mejor a búsquedas temáticas que a quienes desean una narración histórica o una novela sobre conflictos políticos.",
+      "texto": "Está dirigido a lectores que necesitan consultar conceptos relacionados con la paz desde una perspectiva política y jurídica. Su naturaleza de diccionario especializado encaja menos con quienes buscan una narración histórica de los conflictos o una lectura de entretenimiento.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Su objeto de estudio es la paz, situada en un marco relacionado con la criminología, el derecho y la política. La estructura anunciada como diccionario apunta a una consulta por conceptos, distinta de la exposición continuada propia de un ensayo convencional.",
+      "texto": "La paz constituye el núcleo temático de una obra de referencia vinculada al estudio del poder y la política. Su pertenencia a la colección Criminología Y Derecho sitúa la consulta terminológica dentro de un marco relacionado también con las cuestiones jurídicas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -20,16 +20,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar el diccionario en papel y señalar entradas para recuperarlas posteriormente. Con 390 páginas, resulta más apropiado reservarle un espacio de trabajo o estudio que tratarlo como un pequeño manual de bolsillo.",
+      "texto": "Las 390 páginas de la edición en tapa blanda permiten utilizar el diccionario como material de consulta física. Este formato admite señaladores y anotaciones junto a los conceptos que el lector necesite recuperar durante sus sesiones de estudio.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el formato de consulta especializada con Diccionario de conceptos y términos para entender y moverse en política: 16 (Biblos) y Diccionario europeo de símbolos políticos y sociales (Política). Frente al vocabulario político general del primero y al estudio de los símbolos del segundo, este diccionario concentra su atención en las cuestiones relacionadas con la paz.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388175671",
+        "isbn-9788430628650"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df3de47b98f04dab",
+  "fuente_hash": "f2f2ae9b0ac8c90c",
   "origen": "chatgpt-web"
 }

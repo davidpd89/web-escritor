@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la inteligencia artificial general y en la competencia por desarrollarla. Las crónicas de IAG: La carrera por la inteligencia artificial general (Crónica y Periodismo), de Kevin Roose, aborda el asunto desde la crónica y el periodismo, no desde la ficción ni como un manual de programación.",
+      "texto": "Se dirige a lectores interesados en el desarrollo de la inteligencia artificial general y sus implicaciones científicas y económicas. El enfoque periodístico encaja con quienes buscan comprender la carrera tecnológica, más que con quienes necesitan un manual de programación o una guía de uso de herramientas digitales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Debate se publica en tapa blanda y reúne 432 páginas en castellano. Ofrece una lectura física de extensión considerable sobre inteligencia artificial general, adecuada para avanzar por sesiones y volver a consultar los pasajes de interés.",
+      "texto": "La edición en tapa blanda ofrece 432 páginas de ensayo periodístico en castellano. Por su extensión, permite distribuir la lectura en varias sesiones, anotar cuestiones relacionadas con la evolución tecnológica y recuperar argumentos para contrastarlos durante la lectura de otras obras sobre inteligencia artificial.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coexistencia: La nueva era de la IA (Desarrollo personal), de Ethan Mollick, comparte el interés por la inteligencia artificial y sus perspectivas de futuro. La diferencia está en el enfoque: Kevin Roose aborda la competencia por desarrollar inteligencia artificial general desde el periodismo, mientras que Ethan Mollick plantea la convivencia con esta tecnología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387513788"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd1fc54f12256888",
+  "fuente_hash": "d4e94a412ec76fb6",
   "origen": "chatgpt-web"
 }

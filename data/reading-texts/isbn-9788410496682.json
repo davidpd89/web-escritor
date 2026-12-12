@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frutos extraños (edición definitiva) (Hispánica) se dirige a lectores adultos de ensayo y no ficción que buscan una obra extensa de Leila Guerriero. Sus 760 páginas requieren una dedicación diferente a la de un texto introductorio breve y no corresponden a una novela de ficción ni a una guía práctica de consulta rápida.",
+      "texto": "Se dirige a lectores interesados en la escritura de no ficción de Leila Guerriero que buscan una lectura extensa. Sus 760 páginas encajan menos con quienes prefieren ensayos breves que puedan completar en pocas sesiones.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas"
@@ -14,24 +13,36 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Frutos extraños (edición definitiva) (Hispánica) se identifica expresamente como edición definitiva dentro de la colección Hispánica. Alfaguara la publica en castellano, en tapa blanda y con 760 páginas, con fecha editorial del 29 de enero de 2026; estos datos permiten distinguirla de otras presentaciones de la obra.",
+      "texto": "Alfaguara publica en 2026 la versión identificada como edición definitiva de la obra de Leila Guerriero. Pertenece a Hispánica, tiene 760 páginas y se presenta en castellano con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para las 760 páginas de Frutos extraños (edición definitiva) (Hispánica). Por su extensión, resulta un volumen de lectura prolongada que puede mantenerse en casa para avanzar por sesiones, sin necesidad de utilizar un lector electrónico.",
+      "texto": "La tapa blanda reúne las 760 páginas de la edición definitiva en un volumen físico de considerable extensión. Su tamaño resulta más apropiado para sesiones de lectura en casa que para llevarlo habitualmente durante desplazamientos.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el fondo la forma: 7 (Voces 5W) comparte la autoría de Leila Guerriero y permite continuar leyendo su trabajo desde una propuesta distinta. Mientras Frutos extraños (edición definitiva) (Hispánica) lleva únicamente su firma, el otro título cuenta también con Ander Izagirre Olaizola.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412362374"
       ]
     }
   ],

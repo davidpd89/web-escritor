@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esto es lo verdadero se dirige a lectores interesados en publicaciones de arte y diseño. El libro de Adonay Bermúdez consta de 104 páginas y pertenece al ámbito artístico, por lo que se diferencia de una novela de ficción o de una obra clasificada como narrativa contemporánea.",
+      "texto": "Encaja con lectores interesados en publicaciones de arte y diseño que buscan un volumen de extensión moderada. Sus 104 páginas en castellano ofrecen una alternativa a los tratados artísticos extensos y a las lecturas centradas en la ficción narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esto es lo verdadero cuenta con una edición en tapa dura de 104 páginas, publicada por Editora Regional de Extremadura. La cubierta rígida facilita su conservación y permite utilizarlo como volumen de consulta dentro de una colección de libros de arte y diseño.",
+      "texto": "La edición en tapa dura presenta 104 páginas en castellano publicadas por Editora Regional de Extremadura. Su extensión moderada y su cubierta rígida permiten incorporarla a una biblioteca de arte sin recurrir a un volumen de gran extensión, tanto para conservarla como para consultarla periódicamente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 fotografías que remueven la conciencia constituye una alternativa para lectores interesados específicamente en la fotografía y su dimensión histórica. Esto es lo verdadero, de Adonay Bermúdez, ofrece otro punto de entrada a las publicaciones artísticas, con una autoría individual frente a la participación de varios autores en el libro fotográfico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],

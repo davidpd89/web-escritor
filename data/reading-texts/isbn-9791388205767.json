@@ -1,31 +1,41 @@
 {
   "id": "isbn-9791388205767",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Qué es el teatro se dirige a lectores interesados en el teatro como disciplina artística. José Luis González Subías aborda esta materia en un volumen de 62 páginas, más próximo a una lectura breve sobre arte que a una novela de ficción.",
+      "texto": "Se dirige a lectores interesados en comprender el teatro como manifestación artística mediante una lectura de no ficción. Sus 62 páginas ofrecen una extensión ajustada para una primera aproximación al tema, frente a quienes buscan una obra dramática para representar.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Qué es el teatro está disponible en tapa blanda, con 62 páginas en castellano. Esta edición de Sílex Ediciones permite consultar el contenido en papel y transportarlo sin el volumen de una obra extensa.",
+      "texto": "La edición en tapa blanda contiene 62 páginas en castellano. Su extensión permite abordar el tema en pocas sesiones de lectura y consultar el volumen durante actividades relacionadas con las artes escénicas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Qué es el teatro comparte autor y ámbito artístico con Historias de la escena. Mientras el primero plantea una cuestión general sobre la naturaleza del teatro, el segundo orienta su título hacia las historias relacionadas con la escena.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388302435"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3c09cc4fe0e577b",
+  "fuente_hash": "b0d226dc3f3ce63e",
   "origen": "chatgpt-web"
 }

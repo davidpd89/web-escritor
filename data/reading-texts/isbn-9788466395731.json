@@ -1,41 +1,49 @@
 {
   "id": "isbn-9788466395731",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la relación entre las plantas y el bienestar psicológico. Su enfoque pertenece al ámbito de la psicología, por lo que responde a intereses distintos de los de quien busca un manual técnico de jardinería.",
+      "texto": "Se dirige a lectores adultos interesados en la salud mental, el contacto con la naturaleza y los efectos psicológicos de cultivar plantas. Aunque la jardinería ocupa un lugar central, su enfoque resulta menos adecuado para quienes buscan instrucciones de cultivo, calendarios de siembra o técnicas hortícolas.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de no ficción psicológica que relaciona la actividad hortícola con el bienestar emocional. Sue Stuart-Smith combina investigaciones sobre el cerebro, experiencias de pacientes y recuerdos familiares para examinar cómo el cuidado de las plantas puede intervenir en los procesos de recuperación personal.",
+      "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra tiene 344 páginas y puede elegirse en tapa dura, para conservarla y consultarla en papel, o en tapa blanda, con una presentación más flexible. Kindle facilita la lectura digital sin cargar con el libro, mientras que el audiolibro permite escuchar su contenido durante otras actividades.",
+      "texto": "La edición de bolsillo en tapa blanda reúne 344 páginas y facilita distribuir la lectura en sesiones dedicadas a sus distintos temas psicológicos. La tapa dura aporta resistencia para conservar el volumen y releer sus casos clínicos. Kindle permite llevar el texto en dispositivos compatibles, mientras que el audiolibro ofrece la posibilidad de escucharlo durante actividades cotidianas, incluida la jardinería.",
       "evidencias": [
+        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abraza a tu niño interior: Nunca es tarde para sanar tu infancia comparte el interés por el bienestar psicológico, aunque centra su atención en las experiencias de la infancia. Sue Stuart-Smith aborda el bienestar mental desde la relación de las personas con las plantas.",
+      "texto": "24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara) comparte el interés por la relación entre los hábitos cotidianos y el bienestar mental. Frente a su planteamiento centrado en el funcionamiento cerebral durante la jornada, Sue Stuart-Smith estudia específicamente los vínculos psicológicos entre las personas y el cuidado de las plantas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410944206"
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f79fd5848cd0935",
+  "fuente_hash": "4134aa4786cebe19",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi testamento (A los 52) se orienta a lectores adultos interesados en las memorias personales y las reflexiones vinculadas a la espiritualidad. Por su clasificación entre biografías, ensayo y religión, se aleja de quien busque una novela de ficción o un manual práctico.",
+      "texto": "Mi testamento (A los 52) encaja con lectores interesados en las memorias personales y la reflexión espiritual. Se aleja de las preferencias de quienes buscan ficción de entretenimiento o instrucciones prácticas organizadas como un manual.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,16 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 306 páginas de Mi testamento (A los 52) en una edición física para leer y conservar. Kindle permite llevar el mismo título en un lector electrónico o dispositivo compatible, sin transportar el ejemplar impreso.",
+      "texto": "La tapa blanda permite recorrer sus 306 páginas en papel, marcar pasajes y añadir anotaciones personales. La edición Kindle facilita la lectura en dispositivos electrónicos y permite ajustar el tamaño de la letra durante sesiones prolongadas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi testamento (A los 52) comparte el interés biográfico y espiritual de Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección). La diferencia está en la perspectiva sugerida por los títulos: Óscar Corcuera Canflanca presenta su obra en primera persona, mientras que Emilia Robles centra la suya en otra figura.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425439919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17781786fbbfd476",
+  "fuente_hash": "e090654ef0135f4d",
   "origen": "chatgpt-web"
 }

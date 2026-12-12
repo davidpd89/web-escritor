@@ -4,17 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mister Ángel del Río se dirige a lectores adultos interesados en la historia literaria, el exilio español y las novelas que mezclan documentación y ficción. Su atención a los escritores y a la construcción de la memoria histórica lo aleja de una aventura centrada exclusivamente en la acción.",
+      "texto": "Se dirige a lectores adultos interesados en el exilio español, la historia literaria y las relaciones entre escritores e intelectuales. Quienes buscan una biografía exclusivamente documental encontrarán una novela que combina acontecimientos históricos con situaciones imaginadas.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela histórica que combina la investigación documental con la ficción para reconstruir la trayectoria de un profesor vinculado al hispanismo. Enrique Andrés Ruiz aborda el exilio español posterior a la Guerra Civil y reflexiona sobre la relación entre la memoria, los documentos y la imaginación literaria.",
+      "texto": "Mister Ángel del Río es una novela histórica que incorpora elementos de reflexión literaria. Enrique Andrés Ruiz utiliza documentos y recursos de ficción para reconstruir el entorno intelectual del exilio español en Estados Unidos tras la Guerra Civil. La escritura y los límites del conocimiento histórico forman parte del argumento.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -22,12 +22,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Mister Ángel del Río reúne 336 páginas y permite leer la obra en papel sin recurrir a un volumen de tapa dura. La versión Kindle ofrece el mismo título en formato digital para llevarlo en un lector electrónico o consultarlo desde el móvil.",
+      "texto": "La edición en tapa blanda contiene 336 páginas y facilita la consulta física de pasajes relacionados con los personajes históricos. Kindle permite buscar nombres dentro del texto, guardar anotaciones y distribuir la lectura en sesiones sin transportar el volumen.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La belleza de un alma: 48 comparte con Mister Ángel del Río la autoría de Enrique Andrés Ruiz y el interés por las figuras culturales del exilio español. El primero reúne escritos entre los que figura un estudio sobre la pintora Soledad Martínez, mientras que el segundo reconstruye mediante la ficción la trayectoria de un profesor y su entorno literario.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388299476"
       ]
     }
   ],

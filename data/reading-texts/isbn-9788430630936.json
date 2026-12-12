@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciudad letrada: Un ensayo (Clásicos Radicales) está dirigida a lectores adultos que buscan obras de ensayo en lugar de ficción narrativa. Su pertenencia a Clásicos Radicales la sitúa en una colección identificada en el propio título; no responde a la búsqueda de una novela de aventuras o una guía práctica.",
+      "texto": "Encaja con lectores interesados en la reflexión histórica y cultural vinculada a la escritura. Su planteamiento ensayístico responde a un interés por el análisis de ideas, distinto del que lleva a buscar una novela ambientada en el pasado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ciudad letrada: Un ensayo (Clásicos Radicales) se publica en tapa blanda, con 208 páginas y edición de Taurus. Este soporte permite leer y consultar el ensayo en papel, además de incorporar anotaciones personales durante la lectura.",
+      "texto": "La edición en tapa blanda presenta un ensayo de 208 páginas en castellano. Su extensión permite organizar la lectura en varias sesiones y utilizar el ejemplar físico para subrayar argumentos, incorporar anotaciones y recuperar pasajes durante una relectura.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la historia cultural con 1927: La revolución de la cultura (Historia), de José-Carlos Mainer. Mientras Ángel Rama plantea una reflexión ensayística alrededor de la cultura letrada, José-Carlos Mainer delimita su tema mediante una referencia histórica concreta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b1e5f3a5b420aa46",
+  "fuente_hash": "999b6b9982646b8a",
   "origen": "chatgpt-web"
 }

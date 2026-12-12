@@ -3,28 +3,53 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "La obra de Nicolás Maquiavelo encaja con lectores interesados en el ejercicio del poder y los fundamentos del pensamiento político. Su naturaleza filosófica y ensayística responde menos a quienes buscan una novela histórica o una crónica de acontecimientos políticos recientes.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Clásicos incorpora una introducción de Manuel Arias Maldonado, un elemento que permite distinguirla de otras publicaciones de la obra. Se presenta en castellano, en formato de bolsillo y con 224 páginas.",
+      "texto": "Esta edición de Penguin Clásicos se distingue por incorporar una introducción de Manuel Arias Maldonado que precede al tratado político. Publicada en 2023, presenta la obra en castellano, con 224 páginas y encuadernación en tapa blanda de bolsillo.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "edicion",
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 224 páginas. Su presentación de bolsillo facilita transportarla y consultar distintos pasajes sin cargar con un volumen grande. Es una opción física para quienes prefieren leer y conservar el texto en papel.",
+      "texto": "El formato de bolsillo en tapa blanda facilita transportar las 224 páginas del volumen y leerlas durante los desplazamientos. La edición física también permite subrayar argumentos políticos y volver a ellos durante posteriores consultas.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de la guerra (El libro de bolsillo - Filosofía) comparte autoría con este tratado y aborda cuestiones relacionadas con la estrategia. La diferencia reside en su objeto de estudio: la práctica militar en aquel volumen frente al ejercicio del poder político en esta obra.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370093730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ba7ed6ebea3b557",
+  "fuente_hash": "d931bbe6d266f614",
   "origen": "chatgpt-web"
 }

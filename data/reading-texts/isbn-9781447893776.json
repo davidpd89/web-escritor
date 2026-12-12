@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que empiezan con poesía breve, porque Primeros Poemas (poesía para jóvenes) de Giovanna G. G. Castrillo tiene 32 páginas. No encaja con quien busque una antología extensa o un estudio de autor, ya que es una entrega corta en tapa blanda.",
+      "texto": "Primeros Poemas (poesía para jóvenes) de Giovanna G. G. Castrillo encaja con quien busca poesía en castellano dentro de Juvenil y en formato corto. No encaja con quien espera novela o narración larga, porque consta de 32 páginas y está incluido en poesía.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo en tapa blanda de Lulu.com, con 32 páginas. El tamaño lo hace fácil de llevar a clase y de leer en una sentada, sin versión digital listada aquí.",
+      "texto": "Primeros Poemas (poesía para jóvenes) de Giovanna G. G. Castrillo solo figura en Tapa blanda, con 32 páginas en castellano según la edición de Lulu.com. Ese volumen tan breve cabe en mochila, se puede subrayar y prestar, y no necesita lector electrónico ni app.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte género de poesía pero con cien piezas y otro alcance. (B)andadas, de David Rejas Plazas, también es poesía, con una propuesta más centrada en juego formal que en iniciación juvenil.",
+      "texto": "Puede compararse con (B)andadas, de David Rejas Plazas, que comparte la etiqueta de poesía en castellano. Frente a ese título, Primeros Poemas (poesía para jóvenes) aparece con autoría de Giovanna G. G. Castrillo y con la mención explícita a jóvenes en el propio título.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388532122",
-        "isbn-9789560116741"
+        "isbn-9791388532122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6f7daa0e372157c",
+  "fuente_hash": "8a8f3fb80b18cd9c",
   "origen": "meta-web"
 }

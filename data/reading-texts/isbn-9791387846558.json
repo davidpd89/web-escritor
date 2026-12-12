@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amargo, amargo (Literaturas), de Joanna Bator, se dirige a lectores adultos interesados en narrativa contemporánea con elementos de novela histórica. Sus 672 páginas plantean una lectura extensa, menos adecuada para quien busca una novela breve o una obra infantil.",
+      "texto": "Encaja con lectores de novela histórica y narrativa contemporánea que buscan una lectura larga en castellano. Amargo, amargo (Literaturas), de Joanna Bator, con 672 páginas en tapa blanda de Alfaguara, no encaja con quien busque relato corto o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amargo, amargo (Literaturas) se presenta en tapa blanda, con 672 páginas en castellano publicadas por Alfaguara. Esta edición reúne una lectura extensa en un volumen físico de cubierta flexible, que puede dividirse en sesiones sin necesidad de utilizar dispositivos electrónicos.",
+      "texto": "Solo consta Tapa blanda para Amargo, amargo (Literaturas), de Joanna Bator. Sus 672 páginas en tapa blanda de Alfaguara piden marcapáginas y tiempo, es el formato que hay para esta edición.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aliento de las llamas (SUMA), de Ángela Banzas, comparte estante de narrativa contemporánea con Amargo, amargo (Literaturas) y también apuesta por novela larga. Cumbres borrascosas (Contempla), de Emily Brontë, coincide en la etiqueta de novela histórica y narrativa contemporánea, pero cambia de autoría de Joanna Bator a Emily Brontë y de editorial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788414065976",
+        "isbn-9788491298021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ecdf67a55b844487",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

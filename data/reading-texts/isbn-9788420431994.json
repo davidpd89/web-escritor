@@ -1,45 +1,41 @@
 {
   "id": "isbn-9788420431994",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llamada de la tribu (Hispánica) se dirige a lectores interesados en la política y su tratamiento dentro de la narrativa contemporánea. Por su temática, encaja menos con quienes buscan relatos juveniles o historias centradas en la aventura. Es una obra de Mario Vargas Llosa publicada por Alfaguara.",
+      "texto": "Para lectores de Mario Vargas Llosa interesados en poder y política y en ensayo. No encaja con quien busca una novela de aventuras o ciencia ficción, porque esta edición de Alfaguara se encuadra en narrativa contemporánea, poder y política en su clasificación editorial.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La llamada de la tribu (Hispánica) está disponible en tapa blanda, con 320 páginas en castellano. Esta edición de Alfaguara permite leerla en papel y transportarla sin la rigidez de una cubierta dura. Su extensión también sirve para calcular el tiempo de lectura antes de adquirirla.",
+      "texto": "Está disponible en Tapa blanda, con 320 páginas que permiten abordar el ensayo en sesiones de lectura normales. En este formato de Alfaguara se sostiene bien abierto y ocupa poco en la estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llamada de la tribu (Hispánica) puede compararse con Los desafíos de la sociedad abierta: La libertad y sus enemigos (Obra periodística Vargas Llosa IV), también de Mario Vargas Llosa. Ambos se relacionan con cuestiones políticas, aunque el segundo identifica expresamente la libertad como asunto central. La verdad de las mentiras (Hispánica) comparte autor y colección editorial, pero presenta un título centrado en la relación entre verdad y ficción.",
+      "texto": "Los desafíos de la sociedad abierta: La libertad y sus enemigos (Obra periodística Vargas Llosa IV), de Mario Vargas Llosa comparte autor y el eje de poder y política, centrado en artículos sobre libertad. Cinco Esquinas (Contemporánea | Narrativa), de Mario Vargas Llosa también es de Mario Vargas Llosa, pero es narrativa contemporánea, no ensayo de ideas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788420460444",
-        "isbn-9788410496088"
+        "isbn-9788466343121"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2e553328f47402c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55c01f2084ed9905",
+  "origen": "meta-web"
 }

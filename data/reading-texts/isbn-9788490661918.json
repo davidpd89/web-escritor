@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de narrativa contemporánea y de narrativa juvenil que siguen la obra de Almudena Grandes. Los besos en el pan: 868 (Andanzas), de Almudena Grandes, no encaja con quien busca un ensayo o una obra fuera de la narrativa contemporánea.",
+      "texto": "Encaja con lectores de narrativa contemporánea que siguen a Almudena Grandes y buscan Los besos en el pan: 868 (Andanzas). La editorial lo incluye en narrativa contemporánea, novela juvenil y presenta 336 páginas en tapa blanda de Tusquets Editores, así que no encaja si buscas otro tipo de relato o un formato distinto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda en Tusquets Editores, con 336 páginas. La edición en castellano en tapa blanda ocupa poco en la estantería y permite una lectura continuada con el volumen abierto.",
+      "texto": "En formatos_disponibles solo figura Tapa blanda para Los besos en el pan: 868 (Andanzas). Son 336 páginas en la edición de Tusquets Editores en tapa blanda, un volumen manejable para lectura seguida en casa y para llevar en la mochila.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El lector de Julio Verne, de Almudena Grandes: El lector de Julio Verne, de Almudena Grandes comparte autora con Los besos en el pan: 868 (Andanzas) y editorial Tusquets Editores, pero aborda otro periodo y otros personajes. Modelos de mujer: 1 (MAXI), de Almudena Grandes: Modelos de mujer: 1 (MAXI), de Almudena Grandes coincide en autoría, mientras que Los besos en el pan: 868 (Andanzas) se presenta como volumen único de 336 páginas y no como recopilación en formato MAXI.",
+      "texto": "Se puede comparar con El lector de Julio Verne y con Escalera interior (Biblioteca Almudena Grandes), ambos de Almudena Grandes como Los besos en el pan: 868 (Andanzas). Los tres comparten autora, mientras que los dos afines pertenecen a la Biblioteca Almudena Grandes y abordan episodios y relatos de otro periodo dentro del catálogo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788483833889",
-        "isbn-9788483835296"
+        "isbn-9788411077781",
+        "isbn-9788411077774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bafdf04519fc63b",
+  "fuente_hash": "e4fcced6b28cd978",
   "origen": "meta-web"
 }

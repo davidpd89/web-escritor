@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stitch. Stitch va al colegio. Pequecuentos se dirige a lectores infantiles interesados en las aventuras de Stitch y las historias ambientadas en el colegio. Su extensión de 28 páginas encaja con la lectura breve, pero no con quien busque una novela larga o una historia de mayor desarrollo.",
+      "texto": "Encaja con niños que disfrutan de las aventuras de Stitch y de los cuentos relacionados con la vida escolar. Sus 28 páginas se ajustan a lecturas breves, frente a las narraciones infantiles de mayor extensión.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Stitch. Stitch va al colegio. Pequecuentos permite compartir una lectura en voz alta o recorrer sus páginas de manera individual. Al tratarse de un libro de cartón de 28 páginas, puede utilizarse en sesiones cortas y retomarse para nuevas lecturas.",
+      "texto": "El formato de cartón permite compartir la lectura entre un adulto y un niño mientras este manipula las páginas. La temática escolar también permite conversar sobre las experiencias cotidianas en el colegio durante la lectura.",
       "evidencias": [
-        "titulo",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa dura está realizada en cartón, un material que facilita la manipulación infantil y resiste el uso frecuente. Sus 28 páginas permiten organizar sesiones breves de lectura compartida.",
+      "evidencias": [
+        "formatos_disponibles",
         "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Stitch. Stitch va al colegio. Pequecuentos es de tapa dura y está realizada en cartón. Sus 28 páginas ofrecen un volumen físico breve, pensado para manipularlo durante la lectura y guardarlo junto a otros cuentos infantiles.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Agente Stitch 5. Los roedores de Roswell comparte personaje y autoría con este cuento de Disney. La diferencia está en el escenario de las aventuras: un misterio intergaláctico frente a una historia ambientada en el colegio.",
+      "texto": "Comparte personajes y autoría con 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos (Disney. Lilo & Stitch). La diferencia está en la propuesta de lectura: el recopilatorio reúne varias historias, mientras que este peque cuento se centra en una aventura escolar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387901943"
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e30cf22dfc48882c",
+  "fuente_hash": "42e3f5e2748c4c3b",
   "origen": "chatgpt-web"
 }

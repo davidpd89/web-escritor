@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fantasma de Kennedy / Kennedy's Ghost se orienta a lectores adultos interesados en personajes históricos y en las obras biográficas. Su clasificación combina historia y biografías, por lo que se distingue de la narrativa fantástica o de los manuales de investigación histórica.",
+      "texto": "El fantasma de Kennedy / Kennedy's Ghost encaja con lectores interesados en la literatura biográfica y la historia. Pese a la presencia de la palabra fantasma en el título, su orientación temática no corresponde a la ficción de terror sobrenatural.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,13 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro se ofrece en tapa blanda, con 112 páginas en castellano. Esta edición de Penguin Random House Grupo Editorial presenta una extensión relativamente breve dentro de las obras históricas y biográficas, adecuada para una lectura en papel distribuida en pocas sesiones.",
+      "texto": "La edición en tapa blanda consta de 112 páginas en castellano. Su extensión permite abordar la lectura en pocas sesiones y facilita el transporte del ejemplar durante los desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) comparte con El fantasma de Kennedy / Kennedy's Ghost el interés por las figuras históricas. El libro de James Shapiro delimita su asunto a un año de la vida de William Shakespeare, mientras que el de Silvia Tirado Bazán dirige la atención hacia Kennedy.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032813"
       ]
     }
   ],

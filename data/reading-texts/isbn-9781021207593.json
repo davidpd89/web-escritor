@@ -1,40 +1,55 @@
 {
   "id": "isbn-9781021207593",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de teatro que busquen una versión dramática de El Conde De Monte-cristo, estructurada en actos y precedida de un prólogo. Su extensión de 30 páginas y su identificación como segunda parte lo alejan de quien pretenda leer una novela extensa o una obra autónoma desde el comienzo.",
+      "texto": "Encaja con lectores interesados en el teatro y en las obras dramáticas de extensión reducida. Sus 30 páginas presentan una pieza organizada en actos, por lo que responde a una experiencia de lectura distinta de la novela en prosa.",
       "evidencias": [
         "titulo",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Legare Street Press se publicó el 2023-07-18 en castellano y tiene 30 páginas en tapa blanda. Recoge una obra de Víctor Balaguer cuyo título la presenta como segunda parte de un drama en tres actos precedido de un prólogo, una distinción importante frente a ediciones narrativas de la misma historia.",
+      "texto": "La publicación de Legare Street Press recoge la segunda parte del drama de Víctor Balaguer, según indica el título. Esta edición de 2023 consta de 30 páginas en castellano y presenta una estructura dramática con prólogo y actos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "autores",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 30 páginas de esta edición teatral en un volumen breve, manejable para consultar los diálogos y la estructura dramática. Por su extensión, también permite una lectura seguida sin tener que distribuirla entre varias sesiones largas.",
+      "texto": "Con 30 páginas en tapa blanda, la obra ocupa un volumen de extensión reducida. El soporte impreso permite utilizar el texto para la lectura dramatizada, señalar intervenciones y marcar fragmentos durante los ensayos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la escritura dramática y la extensión reducida de sus piezas con Adolescentes. Antología de obras breves teatrales. La diferencia reside en la composición: Víctor Balaguer presenta una pieza dividida en actos, mientras que la antología reúne distintas obras de varios autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9d6bdf0ef5e45f0",
+  "fuente_hash": "8add74d1aa891650",
   "origen": "chatgpt-web"
 }

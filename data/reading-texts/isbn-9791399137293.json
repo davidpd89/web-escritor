@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La grieta en el muro: 1 (Narrativa) encaja con lectores adultos que buscan narrativa contemporánea en castellano. Con 174 páginas, ofrece una extensión relativamente breve dentro de la narrativa, frente a las lecturas centradas en formación técnica, consulta o divulgación.",
+      "texto": "Está dirigido a lectores de narrativa contemporánea que buscan una obra de extensión contenida. Sus 174 páginas encajan con quienes prefieren alternar distintos títulos literarios, antes que dedicar sus sesiones de lectura a obras de varios centenares de páginas.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 174 páginas de esta edición en castellano permiten llevar el libro durante los desplazamientos habituales. La encuadernación flexible también facilita su manejo durante sesiones de lectura fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La grieta en el muro: 1 (Narrativa) está editado en tapa blanda y tiene 174 páginas. Este formato permite leerlo en papel y llevarlo de un lugar a otro sin depender de un dispositivo electrónico; la edición pertenece al catálogo de Sr. Scott Libros.",
+      "modulo": "lecturas_afines",
+      "texto": "La grieta en el muro: 1 (Narrativa) comparte el ámbito de la narrativa contemporánea con (A)típicas y (In) esperado (Colección Titania NOVELA). La diferencia comprobable entre el primero y (A)típicas reside en la autoría: Martín Lombardo firma su obra individualmente, mientras que Laura Távora de la Riva y Paula Domínguez Domínguez comparten la firma del otro título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388058615"
       ]
     }
   ],

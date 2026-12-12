@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788410544925",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos con interés profesional o formativo en el diagnóstico de neoplasias mieloproliferativas crónicas. Su perspectiva de laboratorio clínico lo distingue de los libros sobre cáncer dirigidos a explicar la enfermedad al público general.",
+      "texto": "Está orientado a profesionales sanitarios y estudiantes interesados en el diagnóstico de enfermedades mieloproliferativas mediante el trabajo de laboratorio. Por su especialización temática, encaja menos con quienes buscan una introducción general al cáncer destinada a pacientes.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica centrada en la identificación diagnóstica de las neoplasias mieloproliferativas crónicas. Su perspectiva corresponde al laboratorio clínico, con un ámbito de estudio más delimitado que el de un manual general de hematología.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +20,16 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se ofrece en tapa blanda y tiene 50 páginas, una extensión reducida frente a los manuales clínicos de varios volúmenes. Su formato físico permite llevarla al lugar de estudio y consultar el contenido sin depender de un dispositivo electrónico.",
+      "texto": "Las 50 páginas de la edición en tapa blanda permiten incorporar el volumen a los materiales de consulta sobre diagnóstico clínico sin ocupar demasiado espacio. El ejemplar físico facilita marcar pasajes y añadir anotaciones durante el estudio de la materia.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Genética clínica del cáncer hereditario por su temática médica y por compartir varios autores, entre ellos Mireia García López y Carlos Jiménez González. Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico delimita su campo a unas enfermedades concretas y a su diagnóstico analítico, mientras el otro título se centra en la genética del cáncer hereditario.",
+      "texto": "Genética clínica del cáncer hereditario comparte parte del equipo de autores y el interés por el estudio especializado de las enfermedades oncológicas. Aquel volumen se centra en la dimensión hereditaria del cáncer, mientras que este delimita su materia al diagnóstico de las neoplasias mieloproliferativas crónicas mediante el laboratorio clínico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "135516468424b4af",
+  "fuente_hash": "1b94240ae7db1078",
   "origen": "chatgpt-web"
 }

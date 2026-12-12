@@ -4,44 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica interesados en la situación social de las mujeres y las relaciones entre las instituciones religiosas y el poder civil. Se aleja de la lectura de evasión por su tratamiento de la muerte colectiva, los abusos y la subordinación femenina.",
+      "texto": "Encaja con lectores de novela histórica interesados en Santiago en 1863, en una cofradía femenina de alta sociedad y en el papel de la misión diplomática de Lincoln. No encaja con quien evite relatos sobre encierro religioso, abusos y una catástrofe con miles de víctimas.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una reconstrucción narrativa de una tragedia ocurrida en Santiago de Chile en 1863. El conflicto combina las consecuencias de un incendio, la protección jurídica del clero y los testimonios íntimos de mujeres vinculadas a una cofradía religiosa.",
+      "texto": "Propone novela histórica situada en Santiago de Chile en 1863, con la legación de Lincoln como testigo de una tragedia en un templo jesuita. La historia pone el foco en las Hijas de María, en el fuero que blinda a los sacerdotes y en el buzón donde quedaron confesiones de deseos, culpas y agresiones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Stefano Books presenta 640 páginas en tapa dura. La cubierta rígida protege un volumen extenso durante las sucesivas sesiones de lectura y facilita su conservación como ejemplar de biblioteca personal.",
+      "texto": "Solo consta en tapa dura con 640 páginas, en edición de Stefano Books. Ese formato sostiene mejor un volumen extenso de 640 páginas pensado para lectura pausada y conservación.",
       "evidencias": [
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con A bordo del Destino: 347 (HQN) la presencia de experiencias femeninas como centro narrativo. Maia Clark plantea una historia marcada por las expectativas amorosas de su protagonista, mientras Francisca Solar aborda una tragedia colectiva y la violencia ejercida contra las mujeres.",
+      "texto": "En el catálogo aparece junto a títulos de novela histórica como 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja. A diferencia de esa historia centrada en náufragos, Buzón de las impuras, el coleccionista TD (Chi) (Narrativa general) aborda un incendio en Chile en 1863 y la voz de las Hijas de María.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370177010"
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "36941151bcdd9cec",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

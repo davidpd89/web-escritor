@@ -4,43 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinada a lectores adultos de novela histórica interesados en relatos donde también tienen presencia cuestiones religiosas y espirituales. La catedral del mar (edición especial con cantos pintados): 1 (Campaña | Edición con cantos tintados) encaja menos con quienes prefieren novelas breves o historias situadas exclusivamente en el presente.",
+      "texto": "Encaja con lectores interesados en novelas históricas extensas que incorporan cuestiones religiosas y espirituales. Sus 672 páginas y su pertenencia a una serie pueden alejarlo de quienes buscan ficción breve o prefieren evitar las sagas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La característica distintiva es la combinación de tapa dura y cantos pintados, en una edición de Penguin Bolsillo. Publicada el 20 de noviembre de 2025, reúne 672 páginas en castellano. El título la identifica con el número 1, sin que ese dato determine por sí solo el orden completo de la saga.",
+      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial de Penguin Bolsillo. Publicada en noviembre de 2025, contiene 672 páginas en castellano y presenta una decoración visible en los bordes del papel.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "formato_edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para sus 672 páginas y protege el volumen durante la conservación y las relecturas. Los cantos pintados aportan un acabado visible al libro cerrado, una diferencia relevante para quien lo compra como regalo o para una colección en papel.",
+      "texto": "La tapa dura proporciona una cubierta rígida para proteger un volumen de 672 páginas durante su conservación. Su extensión favorece la lectura en casa frente al transporte diario, mientras que los cantos pintados añaden un componente decorativo para quienes adquieren ejemplares físicos como regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pintor de almas (Novela histórica) comparte autor y género con esta obra, aunque constituye un título diferente de Ildefonso Falcones. En el amor y en la guerra (edición limitada) (La catedral del mar 3) (Campaña | Ahora por menos) pertenece al mismo conjunto narrativo y su título lo identifica como el n.º 3, frente al n.º 1 de esta edición.",
+      "texto": "Comparte autoría y género histórico con El pintor de almas (Novela histórica). También guarda relación con En el amor y en la guerra (edición limitada) (La catedral del mar 3) (Campaña | Ahora por menos). Los respectivos títulos identifican el presente volumen como el n.º 1 y este último como el n.º 3 de la serie.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466393102",
@@ -51,6 +51,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58bee3ff9ffb8931",
+  "fuente_hash": "9cfee0af5fff75e8",
   "origen": "chatgpt-web"
 }

@@ -4,35 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ansia: Edición limitada a precio especial (Colección Especial), de Henar Álvarez, se dirige a quienes buscan narrativa contemporánea en una extensión de 256 páginas. Su clasificación también incluye el ensayo, por lo que se aleja de las lecturas centradas específicamente en la fantasía o la novela histórica.",
+      "texto": "Se ajusta a lectores de narrativa contemporánea que buscan una obra de extensión moderada y formato de bolsillo. Sus 256 páginas pueden encajar en periodos de lectura repartidos durante la semana, frente a las preferencias de quienes buscan sagas extensas o ficción fantástica.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Ansia: Edición limitada a precio especial (Colección Especial) pertenece a una colección de ediciones limitadas a precio especial. Booket publicó esta versión en junio de 2025, en castellano y con una extensión de 256 páginas.",
+      "texto": "Se trata de una edición limitada de la obra de Henar Álvarez, integrada en la Colección Especial. Booket la publicó en junio de 2025, con 256 páginas en castellano y formato de bolsillo.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "fecha_publicacion",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Ansia: Edición limitada a precio especial (Colección Especial). Sus 256 páginas se presentan en una edición de bolsillo de Booket, una opción física que ocupa menos espacio que una encuadernación de mayor tamaño y permite llevar el libro durante los desplazamientos.",
+      "texto": "La edición de bolsillo en tapa blanda reúne las 256 páginas en un formato pensado para facilitar el transporte. Su tamaño y extensión favorecen la lectura durante desplazamientos o en sesiones breves fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con (A)típicas y (In) esperado (Colección Titania NOVELA) como alternativas narrativas de distinta autoría. La obra de Henar Álvarez se distingue por su adscripción tanto a la narrativa contemporánea como al ensayo y por presentarse en una edición limitada de bolsillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial",
+        "titulo",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388058615"
       ]
     }
   ],

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños a partir de 9 años interesados en el ajedrez, los juegos y las aventuras fantásticas. Su propuesta combina una partida con elementos de fantasía, por lo que encaja menos con quienes buscan historias realistas o lecturas sin referencias a juegos de estrategia.",
+      "texto": "Se dirige a niños a partir de 9 años que disfrutan del ajedrez, los juegos y las aventuras fantásticas. Su planteamiento narrativo responde a intereses distintos de los de quien busca exclusivamente un manual para aprender las reglas del ajedrez.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,26 +12,39 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El ajedrez sirve de escenario para una aventura fantástica, no de simple tema decorativo. La lectura permite seguir una historia vinculada a una partida y reconocer referencias al juego; su planteamiento es narrativo, por lo que no debe confundirse con un manual de aperturas o ejercicios de ajedrez.",
+      "texto": "El ajedrez funciona como punto de partida de una aventura fantástica que se puede leer de manera autónoma o compartir en familia. La lectura puede combinarse con partidas en un tablero aparte para relacionar el interés por la historia con la práctica del juego.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 144 páginas de esta aventura infantil en un volumen físico. Es una opción para leer en papel, llevar en la mochila o compartir en casa con lectores interesados en el ajedrez, sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 144 páginas y está escrita en castellano. El formato físico permite al lector infantil llevar el volumen en la mochila, leerlo por su cuenta y recuperar escenas anteriores durante la lectura compartida.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte la combinación de fantasía y aventuras dirigida al público infantil. La diferencia está en el planteamiento: el libro de Mar Benegas incorpora magia y humor, mientras que el de Arthur Perrier sitúa el ajedrez en el centro de la aventura.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8727142dd10f3394",
+  "fuente_hash": "64e7955de6ecb612",
   "origen": "chatgpt-web"
 }

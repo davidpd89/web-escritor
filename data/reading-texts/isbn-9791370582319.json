@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El chico que me gusta no es un chico 04 se dirige a lectores de cómic interesados en historias relacionadas con la atracción romántica y la identidad. Sus 176 páginas en edición bunko permiten leerlo en un volumen breve; no responde a quien busca una novela escrita exclusivamente en prosa.",
+      "texto": "Encaja con lectores juveniles interesados en las historias románticas contadas mediante cómic. Su propuesta se diferencia de la novela romántica en prosa, pues pertenece al ámbito de la narrativa gráfica.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El chico que me gusta no es un chico 04 se publica en tapa blanda, en edición bunko de Panini Comics. Sus 176 páginas forman un volumen físico manejable para transportar y conservar junto a otros títulos de la serie.",
+      "texto": "La edición en tapa blanda de formato bunko reúne 176 páginas en un volumen físico. Esta presentación permite seguir la narración gráfica sobre papel y transportar el ejemplar para leer fuera de casa.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Business Proposal nº 10 (Manhwa) comparte el formato de narrativa gráfica, aunque corresponde a una obra de Haehwa, Perilla y Narak. Afterimage slow motion, vol 2 también pertenece a una publicación por entregas, pero está firmado por JYANOME en lugar de Sumiko Arai.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387918552",
+        "isbn-9791388495366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df057c9b25d99e6c",
+  "fuente_hash": "96e4d7214cf2fa3d",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que disfrutan del terror sobrenatural integrado en situaciones familiares y conflictos psicológicos. Encaja menos con quienes buscan una investigación policial convencional o prefieren historias alejadas de la violencia y la angustia existencial.",
+      "texto": "Encaja con lectores adultos interesados en el terror psicológico, los fenómenos inexplicables y las novelas construidas desde distintas perspectivas. Resulta menos afín a quienes prefieren misterios estrictamente realistas o desean evitar historias con violencia ritual y deterioro psicológico.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela coral de terror que introduce fenómenos inexplicables en la vida cotidiana de sus personajes. Las preocupaciones familiares y el deterioro psicológico conviven con una investigación criminal. La aparición de una estrella plantea un interrogante común a las distintas perspectivas narrativas: qué sucede cuando la muerte deja de funcionar conforme a las leyes conocidas.",
+      "texto": "Combina terror, investigación criminal y elementos de ciencia ficción dentro de una narración coral. La convivencia de problemas familiares con alteraciones inexplicables de la muerte desplaza el conflicto desde la intimidad de los personajes hacia una amenaza colectiva.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,27 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 576 páginas y permite abordar la novela en varias sesiones de lectura. Su encuadernación flexible facilita el manejo de un volumen extenso frente a una cubierta rígida.",
+      "texto": "La edición en tapa blanda contiene 576 páginas, por lo que constituye un volumen físico de considerable extensión. Su encuadernación flexible permite alternar sesiones de lectura prolongadas con otras más breves y marcar los pasajes correspondientes a las distintas perspectivas narrativas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anima Italia comparte el interés por acontecimientos inquietantes que irrumpen en entornos cotidianos. Allí, el pasado oculto de un convento concentra el misterio; en la novela de Karl Ove Knausgård, la incertidumbre afecta a distintos personajes y alcanza cuestiones relacionadas con la mortalidad.",
+      "texto": "Black Paradox (Novela gráfica), de Junji Ito, ofrece un punto de comparación por su pertenencia al catálogo de ficción afín. La diferencia formal es que Karl Ove Knausgård desarrolla el terror mediante una novela en prosa con múltiples perspectivas, frente al formato gráfico identificado en el otro título.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388599095"
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd2aa9bdf06e95ba",
+  "fuente_hash": "a3f8f795f3cd23ea",
   "origen": "chatgpt-web"
 }

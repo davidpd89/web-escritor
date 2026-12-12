@@ -1,27 +1,49 @@
 {
   "id": "isbn-9788410312500",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la investigación oftalmológica y en la protección neurológica relacionada con el glaucoma. Su asunto médico concreto lo aleja de quienes buscan una introducción general a la salud visual o una lectura narrativa.",
+      "texto": "Se orienta a profesionales sanitarios y estudiantes interesados en profundizar en la neuroprotección aplicada al glaucoma. Su especialización temática encaja menos con quienes buscan una introducción general a la salud ocular o consejos cotidianos sobre el cuidado de la vista.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de formación sanitaria centrada en la neuroprotección de pacientes con glaucoma. Sus 84 páginas y su delimitación temática corresponden a una obra de alcance especializado, más centrada en una cuestión clínica concreta que en el estudio general de la oftalmología.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 84 páginas en castellano, una extensión que permite consultar el volumen completo sin manejar un manual de gran tamaño. Es una opción física para conservarlo como referencia de lectura y volver a sus apartados cuando sea necesario.",
+      "texto": "La tapa blanda y las 84 páginas configuran un volumen de extensión reducida para transportar entre sesiones de formación. El soporte impreso facilita las anotaciones y la recuperación de pasajes relacionados con la neuroprotección en el glaucoma.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital su orientación hacia la formación especializada, aunque las materias son diferentes. El primero aborda una cuestión médica relacionada con el glaucoma y el segundo se ocupa de la transformación digital, por lo que la afinidad es formativa y no clínica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88e8d5ff4d6f142d",
+  "fuente_hash": "b5b852731706e001",
   "origen": "chatgpt-web"
 }

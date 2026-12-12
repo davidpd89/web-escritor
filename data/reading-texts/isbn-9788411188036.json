@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788411188036",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la fotografía digital, la inteligencia artificial y las cuestiones estéticas asociadas a ambas. Su enfoque filosófico y artístico, desarrollado en 502 páginas, lo diferencia de los manuales de fotografía centrados en aprender técnicas de captura o edición.",
+      "texto": "Encaja con lectores interesados en la teoría fotográfica, la cultura visual y las consecuencias de la inteligencia artificial sobre la imagen. Su carácter analítico lo diferencia de los manuales destinados a aprender técnicas de captura o edición fotográfica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura crítica de las transformaciones experimentadas por la fotografía desde la aparición de la imagen digital. Reúne textos de distintos autores, acompañados de presentaciones y anotaciones editoriales, que examinan la relación entre tecnología, representación visual e inteligencia artificial.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reduce la rigidez de un volumen de 502 páginas dedicado a la transformación tecnológica de la imagen. Su extensión favorece una lectura repartida en varias sesiones, con posibilidad de incorporar anotaciones y marcadores en el ejemplar físico.",
+      "texto": "Sus 502 páginas en tapa blanda permiten abordar la recopilación mediante lecturas parciales o consecutivas. El soporte impreso facilita la consulta de las anotaciones editoriales y la comparación entre los distintos textos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más comparte con este volumen el interés por disciplinas visuales. La diferencia reside en el objeto de estudio: los fundamentos del interiorismo frente a la evolución tecnológica y conceptual de la fotografía.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "82ff07bfeb7a5c51",
+  "fuente_hash": "cba8fb272242c9c7",
   "origen": "chatgpt-web"
 }

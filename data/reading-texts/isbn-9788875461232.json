@@ -1,28 +1,48 @@
 {
   "id": "isbn-9788875461232",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en relatos de identidad femenina, pertenencia cultural y experiencias vinculadas a México. Su planteamiento autobiográfico y su presentación bilingüe lo diferencian de las novelas históricas centradas en acontecimientos de una época determinada.",
+      "texto": "Encaja con lectores adultos interesados en las narraciones de carácter autobiográfico y en las cuestiones de identidad cultural. Su presentación bilingüe también puede interesar a quienes disfrutan del contacto entre lenguas, más que a quienes buscan una biografía histórica convencional.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La identidad femenina, el lugar de nacimiento y la lengua constituyen los ejes temáticos que plantea la obra de Dante Medina. La denominación de gringa aplicada a una mujer nacida en México que desconoce el inglés introduce una contradicción entre identidad atribuida y pertenencia cultural.",
+      "evidencias": [
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ronca Editore publica esta obra en tapa blanda, con 166 páginas. La edición se identifica en el título como bilingüe, de modo que el interés por su presentación en dos lenguas puede influir en la elección del ejemplar físico.",
+      "texto": "La edición bilingüe en tapa blanda consta de 166 páginas. El formato físico permite volver sobre pasajes concretos y realizar consultas entre las versiones lingüísticas durante la lectura.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el planteamiento de una narración centrada en la experiencia individual. La obra de Dante Medina pone el acento en la identidad femenina y lingüística, mientras que la de Kent Nagano e Inge Kloepfer organiza su propuesta alrededor de las enseñanzas vitales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0561d0f5620c4e33",
+  "fuente_hash": "9cbad094d1584ae6",
   "origen": "chatgpt-web"
 }

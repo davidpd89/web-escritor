@@ -1,0 +1,49 @@
+{
+  "id": "isbn-9791387843403",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Está destinado a escritores interesados en trasladar sus obras a otros idiomas. Su propósito específico lo diferencia de los libros para aprender una lengua extranjera o desarrollar técnicas de escritura creativa.",
+      "evidencias": [
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Dragón publica esta edición en castellano, con 76 páginas y encuadernación en tapa blanda. Su extensión corresponde al planteamiento de una guía breve para autores que anuncia el propio título.",
+      "evidencias": [
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite mantener las 76 páginas de la guía junto al manuscrito durante el trabajo editorial. Kindle ofrece una alternativa para consultar el texto desde el ordenador o el móvil mientras se trabaja con documentos digitales.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación hacia una actividad especializada con Auditoría de sistemas basada en datos: Ciencia de datos, evidencia digital y gobierno tecnológico para fortalecer el control interno. La diferencia reside en su ámbito de aplicación: Ramón Somoza se dirige a escritores interesados en la traducción, mientras que el otro título aborda la auditoría tecnológica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630029598"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "aed1ab6724f59a68",
+  "origen": "chatgpt-web"
+}

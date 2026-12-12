@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Espacios liminales: 48 (Letra Bastarda), de Nacho Pérez Cerón, se dirige a lectores de poesía que buscan una obra breve en castellano. Sus 56 páginas lo distinguen de una novela extensa o de un ensayo desarrollado en numerosos capítulos; el título lo identifica con el n.º 48 de Letra Bastarda.",
+      "texto": "Encaja con lectores de poesía que prefieren alternar textos literarios breves con momentos de reflexión y relectura. Sus 56 páginas ofrecen una extensión reducida frente a otras publicaciones literarias y responden a un interés distinto del que busca una historia desarrollada mediante capítulos narrativos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Espacios liminales: 48 (Letra Bastarda) se publica en tapa blanda y consta de 56 páginas. El formato físico y la extensión permiten llevarlo consigo y volver a sus textos poéticos en distintas sesiones de lectura, sin necesidad de un lector electrónico.",
+      "texto": "Con 56 páginas en tapa blanda, esta edición ocupa poco espacio y permite llevar el libro durante desplazamientos cotidianos. Su formato físico facilita señalar versos, volver sobre determinados pasajes y distribuir la lectura en sesiones breves.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la poesía con 100 poemas para matar el tiempo, de Manuel Vivanco. Este último identifica en su título una cantidad concreta de composiciones, mientras que Nacho Pérez Cerón presenta una obra de 56 páginas cuyo título remite a la noción de los espacios liminales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "023e088a54c9aebd",
+  "fuente_hash": "49eb2be5a9b56b41",
   "origen": "chatgpt-web"
 }

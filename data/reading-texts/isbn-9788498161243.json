@@ -1,42 +1,45 @@
 {
   "id": "isbn-9788498161243",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que necesitan el articulado de Constitución de México: 25 (Leyes), de Varios autores, para consulta de derecho, historia y ensayo. No encaja con quien espere crónica, novela o comentario interpretativo, porque son 124 páginas de texto normativo.",
+      "texto": "Pensado para quien quiere leer Constitución de México: 25 (Leyes), de Varios autores, sin intermediarios. Conecta con lectores centrados en derecho y en historia constitucional mexicana; no encaja con quien busque relato novelado o divulgación general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda sus 124 páginas se manejan como cuaderno de consulta y admiten marcas y notas al margen. Al ser la única presentación disponible en Linkgua Ediciones, no hay alternativa en digital o duro para este título.",
+      "texto": "Esta edición de Constitución de México: 25 (Leyes), de Varios autores, aparece solo en Tapa blanda según formatos_disponibles, de Linkgua Ediciones. Sus 124 páginas en tapa blanda pesan poco y facilitan el transporte diario y el subrayado con rotulador. Para quien necesita el texto completo a mano en clase o despacho, evita pantalla y batería.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y enfoque con Constitución de las Provincias Unidas del Centro de América: 37 (Leyes), de Varios autores, y con Constituciones fundacionales del Perú: 49 (Leyes), de Varios autores, todos de Varios autores en Leyes. Cambia el país y el articulado específico, manteniendo el formato de fuente primaria breve.",
+      "texto": "Frente a Constitución cubana de 2019: 166 (Leyes), ambos son textos de Varios autores editados por Linkgua Ediciones en la colección Leyes, con distinto país y fecha. Frente a Constituciones fundacionales del Perú: 49 (Leyes), comparte el carácter de norma fundamental histórica, cambiando el foco de México a Perú.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788498161427",
-        "isbn-9788498161359"
+        "isbn-9788498166668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3ab1186970ca82b",
+  "fuente_hash": "cc9e4bc36ffbe26a",
   "origen": "meta-web"
 }

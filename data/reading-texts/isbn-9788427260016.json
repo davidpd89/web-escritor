@@ -4,32 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Pérez 3 - Misión Inglaterra: El robo del diente corazón (Peques) está dirigido a lectores infantiles interesados en aventuras, misiones y robos como punto de partida narrativo. Sus 96 páginas ofrecen una extensión relativamente breve y el título lo identifica como el n.º 3, por lo que se aleja de quienes buscan una obra independiente sin referencias a una serie.",
+      "texto": "Encaja con niños que comienzan a leer de manera autónoma y disfrutan de las aventuras protagonizadas por animales. La presencia constante de ilustraciones y el lenguaje sencillo facilitan esa transición, frente a las necesidades de lectores infantiles que ya buscan novelas extensas y con mayor complejidad narrativa.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 96 páginas con ilustraciones distribuidas por todo el libro. Su extensión y encuadernación facilitan el manejo durante las primeras lecturas autónomas, tanto en casa como en el colegio.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las aventuras de Pérez 3 - Misión Inglaterra: El robo del diente corazón (Peques) se presenta en tapa blanda, con 96 páginas en castellano. Es una edición física de cubiertas flexibles que puede transportarse en una mochila y utilizarse para sesiones de lectura infantil de distinta duración.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Pérez 2 - Misión México: un esqueleto anda suelto (Peques) comparte protagonista, autoría y colección con Las aventuras de Pérez 3 - Misión Inglaterra: El robo del diente corazón (Peques). Los títulos los identifican como los números 2 y 3 respectivamente; el primero plantea una misión en México relacionada con un esqueleto y el segundo sitúa la misión en Inglaterra alrededor del robo de un diente.",
+      "texto": "Las aventuras de Pérez 2 - Misión México: un esqueleto anda suelto (Peques), también de Margarita del Mazo, pertenece a la misma serie de aventuras internacionales. La diferencia está en el destino y el motivo de la misión: esta entrega transcurre en Londres y gira alrededor de la recuperación de un diente con poderes especiales.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427255869"
@@ -38,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2c096691b993556",
+  "fuente_hash": "64952bfc31cf652e",
   "origen": "chatgpt-web"
 }

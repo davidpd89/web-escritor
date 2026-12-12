@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oscura es la llama (edición especial con cantos pintados) (Ficción crossover) se orienta a lectores juveniles interesados en la fantasía con componentes románticos. Su combinación de géneros se aleja de la narrativa realista y de las historias centradas exclusivamente en las relaciones sentimentales.",
+      "texto": "Encaja con lectores juveniles interesados en historias que combinan elementos fantásticos y románticos, así como con quienes buscan ediciones especiales para su biblioteca. Por su combinación de géneros, se distancia de las preferencias de quienes buscan romance realista o fantasía sin componente sentimental.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Molino se distingue por su presentación especial con cantos pintados, indicada expresamente en el título. Está encuadernada en tapa dura, contiene 432 páginas y se publica en castellano, características que permiten identificarla frente a otras presentaciones de la obra.",
+      "texto": "Esta edición especial de Molino se distingue por la encuadernación en tapa dura y la decoración de los cantos de las páginas. Contiene 432 páginas en castellano y pertenece a Ficción crossover, con una presentación física que incorpora elementos ornamentales al volumen.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de Oscura es la llama (edición especial con cantos pintados) (Ficción crossover). Sus 432 páginas se presentan en un volumen físico con cantos pintados, un acabado que resulta relevante para quienes desean conservar o regalar esta edición concreta.",
+      "texto": "La tapa dura protege mejor el bloque de 432 páginas durante la conservación y las relecturas. Los cantos pintados aportan un elemento decorativo visible al colocar el volumen en una estantería, especialmente relevante para quienes adquieren libros físicos como regalo o para coleccionar.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Oscura es la llama (edición especial con cantos pintados) (Ficción crossover) puede compararse con A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, por su vinculación con la fantasía. Frente a Al oeste de la maldad (DARK ROMANCE), de Nikki St. Crowe, la propuesta de Alba Zamora se orienta hacia la combinación de fantasía y romance juvenil, en lugar del romance oscuro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864293",
+        "isbn-9788415955429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65d51043d000a668",
+  "fuente_hash": "591e538fe3320e6c",
   "origen": "chatgpt-web"
 }

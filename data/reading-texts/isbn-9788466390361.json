@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En agosto nos vemos (edición limitada) (Campaña | Ahora por menos) se dirige a lectores adultos interesados en la narrativa de Gabriel García Márquez. Su clasificación combina narrativa contemporánea y fantasía, por lo que encaja menos con quienes buscan exclusivamente ensayo, documentación histórica o lecturas de no ficción.",
+      "texto": "Encaja con lectores de Gabriel García Márquez que buscan una obra de narrativa contemporánea de extensión reducida. Sus 144 páginas responden a un interés distinto del de quien prefiere novelas extensas o recopilaciones que reúnen varias obras del mismo escritor.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo presenta En agosto nos vemos (edición limitada) (Campaña | Ahora por menos) en formato de bolsillo y tapa blanda. Esta versión contiene 144 páginas en castellano y pertenece a una campaña editorial de edición limitada.",
+      "texto": "Esta edición limitada de Penguin Bolsillo presenta la obra en formato de bolsillo y en castellano. Publicada en julio de 2026, contiene 144 páginas y forma parte de la campaña Ahora por menos.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "formato_edicion",
+        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda en formato de bolsillo es la presentación disponible de En agosto nos vemos (edición limitada) (Campaña | Ahora por menos). Con 144 páginas, ofrece una edición física de extensión reducida, fácil de transportar y guardar, frente a los volúmenes de mayor tamaño destinados a la estantería.",
+      "texto": "La combinación de tapa blanda, formato de bolsillo y 144 páginas permite transportar el ejemplar durante desplazamientos cotidianos. Su presentación física está orientada a la lectura individual de una obra de extensión reducida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "edicion",
         "numero_paginas"
@@ -35,22 +35,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crónica de una muerte anunciada (Best Seller | Ediciones Conmemorativas) comparte autor, Gabriel García Márquez, con En agosto nos vemos (edición limitada) (Campaña | Ahora por menos). La comparación permite elegir entre dos obras narrativas del mismo escritor con presentaciones distintas: una edición conmemorativa y otra limitada de bolsillo, esta última de 144 páginas.",
+      "texto": "En agosto nos vemos corresponde a la misma obra de Gabriel García Márquez, presentada aquí en una edición limitada de bolsillo. Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica) comparte la participación del escritor, pero ofrece una conversación literaria con Mario Vargas Llosa en lugar de una obra de ficción individual.",
       "evidencias": [
         "titulo",
         "autores",
         "edicion",
-        "numero_paginas",
         "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466395137"
+        "isbn-9788466395076",
+        "isbn-9788420454160"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7faaea1ad6efb176",
+  "fuente_hash": "853cfcf1502bd1cd",
   "origen": "chatgpt-web"
 }

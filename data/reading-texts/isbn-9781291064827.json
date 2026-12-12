@@ -1,46 +1,42 @@
 {
   "id": "isbn-9781291064827",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja en enfermería y necesita el enfoque de nefrología que indica Compendio de enfermeria nefrologica tomo V, de Victor Manuel Ayala Milla. No encaja con quien busca novela, autoayuda o una introducción general a la medicina, porque es un tomo específico de 33 páginas encuadrado en ciencia.",
+      "texto": "Para quien sigue la serie de enfermería nefrológica y necesita el tomo específico, Compendio de enfermeria nefrologica tomo V. Con 33 páginas y encuadre en Manuales y formación, sirve como material de repaso técnico; no encaja con quien busque una visión completa de nefrología en un solo libro.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 33 páginas de Compendio de enfermeria nefrologica tomo V se llevan en la bata y permiten subrayar y consultar rápido. Es el único formato recogido, en edición de Lulu.com, útil para tenerlo a mano en el turno.",
+      "texto": "Solo consta Tapa blanda en formatos_disponibles, con 33 páginas editadas por Lulu.com. Al ser un tomo fino, se presta a consulta rápida y a archivar junto al resto de la colección.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "edicion"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor, tema y extensión con Compendio de enfermeria nefrologica tomo I: y Compendio de enfermeria nefrologica tomo II, ambos de Victor Manuel Ayala Milla. La diferencia está en el contenido de cada entrega: el título lo identifica como el n.º V, mientras los afines corresponden a otros números de la misma serie de 33 páginas.",
+      "texto": "Con Compendio de enfermeria nefrologica tomo I: comparte autor Victor Manuel Ayala Milla y formato de compendio breve, y el título lo identifica como el n.º V frente al I. Con Compendio de enfermeria nefrologica tomo IV la continuidad es directa dentro de la misma serie, cada uno con 33 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781291062717",
-        "isbn-9781291063257"
+        "isbn-9781291064568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a6e0721681da196",
+  "fuente_hash": "ee042a7ff9194d46",
   "origen": "meta-web"
 }

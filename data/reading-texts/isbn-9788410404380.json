@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la poesía clásica y en la obra de Bashô Matsuo. Sus 176 páginas en castellano permiten acercarse a un título de tradición literaria, mientras que quien busque una novela de aventuras o una trama de suspense encontrará un género diferente.",
+      "texto": "Encaja con lectores interesados en la poesía clásica y su relación con los viajes. Se aleja de quienes buscan una novela de aventuras o una guía turística con información práctica sobre destinos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura reúne las 176 páginas de Diario de un esqueleto a la intemperie (Clasicos satori) en un volumen encuadernado en tela. Es una presentación física apropiada para conservar en una biblioteca personal o regalar a lectores de poesía clásica.",
+      "texto": "La edición en tapa dura con encuadernación en tela está orientada a la conservación y al regalo. Sus 176 páginas permiten alternar sesiones breves de lectura poética con la consulta posterior de pasajes concretos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la relación entre poesía y viajes con La vuelta al mundo en 30 poemas (Literatura ilustrada), de Alicia Aradilla. La diferencia está en la adscripción de Bashô Matsuo a la literatura clásica frente al planteamiento de literatura ilustrada de la otra obra.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387761882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5760186fa5e5d75",
+  "fuente_hash": "5726137dc67b66d2",
   "origen": "chatgpt-web"
 }

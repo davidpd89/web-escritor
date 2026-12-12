@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciudad se dirige a lectores adultos de poesía interesados en la introspección, la identidad y las preocupaciones sociales y ambientales. Sus poemas abordan el desasosiego y la relación entre el individuo y su entorno, por lo que se alejan de una narración de aventuras o de una historia con argumento lineal.",
+      "texto": "Se dirige a lectores de poesía introspectiva interesados en la responsabilidad individual y colectiva ante el deterioro del entorno. Se aleja de las lecturas centradas exclusivamente en el amor romántico o el entretenimiento narrativo.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ciudad combina la exploración de la identidad personal con una mirada crítica hacia la sociedad contemporánea. Sus poemas abordan el desasosiego, la conciencia ambiental y la relación entre la conducta humana y el mundo que la rodea.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,23 +20,27 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Ciudad es un poemario de Luis Pérez Capitán que combina exploración interior y reflexión sobre la sociedad contemporánea. Incluye una parte denominada Claridad y otra que comparte título con el libro, donde aparecen cuestiones relacionadas con el deterioro ambiental, la conciencia moral y la búsqueda de armonía personal.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 62 páginas de poesía en castellano. Su extensión permite alternar la lectura de poemas individuales con sesiones dedicadas a las distintas partes del libro, además de recuperar y anotar versos sobre el papel.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ciudad se publica en tapa blanda, en una edición de 62 páginas de Ediciones Cinca. Su extensión permite leer el poemario en papel y regresar a sus distintas partes para consultar poemas concretos, sin necesidad de manejar un volumen extenso.",
+      "modulo": "lecturas_afines",
+      "texto": "Ciudad comparte el ámbito de la escritura poética con 100 poemas para matar el tiempo, de Manuel Vivanco. Frente a la propuesta de lectura que sugiere este último título, Luis Pérez Capitán articula su poemario alrededor de la identidad, la conciencia moral y la preocupación ambiental.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],

@@ -4,8 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de 9 a 12 años interesados en aventuras fantásticas con secretos familiares y amenazas sobrenaturales. El peligro de una catástrofe y las despedidas familiares lo alejan de las historias infantiles centradas en situaciones cotidianas sin conflictos graves.",
+      "texto": "Encaja con lectores desde los 9 años que siguen fantasía y misterio con amenaza sobre Nueva York y secretos familiares, como propone Clara Nox 4. La última tormenta de Isabel Álvarez. No encaja con quien busca novela histórica para adultos, porque la editorial la incluye en infantil y De 9 a 12 años.",
       "evidencias": [
+        "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -13,39 +15,43 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad recomendada abarca de 9 a 12 años y el libro tiene 224 páginas. Su presentación en tapa dura con sobrecubierta corresponde a una novela infantil de extensión suficiente para distribuir la lectura en varias sesiones.",
+      "texto": "Está indicada De 9 a 12 años, en tapa dura con sobrecubierta y 224 páginas. Es la cuarta entrega y el título la identifica como n.º 4, con un ciclón sobre Nueva York como conflicto central.",
       "evidencias": [
         "edad_recomendada",
+        "formato_edicion",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura con sobrecubierta reúne 224 páginas en un volumen físico. La cubierta rígida protege el interior durante el uso frecuente y la sobrecubierta puede retirarse mientras se lee.",
+      "texto": "Solo consta en Tapa dura, con 224 páginas. La tapa dura con sobrecubierta aguanta bien el uso escolar y el regalo, sin versión en tapa blanda o Kindle.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
+        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tessa Soul 1 - El fantasma del baile (Aventuras y fantasía) comparte el componente de aventura sobrenatural, aunque su título plantea un misterio relacionado con un fantasma. MÁGICAS 1 - El misterio de los dragones de hielo: (Libros para niñas de 7, 8 y 9 años) (Jóvenes lectores) se dirige a una franja de edad inferior y centra su propuesta en criaturas fantásticas.",
+      "texto": "Amanda Black 1 - Una herencia peligrosa comparte franja De 9 a 12 años y mezcla de misterio y aventuras, con autoría de Juan Gómez-Jurado y Bárbara Montes. Amanda Black - Escape Book: El secreto de la mansión Black: Un libro lleno de enigmas y acertijos (Juan Gómez-Jurado y Bárbara Montes) añade acertijos, mientras Clara Nox 4. La última tormenta de Isabel Álvarez cierra arco con secreto familiar y amenaza capaz de arrasarlo todo.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
         "edad_recomendada",
+        "categorias",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387741372",
-        "isbn-9791387695774"
+        "isbn-9788419048172",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "236f4bfed5df909b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

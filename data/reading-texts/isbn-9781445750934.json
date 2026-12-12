@@ -1,32 +1,34 @@
 {
   "id": "isbn-9781445750934",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para docentes que necesitan propuestas prácticas en educación física dentro de educación primaria. Propuestas prácticas en educación física dentro de educación primaria, de Javier Martínez Soto y Francisco Martínez soto, encaja con quien prepara clases en primaria; quien busque un ensayo teórico sin aplicación al aula no encaja.",
+      "texto": "Es para docentes que necesitan propuestas aplicables de educación física en educación primaria. No es para quien busca narrativa o ensayo general sobre educación. Propuestas prácticas en educación física dentro de educación primaria, de Javier Martínez Soto, Francisco Martínez soto, plantea actividades de aula en 70 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. Con 70 páginas, la edición de Lulu Press, Inc. cabe en la carpeta del profesor y se consulta entre sesiones; al ser tapa blanda permite fotocopiar esquemas y llevarla al patio.",
+      "texto": "Está en tapa blanda. Con 70 páginas, resulta ligero para llevar a clase o al gimnasio y consultar entre sesiones. Al figurar solo tapa blanda en formatos_disponibles, no hay edición en tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Secuenciación de unidades didacticas desarrolladas para educación física en educación primaria, de Javier Martínez Soto, ambos títulos son del mismo autor y del mismo ámbito, pero uno ofrece propuestas prácticas y otro la secuenciación de unidades. La coincidencia de autoría y de etapa educativa los hace complementarios dentro de la colección.",
+      "texto": "Coincide con Secuenciación de unidades didacticas desarrolladas para educación física en educación primaria, de Javier Martínez Soto, en tema, etapa y autoría, ya que ambos tratan la educación física en primaria. La diferencia está en el enfoque: Propuestas prácticas en educación física dentro de educación primaria, de Javier Martínez Soto, Francisco Martínez soto, se centra en propuestas sueltas, mientras el otro título trabaja la secuenciación de unidades.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9781409264545"
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8151598f8cdead43",
+  "fuente_hash": "01bdcc8862e6e44b",
   "origen": "meta-web"
 }

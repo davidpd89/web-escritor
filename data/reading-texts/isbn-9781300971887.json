@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El conquistador, de Miguel Urbina, encaja con lectores que buscan religión y espiritualidad en formato breve en castellano. No encaja con quien espera novela histórica extensa o thriller, porque el libro consta de 95 páginas.",
+      "texto": "Para lectores interesados en religión y espiritualidad que buscan una lectura muy corta. El conquistador, de Miguel Urbina, con 95 páginas en tapa blanda, entra en ese ámbito; quien busque una novela extensa o un estudio de arte y diseño en profundidad no encaja con este volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda, con 95 páginas de Lulu.com, fácil de leer de una sentada y de guardar. Para este título no hay edición Kindle ni audiolibro en los formatos listados.",
+      "texto": "Está disponible en Tapa blanda, edición de Lulu.com en castellano de 95 páginas. Ese formato resulta manejable para una lectura breve y para anotar al margen.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Estas doctrinas enseño: Guía de estudio para las Obras de Wesley, de William Jones, coincide en religión y espiritualidad, pero aquel funciona como guía de estudio y El conquistador como obra breve. Frente a 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, ambos tratan temática religiosa, aunque el enfoque de Moyer es evangelización y el de Urbina se presenta como El conquistador.",
+      "texto": "Arte y fiesta en la celebración de la Semana Santa: Desde los primeros cristianos hasta las más antiguas cofradías pasionistas comparte con El conquistador el sustrato religioso, pero aquel es un estudio coral de historia del arte y fiesta. Después de Los Domingos: Cuatro estudios sobre cine, psicología y cristianismo (Fuera de Colección) también cruza cristianismo con otra disciplina, en su caso cine y psicología, mientras que El conquistador, de Miguel Urbina, mantiene el foco en religión y espiritualidad.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798988975045"
+        "isbn-9788484654650",
+        "isbn-9788431341633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c52100252205e9f5",
+  "fuente_hash": "0f5ceb8b7073fb71",
   "origen": "meta-web"
 }

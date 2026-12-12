@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los seres lentos (Contemporánea) se orienta a lectores de narrativa contemporánea que prefieren obras de extensión moderada. Con 170 páginas, se diferencia de las novelas largas y de los libros cuyo atractivo principal es el misterio o la aventura.",
+      "texto": "Responde a los intereses de quienes buscan narrativa contemporánea sin optar por una obra extensa. Con 170 páginas, encaja menos con lectores que prefieren dedicar varias semanas a libros de gran extensión.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los seres lentos (Contemporánea) cuenta con una edición en tapa blanda de 170 páginas publicada por Durii Editorial. Su extensión permite llevar el volumen en desplazamientos cotidianos y distribuir la lectura en sesiones relativamente cortas, sin recurrir a un libro especialmente grueso.",
+      "texto": "La tapa blanda ofrece 170 páginas en castellano y permite conservar el ejemplar físico o entregarlo como regalo. La edición Kindle facilita la lectura durante los desplazamientos desde un dispositivo compatible y permite ajustar el tamaño de la letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los seres lentos (Contemporánea) puede ponerse en relación con (In) esperado (Colección Titania NOVELA) por su presentación dentro de colecciones narrativas. Son propuestas de autores diferentes: Luis Miguel Morales Peinado firma la primera obra y Asier Olaizola Bermejo, la segunda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a815e966c21bcb2a",
+  "fuente_hash": "465cfa7cc92cfe88",
   "origen": "chatgpt-web"
 }

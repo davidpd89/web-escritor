@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías científicas y en el cómic como medio para conocer investigaciones sobre primates. Su enfoque en la trayectoria de Jane Goodall, Dian Fossey y Birute Galdikas lo aleja de los relatos de ficción protagonizados por animales.",
+      "texto": "Se dirige al público juvenil interesado en los primates, la investigación científica y las biografías presentadas mediante viñetas. Su enfoque gráfico y divulgativo responde menos a quienes buscan un tratado especializado sobre zoología.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,27 +12,37 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra trata la actividad científica de Jane Goodall, Dian Fossey y Birute Galdikas en relación con los primates. Jim Ottaviani y Maris Wicks presentan esta materia mediante un cómic de orientación biográfica, que combina la representación gráfica con el relato de vidas vinculadas a la investigación.",
+      "texto": "El libro aborda la investigación científica sobre los primates a través de Jane Goodall, Dian Fossey y Birute Galdikas. Combina el tratamiento biográfico con los recursos narrativos del cómic para acercar la actividad científica al público juvenil.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Norma Editorial reúne 137 páginas en tapa dura, un soporte físico para consultar las ilustraciones y seguir la narración gráfica. La cubierta rígida resulta apropiada para conservar el volumen y volver a examinar sus páginas durante posteriores lecturas.",
+      "texto": "La edición en tapa dura reúne 137 páginas y permite conservar la presentación gráfica en un ejemplar físico. Su extensión facilita alternar sesiones de lectura con la observación detenida de las viñetas.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Alessandro Volta (1745-1827): El triunfo de la electricidad (Divulgación Científica) el acercamiento biográfico a la actividad científica. El cómic de Jim Ottaviani y Maris Wicks aborda el estudio de los primates, mientras que el otro libro se centra en la electricidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387941017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0814d8ec60d7701c",
+  "fuente_hash": "5b00064e53e7a727",
   "origen": "chatgpt-web"
 }

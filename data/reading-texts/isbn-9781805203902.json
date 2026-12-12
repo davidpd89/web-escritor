@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres en Raya, de Jack Probyn, se dirige a lectores de misterio y thrillers policíacos británicos. El título lo identifica como el n.º 4 de la serie protagonizada por la inspectora Stephanie Broadbent, por lo que se aleja de quienes buscan novelas ajenas a la investigación policial.",
+      "texto": "Encaja con lectores de novela policial que disfrutan de las investigaciones criminales vinculadas a juegos y amenazas personales. La presencia de cadáveres con marcas grabadas en la piel puede resultar incómoda para quienes prefieren los misterios sin violencia física explícita.",
       "evidencias": [
-        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Jack Probyn plantea una investigación policial en la que las partidas de un juego por internet están relacionadas con varios asesinatos. El conflicto adquiere una dimensión personal cuando las pesquisas amenazan con recuperar episodios del pasado de Stephanie Broadbent. El título lo identifica como el n.º 4 de la serie.",
+      "evidencias": [
         "autores",
-        "categorias"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tres en Raya, de Jack Probyn, está disponible en tapa blanda y tiene 368 páginas en castellano. La edición impresa permite conservar esta entrega junto a otros volúmenes de la serie de la inspectora Stephanie Broadbent y leerla sin utilizar dispositivos electrónicos.",
+      "texto": "La edición en tapa blanda contiene 368 páginas en castellano. Es un formato que permite distribuir la lectura en varias sesiones y señalar físicamente los pasajes relacionados con las pistas de la investigación.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja comparte con la novela de Jack Probyn la presencia de amenazas mortales. La diferencia reside en el conflicto central: una historia de náufragos frente a una investigación policial sobre asesinatos relacionados con un juego en línea.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467985542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69d213238bdc9e90",
+  "fuente_hash": "469a7a97a7ff8ac6",
   "origen": "chatgpt-web"
 }

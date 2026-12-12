@@ -4,23 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Banquete de migajas: 8 (Máquina Negra) se dirige a lectores de misterio que buscan una obra de Rubén Páez Pérez. Sus 272 páginas plantean una lectura de extensión media; por su clasificación temática, se aleja de quienes prefieren relatos románticos o de fantasía.",
+      "texto": "Banquete de migajas: 8 (Máquina Negra) se dirige a lectores interesados en la narrativa de misterio. Sus 272 páginas ofrecen una extensión intermedia para quienes prefieren este género frente a las historias centradas en el romance.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Banquete de migajas: 8 (Máquina Negra) se presenta en tapa blanda, con 272 páginas en castellano. Esta edición de Colectivo la Máquina permite leerlo en papel y conservarlo en una estantería sin el volumen habitual de una edición de tapa dura.",
+      "texto": "La tapa blanda permite transportar sus 272 páginas sin el peso adicional de una cubierta rígida. Es un formato físico manejable para alternar la lectura en casa con los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El interés por el misterio aproxima esta obra a 25 días hasta Navidad, de Per Jacobsen. La diferencia está en el planteamiento editorial: este último pertenece al thriller de adviento, mientras que la obra de Rubén Páez Pérez se encuadra en la narrativa de misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],

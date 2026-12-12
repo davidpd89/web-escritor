@@ -1,27 +1,48 @@
 {
   "id": "isbn-9791388402883",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en los cuidados de enfermería de pacientes críticos con shock hipovolémico. Por su asunto clínico específico, se diferencia de los libros de salud cotidiana y de las obras generales sobre bienestar.",
+      "texto": "Está dirigido a estudiantes y profesionales de enfermería interesados en la atención de pacientes críticos con shock hipovolémico. La especificidad de su temática lo diferencia de los libros de divulgación sanitaria general destinados a lectores sin intereses formativos en el ámbito asistencial.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de carácter técnico y formativo centrada en los cuidados enfermeros ante una situación clínica específica. Sus 96 páginas delimitan el estudio al shock hipovolémico en pacientes críticos, frente al alcance más amplio de un manual general de enfermería.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda agrupa las 96 páginas de Cuidados de enfermería en pacientes críticos con shock hipovolémico en una edición impresa de extensión reducida. Permite señalar conceptos y consultar de nuevo el contenido relacionado con los cuidados de enfermería.",
+      "texto": "La edición en tapa blanda concentra el contenido especializado en 96 páginas. Su extensión y encuadernación flexible facilitan el transporte entre sesiones de formación, la incorporación de anotaciones durante el estudio y la consulta posterior de contenidos relacionados con la atención enfermera.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital su orientación hacia la formación especializada. La semejanza se limita al propósito formativo, puesto que este manual aborda los cuidados enfermeros de pacientes críticos y la obra de María José Rivas se ocupa de la transformación digital.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f8a9ba4f4789cfb7",
+  "fuente_hash": "8c692fe508f9f878",
   "origen": "chatgpt-web"
 }

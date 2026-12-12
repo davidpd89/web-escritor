@@ -1,48 +1,50 @@
 {
   "id": "isbn-9791388501197",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales sanitarios y estudiantes interesados en el tratamiento del dolor mediante analgesia multimodal. Su especialización temática lo aleja de las lecturas generales sobre bienestar y autocuidado.",
+      "texto": "Se dirige a profesionales sanitarios y estudiantes de disciplinas médicas interesados en el abordaje multimodal del dolor quirúrgico y musculoesquelético. Por la especialización de su materia, se aleja de las guías generales de bienestar destinadas a lectores sin formación sanitaria.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda el tratamiento analgésico desde la perspectiva multimodal, tanto en intervenciones quirúrgicas como en afecciones musculoesqueléticas. Organiza la materia alrededor de 50 preguntas sobre esta especialidad sanitaria.",
+      "modulo": "encaje_documentado",
+      "texto": "Es un manual de formación sanitaria centrado en la analgesia multimodal aplicada a dos ámbitos: la cirugía y el dolor musculoesquelético. El título plantea el contenido mediante preguntas clave, dentro de una publicación especializada de 40 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 40 páginas. Su extensión permite utilizarla como material de consulta durante sesiones de estudio o llevarla junto con otros manuales sanitarios.",
+      "texto": "La edición en tapa blanda tiene 40 páginas, una extensión que facilita su transporte junto con otros materiales de formación sanitaria. El formato físico permite realizar anotaciones durante el estudio y recuperar cuestiones concretas relacionadas con la analgesia multimodal.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 Preguntas Clave en Psiquiatría Clínica: Genética en psiquiatría: depresión y ansiedad el planteamiento de cuestiones médicas especializadas mediante preguntas. Se diferencian en la materia: analgesia quirúrgica y musculoesquelética frente a genética aplicada a la salud mental.",
+      "texto": "Comparte la finalidad formativa con (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, aunque pertenecen a disciplinas diferentes. Mientras este último aborda la transformación digital, el manual de analgesia multimodal se centra en cuestiones especializadas del ámbito sanitario.",
       "evidencias": [
         "titulo",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388501135",
-        "isbn-9791388501142",
-        "isbn-9791388501159"
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44adc67f1f14cb7c",
+  "fuente_hash": "9d3dd9bef1182deb",
   "origen": "chatgpt-web"
 }

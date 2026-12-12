@@ -10,6 +10,8 @@
   const empty = document.querySelector('[data-index-empty]');
   const noun = form.dataset.noun || 'autores';
   const fold = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  // Forma compacta: solo letras y cifras (J.K., J. K. y JK coinciden; O'Connor, O Connor y Jean-Paul también).
+  const compact = s => fold(s).replace(/[^\p{L}\p{N}]+/gu, '');
   const pad = n => String(n).padStart(2, '0');
   const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
   const now = new Date();
@@ -20,6 +22,7 @@
     return {
       li, i,
       text: fold(li.textContent),
+      flat: compact(li.textContent),
       groups: (li.dataset.groups || '').split(' '),
       owner: li.dataset.owner || '',
       books: Number(li.dataset.books) || 0,
@@ -40,14 +43,14 @@
   let timer = 0;
 
   const apply = () => {
-    const q = fold((field('q')?.value || '').trim());
+    const q = fold((field('q')?.value || '').trim()), flat = compact(q);
     const tipo = field('tipo')?.value || '';
     const grupo = field('grupo')?.value || '';
     const estado = field('estado')?.value || '';
     const orden = sorters[field('orden')?.value] ? field('orden').value : 'nombre';
     let shown = 0;
     for (const it of items) {
-      const ok = (!q || it.text.includes(q))
+      const ok = (!q || it.text.includes(q) || (flat && it.flat.includes(flat)))
         && (!tipo || it.groups.includes(tipo))
         && (!grupo || it.owner === grupo)
         && (estado !== 'proximos' || it.next !== '')

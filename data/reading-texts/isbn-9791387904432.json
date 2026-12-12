@@ -4,10 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Satisfraier está dirigido a adultos que utilizan una freidora de aire y buscan cocinar con atención al producto y a las técnicas domésticas. David de Jorge combina ese electrodoméstico con una introducción sobre organización de la cocina; no está planteado como un tratado de gastronomía profesional ni como una novela culinaria.",
+      "texto": "Está dirigido a adultos que utilizan la freidora de aire y desean incorporarla a su cocina cotidiana sin descuidar la técnica culinaria ni el tratamiento de los ingredientes. También aborda la organización doméstica, por lo que encaja menos con quienes buscan exclusivamente instrucciones rápidas de funcionamiento del electrodoméstico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
         "sinopsis_editorial",
         "categorias"
@@ -15,24 +13,38 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Debate presenta Satisfraier en tapa blanda con solapas y una extensión de 256 páginas. Incluye una introducción dedicada a preparar y organizar la cocina doméstica, además de los contenidos centrados en la freidora de aire y un prólogo de Martín Berasategui.",
+      "texto": "Debate publica Satisfraier en castellano, con 256 páginas y encuadernación en tapa blanda con solapas. El volumen incorpora un prólogo de Martín Berasategui y una introducción dedicada a preparar y organizar el espacio de trabajo en la cocina doméstica.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
+        "edicion",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas reúne las 256 páginas de Satisfraier en un ejemplar que puede mantenerse junto a los utensilios y libros de cocina. Kindle permite consultar sus contenidos desde el móvil o una tableta mientras se prepara la comida, sin necesidad de tener el volumen impreso sobre la encimera.",
+      "texto": "La edición impresa, de 256 páginas y con solapas, permite consultar las indicaciones culinarias sobre la encimera sin depender de una pantalla. El formato Kindle facilita localizar términos concretos y consultar el contenido desde un dispositivo compatible mientras se planifica la preparación de los platos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cocina y vencerás: Recetas para triunfar y Dos chiflados en la cocina: 80 recetas de bandera para hacer en casa (Cocina de autor) comparten con Satisfraier la autoría de David de Jorge y el interés por la práctica culinaria. Los otros títulos están escritos junto a Martín Berasategui, mientras que Satisfraier centra su propuesta en la freidora de aire y la organización de la cocina doméstica.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419951045",
+        "isbn-9788425364280"
       ]
     }
   ],

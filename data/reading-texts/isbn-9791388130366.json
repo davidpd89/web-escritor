@@ -4,14 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales financieros, empresarios y emprendedores que necesitan interpretar la situación económica de una compañía antes de tomar decisiones. Encaja menos con lectores que buscan orientación sobre ahorro doméstico o gestión de las finanzas personales.",
+      "texto": "Está dirigido a empresarios, emprendedores y profesionales financieros que necesitan evaluar la situación económica de una compañía. Su orientación hacia la gestión empresarial lo aleja de quienes buscan aprender a administrar sus finanzas domésticas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura de formación financiera basada en la interpretación conjunta de los estados contables de una empresa. El desarrollo de un caso empresarial, acompañado de otros ejemplos reales, permite examinar la relación entre rentabilidad, liquidez, endeudamiento y crecimiento.",
+      "texto": "Propone una lectura formativa centrada en el diagnóstico financiero de empresas. Utiliza un caso empresarial como hilo conductor para relacionar los beneficios, la liquidez, el endeudamiento y las decisiones de financiación.",
       "evidencias": [
         "sinopsis_editorial",
         "categorias"
@@ -19,20 +20,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 204 páginas de formación financiera aplicada. El formato impreso permite alternar la lectura con anotaciones y volver a los ejemplos empresariales durante el análisis de una compañía.",
+      "texto": "La edición en tapa blanda tiene 204 páginas y permite consultar y anotar los ejemplos financieros sobre papel. Kindle facilita la búsqueda de conceptos concretos y la consulta del contenido desde dispositivos electrónicos durante la jornada laboral.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa el interés por la actividad empresarial desde una perspectiva especializada. Mario Jimenez centra su trabajo en el diagnóstico financiero y la generación de liquidez, frente al ámbito de la transformación digital abordado por María José Rivas.",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa el interés por la gestión empresarial. Mientras Mario Jimenez aborda la interpretación de resultados financieros y movimientos de tesorería, María José Rivas centra su obra en la transformación digital.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388334429"
@@ -41,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76583aeeda3101f7",
+  "fuente_hash": "cb1a64c11514328b",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,49 @@
 {
   "id": "isbn-9791370112561",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en la movilidad humana, el cambio climático y sus implicaciones jurídicas. Por su temática y pertenencia a una colección de derecho, se aparta de los relatos personales de migración y de las guías generales de divulgación ambiental.",
+      "texto": "Está orientado a estudiantes, profesionales del ámbito jurídico y lectores interesados en las consecuencias sociales del cambio climático. Su enfoque conceptual encaja menos con quienes buscan una narración de experiencias migratorias personales.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 264 páginas en castellano, destinadas a la lectura y consulta en papel. El formato permite trabajar sobre los conceptos jurídicos y climáticos del libro, así como recuperar apartados durante el estudio de la movilidad humana.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura especializada sobre la relación entre los desplazamientos humanos y la adaptación climática. El carácter colectivo de la autoría y su pertenencia a una colección jurídica sitúan el libro en el terreno del estudio conceptual orientado a la acción.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "titulo",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 264 páginas en un ejemplar destinado a la lectura y la consulta. El soporte físico permite incorporar marcadores y anotaciones propias para recuperar conceptos jurídicos durante el estudio.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Atlas del mañana: Voces situadas para una nueva gobernanza global de la movilidad humana en un mundo en transformación: 4 (Colección Derecho Público y Ciencia Política) comparte el interés por los desplazamientos humanos desde una perspectiva jurídica y colectiva. Frente al enfoque global de la gobernanza del primero, esta obra delimita su estudio mediante la relación entre movilidad y adaptación climática.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388409219"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a76b561b7052b0c",
+  "fuente_hash": "8d6175e154fa8ec5",
   "origen": "chatgpt-web"
 }

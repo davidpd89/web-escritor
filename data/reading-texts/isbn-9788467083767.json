@@ -4,47 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el duelo, las segundas oportunidades y el papel de los libros en las relaciones humanas. Queda más lejos de quienes prefieren conflictos criminales, aventuras o historias centradas en la acción física.",
+      "texto": "Para quien busca una novela contemporánea sobre duelo con una librería como refugio y un club donde dos páginas bastan para cambiar una vida. No encaja con quien quiere una investigación histórica sobre librerías, porque el libro de Ángeles Doñate se sostiene en la relación entre Ángel, médico, y el espacio llamado El Sueño de Constanza.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El Club de las Dos Páginas plantea una novela contemporánea centrada en la reconstrucción emocional tras una pérdida. La librería de Teruel y su club de lectura sirven de marco para explorar la relación entre el aislamiento personal y el encuentro con otras personas a través de los libros.",
+      "texto": "Propone una lectura de narrativa contemporánea centrada en personajes que se refugian entre libros, con un gato y un club donde bastan dos páginas para cambiar una vida. El punto de partida es Ángel, médico, que abre librería en Teruel tras perder a Constanza.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura con sobrecubierta reúne 432 páginas y ofrece una presentación física para regalar o conservar. Kindle facilita distribuir la lectura en sesiones cortas y continuarla en dispositivos compatibles durante los desplazamientos.",
+      "texto": "Está en tapa dura con sobrecubierta y en Kindle, con 432 páginas. La tapa dura aguanta bien la relectura y queda presentable como regalo; el 【entity-Kindle¦canonical_name=Kindle】 permite llevar la novela completa en el móvil y retomar el club de lectura en cualquier sitio.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Club de las Dos Páginas y 25 últimos veranos (Memorias), de Stephan Schäfer, pertenecen al ámbito de la narrativa contemporánea. La novela de Ángeles Doñate presenta un conflicto definido por la pérdida de la pareja y la apertura de una librería, con la lectura compartida como elemento central.",
+      "texto": "Coincide con La vida en una taza de té (Plata), de Ángeles Doñate, en la autora y en el gusto por los espacios de cuidado y lectura pausada. Frente a Sinda y Oto. Un viaje al corazón, de Laura Amorós, Ángeles Doñate, Begoña Magriñá, que es una obra a tres manos, El Club de las Dos Páginas está firmado solo por Ángeles Doñate y tiene 432 páginas en tapa dura con sobrecubierta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388136023"
+        "isbn-9788492919536",
+        "isbn-9788472786608"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e138b76fbac956d5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

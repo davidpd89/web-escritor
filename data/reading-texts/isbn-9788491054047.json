@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en los fundamentos de la explicación científica sobre el origen de las especies. La obra de Charles Darwin se presenta en una edición de 680 páginas, con introducción académica. Su extensión y carácter de clásico científico la alejan de una guía breve de iniciación.",
+      "texto": "Se dirige a lectores interesados en el estudio científico del origen de las especies mediante la obra de Charles Darwin. Sus 680 páginas encajan menos con quienes buscan una explicación breve o una primera aproximación de carácter infantil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,24 +14,38 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Penguin Clásicos incorpora una introducción de un catedrático de la University College de Londres. Publicada el 24 de enero de 2019, reúne 680 páginas en castellano y se presenta como libro de bolsillo. La introducción académica es el elemento señalado en el título para distinguir esta versión.",
+      "texto": "La edición de Penguin Clásicos publicada en 2019 incluye una introducción escrita por un catedrático de la University College de Londres, que proporciona una lectura preliminar antes de abordar el texto de Charles Darwin. Reúne 680 páginas en castellano y se presenta en formato de bolsillo con tapa blanda. Combina así una presentación académica de la obra con un soporte físico compacto para su lectura y consulta.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
-        "edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "edicion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda corresponde a una edición de bolsillo de 680 páginas, adecuada para quien quiera conservar y consultar el texto en papel. Kindle permite llevar esa lectura extensa en un dispositivo electrónico o en el móvil sin cargar con el volumen físico. La edición impresa pertenece a Penguin Clásicos.",
+      "texto": "La tapa blanda permite consultar y anotar las 680 páginas de la edición física durante el estudio. Kindle facilita transportar la obra completa sin cargar con el volumen impreso y permite ajustar el tamaño del texto durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nevaban mariposas (Ilustrados) comparte la autoría de Charles Darwin, pero presenta una propuesta editorial ilustrada. La presente obra ofrece una lectura científica extensa sobre el origen de las especies, acompañada de una introducción académica.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387922399"
       ]
     }
   ],

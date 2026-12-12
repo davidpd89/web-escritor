@@ -4,50 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) está dirigido a niños que disfrutan de los libros manipulativos y de las historias relacionadas con este personaje. Sus 14 páginas de cartón y las solapas lo alejan de las lecturas infantiles extensas que dependen únicamente del texto.",
+      "texto": "Encaja con familias que quieren un primer libro sobre el Ratoncito Pérez para contar la pérdida del diente. No encaja con quien busca una novela larga, porque es un libro de 14 páginas de Ignacio Hernández Fernández encuadrado en Infantil y juvenil.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La lectura se organiza alrededor de un libro de cartón con solapas, que pueden levantarse mientras se recorren sus páginas. El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas) permite así alternar la lectura con la manipulación de sus elementos móviles, en una actividad que puede compartirse con un adulto.",
+      "texto": "Se usa como libro con solapas, en libro de cartón de Timun Mas Infantil. El formato invita a levantar solapas para descubrir escenas y a una lectura breve de 14 páginas acompañada por un adulto.",
       "evidencias": [
         "titulo",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa dura y está presentada como libro de cartón, con 14 páginas. Este soporte permite utilizar físicamente las solapas durante la lectura y conservar el mecanismo de interacción que identifica a El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas).",
+      "texto": "La única opción es tapa dura en libro de cartón de Timun Mas Infantil, el soporte que exige El ratoncito Pérez. Libro con solapas (Libros con solapas y lengüetas). Con 14 páginas y solapas que se levantan, resiste tirones y permite una lectura rápida de Ignacio Hernández Fernández en mano. No hay versión Kindle ni audiolibro que aproveche ese juego físico.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "edicion",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte público infantil con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert. La diferencia reside en el propósito de la lectura: Ignacio Hernández Fernández presenta un libro de cartón con solapas centrado en el ratoncito Pérez, mientras que Sandra Elmert aborda las aportaciones de figuras femeninas.",
+      "texto": "Comparado con 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal: ¿Por qué late mi corazón?, ambos son para preescolares, pero este de Ignacio Hernández Fernández es narrativo con solapas y aquel es de preguntas. Frente a 100 juegos divertidos- princesas y unicornios, de BALLON, coincide en formato corto infantil, pero aquel es de juegos y este es un cuento tradicional sobre el Ratoncito Pérez.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "edicion",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788427215023"
+        "isbn-9788353755235",
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "716694c7d8055c59",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

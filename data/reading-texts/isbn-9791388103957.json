@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Doraemon nº 08/15: 8 (Manga Kodomo) está dirigido al público infantil que lee manga y cómic. Por su presentación gráfica y su orientación infantil, se diferencia de las novelas juveniles en prosa y de las obras concebidas para lectores adultos.",
+      "texto": "Encaja con lectores infantiles que disfrutan del manga humorístico, los inventos futuristas y las aventuras entre amigos. Los conflictos cotidianos resueltos mediante recursos tecnológicos lo distancian de la ciencia ficción centrada en grandes conflictos espaciales.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Doraemon nº 08/15: 8 (Manga Kodomo) es de tapa blanda y contiene 568 páginas en castellano. Su extensión permite reunir una cantidad considerable de lectura en un solo volumen físico, aunque requiere más espacio que un cómic breve.",
+      "texto": "La edición en tapa blanda reúne 568 páginas de manga en un volumen físico. Por su extensión, resulta más manejable para leer por sesiones en casa que para transportarlo a diario en una mochila pequeña.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Doraemon nº 07/15: 7 (Manga Kodomo) comparte autor, Fujiko F. Fujio, y colección con Doraemon nº 08/15: 8 (Manga Kodomo). El título identifica al primero como el n.º 7 y al segundo como el n.º 8. Doraemon nº 07/15 (català): 7 (Manga Kodomo) ofrece otra referencia de la misma colección, identificada en su título en catalán.",
+      "texto": "Doraemon nº 07/15: 7 (Manga Kodomo) comparte autoría, protagonista y aventuras basadas en inventos extraordinarios con este volumen. Ambos pertenecen a la misma colección de manga infantil, aunque sus títulos identifican entregas diferentes.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388102103",
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7919f2c01881373",
+  "fuente_hash": "668c2460cc47895d",
   "origen": "chatgpt-web"
 }

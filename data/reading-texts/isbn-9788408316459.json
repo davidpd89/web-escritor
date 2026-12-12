@@ -4,49 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores juveniles de fantasía romántica interesados en historias vinculadas a academias y dragones. Sus 704 páginas suponen una lectura extensa; resulta menos adecuado para quienes buscan realismo, ausencia de romance o una novela corta.",
+      "texto": "Encaja con lectores juveniles interesados en la fantasía romántica y las series de extensión considerable. Sus 704 páginas pueden resultar menos adecuadas para quienes buscan una lectura breve o una novela romántica ajena a la fantasía.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición limitada de Editorial Planeta se distingue por su encuadernación en tapa dura y sus cantos tintados. Contiene 704 páginas en castellano y el título la identifica como el n.º 1 de Academia Bloodwing.",
+      "texto": "Esta edición limitada de Editorial Planeta incorpora cantos tintados y encuadernación en tapa dura. El volumen contiene 704 páginas en castellano y el título lo identifica como el n.º 1 de Academia Bloodwing.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta edición limitada de 704 páginas, con cantos tintados. Su presentación física está orientada a quienes conservan volúmenes de fantasía romántica o buscan un ejemplar para regalar, aunque la extensión exige espacio para transportarlo.",
+      "texto": "La tapa dura proporciona una cubierta rígida para un volumen de 704 páginas destinado a la lectura prolongada. Los cantos tintados también permiten utilizar esta edición limitada como ejemplar de colección o regalo, aunque su extensión resta comodidad al transporte diario.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lazos de fuego (Academia Bloodwing 2) Edición especial con cantos tintados comparte autora, colección y acabado de los cantos con Sangre de dragón (Academia Bloodwing 1) Edición limitada con cantos tintados (Planeta Internacional). Los títulos identifican respectivamente las entregas n.º 2 y n.º 1, por lo que permiten distinguir su posición dentro de Academia Bloodwing.",
+      "texto": "Lazos de fuego (Academia Bloodwing 2) Edición especial con cantos tintados y Herederos del cielo (Academia Bloodwing 3) Edición especial con cantos tintados (Planeta Internacional) pertenecen a la misma serie de Briar Boleyn. Sus títulos identifican el orden de lectura, con el presente volumen en la primera posición y los otros dos a continuación.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788408332152",
         "isbn-9788408327271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c4af2b2588850a1",
+  "fuente_hash": "0db562daf55a5902",
   "origen": "chatgpt-web"
 }

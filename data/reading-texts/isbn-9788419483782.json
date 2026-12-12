@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para aficionados a Stardew Valley que quieran trasladar su interés por el juego a la cocina. También se dirige a quienes coleccionan recetarios vinculados a universos de entretenimiento, más que a lectores que buscan una narración gráfica o una novela.",
+      "texto": "Encaja con aficionados a la cocina que también tienen interés por Stardew Valley y los recetarios temáticos. Su propuesta vincula la preparación de platos con una afición concreta, frente a los libros centrados exclusivamente en técnicas culinarias o alimentación.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,28 +12,40 @@
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Las recetas de Stardew Valley (Cook&Play) reúne contenido culinario asociado al universo del videojuego. Sus 192 páginas en castellano permiten utilizarlo como recetario físico, con la cocina como finalidad principal y el juego como referencia temática.",
+      "texto": "ConcernedApe y Ryan Novak presentan un recetario vinculado al universo de Stardew Valley. Sus 192 páginas combinan el interés culinario con el ocio temático, mediante una propuesta destinada a trasladar esa afición a la cocina.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa dura, con 192 páginas publicadas por Col&col Ediciones. Este formato permite mantener el recetario en una estantería de cocina y consultarlo en papel durante la preparación de los platos, además de conservarlo como libro relacionado con Stardew Valley.",
+      "texto": "La edición en tapa dura contiene 192 páginas en castellano. Su encuadernación rígida resulta práctica para las consultas repetidas durante la preparación de platos y para conservar el volumen como objeto de colección.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 101 recetas de pasta (SABORES), de Jeni Wright, la finalidad de proporcionar recetas para preparar platos en casa. La diferencia está en el criterio temático: Jeni Wright se centra en un tipo de alimento, mientras que ConcernedApe y Ryan Novak vinculan su recetario con Stardew Valley.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "823a8f3aa711e33c",
+  "fuente_hash": "441b7dd039d9452d",
   "origen": "chatgpt-web"
 }

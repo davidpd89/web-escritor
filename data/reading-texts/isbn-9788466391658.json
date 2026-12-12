@@ -4,37 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Homo Deus (edición limitada · Verano): Breve historia del mañana (Campaña | Ahora por menos) se dirige a lectores interesados en la divulgación sobre el futuro humano. Su enfoque temático se diferencia de los libros dedicados exclusivamente a reconstruir acontecimientos históricos.",
+      "texto": "Encaja con lectores adultos interesados en relacionar el conocimiento científico y la historia con las perspectivas de futuro de la humanidad. Su planteamiento se aleja tanto de la ficción de anticipación como de los manuales especializados en una única disciplina científica.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Homo Deus (edición limitada · Verano): Breve historia del mañana (Campaña | Ahora por menos) pertenece a Penguin Bolsillo y está publicada en castellano. Tiene 496 páginas y se presenta como una edición limitada de verano en formato de bolsillo.",
+      "texto": "Pertenece a la edición limitada de verano de Penguin Bolsillo, publicada en mayo de 2026. Reúne 496 páginas en castellano bajo una encuadernación de tapa blanda y con las dimensiones propias de un libro de bolsillo.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda, presentada como libro de bolsillo por Penguin Bolsillo. Sus 496 páginas permiten abordar la obra completa en una edición física concebida para transportarse con mayor facilidad que un volumen de gran formato.",
+      "texto": "La edición de bolsillo en tapa blanda permite llevar consigo las 496 páginas del ensayo durante viajes o desplazamientos cotidianos. El soporte impreso también permite marcar pasajes y volver a los argumentos científicos e históricos durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y perspectiva sobre la humanidad con Sapiens (edición limitada): Breve historia de la humanidad (Campaña Ahora por menos). Mientras ese título de Yuval Noah Harari dirige la atención hacia el recorrido histórico de nuestra especie, este volumen orienta la reflexión hacia su futuro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466380461"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0096ce3873ee5aa7",
+  "fuente_hash": "cbe9fc16c8e277ec",
   "origen": "chatgpt-web"
 }

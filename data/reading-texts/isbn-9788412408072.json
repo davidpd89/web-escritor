@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las trayectorias de artistas y, particularmente, en las figuras vinculadas al piano. El silencio de una artista, la pianista Sara Guzman (Ensayo y biografias) se sitúa en el terreno biográfico, por lo que no responde a la búsqueda de una novela musical ni de un manual para aprender a tocar.",
+      "texto": "Encaja con lectores interesados en las biografías de músicos y en las figuras individuales del ámbito artístico. Su atención a la pianista Sara Guzman responde a un interés biográfico antes que al aprendizaje práctico de un instrumento.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La figura de la pianista Sara Guzman constituye el centro de esta obra de Francisco Javier Laso Guzmán. Su enfoque se sitúa entre la biografía y el estudio de una trayectoria artística, con una extensión de 255 páginas que permite abordar el asunto en formato de libro independiente.",
+      "texto": "Francisco Javier Laso Guzmán centra su obra en la figura de la pianista Sara Guzman. El planteamiento combina la perspectiva biográfica con el interés por el ámbito artístico, tomando a una intérprete musical como objeto de estudio.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Editorial Amarante publica esta obra en tapa blanda, con 255 páginas en castellano. Es una edición física que permite consultar distintos pasajes y conservar el volumen junto a otras biografías de artistas, sin depender de un dispositivo de lectura.",
+      "texto": "Editorial Amarante publica esta biografía en tapa blanda, con 255 páginas en castellano. El formato impreso permite alternar la lectura continuada con anotaciones personales sobre la figura de la pianista.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "editorial",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
+        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Amaia: Plano secuencia (Sílex Música) el interés por una figura individual del ámbito musical. Francisco Javier Laso Guzmán dedica su obra a la pianista Sara Guzman, mientras que Luis Álvarez Borrero centra la suya en Amaia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388205606"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1613a3c53946afe",
+  "fuente_hash": "ca122369b6fede4f",
   "origen": "chatgpt-web"
 }

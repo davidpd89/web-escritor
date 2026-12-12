@@ -21,6 +21,14 @@ class AuthorSplitTest(unittest.TestCase):
         self.assertEqual(split_authors(["Lucía Ruiz Lafita, Delirium"]), ["Lucía Ruiz Lafita", "Delirium"])
         self.assertEqual(split_authors(["Ana López; Luis Gil"]), ["Ana López", "Luis Gil"])
 
+    def test_corporate_author_with_enumeration_is_one_author(self):
+        entidad = "Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad"
+        self.assertEqual(split_authors([entidad]), [entidad])
+        self.assertEqual(split_authors([entidad, "Ayuntamiento de Madrid"]), [entidad, "Ayuntamiento de Madrid"])
+        self.assertEqual(split_authors(["Ministerio de Educación, Cultura y Deporte"]), ["Ministerio de Educación, Cultura y Deporte"])
+        self.assertEqual(split_authors(split_authors([entidad])), [entidad])
+        self.assertEqual(split_authors(["Lucía Ruiz Lafita, Delirium"]), ["Lucía Ruiz Lafita", "Delirium"])
+
     def test_handles_and_repeated_names(self):
         self.assertEqual(split_authors(["Úrsula Perona @ursulaperonapsicologa"]), ["Úrsula Perona"])
         self.assertEqual(split_authors(["Pablo R. Coca (@occimorons)"]), ["Pablo R. Coca"])

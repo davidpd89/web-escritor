@@ -4,38 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigida a lectores adultos de ficción interesados en la narrativa de Isabel Allende y en las novelas de ambientación histórica. Su clasificación como novela histórica y narrativa contemporánea la diferencia de los libros de divulgación sobre acontecimientos del pasado.",
+      "texto": "Encaja con lectores de narrativa literaria interesados en las relaciones familiares y su dimensión histórica. Pertenece a la ficción, por lo que ofrece una propuesta diferente de los estudios históricos y los libros prácticos sobre relaciones familiares.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de La casa de los espíritus se identifica expresamente como especial y firmada por Isabel Allende. Penguin Bolsillo la publica en castellano, en formato de bolsillo y con 456 páginas, lo que permite distinguirla de otras presentaciones de la misma obra.",
+      "texto": "La particularidad de esta edición especial es la firma de Isabel Allende. Penguin Bolsillo presenta la novela en castellano, con 456 páginas y encuadernación de bolsillo.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
+        "numero_paginas",
         "edicion",
-        "idioma",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción disponible es la tapa blanda en formato de bolsillo, con 456 páginas. Reúne la novela en un volumen físico pensado para transportar y leer sin un dispositivo electrónico; la firma indicada en el título añade una característica específica a este ejemplar.",
+      "texto": "El formato de bolsillo en tapa blanda contiene las 456 páginas de la novela en una encuadernación flexible. La firma de la autora añade un elemento distintivo para quienes buscan un ejemplar físico destinado al regalo o a una colección personal.",
       "evidencias": [
-        "formatos_disponibles",
         "edicion",
+        "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hora antes del alba comparte con esta novela la autoría de Isabel Allende y el interés por la narrativa literaria. La diferencia temática se encuentra en la presencia de las relaciones familiares y el componente histórico en esta obra, frente al protagonismo del recuerdo y la memoria en La hora antes del alba.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408328834"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec6b2992374e43c0",
+  "fuente_hash": "7e1b7838fda06dcb",
   "origen": "chatgpt-web"
 }

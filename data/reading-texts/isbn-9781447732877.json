@@ -1,41 +1,49 @@
 {
   "id": "isbn-9781447732877",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca textos bilingües de memorias y relatos con fondo helvético y tono íntimo como Donata y Luciano, Remembranzas Helvéticas, Textos Bilingües, Memorias y Relatos de Leopoldo Mayordomo. No encaja con quien no quiere historias de amor centradas en el recuerdo y prefiere tramas de otro tipo.",
+      "texto": "Donata y Luciano, Remembranzas Helvéticas, Textos Bilingües, Memorias y Relatos, de Leopoldo Mayordomo, encaja con lectores que buscan memorias y relatos con textos bilingües y 165 páginas en castellano. No encaja con quien espera una novela de romance al uso.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, con 165 páginas en edición de Lulu.com. Esa extensión en tapa blanda se lleva cómoda en bolsa y permite subrayar los textos bilingües sin preocuparse por el lomo.",
+      "texto": "Donata y Luciano, Remembranzas Helvéticas, Textos Bilingües, Memorias y Relatos está en Tapa blanda según formatos_disponibles, con 165 páginas manejables para lectura por capítulos. La edición de Lulu.com en tapa blanda permite conservar los textos bilingües y consultar las memorias con marca páginas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet por reunir relatos cortos de base romántica, pero Donata y Luciano, Remembranzas Helvéticas, Textos Bilingües, Memorias y Relatos de Leopoldo Mayordomo trabaja desde remembranzas helvéticas y formato bilingüe. Frente a 9 de noviembre (Bestseller), de Colleen Hoover, que plantea amor entre escritor y musa, este se mantiene en memorias y relatos.",
+      "texto": "Frente a 1 de 700. Mi historia, de Rocío Ortega López, Donata y Luciano, Remembranzas Helvéticas, Textos Bilingües, Memorias y Relatos comparte el marco de Biografías y memorias y las 165 páginas en tapa blanda, pero se distingue por los textos bilingües y el enfoque helvético. Respecto a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, ambos son relatos de vida, con distinta autoría de Leopoldo Mayordomo y distinto origen editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788409929177",
-        "isbn-9788408328100"
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e98fb1ffa2bbfd32",
+  "fuente_hash": "9e416fccad93c018",
   "origen": "meta-web"
 }

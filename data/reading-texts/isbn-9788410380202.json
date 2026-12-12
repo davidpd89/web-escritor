@@ -4,10 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes quieren comprender el funcionamiento de objetos, máquinas y tecnologías mediante explicaciones visuales. Cómo funcionan las cosas: De las palancas al láser, de los molinos de viento al wifi: una guía visual sobre el funcionamiento de todo lo que nos rodea. (Ciencia y naturaleza) se orienta a la consulta científica y técnica, no a una lectura de ficción.",
+      "texto": "Cómo funcionan las cosas: De las palancas al láser, de los molinos de viento al wifi: una guía visual sobre el funcionamiento de todo lo que nos rodea. (Ciencia y naturaleza), de David Macaulay, encaja con quien busca una guía visual de ciencia y naturaleza. No encaja con quien no quiera un libro de consulta con 408 páginas centrado en mecanismos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 408 páginas resisten el uso como libro de consulta en casa. Es el único formato disponible en esta edición de Folioscopio, pensado para abrirlo en mesa y ver ilustraciones a doble página.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
@@ -19,20 +32,13 @@
         "numero_paginas",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 408 páginas de esta guía visual en un volumen físico publicado por Folioscopio. Permite consultar las explicaciones sobre mecanismos y tecnologías directamente en papel, además de conservar el libro para consultas posteriores.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "508ab27cf9a2d40c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

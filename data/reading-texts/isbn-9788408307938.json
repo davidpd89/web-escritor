@@ -4,39 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El código Da Vinci. Edición especial con cantos decorados (Colección Especial) se dirige a lectores adultos interesados en el misterio y en las novelas que incorporan elementos históricos. Sus 624 páginas y su edición de tapa dura encajan menos con quienes buscan una lectura breve o un ensayo histórico.",
+      "texto": "Encaja con lectores de misterio que disfrutan de novelas extensas con elementos históricos. Sus 624 páginas responden a quienes buscan una lectura prolongada, más que a quienes prefieren relatos breves de intriga o textos exclusivamente dedicados a la divulgación histórica.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de El código Da Vinci. Edición especial con cantos decorados (Colección Especial) se distingue por los cantos decorados anunciados en el título. Publicada por Booket el 19 de noviembre de 2025, reúne 624 páginas en castellano y utiliza una encuadernación de tapa dura.",
+      "texto": "Esta edición especial de Booket incorpora cantos decorados y una cubierta de tapa dura. Publicada en noviembre de 2025, presenta la novela en castellano a lo largo de 624 páginas, con un acabado ornamental en los bordes del volumen.",
       "evidencias": [
         "titulo",
         "editorial",
+        "formato_edicion",
         "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la presentación disponible para esta edición de El código Da Vinci. Edición especial con cantos decorados (Colección Especial). Sus 624 páginas forman un volumen físico con cantos decorados, una característica relevante para quienes desean conservar una edición diferenciada o regalar el libro.",
+      "texto": "La tapa dura permite conservar las 624 páginas en una encuadernación rígida que protege el volumen durante las relecturas. Los cantos decorados aportan un componente estético para regalo o colección, aunque la extensión del ejemplar puede dificultar su transporte cotidiano.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El último secreto: Edición limitada a precio especial (Colección Especial) comparte autoría con esta novela y también se presenta en una edición especial. Por su parte, 25 días hasta Navidad comparte el género del thriller, pero introduce el adviento como elemento diferenciador de su planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408331483",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce7205c7194eaed6",
+  "fuente_hash": "5a3d8c768e02c07e",
   "origen": "chatgpt-web"
 }

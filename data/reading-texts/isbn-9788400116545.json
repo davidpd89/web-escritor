@@ -1,26 +1,39 @@
 {
   "id": "isbn-9788400116545",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en la ciencia, las biografías ilustradas y el origen de los descubrimientos científicos. Su carácter introductorio responde a una curiosidad general más que a la búsqueda de conocimientos especializados en investigación biomédica.",
+      "texto": "Está dirigido a lectores infantiles interesados en la ciencia, los descubrimientos médicos y la vida de los investigadores. Combina ilustraciones con episodios biográficos y explicaciones sobre el trabajo científico, por lo que responde a intereses distintos de los de quienes buscan aventuras de ficción.",
       "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 57 páginas ilustradas, una extensión que permite repartir la lectura en sesiones breves. La encuadernación rígida facilita su conservación como libro de consulta infantil o de lectura compartida.",
+      "texto": "La edición en tapa dura contiene 57 páginas con textos e ilustraciones sobre la trayectoria del científico. Su encuadernación rígida protege las páginas durante las lecturas compartidas en familia y las consultas escolares.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Isaac Newton y las leyes del universo (Science: Informational Text) el interés por la figura del investigador y sus descubrimientos. Mientras ese título aborda las leyes del universo, Severo Ochoa: El secreto de la vida centra su atención en los procesos fundamentales de los seres vivos y la investigación médica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9798765960646"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5997a13e437adb59",
+  "fuente_hash": "ba0348ac03c2669d",
   "origen": "chatgpt-web"
 }

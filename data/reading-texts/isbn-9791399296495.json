@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Telenovela: Historias para el corazón se orienta a lectores interesados en publicaciones de arte y diseño y en el universo de las telenovelas al que alude su título. No se presenta como una novela romántica convencional dentro de su clasificación editorial.",
+      "texto": "Encaja con quien busca en castellano un libro de arte y diseño sobre telenovela, con Historias para el corazón como eje, firmado por Reyes Collado. No encaja con quien espera una novela romántica extensa o un estudio académico de televisión ajeno al enfoque de arte y diseño.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Telenovela: Historias para el corazón se publica en tapa blanda y tiene 208 páginas. La edición de 100 Acres ofrece un volumen físico en castellano, manejable para consultar y guardar junto a otras publicaciones de arte y diseño.",
+      "texto": "Está en tapa blanda y en Kindle, con 208 páginas en la edición de 100 Acres. La tapa blanda sirve para hojear y regalar; el Kindle permite llevarlo entero en el móvil y consultar en cualquier momento.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), ambos se encuadran en arte y diseño desde la experiencia personal, pero Telenovela: Historias para el corazón se centra en la telenovela. Frente a 100 fotografías que remueven la conciencia, comparte el interés por la imagen y la memoria visual, aunque aquel recorre fotografías históricas y este recorre historias para el corazón.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08a3588f0e535792",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bcbeabf674c92a95",
+  "origen": "meta-web"
 }

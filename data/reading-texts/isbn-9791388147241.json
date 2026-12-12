@@ -4,33 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el misterio y las aventuras dentro de la narrativa de Juan Gómez-Jurado. Por su clasificación temática, encaja menos con quienes buscan una novela centrada en el romance o una lectura infantil.",
+      "texto": "Encaja con lectores que buscan una novela de misterio con elementos de aventura y prefieren dedicar varias sesiones a una misma historia. Sus 400 páginas responden menos a las preferencias de quienes buscan relatos breves o lecturas centradas en las relaciones sentimentales.",
       "evidencias": [
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Espía de Dios se identifica como una tirada limitada vinculada a Black Friday. Penguin Bolsillo la publica en castellano, con 400 páginas y encuadernación de tapa blanda, bajo el ISBN 9791388147241.",
+      "texto": "Esta edición limitada de Penguin Bolsillo se distingue por su pertenencia a la campaña Black Friday y su presentación en formato de bolsillo. Reúne 400 páginas en castellano con cubiertas flexibles, una presentación pensada para facilitar el transporte del volumen.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda y pertenece a la colección de bolsillo de Penguin Bolsillo. Sus 400 páginas se presentan en un volumen físico pensado para transportar y leer sin depender de un dispositivo electrónico.",
+      "texto": "El formato de bolsillo en tapa blanda permite transportar las 400 páginas de la novela con mayor comodidad que una presentación de cubiertas rígidas. Es una opción de lectura física que se adapta a desplazamientos y a sesiones repartidas a lo largo de varios días.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría e interés por el misterio con Amanda Black - Escape Book: El secreto de la mansión Black: Un libro lleno de enigmas y acertijos (Juan Gómez-Jurado y Bárbara Montes). La diferencia reside en la experiencia de lectura: esta novela combina misterio y aventuras, mientras que el otro título propone la resolución activa de enigmas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410269064",
+        "isbn-9788419048172"
       ]
     }
   ],

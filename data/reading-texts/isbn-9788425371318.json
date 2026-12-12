@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con los pies en el cielo (Crecimiento personal) se dirige a lectores adultos interesados en el crecimiento personal y la autoayuda. Por su clasificación editorial, encaja menos con quien busca una novela de ficción o un manual especializado en una disciplina técnica.",
+      "texto": "Se dirige a lectores adultos interesados en el autoconocimiento a través de experiencias personales. Savina Paül aborda las dudas, las relaciones y los cambios de rumbo desde su experiencia profesional y privada. Su planteamiento autobiográfico se distingue de los manuales técnicos de aviación y de los tratados teóricos de psicología.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Grijalbo se presenta en tapa blanda y reúne 192 páginas en castellano. Este formato permite consultar y retomar el contenido en papel, con una extensión delimitada para organizar la lectura por sesiones.",
+      "texto": "La edición en tapa blanda reúne 192 páginas de experiencias personales y reflexiones sobre la identidad. Su extensión permite alternar la lectura continuada con sesiones breves dedicadas a distintos momentos de la trayectoria personal y profesional de la autora.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y contexto profesional con No vueles sin saber esto: Una piloto y un ingeniero aeronáutico te cuentan todos los secretos del mundo de la aviación (Ilustrado). Mientras aquel título se centra en explicar la aviación, este aborda las experiencias personales de Savina Paül y la construcción de su identidad más allá de su profesión.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387936143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "136c27002fa3ea27",
+  "fuente_hash": "1b8abeac94329b5c",
   "origen": "chatgpt-web"
 }

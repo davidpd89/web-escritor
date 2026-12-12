@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secretos, mentiras y Shakespeare (Novela) se dirige a lectores adultos de narrativa contemporánea. Es una obra de Patricia Lorente publicada por Roca Editorial, con 448 páginas en castellano; su clasificación no la sitúa entre los libros infantiles ni entre los manuales de estudio.",
+      "texto": "Encaja con lectores habituales de narrativa contemporánea que buscan una novela de extensión amplia. Sus 448 páginas corresponden a una lectura más prolongada que la de una novela breve o una colección de relatos cortos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "titulo",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Secretos, mentiras y Shakespeare (Novela) se presenta en tapa blanda, con 448 páginas. Esta edición de Roca Editorial permite leer la obra en papel y conservarla en una estantería sin la encuadernación rígida de una tapa dura.",
+      "texto": "La edición en tapa blanda reúne las 448 páginas de la novela en un volumen físico con cubierta flexible. Este formato permite utilizar marcadores y retomar la lectura en distintas sesiones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte su presentación como novela con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo. Frente a esta obra, Patricia Lorente incorpora en el título referencias a los secretos, las mentiras y Shakespeare.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388058615"
       ]
     }
   ],

@@ -4,32 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Biblia del Oso (Libros históricos I | Libros históricos II | Libros proféticos y sapienciales | Nuevo testamento): Según la traducción de Casiodoro ... en Basilea en el año 1569 (Hispánica) se dirige a lectores interesados en textos bíblicos y tradición religiosa. Su contenido y sus 3592 páginas se alejan de una novela convencional o de una introducción breve a la espiritualidad.",
+      "texto": "Está dirigida a lectores interesados en los textos bíblicos y en la traducción histórica de Casiodoro de Reina. Por sus 3592 páginas y su amplitud temática, responde menos a quien busca una introducción religiosa breve o una selección reducida de pasajes.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Alfaguara, publicada el 11 de noviembre de 2021, presenta en castellano la traducción atribuida a Casiodoro de Reina y vinculada en el título a Basilea y al año 1569. Sus 3592 páginas abarcan los libros históricos, los proféticos y sapienciales y el Nuevo testamento, según la división indicada en el título.",
+      "texto": "La edición de Alfaguara recupera la traducción de Casiodoro de Reina vinculada a Basilea y al año 1569. Publicada en 2021, reúne 3592 páginas que abarcan textos históricos, proféticos y sapienciales, además del Nuevo testamento.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "fecha_publicacion",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición se ofrece en tapa blanda y reúne 3592 páginas, una extensión considerable para un solo conjunto editorial. Por su volumen, resulta más apropiada para consultar y leer en un lugar fijo que para transportarla diariamente, aunque la cubierta flexible permite manejarla sin la rigidez de una tapa dura.",
+      "texto": "La presentación en tapa blanda comprende un conjunto de 3592 páginas. Su considerable extensión favorece la lectura por secciones y la consulta doméstica frente al transporte habitual de toda la obra.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte temática religiosa con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley y 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana). Frente al estudio doctrinal y la reflexión sobre la Iglesia de esos títulos, esta edición ofrece los propios textos bíblicos en la traducción de Casiodoro de Reina.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604",
+        "isbn-9788413686349"
       ]
     }
   ],

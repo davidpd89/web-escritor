@@ -1,55 +1,52 @@
 {
   "id": "isbn-9788466393669",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores infantiles y juveniles que siguen las aventuras fantásticas de Harry Potter y aceptan novelas extensas. Con 672 páginas, exige mayor dedicación que una lectura infantil corta y encaja menos con quienes prefieren relatos realistas o independientes de una colección.",
+      "texto": "Encaja con lectores juveniles aficionados a las aventuras fantásticas y a las historias desarrolladas a lo largo de una saga. Sus 672 páginas requieren una dedicación distinta de la que supone una novela breve e independiente.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo publica esta versión en castellano con portada ilustrada por Jonny Duddle y marcapáginas de regalo. El título la identifica como el n.º 4 de Harry Potter y esta presentación, fechada el 16 de julio de 2026, contiene 672 páginas en tapa blanda.",
+      "texto": "Penguin Bolsillo publica esta edición con una ilustración de Jonny Duddle en la cubierta y un marcapáginas incluido como regalo. El volumen contiene 672 páginas en castellano y apareció el 16 de julio de 2026.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "idioma",
-        "fecha_publicacion",
+        "titulo",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 672 páginas en un volumen de bolsillo, con una encuadernación flexible para una novela de esta extensión. Incluye el marcapáginas anunciado para esta edición, útil para señalar el punto de lectura entre sesiones.",
+      "texto": "La presentación en tapa blanda y formato de bolsillo favorece el transporte de la novela durante desplazamientos. Aunque tiene unas dimensiones propias de una edición de bolsillo, sus 672 páginas constituyen un volumen de considerable extensión.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el misterio del príncipe (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 6) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo comparte autora, colección visual y complemento con esta entrega. El título identifica aquel volumen como el n.º 6, frente al n.º 4 de Harry Potter y el cáliz de fuego.",
+      "texto": "Harry Potter y el prisionero de Azkaban (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 3) (edición con marcapáginas de regalo): Edición con marcapáginas de regalo comparte autora, ilustrador de cubierta y complemento de lectura con este volumen. El título de la novela comparada la identifica como el n.º 3, mientras que el de este libro lo identifica como el n.º 4.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788418796746",
-        "isbn-9788466393638",
-        "isbn-9788419868848"
+        "isbn-9788466393652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1000b4f81226369a",
+  "fuente_hash": "3ba53e7329a45fb9",
   "origen": "chatgpt-web"
 }

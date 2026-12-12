@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños a partir de 3 años interesados en los superhéroes y las aventuras en equipo. Sus 10 páginas están más orientadas a las primeras experiencias lectoras que a quienes buscan enfrentamientos extensos.",
+      "texto": "Encaja con lectores desde los 3 años que siguen a Spidey y su superequipo y quieren una historia corta de acción contra Rhino. No encaja con quien busca capítulos largos o tramas sin superhéroes.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede leerse en compañía y aprovechar el conflicto para plantear preguntas durante la historia. Los pequeños pueden imaginar cómo colaborarán los protagonistas para impedir que Rhino lleve a cabo su plan.",
+      "texto": "Es un libro de cartón de 10 páginas pensado para llevar y leer donde y cuando quieras. El cuento plantea si el superequipo logra detener el plan de Rhino, con formato resistente para manos pequeñas.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura y las páginas de cartón aportan resistencia al manejo frecuente del cuento. Con 10 páginas, el volumen está pensado para lecturas breves que pueden realizarse también fuera de casa.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "formato_edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura como libro de cartón, Spidey y su superequipo. Mi libro para llevar de Marvel aguanta el uso repetido y el transporte en mochila. Es el único formato disponible en esta edición de Libros Disney.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Spidey y su superequipo. Aventura pirata. Pequecuentos comparte protagonistas y autoría con este cuento de Marvel. La diferencia está en el conflicto: la aventura pirata da paso aquí a una misión para frustrar los planes de Rhino.",
+      "texto": "Con Spider-Man. Cuentos de 3 minutos para ir a dormir comparte protagonista y autor Marvel en formato breve. Frente a Los Vengadores. Libroaventuras: Incluye un cuento, figuritas y un tapete mantiene el universo Marvel y el cuento corto, cambiando de equipo",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410362406"
+        "isbn-9788415343806",
+        "isbn-9788410362512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "024ffcd793cde3b4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fuego de Bandung (Hispánica), de Jordi Soler, se dirige a lectores adultos interesados en narrativa relacionada con la historia y el poder político, con presencia del humor. Sus 402 páginas requieren una lectura más prolongada que una obra breve; no corresponde a quien busca exclusivamente una guía histórica o un manual académico.",
+      "texto": "Se dirige a lectores interesados en la narrativa contemporánea vinculada con la historia, el poder y la política. Encaja menos con quienes buscan una lectura centrada exclusivamente en el entretenimiento humorístico o una introducción académica a la historia.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El fuego de Bandung (Hispánica) se publica en tapa blanda, con 402 páginas en castellano. La edición de Alfaguara permite leerlo en papel y guardarlo como volumen físico; su extensión aconseja tener en cuenta el tamaño de la lectura al llevarlo fuera de casa.",
+      "texto": "Las 402 páginas de esta edición en tapa blanda permiten alternar la lectura doméstica con los desplazamientos sin cargar con una cubierta rígida. El ejemplar físico también facilita señalar pasajes relacionados con sus temas históricos y políticos para consultarlos después.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las armas de la ilusión / The Weapons of Illusion permite continuar la lectura de obras firmadas por Jordi Soler. Por su temática política, este libro también admite una comparación con Corrupcionario: Diccionario en viñetas de corrupción española (Random Cómics), aunque este último aborda la corrupción mediante un diccionario gráfico en lugar de la narrativa contemporánea.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073873109",
+        "isbn-9788417247003"
       ]
     }
   ],

@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la protesta social, la participación política y las formas pacíficas de oposición. ¡Indignaos!: El mayor alegato a favor de la insurrección pacífica que sigue inspirando a los movimientos sociales (Referentes) es un texto argumentativo breve, no una historia novelada ni un estudio histórico extenso.",
+      "texto": "Se dirige a lectores interesados en la participación ciudadana, la protesta pacífica y los movimientos sociales. Su naturaleza reivindicativa encaja menos con quienes buscan una exposición política neutral o una narración de ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Stéphane Hessel aborda la indignación política como punto de partida para la movilización social y la insurrección pacífica. El libro adopta la forma de un alegato, con una extensión de 64 páginas que concentra su atención en la defensa de esa respuesta colectiva frente a una exposición histórica amplia.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El texto defiende la insurrección pacífica como forma de respuesta ciudadana y aborda su relación con la movilización social. Stéphane Hessel adopta un planteamiento reivindicativo propio del ensayo político, articulado en una publicación de 64 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Editorial Planeta reúne las 64 páginas en un volumen físico que permite subrayar y consultar pasajes concretos. La edición Kindle ofrece el mismo título para leerlo en un dispositivo compatible o en el móvil, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "La tapa blanda reúne 64 páginas en castellano y permite subrayar argumentos o prestar el ejemplar para una lectura compartida. La versión Kindle facilita consultar el texto desde dispositivos compatibles y ajustar el tamaño de letra durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "América Latina y las luchas sociales comparte con el ensayo de Stéphane Hessel el interés por la movilización colectiva, aunque delimita su materia a un ámbito geográfico concreto. Algoritmos de resistencia introduce una perspectiva centrada en los algoritmos, frente a la defensa de la protesta pacífica que caracteriza el texto de Hessel.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788483813218",
+        "isbn-9781921438172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a67a3c27613b4dce",
+  "fuente_hash": "f6a5c10b43246da0",
   "origen": "chatgpt-web"
 }

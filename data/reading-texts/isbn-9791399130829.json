@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de narrativa contemporánea interesados en la memoria familiar, las desapariciones y la historia de Taiwán. Su construcción mediante historias entrelazadas se aparta de las novelas de misterio centradas exclusivamente en resolver una investigación.",
+      "texto": "Se ajusta a lectores de narrativa literaria interesados en la memoria familiar y en la historia de Taiwán. La desaparición del padre funciona como punto de partida de una estructura fragmentaria, alejada de una investigación criminal centrada únicamente en resolver un misterio.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La bicicleta robada propone una lectura en la que la investigación personal se cruza con la memoria histórica y cultural. Las bicicletas antiguas, la artesanía relacionada con las mariposas y los episodios de la Segunda Guerra Mundial amplían el conflicto familiar mediante historias intercaladas. Su estructura exige seguir conexiones entre personajes y acontecimientos de distintas épocas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,22 +20,25 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La bicicleta robada combina una investigación personal con episodios históricos y relatos de distintos personajes. La búsqueda de una bicicleta vinculada a la desaparición del padre sirve para conectar recuerdos familiares, objetos antiguos y acontecimientos de Taiwán, incluidos episodios de la Segunda Guerra Mundial.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 448 páginas y permite abordar la novela mediante sesiones de lectura repartidas en varios días. El soporte físico facilita recuperar episodios anteriores y señalar las conexiones entre las distintas historias que componen su estructura fragmentaria.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Más Al Este contiene 448 páginas en castellano y se presenta en tapa blanda. El formato impreso permite marcar episodios históricos y recuperar las conexiones entre las distintas historias que componen la novela.",
+      "modulo": "lecturas_afines",
+      "texto": "La bicicleta robada puede compararse con A orillas del destino: Cuando no se olvida el camino (Vidas pasadas), de Isabel Casco, por su interés en la relación entre pasado y presente. Ming-Yi Wu concreta esa relación mediante una desaparición familiar, la búsqueda de una bicicleta y la reconstrucción de la memoria histórica de Taiwán.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409930098"
       ]
     }
   ],

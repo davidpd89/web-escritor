@@ -4,44 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novelas de intriga política interesados en la corrupción institucional y los dilemas éticos del periodismo. Se distancia del misterio centrado exclusivamente en resolver un delito, ya que examina también las consecuencias familiares y sociales del abuso de poder.",
+      "texto": "Para lectores de misterio y thriller que siguen tramas de poder y política en los años noventa. No encaja con quien busque una historia ajena al periodismo, porque el protagonista es un joven periodista que ve la corrupción llegar a su familia.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una intriga política de personajes entrelazados, ambientada durante el régimen fujimorista de los años noventa. La tensión surge del conflicto entre la integridad profesional de los periodistas y las presiones de un entorno dominado por intereses políticos y personales.",
+      "texto": "Propone una lectura de misterio y thriller de 448 páginas ambientada en los años noventa bajo el régimen fujimorista. Sigue a un joven periodista al que la corrupción alcanza en su propia familia, con televisiones, escondites y comicios como fondo.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 448 páginas y permite seguir la trama en papel, con la posibilidad de consultar pasajes anteriores. Kindle evita transportar un volumen de esa extensión y facilita ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
+      "texto": "En tapa blanda de Alfaguara, sus 448 páginas permiten una lectura seguida con marca y notas al margen. En Kindle se lleva entero en el móvil y facilita buscar nombres de campañas y personajes entre capítulos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El persa (Novela (Best Seller)) el interés por las intrigas vinculadas al poder político. David McCloskey sitúa su conflicto en la confrontación encubierta entre Irán e Israel, mientras que Raúl Tola aborda la corrupción interna de un régimen y sus efectos sobre el periodismo.",
+      "texto": "Con Cinco Esquinas (Contemporánea | Narrativa), de Mario Vargas Llosa, comparte la trama de poder, chantaje y deterioro institucional vista desde el periodismo. Frente a El corresponsal (Autores Españoles e Iberoamericanos), de David Jiménez, que también mira al oficio, El peso del aire (Hispánica), de Raúl Tola, ancla la historia en la familia del protagonista y en una década concreta de los noventa bajo el fujimorismo.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387928612"
+        "isbn-9788466343121",
+        "isbn-9788408250869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "5dbd7f7dac1ff113",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

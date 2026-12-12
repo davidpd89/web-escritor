@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tentacle Pulp Vol. 1 encaja con lectores que alternan fantasía y ciencia ficción y prefieren relatos a una novela de argumento único. Su autoría colectiva también lo distingue de las obras construidas alrededor de una sola voz narrativa.",
+      "texto": "Encaja con quienes disfrutan de los relatos de terror y ciencia ficción escritos por distintos autores. Su estructura colectiva responde a una preferencia diferente de la de quienes buscan una novela extensa desarrollada por una única voz narrativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tentacle Pulp Vol. 1 reúne relatos vinculados a la fantasía y la ciencia ficción, con una propuesta de lectura basada en distintas aportaciones de autor. La variedad de firmas permite aproximarse a ambos géneros dentro de un mismo volumen, sin depender de una única autoría.",
+      "texto": "Propone una lectura de narrativa breve que combina terror, fantasía y ciencia ficción. La participación de numerosos autores permite abordar el volumen como una colección de relatos, en lugar de seguir una única novela.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la presentación disponible de Tentacle Pulp Vol. 1, con 340 páginas publicadas por Suseya Ediciones. Permite llevar el volumen en papel y consultar sus relatos sin necesidad de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda reúne los relatos en un volumen de 340 páginas. El soporte físico permite alternar la lectura de las distintas piezas y señalar aquellas a las que se quiera regresar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lóbrego 2 - Horror: Antología de Horror comparte con este volumen el carácter colectivo de su autoría. La diferencia está en el enfoque literario: aquella antología se centra en el horror, mientras que este libro reúne relatos de fantasía y ciencia ficción.",
+      "texto": "Comparte el terror y la autoría colectiva con Lóbrego 2 - Horror: Antología de Horror, además de contar con Jorge R. del Río entre sus participantes. La diferencia temática reside en la incorporación de la ciencia ficción y la fantasía frente al enfoque explícitamente centrado en el horror de la otra antología.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399139150"
@@ -45,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52af2f08cda0371c",
+  "fuente_hash": "b5135c1e3ad3dc88",
   "origen": "chatgpt-web"
 }

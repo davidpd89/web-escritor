@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Revista salvaje 31 se dirige a lectores adultos interesados en publicaciones periódicas relacionadas con la ciencia. Su clasificación como divulgación científica y su presentación como revista la distinguen de una novela, un libro de ficción o un manual profesional especializado.",
+      "texto": "Revista salvaje 31 encaja con lectores interesados en la ciencia y en publicaciones de autoría colectiva. Su condición de revista de 120 páginas responde a un hábito de lectura diferente del de quienes buscan una novela extensa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Revista salvaje 31 se ofrece en tapa blanda y contiene 120 páginas en castellano. Esta edición permite consultar sus contenidos en papel y guardar el ejemplar como parte de una colección de publicaciones periódicas.",
+      "texto": "La edición en tapa blanda de 120 páginas permite conservar Revista salvaje 31 como ejemplar físico de una publicación periódica. También facilita la consulta en papel y su incorporación a una colección de números de la revista.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Revista salvaje 31 comparte con Corintios XIII - num.199 (julio-septiembre 2026) el formato de publicación periódica y la autoría colectiva. La diferencia es temática: Revista salvaje 31 se sitúa en el ámbito científico, mientras que el número de Corintios XIII - num.199 (julio-septiembre 2026) aborda cuestiones relacionadas con la teología de la caridad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788484407874"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f14fd030cee116a",
+  "fuente_hash": "14268d8c83ecd736",
   "origen": "chatgpt-web"
 }

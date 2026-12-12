@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas interesadas en el mundo de la cocina y el cacao a través del formato de cómic testimonial. No encajará con quien busque un recetario técnico tradicional paso a paso o una novela extensa de ficción. Con 112 páginas, combina relato biográfico e ilustración gastronómica.",
+      "texto": "Cuadra para quien busca una lectura corta sobre chocolate en clave visual con el título Los secretos del chocolate. Tiene 112 páginas en tapa dura y figura como cómic y novela gráfica y cocina, por lo que no encaja si buscas una novela larga solo de texto o un recetario sin ilustraciones.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición está disponible únicamente en tapa dura. Su encuadernación rígida de 112 páginas protege las ilustraciones frente al uso continuo y resiste mejor en una biblioteca o como regalo físico.",
+      "texto": "En formatos_disponibles figura Tapa dura para Los secretos del chocolate. Son 112 páginas en tapa dura de 【entity-Norma Editorial¦canonical_name=Norma Editorial】, un formato resistente para pasar páginas con ilustraciones, regalar y conservar en la estantería de cocina.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el trasfondo culinario y biográfico con Bocuse: Convirtió la cocina en un arte, su nombre en una leyenda y su vida en una novela (Ensayo), de Gautier Battistella. Sin embargo, Los secretos del chocolate desarrolla su relato en 112 páginas mediante cómic e ilustración, mientras que la obra de Gautier Battistella aborda la trayectoria de su protagonista en prosa textual.",
+      "texto": "Compáralo con 101 platos de pescado y marisco (SABORES) y con 20 minutos ¡y listo!, de Jeni Wright y 【entity-Jamie Oliver¦canonical_name=Jamie Oliver】 respectivamente, frente a Los secretos del chocolate de Los secretos del chocolate. Los tres tratan cocina, pero los afines son recetarios en formato SABORES y cocina rápida, mientras que este título se presenta como cómic y novela gráfica.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "categorias",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408325000"
+        "isbn-9788425342295",
+        "isbn-9788425374074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "185e57ecefd9aa12",
-  "origen": "gemini-api:gemini-flash-latest"
+  "fuente_hash": "d5417f497a53245c",
+  "origen": "meta-web"
 }

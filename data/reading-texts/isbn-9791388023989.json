@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791388023989",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "100 fotografías que remueven la conciencia se dirige a lectores adultos interesados en fotografía, historia contemporánea y cultura visual. Reúne imágenes relacionadas con acontecimientos políticos y sociales, por lo que se diferencia de los libros dedicados exclusivamente a técnicas fotográficas o al aprendizaje práctico de la cámara.",
+      "texto": "Encaja con lectores interesados en el fotoperiodismo, la historia contemporánea y la influencia social de las imágenes. Se aleja de los manuales de técnica fotográfica, pues su interés reside en el significado histórico de las instantáneas y en cuestiones como la censura y la manipulación visual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "100 fotografías que remueven la conciencia examina el papel de las imágenes en la construcción de la memoria histórica y la opinión pública. El recorrido incluye fotografías manipuladas, documentos visuales vinculados a la política y obras de reporteros, fotógrafos y cineastas, además de imágenes realizadas por autores anónimos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la capacidad de la fotografía para influir en la opinión pública y documentar acontecimientos históricos. También aborda los límites de su fiabilidad mediante ejemplos de censura, falsificación y escenificación, e incorpora trabajos de Robert Capa y Henri Cartier-Bresson junto a imágenes de autores anónimos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 272 páginas en una edición física que permite conservar y consultar sus fotografías en papel. Es el formato disponible de esta obra de Blume (naturart), concebida alrededor de una selección de imágenes históricas y sus contextos.",
+      "texto": "La tapa dura protege las 272 páginas de este volumen dedicado a la fotografía histórica. Es una encuadernación adecuada para conservar una colección de imágenes, consultarla repetidamente y detenerse en las fotografías sin necesidad de seguir una lectura continua.",
       "evidencias": [
-        "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS), de Varios autores, ofrece otra referencia del catálogo vinculada a la creación visual. 100 fotografías que remueven la conciencia, de Varios autores, centra su contenido en imágenes documentales e históricas y en su influencia política y social, frente a la referencia artística de Banksy.",
+      "texto": "Banksy: I want to be what you saw in me (MISCELANEAS) comparte con este volumen la autoría colectiva y el interés por la expresión visual. La diferencia está en el objeto de estudio: frente a un título centrado en Banksy, esta obra reúne fotografías históricas de distintos profesionales y aficionados.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789509509504"
@@ -50,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54c5eb2ef568f890",
+  "fuente_hash": "2473198abdb224f6",
   "origen": "chatgpt-web"
 }

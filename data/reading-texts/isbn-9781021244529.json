@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Destinado a lectores adultos que trabajan con documentación histórica, archivos y fondos relacionados con el Consejo de Indias. Su organización como catálogo de legajos lo hace más apropiado para localizar referencias documentales que para quien busca una narración continua de acontecimientos históricos.",
+      "texto": "Está dirigido a investigadores y lectores interesados en localizar documentación histórica organizada en legajos. Su naturaleza de catálogo responde a necesidades de consulta documental antes que a la búsqueda de una narración histórica continua.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Recoge un catálogo de legajos del Archivo general de Indias correspondientes a las secciones primera y segunda, patronato y contaduría general del Consejo de Indias. Su enfoque es archivístico: ordena la atención sobre conjuntos documentales y divisiones administrativas, en lugar de desarrollar una historia narrativa de sus contenidos.",
+      "texto": "El contenido se ocupa de la clasificación documental correspondiente al patronato y a la contaduría general del Consejo de Indias. Su planteamiento es archivístico y comprende las secciones primera y segunda del archivo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -21,18 +20,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada en castellano por Legare Street Press y con 222 páginas. Este formato permite mantener el catálogo como volumen físico de consulta para trabajar con las secciones documentales que identifica su título.",
+      "texto": "Las 222 páginas de esta edición en tapa blanda permiten disponer del catálogo como volumen físico de consulta. El formato facilita señalar entradas y mantener referencias localizadas durante el trabajo con documentación histórica.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "idioma",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la función de referencia histórica con Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual). La diferencia reside en el propósito de consulta: el catálogo organiza documentación archivística, mientras que la enciclopedia aborda la historia y la cultura de una civilización.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241837610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6877c6a558125fb",
+  "fuente_hash": "102e353884d79b61",
   "origen": "chatgpt-web"
 }

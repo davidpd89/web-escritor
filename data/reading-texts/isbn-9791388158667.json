@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9791388158667",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "El rastro en imágenes de Federico Garcia Antonio encaja con quien busca libros de Viajes y de Ocio y tiempo libre centrados en imágenes. No encaja con quien busca novela o ensayo continuado, porque la edición se encuadra en tiempo libre, viajes y consta de 100 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, El rastro en imágenes ofrece sus 100 páginas en un volumen ligero para llevar de viaje y pasar imágenes. Es el único formato recogido en formatos_disponibles, pensado para consulta directa sin lector electrónico.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y foco documental con Ceremonias de los santos I, de Federico Garcia Antonio, Antonio Rodríguez Valdés, que también aborda santos y ceremonias. Se diferencia de Diccionario yoruba- español, de Federico Garcia Antonio, Antonio Rodríguez Valdés, que es un diccionario lingüístico, mientras El rastro en imágenes se presenta como libro de Viajes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388158902",
+        "isbn-9791388158926"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1b29b65891763aca",
+  "origen": "meta-web"
+}

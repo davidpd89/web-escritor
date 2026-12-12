@@ -1,47 +1,49 @@
 {
   "id": "isbn-9791388516078",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la reflexión personal y en obras que combinan escritura y expresión gráfica. Su estructura asociativa se distancia de los ensayos que desarrollan una argumentación sistemática o presentan conclusiones cerradas.",
+      "texto": "Encaja con lectores interesados en la expresión gráfica, las asociaciones simbólicas y la reflexión personal. Su planteamiento abierto se distancia de las obras que buscan contar una aventura mediante una sucesión convencional de acontecimientos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cristina Medrano Moreno explora las conexiones entre elementos aparentemente independientes y su capacidad para generar significados. Recurre a imágenes geométricas y asociaciones visuales para plantear cuestiones sobre la identidad, dejando parte de la interpretación en manos del lector.",
+      "modulo": "encaje_documentado",
+      "texto": "El tercer vértice propone una lectura interpretativa basada en la relación entre palabras y dibujos. Las imágenes geométricas y las conexiones entre elementos sirven para explorar significados que cada lector puede relacionar con su propia experiencia.",
       "evidencias": [
-        "autores",
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 64 páginas y permite alternar la lectura de los textos con la observación de los trazos. Su extensión facilita volver sobre las asociaciones gráficas y escritas durante distintas sesiones de lectura.",
+      "texto": "La edición en tapa blanda consta de 64 páginas y ofrece una lectura breve en soporte físico. El papel permite detenerse en la relación entre los elementos gráficos y textuales, volver sobre ellos y explorar distintas interpretaciones.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Filosofía, cámara y acción: Apuntes de Filosofía y cine comparte el interés por relacionar la reflexión con formas de expresión artística. Pablo Huerga Melcóm establece ese vínculo con el cine, mientras que Cristina Medrano Moreno recurre a textos, trazos y asociaciones abiertas a la interpretación.",
+      "texto": "Comparte con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo) el uso de recursos propios de la expresión gráfica. Frente a una historia de naufragio presentada por entregas, Cristina Medrano Moreno plantea una exploración simbólica que depende de la interpretación del lector.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412652758"
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce1c7ed886e4df7e",
+  "fuente_hash": "89ad661567b0f1e7",
   "origen": "chatgpt-web"
 }

@@ -3,6 +3,34 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda los debates sobre cultura digital a partir de hitos vitales y profesionales de la autora. Propone dos fenómenos para entender el presente: la lectura total y el Aleph digital, con recapitulación de su trayectoria en la industria editorial.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa blanda en formatos_disponibles. Con 120 páginas, es una lectura breve que se presta a llevar en bolso y anotar; el formato impreso conserva la referencia a Biblioteca de Ensayo / Serie mayor.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si 100 historias breves sobre diseño, de Cristóbal Páez, reúne casos breves de diseño, este título se centra en la industria del libro y la cultura digital. Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, que revisa episodios históricos de México, aquí el foco es el testimonio editorial y la lectura contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419555601",
+        "isbn-9786073848442"
+      ]
+    },
+    {
       "modulo": "para_quien",
       "texto": "El aleph digital: Del libro impreso a la lectura total: 165 (Biblioteca de Ensayo / Serie mayor) encaja con lectores interesados en la evolución del libro, la lectura y la industria editorial ante los cambios tecnológicos. También aborda la presencia de las mujeres en ese ámbito, por lo que se dirige a quienes buscan ensayo cultural y reflexión sobre la lectura, no una narración de ficción.",
       "evidencias": [
@@ -11,32 +39,13 @@
         "categorias",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El aleph digital: Del libro impreso a la lectura total: 165 (Biblioteca de Ensayo / Serie mayor) trata la transformación de la lectura y del sector editorial durante las últimas décadas. Examina la relación entre los avances tecnológicos, los nuevos hábitos culturales y la participación de las mujeres en la historia del libro, además de desarrollar las ideas de lectura total y Aleph digital.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 120 páginas de El aleph digital: Del libro impreso a la lectura total: 165 (Biblioteca de Ensayo / Serie mayor) en un volumen físico de extensión contenida. Es el formato disponible para quienes prefieren leer en papel, conservar el ejemplar o incorporarlo a una biblioteca de ensayo.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
     }
   ],
   "descartados": [
-    "lecturas_afines: repite otro bloque",
-    "faltan módulos: lecturas_afines"
+    "para_quien: habla de las fuentes en vez de informar: la fuente",
+    "faltan módulos: para_quien"
   ],
   "version": 3,
   "fuente_hash": "4988fd3fba442303",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

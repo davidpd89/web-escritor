@@ -4,33 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Mitford se dirige a lectores adultos interesados en las novelas históricas sobre familias, memoria y conflictos políticos. Carmen Posadas sitúa el relato alrededor de seis hermanas con trayectorias muy distintas, entre ellas una vinculada a Hitler y otra al comunismo. No responde a la búsqueda de una novela centrada exclusivamente en aventuras o romance.",
+      "texto": "Está dirigida a lectores de ficción histórica interesados en las relaciones familiares, las diferencias ideológicas y las trayectorias de mujeres vinculadas a acontecimientos políticos. Encaja menos con quienes buscan una novela romántica convencional o una reconstrucción histórica exclusivamente centrada en acontecimientos militares.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las Mitford combina novela histórica y memoria familiar a través de los recuerdos de Pamela Mitford. Las diferencias ideológicas entre las hermanas introducen una dimensión política en el relato de sus vidas. Carmen Posadas aborda la historia desde las relaciones familiares y las distintas posiciones de sus integrantes.",
+      "texto": "Las Mitford combina la recreación histórica con una perspectiva familiar articulada alrededor de los recuerdos de Pamela Mitford. Las posiciones políticas enfrentadas de las hermanas introducen una dimensión ideológica en una narración que aborda sus vidas desde la intimidad familiar.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta reúne las 536 páginas de Las Mitford en una edición física de Editorial Espasa, adecuada para conservar en la biblioteca o regalar. Kindle permite leer esa misma obra en un dispositivo electrónico sin transportar el volumen impreso. La elección depende de si se prefiere el objeto físico o la lectura digital.",
+      "texto": "La tapa dura con sobrecubierta ofrece una edición física de 536 páginas apropiada para conservar o regalar. La versión Kindle permite distribuir la lectura de esta novela extensa en sesiones breves y ajustar el tamaño de letra sin transportar el volumen impreso.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La hija de Cayetana (Novela) y La leyenda de la Peregrina (Novela) comparten con Las Mitford la autoría de Carmen Posadas y su condición de ficción narrativa. El elemento distintivo de Las Mitford es su retrato colectivo de unas hermanas cuyas relaciones familiares conviven con profundas diferencias políticas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467051896",
+        "isbn-9788467067132"
       ]
     }
   ],

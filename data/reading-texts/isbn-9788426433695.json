@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de poesía interesados en Rainer Maria Rilke y en la lectura bilingüe alemán-español. La presencia de poemas y cartas inéditos amplía su interés hacia quienes estudian la obra del autor; no responde a la búsqueda de una novela narrativa.",
+      "texto": "Se dirige a lectores de poesía interesados en la obra de Rainer Maria Rilke y en la comparación entre el alemán y el español. También responde al interés por su producción epistolar, aunque su contenido se aleja de quienes buscan una narración convencional en prosa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,22 +13,35 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Sonetos a Orfeo incorpora textos en alemán y español, además de poemas y cartas inéditos. Publicada por Lumen en tapa blanda, reúne 248 páginas y se distingue por esos materiales adicionales y su presentación bilingüe.",
+      "texto": "La edición de Lumen combina los textos en alemán y español e incorpora material poético y epistolar inédito. Publicada el 12 de marzo de 2026, reúne estos contenidos en un volumen de 248 páginas.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar las 248 páginas durante la lectura y la comparación entre los textos alemán y español. Es el formato disponible para esta edición de Lumen, que incluye también poemas y cartas inéditos.",
+      "texto": "La edición en tapa blanda contiene 248 páginas y presenta los textos en alemán y español. El soporte físico permite alternar la lectura entre ambas lenguas, señalar versos y volver a los poemas o las cartas durante sucesivas consultas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Cartas a un joven poeta (Ed. Centenario) (Ilustrados) y Cartas a un joven poeta (Serie Great Ideas). Estas obras se centran en la escritura epistolar de Rainer Maria Rilke, mientras la edición bilingüe reúne sonetos e incorpora poemas y cartas inéditos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387922498",
+        "isbn-9788430629190"
       ]
     }
   ],

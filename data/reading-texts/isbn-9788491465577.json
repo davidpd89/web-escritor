@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788491465577",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Es para quien sigue la cronología de 【entity-Snoopy¦canonical_name=Snoopy】 y Carlitos y quiere el tramo 1979-1980 en un tomo de 352 páginas. No es para quien busca una novela sin viñetas, porque 【entity-Planeta Cómic¦canonical_name=Planeta Cómic】 lo edita como cómic y novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa dura según formatos_disponibles, con 352 páginas que resisten mejor el paso de páginas y el préstamo. Ese cartoné conserva planas completas de Charles M. Schulz sin doblarse.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a 【entity-Snoopy¦canonical_name=Snoopy】 y Carlitos 1971-1972 nº 11/25 (Cómics Clásicos), de Charles M. Schulz, mantiene autoría y colección, cambiando solo el periodo 1979-1980. Respecto a Snoopy y Carlitos 1981-1982 nº 16/25 (Cómics Clásicos), de Charles M. Schulz, ofrece la misma fórmula de tiras diarias y dominicales con otro bienio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491465584"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "8c825e38432ca1c8",
+  "origen": "meta-web"
+}

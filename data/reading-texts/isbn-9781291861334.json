@@ -1,46 +1,43 @@
 {
   "id": "isbn-9781291861334",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una historieta en español de Eduardo Diaz Zalamea que recorre amores del primero al penúltimo. No encaja con quien espera narrativa sin imágenes o ensayo, porque la obra está catalogada en cómic y novela gráfica y tiene 218 páginas.",
+      "texto": "Para quien busca cómic y novela gráfica en castellano con enfoque autobiográfico y humor. Amores, del primero al penúltimo, de Eduardo Diaz Zalamea, consta de 218 páginas. No es para quien quiere manual o poesía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 218 páginas en castellano de Lulu.com. Al ser cómic y novela gráfica, ese papel sostiene mejor las viñetas de Amores, del primero al penúltimo de Eduardo Diaz Zalamea que una pantalla pequeña, y no hay edición Kindle ni audiolibro.",
+      "texto": "Está en Tapa blanda según formatos_disponibles, con 218 páginas. Ese volumen en tapa blanda facilita la lectura seguida y el préstamo. La edición es de Lulu.com en tapa blanda.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias",
-        "titulo",
-        "autores"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con #drcl midnight children, vol.7, de Sakamoto Shin'ichi, coincide en la etiqueta de cómic y novela gráfica, pero uno es una serie manga por volúmenes y otro lleva el nombre de Eduardo Diaz Zalamea como obra unitaria. Con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic), de George Orwell, Jean-Christophe Derrien, Rémi Torregrossa, comparte formato gráfico y difiere en que adapta una novela previa.",
+      "texto": "Disfuncional (Random Cómics), de 【entity-Galder Varas¦canonical_name=Galder Varas】 coincide con Amores, del primero al penúltimo en el territorio del cómic y el humor. Paranoidland (NOVELA GRAFICA HUMOR), de Ismael Alvarez, Anabel Colazo, Fran Fernández, Erica Fustero, 【entity-José Martínez¦canonical_name=José Martínez】, 【entity-Miguel Martínez¦canonical_name=Miguel Martínez】 comparte el formato de novela gráfica pero suma autoría coral.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "autores"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388495007",
-        "isbn-9788411615327"
+        "isbn-9788418040924",
+        "isbn-9788416400980"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c68c588680078c44",
+  "fuente_hash": "afdc1f6eaded4ba9",
   "origen": "meta-web"
 }

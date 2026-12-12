@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788426407573",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien sigue a Alia Trabucco Zerán en Ensayo y busca un libro de 232 páginas en castellano de Lumen. No encaja si espera ficción narrativa pura, porque la editorial lo incluye en ensayo y relatos.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta en Tapa blanda según formatos_disponibles, edición de Lumen en tapa blanda. Con 232 páginas resulta un volumen ligero para anotar y transportar, sin edición en tapa dura ni Kindle en los datos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Las otras (Ensayo), de Alia Trabucco Zerán, comparte autora y el encuadre en Ensayo de Las homicidas (Ensayo). Respecto a Limpia (Narrativa), de Alia Trabucco Zerán, mantiene a Alia Trabucco Zerán pero cambia de ensayo a narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788426433466",
+        "isbn-9788426424112"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "91bc044222949fc9",
+  "origen": "meta-web"
+}

@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi primer libro de Navidad: con texturas (Mis primeros libros) está dirigido a niños que comienzan a explorar libros mediante el tacto y las páginas ilustradas. Su temática navideña y religiosa lo diferencia de los cuentos infantiles de aventuras o de las lecturas destinadas a lectores autónomos de mayor edad.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como libro de exploración táctil: el niño puede pasar las páginas y tocar las texturas relacionadas con la Navidad. Sus 18 páginas permiten recorrerlo en sesiones breves, con un adulto que acompañe la observación y la manipulación del ejemplar.",
+      "texto": "Está orientado a niños pequeños que se acercan a la Navidad mediante la exploración táctil y la lectura acompañada. Sus 18 páginas y su propuesta sensorial responden a una etapa de iniciación, más que a las necesidades de lectores infantiles que buscan narraciones extensas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -21,18 +12,38 @@
       ]
     },
     {
+      "modulo": "como_se_utiliza",
+      "texto": "La actividad principal consiste en recorrer las páginas y explorar las texturas anunciadas en el título. Durante la lectura compartida, el adulto puede animar al niño a describir lo que toca y relacionar sus impresiones con la temática navideña del libro.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura permite utilizar físicamente las texturas que forman parte de Mi primer libro de Navidad: con texturas (Mis primeros libros). Sus 18 páginas concentran la experiencia en un volumen breve, pensado para manipularlo y compartirlo durante la lectura infantil.",
+      "texto": "La tapa dura ofrece una cubierta rígida para un libro infantil de 18 páginas concebido alrededor de las texturas. Su extensión permite organizar sesiones breves de exploración táctil y volver a manipular el volumen durante las celebraciones navideñas.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la aproximación infantil a la religión con A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento), de Papa Francisco. El libro de Equipo SAN PABLO se concentra en la Navidad mediante texturas, mientras que el otro título presenta enseñanzas religiosas dirigidas expresamente a los niños.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408204299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "907dd50c48246f57",
+  "fuente_hash": "1389e7f5e153391a",
   "origen": "chatgpt-web"
 }

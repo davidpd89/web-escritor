@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entender el cáncer se dirige a lectores adultos interesados en conocer esta enfermedad desde una perspectiva científica. La obra de Ricardo Puente López se sitúa en la divulgación y cuenta con 384 páginas; no responde a la búsqueda de una novela ni de un relato de ficción.",
+      "texto": "Está dirigido a lectores interesados en ampliar sus conocimientos científicos sobre el cáncer. Sus 384 páginas permiten dedicar varias sesiones a este asunto concreto, en lugar de optar por una introducción breve a cuestiones generales de ciencia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entender el cáncer está disponible en tapa blanda, con 384 páginas en castellano. Esta edición de Editorial Albanega permite consultar el contenido en papel y volver a los apartados de interés durante la lectura.",
+      "texto": "La edición en tapa blanda permite consultar y anotar sus 384 páginas en un soporte físico. Su extensión favorece una lectura repartida en varias sesiones, con la posibilidad de marcar pasajes y regresar a ellos durante consultas posteriores.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Entender el cáncer y 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara) comparten el interés por el conocimiento del organismo humano. Ricardo Puente López centra su obra en el cáncer, mientras que Jesús C. Guillén aborda el funcionamiento cerebral en relación con la vida cotidiana.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388038129"
       ]
     }
   ],

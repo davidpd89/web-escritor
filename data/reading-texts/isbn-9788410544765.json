@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788410544765",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I está orientado a lectores adultos interesados en la microbiología y la inmunología desde una perspectiva clínica. Su planteamiento mediante casos se distancia de las obras de divulgación científica general que no toman situaciones clínicas como punto de partida.",
+      "texto": "Está orientado a estudiantes de disciplinas sanitarias y profesionales interesados en relacionar los microorganismos con las respuestas del sistema inmunitario. El planteamiento mediante casos clínicos lo diferencia de los libros de divulgación sobre inmunología destinados al público general.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica de carácter formativo basada en situaciones clínicas. Su eje temático conecta la microbiología con los mecanismos de respuesta inmunitaria, desde una perspectiva aplicada que permite relacionar ambas disciplinas durante el estudio.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,29 +20,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta los casos clínicos en un volumen de 50 páginas, manejable para consultas breves y lectura de estudio. Su extensión permite transportar el ejemplar y revisar el material impreso sin utilizar una pantalla.",
+      "texto": "La edición en tapa blanda concentra el contenido formativo en 50 páginas. Su extensión permite utilizarla como material complementario durante sesiones de estudio de microbiología e inmunología, transportarla junto a otros manuales y realizar anotaciones sobre los casos clínicos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Efecto de los nuevos fármacos inmunomoduladores en la infección comparte autores y el interés por la respuesta inmunitaria, pero centra su título en los medicamentos y la infección. Vacunas. La ciencia de anticiparse a la infección también comparte autoría y temática inmunológica, aunque sitúa las vacunas en el centro frente al estudio de casos clínicos.",
+      "texto": "Casos clínicos de Microbiología e Inmunología. Del microorganismo a la respuesta inmunitaria. Parte II comparte temática y equipo de autores con este volumen, identificado en su título como Parte I. Bioestadística aplicada al laboratorio clínico, firmado por los mismos autores, desplaza el foco hacia la aplicación de métodos estadísticos en el laboratorio.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410544895",
-        "isbn-9788410544758"
+        "isbn-9788410544949",
+        "isbn-9788410544963"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b59ca2b0d38ffd33",
+  "fuente_hash": "2abfad69bf68e461",
   "origen": "chatgpt-web"
 }

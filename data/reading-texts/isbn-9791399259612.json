@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791399259612",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Naranjas a medias 1 y 2 encaja con lectores interesados en las biografías y las memorias. Se dirige a quienes buscan literatura de carácter biográfico antes que novelas de ficción.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda permite leer sus 266 páginas en papel sin la rigidez de una encuadernación en tapa dura. Es un formato adecuado para alternar la lectura en casa con los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las burbujas del agua al cocer II y Las burbujas del agua al cocer IV comparten autoría con Naranjas a medias 1 y 2. Los tres títulos pertenecen a la producción de Antonio González Cerezo, aunque presentan denominaciones y numeraciones distintas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399101089",
+        "isbn-9791399101010"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "fe361c7c43d08648",
+  "origen": "chatgpt-web"
+}

@@ -1,36 +1,36 @@
 {
   "id": "isbn-9781471647192",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Controversias en cirugia valvular, de Eladio Sánchez Domínguez, encaja con quien necesita una aproximación breve a la cirugía valvular desde la ciencia. No encaja con quien busca una guía general de salud o un relato para público sin base clínica.",
+      "texto": "Encaja con quien estudia o trabaja en cirugía cardiaca y quiere un repaso centrado en válvula. Controversias en cirugia valvular, de Eladio Sánchez Domínguez, reúne 56 páginas editadas por Lulu.com y no sirve a quien busca narrativa o divulgación general.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Controversias en cirugia valvular, de Eladio Sánchez Domínguez, está en Tapa blanda en la edición de Lulu.com y consta de 56 páginas en castellano. Con esa extensión se consulta en una tarde y se lleva en bata o mochila sin añadir peso.",
+      "texto": "Solo consta en Tapa blanda dentro de formatos_disponibles, con 56 páginas que se subrayan y transportan bien. Al ser edición de Lulu.com en tapa blanda, Eladio Sánchez Domínguez queda disponible para consulta rápida en papel.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "idioma",
+        "formato_edicion",
+        "autores",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Afectación cerebral en cirugía cardiaca, de Eladio Sánchez Domínguez, comparte autor y ámbito quirúrgico cardíaco, pero aborda el daño cerebral y no la válvula. Controversias en cirugia coronaria, de Eladio Sánchez Domínguez, mantiene el formato de controversia del mismo autor y cambia el foco de la válvula a la arteria coronaria.",
+      "texto": "Frente a Afectación cerebral en cirugía cardiaca, del mismo Eladio Sánchez Domínguez, este libro cambia el foco del cerebro a la válvula. Respecto a Controversias en cirugia coronaria, mantiene el planteamiento de controversias pero aplicado a cirugía valvular y no coronaria.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9781471084546",
@@ -40,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "da74753df35d5691",
+  "fuente_hash": "5632942e5da6eafe",
   "origen": "meta-web"
 }

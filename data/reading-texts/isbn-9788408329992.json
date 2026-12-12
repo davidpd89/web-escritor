@@ -1,44 +1,39 @@
 {
   "id": "isbn-9788408329992",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) se dirige a lectores infantiles que buscan aventuras con componentes de misterio. La ambientación nevada que anuncia el título y su pertenencia a los libros de Geronimo Stilton la distinguen de las lecturas realistas para adultos. Tiene 128 páginas.",
+      "texto": "Está orientado a lectores infantiles que disfrutan investigando sucesos extraños en escenarios misteriosos. Las huellas inexplicables y los sonidos dentro de un castillo convierten las vacaciones familiares en una investigación, menos adecuada para quien busca una historia cotidiana sin elementos inquietantes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) se ofrece en tapa blanda y Kindle, con 128 páginas en la edición impresa. La tapa blanda permite prestar o intercambiar el ejemplar físico, mientras que Kindle facilita llevar la lectura en un dispositivo electrónico. La edición de Destino Infantil & Juvenil está publicada en castellano.",
+      "texto": "Con 128 páginas, la edición en tapa blanda resulta manejable para llevar durante las vacaciones o guardar en una mochila. Kindle permite seguir la investigación desde un dispositivo electrónico sin añadir otro volumen al equipaje.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sorpresa en la nieve: 108 (Geronimo Stilton) puede compararse con La magia del hielo en el Reino de la Fantasía (Geronimo Stilton), también de Geronimo Stilton. Ambos títulos remiten al frío y comparten autoría, pero el segundo sitúa expresamente su historia en el Reino de la Fantasía. Sorpresa en la nieve se presenta dentro de las aventuras infantiles con misterio.",
+      "texto": "El gran libro del Reino de la Fantasía comparte autor y protagonista con esta aventura de Geronimo Stilton, pero desarrolla su conflicto en un entorno fantástico con personajes mágicos. En esta ocasión, el interés narrativo reside en investigar unas señales desconcertantes dentro de un castillo durante las vacaciones familiares.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408321231"
+        "isbn-9788408132004"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfab8cc0434769e8",
+  "fuente_hash": "a5ecf71f7e6773be",
   "origen": "chatgpt-web"
 }

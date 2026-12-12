@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "David y el hombre que no existe se dirige a lectores adultos que buscan narrativa contemporánea de extensión breve. Con 88 páginas, se distingue de las novelas extensas y de los libros de ensayo o divulgación por su clasificación narrativa.",
+      "texto": "David y el hombre que no existe se ajusta a lectores que buscan una obra de narrativa contemporánea de extensión reducida. Sus 88 páginas encajan menos con quienes prefieren lecturas largas que ocupen numerosas sesiones.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,11 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "David y el hombre que no existe está editado en tapa blanda y consta de 88 páginas. Su extensión permite leer la obra en pocas sesiones y la encuadernación flexible facilita llevar el ejemplar en papel.",
+      "texto": "La edición en tapa blanda contiene 88 páginas, una extensión que facilita llevar el ejemplar durante desplazamientos cotidianos. Su reducido volumen físico permite transportarlo y reservarlo para ratos de lectura fuera de casa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "David y el hombre que no existe y (In) esperado (Colección Titania NOVELA) pertenecen al ámbito de la narrativa contemporánea. Son propuestas de autores distintos: Braulio Calle firma una obra de 88 páginas, mientras que Asier Olaizola Bermejo presenta su título dentro de una colección de novela.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615"
       ]
     }
   ],

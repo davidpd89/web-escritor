@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos literarios interesados en la soledad, el enamoramiento y las expectativas sentimentales. Se aleja de las preferencias de quienes buscan una historia romántica centrada en la acción o en la consolidación de una pareja.",
+      "texto": "Encaja con lectores de clásicos breves interesados en la soledad, el enamoramiento idealizado y las expectativas sentimentales. Se aleja de los romances centrados en la aventura o la acción, ya que concede mayor espacio a las confidencias, la intimidad emocional y la melancolía.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,36 +12,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela corta de carácter intimista que explora la distancia entre los deseos amorosos y la realidad. Los paseos nocturnos y las conversaciones entre sus protagonistas sostienen un conflicto principalmente emocional, marcado por la melancolía.",
+      "texto": "Propone una lectura romántica e introspectiva ambientada en San Petersburgo. El conflicto nace de la distancia entre los deseos del protagonista y las circunstancias sentimentales de Nástenka, con especial atención a la soledad y a la interpretación de los gestos afectivos.",
       "evidencias": [
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Alianza Editorial incorpora ilustraciones de Nuria Riaza centradas en la experiencia emocional del protagonista. Se presenta en tapa dura, en castellano y con una extensión de 112 páginas.",
+      "texto": "La aportación distintiva de esta edición son las ilustraciones de Nuria Riaza, que acompañan el mundo emocional del protagonista. Alianza Editorial presenta la novela corta en castellano, con encuadernación en tapa dura y una extensión de 112 páginas.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "sinopsis_editorial",
-        "formato_edicion",
+        "editorial",
         "idioma",
+        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar la edición ilustrada como objeto de colección o regalo. El formato Kindle facilita la lectura de la novela en dispositivos electrónicos, con la posibilidad de ajustar el tamaño del texto.",
+      "texto": "La tapa dura reúne 112 páginas y permite disfrutar de la propuesta ilustrada por Nuria Riaza sobre papel, además de conservar el volumen como objeto de colección. Kindle facilita la lectura del relato en dispositivos electrónicos y durante desplazamientos, sin necesidad de transportar el ejemplar físico.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El doble, de Fiódor Dostoyevski, la ambientación en San Petersburgo y la presencia de un protagonista solitario. Mientras El doble aborda la inseguridad y la desconfianza de un funcionario, esta novela se concentra en la idealización amorosa y el deseo de correspondencia sentimental.",
+      "texto": "El doble, también de Fiódor Dostoyevski, comparte la ambientación en San Petersburgo y el interés por personajes solitarios. Mientras aquella novela explora la inseguridad y la desconfianza de un funcionario, esta centra su conflicto psicológico en la idealización amorosa y la necesidad de correspondencia afectiva.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -51,6 +55,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b3e5f66d8ed05a2",
+  "fuente_hash": "136241a3fb3d3670",
   "origen": "chatgpt-web"
 }

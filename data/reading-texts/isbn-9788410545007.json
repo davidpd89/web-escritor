@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788410545007",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos que estudian o trabajan con procesos autoinmunes y su interpretación en la práctica clínica. El tratamiento de mecanismos fisiopatológicos y autoanticuerpos presupone interés por conceptos médicos especializados, frente a una lectura introductoria sobre salud general.",
+      "texto": "Se dirige a profesionales sanitarios y estudiantes de ciencias de la salud interesados en la autoinmunidad y sus mecanismos. Su orientación clínica lo distancia de las lecturas divulgativas destinadas al público general.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una lectura de formación sanitaria centrada en los procesos autoinmunes y su relación con la práctica clínica. Combina el interés por los mecanismos fisiopatológicos con el estudio de los autoanticuerpos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,28 +20,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 54 páginas, por lo que presenta un volumen físico de extensión reducida sobre autoinmunidad. Puede utilizarse para consultar conceptos clínicos, marcar términos relacionados con autoanticuerpos y mantener notas de estudio en el propio ejemplar.",
+      "texto": "La edición en tapa blanda tiene 54 páginas, una extensión manejable para consultas durante el estudio. El soporte impreso permite subrayar conceptos y añadir anotaciones junto al texto.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Genética clínica del cáncer hereditario comparte el enfoque médico y parte de la autoría, pero se ocupa de la genética relacionada con el cáncer hereditario. Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica dirige la atención hacia los procesos autoinmunes y sus marcadores clínicos, con un objeto de estudio diferente.",
+      "texto": "Comparte orientación sanitaria y parte del equipo de autores con Genética clínica del cáncer hereditario y Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico. Frente al interés de estos títulos por la genética oncológica y el diagnóstico hematológico, este manual se concentra en los procesos autoinmunes.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410544956"
+        "isbn-9788410544956",
+        "isbn-9788410544925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d420e740646f6542",
+  "fuente_hash": "33959692ddd3bbd0",
   "origen": "chatgpt-web"
 }

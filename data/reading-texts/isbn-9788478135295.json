@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la exploración africana del siglo XIX, la historia colonial y la geografía histórica. Sus 782 páginas y su contenido documental lo alejan de quien busque una narración breve de aventuras o un relato de viajes contemporáneo.",
+      "texto": "Encaja con lectores de historia y viajes interesados en la Guinea española del siglo XIX. No encaja con quien busca una guía de viaje actual, porque África: Viajes y trabajos de la Asociación Euskara La Exploradora (Viajes y Costumbres) de Manuel Iradier y Bulfy es la obra de 1887 sobre dos expediciones al África ecuatorial.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra examina las expediciones de Manuel Iradier y Bulfy al África ecuatorial y la presencia española en el golfo de Guinea. Combina observaciones geográficas, meteorológicas y geológicas con registros etnográficos, lingüísticos y comerciales de las comunidades locales, además de abordar la delimitación territorial de la Guinea continental española.",
+      "texto": "Recoge las dos expediciones al África ecuatorial de 1875-1877 y 1884 impulsadas por la sociedad científica vasca La Exploradora. El volumen de Manuel Iradier y Bulfy combina notas meteorológicas y geológicas, mapas de las cuencas del Muni y el Utamboni, apuntes sobre lenguas y estructuras sociales locales y el marco diplomático que fijó la Guinea continental.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 782 páginas en un único volumen físico, pensado para consultar y leer una obra de considerable extensión. Es el formato disponible de esta edición de Miraguano Ediciones.",
+      "texto": "En tapa blanda, las 782 páginas de Miraguano Ediciones permiten manejar el corpus documental y consultar mapas y notas. Al ser un volumen extenso, la edición blanda facilita abrirlo para lectura de estudio.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A 55 millas por hora (Contraluz), de Guillermo Fesser, que propone un relato viajero contemporáneo, África: Viajes y trabajos de la Asociación Euskara La Exploradora (Viajes y Costumbres) de Manuel Iradier y Bulfy aporta un corpus histórico de 1887. Con Cementerios de España: Vida y lugares alrededor de la muerte (Guías Singulares), de Galo Martín Aparicio, comparte el interés documental, pero aquí centrado en expediciones y cartografía del golfo de Guinea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388337000",
+        "isbn-9788491586074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc485bee40372838",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,39 +1,49 @@
 {
   "id": "isbn-9791388077135",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la esclerosis múltiple y en el estudio de indicadores sanguíneos relacionados con la salud. El enfoque comparativo entre pacientes y población sana responde a una consulta clínica concreta, no a la búsqueda de consejos generales sobre alimentación o suplementación.",
+      "texto": "Su público comprende profesionales sanitarios y estudiantes interesados en la esclerosis múltiple y los parámetros biológicos asociados a su estudio. El enfoque clínico se aparta de los libros destinados al público general sobre alimentación y consumo de vitaminas.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 48 páginas se presentan en tapa blanda, con una extensión manejable para la consulta en papel. Este soporte permite revisar el asunto de los niveles séricos de vitamina D y conservar el volumen como referencia física junto a otros trabajos sobre esclerosis múltiple.",
+      "modulo": "encaje_documentado",
+      "texto": "Ofrece una lectura científica centrada en las concentraciones de vitamina D en el suero sanguíneo. El planteamiento reúne a personas con esclerosis múltiple y población sana alrededor de un mismo parámetro de estudio.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Las 48 páginas de la edición en tapa blanda permiten incorporar esta publicación a una colección de materiales de formación clínica sin ocupar demasiado espacio. El papel facilita las anotaciones relacionadas con la vitamina D y los grupos de población estudiados.",
+      "evidencias": [
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se relaciona con Positividad de anticuerpos antifosfolípido en pacientes que ingresan en la Unidad de ictus de un hospital de tercer nivel., del mismo equipo de autores. Los dos títulos estudian cuestiones clínicas vinculadas a poblaciones de pacientes, aunque uno compara niveles séricos de vitamina D entre grupos y el otro se ocupa de anticuerpos antifosfolípido en ingresos por ictus.",
+      "texto": "Estudio de los valores normales del diámetro y la dinámica de la vena cava inferior mediante ecografía en personas mayores de 18 años. comparte equipo de autores y el interés por la medición de parámetros clínicos. La diferencia está en el objeto de estudio: las características de una vena mediante ecografía frente a las concentraciones séricas de vitamina D en relación con la esclerosis múltiple.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388077128"
+        "isbn-9791388077104"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "174f1011b6576b9b",
+  "fuente_hash": "6ff7aa1a362d6206",
   "origen": "chatgpt-web"
 }

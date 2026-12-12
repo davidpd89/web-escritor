@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de José Piñero se orienta a lectores adultos interesados en el autoconocimiento y en utilizar preguntas para revisar aspectos de su vida. Por su enfoque de desarrollo personal, resulta menos afín a quien busca una obra de psicología clínica o un manual técnico de economía.",
+      "texto": "Encaja con lectores interesados en utilizar las preguntas para replantearse decisiones y orientar cambios personales. Su enfoque reúne desarrollo personal, psicología y economía, por lo que responde a intereses más amplios que los de quien busca exclusivamente formación financiera.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Harpercollins Espanol consta de 308 páginas en castellano y se ofrece en tapa blanda. El soporte impreso permite volver sobre las preguntas que articulan el planteamiento del libro y consultar sus contenidos sin utilizar una pantalla.",
+      "texto": "La edición en tapa blanda reúne 308 páginas y permite escribir anotaciones junto a los pasajes que susciten una reflexión personal. En Kindle, el lector puede guardar fragmentos, realizar búsquedas dentro del texto y continuar la lectura desde distintos dispositivos compatibles.",
       "evidencias": [
-        "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "AQ: Agilidad mental, una nueva inteligencia para un mundo en constante cambio, de Liz Tran, comparte con la obra de José Piñero el interés por la transformación personal. La diferencia está en el enfoque: la agilidad mental ante los cambios frente al uso de las preguntas como instrumento de cambio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410121508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd2f4d8261a85052",
+  "fuente_hash": "862f7023e9260c7e",
   "origen": "chatgpt-web"
 }

@@ -4,22 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Diario de Rowley: Historias Supergeniales de Miedo 2 / Rowley Jeffersons Awesome Friendly Spooky Stories 2 (Diario de Rowley / Rowley Jefferson's Journal) está orientado al público infantil que disfruta de las historias de miedo con humor. La combinación de terror y relatos puede resultar menos adecuada para niños que prefieren historias sin elementos inquietantes.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan de las historias de miedo combinadas con humor. Su estructura de relatos encaja menos con quienes prefieren seguir una única historia de principio a fin o evitan las lecturas de terror.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Molino en tapa blanda tiene 224 páginas en castellano y permite leer las historias de miedo de Jeff Kinney en papel. Este formato facilita llevar el libro en una mochila y conservarlo junto a otros títulos del autor.",
+      "texto": "La edición en tapa blanda reúne 224 páginas en castellano. La distribución en relatos permite alternar sesiones breves de lectura con otras más largas, mientras que la encuadernación flexible facilita llevar el libro de un sitio a otro.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Diario de Greg 21 - Montando un pollo, aunque este último sitúa su conflicto en el entorno escolar. Una ensalada inquietante: Los relatos de terror del conejito Jasper (JUVENIL), de Aaron Reynolds, ofrece una afinidad temática más directa por su combinación de relatos de miedo y literatura para lectores jóvenes.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427255951",
+        "isbn-9788491459699"
       ]
     }
   ],

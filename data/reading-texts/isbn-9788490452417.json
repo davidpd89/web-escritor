@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en las relaciones entre literatura, arte y traducción dentro del contexto cultural italiano. Su planteamiento ensayístico se aparta de la narrativa de ficción y de los libros centrados exclusivamente en técnicas artísticas.",
+      "texto": "Se dirige a lectores interesados en las manifestaciones culturales de Italia y en la relación entre creación artística, literatura y traducción. Por su naturaleza ensayística, responde a intereses distintos de los de quien busca ficción italiana o una guía turística del país.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,42 +12,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Comares publica Tendencias Culturales En Italia. Entre Literatura, Arte Y Traducción en tapa blanda y en castellano. Esta edición tiene 104 páginas y fecha de publicación del 2015-07-16, datos que permiten identificarla frente a otras presentaciones bibliográficas de la obra.",
+      "texto": "Editorial Comares publicó esta edición en castellano en 2015, con una extensión de 104 páginas y encuadernación en tapa blanda. Su brevedad permite abordar el estudio de las tendencias culturales italianas sin recurrir a un tratado de gran extensión.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "edicion",
-        "numero_paginas",
         "fecha_publicacion",
-        "idioma"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda, con 104 páginas, una extensión que facilita su transporte y la consulta de apartados durante el estudio. El soporte impreso permite tomar notas y señalar pasajes relacionados con literatura, arte y traducción.",
+      "texto": "La edición en tapa blanda tiene 104 páginas, una extensión manejable para llevar el libro a clase o consultarlo durante otras lecturas. El soporte impreso permite subrayar conceptos y añadir anotaciones junto a los pasajes dedicados a cuestiones culturales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Algo Barroco comparte con Tendencias Culturales En Italia. Entre Literatura, Arte Y Traducción el interés por cuestiones culturales y artísticas, aunque el primero delimita su asunto al barroco y el segundo reúne literatura, arte y traducción. Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) ofrece otra comparación desde el ensayo, con una orientación filosófica indicada en su título.",
+      "texto": "Comparte el interés por la creación artística con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos). Mientras este último se centra en la reflexión musical y creativa, el ensayo de Giovanni Caprara y otros amplía su campo a la cultura italiana, incorporando la literatura y la traducción.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399263213",
-        "isbn-9791370331146"
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bcb367d1fd7aeb2b",
+  "fuente_hash": "f87b4f558289e6a9",
   "origen": "chatgpt-web"
 }

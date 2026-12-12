@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de fantasía que buscan también romance y aventuras en una misma obra. El mar de los Ocultos: Edición limitada a precio especial (Colección Especial) combina esos géneros y cuenta con 640 páginas, por lo que se aleja de las lecturas breves o exclusivamente realistas.",
+      "texto": "Encaja con lectores juveniles que buscan historias donde la fantasía comparte protagonismo con las relaciones románticas y las aventuras. Sus 640 páginas requieren mayor dedicación que una novela breve y su combinación de géneros se aleja del romance estrictamente realista.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, en formato de bolsillo. Sus 640 páginas en castellano y su encuadernación en tapa blanda identifican las características físicas de esta presentación.",
+      "texto": "Pertenece a una colección especial de ediciones limitadas publicada por Booket en formato de bolsillo. El volumen contiene 640 páginas en castellano y se presenta con encuadernación en tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
@@ -25,31 +25,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de bolsillo es la presentación disponible para sus 640 páginas. Permite transportar la novela en un volumen flexible, aunque su extensión supone un libro considerable dentro de ese formato. La edición física corresponde al sello Booket.",
+      "texto": "La edición en tapa blanda combina las dimensiones habituales del libro de bolsillo con una extensión de 640 páginas. Su encuadernación facilita el transporte durante una lectura prolongada, aunque el número de páginas supone un volumen considerable.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tierra de los Dorados (Literatura fantástica) comparte autoría con El mar de los Ocultos: ambas obras son de Hermanas Greemwood. Alas de escarcha y oro: El canto del cisne presenta una protagonista que oculta sus dones, mientras que esta edición se identifica por su combinación de fantasía, romance y aventuras. Son títulos distintos, con autorías diferentes.",
+      "texto": "La tierra de los Dorados (Literatura fantástica) comparte la autoría de Hermanas Greemwood y el componente fantástico. Frente a esa coincidencia de género y autoría, esta obra reúne también elementos románticos y de aventuras dentro de una edición de bolsillo.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788408319634",
-        "isbn-9791387949938"
+        "isbn-9788408319634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8265ec433dcfd7fe",
+  "fuente_hash": "70594f31b4336591",
   "origen": "chatgpt-web"
 }

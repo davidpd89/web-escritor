@@ -1,0 +1,49 @@
+{
+  "id": "isbn-9781471017964",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "El pez en la chistera, de Tomàs Camacho, encaja con lectores de poesía y ensayo que buscan un libro en castellano de 178 páginas. No encaja con quien busca narrativa infantil o juvenil, porque la editorial lo incluye en poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "El pez en la chistera, de Tomàs Camacho, figura en formatos_disponibles como tapa blanda, en edición de Lulu.com en castellano. Consta de 178 páginas en formato tapa-blanda, con fecha de publicación 2022-10-20. Ese volumen se lleva en mochila y se guarda en estantería sin requerir funda rígida.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuando se quiere de veras... 2da Ed, de Edmundo Llamas, comparte publicación en castellano con autor distinto y tema centrado en texto breve. Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, mantiene la poesía como eje y cambia de autor, con edición también en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "idioma",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "2a1dfc9ed828b3f5",
+  "origen": "meta-web"
+}

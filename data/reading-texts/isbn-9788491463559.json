@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ¡Qué fuerte! (Biblioteca Planeta) de Jordi Sierra i Fabra, Carlos Romeu Muller en cómic y novela gráfica dentro de narrativa juvenil. Quien espere una novela extensa solo con texto sin viñetas no encaja con estas 176 páginas en tapa blanda.",
+      "texto": "Encaja con quien sigue a Jordi Sierra i Fabra y Carlos Romeu Muller en cómic y novela gráfica juvenil; menos con quien busca novela larga sin viñetas. ¡Qué fuerte! (Biblioteca Planeta) cuenta con 176 páginas y se lee como cómic, no como narrativa extensa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Qué fuerte! (Biblioteca Planeta) está en Tapa blanda con 176 páginas, manejable para mochila y estantería y resistente al uso compartido. Al ser el único, concentra la lectura completa sin alternativas de Kindle o audiolibro.",
+      "texto": "Solo está en Tapa blanda dentro de formatos_disponibles, con 176 páginas manejables para llevar a clase o guardar en mochila. La edición de 【entity-Planeta Cómic¦canonical_name=Planeta Cómic】 en tapa blanda facilita la lectura visual sin depender de pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con El asesinato del profesor de matemáticas (LECTURAS TOP - Juvenil), de Jordi Sierra i Fabra, pero aquel es relato de misterio en texto y este es cómic y novela gráfica de Planeta Cómic. Frente a La escritora invisible, de Jordi Sierra i Fabra, centrada en una becaria en radio, ¡Qué fuerte! (Biblioteca Planeta) mantiene a Jordi Sierra i Fabra, Carlos Romeu Muller y el soporte gráfico.",
+      "texto": "Comparte autor con El asesinato de la profesora de lengua (LECTURAS TOP - Juvenil) y con El asesinato del profesor de matemáticas (LECTURAS TOP - Juvenil), ambos de Jordi Sierra i Fabra en el catálogo. ¡Qué fuerte! (Biblioteca Planeta) se distingue al estar firmada junto a Carlos Romeu Muller y presentarse como cómic, mientras los otros dos son lecturas juveniles en prosa.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788414362846",
-        "isbn-9791399213232"
+        "isbn-9788414362839",
+        "isbn-9788414362846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11f21151fff97e79",
+  "fuente_hash": "09969ff039d0e35c",
   "origen": "meta-web"
 }

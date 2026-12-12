@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788411403085",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lector que sigue a Hiroto Wada y busca cómic y novela gráfica de aventuras y ciencia ficción en castellano; Stitch y el samurai nº 02/03: 2 (Disney Manga) continúa una serie con 176 páginas en tapa blanda. No encaja con quien quiere solo texto sin viñetas o una historia autoconclusiva sin relación con Disney Manga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda dentro de formatos_disponibles, con 176 páginas que en manga facilitan la lectura de derecha a izquierda y el repaso de escenas. Para esta edición de Planeta Cómic, ese formato aguanta el paso entre tomos y el préstamo entre hermanos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El título lo identifica como el n.º 02/03 y enlaza directo con Stitch y el samurai nº 01/03: 1 (Disney Manga), de Hiroto Wada, misma autoría y serie, con avance de trama respecto al inicio. Frente a Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), de Mike Maihack, comparte ciencia ficción y formato de cómic infantil, con universos y personajes distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411129688",
+        "isbn-9788427222823"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f63fbd6a530c0a19",
+  "origen": "meta-web"
+}
