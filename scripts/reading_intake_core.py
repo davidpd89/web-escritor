@@ -134,10 +134,20 @@ def _drop_concatenated(name: str) -> str:
     return name
 
 
+# Autor corporativo con enumeración propia: «Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad» es una
+# entidad, no «Área de Gobierno de Urbanismo» + «Medio Ambiente y Movilidad». Entidad + «de» + lista que acaba en «y X».
+_ENTITY_ENUMERATION = re.compile(
+    r"^(?:área|area|ministerio|consejería|consejeria|departamento|secretaría|secretaria|dirección general|"
+    r"concejalía|concejalia|delegación|delegacion|vicerrectorado|facultad)\s+de\s+[^,]+(?:,\s+[^,]+)*\s+y\s+[^,]+$",
+    re.IGNORECASE)
+
+
 def _split_pair(name: str, pattern: str) -> list[str]:
     # «Itziar Miranda y Jorge Miranda» son dos personas; «Santiago Ramón y Cajal» u
     # «Ortega y Gasset» (un apellido tras la conjunción) son un solo nombre.
     parts = re.split(pattern, name)
+    if pattern.startswith(r"\s*,") and _ENTITY_ENUMERATION.match(name):
+        return [name]
     if len(parts) > 1 and all(len(part.split()) >= 2 for part in parts):
         return parts
     # «Lucía Ruiz Lafita, Delirium»: nombre completo y seudónimo de coautor. «García Márquez,
