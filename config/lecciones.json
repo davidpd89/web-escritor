@@ -2,6 +2,13 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "qa-titulo-semantico-frente-text-transform",
+      "clase": "contratos de interfaz",
+      "invariante": "Las comprobaciones del título semántico leen textContent: innerText incorpora text-transform y cambia con la presentación en mayúsculas aunque el texto del DOM sea el mismo.",
+      "control": ["qa/reading-catalogue-browser.mjs", "qa/recommendations-browser.mjs"],
+      "estado": "automatica"
+    },
+    {
       "id": "catalogo-foco-sin-titulo-de-resultados",
       "clase": "interfaz compartida",
       "invariante": "Restablecer filtros devuelve el foco a un elemento estable del resultado aunque se retire un encabezado visual del catálogo.",

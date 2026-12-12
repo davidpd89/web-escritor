@@ -100,7 +100,7 @@ for (const vp of viewports) {
 {
   const context = await contextFor({ width: 1440, height: 1000 });
   const { page } = await openChecked(context, '/recomendaciones/');
-  check(await page.locator('h1').innerText() === 'Catálogo', 'hub: catalogue heading');
+  check((await page.locator('h1').textContent()).trim() === 'Catálogo', 'hub: catalogue heading');
   check(await page.locator('[data-catalogue-filters]').isVisible(), 'hub: filters must be visible');
   check(await page.locator('[data-catalogue-book]').count() >= 1, 'hub: pilot book missing');
   // Coraline está en otra página estática: el catálogo completo llega con el primer uso.
