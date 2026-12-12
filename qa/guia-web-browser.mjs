@@ -26,7 +26,9 @@ const OBLIGATORIOS = {
   },
   catalogo: {
     exacto: false,
-    escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Precio y formato', 'Resultados', 'Otras formas de explorar'],
+    // «Precio y formato» ya no sale: su bloque (select hidden de precio_formato) dejó de verse con el panel plegable (#2134); la guía
+    // debe apuntar a la sección «Precio (€)» cuando se suba la versión de v1-shell.js (95 páginas).
+    escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Cambia de vista', 'Resultados', 'Otras formas de explorar'],
     movil: ['Busca lo que quieras', 'Filtros', 'Resultados', 'Otras formas de explorar'],
   },
   autores: {exacto: true, escritorio: ['Los autores', 'Busca un autor', 'Con libros o por salir', 'Ordena la lista', 'Resultados']},
@@ -34,7 +36,8 @@ const OBLIGATORIOS = {
   ficha: {exacto: false, escritorio: ['La ficha del libro']},
   generos: {exacto: true, escritorio: ['Libros por género', 'Elige un género', '¿Prefieres filtrar?']},
   genero: {exacto: false, escritorio: ['Este género']},
-  sellos: {exacto: true, escritorio: ['Las editoriales', 'Encuentra un sello', 'Elige uno']},
+  // En móvil el buscador de sellos va en el cajón «Filtrar» (#2134) y su paso se salta (pendiente: paso que señale el botón).
+  sellos: {exacto: true, escritorio: ['Las editoriales', 'Encuentra un sello', 'Elige uno'], movil: ['Las editoriales', 'Elige uno']},
   sello: {exacto: false, escritorio: ['Esta editorial', 'Sus libros']},
   atlas: {exacto: true, escritorio: ['El atlas literario', 'Busca un lugar', 'Los lugares']},
   // «Cerradas» solo sale si hay convocatorias cerradas a la vista.
