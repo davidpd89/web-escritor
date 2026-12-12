@@ -2,6 +2,13 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "catalogo-filas-precio-reflujo",
+      "clase": "interfaz compartida",
+      "invariante": "Las filas compartidas de formato y precio permiten ajustar sus elementos y sus importes al ancho disponible con texto y espaciado ampliados, sin desbordamientos ni pérdida de información.",
+      "control": ["qa/reading-catalogue-browser.mjs"],
+      "estado": "automatica"
+    },
+    {
       "id": "qa-titulo-semantico-frente-text-transform",
       "clase": "contratos de interfaz",
       "invariante": "Las comprobaciones del título semántico leen textContent: innerText incorpora text-transform y cambia con la presentación en mayúsculas aunque el texto del DOM sea el mismo.",
@@ -20,8 +27,9 @@
     {
       "id": "catalogo-cabecera-lectura-y-contraste",
       "clase": "interfaz compartida",
-      "invariante": "Las pestañas de catálogo siguen accesibles con texto al 200 % en los límites de ancho; los enlaces textuales usan colores con contraste y los contratos obtienen las páginas del paginador.",
+      "invariante": "Las pestañas y los selectores de orden del catálogo siguen accesibles dentro del ancho disponible con texto al 200 % y espaciado ampliado; los enlaces textuales usan colores con contraste y los contratos obtienen las páginas del paginador.",
       "control": [
+        "qa/reading-catalogue-browser.mjs",
         "qa/recommendations-browser.mjs",
         "qa/reading-upcoming-browser.mjs",
         "qa/reading-novedades-browser.mjs"
