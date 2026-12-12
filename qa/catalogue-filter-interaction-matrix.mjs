@@ -10,7 +10,10 @@ let catalogueSize = 0;
 let searchLatencyMs = 0;
 
 const normalized = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
-const dateOnly = value => /^\d{4}-\d{2}-\d{2}$/.test(value || '');
+const compact = value => normalized(value).replace(/[^\p{L}\p{N}]+/gu, '');
+// Buscador (#2121): cada palabra debe aparecer tal cual o, sin puntos, espacios, guiones ni apóstrofos («JK» ≈ «J.K.»).
+const matchesQuery = (text, query) => normalized(query).split(' ').every(term => normalized(text).includes(term) || (compact(term) && compact(text).includes(compact(term))));
+const dateOnly =value => /^\d{4}-\d{2}-\d{2}$/.test(value || '');
 
 try {
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block' });
@@ -187,7 +190,7 @@ try {
   await page.waitForFunction(() => !location.hash && document.querySelector('[data-filter="q"]').value === '');
   const searchTarget = model.find(card => card.search.trim())?.search.split(/\s+/)[0];
   assert.ok(searchTarget, 'falta texto para medir la búsqueda');
-  const searchExpected = model.filter(card => normalized(card.search).includes(normalized(searchTarget))).length;
+  const searchExpected = model.filter(card => matchesQuery(card.search, searchTarget)).length;
   const searchStarted = Date.now();
   await page.locator('[data-filter="q"]').fill(searchTarget);
   await page.waitForFunction(({ value, expected }) => document.querySelector('[data-filter="q"]').value === value
@@ -212,8 +215,7 @@ try {
   const accent = model.find(card => /[áéíóúüñ]/i.test(card.search));
   assert.ok(accent, 'se necesita contenido acentuado para comprobar la búsqueda sin diacríticos');
   const accentQuery = accent.search.match(/\S*[áéíóúüñ]\S*/i)?.[0] || accent.id;
-  const normalizedAccentQuery = normalized(accentQuery);
-  await runSingle('q', accentQuery.normalize('NFD').replace(/[\u0300-\u036f]/g, ''), card => normalized(card.search).includes(normalizedAccentQuery));
+  await runSingle('q', accentQuery.normalize('NFD').replace(/[\u0300-\u036f]/g, ''), card => matchesQuery(card.search, accentQuery));
   const withIsbn = model.find(card => /^97[89]\d{10}$/.test(card.isbn));
   assert.ok(withIsbn, 'se necesita un ISBN-13 para comprobar la búsqueda bibliográfica');
   const isbnQuery = `ISBN-13: ${withIsbn.isbn.slice(0, 3)}-${withIsbn.isbn.slice(3, 6)}-${withIsbn.isbn.slice(6, 12)}-${withIsbn.isbn.slice(12)}`;

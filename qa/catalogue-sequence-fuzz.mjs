@@ -20,7 +20,7 @@ async function check(page,label){
     const fromHash=[...hash.entries()].filter(([k])=>['grupo','genero','edad','formato'].includes(k)).map(([k,v])=>`${k}=${v}`).sort();
     const cards=[...root.querySelectorAll('.catalogue-card')].filter(c=>!c.hidden&&c.offsetParent!==null).length;
     const text=root.querySelector('[data-catalogue-count]').textContent;
-    const total=Number((text.match(/^([\d.]+)/)||[])[1]?.replace(/\./g,'')||0), pg=text.match(/página (\d+) de (\d+)/);
+    const total=Number((text.match(/^([\d.]+)/)||[])[1]?.replace(/\./g,'')||0), pg=(root.querySelector('[data-catalogue-pagination] .catalogue-pagination__position')?.textContent||'').match(/Página (\d+) de (\d+)/);
     return {boxes,fromHash,cards,total,page:pg?Number(pg[1]):1,pages:pg?Number(pg[2]):1,hashPage:Number(hash.get('pagina')||1),text};
   });
   const where=`${label} → ${JSON.stringify(st)}`;

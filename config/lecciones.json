@@ -360,6 +360,18 @@
         "scripts/check-heading-structure.py"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "qa-navegador-sigue-rediseno-catalogo",
+      "clase": "QA de navegador desfasada del diseño",
+      "invariante": "Un rediseño del catálogo (panel plegable, paginación con enlaces, buscador sin puntuación, casilla de descuento, pestañas de vista) actualiza en la misma PR el modelo de los tests de navegador y la guía por zonas; los tests leen el estado por el helper qa/lib/catalogue-panel.mjs, no por textos ni valores de controles ocultos.",
+      "control": [
+        "qa/lib/catalogue-panel.mjs",
+        "qa/catalogue-filter-parity.mjs",
+        "qa/catalogue-sequence-fuzz.mjs",
+        "qa/guia-web-browser.mjs"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
