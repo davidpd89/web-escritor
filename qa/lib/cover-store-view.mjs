@@ -4,6 +4,7 @@
 // del almacén en las portadas y su host en la CSP.
 import crypto from 'node:crypto';
 import fs from 'node:fs';
+import path from 'node:path';
 
 const SITE = 'https://davidportodiaz.com';
 const PREFIX = '/assets/reading-covers/';
@@ -54,21 +55,60 @@ export function expectedPublished(text, { html = false, store = loadCoverStore()
     const hosts = [...new Set([store.base, ...(store.extra || [])].map(url => { const u = new URL(url); return `${u.protocol}//${u.host}`; }))];
     out = out.replace(/(img-src[^;"]*?)(?=;|"|$)/g, directive => directive + hosts.filter(h => !directive.includes(h)).map(h => ` ${h}`).join(''));
   }
-  return out;
+  // apply_to_dist reads text with Python universal newlines and writes only changed files.
+  return out === text ? out : out.replace(/\r\n?/g, '\n');
 }
 
 // Mismos sufijos que reescribe el despliegue (scripts/reading_cover_store.py TEXT_SUFFIXES).
 const TEXT_SUFFIXES = new Set(['.html', '.json', '.js', '.mjs', '.xml', '.txt', '.css', '.webmanifest', '.rss']);
 let cachedStore = null;
 
+// ADR 0006: the deploy hashes the bytes AFTER cover rewriting, recursively for JS/CSS dependencies.
+// Mirror huella_assets.py; published-fingerprint-test compares both implementations.
+const FINGERPRINT_TEXT = new Set(['.html', '.htm', '.css', '.js', '.mjs', '.webmanifest']);
+const REF_SOURCE = String.raw`(?<![\p{L}\p{N}_./~:%-])([A-Za-z0-9_./~-]*[A-Za-z0-9_-]\.(?:css|js|mjs))\?v=([A-Za-z0-9_.-]+)(?![\p{L}\p{N}_.%$+{-])`;
+
+function fingerprintView(file, text, root, store) {
+  const hashes = new Map();
+  const active = new Set();
+  const rewrite = (source, content) => content.replace(new RegExp(REF_SOURCE, 'gu'), (whole, ref) => {
+    if (ref.startsWith('//')) return whole;
+    const target = ref.startsWith('/') ? path.resolve(root, '.' + ref) : path.resolve(path.dirname(source), ref);
+    const relative = path.relative(root, target);
+    if (relative === '..' || relative.startsWith('..' + path.sep) || path.isAbsolute(relative) || !fs.existsSync(target) || !fs.statSync(target).isFile()) return whole;
+    return `${ref}?v=${calculate(target)}`;
+  });
+  const calculate = target => {
+    if (hashes.has(target)) return hashes.get(target);
+    if (active.has(target)) throw new Error(`ciclo de referencias entre assets: ${path.relative(root, target)}`);
+    active.add(target);
+    const raw = fs.readFileSync(target);
+    let bytes = raw;
+    try {
+      const decoded = new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(raw);
+      bytes = Buffer.from(rewrite(target, expectedPublished(decoded, { store })), 'utf8');
+    } catch (error) {
+      if (!(error instanceof TypeError && error.code === 'ERR_ENCODING_INVALID_ENCODED_DATA')) throw error;
+    }
+    active.delete(target);
+    const hash = crypto.createHash('sha256').update(bytes).digest('hex').slice(0, 10);
+    hashes.set(target, hash);
+    return hash;
+  };
+  return rewrite(path.resolve(file), text);
+}
+
 // Lee un fichero del repo tal como lo publica el despliegue. Toda auditoría de producción lee con esto:
 // leer el fuente crudo hace que las portadas que ya están en el almacén parezcan rotas o distintas en producción.
 // encoding null devuelve un Buffer (comparaciones byte a byte); los binarios no se tocan.
-export function readPublished(path, { encoding = 'utf8', store } = {}) {
-  const raw = fs.readFileSync(path);
-  const dot = path.lastIndexOf('.');
-  const suffix = dot === -1 ? '' : path.slice(dot).toLowerCase();
+export function readPublished(file, { encoding = 'utf8', store, root = process.cwd() } = {}) {
+  const raw = fs.readFileSync(file);
+  const suffix = path.extname(file).toLowerCase();
   if (!TEXT_SUFFIXES.has(suffix)) return encoding ? raw.toString(encoding) : raw;
-  const view = expectedPublished(raw.toString('utf8'), { html: suffix === '.html', store: store || (cachedStore ||= loadCoverStore()) });
+  const currentStore = store || (cachedStore ||= loadCoverStore());
+  let view = expectedPublished(raw.toString('utf8'), { html: suffix === '.html', store: currentStore });
+  if (FINGERPRINT_TEXT.has(suffix) && process.env.HUELLA_ASSETS !== '0') {
+    view = fingerprintView(file, view, path.resolve(root), currentStore);
+  }
   return encoding ? view : Buffer.from(view, 'utf8');
 }
