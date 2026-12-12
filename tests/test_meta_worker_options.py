@@ -43,8 +43,13 @@ class WorkerOptions(unittest.TestCase):
 
     def test_custom_profile_is_used_for_launch_and_profile_cleanup(self):
         with mock.patch.dict(os.environ, {'META_EDGE_PROFILE': 'C:/Temp/test-worker-9229'}):
-            self.assertEqual(meta_web.perfil(9229), 'C:/Temp/test-worker-9229')
-            self.assertIn('--user-data-dir=C:/Temp/test-worker-9229', meta_web.edge_args(9229))
+            expected = os.path.abspath('C:/Temp/test-worker-9229')
+            self.assertEqual(meta_web.perfil(9229), expected)
+            self.assertIn('--user-data-dir=' + expected, meta_web.edge_args(9229))
+            if os.name == 'nt':
+                execute = mock.Mock(return_value=SimpleNamespace(stdout='123'))
+                self.assertEqual(meta_web.matar_perfil(9229, ejecutar=execute), ['123'])
+                self.assertIn('--user-data-dir=' + os.path.normcase(expected), execute.call_args.args[0][-1])
 
     def test_supervisor_restart_preserves_all_worker_options(self):
         with tempfile.TemporaryDirectory() as tmp:
