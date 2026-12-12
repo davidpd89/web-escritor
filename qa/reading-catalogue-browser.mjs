@@ -14,6 +14,8 @@ const fixturePath = `${OUT}/fixture.json`;
 execFileSync(process.env.PYTHON || 'python', ['tests/test-reading-catalogue.py', '--browser-fixture', fixturePath], { stdio: 'inherit' });
 const fixture = JSON.parse(await fs.readFile(fixturePath, 'utf8'));
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
+// En móvil el panel es un diálogo modal que deja el buscador inerte: el lector lo cierra con «Aplicar» antes de escribir.
+const closeFilters = async page => { const apply = page.locator('[data-catalogue-apply]:visible'); if (await apply.count()) await apply.first().click(); };
 const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 try {
@@ -120,8 +122,16 @@ try {
     assert.ok(badges > 0, 'no discount badges rendered');
     for (const checked of await page.locator('.catalogue-format__off.is-current').evaluateAll((els, s) => els.map(e => e.dataset.offerChecked || s), sweep)) assert.ok((Date.parse(madrid) - Date.parse(checked)) / 864e5 <= 3, `expired badge ${checked}`);
     await page.locator('[data-filter="estado"]').evaluate(el => { el.value = 'todos'; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); });
+    await openFilters(page);
+    await page.locator('[data-panel-section="precio"]').evaluate(d => { d.open = true; });
+    const discountBox = page.locator('[data-filter="descuento"]');
+    await discountBox.check();
+    await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent), best.filter(pct => pct >= 1).length);
+    assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('descuento'), '1');
+    await discountBox.uncheck();
+    // Los enlaces antiguos mantienen sus umbrales aunque el control visible sea una casilla.
     for (const threshold of [5, 10, 25, 50]) {
-      await page.locator('[data-filter="descuento"]').evaluate((el, v) => { el.value = v; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); }, String(threshold));
+      await page.evaluate(v => { const hash = new URLSearchParams(location.hash.slice(1)); hash.set('descuento', v); location.hash = hash.toString(); }, String(threshold));
       const expected = best.filter(pct => pct >= threshold).length;
       await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
       console.log(`descuento >= ${threshold} %: ${expected} libros`);
@@ -164,7 +174,7 @@ try {
     assert.equal(await page.locator('input[data-facet]:checked').count(), 0);
     await page.waitForFunction(n => document.querySelectorAll('[data-catalogue-book]:not([hidden])').length === Math.min(n,24), realCount);
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
-    await page.getByRole('button', { name: 'Buscar libros', exact: true }).focus();
+    await page.locator('[data-catalogue-filters] button[type="submit"]').focus();
     await page.keyboard.press('Enter');
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
@@ -296,6 +306,7 @@ try {
   const href = await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href');
   await page.locator('input[data-facet="genero"][value="romantasy"]').uncheck(); await page.locator('input[data-facet="genero"][value="fantasia"]').check();
   assert.equal(await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href'), href);
+  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('TITULO');
   await page.locator('[data-filter="q"]').press('Enter');
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 1);
@@ -322,14 +333,18 @@ try {
     await openFilters(page);
     await checkCatalogueDateInput(page);
   }
+  await page.locator('[data-panel-section="paginas"]').evaluate(d => { d.open = true; });
   await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
+  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('a');
   // Solo las etiquetas de filtros activos: con 0 resultados, las sugerencias «Quitar…» también son .catalogue-chip.
   assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 2);
   await page.getByRole('button', { name: 'Eliminar todos', exact: true }).click();
   assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 0);
   assert.equal(await page.locator('[data-filter="paginas"]').inputValue(), '');
+  await openFilters(page);
   await page.getByRole('button', { name: 'Restablecer' }).click();
+  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('zzzz');
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 0);
   assert(await page.locator('[data-catalogue-empty]').isVisible());

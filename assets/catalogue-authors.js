@@ -38,7 +38,7 @@
     libros: (a, b) => b.books - a.books || a.i - b.i,
   };
   const keys = ['q', 'tipo', 'grupo', 'estado', 'orden'];
-  const field = key => form.querySelector('[data-index-filter="' + key + '"]');
+  const field = key => document.querySelector('[data-index-filter="' + key + '"]');
   let order = 'nombre';
   let timer = 0;
 
@@ -64,6 +64,8 @@
     }
     if (status) status.textContent = shown === items.length ? items.length + ' ' + noun : 'Mostrando ' + shown + ' de ' + items.length + ' ' + noun;
     if (empty) empty.hidden = shown > 0;
+    const applyButton = document.querySelector('[data-catalogue-apply]');
+    if (applyButton) applyButton.textContent = 'Ver ' + shown + ' ' + noun;
     const params = new URLSearchParams();
     for (const key of keys) {
       const value = field(key)?.value || '';
@@ -87,7 +89,7 @@
 
   form.addEventListener('submit', event => { event.preventDefault(); apply(); });
   form.addEventListener('change', apply);
-  form.addEventListener('input', event => {
+  field('q')?.addEventListener('input', event => {
     if (event.target !== field('q')) return;
     clearTimeout(timer);
     timer = setTimeout(apply, 150);

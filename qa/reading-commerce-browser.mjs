@@ -25,16 +25,20 @@ try {
   const errors = []; page.on('pageerror', e => errors.push(e.message));
   const field = name => page.locator(`[data-filter="${name}"]`);
   const ids = () => page.locator('[data-catalogue-book]:not([hidden])').evaluateAll(nodes => nodes.map(n => n.dataset.bookId));
-  const open = async () => { await page.goto(`${base}/recomendaciones/?utm_source=prueba`); await field('descuento').waitFor({ state: 'attached' }); await page.waitForFunction(() => !document.querySelector('[data-filter="descuento"]').disabled); await page.locator('details[data-facet-group="formato"]').evaluate(d => { d.open = true; }); };
+  const open = async () => { await page.goto(`${base}/recomendaciones/?utm_source=prueba`); await field('descuento').waitFor({ state: 'attached' }); await page.waitForFunction(() => !document.querySelector('[data-filter="descuento"]').disabled); await page.locator('details[data-facet-group="formato"], details[data-panel-section]').evaluateAll(ds => ds.forEach(d => { d.open = true; })); };
   await open();
   await page.locator('input[data-facet="formato"][value="tapa-dura"]').check();
   assert.deepEqual(await ids(), ['contrato-uno'], 'Solo contrato-uno tiene una oferta en tapa dura');
   await page.locator('input[data-facet="formato"][value="tapa-dura"]').uncheck(); await page.locator('input[data-facet="formato"][value="ebook"]').check(); assert.deepEqual(await ids(), ['contrato-uno']);
-  await field('descuento').selectOption('50'); assert.deepEqual(await ids(), ['contrato-uno']);
-  // Umbral que ningún libro cumple: desactivado (antes «50 %» salía activo con cero libros).
+  await field('descuento').check(); assert.deepEqual(await ids(), ['contrato-uno']);
+  await page.evaluate(() => { location.hash = 'descuento=50'; });
+  await page.waitForFunction(() => new URLSearchParams(location.hash.slice(1)).get('descuento') === '50' && document.querySelector('[data-filter="descuento"]').value === '50');
+  assert.deepEqual(await ids(), ['contrato-uno']);
+  // La casilla ofrece cualquier descuento; los umbrales solo se conservan para enlaces antiguos.
   market = { ...payload, offers: [offer('contrato-uno', 'ebook', 800, { precio_referencia_centimos: 1000 })] };
   await page.goto(`${base}/recomendaciones/?utm_source=prueba`); await page.waitForFunction(() => !document.querySelector('[data-filter="descuento"]').disabled);
-  assert.deepEqual(await field('descuento').locator('option:disabled').evaluateAll(o => o.map(x => x.value)), ['25', '50']);
+  assert.equal(await field('descuento').getAttribute('type'), 'checkbox');
+  assert.equal(await field('descuento').inputValue(), '1');
   market = payload; await open();
   await page.getByRole('button', { name: 'Restablecer' }).click();
   await page.waitForFunction(() => document.querySelector('[data-catalogue-count]').textContent === '2 libros');

@@ -42,3 +42,31 @@ def test_views_and_channels_share_row_with_real_invitations():
         assert url in row
     assert 'data-catalogue-daily hidden' in page
     assert 'hidden aria-label="Vista del catálogo"' in page
+
+
+def test_filters_use_one_format_and_discount_checkbox_inside_price():
+    page = hub()
+    assert 'data-facet="edad"' not in page
+    assert page.count('data-facet-group="formato"') == 1
+    assert '<select hidden aria-label="Formato del precio" name="precio_formato"' in page
+    price = re.search(r'data-panel-section="precio".*?</details>', page).group(0)
+    assert 'type="checkbox" name="descuento" value="1"' in price
+    assert 'Solo con descuento' in price
+    assert 'data-panel-section="paginas"' in page
+    assert 'data-panel-section="fechas"' in page
+
+
+def test_author_and_publisher_filters_use_the_same_panel_and_valid_form_ownership():
+    data = reading_catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+    builder.index_categories(data)
+    authors = builder.render_author_filters(data, [], {})
+    publishers = builder.filter_panel('<label>Buscar<input name="q"></label>', '', '', index=True)
+    for markup, form_id in [(authors, 'catalogue-search-form'), (publishers, 'catalogue-index-form')]:
+        assert f'input form="{form_id}"' in markup
+        assert f'form id="{form_id}"' in markup
+        assert '<div class="catalogue-refine"' in markup
+        assert '<dialog open' not in markup  # El lateral de escritorio no es un modal.
+        assert 'data-catalogue-fold' in markup
+        assert 'data-catalogue-refine-toggle' in markup
+        assert 'data-catalogue-apply' in markup
+        assert 'data-facet="edad"' not in markup

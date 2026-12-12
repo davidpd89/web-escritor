@@ -2,17 +2,51 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "catalogo-controles-y-contratos-compartidos",
+      "clase": "interfaz compartida",
+      "invariante": "Al cambiar controles del panel, los contratos localizan el envío por su formulario y función, prueban marcar, desmarcar y restaurar enlaces antiguos mediante el control nuevo; no dependen del rótulo antiguo ni asignan value a una casilla sin marcarla.",
+      "control": [
+        "tests/test_reading_catalogue_navigation_ux.py",
+        "qa/reading-catalogue-browser.mjs",
+        "qa/reading-commerce-browser.mjs"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "catalogo-assets-dentro-del-presupuesto",
+      "clase": "rendimiento",
+      "invariante": "Las entregas visuales compartidas cumplen el presupuesto existente del catálogo antes de publicarse; el historial y los comentarios extensos del desarrollo no obligan a aumentar sus límites.",
+      "control": [
+        "scripts/check-performance-budgets.py"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "catalogo-barra-movil-y-avisos",
+      "clase": "interfaz compartida",
+      "invariante": "Los avisos flotantes de ayuda dejan accesible la barra móvil de ordenar y filtrar en todos los listados que comparten panel.",
+      "control": [
+        "qa/catalogue-mobile-discovery.mjs"
+      ],
+      "estado": "automatica"
+    },
+    {
       "id": "catalogo-filas-precio-reflujo",
       "clase": "interfaz compartida",
       "invariante": "Las filas compartidas de formato y precio permiten ajustar sus elementos y sus importes al ancho disponible con texto y espaciado ampliados, sin desbordamientos ni pérdida de información.",
-      "control": ["qa/reading-catalogue-browser.mjs"],
+      "control": [
+        "qa/reading-catalogue-browser.mjs"
+      ],
       "estado": "automatica"
     },
     {
       "id": "qa-titulo-semantico-frente-text-transform",
       "clase": "contratos de interfaz",
       "invariante": "Las comprobaciones del título semántico leen textContent: innerText incorpora text-transform y cambia con la presentación en mayúsculas aunque el texto del DOM sea el mismo.",
-      "control": ["qa/reading-catalogue-browser.mjs", "qa/recommendations-browser.mjs"],
+      "control": [
+        "qa/reading-catalogue-browser.mjs",
+        "qa/recommendations-browser.mjs"
+      ],
       "estado": "automatica"
     },
     {

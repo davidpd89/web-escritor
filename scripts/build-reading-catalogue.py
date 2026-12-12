@@ -2014,14 +2014,40 @@ def facet_group(key, label, options, opened=False, counts=None):
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
+def filter_panel(search, facets, controls, quick='', index=False):
+    """Un panel para libros, autores y sellos; los motores conservan sus propios filtros."""
+    form_id = 'catalogue-index-form' if index else 'catalogue-search-form'
+    attributes = 'data-index-filters data-noun="sellos"' if index else 'data-catalogue-filters'
+    search = search.replace('<input ', f'<input form="{form_id}" ')
+    rail = ''.join(f'<button type="button" data-catalogue-unfold="{key}" aria-label="Abrir {label}" title="{label}">{icon}</button>'
+                   for key, label, icon in [('grupo', 'Tipo de libro', '☷'), ('genero', 'Género', '▤'), ('formato', 'Formato', '▣'), ('precio', 'Precio', '€'), ('paginas', 'Páginas', '≡')]
+                   if f'data-facet-group="{key}"' in facets or f'data-panel-section="{key}"' in facets + controls)
+    return ('<div class="catalogue-search-area">' + search + quick + '</div>'
+            '<aside class="catalogue-sidebar">'
+            '<nav class="catalogue-filter-rail" aria-label="Filtros plegados"><button type="button" data-catalogue-unfold="" aria-label="Desplegar filtros" title="Desplegar filtros">»</button>' + rail + '</nav>'
+            f'<form id="{form_id}" class="catalogue-filters" {attributes}><fieldset disabled><legend class="sr-only">Filtros</legend>'
+            '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine aria-label="Filtros">'
+            '<div class="catalogue-panel-head"><strong>☷ Filtros</strong><button type="button" data-catalogue-fold aria-controls="catalogue-refine" aria-expanded="true" aria-label="Plegar filtros" title="Plegar filtros">«</button>'
+            '<button type="button" class="catalogue-panel-apply" data-catalogue-apply>Ver resultados</button></div>'
+            '<div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
+            '<div class="catalogue-filter-actions"><button type="submit">Aplicar filtros</button><button type="reset" disabled>Restablecer</button></div>'
+            '</div></fieldset></form></aside>'
+            '<div class="catalogue-mobile-tools"><button type="button" data-catalogue-mobile-sort disabled>Ordenar</button>'
+            '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle disabled>Filtrar <span data-catalogue-refine-count></span></button></div>')
+
+
+def filter_section(key, label, content, opened=False):
+    return f'<details class="catalogue-facet" data-panel-section="{key}"' + (' open' if opened else '') + f'><summary>{label}</summary><div class="catalogue-panel-fields">{content}</div></details>'
+
+
 def render_filters(data, type_options, counts=None, quick=()):
     def select(key, label, options, extra=''):
-        return f'<label>{label}<select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
+        return f'<label><span class="sr-only">{label}</span><select name="{key}" data-filter="{key}" {extra}>' + ''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options) + '</select></label>'
     search = '<label class="catalogue-search">Buscar por título, autor o ISBN<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="¿Qué te apetece leer?"></label>'
     used = {r['categoria_id'] for r in data['libro_categorias']}
     facets = facet_group('grupo', 'Tipo de libro', type_options, True, counts)
     for kind, label in TYPES.items():
-        if kind not in PUBLIC_TYPES:
+        if kind not in PUBLIC_TYPES or kind == 'edad':
             continue
         # Una categoría sin libros solo añadiría una casilla muerta al filtro.
         choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
@@ -2031,25 +2057,24 @@ def render_filters(data, type_options, counts=None, quick=()):
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
-    price_format = '<label class="catalogue-price-range__format">Formato<select name="precio_formato" data-filter="precio_formato">' + '<option value="">Cualquier formato</option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in BOX_ORDER) + '</select></label>'
-    facets += '<div class="catalogue-facet catalogue-price-range"><p class="catalogue-facet__title">Precio (€)</p><p class="catalogue-price-range__hint">Elige el formato para no mezclar precios de Kindle y de papel.</p>' + price_format + '<div class="catalogue-price-range__fields">' + ''.join(f'<label>{t}<input type="number" min="0" max="100000" step="0.01" inputmode="decimal" name="{k}" data-filter="{k}" placeholder="{ph}"></label>' for k, t, ph in (('precio_min', 'Desde', '0'), ('precio_max', 'Hasta', '100'))) + '</div></div>'
-    # Orden de las preguntas (David, 09/11): qué libro (tipo, género, edad), cómo leerlo (formato, precio de ese
-    # formato, extensión) y cuándo salió y si está de oferta. Sin «Novedades»: «Publicado desde» ya lo cubre.
-    controls = select('paginas', 'Extensión', [('', 'Cualquier extensión'), ('breve', 'Menos de 200 páginas'), ('media', 'De 200 a 399 páginas'), ('larga', 'De 400 a 599 páginas'), ('muy-larga', '600 páginas o más')])
+    # El precio y los descuentos usan el único grupo de casillas «Formato».
+    # Se conserva el parámetro antiguo en un campo oculto para enlaces ya compartidos.
+    price = '<select hidden aria-label="Formato del precio" name="precio_formato" data-filter="precio_formato"><option value=""></option>' + ''.join(f'<option value="{k}">{esc(FORMATS[k])}</option>' for k in BOX_ORDER) + '</select>'
+    price += '<div class="catalogue-price-range__fields">' + ''.join(f'<label>{t}<input type="number" min="0" max="100000" step="0.01" inputmode="decimal" name="{k}" data-filter="{k}" placeholder="{ph}"></label>' for k, t, ph in (('precio_min', 'Desde', '0'), ('precio_max', 'Hasta', '100'))) + '</div>'
+    price += '<label class="catalogue-check"><input type="checkbox" name="descuento" value="1" data-filter="descuento" data-market-control="offers"><span>Solo con descuento</span></label>'
+    facets += filter_section('precio', 'Precio (€)', price)
+    # El panel aprobado ordena tipo, género, formato, precio, páginas y fecha de publicación.
+    controls = select('paginas', 'Páginas', [('', 'Cualquier extensión'), ('breve', 'Menos de 200 páginas'), ('media', 'De 200 a 399 páginas'), ('larga', 'De 400 a 599 páginas'), ('muy-larga', '600 páginas o más')])
+    controls = filter_section('paginas', 'Páginas', controls)
+    dates = ''
     for key,label in [('desde', 'Publicado desde'), ('hasta', 'Publicado hasta')]:
-        controls += f'<label>{label}<input type="date" name="{key}" data-filter="{key}" min="1000-01-01" max="2100-12-31"></label>'
-    controls += select('descuento', 'Ofertas', [('', 'Todos los precios'), ('1', 'Con descuento o bajada de precio'), ('5', '5 % o más'), ('10', '10 % o más'), ('25', '25 % o más'), ('50', '50 % o más')], 'data-market-control="offers" disabled')
-    # En móvil (≤900 px) solo la búsqueda queda a la vista; el resto de filtros se pliega tras
-    # «Filtros» para que los libros aparezcan en la primera pantalla. En escritorio el panel
-    # siempre está abierto y el botón no se muestra (lo decide el CSS: sin salto al cargar).
-    toggle = '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle>Filtros <span class="catalogue-refine-count" data-catalogue-refine-count></span><span aria-hidden="true">＋</span></button>'
+        dates += f'<label>{label}<input type="date" name="{key}" data-filter="{key}" min="1000-01-01" max="2100-12-31"></label>'
+    controls += filter_section('fechas', 'Fecha de publicación', dates)
     # Accesos rápidos (GPT UX r3, C3): enlaces HTML a las páginas de género más grandes, con su color; funcionan
     # aunque el buscador aún no haya arrancado y no crean URLs combinatorias nuevas.
     quick_links = ('<nav class="quick-genres" aria-label="Géneros más leídos">' + ''.join(
         f'<a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a>' for c in quick) + '</nav>') if quick else ''
-    return ('<aside class="catalogue-sidebar"><form class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend class="sr-only">Buscar libros</legend>' + search + quick_links + toggle
-            + '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine><div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
-            '<div class="catalogue-filter-actions"><button type="submit">Buscar libros</button><button type="reset" disabled>Restablecer</button></div></div></fieldset></form></aside>')
+    return filter_panel(search, facets, controls, quick_links)
 
 
 # Tipo de libro para el selector «Todos / Novela / Cocina…» junto al catálogo.
@@ -3516,7 +3541,7 @@ def first_sentence(text, limit=160):
 
 
 AUTHORS_ASSET_VERSION = '2'
-AUTHORS_JS_VERSION = '3'
+AUTHORS_JS_VERSION = '4'
 
 
 AUTHOR_TAG = 'davidporto-21'
@@ -3790,7 +3815,7 @@ def render_author_filters(data, rows, counts):
     used = {v for r in rows for v in r['categories']}
     groups = {g for r in rows for g in r['groups']}
     facets = facet_group('grupo', 'Tipo que escribe', group_options(groups), True, counts)
-    for kind in PUBLIC_TYPES:
+    for kind in (kind for kind in PUBLIC_TYPES if kind != 'edad'):
         choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
         options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if NO_VALUE[kind]['id'] in used else [])
         if options:
@@ -3812,10 +3837,7 @@ def render_author_filters(data, rows, counts):
         facets += facet_group('editorial', 'Grupo editorial', [('editorial-' + s, labels[s]) for s in owners], counts=counts)
     controls = '<label>Con algún libro publicado desde<input type="date" name="desde" data-filter="desde" min="1000-01-01" max="2100-12-31"></label>'
     search = '<label class="catalogue-search">Buscar por autor, título o ISBN<input type="search" name="q" data-filter="q" maxlength="200" autocomplete="off" placeholder="Nombre, libro o ISBN"></label>'
-    toggle = '<button type="button" class="catalogue-refine-toggle" aria-expanded="false" aria-controls="catalogue-refine" data-catalogue-refine-toggle>Filtros <span class="catalogue-refine-count" data-catalogue-refine-count></span><span aria-hidden="true">＋</span></button>'
-    return ('<aside class="catalogue-sidebar"><form id="catalogue-search-form" class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend>Encuentra a tu próximo autor</legend>' + search + toggle
-            + '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine><div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
-            '<div class="catalogue-filter-actions"><button type="submit">Buscar autores</button><button type="reset" disabled>Restablecer</button></div></div></fieldset></form></aside>')
+    return filter_panel(search, facets, filter_section('fechas', 'Fecha de publicación', controls))
 
 
 def authors_page_url(number):
@@ -3913,15 +3935,15 @@ def render_publishers_index(catalogue_publishers, books, template, data=None):
     owner_options = [('', 'Todos los grupos')] + [(oid, o[0] + ' (' + str(o[1]) + ')') for oid, o in sorted(owners.items(), key=lambda kv: kv[1][0].casefold())]
     upcoming = any(b.get('fecha_publicacion', '') > anchor for b in books)
     # Sin JS el formulario queda desactivado y la lista completa sigue a la vista (enlaces rastreables).
-    filters = ('<form class="catalogue-filters catalogue-authors-filters" data-index-filters data-noun="sellos" role="search" aria-label="Filtrar editoriales"><fieldset disabled><legend>Encuentra editoriales</legend><div class="catalogue-filter-grid">'
-               '<label class="catalogue-search">Buscar por sello o título<input type="search" name="q" data-index-filter="q" maxlength="120" autocomplete="off" placeholder="Nombre del sello o de un libro"></label>'
-               + (_index_select('tipo', 'Tipo de libro', kinds) if groups else '') + (_index_select('grupo', 'Grupo editorial', owner_options) if owners else '')
-               + _index_select('estado', 'Mostrar', PUBLISHER_STATES) + _index_select('orden', 'Ordenar por', PUBLISHER_SORTS)
-               + '</div><div class="catalogue-filter-actions"><button type="submit">Buscar editoriales</button>' + ('<button type="button" class="catalogue-upcoming-link" data-index-shortcut>Sellos con próximos lanzamientos →</button>' if upcoming else '') + '<button type="reset">Restablecer</button></div></fieldset></form>')
+    search = '<label class="catalogue-search">Buscar por sello o título<input type="search" name="q" data-index-filter="q" maxlength="120" autocomplete="off" placeholder="Nombre del sello o de un libro"></label>'
+    controls = (_index_select('tipo', 'Tipo de libro', kinds) if groups else '') + (_index_select('grupo', 'Grupo editorial', owner_options) if owners else '')
+    controls += _index_select('estado', 'Mostrar', PUBLISHER_STATES) + _index_select('orden', 'Ordenar por', PUBLISHER_SORTS)
+    filters = filter_panel(search, '', controls, index=True)
+
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page catalogue-authors-index" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Editoriales del catálogo</li></ol></nav>'
             '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Editoriales del catálogo</h1><p>' + esc(summary) + '</p></header>'
-            + filters +
-            '<section aria-labelledby="publishers-list"><div class="catalogue-results-head"><h2 id="publishers-list">Todos los sellos</h2><p role="status" aria-live="polite" data-index-count>' + str(len(ordered)) + ' sellos</p></div>'
+            + '<div class="catalogue-layout">' + filters +
+            '<section class="catalogue-main" aria-labelledby="publishers-list"><div class="catalogue-results-head"><h2 id="publishers-list">Todos los sellos</h2><p role="status" aria-live="polite" data-index-count>' + str(len(ordered)) + ' sellos</p></div>'
             '<p class="catalogue-authors-empty" data-index-empty hidden>Ningún sello coincide con esos filtros. <button type="button" data-index-reset>Quitar filtros</button></p>'
             '<ul class="catalogue-author-books" data-index-list>' + ''.join(items) + '</ul></section>'
             '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')

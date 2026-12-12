@@ -35,7 +35,12 @@ try {
     assert.equal(await toggle.isEnabled(), true, `${width}px: Filtros sigue deshabilitado con JS`);
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), false, `${width}px: los filtros no se pliegan`);
-    assert.equal(await page.locator('[data-filter="orden"]').isVisible(), true, `${width}px: el orden no está accesible`);
+    assert.equal(await page.locator('[data-catalogue-mobile-sort]').isVisible(), true, `${width}px: el orden no está accesible`);
+    await page.evaluate(()=>{const aviso=document.createElement('aside');aviso.className='dp-guia-aviso';aviso.dataset.qaGuide='';aviso.style.width='280px';aviso.style.height='120px';document.body.append(aviso);});
+    const guideBottom=await page.locator('[data-qa-guide]').evaluate(el=>el.getBoundingClientRect().bottom);
+    const toolsTop=await page.locator('.catalogue-mobile-tools').evaluate(el=>el.getBoundingClientRect().top);
+    assert.ok(guideBottom<=toolsTop,`${width}px: la guía tapa Ordenar/Filtrar`);
+    await page.locator('[data-qa-guide]').evaluate(el=>el.remove());
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     assert.ok(overflow <= 0, `${width}px: scroll horizontal de ${overflow} px`);
     console.log(`${width}px: primera tarjeta a ${card} px`);
@@ -72,7 +77,9 @@ try {
     assert.doesNotMatch(await toggle.innerText(), /activo/, 'Restablecer no limpia el resumen');
     assert.equal(await count.innerText(), total, 'Restablecer no recupera el recuento');
     // El orden sigue en la cabecera de resultados y abrir ficha no depende de los filtros.
-    await page.selectOption('[data-filter="orden"]', 'fecha_asc');
+    await page.keyboard.press('Escape');
+    await page.locator('[data-catalogue-mobile-sort]').click();
+    await page.locator('.catalogue-sort-sheet select').selectOption('fecha_asc');
     assert.match(page.url(), /orden=fecha_asc/);
     assert.ok(await page.locator('.catalogue-card:not([hidden]) .catalogue-card__ficha').first().getAttribute('href'));
     await context.close();
