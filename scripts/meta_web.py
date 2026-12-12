@@ -64,6 +64,9 @@ VER_RAW = '''(sel) => {
 GENERANDO = 'button[aria-label*="Detener" i], button[aria-label*="Stop" i], [data-testid*="stop" i]'
 ESTABLE_S = 6       # la respuesta no cambia durante este tiempo y no hay botón de detener: terminada
 SIN_SESION = ('Iniciar sesión', 'Log in')
+# La portada pública sirve botones visibles dentro de un árbol excluido de accesibilidad.
+# get_by_role no los encuentra aunque el DOM y el texto estén presentes.
+ACCESO_SESION = '[data-testid="login-button"]:visible'
 # Sin sesión: se vuelve a mirar cada tanto; en cuanto David entra en la pestaña que se deja abierta, el bucle sigue.
 SIN_SESION_ESPERA_S = 5 * 60
 AVISO_H = 3         # un aviso de ntfy como mucho cada tantas horas mientras falte la sesión
@@ -346,7 +349,7 @@ def avisar_login(puerto, horas=AVISO_H, ahora=None, ntfy=None, marca=None):
 def _pide_sesion(page):
     try:
         return any(page.get_by_role('button', name=n).count() or page.get_by_role('link', name=n).count()
-                   for n in SIN_SESION)
+                   for n in SIN_SESION) or bool(page.locator(ACCESO_SESION).count())
     except Exception:  # noqa: BLE001 - página ya cerrada: no se sabe
         return False
 

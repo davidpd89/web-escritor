@@ -197,6 +197,25 @@ class MetaWeb(unittest.TestCase):
         # 11/12: con la sesión perdida la pestaña de inicio se queda abierta para que David entre (y el bucle sigue solo).
         self.assertFalse(pagina.cerrada)
 
+    def test_portada_con_login_fuera_del_arbol_accesible_no_reinicia_edge(self):
+        reloj = Reloj()
+        pagina = Pagina(reloj, [], con_sesion=False)
+        pagina.get_by_role = lambda *_a, **_kw: Rol(0)
+        locator = pagina.locator
+        pagina.locator = lambda sel: types.SimpleNamespace(count=lambda: 1) if sel == meta.ACCESO_SESION else locator(sel)
+        parches, pw = preparar(pagina, reloj)
+        for p in parches:
+            p.start()
+            self.addCleanup(p.stop)
+        send = meta.make_send(9265)
+        with mock.patch.object(meta, 'cerrar_edge') as cerrar:
+            with self.assertRaises(meta.SinSesion):
+                send('pregunta', None, 3, lambda *_: None)
+            cerrar.assert_not_called()
+        self.assertFalse(pagina.cerrada)
+        self.assertEqual(pagina.mensajes, [])
+        self.assertTrue(pagina.al_frente)
+
     def test_limite_gratuito_al_abrir_pide_dormir_y_cierra(self):
         """09/12: Perplexity sin cupo gratuito; cada lote esperaba 20 min y se apartaba sin culpa del libro."""
         reloj = Reloj()
