@@ -227,6 +227,14 @@ class Workflows(unittest.TestCase):
         self.assertIn('sin_envio=', resultado['run'])
 
 class Avisos(unittest.TestCase):
+    def test_silenciar_no_oculta_el_fallo_ni_lo_marca_entregado(self):
+        caidos, _, estado = pulso.decidir_avisos({'interno': (False, 'mal'), 'produccion': (False, 'caída')}, {}, T, {'interno'})
+        self.assertEqual(caidos, [('produccion', 'caída')])
+        self.assertFalse(estado['interno']['bien'])
+        self.assertNotIn('avisado', estado['interno'])
+        caidos, _, _ = pulso.decidir_avisos({'interno': (False, 'mal')}, estado, T)
+        self.assertEqual(caidos, [('interno', 'mal')])
+
     def test_avisa_al_caer_no_cada_hora_y_recuerda_a_las_24_h(self):
         caidos, _, estado = pulso.decidir_avisos({'a': (False, 'mal')}, {}, T)
         self.assertEqual(caidos, [('a', 'mal')])
@@ -338,6 +346,24 @@ class CupoWorkers(unittest.TestCase):
 
 
 class Main(unittest.TestCase):
+    def test_politica_sin_recuperaciones_y_reintento_si_ntfy_falla(self):
+        d = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        cfg = d / 'c.json'
+        cfg.write_text(json.dumps({'avisos': {'recuperaciones': False}, 'comprobaciones': [
+            {'nombre': 'wf', 'workflow': 'w.yml'}]}), encoding='utf-8')
+        enviados = []
+        with unittest.mock.patch.object(pulso, 'ESTADO_DIR', d), \
+                unittest.mock.patch.object(pulso, 'CONFIG', cfg), \
+                unittest.mock.patch.object(pulso, 'comprobar', return_value=({'wf': (False, 'mal')}, {})) as comprobar, \
+                unittest.mock.patch.object(pulso, 'ntfy', side_effect=lambda *a, **k: enviados.append(a) or False), \
+                unittest.mock.patch.dict(pulso.os.environ, {'HEALTHCHECKS_PULSO_URL': ''}):
+            self.assertEqual(pulso.main([]), 1)
+            self.assertEqual(pulso.main([]), 1)
+            self.assertEqual(len(enviados), 2)
+            comprobar.return_value = ({'wf': (True, 'bien')}, {})
+            self.assertEqual(pulso.main([]), 0)
+            self.assertEqual(len(enviados), 2)
+
     def test_avisa_por_ntfy_una_vez_y_guarda_el_estado(self):
         d = Path(self.enterContext(tempfile.TemporaryDirectory()))
         cfg = d / 'c.json'
