@@ -1,6 +1,7 @@
 """Contratos del catálogo aprobado: navegación y componentes compartidos, sin red ni portadas."""
 import importlib.util
 import json
+import html
 import re
 import sys
 from pathlib import Path
@@ -70,3 +71,22 @@ def test_author_and_publisher_filters_use_the_same_panel_and_valid_form_ownershi
         assert 'data-catalogue-refine-toggle' in markup
         assert 'data-catalogue-apply' in markup
         assert 'data-facet="edad"' not in markup
+
+
+def test_popup_uses_community_configuration_in_generated_pages():
+    page = hub()
+    raw = re.search(r'<meta name="reading-channels" content="([^"]+)"',page).group(1)
+    assert json.loads(html.unescape(raw)) == builder.catalogue_channels()
+    assert '{{reading_channels}}' not in page
+
+
+def test_static_pagination_has_real_routes_and_bounded_jump_for_every_consumer():
+    for base in ['/recomendaciones/', '/recomendaciones/autores/']:
+        first = builder.catalogue_pager(1,4,base)
+        last = builder.catalogue_pager(4,4,base)
+        assert f'href="{base}pagina/2/"' in first
+        assert f'href="{base}pagina/3/"' in last
+        assert 'aria-disabled="true">← Anterior' in first
+        assert 'aria-disabled="true">Siguiente →' in last
+        assert 'min="1" max="4"' in first
+        assert '<span>de 4</span>' in first

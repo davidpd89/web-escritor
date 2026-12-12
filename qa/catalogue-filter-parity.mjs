@@ -68,6 +68,7 @@ try {
   const today = await page.evaluate(() => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()));
   const controls = await page.evaluate(() => ({
     selects: Object.fromEntries([...document.querySelectorAll('select[data-filter]')].map(s => [s.dataset.filter, [...s.options].map(o => o.value)])),
+    casillas: Object.fromEntries([...document.querySelectorAll('input[type="checkbox"][data-filter]')].map(c => [c.dataset.filter, c.value])),
     facets: Object.fromEntries(['grupo', 'genero', 'edad', 'formato'].map(k => [k, [...document.querySelectorAll(`input[data-facet="${k}"]`)].map(b => b.value)])),
   }));
   // La fecha del último barrido de ofertas vive en ofertas-estado.json, no en cada ficha (#1873).
@@ -94,7 +95,8 @@ try {
     else window.dispatchEvent(new HashChangeEvent('hashchange'));
     while (root.dataset.facetsPending) await new Promise(resolve => requestAnimationFrame(() => setTimeout(resolve, 0)));
     const fields = [...root.querySelectorAll('[data-filter]')];
-    const consulta = { ...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : f.value])) };
+    // «Descuento» es una casilla con value fijo «1» (#2134): solo cuenta si está marcada.
+    const consulta = { ...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled || (f.type === 'checkbox' && !f.checked) ? '' : f.value])) };
     for (const k of ['grupo', 'genero', 'edad', 'formato']) consulta[k] = [...root.querySelectorAll(`input[data-facet="${k}"]`)].filter(b => b.checked).map(b => b.value);
     return {
       consulta,
@@ -126,7 +128,7 @@ try {
     if (chance(0.1)) xs.push(['desde', pickOne(fechas)]);
     if (chance(0.1)) xs.push(['hasta', pickOne(fechas)]);
     if (chance(0.1)) { xs.push(['precio_min', String(Math.floor(rng() * 15))]); if (chance(0.5)) xs.push(['precio_max', String(15 + Math.floor(rng() * 20))]); if (chance(0.5) && opciones('precio_formato').length) xs.push(['precio_formato', pickOne(opciones('precio_formato'))]); }
-    if (chance(0.05) && opciones('descuento').length) xs.push(['descuento', pickOne(opciones('descuento'))]);
+    if (chance(0.05) && (opciones('descuento').length || controls.casillas.descuento)) xs.push(['descuento', opciones('descuento').length ? pickOne(opciones('descuento')) : controls.casillas.descuento]);
     return xs;
   };
   const consultas = [[]];

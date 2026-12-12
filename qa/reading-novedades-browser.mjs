@@ -10,6 +10,7 @@
 // oráculo, pulsar la vista actual no hace nada, búsqueda sin estado = vista «Todos», cambio de día sin recargar.
 import {chromium} from 'playwright';
 import assert from 'node:assert/strict';
+import {fillSearch, setOrden} from './lib/catalogue-panel.mjs';
 
 const base = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const browser = await chromium.launch({headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? {executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH} : {})});
@@ -94,7 +95,7 @@ try {
     assert.ok(layout.inner <= 1, `${label}: la barra de vistas no cabe y se recorta (${layout.inner}px)`);
     assert.ok(layout.heights.every(h => h >= 44), `${label}: enlaces de vista bajos ${layout.heights}`);
 
-    await page.locator('[data-filter="orden"]').selectOption('fecha_asc');
+    await setOrden(page, 'fecha_asc');
     await page.waitForFunction(() => /orden=fecha_asc/.test(document.querySelector('[data-catalogue-view="proximos"]')?.getAttribute('href') || ''));
     assert.equal(new URLSearchParams((await page.locator('[data-catalogue-view="novedades"]').getAttribute('href')).slice(1)).get('orden'), null, `${label}: el enlace a Novedades vuelve al orden por fecha reciente`);
     // Teclado: Enter sobre Novedades activa la vista y el foco se queda en el enlace.
@@ -120,7 +121,7 @@ try {
     // La última página es la que delata una ventana demasiado ancha (la primera siempre trae lo más reciente).
     const pages = Number(await page.locator('[data-catalogue-pagination] input[max]').getAttribute('max'));
     if (pages > 1) {
-      const last = page.locator(`[data-catalogue-pagination] button[aria-label="Página ${pages}"]`);
+      const last = page.locator(`[data-catalogue-pagination] a[aria-label="Página ${pages}"]`);
       assert.equal(await last.count(), 1, `${label}: botón de la última página`);
       await last.click();
       await page.waitForFunction(p => document.querySelector('.catalogue-pagination [aria-current="page"]')?.textContent === String(p), pages);
@@ -129,7 +130,7 @@ try {
     }
 
     // Pulsar la vista actual no hace nada: ni orden, ni página, ni historial.
-    await page.locator('[data-filter="orden"]').selectOption('fecha_asc');
+    await setOrden(page, 'fecha_asc');
     await page.waitForFunction(() => /orden=fecha_asc/.test(location.hash));
     const urlBefore = page.url(), historyBefore = await page.evaluate(() => history.length);
     await fresh.click();
@@ -174,7 +175,7 @@ try {
     await page.waitForFunction(() => !document.querySelector('[data-catalogue-empty]')?.hidden);
     assert.equal((await visible(page)).length, 0);
     assert.deepEqual(await current(page), ['novedades']);
-    await page.locator('[data-filter="q"]').fill('');
+    await fillSearch(page, '');
     await page.waitForFunction(() => document.querySelector('[data-catalogue-empty]')?.hidden);
     assert.equal(await count(page), expected.length, `${label}: al borrar la búsqueda vuelven las novedades`);
     // Enlace directo (compartido) a la vista y Tab / Mayús+Tab entre enlaces.

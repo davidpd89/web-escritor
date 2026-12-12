@@ -20,7 +20,7 @@ async function check(page,label){
     const fromHash=[...hash.entries()].filter(([k])=>['grupo','genero','edad','formato'].includes(k)).map(([k,v])=>`${k}=${v}`).sort();
     const cards=[...root.querySelectorAll('.catalogue-card')].filter(c=>!c.hidden&&c.offsetParent!==null).length;
     const text=root.querySelector('[data-catalogue-count]').textContent;
-    const total=Number((text.match(/^([\d.]+)/)||[])[1]?.replace(/\./g,'')||0), pg=text.match(/página (\d+) de (\d+)/);
+    const total=Number((text.match(/^([\d.]+)/)||[])[1]?.replace(/\./g,'')||0), pg=(root.querySelector('[data-catalogue-pagination] .catalogue-pagination__position')?.textContent||'').match(/Página (\d+) de (\d+)/);
     return {boxes,fromHash,cards,total,page:pg?Number(pg[1]):1,pages:pg?Number(pg[2]):1,hashPage:Number(hash.get('pagina')||1),text};
   });
   const where=`${label} → ${JSON.stringify(st)}`;
@@ -50,10 +50,10 @@ try {
         const b=pick(live); label=`facet ${await b.evaluate(x=>x.dataset.facet+'='+x.value)}`;
         await b.evaluate(x=>x.click());
       } else if(kind==='next'||kind==='prev'){
-        const btn=page.locator('.catalogue-pagination button',{hasText:kind==='next'?'Siguiente':'Anterior'}).first();
+        const btn=page.locator('.catalogue-pagination a',{hasText:kind==='next'?'Siguiente':'Anterior'}).first();
         if(!await btn.count()||!await btn.isVisible()||await btn.isDisabled())continue; await btn.click();
       } else if(kind==='jump'){
-        const nums=page.locator('.catalogue-pagination button[aria-label^="Página"]');
+        const nums=page.locator('.catalogue-pagination a[aria-label^="Página"]');
         const n=await nums.count(); if(!n)continue; const t=nums.nth(Math.floor(rng()*n)); label=`jump ${await t.getAttribute('aria-label')}`; if(!await t.isVisible()||await t.isDisabled())continue; await t.click();
       } else if(kind==='back'){await page.goBack({waitUntil:'commit'}).catch(()=>{});}
       else if(kind==='forward'){await page.goForward({waitUntil:'commit'}).catch(()=>{});}

@@ -50,10 +50,10 @@
       ruta: /^\/recomendaciones\/(index\.html)?$/,
       pasos: [
         ['[data-filter="q"]', 'Busca lo que quieras', 'Título, autor o ISBN. Las palabras valen en cualquier orden: «allende isabel» encuentra a Isabel Allende.'],
-        ['#catalogue-refine', 'Afina la búsqueda', 'Tipo de libro, género, edad y formato. Los filtros se combinan entre sí.'],
+        ['#catalogue-refine', 'Afina la búsqueda', 'Tipo de libro, género, formato y precio. Los filtros se combinan entre sí.'],
         // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
-        ['[data-catalogue-refine-toggle]', 'Filtros', 'Abre el cajón de filtros: tipo de libro, género, edad, formato y precio. Se combinan entre sí.'],
-        ['[data-filter="precio_formato"]', 'Precio y formato', 'Elige tapa dura, tapa blanda, Kindle o audiolibro y pon un precio mínimo o máximo.'],
+        ['[data-catalogue-refine-toggle]', 'Filtros', 'Abre el cajón de filtros: tipo de libro, género, formato y precio. Se combinan entre sí.'],
+        ['[data-panel-section="precio"]', 'Precio', 'Pon un precio mínimo o máximo para ver solo los libros de ese rango.'],
         ['[data-catalogue-views]', 'Cambia de vista', 'Ya publicados, novedades de los últimos 7 días, próximos lanzamientos o todo junto.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos libros cumplen tus filtros. La dirección de la página guarda la búsqueda: puedes compartirla.'],
         ['nav.section-context', 'Otras formas de explorar', 'Por géneros, autores, editoriales o el atlas literario.'],
@@ -76,7 +76,7 @@
       pasos: [
         ['header.catalogue-author-hero', 'Libros por género', 'Cada género tiene su página con novedades y próximos lanzamientos.'],
         ['section[aria-labelledby="genres-list"]', 'Elige un género', 'Elige uno para ver sus libros; debajo de cada uno verás cuántos hay y cuántos están por salir.'],
-        ['.catalogue-end', '¿Prefieres filtrar?', 'En el buscador de libros combinas género, edad, formato y precio.'],
+        ['.catalogue-end', '¿Prefieres filtrar?', 'En el buscador de libros combinas género, formato y precio.'],
       ],
     },
     {
@@ -118,6 +118,8 @@
       ruta: /^\/recomendaciones\/editoriales\/?$/,
       pasos: [
         ['header.catalogue-author-hero', 'Las editoriales', 'Los sellos con libros en el catálogo.'],
+        // En móvil el buscador va en el cajón «Filtrar»: el paso señala el botón (en escritorio no se ve y se salta).
+        ['[data-catalogue-refine-toggle]', 'Encuentra un sello', 'Pulsa Filtrar y escribe parte del nombre para filtrar la lista.'],
         ['form[data-index-filters]', 'Encuentra un sello', 'Escribe parte del nombre para filtrar la lista.'],
         ['section[aria-labelledby="publishers-list"]', 'Elige uno', 'Cada sello tiene su página con sus novedades y próximos lanzamientos.'],
       ],
