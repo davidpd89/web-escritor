@@ -422,6 +422,13 @@
       ],
       "estado": "automatica"
     }
+    ,{
+      "id": "supervisor-conserva-salida-relativa",
+      "clase": "rutas entre procesos y reinicios",
+      "invariante": "El supervisor resuelve la salida respecto al directorio del arranque una sola vez y transmite esa misma ruta absoluta a las tandas y al reinicio, conservando resultados y reservas compartidas.",
+      "control": ["tests/test_meta_worker_options.py"],
+      "estado": "automatica"
+    }
   ],
   "prohibido_en_instrucciones": [
     {

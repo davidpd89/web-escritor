@@ -163,6 +163,7 @@ def main(argv=None):
     ap.add_argument('--tanda-h', type=float, default=float(os.environ.get('META_TANDA_H', TANDA_H)))
     ap.add_argument('--una-tanda', action='store_true', help='una sola tanda y salir (pruebas)')
     args = ap.parse_args(argv)
+    args.out = args.out.resolve()
     if args.perfil:
         os.environ['META_EDGE_PROFILE'] = str(args.perfil.resolve())
     estado = args.estado.resolve() if args.estado else None

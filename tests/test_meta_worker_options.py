@@ -74,6 +74,26 @@ class WorkerOptions(unittest.TestCase):
                 self.assertEqual(opened.call_args.args[0], Path(str(state) + '.log'))
             self.assertTrue(Path(str(state) + '.pid').exists())
 
+    def test_relative_output_stays_in_the_same_directory_after_restart(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            previous = Path.cwd()
+            try:
+                os.chdir(tmp)
+                expected = (Path(tmp) / 'relative-output').resolve()
+                with mock.patch.object(sys, 'stdout'), mock.patch.object(sys, 'stderr'), \
+                     mock.patch.object(bucle, 'open', return_value=io.StringIO(), create=True), \
+                     mock.patch.object(bucle, 'otro_vivo', return_value=False), \
+                     mock.patch.object(bucle, 'refrescar_arbol'), \
+                     mock.patch.object(bucle, 'huella', side_effect=['old', 'old', 'new']), \
+                     mock.patch.object(bucle, 'tanda', return_value=0) as batch, \
+                     mock.patch.object(bucle.subprocess, 'call', return_value=0) as restart:
+                    bucle.main(['--puerto', '9229', '--out', 'relative-output',
+                                '--estado', str(Path(tmp) / 'state.json')])
+                self.assertEqual(batch.call_args.kwargs['salida'], expected)
+                self.assertEqual(restart.call_args.kwargs['env']['META_OUT'], str(expected))
+            finally:
+                os.chdir(previous)
+
 
 if __name__ == '__main__':
     unittest.main()
