@@ -29,11 +29,11 @@ try {
     await link.waitFor({state: 'visible'});
     const started = Date.now();
     await link.click();
-    await page.waitForFunction(() => /página 1 de \d+/.test(document.querySelector('[data-catalogue-count]')?.textContent || ''), null, {timeout: 60000});
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '1', null, {timeout: 60000});
     const elapsed = Date.now() - started;
     const first = await visible(page);
     const label = await countText(page);
-    const total = Number(label.match(/^(\d+)/)[1]), pages = Number(label.match(/de (\d+)/)[1]);
+    const total = Number(label.match(/^(\d+)/)[1]), pages = Number(await page.locator('[data-catalogue-pagination] input[max]').getAttribute('max'));
     assert.ok(total > 24, `hay más de una página de próximos: ${label}`);
     assert.equal(first.length, 24, 'la primera página trae 24 libros');
     assert.ok(first.every(b => b.published >= today.slice(0, b.published.length)), 'ningún libro ya publicado: ' + JSON.stringify(first.filter(b => b.published < today).slice(0, 3)));
@@ -43,7 +43,7 @@ try {
     // Avanzar: otra página, más lejana y con la URL al día.
     const next = page.locator('[data-catalogue-pagination] button', {hasText: /Siguiente/});
     await next.click();
-    await page.waitForFunction(() => /página 2 de/.test(document.querySelector('[data-catalogue-count]')?.textContent || ''));
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '2');
     const second = await visible(page);
     assert.equal(second.length, 24);
     assert.ok(second.every(b => !first.some(f => f.id === b.id)), 'la página 2 no repite libros');
@@ -51,13 +51,13 @@ try {
     assert.match(page.url(), /pagina=2/);
     // Recargar conserva página y estado.
     await page.reload({waitUntil: 'domcontentloaded'});
-    await page.waitForFunction(() => /página 2 de/.test(document.querySelector('[data-catalogue-count]')?.textContent || ''), null, {timeout: 60000});
+    await page.waitForFunction(() => document.querySelector('[data-catalogue-pagination] [aria-current="page"]')?.textContent === '2', null, {timeout: 60000});
     assert.deepEqual((await visible(page)).map(b => b.id), second.map(b => b.id), 'recargar enseña la misma página 2');
     // Última página: el resto, sin huecos.
     const last = page.locator(`[data-catalogue-pagination] button[aria-label="Página ${pages}"]`);
     if (await last.count()) {
       await last.click();
-      await page.waitForFunction(p => document.querySelector('[data-catalogue-count]')?.textContent.includes(`página ${p} de`), pages);
+      await page.waitForFunction(p => document.querySelector('.catalogue-pagination [aria-current="page"]')?.textContent === String(p), pages);
       assert.equal((await visible(page)).length, total - 24 * (pages - 1));
     }
     assert.deepEqual(errors, []);

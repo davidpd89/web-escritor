@@ -42,6 +42,23 @@ SITE = "https://davidportodiaz.com"
 COMMUNITIES = ROOT / "data" / "communities.json"
 
 
+def catalogue_channels():
+    """Canales oficiales compartidos con /comunidad/, sin duplicar invitaciones."""
+    config = json.loads(COMMUNITIES.read_text(encoding='utf-8'))
+    digest = next(g for g in config['groups'] if g['id'] == 'todos')
+    return {'telegram': digest.get('invite') or config['platforms']['telegram']['invite'],
+            'discord': config['platforms']['discord']['invite']}
+
+
+def catalogue_channel_links(icons=False):
+    paths = {
+        'telegram': 'M21.4 3.6 2.9 10.8c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.4-1.5zM9.6 14.4l-.4 4.1-1.4-4.6 10.4-6.6-8.6 7.1z',
+        'discord': 'M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.7 16.7 0 0 0 5.1 2.6l1.1-1.8-1.7-.9.4-.3a11.9 11.9 0 0 0 10.8 0l.4.3-1.7.9 1.1 1.8a16.6 16.6 0 0 0 5.1-2.6c.4-4.3-.7-8-3-11.4zM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z'}
+    return ' '.join(f'<a href="{esc(url)}" class="catalogue-channel catalogue-channel--{key}" title="Seguir en {key.title()}" aria-label="Seguir en {key.title()}">'
+                    + (f'<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="{paths[key]}"/></svg>' if icons else key.title())
+                    + '</a>' for key, url in catalogue_channels().items())
+
+
 def community_cta() -> str:
     """Llamada a unirse a Telegram o Discord, plegada junto a «Ver los próximos lanzamientos» para no empujar
     la primera tarjeta (presupuesto de qa/catalogue-mobile-discovery.mjs). Los enlaces salen de
@@ -2030,7 +2047,7 @@ def render_filters(data, type_options, counts=None, quick=()):
     # aunque el buscador aún no haya arrancado y no crean URLs combinatorias nuevas.
     quick_links = ('<nav class="quick-genres" aria-label="Géneros más leídos">' + ''.join(
         f'<a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a>' for c in quick) + '</nav>') if quick else ''
-    return ('<aside class="catalogue-sidebar"><form class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend>Encuentra tu próxima lectura</legend>' + search + quick_links + toggle
+    return ('<aside class="catalogue-sidebar"><form class="catalogue-filters" data-catalogue-filters><fieldset disabled><legend class="sr-only">Buscar libros</legend>' + search + quick_links + toggle
             + '<div class="catalogue-refine" id="catalogue-refine" data-catalogue-refine><div class="catalogue-facets">' + facets + '</div><div class="catalogue-filter-grid">' + controls + '</div>'
             '<div class="catalogue-filter-actions"><button type="submit">Buscar libros</button><button type="reset" disabled>Restablecer</button></div></div></fieldset></form></aside>')
 
@@ -2222,29 +2239,30 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
         ribbon = novelty(b, '')
         cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + '</div></div></li>')
-    sort = '<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Publicación · más reciente primero</option><option value="fecha_asc">Publicación · más antigua primero</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
+    sort = '<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Más recientes</option><option value="fecha_asc">Más antiguos</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
-    show = '<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select></label>'
+    show = '<select hidden aria-label="Vista del catálogo" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>'
     # Vistas del catálogo como enlaces (no tabs ARIA, patrón GOV.UK Service Navigation): filtran con JS y conservan los demás filtros;
     # sin JS no filtran, por eso la barra queda oculta hasta que el catálogo está listo. La barra salta de línea, no se desplaza.
     views = ('<nav class="catalogue-views" aria-label="Vistas del catálogo" data-catalogue-views>'
              '<a href="#" data-catalogue-view="publicados" aria-current="true">Ya publicados</a>'
-             '<a href="#estado=novedades" data-catalogue-view="novedades">Novedades · 7 días</a>'
+             '<a href="#estado=novedades" data-catalogue-view="novedades" aria-label="Novedades · 7 días" title="Publicados en los últimos 7 días">Novedades<span class="catalogue-views__long"> · 7 días</span></a>'
              '<a href="#estado=proximos" data-catalogue-view="proximos">Próximos</a>'
              '<a href="#estado=todos" data-catalogue-view="todos">Todos</a></nav>')
     # Sin enlace «Ver los próximos»: la pestaña «Próximos» ya lo cubre y, con el arranque diferido, el JS no llegaba a ocultarlo.
     # «Resumen de la semana» es otra página: va fuera de la barra oculta y funciona sin JS.
-    upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana →</a>' + community_cta() + '</div>'
+    upcoming = '<div class="catalogue-shortcuts">' + f'<a class="catalogue-views__week" href="{WEEK_URL}">Resumen de la semana</a>' + catalogue_channel_links(icons=True) + '</div>'
     # Los filtros solo van en la página 1: facet_counts recorre todo el catálogo y no se calcula para las demás.
     filters = render_filters(data, group_options(groups), facet_counts(data, books, anchor), [c for c, _ in genre_hubs(data, books)[:5]]).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if page_number > 1:
         show = sort = upcoming = views = ''
-    static_count = f'Mostrando {offset + 1}–{offset + len(visible_books)} de {len(books)} libros' if books else '0 libros'
-    catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>El catálogo</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + views + upcoming + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
+    static_count = f'{len(books):,} libros'.replace(',', '.')
+    catalogue = '<section class="catalogue-section" id="catalogo" aria-label="Buscar libros recomendados"><div class="' + ('catalogue-layout' if page_number == 1 else 'catalogue-static-layout') + '">' + filters + '<div class="catalogue-main"><div class="catalogue-results-head"><div class="catalogue-results-controls">' + show + sort + '</div>' + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if filters else '') + '</div>' + ('<div class="catalogue-active" data-catalogue-active hidden></div>' if filters else '') + '</div><h2 class="sr-only">Libros recomendados</h2><ul class="catalogue-grid">' + ''.join(cards) + '</ul>' + catalogue_pager(page_number, page_count) + '<div class="catalogue-empty" data-catalogue-empty' + (' hidden' if books else '') + '><h2>' + ('No hay libros con estos filtros' if books else 'Estamos preparando la selección') + '</h2><p>Prueba con otros filtros o restablece la búsqueda.</p><a class="text-action" href="/cuaderno/#lecturas">Explorar las guías de lectura</a></div><noscript><p>Puedes consultar todas las fichas recorriendo las páginas del catálogo. Los filtros requieren JavaScript.</p></noscript></div></div></section>'
     if page_number > 1:
         catalogue = '<p class="catalogue-static-note">Estás en el listado completo, sin filtros. <a class="text-action" href="/recomendaciones/#catalogo" target="_self">Filtrar, buscar y ordenar todo el catálogo →</a></p>' + catalogue
-    quiz='<details class="catalogue-quiz"><summary>¿Qué te apetece leer? Haz el test y encuentra tu próximo libro</summary><div class="catalogue-quiz__panel"><p>Puedes recorrer las páginas del catálogo para consultar todas las fichas.</p></div></details>' if books and page_number == 1 else ''
-    page=template.replace('{{catalogue}}',quiz+catalogue)
+    toolbar = '<div class="catalogue-view-row">' + views + upcoming + '</div>'
+    notice = '<p class="catalogue-daily" data-catalogue-daily hidden>Cada mañana, las novedades en tu móvil: ' + catalogue_channel_links() + '</p>'
+    page = template.replace('{{catalogue}}', toolbar + notice + catalogue)
     if page_number == 1:
         # Sin fijar la ?v= de reading-catalogue.css: al subirla, un replace literal dejaba de inyectar en silencio.
         page = re.sub(r'(<link rel="stylesheet" href="/assets/reading-catalogue\.css\?v=\d+">)',
@@ -2262,7 +2280,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         title = f'Libros recomendados: página {page_number} | David Porto Díaz'
         description = f'Página {page_number} del catálogo de libros recomendados: fichas de lectura, autores, formatos y fuentes. Vuelve al catálogo para buscar en todas las páginas.'
         page = page.replace(' data-reading-catalogue ', ' ')
-        page = page.replace('<h1>Libros recomendados</h1>', f'<h1>Libros recomendados: página {page_number}</h1>')
+        page = page.replace('<h1>Catálogo</h1>', f'<h1>Catálogo · página {page_number}</h1>')
         page = page.replace('<li aria-current="page">Libros recomendados</li>', f'<li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Página {page_number}</li>')
         page = re.sub(r'<title>.*?</title>', lambda _: '<title>' + esc(title) + '</title>', page, count=1)
         for key, value in {'description':description,'og:title':title,'og:description':description,'og:url':canonical,'twitter:title':title,'twitter:description':description}.items():

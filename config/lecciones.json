@@ -2,24 +2,68 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "catalogo-filas-precio-reflujo",
+      "clase": "interfaz compartida",
+      "invariante": "Las filas compartidas de formato y precio permiten ajustar sus elementos y sus importes al ancho disponible con texto y espaciado ampliados, sin desbordamientos ni pérdida de información.",
+      "control": ["qa/reading-catalogue-browser.mjs"],
+      "estado": "automatica"
+    },
+    {
+      "id": "qa-titulo-semantico-frente-text-transform",
+      "clase": "contratos de interfaz",
+      "invariante": "Las comprobaciones del título semántico leen textContent: innerText incorpora text-transform y cambia con la presentación en mayúsculas aunque el texto del DOM sea el mismo.",
+      "control": ["qa/reading-catalogue-browser.mjs", "qa/recommendations-browser.mjs"],
+      "estado": "automatica"
+    },
+    {
+      "id": "catalogo-foco-sin-titulo-de-resultados",
+      "clase": "interfaz compartida",
+      "invariante": "Restablecer filtros devuelve el foco a un elemento estable del resultado aunque se retire un encabezado visual del catálogo.",
+      "control": [
+        "qa/reading-catalogue-v2-browser.mjs"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "catalogo-cabecera-lectura-y-contraste",
+      "clase": "interfaz compartida",
+      "invariante": "Las pestañas y los selectores de orden del catálogo siguen accesibles dentro del ancho disponible con texto al 200 % y espaciado ampliado; los enlaces textuales usan colores con contraste y los contratos obtienen las páginas del paginador.",
+      "control": [
+        "qa/reading-catalogue-browser.mjs",
+        "qa/recommendations-browser.mjs",
+        "qa/reading-upcoming-browser.mjs",
+        "qa/reading-novedades-browser.mjs"
+      ],
+      "estado": "automatica"
+    },
+    {
       "id": "sinopsis-plazo-y-errores-por-isbn",
       "clase": "carga",
       "invariante": "Publicar datos pendientes no deja sin tiempo propio la fase de sinopsis mientras quede margen de guardado. Un error transitorio de un ISBN no detiene la cola ni cuenta como ausencia de sinopsis; el plazo y HTTP 403/429 sí detienen la fuente sin marcar los libros.",
-      "control": ["tests/test_sinopsis_carga_real_smoke.py", "tests/test_sinopsis_ttl.py", "tests/test_sinopsis_google_books.py"],
+      "control": [
+        "tests/test_sinopsis_carga_real_smoke.py",
+        "tests/test_sinopsis_ttl.py",
+        "tests/test_sinopsis_google_books.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "textos-generados-marcado-campos-internos",
       "clase": "contenido generado",
       "invariante": "La prosa generada por GPT o Meta se limpia de citas y marcado del chat y de nombres internos al guardar y al materializar con main. Si no tiene arreglo seguro se aparta solo ese texto, sin detener el lote ni modificar evidencias o huellas.",
-      "control": ["tests/test_reading_textos_marcado_smoke.py"],
+      "control": [
+        "tests/test_reading_textos_marcado_smoke.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "fusionar-durante-carga",
       "clase": "integración",
       "invariante": "La carga no exige que main esté quieto: lo generado no va en git (#1934), la PR de datos solo toca data/ y un avance de main no la deja desfasada; fusionar no espera a la carga.",
-      "control": ["scripts/materializar_generados.py", "tests/test_publicar_limite_job.py"],
+      "control": [
+        "scripts/materializar_generados.py",
+        "tests/test_publicar_limite_job.py"
+      ],
       "adr": "docs/decisiones/0002-html-generado-fuera-de-git.md",
       "estado": "automatica"
     },
@@ -27,7 +71,10 @@
       "id": "pr-borrador",
       "clase": "integración",
       "invariante": "Las PR del agente se abren sin --draft: un borrador no se fusiona y el bot repite el fallo (#1617).",
-      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "control": [
+        "scripts/agente/guarda.py",
+        "tests/test_agente_guarda.py"
+      ],
       "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
       "estado": "automatica"
     },
@@ -35,7 +82,10 @@
       "id": "borrador-congelado",
       "clase": "integración",
       "invariante": "Nunca gh pr ready a mano: el borrador puede estar congelado por la carga.",
-      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "control": [
+        "scripts/agente/guarda.py",
+        "tests/test_agente_guarda.py"
+      ],
       "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
       "estado": "automatica"
     },
@@ -43,7 +93,10 @@
       "id": "canario-bloquea-prs",
       "clase": "CI",
       "invariante": "No se lanza reading-catalogue-sync con dry_run: 75 min que tumban «Espera a la carga» en todas las PR.",
-      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "control": [
+        "scripts/agente/guarda.py",
+        "tests/test_agente_guarda.py"
+      ],
       "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
       "estado": "automatica"
     },
@@ -51,7 +104,11 @@
       "id": "marcadores-skip-ci",
       "clase": "CI",
       "invariante": "Ni commits ni cuerpos de PR llevan marcadores de salto de CI (dos PR sin CI el 04/12).",
-      "control": ["scripts/check-no-skip-ci-markers.py", "tests/test-no-skip-ci-markers.py", "scripts/agente/guarda.py"],
+      "control": [
+        "scripts/check-no-skip-ci-markers.py",
+        "tests/test-no-skip-ci-markers.py",
+        "scripts/agente/guarda.py"
+      ],
       "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
       "estado": "automatica"
     },
@@ -59,7 +116,11 @@
       "id": "no-fusionar-decision-david",
       "clase": "integración",
       "invariante": "Las PR que David vetó no se fusionan aunque estén verdes.",
-      "control": ["config/agente.json", "scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "control": [
+        "config/agente.json",
+        "scripts/agente/guarda.py",
+        "tests/test_agente_guarda.py"
+      ],
       "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
       "estado": "automatica"
     },
@@ -67,7 +128,9 @@
       "id": "instrucciones-obsoletas",
       "clase": "método",
       "invariante": "Las skills e instrucciones no mandan hacer algo ya descartado (local-ci.py, ensayo dry_run, PR en borrador).",
-      "control": ["tests/test_lecciones.py"],
+      "control": [
+        "tests/test_lecciones.py"
+      ],
       "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
       "estado": "automatica"
     },
@@ -75,57 +138,77 @@
       "id": "requirements-lock",
       "clase": "dependencias",
       "invariante": "scripts/requirements.lock corresponde a scripts/requirements.txt.",
-      "control": ["tests/test_requirements_lock.py"],
+      "control": [
+        "tests/test_requirements_lock.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "stash-compartido",
       "clase": "entorno",
       "invariante": "Nunca git stash: la pila es común a todos los worktrees y sesiones, y un stash al final de una cadena esconde el trabajo sin avisar (07/12).",
-      "control": ["scripts/agente/guarda.py", "tests/test_agente_guarda.py"],
+      "control": [
+        "scripts/agente/guarda.py",
+        "tests/test_agente_guarda.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "lote-pierde-dependencia",
       "clase": "integración",
       "invariante": "Al juntar PR en un lote, una que regenera requirements no pierde lo que otra añadió (lote del 04/12).",
-      "control": ["scripts/lote_union.py", "tests/test_lote_union.py", ".claude/skills/integrar-lote/SKILL.md"],
+      "control": [
+        "scripts/lote_union.py",
+        "tests/test_lote_union.py",
+        ".claude/skills/integrar-lote/SKILL.md"
+      ],
       "estado": "automatica"
     },
     {
       "id": "listas-a-mano-vs-ruleset",
       "clase": "CI",
       "invariante": "Ninguna lista de checks obligatorios se mantiene a mano: se lee del ruleset de GitHub.",
-      "control": ["scripts/publish-radar-refresh.py",
-        "tests/test_radar_required_jobs_ruleset.py"],
+      "control": [
+        "scripts/publish-radar-refresh.py",
+        "tests/test_radar_required_jobs_ruleset.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "contrato-fuera-de-puerta",
       "clase": "datos",
       "invariante": "Toda comprobación por libro corre en la puerta de datos y nombra ids, para apartar libros sin tumbar el lote.",
-      "control": ["tests/test_check_reading_data_cobertura.py"],
+      "control": [
+        "tests/test_check_reading_data_cobertura.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "paginas-que-crecen",
       "clase": "escala",
       "invariante": "Ninguna página enlaza libro a libro: los listados paginan y un test vigila que no crecen con el catálogo.",
-      "control": ["tests/test-reading-catalogue.py"],
+      "control": [
+        "tests/test-reading-catalogue.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "workers-sin-cupo",
       "clase": "despliegue",
       "invariante": "La web en Workers no depende de cupo de ejecución: assets sin script.",
-      "control": ["tests/test_reparto_workers.py"],
+      "control": [
+        "tests/test_reparto_workers.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "generado-sin-materializar",
       "clase": "despliegue",
       "invariante": "Ningún workflow sirve o empaqueta el sitio sin materializar antes lo generado (preparación del corte del HTML fuera de git).",
-      "control": ["tests/test_corte_generados.py", "tests/test_materializar_generados.py"],
+      "control": [
+        "tests/test_corte_generados.py",
+        "tests/test_materializar_generados.py"
+      ],
       "adr": "docs/decisiones/0002-html-generado-fuera-de-git.md",
       "estado": "automatica"
     },
@@ -133,14 +216,19 @@
       "id": "gritos-titulos",
       "clase": "datos",
       "invariante": "Títulos con inicial caída (dERMATOLOGÍA) cuentan como gritos para el contrato y el normalizador.",
-      "control": ["tests/test_reading_editorial_shouting.py"],
+      "control": [
+        "tests/test_reading_editorial_shouting.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "carga-diurna-por-cron-retrasado",
       "clase": "carga",
       "invariante": "Ningún reloj (cron, respaldo, autorreparación) ni despacho tardío empieza una carga de día: el 07/12 un cron retrasado 7 h congeló todas las PR (run 47801334437, #1925).",
-      "control": ["scripts/noche.py", "tests/test_noche_pr_abierta.py"],
+      "control": [
+        "scripts/noche.py",
+        "tests/test_noche_pr_abierta.py"
+      ],
       "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
       "estado": "automatica"
     },
@@ -148,7 +236,10 @@
       "id": "auditoria-produccion-crece-con-catalogo",
       "clase": "ci",
       "invariante": "Una auditoría de producción que recorre todas las páginas públicas no corre entera tras cada despliegue: con 24.000 fichas, production-parity no terminó ni una vez en 150 runs (45 min). Tras el despliegue, muestra (páginas fijas + fichas que rotan con el SHA); el sitio entero, en el cron nocturno (08/12).",
-      "control": ["qa/lib/audit-scope.mjs", "tests/test_auditoria_ambito.py"],
+      "control": [
+        "qa/lib/audit-scope.mjs",
+        "tests/test_auditoria_ambito.py"
+      ],
       "adr": "docs/decisiones/0003-qa-no-obligatoria-tras-fusion.md",
       "estado": "automatica"
     },
@@ -156,58 +247,107 @@
       "id": "timeout-cubre-espera-cache",
       "clase": "ci",
       "invariante": "Un job que espera la caché de generados de la puerta (esperar-en-pr) tiene un timeout que cubre el plazo entero de la espera más construir y su trabajo: Lighthouse, con 15 min frente a un plazo de 15, se canceló a mitad de la medición en #2039 y #2040 (09/12).",
-      "control": ["tests/test_timeout_cubre_espera_cache.py"],
+      "control": [
+        "tests/test_timeout_cubre_espera_cache.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "formatos-se-buscan-al-salir",
       "clase": "carga",
       "invariante": "Los formatos de un libro (Kindle, audiolibro) se vuelven a buscar el día de su salida y a las dos semanas, no solo cada 90 días desde la última búsqueda: Amazon los da de alta al publicarse y un libro buscado meses antes (anunciado) salía sin ellos hasta el trimestre siguiente («Los fuegos de Diciembre», 10/12).",
-      "control": ["tests/test_reading_amazon_market.py"],
+      "control": [
+        "tests/test_reading_amazon_market.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "formatos-digitales-se-encuentran-y-se-aceptan",
       "clase": "carga",
       "invariante": "El Kindle y el audiolibro que Amazon vende llegan a la ficha: se buscan con el título corto y el autor (el título entero con subtítulo y serie devolvía vacío), el audiolibro de Audible se busca aparte (índice Books con «audible»; el Kindle Store no lo trae) y su encuadernación «Audible Audiolibro» se traduce; el mismo título con otra serie o subtítulo vale si coincide el autor, y un Kindle a 0,99 € es un precio real. Un libro que entra con precio del día se busca esa misma noche. Una muestra real de 60 fichas (11/12) dio 9 libros sin su Kindle y 2 sin audio por estas causas.",
-      "control": ["tests/test_reading_formatos_digitales.py"],
+      "control": [
+        "tests/test_reading_formatos_digitales.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "render-no-depende-de-semilla-hash",
       "clase": "carga",
       "invariante": "El HTML generado no depende de PYTHONHASHSEED: un orden con empates que recorre un set (rótulos «Grupo Anaya» y «GRUPO ANAYA», mismo slug) cambia en cada proceso y el --check del catálogo sale rojo justo después de escribir; tumbó la carga y las regeneraciones del 10/12. Todo orden de salida desempata por el valor completo y los rótulos de un mismo valor se eligen con una regla fija.",
-      "control": ["tests/test_reading_catalogue_determinismo.py"],
+      "control": [
+        "tests/test_reading_catalogue_determinismo.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "autorreparacion-sin-pr-duplicadas",
       "clase": "integración",
       "invariante": "La autorreparación no abre una PR cuyo arreglo ya trae otra PR abierta (de quien sea): compara las líneas de código añadidas antes de publicar y, si coinciden, espera a esa PR sin cerrarla nunca. Ver la lista de PR en el prompt no bastaba: #2058 repitió #2050 y la noche del 09/12 cuatro PR repetían #2049 y #2054.",
-      "control": ["tests/test_night_autorepair.py"],
+      "control": [
+        "tests/test_night_autorepair.py"
+      ],
       "estado": "automatica"
     },
-    {"id": "main-rojo-sin-aviso", "clase": "CI", "invariante": "Un workflow que solo corre en main tras fusionar (ADR 0003) avisa en cuanto su último veredicto es un fallo: el pulso por workflow solo miraba si hubo un éxito reciente y main estuvo rojo horas sin que nadie lo supiera (#1992 a 320 px, 09/12; recomendaciones y ICS, 10/12).", "control": ["scripts/pulso.py", "tests/test_pulso.py"], "estado": "automatica"},
+    {
+      "id": "main-rojo-sin-aviso",
+      "clase": "CI",
+      "invariante": "Un workflow que solo corre en main tras fusionar (ADR 0003) avisa en cuanto su último veredicto es un fallo: el pulso por workflow solo miraba si hubo un éxito reciente y main estuvo rojo horas sin que nadie lo supiera (#1992 a 320 px, 09/12; recomendaciones y ICS, 10/12).",
+      "control": [
+        "scripts/pulso.py",
+        "tests/test_pulso.py"
+      ],
+      "estado": "automatica"
+    },
     {
       "id": "cobertura-radar-reloj-fijo",
       "clase": "tests",
       "invariante": "Un test que fija el reloj en la fecha de una revisión mide todas las salidas (JSON público y ICS) con las fichas normalizadas a esa fecha, nunca con el verified_at vivo: la reverificación del reloj del radar lo adelanta y sacaba del ICS fichas vigentes, con lo que tumbaba la PR automática (#2046, Elcano, 10/12).",
-      "control": ["tests/test-radar-drive-coverage.py"],
+      "control": [
+        "tests/test-radar-drive-coverage.py"
+      ],
       "estado": "automatica"
     },
     {
       "id": "catalogo-fecha-tecleada-por-segmentos",
       "clase": "entrada de fecha",
       "invariante": "Las fechas desde/hasta del catálogo conservan los segmentos al teclear: no restaurar el campo enfocado ni aplicar años parciales; corregir el rango al salir del campo (#2068, recuperado tras #2103).",
-      "control": ["qa/lib/catalogue-date-input.mjs", "qa/reading-catalogue-browser.mjs"],
+      "control": [
+        "qa/lib/catalogue-date-input.mjs",
+        "qa/reading-catalogue-browser.mjs"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "catalogo-cabecera-estructura-accesible",
+      "clase": "interfaz compartida",
+      "invariante": "Retirar rótulos visibles del catálogo conserva una jerarquía sin saltos y nombres accesibles de controles, en la primera página y en todas sus continuaciones.",
+      "control": [
+        "tests/test_reading_catalogue_heading_smoke.py",
+        "scripts/check-heading-structure.py"
+      ],
       "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
-    {"texto": "local-ci.py", "motivo": "abandonado el 14/11: local solo lo tocado, la CI completa en Actions"},
-    {"texto": "dry_run=true", "motivo": "el ensayo de la carga bloquea todas las PR 75 min (05/12)"},
-    {"texto": "gh pr ready", "motivo": "prohibido: borradores congelados por la carga"},
-    {"texto": "--draft", "motivo": "las PR del agente se abren sin borrador"},
-    {"texto": "carga_en_curso.py", "motivo": "la carga ya no frena fusiones (#1934); el script se quitó el 08/12"}
+    {
+      "texto": "local-ci.py",
+      "motivo": "abandonado el 14/11: local solo lo tocado, la CI completa en Actions"
+    },
+    {
+      "texto": "dry_run=true",
+      "motivo": "el ensayo de la carga bloquea todas las PR 75 min (05/12)"
+    },
+    {
+      "texto": "gh pr ready",
+      "motivo": "prohibido: borradores congelados por la carga"
+    },
+    {
+      "texto": "--draft",
+      "motivo": "las PR del agente se abren sin borrador"
+    },
+    {
+      "texto": "carga_en_curso.py",
+      "motivo": "la carga ya no frena fusiones (#1934); el script se quitó el 08/12"
+    }
   ]
 }

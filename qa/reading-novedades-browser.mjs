@@ -118,12 +118,12 @@ try {
     const keys = books.map(b => weekOf(b, today));
     assert.deepEqual(keys, [...keys].sort(byText).reverse(), `${label}: de la edición más reciente a la más antigua`);
     // La última página es la que delata una ventana demasiado ancha (la primera siempre trae lo más reciente).
-    const pages = Number((await page.locator('[data-catalogue-count]').innerText()).match(/de (\d+)$/)?.[1] || 1);
+    const pages = Number(await page.locator('[data-catalogue-pagination] input[max]').getAttribute('max'));
     if (pages > 1) {
       const last = page.locator(`[data-catalogue-pagination] button[aria-label="Página ${pages}"]`);
       assert.equal(await last.count(), 1, `${label}: botón de la última página`);
       await last.click();
-      await page.waitForFunction(p => document.querySelector('[data-catalogue-count]')?.textContent.includes(`página ${p} de`), pages);
+      await page.waitForFunction(p => document.querySelector('.catalogue-pagination [aria-current="page"]')?.textContent === String(p), pages);
       const tail = await visible(page);
       assert.ok(tail.length && tail.every(b => weekOf(b, today)), `${label}: la última página se sale de la semana: ` + JSON.stringify(tail.slice(-3)));
     }

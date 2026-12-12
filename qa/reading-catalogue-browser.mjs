@@ -140,7 +140,7 @@ try {
     await page.goto(`${BASE}/recomendaciones/`);
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     await openFilters(page);
-    assert.match(await page.locator('h1').innerText(), /Libros recomendados/);
+    assert.match(await page.locator('h1').textContent(), /Catálogo/);
     assert.equal(await page.locator('[data-catalogue-book]').count(), realCount);
     assert(await page.locator('[data-catalogue-empty]').isHidden());
     assert.deepEqual(await page.locator('.section-context__links a').allInnerTexts(), ['Catálogo', 'Géneros', 'Autores', 'Editoriales', 'Atlas literario', 'Concursos']);
