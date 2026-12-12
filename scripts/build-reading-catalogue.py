@@ -2322,6 +2322,19 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     return inject_shell_auto(page)
 
 
+def ficha_pobre(b, authors):
+    """Ficha sin nada que indexar: sin sinopsis, con portada provisional, sin precio, sin autor con biografía o foto
+    y sin enlace de producto de Amazon (/dp/ ni enlace propio). Medido el 12/12/2026: 408 de 24.135 (1,7 %).
+    Se sirve con noindex,follow y el sitemap la omite; cuando gane un dato, vuelve a indexarse sola."""
+    if b.get('sinopsis_breve') or b.get('sinopsis_completa') or not portada_provisional.es_provisional(b):
+        return False
+    formats = b.get('formatos_compra') or []
+    if any(o.get('precio_centimos') or '/dp/' in (o.get('url') or '') for o in formats) or b.get('url_amazon_afiliada'):
+        return False
+    by_name = author_index(authors)
+    return not any((by_name.get(n) or {}).get('biografia_breve') or (by_name.get(n) or {}).get('foto') for n in b['autores'])
+
+
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
     title=book_title(b,same_author_books(data,b))
@@ -2363,7 +2376,10 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
-    return with_community_css(render_detail_page(template,main,canonical,title,description,schema,b))
+    page=with_community_css(render_detail_page(template,main,canonical,title,description,schema,b))
+    if ficha_pobre(b,authors):
+        page=page.replace('<meta name="robots" content="index,follow,max-image-preview:large" />','<meta name="robots" content="noindex,follow" />',1)
+    return page
 
 
 AUDIENCES=(('infantil',{'infantil'}),('juvenil',{'juvenil','fantasia-juvenil'}),('adultos',{'adultos'}))
