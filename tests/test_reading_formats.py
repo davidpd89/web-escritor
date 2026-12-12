@@ -34,6 +34,22 @@ class FormatBoxTest(unittest.TestCase):
             {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123')}]}
         self.assertNotIn('audible-prueba-ficha', m.format_box(no_price))
 
+    def test_kindle_unlimited_trial_only_with_a_checked_kindle_and_notice(self):
+        box = m.format_box(BOOK)
+        self.assertIn('href="https://www.amazon.es/kindleunlimited?tag=davidporto-21"', box)
+        self.assertIn('data-gc="kindle-unlimited-prueba-ficha"', box)
+        self.assertIn('>Prueba Kindle Unlimited<', box)
+        self.assertNotIn('Prueba Audible', box)
+        self.assertIn('se renuevan de pago', box)
+        self.assertIn('Enlaces de afiliado', box)
+        self.assertNotIn('kindle-unlimited-prueba-ficha', m.format_box(BOOK, compact=True))
+        no_kindle = {**BOOK, 'formatos_compra': [o for o in BOOK['formatos_compra'] if o['formato'] != 'ebook']}
+        self.assertNotIn('kindle-unlimited-prueba-ficha', m.format_box(no_kindle))
+        both = m.format_box({**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
+            {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]})
+        self.assertIn('>Prueba Audible<', both)
+        self.assertEqual(both.count('rel="sponsored nofollow noopener noreferrer"'), 5)
+
     def test_four_formats_always_in_the_same_order_with_price_or_cross(self):
         box = m.format_box(BOOK)
         order = [box.index(f'data-{kind}-format="{f}"') for f, kind in
@@ -46,7 +62,7 @@ class FormatBoxTest(unittest.TestCase):
         self.assertNotIn('aria-label="Kindle', box)
         self.assertIn('<span class="sr-only">: sin precio comprobado', box)
         self.assertNotIn('✕', box)
-        self.assertEqual(box.count('rel="sponsored nofollow noopener noreferrer"'), 2)
+        self.assertEqual(box.count('rel="sponsored nofollow noopener noreferrer"'), 3)  # 2 formatos + prueba Kindle Unlimited
         self.assertIn('<h2>Formatos y precios en Amazon</h2>', box)
         card = m.format_box(BOOK, compact=True)
         self.assertIn('catalogue-formats--card', card)
