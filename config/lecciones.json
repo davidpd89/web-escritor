@@ -9,6 +9,13 @@
       "estado": "automatica"
     },
     {
+      "id": "chatgpt-actividad-inusual-pausa-persistente",
+      "clase": "bloqueo temporal del proveedor",
+      "invariante": "Un aviso explícito de actividad inusual de ChatGPT impone al menos tres horas de pausa compartida entre fichas y textos, persistente ante reinicios, con reanudación automática sin gastar intentos ni apartar libros.",
+      "control": ["tests/test_chatgpt_pausa.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "textos-reencolado-valida-la-prosa-limpia",
       "clase": "reintentos sin progreso",
       "invariante": "La cola valida los bloques tras la misma limpieza segura que el guardado; una reparación completa elimina descartes previos aunque conserve el número de bloques, sin sustituir una ficha por una reparación peor.",

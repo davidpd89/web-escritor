@@ -32,6 +32,7 @@ import gh_listas
 import push_rama
 import reading_taxonomy
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import chatgpt_pausa
 from meta_control import atomic_json, merge_json, worker_state
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -628,6 +629,7 @@ def json_label(answer):
 
 def needs_login(pg, cc):
     """ChatGPT sin sesión útil: pantalla de login o sin editor (cookie caducada que ya no abre el chat)."""
+    chatgpt_pausa.comprobar_pagina(pg)
     if 'auth' in pg.url or 'login' in pg.url or cc._login_button_visible(pg):
         return True
     try:
@@ -663,6 +665,7 @@ def open_logged_in(pg, cc, port):
 def chat(question, port, wait_min, follow_up):
     """Un chat nuevo con varios turnos: tras cada respuesta, `follow_up(respuesta, turno)` da el siguiente mensaje
     o None. El turno del navegador se toma solo para escribir; la espera de cada respuesta va sin él."""
+    chatgpt_pausa.comprobar_pausa()
     os.environ['RRSS_CHATGPT_CDP_PORT'] = str(port)
     # 01/12: el Edge de libros (9240) compartia perfil con el 9224 de RRSS; dos Edge con el mismo --user-data-dir no conviven y cada
     # arranque cerraba el del otro (respuestas de RRSS con TargetClosedError todo el dia). Perfil propio: chatgpt_edge copia las cookies del 9223.
@@ -678,6 +681,7 @@ def chat(question, port, wait_min, follow_up):
         message, n = question, 0
         while message:
             with al.browser_session(wait_minutes=40, name=turn):
+                chatgpt_pausa.comprobar_pausa()
                 if pg is None:
                     browser = bc.connect_cdp(p.chromium, f'http://127.0.0.1:{target}')
                     if not browser.contexts:
@@ -689,6 +693,7 @@ def chat(question, port, wait_min, follow_up):
                     open_logged_in(pg, cc, target)
                     cc.assert_expected_project(pg.url)
                     instant_power(pg)
+                chatgpt_pausa.comprobar_pagina(pg)
                 before = pg.locator(cc.ASSISTANT).count() if n else 0
                 pg.locator('[contenteditable="true"]').first.fill(message)
                 pg.wait_for_timeout(2000)
@@ -699,7 +704,23 @@ def chat(question, port, wait_min, follow_up):
                 if pg.locator(cc.ASSISTANT).count() > before:
                     break
                 pg.wait_for_timeout(3000)
-            answer, _ = cc._wait_answer(pg, wait_min if n == 0 else max(3, min(wait_min, 10)), json_label)
+            def label(answer):
+                chatgpt_pausa.comprobar_texto(answer)
+                chatgpt_pausa.comprobar_pagina(pg)
+                return json_label(answer)
+
+            chatgpt_pausa.comprobar_pagina(pg)
+            try:
+                answer, _ = cc._wait_answer(pg, wait_min if n == 0 else max(3, min(wait_min, 10)), label)
+            except Exception as exc:
+                if isinstance(exc, chatgpt_pausa.ChatGPTUnusualActivity):
+                    raise
+                chatgpt_pausa.comprobar_texto(str(exc))
+                if not pg.is_closed():
+                    chatgpt_pausa.comprobar_pagina(pg)
+                raise
+            chatgpt_pausa.comprobar_texto(answer)
+            chatgpt_pausa.comprobar_pagina(pg)
             n += 1
             if n == 1 and not answer:
                 raise RuntimeError('respuesta no confirmada de ChatGPT: fin de plazo')
@@ -819,7 +840,7 @@ def idle_seconds(exc):
         sys.path.insert(0, str(RRSS_TOOLS))
         import quiet_hours
         return max(60, quiet_hours.seconds_until_active())
-    if type(exc).__name__ == 'SinCupo':  # cupo diario de la API: lo que pida el servicio
+    if type(exc).__name__ in {'SinCupo', 'ChatGPTUnusualActivity'}:
         return exc.segundos
     if type(exc).__name__ in LOGIN_ERRORS:
         # Meta AI (11/12): David entra en la pestaña que deja abierta y el bucle debe seguir en minutos, no en media hora.
@@ -852,7 +873,7 @@ def consult_batch(payloads, state, args):
         esperar(args, wait)
         # Sin sesión o sin cupo, ningún lote podía salir: no es culpa de estos libros y no cuenta para apartarlos
         # (09/12: un chat web sin cupo apartó lote tras lote toda la noche).
-        return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo'} else None
+        return SIN_SESION if type(exc).__name__ in LOGIN_ERRORS | {'SinCupo', 'ChatGPTUnusualActivity'} else None
 
 
 # 10/12 (David: memoria): el Edge del chat web (Meta, ~550 MB) quedaba abierto mientras el bucle esperaba
