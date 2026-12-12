@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 
 export async function checkCatalogueDateInput(page) {
+  // La fecha de publicación va en una sección plegable del panel lateral.
+  await page.locator('[data-panel-section="fechas"]').evaluateAll(sections => sections.forEach(d => { d.open = true; }));
   // Día = mes para funcionar con el orden nativo dd/mm y mm/dd. Teclear, no fill():
   // Chromium emite change por cada cifra del año y antes se reescribía el campo (#2068).
   for (const [key, typed, iso] of [['desde', '01012020', '2020-01-01'], ['hasta', '12122026', '2026-12-12']]) {

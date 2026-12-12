@@ -333,6 +333,7 @@ try {
     await openFilters(page);
     await checkCatalogueDateInput(page);
   }
+  await page.locator('[data-panel-section="paginas"]').evaluate(d => { d.open = true; });
   await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
   await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('a');
