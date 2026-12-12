@@ -5,7 +5,7 @@ html.v1 .reading-catalogue.catalogue-fonts-ready .catalogue-novelty{visibility:v
 html.v1 .reading-catalogue.catalogue-fonts-failed .catalogue-novelty{visibility:visible;font-family:var(--font-ui);font-size:.9rem;font-weight:700;}
 html.v1 .catalogue-book-heading .eyebrow{min-height:2rem;line-height:2rem;margin-block:.25rem;}
 html.v1 .catalogue-card .eyebrow:empty,html.v1 .catalogue-book-heading .eyebrow:empty{display:none;}
-html.v1 .reading-catalogue{--catalogue-blue:var(--color-accent);--catalogue-deep:var(--color-accent-hover);--catalogue-gold:#b8860b;--catalogue-pale:var(--dp-sky);--catalogue-rule:#e5e7eb;--catalogue-ink:#151c29;--focus-color:var(--color-accent);color:var(--catalogue-ink);}
+html.v1 .reading-catalogue{--catalogue-blue:var(--color-accent);--catalogue-deep:var(--color-accent-hover);--catalogue-gold:#b8860b;--catalogue-pale:#e9f7fc;--catalogue-rule:#e5e7eb;--catalogue-ink:#151c29;--focus-color:var(--color-accent);color:var(--catalogue-ink);}
 html.v1 .reading-catalogue [hidden]{display:none!important;}
 html.v1 .reading-catalogue :is(button,input,select,a,summary):focus-visible{outline:2px solid var(--catalogue-blue);outline-offset:3px;}
 html.v1 .reading-catalogue .eyebrow{color:#926600;font:700 .74rem/1.4 var(--font-ui);letter-spacing:.075em;text-transform:uppercase;}
