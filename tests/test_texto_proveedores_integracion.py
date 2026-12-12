@@ -117,6 +117,47 @@ def test_429_cancela_turno_antes_de_liberar_libros(monkeypatch, tmp_path):
         assert tp.procesar(con, env) == 0
 
 
+def test_429_del_adaptador_no_abre_ventana_reclamable(monkeypatch, tmp_path):
+    from llm_api import SinCupo
+
+    def proveedor(*_):
+        raise tp.Limite(3600)
+
+    env = entorno(monkeypatch, proveedor)
+    db = tmp_path / 'cola.db'
+    real = tp._procesar_reclamado
+    observados = []
+
+    def intercalar(*args, **kw):
+        resultado = real(*args, **kw)
+        # Segunda conexión justo después de aparcar y antes de volver a make_send.
+        with closing(tp.abrir(db)) as otro:
+            observados.append(otro.execute('SELECT estado FROM trabajos').fetchone()[0])
+            assert tp.reclamar(otro) is None
+        return resultado
+
+    monkeypatch.setattr(tp, '_procesar_reclamado', intercalar)
+    with pytest.raises(SinCupo):
+        tp.make_send(db, env)('inicio', 0, 1, lambda *_: None)
+    assert observados == ['cancelado']
+
+
+def test_turno_privado_no_es_reclamable_antes_del_adaptador(tmp_path):
+    db = tmp_path / 'cola.db'
+    with closing(tp.abrir(db)) as con, closing(tp.abrir(db)) as otro:
+        tp.encolar(con, 'turno', 'p', privado=True)
+        assert tp.reclamar(otro) is None
+        assert tp.reclamar(con, 'turno') == ('turno', 'p', '')
+
+
+def test_pausa_solo_usa_retryinfo_estructurado():
+    valido = {'error': {'details': [{'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '37.5s'}]}}
+    assert tp._espera({}, json.dumps(valido)) == 37.5
+    assert tp._espera({'Retry-After': '12'}, json.dumps(valido)) == 12
+    assert tp._espera({}, json.dumps({'error': {'message': 'retry in 2h'}})) == 60
+    assert tp._espera({}, json.dumps({'retryDelay': '200s'})) == 60
+
+
 @pytest.mark.parametrize('falla,respaldo,esperado', [(False, True, 0), (True, False, 0), (True, True, 1)])
 def test_respaldo_solo_tras_fallo_y_si_esta_activado(monkeypatch, falla, respaldo, esperado):
     primary = mock.Mock()

@@ -12,12 +12,14 @@ El bucle renueva las reservas durante consulta/guardado, termina el hilo antes d
 
 ## Comprobado
 
-- 50 pruebas dirigidas aprobadas, 36 ajenas deseleccionadas: dos conexiones concurrentes, reinicio, turnos ajenos, rotación y 429, cancelación, flags, respaldo bajo reservas hasta guardar, liberación tras error, renovación sin hilo residual y selección desfasada. Incluye transporte → converse → validador real → guardado con payload del catálogo y origen correcto. Sin llamadas reales.
+- Primera versión: 50 pruebas dirigidas aprobadas, 36 ajenas deseleccionadas. Revisión remota detectó dos casos no cubiertos; no se solicitó fusión de esa versión.
+- Versión corregida: 53 pruebas dirigidas aprobadas, 36 ajenas deseleccionadas: dos conexiones concurrentes, reinicio, turnos ajenos, rotación y 429, cancelación atómica, turnos privados antes de reclamar, metadatos estructurados, flags, respaldo bajo reservas hasta guardar, liberación tras error, renovación sin hilo residual y selección desfasada. Incluye transporte → converse → validador real → guardado con payload del catálogo y origen correcto. Sin llamadas reales.
 - `python tests/test_lecciones.py`: 47 lecciones y 7 ADR, aprobado. `git diff --check`: aprobado. Decisión: `docs/decisiones/0007-respaldo-textos-bajo-reserva.md`.
 - Revisión local del flujo: la transacción termina antes de red, el respaldo conserva reservas y no mezcla respuestas parciales. Ningún cambio en datos o prompts; los cuerpos de errores HTTP no se registran.
 
 ## Fallos y límites
 
+- Codex revisó `10c0deb3433` en [#2175](https://github.com/davidpd89/web-escritor/pull/2175): P1 por control mediante prosa de error y P2 por ventana reclamable entre aparcado y cancelación. Ambas reproducidas contra ese commit: **2 fallos antes** (`.local/repro_revision_proveedores.py`). Corrección por clase: Retry-After/RetryInfo estructurado con fallback explícito de 60 s; turnos privados y transición directa a cancelado dentro de la reclamación. Lección y ADR actualizados. Se siguió la skill local `causa-raiz`; sin ChatGPT por prohibición de la tarea.
 - gh/Python no disponibles dentro del aislamiento: ejecutados fuera mediante escalaciones autorizadas.
 - Primera prueba pytest: permisos denegados en temporales del usuario. Resuelta usando `.local/pytest-proveedores-*` dentro del worktree. Un segundo intento necesitó crear antes `.local/`.
 - Se lanzó el comprobador general `check-reading-data.py`; falló por portadas/páginas generadas ausentes en el checkout parcial. Se detuvo su árbol, sin repetirlo ni modificar artefactos. **No se presenta el contrato general como aprobado**. La CI de PR deberá verificar el árbol preparado; la prueba dirigida con validador real sí pasó.

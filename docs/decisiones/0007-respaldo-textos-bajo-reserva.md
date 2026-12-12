@@ -25,7 +25,7 @@ El bucle mantiene las reservas durante toda la consulta y el guardado. Relee sol
 
 La cola está en `<out>/.proveedores/cola.sqlite3`: cada conversación tiene ids propios y procesa únicamente sus turnos. `BEGIN IMMEDIATE` reclama antes de llamar al proveedor. No se recuperan automáticamente trabajos `en_curso` tras una caída: su resultado remoto es desconocido. Hace falta revisarlos sin repetir envíos a ciegas.
 
-Un 429 conserva la pausa máxima ya observada. Si no queda proveedor disponible, el adaptador cancela su turno pendiente antes de devolver `SinCupo` y liberar los libros; nadie lo despacha después sin reserva. No se guardan claves ni cuerpos de errores HTTP. Prompts y respuestas quedan locales, como en el prototipo.
+Un 429 conserva la pausa máxima ya observada. Solo acepta `Retry-After` o `google.rpc.RetryInfo`; si faltan, se usa una espera explícita de 60 segundos y se vuelve a evaluar el servicio. Nunca se interpreta prosa de errores. Si no queda proveedor disponible, el adaptador pasa directamente de `en_curso` a `cancelado` antes de devolver `SinCupo` y liberar los libros. Los turnos nacen `privado`: ningún consumidor genérico puede reclamarlos, ni antes del primer envío. No se guardan claves ni cuerpos de errores HTTP. Prompts y respuestas quedan locales, como en el prototipo.
 
 `hecho` significa respuesta de transporte; únicamente el validador existente decide qué se guarda. La procedencia del respaldo se registra como `enrutador-api`. No se sustituyen los servicios activos, ni se cambian workflows. La activación productiva y las mediciones reales quedan para la siguiente sesión.
 

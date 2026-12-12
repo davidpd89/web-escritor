@@ -71,7 +71,10 @@ def _post(url, cuerpo, cabeceras, timeout=180):
 
 
 def _espera(cab, cuerpo=''):
-    """Segundos de espera segun Retry-After o los avisos del cuerpo («try again in 1m2.5s», «retry in 33s»)."""
+    """Retry-After o google.rpc.RetryInfo; 60 s explícitos si el 429 carece de ambos.
+
+    La prosa del error nunca determina el control de flujo.
+    """
     import re
     c = {k.lower(): v for k, v in cab.items()}
     if c.get('retry-after'):
@@ -83,13 +86,15 @@ def _espera(cab, cuerpo=''):
                 return max(0, (fecha - datetime.now(timezone.utc)).total_seconds())
             except (ValueError, TypeError, OverflowError):
                 pass
-    m = re.search(r'"retryDelay"\s*:\s*"([\d.]+)s"', cuerpo)
-    if m:
-        return float(m.group(1))
-    m = re.search(r'\b(?:in|after)\s+(?=\d)(?:(\d+)h)?(?:(\d+)m(?!s))?(?:([\d.]+)s)?', cuerpo)
-    if m and any(m.groups()):
-        h, mi, s = (float(x or 0) for x in m.groups())
-        return h * 3600 + mi * 60 + s
+    try:
+        detalles = json.loads(cuerpo).get('error', {}).get('details', [])
+        for detalle in detalles:
+            if detalle.get('@type') == 'type.googleapis.com/google.rpc.RetryInfo':
+                m = re.fullmatch(r'(\d+(?:\.\d+)?)s', detalle.get('retryDelay', ''))
+                if m:
+                    return float(m.group(1))
+    except (ValueError, AttributeError, TypeError):
+        pass
     return 60.0  # 429 sin pista: un minuto y se reevalua
 
 
@@ -169,8 +174,9 @@ def abrir(db=DB):
     return con
 
 
-def encolar(con, trabajo_id, prompt):
-    con.execute('INSERT OR IGNORE INTO trabajos(id, prompt) VALUES (?, ?)', (trabajo_id, prompt))
+def encolar(con, trabajo_id, prompt, privado=False):
+    con.execute('INSERT OR IGNORE INTO trabajos(id, prompt, estado) VALUES (?, ?, ?)',
+                (trabajo_id, prompt, 'privado' if privado else 'pendiente'))
     con.commit()
     if con.execute('SELECT prompt FROM trabajos WHERE id=?', (trabajo_id,)).fetchone()[0] != prompt:
         raise ValueError('id de trabajo reutilizado con otro prompt')
@@ -184,7 +190,8 @@ def reclamar(con, trabajo_id=None):
     """
     con.execute('BEGIN IMMEDIATE')
     try:
-        sql = "SELECT id, prompt, descartados FROM trabajos WHERE estado='pendiente'"
+        condicion = "estado IN ('pendiente', 'privado')" if trabajo_id else "estado='pendiente'"
+        sql = 'SELECT id, prompt, descartados FROM trabajos WHERE ' + condicion
         fila = con.execute(sql + (' AND id=?' if trabajo_id else '') + ' ORDER BY rowid LIMIT 1',
                            (trabajo_id,) if trabajo_id else ()).fetchone()
         if fila:
@@ -196,7 +203,8 @@ def reclamar(con, trabajo_id=None):
         raise
 
 
-def procesar(con, env, maximo=8000, espera_max=900, log=print, ahora=time.time, dormir=time.sleep, trabajo_id=None):
+def procesar(con, env, maximo=8000, espera_max=900, log=print, ahora=time.time, dormir=time.sleep,
+             trabajo_id=None, al_aparcar='pendiente'):
     """Despacha los pendientes. Rota proveedores; un 429 aparca ese proveedor hasta su Retry-After.
     Si todos estan aparcados espera hasta el primero que se libere (o termina si supera `espera_max`)."""
     env = env if env is not None else cargar_env()
@@ -217,7 +225,7 @@ def procesar(con, env, maximo=8000, espera_max=900, log=print, ahora=time.time, 
         # La reclamación se conserva durante las esperas y la rotación de proveedores.
         while True:
             resultado = _procesar_reclamado(con, env, nombres, tid, prompt, ya, maximo,
-                                             espera_max, log, ahora, dormir)
+                                             espera_max, log, ahora, dormir, al_aparcar)
             if resultado != 'esperar':
                 break
         if resultado == 'aparcar':
@@ -225,7 +233,7 @@ def procesar(con, env, maximo=8000, espera_max=900, log=print, ahora=time.time, 
         hechos += resultado == 'hecho'
 
 
-def _procesar_reclamado(con, env, nombres, tid, prompt, ya, maximo, espera_max, log, ahora, dormir):
+def _procesar_reclamado(con, env, nombres, tid, prompt, ya, maximo, espera_max, log, ahora, dormir, al_aparcar):
     for n in nombres:
         if n in ya:
             continue
@@ -264,7 +272,7 @@ def _procesar_reclamado(con, env, nombres, tid, prompt, ya, maximo, espera_max, 
     espera = max(0, min(libres) - ahora())
     if espera > espera_max:
         log(f'Todos los proveedores aparcados; la primera ventana abre en {espera:.0f}s. Fin de pasada.')
-        con.execute("UPDATE trabajos SET estado='pendiente' WHERE id=?", (tid,))
+        con.execute('UPDATE trabajos SET estado=? WHERE id=?', (al_aparcar, tid))
         con.commit()
         return 'aparcar'
     log(f'Esperando {espera:.0f}s (Retry-After)')
@@ -286,13 +294,14 @@ def make_send(db=DB, env=None):
                 mensajes.append({'role': 'user', 'content': question})
                 tid = f'{sesion}:{n}'
                 prompt = json.dumps(mensajes, ensure_ascii=False)
-                encolar(con, tid, prompt)
-                procesar(con, env, espera_max=0, trabajo_id=tid)
+                # Nunca es visible para un consumidor genérico, tampoco antes de reclamarlo.
+                encolar(con, tid, prompt, privado=True)
+                procesar(con, env, espera_max=0, trabajo_id=tid, al_aparcar='cancelado')
                 estado, respuesta = con.execute('SELECT estado, respuesta FROM trabajos WHERE id=?', (tid,)).fetchone()
-                if estado == 'pendiente':
+                if estado in ('privado', 'cancelado'):
                     hasta = con.execute('SELECT MIN(no_antes) FROM proveedores WHERE no_antes>?', (time.time(),)).fetchone()[0]
                     # El bucle va a liberar los libros: este turno ya no puede despacharse después.
-                    con.execute("UPDATE trabajos SET estado='cancelado' WHERE id=? AND estado='pendiente'", (tid,))
+                    con.execute("UPDATE trabajos SET estado='cancelado' WHERE id=? AND estado='privado'", (tid,))
                     con.commit()
                     raise SinCupo(max(1, (hasta or time.time() + 60) - time.time()), 'enrutador sin cupo disponible')
                 if estado != 'hecho' or not respuesta:

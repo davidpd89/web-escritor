@@ -90,10 +90,10 @@ def test_error_que_no_es_429_no_se_reintenta_en_el_mismo_proveedor(monkeypatch, 
     assert con.execute("SELECT estado FROM trabajos WHERE id='1'").fetchone() == ('fallido',)
 
 
-def test_espera_lee_retry_after_y_el_texto_del_cuerpo():
+def test_espera_lee_retry_after_y_descarta_prosa_del_cuerpo():
     assert tp._espera({'Retry-After': '17'}) == 17
-    assert abs(tp._espera({}, 'Please try again in 1m2.5s.') - 62.5) < 0.01
-    assert tp._espera({}, 'retry in 8.28s') == 8.28
+    assert tp._espera({}, 'Please try again in 1m2.5s.') == 60.0
+    assert tp._espera({}, 'retry in 8.28s') == 60.0
     assert tp._espera({}, '') == 60.0
 
 
