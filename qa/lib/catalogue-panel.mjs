@@ -48,3 +48,12 @@ export async function fillSearch(page, text) {
   await closeFilters(page);
   await page.locator('[data-filter="q"]').fill(text);
 }
+
+// Elige el orden como el lector: en escritorio el select de la cabecera de resultados; en móvil (≤900 px) ese select
+// se oculta y «Ordenar» abre una hoja con su copia.
+export async function setOrden(page, value) {
+  const select = page.locator('[data-filter="orden"]');
+  if (await select.isVisible()) { await select.selectOption(value); return; }
+  await page.locator('[data-catalogue-mobile-sort]').click();
+  await page.locator('.catalogue-sort-sheet select').selectOption(value);
+}
