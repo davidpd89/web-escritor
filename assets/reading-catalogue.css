@@ -228,7 +228,7 @@ html.v1 .catalogue-related__image{width:auto;max-width:100%;max-height:100%;obje
 html.v1 .catalogue-related li>a:not(.catalogue-related__cover){font-size:1.1rem;min-height:44px;}
 html.v1 .catalogue-related li p{margin:0;color:#67635e;font-size:.8rem;}
 /* Relacionados de la ficha: enlaces HTML y desplazamiento nativo, también sin JS. */
-html.v1 .catalogue-related[data-related-carousel] .catalogue-related__head{display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+html.v1 .catalogue-related[data-related-carousel] .catalogue-related__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;}
 html.v1 .catalogue-related[data-related-carousel] h2{color:var(--color-text);}
 html.v1 .catalogue-related[data-related-carousel] ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(160px,24%,220px);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scroll-padding-inline:1px;scrollbar-width:thin;padding:3px 1px 12px;}
 html.v1 .catalogue-related[data-related-carousel] li{scroll-snap-align:start;border:1px solid var(--catalogue-rule);}
