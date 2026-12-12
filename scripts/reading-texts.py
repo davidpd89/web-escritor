@@ -368,7 +368,8 @@ def pending(data, out=OUT, state=None, only=None):
         if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:
             continue
         # Un texto vigente vuelve a la cola mientras le falten bloques que se descartaron o que el validador ya no acepta.
-        stale = [f"{x.get('modulo')}: " + '; '.join(validate_block(p, x)) for x in (saved or {}).get('bloques', []) if validate_block(p, x)]
+        stale = [f"{x.get('modulo')}: " + '; '.join(errors)
+                 for x in map(cleaned, (saved or {}).get('bloques', [])) if (errors := validate_block(p, x))]
         if saved and saved.get('fuente_hash') == h and saved.get('version') == VERSION and not saved.get('descartados') and not stale:
             continue
         if stale:  # el motivo llega al prompt como «corregir»
@@ -574,7 +575,8 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
         kept = valid_blocks(p, old.get('bloques')) if old and old.get('fuente_hash') == h else []
         # Una reparación completa lo guardado (puede traer solo el módulo que faltaba); una peor no lo sustituye.
         merged = blocks + [x for x in kept if x['modulo'] not in {y['modulo'] for y in blocks}]
-        blocks = merged if blocks and len(merged) > len(kept) else []
+        repaired = old and old.get('fuente_hash') == h and old.get('descartados') and not errors
+        blocks = merged if blocks and (len(merged) > len(kept) or repaired) else []
         if not blocks:  # se reintenta con los motivos hasta MAX_ATTEMPTS
             rejected += 1
             continue
