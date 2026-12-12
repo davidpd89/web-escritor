@@ -1499,7 +1499,7 @@ def more_author_link(data, b):
         return c
     if cached(data, 'books_per_author', counts).get(name, 0) != 1:
         return ''
-    return '<p class="catalogue-more-author"><a href="/recomendaciones/autores/#q=' + quote(name, safe='') + '">Más del autor: ' + esc(name) + '</a></p>'
+    return '<p class="catalogue-more-author"><a href="/recomendaciones/autores/#q=' + quote(name, safe='') + '">Más del autor</a></p>'
 
 
 def purchase_formats(b):
