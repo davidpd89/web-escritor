@@ -2,6 +2,13 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "meta-actualizacion-con-respaldo-local",
+      "clase": "actualizacion bloqueada por cambios operativos",
+      "invariante": "Antes de adoptar main, el supervisor conserva índice y árbol versionados en commits separados de una rama local identificada en el log, omitiendo commits vacíos; no fuerza checkout, no usa stash y no retira salidas sin seguimiento. Registra la fase del fallo o el commit adoptado.",
+      "control": ["tests/test_meta_bucle.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "meta-login-publico-sin-editor",
       "clase": "sesion web no reconocida",
       "invariante": "Una portada de Meta con acceso visible al login pero sin compositor se trata como falta de sesion aunque get_by_role no encuentre el acceso; conserva la pestana y no reinicia Edge por fallos del libro.",

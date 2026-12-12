@@ -63,18 +63,37 @@ def espera_tras_fallo(fallos):
 def refrescar_arbol(root=ROOT, ejecutar=subprocess.run, ahora_s=time.time):
     """Deja el árbol en `origin/main` (los cambios fusionados entran sin reiniciar a mano). True si quedó actualizado.
     Un `index.lock` de más de 1 h es de un git muerto y se aparta (mismo criterio que bucle.py). Un fallo de git no
-    para el bucle: sigue con el árbol que tenga."""
+    para el bucle: sigue con el árbol que tenga. Los cambios versionados se conservan en una rama local de
+    respaldo antes del checkout; nunca se usa la pila compartida de stash ni un checkout forzado."""
+    fase = 'git-dir'
+    def git(*args):
+        return ejecutar(['git', *args], cwd=root, check=True, timeout=300, capture_output=True,
+                        text=True, encoding='utf-8', errors='replace').stdout.strip()
     try:
         lock = Path(ejecutar(['git', 'rev-parse', '--absolute-git-dir'], cwd=root, capture_output=True, text=True,
                              encoding='utf-8', timeout=60).stdout.strip()) / 'index.lock'
         if lock.exists() and ahora_s() - lock.stat().st_mtime > 3600:
             os.replace(lock, str(lock) + '.caducado')
             log('index.lock caducado, apartado')
-        for orden in (['git', 'fetch', '-q', 'origin', 'main'], ['git', 'checkout', '-q', '--detach', 'origin/main']):
-            ejecutar(orden, cwd=root, check=True, timeout=300, capture_output=True)
+        fase = 'fetch'
+        git('fetch', '-q', 'origin', 'main')
+        fase = 'respaldo'
+        if git('status', '--porcelain', '--untracked-files=no'):
+            rama = f'respaldo/meta-{datetime.now():%Y%m%d-%H%M%S-%f}-{os.getpid()}'
+            git('switch', '-q', '-c', rama)
+            # El índice puede contener una versión distinta tanto de HEAD como del árbol: conservarla antes de add.
+            if git('diff', '--cached', '--name-only', '-z', '--no-renames'):
+                git('commit', '-qm', 'Respaldo local del índice operativo Meta antes de actualizar')
+            git('add', '-u')
+            if git('diff', '--cached', '--name-only', '-z', '--no-renames'):
+                git('commit', '-qm', 'Respaldo local del árbol operativo Meta antes de actualizar')
+            log(f'cambios locales conservados en {rama} ({git("rev-parse", "HEAD")})')
+        fase = 'checkout'
+        git('checkout', '-q', '--detach', 'origin/main')
+        log(f'árbol actualizado a origin/main ({git("rev-parse", "HEAD")})')
         return True
     except Exception as exc:  # noqa: BLE001 - sin red o con git ocupado se sigue con el árbol actual
-        log(f'árbol sin actualizar: {type(exc).__name__}')
+        log(f'árbol sin actualizar en {fase}: {type(exc).__name__}')
         return False
 
 
