@@ -21,7 +21,7 @@ try {
   fs.writeFileSync(path.join(root, 'nested/index.html'), html);
   fs.writeFileSync(path.join(root, 'data.json'), '{"url":"/assets/site.css?v=1"}');
   for (const current of [empty, store]) {
-    const publishedCss = current === empty ? css : css.replace('/assets/reading-covers/book.webp', 'https://covers.example/book.webp');
+    const publishedCss = current === empty ? css : css.replace('/assets/reading-covers/book.webp', 'https://covers.example/book.webp').replace(/\r\n?/g, '\n');
     const publishedJs = js.replace('?v=1', `?v=${hash(publishedCss)}`);
     const actual = readPublished(path.join(root, 'nested/index.html'), { root, store: current });
     assert.equal(actual, html.replace('?v=2', `?v=${hash(publishedJs)}`));
@@ -33,6 +33,17 @@ try {
   execFileSync(process.env.PYTHON || 'python', ['scripts/huella_assets.py', '--dist', root]);
   assert.equal(fs.readFileSync(path.join(root, 'nested/index.html'), 'utf8'), expected);
   assert.equal(readPublished(path.join(root, 'nested/index.html'), { root, store: empty }), expected);
+  fs.mkdirSync(path.join(root, 'data'));
+  fs.writeFileSync(path.join(root, 'assets/site.css'), css);
+  fs.writeFileSync(path.join(root, 'assets/app.js'), js);
+  fs.writeFileSync(path.join(root, 'nested/index.html'), html);
+  fs.writeFileSync(path.join(root, 'data/reading-covers-store.json'), JSON.stringify({
+    base_url: store.base, archivos: ['book.webp'], sha256: { 'book.webp': '0'.repeat(64) },
+  }));
+  const withStore = readPublished(path.join(root, 'nested/index.html'), { root, store });
+  execFileSync(process.env.PYTHON || 'python', ['-c',
+    'import sys;from pathlib import Path;sys.path.insert(0,"scripts");import reading_cover_store as c;import huella_assets as h;r=Path(sys.argv[1]);c.apply_to_dist(r,r);h.aplicar(r)', root]);
+  assert.equal(fs.readFileSync(path.join(root, 'nested/index.html'), 'utf8'), withStore);
 } finally {
   fs.rmSync(root, { recursive: true, force: true });
 }

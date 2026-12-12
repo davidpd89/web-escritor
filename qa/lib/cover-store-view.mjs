@@ -55,7 +55,8 @@ export function expectedPublished(text, { html = false, store = loadCoverStore()
     const hosts = [...new Set([store.base, ...(store.extra || [])].map(url => { const u = new URL(url); return `${u.protocol}//${u.host}`; }))];
     out = out.replace(/(img-src[^;"]*?)(?=;|"|$)/g, directive => directive + hosts.filter(h => !directive.includes(h)).map(h => ` ${h}`).join(''));
   }
-  return out;
+  // apply_to_dist reads text with Python universal newlines and writes only changed files.
+  return out === text ? out : out.replace(/\r\n?/g, '\n');
 }
 
 // Mismos sufijos que reescribe el despliegue (scripts/reading_cover_store.py TEXT_SUFFIXES).
