@@ -2495,7 +2495,13 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
     ranked=picked
     if not ranked:
         return ''
-    return '<section class="catalogue-related" aria-labelledby="related-books"><h2 id="related-books">También te puede interesar</h2><ul>'+''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])+'</ul></section>'
+    items = ''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])
+    controls = ('<div class="catalogue-related__controls" data-related-controls hidden>'
+                '<button type="button" data-related-prev aria-controls="related-books-list" aria-label="Ver libros relacionados anteriores">←</button>'
+                '<button type="button" data-related-next aria-controls="related-books-list" aria-label="Ver libros relacionados siguientes">→</button></div>')
+    return ('<section class="catalogue-related" data-related-carousel aria-labelledby="related-books">'
+            '<div class="catalogue-related__head"><h2 id="related-books">También te puede interesar</h2>' + controls + '</div>'
+            '<ul id="related-books-list" tabindex="0" aria-label="Libros relacionados">' + items + '</ul></section>')
 
 
 def render_detail_page(template,main,canonical,title,description,schema,b=None):

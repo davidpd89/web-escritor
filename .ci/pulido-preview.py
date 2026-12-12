@@ -2,15 +2,21 @@
 import importlib.util
 import json
 import sys
+import os
 from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_catalogue_store
-spec = importlib.util.spec_from_file_location('pulido_builder', ROOT / 'scripts/build-reading-catalogue.py')
+spec = importlib.util.spec_from_file_location('pulido_builder', ROOT / os.environ.get('PULIDO_BUILDER_SOURCE', 'scripts/build-reading-catalogue.py'))
 b = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(b)
+if os.environ.get('PULIDO_BUILDER_SOURCE'):
+    # Los imports de recursos del builder deben resolver como en scripts/, también al probar un commit anterior.
+    b.__file__ = str(ROOT / 'scripts/build-reading-catalogue.py')
+    exec(compile(Path(spec.origin).read_text(encoding='utf-8'), b.__file__, 'exec'), b.__dict__)
+else:
+    spec.loader.exec_module(b)
 data = reading_catalogue_store.load(ROOT / 'data/reading-catalogue.json')
 b.HOY = '2026-12-12'
 b.index_categories(data)

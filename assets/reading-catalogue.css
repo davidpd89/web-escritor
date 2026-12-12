@@ -227,6 +227,14 @@ html.v1 .catalogue-related a.catalogue-related__cover{display:flex;justify-conte
 html.v1 .catalogue-related__image{width:auto;max-width:100%;max-height:100%;object-fit:contain;}
 html.v1 .catalogue-related li>a:not(.catalogue-related__cover){font-size:1.1rem;min-height:44px;}
 html.v1 .catalogue-related li p{margin:0;color:#67635e;font-size:.8rem;}
+/* Relacionados de la ficha: enlaces HTML y desplazamiento nativo, también sin JS. */
+html.v1 .catalogue-related[data-related-carousel] .catalogue-related__head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 1rem;}
+html.v1 .catalogue-related[data-related-carousel] h2{color:var(--color-text);}
+html.v1 .catalogue-related[data-related-carousel] ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(160px,24%,220px);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-inline:contain;scroll-padding-inline:1px;scrollbar-width:thin;padding:3px 1px 12px;}
+html.v1 .catalogue-related[data-related-carousel] li{scroll-snap-align:start;border:1px solid var(--catalogue-rule);}
+html.v1 .catalogue-related__controls{display:flex;flex:none;gap:.5rem;}
+html.v1 .catalogue-related__controls button{display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:1px solid var(--color-accent);border-radius:6px;background:#fff;color:var(--color-accent-hover);font-size:1.2rem;}
+html.v1 .catalogue-related__controls button:disabled{border-color:var(--catalogue-rule);color:var(--color-muted);cursor:default;}
 /* Fichas de autor y sello: rejilla densa y homogénea,con portada también en los índices. */
 html.v1 .catalogue-author-books li>a{display:flex;flex-direction:column;gap:.75rem;font-size:1.25rem;}
 html.v1 .reading-catalogue .catalogue-author-books p{margin:0;font-size:.92rem;line-height:1.45;}
