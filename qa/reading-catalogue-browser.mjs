@@ -14,6 +14,8 @@ const fixturePath = `${OUT}/fixture.json`;
 execFileSync(process.env.PYTHON || 'python', ['tests/test-reading-catalogue.py', '--browser-fixture', fixturePath], { stdio: 'inherit' });
 const fixture = JSON.parse(await fs.readFile(fixturePath, 'utf8'));
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
+// En móvil el panel es un diálogo modal que deja el buscador inerte: el lector lo cierra con «Aplicar» antes de escribir.
+const closeFilters = async page => { const apply = page.locator('[data-catalogue-apply]:visible'); if (await apply.count()) await apply.first().click(); };
 const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 try {
@@ -304,6 +306,7 @@ try {
   const href = await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href');
   await page.locator('input[data-facet="genero"][value="romantasy"]').uncheck(); await page.locator('input[data-facet="genero"][value="fantasia"]').check();
   assert.equal(await page.locator('[data-catalogue-book]:visible .catalogue-card__ficha').getAttribute('href'), href);
+  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('TITULO');
   await page.locator('[data-filter="q"]').press('Enter');
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 1);
@@ -331,13 +334,16 @@ try {
     await checkCatalogueDateInput(page);
   }
   await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
+  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('a');
   // Solo las etiquetas de filtros activos: con 0 resultados, las sugerencias «Quitar…» también son .catalogue-chip.
   assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 2);
   await page.getByRole('button', { name: 'Eliminar todos', exact: true }).click();
   assert.equal(await page.locator('[data-catalogue-active] .catalogue-chip').count(), 0);
   assert.equal(await page.locator('[data-filter="paginas"]').inputValue(), '');
+  await openFilters(page);
   await page.getByRole('button', { name: 'Restablecer' }).click();
+  await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('zzzz');
   assert.equal(await page.locator('[data-catalogue-book]:visible').count(), 0);
   assert(await page.locator('[data-catalogue-empty]').isVisible());
