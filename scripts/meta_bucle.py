@@ -81,8 +81,12 @@ def refrescar_arbol(root=ROOT, ejecutar=subprocess.run, ahora_s=time.time):
         if git('status', '--porcelain', '--untracked-files=no'):
             rama = f'respaldo/meta-{datetime.now():%Y%m%d-%H%M%S-%f}-{os.getpid()}'
             git('switch', '-q', '-c', rama)
+            # El índice puede contener una versión distinta tanto de HEAD como del árbol: conservarla antes de add.
+            if git('diff', '--cached', '--name-only'):
+                git('commit', '-qm', 'Respaldo local del índice operativo Meta antes de actualizar')
             git('add', '-u')
-            git('commit', '-qm', 'Respaldo local del árbol operativo Meta antes de actualizar')
+            if git('diff', '--cached', '--name-only'):
+                git('commit', '-qm', 'Respaldo local del árbol operativo Meta antes de actualizar')
             log(f'cambios locales conservados en {rama} ({git("rev-parse", "HEAD")})')
         fase = 'checkout'
         git('checkout', '-q', '--detach', 'origin/main')

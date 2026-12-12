@@ -4,7 +4,7 @@
     {
       "id": "meta-actualizacion-con-respaldo-local",
       "clase": "actualizacion bloqueada por cambios operativos",
-      "invariante": "Antes de adoptar main, el supervisor conserva los cambios versionados en un commit de una rama local identificada en el log; no fuerza checkout, no usa stash y no retira salidas sin seguimiento. Registra la fase del fallo o el commit adoptado.",
+      "invariante": "Antes de adoptar main, el supervisor conserva índice y árbol versionados en commits separados de una rama local identificada en el log, omitiendo commits vacíos; no fuerza checkout, no usa stash y no retira salidas sin seguimiento. Registra la fase del fallo o el commit adoptado.",
       "control": ["tests/test_meta_bucle.py"],
       "estado": "automatica"
     },

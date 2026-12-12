@@ -77,6 +77,15 @@ class Supervisor(unittest.TestCase):
             self.assertTrue((Path(tmp) / 'index.lock.caducado').exists())
 
     def test_actualiza_arbol_sucio_con_respaldo_y_conserva_salida_no_versionada(self):
+        self.actualizar_sucio()
+
+    def test_respalda_indice_y_arbol_aunque_este_ultimo_coincida_con_head(self):
+        self.actualizar_sucio(staged='preparado', working='anterior')
+
+    def test_respalda_cambios_solo_preparados_sin_commit_vacio(self):
+        self.actualizar_sucio(staged='preparado', working='preparado')
+
+    def actualizar_sucio(self, staged=None, working='cambio local'):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             def git(*args):
@@ -94,7 +103,10 @@ class Supervisor(unittest.TestCase):
             git('commit', '-qam', 'main nuevo')
             git('branch', '-f', 'origin/main')
             git('checkout', '-q', '--detach', 'HEAD~1')
-            source.write_text('cambio local')
+            if staged is not None:
+                source.write_text(staged)
+                git('add', 'script.py')
+            source.write_text(working)
             output = root / 'salida.json'
             output.write_text('resultado no versionado')
             def ejecutar(cmd, **kw):
@@ -107,9 +119,12 @@ class Supervisor(unittest.TestCase):
             self.assertEqual(output.read_text(), 'resultado no versionado')
             backup = git('for-each-ref', '--format=%(refname)', 'refs/heads/respaldo/meta-*')
             self.assertTrue(backup)
-            self.assertEqual(git('show', f'{backup}:script.py'), 'cambio local')
+            self.assertEqual(git('show', f'{backup}:script.py'), working)
+            if staged is not None and staged != working:
+                self.assertEqual(git('show', f'{backup}~1:script.py'), staged)
             self.assertEqual(git('rev-parse', 'HEAD'), git('rev-parse', 'origin/main'))
             self.assertTrue(any('árbol actualizado' in c.args[0] for c in log.call_args_list))
+            self.assertTrue(any(backup.removeprefix('refs/heads/') in c.args[0] for c in log.call_args_list))
 
     def test_fallo_de_fetch_no_toca_cambios_y_registra_la_fase(self):
         def ejecutar(cmd, **kw):
