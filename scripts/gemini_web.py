@@ -71,6 +71,7 @@ def make_send(puerto):
                         control.pause(retry_after(response.all_headers().get('retry-after')))
                 page.on('response', response_http)
                 page.goto(URL, wait_until='domcontentloaded', timeout=60000)
+                comprobar_pausa(control)
                 if page.locator('a[href*="accounts.google.com/ServiceLogin"]:visible').count():
                     raise SinSesion('Gemini pide iniciar sesión')
                 editor = page.locator(EDITOR).first
@@ -80,10 +81,14 @@ def make_send(puerto):
                     comprobar_pausa(control)
                     previous = respuesta(page)['n']
                     editor.fill(message)
+                    comprobar_pausa(control)
                     editor.press('Enter')
                     answer = esperar(page, previous, time.monotonic() + max(120, wait_min * 60), control)
                     turn += 1
                     message = follow_up(answer, turn)
+            except Exception:
+                comprobar_pausa(control)
+                raise
             finally:
                 try:
                     page.close()
