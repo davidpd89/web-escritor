@@ -84,6 +84,30 @@ const results={stage,viewports:[],errors:[]};
      assert(Math.max(...row.map(c=>c.formatsTop))-Math.min(...row.map(c=>c.formatsTop))<1,'Pies no alineados');
     }
    }
+   if(stage.startsWith('03-')){
+    await page.locator('[data-filter="q"]').fill('Pago');
+    await page.locator('.catalogue-chip').first().waitFor({state:'visible'});
+    const helpers=await import(require('node:url').pathToFileURL(path.join(root,'qa/lib/catalogue-panel.mjs')).href);
+    const box=page.locator('.catalogue-refine input[type="checkbox"]').first();
+    await helpers.revealFilter(page,'.catalogue-refine input[type="checkbox"]');
+    await box.check();await helpers.closeFilters(page);
+    const active=page.locator('[data-catalogue-view][aria-current="true"]');await active.focus();await page.keyboard.press('Tab');await page.keyboard.press('Shift+Tab');
+    metrics.colors=await page.evaluate(()=>{
+     const style=s=>{const e=document.querySelector(s);const c=getComputedStyle(e);return {color:c.color,background:c.backgroundColor,border:c.borderColor,outline:c.outlineColor,outlineWidth:c.outlineWidth,focusVisible:e.matches(':focus-visible')};};
+     return {active:style('[data-catalogue-view][aria-current="true"]'),chip:style('.catalogue-chip'),missing:style('.catalogue-format.is-missing strong'),checkbox:getComputedStyle(document.querySelector('.catalogue-refine input:checked')).accentColor};
+    });
+    const luminance=color=>{
+     const rgb=color.match(/[\d.]+/g).slice(0,3).map(Number).map(x=>{x/=255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4;});return rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722;
+    };
+    const ratio=(a,b)=>{const [lo,hi]=[luminance(a),luminance(b)].sort((a,b)=>a-b);return (hi+.05)/(lo+.05);};
+    metrics.contrast={active:ratio(metrics.colors.active.color,metrics.colors.active.background),chip:ratio(metrics.colors.chip.color,metrics.colors.chip.background),missing:ratio(metrics.colors.missing.color,'rgb(255,255,255)'),checkbox:ratio(metrics.colors.checkbox,'rgb(255,255,255)')};
+    if(stage.endsWith('despues')){
+     for(const [name,value] of Object.entries(metrics.contrast))assert(value>=4.5,`Contraste ${name}: ${value}`);
+     assert(metrics.colors.active.focusVisible);assert(parseFloat(metrics.colors.active.outlineWidth)>=2);
+     assert.equal(metrics.colors.active.outline,metrics.colors.checkbox,'Foco sin azul del sitio');
+    }
+    await page.screenshot({path:path.join(out,`interaccion-${width}.png`)});
+   }
    results.viewports.push({width,...metrics});await page.close();
   }
   assert.equal(results.errors.length,0);
