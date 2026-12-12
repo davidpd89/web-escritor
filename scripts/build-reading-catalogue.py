@@ -2454,7 +2454,12 @@ def related_reason(data, candidate, authors, weight, mine):
     return f"Comparte «{best['nombre']}»"
 
 
-def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
+RELATED_LIMIT = 6        # huecos del carrusel
+RELATED_RECIPROCAL = 2   # huecos como maximo para reciprocos
+RELATED_WEAK = 2         # solo se refuerza a libros con 2 entrantes o menos
+
+
+def _related_base(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     # Cada categoría compartida pesa por lo rara que es («Hockey» dice más que «Romance») y no se cruzan públicos.
     mine=categories(data,book)
     own={c['id'] for c in mine}
@@ -2496,23 +2501,85 @@ def related_books(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
     # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
     # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
     # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
-    def work(b):
-        return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
-    seen=[work(book)]
+    seen=[related_work(book)]
     picked=[]
-    for row in heapq.nsmallest(6*4,ranked):
+    for row in heapq.nsmallest(RELATED_LIMIT*4,ranked):
         candidate=books_[row[3]]
-        w=work(candidate)
+        w=related_work(candidate)
         if w in seen:
             continue
         seen.append(w)
-        picked.append((None,related_reason(data,candidate,authors,weight,mine),candidate))
-        if len(picked)==6:
+        picked.append(candidate)
+        if len(picked)==RELATED_LIMIT:
             break
-    ranked=picked
+    return picked,(authors,weight,mine)
+
+
+def related_work(b):
+    return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
+
+
+def related_reciprocal(data, pool):
+    """Relacionados finales de cada libro: los de _related_base y, en hasta RELATED_RECIPROCAL huecos, los libros
+    que ya lo recomiendan a el (A relaciona B => B relaciona A), para subir los enlaces entrantes de los que solo
+    tienen uno (6.762 libros, 12/12/2026) sin noindex ni enlaces nuevos fuera del carrusel.
+
+    Un hueco solo se libera quitando un relacionado que conserva otro enlace entrante (cuenta viva, en el orden fijo
+    del catalogo): asi la reciprocidad nunca deja un libro sin entrantes. Cacheado en el pool; solo con indice.
+    """
+    if 'final' in pool:
+        return pool['final']
+    books=pool['books']
+    base={x['id']:_related_base(data,x) for x in books}
+    live={}
+    for picks,_ in base.values():
+        for c in picks:
+            live[c['id']]=live.get(c['id'],0)+1
+    inbound={}
+    for x in books:
+        for c in base[x['id']][0]:
+            inbound.setdefault(c['id'],[]).append(x)
+    final={}
+    for x in books:
+        picks,ctx=base[x['id']]
+        picks=list(picks)
+        have={c['id'] for c in picks}
+        wants=[b for b in inbound.get(x['id'],()) if b['id'] not in have and live.get(b['id'],0)<=RELATED_WEAK]
+        wants.sort(key=lambda b:(live.get(b['id'],0),b['titulo'].casefold(),b['id']))
+        seen={related_work(c) for c in picks}
+        added=0
+        for b in wants:
+            if added==RELATED_RECIPROCAL:
+                break
+            w=related_work(b)
+            if w in seen or w==related_work(x):
+                continue
+            # Se libera el relacionado mas comun (mas entrantes vivos) y solo si, tras quitarlo, sigue con 2 o mas
+            # y por encima del recien reforzado: asi el reciproco nunca crea libros de 1 entrante ni empeora el reparto.
+            drop=[c for c in picks if live.get(c['id'],0)>=max(3,live.get(b['id'],0)+2)]
+            if not drop:
+                break
+            out=max(drop,key=lambda c:(live[c['id']],picks.index(c)))
+            picks.remove(out)
+            live[out['id']]-=1
+            picks.append(b)
+            live[b['id']]=live.get(b['id'],0)+1
+            seen.add(w)
+            added+=1
+        final[x['id']]=(picks,ctx)
+    pool['base']={i:v[0] for i,v in base.items()}
+    pool['final']=final
+    return final
+
+
+def related_books(data, book):
+    pool=related_pool(data)
+    indexed=CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and book['id'] in pool['cats']
+    ranked,(authors,weight,mine)=(related_reciprocal(data,pool)[book['id']] if indexed else _related_base(data,book))
     if not ranked:
         return ''
-    items = ''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])
+    ranked=[(None,related_reason(data,candidate,authors,weight,mine),candidate) for candidate in ranked]
+    items =''.join('<li><a class="catalogue-related__cover" href="'+url(candidate)+'" tabindex="-1" aria-hidden="true">'+image(candidate,True,'120px','catalogue-related__image','')+'</a><a href="'+url(candidate)+'">'+esc(display_title(candidate['titulo']))+'</a><p>'+esc(', '.join(candidate['autores']))+'</p>'+(f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')+'</li>' for _,why,candidate in ranked[:6])
     controls = ('<div class="catalogue-related__controls" data-related-controls hidden>'
                 '<button type="button" data-related-prev aria-controls="related-books-list" aria-label="Ver libros relacionados anteriores">←</button>'
                 '<button type="button" data-related-next aria-controls="related-books-list" aria-label="Ver libros relacionados siguientes">→</button></div>')
