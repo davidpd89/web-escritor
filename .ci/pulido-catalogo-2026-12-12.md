@@ -19,7 +19,14 @@ Worktree propio: `C:/GIT/web-escritor/.worktrees/ia-pulido`, creado con el scrip
 - Navegador real con builder y datos reales (24.135 libros, 96 tarjetas iniciales), a 1440 y 390 px: sin desbordamiento ni errores JS; cuatro formatos, alturas iguales, afiliación conservada y pies alineados. «El Último Pago» y «Cada noche te escribo»: 12 px de margen inferior.
 - [Antes](pulido-capturas/01-antes/resultados.json) / [después](pulido-capturas/01-despues/resultados.json); capturas de ambos libros y catálogo en esas carpetas. Se usa la reescritura oficial de portadas externas del despliegue. Los primeros ensayos sin esa reescritura mostraban imágenes ausentes; se corrigió la preparación local.
 - Python: 15 pruebas aprobadas (formatos y diseño aprobado). Otras 6 pruebas de `test_reading_affiliate_card_ux.py` terminaron en error de preparación: `isbn-9788466396080: portada local inexistente`, al validar todos los datos en un checkout que excluye portadas. No se cuentan como aprobadas. La navegación afiliada se comprobó en navegador sobre las tarjetas de los casos.
-- Pendiente: crear PR, activar auto-merge y comprobar resultado remoto.
+- [PR #2144](https://github.com/davidpd89/web-escritor/pull/2144), auto-merge activado. Codex Review completado sin hallazgos; CodeRabbit sin cuota. Checks obligatorios todavía en cola (incluidos los previos), fusión pendiente.
+
+## 2. Selector dentro de la barra
+
+- Las cuatro vistas se trasladan al encabezado de resultados junto al contador y a «Más recientes», como control segmentado. En móvil ocupan una fila y contador/orden comparten la siguiente. Altura de 44 px, sin recortes.
+- Enlaces conservados: `#`, `#estado=novedades`, `#estado=proximos`, `#estado=todos`; título, descripción, canonical y H1 intactos. Se conserva el grupo de resumen/canales.
+- [Antes](pulido-capturas/02-antes/resultados.json) / [después](pulido-capturas/02-despues/resultados.json): Edge 1440/390 px, cero desbordamientos/errores JS, Enter activa las cuatro vistas y conserva foco. HTML: 580.268 bytes en ambos estados.
+- Seis contratos del diseño aprobado pasan. CSS 81 → 82, hashes actualizados. PR todavía sin abrir para respetar una abierta a la vez.
 
 ## Continuación
 
