@@ -193,7 +193,7 @@ def edge_responde(puerto, timeout=5):
 
 
 def perfil(puerto):
-    return os.path.join(os.path.expanduser('~'), f'.edge-meta-{puerto}')
+    return os.environ.get('META_EDGE_PROFILE') or os.path.join(os.path.expanduser('~'), f'.edge-meta-{puerto}')
 
 
 def edge_args(puerto):

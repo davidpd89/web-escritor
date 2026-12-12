@@ -1279,8 +1279,9 @@ def start_publish():
 
 def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     provider = getattr(args, 'proveedor', 'chatgpt')
-    state_path = (worker_state(STATE, provider, getattr(args, 'worker_id', None) or os.getpid())
-                  if provider == 'meta' or getattr(args, 'worker_id', None) is not None else STATE)
+    state_path = getattr(args, 'estado', None) or (
+        worker_state(STATE, provider, getattr(args, 'worker_id', None) or os.getpid())
+        if provider == 'meta' or getattr(args, 'worker_id', None) is not None else STATE)
     state = read_json(state_path, None)
     if state is None:
         state = read_json(STATE, {})
@@ -1389,6 +1390,7 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
                     'meta = chat web por Edge (--meta-port, scripts/meta_web.py)')
     ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI (por defecto META_PUERTO o 9265)')
     ru.add_argument('--worker-id', type=int, help='identificador estable del trabajador (por defecto PID)')
+    ru.add_argument('--estado', type=Path, help='JSON de estado exclusivo de este trabajador')
     ru.add_argument('--modelo', help='modelo de la API (por defecto el de llm_api.PROVEEDORES)')
     ru.add_argument('--out', type=Path, help='carpeta de textos (por defecto .local/reading-texts/out); '
                     'la del bucle GPT para que publique también estos')

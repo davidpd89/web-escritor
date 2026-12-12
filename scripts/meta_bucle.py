@@ -97,10 +97,13 @@ def refrescar_arbol(root=ROOT, ejecutar=subprocess.run, ahora_s=time.time):
         return False
 
 
-def orden_tanda(horas, puerto, salida=SALIDA):
-    return [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(SCRIPTS / 'reading-texts.py'), 'run',
+def orden_tanda(horas, puerto, salida=SALIDA, estado=None):
+    orden = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(SCRIPTS / 'reading-texts.py'), 'run',
             '--proveedor', 'meta', '--meta-port', str(puerto), '--out', str(salida), '--refresh-data',
             '--hours', f'{horas:.2f}', '--wait-min', '20', '--worker-id', '1']
+    if estado is not None:
+        orden += ['--estado', str(estado)]
+    return orden
 
 
 def matar_arbol(proceso, puerto, ejecutar=subprocess.run):
@@ -112,13 +115,13 @@ def matar_arbol(proceso, puerto, ejecutar=subprocess.run):
 
 
 def tanda(horas, puerto, popen=subprocess.Popen, dormir=time.sleep, reloj=time.time, mtime=None, matar=matar_arbol,
-          registro=None):
+          registro=None, salida=SALIDA, estado=None):
     """Una tanda de `reading-texts.py run --proveedor meta`. Devuelve su código, o None si se mató por falta de
     progreso (el registro no crece en SIN_PROGRESO_S)."""
     registro = registro or REGISTRO
     mtime = mtime or (lambda: registro.stat().st_mtime if registro.exists() else 0)
-    with open(registro, 'a', encoding='utf-8', buffering=1) as salida:
-        proceso = popen(orden_tanda(horas, puerto), cwd=ROOT, stdout=salida, stderr=salida,
+    with open(registro, 'a', encoding='utf-8', buffering=1) as stream:
+        proceso = popen(orden_tanda(horas, puerto, salida, estado), cwd=ROOT, stdout=stream, stderr=stream,
                         creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
         visto, desde = mtime(), reloj()
         while proceso.poll() is None:
@@ -152,17 +155,26 @@ def otro_vivo(pid_file=PID):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument('--meta-port', type=int, default=int(os.environ.get('META_PUERTO', '9265')))
+    ap.add_argument('--meta-port', '--puerto', type=int, default=int(os.environ.get('META_PUERTO', '9265')))
+    ap.add_argument('--estado', type=Path, default=os.environ.get('META_ESTADO') or None,
+                    help='estado exclusivo; también determina los ficheros .log y .pid del supervisor')
+    ap.add_argument('--out', type=Path, default=SALIDA)
+    ap.add_argument('--perfil', type=Path, default=os.environ.get('META_EDGE_PROFILE'))
     ap.add_argument('--tanda-h', type=float, default=float(os.environ.get('META_TANDA_H', TANDA_H)))
     ap.add_argument('--una-tanda', action='store_true', help='una sola tanda y salir (pruebas)')
     args = ap.parse_args(argv)
-    REGISTRO.parent.mkdir(parents=True, exist_ok=True)
-    registro = open(REGISTRO, 'a', encoding='utf-8', buffering=1)  # skipcq: PTC-W6004 - vive lo que el proceso
+    if args.perfil:
+        os.environ['META_EDGE_PROFILE'] = str(args.perfil.resolve())
+    estado = args.estado.resolve() if args.estado else None
+    reg = Path(str(estado) + '.log') if estado else REGISTRO
+    pid = Path(str(estado) + '.pid') if estado else PID
+    reg.parent.mkdir(parents=True, exist_ok=True)
+    registro = open(reg, 'a', encoding='utf-8', buffering=1)  # skipcq: PTC-W6004 - vive lo que el proceso
     sys.stdout = sys.stderr = registro
-    if not os.environ.get('META_BUCLE_HIJO') and otro_vivo():
+    if not os.environ.get('META_BUCLE_HIJO') and otro_vivo(pid):
         log('ya hay un supervisor de Meta vivo: salgo')
         return 0
-    PID.write_text(str(os.getpid()), encoding='utf-8')
+    pid.write_text(str(os.getpid()), encoding='utf-8')
     inicial, fallos = huella(__file__), 0
     log(f'supervisor de Meta (Edge {args.meta_port}, tandas de {args.tanda_h} h)')
     while True:
@@ -170,13 +182,15 @@ def main(argv=None):
         if huella(__file__) != inicial:
             log('el supervisor ha cambiado en main: se relanza con el código nuevo')
             registro.flush()
-            return subprocess.call([sys.executable, '-u', str(Path(__file__).resolve())],
+            return subprocess.call([sys.executable, '-u', str(Path(__file__).resolve())]
+                                   + (['--una-tanda'] if args.una_tanda else []),
                                    env={**os.environ, 'META_BUCLE_HIJO': '1', 'META_PUERTO': str(args.meta_port),
-                                        'META_TANDA_H': str(args.tanda_h)}, stdout=registro, stderr=registro,
+                                        'META_TANDA_H': str(args.tanda_h), 'META_OUT': str(args.out.resolve()),
+                                        'META_ESTADO': str(estado) if estado else ''}, stdout=registro, stderr=registro,
                                    creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
         inicio = time.time()
         log(f'tanda de {args.tanda_h} h')
-        codigo = tanda(args.tanda_h, args.meta_port)
+        codigo = tanda(args.tanda_h, args.meta_port, registro=reg, salida=args.out, estado=estado)
         log(f'fin de la tanda ({codigo})')
         if args.una_tanda:
             return 0 if codigo == 0 else 1
