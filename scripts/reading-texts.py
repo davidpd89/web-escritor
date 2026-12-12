@@ -715,7 +715,6 @@ def chat(question, port, wait_min, follow_up):
             except Exception as exc:
                 if isinstance(exc, chatgpt_pausa.ChatGPTUnusualActivity):
                     raise
-                chatgpt_pausa.comprobar_texto(str(exc))
                 if not pg.is_closed():
                     chatgpt_pausa.comprobar_pagina(pg)
                 raise

@@ -104,6 +104,18 @@ class ChatTabOwnershipTest(unittest.TestCase):
             texts.chat('pregunta', 0, 1, lambda *_: None)
         self.assertEqual(log, [('register', 9261), ('forget', 'T1'), 'close_if_idle'])
 
+    def test_texto_de_excepcion_sin_aviso_visible_no_activa_pausa(self):
+        log = []
+        cc, modules = fakes(log, lambda: False)
+        page = modules['browser_common'].connect_cdp(None, '').contexts[0].new_page()
+        page.is_closed.return_value = False
+        cc._wait_answer = mock.Mock(side_effect=RuntimeError('Diagnostic: unusual activity has been detected'))
+        with mock.patch.dict(sys.modules, modules), mock.patch.object(texts, 'rrss', return_value=cc), \
+             mock.patch.object(texts, 'instant_power'), self.assertRaises(RuntimeError) as caught:
+            texts.chat('pregunta', 0, 1, lambda *_: None)
+        self.assertNotIsInstance(caught.exception, texts.chatgpt_pausa.ChatGPTUnusualActivity)
+        self.assertEqual(texts.chatgpt_pausa.control().remaining(), 0)
+
 
 class StuckBatchTest(unittest.TestCase):
     """02/12: el mismo lote agotó el plazo de 00:05 a 04:20 y ningún otro libro salió."""
