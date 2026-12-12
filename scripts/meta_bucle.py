@@ -26,6 +26,7 @@ import sys
 import time
 from datetime import datetime
 from pathlib import Path
+from meta_control import Control
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / 'scripts'
@@ -80,7 +81,7 @@ def refrescar_arbol(root=ROOT, ejecutar=subprocess.run, ahora_s=time.time):
 def orden_tanda(horas, puerto, salida=SALIDA):
     return [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(SCRIPTS / 'reading-texts.py'), 'run',
             '--proveedor', 'meta', '--meta-port', str(puerto), '--out', str(salida), '--refresh-data',
-            '--hours', f'{horas:.2f}', '--wait-min', '20']
+            '--hours', f'{horas:.2f}', '--wait-min', '20', '--worker-id', '1']
 
 
 def matar_arbol(proceso, puerto, ejecutar=subprocess.run):
@@ -88,7 +89,7 @@ def matar_arbol(proceso, puerto, ejecutar=subprocess.run):
     ejecutar(['taskkill', '/PID', str(proceso.pid), '/T', '/F'], capture_output=True)
     sys.path.insert(0, str(SCRIPTS))
     import meta_web
-    meta_web.matar_perfil(puerto)
+    Control(puerto).when_idle(lambda: meta_web.matar_perfil(puerto))
 
 
 def tanda(horas, puerto, popen=subprocess.Popen, dormir=time.sleep, reloj=time.time, mtime=None, matar=matar_arbol,
@@ -107,6 +108,10 @@ def tanda(horas, puerto, popen=subprocess.Popen, dormir=time.sleep, reloj=time.t
             if actual != visto:
                 visto, desde = actual, reloj()
             elif reloj() - desde > SIN_PROGRESO_S:
+                if Control(puerto).remaining() > 0:
+                    # Dormir por Retry-After no es un cuelgue ni autoriza a reiniciar el perfil.
+                    desde = reloj()
+                    continue
                 log(f'sin progreso en {SIN_PROGRESO_S // 60} min: se mata y se relanza')
                 matar(proceso, puerto)
                 proceso.wait()

@@ -32,6 +32,7 @@ import gh_listas
 import push_rama
 import reading_taxonomy
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from meta_control import atomic_json, merge_json, worker_state
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-texts/out'
@@ -137,10 +138,7 @@ def read_json(path, default=None):
 
 def write_json(path, value):
     """Escritura atómica: la publicación en segundo plano lee las fichas mientras el bucle escribe otras."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_name(path.name + '.tmp')
-    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    os.replace(tmp, path)
+    atomic_json(path, value)
 
 
 def published(data):
@@ -569,7 +567,7 @@ def save_results(payloads, rows, state, out=OUT, origen='chatgpt-web'):
             record, _why = compare_classification(p, t.get('clasificacion'))
             if record:
                 where = CLASIFICACION if out is OUT else out / 'clasificacion.opiniones'  # fuera de *.json: publish copia solo textos
-                write_json(where, {**read_json(where, {}), p['id']: record})
+                merge_json(where, {p['id']: record})
         blocks, errors = ([], ['sin respuesta']) if t is None else validate_text(p, t)
         entry['errores'] = errors
         old = read_json(out / (p['id'] + '.json'))
@@ -1258,7 +1256,12 @@ def start_publish():
 
 
 def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
-    state = read_json(STATE, {})
+    provider = getattr(args, 'proveedor', 'chatgpt')
+    state_path = (worker_state(STATE, provider, getattr(args, 'worker_id', None) or os.getpid())
+                  if provider == 'meta' or getattr(args, 'worker_id', None) is not None else STATE)
+    state = read_json(state_path, None)
+    if state is None:
+        state = read_json(STATE, {})
     data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     seen = None  # id del catálogo de main ya leído
     catalogue.index_categories(data)
@@ -1313,7 +1316,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
                 streak = note_failure([b['id'] for b in books], streak, parked)
                 continue
             streak, args.ocioso = {}, 0
-            write_json(STATE, state)
+            write_json(state_path, state)
             done += len(books)
             since_publish += saved
             print(f'Lote de {len(books)}: {saved} guardados, {rejected} rechazados', flush=True)
@@ -1363,6 +1366,7 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
                     'meta = chat web por Edge (--meta-port, scripts/meta_web.py)')
     ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI (por defecto META_PUERTO o 9265)')
+    ru.add_argument('--worker-id', type=int, help='identificador estable del trabajador (por defecto PID)')
     ru.add_argument('--modelo', help='modelo de la API (por defecto el de llm_api.PROVEEDORES)')
     ru.add_argument('--out', type=Path, help='carpeta de textos (por defecto .local/reading-texts/out); '
                     'la del bucle GPT para que publique también estos')
