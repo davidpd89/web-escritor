@@ -12,7 +12,8 @@ del autor, cuyo contrato no admite campos de proceso (08/12: `foto_wikipedia_pro
 La carga nocturna lo llama tras la pasada de Wikidata, con el mismo plazo (`run(stop=...)`).
 
 Uso: python scripts/enrich-author-photos.py [--contar] [--limite N] [--solo slug,slug]
-  --contar  solo informa de cuántos tendrían foto; no descarga ni escribe (no necesita el almacén).
+  --contar  no descarga ni escribe (no necesita el almacén). Sin --limite ni --solo solo cuenta los autores pendientes
+            (instantáneo, sin red); con ellos sondea esos autores y dice cuáles tendrían foto.
 Requiere READING_COVERS_STORE_DIR (copia local de web-escritor-portadas) salvo con --contar.
 """
 from __future__ import annotations
@@ -84,6 +85,9 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
     todo = [a for a in data['autores'] if (a['slug'] in only if only else due(a, report.get(a['slug']), today))]
     stats['pendientes'] = len(todo := todo[:limit] if limit else todo)
+    if count and not limit and not only:  # contar los pendientes no necesita red (08/12: sondear los ~3000 no respondía)
+        log(f"Fotos por Wikipedia: {stats['pendientes']} autores pendientes de probar")
+        return stats
     titles = base.titles_by_author(root)
     for a in todo:
         if stop():

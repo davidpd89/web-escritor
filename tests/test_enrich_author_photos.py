@@ -96,6 +96,17 @@ class AuthorPhotoRunTest(unittest.TestCase):
         stats = self.run_pass(lambda name: self.fail('no debía consultar'), stop=lambda: True)
         self.assertEqual(stats['probados'], 0)
 
+    def test_contar_sin_limite_no_toca_la_red(self):
+        with mock.patch.object(photos, 'candidate', side_effect=lambda *a: self.fail('no debía consultar')):
+            stats = photos.run(self.root, count=True, today=self.HOY, log=lambda m: None)
+        self.assertEqual((stats['pendientes'], stats['probados']), (2, 0))
+
+    def test_contar_con_limite_sondea_solo_esos(self):
+        vistos = []
+        with mock.patch.object(photos, 'candidate', side_effect=lambda n, t: vistos.append(n) or 'F.jpg'), mock.patch.object(photos.time, 'sleep'):
+            stats = photos.run(self.root, count=True, limit=1, today=self.HOY, log=lambda m: None)
+        self.assertEqual((vistos, stats['fotos']), (['Ana Huang'], 1))
+
     def test_sin_almacen_no_lee_ni_escribe(self):
         with mock.patch.object(photos.base.cover_store, 'store_dir', return_value=None):
             stats = photos.run(Path(self.tmp.name) / 'no-existe', log=lambda m: None)
