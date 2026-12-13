@@ -524,7 +524,7 @@ const readingOffers = (() => {
       }
     };
 
-    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
+    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || (a.hasAttribute('data-no-cover') - b.hasAttribute('data-no-cover')) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
 
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
