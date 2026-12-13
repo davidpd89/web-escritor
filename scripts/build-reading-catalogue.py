@@ -2422,7 +2422,7 @@ def editorial_signals(b=None, selected=None):
             f'<p>Los enlaces de compra son de afiliado (<code>rel="sponsored"</code>): si compras, Amazon nos paga una comisión sin coste extra para ti. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>'
             '</details>')
 
-PILOT_LIMIT = 4500  # piloto SEO P0 (13/12: 1.500 -> 4.500): las fichas con menos texto propio; el resto queda igual
+PILOT_LIMIT = 9000  # piloto SEO P0 (13/12: 1.500 -> 4.500 -> 9.000): las fichas con menos texto propio; el resto queda igual
 PILOT_DUP_MAX = 0.5  # Jaccard de shingles de 5 palabras: un bloque que lo alcance frente a otro ya elegido no se publica
 
 
