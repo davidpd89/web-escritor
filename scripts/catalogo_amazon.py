@@ -405,7 +405,11 @@ def seed_order(queue, isbns, day):
             undated.append((queue[isbn].get('primera', ''), isbn))
             continue
         dated.append((abs(gap), gap < 0, isbn))
-    return [isbn for *_, isbn in sorted(dated)] + [isbn for _, isbn in sorted(undated, reverse=True)]
+    # Sin fecha: primero por escalón guardado al encolar (0 autor de novedades, 1 autor con ficha; las demás, sin escalón,
+    # detrás), así el orden no depende de qué noche entró; dentro del escalón, las altas más recientes primero.
+    recent = sorted(undated, reverse=True)
+    recent.sort(key=lambda row: queue[row[1]].get('escalon', 9))
+    return [isbn for *_, isbn in sorted(dated)] + [isbn for _, isbn in recent]
 
 
 ILEGIBLE = object()   # marca de una línea JSONL que no se pudo decodificar ni leer
@@ -589,7 +593,8 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, 
                 isbns = author_seed_isbns(item, wanted)
                 foreign += not isbns
                 for isbn in isbns - skip:
-                    queue[isbn] = {'primera': day, 'intentos': 0, 'siguiente': day, 'fuente': 'autor', 'autor': slug}
+                    queue[isbn] = {'primera': day, 'intentos': 0, 'siguiente': day, 'fuente': 'autor', 'autor': slug,
+                                   'escalon': 0 if slug in urgent else 1}
                     skip.add(isbn)
                     added += 1
             if len(items) < 10:
