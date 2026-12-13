@@ -593,7 +593,7 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{margin:.2rem 0 0;co
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{gap:.3rem;margin:.6rem 0 0;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact li::after{content:none!important;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact a,html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact span{min-height:24px;padding:.1rem .55rem;border:1px solid #2f4f5c40;border-radius:999px;background:#eef3f5;color:#1f3a45;font-weight:600;font-size:.72rem;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{color:#4a5056;font-size:.8125rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{color:#4a5056;font-size:.8125rem}
 @media(max-width:700px){
   html.v1 .reading-catalogue .catalogue-heading{margin:.5rem 0 .5rem;}
   html.v1 .catalogue-view-row{margin-bottom:.5rem;}
