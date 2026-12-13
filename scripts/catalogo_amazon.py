@@ -518,17 +518,20 @@ def autores_de_novedades(books, authors, day, back=60, ahead=183):
     llevar el turno de búsqueda: el catálogo no crea fichas)."""
     today = date.fromisoformat(day)
     low, high = (today - timedelta(days=back)).isoformat(), (today + timedelta(days=ahead)).isoformat()
-    slugs = {a.get('nombre'): a.get('slug') for a in authors}
-    found = {}
+    slugs = {key(person(a.get('nombre') or '')): a.get('slug') for a in authors if a.get('slug')}
+    found = {}  # slug → (distancia en días a la novedad más cercana, autor); el orden es el de las fechas
     for book in books:
-        if not low <= (book.get('fecha_publicacion') or '')[:10] <= high:
+        published = (book.get('fecha_publicacion') or '')[:10]
+        if not low <= published <= high or not dia_valido(published):
             continue
+        distance = abs((date.fromisoformat(published) - today).days)
         for name in book.get('autores') or []:
-            if person(name) in {'Varios autores', 'Anónimo'}:
+            if person(name) in {'Varios autores', 'Anónimo'} or not key(person(name)):
                 continue
-            slug = slugs.get(name) or 'n-' + key(name)
-            found[slug] = {'slug': slug, 'nombre': name}
-    return list(found.values())
+            slug = slugs.get(key(person(name))) or 'n-' + key(person(name))
+            if slug not in found or distance < found[slug][0]:
+                found[slug] = (distance, {'slug': slug, 'nombre': name, 'distancia': distance})
+    return [author for _, author in sorted(found.values(), key=lambda row: row[0])]
 
 
 def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, days=60, first=()):
@@ -546,7 +549,8 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, 
     recent = (date.fromisoformat(day) - timedelta(days=URGENT_DAYS)).isoformat()   # una novedad reabre al autor antes
     urgent = {a['slug'] for a in first}
     authors = list(first) + [a for a in authors if a.get('slug') not in urgent]
-    turn = sorted((a['slug'] not in urgent, searched.get(a['slug'], ''), a['slug'], a['nombre']) for a in authors
+    place = {a['slug']: n for n, a in enumerate(first)}  # las novedades más cercanas, primero
+    turn = sorted((place.get(a['slug'], len(place)), searched.get(a['slug'], ''), a['slug'], a['nombre']) for a in authors
                   if a.get('slug') and a.get('nombre')
                   and (a['slug'] in resume or searched.get(a['slug'], '') <= (recent if a['slug'] in urgent else cutoff)))
     skip = known | set(queue) | discarded_isbns()
@@ -1552,7 +1556,7 @@ def pending_creation_path():
     return WORK / 'pendientes-creacion.json'
 
 
-def priorizar(candidates, day, limit, waiting=None, known_authors=None):
+def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_authors=None):
     """Altas de esta pasada: primero novedades y preventas (de 60 días atrás a 6 meses vista), de la fecha más
     cercana a hoy a la más lejana, y en una primera vuelta un libro por día y género (el más vendido): así cada día
     de la página de novedades tiene de todo antes de que un género llene el cupo. Hasta el 07/11 iba de la fecha
@@ -1605,12 +1609,26 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None):
             best[author_of(record)] = min(best.get(author_of(record), float('inf')), sales_rank(record))
     # Escalones del fondo (13/12): 0 autores de las novedades de esta pasada (traer toda su obra), 1 autores que
     # ya tienen ficha, 2 autores nuevos: presente-futuro → su autor → autores con ficha → descubrir autores.
-    fresh_names = {normalize_text(a) for r in candidates if is_fresh(r) for a in (r.get('autores') or [])}
+    # `novelty_authors`: autores de novedades ya publicadas en el catálogo (sus libros de hoy no son novedad, pero
+    # su obra completa sigue siendo la segunda prioridad).
+    # `novelty_authors`: {autor: días hasta su novedad más cercana}. Dentro del escalón 0 van antes los autores cuya
+    # novedad está más cerca de hoy, como en la búsqueda por autor.
+    near = {}
+    for r in candidates:
+        if is_fresh(r):
+            distance = closeness(r)[0]
+            for a in r.get('autores') or []:
+                near[normalize_text(a)] = min(near.get(normalize_text(a), distance), distance)
+    for a, distance in dict(novelty_authors or {}).items():
+        near[normalize_text(a)] = min(near.get(normalize_text(a), distance), distance)
+    fresh_names = set(near)
     known_names = {normalize_text(a) for a in (known_authors or ())}
 
     def tier(record):
         names = {normalize_text(a) for a in (record.get('autores') or [])}
-        return 0 if names & fresh_names else 1 if names & known_names else 2
+        if names & fresh_names:
+            return 0, min(near[n] for n in names & fresh_names)
+        return (1 if names & known_names else 2), 0
     backlist = sorted(old_books, key=lambda r: (tier(r), best.get(author_of(r), sales_rank(r)), author_of(r), sales_rank(r),
                                                 [-ord(c) for c in r.get('fecha_publicacion_edicion') or '']))
     ordered = sorted(firsts, key=closeness) + rest + backlist
@@ -2069,7 +2087,8 @@ def main(argv=None):
             pool = read_json(WORK / f'candidatos-{args.dia}.json')
             previous = result['resueltos']
             candidates, deferred = priorizar(pool, args.dia, limit, {a: r.get('primera', args.dia) for a, r in previous.items()},
-                                            [a['nombre'] for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])])
+                                            [a['nombre'] for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])],
+                                            {a['nombre']: a['distancia'] for a in autores_de_novedades(catalogue['libros'], [], args.dia)})
             report['aplicar'] = aplicar(args.dia, tag, candidates, result['fallos']) | {'aplazados': len(deferred)}
             published = {b['isbn13'] for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']}
             report['aplicar']['reencolados'] = reencolar(

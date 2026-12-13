@@ -41,7 +41,9 @@ class NonReadingTests(unittest.TestCase):
 
     def test_reading_titles_with_risky_words_stay(self):
         for title in ('Misterio en la noche de Reyes', 'La libreta de Dani', 'Hasta que el calendario nos separe',
-                      'Cuaderno blanco', 'El cuaderno de Maya', 'La agenda oculta del rey'):
+                      'Cuaderno blanco', 'El cuaderno de Maya', 'La agenda oculta del rey',
+                      'Agenda España: Políticas y reformas económicas en el nuevo ciclo (Sociedad actual)',
+                      'Cuaderno de Tormentas', 'El calendario de los muertos'):
             with self.subTest(title):
                 self.assertIsNone(non_reading_reason(title))
 
