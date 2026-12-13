@@ -867,6 +867,20 @@ class SemillasAutores(unittest.TestCase):
             state = json.loads((Path(tmp) / 'semillas.json').read_text(encoding='utf-8'))
         self.assertEqual({r['autor']: r['escalon'] for r in state['cola'].values()}, {'ana-ruiz': 0, 'benito-perez-galdos': 1})
 
+    def test_authors_of_recent_loads_are_searched_after_authors_with_a_page(self):
+        books = [{'id': 'isbn-1', 'autores': ['Nuria Costa Vidal']}, {'id': 'isbn-2', 'autores': ['Ana Ruiz']},
+                 {'id': 'isbn-3', 'autores': ['Viejo Autor']}]
+        intake = {'items': {'a': {'libro_id': 'isbn-1', 'fuente': 'amazon_catalogo', 'publicado_en': '2026-12-10'},
+                            'b': {'libro_id': 'isbn-2', 'fuente': 'amazon_catalogo', 'publicado_en': '2026-12-12'},
+                            'c': {'libro_id': 'isbn-3', 'fuente': 'amazon_catalogo', 'publicado_en': '2026-10-01'}}}
+        altas = ca.autores_de_altas(books, intake, '2026-12-13')
+        self.assertEqual([a['nombre'] for a in altas], ['Ana Ruiz', 'Nuria Costa Vidal'])   # el de octubre no
+        prov = self.Prov({})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.semillas_autores(prov, 'tag-21', '2026-12-13', set(), self.AUTHORS, max_requests=10, altas=altas)
+        self.assertEqual([c[0] for c in prov.calls], ['Ana Ruiz', 'Benito Pérez Galdós', 'Nuria Costa Vidal'])
+
     def test_an_author_with_a_new_release_is_searched_again_after_a_week_not_two_months(self):
         prov = self.Prov({})
         first = [{'slug': 'ana-ruiz', 'nombre': 'Ana Ruiz'}]
