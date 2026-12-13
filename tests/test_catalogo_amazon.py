@@ -40,6 +40,15 @@ class ToRecord(unittest.TestCase):
         with self.assertRaises(ca.Rejected):
             ca.to_record({'item': item(lang='Catalán')}, '2026-11-06')
 
+    def test_valid_books_with_risky_words_are_not_rejected_as_non_reading(self):
+        # Títulos reales del catálogo (13/12): el ensayo «Agenda España» no es una agenda.
+        for title in ('Agenda España: Políticas y reformas económicas en el nuevo ciclo', 'Cuaderno de Tormentas',
+                      'Hasta que el calendario nos separe', 'La agenda oculta del rey'):
+            with self.subTest(title):
+                self.assertEqual(ca.to_record({'item': item(title=title)}, '2026-11-06')['titulo'][:6], title[:6])
+        with self.assertRaises(ca.Rejected):
+            ca.to_record({'item': item(title='Agenda anual semanal 2027 Isa Muguruza')}, '2026-11-06')
+
     def test_original_language_does_not_make_a_translation_spanish(self):
         def langs(*pairs):
             entry = item(ean=isbn('978024183670'), lang='Inglés')
@@ -856,6 +865,77 @@ class SemillasAutores(unittest.TestCase):
             prov.message = 'HTTP 401 eligibility'
             with self.assertRaises(RuntimeError):
                 ca.semillas_autores(prov, 'tag-21', '2026-11-23', set(), self.AUTHORS)
+
+
+class OrdenDeCarga(unittest.TestCase):
+    """De extremo a extremo con proveedor falso: 1) novedades y futuros por fecha cercana, 2) toda la obra de sus
+    autores, 3) autores con ficha, 4) autores nuevos. Ningún libro de las novedades queda detrás del pasado."""
+    DAY = '2026-12-13'
+    AUTHORS = [{'slug': 'ana-ruiz', 'nombre': 'Ana Ruiz'}, {'slug': 'benito-perez-galdos', 'nombre': 'Benito Pérez Galdós'}]
+    CATALOGUE = [  # novedades ya publicadas: Nuevo Autor (sin ficha) está a 2 días; Ana Ruiz a 7
+        {'fecha_publicacion': '2026-12-20', 'autores': ['Ana Ruiz']},
+        {'fecha_publicacion': '2026-12-15', 'autores': ['Nuevo Autor']},
+        {'fecha_publicacion': '2027-01-10', 'autores': ['Coautor Uno', 'Coautor Dos']},
+        {'fecha_publicacion': '2026-12-18', 'autores': ['Varios autores']},
+        {'fecha_publicacion': '2026-12-19', 'autores': ['Anónimo']},
+        {'fecha_publicacion': '2001-01-01', 'autores': ['Benito Pérez Galdós']}]
+
+    class Prov(FakeProvider):
+        def __init__(self, pages):
+            super().__init__()
+            self.pages = pages
+
+        def post(self, url, body, headers):
+            self.calls.append(body['author'])
+            return {'searchResult': {'items': self.pages.get(body['author'], [])}}
+
+    @staticmethod
+    def record(asin, number, title, author, day, rank):
+        built = item(asin=asin, ean=isbn(f'97884200{number:04d}'), title=title, authors=((author, 'Autor'),), date=day)
+        built['browseNodeInfo']['websiteSalesRank'] = {'salesRank': rank}
+        return ca.to_record({'item': built}, OrdenDeCarga.DAY)
+
+    def test_novelty_authors_are_ordered_by_closest_date_and_skip_unusable_names(self):
+        first = ca.autores_de_novedades(self.CATALOGUE, self.AUTHORS, self.DAY)
+        self.assertEqual([a['slug'] for a in first], ['n-' + ca.key('Nuevo Autor'), 'ana-ruiz',
+                                                      'n-' + ca.key('Coautor Uno'), 'n-' + ca.key('Coautor Dos')])
+        # el autor con ficha se reconoce aunque el catálogo lo escriba con otra capitalización
+        again = ca.autores_de_novedades([{'fecha_publicacion': '2026-12-14', 'autores': ['ANA RUIZ']}], self.AUTHORS, self.DAY)
+        self.assertEqual([a['slug'] for a in again], ['ana-ruiz'])
+
+    def test_end_to_end_four_tiers(self):
+        first = ca.autores_de_novedades(self.CATALOGUE, self.AUTHORS, self.DAY)
+        prov = self.Prov({})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.semillas_autores(prov, 'tag-21', self.DAY, set(), self.AUTHORS, max_requests=20, first=first)
+        self.assertEqual(prov.calls, ['Nuevo Autor', 'Ana Ruiz', 'Coautor Uno', 'Coautor Dos', 'Benito Pérez Galdós'])
+        rec = self.record
+        pool = [rec('B000000010', 1, 'Descubierto uno', 'Autor Ajeno', '2000-05-05', 10),         # 4: autor nuevo, mejor ranking
+                rec('B000000011', 2, 'Fondo de Benito', 'Benito Pérez Galdós', '1999-01-01', 20),   # 3: autor con ficha
+                rec('B000000012', 3, 'Fondo de Nuevo', 'Nuevo Autor', '2010-02-02', 9000),           # 2: autor de novedades
+                rec('B000000013', 4, 'Fondo de Ana', 'Ana Ruiz', '2005-03-03', 8000),                # 2: autor de novedades
+                rec('B000000014', 5, 'Novedad lejana', 'Futuro Autor', '2027-04-01', 5),              # 1: futuro lejano (su autor, sin más obra)
+                rec('B000000015', 6, 'Novedad de hoy', 'Otra Persona', '2026-12-14', 7000)]          # 1: la más cercana
+        known = [a['nombre'] for a in self.AUTHORS]
+        published = {a['nombre']: a['distancia'] for a in first}  # sus novedades ya están en el catálogo: no hay candidato fresco suyo
+        chosen, deferred = ca.priorizar(pool, self.DAY, 6, None, known, published)
+        self.assertEqual([r['titulo'] for r in chosen],
+                         ['Novedad de hoy', 'Novedad lejana', 'Fondo de Nuevo', 'Fondo de Ana', 'Fondo de Benito', 'Descubierto uno'])
+        titles = [r['titulo'] for r in chosen]
+        fresh = {'Novedad de hoy', 'Novedad lejana'}
+        self.assertTrue(all(titles.index(t) < min(titles.index(o) for o in titles if o not in fresh) for t in fresh))
+        # con cupo para 3: el pasado de menos prioridad es lo que se aplaza, nunca una novedad
+        chosen, deferred = ca.priorizar(pool, self.DAY, 3, None, known, published)
+        self.assertEqual({r['titulo'] for r in deferred}, {'Fondo de Benito', 'Descubierto uno', 'Fondo de Ana'})
+
+    def test_authors_with_several_names_count_for_every_name(self):
+        rec = self.record
+        multi = rec('B000000020', 7, 'A cuatro manos', 'Coautor Dos', '2003-03-03', 9000)
+        multi['autores'] = ['Primero Cualquiera', 'Coautor Dos']
+        other = rec('B000000021', 8, 'De otro', 'Autor Ajeno', '2003-03-03', 10)
+        chosen, _ = ca.priorizar([other, multi], self.DAY, 2, None, [], {'Coautor Dos': 30})
+        self.assertEqual([r['titulo'] for r in chosen], ['A cuatro manos', 'De otro'])
 
 
 class SemillasFechas(unittest.TestCase):

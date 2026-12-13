@@ -242,7 +242,7 @@ NON_READING_TITLE = (
     (r'\bpara colorear\b|\blibro de colorear\b|^colorea\b|\bpinta y pega\b', 'para colorear'),
     (r'\bpegatinas\b|\bstickers?\b', 'pegatinas'),
     (r'\bcalendario de adviento\b', 'calendario de Adviento'),
-    (r'^agenda\b|\bagenda (?:anual|semanal|escolar|perpetua|\d{4})\b', 'agenda'),
+    (r'\bagenda (?:anual|semanal|escolar|perpetua|\d{4})\b', 'agenda'),
     (r'(?:^|: )libretas?\b|\blibretas artisticas\b', 'libreta'),
     (r'\bcuadernos? (?:creativos?|de actividades|de pasatiempos|de invierno|de verano|de vacaciones|del detective'
      r'|de ejercicios|de caligrafia)\b|\bpasatiempos\b', 'cuaderno de actividades'),
@@ -264,6 +264,10 @@ NON_READING_NODES = {
 def non_reading_reason(title: str, nodes=()) -> str | None:
     """Motivo por el que un producto no es un libro de lectura para el catálogo, o None si lo es."""
     text = normalize_text(title)
+    # «Agenda 2027 Mr. Wonderful» es un producto; «Agenda España: políticas y reformas…» (ensayo, 25.198 títulos del
+    # catálogo revisados el 13/12) lleva subtítulo tras dos puntos: la agenda desnuda solo cuenta sin él.
+    if re.match(r'\s*agenda[^:]*$', title or '', re.I):
+        return 'agenda'
     for pattern, why in NON_READING_TITLE:
         if re.search(pattern, text):
             return why
