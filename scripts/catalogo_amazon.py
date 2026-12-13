@@ -510,20 +510,43 @@ def author_seed_isbns(item, wanted):
     return {i for i in isbns if i.startswith(('97884', '97913'))}
 
 
-def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, days=60):
+def autores_de_novedades(books, authors, day, back=60, ahead=183):
+    """Autores (con o sin ficha) de los libros publicados entre `back` días atrás y `ahead` días vista: su obra
+    completa es lo siguiente que se trae tras las novedades. Sin ficha, el slug es `n-<clave>` (solo sirve para
+    llevar el turno de búsqueda: el catálogo no crea fichas)."""
+    today = date.fromisoformat(day)
+    low, high = (today - timedelta(days=back)).isoformat(), (today + timedelta(days=ahead)).isoformat()
+    slugs = {a.get('nombre'): a.get('slug') for a in authors}
+    found = {}
+    for book in books:
+        if not low <= (book.get('fecha_publicacion') or '')[:10] <= high:
+            continue
+        for name in book.get('autores') or []:
+            if person(name) in {'Varios autores', 'Anónimo'}:
+                continue
+            slug = slugs.get(name) or 'n-' + key(name)
+            found[slug] = {'slug': slug, 'nombre': name}
+    return list(found.values())
+
+
+def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, days=60, first=()):
     """Libros en Amazon de los autores que ya tienen ficha → cola de semillas (`fuente: autor`). La ficha del autor
     no crea nada: lo que falte entra por el camino normal (cuarentena, contrato) como cualquier otra semilla.
     Por turnos: primero los nunca buscados, luego los buscados hace más de `days` días, del más antiguo al más
-    reciente; cada autor gasta hasta `pages` peticiones (orden de Amazon: relevancia, lo más vendido delante)."""
+    reciente; cada autor gasta hasta `pages` peticiones (orden de Amazon: relevancia, lo más vendido delante).
+    `first`: autores de las novedades y futuros (con o sin ficha) que pasan delante de todos: su obra completa
+    es la segunda prioridad tras las novedades."""
     state = read_json(seeds_path(), {})
     queue = state.setdefault('cola', {})
     searched = state.setdefault('autores', {})
     cutoff = (date.fromisoformat(day) - timedelta(days=days)).isoformat()
-    turn = sorted((searched.get(a['slug'], ''), a['slug'], a['nombre']) for a in authors
+    urgent = {a['slug'] for a in first}
+    authors = list(first) + [a for a in authors if a.get('slug') not in urgent]
+    turn = sorted((a['slug'] not in urgent, searched.get(a['slug'], ''), a['slug'], a['nombre']) for a in authors
                   if a.get('slug') and a.get('nombre') and searched.get(a['slug'], '') <= cutoff)
     skip = known | set(queue) | discarded_isbns()
     used = done = added = foreign = errors = 0
-    for _, slug, name in turn:
+    for _, _, slug, name in turn:
         if used >= max_requests or errors >= 3:  # Amazon falla seguido: mañana más
             break
         wanted, complete = key(name), True
@@ -1990,7 +2013,9 @@ def main(argv=None):
                        if person(a.get('nombre') or '') not in {'Varios autores', 'Anónimo'}]
             report['semillas_autores'] = semillas_autores(provider(tag), tag, args.dia, known, authors,
                                                           min(by_author['peticiones'], max(budget, 0)), by_author.get('paginas', 2),
-                                                          by_author.get('dias', 60))
+                                                          by_author.get('dias', 60),
+                                                          first=autores_de_novedades(catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros'],
+                                                                                     authors, args.dia))
             budget -= report['semillas_autores']['peticiones']
         with raw.open('a', encoding='utf-8') as out:
             # Las semillas rinden ~98 %: van primero y a los sellos se les guarda solo una reserva. Con la cola de
