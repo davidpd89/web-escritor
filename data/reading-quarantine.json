@@ -1226,6 +1226,76 @@
       },
       "motivo": "isbn-9788410983199: contrato de datos test_price_dates (price='isbn-9788410983199/ebook'): AssertionError: 99 not greater than or equal to 100 : isbn-9788410983199/ebook: precio sospechoso",
       "ultimo_intento": "2026-12-12"
+    },
+    {
+      "categorias": [
+        "historia"
+      ],
+      "causa": "contrato de datos título único: título repetido: «Libros de Cámara del Concejo». Actas… · Agurtzane Paz Moro y otros",
+      "desde": "2026-12-13",
+      "fuente": "https://www.amazon.es/dp/8413197848",
+      "huella": "9d596d62565627b51214610c485f05b2fb8bcd0ac4cb33f7bade1c828964338a",
+      "intentos": 1,
+      "isbn": "9788413197845",
+      "libro": {
+        "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788413197845&tag=davidporto-21",
+        "anio_publicacion": 2026,
+        "autores": [
+          "Agurtzane Paz Moro",
+          "Igor Santos Salazar",
+          "Lucía Lahoz Gutiérrez",
+          "Emiliana Ramos",
+          "Consuelo Villacorta Macho",
+          "Ana Galdós Monfort",
+          "José Ramón Díaz de Durana"
+        ],
+        "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
+        "descripcion_breve": "«Libros de Cámara del Concejo». Actas Municipales de Vitoria (1481-1482): 19 (Inéditos de Historia), de Agurtzane Paz Moro, Igor Santos Salazar, Lucía Lahoz Gutiérrez, Emiliana Ramos, Consuelo Villacorta Macho, Ana Galdós Monfort, José Ramón Díaz de Durana. Edición de Universidad del País Vasco en castellano, en tapa blanda. Consta de 358 páginas. La editorial la incluye en historia. Publicación editorial: 17 de junio de 2026.",
+        "descripcion_original_confirmada": true,
+        "edicion": "Tapa blanda · Universidad del País Vasco",
+        "editorial": "Universidad del País Vasco",
+        "estado": "publicado",
+        "fecha_actualizacion": "2026-12-13",
+        "fecha_publicacion": "2026-06-17",
+        "fecha_verificacion": "2026-12-13",
+        "formato_edicion": "tapa-blanda",
+        "formatos_amazon_buscados": "2026-12-13",
+        "formatos_compra": [
+          {
+            "fecha_verificacion": "2026-12-13",
+            "formato": "tapa-blanda",
+            "fuente_url": "https://www.amazon.es/dp/8413197848",
+            "precio_centimos": 2660,
+            "precio_referencia_centimos": 2800,
+            "url": "https://www.amazon.es/dp/8413197848?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+          }
+        ],
+        "fuente_bibliografica_url": "https://www.amazon.es/dp/8413197848",
+        "fuente_publicacion_url": "https://www.amazon.es/dp/8413197848",
+        "id": "isbn-9788413197845",
+        "idioma": "es",
+        "isbn13": "9788413197845",
+        "numero_paginas": 358,
+        "portada_alto": 500,
+        "portada_ancho": 354,
+        "portada_edicion_verificada": true,
+        "portada_fecha_revision": "2026-12-13",
+        "portada_fuente_url": "https://m.media-amazon.com/images/I/51qAgfWpnlL.jpg",
+        "portada_local": "/assets/reading-covers/isbn-9788413197845.webp",
+        "portada_sustituida": true,
+        "precios_amazon_revision": "2026-12-13",
+        "resenas": [
+          {
+            "fecha_verificacion": "2026-12-13",
+            "titulo": "Buscar reseñas en Goodreads",
+            "url": "https://www.goodreads.com/search?q=9788413197845"
+          }
+        ],
+        "slug": "libros-de-camara-del-concejo-actas-municipales-de-vitoria-1481-1482-19-ined-9788413197845",
+        "titulo": "«Libros de Cámara del Concejo». Actas Municipales de Vitoria (1481-1482): 19 (Inéditos de Historia)"
+      },
+      "motivo": "isbn-9788413197845: contrato de datos título único: título repetido: «Libros de Cámara del Concejo». Actas… · Agurtzane Paz Moro y otros",
+      "ultimo_intento": "2026-12-13"
     }
   ],
   "schema_version": 1
