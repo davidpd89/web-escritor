@@ -1,0 +1,102 @@
+"""Lanzador de un carril web propio: estado, perfil y puerto explícitos; Edge se cierra entre tandas.
+
+No adopta navegadores abiertos ni cambia el checkout. --una-tanda permite una ejecución acotada.
+Sin esa opción mantiene el carril activo; las reservas de --out lo coordinan con otros trabajadores.
+"""
+import argparse
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+from meta_control import file_lock
+import meta_web
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def orden(args):
+    result = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u',
+              str(ROOT / 'scripts/reading-texts.py'), 'run', '--proveedor', args.proveedor,
+              '--port', str(args.puerto), '--meta-port', str(args.puerto),
+              '--estado', str(args.estado), '--out', str(args.out), '--hours', str(args.horas),
+              '--wait-min', '2', '--worker-id', str(args.puerto), '--refresh-data']
+    if args.parte:
+        result += ['--parte', args.parte]
+    if args.desde_final:
+        result.append('--desde-final')
+    return result
+
+
+def tanda(args):
+    """El puerto debe estar libre. Solo se cierran los procesos del perfil propio lanzado aquí."""
+    if meta_web.puerto_abierto(args.puerto):
+        raise RuntimeError(f'Puerto {args.puerto} ocupado; no se adopta ni se cierra')
+    browser = child = None
+    previous = os.environ.get('META_EDGE_PROFILE')
+    os.environ['META_EDGE_PROFILE'] = str(args.perfil)
+    try:
+        startup = subprocess.STARTUPINFO()
+        startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+        browser = subprocess.Popen([meta_web.EDGE, *meta_web.edge_args(args.puerto), 'about:blank'],
+            startupinfo=startup, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        for _ in range(40):
+            if meta_web.edge_responde(args.puerto, timeout=1):
+                break
+            time.sleep(1)
+        else:
+            raise RuntimeError('Edge propio no responde')
+        child = subprocess.Popen(orden(args), cwd=ROOT, creationflags=subprocess.CREATE_NO_WINDOW)
+        return child.wait()
+    finally:
+        if child is not None and child.poll() is None:
+            subprocess.run(['taskkill', '/PID', str(child.pid), '/T', '/F'], capture_output=True)
+            child.wait(timeout=30)
+        if browser is not None:
+            subprocess.run(['taskkill', '/PID', str(browser.pid), '/T', '/F'], capture_output=True)
+            browser.wait(timeout=30)
+            meta_web.matar_perfil(args.puerto)
+        if previous is None:
+            os.environ.pop('META_EDGE_PROFILE', None)
+        else:
+            os.environ['META_EDGE_PROFILE'] = previous
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--proveedor', choices=['gemini-web', 'meta'], required=True)
+    parser.add_argument('--puerto', type=int, required=True)
+    parser.add_argument('--perfil', type=Path, required=True)
+    parser.add_argument('--estado', type=Path, required=True)
+    parser.add_argument('--out', type=Path, required=True)
+    parser.add_argument('--horas', type=float, default=1)
+    parser.add_argument('--parte')
+    parser.add_argument('--desde-final', action='store_true')
+    parser.add_argument('--una-tanda', action='store_true')
+    args = parser.parse_args(argv)
+    if not 1 <= args.puerto <= 65535 or args.horas <= 0:
+        parser.error('Puerto u horas no válidos')
+    for key in ('perfil', 'estado', 'out'):
+        setattr(args, key, getattr(args, key).resolve())
+    args.estado.parent.mkdir(parents=True, exist_ok=True)
+    # La lease pertenece al lanzador, separada de las leases de lotes del driver.
+    try:
+        with file_lock(str(args.estado) + '.launcher.lock', blocking=False):
+            while True:
+                print(f'--- {time.strftime("%Y-%m-%d %H:%M:%S")} {args.proveedor} {args.puerto}', flush=True)
+                try:
+                    code = tanda(args)
+                except Exception as exc:  # sin mensajes de sesión ni datos de página en el log del supervisor
+                    print(f'Tanda interrumpida: {type(exc).__name__}', flush=True)
+                    code = 1
+                if args.una_tanda:
+                    return code
+                time.sleep(60 if code else 5)
+    except BlockingIOError:
+        print('Ya existe un lanzador para este estado', flush=True)
+        return 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
