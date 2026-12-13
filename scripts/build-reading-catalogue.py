@@ -2422,25 +2422,55 @@ def editorial_signals(b=None, selected=None):
             f'<p>Los enlaces de compra son de afiliado (<code>rel="sponsored"</code>): si compras, Amazon nos paga una comisión sin coste extra para ti. <a href="{POLICY_URL}#afiliacion">Afiliación</a>.</p>'
             '</details>')
 
-PILOT_LIMIT = 1500  # piloto SEO P0 (12/12): las fichas con menos texto propio; el resto queda igual
+PILOT_LIMIT = 4500  # piloto SEO P0 (13/12: 1.500 -> 4.500): las fichas con menos texto propio; el resto queda igual
+PILOT_DUP_MAX = 0.5  # Jaccard de shingles de 5 palabras: un bloque que lo alcance frente a otro ya elegido no se publica
 
 
-def pilot_ids(data):
-    """Fichas del piloto: publicadas, sin textos propios y con la sinopsis más corta (límite fijo, orden estable)."""
+def _shingles5(texto):
+    palabras = re.findall(r'\w+', re.sub(r'<[^>]+>', ' ', texto).lower())
+    return {' '.join(palabras[i:i + 5]) for i in range(max(1, len(palabras) - 4))} if palabras else set()
+
+
+def pilot_blocks(data):
+    """{id: html} del piloto: publicadas, sin textos propios y con la sinopsis más corta (orden estable), saltando los
+    bloques casi idénticos a uno ya elegido (tomos de una serie con las mismas fichas). Solo con índice activo."""
     def pick():
         pool = [x for x in published_books(data) if x['id'] not in OWN_TEXTS]
         pool.sort(key=lambda x: (len(x.get('sinopsis_completa') or x.get('descripcion_breve') or ''), x['id']))
-        return {x['id'] for x in pool[:PILOT_LIMIT]}
-    return cached(data, 'pilot_ids', pick) if catalogue_cache(data) is not None else pick()
+        chosen, index = {}, {}
+        sizes = {}
+        for x in pool:
+            if len(chosen) >= PILOT_LIMIT:
+                break
+            html = isbn_facts_block(data, x, _pilot=True)
+            if not html:
+                continue
+            sh = _shingles5(html)
+            common = {}
+            for h in sh:
+                for j in index.get(h, ()):
+                    common[j] = common.get(j, 0) + 1
+            if any(c / (len(sh) + sizes[j] - c) >= PILOT_DUP_MAX for j, c in common.items()):
+                continue
+            chosen[x['id']] = html
+            sizes[x['id']] = len(sh)
+            for h in sh:
+                index.setdefault(h, []).append(x['id'])
+        return chosen
+    return cached(data, 'pilot_blocks', pick)
 
 
-def isbn_facts_block(data, b):
+def pilot_ids(data):
+    return set(pilot_blocks(data))
+
+
+def isbn_facts_block(data, b, _pilot=False):
     """«Esta edición en datos» (piloto): solo hechos que ya constan en la ficha, sin reformular la sinopsis.
 
     Formato, páginas y fecha; otras ediciones del mismo título; lugar en la saga y en su orden de lectura; dos libros
     parecidos con el motivo que ya usa el carrusel. Cada frase se omite si falta su dato; sin dos datos no hay bloque."""
-    if b['id'] not in pilot_ids(data):
-        return ''
+    if not _pilot:
+        return pilot_blocks(data).get(b['id'], '') if catalogue_cache(data) is not None else ''
     facts = []
     kind = (b.get('edicion') or '').split(' · ')[0]
     own = [x for x in (kind and 'formato: ' + kind.lower(), b.get('numero_paginas') and f"{b['numero_paginas']} páginas",
