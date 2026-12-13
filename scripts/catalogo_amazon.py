@@ -1514,7 +1514,7 @@ def pending_creation_path():
     return WORK / 'pendientes-creacion.json'
 
 
-def priorizar(candidates, day, limit, waiting=None):
+def priorizar(candidates, day, limit, waiting=None, known_authors=None):
     """Altas de esta pasada: primero novedades y preventas (de 60 días atrás a 6 meses vista), de la fecha más
     cercana a hoy a la más lejana, y en una primera vuelta un libro por día y género (el más vendido): así cada día
     de la página de novedades tiene de todo antes de que un género llene el cupo. Hasta el 07/11 iba de la fecha
@@ -1554,7 +1554,16 @@ def priorizar(candidates, day, limit, waiting=None):
     for record in old_books:
         if author_of(record):
             best[author_of(record)] = min(best.get(author_of(record), float('inf')), sales_rank(record))
-    backlist = sorted(old_books, key=lambda r: (best.get(author_of(r), sales_rank(r)), author_of(r), sales_rank(r),
+    # Escalones del fondo (13/12): 0 autores de las novedades de esta pasada (traer toda su obra), 1 autores que
+    # ya tienen ficha, 2 autores nuevos: presente-futuro → su autor → autores con ficha → descubrir autores.
+    from reading_intake_core import normalize_text
+    fresh_names = {normalize_text(a) for r in candidates if is_fresh(r) for a in (r.get('autores') or [])}
+    known_names = {normalize_text(a) for a in (known_authors or ())}
+
+    def tier(record):
+        names = {normalize_text(a) for a in (record.get('autores') or [])}
+        return 0 if names & fresh_names else 1 if names & known_names else 2
+    backlist = sorted(old_books, key=lambda r: (tier(r), best.get(author_of(r), sales_rank(r)), author_of(r), sales_rank(r),
                                                 [-ord(c) for c in r.get('fecha_publicacion_edicion') or '']))
     ordered = sorted(firsts, key=closeness) + rest + backlist
     oldest = sorted((r for r in ordered if id(r) in since), key=lambda r: since[id(r)])[:limit // 4]
@@ -2005,7 +2014,8 @@ def main(argv=None):
         if args.fase in ('aplicar', 'todo'):
             pool = read_json(WORK / f'candidatos-{args.dia}.json')
             previous = result['resueltos']
-            candidates, deferred = priorizar(pool, args.dia, limit, {a: r.get('primera', args.dia) for a, r in previous.items()})
+            candidates, deferred = priorizar(pool, args.dia, limit, {a: r.get('primera', args.dia) for a, r in previous.items()},
+                                            [a['nombre'] for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])])
             report['aplicar'] = aplicar(args.dia, tag, candidates, result['fallos']) | {'aplazados': len(deferred)}
             published = {b['isbn13'] for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']}
             report['aplicar']['reencolados'] = reencolar(
