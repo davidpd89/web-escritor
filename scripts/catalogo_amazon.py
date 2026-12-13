@@ -550,12 +550,15 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, 
     urgent = {a['slug'] for a in first}
     authors = list(first) + [a for a in authors if a.get('slug') not in urgent]
     place = {a['slug']: n for n, a in enumerate(first)}  # las novedades más cercanas, primero
-    turn = sorted((place.get(a['slug'], len(place)), searched.get(a['slug'], ''), a['slug'], a['nombre']) for a in authors
+    # Autor activo (13/12): tras las novedades, el que quedó a medias va delante del resto aunque su última búsqueda
+    # sea reciente: un autor prolífico se termina antes de abrir otro y no se pierde si cambia el cupo.
+    turn = sorted((place.get(a['slug'], len(place)), a['slug'] not in resume, searched.get(a['slug'], ''), a['slug'], a['nombre'])
+                  for a in authors
                   if a.get('slug') and a.get('nombre')
                   and (a['slug'] in resume or searched.get(a['slug'], '') <= (recent if a['slug'] in urgent else cutoff)))
     skip = known | set(queue) | discarded_isbns()
     used = done = added = foreign = errors = 0
-    for _, _, slug, name in turn:
+    for _, _, _, slug, name in turn:
         if used >= max_requests or errors >= 3:  # Amazon falla seguido: mañana más
             break
         wanted, complete = key(name), True
