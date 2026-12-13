@@ -43,7 +43,7 @@ class WebLauncherTests(unittest.TestCase):
         command = bucle.orden(value)
         for flag, expected in [('--proveedor', 'gemini-web'), ('--port', '9229'),
                                ('--estado', 'state.json'), ('--out', 'out'), ('--parte', '1/2')]:
-            self.assertEqual(command[command.index(flag) + 1], expected)
+            self.assertIn(f'{flag}={expected}', command)
         self.assertIn('--desde-final', command)
         # La tarea usa el presupuesto predeterminado del driver; dos minutos era el valor del ensayo.
         self.assertNotIn('--wait-min', command)

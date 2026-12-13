@@ -27,13 +27,16 @@ def parte_valida(texto):
 
 
 def orden(args):
+    # Cada valor va pegado a su opción (--opcion=valor): ninguno puede pasar por una opción nueva del hijo
+    # (Sonar S8705, inyección de argumentos), y los números salen de int()/float(), no del texto recibido.
+    puerto = int(args.puerto)
     result = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u',
-              str(ROOT / 'scripts/reading-texts.py'), 'run', '--proveedor', PROVEEDORES[args.proveedor],
-              '--port', str(args.puerto), '--meta-port', str(args.puerto),
-              '--estado', str(args.estado), '--out', str(args.out), '--hours', str(args.horas),
-              '--worker-id', str(args.puerto), '--refresh-data']
+              str(ROOT / 'scripts/reading-texts.py'), 'run', f'--proveedor={PROVEEDORES[args.proveedor]}',
+              f'--port={puerto}', f'--meta-port={puerto}',
+              f'--estado={args.estado}', f'--out={args.out}', f'--hours={float(args.horas)}',
+              f'--worker-id={puerto}', '--refresh-data']
     if args.parte:
-        result += ['--parte', parte_valida(args.parte)]
+        result.append(f'--parte={parte_valida(args.parte)}')
     if args.desde_final:
         result.append('--desde-final')
     return result
