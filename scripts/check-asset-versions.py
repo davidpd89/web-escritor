@@ -240,13 +240,25 @@ REF_RE = re.compile(r'(?:href|src)=["\']' + _PREFIJO + '(' + _NOMBRES + r')(\?v=
 JS_REF_RE = re.compile(r'(?:href\s*=\s*|import\(|from\s+)["\']' + _PREFIJO + '(' + _NOMBRES + r')(\?v=([a-zA-Z0-9_.-]+))?(["\'])')
 
 
+# --solo-versionado: puerta previa local. En un worktree nuevo `arbol_publicado.listar` materializa unas 6800
+# páginas generadas (minutos) solo para listarlas; aquí se comprueba el código fuente versionado y el candado de
+# hashes. La CI sigue comprobando el árbol publicado completo (sin esta opción).
+SOLO_VERSIONADO = "--solo-versionado" in sys.argv
+
+
+def _listar(*patrones):
+    if SOLO_VERSIONADO:
+        return arbol_publicado.versionados(ROOT, *patrones)
+    return arbol_publicado.listar(ROOT, *patrones)
+
+
 def git_tracked_html():
-    for rel in arbol_publicado.listar(ROOT, "*.html"):
+    for rel in _listar("*.html"):
         yield ROOT / rel
 
 
 def git_tracked_js():
-    for rel in arbol_publicado.listar(ROOT, "*.js"):
+    for rel in _listar("*.js"):
         yield ROOT / rel
 
 
@@ -258,7 +270,7 @@ def builder_sources():
     """Builders y plantillas: una subida a mano en assets/ los dejaba atrás (08/12, #1987: siete builders en
     v1-shell.js?v=42 con 43 declarado) y cada regeneración reescribía las páginas con la versión vieja."""
     for patron in ("scripts/*.py", "scripts/templates/*.tmpl"):
-        for rel in arbol_publicado.listar(ROOT, patron):
+        for rel in _listar(patron):
             if rel and rel not in BUILDERS_EXENTOS:
                 yield ROOT / rel
 
