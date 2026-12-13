@@ -131,7 +131,7 @@ TRACKED_ASSETS = {
     "club-session-builder.js": "1",
     "clubes-samuel.css": "1",
     "radar-convocatorias.css": "7",
-    "radar-convocatorias.js": "9",
+    "radar-convocatorias.js": "10",
     "surprise-content.generated.js": "1",
     "surprise-me.js": "1",
     "editoriales.js": "5",
