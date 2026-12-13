@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import catalogo_amazon as ca  # noqa: E402
@@ -850,6 +851,36 @@ class SemillasAutores(unittest.TestCase):
                 encoding='utf-8')
             ca.semillas_autores(prov, 'tag-21', '2026-12-13', set(), self.AUTHORS, max_requests=10)
         self.assertEqual(prov.calls, [('Benito Pérez Galdós', 3), ('Ana Ruiz', 1)])
+
+    def test_discovery_collects_new_authors_resumes_and_feeds_the_author_search(self):
+        pages = {(2026, 1): [{'author_name': ['Ana Ruiz', 'Nuria Costa Vidal']}, {'author_name': ['Nuria Costa Vidal']}],
+                 (2025, 1): [{'author_name': ['Pau Marín Soler']}]}
+        seen = []
+
+        def get(url):
+            q = parse_qs(urlparse(url).query)
+            year, page = int(q['q'][0].rsplit(':', 1)[1]), int(q['page'][0])
+            seen.append((year, page, q['limit'][0]))
+            return json.dumps({'docs': pages.get((year, page), [])})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            first = ca.descubrir_autores(get, '2026-12-13', ['Ana Ruiz'], max_requests=2, limit=2)
+            again = ca.descubrir_autores(get, '2026-12-14', ['Ana Ruiz'], max_requests=1, limit=2)
+            state = json.loads((Path(tmp) / 'semillas.json').read_text(encoding='utf-8'))
+            prov = self.Prov({})
+            ca.semillas_autores(prov, 'tag-21', '2026-12-14', set(), self.AUTHORS[1:], max_requests=10)
+        self.assertEqual((first['nuevos'], first['anio']), (1, 2025))        # Ana ya era conocida; Nuria, nueva y vista 2 veces
+        self.assertEqual(state['candidatos'][ca.key('Nuria Costa Vidal')]['obras'], 2)
+        self.assertEqual((again['nuevos'], again['candidatos']), (1, 2))
+        self.assertEqual([c[0] for c in prov.calls], ['Ana Ruiz', 'Nuria Costa Vidal', 'Pau Marín Soler'])  # ficha primero, luego descubiertos por obras
+
+    def test_discovery_does_not_move_its_cursor_when_the_service_fails(self):
+        def get(url):
+            raise OSError('sin red')
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            report = ca.descubrir_autores(get, '2026-12-13', [], max_requests=3)
+        self.assertEqual((report['peticiones'], report['anio'], report['pagina']), (1, 2026, 1))
 
     def test_an_author_with_a_new_release_is_searched_again_after_a_week_not_two_months(self):
         prov = self.Prov({})

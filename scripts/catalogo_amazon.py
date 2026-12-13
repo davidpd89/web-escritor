@@ -534,6 +534,48 @@ def autores_de_novedades(books, authors, day, back=60, ahead=183):
     return [author for _, author in sorted(found.values(), key=lambda row: row[0])]
 
 
+OPENLIBRARY = 'https://openlibrary.org/search.json'
+DISCOVERY_FIRST_YEAR = 2026   # el recorrido va hacia atrás, año a año, y se reanuda donde se quedó
+
+
+def descubrir_autores(get, day, known_names, max_requests=20, limit=100):
+    """Autores nuevos (escalón 3) sin gastar peticiones de Amazon: Open Library lista obras con alguna edición en
+    español (`language:spa`), año a año hacia atrás, y sus autores no conocidos pasan a `candidatos` en
+    semillas.json, con el número de obras vistas. `semillas_autores` los busca después, con el cupo sobrante.
+    Reanudable (`descubrimiento`: año y página). Prueba real 13/12: 2.685 obras en español de 2025 (ronda GPT 2)."""
+    from urllib.parse import urlencode
+    state = read_json(seeds_path(), {})
+    found = state.setdefault('candidatos', {})
+    cursor = state.setdefault('descubrimiento', {'anio': DISCOVERY_FIRST_YEAR, 'pagina': 1})
+    known = {key(n) for n in known_names} | set(found)
+    used = added = 0
+    while used < max_requests and cursor['anio'] > 1900:
+        query = urlencode({'q': f"language:spa AND first_publish_year:{cursor['anio']}", 'fields': 'author_name,title',
+                           'limit': limit, 'page': cursor['pagina']})
+        used += 1
+        try:
+            docs = json.loads(get(f'{OPENLIBRARY}?{query}')).get('docs') or []
+        except (OSError, ValueError):   # sin respuesta hoy: el cursor no avanza y mañana repite
+            break
+        for doc in docs:
+            for name in doc.get('author_name') or []:
+                name = ' '.join(str(name).split())
+                if len(name) < 5 or ' ' not in name or key(name) in known or key(name) in {'varios autores', 'anonimo'}:
+                    if key(name) in found:
+                        found[key(name)]['obras'] += 1
+                    continue
+                found[key(name)] = {'nombre': name, 'obras': 1, 'primera': day}
+                known.add(key(name))
+                added += 1
+        if len(docs) < limit:   # año agotado: el siguiente hacia atrás
+            cursor['anio'] -= 1
+            cursor['pagina'] = 1
+        else:
+            cursor['pagina'] += 1
+    write_json(seeds_path(), state)
+    return {'peticiones': used, 'nuevos': added, 'candidatos': len(found), 'anio': cursor['anio'], 'pagina': cursor['pagina']}
+
+
 def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, days=60, first=()):
     """Libros en Amazon de los autores que ya tienen ficha → cola de semillas (`fuente: autor`). La ficha del autor
     no crea nada: lo que falte entra por el camino normal (cuarentena, contrato) como cualquier otra semilla.
@@ -549,16 +591,20 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, 
     recent = (date.fromisoformat(day) - timedelta(days=URGENT_DAYS)).isoformat()   # una novedad reabre al autor antes
     urgent = {a['slug'] for a in first}
     authors = list(first) + [a for a in authors if a.get('slug') not in urgent]
+    have = {key(a.get('nombre') or '') for a in authors}
+    discovered = sorted(state.get('candidatos', {}).items(), key=lambda kv: (-kv[1].get('obras', 1), kv[0]))
+    authors += [{'slug': 'd-' + k, 'nombre': v['nombre']} for k, v in discovered if k not in have]   # escalón 3
     place = {a['slug']: n for n, a in enumerate(first)}  # las novedades más cercanas, primero
     # Autor activo (13/12): tras las novedades, el que quedó a medias va delante del resto aunque su última búsqueda
     # sea reciente: un autor prolífico se termina antes de abrir otro y no se pierde si cambia el cupo.
-    turn = sorted((place.get(a['slug'], len(place)), a['slug'] not in resume, searched.get(a['slug'], ''), a['slug'], a['nombre'])
+    turn = sorted((place.get(a['slug'], len(place)), a['slug'] not in resume, a['slug'].startswith('d-'),
+                   searched.get(a['slug'], ''), a['slug'], a['nombre'])
                   for a in authors
                   if a.get('slug') and a.get('nombre')
                   and (a['slug'] in resume or searched.get(a['slug'], '') <= (recent if a['slug'] in urgent else cutoff)))
     skip = known | set(queue) | discarded_isbns()
     used = done = added = foreign = errors = 0
-    for _, _, _, slug, name in turn:
+    for _, _, _, _, slug, name in turn:
         if used >= max_requests or errors >= 3:  # Amazon falla seguido: mañana más
             break
         wanted, complete = key(name), True
@@ -2071,6 +2117,11 @@ def main(argv=None):
         if backlog < 3 * limit and by_author.get('peticiones', 0) and budget > 0:  # catálogo de los autores con ficha
             authors = [a for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])
                        if person(a.get('nombre') or '') not in {'Varios autores', 'Anónimo'}]
+            try:   # autores nuevos de Open Library (sin Amazon); sin respuesta hoy, la búsqueda sigue con lo ya descubierto
+                report['descubrimiento'] = descubrir_autores(http_get, args.dia, [a.get('nombre') or '' for a in authors],
+                                                             by_author.get('descubrimiento', 20))
+            except (OSError, ValueError) as exc:
+                report['descubrimiento'] = {'error': str(exc)[:120]}
             report['semillas_autores'] = semillas_autores(provider(tag), tag, args.dia, known, authors,
                                                           min(by_author['peticiones'], max(budget, 0)), by_author.get('paginas', 2),
                                                           by_author.get('dias', 60),
