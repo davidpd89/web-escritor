@@ -2,6 +2,7 @@ import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
+import { respuestaCompleta } from './gpt-respuesta.mjs';
 // Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
 // GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Búsqueda web siempre; el modo, por proceso.
 // La pregunta entra por stdin y la respuesta sale por stdout: sin rutas en argv (Sonar: path traversal).
@@ -79,6 +80,9 @@ await page.keyboard.insertText(PREFIJO + PREGUNTA);
 await page.waitForTimeout(500);
 const hayRespuesta = async () => (await page.locator('main').last().innerText().catch(() => '')).split('ChatGPT dijo:').length - 1;
 const previas = await hayRespuesta();
+// En la UI real este control se llama «Copiar» (sin data-testid), distinto de «Copiar mensaje» del usuario.
+const respuestasTerminadas = page.getByRole('button', {name: /^(Copiar|Copy)$/});
+const terminadasAntes = await respuestasTerminadas.count();
 const ocupados = page.locator('[data-testid="stop-button"], button[aria-label*="Detener"], button[aria-label*="Stop"]');
 await page.keyboard.press('Enter');
 await page.waitForTimeout(8000);
@@ -119,8 +123,9 @@ for (let i = 0; i < 300; i++) {
   }
   const cur = await ultima();
   const pensando = /Pensando|Thinking|Buscando|Searching|Razonando/.test(cur.slice(0, 400)) && cur.length < 3000;
-  // Una respuesta corta también vale si el JSON ya está cerrado (--lote 1 o el último libro; Codex #1599).
-  const completa = cur.length > 1500 || /"(?:libros|issues)"[\s\S]*\]\s*\}/.test(cur);
+  // La prosa breve terminada no debe esperar 25 min por no llegar a 1500 caracteres.
+  const terminada = await respuestasTerminadas.count() > terminadasAntes;
+  const completa = respuestaCompleta(cur, terminada);
   estable = (cur === prev && completa && !ocupado && !pensando) ? estable + 5 : 0;
   prev = cur;
   if (estable >= 60) break;
