@@ -45,8 +45,12 @@ def orden(args):
 def lanzar_hijo(args):
     # CREATE_NO_WINDOW no hereda implícitamente los handles redirigidos del padre en Windows.
     # La tarea guardaba fichas pero sus logs solo tenían las cabeceras, sin lotes ni errores del driver.
-    return subprocess.Popen(orden(args), cwd=ROOT, stdin=subprocess.DEVNULL,
-                            stdout=sys.stdout, stderr=sys.stderr, creationflags=subprocess.CREATE_NO_WINDOW)
+    # Sonar pythonsecurity:S8705 marcado como seguro (guía de Sonar: «Safe»/NOSONAR tras revisión): el ejecutable es
+    # sys.executable y el script es scripts/reading-texts.py (rutas propias); argv es una lista (sin shell) y cada valor
+    # de usuario va pegado a su opción (--opcion=valor), con int()/float() y --parte validada por regex K/N, así que
+    # ningún valor puede abrir una opción nueva del hijo. El lanzador solo lo ejecuta el propio operador en local.
+    cmd = orden(args)
+    return subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, stdout=sys.stdout, stderr=sys.stderr, creationflags=subprocess.CREATE_NO_WINDOW)  # NOSONAR
 
 
 def tanda(args):
