@@ -409,12 +409,14 @@ def codigo_nuevo_en_main(sha, base=MAIN_REF, repo=None) -> list[str] | None:
 RE_QA_HIJO = re.compile(r'\b([\w-]+\.yml) failed \((\d+)\)')
 
 
-def registro_qa_hijo(texto, lineas=150) -> str:
-    """La carga solo dice «recommendations-browser-qa.yml failed (ID)»: el fallo real está en la CI de la PR de datos."""
+def registro_qa_hijo(texto, lineas=150, total=27000) -> str:
+    """Un orquestador (la carga, la auditoría nocturna) solo dice «<workflow>.yml failed (ID)»: el fallo real está en
+    esa ejecución. `total` se reparte entre las hijas para que el recorte del prompt no se coma las primeras."""
+    hijas = list(dict.fromkeys(RE_QA_HIJO.findall(texto)))
     partes = []
-    for flujo, run_id in dict.fromkeys(RE_QA_HIJO.findall(texto)):
-        hijo = registro_fallo(run_id, lineas)
-        partes.append(f"\n--- fallo en {flujo} (ejecución {run_id}, CI de la PR de datos) ---\n{hijo}")
+    for flujo, run_id in hijas:
+        hijo = registro_fallo(run_id, lineas)[-(total // len(hijas) - 100):]
+        partes.append(f"\n--- fallo en {flujo} (ejecución hija {run_id}) ---\n{hijo}")
     return ''.join(partes)
 
 
@@ -589,13 +591,11 @@ def pasos_de_las_ejecuciones(flujo, run, registro, wt) -> list[str]:
 
     15/11 (Codex en #1339): el registro solo dejaba ver `CalledProcessError` de scripts y `FAIL:` de unittest; los pasos
     de navegador (`node qa/...`) que tumbaron la carga nunca llegaban a la puerta y un arreglo sin verificar pasaba.
-    La carga solo publica «<workflow>.yml failed (<id>)» de la CI de su PR de datos (mensaje del propio publicador):
-    se siguen también esas ejecuciones. Los flujos locales no tienen metadatos: ahí sigue el registro."""
+    Un orquestador (la carga, la auditoría nocturna) publica «<workflow>.yml failed (<id>)» de cada ejecución hija
+    que falló: se siguen también esas. Los flujos locales no tienen metadatos: ahí sigue el registro."""
     if es_local(flujo):
         return pasos_fallidos(registro)
-    ejecuciones = [(flujo, run['databaseId'])]
-    if flujo == INGESTA:
-        ejecuciones += list(dict.fromkeys(RE_QA_HIJO.findall(registro)))
+    ejecuciones = [(flujo, run['databaseId']), *dict.fromkeys(RE_QA_HIJO.findall(registro))]
     pasos = []
     for fichero, run_id in ejecuciones:
         try:
@@ -817,8 +817,7 @@ def rama_de_datos(wt, rama, flujo) -> str:
 
 def reparar(flujo, run, dry, historial=None, auto=True):  # skipcq: PY-R1000 (orden P2-1: refactor pendiente)
     completo = registro_fallo(run['databaseId'], run=run if es_local(flujo) else None)
-    if flujo == INGESTA:
-        completo += registro_qa_hijo(completo)
+    completo += registro_qa_hijo(completo)
     # Rama de datos y ejecuciones hijas se buscan en el registro entero; solo el prompt lleva el recorte (CodeRabbit #1339).
     registro = completo[-30000:]
     if dry:
