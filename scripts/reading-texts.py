@@ -1121,6 +1121,10 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     # Fichas de sello (scripts/reading-publisher-texts.py): mismo criterio, revalidadas con los datos de main.
     if any(publishers_out.glob('*.json')):
         load_module('reading_publisher_texts', 'scripts/reading-publisher-texts.py').copy_valid(tree, publishers_out)
+    # Restos de ChatGPT (marcas entity, citas, campos internos) de todo lo copiado: así no vuelven en cada tanda.
+    limpieza, _ = load_module('limpiar_textos_marcado', 'scripts/limpiar_textos_marcado.py').limpiar_arbol(tree, aplicar=True)
+    if limpieza:
+        print(f'Limpieza de marcas antes de publicar: {limpieza}', flush=True)
     # Webs y fuentes nuevas de autores Y sellos: se comprueban tras copiar ambas y antes de construir (sin comprobar
     # no se enlazan; antes las de sello se copiaban después de la comprobación y salían siempre como texto).
     if any(authors_out.glob('*.json')) or any(publishers_out.glob('*.json')):
