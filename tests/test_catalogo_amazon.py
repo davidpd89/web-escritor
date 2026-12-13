@@ -1616,3 +1616,20 @@ class GlobalValidationIsolation(unittest.TestCase):
         with self.assertRaises(Clash):
             ca.isolate_global(catalogue, {'n1'}, validate, lambda i, r: dropped.append(i))
         self.assertEqual(dropped, [])
+
+
+class InformeArtefactoTest(unittest.TestCase):
+    def test_el_informe_con_nodos_sin_mapear_y_ejemplos_va_a_la_carpeta_del_artefacto(self):
+        informe = {'aplicar': {'publicados': 3, 'nodos_sin_mapear': {'123': 4}, 'ejemplos': {'motivo #': [{'isbn13': 'x'}]}}}
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.guardar_informe_artefacto(informe, '2026-12-13', 'todo', root=Path(tmp))
+            salida = Path(tmp) / '.ci/reading-intake/carga-2026-12-13-todo.json'
+            guardado = json.loads(salida.read_text(encoding='utf-8'))
+        self.assertEqual(guardado['aplicar']['nodos_sin_mapear'], {'123': 4})
+        self.assertEqual(guardado['aplicar']['ejemplos'], {'motivo #': [{'isbn13': 'x'}]})
+
+    def test_main_lo_llama_y_el_workflow_sube_esa_carpeta(self):
+        raiz = Path(__file__).resolve().parents[1]
+        self.assertIn('guardar_informe_artefacto(report, args.dia, args.fase)', (raiz / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8'))
+        flujo = (raiz / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
+        self.assertIn('path: .ci/reading-intake/', flujo)

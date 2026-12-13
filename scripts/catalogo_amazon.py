@@ -1940,6 +1940,16 @@ def summarize(failures):
             'nodos_sin_mapear': dict(unmapped.most_common(100))}  # lo siguiente que añadir a AMAZON_SUBJECTS
 
 
+def guardar_informe_artefacto(report, day, phase, root=None):
+    """Copia el informe de la carga (con nodos_sin_mapear y ejemplos de los fallos) en .ci/reading-intake/, la
+    carpeta que el workflow sube como artefacto reading-intake-review; .local no se sube y es lo único durable de la
+    carga. Sin romper la carga si no se puede escribir."""
+    try:
+        write_json((root or ROOT) / '.ci/reading-intake' / f'carga-{day}-{phase}.json', report)
+    except OSError as exc:
+        print(f'Aviso: informe de la carga no copiado al artefacto: {exc}', file=sys.stderr)
+
+
 # ---------------------------------------------------------------- CLI
 
 # ---------------------------------------------------------------- 4. revisar
@@ -2094,12 +2104,16 @@ def main(argv=None):
             report['aplicar']['reencolados'] = reencolar(
                 args.dia, deferred, [r for r in candidates if r['isbn13'] not in published], previous, result['cola'])
         else:
-            write_json(WORK / f'fallos-{args.dia}.json', summarize(result['fallos']))
+            resumen = summarize(result['fallos'])
+            write_json(WORK / f'fallos-{args.dia}.json', resumen)
+            report['transformar'] |= {'nodos_sin_mapear': dict(list(resumen['nodos_sin_mapear'].items())[:40]),
+                                      'ejemplos': {r: items[:2] for r, items in resumen['ejemplos'].items()}}
     if args.fase in ('revisar', 'todo'):
         review = revisar(args.dia, catalogue_store.load(ROOT / 'data/reading-catalogue.json'))
         report['revisar'] = {k: (len(v) if isinstance(v, list) else v) for k, v in review.items()}
     report['segundos'] = round(time.monotonic() - started)
     write_json(WORK / f'informe-{args.dia}.json', report)
+    guardar_informe_artefacto(report, args.dia, args.fase)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 1 if report.get('revisar', {}).get('regresion') else 0
 
