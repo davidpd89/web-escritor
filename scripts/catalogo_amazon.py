@@ -1562,6 +1562,15 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None):
     cupo es de los que llevan aplazados desde antes (`waiting`: ASIN → primer día en cola)."""
     from reading_intake_core import normalize_text
     today = date.fromisoformat(day)
+    limit = max(0, limit)   # un cupo negativo recortaría por el final con [:-n] y se llevaría casi todo
+    seen_isbn, unique = set(), []
+    for record in candidates:   # un ISBN repetido (misma edición por dos vías) ocupa un solo hueco del cupo
+        isbn = str(record.get('isbn13') or '')
+        if isbn and isbn in seen_isbn:
+            continue
+        seen_isbn.add(isbn)
+        unique.append(record)
+    candidates = unique
     waiting, since = waiting or {}, {}
     for record in candidates:
         days = [waiting[a] for a in record_asins(record) if a in waiting and waiting[a] < day]
@@ -1570,7 +1579,8 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None):
     window = ((today - timedelta(days=60)).isoformat(), (today + timedelta(days=183)).isoformat())
 
     def is_fresh(record):
-        return window[0] <= (record.get('fecha_publicacion_edicion') or '') <= window[1]
+        published = dia_valido(record.get('fecha_publicacion_edicion'))   # fecha imposible (2026-11-31): no es novedad
+        return bool(published) and window[0] <= published <= window[1]
 
     def closeness(record):
         published = record['fecha_publicacion_edicion']
