@@ -151,7 +151,7 @@ SUBJECT_OF_NODE = {key(node): subject for subject, nodes in AMAZON_SUBJECTS.item
 # Encuadernaciones de papel que el mapa común no conoce: el libro de cartón infantil (79 en la descarga del
 # 2026-11-06), el de tela, el de espiral y el grapado se compran igual que una tapa dura o blanda. «Libro» a secas
 # no dice el formato y sigue fuera; los libros de texto también (no son lectura del portal).
-PRINT_BINDINGS = {'libro de carton': 'tapa-dura', 'libro de tela': 'tapa-dura',
+PRINT_BINDINGS = {'libro de carton': 'tapa-dura', 'libro de tela': 'tapa-dura', 'tapa blanda reforzada': 'tapa-blanda',
                   'encuadernacion en espiral': 'tapa-blanda', 'grapado': 'tapa-blanda'}
 AUTHOR_ROLES = {'autor', 'author', 'autora'}
 COVER_BASIS = 'Portada tipográfica propia generada con los datos bibliográficos; no reproduce la cubierta editorial'
@@ -1818,7 +1818,11 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     write_json(pending_creation_path(), waiting)
     report = summarize(failures)
     write_json(WORK / f'fallos-{day}.json', report)
-    return {'publicados': len(added), 'enlazados': linked, 'fallos': len(failures), 'motivos': report['motivos']}
+    # Con los motivos viajan los nodos que faltan en AMAZON_SUBJECTS y dos ejemplos por motivo: el informe del
+    # artefacto es lo único durable de una carga y sin ellos no se puede comprobar si un control rechaza libros válidos.
+    return {'publicados': len(added), 'enlazados': linked, 'fallos': len(failures), 'motivos': report['motivos'],
+            'nodos_sin_mapear': dict(list(report['nodos_sin_mapear'].items())[:40]),
+            'ejemplos': {r: items[:2] for r, items in report['ejemplos'].items()}}
 
 
 def owners(exc, catalogue):
