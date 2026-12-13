@@ -841,6 +841,16 @@ class SemillasAutores(unittest.TestCase):
         self.assertEqual(state['paginas'], {})
         self.assertEqual(state['autores'], {'ana-ruiz': '2026-12-14'})
 
+    def test_the_active_author_resumes_before_authors_never_searched(self):
+        prov = self.Prov({})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            (Path(tmp) / 'semillas.json').write_text(json.dumps(
+                {'cola': {}, 'autores': {'benito-perez-galdos': '2026-12-12'}, 'paginas': {'benito-perez-galdos': 3}}),
+                encoding='utf-8')
+            ca.semillas_autores(prov, 'tag-21', '2026-12-13', set(), self.AUTHORS, max_requests=10)
+        self.assertEqual(prov.calls, [('Benito Pérez Galdós', 3), ('Ana Ruiz', 1)])
+
     def test_an_author_with_a_new_release_is_searched_again_after_a_week_not_two_months(self):
         prov = self.Prov({})
         first = [{'slug': 'ana-ruiz', 'nombre': 'Ana Ruiz'}]
