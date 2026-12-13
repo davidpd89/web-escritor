@@ -2270,6 +2270,37 @@ def catalogue_pager(number, pages, base='/recomendaciones/'):
             + f'<span class="catalogue-pagination__position sr-only">Página {number} de {pages}</span>' + ('<noscript>' + ranges + '</noscript>' if ranges else '') + jump + '</nav>')
 
 
+# Atributos vacíos que el JS trata igual que ausentes: no se escriben ni en la tarjeta ni en el índice.
+CARD_OPTIONAL_ATTRS = ('data-isbn', 'data-published', 'data-published-month', 'data-year', 'data-pages', 'data-format-prices', 'data-format-discounts')
+
+
+def card_attr_pairs(b, cats, anchor):
+    """Atributos data-* de una tarjeta del catálogo, en orden. Valor None = atributo booleano.
+
+    Los usan la tarjeta estática y el índice JSON (`catalogue_index`): una sola fuente para que no diverjan."""
+    formats = ' '.join(sorted(set([o['formato'] for o in purchase_formats(b)] + ([b['formato_edicion']] if b.get('formato_edicion') else []))))
+    published = b.get('fecha_publicacion', '')
+    year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
+    pairs = [('data-group', book_group(cats, b)), ('data-book-id', b['id']),
+             ('data-categories', ' '.join(c['id'] for c in facet_categories(cats))), ('data-title', b['titulo']),
+             ('data-author', ', '.join(b['autores'])), ('data-isbn', b.get('isbn13', '')), ('data-formats', formats),
+             ('data-published', published)]
+    if portada_provisional.es_provisional(b):
+        pairs.append(('data-no-cover', None))
+    pairs += [('data-published-month', b.get('fecha_publicacion_parcial', '')), ('data-year', year),
+              ('data-pages', b.get('numero_paginas', '')), ('data-format-prices', format_prices(b)),
+              ('data-format-discounts', format_discounts(b, anchor))]
+    pairs = [(k, v) for k, v in pairs if not (k in CARD_OPTIONAL_ATTRS and str(v) == '')]
+    fam = genre_family(public(cats))
+    if fam:
+        pairs.append(('data-genero', fam))
+    return pairs
+
+
+def card_attrs(pairs):
+    return 'data-catalogue-book' + ''.join(f' {k}' if v is None else f' {k}="{esc(v)}"' for k, v in pairs)
+
+
 def hub_context(data, books):
     """Lo que no depende de la página: orden, ancla, versión y grupos de todo el catálogo.
 
@@ -2293,10 +2324,28 @@ def hub_context(data, books):
             'modified': max((b['fecha_actualizacion'] for b in books), default='2026-10-20')}
 
 
-def render_hub_pages(data, books, template):
+def render_hub_pages(data, books, template, ctx=None):
     """Todas las páginas del catálogo, de la 1 a la última, con el contexto común calculado una sola vez."""
-    ctx = hub_context(data, books)
+    ctx = ctx or hub_context(data, books)
     return [render_hub(data, books, template, n, ctx) for n in range(1, ctx['page_count'] + 1)]
+
+
+CATALOGUE_INDEX_PATH = 'recomendaciones/indice-catalogo.json'
+CATALOGUE_INDEX_COLS = ('book-id', 'group', 'categories', 'title', 'author', 'isbn', 'formats', 'published', 'no-cover',
+                        'published-month', 'year', 'pages', 'format-prices', 'format-discounts', 'genero')
+
+
+def catalogue_index(data, ctx):
+    """Índice compacto de todo el catálogo para filtrar sin descargar las páginas (13 MB en móvil, 12/12).
+
+    Una fila por libro, en el orden de las páginas (la fila i está en la página i // page_size + 1), con exactamente los
+    atributos data-* de su tarjeta (`card_attr_pairs`). El HTML de la tarjeta solo se descarga para las que se pintan."""
+    rows = []
+    for b in ctx['books']:
+        values = {k[5:]: ('1' if v is None else str(v)) for k, v in card_attr_pairs(b, categories(data, b, ctx['index']), ctx['anchor'])}
+        rows.append([values.get(col, '') for col in CATALOGUE_INDEX_COLS])
+    return json.dumps({'schema_version': 1, 'version': ctx['version'], 'total': len(rows), 'page_size': CATALOGUE_PAGE_SIZE,
+                       'cols': CATALOGUE_INDEX_COLS, 'rows': rows}, ensure_ascii=False, separators=(',', ':')) + '\n'
 
 
 def render_hub(data, books, template, page_number=1, ctx=None):
@@ -2311,15 +2360,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
     canonical = SITE + catalogue_page_url(page_number)
     for i,b in enumerate(visible_books):
         cats = categories(data,b,index)
-        group = book_group(cats, b)
-        formats = ' '.join(sorted(set([o['formato'] for o in purchase_formats(b)] + ([b['formato_edicion']] if b.get('formato_edicion') else []))))
-        published = b.get('fecha_publicacion', '')
-        year = '' if published or b.get('fecha_publicacion_parcial') else b.get('anio_publicacion', '')
-        no_cover = ' data-no-cover' if portada_provisional.es_provisional(b) else ''
-        attrs = f'data-catalogue-book data-group="{group}" data-book-id="{esc(b["id"])}" data-categories="{esc(" ".join(c["id"] for c in facet_categories(cats)))}" data-title="{esc(b["titulo"])}" data-author="{esc(", ".join(b["autores"]))}" data-isbn="{esc(b.get("isbn13", ""))}" data-formats="{formats}" data-published="{esc(published)}"{no_cover} data-published-month="{esc(b.get("fecha_publicacion_parcial", ""))}" data-year="{esc(year)}" data-pages="{esc(b.get("numero_paginas", ""))}" data-format-prices="{format_prices(b)}" data-format-discounts="{format_discounts(b, anchor)}"'
-        # Missing optional values have the same runtime meaning as empty ones.
-        attrs = re.sub(r' data-(?:isbn|published|published-month|year|pages|format-prices|format-discounts)=""', '', attrs)
-        attrs += genre_attr(public(cats))
+        attrs = card_attrs(card_attr_pairs(b, cats, anchor))
         affiliate_link = amazon_destination(b)
         affiliate_cta = ('<a class="catalogue-buy-link catalogue-card__buy" href="' + esc(affiliate_link) + '" target="_blank" aria-label="' + esc(amazon_action_label(b)) + ': ' + esc(b["titulo"]) + ' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">' + esc(amazon_action_label(b)) + ' <span aria-hidden="true">↗</span></a>') if affiliate_link else ''
         # Portada y título llevan directamente a Amazon con la etiqueta de afiliado; «Ver ficha» abre la ficha propia.
@@ -2365,7 +2406,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         # Sin fijar la ?v= de reading-catalogue.css: al subirla, un replace literal dejaba de inyectar en silencio.
         page = re.sub(r'(<link rel="stylesheet" href="/assets/reading-catalogue\.css\?v=\d+">)',
                       r'\1<link rel="stylesheet" href="/assets/v1-catalogue-community.css?v=3">', page, count=1)
-    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}" data-family=')
+    page = page.replace('data-reading-catalogue data-family=', f'data-reading-catalogue data-catalogue-total="{len(books)}" data-catalogue-version="{version}" data-catalogue-index="/{CATALOGUE_INDEX_PATH}?v={version}" data-family=')
     modified = ctx['modified']
     page=re.sub(r'("dateModified":\s*")[^"]*',lambda match:match[1]+modified,page,count=1)
     if books:
@@ -4330,8 +4371,9 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     index_categories(data)
     authors = author_records(root)
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
-    hubs = render_hub_pages(data, books, template)
-    outputs = {'recomendaciones/index.html': hubs[0]}
+    hub_ctx = hub_context(data, books)
+    hubs = render_hub_pages(data, books, template, hub_ctx)
+    outputs = {'recomendaciones/index.html': hubs[0], CATALOGUE_INDEX_PATH: catalogue_index(data, hub_ctx)}
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     for b in books:

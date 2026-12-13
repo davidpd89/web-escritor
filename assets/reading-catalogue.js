@@ -134,6 +134,77 @@ const readingOffers = (() => {
     : [...new Map([...(staticNav?.querySelectorAll('a[data-catalogue-page]') || [])].map(a => [a.href, a])).values()];
 
 
+  const MARK = '<li class="catalogue-card" data-catalogue-book';
+  const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
+  const splitCards = text => {
+    const start = text.indexOf('<ul class="catalogue-grid">'), nav = text.indexOf('data-catalogue-static-pagination', start), end = text.lastIndexOf('</ul>', nav);
+    if (start < 0 || nav < 0 || end < start) throw new Error('Invalid catalogue page');
+    const out = [];
+    for (let at = text.indexOf(MARK, start); at >= 0 && at < end;) {
+      const next = text.indexOf(MARK, at + MARK.length), stop = next >= 0 && next < end ? next : end;
+      const chunk = text.slice(at, stop).trimEnd(), close = chunk.indexOf('>');
+      if (close < 0 || !chunk.endsWith('</li>')) throw new Error('Invalid catalogue page');
+      const attrs = [...chunk.slice(3, close).matchAll(/([a-z][a-z0-9-]*)(?:="([^"]*)")?/g)].map(m => [m[1], decode(m[2] || '')]);
+      out.push({attrs, html: chunk.slice(close + 1, -5)});
+      at = stop === end ? -1 : stop;
+    }
+    return out;
+  };
+  const readPage = async (link, attempt = 0) => {
+    const url = new URL(link.href, location.href);
+    if (url.origin !== location.origin || !(url.pathname.startsWith(BASE + 'pagina/') && /^[1-9]\d*\/$/.test(url.pathname.slice(BASE.length + 7))) || url.search || url.hash) throw new Error('Invalid catalogue page');
+    try {
+      const response = await fetch(url.href, { cache: 'no-cache', signal: AbortSignal.timeout(30000) });
+      if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) throw new Error('Catalogue unavailable');
+      const text = await response.text();
+      const canonical = new URL(url.pathname, document.querySelector('link[rel=canonical]').href).href;
+      const version = text.match(/data-catalogue-version="([^"]*)"/)?.[1];
+      if (decode(text.match(/<link rel="canonical" href="([^"]*)"/)?.[1] || '') !== canonical) throw new Error('Invalid catalogue page');
+      return { version, cards: splitCards(text) };
+    } catch (error) {
+      if (attempt || error.message === 'Invalid catalogue page') throw error;
+      return readPage(link, 1);
+    }
+  };
+  // La web cambió mientras se leía: se recarga una vez; true = recargando.
+  const stale = version => {
+    const target = String(version);
+    let retry = false;
+    try { retry = sessionStorage.getItem('catalogue-reload') !== target; sessionStorage.setItem('catalogue-reload', target); } catch {   }
+        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (!location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } location.reload(); return true; }
+    throw new Error('Catalogue changed');
+  };
+  // Índice compacto (recomendaciones/indice-catalogo.json): los atributos de todas las tarjetas sin bajar las páginas.
+  const readIndex = async () => {
+    const url = new URL(root.dataset.catalogueIndex, location.href);
+    if (url.origin !== location.origin || url.pathname !== BASE + 'indice-catalogo.json' || url.hash) throw new Error('Invalid catalogue index');
+    const response = await fetch(url.href, { signal: AbortSignal.timeout(30000) });
+    if (!response.ok) throw new Error('Catalogue index unavailable');
+    const data = await response.json();
+    if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
+    return data;
+  };
+  const cardsFromIndex = data => data.rows.slice(data.page_size).map((row, k) => {
+    const card = document.createElement('li');
+    card.className = 'catalogue-card'; card.setAttribute('data-catalogue-book', ''); card.setAttribute('data-card', 'libro');
+    data.cols.forEach((col, c) => { if (row[c] !== '') card.setAttribute('data-' + col, col === 'no-cover' ? '' : String(row[c])); });
+    lazyCards.set(card, {page: Math.floor((k + data.page_size) / data.page_size) + 1});
+    return card;
+  });
+  // El HTML de una tarjeta del índice se pide a su página estática (una vez por página) solo cuando se va a pintar.
+  const pageCache = new Map();
+  const pageHtml = page => {
+    let job = pageCache.get(page);
+    if (!job) {
+      job = readPage({href: `${BASE.slice(0, -1)}/pagina/${page}/`}).then(result => {
+        if (result.version !== root.dataset.catalogueVersion) { stale(result.version); throw new Error('Catalogue changed'); }
+        return new Map(result.cards.map(({attrs, html}) => [attrs.find(([name]) => name === 'data-book-id')?.[1], html]));
+      });
+      job.catch(() => pageCache.delete(page));
+      pageCache.set(page, job);
+    }
+    return job;
+  };
   const lazyCards = new WeakMap();
   const hydrate = async () => {
     const localCards = [...root.querySelectorAll('[data-catalogue-book]')];
@@ -141,58 +212,25 @@ const readingOffers = (() => {
 
 
 
-    const MARK = '<li class="catalogue-card" data-catalogue-book';
-    const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
-    const splitCards = text => {
-      const start = text.indexOf('<ul class="catalogue-grid">'), nav = text.indexOf('data-catalogue-static-pagination', start), end = text.lastIndexOf('</ul>', nav);
-      if (start < 0 || nav < 0 || end < start) throw new Error('Invalid catalogue page');
-      const out = [];
-      for (let at = text.indexOf(MARK, start); at >= 0 && at < end;) {
-        const next = text.indexOf(MARK, at + MARK.length), stop = next >= 0 && next < end ? next : end;
-        const chunk = text.slice(at, stop).trimEnd(), close = chunk.indexOf('>');
-        if (close < 0 || !chunk.endsWith('</li>')) throw new Error('Invalid catalogue page');
-        const attrs = [...chunk.slice(3, close).matchAll(/([a-z][a-z0-9-]*)(?:="([^"]*)")?/g)].map(m => [m[1], decode(m[2] || '')]);
-        out.push({attrs, html: chunk.slice(close + 1, -5)});
-        at = stop === end ? -1 : stop;
-      }
-      return out;
-    };
-    const readPage = async (link, attempt = 0) => {
-      const url = new URL(link.href, location.href);
-      if (url.origin !== location.origin || !(url.pathname.startsWith(BASE + 'pagina/') && /^[1-9]\d*\/$/.test(url.pathname.slice(BASE.length + 7))) || url.search || url.hash) throw new Error('Invalid catalogue page');
-      try {
-        const response = await fetch(url.href, { cache: 'no-cache', signal: AbortSignal.timeout(30000) });
-        if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) throw new Error('Catalogue unavailable');
-        const text = await response.text();
-        const canonical = new URL(url.pathname, document.querySelector('link[rel=canonical]').href).href;
-        const version = text.match(/data-catalogue-version="([^"]*)"/)?.[1];
-        if (decode(text.match(/<link rel="canonical" href="([^"]*)"/)?.[1] || '') !== canonical) throw new Error('Invalid catalogue page');
-        return { version, cards: splitCards(text) };
-      } catch (error) {
-        if (attempt || error.message === 'Invalid catalogue page') throw error;
-        return readPage(link, 1);
-      }
-    };
     try {
-      const pages = await Promise.all(continuation.map(link => readPage(link)));
-      if (pages.some(page => page.version !== root.dataset.catalogueVersion)) {
-
-
-        const target = String(pages.find(page => page.version !== root.dataset.catalogueVersion).version);
-        let retry = false;
-        try { retry = sessionStorage.getItem('catalogue-reload') !== target; sessionStorage.setItem('catalogue-reload', target); } catch {   }
-
-
-        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (!location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } location.reload(); return false; }
-        throw new Error('Catalogue changed');
+      let parts = null, data = null;
+      if (root.dataset.catalogueIndex) { try { data = await readIndex(); } catch { data = null; } }
+      if (data) {
+        if (data.version !== root.dataset.catalogueVersion && stale(data.version)) return false;
+        if (data.rows.length !== Number(root.dataset.catalogueTotal) || localCards.length !== Math.min(data.page_size, data.rows.length)) throw new Error('Incomplete catalogue');
+        parts = cardsFromIndex(data);
+      } else {
+        const pages = await Promise.all(continuation.map(link => readPage(link)));
+        const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
+        if (other && stale(other.version)) return false;
+        parts = pages.flatMap(page => page.cards).map(({attrs, html}) => {
+          const card = document.createElement('li');
+          for (const [name, value] of attrs) card.setAttribute(name, value);
+          lazyCards.set(card, html);
+          return card;
+        });
       }
       try { sessionStorage.removeItem('catalogue-reload'); } catch {   }
-      const parts = pages.flatMap(page => page.cards).map(({attrs, html}) => {
-        const card = document.createElement('li');
-        for (const [name, value] of attrs) card.setAttribute(name, value);
-        lazyCards.set(card, html);
-        return card;
-      });
       const original = [...root.querySelectorAll('[data-catalogue-book]')];
       const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
       if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
@@ -365,11 +403,21 @@ const readingOffers = (() => {
     }
   }
 
+  const fillCard = (card, html) => { card.style.minHeight = ''; card.innerHTML = html; pruneOffers(card); renderNovelty(card); renderRatingBoxes(card); };
   const materialize = card => {
-    const html = lazyCards.get(card);
-    if (html === undefined) return;
-    lazyCards.delete(card); card.innerHTML = html;
-    pruneOffers(card); renderNovelty(card); renderRatingBoxes(card);
+    const lazy = lazyCards.get(card);
+    if (lazy === undefined) return;
+    if (typeof lazy === 'string') { lazyCards.delete(card); fillCard(card, lazy); return; }
+    if (lazy.loading) return;
+    lazy.loading = true; card.style.minHeight = '14rem';
+    pageHtml(lazy.page).then(cards => {
+      const html = cards.get(card.dataset.bookId);
+      if (html === undefined) throw new Error('Card missing');
+      lazyCards.delete(card); fillCard(card, html);
+    }).catch(() => {
+      lazy.loading = false; card.style.minHeight = '';
+      if (!card.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; card.append(title); }
+    });
   };
   const ratingKeys = new WeakMap();
   function renderMarket() {
