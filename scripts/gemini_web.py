@@ -58,10 +58,13 @@ def make_send(puerto):
 
     def send(question, _port, wait_min, follow_up):
         from playwright.sync_api import sync_playwright
+        turn_seconds = max(120, wait_min * 60)
+        timeout_ms = turn_seconds * 1000
         comprobar_pausa(control)
         with lifecycle.worker(), sync_playwright() as pw:
-            browser = pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=15000)
+            browser = pw.chromium.connect_over_cdp(f'http://127.0.0.1:{puerto}', timeout=timeout_ms)
             page = browser.contexts[0].new_page()
+            page.set_default_timeout(timeout_ms)
             try:
                 def response_http(response):
                     # Recursos ajenos a Gemini no pueden pausar el proveedor.
@@ -70,12 +73,12 @@ def make_send(puerto):
                     if response.status == 429 and (host == 'google.com' or host.endswith('.google.com')):
                         control.pause(retry_after(response.all_headers().get('retry-after')))
                 page.on('response', response_http)
-                page.goto(URL, wait_until='domcontentloaded', timeout=60000)
+                page.goto(URL, wait_until='domcontentloaded', timeout=timeout_ms)
                 comprobar_pausa(control)
                 if page.locator('a[href*="accounts.google.com/ServiceLogin"]:visible').count():
                     raise SinSesion('Gemini pide iniciar sesión')
                 editor = page.locator(EDITOR).first
-                editor.wait_for(state='visible', timeout=30000)
+                editor.wait_for(state='visible')
                 message, turn = question, 0
                 while message:
                     comprobar_pausa(control)
@@ -83,7 +86,7 @@ def make_send(puerto):
                     editor.fill(message)
                     comprobar_pausa(control)
                     editor.press('Enter')
-                    answer = esperar(page, previous, time.monotonic() + max(120, wait_min * 60), control)
+                    answer = esperar(page, previous, time.monotonic() + turn_seconds, control)
                     turn += 1
                     message = follow_up(answer, turn)
             except Exception:
