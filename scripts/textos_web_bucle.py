@@ -29,6 +29,13 @@ def orden(args):
     return result
 
 
+def lanzar_hijo(args):
+    # CREATE_NO_WINDOW no hereda implícitamente los handles redirigidos del padre en Windows.
+    # La tarea guardaba fichas pero sus logs solo tenían las cabeceras, sin lotes ni errores del driver.
+    return subprocess.Popen(orden(args), cwd=ROOT, stdin=subprocess.DEVNULL,
+                            stdout=sys.stdout, stderr=sys.stderr, creationflags=subprocess.CREATE_NO_WINDOW)
+
+
 def tanda(args):
     """El puerto debe estar libre. Solo se cierran los procesos del perfil propio lanzado aquí."""
     if meta_web.puerto_abierto(args.puerto):
@@ -47,7 +54,7 @@ def tanda(args):
             time.sleep(1)
         else:
             raise RuntimeError('Edge propio no responde')
-        child = subprocess.Popen(orden(args), cwd=ROOT, creationflags=subprocess.CREATE_NO_WINDOW)
+        child = lanzar_hijo(args)
         # El plazo del bucle solo se comprueba entre lotes: también acotar un driver/fetch bloqueado.
         try:
             return child.wait(timeout=args.horas * 3600 + 420)

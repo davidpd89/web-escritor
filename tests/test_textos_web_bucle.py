@@ -2,6 +2,7 @@
 import sys
 import os
 import subprocess
+import tempfile
 import unittest
 from contextlib import ExitStack
 from pathlib import Path
@@ -18,6 +19,25 @@ def args():
 
 
 class WebLauncherTests(unittest.TestCase):
+    @unittest.skipUnless(os.name == 'nt', 'herencia de handles de CREATE_NO_WINDOW en Windows')
+    def test_scheduled_grandchild_stdout_and_stderr_reach_redirected_log(self):
+        # Dos niveles reales, como pythonw -> lanzador -> driver; no abre Edge ni usa CDP.
+        scripts = str(Path(bucle.__file__).resolve().parent)
+        worker = "import sys; print('LOTE_STDOUT'); print('FALLO_STDERR', file=sys.stderr)"
+        parent = (f'import sys; sys.path.insert(0, {scripts!r}); import textos_web_bucle as b; '
+                  f'b.orden = lambda args: [sys.executable, "-u", "-c", {worker!r}]; '
+                  'raise SystemExit(b.lanzar_hijo(None).wait(timeout=20))')
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'tarea.log'
+            with path.open('w', encoding='utf-8') as stream:
+                result = subprocess.run([sys.executable, '-u', '-c', parent], stdin=subprocess.DEVNULL,
+                                        stdout=stream, stderr=stream, creationflags=subprocess.CREATE_NO_WINDOW,
+                                        timeout=30)
+            log = path.read_text(encoding='utf-8')
+        self.assertEqual(result.returncode, 0, log)
+        self.assertIn('LOTE_STDOUT', log)
+        self.assertIn('FALLO_STDERR', log)
+
     def test_command_preserves_partition_state_and_web_provider(self):
         value = args()
         command = bucle.orden(value)
