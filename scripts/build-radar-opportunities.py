@@ -362,7 +362,7 @@ def render_page_body(items, today, watchlist=None):
       <label class="tool-check"><input type="checkbox" data-radar-soon{disabled_controls}> <span>Cierra en 7 días</span></label>
       <label class="tool-check"><input type="checkbox" id="radar-expired" data-radar-expired{disabled_controls}> <span>Mostrar vencidas</span></label>
       <div class="tool-actions"><button type="button" class="text-action" data-radar-clear{disabled_controls}>Limpiar</button></div>
-      <p class="tool-count" role="status" aria-live="polite" data-radar-count>{len(active) + len(watch)} convocatorias verificadas</p>
+      <p class="tool-count"><span role="status" aria-live="polite" data-radar-count>{len(active) + len(watch)} convocatorias verificadas</span> · Copia la dirección de la página para compartir esta selección.</p>
     </section>
 
     <section class="radar-section" data-radar-section="active">
@@ -382,7 +382,7 @@ def render_page_body(items, today, watchlist=None):
   <footer class="site-footer"></footer>
 
   <script defer src="/assets/v1-shell.js?v=47"></script>
-  <script src="/assets/radar-convocatorias.js?v=9" defer></script>
+  <script src="/assets/radar-convocatorias.js?v=10" defer></script>
 </body>
 </html>'''
 
