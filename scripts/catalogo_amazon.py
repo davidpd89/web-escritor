@@ -1549,11 +1549,12 @@ def priorizar(candidates, day, limit, waiting=None):
     # completando autores (las fichas de texto salen mejor por autor). Sin autor, cada libro va solo.
     def author_of(record):
         names = record.get('autores') or []
-        return (names[0] if names else '') or f'~{id(record)}'
+        return names[0] if names else ''
     best = {}
     for record in old_books:
-        best[author_of(record)] = min(best.get(author_of(record), float('inf')), sales_rank(record))
-    backlist = sorted(old_books, key=lambda r: (best[author_of(r)], author_of(r), sales_rank(r),
+        if author_of(record):
+            best[author_of(record)] = min(best.get(author_of(record), float('inf')), sales_rank(record))
+    backlist = sorted(old_books, key=lambda r: (best.get(author_of(r), sales_rank(r)), author_of(r), sales_rank(r),
                                                 [-ord(c) for c in r.get('fecha_publicacion_edicion') or '']))
     ordered = sorted(firsts, key=closeness) + rest + backlist
     oldest = sorted((r for r in ordered if id(r) in since), key=lambda r: since[id(r)])[:limit // 4]
