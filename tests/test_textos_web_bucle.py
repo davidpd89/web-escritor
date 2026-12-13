@@ -55,6 +55,16 @@ class WebLauncherTests(unittest.TestCase):
         launch.assert_not_called()
         close.assert_not_called()
 
+    def test_grouping_is_opt_in_and_explicit_batch_survives_launch(self):
+        value = args()
+        default = bucle.orden(value)
+        self.assertNotIn('--batch', default)
+        self.assertNotIn('--agrupar-autor', default)
+        value.agrupar_autor, value.batch = True, 30
+        grouped = bucle.orden(value)
+        self.assertIn('--agrupar-autor', grouped)
+        self.assertEqual(grouped[grouped.index('--batch') + 1], '30')
+
     def test_browser_tree_is_closed_when_child_cannot_start(self):
         browser = Mock(pid=123)
         with ExitStack() as stack:

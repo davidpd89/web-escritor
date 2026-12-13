@@ -26,6 +26,10 @@ def orden(args):
         result += ['--parte', args.parte]
     if args.desde_final:
         result.append('--desde-final')
+    if getattr(args, 'agrupar_autor', False):
+        result.append('--agrupar-autor')
+    if getattr(args, 'batch', None) is not None:
+        result += ['--batch', str(args.batch)]
     return result
 
 
@@ -92,10 +96,14 @@ def main(argv=None):
     parser.add_argument('--horas', type=float, default=1)
     parser.add_argument('--parte')
     parser.add_argument('--desde-final', action='store_true')
+    parser.add_argument('--agrupar-autor', action='store_true')
+    parser.add_argument('--batch', type=int, help='5; con --agrupar-autor: 20')
     parser.add_argument('--una-tanda', action='store_true')
     args = parser.parse_args(argv)
     if not 1 <= args.puerto <= 65535 or args.horas <= 0:
         parser.error('Puerto u horas no válidos')
+    if args.batch is not None and args.batch < 1:
+        parser.error('--batch debe ser positivo')
     for key in ('perfil', 'estado', 'out'):
         setattr(args, key, getattr(args, key).resolve())
     args.estado.parent.mkdir(parents=True, exist_ok=True)

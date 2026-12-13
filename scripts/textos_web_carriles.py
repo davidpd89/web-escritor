@@ -1,0 +1,90 @@
+"""Tarea Gemini 9229 + Meta 9239 con código fijado en un worktree operativo propio.
+
+No cambia checkout ni actualiza código mientras los hijos están vivos. --base conserva los
+perfiles, estados, salida y bloqueo del servicio anterior. Agrupación optativa por CLI.
+"""
+import argparse
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import time
+
+from meta_control import file_lock
+
+ROOT = Path(__file__).resolve().parents[1]
+CARRILES = [('gemini', 'gemini-web', 9229, False), ('meta', 'meta', 9239, True)]
+
+
+def orden(args, name, provider, port, reverse):
+    base = args.base
+    result = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u',
+              str(ROOT / 'scripts/textos_web_bucle.py'), '--proveedor', provider,
+              '--puerto', str(port), '--perfil', str(base / ('perfil-' + name)),
+              '--estado', str(base / (name + '-state.json')), '--out', str(base / 'out')]
+    if reverse:
+        result.append('--desde-final')
+    if args.agrupar_autor:
+        result.append('--agrupar-autor')
+    if args.batch is not None:
+        result += ['--batch', str(args.batch)]
+    return result
+
+
+def servir(args):
+    children, streams = [], []
+    args.base.mkdir(parents=True, exist_ok=True)
+    with file_lock(args.base / 'servicio.lock', blocking=False):
+        # Se pueden actualizar informes mientras corre; el código debe corresponder al commit fijado.
+        def git(*flags):
+            return subprocess.check_output(['git', *flags], cwd=ROOT, text=True, encoding='utf-8',
+                creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0), timeout=60).strip()
+        if git('status', '--porcelain', '--untracked-files=no', '--', 'scripts/'):
+            raise RuntimeError('Worktree con cambios de código sin commit')
+        commit, started = git('rev-parse', 'HEAD'), time.time()
+        try:
+            for name, provider, port, reverse in CARRILES:
+                stream = (args.base / (name + '-servicio.log')).open('a', encoding='utf-8', buffering=1)
+                streams.append(stream)
+                stream.write(f'=== codigo {commit} inicio_epoch {started} '
+                             f'agrupar_autor={args.agrupar_autor} batch={args.batch}\n')
+                child = subprocess.Popen(orden(args, name, provider, port, reverse), cwd=ROOT,
+                    stdin=subprocess.DEVNULL, stdout=stream, stderr=stream,
+                    creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+                children.append((name, child))
+            (args.base / 'servicios.json').write_text(json.dumps({
+                'inicio_epoch': started, 'commit_codigo': commit, 'worktree': str(ROOT),
+                'supervisor': os.getpid(), 'hijos': {name: child.pid for name, child in children},
+                'salida': str(args.base / 'out'), 'publicacion': False,
+                'agrupar_autor': args.agrupar_autor, 'batch': args.batch,
+            }, indent=2), encoding='utf-8')
+            while all(child.poll() is None for _, child in children):
+                time.sleep(30)
+            return 1
+        finally:
+            for _, child in children:
+                if child.poll() is None:
+                    subprocess.run(['taskkill', '/PID', str(child.pid), '/T', '/F'],
+                                   capture_output=True, timeout=30)
+            for stream in streams:
+                stream.close()
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--base', required=True, type=Path)
+    parser.add_argument('--agrupar-autor', action='store_true')
+    parser.add_argument('--batch', type=int)
+    args = parser.parse_args(argv)
+    if args.batch is not None and args.batch < 1:
+        parser.error('--batch debe ser positivo')
+    args.base = args.base.resolve()
+    try:
+        return servir(args)
+    except BlockingIOError:
+        return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

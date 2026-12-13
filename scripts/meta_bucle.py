@@ -97,12 +97,16 @@ def refrescar_arbol(root=ROOT, ejecutar=subprocess.run, ahora_s=time.time):
         return False
 
 
-def orden_tanda(horas, puerto, salida=SALIDA, estado=None):
+def orden_tanda(horas, puerto, salida=SALIDA, estado=None, agrupar_autor=False, batch=None):
     orden = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u', str(SCRIPTS / 'reading-texts.py'), 'run',
             '--proveedor', 'meta', '--meta-port', str(puerto), '--out', str(salida), '--refresh-data',
             '--hours', f'{horas:.2f}', '--wait-min', '20', '--worker-id', '1']
     if estado is not None:
         orden += ['--estado', str(estado)]
+    if agrupar_autor:
+        orden.append('--agrupar-autor')
+    if batch is not None:
+        orden += ['--batch', str(batch)]
     return orden
 
 
@@ -115,13 +119,14 @@ def matar_arbol(proceso, puerto, ejecutar=subprocess.run):
 
 
 def tanda(horas, puerto, popen=subprocess.Popen, dormir=time.sleep, reloj=time.time, mtime=None, matar=matar_arbol,
-          registro=None, salida=SALIDA, estado=None):
+          registro=None, salida=SALIDA, estado=None, agrupar_autor=False, batch=None):
     """Una tanda de `reading-texts.py run --proveedor meta`. Devuelve su código, o None si se mató por falta de
     progreso (el registro no crece en SIN_PROGRESO_S)."""
     registro = registro or REGISTRO
     mtime = mtime or (lambda: registro.stat().st_mtime if registro.exists() else 0)
     with open(registro, 'a', encoding='utf-8', buffering=1) as stream:
-        proceso = popen(orden_tanda(horas, puerto, salida, estado), cwd=ROOT, stdout=stream, stderr=stream,
+        proceso = popen(orden_tanda(horas, puerto, salida, estado, agrupar_autor, batch), cwd=ROOT,
+                        stdout=stream, stderr=stream,
                         creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
         visto, desde = mtime(), reloj()
         while proceso.poll() is None:
@@ -162,7 +167,12 @@ def main(argv=None):
     ap.add_argument('--perfil', type=Path, default=os.environ.get('META_EDGE_PROFILE'))
     ap.add_argument('--tanda-h', type=float, default=float(os.environ.get('META_TANDA_H', TANDA_H)))
     ap.add_argument('--una-tanda', action='store_true', help='una sola tanda y salir (pruebas)')
+    ap.add_argument('--agrupar-autor', action='store_true', default=os.environ.get('META_AGRUPAR_AUTOR') == '1')
+    ap.add_argument('--batch', type=int, default=os.environ.get('META_BATCH') or None,
+                    help='5; con --agrupar-autor: 20')
     args = ap.parse_args(argv)
+    if args.batch is not None and args.batch < 1:
+        ap.error('--batch debe ser positivo')
     args.out = args.out.resolve()
     if args.perfil:
         os.environ['META_EDGE_PROFILE'] = str(args.perfil.resolve())
@@ -187,11 +197,15 @@ def main(argv=None):
                                    + (['--una-tanda'] if args.una_tanda else []),
                                    env={**os.environ, 'META_BUCLE_HIJO': '1', 'META_PUERTO': str(args.meta_port),
                                         'META_TANDA_H': str(args.tanda_h), 'META_OUT': str(args.out.resolve()),
-                                        'META_ESTADO': str(estado) if estado else ''}, stdout=registro, stderr=registro,
+                                        'META_ESTADO': str(estado) if estado else '',
+                                        'META_AGRUPAR_AUTOR': '1' if args.agrupar_autor else '0',
+                                        'META_BATCH': str(args.batch) if args.batch is not None else ''},
+                                   stdout=registro, stderr=registro,
                                    creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
         inicio = time.time()
         log(f'tanda de {args.tanda_h} h')
-        codigo = tanda(args.tanda_h, args.meta_port, registro=reg, salida=args.out, estado=estado)
+        codigo = tanda(args.tanda_h, args.meta_port, registro=reg, salida=args.out, estado=estado,
+                       agrupar_autor=args.agrupar_autor, batch=args.batch)
         log(f'fin de la tanda ({codigo})')
         if args.una_tanda:
             return 0 if codigo == 0 else 1
