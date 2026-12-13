@@ -46,6 +46,17 @@ class GeminiWebCLI(unittest.TestCase):
             texts.main(['run', '--hours', '0'])
         self.assertEqual(loop.call_args.args[0].port, 9240)
 
+    def test_direct_web_default_state_does_not_overwrite_shared_state(self):
+        args = SimpleNamespace(proveedor='gemini-web', hours=0, port=9229)
+        with patch.object(texts, 'read_json', return_value={}) as read, \
+             patch.object(texts.catalogue_store, 'load', return_value={}), \
+             patch.object(texts.catalogue, 'index_categories'), \
+             patch.object(gemini_web, 'make_send', return_value=SimpleNamespace(origen='gemini-web')):
+            texts.loop(args)
+        path = read.call_args.args[0]
+        self.assertNotEqual(path, texts.STATE)
+        self.assertTrue(path.name.startswith('state-gemini-web-'))
+
 
 if __name__ == '__main__':
     unittest.main()

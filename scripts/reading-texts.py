@@ -1325,7 +1325,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     provider = getattr(args, 'proveedor', 'chatgpt')
     state_path = getattr(args, 'estado', None) or (
         worker_state(STATE, provider, getattr(args, 'worker_id', None) or os.getpid())
-        if provider in ('meta', 'enrutador') or getattr(args, 'worker_id', None) is not None else STATE)
+        if provider in ('meta', 'enrutador', 'gemini-web') or getattr(args, 'worker_id', None) is not None else STATE)
     state = read_json(state_path, None)
     if state is None:
         state = read_json(STATE, {})

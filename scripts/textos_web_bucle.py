@@ -48,19 +48,31 @@ def tanda(args):
         else:
             raise RuntimeError('Edge propio no responde')
         child = subprocess.Popen(orden(args), cwd=ROOT, creationflags=subprocess.CREATE_NO_WINDOW)
-        return child.wait()
+        # El plazo del bucle solo se comprueba entre lotes: también acotar un driver/fetch bloqueado.
+        try:
+            return child.wait(timeout=args.horas * 3600 + 420)
+        except subprocess.TimeoutExpired:
+            print('Tanda fuera de plazo; se cierra el árbol del hijo y el perfil propio', flush=True)
+            return 124
     finally:
-        if child is not None and child.poll() is None:
-            subprocess.run(['taskkill', '/PID', str(child.pid), '/T', '/F'], capture_output=True)
-            child.wait(timeout=30)
-        if browser is not None:
-            subprocess.run(['taskkill', '/PID', str(browser.pid), '/T', '/F'], capture_output=True)
-            browser.wait(timeout=30)
-            meta_web.matar_perfil(args.puerto)
-        if previous is None:
-            os.environ.pop('META_EDGE_PROFILE', None)
-        else:
-            os.environ['META_EDGE_PROFILE'] = previous
+        try:
+            try:
+                if child is not None and child.poll() is None:
+                    subprocess.run(['taskkill', '/PID', str(child.pid), '/T', '/F'], capture_output=True, timeout=30)
+                    child.wait(timeout=30)
+            finally:
+                if browser is not None:
+                    try:
+                        subprocess.run(['taskkill', '/PID', str(browser.pid), '/T', '/F'], capture_output=True,
+                                       timeout=30)
+                        browser.wait(timeout=30)
+                    finally:
+                        meta_web.matar_perfil(args.puerto)
+        finally:
+            if previous is None:
+                os.environ.pop('META_EDGE_PROFILE', None)
+            else:
+                os.environ['META_EDGE_PROFILE'] = previous
 
 
 def main(argv=None):
