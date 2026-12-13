@@ -21,7 +21,7 @@ def orden(args):
               str(ROOT / 'scripts/reading-texts.py'), 'run', '--proveedor', args.proveedor,
               '--port', str(args.puerto), '--meta-port', str(args.puerto),
               '--estado', str(args.estado), '--out', str(args.out), '--hours', str(args.horas),
-              '--wait-min', '2', '--worker-id', str(args.puerto), '--refresh-data']
+              '--worker-id', str(args.puerto), '--refresh-data']
     if args.parte:
         result += ['--parte', args.parte]
     if args.desde_final:

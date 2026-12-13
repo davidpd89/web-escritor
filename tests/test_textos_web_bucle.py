@@ -65,6 +65,9 @@ class WebLauncherTests(unittest.TestCase):
         self.assertIn('--agrupar-autor', grouped)
         self.assertEqual(grouped[grouped.index('--batch') + 1], '30')
 
+    def test_command_preserves_the_driver_default_wait_budget_used_in_benchmark(self):
+        self.assertNotIn('--wait-min', bucle.orden(args()))
+
     def test_browser_tree_is_closed_when_child_cannot_start(self):
         browser = Mock(pid=123)
         with ExitStack() as stack:
