@@ -2612,11 +2612,12 @@ def related_reason(data, candidate, authors, weight, mine):
 
 
 RELATED_LIMIT = 6        # huecos del carrusel
-RELATED_RECIPROCAL = 2   # huecos como maximo para reciprocos
+RELATED_RECIPROCAL = 5   # huecos como maximo que un libro cede a otros que lo tienen entre sus afines (de los 6)
 RELATED_WEAK = 2         # solo se refuerza a libros con 2 entrantes o menos
+RELATED_ROUNDS = 5       # pasadas de reparto: cada una cuenta con el reparto de la anterior
 
 
-def _related_base(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
+def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     # Cada categoría compartida pesa por lo rara que es («Hockey» dice más que «Romance») y no se cruzan públicos.
     mine=categories(data,book)
     own={c['id'] for c in mine}
@@ -2666,8 +2667,11 @@ def _related_base(data, book):  # skipcq: PY-R1000 (orden P2-1: refactor con has
         if w in seen:
             continue
         seen.append(w)
-        picked.append(candidate)
-        if len(picked)==RELATED_LIMIT:
+        if wider is not None:
+            wider.append(candidate)
+        if len(picked)<RELATED_LIMIT:
+            picked.append(candidate)
+        if len(picked)==RELATED_LIMIT and wider is None:
             break
     return picked,(authors,weight,mine)
 
@@ -2677,56 +2681,57 @@ def related_work(b):
 
 
 def related_reciprocal(data, pool):
-    """Relacionados finales de cada libro: los de _related_base y, en hasta RELATED_RECIPROCAL huecos, los libros
-    que ya lo recomiendan a el (A relaciona B => B relaciona A), para subir los enlaces entrantes de los que solo
-    tienen uno (6.762 libros, 12/12/2026) sin noindex ni enlaces nuevos fuera del carrusel.
+    """Relacionados finales de cada libro: los de _related_base y, en hasta RELATED_RECIPROCAL huecos, libros flojos
+    (RELATED_WEAK entrantes o menos) que lo tienen entre sus ~24 afines (los 6 del carrusel y los siguientes del mismo
+    orden), para subir los enlaces entrantes de los que casi no tienen (13.383 sin ninguno y 2.705 con uno en el
+    carrusel, 13/12/2026; el algoritmo anterior solo devolvia el enlace a quien ya te recomendaba y los 6 de un libro
+    popular se agotaban). Los libros mas flojos van primero y se repite por rondas (RELATED_ROUNDS).
 
-    Un hueco solo se libera quitando un relacionado que conserva otro enlace entrante (cuenta viva, en el orden fijo
-    del catalogo): asi la reciprocidad nunca deja un libro sin entrantes. Cacheado en el pool; solo con indice.
+    Un hueco solo se libera quitando un relacionado con 3 o mas entrantes vivos (y 2 mas que el reforzado): asi nunca
+    deja un libro sin entrantes ni empeora el reparto. Orden fijo del catalogo, sin azar. Cacheado en el pool; solo con indice.
     """
     if 'final' in pool:
         return pool['final']
     books=pool['books']
-    base={x['id']:_related_base(data,x) for x in books}
+    base,wider={},{}
+    for x in books:
+        extra=[]
+        base[x['id']]=_related_base(data,x,wider=extra)
+        wider[x['id']]=extra
+    by_id={x['id']:x for x in books}
+    work={x['id']:related_work(x) for x in books}
+    order={x['id']:(x['titulo'].casefold(),x['id']) for x in books}
     live={}
     for picks,_ in base.values():
         for c in picks:
             live[c['id']]=live.get(c['id'],0)+1
-    inbound={}
-    for x in books:
-        for c in base[x['id']][0]:
-            inbound.setdefault(c['id'],[]).append(x)
-    final={}
-    for x in books:
-        picks,ctx=base[x['id']]
-        picks=list(picks)
-        have={c['id'] for c in picks}
-        wants=[b for b in inbound.get(x['id'],()) if b['id'] not in have and live.get(b['id'],0)<=RELATED_WEAK]
-        wants.sort(key=lambda b:(live.get(b['id'],0),b['titulo'].casefold(),b['id']))
-        seen={related_work(c) for c in picks}
-        added=0
-        for b in wants:
-            if added==RELATED_RECIPROCAL:
-                break
-            w=related_work(b)
-            if w in seen or w==related_work(x):
+    current={i:list(v[0]) for i,v in base.items()}
+    ceded={}
+    for _ in range(RELATED_ROUNDS):
+        edges=sorted((live.get(i,0),live.get(c['id'],0),order[i],i,c['id']) for i in current if live.get(i,0)<=RELATED_WEAK for c in wider[i])
+        changed=0
+        for _w,_l,_o,weak,host in edges:
+            if live.get(weak,0)>RELATED_WEAK or ceded.get(host,0)>=RELATED_RECIPROCAL:
                 continue
-            # Se libera el relacionado mas comun (mas entrantes vivos) y solo si, tras quitarlo, sigue con 2 o mas
-            # y por encima del recien reforzado: asi el reciproco nunca crea libros de 1 entrante ni empeora el reparto.
-            drop=[c for c in picks if live.get(c['id'],0)>=max(3,live.get(b['id'],0)+2)]
+            picks=current[host]
+            if any(c['id']==weak for c in picks) or work[weak]==work[host] or any(work[c['id']]==work[weak] for c in picks):
+                continue
+            drop=[c for c in picks if live.get(c['id'],0)>=max(3,live.get(weak,0)+2)]
             if not drop:
-                break
+                continue
             out=max(drop,key=lambda c:(live[c['id']],picks.index(c)))
             picks.remove(out)
             live[out['id']]-=1
-            picks.append(b)
-            live[b['id']]=live.get(b['id'],0)+1
-            seen.add(w)
-            added+=1
-        final[x['id']]=(picks,ctx)
+            picks.append(by_id[weak])
+            live[weak]=live.get(weak,0)+1
+            ceded[host]=ceded.get(host,0)+1
+            changed+=1
+        if not changed:
+            break
     pool['base']={i:v[0] for i,v in base.items()}
-    pool['final']=final
-    return final
+    pool['wider']=wider
+    pool['final']={i:(current[i],base[i][1]) for i in base}
+    return pool['final']
 
 
 def related_books(data, book):

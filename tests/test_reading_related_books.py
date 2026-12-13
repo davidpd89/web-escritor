@@ -152,14 +152,17 @@ class RelatedBooksTest(unittest.TestCase):
         debiles = lambda n: sum(1 for v in n.values() if v <= 1)
         self.assertLessEqual(debiles(despues), debiles(antes))
 
-    def test_reciprocidad_a_relaciona_b_entonces_b_relaciona_a(self):
+    def test_los_libros_cedidos_estan_entre_los_afines_del_reforzado(self):
         pool = builder.related_pool(self.data)
         final = builder.related_reciprocal(self.data, pool)
         base = {i: {c['id'] for c in picks} for i, picks in pool['base'].items()}
         nuevos = [(a, c['id']) for a, (picks, _) in final.items() for c in picks if c['id'] not in base[a]]
-        for a, b in nuevos:
-            self.assertIn(a, base[b], f'{a} recomienda a {b} sin que {b} lo recomiende')
-
+        for host, weak in nuevos:
+            self.assertIn(host, {c['id'] for c in pool['wider'][weak]}, f'{host} recomienda a {weak} sin ser afin suyo')
+        cedidos = {}
+        for host, _ in nuevos:
+            cedidos[host] = cedidos.get(host, 0) + 1
+        self.assertLessEqual(max(cedidos.values(), default=0), builder.RELATED_RECIPROCAL)
 
 if __name__ == '__main__':
     unittest.main()
