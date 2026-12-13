@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La travesía hacia el sentido se dirige a adultos interesados en el desarrollo personal mediante experiencias de superación y acción colectiva. Ignacio Trillo Arespacochaga relaciona la preparación individual con la respuesta ciudadana ante emergencias; no está orientado a quien busque una novela de ficción.",
+      "texto": "Encaja con adultos interesados en desarrollo personal ligado a experiencias de esfuerzo físico y acción social, como Operaciones Especiales y voluntariado que recoge La travesía hacia el sentido de Ignacio Trillo Arespacochaga en 288 páginas. No encaja con quien busca ficción o manual técnico y no relatos de cambio personal y colectivo.",
       "evidencias": [
         "titulo",
         "autores",
         "edad_recomendada",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y releer en papel las 288 páginas de La travesía hacia el sentido, mientras que Kindle facilita llevar el contenido en un dispositivo de lectura. La edición física de Ediciones B incorpora solapas y puede elegirse para regalar o conservar en una biblioteca personal.",
+      "texto": "En tapa blanda con solapas, las 288 páginas de La travesía hacia el sentido facilitan el subrayado y el préstamo; en Kindle, dentro de los formatos disponibles, permite llevar las herramientas del autor en el móvil para consulta rápida.",
       "evidencias": [
         "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Acierta (Best Seller | No Ficción), de Brian Tracy, La travesía hacia el sentido coincide en desarrollo personal pero desde vivencias de Ignacio Trillo Arespacochaga en terreno y no desde método empresarial; comparado con ACTIVA desde tu liderazgo consciente: Método DAS - El método que ha acompañado a miles de líderes a impulsar el cambio evolutivo en sus vidas y empresas., de Nona Martín Falcon, se diferencia por poner el acento en acción social ante emergencias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466379427",
+        "isbn-9788409907786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0b998afb9b76f91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9c61a1f7708c4a2f",
+  "origen": "meta-web"
 }

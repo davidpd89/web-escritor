@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788409922161",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Investigación Forense Digital en Entornos Windows: Fundamentos, metodología y práctica profesional se dirige a lectores interesados en el análisis forense informático y sus procedimientos de trabajo. Su enfoque técnico, desarrollado por D. Jesús D. Angosto Iglesias, se aleja de la divulgación científica general y de las lecturas sobre tecnología sin orientación profesional.",
+      "texto": "Encaja con quien necesita una base técnica sobre análisis digital en Windows. Investigación Forense Digital en Entornos Windows: Fundamentos, metodología y práctica profesional, de D. Jesús D. Angosto Iglesias, figura en Manuales y formación y suma 518 páginas, no es narrativa de intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 518 páginas de Investigación Forense Digital en Entornos Windows: Fundamentos, metodología y práctica profesional en un volumen físico. Este formato permite consultar apartados, colocar marcadores y volver a determinados contenidos durante el estudio o el trabajo técnico.",
+      "texto": "Solo consta en Tapa blanda, con 518 páginas. Ese volumen en papel facilita el estudio con marcas y consulta paralela al ordenador.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, que aborda gestión y transformación en empresa, este libro se centra en fundamentos y práctica forense en Windows. Frente a (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, comparte el ámbito digital pero cambia el enfoque organizativo por el metodológico forense.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbb3384c71b2c9e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38636f5fa7fd1c45",
+  "origen": "meta-web"
 }

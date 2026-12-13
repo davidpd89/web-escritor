@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791388150333",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A quien buscas pequeña ula: 0 (El gato leon) puede interesar a lectores que buscan un libro breve en castellano, con una extensión de 36 páginas. Su título plantea una búsqueda y lo vincula con El gato leon, pero resulta menos adecuado para quienes prefieren obras extensas sobre cocina o ensayos de varios capítulos.",
+      "texto": "A quien buscas pequeña ula: 0 (El gato leon), de Patricia Astorga Morcillo, encaja con quien busca un libro de 36 páginas dentro de Infantil y juvenil. Quien busque un manual extenso de cocina o ensayo no lo encontrará en estas 36 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A quien buscas pequeña ula: 0 (El gato leon) está publicado en tapa dura por Editorial Rimpompante y tiene 36 páginas. Su encuadernación rígida ofrece una cubierta resistente para guardarlo, consultarlo o regalarlo, mientras que la extensión permite una lectura breve en papel.",
+      "texto": "Solo consta en Tapa dura, con 36 páginas en la edición de Editorial Rimpompante. Ese acabado de tapa dura resiste mejor el uso repetido y el préstamo entre manos pequeñas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, A quien buscas pequeña ula: 0 (El gato leon) comparte el tramo de Infantil y juvenil pero no se estructura como preguntas y respuestas. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, coincide en la edición en castellano y en tapa dura, aunque el segundo revisa una revista y el primero es obra de Patricia Astorga Morcillo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "idioma",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a3d3f3958e270e7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4e699af487165f07",
+  "origen": "meta-web"
 }

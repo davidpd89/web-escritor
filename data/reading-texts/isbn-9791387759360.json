@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Huellas de animales 25ª edición - Guías desplegables Tundra está orientado a quienes se interesan por las huellas de animales y la divulgación de la naturaleza. Su presentación como guía desplegable responde a una consulta temática concreta, no a la búsqueda de una novela o de una narración extensa.",
+      "texto": "Encaja con quien necesita una guía desplegable de campo para identificar huellas de animales y la quiere en castellano de Victor J. Hernandez. No encaja con quien busca un libro de narrativa o un manual extenso, porque consta de 1 páginas y se centra en consulta rápida.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Huellas de animales 25ª edición - Guías desplegables Tundra se ofrece en tapa blanda, en una edición de Tundra. Su presentación desplegable y su extensión registrada de 1 página la distinguen de un manual convencional de varios capítulos. Es un formato físico pensado para consultar el tema de las huellas de animales.",
+      "texto": "Huellas de animales 25ª edición - Guías desplegables Tundra está en Tapa blanda como guía desplegable de Tundra y consta de 1 páginas en castellano. Como lámina plegable cabe en el bolsillo de la chaqueta y sirve para consulta inmediata en el campo sin depender del móvil.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Rapaces nocturnas 10ª ed. - Guías desplegables Tundra es del mismo autor, Victor J. Hernandez, y del mismo tipo de guía de bolsillo desplegable, pero sobre rapaces nocturnas ibéricas. 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) comparte formato de miniguía de campo y enfoque de identificación en la naturaleza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387759384",
+        "isbn-9788418735967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "213e9ae5dba27b49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9f54721a51cc116c",
+  "origen": "meta-web"
 }

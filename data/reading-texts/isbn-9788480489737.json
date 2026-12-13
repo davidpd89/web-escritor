@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788480489737",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La aldea vacía: 224 (Teatroautor), de Ana García Peña, se dirige a lectores interesados en el ensayo y las publicaciones relacionadas con el arte y el diseño. Sus 78 páginas ofrecen una extensión breve; encaja menos con quien busca una obra extensa o una guía práctica de actividades.",
+      "texto": "Para quien busca teatro en castellano de Ana García Peña con formato breve. La aldea vacía: 224 (Teatroautor) tiene 78 páginas y la editorial la sitúa entre Teatro y Arte y diseño, lo que la aleja de quien busca novela larga o ensayo extenso.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y transportar las 78 páginas de La aldea vacía: 224 (Teatroautor) en un volumen físico de extensión reducida. Kindle ofrece la alternativa digital para leer en un dispositivo compatible, sin necesidad de llevar el ejemplar impreso.",
+      "texto": "En Tapa blanda se maneja como libreto de 78 páginas de Fundación Sgae, fácil de anotar en lectura de mesa. En Kindle se lleva completo en el móvil y permite búsquedas rápidas del texto de La aldea vacía: 224 (Teatroautor).",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1936: 278 (Teatro), de varios autores como Andrés Lima y Juan Mayorga, comparte la adscripción teatral pero La aldea vacía: 224 (Teatroautor) es obra de una sola autora, Ana García Peña. Con 25 de noviembre o el comportamiento de las Mariposas coincide en ser teatro contemporáneo breve, aunque cada título aborda su propio reparto y situación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9791388282782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bd557149883c90b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3f4cc2c17629e18",
+  "origen": "meta-web"
 }

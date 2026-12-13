@@ -4,25 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores juveniles que disfrutan de las aventuras con componentes fantásticos y de ciencia ficción. Sus 100 páginas ofrecen una alternativa a las novelas extensas, aunque su pertenencia a una trilogía puede encajar menos con quienes prefieren lecturas independientes.",
+      "texto": "Está dirigido a lectores juveniles interesados en aventuras que combinan fantasía y ciencia ficción. Sus 100 páginas permiten abordar una lectura de extensión reducida, frente a quienes buscan novelas fantásticas de varios centenares de páginas.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 100 páginas y está escrita en castellano. Su extensión permite llevar el ejemplar durante desplazamientos y completar la lectura sin manejar un volumen de gran tamaño.",
+      "texto": "La tapa blanda contiene 100 páginas y permite conservar la obra como parte de una colección física de la trilogía. En Kindle puede leerse desde un dispositivo compatible, con ajustes de tamaño de letra según las preferencias del lector.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mytikas y el abismo de la esfera (La trilogía de las esferas) y La última esfera (La trilogía de las esferas) pertenecen a la misma serie que Adria y la esfera en el espejo (La trilogía de las esferas). Comparten autoría y el motivo de las esferas, aunque sus títulos sitúan el foco en elementos distintos: el abismo, la última esfera y el espejo, respectivamente.",
+      "texto": "Mytikas y el abismo de la esfera (La trilogía de las esferas) y La última esfera (La trilogía de las esferas) pertenecen a la misma trilogía y comparten autoría con Adria y la esfera en el espejo (La trilogía de las esferas). Sus títulos distinguen las respectivas historias mediante referencias al abismo, la última esfera y el espejo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99ae47facc5f43a9",
+  "fuente_hash": "503ec1c6435dd5cb",
   "origen": "chatgpt-web"
 }

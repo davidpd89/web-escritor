@@ -1,28 +1,41 @@
 {
   "id": "isbn-9786630495881",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Más allá de las barreras: Más allá del déficit: resignificar las barreras para el aprendizaje y la participación en la educación secundaria se dirige a lectores interesados en las dificultades de aprendizaje y participación en secundaria. Su enfoque educativo resulta menos afín a quienes buscan ficción o contenidos centrados en la enseñanza primaria.",
+      "texto": "Se dirige a docentes y lectores interesados en la inclusión educativa durante la enseñanza secundaria. Su enfoque sobre los obstáculos que condicionan el aprendizaje y la participación se aleja de los manuales de autoayuda general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Más allá de las barreras: Más allá del déficit: resignificar las barreras para el aprendizaje y la participación en la educación secundaria está disponible en tapa blanda. Sus 52 páginas en castellano forman un volumen físico breve, manejable para la consulta y el traslado entre espacios de estudio o trabajo.",
+      "texto": "La edición en tapa blanda reúne 52 páginas, una extensión que facilita la lectura en sesiones breves. El formato impreso permite subrayar conceptos y añadir anotaciones durante la consulta académica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital el interés por cuestiones relacionadas con la formación y el desarrollo de capacidades. Mirsha Erendida Gutiérrez Camacho centra su trabajo en la inclusión escolar, mientras que María José Rivas aborda la gestión del talento y las metodologías vinculadas a la transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f713719b7f42c30",
+  "fuente_hash": "0843fd3731355b0a",
   "origen": "chatgpt-web"
 }

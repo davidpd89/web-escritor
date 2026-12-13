@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De entre sonidos, de David García Lamela, encaja con lectores interesados en poesía escrita en castellano. Con 106 páginas, permite abordar un libro de extensión moderada dentro del género; no responde a la búsqueda de una novela de aventuras o de un manual práctico.",
+      "texto": "Encaja con lectores de Poesía en castellano que siguen a David García Lamela y buscan un libro corto para leer en una tarde. No encaja con quien busca narrativa o ensayo histórico, porque De entre sonidos pertenece a poesía y consta de 106 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De entre sonidos se ofrece en tapa blanda, con 106 páginas. Esta presentación facilita llevar el libro y volver a consultar sus páginas sin depender de un dispositivo electrónico. La edición corresponde a Poesia Eres TU y está publicada en castellano.",
+      "texto": "En Tapa blanda, las 106 páginas de De entre sonidos de Poesia Eres TU se prestan al subrayado y al préstamo. Es el único formato recogido, así que no hay versión Kindle ni audiolibro para este título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(B)andadas, de David Rejas Plazas comparte estante de Poesía con De entre sonidos, de David García Lamela, aunque con autor distinto y otro proyecto poético. 100 poemas para matar el tiempo, de Manuel Vivanco también es poesía del catálogo, pero propone un conjunto de cien piezas frente a las 106 páginas de De entre sonidos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17cf246b08c4819c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4485930ebec74163",
+  "origen": "meta-web"
 }

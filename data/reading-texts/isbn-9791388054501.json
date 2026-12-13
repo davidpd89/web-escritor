@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El talismán de la alegría: Poesía (2015-2020) (La Cruz del Sur) está dirigido a lectores de poesía interesados en una obra vinculada al periodo 2015-2020. Su propuesta se diferencia de la narrativa de argumento continuo, por lo que no responde a la búsqueda de una novela de aventuras o de intriga.",
+      "texto": "Está dirigido a lectores de poesía interesados en la producción de Pablo Anadón correspondiente al periodo 2015-2020. Sus 194 páginas permiten acercarse a la obra del autor mediante lecturas sucesivas o sesiones breves, frente a quienes buscan una narración extensa articulada alrededor de una trama.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El talismán de la alegría: Poesía (2015-2020) (La Cruz del Sur) se publica en tapa blanda y reúne 194 páginas en castellano. Su extensión permite alternar lecturas breves y volver a distintos pasajes, mientras que la encuadernación flexible facilita manejar el volumen.",
+      "texto": "La edición en tapa blanda contiene 194 páginas de poesía correspondiente al periodo 2015-2020. El soporte impreso permite marcar composiciones, realizar anotaciones al margen y regresar a determinados pasajes sin depender de un dispositivo electrónico.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 poemas para matar el tiempo, de Manuel Vivanco, la lectura centrada en composiciones poéticas. Se distinguen por su planteamiento editorial: Pablo Anadón reúne poesía correspondiente al periodo 2015-2020, mientras que el título de Manuel Vivanco delimita su contenido mediante una cantidad concreta de poemas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a1d0c3a681873fa",
+  "fuente_hash": "fbfc89866a2315f9",
   "origen": "chatgpt-web"
 }

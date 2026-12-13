@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leviathan. aguas profundas. vol.05 se dirige a lectores de cómic y novela gráfica que buscan continuar una colección identificada por volúmenes. El título lo identifica como el n.º 05 y reúne 300 páginas; encaja menos con quienes buscan exclusivamente narrativa en prosa o una lectura independiente de una serie.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen la ciencia ficción de aventuras y ya conocen a Lee Kyungtak y Noh Miyoung. No encaja con quien busca novela solo texto; Leviathan. aguas profundas. vol.05 es tapa blanda (bunko) de Ivrea con 300 páginas ilustradas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Leviathan. aguas profundas. vol.05 se publica en tapa blanda de tipo bunko, con 300 páginas en castellano. Esta edición de Ivrea permite conservar el volumen en papel y consultar sus páginas directamente, con una encuadernación flexible en lugar de cubiertas rígidas.",
+      "texto": "Solo consta en Tapa blanda, en formato bunko de Ivrea con 300 páginas. Ese tamaño concentra la lectura visual y conserva mejor el lomo en estantería que una edición digital sin paginación fija.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Astro Royale 6 (Shônen), de Ken Wakui, ambos son entregas de serie en tapa blanda, pero Leviathan aguas profundas vol 05 de Lee Kyungtak y Noh Miyoung se mueve en aventuras y ciencia ficción de Ivrea con 300 páginas. Frente a Antares, de Lluís Ferrer Ferrer, aquel es obra unitaria y este mantiene continuidad serial; el título lo identifica como el n.º 05.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791399126266",
+        "isbn-9788410305847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3806753e5cecaee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee21a42082101d61",
+  "origen": "meta-web"
 }

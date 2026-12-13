@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores desde los 9 años que siguen a Sara-Li, sus poderes mágicos y el viaje por Bretaña y Normandía tras devolver el sello arcano. No encaja con quien quiere un cuento breve y autoconclusivo, porque son 176 páginas que continúan la colección y retoman al clan Mogwai.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan de las aventuras sobrenaturales, los enigmas familiares y la mitología. Aunque el título señala los 8 años como edad de inicio, la recomendación editorial sitúa la lectura a partir de los 9 años. Su continuidad argumental y los enfrentamientos mágicos pueden encajar menos con quienes prefieren historias independientes y realistas.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda de Xarpa Books, las 176 páginas se manejan bien para ver las láminas grandes a color. En Kindle se lleva entero en castellano para seguir la saga fuera de casa.",
+      "texto": "La edición en tapa blanda contiene 176 páginas e incorpora ilustraciones en color que ocupan páginas enteras, por lo que el soporte físico conserva su presentación visual. Kindle facilita llevar varios libros de la colección en un dispositivo, aunque la reproducción del color depende de la pantalla utilizada.",
       "evidencias": [
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Abril Abremundos 1 - El bosque susurrador (Montena) la combinación de aventuras infantiles, magia y escenarios boscosos. Mientras que el libro de Mar Benegas abre su serie, la entrega de Julio Santos ocupa el séptimo lugar de su colección y desarrolla conflictos familiares vinculados con acontecimientos anteriores.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a76e94f3097443c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo no tener diabetes, de Adrián Díaz Alonso, se dirige a adultos que quieren comprender mejor los factores cotidianos relacionados con la salud metabólica. Trata cuestiones como la alimentación, la actividad física, el estrés y el control del peso; no está planteado como un libro de recetas ni como una obra de ficción.",
+      "texto": "Lectores adultos que quieren entender la diabetes desde la prevención, con explicaciones sobre azúcar, peso, estrés y ultraprocesados, encajan con Cómo no tener diabetes de Adrián Díaz Alonso y sus 256 páginas. No encaja con quien busca un recetario o una novela y no un libro de nutrición y bienestar.",
       "evidencias": [
         "titulo",
         "autores",
         "edad_recomendada",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 256 páginas de Cómo no tener diabetes, de Adrián Díaz Alonso, en una edición física con solapas. Kindle permite consultar el contenido en dispositivos electrónicos y llevarlo sin ocupar espacio en la estantería, mientras que la edición impresa reúne toda la lectura en papel.",
+      "texto": "En tapa blanda con solapas, las 256 páginas de Cómo no tener diabetes se manejan bien para consulta y notas al margen; en Kindle, de los formatos disponibles, permite llevar la guía en el móvil y buscar términos sobre salud metabólica.",
       "evidencias": [
         "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alimenta tu cerebro / Brain Maker, de Dr. David Perlmutter, Cómo no tener diabetes coincide en divulgación sobre salud y bienestar con enfoque práctico. Se diferencia porque el libro de Adrián Díaz Alonso centra sus 256 páginas en diabetes, azúcar y ultraprocesados desde la experiencia de enfermero educador.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "autores",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073868433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13e3b4ebea19ef3a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b9a2659fb6ad5a02",
+  "origen": "meta-web"
 }

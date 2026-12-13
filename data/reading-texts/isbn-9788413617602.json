@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de narrativa juvenil interesados en la mitología japonesa y las ilustraciones de estilo manga. Mitología japonesa (no tan) zen: Con espectaculares ilustraciones manga (Inclasificables), de Elisa Rocchi, se aleja de las novelas juveniles centradas exclusivamente en una trama de ficción y se presenta como una obra ilustrada de temática mitológica.",
+      "texto": "Encaja con quien busca en Mitología japonesa (no tan) zen: Con espectaculares ilustraciones manga (Inclasificables) de Elisa Rocchi un acercamiento a la mitología japonesa con ilustraciones manga. No encaja con quien quiere una novela juvenil sin componente visual, porque la edición destaca por ese apartado gráfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas en castellano y está publicada por Shackleton Books. Este formato permite consultar las ilustraciones manga en un volumen físico de cubierta rígida, tanto para conservarlo en una biblioteca como para regalarlo a lectores interesados en la mitología japonesa.",
+      "texto": "En tapa dura, sus 160 páginas mantienen bien las ilustraciones manga de Mitología japonesa (no tan) zen: Con espectaculares ilustraciones manga (Inclasificables) para consulta y regalo. Al ser el único formato de los formatos disponibles, es el que sostiene la lectura visual.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de la literatura fantástica: 45 (Pocket) reúne relatos fantásticos de varios autores, mientras Mitología japonesa (no tan) zen: Con espectaculares ilustraciones manga (Inclasificables) se centra en mitología japonesa con ilustraciones manga. Arcanum Ilimitado (edición especial con cantos pintados): La colección del Cosmere (Campaña | Edición con cantos tintados) es una antología de relatos del Cosmere, distinta en universo y autoría frente a este título de Elisa Rocchi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788435017947",
+        "isbn-9788466397049"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "390bde59920ccc5b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b26a38d05f092ab8",
+  "origen": "meta-web"
 }

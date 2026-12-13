@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatro lunas 4: Sombras de plata, de Laura Gallego, se dirige a lectores infantiles y juveniles interesados en la fantasía y las aventuras. El título lo identifica como el n.º 4 y sus 304 páginas ofrecen una lectura de cierta extensión; quienes busquen narrativa realista sin elementos fantásticos encontrarán otro enfoque.",
+      "texto": "Para quien sigue sagas de fantasía y aventuras en castellano; el título lo identifica como el n.º 4 de Cuatro lunas, con 304 páginas de Laura Gallego. No encaja si buscas un libro autoconclusivo para empezar, porque continúa una serie.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 304 páginas de Cuatro lunas 4: Sombras de plata en una edición física de Ediciones SM. Kindle permite leer la obra en formato digital y transportarla en el móvil o en un lector electrónico, una opción para quienes prefieren no llevar el ejemplar en papel.",
+      "texto": "En Tapa blanda, las 304 páginas de Ediciones SM aguantan bien la relectura y el préstamo entre lectores de la saga. En Kindle pesa poco en el móvil y permite retomar donde se dejó la historia sin cargar el volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del catálogo encaja junto a El bestiario de Axlin (Guardianes de la Ciudadela 1) (Best Seller | Ficción), de Laura Gallego, por compartir autora y mundo de fantasía, pero aquel abre Guardianes de la Ciudadela y este avanza Cuatro lunas. También dialoga con La misión de Rox (Guardianes de la Ciudadela 3) (Best Seller | Ficción), del mismo universo, con tono similar y público cercano.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387871598",
+        "isbn-9791387871611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98e593ca24165a4a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa08cb5e79413fa1",
+  "origen": "meta-web"
 }

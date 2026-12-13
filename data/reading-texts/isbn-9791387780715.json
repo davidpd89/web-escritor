@@ -4,51 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Planeta Manga: Flashlight nº 02 se orienta a lectores juveniles de romance BL interesados en historias de sentimientos y música. La despedida de dos personajes y una confesión pendiente sostienen el conflicto, por lo que no responde a una búsqueda de fantasía o aventuras de acción.",
+      "texto": "Encaja con lectores de Sara Lozoya que buscan romance en formato manga dentro de lo juvenil. No encaja con quien evita el cómic romántico, porque la editorial lo incluye en Romance, Juvenil, Cómic y novela gráfica y LGTBIQ+.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Planeta Manga: Flashlight nº 02 plantea un romance juvenil LGTBIQ+ condicionado por una separación inminente. Jongsu quiere expresar lo que siente por Haejin antes de que este se marche para iniciar su carrera como idol, y ambos comparten una última actuación musical. El título identifica el volumen como el n.º 02.",
+      "texto": "Propone una lectura de romance en viñetas con una cuenta atrás antes de una marcha para convertirse en idol. Es el volumen identificado como nº 02, con 224 páginas en edición de Planeta Cómic en rústica sin solapas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Planeta Manga: Flashlight nº 02 contiene 224 páginas en una edición de rústica con sobrecubierta, destinada a la lectura en papel. Kindle ofrece una alternativa digital para leer el manga en un dispositivo compatible sin llevar el volumen físico.",
+      "texto": "En Tapa blanda, en rústica sin solapas con s/cub., las 224 páginas se leen como tomo manga habitual y aguantan el transporte. En Kindle, el mismo contenido de Planeta Cómic se lleva entero en el móvil para lectura en desplazamiento.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Akira fracasa en el amor Núm. 02: 2, de Shinta Harekawa, comparte con Planeta Manga: Flashlight nº 02 el interés por las relaciones amorosas y la identificación de una segunda entrega. A Business Proposal nº 08: 8 (Manhwa), de Narak, Perilla y Haehwa, también pertenece a la narrativa gráfica romántica, pero se presenta como manhwa, frente al manga BL de Sara Lozoya.",
+      "texto": "Con A Business Proposal nº 08: 8 (Manhwa), de Narak, Perilla, Haehwa, comparte serie romántica en formato manhwa y se diferencia por autores y planteamiento. Con Afterimage slow motion, vol 2, de JYANOME, coincide en ser continuación romántica de Planeta Manga y cambia en pareja protagonista y contexto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791387781552",
-        "isbn-9791370520106"
+        "isbn-9791388495366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c06d751282e32161",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

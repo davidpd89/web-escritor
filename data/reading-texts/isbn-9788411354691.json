@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411354691",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entorno publicitario-IMSV026PO está orientado a quienes desean leer sobre publicidad desde una perspectiva vinculada al ámbito empresarial. Su temática resulta menos afín a lectores que buscan ficción o una introducción a disciplinas técnicas ajenas a la comunicación comercial.",
+      "texto": "Se dirige a estudiantes y profesionales interesados en conocer el entorno de la actividad publicitaria. Su orientación formativa encaja menos con quienes buscan un ensayo sobre consumo o una lectura de entretenimiento relacionada con la publicidad.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,18 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entorno publicitario-IMSV026PO se presenta en tapa blanda, con 258 páginas en castellano. Esta edición física permite consultar el contenido y volver a determinados apartados sin depender de dispositivos electrónicos, una opción para quienes estudian o trabajan con materiales impresos.",
+      "texto": "La edición en tapa blanda contiene 258 páginas en castellano y permite trabajar directamente sobre el texto. Su presentación en papel resulta funcional para subrayar conceptos publicitarios, incorporar anotaciones y recuperar contenidos durante la formación.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entorno publicitario-IMSV026PO puede compararse con Riesgos de crédito-ADGN098PO por su autoría compartida: Beatriz Coronado García. La diferencia está en el campo de estudio, ya que el primero trata sobre publicidad y el segundo sobre riesgos crediticios, dos asuntos empresariales distintos.",
+      "texto": "Comparte autora y orientación empresarial con Detección, prevención y gestión del fraude-ADGN132PO y Riesgo en el segmento de empresas-ADGN097PO. Frente a la especialización de estos títulos en fraude y riesgos empresariales, Entorno publicitario-IMSV026PO centra su atención en el ámbito de la publicidad.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +31,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388586873"
+        "isbn-9791388586521",
+        "isbn-9791388586668"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b6fe306e51462a9",
+  "fuente_hash": "f73005c7d9052904",
   "origen": "chatgpt-web"
 }

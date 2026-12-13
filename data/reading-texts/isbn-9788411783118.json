@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Moonwalk (Trayectos), de Michael Jackson, se sitúa entre las lecturas relacionadas con el arte y el diseño. Sus 360 páginas en castellano responden a ese ámbito temático, por lo que no se presenta como una novela juvenil ni como una obra de ficción romántica.",
+      "texto": "Moonwalk (Trayectos) se dirige a lectores interesados en las memorias de figuras artísticas y en conocer su trayectoria a través de sus propios escritos. La autoría de Michael Jackson distingue esta lectura de las biografías redactadas por terceros y de los estudios técnicos sobre música o interpretación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Moonwalk (Trayectos) se publica en tapa blanda, con 360 páginas en castellano. La edición de Alba Editorial ofrece un volumen físico para la lectura continuada y la consulta posterior, sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda reúne 360 páginas en castellano y permite conservar las memorias de Michael Jackson como parte de una biblioteca dedicada a figuras artísticas. El soporte físico facilita alternar la lectura continuada con la relectura de pasajes señalados mediante anotaciones o marcapáginas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción) comparte con Moonwalk (Trayectos) el interés por las trayectorias personales vinculadas al ámbito artístico. El libro de Fernando Navarro aborda una experiencia colectiva, mientras que el de Michael Jackson se distingue por su carácter autobiográfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e080703071a1118d",
+  "fuente_hash": "7bce64c776c4add3",
   "origen": "chatgpt-web"
 }

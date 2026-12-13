@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en acercarse a la narrativa de Mario Vargas Llosa mediante el lenguaje de la novela gráfica. Su planteamiento se ajusta menos a quienes buscan una lectura compuesta exclusivamente por prosa.",
+      "texto": "La ciudad y los perros (Reservoir Gráfica), de Mario Vargas Llosa, encaja con quien busca ese título en la línea Reservoir Gráfica de Reservoir Books, de 160 páginas en tapa dura y clasificado en cómic y novela gráfica. No encaja con quien quiere solo texto sin viñetas, porque la editorial lo incluye en cómic y novela gráfica y en narrativa contemporánea.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas de narrativa gráfica. La rigidez de las cubiertas aporta protección durante la conservación del ejemplar y favorece su uso como libro de colección o regalo.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Le dedico mi silencio (Contemporánea | Narrativa) y Cinco Esquinas (Contemporánea | Narrativa), ambas obras de Mario Vargas Llosa. El rasgo diferencial de este volumen es su presentación como novela gráfica, frente a la propuesta narrativa de los otros títulos.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, las 160 páginas de La ciudad y los perros (Reservoir Gráfica) conservan mejor el dibujo y aguantan la relectura y el regalo. En Kindle se lleva la novela gráfica completa en el móvil; en audiolibro, la experiencia es escuchada y no muestra la parte visual del formato.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Le dedico mi silencio (Contemporánea | Narrativa), del mismo Mario Vargas Llosa, La ciudad y los perros (Reservoir Gráfica) comparte autor pero figura en Reservoir Books como cómic y novela gráfica de 160 páginas, no como narrativa en prosa suelta. Con Los cachorros (Láurea) coincide en autor y en pertenecer al fondo de Vargas Llosa, aunque este título se presenta en el catálogo como cómic y novela gráfica en tapa dura.",
+      "evidencias": [
+        "titulo",
         "autores",
+        "afines_catalogo",
         "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
         "isbn-9788466379779",
         "isbn-9788420476599",
-        "isbn-9788466343121"
+        "isbn-9791387975685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c22a4d7b87c6c0f9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "97e0e396252b1262",
+  "origen": "meta-web"
 }

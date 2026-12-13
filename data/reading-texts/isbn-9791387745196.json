@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387745196",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De Enrique Wanton a Ramón López Soler: Refundaciones novelescas al español entre la Ilustración y el Romanticismo (1769-1845): 319 (Biblioteca Filológica Hispana) se dirige a lectores adultos interesados en historia literaria, filología y transformaciones de la novela. Por su enfoque histórico y académico, encaja menos con quienes buscan ficción narrativa para leer por entretenimiento.",
+      "texto": "Se dirige a estudiantes, investigadores y lectores interesados en la filología hispánica y las refundaciones novelescas del periodo comprendido entre 1769 y 1845. Su objeto de estudio es la transformación de obras literarias entre la Ilustración y el Romanticismo, no la lectura recreativa de una novela ambientada en esas épocas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Visor Libros se presenta en tapa blanda y contiene 464 páginas en castellano. Su extensión permite abordar el estudio por secciones y utilizar el volumen físico para consultar pasajes durante trabajos de lectura o investigación literaria.",
+      "texto": "La edición en tapa blanda contiene 464 páginas de estudio filológico en castellano. El formato impreso permite realizar anotaciones marginales, marcar pasajes relacionados y mantener el volumen como material de consulta durante trabajos académicos sobre literatura.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación especializada con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), aunque este aborda la fiscalidad y no la investigación literaria. La afinidad se limita al uso formativo: sus materias y destinatarios académicos son diferentes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6fa3fab8b4d8d8a",
+  "fuente_hash": "7a5e391982cac8ea",
   "origen": "chatgpt-web"
 }

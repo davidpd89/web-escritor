@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manantial de la alegría (Episodios nacionales), de Millanes Rivas, encaja con lectores interesados en narrativa contemporánea de extensión reducida. Con 144 páginas, se ajusta menos a quienes buscan novelas largas o prefieren obras de ensayo.",
+      "texto": "Encaja con quien sigue a Millanes Rivas y busca una historia breve de 144 páginas de Lengua de Trapo. No encaja si quiere otro tipo de relato o una novela larga, porque El manantial de la alegría (Episodios nacionales) se mueve en ese tono y en esa medida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El manantial de la alegría (Episodios nacionales) se presenta en tapa blanda, publicada por Lengua de Trapo. Sus 144 páginas permiten manejar un volumen relativamente breve, tanto para leer fuera de casa como para guardarlo en una estantería sin ocupar demasiado espacio.",
+      "texto": "En tapa blanda, El manantial de la alegría (Episodios nacionales) ofrece 144 páginas en la edición de Lengua de Trapo, manejable para llevar y conservar. Es el único formato entre los disponibles, pensado para lectura directa sin alternativas digitales.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "numero_paginas",
         "editorial",
-        "numero_paginas"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte estante de narrativa contemporánea pero con autoría distinta y con 144 páginas frente a propuestas corales. Respecto a 10 citas a ciegas (Ficción), de Ashley Elston, se separa por tono y por enfoque, al ser El manantial de la alegría (Episodios nacionales) un título de Millanes Rivas en Lengua de Trapo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c486af73a368f9be",
-  "origen": "chatgpt-web"
+  "fuente_hash": "095f27f949ef0811",
+  "origen": "meta-web"
 }

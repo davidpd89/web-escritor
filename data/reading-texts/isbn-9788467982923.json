@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cadáveres exquisitos 03: 3 se dirige a lectores de cómic interesados en el misterio y el thriller. Sus 160 páginas ofrecen una lectura gráfica de extensión moderada; no responde a quien busca una novela escrita únicamente en prosa.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen el terror y el misterio y thriller de James Tynion Iv. Cadáveres exquisitos 03: 3 es el título lo identifica como el n.º 3, así que no es punto de entrada si no se conocen las entregas anteriores.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cadáveres exquisitos 03: 3 se presenta en tapa blanda, con 160 páginas en castellano. Esta edición de Norma Editorial permite manejar un volumen relativamente ligero y conservarlo en una estantería sin el peso habitual de una encuadernación rígida.",
+      "texto": "Solo está en Tapa blanda, con 160 páginas que se leen en una sentada y se guardan sin ocupar mucho. Norma Editorial lo publica en ese formato para la colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con El depravado. Edición de lujo: 1 y con W0rldtr33 03. Input: 3, ambos de James Tynion Iv. El primero se sitúa en Milwaukee en 1973 con un caso criminal, el segundo es otro volumen numerado de la misma etapa creativa; Cadáveres exquisitos 03: 3 mantiene el marco de terror en cómic y novela gráfica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467986198",
+        "isbn-9788467982428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10c9644c4e93b40c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "640c6b590fd54a5f",
+  "origen": "meta-web"
 }

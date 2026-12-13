@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pastel de invierno se dirige al público infantil y presenta una edición de cartón de 22 páginas. Por su extensión y presentación, encaja con quienes buscan un libro breve para los primeros contactos con la lectura, más que con lectores interesados en novelas juveniles extensas.",
+      "texto": "Pensado para primeros lectores que manejan libro de cartón de 22 páginas en castellano. Si buscas narrativa larga o un libro de Triqueta Verde, SLU para adultos, este formato corto no encaja.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Pastel de invierno está disponible en tapa dura, concretamente en una edición de cartón de 22 páginas publicada por Triqueta Verde, SLU. Su formato físico permite manejar las páginas durante lecturas compartidas y conservar el ejemplar en una biblioteca infantil.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
         "numero_paginas",
+        "formato_edicion",
+        "idioma",
         "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Pastel de invierno y 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... se dirigen al ámbito infantil. El primero es un libro de cartón de 22 páginas firmado por Ledidia Costas; el segundo, de Spaulding C Crystal, plantea preguntas sobre el mundo para niños pequeños y preescolares.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo aparece en tapa dura como libro de cartón de Triqueta Verde, SLU, con 22 páginas resistentes al uso infantil. Es un formato pensado para manos pequeñas y lectura compartida, no para lectura en móvil.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, que es divulgación en preguntas, Pastel de invierno es un álbum de Ledidia Costas de 22 páginas. También se distingue de 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, que trata historia de revistas.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "edicion",
-        "numero_paginas",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788353755235"
+        "isbn-9788353755235",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf1ae26f47b3f70a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "45b9e82e2c79c4c5",
+  "origen": "meta-web"
 }

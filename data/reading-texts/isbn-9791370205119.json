@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026, de Marta Robles, encaja con lectores interesados en la novela histórica y la narrativa contemporánea. Sus 320 páginas plantean una lectura de extensión media, alejada de los manuales históricos y de la ficción fantástica.",
+      "texto": "Se orienta a lectores de ficción histórica que buscan una novela de extensión media. Sus 320 páginas corresponden a una propuesta narrativa, distinta de los estudios documentales destinados a consultar acontecimientos históricos concretos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El anillo de Eloísa; Premio novela Ateneo de Sevilla 2026 se presenta en tapa blanda, con 320 páginas en castellano. La edición de Almuzara permite leerlo en papel y transportarlo sin la rigidez de una cubierta dura; también puede colocarse en una estantería junto a otras novelas de extensión semejante.",
+      "texto": "La edición en tapa blanda contiene 320 páginas y resulta adecuada para una lectura distribuida en varias jornadas. Su encuadernación flexible facilita llevar el ejemplar durante los desplazamientos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Usted primero (Divulgación) comparte la participación de Marta Robles, aunque pertenece al ámbito divulgativo y cuenta también con Carmen Posadas. Por su orientación histórica, cabe establecer otra comparación con 36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez, que emplea el lenguaje gráfico frente al formato novelístico de Marta Robles.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467049343",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fc331334921555e",
+  "fuente_hash": "4f9f7fed71846479",
   "origen": "chatgpt-web"
 }

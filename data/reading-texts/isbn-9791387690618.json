@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sombra: 60 (Noches Blancas), de Benito Perez Galdos, encaja con lectores interesados en los clásicos literarios y la narrativa en castellano. Sus 300 páginas ofrecen una extensión intermedia; quienes busquen un libro de historia o un manual práctico encontrarán aquí una propuesta de otro género.",
+      "texto": "La sombra: 60 (Noches Blancas), de Benito Pérez Galdós, encaja con lectores que buscan Fantasía y clásicos en castellano. No encaja con quien quiere solo no ficción o guías prácticas, porque es una obra de ficción incluida en clásicos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sombra: 60 (Noches Blancas) se presenta en tapa blanda, publicada por Nocturna Ediciones. Sus 300 páginas permiten leerla en papel sin el volumen de una novela mucho más extensa, y la encuadernación flexible facilita llevarla en una bolsa o mochila.",
+      "texto": "La sombra: 60 (Noches Blancas), de Benito Pérez Galdós, solo consta en Tapa blanda en la edición de Nocturna Ediciones en castellano. Con 300 páginas, es un volumen manejable para lectura seguida y para subrayar pasajes. Al ser tapa blanda, ocupa poco en la estantería y se abre bien para anotaciones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Doña Perfecta: edición de un catedrático de la Universidad Complutense de Madrid (Penguin Clásicos) comparte autor, Benito Pérez Galdós, pero se mueve en novela de tesis social y no en registro fantástico. Cuentos de grandes autores: En letra grande. Adaptados para personas mayores. reúne a Benito Pérez Galdós con otros autores clásicos en antología adaptada, frente al volumen unitario de La sombra: 60 (Noches Blancas).",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9798286963409",
+        "isbn-9788491050131"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1dc3920342f1f6f7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "01284051290c48cd",
+  "origen": "meta-web"
 }

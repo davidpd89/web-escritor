@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que prefieren obras de extensión contenida. Sus 160 páginas ofrecen una alternativa para quienes disponen de poco tiempo de lectura, frente a quienes buscan narraciones de largo recorrido o libros de carácter divulgativo.",
+      "texto": "Jodidas hormiguitas encaja con lectores de narrativa contemporánea que buscan una obra de extensión reducida. Sus 160 páginas permiten plantear una lectura en pocas sesiones, frente a quienes prefieren historias de mayor recorrido.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 160 páginas, la edición en tapa blanda es manejable para leer durante los desplazamientos habituales. Su extensión también permite organizar la lectura en pocas sesiones sin necesidad de transportar un volumen especialmente grueso.",
+      "texto": "La edición en tapa blanda contiene 160 páginas en castellano. Su extensión facilita llevar el ejemplar durante los desplazamientos diarios y permite distribuir la lectura en sesiones breves sin recurrir a un dispositivo electrónico.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jodidas hormiguitas y (A)típicas son alternativas para explorar la narrativa contemporánea de distintos autores. La primera pertenece a David Rosa Gonzalez, mientras que la segunda reúne la autoría de Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370109059",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos que quieran comprender qué significa la perspectiva de género y cómo aplicarla. Su planteamiento de guía básica y sus 142 páginas apuntan a una introducción práctica, no a una novela ni a un estudio extenso de carácter histórico.",
+      "texto": "Encaja con quien necesita una introducción breve a la perspectiva de género, con 142 páginas y enfoque de guía básica. No encaja con quien espera novela o relato, porque el libro se encuadra en manuales y formación y derecho.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 142 páginas de esta guía publicada por Editorial Tirant Lo Blanch. Por su extensión, puede transportarse y consultarse en papel durante el estudio, con la posibilidad de marcar apartados o añadir notas personales.",
+      "texto": "Solo en Tapa blanda, con 142 páginas, de Myrna Elia García Barrera, Irma Gámez Garza en Editorial Tirant Lo Blanch. Ese acabado de ¿Qué diantres es eso de la Perspectiva de Género? Una Guía básica para entenderla y aplicarla (FACDYC UANL -México-) deja subrayar y anotar a mano y cabe en mochila para consulta en clase.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "editorial",
+        "titulo",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque formativo con Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, ambos pensados para explicar marcos jurídicos. Se diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, porque este volumen se centra en perspectiva de género y no en fiscalidad.",
+      "evidencias": [
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f52fcd6466149ef",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1d7bc615905f5dfe",
+  "origen": "meta-web"
 }

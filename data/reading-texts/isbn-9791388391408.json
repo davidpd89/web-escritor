@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obeliscos, de Javier Mansilla Calderón, se dirige a lectores interesados en la poesía y la literatura juvenil. Su clasificación combina ambos ámbitos, por lo que resulta menos afín a quienes buscan exclusivamente narrativa de aventuras o una novela extensa.",
+      "texto": "Para quien busca poesía en castellano en formato corto: Obeliscos, de Javier Mansilla Calderón, tiene 62 páginas y se lee en una sentada. No encaja si esperas una novela juvenil con trama continuada, aunque la editorial lo catalogue también ahí.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obeliscos está disponible en tapa blanda, con 62 páginas en castellano. Esta edición de Editorial Cuadranta permite llevar el libro en una mochila o bolso sin ocupar demasiado espacio. Su extensión también facilita consultar distintos pasajes en papel.",
+      "texto": "Solo figura en Tapa blanda, la edición de Editorial Cuadranta en tapa blanda. Con 62 páginas es ligero para llevar a clase, subrayar y regalar en mano; al no haber Kindle ni audiolibro, no hay versión para móvil o escucha.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a 100 poemas para matar el tiempo, de Manuel Vivanco, porque ambos son poemarios breves en castellano, pero aquel reúne cien piezas y este es un volumen de 62 páginas de un solo autor. Frente a (B)andadas, de David Rejas Plazas, comparte el verso contemporáneo, aunque aquel explora otro tono y estructura.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2571d966acdf8432",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c2bcc39a8964fd17",
+  "origen": "meta-web"
 }

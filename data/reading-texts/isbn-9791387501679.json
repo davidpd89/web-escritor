@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gran zootel se dirige al público infantil y juvenil interesado en los relatos de ficción. Con 160 páginas y cuatro autores, pertenece a una propuesta narrativa distinta de los libros de conocimientos o los ensayos para adultos; su extensión también puede influir en la elección según los hábitos lectores.",
+      "texto": "Encaja con lectores de relatos de humor que buscan historias cortas en castellano. Gran zootel, de Pedro Mañas, Susanna Isern, Begoña Oro, Diego Arboleda, con 160 páginas en tapa dura, no encaja con quien quiere novela larga de un solo autor o ensayo.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "autores"
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Gran zootel es en tapa dura y contiene 160 páginas en castellano. Esta encuadernación aporta una cubierta rígida para conservar el libro y utilizarlo en lecturas repetidas, además de ofrecer una presentación física apropiada para regalar un volumen de relatos infantiles.",
+      "texto": "En tapa dura, sus 160 páginas aguantan mejor la relectura y el préstamo entre hermanos, y funciona como regalo. Al estar solo en tapa dura, es la opción para conservar en estantería infantil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y humor con Enciclopedia de Medicina fantástica (Trampantojo), de Pedro Mañas, aunque aquel es enciclopedia fantástica y Gran zootel es obra colectiva de relatos. También se parece a Anna Kadabra. El Gran Libro de Anna Kadabra. El despertar de las brujas: 1 por público infantil y tono fantástico, pero aquel forma parte de saga con título que identifica número y este reúne cuatro autores en volumen único.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418702938",
+        "isbn-9788408328933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "480309f896b752e3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dbde1f72ca0f0a1a",
+  "origen": "meta-web"
 }

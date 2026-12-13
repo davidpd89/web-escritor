@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ondina encaja con lectores interesados en publicaciones vinculadas al arte y el diseño, dentro de una edición en castellano de 180 páginas. Por su clasificación editorial, se aleja de las búsquedas centradas específicamente en manuales técnicos o libros de salud.",
+      "texto": "Ondina se dirige a lectores interesados en la literatura dramática que incorpora elementos fantásticos y románticos. Su naturaleza teatral la diferencia de las novelas de fantasía y romance, especialmente para quienes prefieren una historia desarrollada mediante la narración en prosa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ondina está disponible en tapa blanda, con 180 páginas en castellano. Esta edición de Ápeiron Ediciones permite conservar el volumen en papel y consultarlo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda consta de 180 páginas y presenta la obra en castellano. El ejemplar físico permite realizar anotaciones durante la lectura, señalar intervenciones de los personajes y utilizar el texto para una lectura dramatizada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ondina comparte su naturaleza teatral con Don Juan Tenorio: 008 (Vdb Teatro Negro), de José Zorrilla. La obra de Jean Giraudoux reúne componentes fantásticos y románticos, mientras que la de José Zorrilla presenta a un protagonista que desafía las creencias religiosas y la muerte.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388581069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f19523dc4c4d2115",
+  "fuente_hash": "0ff362cf0b6132e2",
   "origen": "chatgpt-web"
 }

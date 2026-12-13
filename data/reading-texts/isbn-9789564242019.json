@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Proyecto Filo-Sofía encaja con lectores que buscan aventuras dentro de la ciencia ficción. Sus 354 páginas plantean una lectura de cierta extensión, menos ajustada a quien prefiere historias breves o géneros alejados de la aventura.",
+      "texto": "Proyecto Filo-Sofía, de Juan López Márquez, encaja con quien busca una novela en castellano de Aventuras y Ciencia ficción de 354 páginas. No encaja con quien quiere evitar la ciencia ficción de largo aliento o no lee en ese idioma.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Proyecto Filo-Sofía está disponible en tapa blanda y Kindle. La edición física de Ediquid reúne sus 354 páginas en un volumen que puede prestarse o regalarse; Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el ejemplar impreso.",
+      "texto": "En Tapa blanda, las 354 páginas de Proyecto Filo-Sofía, edición de Ediquid, se llevan como volumen único para lectura seguida. En Kindle, el mismo texto en castellano queda disponible en el móvil sin añadir bulto.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas"
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, Proyecto Filo-Sofía comparte las etiquetas de Aventuras y Ciencia ficción, pero es una obra actual de Juan López Márquez y no un clásico para juventud. Con 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, coincide en ciencia ficción en castellano, aunque difiere en enfoque y en edición.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b3253d0bf326bc6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b4fd9ded14bccbe1",
+  "origen": "meta-web"
 }

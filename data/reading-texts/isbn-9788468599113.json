@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Transporte Marítimo Balear Moderno: Del Motovelero al Superferry se dirige a lectores interesados en la historia del transporte marítimo y su evolución en el ámbito balear. Su enfoque histórico y especializado lo diferencia de las guías de viaje, los manuales de navegación y las novelas de aventuras marinas. El autor es Antonio Amatller Tudurí.",
+      "texto": "Encaja con quien quiere conocer el Transporte Marítimo Balear Moderno, del motovelero al superferry. No encaja con quien busca novela histórica o historia general sin enfoque marítimo balear.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Transporte Marítimo Balear Moderno: Del Motovelero al Superferry se publica en tapa blanda, con 294 páginas en castellano. El volumen físico permite consultar la evolución del transporte marítimo descrita en el título y conservarlo como referencia de lectura histórica. La edición corresponde a Bubok Publishing.",
+      "texto": "Está en Tapa blanda, edición de Bubok Publishing con 294 páginas. Ese volumen se presta a lectura en casa y a consulta por capítulos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo figura con 100 fotografías que remueven la conciencia y con 100 historias de un Rayo centenario: 36 (Cien x 100). El primero recopila fotografías famosas, el segundo recoge historias de un Rayo centenario, mientras Transporte Marítimo Balear Moderno: Del Motovelero al Superferry aborda transporte marítimo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "560984b0912dcbc5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5108109e1caa3d05",
+  "origen": "meta-web"
 }

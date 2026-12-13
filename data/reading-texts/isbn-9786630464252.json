@@ -1,28 +1,43 @@
 {
   "id": "isbn-9786630464252",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el liderazgo del profesorado y en los enfoques transdisciplinarios aplicados a la educación primaria. Su planteamiento teórico se aleja de las lecturas narrativas y de los materiales escolares destinados directamente al alumnado.",
+      "texto": "Encaja con quien investiga liderazgo docente y mediación humanizadora en primaria, obra de Lucy Bell Garcia de 52 páginas. No encaja con quien busca novela, fantasía o relatos de entretenimiento.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 52 páginas del ensayo en un volumen físico de extensión breve. Este formato permite consultar y señalar pasajes durante el estudio de las cuestiones educativas que plantea, además de conservarlo como material de referencia.",
+      "texto": "El Liderazgo Docente como Mediación Humanizadora Transdisciplinaria: Una Aproximación Teórica desde la Visión Transdisciplinaria en la Educación Primaria circula en tapa blanda de Editorial Academica Espanola, con 52 páginas. Ese formato breve facilita citar, fotocopiar fragmentos para clase y transportar.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque formativo con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, centrado en gestión y transformación. Se diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que aborda materia fiscal y no liderazgo en primaria, pese a coincidir en ser material de estudio.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b708d3adb23c9c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "43118a95c61fd766",
+  "origen": "meta-web"
 }

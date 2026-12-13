@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estoy seguro, pero no siempre, de José María Martín Martínez, está dirigido a lectores de poesía en castellano. Sus 88 páginas permiten abordar un volumen de extensión breve, aunque no responde a quien busca una novela con una trama narrativa continuada.",
+      "texto": "Encaja con lectores adultos que buscan poesía en castellano de extensión reducida. Sus 88 páginas permiten distribuir la lectura en sesiones breves, frente a quienes prefieren novelas extensas con una trama continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estoy seguro, pero no siempre se ofrece en tapa blanda y Kindle, con 88 páginas en su edición impresa. El papel permite conservar y consultar físicamente los poemas, mientras que Kindle facilita llevar el texto en el móvil o en un lector electrónico compatible.",
+      "texto": "Con 88 páginas, la edición en tapa blanda resulta manejable para leer en papel y volver sobre determinados pasajes. El formato Kindle permite conservar la obra en una biblioteca digital y acceder a ella desde dispositivos compatibles.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo y Estoy seguro, pero no siempre ofrecen propuestas de lectura poética de autores diferentes. El título de Manuel Vivanco anuncia una colección de poemas, mientras que el de José María Martín Martínez contrapone la certeza y la duda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bda62c19a4eeca9c",
+  "fuente_hash": "fd91d5550901a8b4",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El club de los ansiosos / The Anxious Club, de Alma Lozano, se dirige a lectores interesados en el desarrollo personal y en cuestiones relacionadas con la ansiedad. Por su orientación hacia la autoayuda, encaja menos con quienes buscan una novela de ficción o una colección de relatos.",
+      "texto": "El club de los ansiosos / The Anxious Club, de Alma Lozano, encaja con quien busca Desarrollo personal y Psicología sobre ansiedad. Quien busque una novela o un estudio clínico con aparato académico encuentra menos afinidad. Sus 240 páginas en tapa blanda exponen el tema en formato breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de El club de los ansiosos / The Anxious Club es en tapa blanda, con 240 páginas en castellano. Este formato permite consultar el contenido en papel, marcar pasajes y transportar el ejemplar sin el peso habitual de una encuadernación rígida.",
+      "texto": "La edición circula en Tapa blanda, con 240 páginas según la edición de Aguilar. Ese formato sostiene la lectura seguida y las anotaciones en El club de los ansiosos / The Anxious Club. Es lo que recoge los formatos disponibles para este título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abecedario emocional (Serendipity): 252, de Leila Nomen Martín comparte con El club de los ansiosos / The Anxious Club el foco en Desarrollo personal y la edición en tapa blanda. Se diferencia por autoría y por un planteamiento de abecedario frente al club de Alma Lozano. 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, también es de autoayuda, pero desde inteligencia y no desde ansiedad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082128",
+        "isbn-9788433039699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee05a041a9b750a0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "27c2a1113498a59d",
+  "origen": "meta-web"
 }

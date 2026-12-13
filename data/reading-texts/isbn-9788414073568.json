@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para Jay... ¡todos los días son Navidad! (Álbumes ilustrados) se dirige a lectores infantiles interesados en los álbumes ilustrados y los libros relacionados con la Navidad. Sus 32 páginas lo sitúan entre las lecturas de extensión breve, frente a las novelas largas que buscan quienes prefieren historias más extensas.",
+      "texto": "Encaja con quien busca un álbum ilustrado breve para leer en voz alta sobre la Navidad, porque Para Jay... ¡todos los días son Navidad! (Álbumes ilustrados) de Dawn McNiff tiene 32 páginas. No encaja con quien espera una novela larga o una guía informativa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Para Jay... ¡todos los días son Navidad! (Álbumes ilustrados) se presenta en tapa dura y tiene 32 páginas. La edición física permite compartir la lectura y conservar el álbum en una colección infantil; también puede utilizarse como regalo relacionado con la temática navideña.",
+      "texto": "Solo está en tapa dura, en edición de Editorial Luis Vives (edelvives). Con 32 páginas, ese formato protege las ilustraciones y aguanta la relectura frecuente como álbum.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 juegos divertidos - el fútbol, de BALLON, que propone juegos, Para Jay... ¡todos los días son Navidad! (Álbumes ilustrados) es un álbum narrativo de 32 páginas. Uno es libro de actividad, el otro es relato ilustrado para compartir.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d04c564235edbc5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "262815520e4d3985",
+  "origen": "meta-web"
 }

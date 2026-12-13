@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Una detective con intuición (MAEVA noir), de Jacqueline Winspear, se dirige a lectores de misterio y thriller interesados en historias de detectives. Con 1072 páginas, responde a una búsqueda de lectura extensa más que a la de una novela corta o una obra ajena al género detectivesco.",
+      "texto": "Encaja con quien busca en castellano una lectura larga de misterio dentro de Novela histórica, con una detective como protagonista. No encaja con quien quiere un caso suelto y breve, porque este Pack Una detective con intuición (MAEVA noir) reúne 1072 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack Una detective con intuición (MAEVA noir) se comercializa en tapa blanda y reúne una extensión de 1072 páginas en castellano. Su formato permite leer en papel, aunque la cantidad de páginas aconseja considerar el espacio necesario para guardarlo o transportarlo.",
+      "texto": "Solo está en Tapa blanda, la misma presentación que indica su edición de Maeva Ediciones. Con 1072 páginas pesa y ocupa, pero es más manejable que varios tomos por separado para llevar y para regalo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, que narra naufragio histórico en cómic, este pack de Jacqueline Winspear mantiene el foco en investigación criminal contemporánea de su protagonista. Con Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, comparte el marco de Novela histórica, pero aquel es una novela suelta y este es un pack en tapa blanda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo",
+        "formato_edicion",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467985542",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "928147eaad7e547a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "409a1319757192ce",
+  "origen": "meta-web"
 }

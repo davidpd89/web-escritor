@@ -1,29 +1,46 @@
 {
   "id": "isbn-9786125170477",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Seguridad transfusional y riesgos infecciosos en la Amazonía peruana: El desafío de Loreto, de Alberto Ríos Pezo, se dirige a lectores interesados en la divulgación científica aplicada a la salud y las transfusiones. Sus 134 páginas delimitan un asunto sanitario y geográfico concreto, alejado de la divulgación generalista sobre tecnología o naturaleza.",
+      "texto": "Va para lectores de Manuales y formación que necesitan un texto de 134 páginas sobre Seguridad transfusional y riesgos infecciosos en la Amazonía peruana: El desafío de Loreto, de Alberto Ríos Pezo. Quien busque ficción o un manual no centrado en ciencia y en la edición de Caduceus no encaja.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Seguridad transfusional y riesgos infecciosos en la Amazonía peruana: El desafío de Loreto ofrece 134 páginas impresas para leer, subrayar y consultar sobre papel. Kindle permite acceder al libro desde el móvil o un lector electrónico, una opción práctica para transportar este contenido científico sin el ejemplar físico.",
+      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Caduceus deja sus 134 páginas a mano para consulta en mesa; el Kindle permite llevar el mismo contenido en el móvil y buscar términos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, este título de Alberto Ríos Pezo no trata de gestión empresarial sino de seguridad transfusional. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el carácter formativo de Manuales y formación pero cambia el ámbito fiscal por el sanitario de Loreto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07681f5e204dd977",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6dd780d9c7d3229b",
+  "origen": "meta-web"
 }

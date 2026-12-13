@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Novela histórica centrada en Menorca 1558, como indica Hasta la Muerte: Usque ad mortem, Menorca 1558 de Sr. Josep Bosch. Con 232 páginas en tapa blanda, pide lector con tiempo para contexto histórico; quien no disfrute de la narrativa ambientada en el pasado reciente no encontrará aquí su lectura.",
+      "texto": "Encaja con quien busca novela histórica ambientada en Menorca en 1558; Hasta la Muerte: Usque ad mortem, Menorca 1558, de Sr. Josep Bosch, consta de 232 páginas y lo edita Voyage Of Discovery. No encaja con quien evita relatos bélicos situados en esa fecha, porque el título sitúa la acción en 1558.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, y esa edición reúne las 232 páginas de Voyage Of Discovery. Ese formato se guarda bien en estantería y se transporta sin funda rígida; no hay edición en Kindle ni en tapa dura para elegir.",
+      "texto": "En tapa blanda, las 232 páginas de Hasta la Muerte: Usque ad mortem, Menorca 1558 se manejan bien para lectura seguida; edición de Voyage Of Discovery. En Kindle se transporta sin peso y permite buscar nombres y fechas de 1558.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, comparte el anclaje histórico pero se distancia por autoría de Sr. Josep Bosch y por el marco de Menorca 1558. Con 36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez, coincide en memoria histórica, aunque aquel figura como gráfica y este es Hasta la Muerte: Usque ad mortem, Menorca 1558 en Novela histórica.",
+      "texto": "Frente a 36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez, ambos parten de hechos históricos, pero Hasta la Muerte: Usque ad mortem, Menorca 1558 es novela en prosa centrada en Menorca. Comparado con 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, comparte base histórica, pero el de Josep Bosch sitúa la acción en 1558",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9798951264879",
@@ -40,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bbb464a274d04b1",
+  "fuente_hash": "737fdd1c277d0eeb",
   "origen": "meta-web"
 }

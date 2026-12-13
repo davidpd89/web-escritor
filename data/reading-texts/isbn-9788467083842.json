@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Haría cualquier cosa por ti: El gran libro del recién nacido (Familia) se dirige a lectores interesados en la crianza y en la etapa del recién nacido. Pedro Camacho aborda este ámbito desde una obra clasificada en familia y crianza, por lo que no está orientada a quienes buscan ficción o contenidos sobre etapas alejadas del nacimiento.",
+      "texto": "Encaja con padres y cuidadores que afrontan los primeros meses y buscan cuidados esenciales, primera alimentación, sueño, primeros auxilios y fiebre del recién nacido. No encaja con quien busca embarazo o crianza de niños mayores, porque el foco de Haría cualquier cosa por ti: El gran libro del recién nacido (Familia) es el bebé recién nacido.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Haría cualquier cosa por ti: El gran libro del recién nacido (Familia) está disponible en tapa blanda y Kindle. La edición de bolsillo de Booket reúne 240 páginas y permite tener el libro físicamente a mano; Kindle facilita consultarlo desde un lector electrónico o una aplicación compatible sin llevar el volumen en papel.",
+      "texto": "En Tapa blanda, sus 240 páginas sirven para consulta rápida en casa y para llevar a visitas médicas. En Kindle, el mismo contenido de Pedro Camacho se lleva entero en el móvil y permite buscar términos como confort digestivo o cuidados nasales sin pasar páginas.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi único plan es quererte: Cuidar sin estar sola (Espasa Bienestar y Salud), de Pedro Camacho, es del mismo autor y comparte el enfoque de cuidado, pero se centra en la madre que cuida. CONECTANDO CON MI BEBÉ: Relatos y actividades para vivir el embarazo con presencia, conexión y conciencia. Regalo para embarazadas., de Paula S. Acuña, trata el periodo anterior, el embarazo, mientras Haría cualquier cosa por ti aborda ya el cuidado del bebé nacido.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467081787",
+        "isbn-9788409936465"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4eb547e4a3ddbdc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40ed4d3bcc447d6a",
+  "origen": "meta-web"
 }

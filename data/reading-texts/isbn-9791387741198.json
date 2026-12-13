@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Secreto de bruja 4 - El bosque de las hadas (Jóvenes lectores) está dirigido al público infantil y juvenil interesado en fantasía y aventuras. El título lo identifica como el n.º 4 y sitúa el bosque de las hadas como referencia temática; no es la elección más ajustada para quien busca narrativa realista sin elementos fantásticos.",
+      "texto": "Encaja con lectores de fantasía que siguen series de jóvenes lectores y conocen a Patricia García-Rojo. El título lo identifica como el n.º 4 y suma 208 páginas, por lo que no encaja con quien quiere una historia autoconclusiva sin continuidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Secreto de bruja 4 - El bosque de las hadas (Jóvenes lectores) cuenta con una edición en tapa dura de 208 páginas, publicada por Alfaguara en castellano. La cubierta rígida permite conservar el ejemplar para sucesivas lecturas y resulta práctica para regalar un libro físico. Su extensión está delimitada en un solo volumen.",
+      "texto": "Consta solo Tapa dura. Para Secreto de bruja 4 - El bosque de las hadas (Jóvenes lectores), con 208 páginas, ese formato protege el uso repetido y el préstamo entre lectores.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Secreto de bruja 5 - El diario de los sueños (Jóvenes lectores), también de Patricia García-Rojo, comparte serie y autora y continúa la misma línea de fantasía, pero cambia de entrega: el título lo identifica como el n.º 4 frente al n.º 5. Con Pisco y Visco. Planeta Mozzarella (Soberanos del cosmos 1), de la misma autora, coincide en autoría pero no en universo: uno es brujas y bosque y el otro abre otra colección.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "edicion"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491225744",
+        "isbn-9791388277894"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbf2e0055d347bce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3924f97464d1dbbd",
+  "origen": "meta-web"
 }

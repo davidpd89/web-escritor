@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Porque se domina el oleaje, de Francisco Ferrer Lerin, se dirige a lectores de poesía que prefieren libros de pocas páginas. Con 48 páginas en castellano, permite una lectura breve y posibles relecturas; no se orienta a quienes buscan una novela larga con desarrollo argumental.",
+      "texto": "Encaja con quien busca poesía en castellano de Francisco Ferrer Lerin y prefiere un libro muy breve de 48 páginas en tapa blanda. No encaja con quien necesita novela o ensayo extenso y quiere evitar la poesía que la editorial señala para este título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Porque se domina el oleaje cuenta con una edición en tapa blanda de 48 páginas. Publicada por Olifante, Ediciones de Poesia, es una opción en papel de extensión reducida que puede transportarse fácilmente y consultarse sin pantalla.",
+      "texto": "Figura únicamente como Tapa blanda, con 48 páginas en edición de Olifante, Ediciones de Poesia. Ese formato sirve para lectura en una sentada y para llevarlo en el bolsillo sin ocupar espacio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con (B)andadas, de David Rejas Plazas y con 100 poemas para matar el tiempo, de Manuel Vivanco, en la adscripción a poesía. Se diferencia por autoría y extensión, ya que Porque se domina el oleaje es de Francisco Ferrer Lerin y consta de 48 páginas en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f13ab429fa2b0db3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1ea309b752cc9f3d",
+  "origen": "meta-web"
 }

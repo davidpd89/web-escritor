@@ -4,25 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Finales decadentes (Umbriel narrativa) se dirige a lectores que buscan ficción fantástica en formato de novela. La obra de I. V. Marie se sitúa en la fantasía, por lo que no responde a quien prefiere una lectura de divulgación científica o un ensayo sobre hechos reales.",
+      "texto": "Está dirigido al público juvenil que disfruta de las historias donde coinciden la fantasía y el romance. Encaja menos con lectores que prefieren relaciones sentimentales desarrolladas dentro de un marco estrictamente realista.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Finales decadentes (Umbriel narrativa) está disponible en tapa dura y reúne 480 páginas. La encuadernación rígida permite conservar el volumen en papel y resulta apropiada para una biblioteca personal, aunque su extensión puede hacerlo menos manejable durante los desplazamientos.",
+      "texto": "Sus 480 páginas se presentan en tapa dura, una encuadernación que protege el volumen durante las lecturas prolongadas. Por su extensión y formato, resulta más apropiado para conservar en una biblioteca personal que para llevar en equipajes reducidos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Finales decadentes (Umbriel narrativa) comparte el ámbito de la fantasía con A una traición de perdernos (SIREN FANTASY). La obra de I. V. Marie se orienta hacia el público juvenil interesado en el romance fantástico, mientras que el título de Lidia Castillo pone el acento en la traición como elemento de conflicto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f8c89f63dcd0e2e",
+  "fuente_hash": "c785f392d23e88dd",
   "origen": "chatgpt-web"
 }

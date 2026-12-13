@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tarot, de Maria Jose Quiroz, se dirige a lectores interesados en esta práctica dentro del ámbito de la espiritualidad. Por su temática, se distancia de los libros dedicados a la historia de las religiones, la narrativa fantástica o los estudios científicos sobre el comportamiento humano. La obra está publicada en castellano.",
+      "texto": "Encaja con lectores interesados en Tarot y en Religión y espiritualidad. No encaja con quien busca novela o historia general.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tarot está disponible en tapa blanda y cuenta con 300 páginas. El formato impreso permite mantener el libro a mano para consultar sus contenidos y señalar páginas durante la lectura. Esta edición en castellano está publicada por Ediciones Mi-lla SL.",
+      "texto": "Está disponible en Tapa blanda, en edición de Ediciones Mi-lla SL con 300 páginas. Ese formato permite consulta y manejo de cartas sobre mesa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo aparece junto a Estas doctrinas enseño: Guía de estudio para las Obras de Wesley y 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion. Los tres pertenecen a Religión y espiritualidad, pero el primero es guía de estudio wesleyana y el segundo trata evangelización, mientras Tarot se centra en Tarot.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798988975045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bda8f67c259de404",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b8cbe56da4b38600",
+  "origen": "meta-web"
 }

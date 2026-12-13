@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra musical flor de espino: Vol. XV + los crooners XV se dirige a lectores interesados en publicaciones musicales dentro del ámbito del arte y el diseño. La obra de Flor de Espino tiene 90 páginas y se presenta en castellano; por su clasificación editorial, se aleja de las novelas de ficción.",
+      "texto": "Para quien sigue Obra musical flor de espino: Vol. XV + los crooners XV de Flor de Espino y quiere un volumen breve de arte y diseño centrado en los crooners del título. No encaja con quien busca narrativa larga; son 90 páginas en castellano y la serie marca el contenido.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,18 +15,34 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra musical flor de espino: Vol. XV + los crooners XV está disponible en tapa blanda. Sus 90 páginas permiten consultar el volumen en papel sin manejar una publicación especialmente extensa. La edición de El Séptimo Cielo está publicada en castellano.",
+      "texto": "En tapa blanda, sus 90 páginas editadas por El Séptimo Cielo se hojean rápido y se guardan sin ocupar, útil si se consulta como material de arte y diseño. Es el único formato, así que la elección es entre llevarlo encima o dejarlo en atril.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Obra musical flor de espino: Vol. XV + los crooners XV comparte serie y autoría con Obra musica flor de espino: Vol XX + el country V, ambos de Flor de Espino. Frente a Obra musical flor de espino: Vol. IV + los crooners IV, que repite crooners en otro volumen, Obra musica flor de espino: Vol XX + el country V cambia de estilo musical.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388476112",
+        "isbn-9791388200922",
+        "isbn-9791388200939",
+        "isbn-9791388200946",
+        "isbn-9791388200953"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1282f36b30452baa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bac4643e9974b3e0",
+  "origen": "meta-web"
 }

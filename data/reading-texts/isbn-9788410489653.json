@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Ascended (Serie Aesymarean 1) (Sin límites), de Parker Lennox y Bree Grenwich, encaja con lectores de fantasía, romance y aventuras que buscan una obra extensa. Sus 744 páginas pueden resultar menos adecuadas para quien prefiera lecturas breves o historias alejadas de los elementos fantásticos y románticos.",
+      "texto": "Encaja con lectores de fantasía con romance que buscan inicio de saga extensa. No encaja con quien prefiere novela breve y autoconclusiva, porque son 744 páginas y el título lo identifica como Serie Aesymarean 1.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The Ascended (Serie Aesymarean 1) (Sin límites) está disponible en tapa blanda, Kindle y audiolibro. La edición física de Alfaguara tiene 744 páginas; Kindle evita cargar con ese volumen y el audiolibro permite seguir la obra mediante la escucha, sin necesidad de leer en pantalla o papel.",
+      "texto": "En tapa blanda sus 744 páginas pesan y ocupan, mejor para lectura en casa y para regalo. En Kindle se aligera el volumen y en audiolibro permite avanzar sin tener el libro delante.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con «Riftborne (Trilogía Esprithean 1) (Sin límites)», de Parker Lennox, Bree Grenwich comparte autoría y mezcla de fantasía, aventuras y romance, pero es de otra serie. Con «Duskbound (Trilogía Esprithean 2) (Sin límites)», de Parker Lennox, Bree Grenwich comparte autoría y mundo de referencia, pero al ser el n.º 2 requiere haber leído el anterior.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387949198",
+        "isbn-9791387949280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5fbdc0dff0d50fda",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e5c36cf935699b82",
+  "origen": "meta-web"
 }

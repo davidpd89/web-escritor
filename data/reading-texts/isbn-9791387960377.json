@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791387960377",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.) se orienta a lectores interesados en la moda, el diseño y su relación con una ciudad concreta. El enfoque anunciado en el título apunta a la alta costura y a Asunción Bastida, por lo que encaja menos con quien busque una novela de aventuras o ciencia ficción.",
+      "texto": "Encaja con quien busca en castellano la historia de Asunción Bastida y Barcelona y la alta costura en 144 páginas. Quien espere novela o guía práctica no lo encontrará, porque el libro se encuadra en biografías y memorias, historia y arte y diseño y propone un relato centrado en moda.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.) se presenta en tapa dura y tiene 144 páginas. La encuadernación rígida resulta apropiada para conservar el volumen en una biblioteca dedicada al arte y al diseño, o para regalarlo a alguien interesado en la alta costura. La edición está publicada en castellano.",
+      "texto": "Solo consta en Tapa dura, con 144 páginas, para Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.) de Laura María Ballarín Bescós en edición de La Fábrica. La tapa dura protege mejor una obra de arte y diseño y de biografías y memorias pensada para consulta visual y regalo, con un bloque compacto de 144 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Nosotras también pintamos: Las artistas olvidadas de la generación del 27 (Artes), de Laura Revuelta Sanjurjo, comparte el rescate de creadoras, pero Asunción Bastida.: Barcelona y la alta costura. (Libros de autor.) se centra en alta costura en Barcelona y no en pintoras del 27. Con La casa Rivas Mercado: Una historia detrás de la historia, de Ana Lilia Cepeda De León, coincide en historia ligada a creación, aunque aquí la protagonista y el ámbito son la moda barcelonesa según Laura María Ballarín Bescós.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786078738335",
+        "isbn-9788430629824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e999703497003798",
-  "origen": "chatgpt-web"
+  "fuente_hash": "86e80dec3939f896",
+  "origen": "meta-web"
 }

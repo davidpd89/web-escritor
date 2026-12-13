@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde el alma se asoma, de Isabel Toledo Gómez y Juan Martín García, encaja con lectores interesados en la poesía y los relatos. Sus 116 páginas ofrecen una extensión contenida para estos géneros; quienes busquen una novela extensa de otro tipo encontrarán una propuesta distinta.",
+      "texto": "Encaja con quien sigue a Isabel Toledo Gómez, Juan Martín García y quiere poesía y relatos en castellano. No encaja con quien busca novela histórica larga, porque Donde el alma se asoma consta de 116 páginas y se ubica en Poesía, Relatos.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Donde el alma se asoma puede leerse en tapa blanda o en Kindle. La edición física reúne 116 páginas y permite conservar el ejemplar en papel, mientras que Kindle facilita llevar la lectura en el móvil o en un lector electrónico sin transportar el libro.",
+      "texto": "Está en Tapa blanda y Kindle, con 116 páginas de Liber Factory. La tapa blanda sirve para regalo y lectura pausada; el Kindle permite llevar las 116 páginas en el móvil y buscar versos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "565fc70017c218f0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "04fbe14a496cc5a4",
+  "origen": "meta-web"
 }

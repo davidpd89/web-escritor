@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cerebro sin edad / The Ageless Brain, de Dr. Dale E. Bredesen, se dirige a lectores interesados en el desarrollo personal y el bienestar. Por su orientación hacia la salud, encaja menos con quienes buscan una novela o una obra de ficción.",
+      "texto": "Se dirige a lectores adultos interesados en la salud cerebral durante el envejecimiento y el cuidado del bienestar mental. Su enfoque pertenece al ámbito de la salud y la autoayuda, frente a las lecturas centradas en el entretenimiento literario.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cerebro sin edad / The Ageless Brain está disponible en tapa blanda, con 376 páginas en castellano. Esta edición permite consultar distintos pasajes en papel y volver a ellos sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 376 páginas en un volumen físico que permite subrayar y añadir anotaciones. Su formato facilita la consulta de pasajes concretos durante sucesivas sesiones de lectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y temática cerebral con El fin del Alzheimer: El primer programa para prevenir y revertir el deterioro cognitivo (Best Seller | No Ficción). Mientras este último centra su planteamiento en el deterioro cognitivo y el Alzheimer, Cerebro sin edad / The Ageless Brain aborda el envejecimiento cerebral desde una perspectiva temática más amplia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425373312",
+        "isbn-9788466376587"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "40a5f6a8d30774d6",
+  "fuente_hash": "12c35bd37a329d62",
   "origen": "chatgpt-web"
 }

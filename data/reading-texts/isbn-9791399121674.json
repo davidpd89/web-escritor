@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esa canción de mierda que crees que habla de ti, de JUARMA, se dirige a lectores interesados en el cómic, la novela gráfica y el arte visual. Sus 60 páginas plantean una lectura breve en castellano, distinta de la extensión habitual de una novela larga en prosa.",
+      "texto": "Encaja con quien disfruta de Humor y de Cómic y novela gráfica en formato corto, aquí Esa canción de mierda que crees que habla de ti, de JUARMA, con 60 páginas. Quien busque novela larga o no conecte con el humor gráfico de Autsaider Cómics en tapa dura lo dejará de lado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Esa canción de mierda que crees que habla de ti se presenta en tapa dura, con 60 páginas. Este formato permite conservar el volumen en una encuadernación rígida y regalarlo como libro físico; la extensión facilita leerlo en pocas sesiones.",
+      "texto": "Está únicamente en Tapa dura, en la edición de Autsaider Cómics en tapa dura. Sus 60 páginas en ese acabado resisten el paso de mano en mano y funcionan como regalo compacto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a COLS - La cara B, de Clara Cábez, Olivia Cábez, comparte el territorio de Cómic y novela gráfica y se diferencia en autoría, con JUARMA como único autor. Frente a Crecer es bonito (Sarah's Scribbles 5) (Biblioteca Sarah Andersen), de Sarah Andersen, coincide en el tono de Humor gráfico y cambia el registro de Sarah Andersen por el de JUARMA.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399121605",
+        "isbn-9791388220555"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e3bf6dbeec3da70",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c0016d3e2ba790a2",
+  "origen": "meta-web"
 }

@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enseñar sin enseñar encaja con lectores de ensayo que quieren pensar sobre la docencia desde una mirada breve, con 154 páginas. Lo firma Francisco Javier Cortés Ochoa como obra de no ficción en castellano. No encaja con quien busque novela o un manual extenso con secuencias didácticas detalladas.",
+      "texto": "Enseñar sin enseñar encaja con lectores adultos interesados en la reflexión sobre la enseñanza y sus posibilidades. Se dirige a quienes buscan una lectura ensayística antes que una historia de ficción o un libro infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 154 páginas en castellano. Ese formato ligero facilita subrayar y llevarlo a clase o a reuniones. Al ser corto, se lee en pocas sesiones sin necesitar otra edición.",
+      "texto": "La edición en tapa blanda reúne 154 páginas y permite realizar anotaciones durante la lectura. Su extensión facilita alternar sesiones de lectura con consultas posteriores de pasajes concretos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Enseñar sin enseñar comparte el planteamiento reflexivo del ensayo con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). Los títulos delimitan intereses distintos: la enseñanza en el primero y las cuestiones metafísicas y lingüísticas en el segundo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "92e998038eca2ba3",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

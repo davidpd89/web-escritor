@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gato bajo la lluvia y otros cuentos (Láurea) encaja con lectores interesados en los clásicos y los relatos de Ernest Hemingway. Sus 152 páginas reúnen una propuesta de narrativa breve, distinta de una novela extensa y menos ajustada a quien busca un único argumento desarrollado a lo largo de todo un volumen.",
+      "texto": "Gato bajo la lluvia y otros cuentos (Láurea) encaja con lectores de literatura clásica que prefieren la narrativa breve. Su estructura de cuentos responde peor a quienes buscan una novela extensa con una única trama continuada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gato bajo la lluvia y otros cuentos (Láurea) se publica en tapa dura, con 152 páginas. La encuadernación rígida de esta edición de Lumen resulta apropiada para conservar el volumen y regalarlo; su extensión permite leer los cuentos en sesiones separadas.",
+      "texto": "Las 152 páginas se presentan en tapa dura, una encuadernación rígida que protege el volumen durante el uso habitual. Su extensión permite alternar la lectura de los cuentos con otras obras sin asumir una lectura demasiado larga.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Gato bajo la lluvia y otros cuentos (Láurea) comparte autor con El viejo y el mar (edición especial) (Best Seller | Ediciones Conmemorativas) y Fiesta: El sol también se levanta (Narrativa). La particularidad de este volumen dentro de la obra de Ernest Hemingway es que reúne cuentos, frente a los otros títulos presentados como obras individuales.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788499089980",
+        "isbn-9788466346849",
+        "isbn-9788426432544"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0f49fa4f69d65eb",
+  "fuente_hash": "ddb6dbd1df7936fe",
   "origen": "chatgpt-web"
 }

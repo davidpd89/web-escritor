@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370385620",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Uso del teléfono inteligente, de distractor a recurso didáctico para la enseñanza universitaria de Cuciénega Sede la Barca (Plural -México-) se dirige a docentes y lectores interesados en la tecnología educativa universitaria. No responde a la búsqueda de una guía general de teléfonos móviles, pues su tema es su utilización en la enseñanza.",
+      "texto": "Se dirige a docentes universitarios y lectores interesados en incorporar el teléfono inteligente a las actividades educativas. Su enfoque aborda el paso de la distracción digital al aprovechamiento pedagógico del dispositivo, en lugar de centrarse en su manejo técnico o en sus características comerciales.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de 80 páginas se ofrece en tapa blanda y Kindle. El papel facilita tomar notas durante la lectura y consultar apartados en una mesa de trabajo; Kindle permite acceder al texto desde el móvil o un lector electrónico, algo relacionado con el propio tema tecnológico del libro.",
+      "texto": "La tapa blanda ofrece un volumen de 80 páginas que permite realizar anotaciones manuscritas durante la consulta académica. La versión Kindle facilita acceder al contenido desde dispositivos compatibles y consultar el planteamiento didáctico durante la preparación de actividades universitarias.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Innovación y Gestión para las Transformaciones Organizacionales y Económicas frente a los Desafíos Globales (Monografías Maior -México-) cuenta también con la participación de Claudia Veronica Trujillo González. Frente al enfoque organizativo y económico de esa obra colectiva, este libro delimita su objeto de estudio al aprovechamiento educativo del teléfono inteligente en la universidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370598921"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61d052a51912f151",
+  "fuente_hash": "92a7084214e57e7e",
   "origen": "chatgpt-web"
 }

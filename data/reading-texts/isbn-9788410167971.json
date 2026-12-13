@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ochoa Y Madrid: 11 (Biografía, Historia y Pensamiento) se dirige a lectores interesados en las biografías y en la historia, especialmente cuando ambas perspectivas aparecen vinculadas. Sus 136 páginas y su orientación histórica lo alejan de las novelas de ficción y de los manuales prácticos.",
+      "texto": "Cuadra con quien busca en castellano una biografía breve de 136 páginas sobre Ochoa Y Madrid: 11. La obra de Javier Sanz está en Biografías y memorias, así que no es para quien espere ficción o un manual técnico extenso.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ochoa Y Madrid: 11 (Biografía, Historia y Pensamiento) se presenta en tapa blanda, con 136 páginas en castellano. Es una opción física para leer, consultar y conservar el texto, sin el volumen que tendría una obra histórica de mayor extensión.",
+      "texto": "Solo se ofrece en Tapa blanda dentro de la edición de Ediciones Cinca. Con 136 páginas, se lee de una tirada y ocupa poco en estantería, cómodo para llevar a clase o a biblioteca.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 1 de 700. Mi historia, comparte el enfoque de Biografías y memorias en primera persona, pero Ochoa Y Madrid: 11 es de Javier Sanz y se centra en una figura vinculada a Madrid. Respecto a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, ambos son testimonios, aunque el de Nagano se presenta como lecciones vitales y el de Sanz como biografía dentro de la colección Biografía, Historia y Pensamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3664ed683764278",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3b61ceaa320df458",
+  "origen": "meta-web"
 }

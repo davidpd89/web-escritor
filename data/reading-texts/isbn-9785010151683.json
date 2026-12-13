@@ -1,10 +1,18 @@
 {
   "id": "isbn-9785010151683",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia económica, el cooperativismo agrícola y las políticas socialistas. Su planteamiento examina el papel del PCUS y la dimensión internacional de esa experiencia, por lo que responde a un interés histórico antes que a la búsqueda de instrucciones para gestionar una cooperativa actual.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia económica, el cooperativismo agrario y el pensamiento socialista. Su delimitación histórica lo aleja de quienes buscan instrucciones prácticas para constituir o gestionar una cooperativa actual.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Estudia la función de las cooperativas en la reorganización de la agricultura conforme al modelo socialista. El enfoque combina la experiencia histórica del PCUS con la dimensión internacional de esas transformaciones económicas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,31 +20,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 348 páginas en castellano. Por su extensión y temática económica e histórica, el ejemplar físico permite distribuir el estudio en varias sesiones, incorporar marcadores y volver a los pasajes que requieran una segunda lectura.",
+      "texto": "Se comercializa en tapa blanda, con una extensión de 348 páginas. El soporte físico permite subrayar conceptos económicos, incorporar notas marginales y recuperar pasajes durante una consulta posterior.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "formatos_disponibles",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte con la obra de S. Seráev el interés por la organización económica, aunque se ocupa de la fiscalidad española. El libro de S. Seráev aborda, en cambio, el papel histórico de las cooperativas en la transformación socialista del sector agrícola.",
+      "texto": "Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) comparte el interés por la relación entre organización económica e ideología. Miguel Anxo Bastos Boubeta aborda los fundamentos del anarcocapitalismo, mientras que S. Seráev estudia la aplicación histórica del cooperativismo socialista en la agricultura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869"
+        "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f7415a806912b81",
+  "fuente_hash": "a200cfe50e3c9d77",
   "origen": "chatgpt-web"
 }

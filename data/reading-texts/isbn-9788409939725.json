@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan combinar el romance con el misterio y la ambientación histórica. La convivencia de estos géneros lo distingue de las lecturas destinadas a quienes prefieren historias sentimentales sin elementos de intriga.",
+      "texto": "Encaja con quien busca romance con fondo de novela histórica y misterio en una lectura larga. Hilo Rojo (Secretos Ocultos), de B. Storm, con 459 páginas, no encaja con quien quiere solo thriller actual o solo histórica sin trama romántica.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 459 páginas y permite seguir la historia en papel durante sesiones repartidas a lo largo de varios días. El formato facilita recuperar pasajes anteriores cuando interesa revisar detalles relacionados con la intriga.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Hilo Rojo (Secretos Ocultos) comparte la vertiente romántica con Crónicas de un impostor: Peyton (Romántica), pero incorpora también elementos históricos y de misterio. Su componente histórico permite relacionarlo con El palacio del agua (Best Seller | Ficción), cuya ambientación se sitúa en el balneario de Mondariz.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda y en Kindle. La tapa blanda sostiene mejor 459 páginas para lectura prolongada; el Kindle aligera el peso y permite llevar la historia en el móvil y ajustar el tamaño de letra.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Crónicas de un impostor: Peyton (Romántica), de Amelia Mayo, comparte romance pero este añade novela histórica y misterio según la editorial. Frente a Cada tarde a las ocho, de Víctor M. del Pozo, la coincidencia está en el componente romántico, con diferencia en la mezcla de géneros y en la autoría de B. Storm.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399124590",
-        "isbn-9788466391177"
+        "isbn-9788412957297",
+        "isbn-9791399124590"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbde1e362c00457e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "896e66e3ac4c224e",
+  "origen": "meta-web"
 }

@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno surrealismo encaja con lectores interesados en el surrealismo como tema de un cuaderno de ocio y aficiones. Publicado en castellano y con 144 páginas, se diferencia de los libros centrados en una trama narrativa; no es la opción más ajustada para quien busca una novela.",
+      "texto": "Si buscas un cuaderno de Ocio y aficiones ligado al surrealismo, Cuaderno surrealismo, de Varios autores, ofrece 144 páginas en tapa blanda. No encaja para quien espera una historia narrada o un tratado teórico, porque pertenece a tiempo libre.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Cuaderno surrealismo es de tapa blanda y reúne 144 páginas en castellano. Este formato permite consultarlo en papel y transportarlo sin la rigidez de una cubierta dura; su extensión también sirve para valorar el tamaño de la lectura o el regalo.",
+      "texto": "La única presentación disponible de Cuaderno surrealismo es Tapa blanda, de 144 páginas y edición de Boncahier. Ese soporte facilita el uso con lápiz y rotulador y cabe en bolso, sin depender de pantalla.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas comparte el sello de Varios autores y el carácter práctico, aunque Cuaderno surrealismo aborda el surrealismo. Con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) coincide en formato breve de entretenimiento, pero uno es cuaderno artístico y otro casos para resolver.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419982919",
+        "isbn-9788498748208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b18267d088d6d286",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb091c59314194c3",
+  "origen": "meta-web"
 }

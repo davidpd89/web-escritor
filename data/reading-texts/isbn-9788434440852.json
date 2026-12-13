@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788434440852",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personas diana: Todos podemos ser víctimas de un psicópata. Pero también sobrevivir y reconstruir una vida con sentido (Ariel) se dirige a adultos interesados en comprender el daño psicológico y la recuperación personal. Su enfoque de psicología y ensayo se distancia de las novelas de suspense protagonizadas por criminales.",
+      "texto": "Se dirige a lectores adultos interesados en comprender la victimización relacionada con la psicopatía y sus consecuencias personales. Su atención a la recuperación psicológica lo aleja de las lecturas centradas exclusivamente en la descripción de conductas criminales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición física de 312 páginas, apropiada para conservar y consultar pasajes durante la lectura. Kindle permite acceder al mismo título desde un lector electrónico o un dispositivo compatible, sin cargar con el volumen impreso.",
+      "texto": "La edición en tapa dura de Editorial Ariel tiene 312 páginas y resulta adecuada para conservar el libro y consultarlo posteriormente. Kindle permite ajustar el tamaño de letra y continuar la lectura desde distintos dispositivos.",
       "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con La Inteligencia Educativa: Aprende a comunicarte con tus hijos (NO FICCIÓN), aunque aquel libro aborda la comunicación familiar y este se centra en la victimización y la recuperación personal. También comparte el interés por el bienestar psicológico con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), centrado en el funcionamiento cerebral cotidiano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399124545",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f032475b4241b962",
+  "fuente_hash": "d8463ba8267a015a",
   "origen": "chatgpt-web"
 }

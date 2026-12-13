@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791399252101",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cien miligramos: Historias entrelazadas sobre salud y enfermedad se orienta a lectores interesados en las experiencias relacionadas con la salud y la enfermedad, especialmente desde una perspectiva humana. La obra de Antonio M. Bañón Hernández y Raúl Sánchez Pérez se sitúa en un terreno distinto al de los manuales centrados exclusivamente en hábitos saludables o técnicas de crianza.",
+      "texto": "Encaja con lectores de relatos que quieren historias cruzadas sobre salud y enfermedad. Cien miligramos: Historias entrelazadas sobre salud y enfermedad, de Antonio M. Bañón Hernández, Raúl Sánchez Pérez, tiene 576 páginas y pertenece a Relatos, no es manual clínico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cien miligramos: Historias entrelazadas sobre salud y enfermedad está disponible en tapa blanda, con 576 páginas en castellano. Su extensión permite plantear una lectura repartida en varias sesiones, y la edición física facilita señalar pasajes o recuperar fragmentos relacionados con la salud y la enfermedad.",
+      "texto": "Aparece en Tapa blanda con 576 páginas en edición de Gollarín. Ese formato sostiene bien un libro extenso de lectura fragmentada por historias.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte la estructura de relatos breves entrelazados, aunque cambia salud y enfermedad por temática navideña. Respecto a 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, coincide en formato de colección de relatos y difiere en tema central.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e187eba24d4a4281",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40f9d165743626b7",
+  "origen": "meta-web"
 }

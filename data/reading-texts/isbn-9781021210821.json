@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la reflexión filosófica sobre la verdad, la belleza y el bien. Su planteamiento conceptual encaja menos con quienes buscan consejos prácticos de bienestar o una lectura de ficción.",
+      "texto": "Se dirige a lectores interesados en los fundamentos del pensamiento filosófico y las ideas abstractas. Su planteamiento teórico se aleja de las lecturas centradas en consejos prácticos para la vida cotidiana.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda los fundamentos filosóficos de la verdad, la belleza y el bien. Organiza su objeto de estudio alrededor de estas ideas entendidas como conceptos absolutos, dentro de un planteamiento teórico presentado en forma de curso.",
+      "texto": "Aborda la verdad, la belleza y el bien desde la reflexión sobre sus fundamentos filosóficos. El planteamiento reúne cuestiones relacionadas con el conocimiento, la estética y la moral bajo el estudio de las ideas absolutas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -20,11 +20,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 410 páginas de contenido filosófico en un volumen físico. Este formato permite repartir el estudio en sesiones, subrayar conceptos y regresar a los razonamientos que requieran una segunda lectura.",
+      "texto": "La edición en tapa blanda reúne 410 páginas en castellano. Su extensión permite organizar la lectura en sesiones de estudio y utilizar marcadores para localizar los pasajes que se quieran consultar de nuevo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, el interés por cuestiones filosóficas fundamentales. Mientras esa obra centra su atención en el alma, el curso de Víctor Cousin y Calleja estudia los fundamentos de la verdad, la belleza y el bien.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788424939397"
       ]
     }
   ],

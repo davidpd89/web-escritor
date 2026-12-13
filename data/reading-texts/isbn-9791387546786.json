@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791387546786",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra se orienta a lectores adultos interesados en la evaluación educativa y su relación con la inteligencia artificial. El título sitúa la discusión en la evaluación formativa y compartida, dentro del ámbito de la educación física y el deporte escolar. No responde a la búsqueda de una guía general de entrenamiento deportivo ni de una introducción tecnológica desvinculada de la enseñanza.",
+      "texto": "Encaja con docentes y estudiantes que trabajan evaluación formativa y compartida en Educación física y deporte en la escuela en la era de la inteligencia artificial. No encaja con quien busca un manual de ocio y tiempo libre sin enfoque educativo, aunque la obra de Miriam Molina Soria aparece en esa área.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra de Miriam Molina Soria puede leerse en tapa blanda o en Kindle. La edición impresa, de 184 páginas, permite subrayar y consultar apartados durante el trabajo docente; Kindle facilita llevar el texto en un lector electrónico o dispositivo compatible. Ambas opciones se refieren al mismo título sobre evaluación educativa e inteligencia artificial.",
+      "texto": "En tapa blanda, sus 184 páginas se manejan bien para subrayar y llevar a clase. En Kindle, el mismo texto de Repensar la evaluación formativa y compartida en la era de la inteligencia artificial (Educación física y deporte en la escuela) queda disponible en el móvil sin peso extra.",
       "evidencias": [
-        "autores",
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, este libro centra el foco en cómo evaluar, no en el repertorio de juegos. Comparte con Actividades de ocio y tiempo libre (CFGS ENSEÑANZA Y ANIMACIÓN SOCIODEPORTIVA) el ámbito formativo, pero aquí la autora es Miriam Molina Soria y el tema es la evaluación con inteligencia artificial.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399267525",
+        "isbn-9788417872038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "907fde1e1b823aaf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "14069d2a650408a2",
+  "origen": "meta-web"
 }

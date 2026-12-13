@@ -4,23 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una lectura que acerque la astronomía sin tecnicismos; Astronomía al alcance de todos, de Robert Vidal Calvís, expone el cielo con tono accesible en 179 páginas. No encaja con quien busque novela, relato fantástico o un manual de cálculo, porque el libro mantiene el foco en explicar conceptos del universo para lector curioso.",
+      "texto": "Astronomía al alcance de todos, de Robert Vidal Calvís, encaja con lectores curiosos por la ciencia que quieren una introducción sin tecnicismos. No encaja con quien busque ficción o un tratado universitario especializado.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 179 páginas resultan manejables para subrayar y transportar; es la edición de Robert Vidal Calvís en castellano. En tapa dura gana resistencia para la estantería y el préstamo, mientras que en Kindle permite llevar Astronomía al alcance de todos en el móvil y consultar a saltos.",
+      "texto": "En Tapa dura sus 179 páginas resisten mejor el uso continuado y luce como regalo. En Tapa blanda pesa menos para lectura diaria, y en Kindle, de los formatos disponibles Tapa dura, Tapa blanda y Kindle, se consulta en el móvil.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, Astronomía al alcance de todos comparte divulgación pero cambia números por cielo nocturno. Con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, coincide en explicar ciencia al lector general, desde la astronomía y no desde el cerebro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466368216",
+        "isbn-9791388038129"
       ]
     }
   ],

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enamoraos,falsos ángeles, vol. 7 está dirigido a lectores de cómic y novela gráfica interesados en continuar una colección identificada por volúmenes. Sus 176 páginas y su condición de vol. 7 lo hacen menos indicado para quien busque una novela independiente en prosa.",
+      "texto": "Encaja con lector de cómic y novela gráfica de romance y humor que sigue la serie Enamoraos,falsos ángeles, vol. 7 y busca entregas cortas. No encaja con quien evita el formato manga en tapa blanda o busca una historia autoconclusiva sin continuidad.",
       "evidencias": [
         "titulo",
         "categorias",
+        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 176 páginas, con una cubierta flexible que facilita transportarla y guardarla junto a otros volúmenes. Milky Way Ediciones publica Enamoraos,falsos ángeles, vol. 7 en castellano, y el título lo identifica como vol. 7.",
+      "texto": "Solo está en Tapa blanda, con 176 páginas de la edición de Milky Way Ediciones. La rústica resulta ligera para leer a ratos y guardar en mochila; al tener 176 páginas se lee de una sentada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alya a veces me susurra en ruso 9 (Shônen - Alya) es otro manga estudiantil repleto de romance y enredos, con tono similar de comedia romántica juvenil. A Business Proposal nº 10 (Manhwa) comparte el romance en formato manwha, pero viene de una autoría distinta de Haehwa, Perilla, Narak y otra estructura de serie.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387918552",
+        "isbn-9791043309670"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35a65d002264e858",
-  "origen": "chatgpt-web"
+  "fuente_hash": "def92441d58e75b1",
+  "origen": "meta-web"
 }

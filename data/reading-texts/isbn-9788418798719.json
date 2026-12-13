@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes que buscan combinar el misterio y las aventuras con una trama romántica. Resulta menos afín a quienes prefieren historias sentimentales alejadas del suspense o centradas exclusivamente en las relaciones personales.",
+      "texto": "Encaja con lectores de romance y narrativa juvenil que siguen historias de Wattpad con misterio y aventuras. No encaja con quien busque una novela autoconclusiva sin relación con una saga.",
       "evidencias": [
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo distintivo de esta edición es la revisión del texto por Ariana Godoy. Montena la publicó el 10 de marzo de 2022 en castellano, con 336 páginas y encuadernación en tapa blanda.",
+      "texto": "Esta es la edición revisada por la autora publicada por Montena el 10 de marzo de 2022. Consta de 336 páginas en tapa blanda y se identifica en portada como DARKS 0, dentro de Wattpad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 336 páginas en tapa blanda permiten combinar la lectura doméstica con la de los desplazamientos cotidianos. El formato facilita señalar pasajes y volver a ellos durante la lectura de una historia que combina misterio y romance.",
+      "texto": "En tapa blanda, la edición de Montena con 336 páginas se maneja como libro juvenil de DARKS 0 para leer seguido, subrayar y prestar. En Kindle pesa poco, se lleva entero en el móvil y permite buscar nombres de la saga. En audiolibro se sigue la historia sin páginas, útil para trayectos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "titulo",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y denominación de serie con Heist. Cazar o ser cazado (edición revisada por la autora) (DARKS 1): . (Wattpad). Ambos volúmenes incorporan una revisión de Ariana Godoy, pero sus títulos los identifican con numeraciones distintas: DARKS 0 y DARKS 1, respectivamente.",
+      "texto": "Comparado con Black & Blue: No debí retarlo (Lo más visto), de Ariana Godoy, comparte autora y tono de romance juvenil, pero cambia la saga DARKS por una historia independiente. Frente a Mi amor de Wattpad (Ficción), de Ariana Godoy, mantiene el origen Wattpad y la autoría, con distinta trama dentro del mismo género.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788418318832"
+        "isbn-9791387724153",
+        "isbn-9788408253426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a718373bb35e16cd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "10438748a5d6ea83",
+  "origen": "meta-web"
 }

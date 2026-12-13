@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Taz Turbo y la Mañana a las Carreras, de Richard Bass, se sitúa en la literatura infantil y en el ámbito de la familia y la crianza. Con 32 páginas, tiene una extensión breve para compartir la lectura o realizarla en sesiones cortas; no está planteado como una novela juvenil extensa.",
+      "texto": "Para familias que buscan una lectura ilustrada de 32 páginas sobre carreras, con texto en castellano de Richard Bass. No encaja si buscas capítulos largos o novela, porque es un álbum de extensión corta pensado para lectura compartida.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 32 páginas de Taz Turbo y la Mañana a las Carreras en un ejemplar físico que puede compartirse durante la lectura. Kindle permite acceder al libro en formato digital desde un móvil o lector compatible, una alternativa para llevarlo sin ocupar espacio en la mochila.",
+      "texto": "En Tapa blanda, sus 32 páginas de RBG Publishing funcionan bien para manos pequeñas y para dejar en la estantería infantil. En Kindle se lleva en el móvil para viajes y lecturas rápidas fuera de casa, manteniendo el mismo contenido.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recuerda a 100 juegos divertidos - el fútbol, de BALLON, y a 100 juegos divertidos- princesas y unicornios, de BALLON, por pertenecer al tramo infantil y a propuestas de entretenimiento breve. A diferencia de esos dos, centrados en juegos, Taz Turbo y la Mañana a las Carreras se organiza como relato con personaje protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a11b4bb6d7e16b70",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f26eb06998078e86",
+  "origen": "meta-web"
 }

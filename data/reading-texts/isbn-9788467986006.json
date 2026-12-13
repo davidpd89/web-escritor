@@ -1,29 +1,47 @@
 {
   "id": "isbn-9788467986006",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama se dirige a lectores interesados en el cáncer de mama desde el formato del cómic y la novela gráfica. Por su temática sanitaria y su presentación gráfica, no responde a quien busca una historia de aventuras o un manual médico convencional.",
+      "texto": "Encaja con lectores que buscan un testimonio en cómic sobre cáncer de mama contado desde experiencia millenial. No encaja con quien busque un manual clínico o una biografía ajena al cómic. A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama, de JESS y David Güell, combina biografía y novela gráfica en 104 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama se presenta en tapa dura, con 104 páginas en castellano. La encuadernación rígida resulta práctica para conservar y consultar una obra gráfica, además de ofrecer una presentación apropiada para regalar en formato físico.",
+      "texto": "Solo está en tapa dura, con 104 páginas de Norma Editorial en castellano, edición de 2026-10-23. A los pechos me remito: Manual de supervivencia millenial para el cáncer de mama, de JESS y David Güell, se beneficia de la tapa rígida porque protege el dibujo y permite abrirlo plano para leer viñetas a doble página. Al tener 104 páginas, es un volumen breve que cabe en bolso y se consulta sin atril.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "edicion",
         "idioma",
-        "categorias"
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 200 de psa, de Javier Marquina, Vicente Benavent, ambos son relatos en primera persona sobre cáncer, uno de mama y otro de próstata, y ambos usan el cómic. Frente a Almudena. Una biografía: Una biografía / A Biography (Lumen Gráfica), de Ana Jarén, Aroa Moreno Durán, comparte la etiqueta biográfica, pero el primero es experiencia directa de enfermedad y el segundo es biografía de una escritora.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467985665",
+        "isbn-9788426426536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be361403ab3c8118",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3b73e3f42eac69f5",
+  "origen": "meta-web"
 }

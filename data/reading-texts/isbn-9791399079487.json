@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los huecos habitados: La poesía desnuda: 3 (Esencias) está dirigido a lectores de poesía en castellano que prefieren volúmenes breves. Con 84 páginas, se distancia de las novelas extensas y de quienes buscan una narración organizada alrededor de una trama.",
+      "texto": "Encaja con quien lee poesía contemporánea en formato breve y quiere un libro de 84 páginas para leer en ratos sueltos. No encaja con quien busca novela o ensayo extenso, porque Los huecos habitados: La poesía desnuda: 3 (Esencias) se incluye en poesía.",
       "evidencias": [
         "titulo",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los huecos habitados: La poesía desnuda: 3 (Esencias) se ofrece en tapa blanda, con una extensión de 84 páginas. Su tamaño editorial permite llevar el poemario para leerlo en distintos momentos y regresar a sus textos sin necesidad de recorrer un volumen largo.",
+      "texto": "Solo está en tapa blanda, con 84 páginas que caben en bolsillo y se prestan a la relectura de poemas sueltos. Ese formato ligero permite llevarlo encima y abrirlo por cualquier página sin el peso de una edición mayor.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, comparte el género poesía y el formato breve para lecturas sueltas, pero Los huecos habitados: La poesía desnuda: 3 (Esencias) mantiene la voz de un solo autor. Respecto a (B)andadas, coincide en la edición en tapa blanda de poesía actual, aunque cambia el tono y la propuesta de cada poemario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faeddaaa781f90f7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "03962f2b0145d4f8",
+  "origen": "meta-web"
 }

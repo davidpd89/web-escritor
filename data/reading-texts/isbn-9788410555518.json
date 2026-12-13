@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una Navidad encantada (Libro de adviento) se dirige a lectores de literatura infantil interesados en una lectura vinculada a la Navidad. Su identificación como libro de adviento lo relaciona con esa celebración; no responde a quien busca una novela de misterio para adultos o un manual de actividades prácticas.",
+      "texto": "Encaja con lectores que buscan Una Navidad encantada (Libro de adviento) de Natacha Godeau y disfrutan de lecturas por días. No encaja con quien quiere novela adulta o ensayo, porque es una edición de Ediciones SM en castellano pensada para público infantil.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una Navidad encantada (Libro de adviento) se ofrece en tapa blanda, con 196 páginas en castellano. Es una edición física que permite avanzar por el libro y volver a páginas anteriores sin utilizar una pantalla; también puede envolverse y entregarse como regalo navideño.",
+      "texto": "Una Navidad encantada (Libro de adviento), de Natacha Godeau, solo está en Tapa blanda, con 196 páginas en castellano de Ediciones SM. La edición es Tapa blanda · Ediciones SM, ligera para abrir cada día del adviento y guardar en estantería. Publicación editorial: 2026-10-15.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte tramo infantil pero uno es estacional de Navidad y otro historia divulgativa. Con 100 juegos divertidos - el fútbol, de BALLON, coincide en formato breve para niños y difiere en propósito, uno relato navideño y otro juego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b078fdc0f8f81fea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "feef606b4b2d66f4",
+  "origen": "meta-web"
 }

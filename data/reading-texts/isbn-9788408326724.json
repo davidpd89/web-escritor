@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está lloviendo y te quiero (Novela), de Antonio Mercero, se dirige a quienes buscan narrativa contemporánea vinculada a las relaciones familiares y la crianza. Sus 512 páginas plantean una lectura extensa, menos ajustada a quien prefiere libros breves o historias centradas en otros géneros.",
+      "texto": "Encaja con lectores de Novela histórica que sigan a Antonio Mercero y busquen una novela larga, de 512 páginas, situada entre historia, narrativa contemporánea y familia y crianza. No encaja con quien espera relato breve o ensayo; aquí hay desarrollo extenso de personajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Booket ofrece una edición de bolsillo de 512 páginas, mientras que la tapa dura permite conservar el libro en una encuadernación rígida. Kindle facilita llevar esa extensión en un dispositivo de lectura o en el móvil; el audiolibro permite escuchar la obra sin depender del papel.",
+      "texto": "En Tapa dura sus 512 páginas resisten mejor el uso continuado y el préstamo; en Tapa blanda pesa menos para leer fuera de casa. En Kindle ocupa un archivo y se lleva en el móvil, y en Audiolibro permite avanzar sin pasar páginas.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El caso de las japonesas muertas (Best Seller), de Antonio Mercero, comparte autoría pero cambia de estantería: uno está en Novela histórica y el otro en crimen y misterio de la misma serie. Frente a El final del hombre (Best Seller), de Antonio Mercero, la diferencia es de enfoque y saga, aunque ambos llevan la firma de Antonio Mercero y edición en castellano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466357401",
+        "isbn-9788466357418",
+        "isbn-9788408309826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba07434d48cd0928",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb00998deea78549",
+  "origen": "meta-web"
 }

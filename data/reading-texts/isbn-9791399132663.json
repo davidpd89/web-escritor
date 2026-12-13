@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El peón de dos coronas se dirige a lectores interesados en biografías y memorias, especialmente en libros de extensión intermedia. Sus 252 páginas lo distinguen de las lecturas breves y no corresponde a quien busca una novela de ficción juvenil.",
+      "texto": "Encaja con quien busca memorias en castellano centradas en biografías y memorias, con una lectura de 252 páginas firmada por Vicente Rey Beltrán \"Bocanegra\". No encaja con quien espera ficción o un manual breve, porque el subtítulo lo sitúa como Memorias - los libros del mississippi.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El peón de dos coronas está publicada en tapa blanda y reúne 252 páginas en castellano. Permite leer y conservar el volumen en papel, sin depender de una pantalla; su extensión también permite distribuir la lectura entre varias sesiones.",
+      "texto": "En tapa blanda, las 252 páginas de El peón de dos coronas: 2 (Memorias - los libros del mississippi) permiten subrayar y transportar el libro sin funda adicional. Es el formato listado para la edición de Libros del Mississippi.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con \" Las victimas del ángel exterminador y con \"Saben que lo sé todo\": Mi vida en \"Françafrique\" por tratarse de relatos en primera persona incluidos en biografías y memorias. Se diferencia de ellos en autoría y enfoque, al ser la entrega que el título identifica como 2 de Vicente Rey Beltrán \"Bocanegra\" dentro de Memorias - los libros del mississippi.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780557238149",
+        "isbn-9782315023707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2cbb325fc429bc07",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9c8d8f03b0170818",
+  "origen": "meta-web"
 }

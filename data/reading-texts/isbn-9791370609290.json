@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amara, mensajera del tiempo se dirige a lectores interesados en el desarrollo personal y los libros de autoayuda. Con 82 páginas, ofrece una extensión breve frente a obras que requieren una lectura más prolongada; no responde a la búsqueda de una novela de aventuras.",
+      "texto": "Encaja con quien busca en castellano un texto breve de Paulina Fabiola Salvan Peña sobre autoayuda y espiritualidad. Con 82 páginas, no encaja con quien quiere un manual extenso o un enfoque ajeno a Religión y espiritualidad y Desarrollo personal.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Amara, mensajera del tiempo está publicada en tapa blanda y tiene 82 páginas. Su extensión permite llevar el ejemplar en el bolso y consultar sus páginas en papel sin cargar con un volumen grueso.",
+      "texto": "Solo consta en Tapa blanda, edición de Grupo Editorial Círculo Rojo SL con 82 páginas. Ese soporte facilita llevarlo encima, anotar y releer capítulos cortos sin depender de batería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A ti que rompes el ciclo: Sabiduría y magia práctica para recuperar la salvaje y divina naturaleza femenina comparte el enfoque en lo femenino sagrado y los rituales, mientras Amara, mensajera del tiempo se presenta como mensajera del tiempo con 82 páginas. Anatomía de la Inconsciencia Cautiva: Los mecanismos invisibles que nos gobiernan también disecciona mecanismos internos, pero desde una mirada más analítica de la consciencia cautiva.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387974411",
+        "isbn-9788410929999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f81c0c73cbd84c56",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cf865ccaea4d2de1",
+  "origen": "meta-web"
 }

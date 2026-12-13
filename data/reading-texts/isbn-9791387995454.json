@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cthulhu 34 se dirige a lectores de cómic y novela gráfica que buscan una publicación colectiva de Varios autores. Sus 136 páginas encajan con quien prefiere una lectura gráfica de extensión contenida, pero no con quien busca una novela escrita en prosa.",
+      "texto": "Se dirige a lectores adultos de cómic de terror que disfrutan de publicaciones colectivas y narraciones breves. Encaja menos con quienes prefieren una novela de miedo desarrollada exclusivamente mediante prosa o una historia extensa de un único autor.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cthulhu 34 está disponible en tapa blanda, concretamente en edición bunko de Diabolo Ediciones. Sus 136 páginas permiten manejarlo como un volumen físico de extensión breve y guardarlo junto a otras publicaciones de cómic y novela gráfica.",
+      "texto": "La edición en tapa blanda presenta 136 páginas en castellano con encuadernación de tipo bunko. Su extensión permite distribuir la lectura de los relatos gráficos en varias sesiones, mientras que la cubierta flexible facilita el transporte del ejemplar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Creepy nº 11/29 comparte con Cthulhu 34 la autoría colectiva y el interés por las recopilaciones de terror. Cuentos victorianos de fantasmas para Navidad (Clásica) ofrece otra aproximación al miedo mediante trece cuentos de tradición victoriana, frente a la narrativa gráfica de Cthulhu 34.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788445022955",
+        "isbn-9788411406130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84ee984d2129a363",
+  "fuente_hash": "17e766e27748c331",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788410907829",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños destellos dorados se sitúa entre el desarrollo personal, el ensayo y la filosofía, por lo que encaja con lectores que buscan reflexionar sobre estas materias. El libro de Ana María Ruiz no está planteado como una novela de género ni como una obra de divulgación científica especializada.",
+      "texto": "Pequeños destellos dorados se dirige a lectores adultos interesados en la reflexión filosófica y el desarrollo personal. Su combinación de ensayo y autoayuda responde a intereses distintos de los de quienes buscan una historia de ficción centrada en personajes y acontecimientos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pequeños destellos dorados cuenta con 288 páginas y está disponible en tapa blanda y Kindle. El papel permite conservar la edición de Editorial Letra Minúscula en una biblioteca personal, mientras que Kindle ofrece la posibilidad de leerla en el móvil o en un lector electrónico sin llevar el volumen físico.",
+      "texto": "La tapa blanda permite recorrer sus 288 páginas con anotaciones al margen y marcas en los pasajes de reflexión. La edición Kindle facilita la lectura en dispositivos electrónicos y la recuperación de fragmentos mediante marcadores digitales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Pequeños destellos dorados comparte el ámbito de la reflexión filosófica con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). La diferencia está en la orientación hacia el desarrollo personal de la obra de Ana María Ruiz, frente al estudio de cuestiones filosóficas especializadas del otro título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "463e9bfc6a92cd27",
+  "fuente_hash": "de91f89cb7590113",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788441552890",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para personas vinculadas al diseño que quieren explorar aplicaciones prácticas de la inteligencia artificial en su actividad creativa. Anna María López López aborda la relación entre tecnología y creación visual, no la historia general del arte ni la programación como disciplina independiente.",
+      "texto": "Está dirigido a profesionales y estudiantes de disciplinas creativas interesados en aplicar la inteligencia artificial al diseño. Su orientación práctica responde a necesidades de formación, frente a las de quienes buscan una lectura exclusivamente histórica o estética sobre el arte.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 328 páginas de Diseño asistido por IA: Guía práctica de inteligencia artificial para creativos (TÍTULOS ESPECIALES) en un volumen físico que puede consultarse durante el trabajo. Kindle permite acceder al mismo título desde dispositivos de lectura digital, una opción para quienes utilizan el móvil o prefieren prescindir del papel.",
+      "texto": "La tapa blanda ofrece 328 páginas que pueden consultarse junto al ordenador mientras se trabaja con herramientas de diseño. Kindle permite mantener la guía en un dispositivo electrónico y buscar términos concretos durante el aprendizaje sin ocupar espacio en la mesa de trabajo.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más comparte con la obra de Anna María López López una finalidad formativa dentro del diseño. El primero aborda fundamentos de la composición de interiores, mientras que la segunda se centra en la aplicación de la inteligencia artificial al trabajo creativo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789587713718"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6af435728c35da1b",
+  "fuente_hash": "b3e79fb398d9ae8b",
   "origen": "chatgpt-web"
 }

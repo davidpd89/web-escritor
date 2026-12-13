@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El año que volví a ser salvajemente humana se dirige a lectores de memorias personales interesados en el duelo afectivo, la relación con el cuerpo y la recuperación emocional. Rocío Carmona relata su propia experiencia durante doce meses, por lo que no responde al planteamiento de un manual con instrucciones para resolver problemas personales.",
+      "texto": "Encaja con quien busca en castellano un diario real de doce meses sobre duelo, cuerpo y recuperación del sentir tras una ruptura dolorosa. No encaja con quien espere fórmulas o un manual de autoayuda con pasos cerrados; el libro se presenta como crónica íntima de Rocío Carmona.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El año que volví a ser salvajemente humana puede leerse en tapa blanda o Kindle. La edición impresa de Ediciones Koan tiene 176 páginas y permite recorrer físicamente su diario mensual; Kindle facilita llevar el texto en un dispositivo compatible y retomar la lectura sin transportar el libro en papel.",
+      "texto": "En tapa blanda, sus 176 páginas de Ediciones Koan se leen de septiembre a agosto como cuaderno seguido y se subrayan con facilidad. En Kindle se lleva entero en el móvil para retomar mes a mes sin cargar el libro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 de 700. Mi historia, también relato en primera persona, El año que volví a ser salvajemente humana comparte el foco biográfico pero se centra en el cuerpo y el duelo emocional, no en una trayectoria numerada. Con 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia) comparte la etiqueta de desarrollo personal, pero uno es memoria íntima de Rocío Carmona y el otro parte de la experiencia de Dick Van Dyke sobre longevidad.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04bcac628789ab1e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb5d3160acc84f8f",
+  "origen": "meta-web"
 }

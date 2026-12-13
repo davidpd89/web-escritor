@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a quienes buscan novelas de suspense y thriller con una extensión considerable. EL GOBERNADOR DE IZAMAL, de Oliver Nine, tiene 460 páginas y el título lo identifica como el libro 2 de la Serie Pájaros de alquitrán; encaja menos con lectores que prefieren relatos breves o historias ajenas al misterio.",
+      "texto": "Encaja con quien busca en EL GOBERNADOR DE IZAMAL: (Suspense / Thriller): una novela impactante y sobrecogedora que no podrás dejar de leer. (Libro 2. Serie Pájaros de alquitrán) de Oliver Nine una historia de suspense y thriller. No encaja con quien evita tramas de misterio de largo aliento, porque consta de 460 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Conquistadoor Book Studio contiene 460 páginas en castellano. Permite leer esta entrega de la Serie Pájaros de alquitrán en papel, con una cubierta flexible y sin depender de un dispositivo electrónico; por su extensión, requiere más espacio que una novela corta.",
+      "texto": "En tapa blanda, las 460 páginas de EL GOBERNADOR DE IZAMAL: (Suspense / Thriller): una novela impactante y sobrecogedora que no podrás dejar de leer. (Libro 2. Serie Pájaros de alquitrán) se llevan con comodidad para lectura continuada. En Kindle, el mismo texto queda entero en el móvil y permite retomar la Serie Pájaros de alquitrán sin peso.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad se encuadra como thriller de adviento, coincide con EL GOBERNADOR DE IZAMAL: (Suspense / Thriller): una novela impactante y sobrecogedora que no podrás dejar de leer. (Libro 2. Serie Pájaros de alquitrán) en el encuadre de misterio y thriller, y se diferencia por pertenecer a otra serie y por extensión. (In) esperado (Colección Titania NOVELA) es una novela de la colección Titania, distinta en tono y en pertenencia a serie respecto a este Libro 2 de 460 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78769c3117af31ba",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c5c72f7e273cc5e6",
+  "origen": "meta-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cementerio de Gaucín, de Jesús Cánovas Martínez, se dirige a lectores de poesía en castellano. Sus 122 páginas permiten acercarse a un volumen poético de extensión contenida. No responde a la búsqueda de una novela narrativa convencional ni de un manual práctico.",
+      "texto": "Cementerio de Gaucín, de Jesús Cánovas Martínez, encaja con lectores de poesía que buscan un libro breve en castellano. No encaja con quien espera narrativa lineal o ensayo, porque la obra está incluida en poesía y consta de 122 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cementerio de Gaucín está publicado en tapa blanda y tiene 122 páginas. Esta presentación física permite leer los poemas sobre papel, volver a páginas anteriores y conservar el ejemplar en una biblioteca personal. La edición en castellano pertenece a Aesc Editores.",
+      "texto": "Se ofrece en Tapa blanda, edición de Aesc Editores publicada el 2026-10-25. Con 122 páginas, ese formato facilita la lectura pausada y el préstamo entre lectores de poesía.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, ambos comparten la adscripción a poesía, pero uno parte del título Cementerio de Gaucín. Frente a (B)andadas, de David Rejas Plazas, la coincidencia es de género poético, con propuestas distintas por autoría y título.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6f465b6b7e71466",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cb458283e80223f9",
+  "origen": "meta-web"
 }

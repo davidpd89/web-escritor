@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791388539138",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la simulación de tsunamis y en las ecuaciones que describen el comportamiento de aguas someras. Por su enfoque científico, encaja menos con quienes buscan relatos de catástrofes naturales o una lectura centrada en experiencias personales.",
+      "texto": "Se dirige a lectores interesados en la modelización matemática de fenómenos marítimos. Su enfoque basado en ecuaciones y simulación se aleja de una lectura general sobre catástrofes naturales sin componente matemático.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 138 páginas de Ecuaciones de aguas someras: aproximación a la simulación de un tsunami en un volumen físico. Permite consultar el contenido durante el estudio y volver a las explicaciones anteriores sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 138 páginas y permite trabajar directamente sobre el papel. Su extensión facilita alternar la lectura con anotaciones y consultas relacionadas con las ecuaciones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte orientación formativa con (ADGD349PO) Programa avanzado en transformación digital. La diferencia reside en el ámbito de estudio: Rafael Jiménez Guerra aborda la simulación matemática de fenómenos marítimos, mientras que María José Rivas se ocupa de la transformación digital.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f401309ebd2a05ce",
+  "fuente_hash": "374a7ebfbfa6c56e",
   "origen": "chatgpt-web"
 }

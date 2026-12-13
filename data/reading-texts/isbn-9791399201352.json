@@ -4,24 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De los cuidados al bienestar socioemocional se dirige a lectores interesados en los cuidados y su relación con el bienestar emocional y social. Su planteamiento corresponde al ensayo, por lo que encaja con quien busca abordar estas cuestiones desde una perspectiva reflexiva, no con quien espera una novela o un libro centrado exclusivamente en la poesía.",
+      "texto": "Se dirige a lectores interesados en reflexionar sobre los cuidados y su relación con el bienestar socioemocional. Por su naturaleza ensayística, se aleja de las preferencias de quienes buscan una historia de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Horsori reúne sus 206 páginas en un volumen físico para leer y consultar. Es la modalidad disponible para esta edición, por lo que la elección no requiere comparar versiones digitales, tapa dura o audiolibro.",
+      "texto": "La edición en tapa blanda reúne 206 páginas en un volumen manejable. El formato permite subrayar conceptos, incorporar anotaciones personales y recuperar pasajes durante posteriores consultas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte su carácter reflexivo con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). Mientras este último aborda cuestiones filosóficas y lingüísticas, De los cuidados al bienestar socioemocional centra su interés temático en los cuidados y el bienestar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],

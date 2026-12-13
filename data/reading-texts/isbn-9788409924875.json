@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788409924875",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores interesados en los fundamentos de la electromedicina, el mantenimiento de equipos y la ingeniería de campo. ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento. Fundamentos, mantenimiento e ingeniería de campo, de Àlex Blanch, tiene un enfoque técnico que se aleja de la divulgación científica general y de las lecturas narrativas.",
+      "texto": "ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento. Fundamentos, mantenimiento e ingeniería de campo, de Àlex Blanch, encaja con quien trabaja en tecnología sanitaria y quiere pasar del mantenimiento a fundamentos e ingeniería de campo. Quien busque novela, ensayo literario o divulgación general no encuentra ese contenido aquí.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece las 328 páginas de ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento. Fundamentos, mantenimiento e ingeniería de campo. El soporte impreso permite consultar sus contenidos sobre mantenimiento y fundamentos técnicos, así como marcar apartados para posteriores consultas.",
+      "texto": "Está disponible en Tapa blanda y consta de 328 páginas, extensión que permite incluir fundamentos, procedimientos y esquemas con lectura en mesa. Ese soporte facilita el subrayado, la consulta en taller y el uso sin dispositivo electrónico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y enfoque técnico con ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento. Seguridad, gestión e inteligencia de la tecnología sanitaria, aunque este volumen se centra en Fundamentos, mantenimiento e ingeniería de campo. Frente a Diseño. Teoría, enseñanza, práctica, coincide en ser obra de Àlex Blanch con vocación didáctica, pero se diferencia por tratar electromedicina y no teoría general del diseño.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789561409484",
+        "isbn-9788409924882"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e679c1bf10ec5a4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "664306bc178b193c",
+  "origen": "meta-web"
 }

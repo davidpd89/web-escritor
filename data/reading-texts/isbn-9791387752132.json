@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lady Susan (Clásicos ilustrados) está dirigida a lectores que buscan narrativa clásica de Jane Austen en una edición ilustrada. Sus 128 páginas permiten abordar una obra de extensión relativamente breve dentro de este tipo de narrativa. No corresponde a una lectura de fantasía o misterio, sino a una propuesta centrada en los clásicos literarios.",
+      "texto": "Encaja con quien sigue a Jane Austen y busca una lectura breve de clásicos; Lady Susan (Clásicos ilustrados) se mueve entre clásicos y narrativa contemporánea. No encaja con quien necesite una novela extensa o una trama actual fuera de ese marco.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lady Susan (Clásicos ilustrados) se publica en tapa dura, con 128 páginas en castellano. La edición de Editorial Alma combina una encuadernación rígida con una extensión breve, características prácticas para conservarla o regalarla. Su pertenencia a la colección Clásicos ilustrados también permite distinguirla de otras presentaciones de obras de Jane Austen.",
+      "texto": "En tapa dura, sus 128 páginas se conservan bien para relectura y estantería, según la edición de Editorial Alma. Solo figura Tapa dura, así que no hay que comparar con tapa blanda, Kindle o audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora con La abadía de Northanger (Austral Singular) y con Los Watson (Clásicos ilustrados), ambas de Jane Austen. Frente a La abadía de Northanger (Austral Singular), Lady Susan (Clásicos ilustrados) mantiene edición en tapa dura de Editorial Alma con 128 páginas; frente a Los Watson (Clásicos ilustrados), repite sello Clásicos ilustrados pero como obra completa y breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408293910",
+        "isbn-9791387752224"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c44a94de98d9c747",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2e441055eae95a6e",
+  "origen": "meta-web"
 }

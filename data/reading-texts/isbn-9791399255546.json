@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cultura y Educación se dirige a lectores interesados en el ensayo y en las cuestiones culturales y educativas que anuncia su título. Emilio Carrillo y Lola Rumi firman una obra de 90 páginas, por lo que encaja con quien busca una lectura breve de no ficción, no con quien prefiere una narración novelesca.",
+      "texto": "Encaja con quien quiere un ensayo corto de 90 páginas sobre cultura y educación firmado por Emilio Carrillo y Lola Rumi. No encaja con quien busca novela histórica o narrativa de ficción, porque la editorial lo incluye en ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cultura y Educación puede leerse en tapa blanda o en Kindle, según se prefiera el papel o la pantalla. Sus 90 páginas hacen manejable la edición física de Ecosofía, mientras que la versión Kindle permite llevar el texto en un lector electrónico o en el móvil sin transportar el ejemplar.",
+      "texto": "En tapa blanda, las 90 páginas de Cultura y Educación, edición de Ecosofía en tapa blanda, resultan cómodas para subrayar y llevar a clase. En Kindle, el mismo ensayo de Emilio Carrillo y Lola Rumi queda en el móvil para consultas rápidas sin cargar con el volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si ya conoces a Emilio Carrillo, ¿Cómo no Sabéis Interpretar los Signos de los Tiempos?: Proyecto de Investigación: Consciencia y Sociedad Distópica comparte autor y enfoque ensayístico con Cultura y Educación. El primero desarrolla un proyecto de investigación sobre consciencia y sociedad distópica, mientras Cultura y Educación se centra en cultura y educación como tema propio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399255515"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b13a1a3766bfb13",
-  "origen": "chatgpt-web"
+  "fuente_hash": "65e91d94f0a768d4",
+  "origen": "meta-web"
 }

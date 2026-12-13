@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Gustave Le Bon en psicología y ensayo y busca una edición con prólogo y notas que ayude a contextualizar. No encaja con quien busca autoayuda práctica o ejercicios para gestión emocional cotidiana.",
+      "texto": "Encaja con quien busca Ensayo y Psicología clásica en una edición manejable de 228 páginas de Psicología de las masas: Edición con prólogo y notas. No encaja con quien quiere un manual actual con ejercicios, porque es un texto de Gustave Le Bon.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "edicion"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es tapa blanda de Editorial Letra Minúscula y anuncia en el propio título que incluye prólogo y notas. Consta de 228 páginas en castellano y publicación editorial de 2026-11-15, lo que la distingue de otras sin aparato de lectura.",
+      "texto": "Esta edición es Tapa blanda de Editorial Letra Minúscula publicada el 2026-11-15, con 228 páginas. Se distingue por añadir prólogo y notas, como indica su propio título Psicología de las masas: Edición con prólogo y notas.",
       "evidencias": [
-        "titulo",
         "edicion",
         "editorial",
-        "formato_edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 228 páginas de Editorial Letra Minúscula se sostienen bien para lectura con anotaciones al margen. Al ser tapa blanda, pesa poco y resulta práctico para llevar y releer capítulos sobre masas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición de Editorial Letra Minúscula en Tapa blanda y 228 páginas de Psicología de las masas: Edición con prólogo y notas cabe en mochila y deja subrayar el prólogo y las notas sin forzar el lomo. El blando aligera el estudio continuado y la relectura de capítulos, y es el formato que existe para esta publicación de 2026-11-15.",
+      "evidencias": [
+        "editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "titulo",
+        "fecha_publicacion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial) aborda capacidades individuales desde la divulgación psicológica, mientras Psicología de las masas: Edición con prólogo y notas mira el comportamiento colectivo. Algo me pasa y no sé qué es: Cómo reclamar tu felicidad ante la depresión de alto funcionamiento (DAF) (Autoayuda y superación) se centra en experiencia clínica personal, con tono de autoayuda distinto del ensayo clásico de Gustave Le Bon.",
+      "texto": "Puede compararse con A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento), que también trata fenómenos colectivos desde el ensayo. Psicología de las masas: Edición con prólogo y notas lo hace desde el texto de Gustave Le Bon con prólogo y notas, mientras el otro parte de una mirada contemporánea sobre la soledad.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467082128",
-        "isbn-9788408317081"
+        "isbn-9788418967931"
       ]
     }
   ],

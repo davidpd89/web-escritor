@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "K-Pop Witch Academy 1. El somni d'una aprenenta se dirige a lectores infantiles y juveniles interesados en la fantasía y las aventuras. Sus 176 páginas permiten abordar una historia de este género sin la extensión de una novela larga; encaja menos con quienes buscan narrativa realista o dirigida exclusivamente a adultos.",
+      "texto": "Encaja con lectores de fantasía y aventuras que siguen la K-Pop Witch Academy con Fiona Scoble y la historia de Min, Ivy y Soo en torno al K-pop y la magia. No encaja con quien busca ensayo o novela adulta sin elementos de academia, porque el planteamiento es infantil y juvenil con caos musical.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de K-Pop Witch Academy 1. El somni d'una aprenenta se presenta en tapa dura, con 176 páginas en castellano. Esta encuadernación ofrece cubiertas rígidas para conservar el ejemplar en una biblioteca infantil o entregarlo como regalo; el volumen reúne toda su extensión en un único libro físico.",
+      "texto": "En tapa dura, sus 176 páginas resisten la relectura y funcionan como regalo dentro de K-Pop Witch Academy 1. El somni d'una aprenenta. En Kindle, el mismo texto se lleva entero en el móvil y permite leer en trayectos sin cargar volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con K-Pop Witch Academy 1. El sueño de una aprendiz comparte autoría y planteamiento, con el mismo primer volumen de la serie en otra edición lingüística. Con Abril Abremundos 1 - El bosque susurrador (Montena) coincide en fantasía y aventuras dentro de infantil y juvenil, con diferencia en el entorno: academia de K-pop con magia y poder estelar frente a bosque susurrador.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408325048",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6980e733ef602fce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8301d9599ea25ded",
+  "origen": "meta-web"
 }

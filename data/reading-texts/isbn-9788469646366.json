@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores a partir de 3 años, Ñac-ñac, el monstruo comelibros. Libro y peluche (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Cubilete) pertenece a la literatura infantil y se presenta como álbum. Sus 20 páginas lo sitúan entre las lecturas breves, frente a los libros infantiles de mayor extensión.",
+      "texto": "Encaja con lectores desde los 3 años que disfrutan del humor en álbum, y con familias que buscan lectura compartida con objeto. Ñac-ñac, el monstruo comelibros. Libro y peluche (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Cubilete), de Emma Yarlett, no encaja con quien quiere novela extensa: son 20 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 20 páginas en castellano. Ñac-ñac, el monstruo comelibros. Libro y peluche (Castellano - A PARTIR DE 3 AÑOS - ÁLBUMES - Cubilete), de Emma Yarlett, se presenta como un conjunto de libro y peluche, una característica que conviene tener en cuenta al elegirlo para regalo.",
+      "texto": "En tapa blanda, sus 20 páginas se manejan fácil en mano y acompañan al peluche que menciona el propio título. Al ser el único formato disponible, es el que sirve para el uso en casa, el regalo y la lectura con niños pequeños.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte humor breve con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), aunque aquel es antología de historias y este es un álbum de 20 páginas con peluche de Emma Yarlett. Se parece también a 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados) en tono de risa para infantil, pero aquel es repertorio de chistes y este es narrativa ilustrada.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256774",
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c59d40fe0e1269c3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "87ff6bef29ca22d0",
+  "origen": "meta-web"
 }

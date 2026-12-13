@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buenas noches, robot está dirigido al público infantil interesado en los robots y los escenarios espaciales de ciencia ficción. Sus 7 páginas corresponden a una lectura muy breve; no se orienta a lectores que busquen una narración extensa o una aventura juvenil de desarrollo prolongado.",
+      "texto": "Sirve para familias que buscan un cuento de 7 páginas con un robot que explora planetas, cometas y estrellas fugaces, con texto apoyado en Estrellita, ¿dónde estás?. No es para quien quiera historia larga o con reparto amplio.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es la opción disponible para Buenas noches, robot, con una cubierta rígida y un contenido de 7 páginas. Su formato físico permite compartir el ejemplar durante la lectura infantil y conservarlo para volver a leerlo; no hay una alternativa Kindle o de audiolibro entre los formatos ofrecidos.",
+      "texto": "En tapa dura, Buenas noches, robot de Jeffrey Burton, Zoe Waring resiste la lectura repetida antes de dormir y se abre bien en 7 páginas. Al ser el único formato disponible, es el previsto para tener a mano en la mesilla y llevar de regalo.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Buenas noches, hada, de Jeffrey Burton y Zoe Waring, es el título más próximo para comparar con Buenas noches, robot: ambos comparten autores y pertenecen al catálogo infantil. La diferencia temática está en el punto de partida que identifica cada título, con un robot en uno y un hada en el otro; permite elegir entre una ambientación espacial y otra vinculada a la fantasía.",
+      "texto": "Comparado con Buenas noches, hada, de Jeffrey Burton, Zoe Waring, comparte autores, 7 páginas y base musical de nana, pero Buenas noches, robot de Jeffrey Burton, Zoe Waring cambia hada y bosque por robot y galaxia. El conflicto es el mismo, no tener tiempo para dormir por la exploración, con distinto escenario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo",
+        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6c16a2fa484ecc4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d71eb81c9485c1c1",
+  "origen": "meta-web"
 }

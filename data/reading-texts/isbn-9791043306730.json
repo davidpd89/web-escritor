@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tower Dungeon 6 (Shônen - Tower Dungeon) se dirige a lectores de cómic y novela gráfica que buscan aventuras en formato shônen. El título lo identifica con el número 6, por lo que no es la elección más directa para quien quiere empezar por un volumen identificado como primero o prefiere narrativa sin formato de cómic.",
+      "texto": "Tower Dungeon 6 (Shônen - Tower Dungeon) encaja con quien sigue cómic y novela gráfica de fantasía y aventuras en formato serie. El título lo identifica como el n.º 6 y sus 176 páginas piden conocer lo anterior; no encaja con quien busca una historia autoconclusiva sin continuidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tower Dungeon 6 (Shônen - Tower Dungeon) se publica en tapa dura, con 176 páginas en castellano. La encuadernación rígida permite conservar el volumen junto a otros tomos de una colección y protege sus cubiertas; su extensión facilita transportarlo para leer fuera de casa.",
+      "texto": "Tower Dungeon 6 (Shônen - Tower Dungeon) está en Tapa dura. Las 176 páginas en tapa dura aguantan mejor la relectura y la colección en estantería, frente a una lectura rápida en pantalla.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Ace of Spades y con Albus cambia el mundo vol. 3, Tower Dungeon 6 (Shônen - Tower Dungeon) comparte la etiqueta de Pika Ediciones en cómic y novela gráfica y el enfoque en aventuras. Se diferencia en que su título remite a mazmorra y fantasía de torre, mientras los otros afines se sitúan en otras series del catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370520021",
+        "isbn-9791388055898"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b05408f2238a942",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f460821e1466af06",
+  "origen": "meta-web"
 }

@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El jardín de la memoria: 100 (Daraxa) está dirigido a lectores de poesía en castellano que buscan un volumen de extensión breve. La obra de Mercedes Maroto Márquez reúne 67 páginas, por lo que se aparta de las novelas extensas y de los libros de carácter técnico.",
+      "texto": "Encaja con lectores adultos que buscan poesía de extensión reducida y sienten interés por la memoria como motivo literario. Se aleja de las preferencias de quienes buscan una narración extensa articulada mediante acontecimientos y personajes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Con 67 páginas, la edición en tapa blanda ocupa poco espacio y facilita su transporte. Su extensión permite dedicar sesiones breves a la lectura poética y regresar al volumen con comodidad.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la expresión poética con 100 poemas para matar el tiempo, de Manuel Vivanco. El título de este último anuncia una selección de cien composiciones vinculadas al paso del tiempo, mientras que Mercedes Maroto Márquez presenta la memoria como referencia temática de un volumen de 67 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El jardín de la memoria: 100 (Daraxa) cuenta con una edición en tapa blanda de 67 páginas, publicada por Editorial Nazarí S.l. Su extensión facilita la lectura en sesiones cortas y la consulta de poemas en papel, además de permitir guardar el volumen en una biblioteca sin ocupar demasiado espacio.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a4a659ea6ae7fdd",
+  "fuente_hash": "e1128478fbdebf18",
   "origen": "chatgpt-web"
 }

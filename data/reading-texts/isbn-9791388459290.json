@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yuru days 03. el dia a dia de unos chicos con poderes sobrenaturales encaja con lectores interesados en personajes con capacidades sobrenaturales y situaciones cotidianas tratadas en formato de cómic. El título lo identifica como el n.º 03, por lo que resulta menos adecuado para quien busque una historia presentada como entrega inicial o una novela convencional en prosa.",
+      "texto": "Encaja con lectores que disfrutan de los cómics humorísticos donde las capacidades sobrenaturales forman parte de la vida cotidiana de personajes jóvenes. Su planteamiento se aleja de las preferencias de quienes buscan fantasía centrada en grandes conflictos épicos o historias completamente realistas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,19 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yuru days 03. el dia a dia de unos chicos con poderes sobrenaturales está editado en tapa blanda (Bunko), con 144 páginas en castellano. La encuadernación flexible y la extensión relativamente breve favorecen su transporte y almacenamiento; esta edición de Arechi está destinada a la lectura física, con páginas que pueden consultarse sin dispositivos.",
+      "texto": "La edición en tapa blanda utiliza el formato Bunko y contiene 144 páginas en castellano. Esta presentación compacta facilita llevar el cómic durante los desplazamientos y dedicarle sesiones de lectura fuera de casa, además de ocupar poco espacio en una colección física.",
       "evidencias": [
-        "titulo",
         "edicion",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) comparte el componente fantástico, aunque su título vincula la magia con la enseñanza, frente al enfoque cotidiano de los poderes sobrenaturales de este volumen. Babs nº 01: 1 (Humor) coincide en el componente humorístico y presenta una numeración inicial frente a la de esta entrega.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517",
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "443d929e6c68fe11",
+  "fuente_hash": "b38335f9b4f830df",
   "origen": "chatgpt-web"
 }

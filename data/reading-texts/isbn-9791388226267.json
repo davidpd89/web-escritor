@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En ruta sin cobertura se dirige a quienes buscan poesía contemporánea en castellano y prefieren volúmenes de extensión moderada. Con 104 páginas, la obra de María del Rosario Martín Muñoz se ajusta menos a lectores interesados principalmente en novelas con desarrollo argumental.",
+      "texto": "Encaja con lectores que buscan poesía en castellano de María del Rosario Martín Muñoz y quieren un volumen corto de 104 páginas. No encaja con quien espera una novela extensa o un manual, porque el libro se presenta como En ruta sin cobertura con esa extensión.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de En ruta sin cobertura es de tapa blanda y contiene 104 páginas. El volumen publicado por Ediciones CON M de Mujer permite leer en papel y llevar el libro en el bolso o la mochila sin el peso habitual de una obra extensa.",
+      "texto": "Solo está en Tapa blanda. Con 104 páginas resulta ligero para llevar y subrayar, edición de Ediciones CON M de Mujer publicada el 2026-10-01.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con (B)andadas, de David Rejas Plazas y con 100 poemas para matar el tiempo, de Manuel Vivanco. Los tres pertenecen a poesía del catálogo, pero En ruta sin cobertura es de autora única María del Rosario Martín Muñoz y con 104 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5d85007af896290",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b90a77a12aa1b7cf",
+  "origen": "meta-web"
 }

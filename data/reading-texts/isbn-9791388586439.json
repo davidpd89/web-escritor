@@ -1,30 +1,39 @@
 {
   "id": "isbn-9791388586439",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuación de los procesos de trabajo en el transporte tras la crisis sanitaria Covid-19-TMVI05, de Gema Magraner Fuentes, se orienta a quienes buscan contenidos sobre organización laboral en el transporte después de la crisis sanitaria. Sus 60 páginas y su enfoque empresarial encajan menos con lectores interesados en narrativa de ficción.",
+      "texto": "Se dirige a profesionales del transporte interesados en adaptar su actividad laboral a los cambios derivados de la crisis sanitaria. Su enfoque sectorial responde a necesidades formativas, no a las de quienes buscan una explicación médica de la pandemia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Adecuación de los procesos de trabajo en el transporte tras la crisis sanitaria Covid-19-TMVI05 se publica en tapa blanda. Sus 60 páginas permiten consultar el volumen físico sin manejar una obra extensa, y el formato en papel facilita señalar apartados o conservarlo como material de consulta.",
+      "texto": "La edición en tapa blanda tiene 60 páginas y resulta manejable para llevarla al lugar de trabajo. Su extensión permite organizar la lectura en sesiones breves de formación y reservar espacio para anotaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Técnicas de fidelización del viajero: marketing y transformación digital-COMM12 comparte autora con este libro y aborda otra materia relacionada con el transporte. Mientras aquel se centra en el marketing y la fidelización de viajeros, este trata los procedimientos de trabajo tras la crisis sanitaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586170"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce7f60fa1458ef83",
+  "fuente_hash": "3c30f8f6ec1177a3",
   "origen": "chatgpt-web"
 }

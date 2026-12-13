@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Manco 2 se dirige a lectores de cómic y novela gráfica que buscan una obra breve en castellano. Sus 36 páginas lo diferencian de las novelas extensas en prosa; el título lo identifica con el número 2, sin establecer por sí solo su posición dentro de una serie.",
+      "texto": "Encaja con quien sigue El Manco 2 de Daniel Pariente y busca cómic y novela gráfica de fantasía y aventuras; el título lo identifica como el n.º 2 y pide haber leído la entrega anterior. No encaja con quien evita el formato de historieta breve o espera novela con texto corrido.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El Manco 2 reúne 36 páginas, una extensión que facilita llevar el cómic en papel y leerlo en sesiones cortas. Está publicada por Weird Comix en castellano, con un formato físico que permite recorrer las páginas sin utilizar una pantalla.",
+      "texto": "Solo está en Tapa blanda; sus 36 páginas se llevan fácil y se guardan para consulta rápida de viñetas. El Manco 2 queda así en papel, con formato manejable para leer en ratos cortos y releer.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), El Manco 2 es obra nueva de Daniel Pariente y no repaso histórico de cabeceras. Frente a Ace of Spades, comparte el soporte de cómic y novela gráfica pero se sitúa en fantasía y aventuras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9791370520021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c9c7bdef4a71625",
-  "origen": "chatgpt-web"
+  "fuente_hash": "503067b8db741c7b",
+  "origen": "meta-web"
 }

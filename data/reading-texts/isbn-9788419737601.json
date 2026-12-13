@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aca/Ica (IMPRONUNCIABLES) está dirigido a lectores de cómic y novela gráfica que buscan una publicación de 192 páginas. La obra de Ula Zuhra se sitúa en ese ámbito editorial y se diferencia de las novelas convencionales en prosa por su formato de cómic.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que buscan relatos visuales de Ula Zuhra con edición de Fulgencio Pimentel. Con 192 páginas en tapa blanda, funciona para quien alterna imagen y texto. No encaja con quien busca solo texto infantil o manual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aca/Ica (IMPRONUNCIABLES) se publica en tapa blanda y reúne 192 páginas. La edición de Fulgencio Pimentel permite consultar el cómic en papel y conservarlo en una colección física; también puede prestarse o regalarse como ejemplar impreso.",
+      "texto": "Está en Tapa blanda, en edición de Fulgencio Pimentel con 192 páginas y fecha 2026-10-19. Las 192 páginas en tapa blanda dejan ver la viñeta a buen tamaño y el libro se abre plano sobre mesa para seguir el dibujo de Ula Zuhra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Animales domésticos (Salamandra Graphic), que también es cómic breve pero con otro planteamiento de relatos. Frente a Cinco cuentos, Aca/Ica (IMPRONUNCIABLES) presenta una obra unitaria de 192 páginas editada por Fulgencio Pimentel.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419981233",
+        "isbn-9788419981035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6f09c56d7e95521",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ca9a95a9f40cee71",
+  "origen": "meta-web"
 }

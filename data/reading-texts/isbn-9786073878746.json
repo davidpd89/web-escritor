@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La conquista perfecta / The Perfect Conquest encaja con lectores juveniles que buscan una novela romántica de ambientación contemporánea. América Rodas firma una obra centrada en el género sentimental, por lo que se aleja de las lecturas orientadas principalmente al misterio, la fantasía o la divulgación.",
+      "texto": "Para quien busca La conquista perfecta / The Perfect Conquest y quiere romance juvenil en castellano. Encaja con lectores de romance y narrativa contemporánea que disfrutan de historias de trato y conquista; no encaja con quien busque ensayo o fantasía mitológica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La conquista perfecta / The Perfect Conquest puede leerse en tapa blanda o Kindle, y también dispone de audiolibro. La edición física tiene 336 páginas y permite conservar el ejemplar; Kindle facilita llevar la lectura en el móvil, mientras que el audiolibro permite escucharla durante desplazamientos o tareas cotidianas.",
+      "texto": "Hay Tapa blanda de 336 páginas de Penguin Random House Grupo Editorial, además de Kindle y Audiolibro. La tapa blanda vale para regalo y préstamo; Kindle permite llevar las 336 páginas en el móvil y Audiolibro para escuchar la historia sin páginas a mano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La conquista perfecta (Montena), de América Rodas, es la misma historia en otra edición de la misma autora, por lo que cambia formato editorial y no trama. Con 10 citas a ciegas (Ficción), de Ashley Elston, comparte el terreno del romance juvenil con citas, pero con autoría distinta y enfoque de citas a ciegas frente a conquista pactada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388417849",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c454a66faa148c39",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

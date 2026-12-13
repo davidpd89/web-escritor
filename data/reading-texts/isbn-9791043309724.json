@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en el romance entre chicos, las relaciones escolares y el descubrimiento de los propios sentimientos. Encaja menos con quienes prefieren historias románticas alejadas del entorno estudiantil o de los conflictos relacionados con el acoso.",
+      "texto": "Encaja con quien busca romance juvenil en formato cómic y novela gráfica con instituto y Boys Love como eje. No encaja con quien evita las historias centradas en el acoso escolar y en emociones a flor de piel entre dos chicos muy diferentes.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,39 +13,42 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mia Sorahana plantea una historia romántica en formato de cómic donde el vínculo afectivo nace de un gesto de protección frente al acoso escolar. Las diferencias entre Misuzu y Kitahara y sus dudas sentimentales constituyen el núcleo del conflicto.",
+      "texto": "Propone una lectura de romance en cómic y novela gráfica y novela juvenil de 192 páginas. Parte de que Misuzu defiende a Kitahara de unos abusones y a partir de ahí se inicia una relación entre dos personajes presentados como opuestos.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura contiene 192 páginas de narrativa gráfica en castellano. La encuadernación rígida resulta práctica para conservar el volumen en una colección y protegerlo durante sucesivas lecturas.",
+      "texto": "En tapa dura, sus 192 páginas de Pika Ediciones se conservan mejor para coleccionar y prestar. El título lo identifica como el n.º 1, así que este formato deja la serie ordenada en estantería desde el inicio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Akira fracasa en el amor Núm. 02: 2 el tratamiento de las relaciones amorosas mediante el cómic. La obra de Mia Sorahana se distingue por situar el nacimiento del vínculo sentimental en un conflicto de acoso dentro del instituto.",
+      "texto": "Comparte estante con A Business Proposal nº 08: 8 (Manhwa) y con A Business Proposal nº 09: 9 (Manhwa), ambos romance en formato manwha dentro del catálogo. Se diferencia porque Breaking me softly. ¿Será amor esta emoción irresistible?, 1 es Boys Love en instituto con tapa dura y 192 páginas, mientras los afines se presentan como comedia romántica laboral en tomos correlativos.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370520106"
+        "isbn-9791387781552",
+        "isbn-9791387918040"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "03a4399c98b125d9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Guardia del Camino encaja con lectores interesados en novelas históricas que incorporan aventuras y cuestiones religiosas o espirituales. Por su orientación temática, se aleja de quienes buscan narrativa contemporánea sin componente histórico o una lectura breve.",
+      "texto": "Encaja con quien busca novela histórica con trasfondo de aventuras y religión y espiritualidad firmada por Lucas Varona Muñoz. No encaja con quien quiere ensayo breve o guía práctica, porque es una novela de 552 páginas de Editorial Samarcanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Guardia del Camino está disponible en tapa blanda y Kindle, dos opciones para abordar sus 552 páginas. La edición impresa permite leerlo en papel, mientras que Kindle facilita llevar una novela de esta extensión en un dispositivo de lectura.",
+      "texto": "En Tapa blanda de Editorial Samarcanda, con 552 páginas en castellano y publicación de 2026-10-20, La Guardia del Camino de Lucas Varona Muñoz se maneja con comodidad para lectura larga y anotaciones. En Kindle se lleva entera en el móvil y permite retomar sin cargar peso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Tres halcones para Tamerlán (NOVELA HISTÓRICA), que también es novela histórica, La Guardia del Camino comparte época novelada pero suma el eje de religión y espiritualidad. Con Doña Gracia: La mujer que le recordó el camino a su pueblo, coincide en el motivo del camino y la memoria del pueblo, aunque uno se centra en una figura femenina concreta y este en una guardia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410640344",
+        "isbn-9789659335961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "682d433263843f96",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac28f14a4ba6544d",
+  "origen": "meta-web"
 }

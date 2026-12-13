@@ -1,40 +1,55 @@
 {
   "id": "isbn-9788409922567",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en cuestionar sus perspectivas habituales mediante una lectura de carácter ensayístico relacionada con el desarrollo personal y la economía. Sus 665 páginas encajan menos con quienes prefieren una introducción breve a estas cuestiones.",
+      "texto": "Para quien sigue Ensayo y Economía y empresa y quiere revisar por qué no encajan las explicaciones habituales, con un texto de 665 páginas de José Luis Tejedor García. No encaja con quien busca una lectura corta de autoayuda o un manual universitario con ejercicios.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda Cuando las cosas no encajan: Ensayo sobre la necesidad de un nuevo punto de vista, con foco en cambiar de marco interpretativo. Son 665 páginas en castellano, que la editorial sitúa en autoayuda, economía, ensayo, con autoría de José Luis Tejedor García.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 665 páginas, una extensión que conviene considerar si se pretende transportar el libro a diario. El soporte físico permite subrayar argumentos, incorporar anotaciones y marcar pasajes para consultas posteriores.",
+      "texto": "En Tapa blanda, las 665 páginas pesan para lectura en mesa y anotación; en Kindle se lleva entero en el móvil y permite búsquedas internas. La edición es de José Luis Tejedor García y ofrece los dos formatos para el mismo contenido.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Shopping detox: Libera tu mente de la manipulación del consumismo (Deusto) comparte con el ensayo de José Luis Tejedor García el interés por revisar perspectivas personales en relación con cuestiones económicas. Gema Gómez de Pablo delimita su tema al consumismo, mientras que José Luis Tejedor García plantea la necesidad de cambiar el punto de vista en términos más generales.",
+      "texto": "Auge y caída de las leyes generales del capitalismo (ENSAYO) comparte la mirada ensayística sobre economía, pero desde leyes generales del capitalismo. A toda máquina: China y la gran carrera por el futuro (PRINCIPAL DE LOS LIBROS) también aborda economía y futuro, centrado en China y no en un cambio de punto de vista general.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788423440221"
+        "isbn-9788410424470",
+        "isbn-9788412818772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ed3909e43d631d2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d170497a4d77b4ff",
+  "origen": "meta-web"
 }

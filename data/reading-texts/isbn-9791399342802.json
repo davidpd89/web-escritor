@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9791399342802",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "La llave I: Los buscadores de almas: 1 encaja con lectores de fantasía dispuestos a abordar una narración de 456 páginas. El título lo identifica como el n.º 1, por lo que responde menos a las preferencias de quienes buscan lecturas breves o alejadas de lo sobrenatural.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 456 páginas en un único volumen físico. Su extensión permite organizar la lectura en sesiones sucesivas, mientras que la cubierta flexible reduce la rigidez del conjunto al transportarlo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La llave II: Los Siete: 2 comparte con este libro la autoría de Vanessa Aguilar y la denominación La llave. La diferencia entre ambos reside en su numeración: el título lo identifica como el n.º 1, mientras que la otra obra lleva el número 2.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399342826"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "4714a747aa9e7ae0",
+  "origen": "chatgpt-web"
+}

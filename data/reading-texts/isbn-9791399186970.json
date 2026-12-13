@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los días como pájaros se orienta a lectores de narrativa contemporánea interesados en una obra de 324 páginas. Su clasificación también la relaciona con el tiempo libre, aunque no corresponde a quienes buscan específicamente un manual de actividades o una guía de consulta.",
+      "texto": "Está orientado a lectores de narrativa contemporánea que buscan una lectura literaria para su tiempo libre. Por su adscripción narrativa, responde a intereses distintos de los de quienes prefieren manuales prácticos o libros de consulta.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los días como pájaros se presenta en tapa blanda, con 324 páginas publicadas por Impronta. Esta edición permite leer la obra de Luciano Castañón en papel y conservarla sin recurrir a un dispositivo electrónico.",
+      "texto": "Sus 324 páginas se presentan en tapa blanda, una encuadernación flexible que facilita el transporte frente a una cubierta rígida. El volumen permite alternar sesiones de lectura en casa con otras fuera de ella.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los días como pájaros comparte espacio literario con Cada día es un buen día (Novela) y Crónicas del gato viajero (Narrativa). Los tres títulos se sitúan en el ámbito narrativo y permiten acercarse a obras de autores distintos: Luciano Castañón, Noriko Morishita y Hiro Arikawa, respectivamente.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408313922",
+        "isbn-9788426430601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a39ffb5ae8ec856",
+  "fuente_hash": "c6960ccf3bffc779",
   "origen": "chatgpt-web"
 }

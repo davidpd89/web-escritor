@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antes de que te Extingas se dirige a quienes leen cómics y novelas gráficas en castellano. Sus 200 páginas lo sitúan en una extensión intermedia; no responde a quien busca exclusivamente narrativa en prosa o libros sin componente gráfico.",
+      "texto": "Se dirige a lectores que disfrutan del humor narrado mediante viñetas y de las historias breves. Por su naturaleza gráfica, encaja menos con quienes buscan una novela convencional construida exclusivamente mediante prosa.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antes de que te Extingas se publica en tapa blanda, con 200 páginas en castellano. Esta edición de Editorial Ivrea permite consultar las páginas impresas directamente y conservar el volumen como parte de una colección física de cómics.",
+      "texto": "La edición en tapa blanda contiene 200 páginas en castellano. El formato físico permite apreciar la composición de las viñetas sobre el papel y facilita alternar la lectura con la observación de los elementos gráficos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Estamos hechos de partes que nos falt_n: Viñetas y relatos (Cuentahílos), de Roberto Villar Blanco, comparte el interés por la narrativa gráfica y las historias breves. La obra de Takashi Ushiroyato incorpora el humor como elemento temático, mientras que el título de la primera destaca la combinación de viñetas y relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388205798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f15f27c8b40eba7c",
+  "fuente_hash": "901ff44caa26f5ce",
   "origen": "chatgpt-web"
 }

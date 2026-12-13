@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788410289277",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luz del buen humor se dirige a lectores interesados en el humor tratado desde el ensayo, más que desde la ficción narrativa. Sus 160 páginas permiten abordar ese tema en una extensión moderada; encaja menos con quien busca una novela cómica o una recopilación de historietas gráficas.",
+      "texto": "Se dirige a lectores adultos interesados en reflexionar sobre el buen humor desde el desarrollo personal y la espiritualidad. Su planteamiento ensayístico responde a una búsqueda distinta de la de quienes desean una recopilación de chistes o relatos cómicos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luz del buen humor se publica en tapa blanda, con 160 páginas en castellano. Esta edición física permite subrayar pasajes y consultar el ensayo por partes, además de prestarlo o incorporarlo a una biblioteca personal dedicada al humor.",
+      "texto": "La edición en tapa blanda reúne 160 páginas en un soporte adecuado para repartir la lectura del ensayo entre distintas sesiones. El papel permite marcar reflexiones, escribir anotaciones al margen y volver posteriormente a los pasajes seleccionados.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito de la reflexión espiritual con Amor-Odio. La armonía vital: Lecciones, centrado en la búsqueda de la dimensión divina del ser. Mientras esta obra plantea cuestiones sobre la identidad espiritual, José Luis Alfaya Camacho sitúa el buen humor como eje temático de su ensayo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388213458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8d181845036279b8",
+  "fuente_hash": "683f0e5768c9ff09",
   "origen": "chatgpt-web"
 }

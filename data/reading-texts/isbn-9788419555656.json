@@ -1,32 +1,42 @@
 {
   "id": "isbn-9788419555656",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iberoamérica Gráfica. Maestros. V7: Joao Machado: 7 se dirige a lectores interesados en el diseño gráfico, su historia y las figuras vinculadas a esta disciplina. El volumen de Sonia Díaz, Felipe Taborda y Gabriel Martínez tiene 88 páginas y un enfoque relacionado con el arte y el ensayo, por lo que se aparta de la narrativa de ficción.",
+      "texto": "Encaja con quien sigue la colección Iberoamérica Gráfica. Maestros. V7: Joao Machado: 7 y quiere conocer el trabajo de Joao Machado desde Arte y diseño. No encaja con quien busca novela o ensayo largo, porque son 88 páginas centradas en obra gráfica.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Iberoamérica Gráfica. Maestros. V7: Joao Machado: 7 se presenta en tapa blanda, con 88 páginas en castellano. Es una edición en papel de extensión breve que permite consultar el volumen en sesiones cortas y conservarlo junto a otras publicaciones de arte y diseño; la publica Experimenta.",
+      "texto": "En Tapa blanda, las 88 páginas permiten ver el material gráfico con comodidad y guardarlo en estantería de arte. Es el formato listado, pensado para consulta visual y no para lectura en movilidad reducida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Quim Marin, comparte autores Sonia Díaz, Felipe Taborda, Gabriel Martínez y enfoque en maestros gráficos, pero cambia el protagonista retratado. Frente a 100 fotografías que remueven la conciencia, Iberoamérica Gráfica. Maestros. V7: Joao Machado: 7 se diferencia porque uno es monografía de un diseñador y el otro es selección fotográfica, por lo que sirve para completar biblioteca de Arte y diseño.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
+        "afines_catalogo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419555687",
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b889b181aad6b85",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a0f1d342bb38c0d2",
+  "origen": "meta-web"
 }

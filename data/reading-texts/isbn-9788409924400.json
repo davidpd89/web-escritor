@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran libro de los pequeños exploradores y exploradoras: Pasaporte de la Naturaleza se dirige al público infantil interesado en la naturaleza y la exploración, según su título y clasificación. Con 132 páginas en castellano, se diferencia de las lecturas destinadas específicamente a adultos; puede formar parte de una selección infantil relacionada con el entorno natural.",
+      "texto": "Encaja con lectores de infantil y juvenil que quieren salir al campo con El gran libro de los pequeños exploradores y exploradoras: Pasaporte de la Naturaleza. Quien busque ficción o novela dejará este libro a un lado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El gran libro de los pequeños exploradores y exploradoras: Pasaporte de la Naturaleza está editado en tapa blanda y tiene 132 páginas. Su formato físico permite llevarlo en una mochila o consultarlo sobre una mesa; la extensión facilita repartir su lectura en varias sesiones. La edición está publicada en castellano por Pedro Javier Prieto Ocete.",
+      "texto": "Solo en tapa blanda, sus 132 páginas de El gran libro de los pequeños exploradores y exploradoras: Pasaporte de la Naturaleza aguantan el uso fuera de casa y se pueden anotar. Es un formato manejable para llevar en mochila y abrir sobre el terreno.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte curiosidad por el entorno con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), aunque aquel repasa historia y este se centra en naturaleza. Frente a 100 juegos divertidos - el fútbol, ambos son libros de actividades para infantil y juvenil, pero uno va al deporte y este al pasaporte de exploración.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2e1ea6be0b5a7d1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f82566f43e28f48e",
+  "origen": "meta-web"
 }

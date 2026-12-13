@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo puedo se dirige a lectores interesados en el desarrollo personal a través de experiencias autobiográficas de enfermedad, discapacidad y superación emocional. El relato de Mireia Cabañes aborda el cáncer infantil, una intervención quirúrgica y las dificultades para expresar sentimientos, por lo que no responde al planteamiento de un manual de ejercicios de autoayuda.",
+      "texto": "Yo puedo encaja con lectores que buscan un testimonio directo sobre cómo afrontar cicatrices y límites mentales. Mireia Cabañes cuenta el diagnóstico a los siete años de sarcoma de Ewing y la rotoplastia de Van Nes, con amputación y reimplante, y su camino hasta conferenciante y subcampeona del mundo de parasurf. No encaja con quien espera un drama médico centrado solo en detalles clínicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo puedo está disponible en tapa blanda y Kindle, con 176 páginas de extensión. La edición impresa permite conservar o prestar el testimonio de Mireia Cabañes; la versión Kindle facilita leerlo en el móvil o en un dispositivo electrónico durante los desplazamientos.",
+      "texto": "En Tapa blanda, las 176 páginas de Plataforma Editorial en castellano se leen en un par de tardes, se subrayan y se prestan. Es la edición en tapa blanda de la colección autoayuda que cuenta el testimonio de Mireia Cabañes. En Kindle, esas mismas 176 páginas se llevan completas en el móvil para retomar el relato entre entrenos o desplazamientos.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "idioma",
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 1 de 700. Mi historia, de Rocío Ortega López, por compartir el formato de relato personal en primera persona. Se diferencia de 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), de Dick Van Dyke, que trata la alegría de vivir con los años, mientras Yo puedo narra una supervivencia concreta desde la infancia y la construcción de una coraza emocional.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "983c7141cc3faa98",
-  "origen": "chatgpt-web"
+  "fuente_hash": "585dc8af2bab7444",
+  "origen": "meta-web"
 }

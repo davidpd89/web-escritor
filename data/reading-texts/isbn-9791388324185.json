@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Había un romano en tu jardín: Una historia de los romanos a través de 20 tesoros enterrados (Ático de los Libros) se dirige al público infantil y juvenil interesado en la historia de los romanos. Sus 224 páginas presentan el pasado a través de 20 tesoros enterrados, un enfoque distinto al de las novelas de fantasía o las historias ambientadas en la actualidad.",
+      "texto": "Encaja con quien quiere conocer la historia de los romanos a través de 20 tesoros enterrados contada por Bettany Hughes. No encaja con quien busca novela, porque consta de 224 páginas y la editorial la incluye en historia, infantil y juvenil, con enfoque divulgativo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Había un romano en tu jardín: Una historia de los romanos a través de 20 tesoros enterrados (Ático de los Libros) reúne 224 páginas en castellano. Es un volumen físico que puede utilizarse para consultar los distintos tesoros y retomar la lectura por partes, tanto en casa como en un contexto educativo.",
+      "texto": "Figura en Tapa blanda, con 224 páginas en castellano. Con esa extensión en tapa blanda funciona bien para lectura en casa y para llevar a biblioteca o clase.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, que repasa momentos históricos diversos y no solo romanos a través de 20 tesoros. Y con Antigua Roma (Civilizaciones antiguas para niños), de DK, que describe cómo era la vida en uno de los imperios más poderosos, con enfoque más visual y general que el recorrido de Bettany Hughes por hallazgos enterrados.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427218062",
+        "isbn-9780241839362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "385b1bd7b900b9c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a033dde4dd3ace9",
+  "origen": "meta-web"
 }

@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ERGOCRACIA: La evolución natural de la democracia, de JC Pascual, se dirige a lectores interesados en los sistemas políticos y su evolución. Su enfoque sobre la democracia y su relación con el poder encaja menos con quienes buscan una lectura centrada en conflictos personales o relaciones sentimentales.",
+      "texto": "ERGOCRACIA: La evolución natural de la democracia de JC Pascual encaja con quien sigue temas de poder y política y economía y empresa. Su edición de 246 páginas en tapa blanda de Juan Carlos Pascual Medina no encaja con quien busca ficción o cómic.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ERGOCRACIA: La evolución natural de la democracia está disponible en tapa blanda y Kindle. La edición impresa reúne 246 páginas para leer y consultar en papel, mientras que Kindle permite acceder al texto desde un dispositivo compatible sin llevar el ejemplar físico.",
+      "texto": "En tapa blanda, ERGOCRACIA: La evolución natural de la democracia ofrece 246 páginas publicadas el 2026-10-23, cómodas para subrayar y transportar. En Kindle, el mismo texto se lleva en el móvil y permite búsquedas rápidas, dentro de los formatos disponibles indicados.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) comparte con ERGOCRACIA: La evolución natural de la democracia el interés por poder y política y economía. 99 fraudes: Así nos engañan también aborda la actualidad desde la economía, pero ERGOCRACIA: La evolución natural de la democracia se presenta como obra de 246 páginas de JC Pascual centrada en democracia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df2ee3e687c7f19a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f0415cb4b2f5045f",
+  "origen": "meta-web"
 }

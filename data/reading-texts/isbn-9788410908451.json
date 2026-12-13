@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa de acogida de Choco se dirige al público infantil y a familias interesadas en lecturas relacionadas con el acogimiento y la convivencia familiar. Sus 60 páginas y su orientación hacia la infancia la distinguen de los ensayos para adultos o de las novelas juveniles extensas.",
+      "texto": "Se orienta a lectores infantiles y familias interesadas en abordar el tema de la acogida mediante la lectura compartida. Sus 60 páginas permiten organizar sesiones breves, con una finalidad distinta de la que persiguen los adultos que buscan formación especializada sobre crianza.",
       "evidencias": [
         "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 60 páginas de La casa de acogida de Choco en papel, un soporte que permite compartir la lectura y pasar las páginas en compañía. Kindle facilita tener el libro en un dispositivo digital y leerlo sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda reúne 60 páginas en castellano y permite compartir el ejemplar físico durante la lectura familiar. Kindle facilita disponer del libro fuera de casa, ajustar la letra y continuar la lectura desde un dispositivo electrónico.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La casa de acogida de Choco y 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) se dirigen al público infantil desde intereses diferentes. La obra de Lorena Delgado se vincula con la acogida y el ámbito familiar, mientras que la de Mercè Fabregat aborda el conocimiento de acontecimientos históricos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ac5b3c0b528df74",
+  "fuente_hash": "f33c98bdc02ccae4",
   "origen": "chatgpt-web"
 }

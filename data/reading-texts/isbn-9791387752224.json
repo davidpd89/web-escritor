@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Watson (Clásicos ilustrados) se dirige a lectores interesados en los clásicos literarios de Jane Austen y en las ediciones ilustradas. Sus 96 páginas ofrecen una extensión relativamente breve, aunque su carácter de clásico lo aleja de quienes buscan específicamente narrativa juvenil gráfica o terror.",
+      "texto": "Encaja con quien busca un clásico breve de Jane Austen en edición ilustrada. No encaja con quien espera una novela larga, porque Los Watson (Clásicos ilustrados) consta de 96 páginas y la editorial lo sitúa entre clásicos y narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los Watson (Clásicos ilustrados) se publica en tapa dura, con 96 páginas en castellano y edición de Editorial Alma. Su extensión permite leerlo en pocas sesiones, mientras que la encuadernación rígida facilita conservarlo o regalarlo como parte de una colección de clásicos.",
+      "texto": "En tapa dura, sus 96 páginas se conservan mejor para la relectura y queda presentable como regalo. Al ser el único formato, es el que ofrece Editorial Alma para esta edición de 2026-10-14.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si dudas entre títulos de la misma autora, La abadía de Northanger (Austral Singular), de Jane Austen, comparte autoría y época con Los Watson (Clásicos ilustrados), aunque pertenece a otra colección. Lady Susan (Clásicos ilustrados), de Jane Austen, se parece más por formar parte de Clásicos ilustrados y por la extensión contenida propia de estos rescates.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408293910",
+        "isbn-9791387752132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71c73f9df4d0b7cd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d1daf20f90d6362",
+  "origen": "meta-web"
 }

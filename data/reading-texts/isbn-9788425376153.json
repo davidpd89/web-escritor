@@ -4,32 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soltar las riendas (El Rancho Wells 4) (Ficción) se dirige a lectores de romance interesados en la serie El Rancho Wells. El título lo identifica como el n.º 4, por lo que encaja menos con quienes prefieren empezar una serie por su primera entrega o buscan una historia de otro género.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Soltar las riendas (El Rancho Wells 4) (Ficción) se publica en tapa blanda, con 440 páginas en castellano. Esta edición de Grijalbo permite continuar la colección en papel y ofrece una encuadernación flexible para una lectura de extensión considerable.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Soltar las riendas (El Rancho Wells 4) (Ficción) comparte autora, Bailey Hannah, y serie con Marcado a fuego (El Rancho Wells 1) y Sangre caliente (El Rancho Wells 2). Los títulos identifican sus respectivas posiciones dentro de El Rancho Wells: el n.º 4 frente al n.º 1 y el n.º 2. Las tres obras pertenecen al mismo universo editorial, pero se distinguen por el número de entrega indicado en sus títulos.",
+      "texto": "Encaja con quien sigue romance de vaqueros y quiere continuar con El Rancho Wells; el título lo identifica como el n.º 4. No encaja con quien busca misterio o con quien prefiere empezar una serie desde el principio sin conocer a los personajes previos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Soltar las riendas (El Rancho Wells 4) (Ficción) está en Tapa blanda en edición de Grijalbo y tiene 440 páginas en castellano. Para una novela de 440 páginas de romance, la tapa blanda aligera el peso en bolso y deja pasar las páginas rápido durante la lectura seguida.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Marcado a fuego (El Rancho Wells 1) (Best Seller | Ficción) y Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción) son de la misma autora, Bailey Hannah, y de la misma serie que Soltar las riendas (El Rancho Wells 4) (Ficción). El primero presenta el inicio de la saga y el segundo continúa con otra pareja del rancho, manteniendo el género romance.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788466393737",
@@ -39,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5803665be2b08d10",
-  "origen": "chatgpt-web"
+  "fuente_hash": "35e5c3af5b840897",
+  "origen": "meta-web"
 }

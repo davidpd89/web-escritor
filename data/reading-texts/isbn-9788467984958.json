@@ -4,42 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aguilas de Roma 4, de Enrico Marini, se dirige a lectores de cómic y novela gráfica interesados en una obra identificada por su título como parte de una serie numerada. Sus 60 páginas se alejan de la extensión habitual de una novela larga en prosa; no es la opción para quien busca exclusivamente narrativa textual.",
+      "texto": "Encaja con quien sigue cómic y novela gráfica de corte histórico y de aventuras. Las aguilas de Roma 4, de Enrico Marini, tiene 60 páginas y es tapa blanda de Norma Editorial; no encaja con quien busca solo texto sin imágenes.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las aguilas de Roma 4 se publica en tapa blanda, con 60 páginas en castellano. Esta edición de Norma Editorial permite leer el cómic en papel y conservarlo junto a otros volúmenes de la misma serie.",
+      "texto": "Solo está en tapa blanda, con 60 páginas de lectura visual que se termina en una sentada. Las aguilas de Roma 4, de Enrico Marini, en la edición de Norma Editorial en castellano, se abre cómoda para viñeta a viñeta y ocupa poco junto a otros tomos de la serie. Al ser tapa blanda y breve, facilita llevarlo y releer escenas concretas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "autores",
         "editorial",
-        "categorias"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación directa de Las aguilas de Roma 4 es Las aguilas de Roma 03, también de Enrico Marini. Ambos títulos pertenecen al ámbito del cómic y comparten autoría; la diferencia visible está en su numeración. El título identifica Las aguilas de Roma 4 como el n.º 4, frente al 03 del otro volumen.",
+      "texto": "El título lo identifica como el n.º 4 y respecto a Las aguilas de Roma 03, de Enrico Marini, mantiene mismo autor y editorial Norma Editorial y el formato tapa blanda en castellano, con 60 páginas en esta entrega. Frente a El guerrero del antifaz: Edición 80º aniversario vol. 03, de Manuel Gago, coincide en ser cómic y novela gráfica de aventuras en tapa blanda, pero difiere en autoría y en universo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "editorial",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9788467984941"
+        "isbn-9788467984941",
+        "isbn-9791388074141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b7ea9e5e6fb21ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "298cf318168074c1",
+  "origen": "meta-web"
 }

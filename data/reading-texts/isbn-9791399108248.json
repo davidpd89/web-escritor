@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791399108248",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vivir con buen karma: Puedes crear las causas de la felicidad y evitar las causas del sufrimiento. se dirige a lectores interesados en el karma y su relación con la felicidad y el sufrimiento. Por su enfoque espiritual, no corresponde a quienes buscan una explicación exclusivamente científica del bienestar o un libro centrado en hábitos físicos.",
+      "texto": "Vivir con buen karma: Puedes crear las causas de la felicidad y evitar las causas del sufrimiento., de Thubten Chodron, encaja con lectores de religión y espiritualidad y desarrollo personal que quieren trabajar causas y efectos de la felicidad. No encaja con quien busca novela o manual técnico, porque la editorial lo sitúa en religión y espiritualidad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vivir con buen karma: Puedes crear las causas de la felicidad y evitar las causas del sufrimiento. está disponible en tapa blanda, con 286 páginas en castellano. La extensión permite distribuir la lectura en varias sesiones y la encuadernación flexible facilita transportarlo. También puede conservarse en papel para regresar a determinados apartados.",
+      "texto": "Solo está en Tapa blanda y su edición es en tapa blanda, con 286 páginas que invitan a subrayar y llevar a clase o retiro. Ese formato facilita la lectura por capítulos y la consulta posterior.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apariencia y vacuidad: 09 (Biblioteca de Sabiduría y Compasión), de Dalai Lama, Thubten Chodron, comparte autoría y tradición con Vivir con buen karma, pero se centra en la biblioteca de sabiduría y compasión. Vivir con buen karma plantea de forma directa crear causas de felicidad y evitar causas de sufrimiento, mientras Apariencia y vacuidad aborda otro tema de esa misma línea.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788495094995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9af6676f9f59f8af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cdfb58f3f9db4aef",
+  "origen": "meta-web"
 }

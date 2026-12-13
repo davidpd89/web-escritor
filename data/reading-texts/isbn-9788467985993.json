@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El paraiso perdido, de Pablo Auladell, encaja con lectores que buscan una obra de narrativa gráfica de cierta extensión. Sus 316 páginas lo alejan del álbum breve y de la novela exclusivamente textual, por lo que se ajusta más a quien prefiere seguir una historia mediante imágenes y texto.",
+      "texto": "Encaja con lectores de cómic y novela gráfica interesados en Religión y espiritualidad que buscan la versión de Pablo Auladell de El paraiso perdido. No encaja con quien espera un álbum breve infantil, porque son 316 páginas en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El paraiso perdido cuenta con una edición en tapa dura de 316 páginas, publicada por Norma Editorial. La cubierta rígida aporta protección para una obra gráfica de esta extensión y permite conservarla como volumen de biblioteca o regalarla en formato físico.",
+      "texto": "Está en Tapa dura, con 316 páginas que piden lectura reposada y aguantan bien en estantería para relectura. Norma Editorial lo edita en tapa dura en castellano.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo figura junto a Apocalipsis según San Juan 1 (Novela gráfica) e Ikkyu Núm. 01: 1. El primero comparte base en texto religioso en formato novela gráfica, el segundo es biografía histórica japonesa; El paraiso perdido se distingue por su autoría única de Pablo Auladell y su extensión.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788499475714",
+        "isbn-9791370520427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2158d8871ffd7cae",
-  "origen": "chatgpt-web"
+  "fuente_hash": "212f429d50a170f6",
+  "origen": "meta-web"
 }

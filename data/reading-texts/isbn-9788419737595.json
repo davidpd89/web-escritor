@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El futuro gran artista visita el balneario de las almas (IMPRONUNCIABLES), de Peiyang Xu Xu, pertenece al ámbito del cómic y la novela gráfica. Sus 192 páginas se orientan a lectores de narración gráfica, mientras que quienes buscan una novela escrita únicamente en prosa encontrarán aquí un formato narrativo diferente.",
+      "texto": "El futuro gran artista visita el balneario de las almas (IMPRONUNCIABLES) se dirige a lectores que buscan cómic y novela gráfica en castellano. Sus 192 páginas y su edición en tapa dura lo sitúan en el formato de libro ilustrado; no hay una indicación de edad que permita identificarlo como lectura infantil o juvenil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de El futuro gran artista visita el balneario de las almas (IMPRONUNCIABLES) contiene 192 páginas en castellano y está publicada por Fulgencio Pimentel. La cubierta rígida proporciona soporte a un volumen de cómic y novela gráfica, especialmente para su consulta en papel y su conservación en una estantería.",
+      "texto": "La tapa dura es la opción disponible para esta edición de El futuro gran artista visita el balneario de las almas (IMPRONUNCIABLES). Sus 192 páginas quedan reunidas en un volumen encuadernado en tapa rígida, una presentación adecuada para conservar el libro en una biblioteca o incorporarlo a una colección de cómics.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El futuro gran artista visita el balneario de las almas (IMPRONUNCIABLES) comparte con 100% Marvel masacre-gwen. completamente nueva, completamente mortífera el formato de cómic y novela gráfica. Se diferencia en la autoría y en la identificación editorial: el segundo título pertenece al universo Marvel, mientras que la obra de Peiyang Xu Xu aparece publicada por Fulgencio Pimentel.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370134945"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd994047307b252b",
+  "fuente_hash": "12a42d4f3ddac7be",
   "origen": "chatgpt-web"
 }

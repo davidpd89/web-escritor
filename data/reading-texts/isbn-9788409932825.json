@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La estirpe de Mitra: Una aventura de misterio en la Europa de los años 40 encaja con lectores de novelas que combinan investigación, incógnitas y aventura en un contexto histórico europeo. Su planteamiento se aleja de las historias centradas exclusivamente en la vida cotidiana o de las narraciones sin elementos de misterio. La obra está escrita por Ferran Mundó.",
+      "texto": "Encaja con lectores adultos que buscan combinar la resolución de misterios con aventuras ambientadas en la Europa de los años 40. Sus 540 páginas requieren una dedicación mayor que una novela breve y responden menos a los intereses de quien prefiere una exposición histórica de carácter documental.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La estirpe de Mitra: Una aventura de misterio en la Europa de los años 40 puede leerse en tapa blanda o en Kindle. La edición impresa reúne 540 páginas y permite mantener el volumen en una biblioteca; Kindle facilita llevar la novela en un lector electrónico o dispositivo compatible sin transportar el libro físico. Ambas opciones corresponden a una obra publicada en castellano.",
+      "texto": "La tapa blanda ofrece una lectura en papel de 540 páginas y permite señalar pasajes para recuperar detalles durante el desarrollo del misterio. Kindle reduce el peso que supone transportar una novela de esta extensión y permite ajustar el tamaño de letra durante sesiones prolongadas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El espía de Gibraltar (Novela histórica), de Sergio Mayo, comparte la combinación de intriga y ambientación histórica, con un planteamiento ligado al espionaje. El enigma del retrato, de Club de Lectura Berta de la Dehesa, coincide en el interés por el misterio, mientras que Ferran Mundó añade un componente de aventuras situado en la Europa de los años 40.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409953790",
+        "isbn-9788425374425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ab79b00491e538a",
+  "fuente_hash": "cd7e39e43dec9889",
   "origen": "chatgpt-web"
 }

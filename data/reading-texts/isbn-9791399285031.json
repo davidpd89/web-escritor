@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las orillas dichosas - el eco - domingo: 212 (Centellas) se dirige a lectores de narrativa contemporánea interesados en obras de Irène Némirovsky. Con 144 páginas, ofrece una extensión relativamente breve dentro de la narrativa. Encaja menos con quienes buscan manuales prácticos, ensayo o libros orientados específicamente al público infantil.",
+      "texto": "Encaja con quien busca relatos en castellano de Irène Némirovsky y quiere tres piezas cortas reunidas en 144 páginas, con edición de Olañeta Ediciones. No encaja con quien busca novela larga de la misma autora o un libro de poesía. Su fecha editorial de 2026-10-28 lo sitúa como reedición reciente en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las orillas dichosas - el eco - domingo: 212 (Centellas) se presenta en tapa blanda, con 144 páginas en castellano. La encuadernación flexible y la extensión reducida facilitan llevar el libro durante desplazamientos y guardarlo en espacios pequeños. Esta edición pertenece a Olañeta Ediciones.",
+      "texto": "Solo está en Tapa blanda en Olañeta Ediciones, con 144 páginas. Ese formato permite leer cada relato por separado sin perder el hilo y llevarlo en bolso. Al ser una edición en castellano de 2026-10-28, el texto de Irène Némirovsky queda en un cuaderno manejable.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
         "idioma",
-        "editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mujeres de París, mujeres de letras (Salamandra Narrativa) es la comparación más directa para Las orillas dichosas - el eco - domingo: 212 (Centellas), porque ambas obras están firmadas por Irène Némirovsky. La segunda figura dentro de la narrativa contemporánea y lleva la identificación Centellas en el título, mientras que la primera aparece vinculada a Salamandra Narrativa. La coincidencia de autoría permite relacionarlas sin atribuirles argumentos o personajes comunes.",
+      "texto": "Junto a David Golder: 14 (Clásicos), de Irène Némirovsky, comparte autora y editorial en castellano, pero este es un volumen de relatos y no una novela. Con El baile: 178 (Narrativa), de Irène Némirovsky, coincide en tono de crítica social breve, mientras que Las orillas dichosas - el eco - domingo: 212 (Centellas) reúne tres piezas y no una sola historia.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387928636"
+        "isbn-9791387624613",
+        "isbn-9788419877918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "710b20843ac73888",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d67ea10021787e6c",
+  "origen": "meta-web"
 }

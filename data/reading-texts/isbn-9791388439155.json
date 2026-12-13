@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388439155",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enciclopedia infográfica Britannica: Miles de datos y cifras explicados con imágenes: 31 (Base Singular) está dirigida a lectores que prefieren consultar conocimientos mediante imágenes, cifras y explicaciones visuales. Por su planteamiento enciclopédico, encaja menos con quienes buscan una historia de ficción o una lectura centrada en una única trama.",
+      "texto": "Está destinada a lectores infantiles interesados en comprender datos y cifras mediante representaciones visuales. Su estructura enciclopédica responde a intereses de consulta y aprendizaje, más que a la búsqueda de una historia de ficción con personajes y argumento.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Enciclopedia infográfica Britannica: Miles de datos y cifras explicados con imágenes: 31 (Base Singular) es de tapa dura y tiene 336 páginas en castellano. El formato físico permite consultar las infografías y regresar a sus datos sin utilizar una pantalla; la encuadernación rígida también resulta práctica para conservar el volumen como obra de referencia.",
+      "texto": "La edición en tapa dura reúne 336 páginas de contenido enciclopédico basado en imágenes. La encuadernación favorece su conservación como libro de consulta frecuente y permite incorporarlo a una biblioteca infantil de referencia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la finalidad de consulta y aprendizaje visual con Atlas de animales con solapas (Atlas con solapas). La enciclopedia aborda datos y cifras mediante infografías, mientras que el atlas concentra su contenido en los animales e incorpora solapas como elemento de interacción.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410693111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7bd5c6010e54c36",
+  "fuente_hash": "1091825afa0ad4d4",
   "origen": "chatgpt-web"
 }

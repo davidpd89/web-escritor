@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791399130447",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la formación teatral, el clown y el trabajo expresivo mediante máscaras. Su atención a una pedagogía escénica concreta lo distancia de las lecturas sobre historia general del teatro o de las recopilaciones de espectáculos humorísticos.",
+      "texto": "Encaja con quien trabaja Manuales y formación y Arte y diseño y busca Clown a través de la máscara: La pedagogía de clown teatral de Richard Pochinko practicada por Sue Morrison, de Veronica Coburn, Sue Morrison. No encaja con quien espera ficción breve, porque son 614 páginas de pedagogía teatral.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 614 páginas, una extensión considerable para una obra dedicada a la pedagogía teatral. El soporte impreso permite consultar sus contenidos sobre el clown y la máscara y regresar a ellos durante el estudio o la preparación del trabajo escénico.",
+      "texto": "Figura en Tapa blanda, en la edición de Neret Edicions de 614 páginas. Ese volumen sostiene consulta prolongada y anotaciones en taller, sin necesidad de dispositivo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 77 preguntas sobre el espacio arquitectónico, de Andrea Deplazes, que plantea un manual de arquitectura en preguntas, este libro expone una pedagogía específica de clown. Frente a Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más, de Irina MONTES Montes de Oca, que es iniciación a interiores, aquí el foco es interpretación y máscara.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236518",
+        "isbn-9789587713718",
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b95c298096eb335",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e503a27ff1a1d24b",
+  "origen": "meta-web"
 }

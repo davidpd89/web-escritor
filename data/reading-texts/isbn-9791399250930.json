@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el duelo, el consuelo y su relación con el desarrollo personal y la espiritualidad. Por su orientación temática, encaja menos con quien busca una novela de entretenimiento o un tratado exclusivamente clínico sobre la pérdida.",
+      "texto": "Encaja con lectores que buscan un testimonio sobre duelo tras la muerte de un hermano y de un amigo, contado en primera persona por Santiago Roldán. No encaja con quien busque un manual clínico sin componente de fe cristiana ni con quien evite lecturas centradas en pérdida por muerte.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 128 páginas en castellano y pertenece a la colección Trayectos. Su extensión facilita una lectura breve en papel y permite regresar a determinados pasajes relacionados con el duelo y el consuelo.",
+      "texto": "Solo está en tapa blanda, con 128 páginas que se leen en pocas sesiones y se prestan con facilidad. Al ser una edición de Trayectos en tapa blanda, resulta manejable para subrayar anécdotas y consejos prácticos sobre duelo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, de Thupten Jinpa, comparte el enfoque de desarrollo personal sobre emociones, pero parte de la compasión budista mientras Los sueños no soñados: Del duelo al consuelo: 15 (Trayectos) parte de la fe cristiana. Aprender a ser valiente / How We Learn to Be Brave, de Mariann Edgar Budde, también aborda sentido y valentía, con otro recorrido biográfico distinto al duelo por hermano y amigo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9786073864572",
+        "isbn-9786073865227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8770860103148a4b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac6b09f5891e8ca1",
+  "origen": "meta-web"
 }

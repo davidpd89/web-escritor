@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Misterio con aroma a canela: Los secretos de Cinnamon Falls (KING), de R. L. Killmore, se dirige a lectores interesados en novelas de misterio con referencias culinarias. Sus 352 páginas corresponden a una obra clasificada dentro del misterio y el thriller, por lo que se aleja de las lecturas centradas únicamente en recetas o cocina práctica.",
+      "texto": "Encaja con quien busca un thriller de 352 páginas ambientado en torno a cocina y misterio. Misterio con aroma a canela: Los secretos de Cinnamon Falls (KING), de R. L. Killmore, se mueve entre investigación y entorno culinario, menos para quien quiera manual de cocina o terror gráfico.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Misterio con aroma a canela: Los secretos de Cinnamon Falls (KING) se presenta en tapa blanda, con 352 páginas en castellano. Este formato permite leer la novela en papel, colocarla en una estantería o entregarla como regalo. La edición pertenece a Newton Compton Editores.",
+      "texto": "Está en Tapa blanda, con 352 páginas en edición tapa blanda. Ese volumen se maneja bien para lectura seguida en casa y para préstamo, sin versión dura, Kindle o audio en los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en autor y género con Misterio en la pastelería del arce rojo (THRILLER) y con Crimen en la pensión de las flores (THRILLER), ambos de R. L. Killmore. Los tres se presentan como thriller, pero este título sitúa el caso en Cinnamon Falls con aroma a canela, mientras los otros llevan la investigación a una pastelería y a una pensión respectivamente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387788698",
+        "isbn-9791388259425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fc99bf624e5d41ab",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7481c3040c6aaa72",
+  "origen": "meta-web"
 }

@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nada de esto es verdad (Bestseller), de Lisa Jewell, se dirige a lectores interesados en el misterio y el thriller dentro de la narrativa contemporánea. Sus 352 páginas corresponden a una novela de extensión media, alejada de los ensayos y de las historias que no pertenecen al género de misterio.",
+      "texto": "Encaja con quien busca en Nada de esto es verdad (Bestseller) un misterio y thriller de 352 páginas en libro de bolsillo. La edición de Booket figura en misterio y narrativa contemporánea, no en manual ni en infantil. No encaja con quien quiere una guía práctica o una historia para primeros lectores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Booket presenta Nada de esto es verdad (Bestseller) en una edición de bolsillo de 352 páginas, cómoda para transportar. Kindle permite leer la novela en formato digital y el audiolibro ofrece la opción de seguirla mediante escucha, sin necesidad de sostener el libro.",
+      "texto": "En tapa blanda, Nada de esto es verdad (Bestseller) en libro de bolsillo ocupa poco y aguanta el traslado diario con sus 352 páginas. En Kindle se lee con una mano y permite subrayar. En audiolibro funciona para avanzar sin tener el libro delante.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nada de esto es verdad (Bestseller) puede compararse con No le dejes entrar (Ficción), ya que ambas obras están firmadas por Lisa Jewell. La primera se clasifica expresamente como misterio y thriller, mientras que la segunda se presenta con la denominación general de ficción; la diferencia visible está en esa identificación editorial.",
+      "texto": "Con No le dejes entrar (Ficción), también de Lisa Jewell, comparte autora y género de misterio y thriller, pero son títulos distintos dentro del catálogo. Frente a Podría haber sido ella (Ficción), de la misma autora, mantiene el thriller, aunque cada uno plantea su propio caso y personajes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -34,12 +33,14 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408308621"
+        "isbn-9788408308621",
+        "isbn-9788408325611",
+        "isbn-9788408327998"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4bedfcf22b03e979",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de9c661c1f66734e",
+  "origen": "meta-web"
 }

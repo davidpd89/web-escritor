@@ -4,26 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cielo en casa (MISCELANEA) se sitúa entre el cómic y la novela gráfica, las biografías y memorias y las lecturas vinculadas al tiempo libre. Por esa combinación, encaja con intereses distintos de los de quien busca exclusivamente una novela de ficción convencional o un manual técnico.",
+      "texto": "Encaja con lectores interesados en la narrativa gráfica vinculada a las biografías y las memorias. La combinación de estos ámbitos lo aleja de las preferencias de quienes buscan exclusivamente ficción narrativa en prosa.",
       "evidencias": [
-        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de El cielo en casa (MISCELANEA) contiene 352 páginas y está publicada por Fulgencio Pimentel. Su encuadernación rígida facilita conservar el volumen en una biblioteca personal y consultarlo de nuevo, especialmente por su vinculación con el cómic y la novela gráfica.",
+      "texto": "La tapa dura proporciona una encuadernación rígida para sus 352 páginas. Es un formato orientado a conservar el volumen en la biblioteca personal, proteger sus cubiertas durante las relecturas o entregarlo como regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El cielo en casa (MISCELANEA) y Historia de un gato: El nuevo libro de Laura Agustí (Lumen Gráfica) coinciden en su proximidad a la narrativa gráfica. La obra de Laura Agustí anuncia desde su título una historia centrada en un gato, mientras que la de Manuel Marsol se sitúa también en el ámbito de las biografías y las memorias.",
+      "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426410542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19a8608ada11fb22",
+  "fuente_hash": "31b5be1f912b8c55",
   "origen": "chatgpt-web"
 }

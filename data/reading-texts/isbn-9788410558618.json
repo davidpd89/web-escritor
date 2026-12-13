@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410558618",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómic Moztruos 1: Un amigo muy espacial se dirige a lectores que prefieren el cómic y la fantasía frente a la narrativa exclusivamente en prosa. Sus 48 páginas ofrecen una extensión breve; el título lo identifica como el n.º 1, aunque esa numeración no determina por sí sola una edad de lectura.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan de las historietas de fantasía y humor. Sus 48 páginas permiten una lectura breve apoyada en la narración gráfica, frente a las novelas extensas que desarrollan sus historias principalmente mediante texto.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómic Moztruos 1: Un amigo muy espacial se presenta en tapa dura y reúne 48 páginas. La encuadernación rígida resulta práctica para conservar un cómic de extensión breve y volver a consultar sus páginas ilustradas en papel.",
+      "texto": "El cómic se presenta en tapa dura y tiene 48 páginas. La cubierta rígida protege las páginas interiores durante la manipulación frecuente y facilita la conservación de un ejemplar destinado a sucesivas lecturas infantiles.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
         "categorias"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la presencia de monstruos y el componente humorístico con Emilio y Margot 8 Monstruos a la vista, de Anne Didier, Olivier Muller. La obra de Pedro Mañas Romero plantea una amistad de temática espacial, mientras que la otra presenta monstruos que ayudan a resolver problemas cotidianos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387744359"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c07e1831accecdd8",
+  "fuente_hash": "1b81ae8b4ec5600b",
   "origen": "chatgpt-web"
 }

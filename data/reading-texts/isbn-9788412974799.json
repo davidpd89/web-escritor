@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en el ensayo literario y en el estudio crítico de libros y autores desde 1945. ¡Servidor!: Un itinerario crítico a través de libros y autores desde 1945 (Ensayo), de Maurice Nadeau, se aleja de la narrativa de ficción y se presenta como una obra de 574 páginas.",
+      "texto": "Encaja con quien busca ensayo sobre libros y autores desde 1945 y quiere una lectura larga de 574 páginas en tapa blanda. No encaja con quien busca novela o una introducción breve.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de ¡Servidor!: Un itinerario crítico a través de libros y autores desde 1945 (Ensayo) se presenta en tapa blanda. Sus 574 páginas permiten consultar un recorrido crítico extenso en un volumen físico, publicado en castellano por Ediciones del Subsuelo.",
+      "texto": "Solo está en Tapa blanda en Ediciones del Subsuelo, con 574 páginas. Es un volumen de 2026-10-28 que, por extensión, se presta a lectura por tramos y a consulta de libros y autores desde 1945 en castellano. Al ser tapa blanda, pesa menos que la tapa dura para ese número de páginas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
         "idioma",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez, coincide en el formato de ensayo en castellano y difiere en el objeto, centrado en textos coloniales frente a libros y autores desde 1945.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b6340771ad8bc7c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "489be1f7295a9e76",
+  "origen": "meta-web"
 }

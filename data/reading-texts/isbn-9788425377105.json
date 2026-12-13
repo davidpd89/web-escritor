@@ -4,47 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela negra que disfrutan de las investigaciones donde el propio detective resulta sospechoso. La presencia de cadáveres decapitados y corrupción institucional lo aleja del misterio amable o de la novela histórica centrada exclusivamente en la recreación de una época.",
+      "texto": "Encaja con quien sigue novela negra con un guardia civil como protagonista y quiere un caso ambientado en Cuenca en 1961. No encaja con quien evita historias con una cabeza cortada en el maletero y cadáveres decapitado.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una investigación criminal ambientada en Cuenca en 1961, con un investigador incapaz de recordar hechos que podrían incriminarle. La pérdida de memoria introduce incertidumbre sobre su responsabilidad, mientras que el contexto franquista añade obstáculos relacionados con la protección institucional de los culpables.",
+      "texto": "Propone una novela de intriga donde Andrés Valencia despierta sin recordar la noche anterior y debe aclarar pistas que apuntan hacia él. Combina la búsqueda de cadáveres con la investigación paralela de una joven estudiante de Derecho sobre el secuestro de una niña.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Grijalbo reúne 352 páginas en castellano. El formato físico permite distribuir la investigación en varias sesiones y recuperar detalles de capítulos anteriores al relacionar las pistas criminales con los recuerdos del protagonista.",
+      "texto": "En tapa blanda, sus 352 páginas pesan poco y se abren bien para lectura seguida. Al estar disponible solo en ese formato, es la opción para llevar El cuerpo equivocado (Novela de intriga) en bolso o mochila.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alarcón y el caso protestante y Asesinatos en el Harem Imperial 04 ofrecen puntos de comparación por sus referencias a casos y crímenes desde el propio título. El elemento distintivo de El cuerpo equivocado (Novela de intriga) es la investigación de unos homicidios que podrían implicar directamente al guardia civil encargado de esclarecerlos.",
+      "texto": "Coincide con Alarcón y el caso protestante en la investigación con trasfondo histórico, aunque El cuerpo equivocado (Novela de intriga) se centra en el brigada Andrés Valencia en 1961. Frente a Aquitania: Edición limitada a precio especial (Colección Especial), mantiene el foco policial y la corrupción en la España franquista en lugar de una saga más extensa.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388290671",
-        "isbn-9791388487347"
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b6e3f39e369a264d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

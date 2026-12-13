@@ -1,34 +1,32 @@
 {
   "id": "isbn-9791388502828",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fisioterapia en la artrosis de rodilla: ejercicio, movilidad y control del dolor se dirige a lectores interesados en la fisioterapia y el tratamiento físico de la artrosis de rodilla. Su temática se concentra en el ejercicio, la movilidad y el dolor, por lo que encaja menos con quien busca una obra de divulgación científica sobre otras disciplinas.",
+      "texto": "Para quien necesita un manual práctico sobre artrosis de rodilla centrado en ejercicio, movilidad y control del dolor. Fisioterapia en la artrosis de rodilla: ejercicio, movilidad y control del dolor, de Margarita Sánchez Ibáñez, se encuadra en Manuales y formación y no encaja con quien busque una novela o divulgación general sin enfoque clínico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fisioterapia en la artrosis de rodilla: ejercicio, movilidad y control del dolor se ofrece en tapa blanda, con 182 páginas. El formato físico permite consultar distintos apartados y volver a ellos durante el estudio del tema. La edición está publicada en castellano por Palmito Books, S.l.",
+      "texto": "Solo está en Tapa blanda, formato que facilita subrayar y llevar a consulta. Sus 182 páginas lo hacen manejable para tenerlo a mano durante la práctica, sin volumen de tratado extenso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fisioterapia en la artrosis de rodilla: ejercicio, movilidad y control del dolor puede compararse con Principios básicos en la prevención de riesgos laborales, también de Margarita Sánchez Ibáñez. Ambos títulos se relacionan con la salud y la prevención de problemas físicos, pero el primero delimita su contenido a la artrosis de rodilla y la fisioterapia, mientras que el segundo aborda los riesgos laborales desde una perspectiva general.",
+      "texto": "Comparte autoría con Principios básicos en la prevención de riesgos laborales, de Margarita Sánchez Ibáñez, ambos en línea de manuales técnicos. Mientras aquel aborda prevención laboral, este se centra en fisioterapia de rodilla, por lo que cambia el público de referencia dentro de la misma editorial Palmito Books, S.l.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388502811"
@@ -37,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "292e9bf918ee21df",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1e04531c8e6971ef",
+  "origen": "meta-web"
 }

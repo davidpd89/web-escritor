@@ -1,31 +1,32 @@
 {
   "id": "isbn-9788441552906",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en aplicar criterios de responsabilidad y ética al uso de la inteligencia artificial. Su enfoque práctico sobre cumplimiento encaja con quienes buscan orientación técnica y normativa, más que con lectores de ficción o interesados exclusivamente en conocer las posibilidades creativas de esta tecnología.",
+      "texto": "Quien trabaja con cumplimiento y ética de la IA y busca un manual encuadrado en Manuales y formación y Derecho encuentra aquí ese foco, con firma de Adrián González Sánchez, Juan Manuel Belloto y Alfonso Peralta. Quien busca ficción, iniciación general sin marco jurídico o una guía centrada solo en código para una plataforma concreta encuentra un planteamiento distinto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y señalar pasajes de sus 440 páginas durante el estudio o el trabajo. La edición Kindle facilita llevar el contenido en el móvil y acceder a él sin transportar el volumen físico. Ambas opciones corresponden a la obra publicada por Anaya Multimedia.",
+      "texto": "En tapa blanda, sus 440 páginas permiten subrayar, marcar capítulos de cumplimiento y tenerlo a mano para consulta en mesa de trabajo. En Kindle se lleva entero en el móvil y facilita localizar términos concretos de ética y normativa mediante búsqueda.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gestión de proyectos de inteligencia artificial comparte con esta guía el interés por la aplicación práctica de la IA y la autoría de Adrián González Sánchez, pero se centra en la gestión de proyectos frente al cumplimiento y la ética. Inteligencia artificial generativa en Microsoft Azure también comparte autor y ámbito tecnológico, aunque delimita su enfoque a una plataforma concreta.",
+      "texto": "Gestión de proyectos de inteligencia artificial comparte autoría de Adrián González Sánchez y el ámbito de la inteligencia artificial; la primera trata la conversión de proyectos en resultados y este libro trata cumplimiento y ética. Inteligencia artificial generativa en Microsoft Azure también coincide en autor y temática, pero se circunscribe a Azure, mientras este libro aborda el marco responsable con independencia de proveedor.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788426742827",
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "75c4dc81c1a49455",
-  "origen": "chatgpt-web"
+  "fuente_hash": "15622373538ec5c1",
+  "origen": "meta-web"
 }

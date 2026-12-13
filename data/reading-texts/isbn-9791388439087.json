@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791388439087",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emma y Capuchina 5. Un verano demasiado corto encaja con quienes buscan cómic y novela gráfica en una edición breve. Tiene 48 páginas y una presentación en tapa dura; no está orientado a lectores que prefieren narrativa extensa escrita únicamente en prosa.",
+      "texto": "Encaja con lectores que siguen la serie de Jérôme Hamon y buscan cómic y novela gráfica en castellano, con 48 páginas en tapa dura. El título lo identifica como el n.º 5, continuación directa, no como inicio independiente para quien no conoce la serie.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de Emma y Capuchina 5. Un verano demasiado corto, con 48 páginas en castellano. La encuadernación rígida resulta práctica para conservar el cómic en una estantería o regalarlo, mientras que su extensión permite una lectura relativamente breve.",
+      "texto": "En tapa dura, las 48 páginas de Emma y Capuchina 5. Un verano demasiado corto resisten mejor el paso de manos y el préstamo. Es el formato que figura para la edición de Editorial Base (es) en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Emma y Capuchina 6. Una vuelta llena de sorpresas porque comparte protagonistas, autoría de Jérôme Hamon y formato de cómic. Se diferencia de Golondrinas de verano (Cómic infantil juvenil) en que este último es de Sara Aguilar Perea y no pertenece a la misma saga numerada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388439285",
+        "isbn-9788411611404"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ffb5849a57be84c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8347919a284f6b12",
+  "origen": "meta-web"
 }

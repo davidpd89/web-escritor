@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La delegacion diocesana para las causas de los santos se orienta a lectores interesados en cuestiones religiosas y en la organización diocesana relacionada con las causas de los santos. Es una publicación de 60 páginas firmada por Varios autores; por su temática, se aparta de la narrativa de ficción y las aventuras.",
+      "texto": "Encaja con quien necesita religión y espiritualidad con enfoque jurídico y de manuales y formación sobre causas de los santos en 60 páginas. No encaja con quien busca novela o relato de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La delegacion diocesana para las causas de los santos está editada en tapa blanda y tiene 60 páginas. La edición de Edice Ed. reúne el contenido en un volumen físico breve, en castellano, que puede transportarse y conservarse para su consulta.",
+      "texto": "En tapa blanda, las 60 páginas de La delegacion diocesana para las causas de los santos de Edice Ed. sirven como folleto de consulta en despacho o parroquia. Es el único formato listado.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte autoría de Varios autores y carácter de manual con La delegacion diocesana para las causas de los santos, pero en materia fiscal y no religiosa. Memento Express novedades sociales 2027 también es obra de Varios autores de referencia breve, con foco en novedades sociales frente a causas de los santos.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388366512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f661638d4cc52d8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6d02ec5f7b1f955",
+  "origen": "meta-web"
 }

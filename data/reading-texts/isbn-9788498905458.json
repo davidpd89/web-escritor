@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que estudian derecho de la regulación y buscan trabajar con sentencias del Tribunal supremo. Por su materia jurídica y sus 518 páginas, se distancia de la narrativa de entretenimiento y de las introducciones breves a cuestiones legales.",
+      "texto": "Encaja con quien busca Las sentencias básicas del Tribunal supremo en derecho de la regulación como recopilación en castellano para estudio de derecho. No encaja con quien quiera una novela o una introducción general sin jurisprudencia, porque son 518 páginas centradas en sentencias del Tribunal Supremo.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 518 páginas en castellano y está publicada por Portal Derecho, S.a. (iustel). El soporte impreso permite señalar resoluciones, incorporar notas y volver a los apartados utilizados en el estudio jurídico.",
+      "texto": "Solo consta en Tapa blanda, con 518 páginas de Portal Derecho, S.a. (iustel). Ese volumen de Las sentencias básicas del Tribunal supremo en derecho de la regulación se presta a subrayado y consulta en mesa, sin versión Kindle o audiolibro listada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Lecciones de Derecho administrativo 13.ª ed. (Manuales Universitarios), de José Esteve Pardo, ambos son de José Esteve Pardo y de derecho administrativo, pero Las sentencias básicas del Tribunal supremo en derecho de la regulación reúne sentencias básicas en 518 páginas y Lecciones es un manual universitario. Frente a El camino a la desigualdad: Del imperio de la ley a la expansión del contrato (Monografías Jurídicas), de José Esteve Pardo, comparten autor y editorial jurídica, y se diferencian en que uno analiza sentencias de regulación y el otro el tránsito de la ley al contrato.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387913601",
+        "isbn-9788413819716"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac56e56283604bca",
-  "origen": "chatgpt-web"
+  "fuente_hash": "551c4584a795c194",
+  "origen": "meta-web"
 }

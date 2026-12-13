@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La danza de los tulipanes (Inspectora Ane Cestero 1) (Best Seller | Ficción) se orienta a lectores de misterio y thriller que quieran acercarse a la serie de la inspectora Ane Cestero. El título lo identifica como el n.º 1, a diferencia de las entregas numeradas posteriores; no responde a la búsqueda de una lectura breve, pues tiene 504 páginas.",
+      "texto": "Encaja con quien quiere empezar la serie de misterio de Ibon Martín con la Inspectora Ane Cestero desde el origen. No encaja con quien prefiera entrar a mitad de saga o busque otro género fuera de misterio. Con 504 páginas, funciona como lectura larga para cogerle el pulso a la protagonista.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La danza de los tulipanes (Inspectora Ane Cestero 1) (Best Seller | Ficción) se publica en tapa blanda, en una edición de bolsillo de Penguin Bolsillo. Sus 504 páginas reúnen una lectura extensa en un volumen de papel que puede transportarse y conservarse sin recurrir a una encuadernación rígida.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en Tapa blanda como libro de bolsillo de Penguin Bolsillo. Con 504 páginas, es un bolsillo voluminoso que aguanta bien el trote diario y el viaje.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La danza de los tulipanes (Inspectora Ane Cestero 1) (Best Seller | Ficción) se relaciona con El ladrón de rostros (Inspectora Ane Cestero 3) (Best Seller | Ficción) y La hora de las gaviotas (Inspectora Ane Cestero 2) (Best Seller | Ficción), ambos de Ibon Martín. Comparten la referencia a la inspectora Ane Cestero, pero sus títulos indican distintas posiciones: n.º 1, n.º 3 y n.º 2, respectivamente.",
+      "texto": "El título lo identifica como el n.º 1 y sirve de base para La hora de las gaviotas (Inspectora Ane Cestero 2) (Best Seller | Ficción), de Ibon Martín, que continúa con la misma inspectora. Comparado con Alma negra (Inspectora Ane Cestero 4) (Best Seller | Ficción), de Ibon Martín, este abre la serie y aquel recoge una etapa más avanzada del personaje.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466395755",
+        "isbn-9788466395762",
         "isbn-9788466395748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5edb37a36abca4b8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e5c7a5a6c3fe8e9f",
+  "origen": "meta-web"
 }

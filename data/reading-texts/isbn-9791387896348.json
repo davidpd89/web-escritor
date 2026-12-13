@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Geografía. Libros V-VII (Biblioteca Clásica Gredos) se dirige a lectores interesados en la historia, la geografía y los textos clásicos. La obra de Estrabón, publicada en una edición de 432 páginas, responde a una lectura de estudio o consulta más que a la búsqueda de una novela de ficción contemporánea.",
+      "texto": "Encaja con quien busca en castellano Geografía. Libros V-VII (Biblioteca Clásica Gredos) de Estrabón. La editorial lo incluye en historia y consta de 432 páginas de texto clásico. No encaja con quien busque novela actual o introducción breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 432 páginas de Geografía. Libros V-VII (Biblioteca Clásica Gredos) en un volumen físico adecuado para conservar y consultar en una biblioteca. La versión Kindle permite leer el mismo título en un dispositivo compatible y transportarlo sin cargar con el volumen impreso.",
+      "texto": "Está en Tapa dura y Kindle. La tapa dura de Gredos, con 432 páginas, aguanta mejor la consulta y el regalo de biblioteca. En Kindle se lleva entero en el móvil para consulta y búsqueda de pasajes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Geografía de Iberia (Ars Brevis), de Estrabón, comparte autor y materia geográfica clásica, pero Geografía. Libros V-VII se centra en los libros V-VII de la colección Gredos. Frente a Geografía II. Libros III-IV (Biblioteca Clásica Gredos), de Estrabón, ambos son de la misma Biblioteca Clásica Gredos y mismo autor, cambia el tramo de libros incluidos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410989801",
+        "isbn-9791387896317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a29cad76af5f98df",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3eacd4b0b6ac1dec",
+  "origen": "meta-web"
 }

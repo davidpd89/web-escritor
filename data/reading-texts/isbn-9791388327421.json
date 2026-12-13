@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa) se dirige a quienes buscan poesía vinculada a las mujeres de la generación del 27. Sus 206 páginas también se sitúan en el ámbito de los relatos, pero no responden a la búsqueda de una novela juvenil o de un manual práctico.",
+      "texto": "Encaja con quien quiere leer poesía de autoras de la generación del 27 y busca una antología temática. No encaja con quien busca novela o estudio histórico extenso, porque Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa) reúne poemas en 206 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa) reúne 206 páginas en castellano. El volumen físico de Averso Poesía permite consultar y releer textos en papel, además de conservarlo en una biblioteca dedicada a la poesía.",
+      "texto": "Está en Tapa blanda, con 206 páginas en edición de Averso Poesía. Ese formato permite marcar poemas y conservar la edición en estantería, más estable que la lectura solo en pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en poesía con 100 poemas para matar el tiempo, pero Las Sinsombrero: Poesía de las mujeres de la generación del 27: 50 (Colección Inversa) centra su selección en mujeres de la generación del 27. Frente a 12 sones para 12 poetas, que reúne varias voces con música, este mantiene el foco en esa nómina histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fccc57b5be170ed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6c24f12938f1bbb8",
+  "origen": "meta-web"
 }

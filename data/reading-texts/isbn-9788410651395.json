@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788410651395",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perros bailongos. ¡Combínalos y monta un desfile de perretes juguetones!, de Naomi Tipping, se orienta a quienes buscan una actividad lúdica relacionada con los perros y sus combinaciones. Sus 24 páginas y su clasificación en familia y tiempo libre lo distinguen de los libros centrados en una narración extensa o en contenidos profesionales sobre animales.",
+      "texto": "Encaja con lectores pequeños que disfrutan del ocio y tiempo libre con perros y combinaciones para montar un desfile, como propone Perros bailongos. ¡Combínalos y monta un desfile de perretes juguetones! de Naomi Tipping. No encaja con quien busca novela juvenil larga, ensayo o terror.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perros bailongos. ¡Combínalos y monta un desfile de perretes juguetones! se publica en tapa dura, con 24 páginas en castellano. La encuadernación rígida resulta práctica para manejar el libro durante la actividad de combinar perros que anuncia su título y también para conservarlo o regalarlo.",
+      "texto": "Solo en tapa dura, con 24 páginas, Perros bailongos. ¡Combínalos y monta un desfile de perretes juguetones! resiste el uso repetido, la apertura completa y el juego en mesa. Su tamaño corto facilita que manos pequeñas lo manipulen sin doblar páginas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Gatos en bóxers de Naomi Tipping, ambos comparten autora y planteamiento lúdico con animales para combinar y crear desfiles. Perros bailongos. ¡Combínalos y monta un desfile de perretes juguetones! cambia el protagonista a perros juguetones y mantiene el formato de tapa dura de Hoaki pensado para juego visual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788410651371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "804e328f93d9dc61",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b333e3a4fe6ac17d",
+  "origen": "meta-web"
 }

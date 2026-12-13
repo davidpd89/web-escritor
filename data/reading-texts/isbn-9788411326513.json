@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enciclopedia de plantas medicinales y fitoterapia se dirige a lectores interesados en la fitoterapia, los remedios tradicionales y sus fundamentos científicos. Sus fichas sobre propiedades, contraindicaciones y toxicidad responden a una consulta práctica, no a la búsqueda de una novela o un relato personal.",
+      "texto": "Encaja con quien busca en Enciclopedia de plantas medicinales y fitoterapia de Josep Lluís Berdonces fichas con principios activos, usos tradicionales y contraindicaciones para orientar remedios. No encaja con quien espere una novela o un recetario de cocina, porque el volumen es una guía médica por dolencias con 304 páginas y tapa dura para consulta.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 304 páginas de Enciclopedia de plantas medicinales y fitoterapia en un volumen físico para consultar las fichas de plantas y las fórmulas de preparación. Kindle permite acceder al mismo título desde un lector electrónico o un móvil, sin transportar el volumen impreso.",
+      "texto": "En Tapa dura, sus 304 páginas aguantan consulta frecuente, fotos de plantas y preparación de jarabes y tisanas en casa. En Kindle, la misma enciclopedia se lleva a la herboristería y permite buscar una planta concreta en el móvil.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
+        "formato_edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Tratado de fitoterapia: La salud con las plantas medicinales (LAROUSSE - Libros Ilustrados/ Prácticos - Vida Saludable), de Josep Lluís Berdonces Serra, que también aborda la salud con plantas medicinales del mismo autor, Enciclopedia de plantas medicinales y fitoterapia añade el formato enciclopédico con 330 fichas y guía por dolencias. Con Vademecum de las flores de Bach tomo 1, de Liliana Dercye, comparte el ámbito de remedios naturales, pero uno se centra en plantas con actividad farmacológica y el otro en flores de Bach.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387520915",
+        "isbn-9781435754287"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6a4266f8b693bcf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ae9550bc3f729e40",
+  "origen": "meta-web"
 }

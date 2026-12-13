@@ -4,19 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Huella Del Linaje encaja con lectores de narrativa contemporánea interesados en títulos que evocan la ascendencia familiar. Sus 196 páginas también responden a quienes prefieren una lectura de extensión contenida frente a las obras narrativas de varios cientos de páginas.",
+      "texto": "Encaja con lectores que buscan narrativa contemporánea en castellano de extensión contenida. Sus 196 páginas se ajustan menos a las preferencias de quienes desean una novela de gran extensión o una lectura de carácter informativo.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 196 páginas, la edición en tapa blanda resulta manejable para alternar la lectura en casa con los desplazamientos cotidianos. Su extensión permite distribuir la lectura en sesiones breves sin tener que transportar un volumen de gran tamaño.",
+      "texto": "Las 196 páginas de esta edición en tapa blanda permiten llevar el libro durante desplazamientos cotidianos. El formato impreso también resulta funcional para quienes acostumbran a señalar fragmentos durante la lectura.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de la narrativa contemporánea, comparte espacio con (A)típicas y 1+1 Clásicos POP. La diferencia comprobable reside en la autoría: Cristina Romero firma su obra individualmente, mientras que los otros títulos presentan una autoría compartida o colectiva.",
+      "evidencias": [
+        "categorias",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791387788476"
       ]
     }
   ],

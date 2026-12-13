@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosa, la caracola Lola y el gato Rosalino: Un cuento de verano de Rosa y Rosalino: 7 está dirigido al público infantil y gira en torno a un cuento de verano. Sus 28 páginas permiten plantear una lectura breve, también compartida con un adulto. Encaja menos con lectores que busquen una narración extensa o una historia dirigida específicamente a adolescentes.",
+      "texto": "Encaja con lectores que siguen la serie de Rosa y Rosalino y buscan un cuento de verano con la caracola Lola y el gato Rosalino. No encaja con quien busca una novela juvenil extensa, porque son 28 páginas en tapa blanda de Valcar Ediciones.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Rosa, la caracola Lola y el gato Rosalino: Un cuento de verano de Rosa y Rosalino: 7 contiene 28 páginas y permite compartir la lectura sobre papel. Kindle ofrece una alternativa para llevar el cuento en el móvil o en un lector electrónico. Por su extensión, ambos formatos permiten abordar el texto en sesiones cortas.",
+      "texto": "En tapa blanda, las 28 páginas de Rosa, la caracola Lola y el gato Rosalino: Un cuento de verano de Rosa y Rosalino: 7 funcionan para leer en voz alta y pasar páginas con niños. En Kindle se lleva en el móvil para tenerlo a mano en vacaciones.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -22,19 +23,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rosa, la caracola Lola y el gato Rosalino: Un cuento de verano de Rosa y Rosalino: 7 comparte personajes y autor, David Valcárcel Crespo, con Rosa, el dinosaurio Hilario y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 9 (Rosa y el gato Rosalino). El primero se presenta como cuento de verano con una caracola; el segundo, como cuento para dormir con un dinosaurio. Sus títulos los identifican como los números 7 y 9, respectivamente.",
+      "texto": "Comparte autor y serie con Rosa, el arcoíris Iris y el gato Rosalino: Un cuento de emociones sobre la alegría de Rosa y Rosalino: 16 y con Rosa, el erizo Tizo y el gato Rosalino: Un cuento de otoño de Rosa y Rosalino: 8 (Rosa y el gato Rosalino), ambos de David Valcárcel Crespo. Mantiene a Rosa y al gato Rosalino como protagonistas y cambia el acompañante y el motivo estacional: la caracola Lola y el verano frente a Iris y la alegría o Tizo y el otoño.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399320008"
+        "isbn-9791399320084",
+        "isbn-9791399307481"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4740c6cc6ff13f1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "01a86eb3be4578fb",
+  "origen": "meta-web"
 }

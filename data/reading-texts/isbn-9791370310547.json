@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dulces caseros (Gastronomía y cocina) está orientado a quienes buscan una lectura de cocina centrada en las elaboraciones dulces. Es una obra de Varios autores con 120 páginas, por lo que se aparta de los libros de gastronomía dedicados específicamente a platos salados y de las lecturas narrativas.",
+      "texto": "Encaja con quien busca recetas dulces caseras y se mueve entre cocina y ocio, como lo sitúa RBA Libros. Dulces caseros (Gastronomía y cocina), de Varios autores, propone elaboraciones para hacer en casa sin especialización previa. No encaja con quien busque narrativa o un ensayo sobre alimentación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Dulces caseros (Gastronomía y cocina) reúne 120 páginas y permite tener el libro físicamente a mano durante las consultas en la cocina. Kindle facilita acceder al contenido desde un dispositivo electrónico y evita ocupar espacio con otro volumen en papel.",
+      "texto": "En tapa blanda, sus 120 páginas se apoyan en la encimera y permiten anotar cantidades a mano. En Kindle se lleva en el móvil, ocupa poco y facilita buscar un ingrediente. Los dos recogen el mismo contenido en castellano de RBA Libros.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dulces caseros (Gastronomía y cocina) y Platos de cuchara (Gastronomía y cocina) comparten autoría colectiva, atribuida a Varios autores, y temática culinaria. El primero se centra en los dulces preparados en casa, mientras que el segundo dirige la atención a los platos de cuchara, con una orientación gastronómica distinta.",
+      "texto": "Con Dulces veganos: 4 (Cocina Saludable) comparte el foco en repostería casera, pero Dulces caseros (Gastronomía y cocina) no limita ingredientes a propuesta vegana. Frente a Platos de cuchara (Gastronomía y cocina) coincide en cocina reconfortante de Varios autores, aunque uno va a postres y otro a guisos y potajes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788466237505",
         "isbn-9791370310554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "255a6b770332ee64",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1c00a0b477bd73bd",
+  "origen": "meta-web"
 }

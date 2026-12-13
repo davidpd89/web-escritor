@@ -1,30 +1,49 @@
 {
   "id": "isbn-9786073870405",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Y Así Yo Cuido El Planeta / This Is How I Care for Our Planet, de Charlotte Brum, encaja con lectores interesados en el cuidado del planeta y en lecturas relacionadas con el bienestar y el tiempo libre. Por su orientación temática, se aleja de quienes buscan una novela de aventuras o una historia de ficción.",
+      "texto": "Encaja con quien busca un libro en castellano sobre salud y tiempo libre vinculado al cuidado del planeta, con texto de 224 páginas. No encaja con quien busca novela o ensayo académico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Y Así Yo Cuido El Planeta / This Is How I Care for Our Planet está disponible en tapa blanda, con 224 páginas. La edición en castellano de Aguilar permite leer en papel y volver a consultar apartados sin depender de una pantalla; su extensión ofrece una referencia concreta para valorar el volumen físico.",
+      "texto": "Solo consta en tapa blanda entre los formatos disponibles, con 224 páginas en la edición de Aguilar en castellano. Y Así Yo Cuido El Planeta / This Is How I Care for Our Planet, de Charlotte Brum, figura en salud y tiempo libre, por lo que la tapa blanda sirve para tener a mano rutinas y notas de cuidado sin depender de batería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "edicion",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, comparte el área de ocio y tiempo libre pero desde el cuidado del planeta y no desde dinámicas de grupo. Con 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION) coincide en ser título de ocio, con público y tema diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5aa66c67c85fcb4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8e27bcadd55c81d3",
+  "origen": "meta-web"
 }

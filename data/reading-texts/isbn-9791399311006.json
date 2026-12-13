@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791399311006",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ecografía en cirugia reconstructiva y microcirugía: Manual práctico para incorporar y perfeccionar el uso de la ecografía en la práctica quirúrgica está dirigido a profesionales y estudiantes avanzados del ámbito quirúrgico. Su orientación técnica y aplicada lo distancia de las lecturas generales de divulgación médica para público no especializado.",
+      "texto": "Encaja con quien ejerce o estudia cirugía reconstructiva y quiere incorporar la ecografía en la práctica que describe el título de Paloma Malagón López. No encaja con quien busca narrativa o divulgación general, porque la obra se encuadra en Manuales y formación y requiere base clínica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ecografía en cirugia reconstructiva y microcirugía: Manual práctico para incorporar y perfeccionar el uso de la ecografía en la práctica quirúrgica es de tapa dura y contiene 284 páginas. Esta encuadernación resulta apropiada para un manual de consulta física frecuente, especialmente cuando se utiliza en un entorno de estudio o trabajo.",
+      "texto": "Está disponible en Tapa dura, con 284 páginas que soportan consulta prolongada y uso como manual de referencia. Ese formato de PM Medical Academy facilita el subrayado y la conservación de Ecografía en cirugia reconstructiva y microcirugía: Manual práctico para incorporar y perfeccionar el uso de la ecografía en la práctica quirúrgica.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), comparte condición de manual, pero el de Paloma Malagón López aborda ecografía en cirugía reconstructiva y microcirugía y no fiscalidad. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital coincide en enfoque formativo, aunque este último trata transformación digital y no práctica quirúrgica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0636589dd154dd6e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "784ca69f3154eec8",
+  "origen": "meta-web"
 }

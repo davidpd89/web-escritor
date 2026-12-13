@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788418255878",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Álgebra lineal aplicada a la Edificación, de Cristina Sardón Muñoz, se orienta a lectores interesados en las matemáticas vinculadas al ámbito de la construcción. Su enfoque especializado lo distancia de la divulgación científica generalista y de las lecturas sobre ciencia sin una aplicación técnica concreta.",
+      "texto": "Está dirigido a estudiantes y profesionales de la edificación interesados en las aplicaciones del álgebra lineal. Su orientación matemática responde a necesidades de formación técnica, más que a la búsqueda de una introducción general a la construcción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Álgebra lineal aplicada a la Edificación se presenta en tapa blanda, con 155 páginas en castellano. El soporte impreso permite consultar expresiones matemáticas y volver a páginas anteriores mientras se estudia, sin depender de una pantalla. Su extensión facilita manejarlo como volumen de consulta.",
+      "texto": "La edición en tapa blanda reúne 155 páginas en un volumen manejable para llevar a clase o consultar durante el estudio. El soporte impreso permite tomar anotaciones junto a los contenidos matemáticos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital y (ADGD352PO) Transformación digital de la empresa la orientación hacia la formación especializada. Mientras estos títulos de María José Rivas se centran en competencias digitales, el libro de Cristina Sardón Muñoz aborda las matemáticas aplicadas a la edificación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "476c0eb3a7fbddb4",
+  "fuente_hash": "8809d4415afa40a7",
   "origen": "chatgpt-web"
 }

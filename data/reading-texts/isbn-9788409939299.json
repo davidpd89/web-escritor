@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un testimonio directo contado en primera persona por su propio autor. Sin filtro, de Guillermo Martínez Hernández, se presenta con 110 páginas dentro de biografías y memorias. No encaja con quien espera ficción o un ensayo temático ajeno a la vida contada.",
+      "texto": "Para quien quiere un relato personal breve con Sin filtro, de Guillermo Martínez Hernández. Su inclusión en biografías y memorias lo acerca a lectores de vidas contadas en primera persona; no encaja con quien busca ensayo técnico o ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, formato que para 110 páginas resulta manejable para lectura seguida y para subrayar. Sin filtro, de Guillermo Martínez Hernández, se lee de una sentada y la edición en tapa blanda facilita llevarlo y prestarlo.",
+      "texto": "Sin filtro, de Guillermo Martínez Hernández, está en Tapa blanda y en Kindle. La Tapa blanda de Guillermo Martínez Hernandez suma 110 páginas y se maneja con una mano para una lectura seguida; Kindle deja llevar ese mismo texto de 110 páginas en el móvil y continuar desde donde quedó.",
       "evidencias": [
         "titulo",
         "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 1 de 700. Mi historia, de Rocío Ortega López, ambos se apoyan en el relato de una vida real en primera persona. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, comparte el enfoque memorialístico, pero Sin filtro concentra su extensión en 110 páginas de autoría individual de Guillermo Martínez Hernández.",
+      "texto": "Junto a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, comparte biografías y memorias desde la experiencia personal. A diferencia de Saben que lo sé todo: Mi vida en Françafrique, de Robert Bourgi, Frédéric Lejeal, que también es memoria, Sin filtro condensa la historia en 110 páginas en lugar de un recorrido político amplio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "categorias",
+        "titulo",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388202933",
         "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0db0f8cf99f3676",
+  "fuente_hash": "d1c73d5989a22774",
   "origen": "meta-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lector que busca Narrativa contemporánea en castellano y quiere Apoptosis de Ray Martín Llanes, una novela de 472 páginas. No encaja con quien busque libro infantil o un manual de formación técnica.",
+      "texto": "Apoptosis encaja con lectores de narrativa contemporánea que disponen de tiempo para abordar una obra extensa. Sus 472 páginas requieren una dedicación mayor que la que buscan quienes prefieren lecturas breves o terminar un libro en pocas sesiones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Apoptosis solo está en Tapa blanda, con 472 páginas en castellano de Uno Editorial. Ese volumen impreso permite una lectura seguida de largo recorrido sin depender de batería ni de pantalla.",
+      "texto": "La edición en tapa blanda de Apoptosis reúne 472 páginas en castellano. Por su extensión, el ejemplar físico resulta adecuado para una lectura repartida en varias jornadas, con la posibilidad de utilizar marcapáginas y señalar fragmentos para recuperarlos más adelante.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apoptosis y 25 últimos veranos (Memorias) permiten explorar distintas propuestas de narrativa contemporánea. La obra de Ray Martín Llanes comprende 472 páginas, mientras que el título de Stephan Schäfer identifica expresamente su vinculación con las memorias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bedd4aba2ba7bd15",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El reto del golf: El arte de tener siempre una opción, de Jerónimo Reguera, se dirige a quienes buscan lecturas relacionadas con el golf y las aficiones deportivas. Sus 156 páginas se sitúan en el ámbito del ocio y el tiempo libre, no en el de las historias de fantasía o los relatos de aventuras.",
+      "texto": "Encaja con quien sigue Ocio y tiempo libre y quiere El reto del golf: El arte de tener siempre una opción, de Jerónimo Reguera, para tiempo libre vinculado al golf. No encaja si busca novela, pues consta de 156 páginas y la editorial la incluye en Ocio y aficiones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El reto del golf: El arte de tener siempre una opción cuenta con una edición en tapa blanda de 156 páginas. Publicada en castellano por Jerónimo Reguera de Castro, ofrece un volumen en papel que puede transportarse y consultarse durante la lectura sobre golf.",
+      "texto": "Solo está en Tapa blanda, con 156 páginas que se llevan fácil al campo y aguantan el uso. Es la edición de Jerónimo Reguera de Castro en castellano, completa sin necesidad de dispositivo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias de un Rayo centenario: 36 (Cien x 100), comparte estante de afición deportiva, pero El reto del golf: El arte de tener siempre una opción, de Jerónimo Reguera, trata golf y no fútbol. Con 100 motivos para que te guste el rugby: 38 (Cien x 100) coincide en Ocio y aficiones, aunque uno explica rugby y el otro el arte de tener siempre una opción en golf.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9788418735837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce18b427d3f02dd5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38d4d28be9f1a2f7",
+  "origen": "meta-web"
 }

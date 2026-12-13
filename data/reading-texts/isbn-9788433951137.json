@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Día de mareas (Panorama de narrativas) se orienta a lectores que buscan narrativa contemporánea con elementos de misterio. Sus 208 páginas corresponden a una novela de extensión relativamente contenida, distinta de un ensayo o de una obra centrada exclusivamente en la divulgación.",
+      "texto": "Encaja con quien busca en castellano una novela de 208 páginas situada entre misterio y thriller y narrativa contemporánea. No encaja con quien evita esos géneros o prefiere otra extensión y otro idioma.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Día de mareas (Panorama de narrativas) está disponible en tapa blanda, con 208 páginas en castellano. La encuadernación flexible permite transportarlo y leerlo fuera de casa, además de conservarlo como volumen físico de narrativa contemporánea.",
+      "texto": "En tapa blanda, Día de mareas (Panorama de narrativas) presenta 208 páginas de Editorial Anagrama en un volumen manejable para lectura seguida. Al figurar solo Tapa blanda, no hay en esta ficha opción en tapa dura, Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería con A oscuras (Andanzas), también vinculado a misterio, pero el libro de Maylis de Kerangal se mueve además hacia narrativa contemporánea. Frente a Bobby March vivirá para siempre: 3 (MAXI), ambos en misterio, el primero se presenta como título suelto de 208 páginas y el segundo con marca de serie en el propio título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411077651",
+        "isbn-9788411072236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a69cb6720e9be5f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93a393b15d3cea24",
+  "origen": "meta-web"
 }

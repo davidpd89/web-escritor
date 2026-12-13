@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El nido de las termitas rojas: The red termites den (sobra la naturaleza del desorden): 12 (Fuera de colección), de Isel Rivero, se dirige a quienes buscan poesía en castellano. Sus 88 páginas ofrecen una extensión contenida; encaja menos con lectores que prefieren novelas de argumento continuo o ensayos históricos.",
+      "texto": "Encaja con lectores de Poesía que buscan una entrega breve en castellano de Isel Rivero. No encaja con quien quiere novela extensa o manual, porque El nido de las termitas rojas: The red termites den (sobra la naturaleza del desorden): 12 (Fuera de colección) consta de 88 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "formato_edicion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta obra de Isel Rivero. Sus 88 páginas forman un volumen de extensión reducida, cómodo para llevar en el bolso o consultar durante los desplazamientos. La publicación corre a cargo de Ediciones Tigres de Papel, S.l. y está escrita en castellano.",
+      "texto": "Solo aparece en Tapa blanda, sin Kindle ni audiolibro en el catálogo. Con 88 páginas, la edición impresa por Ediciones Tigres de Papel, S.l. pesa poco en mano y deja subrayar el texto de El nido de las termitas rojas: The red termites den (sobra la naturaleza del desorden): 12 (Fuera de colección) de Isel Rivero.",
       "evidencias": [
+        "titulo",
         "autores",
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(B)andadas, de David Rejas Plazas coincide con El nido de las termitas rojas: The red termites den (sobra la naturaleza del desorden): 12 (Fuera de colección) en ser poesía breve del catálogo, aunque con otra autoría y voz. 100 poemas para matar el tiempo, de Manuel Vivanco también es poesía, pero con una extensión de conjunto diferente a las 88 páginas de Isel Rivero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3068eae2cd1ef4f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eecfef2c4d335fe6",
+  "origen": "meta-web"
 }

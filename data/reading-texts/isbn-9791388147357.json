@@ -1,28 +1,44 @@
 {
   "id": "isbn-9791388147357",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El profeta (Best Seller | Ficción), de Khalil Gibran, encaja con lectores interesados en la narrativa de temática espiritual y religiosa. Por su clasificación editorial, se orienta menos a quienes buscan una lectura centrada en conocimientos científicos o instrucciones prácticas.",
+      "texto": "Encaja con lectores adultos interesados en la literatura de contenido filosófico y espiritual. Su orientación poética responde mejor a una búsqueda de reflexión personal que al interés por una novela centrada en la acción.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 152 páginas en una edición de bolsillo, mientras que la tapa dura ofrece una encuadernación más rígida para conservarlo o regalarlo. El audiolibro permite escucharlo durante desplazamientos o mientras se realizan otras actividades.",
+      "texto": "La edición de bolsillo en tapa blanda tiene 152 páginas y facilita llevar el libro durante los desplazamientos. La tapa dura ofrece una encuadernación más resistente para conservarlo o regalarlo. El audiolibro permite acercarse al texto de Khalil Gibran mediante la escucha.",
       "evidencias": [
-        "numero_paginas",
         "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El profeta (edición ilustrada) (Crecimiento personal) comparte obra y autoría con esta edición, pero incorpora ilustraciones frente a la presentación de bolsillo. Aforismos para reflexionar y meditar: 109 (Fragmentos) comparte el interés por la reflexión, aunque reúne anotaciones breves del pensamiento de Raimon Panikkar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "edicion",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425370021",
+        "isbn-9791387548278",
+        "isbn-9791388381522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03864e334e82166d",
+  "fuente_hash": "6ec79cf31e4d82b0",
   "origen": "chatgpt-web"
 }

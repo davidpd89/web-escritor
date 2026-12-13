@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leo Luna 3 - Un Halloween flipante (Jóvenes lectores) se dirige al público infantil y juvenil interesado en las aventuras y la ciencia ficción. Por su temática de Halloween, encaja con quienes buscan una lectura vinculada a esa celebración, más que con lectores de narrativa realista para adultos.",
+      "texto": "Encaja con quien busca Leo Luna 3 - Un Halloween flipante de Maestra de pueblo y quiere continuar una historia de Aventuras y Ciencia ficción en Infantil y juvenil; el título lo identifica como el n.º 3. No encaja con quien evita el público de Jóvenes lectores o prefiere otro género fuera de aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Leo Luna 3 - Un Halloween flipante (Jóvenes lectores) se presenta en tapa blanda, con 128 páginas en castellano. Esta edición de Alfaguara permite llevar el libro en una mochila y leerlo por partes sin cargar con un volumen extenso.",
+      "texto": "Solo está en Tapa blanda, con 128 páginas que resultan ligeras para llevar a clase y para leer de una sentada. Ese tamaño corto facilita el manejo para manos jóvenes y la conservación como volumen de la serie en la estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Maestra de pueblo. Borrón y cuenta nueva (Ficción), Leo Luna 3 - Un Halloween flipante mantiene a Maestra de pueblo como autora pero cambia de colección hacia Jóvenes lectores. Con Maestra de pueblo. La escuela vaciada (Ficción) comparte autoría y enfoque ligado a la escuela, aunque este título se centra en Halloween y cuenta con 128 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788425358616",
+        "isbn-9788425361319"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce2f39bfca66544f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c7140dbfa161e160",
+  "origen": "meta-web"
 }

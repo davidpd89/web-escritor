@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791399307603",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La actividad pericial del ingeniero: Manual práctico para España se dirige a lectores interesados en el trabajo pericial desde una perspectiva técnica y jurídica. Por su orientación práctica y su relación con el derecho y la divulgación científica, encaja menos con quienes buscan narrativa de ficción o una introducción general a la ingeniería.",
+      "texto": "Se orienta a ingenieros interesados en ejercer funciones periciales en España y a profesionales que necesitan conocer esta actividad. Su especialización técnica y jurídica lo aleja de los libros introductorios sobre ingeniería general.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La actividad pericial del ingeniero: Manual práctico para España está disponible en tapa blanda, con 459 páginas en castellano. Esta edición física permite consultar distintos apartados, señalar páginas y conservar anotaciones durante el estudio o el trabajo profesional. La publica Interference Press.",
+      "texto": "La edición en tapa blanda contiene 459 páginas y permite utilizar el manual como material de consulta profesional. El formato impreso facilita incorporar marcadores y anotaciones durante el estudio de la actividad pericial.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Abogacía Internacional: Nuevos horizontes de una profesión global en el interés por el ejercicio profesional vinculado al derecho. Ana Fernández Pérez aborda la abogacía desde una perspectiva internacional, mientras que Antonio Armero Martínez se ocupa de la práctica pericial de los ingenieros en España.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c04082c11ee0bd1c",
+  "fuente_hash": "bd8c8ec697bbf415",
   "origen": "chatgpt-web"
 }

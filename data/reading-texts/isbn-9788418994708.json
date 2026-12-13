@@ -4,9 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ángel de la desaparición: 58 (Narrativa) encaja con lectores de narrativa contemporánea interesados en obras extensas con una vinculación temática con la historia. Sus 510 páginas lo alejan de las lecturas breves y de quienes buscan específicamente fantasía o manuales prácticos.",
+      "texto": "Se orienta a lectores interesados en la narrativa histórica y en la producción literaria de Slobodan Snajder. Con 510 páginas, plantea una lectura de extensión considerable y encaja menos con quienes buscan relatos breves o libros de consulta histórica organizados por acontecimientos.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
         "sinopsis_editorial"
@@ -14,17 +14,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Armaenia Editorial contiene 510 páginas y permite leer la obra en papel sin recurrir a una encuadernación rígida. Kindle ofrece la misma elección de título en formato digital, con la ventaja de no cargar con un volumen físico de esa extensión.",
+      "texto": "La tapa blanda ofrece las 510 páginas en un volumen físico que permite señalar pasajes y mantener referencias mediante marcapáginas. Kindle reduce el espacio necesario para transportar una obra de esta extensión y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
       "evidencias": [
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los años de bronce: 43 (Narrativa) permite continuar la lectura de otras obras de Slobodan Snajder dentro de la misma línea editorial de narrativa. El ángel de la desaparición: 58 (Narrativa) constituye otro volumen del autor, identificado con una numeración editorial diferente y una extensión de 510 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418994456"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b188da3e5eda31d7",
+  "fuente_hash": "1492385474c5c371",
   "origen": "chatgpt-web"
 }

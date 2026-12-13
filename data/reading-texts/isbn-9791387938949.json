@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791387938949",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Miura: Morir en el campo: 07 (Cromos) se sitúa en el ámbito del ocio y las aficiones, con una extensión de 104 páginas. Por su clasificación temática, encaja menos con quien busca un manual académico de historia o una novela identificada expresamente como ficción.",
+      "texto": "Encaja con lectores interesados en tiempo libre y cultura taurina que siguen a Toni Padilla y buscan un volumen breve de 104 páginas. No encaja con quien busca novela extensa o manual técnico, porque Miura: Morir en el campo: 07 (Cromos) pertenece a la colección Cromos y se encuadra en tiempo libre.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Miura: Morir en el campo: 07 (Cromos) está publicada en tapa blanda por Altamarea Ediciones. Sus 104 páginas permiten manejarla como un volumen impreso relativamente breve, tanto para leerlo como para conservarlo en una colección.",
+      "texto": "Solo figura en Tapa blanda, en la edición de Altamarea Ediciones, con 104 páginas. Ese formato permite llevarlo al campo y consultarlo como cromo ampliado. No hay edición en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 366 (y más) historias de los Juegos Olímpicos que deberías conocer (NO FICCIÓN), de Alfredo Relaño, comparte el formato breve y el interés por el deporte como ocio, pero Miura: Morir en el campo: 07 (Cromos) se centra en ganadería brava. Con 366 historias del fútbol mundial que deberías conocer (NO FICCIÓN), de Alfredo Relaño, la diferencia está en la disciplina y el enfoque monográfico del título de Toni Padilla.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467072419",
+        "isbn-9788467066005"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a10f0556dab88e8b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8f703551d28e0fe3",
+  "origen": "meta-web"
 }

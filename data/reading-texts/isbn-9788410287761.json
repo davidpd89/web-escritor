@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic de terror interesados en las creencias populares y los conflictos derivados del colonialismo. Las referencias explícitas a la violencia contra animales pueden resultar incómodas para quienes prefieren historias de misterio sin componentes macabros.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que busquen terror y misterio con trasfondo de colonización y esclavitud. La historia enlaza la pandemia de SARS-CoV-2 en las Antillas con mutilaciones de caballos denunciadas en Francia a principios de 2020. No encaja con quien evita descripciones de animales muertos o terriblemente mutilados.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de terror gráfico que relaciona acontecimientos inquietantes con prácticas rituales y tensiones históricas. La pandemia, las tradiciones medicinales de las Antillas y las mutilaciones de caballos en Francia constituyen los principales elementos de su planteamiento.",
+      "texto": "LowReader - 12: Moun Lyanne propone una lectura en cómic centrada en la relación entre Francia y las Antillas marcada por colonización y esclavitud. Cruza la pandemia de SARS-CoV-2, el uso de rimed y gavilana, rituales de quimbois y denuncias de animales mutilados en distintas regiones francesas.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 50 páginas, una extensión reducida que permite concentrar la lectura en una sesión. El formato físico facilita detenerse en las viñetas y volver a consultar las secuencias gráficas.",
+      "texto": "LowReader - 12: Moun Lyanne se ofrece en tapa blanda con 50 páginas editado por Nuevo Nueve Editores, S.l. Ese formato sostiene la lectura visual de viñetas y permite llevarlo como entrega corta. Al ser una entrega de 50 páginas, funciona como lectura de una sentada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Bomba! Tezuka (Manga: Biblioteca Tezuka) el tratamiento de la violencia mediante la narrativa gráfica. Mientras que Osamu Tezuka explora una obsesión amorosa que deriva en conductas violentas, esta obra incorpora creencias rituales y conflictos vinculados a la historia colonial.",
+      "texto": "Comparado con Animales humanos nº 01: 1 (Manga Seinen), de Takuya Okada, comparte formato de cómic y etiqueta de terror. LowReader - 12: Moun Lyanne, de Renard - Run Guillaume, Ludovic Chesnot, desarrolla 50 páginas sobre pandemia y rituales, mientras Animales humanos nº 01 se presenta como manga seinen con otra autoría y otro punto de partida.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388102424"
+        "isbn-9791387779429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48e104ab25888c2b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

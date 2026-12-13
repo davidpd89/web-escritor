@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mamá Viento del Oeste: 02 (Hojalatinos), de Thornton W. Burgess, pertenece al ámbito de la literatura infantil y juvenil. Sus 144 páginas ofrecen una lectura de mayor extensión que un libro infantil breve; el título lo identifica como el n.º 02, sin que ello establezca su posición dentro de una saga.",
+      "texto": "Encaja con lectores infantiles que buscan relatos cortos protagonizados por la naturaleza, con el tono de Thornton W. Burgess. Sus 144 páginas en tapa blanda se leen en ratos breves. No encaja con quien busca novela juvenil larga o temas de arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mamá Viento del Oeste: 02 (Hojalatinos) se publica en tapa blanda, con 144 páginas en castellano. El formato permite transportarlo y leerlo en papel sin recurrir a una pantalla, con una cubierta flexible que se adapta al manejo cotidiano.",
+      "texto": "Está en Tapa blanda, en edición de Hoja de Lata con 144 páginas y publicación de 2026-10-19. El lomo de tapa blanda pesa poco y cabe en mochila escolar, y las 144 páginas se sostienen abiertas con una mano para lectura en voz alta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 40 Cuentos De Semana Santa Para 40 Noches De Cuaresma (CUENTOS PARA ALARGAR-LA-VIDA), que también reúne relatos breves pero ligados a calendario religioso. Frente a 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), Mamá Viento del Oeste: 02 (Hojalatinos) mantiene autoría de Thornton W. Burgess y formato de 144 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788496870987",
+        "isbn-9788419487803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0599510e949a1210",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fe0a7cee948b1cb6",
+  "origen": "meta-web"
 }

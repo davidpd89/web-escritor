@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788410455832",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de no ficción interesados en relatos personales, memorias y textos vinculados a sucesos concretos. El parte 347: Inca, la llamada que nunca olvidaré: 19 (SinFicción), de Sebastián Tugores, se sitúa en el terreno biográfico y del ensayo, por lo que no responde a la búsqueda de una novela de ficción.",
+      "texto": "Encaja con lectores interesados en los relatos testimoniales y en la reconstrucción de experiencias personales vinculadas al misterio. Su orientación memorialística responde menos a quienes buscan exclusivamente una trama de suspense protagonizada por personajes ficticios.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa blanda contiene 216 páginas y está publicada por Editorial Alreves, S.l. Su formato físico permite llevar el libro y consultar fragmentos sin depender de un dispositivo electrónico, con una extensión delimitada para organizar la lectura.",
+      "texto": "La edición en tapa blanda ofrece un volumen de 216 páginas manejable durante los desplazamientos y las sesiones de lectura fuera de casa. El ejemplar físico permite marcar pasajes y regresar a ellos conforme avanza el relato.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con 25 días hasta Navidad, de Per Jacobsen, por su vinculación con el suspense. La diferencia reside en el enfoque narrativo: Sebastián Tugores presenta una obra de carácter memorialístico, mientras que el otro título adopta la estructura de un thriller de adviento.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7a4858f02a7cda4",
+  "fuente_hash": "ec1cb2f475cd6265",
   "origen": "chatgpt-web"
 }

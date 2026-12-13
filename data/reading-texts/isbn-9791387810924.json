@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para toda la vida: Serie Spunes 2 (Contraluz), de Tarah DeWitt, se dirige a quienes buscan narrativa romántica. Sus 392 páginas corresponden a una novela de extensión considerable, por lo que encaja menos con lectores que prefieren relatos breves o historias centradas en otros géneros.",
+      "texto": "Encaja con lectores que siguen romance en serie y autores como Tarah DeWitt, con historias continuadas. No encaja con quien busca infantil o novela histórica sin componente romántico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 392 páginas de Para toda la vida: Serie Spunes 2 (Contraluz) en un volumen físico flexible. Kindle ofrece una alternativa para llevar la novela en el móvil o en un lector electrónico, especialmente si se prefiere evitar transportar un libro de esta extensión.",
+      "texto": "En Tapa blanda, las 392 páginas de Para toda la vida: Serie Spunes 2 (Contraluz) se sostienen cómodas para lectura larga en casa. En Kindle, el mismo texto se lleva entero en el móvil y permite ajustar letra y buscar nombres.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción) comparte el terreno del romance contemporáneo, pero es título autoconclusivo frente a la segunda entrega de serie que indica Para toda la vida: Serie Spunes 2 (Contraluz). 25 citas y un café (ACTUAL) también se mueve en citas y relaciones actuales, con autoría distinta de Laura Alonso y sin numeración de saga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48846c71cef8149b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0d3aefb6c49ea034",
+  "origen": "meta-web"
 }

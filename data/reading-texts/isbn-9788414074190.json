@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tarot de los gatos místicos (Patas) se dirige a lectores juveniles interesados en los gatos y en la temática del tarot. Su propuesta temática se diferencia de las historias centradas en el romance o en conflictos sentimentales, por lo que responde a una búsqueda distinta dentro de las lecturas juveniles.",
+      "texto": "Encaja con quien busca una guía breve de tarot temático de gatos en castellano. Tarot de los gatos místicos (Patas), de Michelle Romo, con 95 páginas en tapa blanda, no encaja con quien espera novela juvenil extensa o tratado académico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tarot de los gatos místicos (Patas) está disponible en tapa blanda y tiene 95 páginas. Es un volumen físico de extensión breve que puede manejarse y consultarse en papel, tanto para una lectura seguida como para regresar a sus contenidos relacionados con el tarot y los gatos.",
+      "texto": "En tapa blanda, sus 95 páginas se llevan fácil en bolso y permiten consulta rápida de cartas. Al figurar solo tapa blanda, es el formato pensado para uso práctico y regalo ligero.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro del mismo ámbito comparte estante con 13 Técnicas Anunnaki-Ulema De Poder Mental Para Una Larga Vida, Felicidad, Salud, Prosperidad por enfoque en bienestar, aunque aquel es compendio de técnicas y Tarot de los gatos místicos (Patas) es tarot temático de Michelle Romo. También se acerca a 2027: Cielo y Tierra: Anuario de Ciclos por lectura simbólica de ciclos, del que se diferencia por centrarse en gatos místicos y edición en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9781105873638",
+        "isbn-9791399255539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1184e227b9a5cde",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c15193517cbc5f89",
+  "origen": "meta-web"
 }

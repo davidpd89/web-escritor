@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "1927: La revolución de la cultura (Historia), de José-Carlos Mainer, encaja con quien lee Historia y Ensayo y quiere una aproximación a un año concreto. No encaja con quien busca ficción ni con quien evita los ensayos de 320 páginas sobre cultura.",
+      "texto": "Está dirigido a lectores adultos interesados en la historia cultural y en las transformaciones intelectuales asociadas a 1927. Su naturaleza ensayística encaja con quienes desean estudiar un periodo concreto, más que con quienes buscan una recreación novelada de aquella época.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición está en Tapa blanda, con 320 páginas que permiten subrayar y llevar en bolsa. Ese soporte de Taurus concentra la edición disponible y simplifica la decisión de formato.",
+      "texto": "La edición en tapa blanda de Taurus reúne 320 páginas de contenido histórico y ensayístico en castellano. El formato físico facilita marcar pasajes, incorporar anotaciones personales y recuperar fragmentos durante posteriores consultas sobre la historia cultural.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 horas con la gauche divine (Narrativa) comparte el interés por un contexto cultural, aunque lo aborda desde una presentación narrativa. José-Carlos Mainer adopta una perspectiva histórica y ensayística centrada en 1927, lo que diferencia ambas obras por su marco temporal y su tratamiento de la cultura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426413215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b65e80a1531ee7a6",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

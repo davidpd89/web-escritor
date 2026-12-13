@@ -1,10 +1,10 @@
 {
   "id": "isbn-9789507548062",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Experiencias de placer en la infancia en educación y terapia se dirige a lectores interesados en la infancia desde una perspectiva educativa y terapéutica. La combinación de desarrollo personal y bienestar puede atraer a quienes buscan lecturas sobre estos ámbitos, pero no responde a la búsqueda de una novela de aventuras juveniles ni de una guía centrada en nutrición.",
+      "texto": "Encaja con quien trabaja en educación y terapia y busca experiencias centradas en la infancia, como plantea Experiencias de placer en la infancia en educación y terapia; su encuadre en Manuales y formación lo aleja de la ficción. No encaja con quien espera una novela juvenil con trama y personajes.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Experiencias de placer en la infancia en educación y terapia se presenta en tapa blanda, con 160 páginas en castellano. Es una edición física que permite consultar distintos pasajes, colocar marcadores y conservar anotaciones durante su lectura. Su extensión también facilita transportarla para leerla o consultarla fuera de casa.",
+      "texto": "En Tapa blanda, con 160 páginas según la edición de Libros Indie, se maneja con facilidad en aula y consulta y permite subrayar y marcar ejercicios. Al ser el único formato disponible, concentra todo el contenido sin repartirlo entre soportes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), Experiencias de placer en la infancia en educación y terapia comparte estructura de manual pero cambia fiscalidad por infancia en educación y terapia. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital coincide en enfoque formativo, aunque uno mira a la infancia y el otro a habilidades y transformación digital en empresa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ad625d04076b6cc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "71867b2a17cd9c02",
+  "origen": "meta-web"
 }

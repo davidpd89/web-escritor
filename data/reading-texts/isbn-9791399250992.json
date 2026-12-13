@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791399250992",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El susurro de una brisa suave (TRAYECTOS) se sitúa en el ámbito de la religión y la espiritualidad, por lo que se dirige a lectores interesados en estas materias. Sus 276 páginas lo alejan de los folletos breves y de las lecturas centradas exclusivamente en ficción de aventuras.",
+      "texto": "Encaja con lectores interesados en religión y espiritualidad y en biografías y memorias, que buscan un testimonio en castellano. El susurro de una brisa suave (TRAYECTOS), de Arnau Guasch, no encaja con quien quiere ficción fantástica o manual práctico, porque se mueve en el terreno espiritual.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El susurro de una brisa suave (TRAYECTOS) se publica en tapa blanda, con 276 páginas en castellano. Esta edición de Albada permite una lectura en papel, con posibilidad de marcar pasajes y consultar páginas anteriores sin depender de un dispositivo electrónico.",
+      "texto": "Consta en tapa blanda, edición de Albada, con 276 páginas que permiten subrayar y releer. Al aparecer solo tapa blanda entre los formatos disponibles, no hay versión Kindle ni audiolibro en esta ficha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con Autobiografía de un yogui (Best Seller | No Ficción), que también explora la espiritualidad, pero El susurro de una brisa suave (TRAYECTOS) es de Arnau Guasch y se presenta como TRAYECTOS. Frente a Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), coincide en mirada religiosa y se diferencia en protagonista y recorrido.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425439919",
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdbb8b6dcfd9105c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ae8932b7af0cdeca",
+  "origen": "meta-web"
 }

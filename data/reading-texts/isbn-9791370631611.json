@@ -4,26 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "«Mia» no es la culpa: 01 (No ficción) encaja con lectores interesados en biografías, memorias y ensayo. Su orientación hacia la no ficción lo separa de las novelas y de los relatos fantásticos, por lo que responde a una búsqueda de lectura distinta.",
+      "texto": "Encaja con quien busca biografías y memorias y ensayo en primera persona, que es donde la editorial sitúa el libro de Marco Antonio Heredia Núñez. No encaja si se espera novela o un manual técnico, porque se trata de no ficción de 145 páginas editada por Letrame S.l.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "«Mia» no es la culpa: 01 (No ficción) se publica en tapa blanda y tiene 145 páginas. La edición en castellano de Letrame S.l. ofrece una extensión relativamente breve para leer en papel y transportar sin recurrir a un volumen de gran tamaño.",
+      "texto": "En tapa blanda, sus 145 páginas se leen y se subrayan sin cuidado especial y pesan poco en la mochila. Al ser el único formato, es el que sirve tanto para lectura en casa como para préstamo o anotación.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a5e3434e9c243c1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "53e34dd1aeb24561",
+  "origen": "meta-web"
 }

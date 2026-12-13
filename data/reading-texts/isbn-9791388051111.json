@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curepedia: The Cure de la A a la Z (REALIDADES) se dirige a quienes buscan una obra de consulta sobre The Cure y se interesan por la música desde una perspectiva biográfica y cultural. Por su enfoque de referencia y sus 576 páginas, se aleja de las lecturas de ficción y de los libros breves de introducción general.",
+      "texto": "Se dirige a aficionados a The Cure interesados en consultar información sobre el grupo mediante un planteamiento enciclopédico. Su dedicación a una formación concreta encaja menos con quienes buscan una introducción general a la historia de la música.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Curepedia: The Cure de la A a la Z (REALIDADES) está disponible en tapa dura, con 576 páginas en castellano. Esta encuadernación permite conservar un volumen extenso para consultas repetidas y colocarlo en una biblioteca dedicada a la música. También es una opción física para regalar, aunque requiere más espacio que un libro de bolsillo.",
+      "texto": "La tapa dura proporciona protección a un volumen de 576 páginas destinado a la lectura y la consulta. Su extensión y encuadernación favorecen el uso en una biblioteca doméstica y su conservación como libro de referencia musical.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Beyoncé: La historia detrás de sus 381 canciones la dedicación a una figura concreta de la música. Simon Price adopta un planteamiento alfabético centrado en The Cure, mientras que Benoit Clerc organiza el interés de su obra alrededor del repertorio de canciones de Beyoncé.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023828"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3d604cd791db24b",
+  "fuente_hash": "d50f907b25182326",
   "origen": "chatgpt-web"
 }

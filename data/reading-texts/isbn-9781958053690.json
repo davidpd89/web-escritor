@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía juvenil con aventuras y ciencia ficción en formato breve. Mytikas y el abismo de la esfera (La trilogía de las esferas), de Mar M. G., se mueve entre esos tres territorios y no encaja con quien quiere misterio adulto o narrativa contemporánea realista.",
+      "texto": "Encaja con lectores juveniles que buscan aventuras donde confluyen la fantasía y la ciencia ficción. Sus 166 páginas ofrecen una extensión contenida para quienes prefieren novelas breves frente a las sagas de gran volumen. Se aleja de los intereses de quienes buscan ficción estrictamente realista.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 166 páginas que se leen de una sentada y se guardan fácil en la mochila. Al ser tapa blanda de Editorial Portable, resulta manejable para llevar y para subrayar.",
+      "texto": "La edición en tapa blanda contiene 166 páginas y permite incorporar el ejemplar a una colección física de la trilogía. La versión Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra según las preferencias del lector.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y pertenencia a la misma trilogía con Adria y la esfera en el espejo (La trilogía de las esferas) y La última esfera (La trilogía de las esferas). Los títulos distinguen sus respectivos planteamientos mediante referencias al abismo, al espejo y a la última esfera.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781953540522",
+        "isbn-9781953540249"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56ea7543d886051c",
-  "origen": "meta-web"
+  "fuente_hash": "f91b50d3750c4cad",
+  "origen": "chatgpt-web"
 }

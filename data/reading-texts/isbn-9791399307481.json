@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este cuento infantil encaja con lectores que buscan historias breves ambientadas en otoño y protagonizadas por animales. Sus 28 páginas ofrecen una lectura de extensión reducida; no responde a la búsqueda de una novela juvenil larga.",
+      "texto": "Encaja con quien sigue la serie de David Valcárcel Crespo y quiere un cuento de otoño breve, de 28 páginas, en castellano. El título lo identifica como el n.º 8 y la editorial lo incluye en infantil, no en novela larga para lectores que buscan tramas extensas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Rosa, el erizo Tizo y el gato Rosalino se presenta en tapa blanda, con 28 páginas en castellano. Es una opción física de poca extensión que puede guardarse junto a otros cuentos de la colección y consultarse sin dispositivo electrónico.",
+      "texto": "En tapa blanda, las 28 páginas de Rosa, el erizo Tizo y el gato Rosalino: Un cuento de otoño de Rosa y Rosalino: 8 (Rosa y el gato Rosalino) se pasan con facilidad en lectura compartida y se guardan en cualquier estante. Es el formato que recogen los formatos disponibles para la edición de Valcar Ediciones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Rosa, el arcoíris Iris y el gato Rosalino: Un cuento de emociones sobre la alegría de Rosa y Rosalino: 16 y a Rosa, el dinosaurio Hilario y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 9 (Rosa y el gato Rosalino) porque mantiene a Rosa y al gato Rosalino y la autoría de David Valcárcel Crespo. Se diferencia porque este es un cuento de otoño y los otros se centran en emociones sobre la alegría y en cuento para dormir.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399320084",
+        "isbn-9791399320008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73ab6ca9768ed6c3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd8d4ba76c3ce4c0",
+  "origen": "meta-web"
 }

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cañón Anti Aéreo FlaK 88/56: 27 (Artillería en España), de Dionisio Garcia Florez, se orienta a lectores interesados en historia y artillería. Sus 32 páginas y la referencia a un cañón concreto delimitan una lectura especializada, alejada de una historia general de carácter panorámico.",
+      "texto": "Es para quien busca historia militar concreta sobre artillería en España. Cañón Anti Aéreo FlaK 88/56: 27 (Artillería en España), de Dionisio Garcia Florez, tiene 32 páginas en grapado y la editorial lo incluye en historia; no encaja con quien espera narrativa o un manual generalista.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "formato_edicion",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cañón Anti Aéreo FlaK 88/56: 27 (Artillería en España) figura entre los formatos disponibles como tapa blanda, aunque la edición de Ikonos Press se describe como grapada. Sus 32 páginas en castellano forman un cuaderno breve, adecuado para manejarlo y consultarlo en papel.",
+      "texto": "Solo está listado en tapa blanda. Cañón Anti Aéreo FlaK 88/56: 27 (Artillería en España), de Dionisio Garcia Florez, con 32 páginas, se maneja como cuadernillo de consulta y se guarda junto a otros títulos de la serie.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Destructores clase CHURRUCA 1º Serie: 1927-1965: 56 (Buques Históricos de la Armada Española), de Dionisio Garcia Florez, y a Obús Autopropulsado M-44 155/23: 25 (Artillería en España), de Dionisio Garcia Florez, por autor, editorial Ikonos Press y formato breve centrado en un sistema concreto. Cambia el objeto de estudio: uno trata buques, otro un cañón antiaéreo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399316308",
+        "isbn-9791399316322"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6960577947a026fa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0a72567136ca3b3d",
+  "origen": "meta-web"
 }

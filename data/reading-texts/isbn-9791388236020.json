@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Siempre chicos en mis poesías está dirigido a lectores de poesía en castellano que buscan una obra breve de Sandro Penna. Sus 136 páginas permiten abordar el volumen sin la extensión de una recopilación amplia, pero no encaja con quien busca narrativa juvenil o contenidos empresariales.",
+      "texto": "Encaja con quien lee poesía en castellano y busca un volumen breve de Galaxia Gutenberg; Siempre chicos en mis poesías propone 136 páginas de Sandro Penna. No encaja con quien espera novela o guía práctica, porque la editorial lo sitúa en poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Siempre chicos en mis poesías cuenta con una edición en tapa blanda de 136 páginas, publicada por Galaxia Gutenberg. Su extensión facilita llevar el libro en papel, consultar poemas concretos y regresar a ellos sin utilizar un lector electrónico.",
+      "texto": "En tapa blanda, sus 136 páginas resultan ligeras para llevar y subrayar, con edición de Galaxia Gutenberg. Solo consta Tapa blanda, por lo que no hay alternativa en tapa dura o audiolibro para este título.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a 100 poemas para matar el tiempo, de Manuel Vivanco, y a (B)andadas, de David Rejas Plazas, por compartir estante de poesía en castellano. Frente a ambos, Siempre chicos en mis poesías firma Sandro Penna y mantiene 136 páginas en tapa blanda de Galaxia Gutenberg, sin antología coral.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f896bdf3cc40595c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1c5008f03438b7e9",
+  "origen": "meta-web"
 }

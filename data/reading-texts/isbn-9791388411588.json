@@ -4,25 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un futuro próximo se encuadra en el misterio, el thriller y la narrativa contemporánea, por lo que responde a lectores interesados en esos géneros. Su clasificación lo aleja de los manuales prácticos, la divulgación y las obras de no ficción, aunque no permite concretar una edad lectora.",
+      "texto": "Encaja con lectores que buscan Ciencia ficción en una novela de 254 páginas en tapa blanda. No encaja con quien quiera solo ensayo, porque consta de 254 páginas y está disponible en tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un futuro próximo está disponible en tapa blanda y Kindle. La edición física de Editorial Adarve tiene 254 páginas y permite conservar la novela en papel, mientras que la versión Kindle facilita su lectura en un dispositivo electrónico compatible.",
+      "texto": "En tapa blanda, sus 254 páginas de Editorial Adarve en castellano se llevan fácil en bolso y aguantan el subrayado; la edición salió el 2026-10-25. En Kindle, esas mismas 254 páginas ocupan poco espacio en el móvil y permiten retomar la lectura en trayectos cortos. Tener ambos disponibles ayuda a alternar papel en casa y digital fuera.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984 (Austral Mínima), de George Orwell, coincide en Ciencia ficción, pero Un futuro próximo, de José Manuel Granado, es obra de autoría contemporánea en castellano con 254 páginas. Respecto a 1984 (edición especial limitada con cantos tintados), de George Orwell, se diferencia por estar editada en tapa blanda por Editorial Adarve y por su extensión de 254 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "952c348d31c560ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fbceb7a7f4d5737f",
+  "origen": "meta-web"
 }

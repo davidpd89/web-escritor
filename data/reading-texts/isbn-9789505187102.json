@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el psicoanálisis y en el estudio del silencio desde esta disciplina. Su especialización temática encaja menos con quienes buscan una introducción general a la psicología o consejos de autoayuda.",
+      "texto": "Para quien estudia o trabaja con psicoanálisis y busca el enfoque de Juan David Nasio en formato breve. No es un manual de autoayuda general, porque la edición de Amorrortu lo ubica en psicología, ensayo y consta de 256 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 256 páginas en castellano. El formato permite alternar la lectura continuada con sesiones de estudio, tomar anotaciones en los márgenes y señalar pasajes para consultas posteriores.",
+      "texto": "Solo está en tapa blanda según los formatos disponibles, con 256 páginas en la edición de Amorrortu. Ese formato facilita subrayar y llevarlo a clase o consulta sin depender de dispositivos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Enseñanza de 7 conceptos cruciales del psicoanálisis (Biblioteca de Psicoanálisis), coincide en autor, Juan David Nasio, y en el área de psicoanálisis. Se diferencia por el recorte temático, ya que Silencio en psicoanálisis, el 2a ED (Psicologia y psicoanalisis) se centra en el silencio dentro del encuadre clínico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425454714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "88af96f77c7d3468",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

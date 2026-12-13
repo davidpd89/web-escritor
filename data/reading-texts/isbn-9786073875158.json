@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de Nir Eyal se dirige a lectores interesados en el desarrollo personal, la psicología y las creencias relacionadas con la superación de límites. Sus 320 páginas corresponden a un ensayo de autoayuda, por lo que no encaja con quienes buscan una novela o un estudio centrado exclusivamente en psicología clínica.",
+      "texto": "El libro de Nir Eyal encaja con lectores de Desarrollo personal y Psicología que buscan autoayuda y ensayo en 320 páginas. Quien no busque ese enfoque de Conecta en castellano encontrará menos encaje.",
       "evidencias": [
         "autores",
         "categorias",
         "numero_paginas",
+        "editorial",
+        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Conecta está disponible en tapa blanda y contiene 320 páginas en castellano. Este formato permite leer en papel, consultar pasajes durante una segunda lectura y conservar el ejemplar físico en una biblioteca dedicada al desarrollo personal.",
+      "texto": "Está disponible solo en Tapa blanda entre los formatos disponibles, con 320 páginas en castellano de Conecta, edición del 2026-10-20 en tapa blanda. El soporte físico permite subrayar y abrir el libro en sesiones de trabajo sin depender de batería. Al no figurar Kindle ni audiolibro, no se presta a llevarlo entero en el móvil ni a escucha.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede contrastar con 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, que trata la inteligencia desde otra colección. Frente a Abecedario emocional (Serendipity): 252, de Leila Nomen Martín, este libro de Nir Eyal mantiene el foco en Desarrollo personal y Psicología con 320 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788467082128",
+        "isbn-9788433039699"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43dd10acc755855e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f9c3f0292cdb5a2e",
+  "origen": "meta-web"
 }

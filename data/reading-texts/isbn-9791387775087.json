@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los oráculos, las brujas y las prácticas de espiritualidad vinculadas a las plantas. El oráculo de las brujas y las malas hierbas: Manual y baraja de 50 cartas (Espiritualidad), de Cecilia Lattari, combina un manual con cartas, por lo que no responde a quien busca exclusivamente una lectura narrativa.",
+      "texto": "Se dirige a personas interesadas en los oráculos, la brujería y el uso de cartas en prácticas espirituales. La combinación de manual y baraja de 50 cartas responde a una búsqueda práctica, distinta de la de quienes prefieren una novela sobre brujas o un tratado religioso.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación es en tapa dura y reúne un manual de 62 páginas con una baraja de 50 cartas, según indica el título. Esta edición de Oberon en castellano está concebida para manejar tanto el texto como las cartas en formato físico.",
+      "texto": "La presentación en tapa dura incorpora un manual de 62 páginas y una baraja de 50 cartas. La cubierta rígida favorece la conservación del texto cuando se utiliza como material de consulta junto con las cartas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito espiritual con 2027: Cielo y Tierra: Anuario de Ciclos y 13 Técnicas Anunnaki-Ulema De Poder Mental Para Una Larga Vida, Felicidad, Salud, Prosperidad. Frente al enfoque anual del primero y las técnicas mentales del segundo, la obra de Cecilia Lattari centra su propuesta en la práctica oracular mediante cartas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781105873638",
+        "isbn-9791399255539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d850eb5e709ca202",
+  "fuente_hash": "2c7d3aaddb46b767",
   "origen": "chatgpt-web"
 }

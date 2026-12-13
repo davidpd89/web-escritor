@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pasajes de la ciudad radiante: Poemario sobre una batalla perdida, de Omar Medina, encaja con lectores de poesía interesados en la derrota como motivo literario. Sus 48 páginas ofrecen una extensión breve y se alejan de lo que busca quien prefiere una narración extensa en prosa.",
+      "texto": "Encaja con lectores adultos interesados en la expresión poética de la derrota. Sus 48 páginas permiten abordar el poemario en sesiones breves, frente a quienes buscan una narración extensa con una trama desarrollada.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y conservar en papel las 48 páginas de Pasajes de la ciudad radiante: Poemario sobre una batalla perdida. La edición Kindle ofrece el mismo título en formato digital para llevarlo en un lector electrónico o en el móvil, una alternativa práctica para releer poemas sin transportar el libro físico.",
+      "texto": "La tapa blanda reúne 48 páginas en un volumen breve que permite releer y señalar versos sobre el papel. La edición Kindle facilita alternar la lectura de poemas con otras obras digitales y recuperar pasajes desde el móvil.",
+      "evidencias": [
+        "numero_paginas",
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La piel soñando: Poemario sobre dormir y despertar comparte la autoría de Omar Medina y la expresión en verso, aunque su título sitúa el foco en el sueño y la vigilia frente a la derrota. También comparte formato literario con 100 poemas para matar el tiempo, de Manuel Vivanco, cuyo planteamiento temático gira en torno al tiempo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789564242118",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c84ab3c038969220",
+  "fuente_hash": "460d58ecdd2d5ed1",
   "origen": "chatgpt-web"
 }

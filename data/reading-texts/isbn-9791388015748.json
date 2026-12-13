@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quiz de Navidad para resolver mientras haces caca (FUERA DE ESCENA), de Umberto Defeco, está dirigido a quienes buscan entretenimiento mediante preguntas de temática navideña. Por su planteamiento de ocio y sus 192 páginas, se diferencia de una novela con argumento continuo y de los manuales de formación profesional.",
+      "texto": "Quiz de Navidad para resolver mientras haces caca (FUERA DE ESCENA) de Umberto Defeco encaja con lectores que buscan Humor y tiempo libre con formato corto y temático navideño. No encaja con quien quiere una novela de Navidad al uso, porque consta de 192 páginas y la editorial la incluye en tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato de Quiz de Navidad para resolver mientras haces caca (FUERA DE ESCENA). Sus 192 páginas permiten utilizar el libro en papel para consultar y resolver preguntas en ratos libres, sin depender de una pantalla. La edición en castellano está publicada por Newton Compton Editores.",
+      "texto": "Está disponible en Tapa blanda, edición de Newton Compton Editores. Con 192 páginas es fácil de dejar en el baño y retomar por bloques, sin necesidad de Kindle ni audiolibro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López comparte el Humor breve y el formato de quiz con Quiz de Navidad para resolver mientras haces caca (FUERA DE ESCENA), pero cambia Navidad por fútbol. Juegos reunidos feministas (temas de hoy), de Ana Galvañ, Patricia Escalona también se incluye en tiempo libre, mientras el título de Umberto Defeco se centra en Navidad en 192 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788499987149",
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0aca2c86fe6e97f4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "031fa36ef1ad9965",
+  "origen": "meta-web"
 }

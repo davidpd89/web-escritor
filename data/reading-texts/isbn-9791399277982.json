@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Heridos en su cuerpo se dirige a lectores interesados en publicaciones de religión y espiritualidad. Annie González firma una obra de 98 páginas en castellano; por su clasificación temática, no corresponde a quien busca específicamente una novela de fantasía o ciencia ficción.",
+      "texto": "Encaja con lectores que buscan Religión y espiritualidad en castellano en un texto breve de Logos Ediciones. No encaja con quien quiere novela o ensayo laico, porque Heridos en su cuerpo se incluye en religión y espiritualidad y tiene 98 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "editorial",
         "numero_paginas",
+        "titulo",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Heridos en su cuerpo está publicado en tapa blanda por Logos Ediciones y consta de 98 páginas. La extensión permite llevarlo en una mochila o bolso y consultarlo en papel sin necesidad de transportar un volumen de gran tamaño.",
+      "texto": "Se ofrece en Tapa blanda, con 98 páginas, según los formatos disponibles. Esa extensión corta en tapa blanda facilita la lectura seguida y el transporte, sin otras ediciones en tapa dura o digital recogidas aquí.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede contrastarse con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas y con Estas doctrinas enseño: Guía de estudio para las Obras de Wesley. Con el primero comparte el enfoque devocional sobre heridas y sanación, aunque aquel se organiza en 40 días e incluye tarjetas bíblicas. Con el segundo comparte el ámbito de religión y espiritualidad, pero este es una guía de estudio doctrinal.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6f74f12ca44ff435",
-  "origen": "chatgpt-web"
+  "fuente_hash": "654b345ecf38c279",
+  "origen": "meta-web"
 }

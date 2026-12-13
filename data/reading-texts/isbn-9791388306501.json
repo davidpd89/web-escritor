@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calendario del ilustrador 2027, de Isidro Ferrer, se dirige a quienes buscan un calendario vinculado a la ilustración. Su extensión de 24 páginas y su encuadernación en espiral lo diferencian de una novela gráfica extensa o de una lectura narrativa convencional.",
+      "texto": "Calendario del ilustrador 2027 de Isidro Ferrer encaja con quien busca un calendario ilustrado para 2027 y sigue el trazo de Isidro Ferrer en proyectos de Nórdica Libros. No encaja con quien quiere una novela o un cómic con historia, porque consta de 24 páginas y está pensado como objeto de uso mensual en espiral.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "numero_paginas",
-        "edicion",
-        "categorias"
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Calendario del ilustrador 2027 tiene 24 páginas y una encuadernación en espiral, según la edición de Nórdica Libros. Aunque figura entre los formatos de tapa blanda, la espiral es el rasgo físico que conviene tener en cuenta para consultarlo y pasar sus páginas durante el año.",
+      "texto": "Solo está disponible en Tapa blanda, en encuadernación en espiral según la edición de Nórdica Libros. Con 24 páginas se sostiene en la mesa y se pasa mes a mes sin peso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), de Foro De Opinión El Caballo Español, que se centra en equitación, Calendario del ilustrador 2027 se mueve en Ocio y aficiones con autoría de Isidro Ferrer. Con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín comparte la lógica de objeto coleccionable de Nórdica Libros, pero cambia el deporte por ilustración.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d455d51b41bfa93c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0b5b72579bda0bb9",
+  "origen": "meta-web"
 }

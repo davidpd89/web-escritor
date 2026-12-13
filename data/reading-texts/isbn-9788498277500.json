@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "s-t técnica mixta: (colección de poemas) está orientado a quienes buscan poesía en castellano, dentro de una clasificación que también incluye literatura juvenil. Sus 382 páginas y su condición de colección poética lo distinguen de una novela juvenil construida alrededor de una trama continua.",
+      "texto": "Se orienta a lectores jóvenes interesados en la poesía y dispuestos a dedicar tiempo a una colección extensa de versos. Sus 382 páginas ofrecen un recorrido más prolongado que el de un poemario breve y encajan menos con quienes buscan una narración de acontecimientos consecutivos.",
       "evidencias": [
         "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "s-t técnica mixta: (colección de poemas) se publica en tapa blanda, con 382 páginas, bajo el sello Editorial Dilema. Esta edición física permite recorrer la colección de poemas de forma continuada o regresar a sus distintas partes durante la lectura.",
+      "texto": "La edición en tapa blanda reúne 382 páginas de poesía en castellano. Por su extensión, el ejemplar físico permite distribuir la lectura en distintas sesiones, señalar poemas concretos y recuperar fragmentos mediante marcapáginas sin depender de un dispositivo electrónico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "S-t técnica mixta: (colección de poemas) comparte con 100 poemas para matar el tiempo la presentación de la poesía en forma de colección. El volumen de Aldo Sanz ocupa 382 páginas, mientras que el título de Manuel Vivanco identifica expresamente una selección de 100 composiciones, dos maneras distintas de presentar la extensión de un poemario.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "671560fab12a91b1",
+  "fuente_hash": "efb8f53084ce1857",
   "origen": "chatgpt-web"
 }

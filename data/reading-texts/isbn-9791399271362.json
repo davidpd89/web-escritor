@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa interesados en asuntos religiosos y espirituales, especialmente por la referencia a Nazaret en el título. Encaja menos con quienes buscan una novela centrada exclusivamente en conflictos policiales o tecnológicos.",
+      "texto": "Encaja con lectores adultos de novela histórica interesados en asuntos religiosos y espirituales relacionados con Nazaret. Su temática resulta menos afín a quienes prefieren relatos históricos centrados exclusivamente en conflictos militares o políticos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El mago de Nazaret: 57 (Última línea de narrativa) está editado en tapa blanda por Última Línea. Sus 455 páginas hacen de esta edición un volumen para leer en varias sesiones y conservar físicamente; la encuadernación flexible facilita su manejo durante la lectura.",
+      "texto": "La edición en tapa blanda contiene 455 páginas en castellano. Por su extensión, el ejemplar físico se presta a una lectura repartida en varias sesiones, con la posibilidad de marcar los pasajes de interés.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El hijo de David: La vida de San José novelada, de El peregrino de Ezcaba, la relación entre narrativa y temática religiosa. La obra de Antonio Carroza Pacheco gira en torno a Nazaret, mientras que El peregrino de Ezcaba centra su relato en la figura de San José.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409955701"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec517eaa58efe7e6",
+  "fuente_hash": "759d1ab1a29b589d",
   "origen": "chatgpt-web"
 }

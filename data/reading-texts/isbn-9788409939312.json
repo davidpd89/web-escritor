@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788409939312",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este cuaderno de Daniel Del Vecchio y David Pérez está orientado a quienes facilitan actividades de formación religiosa centradas en el Espíritu Santo. Sus 86 páginas y su clasificación como ensayo lo sitúan en el terreno del estudio y la reflexión cristiana. No responde a las expectativas de quien busca ficción narrativa o entretenimiento ajeno a cuestiones religiosas.",
+      "texto": "Encaja con quien busca un material de trabajo sobre El Espíritu Santo y su obra para dinamizar un grupo, desde la perspectiva de Daniel Del Vecchio y David Pérez. No encaja con quien espera un ensayo general de espiritualidad o una obra de narrativa.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para este cuaderno de 86 páginas, pensado para su consulta en papel. La cubierta flexible facilita transportarlo y utilizarlo durante actividades de formación religiosa. El volumen está escrito en castellano y lleva las firmas de Daniel Del Vecchio y David Pérez.",
+      "texto": "Se comercializa en Tapa blanda y suma 86 páginas. Al ser cuaderno de trabajo, la rústica permite escribir anotaciones y llevarlo a reuniones de grupo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a A educación primaria: Ensino relixioso, de Ana María Verdía Cancela por ser material didáctico religioso, pero este se centra en el Espíritu Santo y en la función del facilitador. Frente a Afectividad y cristianismo. Fenomenología de la religión, de Paul Gilbert, comparte el fondo cristiano y difiere en enfoque: uno es cuaderno práctico de 86 páginas, el otro es reflexión fenomenológica.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "idioma",
-        "autores"
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781409274216",
+        "isbn-9791399254525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0dfbef4bac4f8d33",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d9ade0d1cf1d13aa",
+  "origen": "meta-web"
 }

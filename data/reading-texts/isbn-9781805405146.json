@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enemigo de Europa y el destino de Estados Unidos se dirige a lectores interesados en la historia y el pensamiento político relacionados con Europa y Estados Unidos. Por su enfoque temático, no responde a la búsqueda de una novela de ficción ni de una guía práctica sobre política contemporánea.",
+      "texto": "El enemigo de Europa y el destino de Estados Unidos, de Francis Parker Yockey, encaja con lectores interesados en poder y política e historia contemporánea. No encaja con quien busca manual práctico o ficción, porque la editorial lo incluye en historia, poder y política y tiene 154 páginas de ensayo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El enemigo de Europa y el destino de Estados Unidos está disponible en tapa blanda, con 154 páginas en castellano. Esta edición de Omnia Veritas Ltd permite consultar el texto en papel y transportarlo sin el peso habitual de un volumen extenso.",
+      "texto": "Consta en Tapa blanda, edición de Omnia Veritas Ltd publicada el 2026-10-25. Con 154 páginas, ese formato permite subrayar y consultar notas sin depender de batería o pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 99 fraudes: Así nos engañan, de Rubén Sánchez, ambos tratan poder y actualidad, pero uno analiza fraudes y el otro el destino político de Europa y Estados Unidos. Frente a Aduana: La historia real del policía que vendió el Estado al narcotráfico (No Ficción), de Brais Cedeira, la coincidencia es el fondo de no ficción política, con enfoques distintos por objeto y autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9788408319054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "015b1b02b0cbf2ed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a52518a91bc4c404",
+  "origen": "meta-web"
 }

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La prostitución divina (Kailas Literatura) encaja con lectores que buscan narrativa contemporánea en una extensión contenida. La obra de Mo Yan tiene 184 páginas y se aleja, por su clasificación editorial, de las búsquedas centradas específicamente en manuales, divulgación o novela histórica.",
+      "texto": "Encaja con quien sigue a Mo Yan en castellano y busca relatos cortos en un volumen de 184 páginas de Kailas Editorial en tapa blanda. La editorial lo incluye en narrativa contemporánea dentro de Relatos, con edición de 2026-10-01. No encaja con quien busca novela infantil larga, manual de instrucciones o lectura fuera del formato breve.",
       "evidencias": [
-        "titulo",
         "autores",
+        "idioma",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La prostitución divina (Kailas Literatura) está disponible en tapa blanda y Kindle. La edición física de Kailas Editorial tiene 184 páginas y permite conservar el libro en papel; la digital facilita su lectura en un dispositivo compatible y evita transportar el volumen.",
+      "texto": "En tapa blanda, las 184 páginas de La prostitución divina (Kailas Literatura) de Kailas Editorial facilitan la lectura lineal y el préstamo. En Kindle, el mismo texto se lleva entero en el móvil y permite ajustar letra.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La flor de algodón blanco (Kailas Literatura) comparte autor Mo Yan y sello Kailas Literatura con La prostitución divina (Kailas Literatura), con otro volumen de relatos del mismo autor. 24 historias para enamorarte en navidad: Relatos navideños coincide en formato breve de relatos, pero con antología temática navideña y autoría distinta.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387534134",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8287c366864f678a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c183c67d701ea2ca",
+  "origen": "meta-web"
 }

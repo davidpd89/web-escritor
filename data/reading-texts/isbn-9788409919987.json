@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788409919987",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Parecer rico vs. ser rico: Finanzas personales para quien no quiere leer un libro de finanzas se dirige a lectores interesados en gestionar su economía personal desde una perspectiva de desarrollo personal. Sus 150 páginas presentan una extensión contenida; quien busque contenidos centrados en economía empresarial encontrará un enfoque distinto al anunciado por el título.",
+      "texto": "Está pensado para lectores interesados en comprender sus finanzas personales sin recurrir a un manual económico convencional. Su planteamiento distingue entre la imagen externa de prosperidad y la riqueza, por lo que responde a intereses distintos de los de quien busca formación financiera especializada.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Parecer rico vs. ser rico: Finanzas personales para quien no quiere leer un libro de finanzas está disponible en tapa blanda. Esta edición reúne sus 150 páginas en papel, de modo que permite leerlas sin pantalla, marcar pasajes y consultar de nuevo los apartados relacionados con las finanzas personales.",
+      "texto": "La tapa blanda contiene 150 páginas y permite abordar el contenido en sesiones de lectura relativamente breves. El papel facilita subrayar conceptos financieros y añadir observaciones relacionadas con la situación económica personal del lector.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito económico con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), aunque responde a una necesidad diferente. El libro de Varios autores se centra en la fiscalidad española, mientras que Ignacio Fernández-Sancho Rivas aborda las finanzas individuales y la diferencia entre aparentar riqueza y poseerla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d988e5f50b76e83",
+  "fuente_hash": "5c555eb0e960ca19",
   "origen": "chatgpt-web"
 }

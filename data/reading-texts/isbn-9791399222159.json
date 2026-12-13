@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desastre ilustrado se dirige a lectores interesados en el ensayo y en obras de extensión contenida. Sus 143 páginas lo distinguen de los estudios de gran volumen, mientras que su clasificación como ensayo lo aleja de quienes buscan específicamente una novela de ficción. Fran Ferriz firma esta publicación.",
+      "texto": "Encaja con quien busca humor en clave de ensayo y una lectura breve de 143 páginas firmada por Fran Ferriz; Desastre ilustrado se mueve entre Humor y Ensayo. No encaja con quien espere novela larga o teatro clásico.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desastre ilustrado tiene una edición en tapa blanda de 143 páginas, publicada por Editorial Luz de Fondo, S.l. Su extensión permite llevarlo en el bolso y consultar distintos pasajes en papel, sin utilizar dispositivos electrónicos. El contenido está escrito en castellano.",
+      "texto": "En Tapa blanda, Desastre ilustrado mantiene las 143 páginas en un volumen manejable de Editorial Luz de Fondo, S.l., útil para subrayar y prestar. En Kindle se lleva entero en el móvil y ocupa menos en la mochila, con la misma edición en castellano de 2026-10-28.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Allegro ma non troppo (Divulgación), de Carlo M. Cipolla la mirada desde el humor hacia el ensayo breve; Desastre ilustrado, de Fran Ferriz, es obra individual de 143 páginas. Frente a Breve diario, comentado, de un imbécil, de Carlos Marchena González, coincide en tono humorístico pero no en formato de diario comentado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408007067",
+        "isbn-9788484329077",
+        "isbn-9788408323761",
+        "isbn-9791388391279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00cb060bfa7afc87",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d3cef3e5f47ef603",
+  "origen": "meta-web"
 }

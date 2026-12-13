@@ -1,29 +1,40 @@
 {
   "id": "isbn-9791388502668",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la relación entre los hábitos de vida y el desarrollo de diabetes mellitus tipo 2. El libro de María Inmaculada Munuera Martínez aborda una cuestión concreta de salud desde el ámbito de la divulgación científica y el desarrollo personal, por lo que se aleja de las obras sobre enfermedades sin relación con los hábitos cotidianos.",
+      "texto": "Encaja con estudiantes del ámbito sanitario y adultos interesados en comprender la relación entre los hábitos cotidianos y el desarrollo de la diabetes mellitus tipo 2. Su objeto de estudio es más específico que el de los libros generales sobre bienestar o alimentación saludable.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 64 páginas y está publicada por Palmito Books, S.l. Su extensión permite abordar en un volumen breve el tema de los hábitos de vida relacionados con la diabetes mellitus tipo 2. La encuadernación flexible facilita llevarlo para leerlo o consultarlo en distintos lugares.",
+      "texto": "La presentación en tapa blanda reúne 64 páginas en castellano, una extensión manejable para estudiar un asunto sanitario concreto. El soporte en papel facilita el subrayado de conceptos relacionados con los hábitos de vida y la incorporación de notas durante el estudio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. La diferencia es disciplinar: aquel título aborda competencias y métodos de gestión profesional, mientras que este volumen estudia los hábitos asociados al desarrollo de la diabetes mellitus tipo 2.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3010c97d98b9e5bf",
+  "fuente_hash": "5c5768ab78682711",
   "origen": "chatgpt-web"
 }

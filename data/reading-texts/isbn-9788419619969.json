@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788419619969",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida de los animales en el Más Allá, de Laila Del monte, se orienta a lectores interesados en los animales y en cuestiones relacionadas con el Más Allá desde el ámbito del desarrollo personal. Sus 212 páginas se presentan dentro de la autoayuda y el tiempo libre; no es una elección dirigida a quien busca una novela de ficción o un manual técnico veterinario.",
+      "texto": "Encaja con quien busca en castellano una lectura de 212 páginas sobre la vida de los animales desde la mirada de Religión y espiritualidad. No es una novela ni un manual de adiestramiento, así que no encaja si buscas ficción o consejos prácticos de Ocio y tiempo libre.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida de los animales en el Más Allá se ofrece en tapa blanda y Kindle. La edición impresa, de 212 páginas, permite consultar el contenido en papel; Kindle facilita su lectura en un dispositivo compatible y evita llevar el volumen físico.",
+      "texto": "En tapa blanda se lee como libro de 212 páginas de Ediciones Isthar Luna Sol, cómodo para subrayar y tener a mano. En Kindle ocupa poco y se lleva entero en el móvil para consultas breves.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Caminos de Ifá. Odi y Omolúos, de Ernesto Valdés Jane por tratar temas de Religión y espiritualidad desde una tradición específica, pero este título de Laila Del monte se centra en La vida de los animales en el Más Allá. Comparte estantería con Caminos de Ifá. Ogunda y Omolúos, de Ernesto Valdés Jane, aunque aquel forma parte de una serie sobre Ifá y este es un volumen único de 212 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781105074141",
+        "isbn-9781105074202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc8b1848510daae9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63bd10400e5f557e",
+  "origen": "meta-web"
 }

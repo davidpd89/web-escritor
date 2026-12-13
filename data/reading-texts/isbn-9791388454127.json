@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jugadoras se sitúa en el ámbito del ocio y las aficiones, por lo que se dirige a lectores interesados en publicaciones relacionadas con el tiempo libre. Su clasificación lo diferencia de los ensayos especializados en economía o espiritualidad. Es una obra en castellano de Facundo Gómez Romero.",
+      "texto": "Jugadoras, de Facundo Gómez Romero, encaja con lectores de novela histórica en edición breve. Son 244 páginas publicadas por Blume (naturart), pensadas para quien busca ficción histórica sin trilogías extensas. No encaja si buscas ensayo académico o libro práctico de tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 244 páginas de Jugadoras en un ejemplar físico, adecuado para conservarlo en una biblioteca personal. Kindle permite llevar el contenido en un lector electrónico o consultarlo desde el móvil. La diferencia práctica es el soporte de lectura y la facilidad de transporte.",
+      "texto": "Figuran Tapa blanda y Kindle. La tapa blanda de 244 páginas es cómoda para leer seguido y dejar en estantería; el Kindle permite llevar Jugadoras en el móvil y leer sin peso extra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La leyenda de la Peregrina (Novela), de Carmen Posadas, coincide en novela histórica, pero desde biografía novelada y no desde Jugadoras de Facundo Gómez Romero. El príncipe espía: Cosimo III en la España de la Regencia (Ariel), de Lorenzo De Medici, también es novela histórica con viaje por España, aunque ambientado en 1668 y 1669.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434441149",
+        "isbn-9788467067132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03c151c40d0ab144",
-  "origen": "chatgpt-web"
+  "fuente_hash": "741eff6dc95047d6",
+  "origen": "meta-web"
 }

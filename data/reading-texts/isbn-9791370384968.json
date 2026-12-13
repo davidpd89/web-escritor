@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791370384968",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la memoria, la psicología y las explicaciones cognitivas de los falsos recuerdos. Su enfoque neurocientífico y sus 414 páginas lo sitúan más cerca del estudio especializado que de los consejos cotidianos para mejorar la memoria.",
+      "texto": "Encaja con quien estudia o trabaja en psicología y busca un manual sobre Arquitectura cognitivo-neuro sistémica de los falsos recuerdos (Plural -México-). No encaja con quien quiere divulgación ligera o ficción; por enfoque, extensión y encuadre editorial es un texto de Manuales y formación de 414 páginas de Tirant Humanidades.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Tirant Humanidades tiene 414 páginas en castellano. Es un volumen pensado para la consulta en papel y la lectura prolongada, en el que pueden señalarse conceptos y conservar anotaciones durante el estudio.",
+      "texto": "Solo figura en Tapa blanda, con 414 páginas que permiten el subrayado, la consulta en mesa y el traslado en mochila. Al ser tapa blanda, es el formato para estudio continuado de este título de Tirant Humanidades.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte equipo autoral y colección con Psicometría avanzada con R (Plural -México-), de Andrés Ramírez, Vanessa Quito-Calle, Pedro Muñoz-Arteaga, Lorena Cañizares-Jarrín; ambos pertenecen a Plural -México- de Tirant Humanidades y están firmados por Pedro Muñoz-Arteaga, Vanessa Quito-Calle, Lorena Cañizares-Jarrín, Andrés Ramírez. Se diferencian en el tema: Arquitectura cognitivo-neuro sistémica de los falsos recuerdos (Plural -México-) aborda la arquitectura cognitivo-neuro de los falsos recuerdos, mientras el otro aborda psicometría con R.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370384982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "340d001cd5496aa2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bd5948d78079cbaa",
+  "origen": "meta-web"
 }

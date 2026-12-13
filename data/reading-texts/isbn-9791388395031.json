@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la historia de la alquimia y sus vínculos con la química, la magia y la espiritualidad. Sus 264 páginas plantean una lectura divulgativa de carácter histórico, menos adecuada para quien busque una novela de ficción o un manual de experimentos químicos.",
+      "texto": "Se dirige a lectores adultos interesados en la evolución histórica de la alquimia y sus vínculos con las creencias espirituales y el conocimiento químico. Sus 264 páginas responden a un interés histórico y cultural, distinto del que motiva la búsqueda de un manual práctico de química.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 264 páginas de Breve historia de la alquimia: El arte que unió química, magia y espíritu en una edición física de Erasmus Ediciones, apropiada para consultar y subrayar. Kindle permite llevar el texto en el móvil o en un lector electrónico, sin cargar con el ejemplar impreso.",
+      "texto": "La edición en tapa blanda de 264 páginas permite consultar el contenido en papel, subrayar y añadir anotaciones. La versión Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra sin transportar el ejemplar físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, el interés por la historia del conocimiento alquímico. Mientras ese título presenta la alquimia como una ciencia secreta, Luis Enrique Íñigo Fernández centra el planteamiento de su obra en la relación entre química, magia y espiritualidad.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99a8d488156fd260",
+  "fuente_hash": "1a5e1a23a4242d80",
   "origen": "chatgpt-web"
 }

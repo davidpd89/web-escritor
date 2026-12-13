@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos completos: 395 (Voces / Literatura), de Hermanos Grimm, se dirige a lectores interesados en los clásicos y en las recopilaciones de cuentos. Sus 1152 páginas corresponden a un volumen extenso, distinto de un libro de relatos breve; por formato y extensión, se aleja de quienes buscan una lectura corta en un ejemplar ligero.",
+      "texto": "Encaja con quien quiere en castellano los cuentos de Hermanos Grimm completos en una sola edición de referencia. No encaja con quien busque una selección breve ilustrada para primera lectura; son 1152 páginas en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos completos: 395 (Voces / Literatura) se publica en tapa dura, con 1152 páginas reunidas por Páginas de Espuma. La encuadernación rígida permite conservar la recopilación como volumen de consulta y facilita su presentación como regalo; por su extensión, resulta más apropiado para una lectura apoyada que para llevarlo habitualmente encima.",
+      "texto": "En tapa dura de Páginas de Espuma, las 1152 páginas aguantan mejor la relectura, la consulta y el regalo. Al ser el único formato disponible, es la opción para tener los 395 cuentos reunidos sin depender de pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Blancanieves y otros cuentos (Austral Intrépida) comparte autoría de Hermanos Grimm, pero aquella es una selección corta y esta es Cuentos completos: 395 (Voces / Literatura). Frente a Antología de la literatura fantástica: 45 (Pocket) coincide en reunir relatos fantásticos, aunque una es antología de varios autores y la otra es obra completa de los Grimm.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408299837",
+        "isbn-9788435017947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ac07a80eb51f0311",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7a49bf05fac5c815",
+  "origen": "meta-web"
 }

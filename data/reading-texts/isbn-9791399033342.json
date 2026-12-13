@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Martínez Montañés: Un maestro determinante visto desde otra perspectiva se dirige a lectores interesados en el estudio del arte y en aproximaciones centradas en una figura artística. Su planteamiento temático se aleja de quienes buscan una novela de ficción o una introducción general a distintas disciplinas creativas.",
+      "texto": "Encaja con lectores interesados en arte y diseño que quieran profundizar en Juan Martínez Montañés desde otra perspectiva. No encaja con quien busca ficción o un manual práctico de dibujo.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Juan Martínez Montañés: Un maestro determinante visto desde otra perspectiva es de tapa blanda y reúne 288 páginas. El volumen impreso permite mantener una referencia física para consultas sobre la figura que da título a la obra.",
+      "texto": "Se ofrece en Tapa blanda, en edición de Editorial Darte con 288 páginas. Ese formato resulta manejable para lectura continuada y consulta de imágenes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En afines figura 100 historias breves sobre diseño, de Cristóbal Páez y 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop). El primero recopila casos de diseño, el segundo recoge lecciones biográficas, mientras este libro de Andres Luque Teruel es una monografía sobre Juan Martínez Montañés.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d2017bceb4abc9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7de962fa68e06e9e",
+  "origen": "meta-web"
 }

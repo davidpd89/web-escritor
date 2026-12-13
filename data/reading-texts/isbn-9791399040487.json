@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El siglo migrante: Historia de la inmigración ilegal en Europa: 10 (ENCUENTROS) se dirige a lectores interesados en la historia de las migraciones irregulares europeas y el ensayo. Sus 640 páginas plantean una lectura extensa sobre un asunto histórico y social, alejada de quien busca ficción o una introducción breve.",
+      "texto": "Se dirige a lectores adultos interesados en comprender los movimientos migratorios europeos desde una perspectiva histórica. Sus 640 páginas plantean una lectura extensa sobre la inmigración ilegal, menos ajustada a quienes buscan una aproximación breve o una obra de ficción sobre experiencias migratorias.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El siglo migrante: Historia de la inmigración ilegal en Europa: 10 (ENCUENTROS) reúne 640 páginas en castellano. Este formato permite consultar y releer pasajes de un ensayo extenso en papel, aunque su volumen resulta menos cómodo para transportarlo a diario que un libro corto.",
+      "texto": "La edición en tapa blanda contiene 640 páginas, una extensión que favorece organizar la lectura en varias sesiones. Su presentación impresa permite marcar pasajes y añadir anotaciones para recuperar información durante consultas posteriores.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo, de Ricardo Marquina, el interés por cuestiones históricas y políticas relacionadas con Europa. Gabriele del Grande estudia la inmigración ilegal, mientras que Ricardo Marquina aborda las relaciones entre Rusia y Occidente desde la perspectiva de las ambiciones imperiales.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410648043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37863f3292ec06f3",
+  "fuente_hash": "8bd0e90342e63200",
   "origen": "chatgpt-web"
 }

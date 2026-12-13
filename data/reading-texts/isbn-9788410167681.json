@@ -4,50 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gregorio Marañón: un paradigma biográfico del humanismo y la educación: 8 (Biografía, Historia y Pensamiento), de María-Teresa Del-Olmo-Ibáñez, encaja con lectores interesados en humanismo, educación y biografía intelectual. No encaja con quien busque solo doctrina jurídica actual, aunque la editorial lo sitúe también en derecho.",
+      "texto": "Encaja con quien busca ensayo biográfico sobre humanismo y educación a partir de Gregorio Marañón, de María-Teresa Del-Olmo-Ibáñez. No encaja con quien espera novela o un manual de derecho práctico, aunque la editorial lo sitúe también en derecho.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Gregorio Marañón: un paradigma biográfico del humanismo y la educación: 8 (Biografía, Historia y Pensamiento) figura en Tapa blanda con 284 páginas. Ese volumen de Ediciones Cinca sostiene la lectura seguida y las anotaciones al margen. La tapa blanda facilita llevarlo a clase o a biblioteca y regalarlo sin embalaje especial.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a Ceuta: Crónica de una avalancha y de una farsa soberana: 206 (Investigación), ambos trabajan con investigación reciente, pero uno reconstruye una biografía humanista y el otro una crónica política actual. Comparado con Competition Policy and Environmental Sustainability (Estudios), comparte la rama de derecho señalada por la editorial, aunque uno es biográfico y el otro técnico sobre política de competencia.",
-      "evidencias": [
-        "afines_catalogo",
         "categorias",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9791399081848",
-        "isbn-9788410858787"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro examina la relación entre la trayectoria biográfica de Gregorio Marañón, el pensamiento humanista y la educación. María-Teresa Del-Olmo-Ibáñez sitúa estos ámbitos dentro de un estudio centrado en una figura individual, en lugar de plantear una exposición general sobre pedagogía.",
+      "texto": "Aborda el humanismo y la educación como ejes de pensamiento, tomados desde la trayectoria de Gregorio Marañón. Lo hace desde un enfoque biográfico incluido en la colección Biografía, Historia y Pensamiento, con edición de Ediciones Cinca.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo existe en tapa blanda, con 284 páginas en la edición de Ediciones Cinca publicada el 2026-02-09, dedicada a Gregorio Marañón: un paradigma biográfico del humanismo y la educación: 8 (Biografía, Historia y Pensamiento) de María-Teresa Del-Olmo-Ibáñez. Ese rústico sin sobrecubierta facilita subrayar, hacer anotaciones al margen y llevarlo a clase, biblioteca o archivo. Para uso continuado pesa menos que la tapa dura y se abre mejor para lectura de estudio.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia) por tratar pensamiento y cultura desde textos y contexto histórico, pero aquí el foco es una vida concreta. Frente a Ceuta: Crónica de una avalancha y de una farsa soberana: 206 (Investigación), comparte la mirada ensayística de no ficción, con objeto muy distinto: una figura intelectual y educativa en lugar de una crónica de actualidad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491925422",
+        "isbn-9791399081848"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
   "fuente_hash": "5be0f39cceb76c8d",
   "origen": "meta-web"

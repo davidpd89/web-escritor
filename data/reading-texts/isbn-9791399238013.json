@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harvest. La mina de oro de Neil Young: 23 (Elepé), de Luis Lapuente y Ana Aréjula, se dirige a lectores interesados en publicaciones sobre música y creación artística. El título centra la atención en Harvest y Neil Young, por lo que se aparta de los libros de ficción narrativa o de los manuales generales de arte.",
+      "texto": "Encaja con lectores interesados en Arte y diseño que siguen la obra de Neil Young a través del disco Harvest. No encaja con quien busca novela o manual práctico, porque se trata de un ensayo de 216 páginas de Luis Lapuente y Ana Aréjula.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Harvest. La mina de oro de Neil Young: 23 (Elepé) se ofrece en tapa blanda. La edición de Efe Eme contiene 216 páginas, que pueden leerse en papel y conservarse junto a otras publicaciones musicales. Su presentación permite consultar el volumen sin depender de una pantalla.",
+      "texto": "En Tapa blanda, las 216 páginas de Harvest. La mina de oro de Neil Young: 23 (Elepé) se hojean bien y permiten ver maquetación propia de Efe Eme. Es el único formato disponible en esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 historias breves sobre diseño habla de diseño desde un enfoque divulgativo, mientras Harvest. La mina de oro de Neil Young: 23 (Elepé) se centra en un disco concreto de Neil Young. 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) es también un libro sobre música y trayectoria personal, pero su tono es de memoria vital y no de análisis de un álbum.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "18b202859e6ad05b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6126d24538e705a2",
+  "origen": "meta-web"
 }

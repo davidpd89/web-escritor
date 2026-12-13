@@ -1,28 +1,39 @@
 {
   "id": "isbn-9791387546687",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Didáctica para la formación profesional (Formación de profesionales: diálogos) se dirige a lectores interesados en la enseñanza y la preparación de profesionales. Su orientación hacia la didáctica lo diferencia de los ensayos sobre asuntos históricos, políticos o literarios; tiene 248 páginas.",
+      "texto": "Didáctica para la formación profesional (Formación de profesionales: diálogos) encaja con quien forma a profesionales y necesita fundamentos de didáctica dentro de Manuales y formación. No encaja con quien busca novela o manual de empresa general, porque lo firma Susana Avolio y se plantea para la práctica docente.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Didáctica para la formación profesional (Formación de profesionales: diálogos) ofrece 248 páginas en papel, adecuadas para consultar y marcar apartados durante el estudio. Kindle permite buscar términos y realizar anotaciones digitales, además de acceder al texto desde el móvil o un lector electrónico.",
+      "texto": "En Tapa blanda, sus 248 páginas facilitan el trabajo con esquemas y notas en clase. En Kindle, ese mismo contenido de 248 páginas queda a mano en el móvil para preparar sesiones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores y (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el planteamiento de formación profesional. Se diferencia porque Didáctica para la formación profesional (Formación de profesionales: diálogos) trata didáctica, mientras los otros tratan fiscalidad y gestión del talento.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a830a9512bc92379",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0bf0c9628e340ef9",
+  "origen": "meta-web"
 }

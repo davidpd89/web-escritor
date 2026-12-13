@@ -4,30 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El belén se dirige al público infantil interesado en el tema del belén. Sus 32 páginas y su clasificación infantil lo sitúan entre los libros de extensión breve, frente a las lecturas juveniles de mayor recorrido. María Martín Schcolnik firma esta edición en castellano.",
+      "texto": "Encaja con familias que buscan Infantil y juvenil con temática de Religión y espiritualidad alrededor del belén, de María Martín Schcolnik. Quien no quiera un álbum de 32 páginas para primeros lectores encontrará que El belén propone otro tipo de lectura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
         "autores",
-        "idioma",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El belén se publica en tapa dura, con 32 páginas, bajo el sello de Ediciones SM. La encuadernación rígida resulta práctica para conservar el libro y utilizarlo en lecturas compartidas, además de presentarlo como regalo físico. Su extensión permite recorrerlo en sesiones de lectura breves.",
+      "texto": "Está solo en Tapa dura en castellano, con 32 páginas en la edición de Ediciones SM. La tapa dura protege el uso repetido y el regalo, y al abrirse en plano deja ver la escena del belén sin que se cierre, algo útil en lectura compartida de Infantil y juvenil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "formato_edicion",
+        "idioma",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte público y temática con A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento) de Papa Francisco y con Biblia para niños en español: Las historias seleccionadas y más importantes de la Biblia para niños - Relatos coloridos sobre fe, valentía y amor, ideales para leer juntos de Safari Scribe. Se diferencia por foco: El belén se centra en una escena concreta en 32 páginas, mientras los otros abarcan palabras del Papa o selección de relatos bíblicos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408204299",
+        "isbn-9788368391039"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c80a38ac6f9cfb5a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4283621076d31703",
+  "origen": "meta-web"
 }

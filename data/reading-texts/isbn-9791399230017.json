@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No llores más: Los oscuros secretos de Johnson & Johnson (Ensayo), de Gardiner Harris, se dirige a lectores interesados en el comportamiento empresarial, el derecho y sus implicaciones económicas. Con 512 páginas, se sitúa en el ensayo de investigación temática y resulta menos afín a quien busca una narración de ficción o un manual práctico breve.",
+      "texto": "Encaja con quien lee Ensayo de 512 páginas sobre derecho y economía, en este caso No llores más: Los oscuros secretos de Johnson & Johnson (Ensayo), de Gardiner Harris, en edición de Capitán Swing. Quien evite los textos extensos de investigación empresarial o no busque tapa blanda de Capitán Swing tiene menos puntos de conexión.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No llores más: Los oscuros secretos de Johnson & Johnson (Ensayo) está disponible en tapa blanda, con 512 páginas publicadas por Capitán Swing. Es una edición física que permite marcar pasajes y volver a ellos durante la lectura, especialmente cuando se quieren consultar cuestiones relacionadas con la empresa y el derecho.",
+      "texto": "Solo consta en Tapa blanda. Con 512 páginas, ese soporte de Capitán Swing facilita la lectura continuada y las anotaciones al margen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
+        "titulo",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo (Deusto), de Josep María Raya, coincide en el enfoque de Ensayo sobre un problema social y se diferencia en que este libro de Gardiner Harris aborda una corporación. Respecto a Generación inquilina: Un nuevo paradigma de vivienda para acabar con la desigualdad (Ensayo), de Javier Gil, comparte editorial en Ensayo y lectura de economía, pero uno mira a la vivienda y el otro a Johnson & Johnson.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423441556",
+        "isbn-9791399105988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62562183d5a467db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7dc4090b62c3c304",
+  "origen": "meta-web"
 }

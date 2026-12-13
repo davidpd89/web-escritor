@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788428576086",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "San Carlo Acutis, en línea con Dios: 1 (Santos a color) se dirige a lectores de biografías religiosas y obras sobre espiritualidad. Con 94 páginas, presenta una extensión breve; encaja menos con quien busca una biografía política o un ensayo sobre cuestiones ajenas a la religión.",
+      "texto": "Encaja con lectores infantiles interesados en conocer figuras religiosas y con familias que buscan lecturas relacionadas con la fe. Sus 94 páginas permiten organizar la lectura en sesiones compartidas, mientras que su enfoque biográfico y religioso se aleja del entretenimiento basado exclusivamente en la ficción.",
       "evidencias": [
         "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "San Carlo Acutis, en línea con Dios: 1 (Santos a color) está disponible en tapa dura, una encuadernación rígida apropiada para conservar el ejemplar o regalarlo. Sus 94 páginas hacen que la extensión sea reducida frente a biografías de varios volúmenes, sin necesidad de recurrir a una edición digital.",
+      "texto": "La tapa dura protege las 94 páginas durante el manejo habitual por parte de lectores infantiles. Su encuadernación rígida también favorece la conservación del ejemplar como regalo religioso o libro destinado a sucesivas lecturas familiares.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "San Carlo Acutis, en línea con Dios: 1 (Santos a color) comparte con Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger) el interés por figuras vinculadas al catolicismo. Fernando Cordero Morales trata a Carlo Acutis, mientras que Pablo Blanco Sarto se ocupa del pontificado y retiro de Benedicto XVI.",
+      "texto": "Comparte el interés por las figuras religiosas con Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección). También guarda relación temática con Autobiografía de un yogui (Best Seller | No Ficción), aunque esta última presenta una experiencia espiritual autobiográfica, frente al acercamiento biográfico infantil a San Carlo Acutis.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788428576116"
+        "isbn-9788425439919",
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad5637923463d501",
+  "fuente_hash": "90a8af4ec746cced",
   "origen": "chatgpt-web"
 }

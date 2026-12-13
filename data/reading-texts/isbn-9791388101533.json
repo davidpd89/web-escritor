@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rook: Exodus nº 01: 1 (Ciencia ficción) encaja con lectores de cómic juvenil interesados en historias de ciencia ficción. Sus 200 páginas corresponden a una novela gráfica, por lo que se aleja de quienes buscan una novela convencional narrada principalmente en prosa.",
+      "texto": "Es para quien busca Rook: Exodus nº 01: 1 (Ciencia ficción) de Geoff Johns, Jason Fabok, Brad Anderson en clave de cómic y novela gráfica. La editorial lo incluye en ciencia ficción y novela juvenil, por lo que no encaja con quien no quiere ciencia ficción en viñetas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Planeta Cómic presenta las 200 páginas de Rook: Exodus nº 01: 1 (Ciencia ficción) en un volumen físico para leer y conservar. Kindle ofrece una alternativa digital para consultar el cómic desde un dispositivo compatible, con la posibilidad de ampliar la visualización según la pantalla utilizada.",
+      "texto": "Está en Tapa dura y en Kindle. La Tapa dura de Planeta Cómic, con 200 páginas, protege mejor Rook: Exodus nº 01: 1 (Ciencia ficción) de Geoff Johns, Jason Fabok, Brad Anderson y queda estable en estantería para relectura; el Kindle permite llevar esas 200 páginas en el móvil y cambiar tamaño de letra en trayectos.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Casaca Roja nº 01: 1 (Ciencia ficción) comparte a Geoff Johns como autor y la etiqueta de ciencia ficción en Planeta Cómic, con distinta historia y equipo artístico. Biblioteca green lantern de geoff johns 17. la venganza de mano negra también es de Geoff Johns, pero se centra en Green Lantern y no en la serie Rook.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370581169",
+        "isbn-9791388100123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e73072e49b77f4c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83700a4c744a8e65",
+  "origen": "meta-web"
 }

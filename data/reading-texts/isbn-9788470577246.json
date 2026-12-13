@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Raices en el desierto se orienta a lectores interesados en religión y espiritualidad. La obra de Mauro Giuseppe Lepori y Monica Mondo tiene 105 páginas, una extensión breve frente a los libros de estudio más voluminosos; encaja menos con quienes buscan aventuras o ficción histórica.",
+      "texto": "Encaja con quien lee religión y espiritualidad y busca un texto breve de 105 páginas de Mauro Giuseppe Lepori y Monica Mondo. No encaja con quien busca novela de aventuras o relato de ficción.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Raices en el desierto contiene 105 páginas y está publicada por Ediciones Cristiandad, una opción física para consultar y conservar el texto. Kindle permite leerlo en formato digital, con la comodidad de llevarlo en un dispositivo sin ocupar espacio en la biblioteca.",
+      "texto": "En tapa blanda, las 105 páginas de Raices en el desierto permiten subrayado y lectura pausada de Ediciones Cristiandad. En Kindle, el mismo contenido se lleva en el móvil para consultas cortas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana) comparte enfoque en Iglesia y religión y espiritualidad con Raices en el desierto, con formato de ensayo prospectivo. 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion también trata religión y espiritualidad, centrada en evangelización frente a raíces en el desierto.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9798988975045",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "48b8604fa4ffe749",
-  "origen": "chatgpt-web"
+  "fuente_hash": "54fa48331220f14a",
+  "origen": "meta-web"
 }

@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La casa amarilla de las contraventanas azules se dirige a lectores de narrativa contemporánea en castellano. Sus 288 páginas sitúan la obra de Raúl Fraga Isasa en una extensión intermedia; quien busque un manual técnico o un poemario encontrará aquí un género distinto.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano firmada por Raúl Fraga Isasa. La casa amarilla de las contraventanas azules, con 288 páginas en tapa blanda, pide una lectura seguida; no encaja con quien evita la novela actual sin un gancho de género definido.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
+        "formato_edicion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La casa amarilla de las contraventanas azules está disponible en tapa blanda, con 288 páginas en castellano. Esta edición de Editorial Adarve permite leer en papel, colocar el volumen en una estantería o entregarlo como regalo físico, sin el peso habitual de una encuadernación de tapa dura.",
+      "texto": "Solo está en tapa blanda, lo que condiciona la elección. Sus 288 páginas se llevan bien en ese formato para subrayar y transportar, sin alternativa en dura, Kindle o audio en los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que presenta doble autoría, La casa amarilla de las contraventanas azules mantiene una sola firma de Raúl Fraga Isasa. La primera sugiere un relato coral y la segunda una novela centrada en una casa, ambas en narrativa contemporánea pero con enfoque distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1935ebc87bec9fc3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "230761e7742f2e72",
+  "origen": "meta-web"
 }

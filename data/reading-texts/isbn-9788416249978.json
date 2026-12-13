@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack las sombras de sierra madre + dirty cobb está dirigido a lectores de cómic y novela gráfica interesados en una publicación que reúne dos títulos en su denominación. Sus 192 páginas en tapa dura pueden encajar con quienes coleccionan ediciones rígidas, pero menos con quienes prefieren libros de encuadernación flexible.",
+      "texto": "Para quien sigue Cómic y novela gráfica de Novela histórica y Aventuras, Pack las sombras de sierra madre + dirty cobb de Philippe Nihoul, Daniel Brecht encaja por pack de 192 páginas. No encaja con quien busca novela sin imágenes, porque la editorial lo incluye en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack las sombras de sierra madre + dirty cobb se presenta en tapa dura, con 192 páginas en castellano. La cubierta rígida resulta adecuada para conservar el volumen en una colección de cómics o entregarlo como regalo. Su extensión permite valorar el espacio que ocupará en la estantería.",
+      "texto": "En este catálogo está en Tapa dura, que es el formato de su edición de Trilita Ediciones. Pack las sombras de sierra madre + dirty cobb de Philippe Nihoul, Daniel Brecht suma 192 páginas en un pack doble de Cómic y novela gráfica donde la dura protege lomos y esquinas para colección y relectura. Al ser dos títulos en uno, la tapa dura mantiene el bloque firme en estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El guerrero del antifaz: Edición 80º aniversario vol. 03, Pack las sombras de sierra madre + dirty cobb comparte aventuras en viñetas, pero difiere en autoría y en ser pack de dos títulos. Con Issak 17 coincide en lo histórico y en el formato cómic, aunque cambia el periodo y los autores Philippe Nihoul, Daniel Brecht.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388074141",
+        "isbn-9788467982572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c222f052d4320dda",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dadabae528c3c771",
+  "origen": "meta-web"
 }

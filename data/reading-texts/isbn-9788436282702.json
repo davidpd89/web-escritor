@@ -1,32 +1,33 @@
 {
   "id": "isbn-9788436282702",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en investigar la educación inclusiva desde las ciencias sociales y jurídicas. Su orientación hacia la fundamentación científica lo distingue de los libros de divulgación educativa o de las propuestas de actividades escolares.",
+      "texto": "Encaja con estudiantes e investigadores que necesitan fuentes para fundamentar trabajos sobre educación inclusiva. No encaja con quien busque estrategias de aula listas para aplicar sin base teórica. El título Fuentes y recursos para la fundamentación científica de la investigación sobre educación inclusiva (CIENCIAS SOCIALES Y JURÍDICAS) y la autoría de Jesús Molina Saorín, José María Álvarez Martínez-Iglesias, Yonatan Díaz Santa María lo definen como manual académico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Uned se presenta en tapa blanda y reúne 107 páginas en castellano. Su extensión permite manejarla como material de consulta durante el trabajo académico, con un volumen físico reducido para transportarla junto a otros documentos.",
+      "texto": "Está disponible en Tapa blanda y suma 107 páginas en la edición de Uned. Con esa extensión en tapa blanda resulta manejable para llevar a biblioteca, subrayar y consultar como referencia breve de fuentes.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El futuro de un niño se escribe con tiza de maestro: Aforismos para quienes, siendo raíces, quieran aprender a dar alas (Fuera de colección) comparte la autoría de Jesús Molina Saorín y el interés por la educación. La diferencia está en el planteamiento: una obra se identifica como colección de aforismos y la otra se centra en fuentes para fundamentar investigaciones sobre inclusión.",
+      "texto": "Coincide en autor con El futuro de un niño se escribe con tiza de maestro: Aforismos para quienes, siendo raíces, quieran aprender a dar alas (Fuera de colección), de Jesús Molina Saorín, ambos vinculados a la educación. Se diferencia porque este título de Jesús Molina Saorín, José María Álvarez Martínez-Iglesias, Yonatan Díaz Santa María aborda fuentes y recursos para la investigación científica, mientras el otro se presenta desde aforismos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410794641"
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af09e3e5ca0265b5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "87bcd03a67814d44",
+  "origen": "meta-web"
 }

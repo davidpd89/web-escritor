@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La manzana de Safo: 166 (Poesía), de Rafaela Villalba Ferreira, encaja con lectores que buscan poesía en un volumen breve. Sus 83 páginas y su clasificación poética la distinguen de una novela extensa o de una lectura centrada en una trama narrativa.",
+      "texto": "La manzana de Safo: 166 (Poesía) se dirige a lectores de poesía en castellano interesados en las referencias a la tradición literaria. Por su género, encaja menos con quienes buscan una novela de argumento continuado o una lectura centrada en acontecimientos narrativos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La manzana de Safo: 166 (Poesía) cuenta con una edición en tapa blanda de 83 páginas. Publicada por Medulia Editorial S.l. en castellano, su extensión facilita llevar el libro y volver a consultar sus páginas durante distintas sesiones de lectura.",
+      "texto": "La edición en tapa blanda reúne 83 páginas de poesía en castellano. Su extensión facilita alternar lecturas breves con relecturas pausadas, además de conservar un ejemplar físico en el que marcar versos y anotar interpretaciones personales.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "categorias",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La manzana de Safo: 166 (Poesía) comparte el ámbito poético con 100 poemas para matar el tiempo, de Manuel Vivanco. La obra de Rafaela Villalba Ferreira incorpora una referencia a la tradición lírica desde su título, mientras que la segunda identifica expresamente la cantidad de poemas que reúne.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3528d1150330d67",
+  "fuente_hash": "d8753da6b66eaf02",
   "origen": "chatgpt-web"
 }

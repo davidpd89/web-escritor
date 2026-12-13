@@ -1,32 +1,43 @@
 {
   "id": "isbn-9791388150371",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcos el tigre miedoso que aprendio a ser valiente: 0 (El gato leon) se dirige a quienes buscan una lectura breve sobre el miedo y la valentía, dentro del ámbito del desarrollo personal. Sus 36 páginas permiten abordar estos temas en una extensión reducida, distinta de la de un ensayo psicológico largo.",
+      "texto": "Para quien busca en Infantil y juvenil una historia de animales centrada en el miedo y la valentía, Marcos el tigre miedoso que aprendio a ser valiente: 0 (El gato leon) de Gema Benito Isidro encaja por tema y extensión. No encaja con quien quiere novela larga o juvenil, porque consta de 36 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Marcos el tigre miedoso que aprendio a ser valiente: 0 (El gato leon) se publica en tapa dura, con 36 páginas en castellano. La encuadernación rígida facilita su conservación y lo convierte en un objeto físico apropiado para regalar o consultar repetidamente.",
+      "texto": "En este catálogo está en Tapa dura, el formato de su edición de Editorial Rimpompante. Con 36 páginas, la tapa dura aguanta mejor el uso repetido y el regalo, y se abre plano para lectura compartida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), que recorre hechos históricos, Marcos el tigre miedoso que aprendio a ser valiente: 0 (El gato leon) se centra en una ficción de superación personal con protagonista animal. Con 100 juegos divertidos - el fútbol comparte el tramo infantil, pero uno es actividad y el otro narración.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9788427218062"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "1b9d0d22ef5a291b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b046dfa88c4a5923",
+  "origen": "meta-web"
 }

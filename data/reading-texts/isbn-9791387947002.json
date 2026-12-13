@@ -4,31 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno impresionismo, de Varios autores, se orienta a quienes buscan publicaciones vinculadas al ocio y las aficiones, con una temática artística indicada en el título. Sus 144 páginas en tapa blanda lo distinguen de una novela o de una obra narrativa extensa. Pertenece al catálogo de Boncahier.",
+      "texto": "Encaja con quien busca una propuesta de ocio en castellano firmada por Varios autores y centrada en el impresionismo. No encaja con quien quiere novela, poesía o un ensayo histórico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuaderno impresionismo se edita en tapa blanda y tiene 144 páginas, bajo el sello Boncahier. La cubierta flexible facilita guardarlo y transportarlo junto a otros materiales de ocio o aficiones. Es una edición en castellano destinada a su uso en papel.",
+      "texto": "Cuaderno impresionismo está en Tapa blanda, con 144 páginas en tapa blanda de Boncahier editado el 2026-10-01. Con autoría de Varios autores y texto en castellano, el formato rústico permite abrirlo plano y trabajar sobre mesa.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
         "editorial",
-        "idioma",
+        "fecha_publicacion",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se alinea con Bloc de Crucigramas 20, de Varios autores, y con Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores, por ser títulos de tiempo libre del mismo tipo de autoría colectiva. Cuaderno impresionismo se distingue por su tema artístico y por sus 144 páginas frente a los bloc de pasatiempos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "numero_paginas",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789493361850",
+        "isbn-9789493361928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "434e79bde7769a49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "032c9b252d5b81b1",
+  "origen": "meta-web"
 }

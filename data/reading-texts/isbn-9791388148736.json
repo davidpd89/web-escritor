@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que el toldero no te dice...: (porque tiene prisa), de Vicente Pacheco Carrasco, se sitúa entre el ensayo, las biografías y la temática empresarial. Sus 264 páginas responden a una búsqueda de no ficción relacionada con ese ámbito, no a la de una novela de aventuras o fantasía.",
+      "texto": "Se dirige a lectores adultos interesados en la economía y la actividad empresarial desde la perspectiva del ensayo. La referencia al oficio del toldero en el título delimita un interés profesional más concreto que el de las lecturas sobre economía general.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Lo que el toldero no te dice...: (porque tiene prisa) reúne 264 páginas publicadas por Uno Editorial. Kindle permite acceder al título en formato digital y leerlo desde el móvil o un lector electrónico; la tapa blanda mantiene la experiencia de consulta y lectura en papel.",
+      "texto": "La tapa blanda permite consultar y anotar las 264 páginas del libro en papel, especialmente durante una lectura de interés profesional. La edición Kindle facilita llevar el texto en dispositivos electrónicos y ajustar el tamaño de letra.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la actividad económica con Capitalismo extractivo: Cómo las materias primas y el amiguismo impulsan la economía global (PRINCIPAL DE LOS LIBROS). Mientras este último aborda fenómenos económicos de alcance internacional, Vicente Pacheco Carrasco sitúa desde el título el foco en un oficio concreto.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410424647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "581fb79843c422c7",
+  "fuente_hash": "bbd1db7453882012",
   "origen": "chatgpt-web"
 }

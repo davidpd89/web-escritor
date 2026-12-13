@@ -1,10 +1,10 @@
 {
   "id": "isbn-9786630522464",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos con interés académico o profesional en las enfermedades respiratorias de origen extrahospitalario. Su delimitación clínica lo distancia de los libros sobre salud destinados a un público general.",
+      "texto": "El contenido se dirige a estudiantes de medicina y profesionales sanitarios interesados en las patologías pulmonares inflamatorias de origen extrahospitalario. Su delimitación a un contexto hospitalario concreto encaja menos con quienes buscan una introducción general a las enfermedades respiratorias.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda consta de 52 páginas, una extensión reducida para una publicación médica especializada. El soporte impreso permite consultar el contenido y realizar anotaciones durante su estudio.",
+      "texto": "Sus 52 páginas en tapa blanda conforman un volumen de extensión reducida sobre una patología pulmonar específica. El formato impreso facilita su incorporación a materiales de estudio sanitario y permite señalar los apartados que requieran consultas posteriores.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) su orientación hacia lectores que buscan contenidos especializados de aplicación profesional. Sus ámbitos son distintos: la obra de autoría compartida sobre neumopatía se centra en el estudio clínico, mientras el otro título aborda la fiscalidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77f1d176f3d84716",
+  "fuente_hash": "747b26442de9ed54",
   "origen": "chatgpt-web"
 }

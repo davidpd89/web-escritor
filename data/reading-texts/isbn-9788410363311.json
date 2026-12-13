@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lluvia escrita: 6 (Prúa de Poesía) está dirigido a lectores que buscan poesía contemporánea en castellano. Por su género y sus 166 páginas, se distancia de las novelas de argumento continuado y de quienes prefieren una narración construida alrededor de una trama.",
+      "texto": "Encaja con quien busca poesía en castellano en edición de Editorial Difácil, con un libro breve de 166 páginas. Quien no lee verso o busca narrativa no encontrará aquí trama ni personajes. Pertenece a la colección Prúa de Poesía.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lluvia escrita: 6 (Prúa de Poesía) tiene una edición en tapa blanda de 166 páginas, publicada por Editorial Difácil. El soporte impreso permite volver a los poemas, detenerse en su disposición sobre la página y conservar el volumen para consultas o relecturas.",
+      "texto": "Está en tapa blanda, según la edición de Editorial Difácil que consta en la ficha. Con 166 páginas, resulta manejable para lectura fragmentada y para subrayar. No constan otros formatos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo se presenta también como poesía y comparte el formato breve, pero reúne cien piezas frente a un único título de autor. (B)andadas es otro título de poesía del catálogo, con autoría distinta de Fernando Beltrán, lo que cambia la voz y el proyecto de colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b151970f89a6981",
-  "origen": "chatgpt-web"
+  "fuente_hash": "21f2b7efca05238a",
+  "origen": "meta-web"
 }

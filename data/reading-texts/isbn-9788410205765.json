@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amistad historias: 45 (Cuentos de 5 minutos) se orienta al público infantil interesado en historias sobre la amistad. El título alude a cuentos de 5 minutos, por lo que encaja con momentos de lectura breve; quienes busquen una novela juvenil extensa encontrarán aquí un planteamiento distinto. El volumen tiene 48 páginas.",
+      "texto": "Encaja con lector infantil que busca Amistad historias: 45 (Cuentos de 5 minutos) de Nikos Yanopulosi, Igloo Books Ltd, Katherine J. Wright. Son 48 páginas en tapa dura pensadas para lecturas cortas de 5 minutos. No encaja con quien busque novela larga o ensayo para adultos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amistad historias: 45 (Cuentos de 5 minutos) se publica en tapa dura, con 48 páginas en castellano. La encuadernación rígida resulta práctica para manejarlo durante lecturas infantiles compartidas y para conservarlo en una estantería. Esta edición de Estudio Didactico reúne el contenido en un único libro físico.",
+      "texto": "Solo consta en Tapa dura entre los formatos disponibles. Con 48 páginas, la edición en tapa dura de Estudio Didactico resiste el uso repetido y el préstamo entre hermanos. Es un volumen manejable para mesa baja y para regalo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si se compara con 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, ambos son historias para leer en 5 minutos, pero uno gira en torno a amistad y el otro al humor de Jaimito. Frente a 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), de Disney, comparte el formato de cuentos cortos para ir a dormir, con personajes distintos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427256774",
+        "isbn-9788419487803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d616be144988a8dc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7fa8f4acac10d767",
+  "origen": "meta-web"
 }

@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Ventaja Invisible: 1 (Saga Invisible), de Antonio Plaza, encaja con lectores interesados en el desarrollo personal, las biografías y los asuntos económicos. Sus 224 páginas se sitúan en esos ámbitos, por lo que resulta menos afín a quien busca una guía técnica especializada en una actividad concreta.",
+      "texto": "Para lectores que buscan un texto de 224 páginas entre Biografías y memorias, Desarrollo personal y Economía y empresa, firmado por Antonio Plaza. Quien no busque autoayuda, biografías y memorias o economía en castellano no encajará con La Ventaja Invisible: 1 (Saga Invisible).",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Ventaja Invisible: 1 (Saga Invisible) está disponible en tapa blanda y Kindle. La edición impresa reúne sus 224 páginas en un volumen físico que puede consultarse y prestarse; Kindle permite llevar la lectura en el móvil o en un lector electrónico compatible, sin ocupar espacio en la estantería.",
+      "texto": "En Tapa blanda, las 224 páginas de Lula Editorial permiten subrayar y prestar el ejemplar. En Kindle, La Ventaja Invisible: 1 (Saga Invisible) se consulta en el móvil y facilita volver a capítulos concretos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a COMO SER MILLONARIO: Una historia verídica. Tú también puedes serlo, ambos parten de experiencias personales vinculadas a economía, pero La Ventaja Invisible: 1 (Saga Invisible) se presenta como primer volumen de Saga Invisible de Antonio Plaza. Con Hasta los cojones de fracasar comparte el enfoque de desarrollo personal y economía, con distinta autoría y planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409859313",
+        "isbn-9788412846782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0192cb072a28376b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "99f33cc666b13979",
+  "origen": "meta-web"
 }

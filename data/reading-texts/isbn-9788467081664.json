@@ -4,49 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigida a lectores adultos que buscan una novela romántica de ambientación contemporánea o desean ampliar su colección de obras de Megan Maxwell. Por su género, responde a intereses distintos de quienes buscan principalmente intrigas criminales o aventuras fantásticas.",
+      "texto": "Para quien sigue a Megan Maxwell y quiere romance contemporáneo en castellano con protagonistas de carácter marcado. No convence a quien busque otra temática o prefiera historias autoconclusivas fuera de la Biblioteca Megan Maxwell.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición especial pertenece a la colección Biblioteca Megan Maxwell y está publicada por Editorial Espasa. Presenta la novela en castellano, con 432 páginas encuadernadas en tapa dura, características que permiten distinguirla de otras presentaciones de la obra.",
-      "evidencias": [
+        "categorias",
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "edicion",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa dura ofrece una encuadernación rígida para una novela de 432 páginas. Su condición de edición especial permite incorporarla a una colección de ejemplares físicos o destinarla a regalo, aunque resulta menos flexible para transportar que una encuadernación blanda.",
+      "modulo": "esta_edicion",
+      "texto": "Es la Edición especial de Biblioteca Megan Maxwell que publica Editorial Espasa. Se presenta en tapa dura, con 432 páginas, y fecha de publicación 2026-04-15, lo que la diferencia de ediciones anteriores en otros acabados.",
       "evidencias": [
+        "edicion",
         "titulo",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa dura de Editorial Espasa. Sus 432 páginas le dan cuerpo para regalo y para que resista relecturas dentro de la colección, aunque ocupa más en la bolsa que una edición de bolsillo.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y colección con Las ranas también se enamoran. Edición especial. (Biblioteca Megan Maxwell). Ambas publicaciones permiten reunir distintas obras de Megan Maxwell dentro de una misma biblioteca editorial, mientras que Estuche Megan Maxwell (Biblioteca Megan Maxwell) se distingue por su presentación en estuche.",
+      "texto": "Comparte autora con El día que el cielo se caiga: Edición limitada a precio especial (Colección Especial), de Megan Maxwell, con el mismo tipo de lector que busca romance contemporáneo en castellano pero con argumento diferente. Con Estuche Megan Maxwell (Biblioteca Megan Maxwell), de Megan Maxwell coincide en colección y sello, mientras que Melocotón loco es una sola entrega de 432 páginas dentro de esa biblioteca.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788467081657",
+        "isbn-9788408316565",
         "isbn-9788408329008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79a657ddda24d40c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "98dbea66932e7ab0",
+  "origen": "meta-web"
 }

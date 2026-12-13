@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, encaja con lectores de novela histórica y narrativa contemporánea. El título lo identifica como el n.º II, una característica relevante para quienes prefieren leer obras independientes frente a entregas numeradas.",
+      "texto": "Encaja con quien busca novela histórica y aventuras en castellano, con entrega de 190 páginas en tapa blanda de Debolsillo como Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi. No encaja con quien busca no ficción, teatro o ensayo, porque la edición se incluye en narrativa contemporánea y novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon está disponible en tapa blanda. La edición de Debolsillo tiene 190 páginas en castellano, una extensión que permite transportarla y leerla en papel sin manejar un volumen especialmente grueso.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "categorias",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "sinopsis_editorial",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon se relaciona directamente con Aléxandros III: El Confín del Mundo / Aléxandros III: The Ends of the Earth. Ambas obras llevan la firma de Valerio Massimo Manfredi y comparten la denominación Aléxandros; sus títulos las identifican respectivamente como las entregas II y III.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en tapa blanda según los formatos disponibles, con 190 páginas en edición de Debolsillo. Ese formato aligera el transporte del volumen y permite avanzar rápido en la trama.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Aléxandros I: El Hijo del Sueño / Aléxandros I: Child of a Dream, el título lo identifica como el n.º II y continúa la misma serie de Valerio Massimo Manfredi. Frente a Aléxandros III: El Confín del Mundo / Aléxandros III: The Ends of the Earth, mantiene autor y colección pero corresponde a otra etapa del recorrido.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786287897106"
+        "isbn-9786287897106",
+        "isbn-9786287897083"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9af0a586c28e3aaf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "21baf47fd962a67c",
+  "origen": "meta-web"
 }

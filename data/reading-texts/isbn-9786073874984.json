@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance juvenil y narrativa contemporánea que buscan una historia de verano con El Último Beso del Verano / Last Kiss of Summer, de Jessica M Felleman. No encaja con quien evita el romance como eje central, porque la editorial lo incluye en romance.",
+      "texto": "El Último Beso del Verano / Last Kiss of Summer se dirige a lectores adolescentes interesados en las historias sentimentales dentro de la ficción contemporánea. Su orientación romántica responde a gustos distintos de quienes buscan principalmente aventuras, misterio o conflictos sobrenaturales.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El Último Beso del Verano / Last Kiss of Summer reúne 352 páginas cómodas para lectura en casa o en viaje. Al ser el único formato disponible, sirve tanto para prestar como para conservar en estantería juvenil.",
+      "texto": "La edición en tapa blanda contiene 352 páginas en castellano y permite distribuir la lectura en varias sesiones. Su encuadernación flexible facilita llevar el ejemplar en una mochila y conservarlo después como parte de una colección de narrativa romántica juvenil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte temática sentimental con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. Frente a esa recopilación de relatos vinculados a las fiestas navideñas, El Último Beso del Verano / Last Kiss of Summer pertenece a la novela romántica juvenil y presenta una referencia estival desde su título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "dc9451d60bf51843",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

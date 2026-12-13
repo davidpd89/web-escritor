@@ -4,29 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soles en barrena, de Rubén Domínguez, está dirigido a lectores de poesía en castellano que prefieren volúmenes de extensión contenida. Sus 98 páginas corresponden a una edición en tapa blanda. Por su género, se diferencia de quienes buscan una novela estructurada alrededor de una trama de ficción.",
+      "texto": "Encaja con quien lee poesía en castellano y busca el título de Rubén Domínguez publicado por Terra Ignota Ediciones S.l. No encaja con quien espera una novela o un libro de historia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soles en barrena se publica en tapa blanda, con 98 páginas editadas por Terra Ignota Ediciones S.l. El volumen combina una extensión reducida con una cubierta flexible, apropiada para llevarlo en papel y consultar sus páginas en diferentes momentos. Esta es la presentación recogida para el libro.",
+      "texto": "Soles en barrena se ofrece en Tapa blanda, con 98 páginas en tapa blanda de Terra Ignota Ediciones S.l. publicado el 2026-10-01. Con ese volumen en castellano, resulta ligero para llevar y para relecturas cortas sin ocupar sitio.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "editorial",
+        "fecha_publicacion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el uso del poema como forma y en dirigirse a quien lee poesía en castellano, aunque Soles en barrena es de Rubén Domínguez. Con (B)andadas, de David Rejas Plazas, comparte formato breve y tono intimista, cambiando la mirada y la firma del autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7eb34a05649f06f2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "750504867b333f6f",
+  "origen": "meta-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viruta Galindo y la lógica aplastante: 347 (Las Tres Edades) pertenece al ámbito de la literatura infantil y juvenil. La obra de Sara Bonet tiene 232 páginas y se orienta a ese público, frente a quienes buscan narrativa concebida específicamente para adultos.",
+      "texto": "Encaja con lectores de narrativa en castellano que siguen la colección Las Tres Edades y buscan protagonista con lógica aplastante. No encaja con quien busque álbum ilustrado breve; son 232 páginas de Ediciones Siruela en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viruta Galindo y la lógica aplastante: 347 (Las Tres Edades) puede leerse en tapa blanda o Kindle. La edición física de Ediciones Siruela reúne 232 páginas en un volumen que se puede prestar o regalar; Kindle permite transportar el mismo título en un lector electrónico o dispositivo compatible sin llevar el ejemplar impreso.",
+      "texto": "En tapa blanda de Ediciones Siruela, sus 232 páginas se abren bien para lectura por capítulos de Viruta Galindo y la lógica aplastante: 347 (Las Tres Edades). En Kindle se lleva entero en el móvil y permite retomar donde quedó sin cargar peso. Ambos formatos sirven para un texto en castellano de 232 páginas pensado para lectura continuada.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, Viruta Galindo y la lógica aplastante no es libro de preguntas para preescolares sino narrativa de Sara Bonet. Con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) comparte el sello infantil, pero uno es ficción y el otro divulgación histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "58101dd985353f79",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f3336a8a6f8a1d98",
+  "origen": "meta-web"
 }

@@ -4,48 +4,60 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos que buscan una novela de ciencia ficción donde también tengan cabida las aventuras y el misterio. Sus 544 páginas corresponden a una lectura extensa, alejada de quienes prefieren relatos breves o intrigas sin elementos especulativos.",
+      "texto": "Encaja con quien disfruta de Andy Weir y busca ciencia ficción de supervivencia con suspense técnico; Proyecto Hail Mary (edición especial limitada) (Campaña | Edición con cantos tintados) mantiene esa autoría y ese tono. No encaja con quien evita novelas extensas de 544 páginas en castellano o prefiere romance o ensayo.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada de Penguin Bolsillo combina la encuadernación en tapa dura con los cantos tintados. Contiene 544 páginas en castellano y presenta un acabado físico diferenciado, pensado también para quienes prestan atención al aspecto exterior de sus ejemplares.",
+      "texto": "Esta edición es la Tapa dura · Penguin Bolsillo de Proyecto Hail Mary (edición especial limitada) (Campaña | Edición con cantos tintados), en castellano, con 544 páginas y cantos tintados. Se distingue por el formato tapa dura y por ser la edición de campaña con cantos tintados de Penguin Bolsillo publicada en abril de 2026.",
       "evidencias": [
         "titulo",
-        "editorial",
         "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura conserva los cantos tintados y el acabado de la edición especial de 544 páginas, aspectos relevantes para el regalo o el coleccionismo. Kindle permite llevar la novela en un dispositivo electrónico sin cargar con el volumen físico. El audiolibro ofrece una alternativa para escuchar la narración durante desplazamientos o tareas cotidianas.",
+      "texto": "En Tapa dura, las 544 páginas de Andy Weir aguantan mejor la relectura y el regalo con cantos tintados; en Kindle se lleva entero en el móvil. El Audiolibro permite escuchar Proyecto Hail Mary (edición especial limitada) (Campaña | Edición con cantos tintados) sin pasar páginas, y los tres figuran como Tapa dura, Kindle y Audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte con esta novela la autoría de Andy Weir, la ciencia ficción y el acabado exterior de colección. Son obras narrativas distintas, por lo que la coincidencia de autor y presentación permite ampliar la lectura sin adquirir otra edición de la misma novela.",
+      "texto": "Frente a El marciano (Best Seller | Ficción), comparte autor Andy Weir y la inclusión en ciencia ficción y aventuras, pero Proyecto Hail Mary (edición especial limitada) (Campaña | Edición con cantos tintados) es una edición especial limitada en tapa dura con cantos tintados. Respecto a Proyecto Hail Mary (Best Seller | Ficción), mantiene título y autor y cambia la presentación a campaña con cantos tintados de Penguin Bolsillo.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "afines_catalogo",
+        "categorias",
+        "edicion",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791388147470"
+        "isbn-9788413143781",
+        "isbn-9791388147272",
+        "isbn-9788413148465",
+        "isbn-9788410466876",
+        "isbn-9791388147494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "626dab7bc53ae0ca",
-  "origen": "chatgpt-web"
+  "fuente_hash": "94484911f05cd733",
+  "origen": "meta-web"
 }

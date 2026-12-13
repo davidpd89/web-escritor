@@ -1,30 +1,43 @@
 {
   "id": "isbn-9798182920681",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navegación Aérea VFR - IFR, de Facundo Conforti, se dirige a lectores interesados en la navegación aérea y sus modalidades VFR e IFR. Por su temática técnica y su clasificación como divulgación científica, se aleja de las lecturas centradas en relatos de viajes o aventuras de ficción.",
+      "texto": "Encaja con quien estudia navegación aérea VFR - IFR y busca un manual en castellano de Facundo Conforti de 324 páginas para formación aeronáutica. No encaja con quien quiere una novela de amor o de misterio, porque trata procedimientos de vuelo y está editado como tapa blanda técnica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Navegación Aérea VFR - IFR se publica en tapa blanda, con 324 páginas en castellano. El formato físico permite mantener el volumen a mano durante la lectura y volver a consultar sus apartados. Esta edición corresponde a Aviation Bookstore LLC.",
+      "texto": "Está disponible en Tapa blanda, formato que facilita subrayar y consultar sus 324 páginas en clase o en cabina. Al ser el único formato, no hay versión Kindle ni audiolibro para este título.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cessna 172 Manual del Piloto - Pilot's Manual: Manual bilingüe para hispanohablantes, de Facundo Conforti, comparte autor y planteamiento didáctico para hispanohablantes, pero Navegación Aérea VFR - IFR se centra en navegación y no en un modelo concreto. Con Meteorología para Pilotos / Weather for pilots: Manual bilingüe para hispanohablantes, del mismo autor, coincide en formación aeronáutica y se diferencia por materia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798182842693",
+        "isbn-9798295848094"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7c604911d738cb72",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d681e0d27fab1064",
+  "origen": "meta-web"
 }

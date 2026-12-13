@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡El hilo lo es todo! encaja con lectores infantiles que buscan una historia de humor extraño con elementos de terror. Aaron Reynolds y Peter Brown sitúan el conflicto alrededor del crochet, la competición y una ambición que adquiere consecuencias inquietantes; quienes prefieran relatos infantiles sin sustos encontrarán aquí un tono diferente.",
+      "texto": "¡El hilo lo es todo!, de Aaron Reynolds, Peter Brown, encaja con quien disfruta de historias de humor con un punto de terror ligero y concursos de crochet. No encaja con quien busca una novela larga realista, porque es un álbum ilustrado de 112 páginas con ambición que da miedo y giro final.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡El hilo lo es todo! está disponible en tapa dura, con 112 páginas en castellano publicadas por Picarona. Es una edición física que puede conservarse para sucesivas lecturas y regalarse sin depender de un dispositivo electrónico.",
+      "texto": "Está en Tapa dura, con 112 páginas que resisten el uso en casa y en biblioteca. El formato sostiene mejor las ilustraciones y el regalo que una edición más ligera.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formatos_disponibles"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una ensalada inquietante: Los relatos de terror del conejito Jasper (JUVENIL) comparte autor y la mezcla de humor y terror que la editorial sitúa en infantil, pero articulado en relatos cortos frente al concurso de crochet de ¡El hilo lo es todo!. El lapicero maléfico (Picarona) también es de Aaron Reynolds en Picarona con un objeto cotidiano que cobra intención, con un conflicto más ligado al día a día que al mundo del concurso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491459699",
+        "isbn-9788491456179"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bceb1e51b59f8520",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1c449e3b73a1ed19",
+  "origen": "meta-web"
 }

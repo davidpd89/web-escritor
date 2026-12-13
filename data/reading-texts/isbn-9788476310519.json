@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esto soy yo, de Fray Marcos Marcos Rodriguez Robles O P, se sitúa en el ámbito de la religión y la espiritualidad. Sus 350 páginas encajan con lectores que buscan una obra extensa sobre ese campo, más que con quienes prefieren ficción de aventuras o divulgación científica.",
+      "texto": "Para quien lee religión y espiritualidad y quiere el testimonio de Fray Marcos Marcos Rodriguez Robles O P en Esto soy yo. No encaja con quien busca narrativa de ficción o ensayo secular, porque la editorial lo incluye en religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esto soy yo se publica en tapa blanda, con 350 páginas en castellano. La edición de Feadulta.com FE Adulta permite una lectura continuada en papel y consultar páginas anteriores sin depender de un dispositivo electrónico.",
+      "texto": "Esto soy yo circula en Tapa blanda, en edición de Feadulta.com FE Adulta, con 350 páginas. Ese volumen en papel sostiene la lectura continuada y el marcado de capítulos. Al figurar solo Tapa blanda entre los formatos disponibles, no hay versión en Kindle o audiolibro listada.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, Esto soy yo comparte el ámbito de religión y espiritualidad pero se presenta como relato en primera persona de Fray Marcos Marcos Rodriguez Robles O P. Con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones coincide en editorial de fondo religioso y se diferencia en que no es guía de estudio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604",
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf89b228a98ed759",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de224f2c57602cb1",
+  "origen": "meta-web"
 }

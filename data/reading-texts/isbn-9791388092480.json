@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo que buscan aforismos en modo ráfaga de Iván de la Nuez en formato breve. No encaja con quien espera un ensayo largo o un desarrollo continuo, porque consta de 152 páginas.",
+      "texto": "Quimbumbia: Aforismos en modo ráfaga (Ensayo y Pensamiento), de Iván de la Nuez, encaja con lectores de ensayo breve que disfrutan de fragmentos y aforismos. No encaja con quien busque narrativa larga o poesía extensa, porque consta de 152 páginas en tapa blanda.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 152 páginas que se leen en ratos cortos y se llevan fácil. La edición de Debate en tapa blanda es la que figura con fecha 2027-02-11, manejable para subrayar.",
+      "texto": "Solo está en tapa blanda, con 152 páginas que se leen en ratos cortos y se prestan bien. Al ser breve, no necesita soporte digital para avanzar rápido y se guarda fácil como libro de mesilla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "edicion"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, Quimbumbia propone aforismos breves y no estudio sistemático. La diferencia está en la extensión y en el formato, con 152 páginas frente a una obra de referencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],

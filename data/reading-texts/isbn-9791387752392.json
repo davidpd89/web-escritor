@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una muerte de lo más dulce (Cozy Mystery): 6 se dirige a lectores de misterio que buscan una novela dentro de la línea cozy mystery. El título la identifica como el n.º 6, por lo que quienes prefieran comenzar por el inicio de una serie pueden tenerlo en cuenta. No responde a la búsqueda de fantasía o aventuras como género principal.",
+      "texto": "Encaja con quien disfruta del cozy mystery con investigación ligera y ambientación cotidiana. No encaja con quien busca thriller gráfico o terror explícito, porque Una muerte de lo más dulce (Cozy Mystery): 6 se inscribe en misterio y consta de 368 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una muerte de lo más dulce (Cozy Mystery): 6 está disponible en tapa blanda, con 368 páginas en castellano. Esta edición de Editorial Alma permite leer una novela de misterio en papel, con una encuadernación flexible que facilita llevarla en el bolso o la mochila. Su extensión permite repartir la lectura entre varias sesiones.",
+      "texto": "En tapa blanda, sus 368 páginas de Editorial Alma pesan poco y se abren con facilidad para lecturas largas. Es el formato listado, adecuado para quien lee en casa o lleva el libro en bolso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, Una muerte de lo más dulce (Cozy Mystery): 6 comparte el misterio pero el título lo identifica como el n.º 6 de una serie cozy. Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, difiere en género: uno es misterio y thriller en tapa blanda, el otro se presenta como novela de colección Titania.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d4f21c4fd5f34df",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f079e28567b98d0e",
+  "origen": "meta-web"
 }

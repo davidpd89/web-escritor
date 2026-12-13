@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ROBARTE: Volumen 1 (ROBARTE - Expedientes de lógica.) se dirige a lectores interesados en los ejercicios de lógica y las actividades de ocio que requieren razonamiento. Por su orientación hacia los expedientes de lógica, encaja menos con quienes buscan una novela centrada en personajes y relaciones.",
+      "texto": "Se orienta a aficionados al entretenimiento basado en la lógica y el razonamiento. Su planteamiento como colección de expedientes de lógica encaja menos con quienes buscan una novela convencional para leer de principio a fin.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ROBARTE: Volumen 1 (ROBARTE - Expedientes de lógica.) está disponible en tapa blanda, con 280 páginas en castellano. Esta edición física permite consultar los expedientes, retroceder entre páginas y mantener el libro a mano durante las actividades de lógica.",
+      "texto": "La edición en tapa blanda reúne 280 páginas dedicadas al entretenimiento relacionado con la lógica. El soporte físico permite realizar anotaciones y trabajar con lápiz y papel durante las sesiones de ocio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y orientación hacia el entretenimiento con RobArte Junior. Sopas de letras.: Volumen 1, de Patricia Mestres López. Ambos títulos se diferencian por la actividad propuesta: el primero aborda el razonamiento lógico y el segundo se centra en la búsqueda de palabras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409964154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "13cb8fe7a7645008",
+  "fuente_hash": "4d58d0e7b76d171b",
   "origen": "chatgpt-web"
 }

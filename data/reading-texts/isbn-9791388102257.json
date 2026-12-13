@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nausicaa (català) nº 07: 7 (Manga Seinen) se dirige a lectores de manga que buscan una obra de Hayao Miyazaki en formato de cómic. El título lo identifica como el n.º 7, por lo que encaja menos con quien quiere empezar una colección desde su primera entrega.",
+      "texto": "Para lectores de Aventuras, Ciencia ficción y Cómic y novela gráfica que siguen a Hayao Miyazaki y quieren Nausicaa (català) nº 07: 7 (Manga Seinen). No encaja con quien busca inicio de historia, porque el título lo identifica como el n.º 07.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Nausicaa (català) nº 07: 7 (Manga Seinen) está disponible en tapa blanda y reúne 224 páginas. Este formato permite conservar el volumen en una colección física de manga y leerlo sin depender de un dispositivo electrónico.",
+      "texto": "La edición listada es Tapa blanda de Planeta Cómic, con 224 páginas. Ese formato facilita pasar páginas ilustradas y conservar la colección en estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nausicaa nº 07: 7 (Manga Seinen) es la misma entrega en castellano del mismo autor, Hayao Miyazaki, con idéntico número de páginas. Nausicaa nº 06: 6 (Manga Seinen) es el tomo previo, útil para retomar la lectura sin salto argumental.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388102264",
+        "isbn-9791388100017"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b806b004ca55fd92",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6e3ecc0a88c40b70",
+  "origen": "meta-web"
 }

@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Semblanzas: 10 (Poesía), de Rogelio Sánchez Molero, encaja con lectores que buscan poesía en castellano y prefieren un volumen de extensión contenida. Sus 160 páginas lo alejan de las lecturas extensas; por su género, no responde a quien busca una novela centrada en una trama narrativa.",
+      "texto": "Para lectores que siguen la poesía contemporánea en castellano y buscan el volumen Semblanzas: 10 (Poesía) de Rogelio Sánchez Molero. Encaja con quien disfruta de poemarios breves de 160 páginas; no encaja con quien busca narrativa o ensayo extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Semblanzas: 10 (Poesía) se presenta en tapa blanda y reúne 160 páginas. El formato físico permite alternar poemas, marcar páginas y regresar a fragmentos concretos sin necesidad de seguir una lectura continua.",
+      "texto": "Se publica en tapa blanda, en Erato Ediciones, con 160 páginas. El formato blando permite llevarlo en bolsillo y releer poemas sueltos en trayectos cortos. Al ser una edición ligera, resulta cómodo para lectura en voz alta y para anotaciones al margen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a 100 poemas para matar el tiempo, ambos pertenecen a poesía, pero Semblanzas: 10 (Poesía) es obra de Rogelio Sánchez Molero centrada en semblanzas, mientras el otro propone una antología numerosa para consumo fragmentado. Frente a 12 sones para 12 poetas, coincide en el formato poético y en la idea de retrato, aunque aquel es obra coral de Anthony Geist y Paco Díez y este mantiene una sola voz autoral.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b026dac19614eb3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f0ecb5e02cdce4e9",
+  "origen": "meta-web"
 }

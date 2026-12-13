@@ -4,23 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores en castellano interesados en un ensayo de 209 páginas sobre juegos de palabras, bajo el título Anagramanias de Mario Coll. No encaja con quien busque una novela o un manual práctico, ya que la editorial lo incluye en misterio dentro de Ensayo.",
+      "texto": "Encaja con quien lee ensayo en castellano y busca Anagramanias de Mario Coll en 209 páginas editado por Arena Libros. No encaja con quien no quiere ensayo o no quiere un texto en tapa blanda centrado en ese tema.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "idioma"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda (Bunko), sus 209 páginas de Arena Libros se llevan con facilidad y permiten anotar anagramas al margen. Solo consta Tapa blanda en formatos disponibles, por lo que no hay edición en tapa dura, Kindle o audiolibro para elegir en este título.",
+      "texto": "En tapa blanda, las 209 páginas de Anagramanias se llevan bien en mano y permiten marcar páginas de Mario Coll. Al ser el único formato disponible, es la opción para lectura, consulta y préstamo.",
       "evidencias": [
-        "formato_edicion",
+        "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el anaquel de ensayo con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez, mientras Anagramanias es de Mario Coll y mantiene otro objeto de estudio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
       ]
     }
   ],

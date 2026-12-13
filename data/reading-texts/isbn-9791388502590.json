@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388502590",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Intervenciones de enfermería en el cuidado y preservación de la fístula arteriovenosa autóloga se dirige a quienes buscan lecturas sobre cuidados de enfermería y procedimientos relacionados con la salud vascular. Por su enfoque científico y sanitario, queda alejado de la narrativa de entretenimiento y de los manuales generales de ocio.",
+      "texto": "Se dirige principalmente a profesionales y estudiantes de enfermería interesados en la atención relacionada con la fístula arteriovenosa autóloga. La especialización del asunto lo distancia de las lecturas generales sobre salud y bienestar destinadas al público no sanitario.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Intervenciones de enfermería en el cuidado y preservación de la fístula arteriovenosa autóloga es de tapa blanda y reúne 72 páginas. Su extensión facilita la consulta en papel de un tema sanitario delimitado, sin necesidad de manejar un manual de cientos de páginas.",
+      "texto": "Sus 72 páginas en tapa blanda forman un volumen de extensión reducida que facilita el transporte. El formato físico permite realizar anotaciones durante el estudio y mantener el libro junto a otros materiales de formación sanitaria.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La afinidad con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital reside en su orientación hacia la formación profesional. La diferencia es temática: el libro de Silvia Sarmento Fernández aborda cuidados enfermeros especializados, mientras que el de María José Rivas se ocupa de la gestión del talento y la digitalización.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ea4602f97b29a90",
+  "fuente_hash": "461b178654562f96",
   "origen": "chatgpt-web"
 }

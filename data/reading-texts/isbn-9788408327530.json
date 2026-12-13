@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack Nosotros en la luna + El mapa de los anhelos (Biblioteca Alice Kellen) reúne dos títulos de Alice Kellen para lectores interesados en romance y narrativa contemporánea. Con 976 páginas en conjunto, encaja menos con quienes buscan una lectura breve o prefieren adquirir una sola obra.",
+      "texto": "Encaja con quien sigue la biblioteca de Alice Kellen y quiere dos novelas juntas en un solo volumen de 976 páginas. No encaja si busca un título único breve, porque Pack Nosotros en la luna + El mapa de los anhelos (Biblioteca Alice Kellen) reúne dos historias de romance y narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El pack se presenta en tapa blanda, en edición de bolsillo de Booket y con 976 páginas en total. Este formato permite tener las dos obras de Alice Kellen en papel, tanto para leerlas sucesivamente como para regalarlas juntas, sin recurrir a dos compras independientes.",
+      "texto": "Se ofrece en Tapa blanda, formato que soporta mejor las 976 páginas para relectura y préstamo. Al ser libro de bolsillo de Booket, resulta más manejable que llevar dos tomos separados de Alice Kellen.",
       "evidencias": [
         "titulo",
         "autores",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en autora y universo con El mapa de los anhelos (Biblioteca Alice Kellen), de Alice Kellen, que aquí viene incluido dentro del pack. Frente a Donde todo brilla (Novela), de Alice Kellen, este pack no es una novela suelta sino la suma de dos títulos en 976 páginas dentro de Biblioteca Alice Kellen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408283850",
+        "isbn-9788408268154"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9b1f1218e74fa0f1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5ba195f21e9a4060",
+  "origen": "meta-web"
 }

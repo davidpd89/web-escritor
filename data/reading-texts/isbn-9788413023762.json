@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788413023762",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que quieren acercarse a la historia de las plantas mediante una narración centrada en una pequeña alga. Su extensión de 32 páginas y el planteamiento del título lo diferencian de los tratados extensos de botánica; no está planteado como un manual técnico de cultivo.",
+      "texto": "Encaja con quien busca en castellano la historia de una Alguita Valiente que explica cómo Las plantas conquistan la Tierra: La historia de una Alguita Valiente (Publicacions Institucionals de la Universitat d'Alacant) de María de los Ángeles Alonso Vargas. No encaja con quien quiera narrativa juvenil extensa o ficción, porque la obra se incluye en ciencia y consta de 32 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 32 páginas se publican en tapa blanda, una presentación física de extensión reducida que permite leer y consultar el libro sin recurrir a un dispositivo. La edición de Publicacions Institucionals Universitat D'alacant está escrita en castellano y puede guardarse junto a otros libros de divulgación sobre la naturaleza.",
+      "texto": "Solo está en Tapa blanda, y esa edición de Publicacions Institucionals Universitat D'alacant resulta ligera para llevar a clase. Con 32 páginas, se hojea y se guarda fácil en la mochila.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma",
-        "categorias"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), de Paul Mason, que aborda el cuerpo humano, Las plantas conquistan la Tierra: La historia de una Alguita Valiente (Publicacions Institucionals de la Universitat d'Alacant) se centra en botánica. Frente a Aprende ciencia con Mon. Las estaciones (Aprende con Mon), también de Paul Mason, comparte el enfoque divulgativo de Aprende con Mon, pero cambia el tema de las estaciones por la conquista vegetal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408294825",
+        "isbn-9788408295709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "845bdb43b179519b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83348947bc48933e",
+  "origen": "meta-web"
 }

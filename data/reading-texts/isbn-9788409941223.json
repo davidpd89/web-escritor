@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Whispers OF a life: Susurros de una vida encaja con lectores de misterio y narrativa contemporánea interesados en historias con una dimensión psicológica. Sus 356 páginas responden a una lectura de cierta extensión, alejada de los libros prácticos o de quienes buscan exclusivamente fantasía.",
+      "texto": "Encaja con lectores que buscan una novela de 356 páginas encuadrada en misterio con cruce hacia narrativa contemporánea y psicología. No encaja con quien quiere un ensayo histórico o un libro infantil breve.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 356 páginas de Whispers OF a life: Susurros de una vida en un volumen físico. Es una opción para leer en papel, conservar el ejemplar o regalarlo a alguien interesado en el misterio contemporáneo.",
+      "texto": "Whispers OF a life: Susurros de una vida, de Daniel Ruiz Cano solo figura en tapa blanda, con 356 páginas que piden marcapáginas y lectura continuada. Al ser la única edición listada, es la opción para regalo y para subrayado.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, Whispers OF a life: Susurros de una vida comparte la etiqueta de misterio pero sin estructura de calendario. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, la diferencia está en el eje romántico del segundo, mientras este título se presenta desde lo psicológico y contemporáneo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "146150fc861431e9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a806f00b55a1f0ae",
+  "origen": "meta-web"
 }

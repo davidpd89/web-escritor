@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los misterios de la residencia kaika vol. 4 se dirige a quienes buscan cómic y novela gráfica con una referencia explícita al misterio en el título. El título lo identifica como el n.º 4, de modo que encaja menos con lectores que quieran comenzar por una primera entrega o busquen narrativa escrita exclusivamente en prosa.",
+      "texto": "Combina el interés por los enigmas con el gusto por las historias de ambientación histórica narradas mediante viñetas. El título lo identifica como el n.º 4, por lo que encaja menos con quienes buscan iniciar una colección desde el principio o prefieren novelas históricas exclusivamente en prosa.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los misterios de la residencia kaika vol. 4 tiene una edición en tapa blanda de 178 páginas, publicada en castellano por Milky Way Ediciones. Su extensión permite llevar el volumen en una mochila o guardarlo junto a otras entregas; la cubierta flexible facilita manejarlo durante la lectura y ocupa menos espacio que una encuadernación rígida equivalente.",
+      "texto": "La edición física en tapa blanda reúne 178 páginas en castellano. Su encuadernación flexible facilita el transporte y permite consultar páginas anteriores durante la lectura, algo práctico para quienes acostumbran a revisar detalles visuales en las historias de misterio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinatos en el Harem Imperial 04 comparte con este volumen el interés por los misterios asociados a espacios residenciales, aunque su título sitúa el conflicto en un entorno imperial y lo vincula con crímenes. Erase una vez en Francia. Edición integral (Nuevo pvp): 1 presenta una vertiente histórica centrada en una trayectoria personal marcada por la colaboración y la resistencia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388487347",
+        "isbn-9788467977950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "811227e75e3272f6",
+  "fuente_hash": "794799bac1c66dbd",
   "origen": "chatgpt-web"
 }

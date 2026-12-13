@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sanda 12, de Paru Itagaki, se dirige a lectores de cómic y novela gráfica que buscan una entrega numerada. El título lo identifica como el n.º 12, por lo que encaja menos con quien prefiera una obra presentada como volumen independiente o sin numeración.",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen la línea de fantasía y ciencia ficción de Paru Itagaki. No encaja con quien evita la historieta seriada, ya que Sanda 12 llega en tapa blanda y continúa una colección en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sanda 12 se presenta en tapa blanda, con 200 páginas y edición de Editorial Ivrea. Su encuadernación flexible facilita transportarlo y guardarlo junto a otros volúmenes, mientras que su extensión permite organizar la lectura en varias sesiones.",
+      "texto": "Solo está en Tapa blanda, con 200 páginas de Sanda 12 de Paru Itagaki editado por Editorial Ivrea. Ese acabado aligera el tomo para llevar en mochila y para la lectura seguida propia de una serie.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería con Dan da dan 22 y con Dragon Ball Z Anime Androides nº 03: 3 (Manga Shonen) por ser cómic y novela gráfica de fantasía y ciencia ficción en tapa blanda. Sanda 12, de Paru Itagaki, mantiene su propia continuidad en 200 páginas de Editorial Ivrea, mientras esos títulos siguen tramas distintas con su elenco.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788467984439",
+        "isbn-9791388103636"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6bb881b35d9f25ee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1e76c22803a404fa",
+  "origen": "meta-web"
 }

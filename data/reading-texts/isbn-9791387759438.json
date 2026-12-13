@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El drama de los insectos. Crónicas de los bichos de seis patas, de Jose Carlos Otero, se dirige a lectores interesados en la divulgación científica y en el mundo de los insectos. Sus 396 páginas permiten abordar este asunto en una lectura extensa. No corresponde a quien busca una novela de ficción o un libro centrado en animales domésticos.",
+      "texto": "El drama de los insectos. Crónicas de los bichos de seis patas encaja con quien sigue a Jose Carlos Otero y quiere divulgación científica sobre insectos; sus 396 páginas dan margen para crónicas extensas. No encaja con quien busca ficción o manual técnico de laboratorio.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El drama de los insectos. Crónicas de los bichos de seis patas cuenta con una edición en tapa blanda de Tundra, con 396 páginas en castellano. El papel permite consultar distintos pasajes y utilizar marcadores durante la lectura. Por su extensión, es un volumen pensado para dedicarle varias sesiones, tanto en casa como durante los desplazamientos.",
+      "texto": "En tapa blanda y edición, con 396 páginas de Tundra, el libro se abre bien para consulta y lectura seguida. Al no figurar Kindle ni audiolibro en esta ficha, no hay versión para móvil o escucha aquí.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, ambos son divulgación, pero El drama de los insectos. Crónicas de los bichos de seis patas se centra en bichos de seis patas y no en números. Al lado de 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, comparte enfoque divulgativo, aunque uno trata insectos y el otro cerebro humano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466368216",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bada138e3bcae6d1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "79e859c40d83c15f",
+  "origen": "meta-web"
 }

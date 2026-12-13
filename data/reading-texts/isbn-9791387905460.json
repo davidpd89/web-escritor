@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en novelas que combinan misterio y ciencia ficción. Su orientación temática se distancia de las preferencias de quienes buscan narrativa exclusivamente realista.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Roca Editorial reúne 384 páginas de narrativa que combina misterio y ciencia ficción. La cubierta flexible facilita sostener el volumen durante sesiones prolongadas de lectura y transportarlo en los desplazamientos habituales. Su extensión permite plantear la lectura como una actividad de varias jornadas, con la posibilidad de marcar páginas y volver a pasajes anteriores.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Expediente 411 comparte autoría y denominación principal con esta novela, además de presentar una ambientación futurista. Expediente 411: Extraños en la ciudad muerta también pertenece a la producción narrativa de la misma autora, aunque su título pone el foco en una ciudad frente al componente revolucionario que anuncia esta obra.",
+      "texto": "Encaja con quien busca una novela de 384 páginas en el cruce de Misterio y thriller y Ciencia ficción. No encaja con quien quiere un ensayo o una historia autoconclusiva ajena a sagas; forma parte del universo de Expediente 411 de Anna C. Jaquet.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, las 384 páginas resultan cómodas para lectura continuada y para prestar. En Kindle se lleva entero en el móvil y permite retomar la trama de Expediente 411: El juego de la revolución (Novela) en trayectos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte universo con Expediente 411, de Anna C. Jaquet, que sitúa la acción en Nova Barcelona, 2097, mientras este entrega una entrega titulada El juego de la revolución. Frente a Expediente 411: Extraños en la ciudad muerta, del mismo autor, mantiene la continuidad de la serie pero cambia el caso y el escenario dentro de la misma línea de Roca Editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791387905446",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cce73fc6c0327a2c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1e314b9966797de4",
+  "origen": "meta-web"
 }

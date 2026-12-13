@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791388586026",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Normas de operación de las redes de distribución eléctrica-ELEE013PO está orientado a lectores interesados en el funcionamiento y las normas de operación de las redes eléctricas. Su temática técnica se distancia de las lecturas de divulgación general sin relación con la infraestructura eléctrica.",
+      "texto": "Encaja con quien estudia o trabaja con redes de distribución eléctrica y necesita el contenido del curso ELEE013PO. No encaja con quien busca narrativa, porque Normas de operación de las redes de distribución eléctrica-ELEE013PO es un manual en castellano de 174 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Normas de operación de las redes de distribución eléctrica-ELEE013PO tiene una edición en tapa blanda de 174 páginas. El formato impreso permite señalar apartados y consultar el contenido técnico durante el estudio o el trabajo con documentación sobre redes eléctricas.",
+      "texto": "Normas de operación de las redes de distribución eléctrica-ELEE013PO circula en tapa blanda con 174 páginas, manejable para llevar a clase o a obra y anotar procedimientos. Al contar solo con ese formato entre los formatos disponibles, la elección queda entre el papel y esperar otra edición.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detección, prevención y gestión del fraude-ADGN132PO, de Beatriz Coronado García comparte autora y estructura de manual corto profesional, pero trata fraude y no redes eléctricas. Entorno publicitario-IMSV026PO, de Beatriz Coronado García también es de Beatriz Coronado García en tapa blanda, con distinto ámbito, el publicitario, frente al eléctrico de este título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388586521",
+        "isbn-9788411354691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64c16d21913b0fef",
-  "origen": "chatgpt-web"
+  "fuente_hash": "244ee8ff04ab6903",
+  "origen": "meta-web"
 }

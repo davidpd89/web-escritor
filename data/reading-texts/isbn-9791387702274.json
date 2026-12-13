@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Andersen: una vida de cuentos (Tiralíneas), de Fran Nuño, está dirigido a lectores de literatura infantil y juvenil interesados en las biografías y el cómic. Sus 96 páginas combinan esas áreas editoriales; se distancia de quienes buscan una novela extensa de ficción adulta.",
+      "texto": "Está dirigido a lectores infantiles interesados en conocer la vida de Andersen mediante la narrativa gráfica. Su enfoque biográfico lo diferencia de las recopilaciones de cuentos tradicionales y de los libros infantiles protagonizados por personajes ficticios.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Andersen: una vida de cuentos (Tiralíneas) se publica en tapa dura, con 96 páginas en castellano y edición de Bookolia. La encuadernación rígida resulta práctica para conservar el ejemplar, regalarlo o volver a consultar sus páginas en una biblioteca infantil y juvenil.",
+      "texto": "La edición en tapa dura ofrece una encuadernación resistente para las lecturas infantiles repetidas y el uso compartido en familia. Sus 96 páginas permiten distribuir la lectura en sesiones breves y conservar el volumen en una biblioteca infantil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Los niños de la Resistencia. Memorias vivas 1: Josette y Jean-Jacques el acercamiento a vidas reales mediante lecturas de carácter biográfico. Mientras aquel volumen recupera experiencias infantiles durante la Segunda Guerra Mundial, la obra de Fran Nuño se centra en la figura de Andersen y su relación con los cuentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388439148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14fdb2433f628f8d",
+  "fuente_hash": "3471ce576c38a370",
   "origen": "chatgpt-web"
 }

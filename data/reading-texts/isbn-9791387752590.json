@@ -1,47 +1,46 @@
 {
   "id": "isbn-9791387752590",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A sangre y fuego (Clásicos ilustrados) se dirige a lectores de Manuel Chaves Nogales interesados en la historia, la política y el ensayo. Esta edición de 272 páginas en tapa dura se aleja de los libros prácticos y de las narraciones centradas exclusivamente en el entretenimiento.",
+      "texto": "Encaja con lectores de Relatos y de Poder y política que busquen a Manuel Chaves Nogales en una edición de Clásicos ilustrados. No encaja con quien quiere novela extensa o manual histórico; son 272 páginas de narración breve centrada en el conflicto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A sangre y fuego (Clásicos ilustrados) se ofrece en tapa dura, en una edición de Editorial Alma con 272 páginas en castellano. La encuadernación rígida resulta apropiada para conservar el libro y regalarlo, aunque ocupa más espacio que una edición equivalente en tapa blanda.",
+      "texto": "Solo está en Tapa dura, con 272 páginas en edición de Editorial Alma publicada el 2026-10-14. El formato en tapa dura aguanta mejor la relectura y el regalo y realza la parte ilustrada del clásico.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A sangre y fuego y A sangre y fuego (Clásicos ilustrados) comparten título principal y autor, Manuel Chaves Nogales. La segunda se presenta en tapa dura, con 272 páginas y una edición identificada como clásico ilustrado. Ambas se relacionan con el testimonio literario de un enfrentamiento, aunque la edición de Editorial Alma destaca por su presentación editorial.",
+      "texto": "Frente a A sangre y fuego, de Manuel Chaves Nogales, esta es la misma obra pero en edición Clásicos ilustrados de Editorial Alma y en tapa dura. Respecto a A sangre y fuego: Héroes, bestias y mártires de España (Best Seller | Ficción), comparte autor y materia, pero cambia colección y presentación editorial.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788408331810"
+        "isbn-9788408331810",
+        "isbn-9788466390736"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fa9f4aabf50446e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ac5b3ba4e929a74d",
+  "origen": "meta-web"
 }

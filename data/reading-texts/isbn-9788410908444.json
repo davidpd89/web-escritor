@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410908444",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "KOA CONOCE LOS DIFERENTES ROLES: Los viajes de Koa se dirige a quienes buscan lecturas sobre viajes en una extensión breve. Sus 48 páginas permiten distinguirlo de obras de recorrido más largo; no responde a quien busca una lectura extensa sobre destinos.",
+      "texto": "Encaja con lectores infantiles interesados en conocer distintos roles y conversar sobre las funciones que desempeñan las personas. Sus 48 páginas permiten abordar el tema mediante sesiones breves de lectura compartida, frente a las narraciones juveniles de mayor extensión y complejidad argumental.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,16 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 48 páginas de KOA CONOCE LOS DIFERENTES ROLES: Los viajes de Koa en un volumen físico que puede guardarse o prestarse. Kindle ofrece la misma obra como opción de lectura digital, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "La edición en tapa blanda reúne 48 páginas en un soporte físico que facilita la lectura compartida entre adultos y niños. El formato Kindle permite acceder al libro desde un dispositivo electrónico sin transportar el ejemplar impreso, una alternativa práctica durante los desplazamientos familiares.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) en acercar conocimientos a los lectores infantiles. La diferencia reside en el contenido: Mercè Fabregat aborda acontecimientos históricos, mientras que Empar Rovira y Alba Serra centran su libro en el conocimiento de distintos roles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "05b513a06e0f337e",
+  "fuente_hash": "ba09136daa1c6a40",
   "origen": "chatgpt-web"
 }

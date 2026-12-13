@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la psicología de las relaciones afectivas y la coexistencia de sentimientos contrapuestos. Su carácter ensayístico lo distingue de las novelas románticas y de las lecturas centradas en historias de pareja ficticias.",
+      "texto": "El libro encaja con lectores adultos interesados en la coexistencia de sentimientos contradictorios dentro de las relaciones humanas. Su naturaleza ensayística lo distingue de las novelas románticas y de las lecturas centradas en el entretenimiento sentimental.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,12 +12,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 136 páginas, una extensión que permite abordar el ensayo en pocas sesiones de lectura. El soporte impreso facilita subrayar conceptos y recuperar pasajes durante una reflexión posterior sobre las relaciones afectivas.",
+      "texto": "La tapa blanda contiene un texto de 136 páginas en castellano. Su extensión permite distribuir la lectura en sesiones breves y recuperar fragmentos concretos mediante anotaciones o marcadores de papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones (Autoayuda y superación) en el interés por los vínculos afectivos. Mientras este último se centra en la inseguridad emocional y la búsqueda de calma, Juan Pablo Scarpinelli aborda desde el ensayo la ambivalencia entre el amor y el odio.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408317562"
       ]
     }
   ],

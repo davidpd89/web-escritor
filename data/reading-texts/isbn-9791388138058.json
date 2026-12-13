@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388138058",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tratado de Farmacoepidemiología y Farmacovigilancia. Volumen I: Farmacoepidemiología: 56 (Otras publicaciones) se orienta a lectores interesados en el estudio científico de los medicamentos desde la farmacoepidemiología. Sus 532 páginas y su carácter de tratado lo alejan de los libros de consejos generales sobre bienestar y hábitos saludables.",
+      "texto": "Pensado para estudiantes y profesionales de farmacia, medicina o salud que necesitan base en farmacoepidemiología. No es una lectura general de divulgación, porque Tratado de Farmacoepidemiología y Farmacovigilancia. Volumen I: Farmacoepidemiología: 56 (Otras publicaciones) tiene 532 páginas de contenido técnico.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El primer volumen del tratado de Francisco J. de Abajo Iglesias y Gabriela Alonso Martínez se publica en tapa blanda, con 532 páginas en castellano. Esta edición permite mantener una copia física para el estudio y la consulta de conceptos de farmacoepidemiología, aunque su extensión requiere considerar el espacio al transportarlo.",
+      "texto": "Figura en Tapa blanda de Editorial Universidad de Alcalá, en castellano, según la edición registrada. Con 532 páginas, pide mesa de estudio y marcapáginas: es volumen de consulta para farmacoepidemiología, no lectura de un tirón en el móvil.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tratado de Farmacoepidemiología y Farmacovigilancia. Volumen II: Farmacovigilancia: 56 (Otras publicaciones) es su continuación directa, centrada en farmacovigilancia, mientras que este Volumen I se dedica a farmacoepidemiología. Tratado de Farmacoepidemiología y Farmacovigilancia: 56 (Otras publicaciones) comparte autoría de Francisco J. de Abajo Iglesias, Gabriela Alonso Martínez y temática, pero como obra de referencia más amplia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388138065",
+        "isbn-9788410432406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a6f6ef795ef170e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "33ac24a3ac92c274",
+  "origen": "meta-web"
 }

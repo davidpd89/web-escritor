@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La doble víctima (Novela de intriga), de Pablo Alaña, se orienta a lectores de misterio y thriller que buscan una novela extensa. Con 512 páginas, encaja menos con quienes prefieren lecturas cortas o narraciones centradas en el romance y la vida cotidiana.",
+      "texto": "Encaja con lectores de Misterio y thriller que buscan intriga extensa de 512 páginas firmada por Pablo Alaña. No encaja con quien busca infantil o romance ligero.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Grijalbo presenta las 512 páginas de La doble víctima (Novela de intriga) en una edición física apropiada para conservar o regalar. Kindle permite leer esta novela de intriga en dispositivos compatibles y evita llevar consigo un volumen de más de quinientas páginas.",
+      "texto": "En Tapa dura, las 512 páginas de La doble víctima (Novela de intriga) aguantan mejor la relectura y el regalo; pesa más en mochila. En Kindle se lleva entero en el móvil y aligera los tramos largos.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El hijo del asesino (Best Seller | Ficción) es del mismo autor Pablo Alaña y se mueve también en misterio y thriller, pero es título distinto a La doble víctima (Novela de intriga). (In) esperado (Colección Titania NOVELA) es de Asier Olaizola Bermejo y pertenece a romance, por lo que cambia de público y de conflicto respecto a las 512 páginas de esta edición de Grijalbo.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466393447",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec90522f3be13663",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c2ec1dad8f587865",
+  "origen": "meta-web"
 }

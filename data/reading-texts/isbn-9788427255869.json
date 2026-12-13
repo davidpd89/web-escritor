@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Pérez 2 - Misión México: un esqueleto anda suelto (Peques), de Margarita del Mazo, se dirige al público infantil que disfruta de las aventuras. Sus 96 páginas ofrecen una extensión relativamente breve; quienes busquen una novela extensa para adultos encontrarán aquí otro tipo de lectura.",
+      "texto": "Encaja con lectores de Aventuras en Infantil y juvenil que disfrutan de misiones con humor y un esqueleto suelto, de Margarita del Mazo. Quien no quiera una historia de 96 páginas ambientada en México con susto ligero encontrará que Las aventuras de Pérez 2 - Misión México: un esqueleto anda suelto (Peques) no es su libro.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 96 páginas de esta aventura infantil en un ejemplar físico que puede llevarse en la mochila. Kindle permite leerla en formato digital desde un dispositivo compatible, sin necesidad de transportar el libro en papel.",
+      "texto": "En Tapa blanda, las 96 páginas de Molino aguantan el trote de la mochila y la lectura compartida. En Kindle, esas 96 páginas se llevan completas en el móvil para leer en trayectos cortos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "editorial",
         "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Las aventuras de Pérez 3 - Misión Inglaterra: El robo del diente corazón (Peques) de Margarita del Mazo comparte protagonista y estructura de misión. La diferencia está en el escenario: México con esqueleto suelto frente a Inglaterra con robo del diente corazón, manteniendo el mismo tono de Aventuras para Peques.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788427260016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2c5ead23d98a778",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d590f3c4ecc66669",
+  "origen": "meta-web"
 }

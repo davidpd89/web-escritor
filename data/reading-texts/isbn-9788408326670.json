@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788408326670",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bushcraft ilustrado: Una guía visual (SUPERVIVENCIA), de Dave Canterbury, se dirige a lectores interesados en la supervivencia y las guías visuales de actividades al aire libre. Por su enfoque práctico, se aleja de las novelas de aventuras y de los ensayos centrados en cuestiones políticas o sociales.",
+      "texto": "Encaja con lectores que buscan una guía visual de supervivencia al aire libre firmada por Dave Canterbury, con interés por el bushcraft práctico. No encaja con quien espera una novela o un ensayo de historia; es un manual incluido en Ocio y tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite consultar las 252 páginas de Bushcraft ilustrado: Una guía visual (SUPERVIVENCIA) en un volumen físico, útil para tenerlo a mano como referencia. La edición Kindle facilita llevar la guía en un dispositivo electrónico y acceder a ella sin transportar el libro impreso.",
+      "texto": "En Tapa dura, las 252 páginas de Bushcraft ilustrado: Una guía visual (SUPERVIVENCIA) se consultan y transportan mejor al campo y aguantan el uso repetido. En Kindle, el mismo contenido se lleva en el móvil para consulta rápida.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), que trata equitación desde Foro De Opinión El Caballo Español, este título de Dave Canterbury se centra en supervivencia con enfoque visual. Con 100 historias de un Rayo centenario: 36 (Cien x 100) comparte el encaje en ocio, pero uno mira al deporte desde la afición y el otro a técnicas en la naturaleza.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c816881ac29b349",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf529415bbfeddda",
+  "origen": "meta-web"
 }

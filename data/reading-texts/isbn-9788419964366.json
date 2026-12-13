@@ -4,36 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en el universo y en las personas vinculadas al desarrollo del conocimiento científico. Su componente biográfico lo diferencia de los manuales destinados al aprendizaje técnico de una disciplina científica.",
+      "texto": "Encaja con quien busca en castellano una introducción a los visionarios que dieron forma a nuestro universo, contada por Antonio Pérez-Verde en 280 páginas. No encaja con quien espere novela o memorias personales, porque Pioneros del cosmos: Los visionarios que dieron forma a nuestro universo: 22 (Arca de Darwin) está en Divulgación científica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Antonio Pérez-Verde aborda el conocimiento del cosmos mediante una perspectiva que combina ciencia y biografía. El protagonismo recae en las figuras vinculadas a la construcción de nuestra comprensión del universo.",
+      "texto": "Trata cuestiones de historia de la ciencia ligadas al cosmos y a las figuras que configuraron nuestro universo. Lo hace desde un enfoque divulgativo y biográfico, dentro de la colección Arca de Darwin de Menoscuarto Ediciones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 280 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y utilizar el ejemplar físico para señalar pasajes relacionados con las figuras científicas.",
+      "texto": "Solo está disponible en tapa blanda, en la edición de Menoscuarto Ediciones con 280 páginas. Ese formato permite subrayar y transportar completo Pioneros del cosmos: Los visionarios que dieron forma a nuestro universo: 22 (Arca de Darwin) sin depender de batería ni de pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "edicion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería con 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, que explica lo que sucede con números, mientras Pioneros del cosmos: Los visionarios que dieron forma a nuestro universo: 22 (Arca de Darwin) se centra en quiénes dieron forma al universo. Con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, coincide en tono divulgativo, pero uno mira al cerebro y el otro al cosmos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466368216",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3229a716be5f4c5",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

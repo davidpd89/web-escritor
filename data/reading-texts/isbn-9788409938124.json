@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788409938124",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. está dirigida a quienes quieren organizar información doméstica para situaciones imprevistas. Libretas Por si acaso firma esta libreta de 72 páginas, vinculada al ámbito familiar. No está planteada como una lectura narrativa ni como un ensayo sobre crianza.",
+      "texto": "Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. de Libretas Por si acaso encaja con quien quiere reunir datos útiles de la casa en un cuaderno breve. Su enfoque de familia y ocio y aficiones no encaja con quien busca narrativa o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. se ofrece en tapa blanda. Sus 72 páginas forman un cuaderno físico destinado a reunir información relacionada con la casa y las emergencias. Este formato permite mantener la libreta en un lugar accesible del hogar para consultarla cuando sea necesario.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. pertenece al mismo ámbito práctico que Por si acaso: Libreta de las mascotas · España: Encuentra la información que necesitas en una emergencia., de Libretas Por si acaso. La primera se centra en la casa y la segunda en las mascotas. Por si acaso: Libreta personal · España: Encuentra la información que necesitas en una emergencia., también de Libretas Por si acaso, traslada ese propósito de organización a los datos personales.",
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. suma 72 páginas manejables para rellenar a mano y guardar a mano. Es el único formato entre los formatos disponibles y facilita llevarlo en un cajón o carpeta.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por si acaso: Libreta de las mascotas · España: Encuentra la información que necesitas en una emergencia. y Por si acaso: Libreta personal · España: Encuentra la información que necesitas en una emergencia. pertenecen a la misma serie de Libretas Por si acaso y comparten tapa blanda de 72 páginas. La edición de la casa se centra en la vivienda, mientras las otras dos recogen datos de mascotas y de uso personal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
         "isbn-9788409943579",
-        "isbn-9788409941056"
+        "isbn-9788409941056",
+        "isbn-9788409957811"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "094683496057551f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "28b172d58d47e0a5",
+  "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410473515",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en el abordaje sanitario del dolor pélvico crónico desde la Medicina Física y Rehabilitación. Su orientación clínica lo distingue de los libros sobre bienestar general y de las lecturas centradas en hábitos cotidianos.",
+      "texto": "Está dirigido a profesionales sanitarios y estudiantes interesados en el abordaje del dolor pélvico crónico mediante la medicina física y la rehabilitación. Su planteamiento centrado en el manejo del paciente lo distingue de los libros divulgativos sobre bienestar destinados al público general.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 72 páginas del manual en un volumen físico de extensión breve. Este formato permite consultar el contenido en papel, marcar pasajes y volver a los apartados relacionados con el manejo del dolor pélvico crónico.",
+      "texto": "La edición en tapa blanda tiene 72 páginas, una extensión reducida para un manual especializado. El formato impreso facilita su transporte, la incorporación de anotaciones y las consultas puntuales durante el estudio o la formación profesional.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital la orientación hacia la formación especializada. Sus ámbitos profesionales son distintos: el manual médico aborda el tratamiento rehabilitador del dolor pélvico crónico, mientras que el otro libro se ocupa de la gestión del talento y la transformación digital.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e0c99681d816f3a",
+  "fuente_hash": "a67d9b17e5724f8a",
   "origen": "chatgpt-web"
 }

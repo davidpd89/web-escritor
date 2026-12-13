@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Academia selentia, de Judith Camacho, encaja con lectores que buscan fantasía combinada con romance y aventuras. Su propuesta se aleja de la narrativa realista y de las historias centradas exclusivamente en relaciones sentimentales, ya que reúne varios géneros en una novela de 436 páginas.",
+      "texto": "Academia selentia de Judith Camacho encaja con quien disfruta de escuelas de magia y de una trama amorosa que avanza con la fantasía. No encaja con quien busca aventura sin romance central, porque sus 436 páginas sostienen ese cruce de academia y vínculo entre protagonistas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Academia selentia puede leerse en tapa blanda o en Kindle. La edición física de Editorial Andrómeda reúne 436 páginas y permite conservar el volumen en papel o regalarlo; Kindle facilita llevar la novela en el móvil o en un lector electrónico sin transportar el libro.",
+      "texto": "En Tapa blanda, sus 436 páginas de Editorial Andrómeda se leen como novela larga para llevar y subrayar. En Kindle, esas 436 páginas viajan en el móvil y permiten buscar nombres propios de la academia.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A siete años de ti (Chi) (Titania fresh), de Ashley Poston se mueve en romance con toque especulativo, como Academia selentia, pero sin el marco de academia de 436 páginas de Judith Camacho. A una traición de perdernos (SIREN FANTASY), de Lidia Castillo comparte la etiqueta de fantasía y romance, con diferente autoría y con Editorial Andrómeda frente a SIREN FANTASY.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9789566402756",
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b5c3359e4ce0d9b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "590ebf60064182ab",
+  "origen": "meta-web"
 }

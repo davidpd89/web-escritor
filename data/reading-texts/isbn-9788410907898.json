@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los ojos de antes, de Jana Franco, encaja con lectores de narrativa contemporánea que prefieren relatos frente a novelas extensas. Sus 66 páginas permiten abordar una lectura breve; quienes buscan una obra de gran extensión encontrarán aquí un planteamiento editorial diferente.",
+      "texto": "Los ojos de antes, de Jana Franco, encaja con quien busca Relatos en formato corto y lectura en una sentada. Quien busque novela larga o manual encuentra menos afinidad aquí. Con 66 páginas en tapa blanda, concentra la narración en pocas páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los ojos de antes se ofrece en tapa blanda y Kindle, dos opciones para leer sus 66 páginas en castellano. La tapa blanda permite conservar y consultar el ejemplar físico, mientras que Kindle facilita la lectura digital y evita transportar un libro adicional.",
+      "texto": "En Tapa blanda, las 66 páginas de Los ojos de antes aguantan bien la relectura breve y el préstamo. En Kindle, el mismo texto se lleva entero en el móvil y permite ajustar tamaño de letra según la edición de Editorial Letra Minúscula.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, comparte con Los ojos de antes el formato de Relatos y la edición en tapa blanda. Se diferencia por temática amorosa y por autoría de Pere Ferrer Sanchis frente a Jana Franco. 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, también es de relatos breves, pero con enfoque estacional.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0ed388df1e1a479",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c67efd34c6b51f70",
+  "origen": "meta-web"
 }

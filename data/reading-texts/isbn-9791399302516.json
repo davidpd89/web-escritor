@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cartas a Pierre se dirige a lectores de narrativa contemporánea en castellano que buscan una obra de extensión moderada. Sus 182 páginas la sitúan entre las lecturas relativamente breves, frente a quienes prefieren novelas de mayor recorrido.",
+      "texto": "Cartas a Pierre se orienta hacia lectores adultos interesados en la narrativa sentimental con componente histórico. Se distancia de las preferencias de quienes buscan historias centradas en la investigación criminal, la fantasía o la aventura.",
       "evidencias": [
         "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cartas a Pierre está disponible en tapa blanda, con 182 páginas que permiten llevar el ejemplar físico en el bolso o la mochila. La edición de Ondina Ediciones reúne el texto en un volumen de papel, tanto para leerlo en casa como para prestarlo.",
+      "texto": "La edición en tapa blanda consta de 182 páginas en castellano. Su extensión permite distribuir la lectura en pocas sesiones y la cubierta flexible facilita llevar el libro fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cartas a Pierre comparte la orientación romántica de A bordo del Destino: 347 (HQN) y Amor en tiempos de guerra: [nueva edición]. El primero plantea una relación sentimental vinculada a un desplazamiento, mientras que el segundo sitúa el amor en un contexto bélico. La obra de Laura Redondo Sánchez combina el interés romántico e histórico desde otra autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370177010",
+        "isbn-9791399280647"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c559fd95a6debca",
+  "fuente_hash": "8dcdb3c4155b4654",
   "origen": "chatgpt-web"
 }

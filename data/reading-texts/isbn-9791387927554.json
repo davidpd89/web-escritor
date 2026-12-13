@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "FML 1. Fuego (Sillón Orejero) encaja con lectores interesados en el cómic y la novela gráfica en formato físico. Es una obra de 272 páginas firmada por Kelly Sue Deconnick y David Lopez, por lo que no responde a la búsqueda de una novela tradicional exclusivamente en prosa.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 272 páginas y está publicada por Astiberri Ediciones. La cubierta rígida permite conservar el volumen en una estantería y consultarlo repetidamente, una opción para quienes prefieren mantener sus cómics en formato físico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "FML 1. Fuego (Sillón Orejero) puede compararse con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) por su pertenencia al ámbito del cómic. El primero está firmado por Kelly Sue Deconnick y David Lopez y lleva el número 1 en el título; el segundo corresponde a Sergio Sánchez Morán y lleva el número 9.",
+      "texto": "Encaja con quien lee cómic y novela gráfica de tono humorístico y sigue a Kelly Sue Deconnick y David Lopez en FML 1. Fuego (Sillón Orejero). No encaja con quien busca ensayo o manual, porque es un álbum de 272 páginas en clave de ficción gráfica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa dura. Con 272 páginas, FML 1. Fuego (Sillón Orejero) mantiene el dibujo y el color sin combarse y se presta al regalo o a la relectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica) coincide en cómic y novela gráfica y en el componente humor, pero con serie y autoría distintas a Kelly Sue Deconnick. A calzón quitado (La Volátil) (Lumen Gráfica) comparte formato de cómic y novela gráfica y tono cotidiano, con enfoque autobiográfico diferente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399305517"
+        "isbn-9788402431790",
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc0d981768f495de",
-  "origen": "chatgpt-web"
+  "fuente_hash": "910884efdc32b33b",
+  "origen": "meta-web"
 }

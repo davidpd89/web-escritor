@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un día en el campo: Visita y representación de los campos de concentración se dirige a lectores interesados en el estudio de los campos de concentración y su representación desde el ensayo y el arte. Sus 124 páginas plantean una lectura centrada en un asunto histórico, alejada de la ficción narrativa.",
+      "texto": "Encaja con quien investiga visita y representación de los campos de concentración desde arte y pensamiento. No encaja con quien busca novela histórica al uso, porque Un día en el campo: Visita y representación de los campos de concentración es un ensayo de 124 páginas de Goio Borge.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar y consultar físicamente las 124 páginas de Un día en el campo: Visita y representación de los campos de concentración. La edición Kindle facilita llevar el ensayo en un lector electrónico o en el móvil, sin transportar el volumen impreso.",
+      "texto": "En Tapa dura, sus 124 páginas ofrecen conservación y lectura de mesa para un libro de Arte y diseño y Ensayo. En Kindle, esas mismas 124 páginas se llevan en el móvil y permiten buscar pasajes sobre representación.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el terreno del ensayo filosófico, pero Un día en el campo: Visita y representación de los campos de concentración acota el objeto a campos de concentración. Frente a Filosofía, cámara y acción: Apuntes de Filosofía y cine, de Pablo Huerga Melcóm, ambos cruzan filosofía y mirada, aunque uno lo hace desde cine y el otro desde visita y representación.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9788412652758"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8df7be065f042d85",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7579620b11d9e6ab",
+  "origen": "meta-web"
 }

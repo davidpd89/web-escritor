@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788447179282",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica que buscan aventuras del personaje de Salvat en edición en castellano. No encaja con quien quiere novela escrita sin viñetas, porque Daredevil consta de 240 páginas de cómic y novela gráfica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se presenta únicamente en tapa dura, con 240 páginas, edición de Salvat. El formato rígido conserva mejor las esquinas y el lomo para relecturas, y el tomo único evita grapas sueltas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Spiderman: Cacería macabra, de Salvat, comparte colección, idioma y 240 páginas, aunque Daredevil mantiene un registro más urbano y callejero. Frente a Los Vengadores, de Salvat, la diferencia es de escala: historia de un justiciero en solitario frente a aventura de grupo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788447179268",
+        "isbn-9788447179299"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "b9e230f45a61f4f2",
+  "origen": "meta-web"
+}

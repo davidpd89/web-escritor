@@ -1,32 +1,43 @@
 {
   "id": "isbn-9791388074820",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de dragon ball se orienta a lectores interesados en ensayos sobre temas culturales y en el universo mencionado en su título. Jaime Costero firma una obra de 304 páginas que también figura entre las biografías y memorias; no responde a quien busca una novela de ficción o una aventura narrativa.",
+      "texto": "Encaja con lectores interesados en Arte y diseño que buscan un volumen sobre El arte de dragon ball firmado por Jaime Costero. No encaja con quien busca novela o una biografía al uso, porque la ficha lo sitúa en arte y diseño.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El arte de dragon ball se presenta en tapa dura, con 304 páginas en castellano y edición de Plan B Publicaciones, S.l. Es una opción física para conservar en una estantería o regalar, con una cubierta rígida que protege el volumen durante su consulta. La elección se centra en el libro impreso.",
+      "texto": "Figura solo Tapa dura. Para El arte de dragon ball, con 304 páginas, ese soporte sostiene mejor la consulta visual y el regalo que un formato ligero.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 100 historias breves sobre diseño, del catálogo, ambos se mueven en el terreno del diseño, pero El arte de dragon ball se centra en una obra concreta y en un autor, Jaime Costero, con 304 páginas. Frente a 100 fotografías que remueven la conciencia, comparte el enfoque visual de gran formato, pero difiere en objeto: uno analiza un universo gráfico específico y el otro recopila imágenes.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "afines_catalogo",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e8605066ba68779",
-  "origen": "chatgpt-web"
+  "fuente_hash": "635bfa3f014dee25",
+  "origen": "meta-web"
 }

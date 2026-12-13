@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cozy love y crímenes navideños (TBR) se orienta a lectores de narrativa juvenil interesados en el romance y en historias que incorporan crímenes en un contexto navideño. Por su combinación temática, se aparta de las novelas centradas exclusivamente en relaciones sentimentales o de las lecturas juveniles sin elementos criminales.",
+      "texto": "Está dirigido a lectores juveniles que disfrutan de las historias románticas combinadas con misterios criminales y ambientación navideña. Se distancia de las novelas sentimentales que prescinden de elementos propios de la intriga criminal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 388 páginas de Cozy love y crímenes navideños (TBR) en papel, mientras que Kindle ofrece una alternativa digital para llevar la novela en un dispositivo compatible. La elección depende de si se prefiere conservar el ejemplar físico o ajustar la lectura a una pantalla.",
+      "texto": "En tapa blanda, la novela cuenta con 388 páginas y puede leerse sin depender de dispositivos electrónicos. La edición Kindle permite llevar la historia en el móvil o en un lector electrónico, además de adaptar el tamaño de la letra a las preferencias personales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amor Eterno nº 03: 3 (Thriller) comparte la presencia del amor y la intriga, pero continúa una historia protagonizada por Joan Peterson. Cozy love y crímenes navideños (TBR) reúne esos intereses narrativos en una propuesta juvenil vinculada a las celebraciones navideñas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388103483"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c56c3f2603c7c1a4",
+  "fuente_hash": "306ac28b77762b77",
   "origen": "chatgpt-web"
 }

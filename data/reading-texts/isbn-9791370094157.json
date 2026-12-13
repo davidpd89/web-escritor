@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan relatos en edición de Alianza Editorial. Planeta forajido (Runas), de M. R. Carey, con 464 páginas, no encaja con quien necesite un ensayo o una guía práctica, porque la editorial lo incluye en narrativa contemporánea y relatos.",
+      "texto": "Planeta forajido (Runas), de M. R. Carey, encaja con lectores de narrativa contemporánea y relatos que buscan una novela en tapa blanda de 464 páginas. No encaja con quien busque un manual práctico o un ensayo breve, por extensión y por el sello Runas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda para Planeta forajido (Runas), de M. R. Carey. Con 464 páginas en tapa blanda, es el formato disponible para lectura continua y préstamo.",
+      "texto": "La edición es tapa blanda de Alianza Editorial, con 464 páginas dentro del sello Runas, cómoda para anotar y retomar. En Kindle las mismas 464 páginas pesan poco y se llevan completas en el móvil, lo que ayuda si lees narrativa contemporánea y relatos fuera de casa.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff0bf8436c3b8c53",
+  "fuente_hash": "638c1db24cd655fe",
   "origen": "meta-web"
 }

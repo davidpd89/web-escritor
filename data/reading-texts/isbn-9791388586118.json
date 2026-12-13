@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388586118",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Programa avanzado Agile Project Management-ADGD347PO encaja con lectores interesados en la gestión de proyectos mediante metodologías ágiles y en contenidos vinculados al ámbito empresarial. Su orientación hacia una materia profesional concreta lo distancia de las lecturas de ficción y de los ensayos dedicados a cuestiones políticas generales.",
+      "texto": "Está orientado a profesionales interesados en profundizar en la gestión de proyectos mediante metodologías ágiles. Su carácter avanzado encaja con lectores que buscan ampliar conocimientos de gestión, antes que con quienes necesitan una primera introducción a la organización empresarial.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Programa avanzado Agile Project Management-ADGD347PO es de tapa blanda y reúne 172 páginas en castellano. El formato impreso permite mantener el volumen a mano para consultar cuestiones relacionadas con la gestión de proyectos y revisar sus contenidos sin utilizar una pantalla.",
+      "texto": "Las 172 páginas de la edición en tapa blanda ofrecen un soporte físico para estudiar la gestión ágil de proyectos. El ejemplar puede trasladarse entre el aula y el lugar de trabajo, con posibilidad de incorporar notas y marcas de consulta.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD349PO) Programa avanzado en transformación digital comparte con este título el nivel formativo avanzado y la orientación empresarial. Sus materias son distintas: uno aborda la transformación digital, mientras este se especializa en las metodologías ágiles aplicadas a la dirección de proyectos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "79d2615f86e92f1c",
+  "fuente_hash": "6e06209763d5c958",
   "origen": "chatgpt-web"
 }

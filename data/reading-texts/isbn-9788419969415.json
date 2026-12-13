@@ -1,27 +1,44 @@
 {
   "id": "isbn-9788419969415",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en los viajes, los paisajes y su relación con la escritura. Su planteamiento centrado en escritores y territorios encaja menos con quienes buscan exclusivamente instrucciones prácticas para organizar visitas a una ciudad concreta.",
+      "texto": "Encaja con quien disfruta de viajes entendidos como lectura del territorio por montes, valles y llanuras, con escritores como hilo. No encaja con quien busque una guía práctica de rutas o una novela, porque Paisajes del camino: Escritores por montes, valles y llanuras: 90 (Periplos) de Eduardo Martínez de Pisón es un ensayo de 324 páginas incluido en viajes.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Paisajes del camino: Escritores por montes, valles y llanuras: 90 (Periplos) cuenta con una edición en tapa blanda de 324 páginas. El volumen permite leer y consultar en papel sus contenidos sobre escritores y paisajes, tanto en casa como durante un desplazamiento.",
+      "texto": "Está disponible en Tapa blanda, en edición de Fórcola Ediciones, con 324 páginas. La tapa blanda resulta cómoda para llevar en mochila y anotar referencias de autores durante el camino.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caminos de agua: Viajes literarios por los ríos: 83 (Periplos) comparte autor, Eduardo Martínez de Pisón, y enfoque literario del paisaje, pero cambia montes y llanuras por ríos. A lomos de mi borrico: 537 (El Acantilado) también es periplo por Europa del Este, mientras Paisajes del camino: Escritores por montes, valles y llanuras: 90 (Periplos) se fija en escritores por montes, valles y llanuras.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419969354",
+        "isbn-9791387964771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d99f11f2c892152",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2eef9709b07067cd",
+  "origen": "meta-web"
 }

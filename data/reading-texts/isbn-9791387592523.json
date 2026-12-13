@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías históricas, las conspiraciones y las disputas por el poder en la Castilla renacentista. Su enfoque biográfico responde a quienes buscan conocer personajes históricos reales, más que a quienes prefieren una novela de ficción histórica.",
+      "texto": "Encaja con quien disfruta de biografías y memorias e historia centradas en la Castilla renacentista y figuras como Juana de Castilla. No encaja con quien busca una novela histórica dialogada, porque el libro se encuadra en Ático Historia como trabajo histórico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra aborda la figura de Juana de Castilla desde una perspectiva biográfica e histórica. Las conspiraciones políticas, la cuestión de su locura y las relaciones de poder constituyen los principales asuntos del libro.",
+      "texto": "Aborda conspiración, locura y poder en torno a Juana de Castilla en la Castilla renacentista. Lo hace como una obra de Atico de los Libros en tapa dura de 504 páginas, incluida por la editorial en biografías y memorias e historia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 504 páginas en un volumen físico con cubiertas rígidas. Este formato proporciona protección exterior durante las consultas sucesivas y permite conservar la obra en una biblioteca de historia.",
+      "texto": "Solo en tapa dura, sus 504 páginas aguantan mejor la relectura y el regalo y mantienen abierto el libro para consulta. Al ser un volumen extenso, el formato duro ayuda a que no se doble en el traslado.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por las figuras históricas con Algo quedará de mí: Historia de diez heroínas de la Resistencia en el campo de Ravensbrück (Ensayo). Mientras este último reúne varias trayectorias femeninas vinculadas a la resistencia, la obra de Eduardo Juárez Valero centra su atención en una figura política de la Castilla renacentista.",
+      "texto": "Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes comparte el enfoque biográfico e histórico, pero sobre un presidente de la democracia y no sobre Juana de Castilla. 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert también recupera vidas de mujeres relevantes, con formato breve y divulgativo frente a las 504 páginas de análisis de Eduardo Juárez Valero.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387605735"
+        "isbn-9788427215023",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "989b26542f9a8032",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

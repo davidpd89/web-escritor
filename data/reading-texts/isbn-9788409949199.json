@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Como vuela el cuervo, de Enrique Armenteros Caballero, es un ensayo de 155 páginas en castellano. Encaja con quien busca texto breve de Ediciones Teoclímeno publicado el 2026-11-27. Quien busca novela o poesía no lo encontrará aquí.",
+      "texto": "Como vuela el cuervo encaja con lectores adultos que buscan una obra ensayística de extensión moderada. Sus 155 páginas permiten abordar una lectura de no ficción frente a quienes prefieren una novela o una colección de relatos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 155 páginas de Ediciones Teoclímeno se guardan y subrayan con comodidad. En Kindle, el mismo ensayo en castellano queda a mano en el móvil para lectura por capítulos.",
+      "texto": "La edición en tapa blanda contiene 155 páginas y permite subrayar directamente sobre el papel. El formato Kindle facilita la lectura en dispositivos electrónicos, con opciones de ajuste del tamaño de letra y anotaciones digitales.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como vuela el cuervo coincide en su naturaleza ensayística con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). Frente al título figurado de Enrique Armenteros Caballero, Alejandro Llano Cifuentes presenta desde el encabezamiento un objeto de estudio filosófico concreto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "789ad433be00ff16",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

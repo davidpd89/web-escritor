@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo vinculado a historia y catálogos de exposición; Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista), de Oliva Blanco Corujo, tiene 72 páginas en tapa blanda. No encaja con quien quiere ficción o un volumen extenso.",
+      "texto": "Encaja con quien busca Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista) como catálogo de exposición breve en castellano sobre historia y feminismo. No encaja con quien quiera una novela extensa o un estudio general sin vínculo expositivo, porque son 72 páginas centradas en una muestra concreta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
+        "numero_paginas",
         "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 72 páginas publicadas por Almud Ediciones de Castilla-la Mancha se llevan fácil y se guardan como catálogo. Al estar solo ese formato, no hay versión en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Se ofrece en Tapa blanda, con 72 páginas de Almud Ediciones de Castilla-la Mancha. Ese formato de Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista) funciona para conservar imágenes del catálogo y llevarlo a sala.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 1927: La revolución de la cultura (Historia), de José-Carlos Mainer, ambos revisan cultura desde una mirada histórica, pero Los hombres que amaban a las mujeres: catálogo de la exposicion: 24 (Biblioteca Añil Feminista) parte de un catálogo de exposición y de Oliva Blanco Corujo. Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, uno se centra en mitos históricos de México y el otro en mujeres y feminismo en 72 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073848442",
+        "isbn-9788430631100"
       ]
     }
   ],

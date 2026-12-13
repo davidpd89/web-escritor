@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9791388445507",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía que buscan Hartura en castellano y en tapa blanda de 192 páginas de J. P. J. Scotta y no encaja con quien espera novela o ensayo breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está solo en tapa blanda de Exlibric, con 192 páginas en castellano publicadas el 2026-10-21. El formato blando facilita llevarlo, subrayar y anotar en casa, sin el peso de la dura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco coincide en el género poético y en la extensión contenida, aunque con otra autoría y planteamiento antológico. (B)andadas, de David Rejas Plazas también se mueve en poesía en castellano, pero propone una voz y una estructura distintas a Hartura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "fd714317f0557ce2",
+  "origen": "meta-web"
+}

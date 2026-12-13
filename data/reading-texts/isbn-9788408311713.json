@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Star Wars. Atlas galáctico. Edición actualizada se dirige a lectores infantiles y juveniles interesados en la ciencia ficción y el universo de Star Wars. Su planteamiento de atlas encaja menos con quienes buscan una novela centrada en el desarrollo de una trama y sus personajes.",
+      "texto": "Encaja con quien busca guías y referencia sobre Star Wars en castellano y prefiere volúmenes visuales breves; Star Wars. Atlas galáctico. Edición actualizada reúne 96 páginas de Planeta Junior. No encaja con quien quiera novela seguida o manual extenso, porque la editorial lo encuadra en infantil y juvenil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Star Wars. Atlas galáctico. Edición actualizada se presenta en tapa dura y reúne 96 páginas en castellano. Esta edición física permite consultar el volumen y conservarlo en una biblioteca, además de ofrecer una encuadernación rígida para regalar.",
+      "texto": "En tapa dura, sus 96 páginas facilitan la consulta por mapas y el uso como regalo, con edición de Planeta Junior. Solo aparece Tapa dura, por lo que no hay versión en Kindle o audiolibro para decidir.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, y a Star Wars. Enciclopedia júnior de personajes, de Star Wars, por compartir enfoque de consulta infantil. Frente a la primera, mantiene formato visual breve con 96 páginas en tapa dura de Planeta Junior; frente a la segunda, cambia fichas de personajes por mapas galácticos.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408271055",
+        "isbn-9788353755235"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4c5b6a28c861b597",
-  "origen": "chatgpt-web"
+  "fuente_hash": "17836d9da3bfd751",
+  "origen": "meta-web"
 }

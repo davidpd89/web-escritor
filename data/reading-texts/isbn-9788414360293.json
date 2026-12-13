@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta entrega de Los Titanes del Fútbol se dirige a lectores infantiles interesados en historias relacionadas con el deporte y el tiempo libre. J. R. Barat firma una narración de 128 páginas que encaja menos con quienes buscan literatura adulta o temas alejados del fútbol.",
+      "texto": "Encaja con lectores infantiles que siguen series de fútbol y ocio, como propone Los Titanes del Fútbol, 6. El gol que entró por la ventana (LITERATURA INFANTIL - Narrativa infantil). No encaja con quien busca romance o misterio para adultos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar en papel las 128 páginas de esta entrega de Los Titanes del Fútbol. La edición de Anaya Infantil y Juvenil resulta práctica para tenerla en una estantería o regalarla, mientras que Kindle permite leer el mismo título desde un dispositivo compatible sin transportar el volumen físico.",
+      "texto": "En Tapa dura, las 128 páginas resisten mejor el uso en mochila y el préstamo entre amigos; en Kindle se lleva entero en el móvil para viajes cortos. El título lo identifica como el n.º 6 por su propia numeración.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) propone casos breves de varios autores, mientras Los Titanes del Fútbol, 6. El gol que entró por la ventana (LITERATURA INFANTIL - Narrativa infantil) desarrolla una temporada con el mismo grupo. 25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas) pertenece a cocina y recetas, no a narrativa infantil de fútbol, por lo que cambia de tema y de uso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788419982919",
+        "isbn-9788466244671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35e0252c5a73818f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "797a74ce57dd0bdd",
+  "origen": "meta-web"
 }

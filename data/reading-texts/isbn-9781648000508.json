@@ -1,45 +1,42 @@
 {
   "id": "isbn-9781648000508",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentos de la selva para los niños: Anotado encaja con lectores que buscan relatos clásicos en castellano, especialmente historias vinculadas a la selva. La obra de Horacio Quiroga tiene 118 páginas; quien prefiera una novela extensa y de argumento continuo encontrará aquí un planteamiento distinto.",
+      "texto": "Encaja con lectores desde edad escolar que buscan relatos clásicos de Horacio Quiroga en edición anotada de 118 páginas. No encaja con quien quiere novela larga actual, porque es una colección breve de cuentos de la selva para niños en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuentos de la selva para los niños: Anotado se presenta en tapa blanda, con 118 páginas publicadas por Esmeralda Publishing LLC. Su extensión facilita llevarlo en el bolso o la mochila y leer los relatos en papel sin cargar con un volumen grueso.",
+      "texto": "En Tapa blanda, sus 118 páginas se leen en ratos cortos y pesan poco en la mochila. Al estar solo en ese formato de Esmeralda Publishing LLC, es la opción directa para lectura escolar sin necesidad de tapa dura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de la selva para los niños: Anotado comparte autor con Estados alterados (CON-PULSIÓN), también de Horacio Quiroga. La diferencia identificable está en el planteamiento de los títulos: el primero anuncia cuentos ambientados en la selva y una edición anotada, mientras que el segundo se presenta con otro título y colección.",
+      "texto": "Frente a El almohadon de plumas / The feather pillow: La Insolacion / the Insolation, de Horacio Quiroga, comparte autor y tono de relatos, pero Cuentos de la selva para los niños: Anotado se dirige a público infantil con anotaciones. Respecto a Estados alterados (CON-PULSIÓN), de Horacio Quiroga, se diferencia por ser colección para niños y no exploración de paraísos artificiales.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "categorias"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9789871306350",
         "isbn-9791399169874"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88c4061b1ca795fa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3baf62ea7c21ef46",
+  "origen": "meta-web"
 }

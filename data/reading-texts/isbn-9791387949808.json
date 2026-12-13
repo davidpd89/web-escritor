@@ -4,29 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aprende a leer con los Animolones 1 - Amigos nuevos: En letra MAYÚSCULA (libros para niños a partir de 5 años) (Jóvenes lectores) está dirigido a niños desde los 5 años que empiezan a leer en mayúsculas. Su planteamiento de iniciación lectora no corresponde a quienes buscan novelas juveniles de mayor extensión.",
+      "texto": "Encaja con niños a partir de 5 años que empiezan a leer con letra mayúscula y textos cortos sobre Animolones. No encaja con quien ya lee con fluidez en minúscula o busca capítulos largos, porque son 48 páginas de iniciación.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 48 páginas y texto en letra mayúscula. Su extensión permite organizar la lectura en sesiones breves y utilizar el ejemplar físico para practicar el reconocimiento de palabras.",
+      "texto": "En tapa blanda, sus 48 páginas con ilustraciones a todo color se pasan con facilidad y aguantan el uso en clase; en Kindle permite ampliar la letra mayúscula en el móvil. La edición es de Alfaguara.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprende a leer con los Animolones 2 - Me equivoqué: En letra MAYÚSCULA (libros para niños a partir de 5 años) (Jóvenes lectores) comparte autora, edad orientativa y uso de mayúsculas con este libro. La diferencia está en el tema anunciado por cada título: amigos nuevos frente a una equivocación; el título identifica este volumen como el n.º 1 y el otro como el n.º 2.",
+      "texto": "Con Aprende a leer con los Animolones 2 - Me equivoqué comparte autora, Gemma Brie, y colección de letra mayúscula para jóvenes lectores, pero cada libro trabaja un aprendizaje distinto. El 1 presenta amigos nuevos y el 2 trabaja el error de no contar algo por no entristecer.",
       "evidencias": [
-        "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387949815"
@@ -35,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6769f698b59347f5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a7daa5515159da04",
+  "origen": "meta-web"
 }

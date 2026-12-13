@@ -1,32 +1,34 @@
 {
   "id": "isbn-9791388306181",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El secreto mejor guardado del gran Museo del Prado está dirigido a lectores infantiles interesados en los museos, los enigmas y los cuentos de hadas. La presencia de normas misteriosas y situaciones mágicas puede resultar menos adecuada para quienes buscan historias cotidianas sin elementos fantásticos.",
+      "texto": "Sirve para lectores que quieren entrar en el Museo del Prado con Prisca y Olimpia y cruzarse con magia, secretos y cuentos de Andersen. No es para quien busque una guía histórica del Prado sin normas inventadas ni giros fantásticos.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Nórdica Libros se publica en tapa dura y tiene 88 páginas. Su extensión permite abordar la aventura en varias sesiones breves, mientras que la encuadernación rígida facilita conservar el ejemplar para releerlo o compartirlo en casa.",
+      "texto": "En tapa dura, sus 88 páginas resisten el uso como libro de visita y como regalo vinculado al Museo del Prado, y se abre bien para leer acompañado. En Kindle viaja entero en el móvil para repasar antes o después de la visita, con el mismo texto de Nórdica Libros.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gran zootel comparte con El secreto mejor guardado del gran Museo del Prado la participación de Diego Arboleda, aunque este último sitúa su aventura fantástica en un museo. Brigada Felina 2 - El secreto de Zarpafilada también anuncia una aventura vinculada a un secreto, pero la historia del museo incorpora cuadros, normas misteriosas y cuentos de hadas.",
+      "texto": "Junto a Gran zootel, de Pedro Mañas, Susanna Isern, Begoña Oro, Diego Arboleda, comparte autoría de Diego Arboleda y el tono divertido, pero El secreto mejor guardado del gran Museo del Prado de Diego Arboleda sucede en un museo real y no en un hotel disparatado. Frente a Brigada Felina 2 - El secreto de Zarpafilada, de Susanna Isern, ambos juegan con secreto y aventura, pero el de Arboleda introduce normas y rimas dentro del Prado en lugar de felinos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -37,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3077a0c7770fe3e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1bed54c8dd87df4",
+  "origen": "meta-web"
 }

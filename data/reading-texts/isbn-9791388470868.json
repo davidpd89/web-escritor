@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amarte fue mi pecado, de Atxe Cercha, se dirige a quienes buscan narrativa contemporánea vinculada al misterio y al thriller. Sus 242 páginas plantean una lectura de extensión moderada; no responde a la búsqueda de poesía o ensayo.",
+      "texto": "Encaja con lectores que buscan una historia de culpa y amor firmada por Atxe Cercha, con tono de misterio y 242 páginas en castellano. No encaja con quien espera un manual o un poemario breve, porque propone conflicto sentimental con intriga y está escrita para lector de narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amarte fue mi pecado está disponible en tapa blanda, con 242 páginas en castellano. Esta edición de Editorial Autografía permite leer en papel y llevar el volumen durante los desplazamientos, sin depender de un dispositivo electrónico.",
+      "texto": "En tapa blanda de Editorial Autografía, con 242 páginas, resulta manejable para lectura seguida y para llevar en bolsa. Al estar disponible solo en Tapa blanda, no hay alternativa en digital o audio y todo el texto se lee en el mismo ejemplar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, que se mueve en novela romántica contemporánea, Amarte fue mi pecado mantiene el foco en misterio con autoría de Atxe Cercha. Con 25 días hasta Navidad, de Per Jacobsen, comparte el componente de thriller, pero este último plantea un thriller de adviento y el primero es una novela de 242 páginas publicada el 2026-10-28.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "61a81c54be859493",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3797ab29a2b9649d",
+  "origen": "meta-web"
 }

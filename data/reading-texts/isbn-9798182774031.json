@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Lengua de Luz de Dios se dirige a lectores interesados en religión y espiritualidad. Paul of Venus firma una obra de 84 páginas en castellano, una extensión relativamente breve para abordar esta temática. No responde a la búsqueda de una novela de ficción o de un manual sobre cuestiones prácticas ajenas a la espiritualidad.",
+      "texto": "Para quien busca una lectura breve de religión y espiritualidad centrada en La Lengua de Luz de Dios, de Paul of Venus. Con 84 páginas y enfoque devocional, encaja menos con quien espera novela o ensayo académico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Lengua de Luz de Dios está disponible en tapa dura, tapa blanda y Kindle. Sus 84 páginas permiten optar por una edición física de extensión breve: la tapa dura aporta una encuadernación rígida y la blanda resulta más flexible. Kindle permite llevar el texto en un lector electrónico o dispositivo compatible sin transportar el ejemplar impreso.",
+      "texto": "La edición en castellano de La Lengua de Luz de Dios, de Paul of Venus, consta de 84 páginas en Sacred Rays Of God. En tapa dura resiste mejor la relectura y el préstamo en casa. En tapa blanda pesa menos para llevar y en Kindle se lee completo en el móvil con búsqueda de términos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, comparte ámbito espiritual pero aquel es devocional diario con material añadido. Frente a Estas doctrinas enseño: Guía de estudio para las Obras de Wesley, de William Jones, este se centra en enseñanza doctrinal metodista y no en lenguaje de luz.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "560e362abd13ec14",
-  "origen": "chatgpt-web"
+  "fuente_hash": "561bb70ad7435b5b",
+  "origen": "meta-web"
 }

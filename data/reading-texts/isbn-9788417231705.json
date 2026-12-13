@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en las sentencias de la Grecia antigua y en la filosofía expresada mediante formulaciones breves. Su temática histórica y filosófica lo distancia de quienes buscan una novela contemporánea o un manual práctico de aplicación inmediata.",
+      "texto": "Responde al interés de lectores adultos por el pensamiento de la Grecia antigua y su expresión mediante sentencias. Su materia filosófica y su atención a las formulaciones breves lo distinguen de las lecturas centradas en acontecimientos históricos o argumentos novelescos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 154 páginas en castellano, una extensión que permite alternar la lectura con la consulta de pasajes concretos. Es una opción física para conservar en una biblioteca de filosofía o tener a mano durante el estudio de las sentencias antiguas.",
+      "texto": "La tapa blanda contiene 154 páginas dedicadas a las sentencias de la Grecia antigua. Su extensión permite alternar sesiones breves de lectura con consultas puntuales y anotaciones directamente sobre el papel.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acerca del alma: 027 (Biblioteca Clásica Gredos) comparte el interés por el pensamiento filosófico antiguo. Mientras Aristóteles aborda una cuestión filosófica concreta, José Luis Trullo Herrera y Anastasia Vakouftsi centran su libro en las sentencias como forma de expresión del pensamiento griego.",
+      "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788424939397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad0fb54d1ccc6cd4",
+  "fuente_hash": "452db0902fe2ba94",
   "origen": "chatgpt-web"
 }

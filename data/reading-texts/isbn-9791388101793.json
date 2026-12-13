@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hyde Street nº 01: 1 (Terror) se dirige a lectores de cómic y novela gráfica interesados en el terror y la ciencia ficción, también dentro de la narrativa juvenil. Sus 200 páginas en castellano ofrecen una lectura gráfica frente a la novela escrita convencional; encaja menos con quien busca una historia sin elementos de terror.",
+      "texto": "Encaja con lectores de Hyde Street nº 01: 1 (Terror), de Geoff Johns, Ivan Reis, Danny Miki, Brad Anderson, Francis Portela, que buscan Cómic y novela gráfica de Terror. Quien evite el terror gráfico o no disfrute del cómic en formato de serie tendrá menos encaje.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Hyde Street nº 01: 1 (Terror) reúne sus 200 páginas en una edición física de Planeta Cómic, apropiada para conservar en una colección de cómics. Kindle permite llevar la misma obra en un dispositivo compatible y leerla sin transportar el volumen impreso.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa dura, Hyde Street nº 01: 1 (Terror) reúne 200 páginas en edición de Planeta Cómic, resistente para colección. En Kindle ofrece la misma extensión completa para lectura en movilidad.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Rook: Exodus nº 01: 1 (Ciencia ficción) comparte con Hyde Street nº 01: 1 (Terror) la autoría de Geoff Johns y Brad Anderson, además de su relación con la ciencia ficción. La diferencia está en el género destacado por cada título: terror en Hyde Street nº 01: 1 (Terror) y ciencia ficción en Rook: Exodus nº 01: 1 (Ciencia ficción).",
+      "texto": "Comparte autor con Casaca Roja nº 01: 1 (Ciencia ficción), de Geoff Johns, Bryan Hitch, Andrew Currie, Brad Anderson, pero Hyde Street nº 01: 1 (Terror) se mueve en Terror frente a la ciencia ficción del otro. Con Rook: Exodus nº 01: 1 (Ciencia ficción), de Geoff Johns, Jason Fabok, Brad Anderson, coincide también en autoría de Geoff Johns y en extensión de inicio de serie, cambiando el tono.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791388100123",
         "isbn-9791388101533"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "650aab3b6c225f96",
-  "origen": "chatgpt-web"
+  "fuente_hash": "84723465c02f189d",
+  "origen": "meta-web"
 }

@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Agente del tiempo, de Brenda Peynado, encaja con lectores interesados en los relatos y la narrativa contemporánea. Sus 258 páginas ofrecen una extensión intermedia; por su clasificación editorial, resulta menos afín a quienes buscan exclusivamente novelas románticas o manuales prácticos.",
+      "texto": "Encaja con quien sigue a Brenda Peynado y quiere ciencia ficción en formato breve, con 258 páginas y etiqueta de narrativa contemporánea y relatos en la ficha de Crononauta. No encaja con quien busca manual, ensayo académico o romance cerrado.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Crononauta contiene las 258 páginas de Agente del tiempo y permite consultar el libro en papel. La versión Kindle facilita llevar la lectura en un móvil o lector electrónico, mientras que la edición física permite conservar el volumen en una biblioteca personal.",
+      "texto": "Agente del tiempo cuenta con tapa blanda de 258 páginas y con versión Kindle. La tapa blanda de Crononauta sirve para subrayar y prestar; el Kindle permite llevar las 258 páginas en el móvil y ajustar tipografía.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte planteamiento distópico con 1984 (Austral Mínima), que presenta una sociedad bajo control total, mientras Agente del tiempo desplaza el foco hacia el tiempo. Frente a 1984 (edición especial limitada con cantos tintados), que sitúa la acción en Londres con la Policía del Pensamiento vigilando, propone una lectura de 258 páginas con otro eje y escala.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5871a04554ee586f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d176045dc9e33b9b",
+  "origen": "meta-web"
 }

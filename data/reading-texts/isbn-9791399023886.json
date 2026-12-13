@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El secreto de la Ciudadela está orientado a lectores de fantasía juvenil que buscan una novela extensa dentro de ese género. Sus 490 páginas y su clasificación como narrativa juvenil lo distancian de la ficción realista para adultos y de las lecturas cortas.",
+      "texto": "Está dirigido a lectores juveniles interesados en la fantasía que disfrutan de novelas de cierta extensión. Sus 490 páginas encajan menos con quienes buscan una lectura breve o prefieren historias de carácter realista.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El secreto de la Ciudadela se ofrece en tapa blanda, con 490 páginas en castellano. Es una edición física para quienes prefieren leer fantasía juvenil en papel y conservar el volumen en su biblioteca.",
+      "texto": "La edición en tapa blanda reúne las 490 páginas en un volumen físico con cubierta flexible. Su extensión permite distribuir la lectura entre varias sesiones y utilizar un marcapáginas para retomarla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El secreto de la Ciudadela comparte el interés por la fantasía con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria). Mientras este último sitúa la enseñanza de la magia en su propio título, la novela de Lena P. Castaño presenta una ciudadela y su secreto como elementos centrales del título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27396ad976fe5540",
+  "fuente_hash": "43b761b0e8b73f2d",
   "origen": "chatgpt-web"
 }

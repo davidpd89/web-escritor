@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guns N' Roses: La banda más peligrosa del planeta (Alianza Pop), de Jesús Casañas, se dirige a lectores interesados en la historia de la música y las biografías. Sus 504 páginas ofrecen una lectura extensa de no ficción, menos adecuada para quien busca una novela o un libro breve.",
+      "texto": "Está dirigido a lectores interesados en la trayectoria de Guns N' Roses y en las biografías de grupos musicales. Sus 504 páginas ofrecen una extensión propia de una lectura biográfica prolongada, alejada de lo que busca quien prefiere un manual de técnica musical o una novela de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 504 páginas de Guns N' Roses: La banda más peligrosa del planeta (Alianza Pop) en papel, con una edición física de Alianza Editorial. Kindle ofrece el mismo título en formato digital, para llevarlo en un lector electrónico o consultarlo desde el móvil sin transportar el volumen impreso.",
+      "texto": "La edición en tapa blanda reúne 504 páginas en castellano y permite conservar el volumen en una biblioteca dedicada a la música. Kindle resulta más manejable durante los desplazamientos, especialmente para quienes prefieren distribuir una biografía extensa entre numerosas sesiones de lectura.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción), de Fernando Navarro, comparte el interés por las historias de grupos musicales. La diferencia está en sus protagonistas: Jesús Casañas aborda Guns N' Roses, mientras Fernando Navarro se ocupa de la trayectoria colectiva de Supersubmarina.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a5a21d2425b666a",
+  "fuente_hash": "a31e7dc267e9e9fa",
   "origen": "chatgpt-web"
 }

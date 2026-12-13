@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El lado izquierdo de la vida (Novela) encaja con lectores que buscan narrativa contemporánea en castellano. Francisco Robles firma una obra de 208 páginas, menos ajustada a quienes prefieren ensayos o cómics frente a la ficción narrativa.",
+      "texto": "Encaja con lectores de Narrativa contemporánea que siguen a Francisco Robles y prefieren novelas de 208 páginas en castellano. No encaja con quien busca ciencia ficción, romance u otros géneros distintos a la narrativa contemporánea.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
         "numero_paginas",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El lado izquierdo de la vida (Novela) puede leerse en tapa blanda o Kindle. La edición impresa reúne 208 páginas para quienes prefieren pasar hojas y conservar el ejemplar; Kindle permite llevar la lectura en un dispositivo compatible sin transportar el volumen físico.",
+      "texto": "En Tapa blanda, El lado izquierdo de la vida (Novela) mantiene las 208 páginas de la edición de Almuzara para lectura en papel. En Kindle, ese mismo texto se lleva entero en el móvil sin añadir volumen.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, ambos figuran como narrativa de autor en castellano, pero El lado izquierdo de la vida (Novela) lo firma un solo autor, Francisco Robles. Respecto a 10 citas a ciegas (Ficción), la coincidencia está en el formato novela, con distinto enfoque de catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ca863bfac664940",
-  "origen": "chatgpt-web"
+  "fuente_hash": "05f2960943e71d12",
+  "origen": "meta-web"
 }

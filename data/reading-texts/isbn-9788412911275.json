@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412911275",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Horror giirls lationamerica encaja con lectores de narrativa contemporánea que buscan una obra cuyo título alude al horror. Su clasificación editorial lo sitúa fuera del cómic y la novela gráfica, por lo que resulta menos adecuado para quienes prefieran historias contadas mediante viñetas en lugar de narrativa escrita.",
+      "texto": "Se dirige a lectores interesados en el ensayo artístico y en la relación del horror con la cultura latinoamericana, temática sugerida por su título. Su orientación resulta más próxima a la reflexión cultural que a la búsqueda de una novela de terror convencional.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Horror giirls lationamerica está disponible en tapa blanda, con 214 páginas en castellano. La edición de Hermenaute ofrece una lectura física de extensión delimitada, con una cubierta flexible que facilita llevar el libro y guardarlo en una estantería; también permite regalar un ejemplar impreso sin depender de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda contiene 214 páginas en castellano. Su encuadernación permite manejar el volumen durante la lectura y marcar pasajes para posteriores consultas sin necesidad de utilizar un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito de la reflexión artística con Al modo de Narciso. Especulaciones estéticas, de Jorge Brioso. Mientras este último plantea cuestiones estéticas, el título de Monica Garcia Massagues apunta hacia el horror y su dimensión latinoamericana.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781961722149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16b94ceff36400ce",
+  "fuente_hash": "e21238b1aab5d628",
   "origen": "chatgpt-web"
 }

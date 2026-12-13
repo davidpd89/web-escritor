@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo quisiera ser poeta, de Noelia Pérez, se dirige a lectores interesados en publicaciones del ámbito del arte y el diseño. Sus 136 páginas ofrecen una extensión relativamente breve; por su clasificación editorial, no es la elección más directa para quien busca una novela de aventuras o un manual científico.",
+      "texto": "Encaja con quien busca teatro en castellano vinculado a arte y diseño, con texto breve para lectura en una sentada. No es una novela ni un ensayo extenso, por su estructura teatral y sus 136 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo quisiera ser poeta está disponible en tapa blanda, con 136 páginas en castellano. Esta edición de Uvedebe permite consultar el volumen en papel y guardarlo en una estantería sin el peso habitual de obras mucho más extensas.",
+      "texto": "Solo consta en tapa blanda entre los formatos disponibles, con 136 páginas en la edición de Uvedebe en castellano. Yo quisiera ser poeta, de Noelia Pérez, figura en Teatro y en Arte y diseño, por lo que la tapa blanda permite marcar acotaciones y llevar el texto a clase o a ensayo sin funda adicional.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "edicion",
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 1936: 278 (Teatro), comparte la condición teatral pero con autoría individual de Noelia Pérez frente a cuatro autores. Frente a 25 de noviembre o el comportamiento de las Mariposas, mantiene el formato de obra dramática en castellano, con enfoque distinto por temática.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410060739",
+        "isbn-9791388282782"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e80045f4126fa34",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa3b078565cab877",
+  "origen": "meta-web"
 }

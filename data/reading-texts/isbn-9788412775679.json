@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eva e a maza, de Francisco Alvarez Koki, pertenece a la narrativa contemporánea y se dirige a quienes buscan ficción literaria en castellano. Sus 246 páginas ofrecen una extensión intermedia, alejada tanto de los textos muy breves como de los tratados especializados. No responde al formato de un manual práctico.",
+      "texto": "Para quien busca Eva e a maza, de Francisco Alvarez Koki, incluida en Poesía. Encaja con lectores de poesia en castellano de 246 páginas; no encaja con quien busque manual o novela policiaca.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eva e a maza se presenta en tapa blanda, con 246 páginas y texto en castellano. La edición de Editorial Juglar permite leer el libro en papel y transportarlo sin necesidad de dispositivos electrónicos. Su extensión facilita distribuir la lectura en varias sesiones.",
+      "texto": "Solo esta en Tapa blanda según los formatos disponibles. Sus 246 páginas en tapa blanda de Editorial Juglar facilitan la lectura lineal y la consulta de poemas sueltos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el genero poetico y la edición en tapa blanda de 246 páginas. Frente a (B)andadas, de David Rejas Plazas, ambos son poesia en castellano, pero uno es obra breve de autor contemporaneo y el otro figura como titulo de 246 páginas de Francisco Alvarez Koki.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b99afee015127f44",
-  "origen": "chatgpt-web"
+  "fuente_hash": "04065d4030dbff44",
+  "origen": "meta-web"
 }

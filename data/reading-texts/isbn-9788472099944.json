@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teoría positiva del capital 2ª edición (Grandes economistas del siglo XX) está orientado a lectores interesados en teoría económica y en el estudio del capital. Eugen von Böhm-Bawerk firma una obra de 628 páginas, de modo que su planteamiento corresponde al estudio de economía y no a quien busca una narración de ficción o una introducción breve a la empresa.",
+      "texto": "Está dirigido a lectores interesados en la teoría económica y, particularmente, en el estudio del capital. Por su temática especializada y sus 628 páginas, responde a una búsqueda distinta de la de quienes necesitan una introducción breve a las finanzas personales.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 628 páginas, una extensión que permite utilizar el volumen como material de estudio en papel. El formato físico admite subrayados, anotaciones marginales y marcadores para recuperar conceptos económicos durante la relectura.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La segunda edición de Teoría positiva del capital 2ª edición (Grandes economistas del siglo XX) se ofrece en tapa blanda y consta de 628 páginas. Para estudiar un texto económico de esta extensión, el papel permite marcar apartados y volver a ellos durante la lectura; el volumen se presenta en castellano bajo el sello Unión Editorial.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparte ámbito económico con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), aunque ambos libros responden a intereses diferentes. Eugen von Böhm-Bawerk aborda la teoría del capital, mientras que el otro volumen centra su materia en el sistema tributario español.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ee7fc1e2be93176",
+  "fuente_hash": "6f63f22bf6942e4b",
   "origen": "chatgpt-web"
 }

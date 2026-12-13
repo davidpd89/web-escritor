@@ -1,41 +1,47 @@
 {
   "id": "isbn-9788417309367",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan contenidos de traumatología centrados en el tratamiento de las fracturas, desde conceptos básicos hasta avanzados. Su especialización médica lo aleja de la divulgación científica general y de las lecturas sobre salud que no se ocupan de lesiones óseas.",
+      "texto": "Para quien necesita en castellano conceptos básicos y avanzados sobre fracturas, Traumatología: Tratamiento de las Fracturas: Conceptos básicos y avanzados de David Mayorga Naranjo encaja por sus 61 páginas. No encaja con quien busca narrativa o un tratado extenso fuera del ámbito de manuales y formación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 61 páginas en castellano, una extensión breve para un libro dedicado al tratamiento de las fracturas. Su presentación en papel permite tener los conceptos básicos y avanzados en un volumen manejable para consultas puntuales.",
+      "texto": "Solo aparece en Tapa blanda, con 61 páginas de Cot. Ese formato en tapa blanda hace que el manual de David Mayorga Naranjo sea ligero para consulta rápida en estudio.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Traumatología y Dolor: Anestesiología y terapia del dolor aplicada a la acción de un traumatólogo comparte con este libro el ámbito de la traumatología y la autoría de David Mayorga Naranjo. La diferencia principal es el objeto de estudio: Traumatología: Tratamiento de las Fracturas: Conceptos básicos y avanzados se ocupa de las fracturas, mientras que la otra obra aborda la anestesiología y el tratamiento del dolor.",
+      "texto": "Frente a Anatomía de la Mano: Fundamentos anatómicos para la práctica clínica, de David Mayorga Naranjo, comparte autor y enfoque clínico, pero Traumatología: Tratamiento de las Fracturas: Conceptos básicos y avanzados se centra en fracturas. Frente a Anatomía del Codo: Fundamentos anatómicos para la práctica clínica, de David Mayorga Naranjo, coincide en fundamentos anatómicos, aquí aplicados al tratamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788417309350"
+        "isbn-9788417309329",
+        "isbn-9788417309336"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c887273ed761b19",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ad084f991f628205",
+  "origen": "meta-web"
 }

@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9789873688942",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien trabaja en empresa y quiere un texto en castellano de 320 páginas sobre predicción. No encaja con quien busca novela o manual técnico universitario, porque la edición es de Empresa Activa y se incluye en economía.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, las 320 páginas de Empresa Activa se llevan bien en mochila y permiten anotaciones. En Kindle, Predice (EMPRESA ACTIVA) queda disponible en el móvil para consultas rápidas entre reuniones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en ámbito con (ADGD352PO) Transformación digital de la empresa, de María José Rivas, por hablar de empresa y cambio, pero Predice pone el foco en anticipar escenarios. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que es normativa fiscal, este de Francisco Marco es lectura de gestión.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334429"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "cf19253e83b356b2",
+  "origen": "meta-web"
+}

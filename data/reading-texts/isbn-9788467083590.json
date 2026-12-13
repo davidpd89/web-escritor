@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El toque Delirium está dirigido a quienes buscan cocinar para invitados y prestar atención tanto a la preparación como a la manera de recibirlos. Su planteamiento vincula la cocina con el cuidado de otras personas, por lo que se distancia de los libros centrados exclusivamente en técnicas culinarias o alimentación individual.",
+      "texto": "Encaja con quien disfruta cocinando para invitados y cuidando el estilo en la mesa. No encaja con quien busca un manual de nutrición o de crianza, porque El toque Delirium se encuadra en Cocina.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,30 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El toque Delirium puede leerse en tapa dura o en Kindle. La edición física reúne 288 páginas en cartoné, apropiadas para consultar el contenido en la cocina o conservarlo en una estantería; Kindle permite acceder al libro desde un dispositivo compatible sin transportar el volumen impreso.",
+      "texto": "En Tapa dura, El toque Delirium reúne 288 páginas en edición de Editorial Espasa en cartoné sin sobrecubierta, que aguanta mejor salpicaduras y apoyo en encimera. Ese formato queda presentable como regalo y está pensado para cocinar con estilo y disfrutar con invitados. En Kindle se lleva entero en el móvil para consultar la receta mientras cocinas sin ocupar sitio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El toque Delirium y 20 minutos ¡y listo! comparten la cocina como asunto central, pero responden a necesidades distintas. Lucía Ruiz Lafita y Delirium ponen el foco en preparar comidas y atender a los invitados, mientras Jamie Oliver orienta su propuesta hacia cocinar cuando se dispone de poco tiempo.",
+      "texto": "Se parece a 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) por recetario orientado a cocinar con repertorio amplio, pero El toque Delirium firma autoría concreta de Lucía Ruiz Lafita, Delirium frente a obra coral. Frente a 20 minutos ¡y listo!, de Jamie Oliver, comparte foco práctico, pero este último prioriza el factor tiempo.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408327158",
         "isbn-9788425374074"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "174747cd2c4eec18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "877616dec2d8eb5b",
+  "origen": "meta-web"
 }

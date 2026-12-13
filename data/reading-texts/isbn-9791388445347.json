@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan cuentos de aventuras relacionados con la ortografía. Aventura en Saeponita (cuentos ortográficos I), de Libertad Córdoba, responde menos a quienes prefieren relatos románticos o historias sin un componente lingüístico señalado en el título.",
+      "texto": "Está dirigido a lectores infantiles que están desarrollando sus habilidades de escritura y ortografía. La combinación de cuentos y aprendizaje lingüístico responde a una necesidad diferente de la de quienes buscan aventuras sin una orientación educativa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Exlibric se publica en tapa blanda, con 100 páginas en castellano. Es una extensión que permite distribuir la lectura en sesiones breves y volver al texto en papel para revisar palabras y aspectos ortográficos.",
+      "texto": "Sus 100 páginas en tapa blanda permiten repartir la lectura en sesiones breves. El ejemplar físico resulta manejable tanto para la lectura autónoma como para el acompañamiento de un adulto durante el aprendizaje ortográfico.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) la orientación educativa hacia el público infantil. Libertad Córdoba utiliza los cuentos para abordar la ortografía, mientras que el otro título se centra en transmitir conocimientos históricos mediante la no ficción.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b857fc6a89eb243",
+  "fuente_hash": "1b3c7289bb5dec11",
   "origen": "chatgpt-web"
 }

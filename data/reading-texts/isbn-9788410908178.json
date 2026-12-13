@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788410908178",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dieciséis conversaciones viajeras (imaginadas) se dirige a lectores interesados en los viajes tratados mediante conversaciones imaginadas. Su planteamiento se aleja de quienes buscan principalmente una guía práctica de destinos, con recorridos y lugares organizados para preparar una visita.",
+      "texto": "Encaja con quien busca un libro de viajes estructurado en dieciséis conversaciones imaginadas, de Xavier F. Vidal. Quien no quiere un relato de viajes en forma dialogada o no busca 202 páginas de trayectos conversados puede preferir otra cosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dieciséis conversaciones viajeras (imaginadas) está disponible en tapa blanda y Kindle. La edición impresa reúne sus 202 páginas en un volumen físico, mientras que Kindle permite consultar la obra desde un dispositivo electrónico sin llevar el libro en papel.",
+      "texto": "Está en tapa blanda y en Kindle. La tapa blanda da a las 202 páginas de Dieciséis conversaciones viajeras (imaginadas) un objeto fácil de anotar; en Kindle se lleva entero y permite retomar cada conversación en trayectos cortos.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El viaje de mi padre (Hispánica), que narra un viaje personal y memorial, este título de Xavier F. Vidal propone dieciséis conversaciones viajeras imaginadas. Uno parte de una experiencia biográfica; el otro construye diálogos ficticios para hablar de lugares.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420479279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb669750f16e83f2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cd7b7665d208a27a",
+  "origen": "meta-web"
 }

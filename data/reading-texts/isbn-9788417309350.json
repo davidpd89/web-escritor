@@ -1,41 +1,41 @@
 {
   "id": "isbn-9788417309350",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Traumatología y Dolor: Anestesiología y terapia del dolor aplicada a la acción de un traumatólogo se dirige a lectores interesados en la relación entre traumatología, anestesiología y tratamiento del dolor. Por su enfoque médico y sus 53 páginas, encaja menos con quienes buscan una introducción extensa a la ciencia general.",
+      "texto": "Está dirigido a profesionales sanitarios y estudiantes interesados en el tratamiento del dolor dentro de la traumatología. Su enfoque especializado en anestesiología responde a necesidades de formación clínica más que a las de quienes buscan consejos generales para aliviar molestias físicas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Traumatología y Dolor: Anestesiología y terapia del dolor aplicada a la acción de un traumatólogo es de tapa blanda y tiene 53 páginas. Su extensión permite manejarla como una publicación breve de consulta sobre el ámbito médico indicado en el título, sin el volumen físico de un manual de cientos de páginas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Traumatología y Dolor: Anestesiología y terapia del dolor aplicada a la acción de un traumatólogo comparte autor con Traumatología: Tratamiento de las Fracturas: Conceptos básicos y avanzados: David Mayorga Naranjo. El primero incorpora a Alicia Díaz Ruz y se centra en anestesiología y dolor; el segundo aborda el tratamiento de fracturas.",
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 53 páginas en castellano, una extensión que facilita su transporte entre espacios de estudio y trabajo. El formato impreso permite subrayar terminología médica y añadir anotaciones durante la consulta de contenidos sobre traumatología.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y orientación clínica con Anatomía de la Mano: Fundamentos anatómicos para la práctica clínica y Traumatología: Tratamiento de las Fracturas: Conceptos básicos y avanzados. Mientras estos títulos abordan la anatomía y las lesiones óseas, respectivamente, el presente volumen centra su atención en la anestesiología y el abordaje del dolor.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788417309329",
         "isbn-9788417309367"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27eb7470aae14aa7",
+  "fuente_hash": "d79d1b15b500f9b5",
   "origen": "chatgpt-web"
 }

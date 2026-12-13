@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La mirada al milímetro. Un ensayo sobre moléculas, células y montaje de muebles se dirige a quienes leen ensayos de divulgación científica y sienten curiosidad por los elementos materiales de la vida cotidiana. Sus 136 páginas ofrecen una extensión contenida frente a los tratados largos; no responde a la búsqueda de una novela de ficción.",
+      "texto": "Encaja con lectores que sienten curiosidad por las moléculas, las células y su relación con actividades cotidianas. Su planteamiento como ensayo científico lo distingue de los manuales especializados y de las guías destinadas exclusivamente al montaje de muebles.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La mirada al milímetro se ofrece en tapa blanda, con una extensión de 136 páginas que facilita su manejo y consulta en papel. Este ensayo de Santiago Cal Miguel aborda moléculas, células y montaje de muebles desde la divulgación científica. La edición física permite conservar el texto y volver a sus contenidos sin depender de una pantalla.",
+      "texto": "Sus 136 páginas en tapa blanda permiten abordar el ensayo en un volumen de extensión reducida. La edición física resulta manejable para alternar sesiones de lectura, subrayar conceptos científicos y recuperar pasajes concretos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción) el acercamiento al conocimiento científico mediante asuntos cotidianos. El libro de Tim Harford se orienta hacia la interpretación numérica de la realidad, mientras que el de Santiago Cal Miguel aborda las moléculas y las células.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466368216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d94356849d2928f9",
+  "fuente_hash": "ed7183df7f130fbe",
   "origen": "chatgpt-web"
 }

@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791388424137",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antes de los espejos: Cuando dejamos de ver el mundo como un error, de Rafael Castro, se dirige a lectores interesados en filosofía, ensayo y textos de carácter biográfico. Su combinación de ámbitos se aleja de la narrativa de ficción y de los manuales centrados en instrucciones prácticas.",
+      "texto": "Para quien busca en Rafael Castro una reflexión sobre cómo vemos el mundo y el error. Antes de los espejos: Cuando dejamos de ver el mundo como un error es un texto de 224 páginas que la editorial sitúa entre desarrollo personal y filosofía. No encaja con quien quiere memorias personales o novela.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antes de los espejos: Cuando dejamos de ver el mundo como un error se publica en tapa blanda, con 224 páginas. La edición de Universo de Letras ofrece un volumen físico para leer, subrayar y consultar pasajes relacionados con sus temas filosóficos y ensayísticos.",
+      "texto": "Solo consta en Tapa blanda. Con 224 páginas de Universo de Letras permite subrayado cómodo y transporte diario. Al no haber tapa dura, audiolibro o Kindle listados, no ofrece opción de escucha o de edición de regalo más rígida.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, comparte la preocupación por sabiduría y cambio, pero el de Castro parte del título Antes de los espejos. Con Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer, coincide en el fondo filosófico orientado a vivir, aunque aquel es un clásico y este es ensayo actual de 2026-10-14.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "fecha_publicacion"
+      ],
+      "enlaces": [
+        "isbn-9788423440887",
+        "isbn-9788425438929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd411957efe8eacd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6584ed1d3b54eb6f",
+  "origen": "meta-web"
 }

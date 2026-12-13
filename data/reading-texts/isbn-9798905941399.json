@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares se orienta al público infantil interesado en aventuras protagonizadas por personajes robóticos y animales. Con 36 páginas, plantea una lectura breve; no responde a quien busca una novela juvenil extensa o una obra de divulgación científica para adultos.",
+      "texto": "Encaja con quien quiere seguir a Jason la Rana Robot de IA para aprender sobre osos polares, hielo marino, cadenas alimentarias y conservación con definiciones y preguntas. No encaja con quien busque una novela extensa sin explicación sobre inteligencia artificial, en un libro de 36 páginas pensado para público infantil.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares puede elegirse en tapa dura o tapa blanda. Para sus 36 páginas, la tapa dura ofrece una encuadernación más rígida, útil cuando el libro se manipula repetidamente, mientras que la tapa blanda resulta más flexible y fácil de transportar.",
+      "texto": "En tapa dura, sus 36 páginas aguantan mejor la manipulación repetida y la lectura compartida; en tapa blanda pesa menos y entra en cualquier mochila. Ambos pertenecen a los formatos disponibles y mantienen los datos curiosos y las definiciones claras.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Viaje de Jason la Rana(TM) Robot de IA para Explorar el Mundo del Tyrannosaurus rex comparte protagonistas, planteamiento de exploración y autoría con El Viaje de Jason la Rana Robot de IA para Explorar el Mundo de los Osos Polares. La diferencia está en el entorno animal anunciado por cada título: uno se centra en el Tyrannosaurus rex y el otro en los osos polares.",
+      "texto": "Comparado con El Viaje de Jason la Rana(TM) Robot de IA para Explorar el Mundo del Tyrannosaurus rex, repite autores, protagonista robot y estructura didáctica, pero cambia osos polares por Tyrannosaurus rex. Frente a 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), ambos son aventuras con divulgación, aunque uno explica inteligencia artificial y ecosistemas actuales y el otro es un clásico juvenil.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798905941535"
+        "isbn-9798905941535",
+        "isbn-9789871129492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a0ae4947cdf1368",
-  "origen": "chatgpt-web"
+  "fuente_hash": "560b17591d6f7fcf",
+  "origen": "meta-web"
 }

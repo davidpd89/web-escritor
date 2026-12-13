@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se sitúa entre el misterio, el thriller y la narrativa contemporánea, por lo que encaja con lectores interesados en esos géneros. Quienes busquen una obra de divulgación o una lectura infantil encontrarán aquí una propuesta de orientación distinta.",
+      "texto": "Caza y pesca: 2 (Saturnalia), de Rodolfo Santullo, se dirige a lectores de misterio y thriller que buscan narrativa de este género en castellano. Sus 160 páginas se presentan en tapa blanda; no es una propuesta identificada como lectura infantil o como recopilación de enigmas para jóvenes lectores.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "titulo"
+        "numero_paginas",
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Caza y pesca: 2 (Saturnalia) se presenta en tapa blanda, con 160 páginas en castellano. Su extensión permite transportar el volumen sin el peso de una novela especialmente larga, y la edición física facilita prestarlo o incorporarlo a una colección.",
+      "texto": "La tapa blanda es el formato disponible de Caza y pesca: 2 (Saturnalia). Sus 160 páginas quedan reunidas en un volumen físico de encuadernación flexible, adecuado para quien prefiere leer en papel y conservar el ejemplar dentro de una colección.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Caza y pesca: 2 (Saturnalia) comparte con 25 días hasta Navidad, de Per Jacobsen, su relación con el misterio y el thriller. La diferencia está en la presentación: el título de Rodolfo Santullo identifica una segunda entrega, mientras que el de Per Jacobsen se presenta como un thriller de adviento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c81fecc7a70817c7",
+  "fuente_hash": "c03c85bc9e9b1d62",
   "origen": "chatgpt-web"
 }

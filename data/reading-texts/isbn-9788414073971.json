@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lobo y Cuervo : El robo más misterioso: 2 (Lobo y Cuervo, Agencia de detectives, S.L.) se dirige al público infantil que busca misterios, robos y aventuras de detectives. Sus 136 páginas y su temática lo distinguen de las novelas juveniles centradas en conflictos románticos o relatos sin enigmas.",
+      "texto": "Encaja con lectores que disfrutan de agencia de detectives con toque de fantasía y misterio, porque Lobo y Cuervo : El robo más misterioso: 2 (Lobo y Cuervo, Agencia de detectives, S.L.) de Kate R. Thompson suma 136 páginas en esa línea. No encaja con quien busca un libro informativo o sin trama de investigación.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lobo y Cuervo : El robo más misterioso: 2 (Lobo y Cuervo, Agencia de detectives, S.L.) se presenta en tapa blanda y tiene 136 páginas. Esta edición permite llevar la aventura detectivesca en papel sin el volumen propio de una novela de mayor extensión.",
+      "texto": "Solo está en tapa blanda, en edición de Editorial Luis Vives (edelvives). Con 136 páginas, ese formato ligero facilita llevarlo al colegio y terminarlo en pocos días.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El título lo identifica como el n.º 2 y conecta directamente con Lobo y Cuervo : El misterio más misterioso: 1 (Lobo y Cuervo, Agencia de detectives, S.L.), de Kate R. Thompson, que abre la agencia. Frente a Amanda Black 1 - Una herencia peligrosa, de Juan Gómez-Jurado, Bárbara Montes, que es otra saga de misterio juvenil con autores distintos, Lobo y Cuervo mantiene los mismos protagonistas y el tono de agencia S.L.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414073964",
+        "isbn-9788419048172",
+        "isbn-9788417921378"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bbec786eb63596e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9e1dba17b049fd55",
+  "origen": "meta-web"
 }

@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bajo el agua (AdN Editorial Grupo Anaya), de Tara Menon, pertenece a la narrativa contemporánea en castellano. Con 232 páginas, se orienta a lectores de ficción narrativa que buscan una extensión intermedia, frente a quienes prefieren poesía o manuales de consulta.",
+      "texto": "Para quien quiere leer Bajo el agua, de Tara Menon, novela incluida en Narrativa contemporánea. Encaja con lectores de narrativa contemporanea que prefieren ediciones en castellano de 232 páginas; no encaja con quien busque ensayo o manual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bajo el agua (AdN Editorial Grupo Anaya) puede leerse en tapa blanda o Kindle. La edición física de Adn Editorial Grupo Anaya tiene 232 páginas y permite conservar el libro en papel; Kindle ofrece la alternativa digital para leerlo en distintos dispositivos.",
+      "texto": "Esta en Tapa blanda y en Kindle. La tapa blanda de Adn Editorial Grupo Anaya mantiene las 232 páginas para lectura pausada; en Kindle se lleva entero en el movil y permite buscar texto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, ambos estan en narrativa actual, pero Bajo el agua figura como titulo único de Tara Menon y no como obra en coautoria. Con 10 citas a ciegas (Ficción), de Ashley Elston, comparte la etiqueta de ficción contemporanea, aunque uno se presenta como novela y el otro como ficción centrada en citas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94d284455290d941",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fc0dcdaafef1cec1",
+  "origen": "meta-web"
 }

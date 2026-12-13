@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791388391279",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Breve diario, comentado, de un imbécil se dirige a lectores de narrativa juvenil y contemporánea que buscan una obra de extensión moderada. Con 200 páginas, se diferencia de las novelas especialmente largas; quienes prefieren ensayo, divulgación o relatos de otros géneros encontrarán aquí una orientación narrativa distinta.",
+      "texto": "Encaja con lectores juveniles interesados en la narrativa contemporánea de orientación humorística. El planteamiento de diario comentado responde a gustos distintos de los de quien prefiere historias de aventuras o ensayos académicos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Breve diario, comentado, de un imbécil cuenta con una edición en tapa blanda de 200 páginas, publicada por Editorial Cuadranta. Es una opción física para leer y conservar la obra en papel, con una extensión menor que la de muchas novelas largas. El texto está publicado en castellano.",
+      "texto": "La edición en tapa blanda reúne 200 páginas en un volumen manejable para la lectura cotidiana. El soporte físico permite señalar pasajes y añadir anotaciones personales durante la lectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Breve diario, comentado, de un imbécil comparte con Allegro ma non troppo: Leyes fundamentales de la estupidez humana (Divulgación) el interés humorístico por la necedad. La diferencia está en el planteamiento: el primero pertenece a la narrativa juvenil contemporánea, mientras que el segundo aborda el asunto desde la divulgación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408007067",
+        "isbn-9788484329077",
+        "isbn-9788408323761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d396567ada71f200",
+  "fuente_hash": "d9c056e2c7c334c1",
   "origen": "chatgpt-web"
 }

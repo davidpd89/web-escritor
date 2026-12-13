@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791388465079",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Méthode simple et nouvelle pour passer l’examen de Maître dans la pratique des armes: et comprendre ses cent conclusions, ou formes de savoir.: 11 (Minor) se dirige a lectores adultos interesados en el estudio histórico y técnico de las armas. Su planteamiento metodológico y sus 135 páginas lo distinguen de una novela de acción o aventuras.",
+      "texto": "Encaja con quien estudia esgrima histórica y quiere entender las cien conclusiones para el examen de Maître según Luis Pacheco de Narváez. No encaja con quien busca ocio y tiempo libre actual o ficción narrativa; es un manual de Agea Editora centrado en la práctica de las armas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de esta edición de Agea Editora, con 135 páginas en castellano. Permite consultar el contenido por apartados y volver sobre las conclusiones mencionadas en el título, sin depender de un dispositivo electrónico.",
+      "texto": "Solo está en Tapa blanda, con 135 páginas en edición de Agea Editora. Ese formato permite subrayar, marcar las formas de saber y llevarlo a sala de entrenamiento sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, de Osvaldo Ibáñez Muñoz, comparte el encaje en ocio y tiempo libre pero este de Luis Pacheco de Narváez es un manual de destreza de las armas, no de dinámicas grupales. Mientras aquel propone herramientas para la convivencia, Méthode simple et nouvelle pour passer l’examen de Maître dans la pratique des armes: et comprendre ses cent conclusions, ou formes de savoir.: 11 (Minor) explica formas y conclusiones para examen de Maître.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a438a0fb74c24a4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "31059efb450775b1",
+  "origen": "meta-web"
 }

@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788412769197",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mamá liviana se encuadra en el ensayo y puede interesar a quienes buscan una lectura breve de no ficción. Con 36 páginas, se diferencia de los estudios extensos y de las novelas de largo recorrido. Su clasificación y extensión orientan la elección hacia un texto ensayístico de formato reducido.",
+      "texto": "Para quien busca Mamá liviana, de Malena De Luca y Mara Piovesanel, libro de 36 páginas en tapa blanda. Encaja con lectores de infantil y juvenil que quieren textos breves en castellano; no encaja con quien busque novela larga de adultos.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mamá liviana, de Malena De Luca y Mara Piovesanel, se publica en tapa blanda y consta de 36 páginas. Su reducida extensión facilita leer el volumen en papel durante una sesión breve y guardarlo sin ocupar demasiado espacio. La edición está publicada en castellano por Querer Editorial.",
+      "texto": "Solo esta en Tapa blanda según los formatos disponibles. Con 36 páginas, la tapa blanda de Querer Editorial se maneja con facilidad para lectura compartida y para llevar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, ambos son para publico infantil, pero Mamá liviana tiene 36 páginas y formato de album breve. Con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte la franja infantil, aunque uno es no ficción histórica y el otro es obra de Malena De Luca y Mara Piovesanel.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7c589e90a13089c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a52cf003c4dd7e18",
+  "origen": "meta-web"
 }

@@ -4,43 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en testimonios personales sobre la guerra, la paternidad y la supervivencia familiar. Su perspectiva cotidiana y afectiva se distingue de la que busca un lector interesado principalmente en el análisis militar o geopolítico.",
+      "texto": "Encaja con lectores de biografías y actualidad que quieren un testimonio directo de paternidad en guerra, con desplazamientos y vida en tienda de campaña. No encaja con quien busca análisis geopolítico extenso o ficción bélica sin base testimonial.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda las consecuencias de la guerra en la infancia desde la experiencia de una familia en Gaza. La pérdida de la normalidad, los desplazamientos forzados y la transformación del juego en un recurso de protección emocional articulan el relato desde una perspectiva familiar.",
+      "texto": "Trata la historia de Rami y su hijo Walid cuando la guerra arrasa escuelas, casas y electricidad y obliga a la familia a trasladarse cuatro veces. Rami y su esposa crean una burbuja de juego y ternura donde las explosiones se presentan como fuegos artificiales y la tienda de campaña funciona como aula para proteger la sonrisa del niño.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 192 páginas. La cubierta rígida proporciona protección adicional al volumen, tanto para conservarlo en una biblioteca personal como para realizar sucesivas consultas y relecturas.",
+      "texto": "Solo está en tapa dura, con 192 páginas que se leen en pocas sentadas y resisten mejor el préstamo y la conservación. La encuadernación rígida favorece el regalo y la lectura en voz alta en familia.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Antes de irme (Espasa Actualidad), de Miguel Ángel Revilla, el tratamiento personal de experiencias vinculadas a la actualidad. Mientras ese título se aproxima a la figura de un político desde su dimensión personal, el relato de Rami Abou Jamous aborda la guerra desde la responsabilidad de un padre hacia su hijo.",
+      "texto": "Coincide con Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes y con Ahora y en la hora (Hispánica), de Héctor Abad Faciolince en estar incluido en biografías y memorias y en partir de un testimonio personal. Se diferencia por narrar una experiencia familiar actual bajo bombardeos, con foco en la paternidad y la vida en tienda de campaña.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467085044"
+        "isbn-9788430628537",
+        "isbn-9788410496316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "af4007d69e608c02",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

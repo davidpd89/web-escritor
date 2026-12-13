@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791388586491",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Comunicación y colaboración con herramientas digitales. Nivel intermedio-FCOI019 está dirigido a lectores interesados en el uso de herramientas digitales para comunicarse y colaborar, con un nivel intermedio indicado en el título. Por ese enfoque, se diferencia de una introducción básica a la informática y de los contenidos especializados en mantenimiento eléctrico.",
+      "texto": "Encaja con personas que ya poseen conocimientos digitales básicos y desean ampliar sus competencias comunicativas y colaborativas. Su nivel intermedio lo diferencia de los materiales destinados a quienes empiezan desde cero en el manejo de herramientas informáticas.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Comunicación y colaboración con herramientas digitales. Nivel intermedio-FCOI019 se publica en tapa blanda, con 154 páginas en castellano. La edición impresa permite estudiar el contenido y consultar apartados concretos mientras se trabaja con herramientas digitales en otro dispositivo.",
+      "texto": "La edición impresa reúne 154 páginas en tapa blanda. Permite mantener el material formativo abierto junto al ordenador mientras se trabaja con herramientas digitales, además de incorporar anotaciones sin ocupar espacio en la pantalla.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detección, prevención y gestión del fraude-ADGN132PO comparte autora y orientación hacia la formación profesional. Se diferencian por las competencias que desarrollan: este aborda la comunicación y el trabajo colaborativo mediante recursos digitales, mientras el otro se ocupa de la identificación y gestión del fraude.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388586521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86f8406b951baa21",
+  "fuente_hash": "dfb59f232444664c",
   "origen": "chatgpt-web"
 }

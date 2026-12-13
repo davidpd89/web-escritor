@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9788447179275",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica interesados en ciencia ficción y en el grupo mutante de Salvat. No encaja con quien evita el formato cómic, porque X-Men. Desde las cenizas se publica como cómic y novela gráfica de 240 páginas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo existe en tapa dura, con 240 páginas, edición de Salvat en castellano. El cartoné protege las páginas a color y facilita la lectura en mesa, además de unificar lomo con otras entregas de la colección.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Spiderman: Cacería macabra, de Salvat, comparte editorial, 240 páginas y tapa dura, pero cambia de héroe urbano a grupo mutante. Con Daredevil, de Salvat, la diferencia está en el tono: uno colectivo de ciencia ficción frente a otro de aventuras en solitario en la misma línea de Salvat.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788447179282",
+        "isbn-9788447179268"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "10326e537aa5473c",
+  "origen": "meta-web"
+}

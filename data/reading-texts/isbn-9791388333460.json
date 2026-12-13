@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Te fuiste y empezó mi vida se dirige a lectores de narrativa contemporánea que buscan una obra de extensión considerable. Sus 432 páginas, firmadas por Viruca Yebra, la sitúan lejos de las lecturas breves; por su clasificación editorial, tampoco responde a una búsqueda específica de fantasía o ciencia ficción.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en historias personales tras una ruptura. No encaja con quien busca misterio o fantasía, porque la editorial la incluye en narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Te fuiste y empezó mi vida se presenta en tapa blanda, con 432 páginas en castellano. Esta edición de Pigmalion permite conservar el volumen en papel y consultarlo sin dispositivos electrónicos; por su extensión, requiere más espacio de transporte que un libro breve.",
+      "texto": "Solo está en tapa blanda de Pigmalion, con 432 páginas en castellano que aguantan la lectura continuada en casa. Al no haber edición en Kindle ni en audiolibro, no hay opción de llevarlo entero en el móvil ni de escucha, y el ejemplar físico condiciona el regalo y el almacenamiento.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a «(A)típicas», de Laura Távora de la Riva, Paula Domínguez Domínguez comparte el foco en relatos contemporáneos, con autoría doble y enfoque distinto. Frente a «10 citas a ciegas (Ficción)», de Ashley Elston comparte el ámbito de narrativa, pero desde una estructura de ficción más episódica.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2701c7ce237eef9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0a9004fdee7d628b",
+  "origen": "meta-web"
 }

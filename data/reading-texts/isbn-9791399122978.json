@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La escalofriante cualidad de Norton E. Willoughby: 4 (Narrativa) se orienta a lectores de terror y narrativa contemporánea. El enfoque de Íñigo Rodríguez Gallastegui se distancia de quienes buscan exclusivamente narrativa realista sin elementos asociados al terror.",
+      "texto": "Encaja con lectores de terror que buscan narrativa contemporánea con protagonista singular como Norton E. Willoughby. Sus 286 páginas en tapa blanda ofrecen una novela contenida. No encaja con quien busca cuento infantil o ensayo de arte.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 286 páginas de La escalofriante cualidad de Norton E. Willoughby: 4 (Narrativa). Este volumen físico permite leer la obra de Íñigo Rodríguez Gallastegui en papel y conservarla junto a otras lecturas de terror y narrativa contemporánea.",
+      "texto": "Está en Tapa blanda, en edición de Con Pluma y Píxel con 286 páginas y fecha 2026-10-19. Las 286 páginas en rústica facilitan marcar y cerrar rápido, y el formato resiste el transporte diario sin funda rígida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede contrastar con A ciegas: 51 (Noches Negras), que también es terror pero con estructura de thriller de supervivencia, mientras La escalofriante cualidad de Norton E. Willoughby: 4 (Narrativa) se presenta como entrega narrativa numerada. Frente a 4 dormitorios con piscina, de Inés Galiano, cambia el tono doméstico por el registro escalofriante.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412958409",
+        "isbn-9791387690458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "311a0e1c3ea97cfe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0c51bce62bbec8c7",
+  "origen": "meta-web"
 }

@@ -4,42 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bruma 2. El Bosque de las Almas Perdidas (Txikiberri) se orienta a lectores infantiles y juveniles que prefieren el cómic y la novela gráfica. Tiene 64 páginas y está firmado por Carine Hinder y Jérôme Pelissier; no es una novela convencional de texto continuo. El título lo identifica como el n.º 2.",
+      "texto": "Bruma 2. El Bosque de las Almas Perdidas (Txikiberri) de Carine Hinder, Jérôme Pelissier encaja con lectores de cómic y novela gráfica infantil y juvenil que disfrutan de fantasía y aventuras en 64 páginas; quien busque prosa larga sin imágenes o no lea cómic no encaja con esta entrega.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bruma 2. El Bosque de las Almas Perdidas (Txikiberri) se publica en tapa dura, con 64 páginas en castellano. Esta encuadernación permite conservar el cómic como volumen físico y resulta práctica para sucesivas lecturas o para regalar un ejemplar resistente.",
+      "texto": "Solo está en tapa dura, formato que protege las 64 páginas de Bruma 2. El Bosque de las Almas Perdidas (Txikiberri) del uso repetido y deja ver la ilustración a doble página; al ser de Astiberri Ediciones, mantiene la encuadernación propia del álbum.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bruma 2. El Bosque de las Almas Perdidas (Txikiberri) puede compararse con Animal Jack 2 la montaña mágica por sus títulos vinculados a entornos naturales y su identificación numérica. El primero es un cómic infantil de Carine Hinder y Jérôme Pelissier, con 64 páginas; el segundo está firmado por Kid Toussaint y alude a una montaña mágica en lugar de un bosque.",
+      "texto": "Se acerca a Animal Jack 1. El corazón del bosque, de Kid Toussaint, por combinar bosque, aventura y álbum de 64 páginas para público infantil y juvenil, aunque Bruma 2. El Bosque de las Almas Perdidas (Txikiberri) firma Carine Hinder, Jérôme Pelissier. Respecto a Animal Jack 2 la montaña mágica, de Kid Toussaint, mantiene la estructura de serie en tapa dura, pero cambia de autores y de territorio narrativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791387744397",
         "isbn-9791387744410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22b5811780ae1c55",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee38f01b7cf58836",
+  "origen": "meta-web"
 }

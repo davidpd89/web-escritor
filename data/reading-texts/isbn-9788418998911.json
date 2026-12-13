@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en el componente humorístico de la ficción de Rafael Azcona. Su orientación literaria lo diferencia de los libros de chistes y de las publicaciones humorísticas concebidas para consultas puntuales.",
+      "texto": "Para lectores que buscan humor en castellano firmado por Rafael Azcona y una lectura contenida de 272 páginas. No encaja con quien evita la comedia costumbrista o prefiere novelas extensas. Su inclusión en narrativa contemporánea marca el tono.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Pepitas de calabaza ofrece 272 páginas en castellano y encuadernación en tapa blanda. Es un volumen que permite distribuir la lectura narrativa entre varias jornadas, con la ventaja de una cubierta flexible para transportarlo y leer fuera de casa.",
+      "texto": "En Tapa blanda se lee como edición de Pepitas de calabaza de 272 páginas, manejable para llevar y para anotar. En Kindle se lleva completo en el móvil y permite ajustar letra y buscar pasajes.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuando el toro se llama Felipe seguido de Memorias de un señor bajito: 68 (Ficción) permite continuar la lectura de Rafael Azcona dentro de la misma colección editorial. La diferencia que anuncia su título es la reunión de textos diferenciados, frente a la presentación de Los europeos: 73 (Ficción) bajo un único título.",
+      "texto": "Comparado con Cuando el toro se llama Felipe seguido de Memorias de un señor bajito: 68 (Ficción), comparte autoría de Rafael Azcona y el registro humorístico breve. Frente a El pisito: 70 (Ficción), también de Rafael Azcona, Los europeos: 73 (Ficción) mantiene el mismo sello editorial y formato corto, con otro escenario y personajes.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788418998829"
+        "isbn-9788418998829",
+        "isbn-9788418998904"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c964f236806aee36",
-  "origen": "chatgpt-web"
+  "fuente_hash": "27d292b2c277b0bb",
+  "origen": "meta-web"
 }

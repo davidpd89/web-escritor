@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tigre: Una historia real de venganza y supervivencia (Libros salvajes), de John Vaillant, se dirige a lectores interesados en relatos reales sobre supervivencia y conflictos vinculados a la venganza. Se sitúa en el ámbito de las biografías y memorias, por lo que se aleja de quien busque una novela fantástica o una historia expresamente ficticia.",
+      "texto": "El tigre: Una historia real de venganza y supervivencia (Libros salvajes), de John Vaillant, encaja con quien sigue Historia, Ensayo y Divulgación científica sobre naturaleza y conflicto humano-animal. No encaja con quien busca solo ficción o manual técnico, porque parte de un caso real contado como relato de no ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El tigre: Una historia real de venganza y supervivencia (Libros salvajes) cuenta con una edición en tapa blanda de Errata naturae. Sus 416 páginas forman un libro físico de extensión considerable, que permite mantener la lectura en papel y conservar el ejemplar para posteriores consultas.",
+      "texto": "El tigre: Una historia real de venganza y supervivencia (Libros salvajes), de John Vaillant, solo está en Tapa blanda de Errata naturae en castellano. Con 416 páginas, es un volumen de extensión media para lectura por capítulos en casa. La tapa blanda permite subrayar y transportarlo sin el peso de una edición cartoné.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sapiens. De animales a dioses: Una breve historia de la humanidad comparte el interés por la historia humana desde una mirada divulgativa, pero con un recorrido mucho más amplio que el caso concreto de El tigre: Una historia real de venganza y supervivencia (Libros salvajes). Homo Deus (edición limitada · Verano): Breve historia del mañana mantiene esa línea de Yuval Noah Harari hacia el futuro, frente al enfoque de John Vaillant centrado en un territorio y un suceso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788466391658",
+        "isbn-9788466347518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bbfcd43c0c4583c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3fef8b1cae17e7dc",
+  "origen": "meta-web"
 }

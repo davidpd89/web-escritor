@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791388586132",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la evacuación y los primeros auxilios en autobuses, especialmente dentro del ámbito del transporte de viajeros. Por su enfoque técnico, se aleja de las lecturas de carácter narrativo y de quienes buscan una introducción general a la salud.",
+      "texto": "Encaja con conductores y formadores que deben aplicar el protocolo AFDP02 de Miguel Ángel Cañedo Fernández. No encaja con quien busca narrativa o ensayo histórico, porque Protocolo de evacuación y primeros auxilios en autobuses-AFDP02 está en economía y empresa, manuales y formación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 72 páginas de Protocolo de evacuación y primeros auxilios en autobuses-AFDP02 en un volumen físico de extensión breve. Este formato permite llevarlo consigo y consultar sus páginas en papel, sin depender de una pantalla.",
+      "texto": "En tapa blanda, las 72 páginas de Protocolo de evacuación y primeros auxilios en autobuses-AFDP02 se consultan rápido en cabina o en aula y pesan poco. Es el único formato disponible en Ediciones Playa Blanca.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Protocolo de actuación para conductores ante un accidente de tráfico-TMVI0028 comparte autor y temática de seguridad vial, pero se centra en la actuación del conductor ante accidentes, frente a la evacuación y los primeros auxilios en autobuses. Transporte de viajeros con características especiales-TMVI0023, también de Miguel Ángel Cañedo Fernández, desplaza el foco hacia las particularidades del transporte de pasajeros.",
+      "texto": "Comparte autoría y ámbito con Protocolo de actuación para conductores ante un accidente de tráfico-TMVI0028, ambos de Miguel Ángel Cañedo Fernández sobre actuación en autobús, pero aquel trata accidente de tráfico y este evacuación y primeros auxilios. Con Atención al cliente con discapacidad en transporte de viajeros-COMT0007 coincide en transporte de viajeros, aunque uno aborda atención al cliente y el otro seguridad.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388586415",
+        "isbn-9791388586262",
         "isbn-9788411354738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfacf11b64f7fbd7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c4255a8ee7f8727d",
+  "origen": "meta-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosalía: Un icono del pop mundial (Tendencias y Aficiones) se dirige a lectores interesados en Rosalía, la música pop y las figuras de la cultura contemporánea. Su orientación biográfica y cultural lo diferencia de una novela o de un manual para aprender técnica musical. También se relaciona con el interés por el arte y las tendencias.",
+      "texto": "Rosalía: Un icono del pop mundial (Tendencias y Aficiones), de Adrian Besley, encaja con lectores de biografías y memorias interesados en el pop actual y en arte y diseño. No encaja con quien busca ficción o manual práctico, porque la obra se presenta como relato biográfico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rosalía: Un icono del pop mundial (Tendencias y Aficiones) puede leerse en tapa dura o en Kindle. La edición física de Oberon tiene 256 páginas y una cubierta rígida apropiada para conservar el volumen o regalarlo. Kindle permite llevar la lectura en un dispositivo compatible y acceder al texto sin transportar el libro físico.",
+      "texto": "Está en Tapa dura y Kindle, con 256 páginas en tapa dura. La tapa dura sirve para regalo y estantería y aguanta la relectura; en Kindle se consulta y se transporta sin peso.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Nikola Jokic (Baloncesto para leer), de Rafael Cerrato Mejías, también es una biografía de una figura pública, pero centrada en baloncesto frente al pop de Rosalía: Un icono del pop mundial. De barro y oro. Autorretratos de toreros (NOMBRES DEL TOREO) comparte el enfoque de retratos personales, aunque desde el toreo y no desde la música.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399072334",
+        "isbn-9788415448754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60471844c5c7ecf1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a464766168a485e",
+  "origen": "meta-web"
 }

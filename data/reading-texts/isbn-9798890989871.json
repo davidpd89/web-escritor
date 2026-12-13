@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No soy Robot / I Am Not a Robot se dirige al público infantil y juvenil interesado en la ciencia ficción y los temas relacionados con robots. Sus 168 páginas lo sitúan en una extensión intermedia entre los cuentos infantiles breves y las novelas juveniles más largas; no responde a una búsqueda de narrativa realista.",
+      "texto": "Encaja con lectores que buscan ciencia ficción en formato infantil de la mano de Laetitia Thollot y con la extensión contenida de No soy Robot / I Am Not a Robot. No encaja con quien busca romance adulto o novela extensa, por su enfoque en ciencia ficción, infantil y sus 168 páginas.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "autores",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No soy Robot / I Am Not a Robot está disponible en tapa blanda, con 168 páginas en castellano. La edición de Montena reúne la lectura en un volumen físico que puede transportarse y consultarse sin dispositivos electrónicos, dentro de una extensión propia de una narración infantil o juvenil.",
+      "texto": "Solo existe en Tapa blanda, con 168 páginas de extensión breve que cabe en una mochila. Al ser la versión en castellano publicada por Montena, resulta práctica para llevar a clase o leer en casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics) por pertenecer a la ciencia ficción con guiño juvenil. Se diferencia de 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS) en que este último parte de un planteamiento de mutantes y aventura desde HARPERKIDS, mientras No soy Robot / I Am Not a Robot lo firma Laetitia Thollot.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9788418279614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b44888375172e9f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "62bfc80f89f763ae",
+  "origen": "meta-web"
 }

@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788409932917",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la historia de la logopedia y en la evolución de sus fundamentos como disciplina. Su enfoque histórico y crítico encaja menos con quienes buscan memorias personales o una guía breve de ejercicios prácticos.",
+      "texto": "Encaja con quien estudia o ejerce logopedia y quiere una visión histórica de orígenes, paradigmas y límites de la disciplina. No encaja con quien busca novela o biografía ligera, porque consta de 498 páginas y la editorial la sitúa en manuales y formación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 498 páginas en castellano y permite abordar el recorrido histórico de la logopedia en un solo volumen. Su extensión facilita distribuir la lectura por etapas y volver a los apartados dedicados a paradigmas o aportaciones de la disciplina.",
+      "texto": "Solo está en tapa blanda de Lógospaideia Ediciones, con 498 páginas. Ese volumen pide lectura con subrayado y mesa, no bolsillo, y pesa más que un libro de narrativa breve.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "edicion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el carácter de manual extenso pero cambia por completo de materia. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, coincide en enfoque formativo y autoría especializada, no en disciplina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "035315b4ad03e7b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b2751795ab8638db",
+  "origen": "meta-web"
 }

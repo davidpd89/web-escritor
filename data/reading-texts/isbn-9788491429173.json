@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oveja Y Vaca 2 - ­patas Arriba! (Tinta), de Mikel Valverde, se dirige al público infantil que busca historias de aventuras. Con 48 páginas, presenta una extensión breve frente a las novelas juveniles largas; el título lo identifica como el n.º 2.",
+      "texto": "Encaja con lectores que buscan humor en cómic y novela gráfica con Oveja Y Vaca 2 - patas Arriba! (Tinta) de Mikel Valverde. No encaja con quien quiere novela extensa sin imágenes, porque son 48 páginas en tapa dura y estructura de viñetas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oveja Y Vaca 2 - ­patas Arriba! (Tinta) se ofrece en tapa dura, con 48 páginas en castellano. La encuadernación rígida resulta práctica para conservar el libro durante sucesivas lecturas y para regalar una edición física infantil.",
+      "texto": "En tapa dura, sus 48 páginas aguantan mejor el uso repetido y el paso de manos entre lectores de Oveja Y Vaca 2 - patas Arriba! (Tinta). Al ser el único formato disponible, sirve tanto para estantería como para lectura rápida.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), de Francisco Ibáñez, coincide en humor y formato de cómic, pero aquel es entrega de una serie clásica y este es segunda entrega de Oveja Y Vaca con Mikel Valverde. Con Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto), de Maddie Frost, comparte público de infantil y juvenil, aunque aquel es diario ilustrado y este es cómic en tapa dura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9791388222757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ee03feaf25fba83e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ce79a95b9c55d944",
+  "origen": "meta-web"
 }

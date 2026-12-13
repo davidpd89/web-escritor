@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último pase (Los casos de Inés Robles) encaja con lectores de misterio y thriller que buscan una obra de extensión intermedia. Sus 273 páginas y su clasificación temática lo separan de las lecturas centradas en la fantasía o de los ensayos de no ficción.",
+      "texto": "Encaja con quien sigue series de casos como El último pase (Los casos de Inés Robles) de Carlos Polo Araujo y busca misterio en tapa blanda de 273 páginas. No encaja con quien evita las tramas de investigación criminal o espera otro género distinto al misterio.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El último pase (Los casos de Inés Robles) puede leerse en tapa blanda o en Kindle. La primera opción reúne sus 273 páginas en un ejemplar físico que puede prestarse o conservarse; Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el libro impreso.",
+      "texto": "El último pase (Los casos de Inés Robles) está en Tapa blanda y Kindle, con 273 páginas. La Tapa blanda sirve para préstamo y estantería de saga; Kindle permite llevarlo en el móvil y leer en ratos cortos con luz ajustable.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "25 días hasta Navidad comparte género de misterio y thriller con El último pase (Los casos de Inés Robles), pero articula la trama en torno al adviento mientras este título forma parte de Los casos de Inés Robles. (In) esperado (Colección Titania NOVELA) se encuadra en novela romántica, por lo que difiere en tema y tono respecto al caso criminal de Carlos Polo Araujo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4efcf759180b6590",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e62c693a07643c7d",
+  "origen": "meta-web"
 }

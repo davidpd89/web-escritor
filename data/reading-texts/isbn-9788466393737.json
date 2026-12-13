@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marcado a fuego (El Rancho Wells 1) (Best Seller | Ficción) se dirige a lectores de romance que buscan una novela de Bailey Hannah. El título lo identifica como el n.º 1 de El Rancho Wells; no responde a quien prefiere una historia de misterio o aventuras sin componente romántico.",
+      "texto": "Encaja con lectores de romance que disfrutan de ambientación de rancho y vaqueros, con la serie El Rancho Wells. Es el n.º 1, de Bailey Hannah, con 352 páginas en libro de bolsillo. No encaja con quien busca misterio o prefiere historias autoconclusivas sin continuidad de saga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 352 páginas de Marcado a fuego (El Rancho Wells 1) (Best Seller | Ficción) en una edición de bolsillo, adecuada para llevar en el bolso o la mochila. Kindle permite leerlo en un dispositivo electrónico o en el móvil, mientras que el audiolibro ofrece la alternativa de escucharlo sin seguir el texto impreso.",
+      "texto": "En tapa blanda sus 352 páginas como libro de bolsillo facilitan la lectura en viaje y el préstamo. En Kindle se lleva entero en el móvil y en audiolibro permite seguir la historia sin páginas.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción) comparte con Marcado a fuego (El Rancho Wells 1) (Best Seller | Ficción) la autoría de Bailey Hannah y la referencia a El Rancho Wells. Los títulos los identifican como los números 2 y 1, respectivamente. Soltar las riendas (El Rancho Wells 4) (Ficción) pertenece también a esa línea de títulos, pero lleva el número 4.",
+      "texto": "Con «Sangre caliente (El Rancho Wells 2) (Best Seller | Ficción)», de Bailey Hannah comparte serie, autora y ambientación de rancho, pero cambia de pareja protagonista. Con «Soltar las riendas (El Rancho Wells 4) (Ficción)», de Bailey Hannah comparte universo y autora, con salto al n.º 4 de la serie.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466393744",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "236f8f7c3bab3299",
-  "origen": "chatgpt-web"
+  "fuente_hash": "58a47d6858ca4cff",
+  "origen": "meta-web"
 }

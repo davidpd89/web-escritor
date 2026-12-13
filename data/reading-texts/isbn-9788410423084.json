@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Montaña secreta: 6 (Mont Blanc) se dirige a lectores adultos que buscan una obra de romance y prefieren historias vinculadas a una serie identificada en el título. El título lo identifica como el n.º 6 de Mont Blanc, por lo que encaja menos con quien quiere escoger una novela ajena a cualquier numeración de colección.",
+      "texto": "Encaja con lectores de romance que siguen series numeradas y quieren una entrega en castellano. Montaña secreta: 6 (Mont Blanc) de J.R. Pace suma 287 páginas en tapa blanda. No encaja con quien no quiera empezar por una sexta entrega.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Montaña secreta: 6 (Mont Blanc) está disponible en tapa blanda, con 287 páginas publicadas por Inkisle.com. Esta edición permite leer la obra en papel y conservarla junto a otros volúmenes de la misma serie, identificada en el título como Mont Blanc.",
+      "texto": "En tapa blanda, Montaña secreta: 6 (Mont Blanc) de J.R. Pace presenta 287 páginas de Inkisle.com fáciles de llevar y guardar en estantería. Al figurar solo ese formato entre los disponibles, no hay alternativa en digital o audiolibro para esta referencia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 10 citas a ciegas (Ficción), de Ashley Elston, coincide en romance pero aquel plantea citas sueltas y este el título lo identifica como el n.º 6 de Mont Blanc. Respecto a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte el foco romántico, con diferencia en formato breve de relatos frente a novela de 287 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "54e04c968051f99e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

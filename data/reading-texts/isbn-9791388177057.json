@@ -1,33 +1,44 @@
 {
   "id": "isbn-9791388177057",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeño libro de Criminología está dirigido a quienes desean iniciarse en el estudio del delito y de la conducta criminal desde una perspectiva explicativa. Rasha Barrage trata teorías criminológicas y problemas sociales relacionados con el crimen; su contenido no responde al planteamiento de una novela policíaca ni al de un thriller.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Pequeño libro de Criminología comparte con Pequeño libro de Estoicismo la autoría de Rasha Barrage y el propósito de introducir una disciplina de forma breve. El primero examina las explicaciones del delito y sus efectos sociales; el segundo presenta el pensamiento estoico, sus figuras principales y sus principios. La elección depende de si interesa comprender la conducta criminal o una corriente filosófica.",
+      "texto": "Encaja con lectores que buscan una primera aproximación al delito, sus causas y sus teorías, sin tecnicismos. No es para quien quiere casos extensos o un tratado universitario, porque Pequeño libro de Criminología, de Rasha Barrage, se presenta como una introducción corta para entender el crimen y su impacto social.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Pequeño libro de Criminología recorre teorías centrales, qué empuja la conducta criminal y qué desafíos plantea el delito hoy. El enfoque es sintético, en tapa dura de Editorial Reverté, pensado para quien quiere comprender por qué existe el crimen y cómo nos afecta.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Pequeño libro de Estoicismo, del mismo Rasha Barrage, mantiene formato breve y accesible pero cambia el objeto del estoicismo a la criminología. Frente a Amantes. Cómplices. Criminales: 10 casos de asesinato cometidos en pareja (Sin límites), de Jessica Crimi Jess, no narra casos de asesinato en pareja, sino que explica teorías y causas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388177040"
+        "isbn-9791388177040",
+        "isbn-9791387949051"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90e5f3446cb151d2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e3215f8b6fe279e0",
+  "origen": "meta-web"
 }

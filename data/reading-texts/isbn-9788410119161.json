@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788410119161",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Molina Montes, Ana se dirige a quienes buscan estrategias para mejorar la flexibilidad en personas con autismo. Su enfoque específico puede interesar a lectores del ámbito educativo y a quienes desean profundizar en este aspecto del autismo. No está orientada a quienes buscan ficción o un ensayo sobre cuestiones ajenas al autismo.",
+      "texto": "Es para profesionales y estudiantes que necesitan estrategias aplicadas sobre flexibilidad en autismo, dentro de manuales y formación. No es para quien busca una novela o una introducción general a la educación, porque el contenido es específico de intervención.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción disponible para esta obra de Molina Montes, Ana, publicada por Ciencias de la Educacion Preescolar y Especial. Sus 152 páginas permiten consultar en papel las estrategias relacionadas con la flexibilidad en autismo. El formato físico facilita señalar pasajes y recuperar contenidos durante el estudio.",
+      "texto": "Solo está en tapa blanda, con 152 páginas, un formato que facilita la consulta directa y las anotaciones en clase o en intervención. Al ser un manual breve, se lleva con facilidad en la mochila.",
       "evidencias": [
-        "autores",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), que trata materia fiscal, Flexibilidad en autismo. Estrategias para su mejora. se ocupa de intervención educativa. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte la condición de manual de formación, pero cambia el sector del autismo a la gestión empresarial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1299c00379ef3dde",
-  "origen": "chatgpt-web"
+  "fuente_hash": "73b9867303ebed88",
+  "origen": "meta-web"
 }

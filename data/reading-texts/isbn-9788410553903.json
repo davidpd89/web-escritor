@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enciclopedia del océano se dirige al público infantil interesado en el océano y en los libros de consulta. Su enfoque de referencia y sus 16 páginas la alejan de las novelas de aventuras extensas.",
+      "texto": "Encaja con quien busca una primera toma de contacto con el océano en formato muy breve, porque Enciclopedia del océano de Camilla de la Bedoyere tiene 16 páginas y está incluida en infantil. No encaja con quien quiere una enciclopedia extensa para consulta detallada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Enciclopedia del océano está disponible en tapa dura, con una extensión de 16 páginas. Esta encuadernación permite conservar el volumen como libro de consulta infantil y tenerlo a mano para revisiones frecuentes.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Enciclopedia del océano y Atlas de la noche (¡incluye un póster que brilla en la oscuridad!): Explora las constelaciones y las historias de las estrellas (Cuentos que cuentan) comparten la orientación hacia el conocimiento de la naturaleza. La obra de Camilla de la Bedoyere se centra en el océano, mientras que la de Davide Cenadelli aborda las constelaciones y las estrellas e incluye un póster que brilla en la oscuridad.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa dura, en edición de Ediciones SM. Con 16 páginas, ese soporte cartonado facilita la lectura compartida y resiste el paso de manos pequeñas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte intención divulgativa con Las formas de la naturaleza: Un caleidoscopio del mundo natural (Enciclopedia visual juvenil), de Ben Hoare, que explora la naturaleza a través de fotografías. Enciclopedia del océano acota el tema al océano en 16 páginas, mientras el otro amplía a formas de la naturaleza con enfoque visual.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410318823"
+        "isbn-9780241839348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf76c4ef2a0f82b9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d9876f35acaf8a9",
+  "origen": "meta-web"
 }

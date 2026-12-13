@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388406003",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Riendo aprende la gente: Una guía para enseñar, comunicar y divulgar con humor se dirige a quienes quieren incorporar el humor a la enseñanza y la comunicación. Carles Caño plantea un enfoque de ensayo sobre ese recurso, distinto de una obra destinada únicamente a contar chistes o narrar situaciones cómicas.",
+      "texto": "Encaja con quien enseña, comunica o divulga y quiere incorporar el humor como herramienta, que es el eje de Riendo aprende la gente: Una guía para enseñar, comunicar y divulgar con humor de Carles Caño. No encaja con quien busca ficción o un manual ajeno a la comunicación, pues la obra se encuadra en Manuales y formación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Riendo aprende la gente: Una guía para enseñar, comunicar y divulgar con humor se publica en tapa blanda y tiene 274 páginas. La edición en castellano de Plataforma Editorial permite llevar el libro y volver a sus contenidos durante la preparación de clases, charlas o actividades de divulgación.",
+      "texto": "En Tapa blanda, las 274 páginas de Riendo aprende la gente: Una guía para enseñar, comunicar y divulgar con humor permiten subrayar y llevar el ejemplar a clase. En Kindle, el mismo contenido de Carles Caño queda disponible en el móvil para consulta rápida.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo coincide por formación con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) de Varios autores y con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital de María José Rivas. A diferencia de ellos, Riendo aprende la gente: Una guía para enseñar, comunicar y divulgar con humor de Carles Caño trata del humor aplicado a enseñar y comunicar, no de fiscalidad ni de gestión del talento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b842f56d36d8ffab",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4410ea7d4227c0b9",
+  "origen": "meta-web"
 }

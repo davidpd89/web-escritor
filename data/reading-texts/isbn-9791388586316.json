@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791388586316",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Investigación de incendios forestales-AGAR002PO está orientado a lectores interesados en el estudio de los incendios forestales y la divulgación científica. Su clasificación como ensayo y sus 190 páginas lo sitúan en una lectura de carácter informativo, menos relacionada con la ficción o el entretenimiento narrativo.",
+      "texto": "Encaja con quien necesita formación técnica sobre investigación de incendios forestales-AGAR002PO en 190 páginas. Su edición en tapa blanda de Ediciones Playa Blanca lo orienta a estudio profesional. No encaja con quien busca ficción o divulgación general.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la presentación de Investigación de incendios forestales-AGAR002PO, de Elsa Rubio Duce. Sus 190 páginas pueden consultarse en papel, lo que facilita volver a apartados concretos y utilizar el volumen como material de estudio sobre incendios forestales.",
+      "texto": "Está en Tapa blanda, con 190 páginas, formato directo para consulta en campo y subrayado. Al figurar solo Tapa blanda, todo el contenido se concentra en un único volumen de trabajo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Abonado y fertilización en agricultura ecológica-AGAU001PO, de Elsa Rubio Duce, ambos manuales de formación agraria. Frente a Compras de energía-ELEE024PO, de Elsa Rubio Duce, centrado en energía, Investigación de incendios forestales-AGAR002PO, de Elsa Rubio Duce, se ocupa de incendios forestales y su investigación.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586422",
+        "isbn-9788411354707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "65d02c0ee81f664f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4309fa05d8f12f88",
+  "origen": "meta-web"
 }

@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Horizontes de fe: Una mirada creyente al mundo actual se dirige a lectores interesados en el ensayo y en una perspectiva religiosa sobre cuestiones contemporáneas. El título sitúa la fe en el centro del enfoque, por lo que se aleja de la narrativa de ficción y de los estudios planteados exclusivamente desde una perspectiva secular.",
+      "texto": "Se dirige a lectores adultos interesados en interpretar la realidad contemporánea desde una perspectiva religiosa. Sus 182 páginas ofrecen una extensión moderada para quienes buscan reflexionar sobre la relación entre las creencias y la sociedad, frente a quienes prefieren estudios históricos de las religiones o manuales de práctica espiritual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Horizontes de fe: Una mirada creyente al mundo actual está disponible en tapa blanda y Kindle. La edición física de Bibliotecaonline reúne 182 páginas en castellano y permite consultar el ensayo en papel; Kindle ofrece la alternativa digital para leerlo en dispositivos compatibles sin transportar el volumen.",
+      "texto": "La tapa blanda reúne 182 páginas en un volumen físico adecuado para subrayar pasajes y anotar reflexiones durante la lectura. La edición Kindle facilita la consulta desde dispositivos electrónicos, permite ajustar el tamaño de letra y realizar anotaciones digitales sin modificar el ejemplar.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Asalto evangélico. Una religión al servicio del poder: 6 (A fondo) el interés por la presencia de las creencias religiosas en la sociedad. Mientras este último centra su atención en la relación entre religión y poder, Horizontes de fe: Una mirada creyente al mundo actual adopta una perspectiva creyente de alcance más general.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788446059202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20877aea51bb3402",
+  "fuente_hash": "32f8c48817fc38a9",
   "origen": "chatgpt-web"
 }

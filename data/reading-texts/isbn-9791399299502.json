@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "José Ballester. Escritos inéditos y autobiográficos se dirige a lectores de biografías, memorias y textos de carácter autobiográfico. José López Rico firma una obra de 224 páginas centrada, según su título, en escritos relacionados con José Ballester; no está planteada como una novela de ficción.",
+      "texto": "Encaja con quien busca en castellano José Ballester. Escritos inéditos y autobiográficos de José López Rico. La editorial lo incluye en biografías y memorias, con 224 páginas de material inédito y autobiográfico. No encaja con quien busque ficción o manual breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "José Ballester. Escritos inéditos y autobiográficos se presenta en tapa blanda, con 224 páginas y edición de Compobell, S.l. El formato físico permite conservar el volumen, consultar distintos pasajes y volver a los textos autobiográficos sin depender de un dispositivo electrónico.",
+      "texto": "Está en Tapa blanda. Con 224 páginas, la tapa blanda de Compobell, S.l. facilita la lectura seguida y el subrayado. No hay edición en tapa dura ni Kindle en lo listado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 de 700. Mi historia, de Rocío Ortega López, que también es relato biográfico en primera persona, José Ballester. Escritos inéditos y autobiográficos reúne textos inéditos de otro autor. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, que combina memoria con lección vital, este título se centra en escritos autobiográficos recopilados por José López Rico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a90d5c4e53ecdfb9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b89af5f70090967f",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rey Dolor: 53 (Noches Negras), de Joe Hill, encaja con lectores de terror y misterio que buscan una lectura extensa. Sus 960 páginas requieren más tiempo que una novela breve, por lo que se aleja de quienes prefieren relatos cortos o narrativa ajena al suspense y al miedo.",
+      "texto": "Rey Dolor: 53 (Noches Negras) se dirige a lectores adultos interesados en el terror y la fantasía. Sus 960 páginas dan forma a una edición extensa de Joe Hill, mientras que su clasificación la sitúa en dos géneros distintos de la narrativa infantil y juvenil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 960 páginas de Rey Dolor: 53 (Noches Negras) en un único volumen impreso, apropiado para quien desea conservarlo físicamente. Kindle evita cargar con un libro de esa extensión y permite continuar la lectura en un dispositivo electrónico o en el móvil, sin depender del peso del ejemplar.",
+      "texto": "La tapa blanda concentra sus 960 páginas en un único volumen físico, una opción para quienes prefieren leer en papel y conservar el ejemplar. Kindle permite acceder a la lectura desde un dispositivo electrónico y evita manejar un volumen de semejante extensión.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sherlock, de G. T. Karber, Joe Hill y Kate Mosse, comparte con Rey Dolor: 53 (Noches Negras) la presencia de Joe Hill entre sus autores. La diferencia está en la autoría: Sherlock reúne tres nombres, mientras que Rey Dolor: 53 (Noches Negras) aparece firmado únicamente por Joe Hill.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388279379"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1855714c95f9aa42",
+  "fuente_hash": "e5c1078a9c81e28c",
   "origen": "chatgpt-web"
 }

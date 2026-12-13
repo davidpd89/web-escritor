@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Frenesí (Literaturas), de Joyce Carol Oates, encaja con lectores interesados en la narrativa contemporánea y los relatos. Sus 344 páginas ofrecen una extensión intermedia para quien busca este tipo de literatura en castellano. No responde a la búsqueda de un manual práctico ni de una obra centrada en la divulgación.",
+      "texto": "Encaja con quien sigue a Joyce Carol Oates y busca relatos con tensión, en la línea de Frenesí (Literaturas) de 344 páginas que Alfaguara incluye en Misterio y thriller y Relatos. No encaja con quien quiere una novela larga de aventuras o un manual práctico, porque aquí el formato es relato breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 344 páginas de Frenesí (Literaturas) en un volumen físico, mientras que Kindle ofrece la alternativa digital para llevarlo en un lector electrónico o en el móvil. La edición impresa de Alfaguara está publicada en castellano. La elección depende de si se prefiere conservar el libro en papel o leerlo en pantalla.",
+      "texto": "En Tapa blanda, las 344 páginas de Frenesí (Literaturas) de Joyce Carol Oates, edición de Alfaguara del 2026-10-22, permiten leer un relato y parar sin perder la marca. En Kindle se lleva entero en el móvil, aligera las 344 páginas y deja subrayar y buscar nombres sin añadir bulto en el bolso.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
         "edicion",
-        "idioma"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con A media luz (Narrativa) y con Bestias (SIN COLECCION), ambos de Joyce Carol Oates. Los tres llevan el nombre de Joyce Carol Oates, pero Frenesí (Literaturas) consta de 344 páginas en tapa blanda y cada título propone relatos distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788426433688",
+        "isbn-9788412421538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dca7092a27ca6901",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c7f09fd886397226",
+  "origen": "meta-web"
 }
