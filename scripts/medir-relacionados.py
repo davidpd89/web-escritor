@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mide los relacionados finales (carrusel) sin generar el HTML: entrantes por libro, huerfanos y calidad de los enlaces nuevos.
 
-python scripts/medir-relacionados.py [--json salida.json] [--muestra 30]
+python scripts/medir-relacionados.py [--json nombre.json (se guarda en .ci/)] [--muestra 30]
 
 Usa el mismo codigo que el build (related_reciprocal). Solo lectura. Los enlaces nuevos son los de la lista final que no
 estaban en la base (_related_base).
@@ -9,6 +9,7 @@ estaban en la base (_related_base).
 import argparse
 import importlib.util
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -64,7 +65,7 @@ def main():
     muestra = nuevos[::paso][:a.muestra]
     res['muestra'] = [[by_id[h]['titulo'], by_id[c]['titulo'], pool['publics'][h], pool['publics'][c], sorted(pool['cats'][h] & pool['cats'][c])] for h, c in muestra]
     if a.json:
-        Path(a.json).write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding='utf-8')
+        (Path('.ci') / os.path.basename(a.json)).write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding='utf-8')
 
 
 if __name__ == '__main__':

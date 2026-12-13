@@ -2680,13 +2680,13 @@ def related_work(b):
     return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
 
 
-SERIES_VOLUME = re.compile(r'\s+(?:n\W{0,2}o?\W{0,2}|tomo|vol\w*|libro|parte|num\w*)?\s*\d+(?:\W.*)?$')
+SERIES_VOLUME = re.compile(r'\s+(?:(?:n[^\w\s]{0,2}o?[^\w\s]{0,2}|tomo|vol\w*|libro|parte|num\w*)\s*)?\d+(?!\w).*$')
 
 
 def series_key(b):
     """Serie de un tomo («Fire Force 22», "Princess Jellyfish n.º 08/09") o None: autores + titulo sin el numero de
     tomo ni lo que le sigue. Los tomos de una serie cuentan como la misma obra al reforzar (no se recomiendan entre si)."""
-    t = SERIES_VOLUME.sub('', re.sub(r'\s*[(\[].*?[)\]]', ' ', _plain(b['titulo'])).strip())
+    t = SERIES_VOLUME.sub('', re.sub(r'[(\[][^)\]]*[)\]]', ' ', _plain(b['titulo'])).strip())
     t = re.sub(r'[^a-z0-9]+', ' ', t).strip()
     return (frozenset(b['autores']), t) if len(t) >= 3 and t != re.sub(r'[^a-z0-9]+', ' ', _plain(b['titulo'])).strip() else None
 
