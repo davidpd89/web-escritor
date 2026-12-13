@@ -2680,6 +2680,31 @@ def related_work(b):
     return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
 
 
+SERIES_VOLUME = re.compile(r'\s+(?:n\W{0,2}o?\W{0,2}|tomo|vol\w*|libro|parte|num\w*)?\s*\d+(?:\W.*)?$')
+
+
+def series_key(b):
+    """Serie de un tomo («Fire Force 22», "Princess Jellyfish n.º 08/09") o None: autores + titulo sin el numero de
+    tomo ni lo que le sigue. Los tomos de una serie cuentan como la misma obra al reforzar (no se recomiendan entre si)."""
+    t = SERIES_VOLUME.sub('', re.sub(r'\s*[(\[].*?[)\]]', ' ', _plain(b['titulo'])).strip())
+    t = re.sub(r'[^a-z0-9]+', ' ', t).strip()
+    return (frozenset(b['autores']), t) if len(t) >= 3 and t != re.sub(r'[^a-z0-9]+', ' ', _plain(b['titulo'])).strip() else None
+
+
+def _reinforce_ok(pool, host, weak, hb, wb):
+    """Un libro flojo solo entra en el carrusel de otro si encajan: mismo publico (infantil nunca se mezcla, ni con
+    \"sin dato\"), edades a menos de 5 anios, 2 categorias comunes o mismo autor, y no son tomos de una misma serie."""
+    if set(hb['autores']) & set(wb['autores']):
+        return True
+    ph, pw = pool['publics'][host], pool['publics'][weak]
+    if ph != pw and ('infantil' in (ph, pw) or (ph and pw)):
+        return False
+    ah, aw = pool['ages'][host], pool['ages'][weak]
+    if ah is not None and aw is not None and abs(ah - aw) > 4:
+        return False
+    return len(pool['cats'][host] & pool['cats'][weak]) >= 2
+
+
 def related_reciprocal(data, pool):
     """Relacionados finales de cada libro: los de _related_base y, en hasta RELATED_RECIPROCAL huecos, libros flojos
     (RELATED_WEAK entrantes o menos) que lo tienen entre sus ~24 afines (los 6 del carrusel y los siguientes del mismo
@@ -2700,6 +2725,7 @@ def related_reciprocal(data, pool):
         wider[x['id']]=extra
     by_id={x['id']:x for x in books}
     work={x['id']:related_work(x) for x in books}
+    series={x['id']:series_key(x) for x in books}
     order={x['id']:(x['titulo'].casefold(),x['id']) for x in books}
     live={}
     for picks,_ in base.values():
@@ -2715,6 +2741,8 @@ def related_reciprocal(data, pool):
                 continue
             picks=current[host]
             if any(c['id']==weak for c in picks) or work[weak]==work[host] or any(work[c['id']]==work[weak] for c in picks):
+                continue
+            if not _reinforce_ok(pool,host,weak,by_id[host],by_id[weak]) or (series[weak] and (series[weak]==series[host] or any(series[c['id']]==series[weak] for c in picks))):
                 continue
             drop=[c for c in picks if live.get(c['id'],0)>=max(3,live.get(weak,0)+2)]
             if not drop:

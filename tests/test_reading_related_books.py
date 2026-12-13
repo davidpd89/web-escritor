@@ -164,5 +164,28 @@ class RelatedBooksTest(unittest.TestCase):
             cedidos[host] = cedidos.get(host, 0) + 1
         self.assertLessEqual(max(cedidos.values(), default=0), builder.RELATED_RECIPROCAL)
 
+    def test_reforzar_no_mezcla_publicos_ni_series_y_pide_dos_categorias(self):
+        pool = builder.related_pool(self.data)
+        final = builder.related_reciprocal(self.data, pool)
+        by_id = {b['id']: b for b in self.books}
+        base = {i: {c['id'] for c in picks} for i, picks in pool['base'].items()}
+        for host, (picks, _) in final.items():
+            for c in picks:
+                if c['id'] in base[host] or set(by_id[host]['autores']) & set(c['autores']):
+                    continue
+                ph, pw = pool['publics'][host], pool['publics'][c['id']]
+                self.assertFalse(ph != pw and ('infantil' in (ph, pw) or (ph and pw)), f'{host} -> {c["id"]} cruza publicos')
+                self.assertGreaterEqual(len(pool['cats'][host] & pool['cats'][c['id']]), 2, f'{host} -> {c["id"]}')
+                key = builder.series_key(c)
+                self.assertTrue(key is None or key != builder.series_key(by_id[host]), f'{host} -> {c["id"]} misma serie')
+
+    def test_series_key_agrupa_tomos(self):
+        k = lambda t: builder.series_key({'titulo': t, 'autores': ['A']})
+        self.assertEqual(k('Fire Force 22'), k('Fire Force 20'))
+        self.assertEqual(k('Princess Jellyfish n.º 08/09: 8 (Manga Josei)'), k('Princess Jellyfish n.º 09/09: 9 (Manga Josei)'))
+        self.assertIsNone(k('Coraline'))
+        self.assertIsNone(k('1984'))
+
+
 if __name__ == '__main__':
     unittest.main()
