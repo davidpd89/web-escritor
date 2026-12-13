@@ -286,7 +286,8 @@ class CulpritRule(unittest.TestCase):
     def test_an_author_surname_is_not_a_missing_accent(self):
         """Cargas del 29 y 30/11: «Canónigo Aleman» apartaba el libro y costaba otra vuelta de montaje."""
         for text in ('Canónigo Aleman', 'Imitación De La Virgen... — Canónigo Aleman', 'Título · Canónigo Aleman',
-                     'Ana Ruiz y Mateo Aleman', 'Ilsa Frances, Ana Ruiz'):
+                     'Ana Ruiz y Mateo Aleman', 'Ilsa Frances, Ana Ruiz',
+                     'Kempis Mariano de Canónigo Aleman, esta edición: formato: tapa blanda.'):
             self.assertEqual(tildes.flagged_words(text, text), [], text)
         for text in ('Edición en frances', 'Aprende en Frances', 'Gramática del aleman', 'Aleman', 'Nueva Edicion',
                      'Curso de Aleman', 'Novela — traducida del Ingles'):

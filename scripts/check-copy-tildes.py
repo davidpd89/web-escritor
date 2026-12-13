@@ -171,7 +171,7 @@ def is_technical_use(text: str, word: str, context: str = "") -> bool:
 
 # Formas sin tilde que también son apellido o nombre («Mateo Aleman», «Frances»).
 SURNAMES = {"aleman", "frances", "ingles", "corazon"}
-NAME_BEFORE = re.compile(r"(?:^|[—·,;&]|\sy\s)\s*(?:por\s+)?(?:[^\W\d_a-zß-öø-ÿ][\w.'’-]*\s+){1,4}$")
+NAME_BEFORE = re.compile(r"(?:^|[—·,;&]|\sy\s|\sde\s)\s*(?:por\s+)?(?:[^\W\d_a-zß-öø-ÿ][\w.'’-]*\s+){1,4}$")
 
 
 def surname_occurrence(text: str, m: re.Match) -> bool:
