@@ -123,6 +123,12 @@ class WebLauncherTests(unittest.TestCase):
         with self.assertRaises(subprocess.TimeoutExpired):
             self.run_with_waits(lambda **kw: 7, subprocess.TimeoutExpired('edge', 30))
 
+    def test_parte_solo_admite_k_sobre_n_numerico(self):
+        self.assertEqual(bucle.parte_valida('01/2'), '1/2')
+        for malo in ['--x', '1/2 --refresh', '2/2', 'a/b', '1/2/3', '']:
+            with self.assertRaises(bucle.argparse.ArgumentTypeError):
+                bucle.parte_valida(malo)
+
     def test_normal_exit_code_is_preserved(self):
         result, _ = self.run_with_waits(lambda **kw: 7)
         self.assertEqual(result, 7)

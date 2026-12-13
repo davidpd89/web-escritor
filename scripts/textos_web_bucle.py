@@ -5,6 +5,7 @@ Sin esa opción mantiene el carril activo; las reservas de --out lo coordinan co
 """
 import argparse
 import os
+import re
 import subprocess
 import sys
 import time
@@ -14,16 +15,25 @@ from meta_control import file_lock
 import meta_web
 
 ROOT = Path(__file__).resolve().parents[1]
+PROVEEDORES = {'gemini-web': 'gemini-web', 'meta': 'meta'}
+
+
+def parte_valida(texto):
+    """K/N con enteros: lo único que llega a la línea de órdenes del hijo (Sonar S8705, inyección de argumentos)."""
+    m = re.fullmatch(r'(\d{1,3})/(\d{1,3})', texto)
+    if not m or int(m[1]) >= int(m[2]):
+        raise argparse.ArgumentTypeError('--parte es K/N con 0 <= K < N, p. ej. 0/2')
+    return f'{int(m[1])}/{int(m[2])}'
 
 
 def orden(args):
     result = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u',
-              str(ROOT / 'scripts/reading-texts.py'), 'run', '--proveedor', args.proveedor,
+              str(ROOT / 'scripts/reading-texts.py'), 'run', '--proveedor', PROVEEDORES[args.proveedor],
               '--port', str(args.puerto), '--meta-port', str(args.puerto),
               '--estado', str(args.estado), '--out', str(args.out), '--hours', str(args.horas),
               '--worker-id', str(args.puerto), '--refresh-data']
     if args.parte:
-        result += ['--parte', args.parte]
+        result += ['--parte', parte_valida(args.parte)]
     if args.desde_final:
         result.append('--desde-final')
     if getattr(args, 'agrupar_autor', False):
@@ -94,7 +104,7 @@ def main(argv=None):
     parser.add_argument('--estado', type=Path, required=True)
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--horas', type=float, default=1)
-    parser.add_argument('--parte')
+    parser.add_argument('--parte', type=parte_valida)
     parser.add_argument('--desde-final', action='store_true')
     parser.add_argument('--agrupar-autor', action='store_true')
     parser.add_argument('--batch', type=int, help='5; con --agrupar-autor: 20')
