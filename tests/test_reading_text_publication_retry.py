@@ -15,7 +15,7 @@ class TextPublicationRetryTests(unittest.TestCase):
    if verdicts:(root/'veredictos-none.json').write_text(json.dumps(verdicts))
    tree=root/'main';(tree/'data').mkdir(parents=True)
    pub=types.SimpleNamespace(publication=types.SimpleNamespace(gh=lambda *a:'[]',StaleMerge=Stale),
-     clean_main_tree=Mock(return_value=tree),allowed_path=lambda p:True,run=Mock(side_effect=outcomes))
+     clean_main_tree=Mock(return_value=tree),limpiar_arbol=lambda *a,**k:({},[]),allowed_path=lambda p:True,run=Mock(side_effect=outcomes))
    book={'id':'book','estado':'publicado'}
    patches=[(texts,'load_module',lambda *a:pub),(texts,'ROOT',root),
     (texts,'read_json',lambda p,*a:json.loads(Path(p).read_text()) if Path(p).name.startswith('veredictos') and Path(p).exists() else (a[0] if a else None) if 'verdicts' in Path(p).name or 'veredictos' in Path(p).name else {'id':'book','bloques':[{}]*10}),
