@@ -51,6 +51,17 @@ class WorkerOptions(unittest.TestCase):
                 self.assertEqual(meta_web.matar_perfil(9229, ejecutar=execute), ['123'])
                 self.assertIn('--user-data-dir=' + os.path.normcase(expected), execute.call_args.args[0][-1])
 
+    def test_grouped_batch_reaches_the_meta_driver_without_changing_defaults(self):
+        self.assertNotIn('--batch', bucle.orden_tanda(1, 9239))
+        self.assertNotIn('--agrupar-autor', bucle.orden_tanda(1, 9239))
+        with tempfile.TemporaryDirectory() as tmp:
+            launch = mock.Mock(return_value=SimpleNamespace(poll=lambda: 0, returncode=0))
+            self.assertEqual(bucle.tanda(1, 9239, popen=launch, registro=Path(tmp) / 'worker.log',
+                                        agrupar_autor=True, batch=10), 0)
+            command = launch.call_args.args[0]
+            self.assertIn('--agrupar-autor', command)
+            self.assertEqual(command[command.index('--batch') + 1], '10')
+
     def test_supervisor_restart_preserves_all_worker_options(self):
         with tempfile.TemporaryDirectory() as tmp:
             state = Path(tmp) / 'worker.json'
@@ -64,12 +75,15 @@ class WorkerOptions(unittest.TestCase):
                  mock.patch.object(bucle.subprocess, 'call', return_value=0) as restart, \
                  mock.patch.dict(os.environ, {}, clear=False):
                 self.assertEqual(bucle.main(['--puerto', '9229', '--estado', str(state), '--out', str(output),
-                                             '--perfil', str(profile), '--una-tanda']), 0)
+                                             '--perfil', str(profile), '--una-tanda',
+                                             '--agrupar-autor', '--batch', '20']), 0)
                 env = restart.call_args.kwargs['env']
                 self.assertEqual(env['META_PUERTO'], '9229')
                 self.assertEqual(env['META_ESTADO'], str(state.resolve()))
                 self.assertEqual(env['META_OUT'], str(output.resolve()))
                 self.assertEqual(env['META_EDGE_PROFILE'], str(profile.resolve()))
+                self.assertEqual(env['META_AGRUPAR_AUTOR'], '1')
+                self.assertEqual(env['META_BATCH'], '20')
                 self.assertIn('--una-tanda', restart.call_args.args[0])
                 self.assertEqual(opened.call_args.args[0], Path(str(state) + '.log'))
             self.assertTrue(Path(str(state) + '.pid').exists())

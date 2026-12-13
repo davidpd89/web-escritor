@@ -1,0 +1,88 @@
+"""Agrupación optativa de lotes; sin red, catálogo real ni navegador."""
+import importlib.util
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('reading_texts_agrupar', ROOT / 'scripts/reading-texts.py')
+rt = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(rt)
+
+
+def libro(i, autor=None, **extra):
+    return {'id': str(i), 'autores': [autor] if autor else [], **extra}
+
+
+class AgruparTest(unittest.TestCase):
+    def test_autor_completo_y_relleno_del_siguiente(self):
+        cola = [libro(i, 'A' if i % 2 == 0 else 'B') for i in range(40)]
+        first = rt.next_batch(cola, set(), 20, agrupar_autor=True)
+        self.assertEqual([b['id'] for b in first], [str(i) for i in range(0, 40, 2)])
+        small = rt.next_batch(cola[:12], set(), 10, agrupar_autor=True)
+        self.assertEqual([b['autores'][0] for b in small], ['A'] * 6 + ['B'] * 4)
+        self.assertEqual(cola[1]['id'], '1')  # no muta la cola
+
+    def test_sin_opcion_conserva_cola_y_tamano(self):
+        cola = [libro(i, str(i % 2)) for i in range(12)]
+        self.assertEqual(rt.next_batch(cola, set(), 5), cola[:5])
+
+    def test_desde_final_y_parte_conservan_direccion_y_pertenencia(self):
+        cola = [libro(i, str(i % 3)) for i in range(90)]
+        subset = rt.de_mi_parte(list(reversed(cola)), (1, 3))
+        grouped = rt.next_batch(subset, set(), 100, agrupar_autor=True)
+        self.assertEqual({b['id'] for b in grouped}, {b['id'] for b in subset})
+        self.assertEqual(grouped[0], subset[0])
+        for autor in ('0', '1', '2'):
+            self.assertEqual([b for b in grouped if b['autores'] == [autor]],
+                             [b for b in subset if b['autores'] == [autor]])
+
+    def test_reservas_y_apartados_se_respetan(self):
+        cola = [libro('a1', 'A'), libro('b1', 'B'), libro('a2', 'A'), libro('b2', 'B')]
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)
+            first = rt.next_batch(cola, {'a1'}, 2, out, agrupar_autor=True)
+            second = rt.next_batch(cola, {'a1'}, 2, out, agrupar_autor=True)
+            self.assertEqual([b['id'] for b in first], ['b1', 'b2'])
+            self.assertEqual([b['id'] for b in second], ['a2'])
+            rt.liberar(out, [b['id'] for b in first + second])
+            retry = rt.next_batch(cola, {b['id'] for b in cola}, 3, out, agrupar_autor=True)
+            self.assertEqual([b['id'] for b in retry], ['a1', 'a2', 'b1'])
+
+    def test_normaliza_coautorias_y_no_mezcla_anonimos(self):
+        cola = [libro('1', autores=['Ána', 'Luis']), libro('2'),
+                libro('3', autores=['luis', 'ana']), libro('4'),
+                libro('5', coleccion='Serie X'), libro('6', saga='serie x')]
+        self.assertEqual([b['id'] for b in rt.agrupar_por_autor(cola)], ['1', '3', '2', '4', '5', '6'])
+
+    def test_cli_predeterminados_y_override(self):
+        for flags, size in [([], 5), (['--agrupar-autor'], 20),
+                            (['--agrupar-autor', '--batch', '10'], 10), (['--batch', '30'], 30)]:
+            with self.subTest(flags=flags), patch.object(rt.catalogue_store, 'load', return_value={}), \
+                 patch.object(rt.catalogue, 'index_categories'), patch.object(rt, 'loop') as run:
+                rt.main(['run', '--proveedor', 'gemini-web', '--port', '9229', *flags])
+                self.assertEqual(run.call_args.args[0].batch, size)
+
+    def test_prompt_usa_la_misma_seleccion(self):
+        cola = [libro('1', 'A'), libro('2', 'B'), libro('3', 'A')]
+        with patch.object(rt.catalogue_store, 'load', return_value={}), \
+             patch.object(rt.catalogue, 'index_categories'), patch.object(rt, 'pending', return_value=cola), \
+             patch.object(rt, 'payload', side_effect=lambda _, b: b), \
+             patch.object(rt, 'build_prompt', return_value='prompt') as build, patch('builtins.print'):
+            rt.main(['prompt', '--agrupar-autor', '--batch', '2'])
+            self.assertEqual([b['id'] for b in build.call_args.args[0]], ['1', '3'])
+
+    def test_control_extra_solo_en_lotes_grandes_sin_cambiar_el_contrato(self):
+        payloads = [{'id': str(i), 'afines_ids': []} for i in range(20)]
+        small = rt.build_prompt(payloads[:5])
+        large = rt.build_prompt(payloads)
+        self.assertFalse(small.startswith('Control del lote grande'))
+        self.assertTrue(large.startswith('Control del lote grande'))
+        self.assertIn('como_se_utiliza solo si figura en esa lista', large)
+        self.assertIn('su propio afines_catalogo', large)
+        self.assertEqual(rt.VERSION, 3)  # ninguna ficha vigente queda invalidada
+
+
+if __name__ == '__main__':
+    unittest.main()

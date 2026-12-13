@@ -1,0 +1,39 @@
+"""La tarea conserva sus rutas y nunca usa los puertos de otros servicios."""
+import sys
+import unittest
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import textos_web_carriles as carriles
+
+
+class CarrilesTests(unittest.TestCase):
+    def test_grouping_preserves_both_workers_paths_and_direction(self):
+        args = SimpleNamespace(base=Path('servicio'), agrupar_autor=True, batch=20)
+        self.assertEqual([x[2] for x in carriles.CARRILES], [9229, 9239])
+        for name, provider, port, reverse in carriles.CARRILES:
+            command = carriles.orden(args, name, provider, port, reverse)
+            for flag, expected in [('--puerto', str(port)), ('--proveedor', provider),
+                                   ('--batch', '20'), ('--out', str(args.base / 'out')),
+                                   ('--estado', str(args.base / (name + '-state.json'))),
+                                   ('--perfil', str(args.base / ('perfil-' + name)))]:
+                self.assertEqual(command[command.index(flag) + 1], expected)
+            self.assertIn('--agrupar-autor', command)
+            self.assertEqual('--desde-final' in command, reverse)
+
+    def test_default_does_not_activate_grouping(self):
+        args = SimpleNamespace(base=Path('servicio'), agrupar_autor=False, batch=None)
+        command = carriles.orden(args, *carriles.CARRILES[0])
+        self.assertNotIn('--agrupar-autor', command)
+        self.assertNotIn('--batch', command)
+
+    def test_existing_service_lock_does_not_launch_a_duplicate(self):
+        with patch.object(carriles, 'servir', side_effect=BlockingIOError) as serve:
+            self.assertEqual(carriles.main(['--base', 'servicio', '--agrupar-autor', '--batch', '20']), 0)
+            self.assertEqual(serve.call_args.args[0].batch, 20)
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -393,7 +393,13 @@ def build_prompt(payloads, state=None):
         if entry.get('errores') and entry.get('hash') == source_hash(p):
             row['corregir'] = entry['errores']
         books.append(row)
-    return (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
+    control_lote = (
+        'Control del lote grande, por cada id: usa exclusivamente sus modulos_permitidos '
+        '(como_se_utiliza solo si figura en esa lista); en lecturas_afines escribe literalmente '
+        'al menos un título de su propio afines_catalogo y cita la evidencia afines_catalogo. '
+        'No traslades módulos ni títulos afines entre libros del lote.\n\n'
+        if len(payloads) > 5 else '')
+    return control_lote + (PROMPT.read_text(encoding='utf-8').replace('{{GENEROS}}', ', '.join(f'«{g}»' for g in GENEROS))
             .replace('{{LIBROS}}', json.dumps(books, ensure_ascii=False)))
 
 
@@ -917,12 +923,30 @@ def esperar(args, segundos, dormir=None):
 STUCK_AFTER = 2  # fallos seguidos del mismo lote antes de apartarlo hasta el final de la sesión
 
 
-def next_batch(books, parked, size, out=None):
+def agrupar_por_autor(books):
+    """Agrupación estable: conserva la prioridad de aparición de cada autor y de sus libros.
+
+    Coautorías se identifican por el conjunto completo; sin autor se usa saga/colección explícita,
+    nunca se deduce del título ni se reúnen todos los libros anónimos en un grupo artificial.
+    """
+    grupos = {}
+    for book in books:
+        autores = tuple(sorted({fold(a).strip() for a in book.get('autores', []) if fold(a).strip()}))
+        serie = book.get('saga') or book.get('coleccion')
+        key = ('autor', autores) if autores else (
+            ('serie', fold(serie).strip()) if isinstance(serie, str) and serie.strip() else ('id', book['id']))
+        grupos.setdefault(key, []).append(book)
+    return [book for grupo in grupos.values() for book in grupo]
+
+
+def next_batch(books, parked, size, out=None, agrupar_autor=False):
     """Siguiente lote sin los libros apartados; si no queda otro, se reintentan los apartados.
     02/12: un lote que agotaba el plazo de ChatGPT se repitió de 00:05 a 04:20 y no salió ningún otro libro.
     Con `out`, solo entran los libros que este proceso logra reservar (ver `reservar`)."""
     fresh = [b for b in books if b['id'] not in parked]
     pool = fresh or books
+    if agrupar_autor:
+        pool = agrupar_por_autor(pool)
     if out is None:
         return pool[:size]
     elegidos = []
@@ -1383,7 +1407,8 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         if getattr(args, 'desde_final', False):  # un segundo bucle (API) recorre la cola al revés sin pisar al primero
             cola.reverse()
         cola = de_mi_parte(cola, getattr(args, 'parte', None))
-        books = next_batch(cola, parked, args.batch, out=out)
+        books = next_batch(cola, parked, args.batch, out=out,
+                           agrupar_autor=getattr(args, 'agrupar_autor', False))
         if books:
             reserved_ids = [b['id'] for b in books]
             try:
@@ -1439,12 +1464,14 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     sub.add_parser('pending')
     pr = sub.add_parser('prompt')
     pr.add_argument('--ids', nargs='*')
-    pr.add_argument('--batch', type=int, default=5)
+    pr.add_argument('--batch', type=int, help='tamaño de lote (5; con --agrupar-autor: 20)')
+    pr.add_argument('--agrupar-autor', action='store_true', help='agrupar pendientes por autor o saga/colección')
     va = sub.add_parser('validate')
     va.add_argument('files', nargs='+', type=Path)
     ru = sub.add_parser('run')
     ru.add_argument('--port', type=int, help='puerto CDP; obligatorio para gemini-web (otros chats: 9240)')
-    ru.add_argument('--batch', type=int, default=5)
+    ru.add_argument('--batch', type=int, help='tamaño de lote (5; con --agrupar-autor: 20)')
+    ru.add_argument('--agrupar-autor', action='store_true', help='agrupar pendientes por autor o saga/colección')
     ru.add_argument('--max-books', type=int, default=10 ** 6)
     ru.add_argument('--hours', type=float, default=24)
     ru.add_argument('--wait-min', type=int, default=20)
@@ -1470,6 +1497,11 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
+    if args.cmd in ('run', 'prompt'):
+        if args.batch is None:
+            args.batch = 20 if args.agrupar_autor else 5
+        if args.batch < 1:
+            parser.error('--batch debe ser positivo')
     if args.cmd == 'run':
         if args.proveedor == 'gemini-web' and args.port is None:
             parser.error('gemini-web requiere --port explícito de un navegador propio')
@@ -1483,7 +1515,8 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
         for b in rows[:20]:
             print(b['id'], b['titulo'])
     elif args.cmd == 'prompt':
-        books = [b for b in published(data) if b['id'] in args.ids] if args.ids else pending(data)[:args.batch]
+        books = ([b for b in published(data) if b['id'] in args.ids] if args.ids else
+                 next_batch(pending(data), set(), args.batch, agrupar_autor=args.agrupar_autor))
         print(build_prompt([payload(data, b) for b in books]))
     elif args.cmd == 'validate':
         by_id = {b['id']: b for b in published(data)}

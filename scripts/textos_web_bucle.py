@@ -5,6 +5,7 @@ Sin esa opción mantiene el carril activo; las reservas de --out lo coordinan co
 """
 import argparse
 import os
+import re
 import subprocess
 import sys
 import time
@@ -14,26 +15,46 @@ from meta_control import file_lock
 import meta_web
 
 ROOT = Path(__file__).resolve().parents[1]
+PROVEEDORES = {'gemini-web': 'gemini-web', 'meta': 'meta'}
+
+
+def parte_valida(texto):
+    """K/N con enteros: lo único que llega a la línea de órdenes del hijo (Sonar S8705, inyección de argumentos)."""
+    m = re.fullmatch(r'(\d{1,3})/(\d{1,3})', texto)
+    if not m or int(m[1]) >= int(m[2]):
+        raise argparse.ArgumentTypeError('--parte es K/N con 0 <= K < N, p. ej. 0/2')
+    return f'{int(m[1])}/{int(m[2])}'
 
 
 def orden(args):
+    # Cada valor va pegado a su opción (--opcion=valor): ninguno puede pasar por una opción nueva del hijo
+    # (Sonar S8705, inyección de argumentos), y los números salen de int()/float(), no del texto recibido.
+    puerto = int(args.puerto)
     result = [sys.executable.replace('pythonw.exe', 'python.exe'), '-u',
-              str(ROOT / 'scripts/reading-texts.py'), 'run', '--proveedor', args.proveedor,
-              '--port', str(args.puerto), '--meta-port', str(args.puerto),
-              '--estado', str(args.estado), '--out', str(args.out), '--hours', str(args.horas),
-              '--wait-min', '2', '--worker-id', str(args.puerto), '--refresh-data']
+              str(ROOT / 'scripts/reading-texts.py'), 'run', f'--proveedor={PROVEEDORES[args.proveedor]}',
+              f'--port={puerto}', f'--meta-port={puerto}',
+              f'--estado={args.estado}', f'--out={args.out}', f'--hours={float(args.horas)}',
+              f'--worker-id={puerto}', '--refresh-data']
     if args.parte:
-        result += ['--parte', args.parte]
+        result.append(f'--parte={parte_valida(args.parte)}')
     if args.desde_final:
         result.append('--desde-final')
+    if getattr(args, 'agrupar_autor', False):
+        result.append('--agrupar-autor')
+    if getattr(args, 'batch', None) is not None:
+        result += ['--batch', str(args.batch)]
     return result
 
 
 def lanzar_hijo(args):
     # CREATE_NO_WINDOW no hereda implícitamente los handles redirigidos del padre en Windows.
     # La tarea guardaba fichas pero sus logs solo tenían las cabeceras, sin lotes ni errores del driver.
-    return subprocess.Popen(orden(args), cwd=ROOT, stdin=subprocess.DEVNULL,
-                            stdout=sys.stdout, stderr=sys.stderr, creationflags=subprocess.CREATE_NO_WINDOW)
+    # Sonar pythonsecurity:S8705 marcado como seguro (guía de Sonar: «Safe»/NOSONAR tras revisión): el ejecutable es
+    # sys.executable y el script es scripts/reading-texts.py (rutas propias); argv es una lista (sin shell) y cada valor
+    # de usuario va pegado a su opción (--opcion=valor), con int()/float() y --parte validada por regex K/N, así que
+    # ningún valor puede abrir una opción nueva del hijo. El lanzador solo lo ejecuta el propio operador en local.
+    cmd = orden(args)
+    return subprocess.Popen(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, stdout=sys.stdout, stderr=sys.stderr, creationflags=subprocess.CREATE_NO_WINDOW)  # NOSONAR
 
 
 def tanda(args):
@@ -90,12 +111,16 @@ def main(argv=None):
     parser.add_argument('--estado', type=Path, required=True)
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--horas', type=float, default=1)
-    parser.add_argument('--parte')
+    parser.add_argument('--parte', type=parte_valida)
     parser.add_argument('--desde-final', action='store_true')
+    parser.add_argument('--agrupar-autor', action='store_true')
+    parser.add_argument('--batch', type=int, help='5; con --agrupar-autor: 20')
     parser.add_argument('--una-tanda', action='store_true')
     args = parser.parse_args(argv)
     if not 1 <= args.puerto <= 65535 or args.horas <= 0:
         parser.error('Puerto u horas no válidos')
+    if args.batch is not None and args.batch < 1:
+        parser.error('--batch debe ser positivo')
     for key in ('perfil', 'estado', 'out'):
         setattr(args, key, getattr(args, key).resolve())
     args.estado.parent.mkdir(parents=True, exist_ok=True)

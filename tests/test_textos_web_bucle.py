@@ -43,7 +43,7 @@ class WebLauncherTests(unittest.TestCase):
         command = bucle.orden(value)
         for flag, expected in [('--proveedor', 'gemini-web'), ('--port', '9229'),
                                ('--estado', 'state.json'), ('--out', 'out'), ('--parte', '1/2')]:
-            self.assertEqual(command[command.index(flag) + 1], expected)
+            self.assertIn(f'{flag}={expected}', command)
         self.assertIn('--desde-final', command)
 
     def test_occupied_port_is_never_adopted_or_closed(self):
@@ -54,6 +54,19 @@ class WebLauncherTests(unittest.TestCase):
                 bucle.tanda(args())
         launch.assert_not_called()
         close.assert_not_called()
+
+    def test_grouping_is_opt_in_and_explicit_batch_survives_launch(self):
+        value = args()
+        default = bucle.orden(value)
+        self.assertNotIn('--batch', default)
+        self.assertNotIn('--agrupar-autor', default)
+        value.agrupar_autor, value.batch = True, 30
+        grouped = bucle.orden(value)
+        self.assertIn('--agrupar-autor', grouped)
+        self.assertEqual(grouped[grouped.index('--batch') + 1], '30')
+
+    def test_command_preserves_the_driver_default_wait_budget_used_in_benchmark(self):
+        self.assertNotIn('--wait-min', bucle.orden(args()))
 
     def test_browser_tree_is_closed_when_child_cannot_start(self):
         browser = Mock(pid=123)
@@ -109,6 +122,12 @@ class WebLauncherTests(unittest.TestCase):
     def test_browser_cleanup_timeout_still_runs_profile_cleanup(self):
         with self.assertRaises(subprocess.TimeoutExpired):
             self.run_with_waits(lambda **kw: 7, subprocess.TimeoutExpired('edge', 30))
+
+    def test_parte_solo_admite_k_sobre_n_numerico(self):
+        self.assertEqual(bucle.parte_valida('01/2'), '1/2')
+        for malo in ['--x', '1/2 --refresh', '2/2', 'a/b', '1/2/3', '']:
+            with self.assertRaises(bucle.argparse.ArgumentTypeError):
+                bucle.parte_valida(malo)
 
     def test_normal_exit_code_is_preserved(self):
         result, _ = self.run_with_waits(lambda **kw: 7)
