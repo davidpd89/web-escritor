@@ -43,7 +43,7 @@ class WebLauncherTests(unittest.TestCase):
         command = bucle.orden(value)
         for flag, expected in [('--proveedor', 'gemini-web'), ('--port', '9229'),
                                ('--estado', 'state.json'), ('--out', 'out'), ('--parte', '1/2')]:
-            self.assertEqual(command[command.index(flag) + 1], expected)
+            self.assertIn(f'{flag}={expected}', command)
         self.assertIn('--desde-final', command)
 
     def test_occupied_port_is_never_adopted_or_closed(self):
