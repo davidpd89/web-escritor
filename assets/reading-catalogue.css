@@ -599,3 +599,13 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-card__description{color:#4
   html.v1 .catalogue-view-row{margin-bottom:.5rem;}
   html.v1 .catalogue-main .catalogue-results-head{margin-bottom:.5rem;}
 }
+
+/* editoriales y autores en el diseño nuevo (13/12): misma jerarquía que la tarjeta de libro; sin subrayado dentro de la portada tipográfica */
+html.v1 .catalogue-author-books a .pcover,html.v1 .catalogue-author-books a .pcover *{text-decoration:none!important;border-bottom:0!important;background-image:none!important;}
+html.v1 .catalogue-author-books li>a>span:last-child{display:block;margin-top:.5rem;color:#171412;font-family:var(--font-ui);font-weight:700;font-size:1.05rem;line-height:1.2;text-decoration:none;}
+html.v1 .catalogue-author-books li>a:hover>span:last-child{color:var(--color-accent-hover);text-decoration:underline;text-underline-offset:.2em;}
+html.v1 .catalogue-author-books .catalogue-when{margin:.45rem 0 0;font-size:.68rem;letter-spacing:.06em;color:#6b4a00;}
+html.v1 .catalogue-author-books li>p:not(.catalogue-when):not(.catalogue-index__bio){margin:.3rem 0 0;color:#171412;font:600 .8125rem/1.4 var(--font-ui);}
+html.v1 .catalogue-author-books .catalogue-index__bio{margin:.4rem 0 0;color:#4a5056;opacity:1;font:400 .78rem/1.5 var(--font-ui);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;}
+html.v1 .catalogue-author-books li>a{text-decoration:none!important;background-image:none!important;}
+html.v1 .catalogue-author-books li>a:hover>span:last-child{text-decoration:underline!important;}
