@@ -1,0 +1,99 @@
+"""El lanzador conserva el reparto y cierra su Edge incluso si el hijo falla."""
+import sys
+import os
+import subprocess
+import unittest
+from contextlib import ExitStack
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import Mock, patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import textos_web_bucle as bucle
+
+
+def args():
+    return SimpleNamespace(proveedor='gemini-web', puerto=9229, perfil=Path('perfil-propio').resolve(),
+                           estado=Path('state.json'), out=Path('out'), horas=1, parte='1/2', desde_final=True)
+
+
+class WebLauncherTests(unittest.TestCase):
+    def test_command_preserves_partition_state_and_web_provider(self):
+        value = args()
+        command = bucle.orden(value)
+        for flag, expected in [('--proveedor', 'gemini-web'), ('--port', '9229'),
+                               ('--estado', 'state.json'), ('--out', 'out'), ('--parte', '1/2')]:
+            self.assertEqual(command[command.index(flag) + 1], expected)
+        self.assertIn('--desde-final', command)
+
+    def test_occupied_port_is_never_adopted_or_closed(self):
+        with patch.object(bucle.meta_web, 'puerto_abierto', return_value=True), \
+             patch.object(bucle.subprocess, 'Popen') as launch, \
+             patch.object(bucle.meta_web, 'matar_perfil') as close:
+            with self.assertRaises(RuntimeError):
+                bucle.tanda(args())
+        launch.assert_not_called()
+        close.assert_not_called()
+
+    def test_browser_tree_is_closed_when_child_cannot_start(self):
+        browser = Mock(pid=123)
+        with ExitStack() as stack:
+            stack.enter_context(patch.object(bucle.meta_web, 'puerto_abierto', return_value=False))
+            stack.enter_context(patch.object(bucle.meta_web, 'edge_responde', return_value=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'STARTUPINFO',
+                                            return_value=SimpleNamespace(dwFlags=0), create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'STARTF_USESHOWWINDOW', 1, create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'CREATE_NO_WINDOW', 0, create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'Popen', side_effect=[browser, OSError('fallo')]))
+            execute = stack.enter_context(patch.object(bucle.subprocess, 'run'))
+            close = stack.enter_context(patch.object(bucle.meta_web, 'matar_perfil'))
+            with self.assertRaises(OSError):
+                bucle.tanda(args())
+        execute.assert_called_once_with(['taskkill', '/PID', '123', '/T', '/F'], capture_output=True, timeout=30)
+        browser.wait.assert_called_once_with(timeout=30)
+        close.assert_called_once_with(9229)
+
+    def run_with_waits(self, child_wait, browser_wait=None):
+        browser, child = Mock(pid=123), Mock(pid=456)
+        child.wait.side_effect = child_wait
+        child.poll.return_value = None if isinstance(child_wait, list) else 0
+        browser.wait.side_effect = browser_wait
+        with ExitStack() as stack:
+            stack.enter_context(patch.dict(os.environ, {'META_EDGE_PROFILE': 'perfil-anterior'}))
+            stack.enter_context(patch.object(bucle.meta_web, 'puerto_abierto', return_value=False))
+            stack.enter_context(patch.object(bucle.meta_web, 'edge_responde', return_value=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'STARTUPINFO',
+                                            return_value=SimpleNamespace(dwFlags=0), create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'STARTF_USESHOWWINDOW', 1, create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'CREATE_NO_WINDOW', 0, create=True))
+            stack.enter_context(patch.object(bucle.subprocess, 'Popen', side_effect=[browser, child]))
+            stack.enter_context(patch.object(bucle.subprocess, 'run'))
+            close = stack.enter_context(patch.object(bucle.meta_web, 'matar_perfil'))
+            try:
+                result = bucle.tanda(args())
+            finally:
+                close.assert_called_once_with(9229)
+                self.assertEqual(os.environ['META_EDGE_PROFILE'], 'perfil-anterior')
+        return result, child
+
+    def test_hung_child_is_bounded_and_browser_is_closed(self):
+        result, child = self.run_with_waits([subprocess.TimeoutExpired('child', 4020), 0])
+        self.assertEqual(result, 124)
+        self.assertEqual(child.wait.call_args_list[0].kwargs['timeout'], 4020)
+
+    def test_child_cleanup_timeout_still_closes_browser_and_restores_environment(self):
+        with self.assertRaises(subprocess.TimeoutExpired):
+            self.run_with_waits([subprocess.TimeoutExpired('child', 4020),
+                                 subprocess.TimeoutExpired('child', 30)])
+
+    def test_browser_cleanup_timeout_still_runs_profile_cleanup(self):
+        with self.assertRaises(subprocess.TimeoutExpired):
+            self.run_with_waits(lambda **kw: 7, subprocess.TimeoutExpired('edge', 30))
+
+    def test_normal_exit_code_is_preserved(self):
+        result, _ = self.run_with_waits(lambda **kw: 7)
+        self.assertEqual(result, 7)
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -210,8 +210,11 @@ def matar_perfil(puerto, ejecutar=subprocess.run):
     if os.name != 'nt':
         return []
     ruta = os.path.normcase(os.path.abspath(perfil(puerto)))
+    # Tras quitar las comillas del argumento, exigir el final del valor; un prefijo no es el mismo perfil.
+    argumento = ('--user-data-dir=' + ruta).replace("'", "''")
     script = ("Get-CimInstance Win32_Process -Filter \"Name='msedge.exe'\" | Where-Object { $_.CommandLine -and "
-              "$_.CommandLine.Replace('\"','').ToLower().Contains('--user-data-dir=" + ruta + "') -and "
+              "$_.CommandLine.Replace('\"','').ToLower() -match "
+              "('(?<!\\S)' + [regex]::Escape('" + argumento + "') + '(?=\\s+--|$)') -and "
               "$_.CommandLine -notmatch '--type=' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force "
               "-ErrorAction SilentlyContinue; $_.ProcessId }")
     try:

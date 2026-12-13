@@ -1325,7 +1325,7 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
     provider = getattr(args, 'proveedor', 'chatgpt')
     state_path = getattr(args, 'estado', None) or (
         worker_state(STATE, provider, getattr(args, 'worker_id', None) or os.getpid())
-        if provider in ('meta', 'enrutador') or getattr(args, 'worker_id', None) is not None else STATE)
+        if provider in ('meta', 'enrutador', 'gemini-web') or getattr(args, 'worker_id', None) is not None else STATE)
     state = read_json(state_path, None)
     if state is None:
         state = read_json(STATE, {})
@@ -1350,6 +1350,9 @@ def loop(args):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en l
         sys.path.insert(0, str(ROOT / 'scripts'))
         import meta_web
         args.send = meta_web.make_send(args.meta_port)
+    elif provider == 'gemini-web':
+        from gemini_web import make_send
+        args.send = make_send(args.port)
     elif provider not in ('chatgpt', 'enrutador'):
         sys.path.insert(0, str(ROOT / 'scripts'))
         import llm_api
@@ -1436,7 +1439,7 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     va = sub.add_parser('validate')
     va.add_argument('files', nargs='+', type=Path)
     ru = sub.add_parser('run')
-    ru.add_argument('--port', type=int, default=9240)
+    ru.add_argument('--port', type=int, help='puerto CDP; obligatorio para gemini-web (otros chats: 9240)')
     ru.add_argument('--batch', type=int, default=5)
     ru.add_argument('--max-books', type=int, default=10 ** 6)
     ru.add_argument('--hours', type=float, default=24)
@@ -1445,9 +1448,10 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     ru.add_argument('--publish-at', type=int, nargs='*', default=[],
                     help='horas de Madrid a las que publicar en segundo plano (p. ej. 21); sustituye a --publish-every')
     ru.add_argument('--refresh-data', action='store_true', help='releer el catálogo de origin/main tras cada lote')
-    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'groq', 'meta', 'enrutador'], default='chatgpt',
+    ru.add_argument('--proveedor', choices=['chatgpt', 'gemini', 'gemini-web', 'groq', 'meta', 'enrutador'], default='chatgpt',
                     help='chatgpt = chat web por Edge (--port); gemini/groq = API (scripts/llm_api.py); '
-                    'meta = chat web por Edge (--meta-port, scripts/meta_web.py); enrutador = API optativa con cola')
+                    'meta = chat web por Edge (--meta-port, scripts/meta_web.py); '
+                    'gemini-web = Gemini web en navegador propio ya abierto (--port); enrutador = API optativa con cola')
     ru.add_argument('--respaldo-proveedores', action='store_true',
                     help='activar enrutador API solo si falla la consulta principal (desactivado por defecto)')
     ru.add_argument('--meta-port', type=int, help='Edge con sesión en Meta AI (por defecto META_PUERTO o 9265)')
@@ -1462,6 +1466,11 @@ def main(argv=None):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico
     sub.add_parser('discrepancias', help='libros donde ChatGPT no coincide con nuestro género o público')
     sub.add_parser('publish')
     args = parser.parse_args(argv)
+    if args.cmd == 'run':
+        if args.proveedor == 'gemini-web' and args.port is None:
+            parser.error('gemini-web requiere --port explícito de un navegador propio')
+        if args.port is None:
+            args.port = 9240
     data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     catalogue.index_categories(data)
     if args.cmd == 'pending':
