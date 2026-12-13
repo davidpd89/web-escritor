@@ -559,6 +559,14 @@ class Priorizar(unittest.TestCase):
         self.assertEqual([r['isbn13'] for r in chosen], ['2026-11-20', '2026-10-01', '2027-02-01', '2028-06-01'])
         self.assertEqual([r['isbn13'] for r in deferred], ['2019-05-01'])
 
+    def test_backlist_goes_by_author_completing_each_one(self):
+        def row(name, author, rank):
+            return {'isbn13': name, 'autores': [author], 'fecha_publicacion_edicion': '2001-01-01',
+                    'item': {'browseNodeInfo': {'websiteSalesRank': {'salesRank': rank}}}}
+        rows = [row('a1', 'A', 10), row('b1', 'B', 20), row('a2', 'A', 900), row('b2', 'B', 30), row('c1', 'C', 5)]
+        chosen, _ = ca.priorizar(rows, '2026-11-06', 5)
+        self.assertEqual([r['isbn13'] for r in chosen], ['c1', 'a1', 'a2', 'b1', 'b2'])
+
     def test_a_quarter_of_the_quota_goes_to_the_longest_waiting(self):
         # Sin esto, un libro de fondo aplazado perdería siempre frente a las novedades de cada noche.
         fresh = [{'asin': f'N{i}', 'isbn13': f'N{i}', 'fecha_publicacion_edicion': '2026-11-01'} for i in range(8)]
