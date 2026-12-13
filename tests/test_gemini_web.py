@@ -1,8 +1,10 @@
 """El driver no entrega respuestas anteriores, parciales o generándose."""
 import sys
 import unittest
+from contextlib import nullcontext
 from pathlib import Path
-from unittest.mock import patch
+from types import ModuleType
+from unittest.mock import MagicMock, Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import gemini_web
@@ -29,6 +31,38 @@ class Pause:
 
 
 class GeminiWebTests(unittest.TestCase):
+    def test_driver_uses_configured_budget_for_connection_editor_and_response(self):
+        for wait_min, timeout_ms in [(1, 120000), (20, 1200000)]:
+            with self.subTest(wait_min=wait_min):
+                control = Mock()
+                control.remaining.return_value = 0
+                lifecycle = Mock()
+                lifecycle.worker.return_value = nullcontext()
+                factory = MagicMock()
+                pw = factory.__enter__.return_value
+                browser = pw.chromium.connect_over_cdp.return_value
+                page = Mock()
+                browser.contexts = [Mock()]
+                browser.contexts[0].new_page.return_value = page
+                page.locator.return_value.count.return_value = 0
+                fake_api = ModuleType('playwright.sync_api')
+                fake_api.sync_playwright = lambda: factory
+                fake_package = ModuleType('playwright')
+                fake_package.sync_api = fake_api
+                with patch.object(gemini_web, 'Control', side_effect=[control, lifecycle]), \
+                     patch.dict(sys.modules, {'playwright': fake_package, 'playwright.sync_api': fake_api}), \
+                     patch.object(gemini_web, 'respuesta', return_value={'n': 0, 'text': ''}), \
+                     patch.object(gemini_web, 'esperar', return_value='respuesta') as response, \
+                     patch.object(gemini_web.time, 'monotonic', return_value=100):
+                    send = gemini_web.make_send(9229)
+                    send('consulta', 9229, wait_min, lambda answer, turn: None)
+                pw.chromium.connect_over_cdp.assert_called_once_with('http://127.0.0.1:9229', timeout=timeout_ms)
+                page.set_default_timeout.assert_called_once_with(timeout_ms)
+                page.goto.assert_called_once_with(gemini_web.URL, wait_until='domcontentloaded', timeout=timeout_ms)
+                page.locator.return_value.first.wait_for.assert_called_once_with(state='visible')
+                response.assert_called_once_with(page, 0, 100 + timeout_ms / 1000, control)
+                page.close.assert_called_once()
+
     def test_waits_until_stream_finishes_and_response_is_stable(self):
         page = Page()
         page.stopping_until = 11

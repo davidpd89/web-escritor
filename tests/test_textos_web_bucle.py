@@ -45,6 +45,8 @@ class WebLauncherTests(unittest.TestCase):
                                ('--estado', 'state.json'), ('--out', 'out'), ('--parte', '1/2')]:
             self.assertIn(f'{flag}={expected}', command)
         self.assertIn('--desde-final', command)
+        # La tarea usa el presupuesto predeterminado del driver; dos minutos era el valor del ensayo.
+        self.assertNotIn('--wait-min', command)
 
     def test_occupied_port_is_never_adopted_or_closed(self):
         with patch.object(bucle.meta_web, 'puerto_abierto', return_value=True), \

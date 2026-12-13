@@ -22,6 +22,9 @@ class Page:
     def on(self, _event, callback):
         self.callback = callback
 
+    def set_default_timeout(self, _ms):
+        pass
+
     def limit(self):
         self.callback(SimpleNamespace(status=429, url='https://gemini.google.com/backend',
                                       all_headers=lambda: {'retry-after': '300'}))
