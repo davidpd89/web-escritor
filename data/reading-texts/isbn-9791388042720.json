@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791388042720",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Centella. La primera rena de Papá Noel (COLECCIÓN INFANTIL) se orienta, por su título y colección, a lectores interesados en historias infantiles relacionadas con Papá Noel. Sus 40 páginas ofrecen una extensión breve; quienes busquen una lectura extensa o centrada en cuestiones académicas encontrarán una propuesta diferente.",
+      "texto": "Está destinado a pequeños lectores que disfrutan de los cuentos navideños con animales protagonistas y situaciones que ponen a prueba su valentía. Su planteamiento favorece la lectura compartida en familia, frente a quienes buscan libros infantiles de conocimientos o actividades.",
       "evidencias": [
-        "titulo",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato de Centella. La primera rena de Papá Noel (COLECCIÓN INFANTIL). Duomo Ediciones publica este volumen de 40 páginas en castellano, una presentación rígida que facilita conservarlo en una biblioteca infantil o entregarlo como regalo.",
+      "texto": "La edición en tapa dura reúne 40 páginas y está concebida como un ejemplar de regalo. Incorpora una sobrecubierta vinculada a la película, con detalles dorados, y un póster exclusivo, elementos que acompañan la lectura familiar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Centella. La primera rena de Papá Noel (COLECCIÓN INFANTIL) comparte público infantil con 100 juegos divertidos- princesas y unicornios. El primero desarrolla una historia navideña sobre la valentía y los vínculos familiares, mientras que el segundo propone actividades lúdicas relacionadas con personajes fantásticos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ebcb26f1baec700",
+  "fuente_hash": "9638f80a8a103429",
   "origen": "chatgpt-web"
 }

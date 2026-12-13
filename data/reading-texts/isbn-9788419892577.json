@@ -4,10 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la historia de la esclavitud y las relaciones comerciales en España y el Mediterráneo durante la Edad Moderna. Su delimitación histórica y geográfica lo aleja de las introducciones generales a la historia universal y de las narraciones de ficción.",
+      "texto": "Encaja con quien investiga la esclavitud, la comunicación y el comercio en España y en el Mediterráneo durante la Edad Moderna. No encaja con quien busca novela histórica o divulgación ligera; es un título de la serie Estudios de Marcial Pons Ediciones de Historia.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, con 308 páginas según la edición de Marcial Pons Ediciones de Historia. Ese soporte pesa poco para llevarlo a biblioteca y deja margen para subrayar y anotar. Al ser en castellano y en rústica, se consulta mejor abierto sobre mesa que una edición cartoné pensada para regalo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), de Álvaro Adot Lerga, Óscar Villarroel González, coincide en historia del Mediterráneo, pero aquel analiza embajadores y diplomacia entre 1350 y 1525. Respecto a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), de José Antonio Munita Loinaz, Agurtzane Paz Moro, Ismael García Gómez, José Rodríguez Fernández, Ana Galdós Monfort, este no edita actas municipales sino que estudia esclavitud y comercio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788413195520"
       ]
     },
     {
@@ -17,34 +42,13 @@
         "titulo",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Marcial Pons Ediciones de Historia tiene 308 páginas y se publica en tapa blanda. Este formato permite manejar el volumen durante la lectura y volver a sus apartados para consultar las cuestiones históricas relacionadas con la esclavitud y el comercio mediterráneo.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 comparte el interés por la historia, pero se orienta hacia los mitos históricos de México, mientras que Daniel Hershenzon estudia la esclavitud y el comercio mediterráneo. 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) plantea una aproximación histórica para público infantil, frente al estudio especializado de la Edad Moderna.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9786073848442",
-        "isbn-9788427218062"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "7b0ebbeee0cad671",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de novela histórica interesados en los acontecimientos religiosos y sus consecuencias humanas. Su tratamiento narrativo de la fe, la traición y el sacrificio responde a intereses distintos de los de quien busca un estudio académico sobre religión.",
+      "texto": "Encaja con lectores de novela histórica que buscan Jerusalén en el siglo I, la Pascua y la Pasión contada por tres voces: María, Judas y un centurión. No encaja con quien quiere solo relato doctrinal sin conflicto entre deber, fe y traición de un amigo.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela recrea la Pasión de Jesús de Nazaret desde las perspectivas de María, Judas y un centurión. Ambientada en la Jerusalén del siglo I, combina las tensiones políticas y religiosas con los dilemas personales de quienes presencian los acontecimientos.",
+      "texto": "Propone novela histórica sobre la entrega, juicio y condena de Jesús de Nazaret con el Sanedrín y Roma como amenazas. El título lo identifica como el n.º 2 de la Saga Jesús de Nazaret y articula el desenlace en tres destinos, bajo el eje del sacrificio.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne 544 páginas en un formato pensado para facilitar su transporte. Kindle permite leer la misma obra en dispositivos compatibles, ajustar el tamaño de letra y evitar cargar con un volumen físico de esa extensión.",
+      "texto": "En tapa blanda, sus 544 páginas ofrecen cuerpo para lectura seguida con tres voces narrativas y margen para anotaciones. En Kindle se lleva entero en el móvil y en audiolibro permite seguir el relato de madre, amigo y centurión sin perder el hilo.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Te he llamado por tu nombre (Saga Jesús de Nazaret 1) (Best Seller | Ficción) pertenece a la misma saga de Christian Gálvez y precede a esta novela. Estuche Jesús de Nazaret (Best Seller | Ficción) reúne ambas obras, frente a la edición individual centrada en los acontecimientos de la Pasión.",
+      "texto": "Es continuación directa de Te he llamado por tu nombre (Saga Jesús de Nazaret 1) (Best Seller | Ficción) y comparte saga con Estuche Jesús de Nazaret (Best Seller | Ficción), ambos de Christian Gálvez. Frente a Salvar a Rafael (SUMA), que sale del siglo I, He vencido al mundo (Saga Jesús de Nazaret 2) (Best Seller | Ficción) mantiene el foco en el juicio y condena del protagonista contado por quienes lo perdieron todo.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -38,12 +42,14 @@
       ],
       "enlaces": [
         "isbn-9788466393485",
-        "isbn-9788466379625"
+        "isbn-9791387512682",
+        "isbn-9788466379625",
+        "isbn-9788491292203"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1da985ea5dbd788",
-  "origen": "chatgpt-web"
+  "fuente_hash": "286fac642eb45c10",
+  "origen": "meta-web"
 }

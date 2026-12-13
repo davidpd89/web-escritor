@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Susurros del olvido se dirige a lectores de fantasía que buscan relatos en lugar de una novela convencional. Sus 401 páginas reúnen una propuesta narrativa de autoría múltiple, con diez nombres acreditados. No es la opción para quien prefiera una obra firmada por un único autor.",
+      "texto": "Susurros del olvido encaja con lectores de fantasía que prefieren explorar el género mediante relatos de diferentes autores. Su estructura colectiva ofrece una experiencia distinta de la novela fantástica convencional y encaja menos con quienes buscan seguir una única historia durante todo el volumen.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susurros del olvido se publica en tapa blanda, con 401 páginas en castellano. Este formato permite tener reunidos los relatos fantásticos en un solo volumen físico, tanto para una lectura seguida como para distribuirla entre distintas sesiones. La edición corresponde a Noelia Sánchez Bustos.",
+      "texto": "Susurros del olvido reúne 401 páginas en tapa blanda, una extensión considerable para una recopilación de relatos. La organización por piezas narrativas permite repartir la lectura en distintas sesiones, mientras que el ejemplar físico facilita localizar y releer las contribuciones preferidas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología de la literatura fantástica: 45 (Pocket) comparte con Susurros del olvido la reunión de textos fantásticos en un mismo volumen. La diferencia reside en la composición autoral de ambas recopilaciones: Susurros del olvido reúne firmas como Nerea Gil y Alexandra Bravo, mientras que la otra antología está vinculada a Adolfo Bioy Casares y Silvia Ocampo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788435017947"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "690cf99ec20e3728",
+  "fuente_hash": "496f13ca5994a4fc",
   "origen": "chatgpt-web"
 }

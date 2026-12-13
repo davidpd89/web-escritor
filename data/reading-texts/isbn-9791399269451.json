@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de historia interesados en el anarquismo y en la ejecución de Josep Bernat i Cirerol (1894). Sus 95 páginas y su enfoque en un episodio histórico concreto lo distinguen de una historia general de varios periodos o de una novela de ficción.",
+      "texto": "Encaja con quien quiera conocer la ejecución del anarquista Josep Bernat i Cirerol en 1894 y su contexto histórico. No encaja con quien busque una historia general extensa o un relato largo, porque son 95 páginas.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Calumnia tiene 95 páginas y está publicada en castellano. Su extensión permite abordar el episodio histórico tratado en un volumen físico breve, fácil de transportar y de consultar durante la lectura.",
+      "texto": "Solo existe en tapa blanda de Calumnia, con 95 páginas en castellano, por lo que se lee en una tarde y se guarda en cualquier estante. Para ¡Muera la Inquisición!: La ejecución del anarquista Josep Bernat i Cirerol (1894): 5 (Silenciades), de Jordi Maíz Chacón, ese formato breve de historia sirve para consulta rápida y para llevarlo a clase o a archivo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "titulo"
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 comparte el interés por la historia, pero plantea un recorrido por mitos históricos frente al episodio concreto de Josep Bernat i Cirerol (1894). 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) aborda acontecimientos históricos para público infantil, mientras que ¡Muera la Inquisición!: La ejecución del anarquista Josep Bernat i Cirerol (1894): 5 (Silenciades) se centra en una ejecución relacionada con el anarquismo.",
+      "texto": "Comparte editorial y etiqueta de historia con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, pero uno aborda fútbol centenario y otro un caso anarquista de 1894. Frente a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), de José Antonio Munita Loinaz, Agurtzane Paz Moro, Ismael García Gómez, José Rodríguez Fernández, Ana Galdós Monfort, ambos son historia documental, aunque con siglos y fuentes distintas.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "fecha_publicacion"
       ],
       "enlaces": [
-        "isbn-9786073848442",
-        "isbn-9788427218062"
+        "isbn-9788413195520",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e53563a2c0301eb7",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuatro Caminos encaja con lectores que buscan narrativa de misterio en una extensión contenida de 180 páginas. Por su género, se aleja de las preferencias de quienes buscan principalmente historias románticas o aventuras fantásticas.",
+      "texto": "Encaja con lectores que buscan misterio de Esther Alarcón en formato breve, con Cuatro Caminos de 180 páginas incluido por la editorial en misterio. No encaja con quien quiere novela extensa de otro género o cómic, porque aquí el foco es intriga en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 180 páginas en tapa blanda ofrecen una edición física de extensión contenida. Este formato facilita llevar el libro durante desplazamientos y repartir la lectura del misterio entre sesiones breves.",
+      "texto": "Cuatro Caminos circula en Tapa blanda, con 180 páginas que se leen en pocas sentadas. Ese formato de Editorial Veintinueve facilita llevarlo en bolso y guardarlo sin ocupar mucho.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuatro Caminos comparte con 25 días hasta Navidad el interés por el misterio, aunque este último adopta expresamente la estructura temática de un thriller de adviento. Dentro del mismo ámbito narrativo también se encuentra 4 mentiras, con una propuesta de distinta autoría.",
+      "texto": "Comparte misterio con 25 días hasta Navidad, que también se mueve en el thriller con cuenta atrás, mientras Cuatro Caminos de Esther Alarcón se resuelve en 180 páginas en tapa blanda. Frente a (In) esperado (Colección Titania NOVELA), que es novela romántica, este título de Editorial Veintinueve mantiene el foco en intriga.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788427055063",
-        "isbn-9788419074409"
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3771565e79734a98",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

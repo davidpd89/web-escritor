@@ -4,27 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los videojuegos de acción ambientados en entornos urbanos. Su carácter de no ficción lo diferencia de las novelas de aventuras destinadas a quienes buscan una historia imaginaria.",
+      "texto": "GTA_Acción urbana al límite se dirige a lectores interesados en publicaciones relacionadas con los videojuegos y el ocio. Su clasificación temática también abarca la economía y empresa y el arte y diseño, en una publicación de Varios autores.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 144 páginas y está pensada para conservarse como volumen físico. Su cubierta rígida ofrece mayor protección durante las consultas repetidas y facilita su conservación en una colección.",
+      "texto": "La tapa dura reúne las 144 páginas de GTA_Acción urbana al límite en una edición física de RBA Libros. Es el formato disponible de esta publicación de Varios autores, editada en castellano.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "GTA V. Vida de gangster virtual (No Ficción) comparte temática, carácter colectivo y orientación de no ficción con este volumen. Sus títulos distinguen dos enfoques: la acción en entornos urbanos y la figura del delincuente dentro de un mundo virtual.",
+      "texto": "GTA_Acción urbana al límite y GTA V. Vida de gangster virtual (No Ficción), ambos de Varios autores, comparten su referencia directa a GTA. El primero sitúa la acción urbana en el centro de su título; el segundo identifica GTA V y la vida de gangster virtual como su eje. Son dos publicaciones del catálogo vinculadas al mismo universo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791370316549"
@@ -33,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "929071ec3c269029",
+  "fuente_hash": "8177aed177d6309e",
   "origen": "chatgpt-web"
 }

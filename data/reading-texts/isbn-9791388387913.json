@@ -4,48 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la ecología, la transformación del paisaje y las consecuencias ambientales de la actividad humana. Su planteamiento divulgativo se distancia de las novelas apocalípticas centradas en personajes que luchan por sobrevivir.",
+      "texto": "Encaja con quien busca divulgación científica sobre qué pasaría si desapareciera el ser humano y cómo la naturaleza recupera ciudades, llanuras y construcciones. La obra explica con rigor cuánto tardan en reforestarse las ciudades, qué queda fosilizado y qué ocurre con plásticos, gatos o estatuas de bronce. No encaja con quien espera ficción, biografías o un manual técnico de productividad.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Debate, fechada el 25 de febrero de 2027, incorpora un epílogo nuevo escrito por Alan Weisman. Este añadido distingue el volumen de las ediciones anteriores que carecen de dicho texto y resulta relevante para quienes ya han leído la obra y buscan sus contenidos adicionales. Con 448 páginas en castellano y encuadernación en tapa blanda, reúne el estudio sobre la regeneración de los ecosistemas y la huella material que dejaría la humanidad tras su desaparición.",
+      "texto": "Esta edición es en tapa blanda de Debate y consta de 448 páginas, en castellano. Se presenta con un nuevo epílogo del autor y su publicación editorial es 2027-02-25. La editorial la incluye en ciencia y divulgación científica.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "fecha_publicacion",
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la capacidad de recuperación de los ecosistemas ante la desaparición hipotética de la humanidad. Relaciona la expansión de la vegetación y los cambios en las poblaciones animales con el deterioro de las infraestructuras y la persistencia de materiales artificiales.",
+      "texto": "Aborda cuánto tardarían las ciudades en reforestarse, cómo se hundirían las infraestructuras y qué objetos quedarían como fósiles. Lo hace con recorrido por plásticos indestructibles, gatos que se convierten en depredadores y estatuas de bronce que perviven milenios.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite abordar sus 448 páginas mediante sesiones de lectura repartidas en el tiempo. El ejemplar físico también facilita señalar los pasajes dedicados a distintos procesos ecológicos para consultarlos posteriormente.",
+      "texto": "En tapa blanda, sus 448 páginas resultan manejables para subrayar ejemplos como partículas de plástico, ratas o estatuas de bronce y llevar de viaje. En Kindle se consulta rápido y se lleva entero en el móvil para lecturas por capítulos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor con Lo último que se pierde: Visionarios alrededor del mundo luchando por un futuro mejor (Ciencia y Tecnología), de Alan Weisman. Ambos plantean cuestiones relacionadas con el futuro, aunque este libro estudia la evolución del planeta en ausencia de seres humanos y el otro centra su atención en personas comprometidas con transformarlo.",
+      "texto": "Si se compara con Lo último que se pierde: Visionarios alrededor del mundo luchando por un futuro mejor (Ciencia y Tecnología), de Alan Weisman, comparte autor y enfoque sobre el futuro del planeta. El mundo sin nosotros plantea un escenario sin humanos, el otro se centra en visionarios que buscan un futuro mejor.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387600860"
@@ -54,6 +56,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9c53098ec7a6859",
-  "origen": "chatgpt-web"
+  "fuente_hash": "195f4f253a73dceb",
+  "origen": "meta-web"
 }

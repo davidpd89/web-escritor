@@ -1,30 +1,46 @@
 {
   "id": "isbn-9791399279115",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un hilo interminable: Principios psíquicos del Trauma Transgeneracional se dirige a lectores interesados en la psicología y en el estudio del trauma entre generaciones. Por su enfoque de ensayo, encaja menos con quien busca una novela o un manual de ejercicios de desarrollo personal.",
+      "texto": "Encaja con quien busca en castellano una lectura de psicología sobre trauma transgeneracional firmada por Anna Miñarro; el encuadre de poder y política de Talaiar Edicions lo sitúa en ensayo especializado. No encaja si espera una guía práctica breve o manual de técnicas inmediatas, porque el libro consta de 400 páginas y se presenta como principios psíquicos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un hilo interminable: Principios psíquicos del Trauma Transgeneracional está disponible en tapa dura, con 400 páginas en castellano. Esta edición de Talaiar Edicions permite conservar el ensayo en papel y consultar distintos apartados durante su lectura.",
+      "texto": "En tapa dura, sus 400 páginas se sostienen mejor para subrayar y volver atrás en los capítulos de Un hilo interminable: Principios psíquicos del Trauma Transgeneracional. Al estar solo en ese formato, la lectura es en papel y se guarda como volumen de consulta en la estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte foco en psicología con Psicología aplicada a la función policial en municipios rurales de Andalucía: Guía práctica de intervención, de Juan José Delgado Iglesias, pero este último está orientado a intervención en municipios rurales de Andalucía y el de Anna Miñarro a trauma transgeneracional. Frente a Decidir en segundos: El conocimiento invisible detrás del trabajo policial, de Gerardo E. Robaina Pacheco, coincide en el contexto de poder y política, pero se diferencia en objeto: decisiones operativas frente a principios psíquicos familiares.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409911356",
+        "isbn-9788409927845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84a58403196a64ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "60d7761c58c4c612",
+  "origen": "meta-web"
 }

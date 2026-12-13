@@ -4,48 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectoras que desean comprender por qué cuestionan sus capacidades o atribuyen sus logros a factores externos. Su atención a la experiencia femenina en el ámbito académico y profesional lo diferencia de los libros sobre autoestima que adoptan una perspectiva general.",
+      "texto": "Encaja con lectoras que quieren entender por qué dudan de sus éxitos en el colegio y en puestos tradicionalmente masculinos. No encaja con quien busca ficción o manual técnico, porque es un análisis psicológico con herramientas para ganar seguridad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial de Ediciones Península se presenta en tapa dura, en castellano y con 336 páginas. Su encuadernación favorece la conservación del ejemplar cuando se utiliza para consultar las herramientas psicológicas durante distintas etapas personales.",
+      "texto": "Esta es la edición especial en tapa dura de Ediciones Península, publicada el 2026-11-25, con 336 páginas. La distingue el formato tapa dura frente a otras ediciones anteriores en rústica.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "editorial",
-        "formato_edicion",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para un libro de 336 páginas destinado tanto a la reflexión como a la consulta. Es un formato adecuado para conservar el ejemplar, regalarlo o regresar a los apartados dedicados a la confianza personal.",
+      "texto": "En tapa dura, sus 336 páginas aguantan la relectura y el préstamo entre compañeras de trabajo. Es el único formato entre los formatos disponibles y conserva el texto completo en un volumen manejable.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Cuídate para crecer: 100 herramientas psicológicas para desarrollar la autoestima que mereces (GROU) en el interés por fortalecer la confianza personal. Elisabeth Cadoche y Anne de Montarlot concentran su análisis en la inseguridad femenina y su relación con las exigencias profesionales.",
+      "texto": "Tiene puntos en común con Algo me pasa y no sé qué es: Cómo reclamar tu felicidad ante la depresión de alto funcionamiento (DAF) (Autoayuda y superación), de Dra. Judith Joseph, por tratar autoestima y malestar desde la psicología, pero este se centra en la falta de confianza en mujeres en espacios tradicionalmente masculinos. Respecto a 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, aquel propone consejos sobre inteligencia, mientras este analiza causas psicológicas y herramientas para creer en una misma con ejemplos como Michelle Obama, Angela Merkel y Margaret Atwood.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410050044"
+        "isbn-9788467082128",
+        "isbn-9788408317081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bd0b62c44499e619",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

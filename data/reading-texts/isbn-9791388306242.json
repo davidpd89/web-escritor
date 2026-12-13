@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Ya voy, ya voy! (Nórdica Joven) está dirigido al público infantil y juvenil, especialmente a lectores que buscan libros de cierta extensión dentro de ese ámbito. Sus 310 páginas requieren una lectura más prolongada que la de un cuento breve, por lo que encaja menos con quien busca un texto muy corto para una sola sesión.",
+      "texto": "Por sus 310 páginas, encaja con lectores infantiles acostumbrados a afrontar libros de cierta extensión. Resulta menos adecuado para quienes están iniciándose en la lectura autónoma y todavía necesitan textos muy breves.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la opción disponible para leer ¡Ya voy, ya voy! (Nórdica Joven) en papel, con 310 páginas en castellano. Esta edición de Nórdica Libros puede guardarse en una biblioteca infantil o juvenil y permite avanzar por capítulos o sesiones de lectura sin utilizar dispositivos electrónicos.",
+      "texto": "La tapa blanda permite disponer de las 310 páginas en un volumen físico para leer en casa o llevar fuera. Kindle facilita transportar el libro sin añadir peso y ajustar el tamaño de letra a las necesidades del lector.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte público infantil con 100 juegos divertidos - el fútbol y 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil). Mientras estos títulos ofrecen propuestas de entretenimiento deportivo y contenidos históricos, el volumen de Katarzyna Wasilkowska pertenece a Nórdica Joven y presenta una extensión de 310 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores",
+        "titulo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf327abb051e0114",
+  "fuente_hash": "52e7cecaba24af14",
   "origen": "chatgpt-web"
 }

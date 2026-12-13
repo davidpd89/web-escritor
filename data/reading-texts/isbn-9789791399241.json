@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los textos de carácter biográfico vinculados al arte. Su extensión de 96 páginas responde a quienes prefieren una lectura breve frente a los estudios biográficos o artísticos de mayor recorrido.",
+      "texto": "Encaja con lectores interesados en biografías y memorias y arte y diseño a través de la mirada de Fina Miralles. No encaja con quien busca una biografía extensa, porque son 96 páginas en castellano.",
       "evidencias": [
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de 96 páginas ofrece un volumen breve y manejable. Su extensión permite abordar la lectura en pocas sesiones y facilita llevar el ejemplar durante los desplazamientos.",
+      "texto": "Solo consta en Tapa blanda. Con 96 páginas, la edición de Las afueras en tapa blanda se guarda en cualquier bolso y sirve para una lectura de una tarde. Es un volumen fino, fácil de subrayar y de llevar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Testamento vital (Las afueras) comparte el ámbito biográfico y artístico con Alfredo Kraus: El hombre que cantaba por amor: 13 (Nuestro ilustres canarios). El libro de Santiago Gil tiene un enfoque musical centrado en un tenor, mientras que el de Fina Miralles se presenta dentro de un marco artístico y biográfico.",
+      "texto": "Puede compararse con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, que también es memoria en primera persona, pero con enfoque musical frente al cruce con arte y diseño de Fina Miralles. Con Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción), de Fernando Navarro, comparte base biográfica, con distinta extensión y tema.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788494723797"
+        "isbn-9791370092962",
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4661c1f284f9f898",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f683ae0b424bf688",
+  "origen": "meta-web"
 }

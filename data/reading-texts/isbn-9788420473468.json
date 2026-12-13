@@ -4,57 +4,62 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de sátira social que disfrutan de la experimentación lingüística, las voces narrativas entrecruzadas y el humor crítico. Su estructura fragmentaria puede resultar menos afín a quienes prefieren una narración lineal centrada en las acciones de un único protagonista.",
+      "texto": "Encaja con quien busca novela en castellano sobre San Juan, con sátira de la publicidad, el consumo y la desigualdad, y con personajes como el senador Vicente Reinosa, Graciela, China Hereje y Benny. No encaja con quien espera un libro de chistes breves para niños, porque aquí hay 424 páginas de narración coral y experimentación con la lengua popular.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela coral en la que la musicalidad del lenguaje popular tiene tanto peso como los acontecimientos narrados. La acción transcurre durante una tarde y utiliza la circulación de una canción entre distintos personajes para explorar las contradicciones sociales del entorno urbano.",
+      "texto": "Propone una lectura de novela que transcurre durante una tarde marcada por una guaracha que suena por todas partes. La narración combina fragmentos y cruces de escenas para mostrar una sociedad atrapada entre deseo, dependencia cultural y ruido mediático.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición conmemorativa de la RAE presenta la novela de Luis Rafael Sánchez en castellano, con 424 páginas y encuadernación en tapa dura. Su carácter conmemorativo cuenta también con la participación de la ASALE.",
+      "texto": "Esta edición es la conmemorativa en tapa dura de RAE, con 424 páginas y publicación editorial de 2026-11-05. La distingue el sello de edición conmemorativa de RAE y ASALE que consagra el clásico caribeño.",
       "evidencias": [
         "titulo",
+        "edicion",
         "editorial",
-        "autores",
-        "idioma",
         "numero_paginas",
+        "fecha_publicacion",
         "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una presentación física de 424 páginas adecuada para conservar la edición conmemorativa o regalarla. Kindle permite leer la novela en dispositivos compatibles, ajustar el tamaño de letra y evitar transportar el volumen durante los desplazamientos.",
+      "texto": "En tapa dura, sus 424 páginas aguantan mejor la relectura y el regalo de una edición conmemorativa de RAE. En Kindle, también listado, se lleva entero en el móvil para lectura fragmentada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El humor establece un punto de contacto con 50 sombras de Luisi (Biblioteca Ángel Sanchidrián), de Ángel Sanchidrián. La novela de Luis Rafael Sánchez se distingue por emplear la oralidad, las perspectivas entrecruzadas y la presencia constante de una canción como instrumentos de crítica social.",
+      "texto": "Frente a 4 dormitorios con piscina, ambos son narrativa contemporánea en castellano, pero La guaracha del Macho Camacho (Ed. conmemorativa) (Ediciones conmemorativas) es sátira coral de una tarde con canción pegadiza y no historia doméstica. Comparado con 111 cosas que podrías hacer en lugar de depilarte (111 cosas) (No ficción juvenil), coincide en humor, pero el de Luis Rafael Sánchez presenta voces fragmentadas y personajes como Vicente Reinosa y China Hereje.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788445019191"
+        "isbn-9788427235144",
+        "isbn-9788412958409"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b8a62199899ae60d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

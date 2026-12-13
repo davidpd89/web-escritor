@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desafío musical se orienta a lectores interesados en el entretenimiento relacionado con la música y las actividades de ocio. Por su temática, queda fuera de las preferencias de quienes buscan una novela de ficción o un estudio histórico de la música.",
+      "texto": "Encaja con quien busca un reto musical en formato breve, con 50 páginas y tapa dura de Studio Imagebooks. No encaja con quien espera una novela extensa o un manual técnico de instrumento.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 50 páginas de Desafío musical en un volumen físico de extensión breve. Este formato permite guardarlo junto a otros libros de ocio y consultarlo sin depender de una pantalla.",
+      "texto": "En tapa dura, Desafío musical, de Studio Imagebooks, ofrece 50 páginas en edición de LU Ediciones en castellano, con cubierta rígida que aguanta el uso repetido en mesa. Al ser un volumen breve de 50 páginas, se guarda fácil y sirve para regalo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "idioma",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), de Foro De Opinión El Caballo Español, por tratarse de ocio temático breve, aunque uno va de música y otro de equitación. Se diferencia de 100 motivos para que te guste el rugby: 38 (Cien x 100), de Fernando Castán, en el foco, musical frente a deportivo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9788418735837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfc54ffc8300e877",
-  "origen": "chatgpt-web"
+  "fuente_hash": "241c52dd23c17267",
+  "origen": "meta-web"
 }

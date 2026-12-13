@@ -4,10 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cansadas de quedar bien se dirige a personas adultas interesadas en la complacencia, la autoexigencia y las dificultades para poner límites. Tamara Gómez aborda el miedo al rechazo y la búsqueda de aprobación, por lo que su enfoque no corresponde a quien busca una novela de ficción.",
+      "texto": "Se dirige especialmente a mujeres adultas que encuentran dificultades para expresar sus necesidades, rechazar peticiones o gestionar el miedo a decepcionar. Su enfoque práctico sobre la complacencia y la autoexigencia encaja menos con quienes buscan un estudio académico de la psicología.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -15,19 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cansadas de quedar bien está disponible en tapa blanda y Kindle. La edición física de Bruguera tiene 224 páginas y solapas, apropiadas para consultar y señalar ejercicios o ideas; Kindle permite llevar el texto en el móvil y recuperar los apartados durante la lectura.",
+      "texto": "La tapa blanda con solapas permite marcar y recuperar los pasajes dedicados a los límites personales y el perfeccionismo a lo largo de sus 224 páginas. En Kindle, el contenido puede consultarse desde el móvil cuando se dispone de ratos breves de lectura.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cansadas de quedar bien comparte con Culos. Una historia gráfica del trasero (y lo que hay detrás), de Erell Hannah, el interés por las expectativas sociales que condicionan la percepción personal. Mientras Erell Hannah aborda la evolución histórica de los ideales estéticos, Tamara Gómez se centra en la necesidad de aprobación y sus consecuencias en las relaciones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788402431646"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "682b9e09f98e4175",
+  "fuente_hash": "ecf21fba99b8b0b4",
   "origen": "chatgpt-web"
 }

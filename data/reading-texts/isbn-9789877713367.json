@@ -1,28 +1,32 @@
 {
   "id": "isbn-9789877713367",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El malestar en la cultura del soglo XXI se orienta a lectores interesados en la psicología, el ensayo y el desarrollo personal. Por su clasificación temática, encaja menos con quienes buscan ficción narrativa o un libro dedicado exclusivamente a ejercicios prácticos.",
+      "texto": "Encaja con quien busca en El malestar en la cultura del soglo XXI de Gabriela Dueñas una lectura de 164 páginas encuadrada en Ensayo y Psicología. No encaja con quien busca narrativa infantil o manual práctico, porque la edición es de Homo Sapiens Argentina en tapa blanda de no ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de El malestar en la cultura del soglo XXI contiene 164 páginas en castellano. Su extensión permite abordar el ensayo en varias sesiones de lectura y el formato físico facilita volver a los pasajes que se quieran consultar.",
+      "texto": "El malestar en la cultura del soglo XXI de Gabriela Dueñas se ofrece en Tapa blanda con 164 páginas, formato ligero para subrayar y llevar. Al constar solo Tapa blanda, no hay versión en tapa dura ni en Kindle o audiolibro en esta ficha.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e65a65c0166ca5b6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "361f01c5561216f3",
+  "origen": "meta-web"
 }

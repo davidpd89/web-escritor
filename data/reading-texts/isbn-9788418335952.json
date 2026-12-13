@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Princesas. Viste a las princesas con imanes: Libro magnético (Disney. Princesas), de Disney, está orientado al público infantil que disfruta vistiendo personajes mediante imanes. Sus 10 páginas y su propuesta de manipulación lo diferencian de un cuento extenso destinado principalmente a la lectura continuada.",
+      "texto": "Encaja con lectores pequeños que disfrutan vistiendo a las Princesas Disney con piezas imantadas y creando looks según el escenario. No encaja con quien busca una historia con capítulos y mucho texto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Princesas. Viste a las princesas con imanes: Libro magnético (Disney. Princesas) es de tapa dura y contiene 10 páginas. El formato físico permite utilizar los imanes anunciados en el título, mientras que la cubierta rígida ofrece soporte para manipular el libro durante la actividad.",
+      "texto": "Solo en tapa dura, sus 10 páginas con imanes permiten poner y quitar vestidos una y otra vez sin romper el libro. El formato rígido lo hace manejable para manos pequeñas y para regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 5 cuentos de Mickey para ir a la cama (Cuentos Disney para ir a dormir): Método BabyREM, Coach del sueño infantil (incluye tips y consejos para aprender a dormir bien) (Aprendo con Disney), de Disney, comparte sello Disney pero este es un libro magnético para vestir princesas y no un recopilatorio para dormir. Frente a 7 cuentos de Lilo & Stitch: Recopilatorio de cuentos (Disney. Lilo & Stitch), de Disney, cambia los cuentos por el juego con piezas imantadas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788419487803",
+        "isbn-9791387901516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "190705356872af81",
-  "origen": "chatgpt-web"
+  "fuente_hash": "629b48a57e80e9c8",
+  "origen": "meta-web"
 }

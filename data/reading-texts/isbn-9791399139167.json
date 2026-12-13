@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperpentus: Sangre, cine y mala suerte: 7 (MISCELÁNEA) se dirige a lectores interesados en el terror y en obras que relacionan ese género con el cine. Sus 96 páginas ofrecen una extensión breve; por su temática, se aleja de las lecturas infantiles de fantasía ligera o de los relatos sin elementos inquietantes.",
+      "texto": "Encaja con quien busca terror con toques de humor en lectura corta; Esperpentus: Sangre, cine y mala suerte: 7 (MISCELÁNEA), de Hugo Cobo Mas, consta de 96 páginas en tapa blanda. No encaja con quien evita sangre o quiere novela extensa fuera de terror y humor.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esperpentus: Sangre, cine y mala suerte: 7 (MISCELÁNEA) se presenta en tapa blanda, con 96 páginas en castellano. Su extensión facilita llevar el volumen en una bolsa y leerlo en sesiones cortas, mientras que la edición física permite incorporarlo a una colección de títulos de terror.",
+      "texto": "En Tapa blanda, las 96 páginas editadas por Segasaturno Productions se leen en una sentada y se transportan sin peso. Al figurar solo ese formato, no hay edición en tapa dura, Kindle o audiolibro para este título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Maldita casa encantada (Cómic | Novela gráfica), de Artur Laperla, comparte el terreno del terror, pero Esperpentus: Sangre, cine y mala suerte: 7 (MISCELÁNEA) se diferencia por ser texto de 96 páginas de Hugo Cobo Mas y no novela gráfica. Con Diario de Rowley: Historias Supergeniales de Miedo 2 / Rowley Jeffersons Awesome Friendly Spooky Stories 2 (Diario de Rowley / Rowley Jefferson's Journal), de Jeff Kinney, coincide en el humor ligado al miedo, pero aquel es entrega de una serie juvenil y este es título de MISCELÁNEA.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798890989802",
+        "isbn-9788494785283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f99dd4cd5296c86",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5bd5833b986eb499",
+  "origen": "meta-web"
 }

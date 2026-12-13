@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en las biografías históricas, la política municipal y la historia de Iruñea. El protagonismo de Francisco Lorda Yoldi lo distingue de los estudios generales sobre instituciones políticas y de las novelas históricas de ficción.",
+      "texto": "Francisco Lorda Yoldi: Vecino y concejal de Iruñea (1877-1939): 233 (Ensayo y Testimonio) encaja con lectores de biografías y memorias interesados en historia y en poder y política a escala municipal. No encaja con quien busque novela o un relato general sin anclaje en una trayectoria personal de vecino y concejal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El eje del libro es la trayectoria de Francisco Lorda Yoldi (1877-1939) y su vinculación con la vida municipal de Iruñea. Aitor Pescador Medrano aborda la historia política desde una perspectiva biográfica centrada en la figura de un concejal.",
+      "texto": "Trata la trayectoria de Francisco Lorda Yoldi entre 1877 y 1939 como vecino y concejal de Iruñea, desde un enfoque de ensayo y testimonio. Aitor Pescador Medrano reconstruye ese recorrido en el contexto que la editorial incluye en historia y poder y política.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,23 +22,21 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece 416 páginas en castellano. El volumen permite abordar la trayectoria biográfica en sucesivas sesiones de lectura y conservarlo para consultas relacionadas con la historia municipal de Iruñea.",
+      "texto": "Está disponible en tapa blanda en la edición de Pamiela Argitaletxea, con 416 páginas publicadas el 2020-11-20. Ese formato en tapa blanda permite llevarlo y subrayar la cronología biográfica sin depender de dispositivo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y perspectiva histórica con Castejón (1931-1945): Historia, represión y conculcación de derechos humanos: 261 (Ensayo y Testimonio). Aquel estudio aborda la represión y los derechos humanos en una localidad concreta, mientras que este libro organiza su materia histórica alrededor de la trayectoria de un concejal.",
+      "texto": "Comparado con Castejón (1931-1945): Historia, represión y conculcación de derechos humanos: 261 (Ensayo y Testimonio), del mismo Aitor Pescador Medrano, comparte autoría y encuadre en historia. Se diferencia en que este libro reconstruye la vida de un vecino y concejal de Iruñea entre 1877 y 1939, mientras el otro se centra en Castejón entre 1931 y 1945.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788491723288"
@@ -46,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1aecee1a7ef00da8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93d3d23c295aeb54",
+  "origen": "meta-web"
 }

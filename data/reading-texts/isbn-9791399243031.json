@@ -1,32 +1,48 @@
 {
   "id": "isbn-9791399243031",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inventario de pequeños éxitos (1), de Carlos Risco, se dirige a lectores que buscan narrativa contemporánea en castellano. Por su clasificación editorial, no responde a quien prefiera cómic o novela gráfica; sus 246 páginas permiten conocer de antemano la extensión de la lectura.",
+      "texto": "Encaja con quien lee ensayo y filosofía y quiere una lectura breve de 246 páginas sobre pequeños éxitos. No encaja con quien espera novela extensa o manual técnico, porque la edición de Circulo de Tiza lo sitúa en narrativa contemporánea y ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Inventario de pequeños éxitos (1) se presenta en tapa blanda, con 246 páginas en castellano. Esta edición de Circulo de Tiza permite leerlo en papel y colocarlo en una estantería sin el peso habitual de una encuadernación rígida.",
+      "texto": "Inventario de pequeños éxitos (1) solo está en Tapa blanda, con 246 páginas en la edición de Circulo de Tiza en castellano del 2026-11-06. Al ser tapa blanda y no tener Kindle listado, funciona para lectura seguida, anotaciones al margen y préstamo entre lectores de Ensayo y Filosofía. El volumen de 246 páginas se guarda fácil en mochila y se maneja en una sola mano.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "editorial",
         "idioma",
-        "editorial"
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte la adscripción a ensayo y filosofía pero con autoría de Carlos Risco y otro objeto de estudio. Respecto a Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, el título del catálogo lo identifica como texto clásico, mientras que Inventario de pequeños éxitos (1) es contemporáneo y el título lo identifica como el n.º 1.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788424939397",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d2a38cf770e0275",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c3257767673e5e46",
+  "origen": "meta-web"
 }

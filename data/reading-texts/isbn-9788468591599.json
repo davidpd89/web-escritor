@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores vinculados al ámbito universitario e interesados en la investigación desde diferentes disciplinas. Su temática académica se aleja de las preferencias de quienes buscan una lectura de ficción o entretenimiento narrativo.",
+      "texto": "Está dirigido a lectores interesados en la investigación académica desde distintas disciplinas, incluidos estudiantes universitarios e investigadores. Su orientación temática queda alejada de quienes buscan narrativa de ficción o lecturas recreativas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,15 +12,17 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La investigación desarrollada en el ámbito universitario constituye el asunto central del volumen, planteado desde una perspectiva multidisciplinaria. Se trata de una publicación colectiva firmada por Arturo Magaña Contreras, Eloisa Mendoza Vázquez, José Adolfo Pérez De la Rosa y Román Jiménez Vera.",
+      "texto": "El tema central es la investigación desarrollada en el ámbito universitario desde una perspectiva multidisciplinaria. La obra cuenta con autoría compartida y se presenta dentro del ámbito del ensayo académico.",
       "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un soporte físico de 231 páginas para la lectura y la consulta académica. Permite incorporar anotaciones al margen y señalar fragmentos que puedan resultar útiles durante el estudio.",
+      "texto": "La edición en tapa blanda reúne 231 páginas en un soporte físico manejable para el estudio. Permite subrayar contenidos, incorporar anotaciones personales y recuperar pasajes durante las consultas académicas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -29,11 +31,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ciencia e Innovación Multidisciplinarias comparte el planteamiento multidisciplinario y cuenta también con la participación de Arturo Magaña Contreras. La diferencia temática que establecen sus títulos reside en el interés por la ciencia y la innovación frente al estudio de la investigación universitaria.",
+      "texto": "Ciencia e Innovación Multidisciplinarias comparte varios autores con Investigación Universitaria Multidisciplinaria y el interés por abordar el conocimiento desde distintas disciplinas. El primero vincula la ciencia con la innovación, mientras que el segundo sitúa la investigación en el contexto universitario.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788468598840"
@@ -42,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0053aed4df9997ec",
+  "fuente_hash": "cabaea1b1b16dccc",
   "origen": "chatgpt-web"
 }

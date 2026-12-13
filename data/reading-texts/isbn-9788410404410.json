@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El amor de un idiota (NE) (Maestros de la literatura japonesa), de Junichiro Tanizaki, se dirige a lectores de narrativa contemporánea interesados en una obra de literatura japonesa. Sus 304 páginas en castellano ofrecen una extensión intermedia; por su clasificación, no es una elección orientada específicamente a quienes buscan ciencia ficción o terror.",
+      "texto": "Encaja con quien busca narrativa contemporánea de Junichiro Tanizaki en castellano y con edición en tapa blanda. No encaja con quien evita novelas clasificadas por la editorial en narrativa contemporánea o quiere otro idioma distinto al español.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El amor de un idiota (NE) (Maestros de la literatura japonesa) está disponible en tapa blanda, con 304 páginas en castellano. Esta edición física permite leer en papel y conservar el ejemplar en una estantería, con una encuadernación flexible frente a la rigidez de una tapa dura.",
+      "texto": "El libro se presenta en tapa blanda, con 304 páginas, en edición de Satori Ediciones C.b. Ese soporte en papel facilita subrayar y guardar en estantería la edición de Junichiro Tanizaki.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Crónica de una cocina (Maestros de la literatura japonesa), de Junichiro Tanizaki comparte autor y colección Maestros de la literatura japonesa, pero cambia de título y enfoque dentro del mismo sello Satori Ediciones C.b. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, la diferencia está en autoría y en que El amor de un idiota (NE) (Maestros de la literatura japonesa) se presenta como narrativa contemporánea de un solo autor japonés.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410404267",
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ce801993b5dfec2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a998856c484641e5",
+  "origen": "meta-web"
 }

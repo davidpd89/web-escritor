@@ -4,21 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a quienes desean mejorar las instrucciones que escriben para las herramientas de inteligencia artificial. Su enfoque técnico responde a una necesidad práctica, frente a quienes buscan una introducción histórica o teórica a esta tecnología.",
+      "texto": "Se dirige a usuarios de inteligencia artificial que desean mejorar la redacción de instrucciones y aprender a utilizar metaprompts. Encaja menos con quienes buscan formación en programación de modelos o una explicación teórica sobre los fundamentos científicos de esta tecnología.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la formulación de instrucciones aplicables a distintas herramientas de inteligencia artificial. También trata los metaprompts como recurso para elaborar instrucciones más eficaces, con un enfoque centrado en el uso de estas técnicas.",
+      "texto": "Trata la formulación de instrucciones para sistemas de inteligencia artificial y el empleo de metaprompts para generar nuevas instrucciones. Su enfoque es formativo y transversal, puesto que plantea técnicas aplicables a diferentes herramientas en lugar de centrarse en una plataforma concreta.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar sus 272 páginas mientras se trabaja con herramientas digitales. El soporte impreso facilita marcar técnicas concretas y volver a ellas durante la elaboración de instrucciones.",
+      "texto": "Las 272 páginas en tapa blanda permiten mantener el manual abierto junto al ordenador mientras se ponen en práctica las técnicas de prompting. El soporte físico también facilita señalar procedimientos y recuperar las explicaciones sobre metaprompts durante el trabajo con herramientas de inteligencia artificial.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -27,11 +29,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y temática tecnológica con IA de Google & Gemini para Dummies: Estudio, búsquedas y contenidos con Gemini, NotebookLM y Deep Research - Imágenes, videos, aplicaciones y herramientas de productividad. Mientras ese manual se centra en herramientas de Google, este aborda técnicas de formulación de instrucciones aplicables a distintas inteligencias artificiales.",
+      "texto": "IA de Google & Gemini para Dummies: Estudio, búsquedas y contenidos con Gemini, NotebookLM y Deep Research - Imágenes, videos, aplicaciones y herramientas de productividad comparte autoría con este manual de Bonaventura Di Bello. La diferencia está en el alcance: aquel se centra en herramientas concretas, mientras que este desarrolla técnicas de prompting aplicables a distintos sistemas de inteligencia artificial.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791254990902"
@@ -40,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6344215d1b3d4db5",
+  "fuente_hash": "8a9a97afe2d19d77",
   "origen": "chatgpt-web"
 }

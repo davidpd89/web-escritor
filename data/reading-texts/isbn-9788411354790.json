@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788411354790",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Boletines derivados de una instalación-IMAI0010, de Beatriz Coronado García, encaja con lectores que buscan publicaciones sobre documentación relacionada con instalaciones. Su orientación temática se aleja de la narrativa de ficción y de los libros centrados exclusivamente en historia o literatura.",
+      "texto": "Pensado para quien necesita el contenido concreto de Boletines derivados de una instalación-IMAI0010 dentro de manuales y formación. Sus 72 páginas en tapa blanda lo sitúan como material de consulta breve, no como ensayo largo ni lectura generalista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Boletines derivados de una instalación-IMAI0010 se publica en tapa blanda y tiene 72 páginas. La edición en castellano de Avanza Editorial reúne el contenido en un volumen físico de extensión breve, manejable para consultar apartados y regresar a ellos cuando sea necesario.",
+      "texto": "Solo consta Tapa blanda. Con 72 páginas, resulta manejable para llevar a clase o al puesto y para subrayar y anotar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Detección, prevención y gestión del fraude-ADGN132PO comparte autoría de Beatriz Coronado García y estructura breve de manual. Se diferencia en que Boletines derivados de una instalación-IMAI0010 aborda boletines de instalación y el otro se centra en fraude.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388586521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea755838419be2b6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d21dcaa75b8f5dd7",
+  "origen": "meta-web"
 }

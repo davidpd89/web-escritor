@@ -4,50 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos de cómic negro que buscan una historia de secuestro, violencia y enfrentamiento con una organización clandestina. El intento de suicidio, las amenazas y la disposición del protagonista a matar lo alejan de quienes prefieren aventuras sin violencia explícita en su planteamiento.",
+      "texto": "Para quien sigue el cómic negro de Frank Miller con protagonistas al límite. No encaja con quien busca lectura infantil o sin violencia, por la trama de rapto y enfrentamientos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Este cómic de Frank Miller combina intriga criminal y una relación sentimental que desencadena una búsqueda violenta. Wallace debe enfrentarse a una sociedad secreta tras la desaparición de Esther, con un conflicto donde el rescate y el uso de la fuerza ocupan el centro de la acción.",
+      "texto": "Propone una lectura de cómic y novela gráfica con base de misterio y thriller. Presenta a Wallace, artista que conoce a Esther tras un intento de suicidio y se enfrenta a una sociedad secreta para rescatarla.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Edición de lujo de Norma Editorial se ofrece en tapa dura y contiene 328 páginas en castellano. Su encuadernación rígida favorece la conservación y la consulta repetida de las páginas, además de resultar adecuada para una colección física de cómics.",
+      "texto": "En tapa dura, edición de lujo de Norma Editorial, con 328 páginas en castellano. El cartoné protege el dibujo y facilita abrir a doble página para lectura visual. Al ser la única opción en formatos disponibles, es la que hay para regalo y relectura.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sin City 07. Ida y vuelta al infierno (Cartoné), de Frank Miller, presenta la misma historia de Wallace y Esther, aunque corresponde a otra edición física. American Caper nº 01: 1 (Thriller), de Dan Houser, Lazlow, David Lapham y Brent Anderson, comparte el terreno del thriller en viñetas, pero cuenta con un equipo creativo distinto.",
+      "texto": "Sin City 07. Ida y vuelta al infierno (Cartoné) recoge la misma historia que Sin City 07. Ida y vuelta al infierno (Edición de lujo) de Frank Miller, con Wallace como artista que intenta rescatar a Esther tras el rapto por una sociedad secreta. La diferencia está en el acabado editorial: la edición de lujo es tapa dura de Norma Editorial y consta de 328 páginas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788467966428",
-        "isbn-9788491738107"
+        "isbn-9788467966428"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "818c572ae75281f8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

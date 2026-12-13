@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores interesados en la historia de Roma, los conflictos militares y la literatura clásica. Su carácter de crónica histórica permite conocer la perspectiva de uno de los protagonistas del enfrentamiento, frente a quienes buscan una recreación novelada de aquellos acontecimientos.",
+      "texto": "Es para quien quiere leer directamente a Julio César en la Biblioteca Clásica Gredos. No encaja si buscas una novela histórica actual, porque es crónica bélica latina con tres libros más textos complementarios.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La disputa por el poder político en Roma constituye el eje de esta crónica militar narrada por Julio César. El texto principal se distribuye en tres libros y recoge la contienda contra Pompeyo hasta su muerte. Otros tres escritos amplían el contenido del volumen con las campañas de Alejandría, África e Hispania.",
+      "texto": "Aborda el enfrentamiento por el poder en Roma entre César y Pompeyo iniciado en el 49 a C. Suma tres relatos complementarios sobre las campañas de Alejandría, África e Hispania que cierran el conjunto.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una encuadernación resistente para un volumen de 512 páginas destinado tanto a la lectura continuada como a la consulta. La reunión de varias crónicas en un mismo ejemplar permite conservar juntas las narraciones sobre diferentes escenarios militares.",
+      "texto": "En tapa dura de Gredos, las 512 páginas aguantan el uso continuado de una edición de referencia. En Kindle permite llevar el volumen completo y buscar nombres de lugares y campañas.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 el interés por los acontecimientos históricos, aunque difieren en su perspectiva. Francisco Martín Moreno aborda la historia mexicana, mientras Julio César ofrece el testimonio de un protagonista directo de los conflictos militares de Roma.",
+      "texto": "Frente a títulos del catálogo como 100 fotografías que remueven la conciencia, comparte encuadre histórico pero se diferencia por fuente primaria antigua frente a divulgación visual. Con obras de historia romana mantiene el periodo y cambia el autor, al ser Julio César testigo directo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786073848442"
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c5446139c86d1fe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7c6a421b9f4b8dc4",
+  "origen": "meta-web"
 }

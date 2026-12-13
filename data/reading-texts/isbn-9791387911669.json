@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Pálido: Historia de un bandolero: 23 (Partal), de Sergio Molina Reina, encaja con lectores interesados en aventuras ambientadas en contextos históricos y personajes vinculados al bandolerismo. Su orientación hacia la novela histórica lo separa de la fantasía contemporánea y de los relatos centrados en escenarios futuristas.",
+      "texto": "El Pálido: Historia de un bandolero: 23 (Partal) de Sergio Molina Reina encaja con lectores de novela histórica y aventuras interesados en bandoleros. No encaja con quien busque cómic o relato contemporáneo, porque su marco es histórico y su formato es narrativa en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Pálido: Historia de un bandolero: 23 (Partal) se publica en tapa blanda y tiene 320 páginas. Esta presentación permite seguir una narración de aventuras histórica en un único volumen impreso y utilizar un marcapáginas para continuar la lectura en distintas sesiones.",
+      "texto": "Solo consta en Tapa blanda, con 320 páginas en la edición de Editorial Nazarí S.l. Esa extensión sostiene una novela histórica de recorrido largo, con mejor apoyo para lectura continuada que para consulta rápida en pantalla.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon comparte la etiqueta de novela histórica, pero se ambienta en la antigüedad clásica y no en bandolerismo peninsular como El Pálido: Historia de un bandolero: 23 (Partal). Amazonas: Las reinas guereras (Narrativas Históricas) también es histórica de aventuras, aunque centrada en reinas guerreras y no en un bandolero individual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786287897090",
+        "isbn-9788435065429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c3b2f50b05c241c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9c258ce5d88d1ad4",
+  "origen": "meta-web"
 }

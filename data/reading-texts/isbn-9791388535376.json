@@ -1,28 +1,45 @@
 {
   "id": "isbn-9791388535376",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en procedimientos clínicos y en el uso de la ecografía para insertar catéteres venosos centrales en pacientes críticos. Su enfoque especializado se aleja de la divulgación científica general y de las lecturas sobre salud destinadas a un público sin conocimientos sanitarios.",
+      "texto": "Encaja con profesionales que siguen a María Lara Román Molero y Fernando Román Molero y necesitan Inserción ecoguiada de un catéter venoso central en pacientes críticos en Manuales y formación. No encaja con quien busca narrativa o poesía, son 40 páginas técnicas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 40 páginas de Inserción ecoguiada de un catéter venoso central en pacientes críticos en un volumen físico breve. Este formato permite consultar el contenido en papel y transportarlo sin el peso de un manual extenso.",
+      "texto": "Solo figura en Tapa blanda, con 40 páginas en tapa blanda. Es un cuaderno ligero que cabe en el bolsillo y se consulta entre pacientes. Lo publica Palmito Books, S.l. en castellano el 2026-11-05.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), centrado en normativa económica, este título trata procedimiento clínico en pacientes críticos. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte la etiqueta de formación, pero cambia totalmente el ámbito temático.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9202f8d35b961ee6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "794e127d38a82e80",
+  "origen": "meta-web"
 }

@@ -1,33 +1,43 @@
 {
   "id": "isbn-9788416827862",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las metamorfosis: 87 (NUEVA FONTANA), de Ovidio, encaja con lectores interesados en acercarse a una obra del autor en castellano y en formato físico. Sus 256 páginas constituyen un volumen individual; no está orientado a quien busque un libro de preguntas y respuestas sobre acontecimientos históricos.",
+      "texto": "Se dirige a lectores interesados en la poesía de Ovidio y en abordar una obra poética de cierta extensión. Sus 256 páginas plantean una lectura más amplia que la de una selección breve de poemas, por lo que responde menos a quienes buscan exclusivamente narrativa en prosa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las metamorfosis: 87 (NUEVA FONTANA) se ofrece en tapa blanda, con 256 páginas en castellano. Esta presentación permite leer la obra de Ovidio en papel, consultar pasajes y conservar el volumen en una biblioteca personal, sin necesidad de utilizar una pantalla.",
+      "texto": "La edición en tapa blanda reúne 256 páginas en castellano y permite distribuir la lectura en distintas sesiones. El soporte físico facilita señalar fragmentos, incorporar anotaciones y regresar a pasajes concretos durante el estudio o la relectura de la obra poética.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte el interés por la expresión poética, pero presenta una colección de poemas frente a la obra de Ovidio. 12 sones para 12 poetas, de Anthony Geist, Paco Díez, amplía la perspectiva hacia distintas voces poéticas en lugar de centrarse en un único autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c4caa95c9b7196c",
+  "fuente_hash": "fe12d56c3d8e07d6",
   "origen": "chatgpt-web"
 }

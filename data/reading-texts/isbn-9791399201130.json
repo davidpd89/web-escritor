@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Idolatría de lo plano: 46 (CHAMÁN ANTE EL FUEGO), de Pedro Serrano, está dirigido a lectores de poesía en castellano. Con 86 páginas, presenta una extensión breve frente a las novelas largas; no corresponde a quienes buscan una narración clasificada como romance o thriller.",
+      "texto": "Encaja con quien sigue a Pedro Serrano y busca Poesía en volumen breve. No encaja con quien espera novela o relato largo, porque Idolatría de lo plano: 46 (CHAMÁN ANTE EL FUEGO) consta de 86 páginas de poesía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Idolatría de lo plano: 46 (CHAMÁN ANTE EL FUEGO) está disponible en tapa blanda. La edición de Chamán Ediciones reúne 86 páginas en papel, un formato que permite consultar y releer los textos sin utilizar un dispositivo electrónico.",
+      "texto": "En Tapa blanda, Idolatría de lo plano: 46 (CHAMÁN ANTE EL FUEGO) reúne 86 páginas de Chamán Ediciones en un formato ligero para llevar y leer por poemas. Al ser el único formato disponible, funciona para lectura intermitente y préstamo.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte género de Poesía y brevedad, pero este es de Pedro Serrano y se presenta como entrega 46 de CHAMÁN ANTE EL FUEGO. Con (B)andadas, de David Rejas Plazas, coincide en formato de poemario corto en tapa blanda, mientras aquel propone otro autor y proyecto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6e28dea851d9d946",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0920ef6f3cddbc42",
+  "origen": "meta-web"
 }

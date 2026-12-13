@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Todavía hay margen: Longevidad y el lujo de decidir a tiempo se dirige a lectores interesados en el bienestar, la longevidad y las decisiones relacionadas con el paso del tiempo. Su orientación hacia la salud y la divulgación científica lo aleja de quienes buscan una novela o una obra de ficción.",
+      "texto": "Para quien se interesa por longevidad y toma de decisiones preventivas. Todavía hay margen: Longevidad y el lujo de decidir a tiempo, de Pablo Fonseca, son 124 páginas en el ámbito de salud y ciencia, no una obra de recetas ni un plan de ejercicios con rutinas diarias.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 124 páginas de Todavía hay margen: Longevidad y el lujo de decidir a tiempo en un ejemplar físico de extensión contenida. La versión Kindle permite acceder al texto desde un lector electrónico o una aplicación compatible, sin necesidad de llevar el libro en papel.",
+      "texto": "En tapa blanda, sus 124 páginas de Letralma Editorial se leen en una tarde y se dejan a mano para repasar. En Kindle, el mismo contenido de Pablo Fonseca ocupa poco y se consulta desde el móvil.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque con 100 alimentos para mantenerse joven: 100 remedios para detener la edad (VIVIR MEJOR), de Sarah Merson, pero este se organiza por alimentos concretos y Todavía hay margen: Longevidad y el lujo de decidir a tiempo pone el foco en decidir a tiempo. Con 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... coincide en salud, aunque el segundo abarca también felicidad y relaciones.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425340796",
+        "isbn-9798890981776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e36300ba83a45076",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e6babb4213923da6",
+  "origen": "meta-web"
 }

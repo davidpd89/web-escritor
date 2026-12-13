@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La pequeña genia y la noche de las brujas: 3 (Txikiberri), de Álvaro Ortiz, se dirige a lectores infantiles interesados en el cómic y la novela gráfica. Sus 224 páginas corresponden a una publicación de Astiberri Ediciones; quien busque narrativa juvenil exclusivamente en prosa encontrará aquí una propuesta de otro género.",
+      "texto": "Para lectores de cómic infantil que siguen a Ayu y quieren el tercer tomo de la serie Txikiberri, donde acaba en una celda por cazadores de brujas. Encaja con quien disfruta de fantasía y humor con 224 páginas; el encierro y el temor a la magia pueden inquietar a los más sensibles.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La pequeña genia y la noche de las brujas: 3 (Txikiberri) está disponible en tapa blanda y cuenta con 224 páginas. La edición física permite recorrer sus páginas sin pantalla y conservar el volumen en una colección de cómics infantiles.",
+      "texto": "Solo consta en Tapa blanda. Con 224 páginas, es un tomo manejable para lectura en casa y para llevar a biblioteca o colegio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se entiende mejor junto a La pequeña genia 1. La partida de shatranj (Txikiberri), de Álvaro Ortiz, que abre la serie, y a La pequeña genia y el monstruo del valle (Txikiberri), de Álvaro Ortiz. Los tres comparten protagonista, autor y mezcla de fantasía y humor, con 224 páginas en este tercer tomo. Este es más largo y reúne a más personajes que los anteriores.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418909115",
+        "isbn-9788419670427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d601b55eefaa60c8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "62f8f41dec8f5424",
+  "origen": "meta-web"
 }

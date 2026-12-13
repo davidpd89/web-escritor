@@ -4,48 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en comprender el comportamiento psicológico de las multitudes mediante el ensayo. Su orientación temática se distancia de las lecturas centradas en el bienestar emocional individual.",
+      "texto": "Encaja con quien quiere leer a Gustave Le Bon en psicología y ensayo y busca una edición con prólogo y notas que ayude a contextualizar. No encaja con quien busca autoayuda práctica o ejercicios para gestión emocional cotidiana.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "edicion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Letra Minúscula incorpora un prólogo y notas que complementan el ensayo de Gustave Le Bon. El volumen contiene 228 páginas y está publicado en castellano.",
+      "texto": "Esta edición es tapa blanda de Editorial Letra Minúscula y anuncia en el propio título que incluye prólogo y notas. Consta de 228 páginas en castellano y publicación editorial de 2026-11-15, lo que la distingue de otras sin aparato de lectura.",
       "evidencias": [
         "titulo",
+        "edicion",
         "editorial",
-        "autores",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar las 228 páginas del ensayo durante sesiones de lectura y estudio. El formato impreso facilita alternar la lectura del texto principal con la consulta de las notas.",
+      "texto": "En tapa blanda, las 228 páginas de Editorial Letra Minúscula se sostienen bien para lectura con anotaciones al margen. Al ser tapa blanda, pesa poco y resulta práctico para llevar y releer capítulos sobre masas.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Anatomía de la nostalgia: Una disertación médica (fuera de colección) el interés por comprender fenómenos psicológicos. La diferencia reside en el objeto de estudio: el comportamiento colectivo frente al análisis médico de la nostalgia.",
+      "texto": "5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial) aborda capacidades individuales desde la divulgación psicológica, mientras Psicología de las masas: Edición con prólogo y notas mira el comportamiento colectivo. Algo me pasa y no sé qué es: Cómo reclamar tu felicidad ante la depresión de alto funcionamiento (DAF) (Autoayuda y superación) se centra en experiencia clínica personal, con tono de autoayuda distinto del ensayo clásico de Gustave Le Bon.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788425453281"
+        "isbn-9788467082128",
+        "isbn-9788408317081"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "76b04696c1e26922",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

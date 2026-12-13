@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado al público infantil y juvenil interesado en historias relacionadas con el cuerpo y el desarrollo personal. Su propuesta se distancia de las aventuras extensas y de los ensayos dirigidos exclusivamente a adultos: el título presenta tres historias y la edición tiene 76 páginas.",
+      "texto": "Está dirigido al público infantil y a familias interesadas en abordar el conocimiento del cuerpo mediante historias. Su enfoque de autoayuda lo distingue de los cuentos destinados exclusivamente al entretenimiento.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Symphonia contiene 76 páginas en castellano. Su encuadernación rígida resulta práctica para conservar el libro, compartirlo en lecturas familiares o regalarlo; la extensión permite repartir sus tres historias en distintas sesiones de lectura.",
+      "texto": "La edición en tapa dura tiene 76 páginas y una extensión adecuada para repartir la lectura en varias sesiones familiares. La encuadernación rígida protege el volumen durante las consultas repetidas y facilita su conservación como regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La brújula del cuerpo: Tres historias de Isla Clara comparte autoría con El niño que llegó después: Por qué juzgamos mal a los niños, y cómo aprender a mirarlos, de Nacor Camps. El primero se presenta como tres historias infantiles sobre el cuerpo; el segundo plantea una reflexión sobre cómo se juzga y comprende a los niños.",
+      "texto": "El niño que llegó después: Por qué juzgamos mal a los niños, y cómo aprender a mirarlos comparte autoría con La brújula del cuerpo: Tres historias de Isla Clara. Ambos títulos se relacionan con la infancia, aunque el primero aborda la mirada hacia los niños y el segundo plantea el conocimiento corporal mediante historias infantiles.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399232165"
@@ -38,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8f0a4d7949a5567",
+  "fuente_hash": "40ff88f360c25f72",
   "origen": "chatgpt-web"
 }

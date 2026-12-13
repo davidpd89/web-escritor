@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La bruja buena del tiempo se dirige a quienes buscan narrativa contemporánea en castellano y prefieren libros de extensión moderada. Sus 160 páginas ofrecen una alternativa a las novelas de gran volumen, aunque su clasificación editorial no la sitúa específicamente dentro de la narrativa juvenil.",
+      "texto": "Encaja con lectores de narrativa contemporánea que siguen la obra de Manel Rodriguez Moreno. No encaja con quien busca infantil, fantasía o ensayo, porque la editorial lo incluye en narrativa contemporánea.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La bruja buena del tiempo tiene una edición en tapa blanda de 160 páginas, publicada por Livensoul. Su encuadernación flexible y su extensión contenida facilitan llevar el ejemplar en el bolso o la mochila para leer fuera de casa.",
+      "texto": "La bruja buena del tiempo, de Manel Rodriguez Moreno, solo está en tapa blanda en castellano, edición de Livensoul con 160 páginas. Es un volumen corto que se lee en dos ratos y pesa poco en mano y en mochila. Al no tener Kindle, no ofrece lectura con letra regulable en el móvil.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
+        "idioma",
+        "editorial",
         "numero_paginas",
-        "editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La bruja buena del tiempo y El último baile comparten autor, Manel Rodriguez Moreno. La primera está clasificada como narrativa contemporánea, mientras que la segunda ofrece otra referencia dentro de la bibliografía del mismo escritor. Para quien busca continuidad de autoría, la relación es directa, aunque son títulos distintos.",
+      "texto": "Con El último baile, de Manel Rodriguez Moreno comparte autor y editorial Livensoul, con tono de narrativa contemporánea. Frente a LA CHISPA DE LEX: El viaje de los sueños, del mismo autor, cambia el enfoque de sueños por la propuesta de La bruja buena del tiempo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791388540073"
+        "isbn-9791388540073",
+        "isbn-9791388540059"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "309b7c02392e8427",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dfd4245f04eac97f",
+  "origen": "meta-web"
 }

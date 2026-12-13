@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El eco de una noche amarga se dirige a lectores de novela histórica, misterio y thriller que también buscan narrativa contemporánea. Por su clasificación, encaja menos con quienes prefieren fantasía, poesía o libros de carácter práctico.",
+      "texto": "El eco de una noche amarga, de Eduardo Pérez Arribas, encaja con quien busca Novela histórica con componente de Misterio y thriller y quiere una novela de 370 páginas. No encaja con quien necesita un álbum breve para primera infancia o una lectura de consulta rápida.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 370 páginas de El eco de una noche amarga en una edición física de Ediciones Hades. Kindle ofrece la alternativa digital para llevar la lectura en el móvil o en un lector electrónico, sin transportar el volumen impreso.",
+      "texto": "Está disponible en Tapa blanda y en Kindle. La Tapa blanda de Ediciones Hades deja a mano las 370 páginas para releer; el Kindle permite llevar El eco de una noche amarga entero en el móvil y ajustar el tamaño de letra.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, El eco de una noche amarga coincide en el anclaje histórico pero se diferencia por autoría y por enfoque editorial. Con Alarcón y el caso protestante, de Adrián Fonseca, comparte el cruce de investigación y trasfondo histórico y se separa por el periodo y los personajes que centra cada obra.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388290671",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0aa954b644af7588",
-  "origen": "chatgpt-web"
+  "fuente_hash": "558f4dc40dca63d5",
+  "origen": "meta-web"
 }

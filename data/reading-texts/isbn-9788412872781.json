@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles que buscan relatos breves y personajes recurrentes. El león y Ellen: Ocho nuevas historias contadas por el león de Ellen (Libros para rumiar), de Crockett Johnson, pertenece a la literatura infantil y reúne ocho historias. Su planteamiento se aleja de las novelas juveniles extensas y de las narraciones concebidas como una única trama larga.",
+      "texto": "Encaja con niños que disfrutan inventando aventuras con sus juguetes y con adultos interesados en compartir cuentos que exploran la imaginación infantil. El contraste entre las ocurrencias de Ellen y la prudencia de su león de peluche genera situaciones cómicas, alejadas de las aventuras centradas en grandes peligros o enfrentamientos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El león y Ellen: Ocho nuevas historias contadas por el león de Ellen (Libros para rumiar) se presenta en tapa dura. Sus 80 páginas reúnen ocho historias en un volumen físico de extensión reducida, apropiado para repartir la lectura entre distintas sesiones. Wonder Ponder publica esta edición en castellano.",
+      "texto": "La tapa dura reúne ocho cuentos en 80 páginas y proporciona una encuadernación rígida para las lecturas compartidas. La organización en historias diferenciadas permite leer un cuento por sesión y recuperar posteriormente las aventuras que despierten mayor interés en los pequeños lectores.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) comparte con la obra de Crockett Johnson el humor y la organización en historias infantiles. El libro de María Rubio plantea lecturas de duración breve orientadas a provocar la risa, mientras que las aventuras de Ellen y su peluche combinan situaciones cómicas con la imaginación y las diferencias de carácter entre ambos personajes.",
+      "evidencias": [
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa9082ec5508ea7e",
+  "fuente_hash": "062e17d01676facb",
   "origen": "chatgpt-web"
 }

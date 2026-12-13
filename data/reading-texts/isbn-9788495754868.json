@@ -1,30 +1,45 @@
 {
   "id": "isbn-9788495754868",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía vinos gourmets 2027 está orientada a lectores interesados en el vino y en las publicaciones gastronómicas de consulta. Sus 1280 páginas encajan con una lectura de referencia más que con quien busca un recetario breve para preparar platos en casa.",
+      "texto": "Encaja con lectores que quieren una guía extensa de vinos en castellano de Colectivo Club de Gourmets para consultar fichas y comprar con criterio. No encaja si busca narrativa o introducción breve, porque son 1280 páginas incluidas por Grupo Gourmets en guías y referencia y en cocina.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guía vinos gourmets 2027 se publica en tapa blanda, con 1280 páginas en castellano. La edición de Grupo Gourmets reúne una extensión considerable en un volumen físico, apropiado para consultar en casa y mantener junto a otros libros de gastronomía.",
+      "texto": "En tapa blanda, sus 1280 páginas de Guía vinos gourmets 2027 permiten abrirlo en mesa, marcar páginas y llevarlo a tienda o bodega. Al estar solo en ese formato, la consulta es en papel y resulta manejable para uso frecuente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Atlas mundial del café: Exploración, análisis y disfrute del café, del grano a la elaboración (GASTRONOMIA), de James Hoffmann, ambos son obras de referencia gastronómica, pero uno trata café y el otro vino. Con Atlas mundial de los estadios de fútbol: 1000 campos emblemáticos y sus historias | Guía ilustrada de los estadios más icónicos del mundo | Viajes, comparte el formato atlas-guía de 1000 entradas, aunque uno es sobre estadios y este es sobre vinos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419043849",
+        "isbn-9791387934064",
+        "isbn-9788419043559"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "336f07b58c773163",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0644420b03ab6bf2",
+  "origen": "meta-web"
 }

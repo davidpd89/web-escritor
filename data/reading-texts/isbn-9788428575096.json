@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños que disfrutan explorando cuentos mediante escenas tridimensionales y a familias que buscan compartir la lectura de un clásico. Sus 18 páginas responden mejor a una experiencia visual breve que a la búsqueda de una novela extensa para lectores autónomos.",
+      "texto": "Está dirigido al público infantil que disfruta de los cuentos clásicos acompañados de elementos desplegables. Sus 18 páginas de cartón responden a una experiencia de lectura visual y compartida, distinta de la que busca quien prefiere una novela extensa.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -14,32 +14,33 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El juego consiste en abrir las páginas y observar las escenas pop up en 3D. Durante la lectura compartida, el adulto puede pedir al niño que describa lo que aparece en cada escena, convirtiendo la observación en una actividad de expresión oral.",
+      "texto": "La lectura combina el cuento con la observación de escenas tridimensionales que se despliegan al abrir las páginas. El niño puede detenerse ante cada composición, observar sus elementos y continuar el relato con ayuda de un adulto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "edicion"
+        "edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura y cartón responde al carácter manipulativo de sus escenas desplegables. Con 18 páginas, resulta manejable durante la lectura compartida y permite volver a observar las construcciones tridimensionales, que conviene abrir y cerrar con cuidado.",
+      "texto": "La edición física en cartón, de 18 páginas, permite manipular los desplegables y observar las escenas tridimensionales. Kindle facilita la lectura en dispositivos electrónicos, mientras que el audiolibro permite escuchar la historia. La experiencia de manipulación corresponde al ejemplar físico.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "edicion",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y universo narrativo con El Mago de Oz (edición especial conmemorativa) (Ediciones Conmemorativas). Frente al carácter conmemorativo de ese título, esta edición infantil presenta el cuento mediante escenas tridimensionales en páginas de cartón, destinadas a la exploración visual y manipulativa.",
+      "texto": "Comparte autoría y referente literario con El Mago de Oz (edición especial conmemorativa) (Ediciones Conmemorativas). Frente al carácter conmemorativo de aquella edición, este libro infantil presenta el cuento mediante escenas tridimensionales desplegables distribuidas en 18 páginas de cartón.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "edicion",
-        "categorias"
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "edicion"
       ],
       "enlaces": [
         "isbn-9788491056928",
@@ -49,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b68993cee0f53481",
+  "fuente_hash": "628aaf090010d17c",
   "origen": "chatgpt-web"
 }

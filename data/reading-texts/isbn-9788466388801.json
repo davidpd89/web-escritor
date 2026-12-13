@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Sally Rooney y busca narrativa contemporánea y romance centrada en relaciones actuales. No encaja con quien quiere otro género o evita las historias de pareja como eje central.",
+      "texto": "Encaja con lectores de romance y narrativa contemporánea que busquen a Sally Rooney en formato bolsillo de 256 páginas. No encaja con quien busque ensayo o infantil, porque la editorial lo incluye en narrativa contemporánea, romance.",
       "evidencias": [
-        "autores",
         "categorias",
-        "titulo"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Libro de bolsillo · Penguin Bolsillo, en castellano, con 256 páginas y formato tapa blanda. Se identifica como Gente normal (edición limitada · Verano) (Campaña | Ahora por menos) y su fecha de publicación es 2026-05-06, lo que la separa de otras ediciones.",
+      "texto": "Esta edición corresponde a Gente normal (edición limitada · Verano) (Campaña | Ahora por menos), en libro de bolsillo de Penguin Bolsillo. Tiene 256 páginas y aparece catalogada dentro de narrativa contemporánea y romance.",
       "evidencias": [
-        "edicion",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion",
         "titulo",
-        "fecha_publicacion"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 256 páginas pesan poco y caben en mochila o bolso para llevarla a diario. Es el único formato listado para este título.",
+      "texto": "En tapa blanda de libro de bolsillo, las 256 páginas de Gente normal (edición limitada · Verano) ocupan poco y viajan bien en verano. En Kindle se lleva entero en el móvil y permite buscar y marcar pasajes, y en audiolibro deja avanzar sin tener las manos ocupadas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conversaciones entre amigos (Best Seller | Ficción) comparte autora, Sally Rooney, y el encuadre en narrativa contemporánea y romance, pero cambia de personajes y situación. Black & Blue: No debí retarlo (Lo más visto) también se mueve en romance, aunque con otro tono y otra autoría, de Ariana Godoy.",
+      "texto": "Comparado con Conversaciones entre amigos (Best Seller | Ficción), de Sally Rooney, comparte autora, Sally Rooney, y el registro de narrativa contemporánea, pero son títulos distintos. Frente a After. Almas perdidas (Serie After, 3) (Bestseller), de Anna Todd, coincide en romance, con diferente autoría y tono.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -42,12 +42,12 @@
       ],
       "enlaces": [
         "isbn-9788466353618",
-        "isbn-9791387724153"
+        "isbn-9788408320128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78157fd391b5155d",
+  "fuente_hash": "2f09bedb7b973162",
   "origen": "meta-web"
 }

@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "24 historias para enamorarte en navidad: Relatos navideños se dirige a lectores interesados en el romance ambientado en la Navidad y en las narraciones breves. La combinación de romance y aventuras lo aleja de quienes buscan exclusivamente relatos de acción sin componente sentimental.",
+      "texto": "Encaja con quien quiere 24 historias navideñas románticas en formato relato corto. 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, suma 474 páginas de Romance y Relatos. No encaja con quien no busca una antología centrada en Navidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 474 páginas de 24 historias para enamorarte en navidad: Relatos navideños en un volumen físico que permite consultar distintos relatos. La edición Kindle ofrece el mismo título en formato digital, con la posibilidad de leerlo desde un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "En Tapa blanda sus 474 páginas se leen como libro de mesa y de préstamo. En Kindle, 24 historias para enamorarte en navidad: Relatos navideños permite llevar las 24 historias en el móvil y retomar cada relato por separado.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Sabor a pique, de Patricia Bonet, comparte autora y tono romántico, pero Sabor a pique es una novela y no una colección de 24 piezas. Con 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, coincide en la estructura de relatos de amor, aunque ese título no está marcado como navideño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387832049",
+        "isbn-9791388234095"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "47057a5258b107c1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "73a91bcbd3297934",
+  "origen": "meta-web"
 }

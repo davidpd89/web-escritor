@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en el romance fantástico, los matrimonios concertados y las leyendas sobre seres feéricos. Se distancia del romance realista y cotidiano al incorporar desapariciones, amenazas sobrenaturales y conflictos ligados a las obligaciones familiares.",
+      "texto": "Encaja con quien disfruta de romance juvenil con bruma, lago helado, bosques encantados y criaturas feéricas en clave de cómic. No encaja con quien busque novela histórica rigurosa o romance adulto sin elemento fantástico.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una historia de fantasía romántica en formato de novela gráfica, donde la libertad personal constituye el centro del conflicto sentimental. La amenaza sobrenatural añade incertidumbre a las decisiones de una protagonista dividida entre sus sentimientos y la supervivencia económica de su familia.",
+      "texto": "Propone una lectura de fantasía y romance en cómic y novela gráfica, con Victoria Holstein ante un matrimonio impuesto para evitar la ruina familiar. El relato alterna salones con bailes y promesas y un ducado donde la bruma, el lago helado y las criaturas feéricas hacen que la gente desaparezca.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 80 páginas, una extensión que permite organizar la lectura en pocas sesiones. La cubierta rígida aporta protección al ejemplar durante su conservación y las sucesivas relecturas.",
+      "texto": "En tapa dura, sus 80 páginas de Serendipia Editorial aguantan mejor la relectura y el regalo y luce la ilustración. En Kindle, esas 80 páginas se llevan enteras en el móvil para lecturas cortas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Blood Bank 2 (Distrito Manhwa), de Silb, la combinación de tensión sentimental y amenazas que rodean a sus personajes. La canción del fiordo sitúa esa tensión en un entorno de obligaciones matrimoniales, intereses dinásticos y leyendas feéricas.",
+      "texto": "Castillos en el mar, volumen 2 (Hachette COMICS - JUVENIL - Romantasy) comparte la etiqueta Romantasy y el formato juvenil en cómic, pero continúa una saga marítima distinta del ducado brumoso de La canción del fiordo. Angel Sanctuary núm. 02 de 10: 2 también es manga juvenil con elemento sobrenatural, aunque con mitología angélica en lugar de folklore de fiordos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419819994"
+        "isbn-9791387885687",
+        "isbn-9791388034633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "163cdeb185b1a194",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b8da0b58a8493c5c",
+  "origen": "meta-web"
 }

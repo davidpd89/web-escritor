@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia local de Valladolid y sus leyendas. Sus 168 páginas ofrecen un acercamiento centrado en esta temática, diferente de lo que busca quien prefiere una visión general de la historia o una novela de ficción.",
+      "texto": "Encaja con quien quiera leyendas vinculadas a Valladolid a partir de Valladolid legendario: 1 (Colección raigambre), de Enrique Bernal de la Rosa, con 168 páginas en castellano. No encaja con quien busque una historia académica extensa o una guía actual de monumentos, porque la editorial lo incluye en historia y en formato corto de la Colección raigambre.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La Playa de los Libros reúne 168 páginas en castellano. Es un volumen físico de extensión moderada para leer sobre Valladolid, conservar en una biblioteca dedicada a la historia local o consultar en papel.",
+      "texto": "Está en tapa blanda de La Playa de los Libros, con 168 páginas en castellano, manejable para leer por capítulos de la Colección raigambre. Ese tamaño de Valladolid legendario: 1 (Colección raigambre), de Enrique Bernal de la Rosa, cabe en mochila y permite marcar páginas para una ruta por la ciudad.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "titulo",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 comparte el interés por los relatos vinculados al pasado, aunque se ocupa de México y Valladolid legendario: 1 (Colección raigambre) se centra en Valladolid. 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) propone una perspectiva histórica más amplia y dirigida al público infantil, frente al enfoque local de Enrique Bernal de la Rosa.",
+      "texto": "Se aproxima a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín por recopilar relatos locales, aunque Valladolid legendario: 1 (Colección raigambre) es leyenda e historia de Valladolid. Respecto a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), de José Antonio Munita Loinaz, Agurtzane Paz Moro, Ismael García Gómez, José Rodríguez Fernández, Ana Galdós Monfort, ambos tratan historia local, uno desde el mito y otro desde actas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9786073848442",
-        "isbn-9788427218062"
+        "isbn-9788413195520",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "805cddf75e2c8d67",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

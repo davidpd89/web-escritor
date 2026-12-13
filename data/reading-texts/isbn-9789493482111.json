@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9789493482111",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien quiere pasatiempos numéricos de larga duración y ya conoce las reglas del sudoku. No encaja con quien busca lectura narrativa o explicación de técnicas, porque es un bloc de 288 páginas dedicado solo a resolver.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está solo en Tapa blanda de Megastar Editorial, con 288 páginas para arrancar hojas o resolver directamente. El formato bloc facilita llevarlo en bolso y usar lápiz y goma, sin necesidad de versión electrónica.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Bloc de Crucigramas 12 (\"Desafío\") y a Bloc de Crucigramas 20 por ser bloc en tapa blanda de Varios autores centrado en un solo tipo de pasatiempo. La diferencia está en la mecánica: aquí números con lógica de cuadrícula, allí definiciones cruzadas y vocabulario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9789493361850",
+        "isbn-9789493361928"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "17d138f2ea3480b9",
+  "origen": "meta-web"
+}

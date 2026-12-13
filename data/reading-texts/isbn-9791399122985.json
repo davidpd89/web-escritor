@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perros de batalla: 5 (Narrativa) encaja con lectores de fantasía, aventuras y relatos que buscan una obra de ficción en esos géneros. Su orientación narrativa se distancia de la lectura documental o del ensayo, y sus 300 páginas plantean una extensión intermedia para quien elige por volumen.",
+      "texto": "Perros de batalla: 5 (Narrativa), de Pablo Rodríguez, encaja con quien sigue entregas largas de fantasía y aventuras; el título lo identifica como el n.º 5 y tiene 300 páginas. No encaja con quien busca álbum infantil autoconclusivo o poesía breve, porque es narrativa de serie en castellano con trama continuada.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perros de batalla: 5 (Narrativa) se presenta en tapa blanda, con 300 páginas en castellano. La edición de Con Pluma y Píxel reúne la obra en un volumen físico que puede llevarse de viaje o conservarse en una biblioteca personal.",
+      "texto": "Solo figura en Tapa blanda, con 300 páginas de Con Pluma y Píxel que permiten lectura continuada sin el peso de tapa dura. Al ser el n.º 5, la tapa blanda facilita llevar la saga completa y reemplazar el ejemplar si se desgasta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Historia de la catástrofe: 6 (Serie ciencia ficción), de Pablo Rodríguez, comparte autor y numeración de serie, pero Perros de batalla: 5 (Narrativa) está incluido en aventuras, fantasía, relatos y no en ciencia ficción. Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, ambos ofrecen magia y aventuras, pero el de Pablo Rodríguez es una quinta entrega de 300 páginas para lector más mayor que el middle grade.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412831269",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60e758f3f57ea828",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0b487f4b21dd76f6",
+  "origen": "meta-web"
 }

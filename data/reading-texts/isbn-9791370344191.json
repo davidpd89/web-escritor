@@ -4,36 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles y familias que disfrutan de los cuentos tradicionales con elementos mágicos. Las ilustraciones de gran tamaño y a todo color favorecen la lectura compartida. Encaja menos con quienes prefieren historias realistas o buscan una novela con una única trama.",
+      "texto": "Cuentos de Andersen (Cuentos fantásticos), de Magela Ronda, encaja con lectores que buscan relatos de fantasía en formato ilustrado. No encaja con quien evita los cuentos clásicos o prefiere novela histórica y romance.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 160 páginas con ilustraciones a todo color. La cubierta rígida resulta práctica para conservar el volumen en una biblioteca familiar y protegerlo durante las sucesivas lecturas. Su organización en cuentos permite repartir la lectura en distintas sesiones.",
+      "texto": "Está disponible en tapa dura, con 160 páginas y con grandes ilustraciones a todo color. Esa encuadernación protege las páginas ilustradas y resiste la lectura compartida y la relectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Cuentos de Grimm (Cuentos fantásticos) la autoría de Magela Ronda y la recuperación de historias tradicionales ambientadas en escenarios mágicos. La diferencia reside en la procedencia literaria de los relatos: este volumen parte de Hans Christian Andersen, mientras que el otro recupera los cuentos de los hermanos Grimm.",
+      "texto": "Frente a Cuentos de Grimm (Cuentos fantásticos), de Magela Ronda, que lleva a bosques encantados los cuentos de los hermanos Grimm, Cuentos de Andersen (Cuentos fantásticos) lleva a ese mismo escenario los cuentos de la otra tradición europea clásica. Comparado con Cuentos de las mil y una noches (Cuentos para todos), de Martina Forti, comparte la forma de relatos breves, pero cambia de corpus y de autoría.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370344245"
+        "isbn-9791370344245",
+        "isbn-9788412804676"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be3616a94f02d9f4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e72fbf5e03782886",
+  "origen": "meta-web"
 }

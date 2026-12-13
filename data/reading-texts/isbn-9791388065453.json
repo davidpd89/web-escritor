@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sala de embarque: Las cuitas del secretario binario se orienta a lectores de relatos que buscan una obra breve de Arturo Amez. Sus 156 páginas y su clasificación entre los relatos lo alejan de la extensión habitual de una novela larga; tampoco se presenta como un manual práctico de arte o diseño.",
+      "texto": "Encaja con lectores que prefieren los relatos y la narrativa breve a las novelas extensas. Sus 156 páginas ofrecen una alternativa para quienes buscan lecturas que puedan distribuirse en distintas sesiones, en lugar de seguir una trama novelesca prolongada.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda contiene 156 páginas y permite conservar el libro físico o regalarlo. El formato Kindle facilita la lectura de los relatos desde un dispositivo compatible, con posibilidad de ajustar el tamaño de letra y continuar la lectura durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Sala de embarque: Las cuitas del secretario binario tiene 156 páginas y permite leer el libro en papel sin recurrir a un dispositivo. Kindle ofrece una alternativa digital para llevar la obra en el móvil o en un lector electrónico, sin ocupar espacio físico en la estantería.",
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos y Reflexión... por la radio comparte con Sala de embarque: Las cuitas del secretario binario el interés por la narrativa breve. El título de José Ricardo Lucks vincula los cuentos con la reflexión y la radio, mientras que el de Arturo Amez sitúa las cuitas de un secretario binario en el centro de su presentación.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789870539223"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1d59f7ad1707e31",
+  "fuente_hash": "633a8f76749e0193",
   "origen": "chatgpt-web"
 }

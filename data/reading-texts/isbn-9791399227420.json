@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tiranía de la fe: 2 (Richard Swan) encaja con lectores de fantasía y aventuras interesados en obras de extensión amplia dentro del ámbito juvenil. Sus 544 páginas y su orientación fantástica la alejan de quienes prefieren narrativa realista o lecturas breves; el título la identifica como el n.º 2.",
+      "texto": "Encaja con lectores juveniles aficionados a las aventuras fantásticas y dispuestos a afrontar una novela extensa. Sus 544 páginas pueden resultar menos adecuadas para quienes buscan una lectura breve.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tiranía de la fe: 2 (Richard Swan) se ofrece en tapa blanda y tiene 544 páginas. El formato permite leer en papel una obra extensa de fantasía y aventuras, aunque su volumen exige más espacio para transportarla que el de un libro breve.",
+      "texto": "La tapa blanda proporciona una encuadernación flexible para una novela de 544 páginas. Por su extensión, resulta práctico distribuir la lectura en varias sesiones y utilizar un marcapáginas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) su relación con la fantasía. Richard Swan presenta una novela de aventuras de 544 páginas, mientras que el título de Sergio Sánchez Morán remite al ámbito de la enseñanza mágica.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c9ebcef684689f8",
+  "fuente_hash": "ac0608ebb64338fa",
   "origen": "chatgpt-web"
 }

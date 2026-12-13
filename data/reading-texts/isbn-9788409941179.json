@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ira del invierno: Reinos de las Estaciones I se dirige a lectores de fantasía juvenil interesados en las aventuras y los mundos imaginarios. Sus 627 páginas suponen una lectura extensa, por lo que se distancia de las novelas breves y de los libros de carácter realista.",
+      "texto": "Para lectores de fantasía que buscan una novela extensa de 627 páginas en castellano. El título lo identifica como el n.º I de Reinos de las Estaciones; no encaja con quien busca ensayo o manual.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ira del invierno: Reinos de las Estaciones I se publica en tapa blanda, con 627 páginas en castellano. Por su extensión, la edición física requiere más espacio para transportarla que un volumen breve y permite conservar la novela en papel para futuras lecturas.",
+      "texto": "Solo figura en Tapa blanda. Con 627 páginas, pesa en mano y ocupa sitio en estantería, pero resiste mejor la relectura que formatos más breves.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, que forma parte de una serie de enseñanza mágica, La ira del invierno: Reinos de las Estaciones I inicia otra serie distinta, Reinos de las Estaciones I, con autoría propia de Nuria Mínguez García. Ambos comparten magia y escuela como marco, pero difieren en universo, autora y punto de entrada a la saga.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9e7f687c80072f7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "41b51628eef0e10e",
+  "origen": "meta-web"
 }

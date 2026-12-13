@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que alternan la poesía y los relatos breves para explorar emociones y recuerdos. La combinación de ambas formas literarias se aparta de lo que busca quien prefiere una novela con una trama continuada.",
+      "texto": "Encaja con quien busca poemas y relatos breves sobre sentimientos y recuerdos en castellano. No encaja con quien espera una novela larga con trama seguida, porque El jardín de los sentidos, de Luis Moya Vallejo, se presenta como libro de Poesía y Relatos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El jardín de los sentidos combina composiciones poéticas y relatos en torno a la experiencia personal. Es el segundo libro de Luis Moya Vallejo que reúne ambas formas de escritura, con los sentimientos y la memoria entre sus principales asuntos.",
+      "texto": "Propone una lectura fragmentada de poemas y relatos que exploran diferentes maneras de expresar los sentimientos. Pertenece a Poesía y Relatos y se presenta como segundo libro del autor en esa línea.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 185 páginas en tapa blanda permiten una lectura repartida en sesiones dedicadas a poemas o relatos. El ejemplar físico también facilita señalar composiciones concretas para recuperarlas en lecturas posteriores.",
+      "texto": "En tapa blanda, sus 185 páginas se llevan con facilidad y permiten subrayar y volver a poemas concretos. Al estar solo en Tapa blanda, es la opción para lectura en papel y para regalo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el componente poético con Antologia Poetica-Machado y Almenara: Antología contemporánea de la poesía andaluza y marroquí: 2 (Colección Azul Poéticas). Frente a estas antologías, El jardín de los sentidos reúne poemas y relatos de un mismo autor, Luis Moya Vallejo, alrededor de los recuerdos y las emociones.",
+      "texto": "A toda luz, de Hispanic Writers Week Week comparte con El jardín de los sentidos, de Luis Moya Vallejo, la base de poesía y narrativa breve en castellano, pero su autoría colectiva frente a un solo autor cambia el tono. Antologia Poetica-Machado, de Antonio Machado se diferencia por ser antología de un clásico, mientras que el libro de Luis Moya Vallejo es obra actual de poemas y relatos sobre recuerdos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410073951",
+        "isbn-9781105459863",
         "isbn-9788476401552"
       ]
     }
@@ -46,5 +46,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "6e43b3622a79df13",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

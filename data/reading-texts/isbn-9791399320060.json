@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosa, la nube Lupe y el gato Rosalino: Un cuento de emociones sobre la tristeza de Rosa y Rosalino: 14 (Rosa y el gato Rosalino) se dirige al público infantil y a familias que buscan tratar la tristeza mediante un cuento. Su enfoque emocional y sus 28 páginas lo alejan de las narraciones juveniles extensas y de las historias dirigidas principalmente a adultos.",
+      "texto": "Encaja con familias que buscan cuentos de emociones sobre tristeza para leer juntos a Rosa y el gato Rosalino. No encaja con quien busca novela adulta o ensayo, porque la editorial lo incluye en infantil y tiene 28 páginas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rosa, la nube Lupe y el gato Rosalino: Un cuento de emociones sobre la tristeza de Rosa y Rosalino: 14 (Rosa y el gato Rosalino) se publica en tapa blanda y tiene 28 páginas. La extensión permite abordar el cuento en sesiones breves de lectura y volver al tema de la tristeza en distintos momentos.",
+      "texto": "Rosa, la nube Lupe y el gato Rosalino: Un cuento de emociones sobre la tristeza de Rosa y Rosalino: 14 (Rosa y el gato Rosalino), de David Valcárcel Crespo, solo está en tapa blanda, con 28 páginas, edición de Valcar Ediciones en castellano. Ese álbum breve está pensado para pasar páginas en voz alta y señalar ilustraciones con niños. Al no existir en Kindle, no hay versión con texto reajustable.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rosa, la nube Lupe y el gato Rosalino: Un cuento de emociones sobre la tristeza de Rosa y Rosalino: 14 (Rosa y el gato Rosalino) comparte personajes y autoría con Rosa, el dinosaurio Hilario y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 9 (Rosa y el gato Rosalino), de David Valcárcel Crespo. El primero aborda la tristeza y el segundo se presenta como un cuento para dormir, de modo que responden a momentos de lectura diferentes.",
+      "texto": "Con Rosa, el arcoíris Iris y el gato Rosalino: Un cuento de emociones sobre la alegría de Rosa y Rosalino: 16 comparte serie, autora y formato de emociones. Frente a Rosa, el trueno tremendo y el gato Rosalino: Un cuento de emociones sobre el miedo de Rosa y Rosalino: 13 cambia la emoción tratada, de tristeza a miedo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399320008"
+        "isbn-9791399320084",
+        "isbn-9791399320053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99554e81139efdf4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "299ca01c42779f19",
+  "origen": "meta-web"
 }

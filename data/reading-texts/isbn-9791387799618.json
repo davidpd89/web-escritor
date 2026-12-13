@@ -4,47 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia militar y los testimonios autobiográficos relacionados con la guerra. Su naturaleza memorialística lo diferencia tanto de las novelas bélicas de ficción como de los estudios históricos centrados exclusivamente en una perspectiva externa.",
+      "texto": "Encaja con lectores de Biografías y memorias e Historia interesados en las memorias de un militar alemán. No encaja con quien busca ficción bélica ligera, porque son 704 páginas de memorias editadas por El Desvelo.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Heinz Guderian presenta sus recuerdos desde la perspectiva de un militar alemán vinculado a la transformación de la guerra. El enfoque autobiográfico permite abordar cuestiones militares e históricas a través del testimonio personal de su autor.",
+      "texto": "Trata los recuerdos de un soldado presentados como las memorias del militar alemán que cambió la forma de hacer la guerra. El enfoque es autobiográfico y pertenece a la colección Malentendido, incluida en biografías y memorias, historia y poder y política.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El Desvelo contiene 704 páginas en tapa blanda, una extensión considerable para un volumen físico. Su presentación resulta funcional para una lectura repartida en varias sesiones y para realizar anotaciones o marcar pasajes de interés histórico.",
+      "texto": "Solo consta en Tapa blanda dentro de los formatos disponibles, con 704 páginas. Ese volumen en tapa blanda facilita la lectura por bloques y las anotaciones de una memoria extensa.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El legendario comandante Robert Merriman: Vida y muerte del jefe del Batallón Lincoln que inspiró a Hemingway (Espasa Historia de España) el interés por las trayectorias personales de figuras militares. La diferencia reside en la perspectiva narrativa: Heinz Guderian recoge sus propios recuerdos, mientras Fernando Pérez Gómez y Javier Pérez Gómez abordan la vida de otro militar.",
+      "texto": "Frente a Antonio Gramsci: Vidas Rebeldes (Rebel Lives), ambos son biografías, pero este se centra en un militar alemán y el otro en una figura política e intelectual. Frente a El Diario de Ana Frank. Edición Tapa Dura (Memorias) / The Diary of Anne Frank (a Memoir), comparten el formato de memorias, con enfoque distinto: uno desde el frente militar y el otro desde el testimonio civil.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788467083439"
+        "isbn-9781920888596",
+        "isbn-9786073942447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b7e0c515f56a7959",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Horóscopo Chino 2027 / Chinese Horoscope 2027 encaja con lectores interesados en la astrología china y en publicaciones vinculadas a 2027. Su temática se aleja de la narrativa de ficción y de los manuales centrados exclusivamente en un signo del zodiaco occidental.",
+      "texto": "Encaja con quien busca un anuario de horóscopo chino para el año 2027. Horóscopo Chino 2027 / Chinese Horoscope 2027, de Squirru Ludovica, tiene 448 páginas y se publica en castellano; no encaja con quien quiera novela o ensayo histórico.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible de Horóscopo Chino 2027 / Chinese Horoscope 2027 es de tapa blanda y tiene 448 páginas. El formato físico permite conservar el volumen y volver a consultar sus contenidos durante el periodo al que hace referencia el título.",
+      "texto": "Solo está en tapa blanda. Horóscopo Chino 2027 / Chinese Horoscope 2027, de Squirru Ludovica, consta de 448 páginas, por lo que el blanda facilita abrirlo por meses y llevarlo marcado durante todo el año. Al ser en castellano y sin necesidad de batería, sirve para consulta diaria y para subrayar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 2027: Cielo y Tierra: Anuario de Ciclos, de Varios autores, comparte el año de referencia 2027 y el formato de anuario. Respecto a 13 Técnicas Anunnaki-Ulema De Poder Mental Para Una Larga Vida, Felicidad, Salud, Prosperidad, de Maximillien De Lafayette, ambos se inscriben en religión y espiritualidad, pero uno se centra en el horóscopo chino y el otro en técnicas de poder mental.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781105873638",
+        "isbn-9791399255539"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29cf7f0f72d9be51",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e25b9368f2a0742a",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de relatos de misterio interesados en las historias vinculadas al Día de Muertos. Su carácter colectivo responde menos a quienes buscan una novela extensa escrita por un único autor.",
+      "texto": "Encaja con lectores de terror que disfrutan de las narraciones breves relacionadas con el Día de Muertos. Quienes prefieren una novela extensa de autor único o evitan las historias de miedo encontrarán una propuesta diferente a sus gustos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,27 +13,26 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de ficción breve que reúne distintas voces narrativas alrededor del Día de Muertos. El misterio constituye el género compartido por una recopilación de 143 páginas.",
+      "texto": "Propone una lectura de terror y misterio mediante relatos de distintos autores. El Día de Muertos constituye el marco temático del volumen, que reúne diferentes aportaciones narrativas en una misma publicación.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 143 páginas en castellano. Su extensión reducida y su encuadernación flexible permiten llevar el volumen durante desplazamientos y repartir la lectura en sesiones dedicadas a distintos relatos.",
+      "texto": "Sus 143 páginas en tapa blanda permiten llevar el volumen durante desplazamientos sin cargar con un libro extenso. La estructura de relatos facilita distribuir la lectura en sesiones separadas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la narrativa breve y la participación de Amparo Montejano con TIERRA DE MEIGAS: Cuentos de miedo, muerte y otros menesteres. Mientras este último reúne cuentos relacionados con el miedo y la muerte, la recopilación colectiva centra su propuesta en el Día de Muertos.",
+      "texto": "TIERRA DE MEIGAS: Cuentos de miedo, muerte y otros menesteres comparte el interés por el miedo y la muerte, además de la participación de Amparo Montejano. Desde la cripta: Historias para el Día de Muertos reúne aportaciones de varios autores alrededor de una celebración concreta, frente a la autoría individual del otro volumen.",
       "evidencias": [
         "titulo",
         "autores",
@@ -47,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "77e32232505362d3",
+  "fuente_hash": "012a30b90520b553",
   "origen": "chatgpt-web"
 }

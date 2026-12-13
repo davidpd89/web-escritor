@@ -1,47 +1,44 @@
 {
   "id": "isbn-9791399220995",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una lectura muy breve de 24 páginas en tapa dura, con aventuras y cómic y novela gráfica. No encaja si quiere una novela extensa de narrativa contemporánea, porque Záhira y el pavo de Navidad, de Paco Tovar, es un formato corto pensado para otro tipo de lector.",
+      "texto": "Záhira y el pavo de Navidad, de Paco Tovar, encaja con quien busca un álbum infantil y juvenil breve de 24 páginas. No encaja con quien busca ensayo o guías y referencia de artes escénicas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formato_edicion",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura están las 24 páginas de Záhira y el pavo de Navidad, de Paco Tovar, que Editorial Mágica Narrativa publica en castellano. Es el único de los formatos disponibles y aguanta el paso de manos y el regalo navideño.",
+      "texto": "Se presenta en tapa dura, con 24 páginas en la edición de Editorial Mágica Narrativa. Ese formato rígido facilita que un álbum corto aguante la lectura repetida y el manejo por manos pequeñas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, comparte el formato de cómic y el público aficionado al tebeo, pero con tono histórico sobre una revista, mientras Záhira y el pavo de Navidad, de Paco Tovar, es una aventura navideña breve. Ace of Spades, de David Rubín, Benja Amorín, también es cómic de 24 páginas en tapa dura, con otro equipo autoral y otra historia de aventuras.",
+      "texto": "A diferencia de 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, que resume episodios históricos, Záhira y el pavo de Navidad, de Paco Tovar, se plantea como relato navideño breve. Frente a 100 juegos divertidos - el fútbol, de BALLON, centrado en actividades, el libro de Paco Tovar es una narración con personaje y escenario propios.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9791370520021"
+        "isbn-9789403239484",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "893c08dba0a1a5f8",
+  "fuente_hash": "e420eaa85ce82f32",
   "origen": "meta-web"
 }

@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No abras los ojos: Si a ti también te atormenta un sueño (Crónicas de Lethen) se dirige a lectores de fantasía interesados en historias cuyo título plantea una relación con los sueños inquietantes. La obra de Sra. Fa Mallouk se distingue de las lecturas de narrativa realista por su clasificación fantástica y tiene 253 páginas.",
+      "texto": "No abras los ojos: Si a ti también te atormenta un sueño (Crónicas de Lethen) encaja con lectores de fantasía interesados en historias vinculadas a los sueños. Su título introduce una dimensión inquietante que puede resultar menos afín a quienes buscan ficción estrictamente realista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No abras los ojos: Si a ti también te atormenta un sueño (Crónicas de Lethen) se publica en tapa blanda, con 253 páginas en castellano. Esta edición de Fa Mallouk permite leer en papel y conservar el volumen físicamente, tanto en una biblioteca personal como para entregarlo de regalo.",
+      "texto": "No abras los ojos: Si a ti también te atormenta un sueño (Crónicas de Lethen) se presenta en tapa blanda con 253 páginas. La cubierta flexible permite transportarlo durante los desplazamientos y utilizar un marcapáginas para distribuir la lectura entre distintas sesiones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "No abras los ojos: Si a ti también te atormenta un sueño (Crónicas de Lethen) comparte el género fantástico con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán. El título de la primera obra alude a los sueños inquietantes, mientras que el de la segunda remite al aprendizaje de la magia.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1773bc86975b60c",
+  "fuente_hash": "10f79d448af12d96",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que disfrutan de las aventuras fantásticas narradas mediante cómic y tienen interés en las historias de caballeros. Resulta menos adecuado para quienes buscan una novela de fantasía escrita exclusivamente en prosa o prefieren comenzar una serie desde su primer volumen.",
+      "texto": "Encaja con lectores juveniles que disfrutan de las aventuras fantásticas narradas mediante viñetas y ambientadas en reinos de ficción. Resulta menos adecuado para quienes prefieren novelas en prosa o buscan historias alejadas de la fantasía.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,38 +12,36 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El título lo identifica como el n.º 7 y lo presenta expresamente como una edición especial. Fandogamia Editorial, C.b. publica este volumen de Iwamoto Nao en castellano, con 192 páginas y encuadernación en tapa blanda.",
+      "texto": "El título lo identifica como el n.º 7 y lo presenta como una edición especial. Publicada por Fandogamia Editorial, C.b. el 16 de julio de 2026, contiene 192 páginas en castellano y se presenta en tapa blanda.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "idioma",
+        "fecha_publicacion",
         "numero_paginas",
+        "idioma",
         "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 192 páginas de narrativa gráfica en un ejemplar físico que puede incorporarse a la colección. Su encuadernación flexible facilita el transporte y permite disfrutar de la composición de las páginas directamente sobre el papel.",
+      "texto": "La tapa blanda permite leer las 192 páginas de este cómic en papel y conservar el volumen junto a otras entregas. Su extensión facilita repartir la lectura en varias sesiones sin manejar un tomo especialmente voluminoso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los siete caballeros del reino Marronnier 9 (Ed. especial) pertenece a la misma serie de Iwamoto Nao y corresponde a una numeración posterior. De campesino cuarentón a espadachín legendario, 4 (Shônen - Beryl), de Kazuki Satô, ofrece otra lectura vinculada a las aventuras de personajes armados, pero pertenece a una historia y una autoría diferentes.",
+      "texto": "Los siete caballeros del reino Marronnier 9 (Ed. especial) comparte autoría y serie con este volumen de Iwamoto Nao. La diferencia reside en la numeración: el título del presente libro lo identifica como el n.º 7, mientras que el otro corresponde al n.º 9 según su denominación.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788410126787",
-        "isbn-9791043306853"
+        "isbn-9788410126787"
       ]
     }
   ],

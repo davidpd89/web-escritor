@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788412777253",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inferencia estadística se dirige a lectores adultos interesados en la estadística y en el ámbito científico. Su temática corresponde a quienes buscan contenidos relacionados con el análisis estadístico, no a quienes prefieren divulgación general sobre otras disciplinas o lecturas narrativas.",
+      "texto": "Se dirige a estudiantes y lectores interesados en la formación sobre inferencia estadística. Su especialización temática lo diferencia de las lecturas de divulgación científica general o de entretenimiento.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 130 páginas de Inferencia estadística en un volumen físico de extensión contenida. Este formato permite consultar sus contenidos en papel y conservar el libro como material de lectura o referencia.",
+      "texto": "La edición física en tapa blanda contiene 130 páginas dedicadas a la inferencia estadística. Su formato permite realizar anotaciones manuscritas, señalar pasajes y consultar el contenido durante sesiones de estudio sin utilizar dispositivos electrónicos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Inferencia estadística y (ADGD349PO) Programa avanzado en transformación digital comparten una orientación formativa hacia materias especializadas. El primero se centra en una disciplina matemática, mientras que el segundo aborda la transformación digital.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16e68e3a0b93cfd7",
+  "fuente_hash": "ecf7179f174e882f",
   "origen": "chatgpt-web"
 }

@@ -4,38 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo en castellano de Enrique Armenteros Caballero; Como vuela el cuervo tiene 155 páginas y edición en tapa blanda. No encaja si se busca fantasía o narrativa contemporánea, porque la editorial lo incluye en ensayo.",
+      "texto": "Como vuela el cuervo, de Enrique Armenteros Caballero, es un ensayo de 155 páginas en castellano. Encaja con quien busca texto breve de Ediciones Teoclímeno publicado el 2026-11-27. Quien busca novela o poesía no lo encontrará aquí.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 155 páginas de Ediciones Teoclímeno se leen como volumen breve para anotar. En Kindle, el mismo texto se lleva entero en el móvil y ocupa poco, útil para consultas fuera de casa.",
+      "texto": "En tapa blanda, sus 155 páginas de Ediciones Teoclímeno se guardan y subrayan con comodidad. En Kindle, el mismo ensayo en castellano queda a mano en el móvil para lectura por capítulos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, Como vuela el cuervo comparte el formato de ensayo en castellano con 155 páginas y autoría de Enrique Armenteros Caballero. Comparado con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, mantiene ensayo con distinto tema y con edición en tapa blanda de Ediciones Teoclímeno.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial"
-      ],
-      "enlaces": [
-        "isbn-9788419555601",
-        "isbn-9786073848442"
+        "idioma",
+        "formato_edicion"
       ]
     }
   ],

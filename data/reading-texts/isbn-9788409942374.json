@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra de José Omar Sanchez se dirige a lectores interesados en afrontar el pasado y examinar cómo influye en el presente. Sus 312 páginas se sitúan entre el desarrollo personal, las biografías y memorias y la literatura juvenil. Por su temática, no responde a una búsqueda centrada en aventuras de ciencia ficción o relatos de terror.",
+      "texto": "Se dirige a lectores interesados en comprender cómo las experiencias del pasado condicionan su vida actual. Encaja menos con quienes buscan una lectura centrada exclusivamente en el entretenimiento, dado su planteamiento de crecimiento personal.",
       "evidencias": [
-        "autores",
         "titulo",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra de José Omar Sanchez está disponible en tapa blanda y Kindle. La edición impresa reúne 312 páginas y permite consultar en papel sus contenidos sobre la relación entre pasado y presente. Kindle facilita llevar el texto en un lector electrónico o en el móvil sin transportar el ejemplar físico.",
+      "texto": "La edición en tapa blanda permite leer sus 312 páginas en papel, marcar pasajes y añadir anotaciones. Kindle facilita la consulta desde dispositivos compatibles y permite adaptar el tamaño de la letra a las preferencias del lector.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia) el interés por la manera de afrontar la vida. Mientras Dick Van Dyke aborda el bienestar desde la perspectiva del envejecimiento y el optimismo, José Omar Sanchez centra su propuesta en la relación entre el pasado y el presente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eda848a0a117fe56",
+  "fuente_hash": "0c53c3ecd2ec43ae",
   "origen": "chatgpt-web"
 }

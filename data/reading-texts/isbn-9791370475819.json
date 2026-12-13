@@ -1,39 +1,42 @@
 {
   "id": "isbn-9791370475819",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores adultos que estudian la relación entre homosexualidad, Iglesia y acceso al sacerdocio. Su enfoque teológico y pastoral se aleja tanto de la narrativa de ficción como de los libros que tratan la sexualidad exclusivamente desde una perspectiva psicológica.",
+      "texto": "Encaja con lectores interesados en religión y espiritualidad que buscan razones teológico-pastorales sobre homosexualidad, iglesia y sacerdocio. No encaja con quien espera ficción o un ensayo general sobre filosofía sin vínculo eclesial, ya que el libro de Cristian Echeverry Sánchez acota el tema al acceso a la vida sacerdotal.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Dykinson, S.l. se presenta en tapa blanda y contiene 220 páginas en castellano. El volumen físico facilita una lectura con anotaciones y la consulta posterior de cuestiones teológicas concretas.",
+      "texto": "Se presenta en tapa blanda, con 220 páginas en edición de Editorial Dykinson, S.l., formato cómodo para lectura de estudio y anotaciones al margen. Al aparecer únicamente Tapa blanda, la consulta se resuelve en papel sin versión Kindle registrada aquí.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Afectividad y cristianismo. Fenomenología de la religión comparte el interés por la experiencia religiosa y la afectividad, pero parte de un enfoque fenomenológico. Homosexualidad, iglesia y sacerdocio. Razones teológico-pastorales para discernir el acceso de varones homosexuales a la vida sacerdotal delimita una cuestión institucional y pastoral mucho más concreta.",
+      "texto": "Comparte ámbito con Adoptados para adoptar: Hacia una teología bíblica y pastoral de la adopción, de Sofía Noemy Quintanilla Ramírez, por su enfoque teológico y pastoral, aunque Homosexualidad, iglesia y sacerdocio. Razones teológico-pastorales para discernir el acceso de varones homosexuales a la vida sacerdotal se centra en varones homosexuales y sacerdocio. Respecto a Afectividad y cristianismo. Fenomenología de la religión, de Paul Gilbert, coincide en cruzar afectividad y cristianismo, pero el título de Cristian Echeverry Sánchez delimita el discernimiento vocacional.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791387625535",
         "isbn-9791399254525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f33a24bc84f0edb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6dcbe4e287afb460",
+  "origen": "meta-web"
 }

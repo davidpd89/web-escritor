@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coser y cantar: Interpretar la Odisea como si fuera un standard de jazz (Textos y Pretextos) se dirige a lectores interesados en el ensayo, la historia y las interpretaciones que relacionan literatura y música. Su planteamiento se aparta de una narración convencional de aventuras: propone abordar una obra clásica mediante una comparación musical.",
+      "texto": "Encaja con quien disfruta del ensayo que cruza clásicos y música, aquí la Odisea leída como si fuera un standard de jazz. No encaja con quien busca una traducción o un comentario filológico tradicional de la Odisea, porque la propuesta es interpretativa.",
       "evidencias": [
         "titulo",
+        "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Coser y cantar: Interpretar la Odisea como si fuera un standard de jazz (Textos y Pretextos) es de tapa blanda, publicada por Editorial Pre-Textos. Sus 140 páginas en castellano permiten llevar el ensayo en papel y consultar sus reflexiones sobre literatura y música sin manejar un volumen extenso.",
+      "texto": "En tapa blanda y con 140 páginas, es un volumen corto que se lee en una tarde y se lleva sin peso en la mochila. Al estar solo ese formato, no hay alternativa en digital o audio para esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al modo de Narciso. Especulaciones estéticas, de Jorge Brioso, del mismo autor, comparte el registro ensayístico sobre estética. Coser y cantar: Interpretar la Odisea como si fuera un standard de jazz (Textos y Pretextos), de Jorge Brioso, se diferencia al centrarse en un ejercicio concreto de interpretación musical del poema homérico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781961722149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bd169b94bb7157f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0afb86c101f90719",
+  "origen": "meta-web"
 }

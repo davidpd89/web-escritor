@@ -4,10 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la genealogía de la monarquía española, los linajes nobiliarios y la heráldica. Su enfoque histórico y documental se aleja de las novelas ambientadas en la realeza y de las introducciones generales a la historia.",
+      "texto": "Para quien busca Historia genealógica y heráldica de la monarquía española, con foco en Casa Real y grandes de España. Historia Genealógica Y Heráldica De La Monarquía Española: Casa Real Y Grandes De España, Volume 3..., de Francisco Fernández de Béthencourt y Miguel Lasso de la Vega Y l'Opez de Tej, no encaja con quien espera narrativa de ficción o historia contemporánea.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en Tapa blanda, con 644 páginas en la edición de Legare Street Press. El blando aligera un tomo extenso de consulta genealógica y permite abrirlo con comodidad para revisar árboles y blasones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), coincide en historia de élites, pero Historia Genealógica Y Heráldica De La Monarquía Española: Casa Real Y Grandes De España, Volume 3... estudia linajes y heráldica, no la práctica diplomática. Con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia) comparte el uso de documentación histórica, con escala nobiliaria frente a escala municipal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788413195520"
       ]
     },
     {
@@ -17,34 +40,13 @@
         "titulo",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 644 páginas en castellano publicadas por Legare Street Press. Su extensión permite abordar el contenido como lectura prolongada o consultar apartados concretos durante una investigación genealógica.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la historia con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, aunque aquí el objeto de estudio son los linajes y la heráldica de la monarquía española, frente a los mitos históricos del otro título. También puede compararse con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), que se centra en figuras femeninas y se presenta para un público infantil, mientras esta obra aborda familias nobiliarias desde una perspectiva genealógica.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9786073848442",
-        "isbn-9788427215023"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "95170e106f3ecfaa",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

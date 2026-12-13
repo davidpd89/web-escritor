@@ -1,47 +1,43 @@
 {
   "id": "isbn-9788416827800",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Faro del fin del mundo: 84 (NUEVA FONTANA), de Julio Verne, se dirige a quienes buscan una obra concreta del autor en castellano, sin adquirir un estuche de varios títulos. Sus 160 páginas en tapa blanda ofrecen una edición individual; no responde a quien pretende reunir distintas obras de Julio Verne en una misma compra.",
+      "texto": "Se dirige a lectores jóvenes interesados en la literatura de aventuras de Julio Verne. Sus 160 páginas ofrecen una lectura de extensión moderada para acercarse al autor, especialmente frente a quienes buscan narraciones más largas o historias centradas en las relaciones sentimentales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "afines_catalogo"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Faro del fin del mundo: 84 (NUEVA FONTANA) se presenta en tapa blanda, con 160 páginas en castellano. Es una edición física individual que puede llevarse en el bolso o la mochila y colocarse en una estantería sin el espacio adicional que requiere un estuche de varios libros.",
+      "texto": "Con 160 páginas, la edición en tapa blanda resulta manejable para llevar en la mochila y leer fuera de casa. Está publicada en castellano y permite señalar pasajes durante la lectura o conservar el ejemplar junto a otras obras de Julio Verne.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
-        "afines_catalogo"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi biblioteca Julio Verne (Julio Verne para niños): Estuche con: Vuelta al mundo en 80 días y Veinte mil leguas de viaje submarino (Peques) comparte autor con El Faro del fin del mundo: 84 (NUEVA FONTANA). La primera opción se presenta como un estuche para niños con dos títulos de Julio Verne; la segunda es una edición individual de 160 páginas en tapa blanda, sin esa orientación infantil expresada en el título.",
+      "texto": "Dos años de vacaciones (Clásicos de la literatura) permite continuar explorando la narrativa de aventuras de Julio Verne mediante una obra distinta. Viaje alrededor de la luna (Clásicos de la literatura) comparte autoría, pero su título sitúa la aventura en un escenario espacial frente al entorno del faro.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427256972"
+        "isbn-9788410983199",
+        "isbn-9788410983038"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d139de88d995850",
+  "fuente_hash": "af05b67711233181",
   "origen": "chatgpt-web"
 }

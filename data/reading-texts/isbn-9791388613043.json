@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791388613043",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Decido: Disfruto de mi libertad. Cómo mejorar mis decisiones se orienta a quienes buscan un ensayo filosófico sobre la libertad y las decisiones personales. Sus 284 páginas y su enfoque temático lo distinguen de una novela o de una obra dedicada principalmente a cuestiones económicas.",
+      "texto": "Va para quien busca Decido: Disfruto de mi libertad. Cómo mejorar mis decisiones, de María del Carmen Bengoechea Bernal, con Filosofía y Desarrollo personal en la ficha editorial. No es la opción para quien quiere filosofía sin vínculo con decisiones personales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Decido: Disfruto de mi libertad. Cómo mejorar mis decisiones tiene una edición en tapa dura de 284 páginas. Sus cubiertas rígidas resultan prácticas para guardarlo, volver a consultar pasajes y mantenerlo como volumen de referencia en una estantería.",
+      "texto": "Se presenta en Tapa dura. Consta de 284 páginas y mantiene la tapa rígida para consulta repetida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Filosofía de la compra: Aplica tu sistema filosófico gracias a un concepto, de María del Carmen Bengoechea Bernal comparte autora y la aplicación de la filosofía a un acto concreto, aquí la compra frente a la libertad. Caos y orden: Filosofía de la existencia, de María del Carmen Bengoechea Bernal también es de la misma autora en filosofía, pero desplaza el tema hacia la existencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388613487",
+        "isbn-9791388613432"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c77144185f510d39",
-  "origen": "chatgpt-web"
+  "fuente_hash": "20ed0ef857c903e4",
+  "origen": "meta-web"
 }

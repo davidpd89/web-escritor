@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788410677548",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fútbol y anarquismo (RELECTURAS), de Miguel Fernández Ubiría, se dirige a lectores interesados en el fútbol y el pensamiento anarquista dentro del ámbito del ocio. Por su temática, se aleja de los libros centrados en pasatiempos, juegos de lógica o actividades manuales.",
+      "texto": "Encaja con quien sigue historia del deporte y su cruce con política y actualidad. Fútbol y anarquismo (RELECTURAS), de Miguel Fernández Ubiría, consta de 216 páginas y se mueve entre Historia y Ensayo, por lo que no encaja con quien busca novela o guía práctica de entrenamiento.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fútbol y anarquismo (RELECTURAS) está disponible en tapa blanda, con 216 páginas en castellano. Esta edición de Los Libros de la Catarata permite consultar el contenido en papel y transportarlo sin la rigidez de una cubierta dura.",
+      "texto": "Solo consta en Tapa blanda. Con 216 páginas, la edición de Los Libros de la Catarata resulta ligera para llevar y para anotar al margen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Goles sangrientos: 56 (Ensayo), de Luciano Wernicke, comparte el cruce de fútbol e historia y se diferencia en autoría y en periodo tratado. Frente a Crónicas desde el sur de África: Segunda edición revisada y ampliada, de Francesc Castanyer Castellví, coincide en el formato de crónica histórica y se separa en el territorio y en el objeto central, que aquí es Fútbol y anarquismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788420307404",
+        "isbn-9788410435414"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff8457318c5c5a31",
-  "origen": "chatgpt-web"
+  "fuente_hash": "49f2d2607463edfc",
+  "origen": "meta-web"
 }

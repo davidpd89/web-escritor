@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Berto y sus mascotas, de Valeria Kiselova, se dirige al público infantil y a quienes buscan una lectura breve en castellano. Sus 40 páginas lo sitúan lejos de las novelas juveniles extensas y de las lecturas de narrativa adulta.",
+      "texto": "Berto y sus mascotas encaja con el público infantil interesado en los animales de compañía. Sus 40 páginas permiten plantear sesiones de lectura compartida, frente a las lecturas juveniles de mayor extensión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Berto y sus mascotas está disponible en tapa dura, con 40 páginas en castellano. Es una edición física de La Maleta Ediciones que permite conservar el libro en una encuadernación rígida y manejarlo sin depender de una pantalla.",
+      "texto": "La edición en tapa dura reúne 40 páginas en castellano. Su encuadernación rígida resulta práctica para la manipulación infantil, las lecturas compartidas en familia y la conservación del ejemplar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Berto y sus mascotas comparte público infantil con 100 juegos divertidos - el fútbol y 100 juegos divertidos- princesas y unicornios. Frente a estas propuestas de actividades deportivas y temáticas fantásticas, el libro de Valeria Kiselova centra su título en los animales de compañía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0884d1fa31614fdf",
+  "fuente_hash": "1376ed4f87f67c60",
   "origen": "chatgpt-web"
 }

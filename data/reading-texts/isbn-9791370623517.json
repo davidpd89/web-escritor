@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370623517",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Test subalternos comunidad autonoma de Galicia está dirigido a lectores que preparan pruebas para puestos de subalternos en la comunidad autónoma de Galicia. Sus 126 páginas y su planteamiento de test lo diferencian de los temarios de desarrollo teórico y de los ensayos destinados a la lectura general.",
+      "texto": "Encaja con opositores a subalternos de la comunidad autónoma de Galicia que quieren practicar con test en castellano. No encaja con lector de narrativa; son 126 páginas orientadas a examen.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Test subalternos comunidad autonoma de Galicia se presenta en tapa blanda y contiene 126 páginas. El soporte impreso facilita resolver preguntas con lápiz, señalar errores y volver a los ejercicios durante el repaso, sin depender de una pantalla.",
+      "texto": "La edición es en tapa blanda de Editorial MAD, con 126 páginas de Test subalternos comunidad autonoma de Galicia. Con 126 páginas resulta manejable para simulacros, anotaciones en margen y repasos entre clases. Al ser solo test, funciona como complemento del temario y no como manual único.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Administrativo/a seguridad social 2027 temario especifico 1, coincide en ser de Varios autores para empleo público, pero aquel es temario específico de Seguridad Social y este es test de subalternos en Galicia. Con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte enfoque de manuales, con ámbito fiscal frente a administración gallega.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791370623111"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43b17508e4b40702",
-  "origen": "chatgpt-web"
+  "fuente_hash": "14a44138c979a131",
+  "origen": "meta-web"
 }

@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aniquilación III: La Isla de los Elegidos - Volumen II se dirige a lectores que buscan ciencia ficción combinada con misterio. El título lo identifica como una entrega numerada y un segundo volumen, por lo que resulta menos apropiado para quien prefiera comenzar una lectura sin referencias a otras entregas.",
+      "texto": "Aniquilación III: La Isla de los Elegidos - Volumen II es para quien sigue una saga de ciencia ficción y misterio con entregas numeradas, en este caso de Domingo Sáez Romero. Quien no haya leído los volúmenes previos o busque una historia autoconclusiva en castellano puede perderse.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aniquilación III: La Isla de los Elegidos - Volumen II cuenta con una edición en tapa dura de 210 páginas. La cubierta rígida ofrece mayor protección para conservar el ejemplar en una estantería, mientras que su extensión permite una lectura en papel sin manejar un volumen especialmente largo.",
+      "texto": "En Tapa dura, sus 210 páginas resisten mejor el uso continuo y luce como volumen de colección de la saga. En Kindle, esos mismos contenidos se llevan en el móvil y permiten buscar nombres y pasajes previos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Apocalipsis Z. Los días oscuros: 2 (Literatura fantástica), de Manel Loureiro, ambos trabajan el miedo en clave de continuación numerada, pero Aniquilación III: La Isla de los Elegidos - Volumen II se presenta como ciencia ficción insular. Frente a Black Paradox (Novela gráfica), de Junji Ito, coincide en el terror, aunque este es novela gráfica y aquel es narrativa en prosa.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408176596",
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f79fb15313d9817",
-  "origen": "chatgpt-web"
+  "fuente_hash": "18cf128d30252931",
+  "origen": "meta-web"
 }

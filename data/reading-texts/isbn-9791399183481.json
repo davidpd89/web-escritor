@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antígona González (LAS AFUERAS), de Sara Uribe, se dirige a lectores de narrativa contemporánea que buscan una obra de extensión breve. Sus 112 páginas encajan menos con quienes prefieren novelas largas o lecturas centradas específicamente en la fantasía y la aventura.",
+      "texto": "Encaja con quien busca Poesía en formato breve y el título Antígona González (LAS AFUERAS) de Sara Uribe. No encaja con quien quiera novela extensa o narración lineal, porque son 112 páginas con foco poético.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 112 páginas de Antígona González (LAS AFUERAS) en un ejemplar físico de extensión reducida. La edición Kindle ofrece el mismo título en formato digital y facilita llevarlo en el móvil o en un lector electrónico sin transportar el libro de papel.",
+      "texto": "Está en Tapa blanda y en Kindle, con 112 páginas de Las afueras. En tapa blanda se hojea y se regala mejor; en Kindle se lleva entero en el móvil para relecturas cortas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, ambos son Poesía, pero Antígona González (LAS AFUERAS) de Sara Uribe es un título unitario de 112 páginas y el otro es antología de cien piezas. Respecto a 12 sones para 12 poetas, comparten base poética, aunque el de Sara Uribe es voz autoral única y el otro reúne a varios autores.",
       "evidencias": [
         "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd20abf182b19f47",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e35ead9878b76ff3",
+  "origen": "meta-web"
 }

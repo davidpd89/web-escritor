@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sueño de una loca, de Fernando Markaida Arcona, está dirigido a lectores de poesía que prefieren libros de extensión contenida. Con 114 páginas, no responde a quien busque específicamente una novela extensa o una obra narrativa organizada en torno a una trama prolongada.",
+      "texto": "Encaja con lectores de Poesía que buscan un volumen breve en castellano como El sueño de una loca de Fernando Markaida Arcona; no encaja con quien espera novela larga, ensayo académico o teatro con reparto y acotaciones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El sueño de una loca es en tapa blanda y contiene 114 páginas en castellano. Se trata de un volumen físico relativamente breve, adecuado para distribuir la lectura en varias sesiones y volver a los textos anteriores.",
+      "texto": "En Tapa blanda, sus 114 páginas se llevan fácil en bolso y se leen en ratos cortos; al ser el único formato disponible, es también el que facilita anotar versos y releer fragmentos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se sitúa junto a 100 poemas para matar el tiempo por formato breve de poesía, aunque difieren en autoría y selección. Frente a 12 sones para 12 poetas, que reúne a varios autores alrededor de música y verso, El sueño de una loca de Fernando Markaida Arcona es una obra de un solo autor.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b23bdeb699899279",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a61754522a50290e",
+  "origen": "meta-web"
 }

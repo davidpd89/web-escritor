@@ -4,37 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores habituales de narrativa contemporánea que disponen de tiempo para una lectura prolongada. Con 424 páginas, resulta menos adecuado para quienes buscan una obra breve que puedan terminar en pocas sesiones.",
-      "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 424 páginas y permite conservar la obra en una biblioteca personal. Kindle evita transportar el volumen físico y facilita ajustar la letra. El audiolibro permite continuar la lectura mediante la escucha durante desplazamientos o actividades cotidianas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte ámbito narrativo con (A)típicas y (In) esperado (Colección Titania NOVELA). Frente a la autoría compartida de (A)típicas, Wishbone (Spanish Edition) corresponde a una única autora, Laia Jufresa, mientras que (In) esperado (Colección Titania NOVELA) también cuenta con una firma individual.",
+      "texto": "Wishbone (Spanish Edition), de Laia Jufresa, encaja con quien busca narrativa contemporánea en castellano y novelas de 424 páginas. No encaja con quien espera ciencia ficción o historia, porque la editorial la incluye en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda, Kindle y Audiolibro. La Tapa blanda de 424 páginas de Penguin Random House Grupo Editorial sirve para relectura; en Kindle se lleva entero en el móvil y el Audiolibro permite avanzar sin páginas delante.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Wishbone (Random House), Wishbone (Spanish Edition) repite título y firma de Laia Jufresa, pero cambia la presentación editorial a Spanish Edition en tapa blanda de 424 páginas. Con (A)típicas comparte el tono de ficción actual y el público lector en castellano, aunque difiere en autoría y extensión, pues uno es de Laia Jufresa y el otro figura como obra de Laura Távora de la Riva, Paula Domínguez Domínguez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9788439746423",
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9e84828a911e9b4d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

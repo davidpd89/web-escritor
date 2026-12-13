@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la cultura cinematográfica, las figuras olvidadas y las narraciones que cuestionan la fiabilidad de los recuerdos. Se distancia de quienes buscan una biografía documental o un misterio construido alrededor de certezas.",
+      "texto": "Encaja con quien disfruta de narrativa contemporánea sobre cine, leyenda y memoria en la América de los setenta. No encaja con quien busca romance o fantasía romántica, porque el foco es la reconstrucción de Alister Turner, un director escurridizo, entre moteles, sectas y fugitivos.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura adopta la forma de una reconstrucción biográfica dentro de una novela. La investigación sobre un cineasta desaparecido permite examinar cómo se construyen las leyendas artísticas y hasta qué punto pueden distinguirse de los acontecimientos reales.",
+      "texto": "Propone una novela sobre la imposibilidad de separar arte y vida a través de la reconstrucción de un cineasta escurridizo. El relato sigue al narrador en su intento de rescatar una filmografía maldita de una docena de películas entre productores mafiosos, actrices de segunda y moteles.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,27 +21,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 352 páginas y permite alternar la lectura doméstica con los desplazamientos. Su encuadernación flexible facilita manejar el volumen durante sesiones de lectura fuera de casa.",
+      "texto": "En tapa blanda, sus 352 páginas se manejan cómodas en casa y en desplazamientos largos. En Kindle, el mismo texto se lleva en el móvil y permite retomar la lectura sin cargar el volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El corazón revolucionario del mundo: XXI Premio Tusquets Editores de Novela 2025 (MAXI) comparte la autoría de Francisco Serrano. Dentro de la producción del escritor, esta novela ofrece una aproximación específica a la cultura cinematográfica y a la construcción de identidades artísticas.",
+      "texto": "El corazón revolucionario del mundo: XXI Premio Tusquets Editores de Novela 2025 (MAXI) comparte autor, Francisco Serrano, y el retrato de los setenta, aunque centrado en una célula anticapitalista y no en rodajes. 10 citas a ciegas (Ficción) también es ficción contemporánea, pero con estructura de comedia romántica juvenil y sin el foco en cine de bajo presupuesto.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788411078344"
+        "isbn-9788411078344",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f94a6b8ec478de40",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1478c7f18a0f522",
+  "origen": "meta-web"
 }

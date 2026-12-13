@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que siguen la obra de Álvaro Mutis. No está dirigido a públicos infantiles ni juveniles, dado que la editorial la clasifica en la colección Letras Hispánicas y no indica otra orientación etaria específica.",
+      "texto": "Encaja con quien busca narrativa de aventuras marítimas con fondo literario. Abdul Bashur, soñador de navíos: 545 (Letras Hispánicas), de Álvaro Mutis, aparece en narrativa contemporánea; no encaja con quien quiera relato infantil de barcos o manual náutico.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La única opción disponible para este título es la tapa blanda, una edición de 320 páginas. Al no constar versión digital ni audio, el lector debe adquirir el ejemplar físico para su lectura.",
+      "texto": "Se ofrece en Tapa blanda dentro de la colección de Ediciones Cátedra. Para 320 páginas, el rústico resulta cómodo para anotaciones y lectura prolongada sin añadir volumen.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría con Empresas y tribulaciones de Maqroll el Gaviero: Enterprises and Tribulations of Maqroll El Gaviero, Spanish Edition (FONDO), de Álvaro Mutis, y pertenece al mismo universo creativo que Summa de Maqroll el Gaviero. A diferencia de estos, que se centran en el personaje Maqroll, esta obra coloca en primer plano a Abdul Bashur, pero mantiene los registros de la narrativa contemporánea de Mutis.",
+      "texto": "Frente a Empresas y tribulaciones de Maqroll el Gaviero I: 1 (Hispánica), de Álvaro Mutis, comparte autor y universo, pero Abdul Bashur, soñador de navíos: 545 (Letras Hispánicas) pone el foco en el personaje soñador de navíos. Con Relatos de mar y tierra (Contemporánea | Narrativa), de Álvaro Mutis, coincide en temática de mar y tierra, mientras el primero es novela y el segundo reúne relatos.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788417975098"
+        "isbn-9788420476490",
+        "isbn-9788417975098",
+        "isbn-9788483465318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5595b51678f981e",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "fuente_hash": "1afc7f4dd41bfdaa",
+  "origen": "meta-web"
 }

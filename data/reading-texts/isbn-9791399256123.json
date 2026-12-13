@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Deberes cortesanos (El hueco al final del mundo), de Rodolfo Martínez, se orienta a lectores de ciencia ficción y aventuras. Con 420 páginas, responde mejor a quienes buscan una lectura extensa dentro de esos géneros que a quienes prefieren obras breves o narrativa realista.",
+      "texto": "Deberes cortesanos (El hueco al final del mundo), de Rodolfo Martínez, encaja con quien sigue ciencia ficción y aventuras en formato largo. Consta de 420 páginas en castellano. Quien no disfrute de universos de ciencia ficción con continuidad de serie encontrará menos aliciente.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Deberes cortesanos (El hueco al final del mundo) está disponible en tapa dura y reúne 420 páginas en castellano. La encuadernación rígida de esta edición de Spórtula resulta apropiada para conservar el volumen en una biblioteca personal o regalarlo en formato físico.",
+      "texto": "Está recogido en Tapa dura y en la edición de Spórtula. Con 420 páginas, la tapa dura le da resistencia para relecturas y para formar parte de una colección. No hay otras variantes listadas como tapa blanda o digital.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
+        "edicion",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deberes cortesanos (El hueco al final del mundo) comparte autor y denominación de serie con Crónicas de Duniya (El hueco al final del mundo) y El cazador es la presa (El hueco al final del mundo). Los tres llevan la firma de Rodolfo Martínez, aunque sus títulos identifican obras distintas dentro del mismo conjunto.",
+      "texto": "El cazador es la presa (El hueco al final del mundo) pertenece a la misma serie que Deberes cortesanos (El hueco al final del mundo) y comparte autor, editorial y encuadre en ciencia ficción y aventuras. La incierta forma del futuro (El hueco al final del mundo) también forma parte de El hueco al final del mundo, por lo que la diferencia entre ellos es la entrega concreta dentro del mismo mundo, no el tono ni el público.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399256130",
-        "isbn-9791399256109"
+        "isbn-9791399256109",
+        "isbn-9791399256116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f26d36243dfd0d45",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0b5f13ce28da5332",
+  "origen": "meta-web"
 }

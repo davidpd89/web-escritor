@@ -4,15 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romances de segundas oportunidades que disfrutan de las relaciones interrumpidas y los reencuentros condicionados por secretos. Quienes prefieran historias sentimentales ligeras encontrarán un conflicto emocional más ligado a las heridas del pasado y a las consecuencias de la separación.",
+      "texto": "Encaja con quien sigue historias de romance con reencuentro años después y ambientación en el mundo de la televisión. No encaja con quien busca un manual o un relato breve, porque Hacia lo azul: \"Embriagadora\", Taylor Jenkins Reid, autora de Los siete maridos de Evelyn Hugo (CONTEMPORÁNEA), de Emma Brodie, es una novela de 480 páginas sobre AJ Graves y Noah Drew.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela romántica que combina el reencuentro sentimental con el ambiente profesional de la televisión. La relación entre los protagonistas se desarrolla en etapas separadas por varios años, y el trabajo interpretativo que comparten convierte la distinción entre sentimientos reales y ficción en parte del conflicto.",
+      "texto": "Propone una lectura de Romance ambientada en el verano del 2000 en un videoclub y siete años más tarde en Nueva York en el rodaje de una serie. Sigue a AJ Graves y Noah Drew entre amistad, escena y reencuentro, con la línea entre realidad y ficción cada vez más difusa.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,27 +23,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 480 páginas de la novela en un ejemplar físico para lectura doméstica o regalo. Kindle reduce el espacio necesario para transportar una obra de esta extensión y permite ajustar el tamaño de letra durante sesiones prolongadas de lectura.",
+      "texto": "En tapa blanda, sus 480 páginas dan cuerpo a una novela larga para lectura continuada. En Kindle, se lleva entera en el móvil y permite retomar el hilo entre rodajes y escenas.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "9 de noviembre (Bestseller), de Colleen Hoover, comparte la combinación de romance y creación artística. Mientras esa historia vincula sentimentalmente a un escritor con su musa, Emma Brodie sitúa el conflicto amoroso entre profesionales de la interpretación que vuelven a encontrarse durante una producción televisiva.",
+      "texto": "25 citas y un café (ACTUAL), de Laura Alonso comparte con Hacia lo azul: \"Embriagadora\", Taylor Jenkins Reid, autora de Los siete maridos de Evelyn Hugo (CONTEMPORÁNEA), de Emma Brodie, el género Romance y el tono actual, pero se centra en citas y no en el reencuentro televisivo. 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis coincide en lo amoroso, aunque por su título es una colección de relatos frente a una novela de 480 páginas con trama única.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408328100"
+        "isbn-9791399120578",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a04d794975600e93",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

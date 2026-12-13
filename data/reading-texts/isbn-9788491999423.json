@@ -4,45 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos interesados en la psicología infantil, la educación y el significado emocional de los cuentos tradicionales. No responde a la búsqueda de una recopilación de historias fantásticas para leer directamente a los niños, pues su propósito es interpretarlas.",
+      "texto": "Psicoanálisis de los cuentos de hadas (Ares y Mares), de Bruno Bettelheim, encaja con quien busca un ensayo sobre Caperucita Roja, Cenicienta, Blancanieves o Hansel y Gretel desde la psicología infantil. No encaja con quien espera ficción o un manual breve de crianza, porque es un texto de 440 páginas dentro de Ensayo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Bruno Bettelheim estudia la función psicológica de los cuentos tradicionales durante la infancia. Examina relatos como Caperucita Roja y Cenicienta para explicar cómo la identificación con sus personajes puede contribuir a la maduración emocional y moral.",
-      "evidencias": [
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 440 páginas. El soporte en papel permite subrayar las interpretaciones psicológicas, incorporar anotaciones y señalar los pasajes dedicados a cada cuento para consultarlos posteriormente.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina cuentos como Caperucita Roja, Cenicienta, Blancanieves y Hansel y Gretel para explicar su papel en la infancia. Lo hace desde la mirada de Bruno Bettelheim como psicólogo y psiquiatra infantil, poniendo el foco en cómo el relato ayuda a pasar de la inmadurez a la madurez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta en Tapa blanda, en edición de Editorial Crítica, con 440 páginas. Ese volumen en tapa blanda facilita la lectura seguida y las anotaciones al margen, y aguanta el uso en casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Anatomía de la nostalgia: Una disertación médica (fuera de colección) comparte el interés por la dimensión psicológica de las emociones humanas. Frente al tratamiento médico de la nostalgia, Bruno Bettelheim centra su análisis en la influencia de los relatos tradicionales sobre el desarrollo infantil.",
+      "texto": "Frente a 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, que se centra en rendimiento intelectual, este libro de Bruno Bettelheim se centra en el simbolismo de los cuentos. Con Acompañar al niño en su duelo (PROYECTO), de Consuelo Santamaria, comparte el foco en la infancia, pero uno mira el duelo y el otro la formación a través del relato tradicional.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425453281"
+        "isbn-9788467082128",
+        "isbn-9788429332988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d88b2ba9b90b80e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

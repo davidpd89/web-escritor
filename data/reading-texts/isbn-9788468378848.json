@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788468378848",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un poco Lola. Más grande que un hada: 1, de Kiah Thomas, pertenece a la literatura infantil y juvenil, por lo que se orienta a lectores de ese ámbito. Sus 96 páginas ofrecen una extensión breve frente a las novelas juveniles largas; quienes busquen narrativa dirigida a adultos encontrarán aquí otro tipo de propuesta.",
+      "texto": "Encaja con lectores infantiles que disfrutan del humor y de las situaciones fantásticas nacidas de problemas cotidianos. El deseo de conseguir unos patines convierte el dinero y la imaginación en motores del relato, frente a las historias infantiles centradas en conflictos realistas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un poco Lola. Más grande que un hada: 1 está disponible en tapa blanda, con 96 páginas en castellano. Es una edición física de extensión reducida, manejable para transportar o guardar en una estantería infantil. La publica Edebé.",
+      "texto": "La edición en tapa blanda tiene 96 páginas en castellano, una extensión que permite repartir la historia entre varias sesiones cortas. Su encuadernación flexible facilita que los niños transporten el libro y lo manejen durante la lectura autónoma o acompañada.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un poco Lola. Más pequeña que un gigante: 2 y Un poco Lola. Más miedosa que un caballero: 3 comparten protagonista y autoría con este libro. Los conflictos de esos títulos giran en torno a la estatura necesaria para acceder a unos toboganes y al miedo a las volteretas, mientras que aquí Lola busca dinero para comprarse unos patines.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468379296",
+        "isbn-9788468378855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "abcb0a4ed57d3c4e",
+  "fuente_hash": "b9488b10cdf1a429",
   "origen": "chatgpt-web"
 }

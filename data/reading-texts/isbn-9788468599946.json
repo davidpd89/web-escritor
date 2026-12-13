@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "España, Pueblo y poesía se dirige a quienes buscan poesía vinculada, desde su título, a España y al pueblo. Su clasificación incluye también clásicos y narrativa contemporánea, por lo que se sitúa en un ámbito literario distinto del ensayo técnico o del thriller. Tiene 147 páginas.",
+      "texto": "Encaja con lectores interesados en la poesía y en la representación literaria de la identidad colectiva. La presencia de España y del pueblo en el título orienta la elección hacia esos asuntos, frente a quienes buscan una lectura centrada en la intriga o la acción narrativa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "España, Pueblo y poesía se ofrece en tapa blanda, con 147 páginas en castellano. Su extensión permite llevar el volumen en papel para leerlo en distintos momentos y volver a los textos marcados. Es una edición física de Bubok Publishing.",
+      "texto": "La tapa blanda contiene 147 páginas, una extensión que facilita distribuir la lectura en sesiones cortas. La edición física también permite señalar pasajes y regresar a ellos durante una relectura, una práctica habitual entre lectores de poesía.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "España, Pueblo y poesía comparte su orientación poética con 100 poemas para matar el tiempo, de Manuel Vivanco. Mientras este último presenta desde el título una colección de 100 composiciones, la obra de Esmeregildo Martínez Gámez sitúa en primer plano la dimensión nacional y colectiva.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "568339156bb333af",
+  "fuente_hash": "e236be44bd470cfe",
   "origen": "chatgpt-web"
 }

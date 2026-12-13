@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores mayores de 7 años interesados en las aventuras ilustradas, las criaturas fantásticas y las historias de amistad. No exige conocer previamente Minecraft, aunque su planteamiento narrativo no responde a quien busca instrucciones para jugar al videojuego.",
+      "texto": "Está dirigido a lectores mayores de 7 años que disfrutan de las aventuras protagonizadas por grupos de amigos, con amenazas fantásticas y situaciones de humor. No exige conocer Minecraft, aunque encaja menos con quienes buscan instrucciones para construir o superar retos dentro del videojuego.",
       "evidencias": [
         "titulo",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como una novela ilustrada, siguiendo las decisiones de los protagonistas ante los peligros que encuentran. El misterio permite plantear hipótesis sobre el origen de las invasiones y comentar las posibles soluciones antes de continuar la lectura.",
+      "texto": "Se lee como una novela ilustrada de aventuras, sin necesidad de jugar a Minecraft para comprender la historia. Sus 144 páginas permiten alternar la lectura autónoma con sesiones compartidas en familia, utilizando las ilustraciones como apoyo para seguir la acción.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta práctica para transportar esta novela de 144 páginas en la mochila. La edición física permite alternar la lectura del texto con la observación de las ilustraciones durante las sesiones de lectura autónoma.",
+      "texto": "La tapa blanda reúne 144 páginas con ilustraciones y permite compartir la lectura sin utilizar pantallas. Kindle ofrece una alternativa para llevar la novela en un dispositivo compatible, aunque conviene considerar el tamaño de la pantalla para apreciar las imágenes.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Minecraft Oficial: Enciclopedia de los exploradores (La guía definitiva de los biomas de Minecraft) comparte universo y autoría de Mojang AB, pero se orienta a conocer los escenarios del videojuego. La novela de Nick Eliopulos y Mojang AB utiliza ese entorno para desarrollar una investigación protagonizada por un grupo de amigos.",
+      "texto": "Minecraft oficial: Atrapa al creeper (una aventura de busca y encuentra) (HARPERKIDS) comparte universo y autoría de Mojang AB, pero propone actividades de búsqueda visual en lugar de una novela. Minecraft Oficial: Enciclopedia de los exploradores (La guía definitiva de los biomas de Minecraft) se orienta al conocimiento del videojuego, frente al componente narrativo de esta aventura ilustrada.",
       "evidencias": [
         "afines_catalogo",
         "autores",
@@ -37,14 +37,14 @@
       ],
       "enlaces": [
         "isbn-9788410645622",
-        "isbn-9788410645776",
         "isbn-9788410646070",
-        "isbn-9788410645844"
+        "isbn-9788410645844",
+        "isbn-9788410645776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0173aa89725ef10a",
+  "fuente_hash": "d8fe00a89df0f1f6",
   "origen": "chatgpt-web"
 }

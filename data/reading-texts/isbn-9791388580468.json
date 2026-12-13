@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Militares por la república se dirige a lectores interesados en el ensayo político y en las relaciones entre las instituciones militares y las formas de gobierno. Por su enfoque temático, encaja menos con quienes buscan ficción bélica o manuales de formación militar.",
+      "texto": "Militares por la república, de Amadeo Martínez Inglés, encaja con quien busca un ensayo sobre el papel de los militares en torno a la república. No encaja con quien espera ficción o un manual técnico, por sus 250 páginas en tapa blanda y su foco en ensayo, poder y política.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Militares por la república está disponible en tapa blanda, con 250 páginas en castellano. Esta edición de Punto Rojo Libros S.l. permite consultar y retomar sus contenidos en papel, con una extensión que facilita dividir la lectura en varias sesiones.",
+      "texto": "Figura solo Tapa blanda, con 250 páginas en edición de Punto Rojo Libros S.l.. Ese formato en tapa blanda permite marcar pasajes y transportarlo para lectura en trayectos, sin necesidad de dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A la sombra del imperio: Rusia, Occidente y el camino hacia el abismo, de Ricardo Marquina, centrado en Rusia contemporánea, Militares por la república se centra en el contexto español desde el ángulo militar y político. Coinciden en poder y política, pero difieren en ámbito geográfico y periodo tratado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410648043"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3afb5e96fcc32c69",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1ffb706bbca1e75c",
+  "origen": "meta-web"
 }

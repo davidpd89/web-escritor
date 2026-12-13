@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles y juveniles que buscan aventuras de misterio y siguen la serie Perrock Holmes. Perrock Holmes 22 - La caza de Lord Monty: El final de la serie Perrock Holmes (Jóvenes lectores), de Isaac Palmiola, se presenta como su cierre, por lo que se aleja de una historia independiente sin relación con entregas anteriores.",
+      "texto": "Encaja con lectores que siguen a Perrock Holmes y disfrutan de detectives juveniles con suspense, aventura y humor. Con 96 páginas, su último caso lleva a Julia y Diego a Chipre tras un atraco a un delincuente y un donativo anónimo de joyas a la ONG Ayuda, y cierra la serie. No encaja con quien busca thriller adulto o historias sin protagonista animal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 96 páginas de Perrock Holmes 22 - La caza de Lord Monty: El final de la serie Perrock Holmes (Jóvenes lectores) en un volumen físico que puede conservarse junto a los anteriores. Kindle permite leer esta entrega en formato digital sin llevar el libro impreso.",
+      "texto": "En tapa dura, sus 96 páginas aguantan el trote de mochila y la relectura del cierre de saga. En Kindle se lleva entero en el móvil para seguir las pistas de la niña que guarda un secreto. El título lo identifica como el n.º 22, el final de la serie Perrock Holmes.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detectives de barrio 3 - ¿Quién la está liando en la feria? (Montena) comparte con Perrock Holmes 22 - La caza de Lord Monty: El final de la serie Perrock Holmes (Jóvenes lectores) la autoría de Isaac Palmiola y el interés por los misterios juveniles. El primero plantea un enigma en una feria; el segundo se identifica en su título como el final de la serie Perrock Holmes.",
+      "texto": "Comparte autor y tono con Detectives de barrio 1 - ¿Quién es el loro Culo? (Montena), de Isaac Palmiola, con misterio y humor, pero Perrock Holmes 22 - La caza de Lord Monty: El final de la serie Perrock Holmes (Jóvenes lectores) cierra una serie larga y sitúa la acción en un barco en Chipre. Frente a El detective Sopapo y tú 1. El caso del cuadro misterioso, que propone que el lector participe, este mantiene hechos y pistas del Mystery Club.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387924959"
+        "isbn-9791387809508",
+        "isbn-9788408298359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5c063085d6f0d28",
-  "origen": "chatgpt-web"
+  "fuente_hash": "161d45189cabaae1",
+  "origen": "meta-web"
 }

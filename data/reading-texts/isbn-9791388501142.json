@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791388501142",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores que buscan información especializada sobre el trastorno obsesivo-compulsivo durante las primeras etapas de la vida. Por su enfoque clínico y sus 16 páginas, encaja menos con quienes necesitan una introducción extensa a la salud mental infantil.",
+      "texto": "Encaja con quien necesita en castellano un material breve de 16 páginas sobre trastorno obsesivo-compulsivo en la infancia y la adolescencia firmado por Emmanuel Isaías Sarmiento Hernández. No encaja con quien busca narrativa o autoayuda general, porque está incluido en Psicología y en Manuales y formación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 16 páginas, una extensión adecuada para una consulta breve sobre una cuestión psiquiátrica específica. El formato físico permite conservar el ejemplar junto a otros materiales de consulta clínica sin ocupar demasiado espacio.",
+      "texto": "Solo está en Tapa blanda, con 16 páginas que se leen de una sentada y se pueden llevar a consulta o clase. Al ser tan corto, el papel facilita marcar preguntas clave sin depender de batería.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), de Raúl Lizana Zamudio, comparte el foco en infancia y adolescencia dentro de Psicología. Con Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar), de Matthew D. Selekman, coincide en el formato de manual breve para profesionales y cambia de objeto clínico y de autoría respecto a 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425455070",
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1d4a8891ca20c80",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c5db09d8d7a4cf06",
+  "origen": "meta-web"
 }

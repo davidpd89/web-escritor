@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388385339",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la dimensión espiritual de la caballería y la resistencia morisca en El Quijote. Por su enfoque religioso e histórico, se aleja de las lecturas centradas en aventuras juveniles de ficción, aunque figure también en el ámbito juvenil.",
+      "texto": "Encaja con lectores de ensayo interesados en religión y espiritualidad y en El Quijote desde la frontera y la resistencia morisca. No encaja con quien busca narrativa contemporánea o un libro infantil, ya que la editorial lo incluye en juvenil, religión y espiritualidad pero con enfoque ensayístico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ética de la frontera. Caballería espiritual y resistencia morisca en El Quijote está disponible en tapa blanda, con 180 páginas en castellano. Su extensión permite manejar el volumen durante la lectura y volver a pasajes concretos sin depender de un dispositivo electrónico.",
+      "texto": "Ética de la frontera. Caballería espiritual y resistencia morisca en El Quijote, de Fernando Mora Zahonero, solo aparece en tapa blanda, con 180 páginas, en edición de Mandala Ediciones. Ese formato en papel permite subrayar referencias a El Quijote y llevarlo a clase sin depender de batería, con el texto en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Al servicio de la dignidad humana: Claves de lectura de 'Magnifica humanitas': 508 (El Pozo de Siquén), de Julio Luis Martínez Martínez SJ comparte la reflexión en religión y espiritualidad, pero Ética de la frontera. Caballería espiritual y resistencia morisca en El Quijote se centra en El Quijote y en la frontera. Frente a Alquimia: Historia de una ciencia secreta: 162 (Biblioteca de Ensayo / Serie mayor), de Serge Hutin, ambos son ensayo, aunque cambian de autoría a Fernando Mora Zahonero y de tema.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788429333343",
+        "isbn-9791388032585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "708e69449dd1db2b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0731b20057a83be8",
+  "origen": "meta-web"
 }

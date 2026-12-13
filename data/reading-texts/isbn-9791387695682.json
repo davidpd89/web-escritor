@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 8 - ¡Un reno en apuros!: ¡Un libro con purpurina en la cubierta! (Primeras lecturas), de Aurora Quirón, se dirige al público infantil interesado en fantasía y aventuras. Sus 128 páginas y su identificación como primeras lecturas lo sitúan en el ámbito de la lectura infantil, no en el de la ficción juvenil o adulta.",
+      "texto": "Es para lectoras y lectores de primeras lecturas que disfrutan de fantasía con cachorritos mágicos, amistad y escuela Magia Potagia. No encaja con quien busca novela juvenil extensa sin ilustraciones, porque Iris y Luna: cuidadoras de cachorritos mágicos 8 - ¡Un reno en apuros! trae 128 páginas con texto sencillo e ilustraciones en cada página y purpurina en la cubierta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Iris y Luna: cuidadoras de cachorritos mágicos 8 - ¡Un reno en apuros!: ¡Un libro con purpurina en la cubierta! (Primeras lecturas) puede leerse en tapa blanda o Kindle. La edición impresa reúne 128 páginas y presenta una cubierta con purpurina; Kindle permite acceder al contenido en formato digital sin utilizar el ejemplar físico.",
+      "texto": "En tapa blanda conserva las 128 páginas, las ilustraciones a dos tintas y la cubierta con purpurina para lectura en papel y regalo. En Kindle mantiene el texto sencillo y la historia del reno herido para llevarlo en el móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Iris y Luna: cuidadoras de cachorritos mágicos 1 - ¡Un cole lleno de magia!: ¡Un libro con purpurina en la cubierta! (Primeras lecturas) y con Iris y Luna: cuidadoras de cachorritos mágicos 2 - ¡Pociones a montones!: ¡Un libro con purpurina en la cubierta! (Primeras lecturas), ambos de Aurora Quirón. Los tres pertenecen a la misma serie de Ediciones B y comparten escuela y mascotas mágicas, pero este volumen 8 sitúa la acción en Navidad con un reno herido y bromas en el colegio.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410269194",
+        "isbn-9788410269149",
+        "isbn-9788410269712",
+        "isbn-9791387695057",
+        "isbn-9791387695453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "87491924078ba23d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "69f56b40e4897a8b",
+  "origen": "meta-web"
 }

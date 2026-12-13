@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida que pensamos. Cuentos de fútbol / The Life We Imagined. Stories About Soccer, de Eduardo Sacheri, se dirige a quienes buscan relatos contemporáneos vinculados al fútbol. Sus 352 páginas reúnen una propuesta narrativa para lectores interesados en cuentos, no para quienes esperan un manual de entrenamiento o una historia deportiva presentada como novela única.",
+      "texto": "Encaja con quien lee en castellano relatos vinculados al fútbol y busca cuentos breves. No encaja con quien quiere una novela única con un solo arco argumental.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La vida que pensamos. Cuentos de fútbol / The Life We Imagined. Stories About Soccer está disponible en tapa blanda, con 352 páginas en castellano. Este formato permite leer los cuentos en distintas sesiones, conservar el ejemplar físico y regresar a relatos concretos sin utilizar dispositivos electrónicos.",
+      "texto": "En tapa blanda, sus 352 páginas se prestan a leer un cuento cada vez y retomar. Como solo figura tapa blanda, la elección no pasa por tapa dura ni por otros soportes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida que pensamos. Cuentos de fútbol (Hispánica) es el mismo título de Eduardo Sacheri bajo otro sello, con idéntico planteamiento de cuentos de fútbol. Papeles en el viento (Hispánica) comparte autor, Eduardo Sacheri, y tono vinculado a la narrativa contemporánea, pero no es antología de cuentos futbolísticos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788420416342",
+        "isbn-9788420403205"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73afd45b0cf7a432",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63e3b26bee67c5bf",
+  "origen": "meta-web"
 }

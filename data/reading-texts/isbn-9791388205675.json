@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en las relaciones políticas y económicas entre España y América, con un enfoque académico propio de la colección Sílex Universidad. No encaja con quienes buscan narrativa histórica de ficción o divulgación generalista para un público infantil o juvenil.",
+      "texto": "Encaja con lectores de Historia interesados en Historia de la cooperación y de los intercambios entre España y América (Sílex Universidad). No encaja con quien busque novela histórica o memorias, porque David González Cruz lo plantea como estudio en tapa blanda desde Sílex Ediciones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "editorial"
+        "autores",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con «\"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad)», de Álvaro Adot Lerga y Óscar Villarroel González, la pertenencia a la línea universitaria de Sílex Ediciones y el foco en la diplomacia. A diferencia de «100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1», de Francisco Martín Moreno, esta obra no se centra en desmontar mitos sobre un país concreto sino en el intercambio bilateral amplio.",
+      "texto": "Comparte enfoque académico con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad) y con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia). Historia de la cooperación y de los intercambios entre España y América (Sílex Universidad) trata intercambios entre España y América, mientras los otros dos se centran en diplomacia bajomedieval y actas municipales.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "editorial"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791387694982",
-        "isbn-9786073848442"
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "747efec369627b2f",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "meta-web"
 }

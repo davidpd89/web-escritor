@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788498905472",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Retorno a hegel: Sobre los fundamentos del estado democrático de derecho, de José J. JIMÉNEZ SÁNCHEZ, se orienta a lectores interesados en los fundamentos jurídicos del Estado democrático. Su planteamiento encaja con el estudio del derecho y la reflexión sobre sus bases, más que con la búsqueda de una narración de ficción o de un manual sobre procedimientos concretos.",
+      "texto": "Encaja con estudiantes y lectores adultos interesados en la filosofía jurídica y los fundamentos del estado democrático de derecho. Su especialización temática lo aleja de quienes buscan una introducción general a la filosofía sin contenido jurídico.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Retorno a hegel: Sobre los fundamentos del estado democrático de derecho se presenta en tapa blanda, con 283 páginas en castellano. La edición de Portal Derecho, S.a. (iustel) ofrece un volumen físico que puede utilizarse para consultar y señalar apartados durante el estudio. Su extensión permite organizar la lectura por sesiones de trabajo.",
+      "texto": "La tapa blanda ofrece un volumen de 283 páginas que puede utilizarse como material de estudio individual. El soporte impreso permite subrayar argumentos, incorporar anotaciones y recuperar pasajes durante consultas posteriores.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene afinidad temática con Errores en la creación y aplicación del derecho (Filosofía y Derecho), por la relación entre pensamiento filosófico y conocimiento jurídico. Se diferencia por centrar su asunto en los fundamentos del estado democrático, frente al estudio de los errores jurídicos del otro volumen.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387913342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e060341ec0923f9e",
+  "fuente_hash": "f917c37340fa659c",
   "origen": "chatgpt-web"
 }

@@ -4,28 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta biografía se dirige a lectores interesados en la trayectoria y el legado de David R. Hawkins, figura central de la obra. Con 252 páginas, se encuadra en las lecturas sobre vidas personales y se diferencia de una novela o de un relato de ficción. Su enfoque biográfico responde a una búsqueda distinta de la de quien prefiere historias imaginarias.",
+      "texto": "Encaja con quien busca en El hombre que creó el mapa de la conciencia: La vida y el legado de David R. Hawkins. la trayectoria contada como biografía. La editorial lo incluye en biografías y memorias y en religión y espiritualidad, por lo que no encaja con quien evita el relato biográfico centrado en lo espiritual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta obra biográfica sobre David R. Hawkins. La edición de El Grano de Mostaza reúne 252 páginas en castellano, con una cubierta flexible para la lectura y la consulta en papel. Puede conservarse como ejemplar físico en una biblioteca personal.",
+      "texto": "Se ofrece en Tapa blanda dentro de los formatos disponibles, con 252 páginas. Ese volumen se lleva bien en mano para subrayar y conservar en estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autobiografía de un yogui (Best Seller | No Ficción) recupera el gran clásico de la espiritualidad del siglo XX en nueva traducción, mientras este libro se centra en una vida contada como biografía. Atrévete a vivir: Un viaje espiritual para renacer sin miedo (Primera persona) invita a explorar el origen del dolor y el miedo desde la consciencia, frente a El hombre que creó el mapa de la conciencia: La vida y el legado de David R. Hawkins.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788403527140",
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d31272347a8a4462",
-  "origen": "chatgpt-web"
+  "fuente_hash": "08e53ff4bd76fac4",
+  "origen": "meta-web"
 }

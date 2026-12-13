@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tres de Tres se sitúa entre la literatura juvenil y la poesía, por lo que encaja con lectores interesados en ambas formas de escritura. Quienes busquen exclusivamente narrativa adulta o un ensayo temático encontrarán una orientación distinta a la de esta obra de L. Rozas.",
+      "texto": "Encaja con quien busca misterio y thriller breve de L. Rozas en castellano para lectura rápida. No encaja con quien quiere ensayo extenso o poesía pura, porque Tres de Tres tiene 168 páginas y la editorial lo incluye en novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tres de Tres está disponible en tapa blanda, con 168 páginas en castellano. Su extensión permite transportar el volumen y alternar sesiones de lectura con consultas a pasajes anteriores, una posibilidad útil en un libro vinculado tanto a la poesía como a la literatura juvenil.",
+      "texto": "Solo en Tapa blanda, con 168 páginas fáciles de llevar y terminar en pocos días. La edición de Editorial Cuadranta no lista Kindle ni audiolibro, así que la opción física es la disponible.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con (In) esperado (Colección Titania NOVELA) de Asier Olaizola Bermejo comparte la estructura de novela breve, pero con otro tono. Frente a 25 días hasta Navidad de Per Jacobsen, que articula el thriller en torno a un calendario, Tres de Tres propone un caso sin cuenta atrás.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16b8cfc74269e749",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6ce5328f335b744c",
+  "origen": "meta-web"
 }

@@ -4,30 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a adultos que disfrutan del humor gráfico o las narrativas cortas con un tono corrosivo. No encaja con lectores infantiles ni con quienes buscan ficción tradicional en prosa, dado su formato de cómic y su temática.",
+      "texto": "Es para quien busca a Jean Teule en Libros del Zorro Rojo, en tapa dura, con un enfoque de humor sobre un tema delicado. El título La tienda de los suicidas trata precisamente ese comercio y no encaja con quien evita el humor negro o busca comedia ligera para todas las edades.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se recuerda a «100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids)», de María Rubio, por la brevedad de sus relatos, aunque aquella obra destina su humor a niños y esta juega con la autoexclusión. También comparte el tono cómico con «50 sombras de Luisi (Biblioteca Ángel Sanchidrián)», de Ángel Sanchidrián, si bien la novela de Teule recurre a la viñeta y no al texto narrativo largo.",
+      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), que propone chistes breves para público Kids, La tienda de los suicidas mantiene el humor pero desde Jean Teule en formato de cómic y novela gráfica para lector adulto. Con 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados) comparte la etiqueta de humor, pero aquel se centra en fútbol infantil y este en una tienda con otra intención narrativa.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427256774",
-        "isbn-9788445019191",
-        "isbn-9788445022139"
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3f2f362c4e775b09",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "meta-web"
 }

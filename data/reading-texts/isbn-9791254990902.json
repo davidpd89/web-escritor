@@ -4,21 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a personas que desean incorporar las herramientas de inteligencia artificial de Google al estudio y a sus tareas de productividad. Su alcance es más específico que el de un libro destinado a conocer la inteligencia artificial con independencia de la plataforma utilizada.",
+      "texto": "Está orientado a estudiantes, profesionales y usuarios que desean incorporar herramientas de inteligencia artificial a sus tareas habituales. Su enfoque en búsquedas, producción de contenidos y productividad encaja menos con quienes buscan estudiar exclusivamente los fundamentos matemáticos de esta tecnología.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El manual aborda el uso de Gemini, NotebookLM y Deep Research para estudiar, localizar información y elaborar contenidos. Su enfoque práctico comprende también la creación de material visual y audiovisual y el aprovechamiento de aplicaciones de productividad.",
+      "texto": "Bonaventura Di Bello aborda el uso práctico de Gemini, NotebookLM y Deep Research para estudiar, investigar y producir contenidos. El ámbito del manual comprende también la generación de material audiovisual y el aprovechamiento de aplicaciones orientadas a la productividad.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 240 páginas de la edición en tapa blanda permiten mantener el manual abierto junto al ordenador mientras se utilizan las aplicaciones. El formato físico también facilita señalar los apartados relacionados con las tareas de estudio o productividad.",
+      "texto": "La tapa blanda permite consultar las 240 páginas del manual junto al ordenador mientras se utilizan las herramientas descritas. El soporte impreso también facilita mantener visibles las explicaciones sin ocupar espacio en la pantalla donde se trabaja con Gemini o NotebookLM.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -27,11 +30,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escribir prompts eficaces para Dummies: Técnicas de prompting adaptadas a cualquier IA - Generar prompts eficaces utilizando los metaprompts comparte autor y orientación práctica con este manual. La diferencia está en que aquel desarrolla técnicas para formular instrucciones en distintas inteligencias artificiales, mientras que este se concentra en las aplicaciones de Google.",
+      "texto": "Escribir prompts eficaces para Dummies: Técnicas de prompting adaptadas a cualquier IA - Generar prompts eficaces utilizando los metaprompts comparte autoría y orientación práctica. La diferencia está en que ese manual se centra en formular instrucciones para distintas inteligencias artificiales, mientras este aborda herramientas específicas de Google y sus aplicaciones.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791254990926"
@@ -40,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c3ad6ba82e041c1",
+  "fuente_hash": "e3033a7036328e53",
   "origen": "chatgpt-web"
 }

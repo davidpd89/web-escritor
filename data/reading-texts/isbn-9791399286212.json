@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9791399286212",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busca poesía en castellano en formato breve para leer en ratos cortos. No encaja con quien espera novela, porque la obra de Diana Orero consta de 108 páginas y la editorial la incluye en poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo disponible en Tapa blanda, con 108 páginas de Stellium que caben en chaqueta y se hojean rápido. Al no estar en Kindle ni audiolibro, el papel es la única vía para esta edición.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Como 100 poemas para matar el tiempo, Apreciada colección de prefieros es poesía breve en tapa blanda, aunque con voz distinta. Frente a (B)andadas, comparte el género y el formato de Stellium, pero cada título propone un imaginario diferente dentro de la poesía en castellano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "editorial",
+        "idioma",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "fe3bcb5ced002091",
+  "origen": "meta-web"
+}

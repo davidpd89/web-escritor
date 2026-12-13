@@ -4,36 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Silentium encaja con quienes alternan la lectura poética con textos de pensamiento filosófico. Su combinación de poesía y ensayo responde a intereses distintos de los de un lector que busca una novela de acción o una historia de aventuras.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición de 226 páginas con una cubierta rígida que protege el volumen durante las consultas y relecturas. Kindle permite acceder al texto desde dispositivos compatibles y ajustar el tamaño de letra según las preferencias de lectura.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Silentium y Poema de la medicina (Malentendido) permiten acercarse a la poesía desde perspectivas diferentes. Oscar Sign combina el interés poético con la filosofía y el ensayo, mientras que el título de Avicena vincula expresamente la composición poética con la medicina.",
+      "texto": "Silentium, de Oscar Sign, reúne filosofía, poesía y ensayo en 226 páginas en castellano. Encaja con quien busca reflexión breve editada por Oscar Sign en tapa dura el 27 de noviembre de 2026. Quien espera novela narrativa extensa no lo encontrará aquí.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 226 páginas de Oscar Sign aguantan mejor el subrayado y el regalo. En Kindle, el mismo contenido en castellano se lleva entero en el móvil para lectura intermitente.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ecosofía, de Miguel D’Addario, Silentium comparte 226 páginas en castellano con autoría de Oscar Sign y edición de Oscar Sign. Frente a El profeta (Best Seller | Ficción), de Khalil Gibran, Silentium figura como tapa dura publicada el 27 de noviembre de 2026 y firmada por Oscar Sign.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9791387799441"
+        "isbn-9780244016340",
+        "isbn-9791388147357"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "264ec2731cc1322c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

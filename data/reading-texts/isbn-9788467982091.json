@@ -1,31 +1,32 @@
 {
   "id": "isbn-9788467982091",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Digimon Adventure v-tamer 08: 8 está dirigido a lectores de cómic y novela gráfica que buscan una entrega identificada por número. El título lo identifica como el n.º 8 y sus 160 páginas corresponden a una edición en castellano; no es una elección orientada a quien prefiera narrativa exclusivamente en prosa.",
+      "texto": "Encaja con lectores que siguen la serie Digimon Adventure y buscan fantasía de batalla cibernética con Taichi y Zeromaru. No encaja con quien no conozca el Digimundo ni con quien busque cómic autoconclusivo, porque es el volumen 8 y continúa la trama de Neo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Digimon Adventure v-tamer 08: 8 tiene una edición en tapa blanda de 160 páginas, publicada por Norma Editorial. Este formato físico permite consultar las páginas ilustradas directamente en papel y guardar el volumen junto a otros cómics, sin utilizar un lector digital.",
+      "texto": "Está en tapa blanda con 160 páginas, edición de Norma Editorial en castellano. Ese formato ligero se lee en una sentada y pesa poco para llevar en mochila, y en estantería ocupa lo mismo que los otros tomos de Digimon Adventure v-tamer 08: 8 de Tenya Yabuno, Hiroshi Izawa y Akiyoshi Hongo.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
+        "edicion",
         "editorial",
-        "categorias"
+        "idioma",
+        "titulo",
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "809a2bb527d03194",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f9e723c2f8b0f484",
+  "origen": "meta-web"
 }

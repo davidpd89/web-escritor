@@ -1,46 +1,44 @@
 {
   "id": "isbn-9791387952884",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La riqueza de las naciones (Colección Oro) se dirige a lectores interesados en economía y empresa, especialmente en textos de Adam Smith. Sus 512 páginas corresponden a una lectura extensa de temática económica, alejada de quienes buscan narrativa de ficción o una introducción breve.",
+      "texto": "Se dirige a lectores adultos interesados en el pensamiento económico y el estudio de la riqueza de las naciones. Por su extensión de 512 páginas y su carácter ensayístico, se aleja de quienes buscan una introducción breve a la economía o consejos prácticos sobre finanzas personales.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La riqueza de las naciones (Colección Oro) está disponible en tapa dura, con 512 páginas en castellano. La encuadernación rígida resulta adecuada para conservar un volumen extenso, consultarlo repetidamente o regalar una edición de la Colección Oro de Plutón Ediciones.",
+      "texto": "La edición en tapa dura reúne 512 páginas y ofrece una encuadernación rígida para conservar el volumen y consultarlo repetidamente. Por su extensión y formato físico, resulta más adecuada para la lectura en casa o el estudio en una mesa que para llevarla durante desplazamientos frecuentes.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Riqueza de Las Naciones, de Adam Smith, es la comparación más directa con La riqueza de las naciones (Colección Oro), también de Adam Smith. Ambas comparten título y autoría; la diferencia identificable es que la edición de Plutón Ediciones pertenece a la Colección Oro y se presenta en tapa dura con 512 páginas.",
+      "texto": "La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales) ofrece otra edición del texto económico de Adam Smith. Su título delimita expresamente los libros y la selección que contiene, mientras que la edición de Colección Oro se presenta en un volumen de 512 páginas encuadernado en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788416763184"
+        "isbn-9798174107830",
+        "isbn-9798656057806",
+        "isbn-9788410233669",
+        "isbn-9788420650968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71b84a840e2f3f7a",
+  "fuente_hash": "5aaf8486c8d4b1de",
   "origen": "chatgpt-web"
 }

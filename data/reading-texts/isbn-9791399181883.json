@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciudad de la Bestia: El Londres de Aleister Crowley: 1 (Caronte), de Phil Baker, se orienta a lectores interesados en historia y en la relación entre una figura concreta y la ciudad de Londres. Su enfoque histórico no responde a quienes buscan principalmente una novela juvenil o una narración de fantasía.",
+      "texto": "Para quien sigue la figura de Aleister Crowley y su vínculo con Londres, desde biografías y memorias e historia. La ciudad de la Bestia: El Londres de Aleister Crowley: 1 (Caronte), de Phil Baker, tiene 374 páginas en tapa blanda, por lo que no encaja con quien busca ficción breve o guía turística actual.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ciudad de la Bestia: El Londres de Aleister Crowley: 1 (Caronte) cuenta con una edición en tapa blanda de 374 páginas. Aurora Dorada lo publica en castellano, en un volumen físico que permite consultar y releer los pasajes dedicados a su materia histórica.",
+      "texto": "Figura en Tapa blanda. Con 374 páginas, esa edición permite lectura por capítulos y marcadores sin aumentar peso para el traslado.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Historia De Santa Isabel De Hungría, Duquesa De Turingia (1207-1231), 2..., ambos abordan vidas en contexto histórico, pero uno se centra en ocultismo londinense y el otro en hagiografía medieval. Frente a Los Doce: Un retrato desconocido de los Apóstoles (Ética y Religión) comparte el interés por religión y espiritualidad, con distinto periodo y protagonista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021215376",
+        "isbn-9788467082586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b601ae706a743a9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2ff5dffafad7fd58",
+  "origen": "meta-web"
 }

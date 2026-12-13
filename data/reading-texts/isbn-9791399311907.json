@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperanza en París: 1 (El legado del tiempo), de Miguel Tarín, se dirige a lectores de novela histórica que también buscan elementos de misterio. Sus 409 páginas y la combinación de ambos géneros lo alejan de quienes prefieren relatos breves o novelas centradas exclusivamente en la acción contemporánea.",
+      "texto": "Para quien busca una novela ambientada en París con base histórica y tensión de misterio, firmada por Miguel Tarín. El título lo identifica como el n.º 1 de El legado del tiempo y tiene 409 páginas; no encaja si buscas un ensayo breve o una guía de viaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esperanza en París: 1 (El legado del tiempo) está disponible en tapa dura y tapa blanda, con una edición de 409 páginas. La tapa dura resulta práctica para conservar el volumen en una biblioteca personal, mientras que la tapa blanda facilita su manejo durante la lectura y el transporte.",
+      "texto": "Tienes Tapa dura y Tapa blanda para Esperanza en París: 1 (El legado del tiempo), de Miguel Tarín. Con 409 páginas, la Tapa dura aguanta mejor la relectura y queda más presentable como regalo de inicio de saga; la Tapa blanda aligera el peso si lo lees fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, ambos se mueven entre historia y novela histórica. Aquitania parte de otra autora y otro enfoque editorial, mientras Esperanza en París: 1 (El legado del tiempo) abre una serie numerada como El legado del tiempo y suma misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "541274b1a5b58b91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2a49bff124d6e638",
+  "origen": "meta-web"
 }

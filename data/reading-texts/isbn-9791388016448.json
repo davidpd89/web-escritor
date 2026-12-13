@@ -1,29 +1,37 @@
 {
   "id": "isbn-9791388016448",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El misterio del colgante, de Natalia Abril Castellano, se dirige a quienes buscan una lectura de misterio de extensión breve. Sus 142 páginas encajan con lectores que prefieren historias contenidas, mientras que quienes buscan novelas extensas tendrán menos recorrido.",
+      "texto": "Encaja con lectores infantiles interesados en los objetos mágicos, los enigmas y las aventuras familiares. La protección del planeta y la lucha contra el hambre forman parte del conflicto, por lo que se distancia de las historias fantásticas centradas exclusivamente en el entretenimiento.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 142 páginas de El misterio del colgante en un ejemplar físico de extensión reducida. La edición Kindle ofrece el mismo título para leer en un dispositivo electrónico o en el móvil, sin necesidad de transportar el libro impreso.",
+      "texto": "La edición en tapa blanda ofrece 142 páginas para una lectura repartida en varias sesiones, con una cubierta flexible que facilita su transporte. Kindle permite continuar la historia en dispositivos compatibles y ajustar el tamaño de letra a las necesidades del lector.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn) el protagonismo de la magia y sus consecuencias, aunque plantea un conflicto relacionado con el cuidado del mundo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468382968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0112adf5dcdca57",
+  "fuente_hash": "18b54ca498c57708",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un sueño pastoral, de San Manuel González García, se dirige a quienes buscan lecturas relacionadas con la religión y la espiritualidad. Su temática lo distingue de las novelas de misterio o de narrativa juvenil, por lo que responde a un interés religioso antes que a la búsqueda de ficción de esos géneros.",
+      "texto": "Un sueño pastoral encaja con lectores interesados en la espiritualidad cristiana y la dimensión pastoral de la religión. Su extensión de 518 páginas responde mejor a una lectura reposada que a la búsqueda de un texto religioso breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un sueño pastoral cuenta con una edición en tapa blanda de 518 páginas, publicada por El Granito de Arena. El volumen físico permite consultar distintos pasajes y conservar las referencias de lectura mediante marcadores. Por su extensión, requiere transportar un libro de más de quinientas páginas.",
+      "texto": "La edición en tapa blanda reúne 518 páginas en un volumen físico que permite subrayar y añadir anotaciones. Su extensión favorece una lectura repartida en varias sesiones, con posibilidad de regresar a los pasajes señalados.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que puede un cura hoy comparte con Un sueño pastoral la autoría de San Manuel González García y el interés por la actividad pastoral. Frente a esa perspectiva, 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana) plantea desde su título una mirada hacia el futuro de la Iglesia.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399005462",
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f28c6555a5b67288",
+  "fuente_hash": "fb09b558e9b3f70f",
   "origen": "chatgpt-web"
 }

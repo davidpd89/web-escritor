@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en libros de relatos que se apartan de las estructuras narrativas convencionales. Cristina Rivera Garza trabaja con formas y temas reconocibles desde perspectivas que desafían las expectativas habituales; no responde a la búsqueda de una novela con una única trama continuada.",
+      "texto": "Encaja con lectores de relatos que siguen a Cristina Rivera Garza y quieren historias que desafían convenciones familiares sin explicaciones añadidas. No encaja con quien busca novela larga con trama cerrada o desarrollo lineal.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,30 +14,32 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La frontera más distante reúne historias breves que cuestionan las formas habituales de construir un relato. Su propuesta parte de elementos temáticos y narrativos familiares, pero altera las convenciones con las que suelen presentarse, dejando espacio para que cada lector interprete los mundos y situaciones planteados.",
+      "texto": "Propone un libro de relatos donde las formas evocan lo familiar pero se apartan de lo impuesto, dejando que el lector mire por sí mismo. Está incluido en relatos y narrativa contemporánea, con 208 páginas y referencia a la autora de El invencible verano de Liliana.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro de bolsillo ofrece 208 páginas en un ejemplar físico de tapa blanda, adecuado para alternar relatos en distintas sesiones de lectura. Kindle permite acceder a la misma obra en formato digital desde dispositivos electrónicos, sin necesidad de transportar el libro.",
+      "texto": "En tapa blanda de bolsillo, sus 208 páginas facilitan llevar los relatos y leer uno suelto; en Kindle ocupa poco y permite subrayar. En audiolibro funciona para escuchar cada historia independiente sin depender del texto impreso.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El invencible verano de Liliana (Best Seller | Ficción), también de Cristina Rivera Garza, permite acercarse a otra obra de la misma autora. La frontera más distante se presenta expresamente como una colección de relatos, mientras que El invencible verano de Liliana constituye otro título de su bibliografía. La comparación resulta especialmente útil para quienes quieren explorar distintas obras de esta escritora.",
+      "texto": "Frente a El invencible verano de Liliana (Best Seller | Ficción), de Cristina Rivera Garza, que es memoria extensa con Premio Pulitzer, La frontera más distante (Best Seller | Ficción) trabaja el formato breve y el gesto de alzar de hombros ante la explicación. Misma autoría, distinto alcance y distinta forma narrativa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466381246"
@@ -46,6 +48,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf21b4c4765766e5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "677cdc472ea5997e",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan fantasía combinada con novela histórica y aventuras. El soldado de la niebla: 1 (Los registros de Latro), de Gene Wolfe, no se orienta a quienes prefieren narrativa realista contemporánea o ensayos; sus 400 páginas corresponden a una obra de ficción cuyo título identifica el número 1.",
+      "texto": "Encaja con lectores de fantasía y novela histórica que quieran una historia de aventuras protagonizada por un soldado en un contexto antiguo, con 400 páginas. No encaja con quien evita los relatos de corte histórico-fantástico o busca una novela breve.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se publica en tapa blanda, con 400 páginas en castellano, bajo el sello Zona Abisal S.l. Esta edición reúne la novela en un volumen físico para leerla de principio a fin o conservarla junto a otros libros de fantasía y aventuras.",
+      "texto": "En Tapa blanda, las 400 páginas de El soldado de la niebla: 1 (Los registros de Latro) aguantan mejor la lectura continuada y el préstamo. En Kindle se transporta entero en el móvil y permite retomar donde se dejó.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Los registros de Latro: 1 comparte autor y serie, al ser otra referencia a Los registros de Latro de Gene Wolfe, con mismo universo y enfoque. Frente a A donde te lleve el tiempo / Wherever Time Takes You, que plantea un desplazamiento temporal contemporáneo, este se mueve en aventuras, fantasía y novela histórica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399187328",
+        "isbn-9786073862240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6789fc9cb70d8240",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd70ef1a23ffb68e",
+  "origen": "meta-web"
 }

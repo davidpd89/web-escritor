@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida de la razon IV se dirige a lectores de ensayo interesados en reflexionar sobre la razón y sus implicaciones. Su planteamiento encaja menos con quienes buscan una guía práctica de aplicación inmediata o una lectura centrada en una trama de ficción. George Santayana firma este volumen de 448 páginas.",
+      "texto": "Se dirige a lectores interesados en el pensamiento filosófico y la reflexión sobre la razón. Su naturaleza ensayística y sus 448 páginas encajan menos con quienes buscan una introducción breve a la filosofía.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida de la razon IV se presenta en tapa blanda, con 448 páginas en castellano publicadas por KRK Ediciones. Es un volumen físico de extensión considerable, apropiado para una lectura pausada y para volver a pasajes concretos. La cubierta flexible permite manejarlo sin la rigidez de una encuadernación en tapa dura.",
+      "texto": "La edición en tapa blanda de 448 páginas permite abordar la lectura en sesiones prolongadas o repartidas. La cubierta flexible facilita su manejo durante las consultas y relecturas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la reflexión filosófica con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto). Mientras George Santayana aborda la razón, Frédéric Lenoir orienta su obra hacia la comprensión personal y la gestión de la incertidumbre cotidiana.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be9e1933ff3f1e08",
+  "fuente_hash": "68020b8ddcf68cac",
   "origen": "chatgpt-web"
 }

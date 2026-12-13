@@ -1,26 +1,32 @@
 {
   "id": "isbn-9791399279214",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el poder político y el concepto de biopoder. Su orientación temática encaja menos con quienes buscan ficción de entretenimiento o una lectura centrada en personajes y acontecimientos imaginarios.",
+      "texto": "El Biopoder está dirigido a lectores interesados en el poder, la política y la filosofía. Su planteamiento se sitúa en el terreno del ensayo político, por lo que encaja con quien busca aproximarse a cuestiones relacionadas con el ejercicio del poder y no con quien espera una novela o una guía práctica de actuación.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite manejar con comodidad sus 156 páginas. Su extensión facilita tanto el transporte diario como la lectura acompañada de anotaciones en los márgenes.",
+      "texto": "La tapa blanda de El Garaje Ediciones S.l. contiene 156 páginas, una extensión que permite llevar el ensayo en papel y consultarlo por partes. Es el formato disponible para esta edición, de modo que no hay una alternativa Kindle, tapa dura o audiolibro entre las opciones de este título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con A la sombra del Estado el interés por las manifestaciones del poder político. Mientras Luis de la Corte Ibáñez aborda el espionaje y las actividades clandestinas, Fernando Oliván López centra el título de su obra en el concepto de biopoder.",
+      "texto": "Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley, comparte el interés por los mecanismos del poder y su dimensión política. Ambos títulos se sitúan en el ámbito del pensamiento político, aunque el libro de Stanley centra su planteamiento en la propaganda, mientras que El Biopoder aborda el concepto de biopoder.",
       "evidencias": [
         "titulo",
         "autores",
@@ -28,12 +34,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434441057"
+        "isbn-9791399152142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5d2932fd4fde212",
+  "fuente_hash": "027fa52cd1fab4cf",
   "origen": "chatgpt-web"
 }

@@ -4,11 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en el pensamiento humanista, la educación y el estudio biográfico de Gregorio Marañón. Su perspectiva intelectual lo diferencia tanto de una novela biográfica de ficción como de un manual dedicado a técnicas de enseñanza.",
+      "texto": "Gregorio Marañón: un paradigma biográfico del humanismo y la educación: 8 (Biografía, Historia y Pensamiento), de María-Teresa Del-Olmo-Ibáñez, encaja con lectores interesados en humanismo, educación y biografía intelectual. No encaja con quien busque solo doctrina jurídica actual, aunque la editorial lo sitúe también en derecho.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Gregorio Marañón: un paradigma biográfico del humanismo y la educación: 8 (Biografía, Historia y Pensamiento) figura en Tapa blanda con 284 páginas. Ese volumen de Ediciones Cinca sostiene la lectura seguida y las anotaciones al margen. La tapa blanda facilita llevarlo a clase o a biblioteca y regalarlo sin embalaje especial.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ceuta: Crónica de una avalancha y de una farsa soberana: 206 (Investigación), ambos trabajan con investigación reciente, pero uno reconstruye una biografía humanista y el otro una crónica política actual. Comparado con Competition Policy and Environmental Sustainability (Estudios), comparte la rama de derecho señalada por la editorial, aunque uno es biográfico y el otro técnico sobre política de competencia.",
+      "evidencias": [
+        "afines_catalogo",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399081848",
+        "isbn-9788410858787"
       ]
     },
     {
@@ -19,33 +42,13 @@
         "autores",
         "sinopsis_editorial"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 284 páginas en castellano. El ejemplar físico permite subrayar conceptos relacionados con el humanismo y la educación, incorporar notas personales y recuperar pasajes concretos durante posteriores consultas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo (Deusto) el carácter de estudio sobre cuestiones humanas y sociales. Mientras este último examina el acceso a la vivienda, el libro de María-Teresa Del-Olmo-Ibáñez adopta una perspectiva biográfica centrada en el humanismo y la educación.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788423441556"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "5be0f39cceb76c8d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

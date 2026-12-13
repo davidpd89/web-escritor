@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la arquitectura, la biografía artística y la narración gráfica. Su tratamiento de Gaudí y la Sagrada Familia mediante el cómic responde a intereses distintos de los de quienes buscan un manual técnico de arquitectura.",
+      "texto": "Encaja con lectores de cómic interesados en Gaudí y en La Sagrada Familia y el éxtasis desde el arte y diseño y las biografías. No encaja con quien busque un manual técnico de arquitectura; son 108 páginas de novela gráfica en tapa blanda.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Salva Rubio y Agustin Comotto abordan la figura de Gaudí desde la perspectiva del cómic biográfico. La Sagrada Familia y la dimensión espiritual de la creación artística constituyen los ejes temáticos que identifican la obra.",
+      "texto": "Aborda la figura de Gaudí y la construcción de La Sagrada Familia a través del éxtasis creativo. El enfoque es de cómic y novela gráfica biográfica, con presencia de arte y diseño, firmado por Salva Rubio y Agustin Comotto.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 108 páginas de narrativa gráfica. La lectura en papel permite recorrer las viñetas y detenerse en la representación de los elementos arquitectónicos sin depender del tamaño de una pantalla.",
+      "texto": "Está disponible en tapa blanda en Editorial Comanegra, con 108 páginas que se prestan a la lectura visual seguida. El formato resulta manejable para ver viñeta a viñeta y para regalo, sin el peso de la tapa dura.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Jacques brel. Una vida en mil compases la autoría de Salva Rubio y el interés por figuras del ámbito artístico, aunque cambia la música por la arquitectura. También comparte autoría con Lenin: El hombre que cambió el mundo (Coedición con Capitán Swing), de Agustin Comotto, cuyo asunto pertenece al ámbito político.",
+      "texto": "Frente a Jacques brel. Una vida en mil compases, de Salva Rubio, SAGAR, comparte autor y formato biográfico en cómic, pero cambia músico por arquitecto. Comparado con Lenin: El hombre que cambió el mundo (Coedición con Capitán Swing), de Agustin Comotto, mantiene el dibujo de Agustin Comotto y el corte biográfico, aunque Gaudí se centra en arte y Sagrada Familia y no en historia política.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
         "categorias"
       ],
       "enlaces": [
@@ -46,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10f95deaa0cff346",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9204342d0d276124",
+  "origen": "meta-web"
 }

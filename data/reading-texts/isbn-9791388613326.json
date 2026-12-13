@@ -1,32 +1,32 @@
 {
   "id": "isbn-9791388613326",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Autoedición juvenil: Cómo crear mi libro se dirige a quienes buscan una lectura sobre la creación y autoedición de libros desde una perspectiva juvenil. Sus 137 páginas se sitúan en el ámbito del ensayo; no responde a la búsqueda de una novela de ficción.",
+      "texto": "Está pensado para jóvenes interesados en crear y autoeditar su propio libro. Su orientación formativa responde a una inquietud práctica, distinta de la de quienes buscan una historia de ficción para leer por entretenimiento.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Autoedición juvenil: Cómo crear mi libro está disponible en tapa dura, con 137 páginas en castellano. Esta encuadernación ofrece una cubierta rígida para conservar el ejemplar, consultarlo durante el proceso de creación de un libro o entregarlo como regalo.",
+      "texto": "La edición en tapa dura reúne 137 páginas y ofrece una cubierta resistente para las consultas durante un proyecto de autoedición. También permite conservar el ejemplar como material de referencia para futuras iniciativas de escritura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De mi cabeza a tus manos: Método para autoeditarte con Ética comparte con Autoedición juvenil: Cómo crear mi libro la autoría de María del Carmen Bengoechea Bernal y el interés por la autoedición. El primero plantea un método vinculado a la ética, mientras que el segundo se centra, desde su título, en crear un libro con enfoque juvenil.",
+      "texto": "Comparte autora y temática con De mi cabeza a tus manos: Método para autoeditarte con Ética. Autoedición juvenil: Cómo crear mi libro distingue su público por la orientación hacia los jóvenes, mientras el otro título de María del Carmen Bengoechea Bernal incorpora expresamente la dimensión ética de la autoedición.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88cd9f192ff31434",
+  "fuente_hash": "ecfb225dd84e9eb6",
   "origen": "chatgpt-web"
 }

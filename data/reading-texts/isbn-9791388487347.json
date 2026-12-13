@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Asesinatos en el Harem Imperial 04 se dirige a lectores de cómic y novela gráfica que prefieren seguir una historia mediante viñetas. La obra de Tabasa Iori tiene 200 páginas en castellano; por su formato, encaja menos con quienes buscan una novela escrita únicamente en prosa.",
+      "texto": "Encaja con lectores de cómic interesados en los misterios criminales de ambientación histórica. Su planteamiento se aleja de lo que buscan quienes prefieren una novela exclusivamente escrita o una historia centrada en acontecimientos históricos reales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Asesinatos en el Harem Imperial 04 se presenta en tapa blanda, con 200 páginas impresas. Esta edición de Editorial Ivrea permite consultar y releer las páginas en papel, sin depender de una pantalla, y ofrece una encuadernación flexible para transportarla.",
+      "texto": "Asesinatos en el Harem Imperial 04 se comercializa en tapa blanda, con 200 páginas de narrativa gráfica en castellano. La cubierta flexible facilita el transporte del ejemplar durante los desplazamientos. El formato físico permite apreciar la composición de las viñetas sin ampliar imágenes en una pantalla y conservar el volumen como parte de una colección numerada.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la narrativa gráfica de ambientación histórica con Erase una vez en Francia. Edición integral (Nuevo pvp): 1. Mientras la obra de Tabasa Iori gira alrededor de asesinatos en un entorno imperial, la de Fabien Nury - Sylvain Vallee aborda una trayectoria personal marcada por la inmigración, la riqueza y la resistencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467977950"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2bcea91eb06e3e5",
+  "fuente_hash": "5ef1a69e5e1e246a",
   "origen": "chatgpt-web"
 }

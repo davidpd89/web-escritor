@@ -4,10 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en las inscripciones árabes de Granada, la historia de sus gobernantes y la genealogía de los Reyes Alahmares. Su contenido documental y genealógico se diferencia de una guía turística de monumentos o de una narración de ficción ambientada en ese periodo.",
+      "texto": "Para quien busca historia centrada en inscripciones árabes de Granada y en la genealogía detallada de los reyes alahmares por E. Lafuente Y Alcántara. Inscripciones Árabes De Granada, Precedidas De Una Reseña Histórica Y De La Genealogía Detallada De Los Reyes Alahmares, Por E. Lafuente Y Alcántara, de Granada Kingdom of, no encaja con quien espera una novela o una obra ajena a historia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda, con 254 páginas en la edición de Legare Street Press. Con esa extensión resulta cómodo para lectura de estudio y para consulta de inscripciones sin ser un tomo pesado.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), ambos trabajan historia medieval peninsular, pero Inscripciones Árabes De Granada, Precedidas De Una Reseña Histórica Y De La Genealogía Detallada De Los Reyes Alahmares, Por E. Lafuente Y Alcántara se centra en epigrafía árabe granadina y linaje nazarí. Frente a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), comparte el carácter documental, con inscripciones granadinas en un caso y actas municipales en el otro.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982",
+        "isbn-9788413195520"
       ]
     },
     {
@@ -17,34 +40,13 @@
         "titulo",
         "categorias"
       ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 254 páginas en castellano publicadas por Legare Street Press. El soporte impreso permite consultar las inscripciones, la reseña histórica y las referencias genealógicas dentro de un mismo volumen.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés histórico con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, pero se diferencia por concentrarse en inscripciones árabes y genealogía dinástica, frente al tratamiento de mitos del pasado mexicano. También contrasta con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), cuyo título señala figuras femeninas y un público infantil, mientras esta obra estudia testimonios escritos y linajes de gobernantes.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9786073848442",
-        "isbn-9788427215023"
-      ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "temas_y_enfoque: repite otro bloque",
+    "faltan módulos: temas_y_enfoque"
+  ],
   "version": 3,
   "fuente_hash": "68a75008703f9d00",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El temple y las armas se dirige a lectores interesados en historia, filosofía y ensayo. Sus 62 páginas plantean una lectura breve, menos adecuada para quien busca una novela extensa o una obra centrada en la ficción.",
+      "texto": "Encaja con quien quiere un ensayo breve de filosofía en castellano. El temple y las armas, de Toño Ruiz, consta de 62 páginas y se encuadra en filosofía, historia y ensayo; no encaja con quien busque una novela o un manual extenso.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El temple y las armas está disponible en tapa blanda, con 62 páginas en castellano. Esta edición de Castellón Digital SL permite llevar el libro en papel y consultar sus contenidos sin depender de un dispositivo electrónico.",
+      "texto": "Solo está en tapa blanda. El temple y las armas, de Toño Ruiz, consta de 62 páginas, así que pesa poco, se lee de una sentada y se guarda en cualquier mochila. La edición de Castellón Digital SL en castellano deja margen para subrayar y anotar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "idioma",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, ambos pertenecen a filosofía, pero El temple y las armas es un ensayo contemporáneo de Toño Ruiz de 62 páginas, no un clásico. Comparado con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, coincide en el encuadre de ensayo y teoría filosófica y se diferencia por autoría y enfoque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788424939397",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3971e50790907d0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "36879ec4ba66f2dd",
+  "origen": "meta-web"
 }

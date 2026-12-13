@@ -1,43 +1,42 @@
 {
   "id": "isbn-9791388222757",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) se dirige a lectores de aventuras que prefieren el cómic y la novela gráfica. Sus 240 páginas en castellano encajan con quienes buscan una lectura ilustrada, mientras que quienes prefieren narrativa exclusivamente en prosa pueden optar por otro tipo de libro.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) está disponible en tapa dura y Kindle. La edición física de Montena reúne 240 páginas y permite conservar el volumen en papel o regalarlo; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro impreso.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) comparte el terreno del cómic con Anatol Lapifia Vol 10 ¡Sálvese quien pueda!: 9, de Anne Didier y Olivier Muller. La obra de Maddie Frost se presenta como una aventura ambientada en un campamento, mientras que el título de Anatol Lapifia destaca una situación de peligro y se identifica como otro volumen de su colección.",
+      "texto": "Encaja con quien busca un diario contado por Ada, con cero filtros, sobre sobrevivir sola en un campamento de verano sin su mejor amiga Riley y haciendo el ridículo. No encaja si quiere aventura sin humor de vergüenza ni entorno de colegio y campamento.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa dura, Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) suma 240 páginas y resiste mejor el trote diario y el préstamo entre lectoras. En Kindle se lee entero en el móvil y ocupa poco para llevar al propio campamento.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ana y Froga, tomo 3: Una pandilla desastrosa (Nueva edición) (Blackie Little Books), de Anouk Ricard, comparte cómic y humor de pandilla, pero Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) se centra en diario de campamento sin su mejor amiga. Con Anatol Lapifia Vol 10 ¡Sálvese quien pueda!: 9 coincide en tono humorístico infantil, aunque el conflicto es sobrevivir entre gente que no conoce.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791388154355",
         "isbn-9791387744366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bff3f6f8c0e04f9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bc7fe531aeac94b2",
+  "origen": "meta-web"
 }

@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las armas bohemias se dirige a lectores interesados en la novela histórica y la narrativa contemporánea. Sus 272 páginas en castellano ofrecen una extensión intermedia; por su clasificación editorial, queda fuera de la literatura infantil y de los manuales técnicos.",
+      "texto": "Para quien busca novela histórica con intriga en un volumen de extensión media. Las armas bohemias, de Gaston Segura, consta de 272 páginas y aparece en Novela histórica y Misterio y thriller; no es para quien espera cómic europeo o relato breve para dormir.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las armas bohemias se presenta en tapa blanda, con 272 páginas en castellano. Esta edición de Dracena permite leer en papel una obra de extensión intermedia y transportarla sin la rigidez de una cubierta dura.",
+      "texto": "Solo aparece en Tapa blanda, edición de Dracena. Con 272 páginas en tapa blanda, es un formato cómodo para lectura seguida en casa y para préstamo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aquitania: Edición limitada a precio especial (Colección Especial) comparte con Las armas bohemias la adscripción a novela histórica, pero se presenta como edición limitada de colección. Alarcón y el caso protestante también se mueve en el cruce de historia y caso, aunque centrado en un protagonista concreto frente al título de Gaston Segura.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388290671",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "863d678bc9497bf7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3dd92544de9c1443",
+  "origen": "meta-web"
 }

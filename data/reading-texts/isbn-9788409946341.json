@@ -4,23 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de comedia romántica con humor y ambientación navideña, el libro sitúa su propuesta en un hotel rural. Su enfoque feel-good se aleja de quienes buscan una narración centrada en el suspense o el terror.",
+      "texto": "Es para quien busca Romance con toque de Humor y ambientación navideña, como plantea Yo también quiero mi peli de Navidad: Una comedia romántica navideña feel-good en un hotel rural con encanto (BRIANSA) de Sandra Rein. Con 294 páginas, funciona para lectura ligera por capítulos; quien rehúya la comedia romántica o el marco de Navidad no encaja.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 294 páginas en papel y conservar el ejemplar en la estantería. La edición Kindle ofrece la misma elección de lectura en formato digital, útil para llevar el libro en el móvil o en un lector electrónico sin cargar con el volumen físico.",
+      "texto": "Se encuentra en Tapa blanda y Kindle. La tapa blanda de Self- Published con 294 páginas queda bien como regalo visible; en Kindle pesa menos y se abre en el móvil para leer en trayectos.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de A doce pasos de ti (ROMANTICA), de Carmen Amil, comparte el sello Romance en castellano, pero este añade Navidad y hotel rural con encanto en el propio título. Con A Business Proposal nº 10 (Manhwa), de Haehwa, Perilla, Narak, coincide en romance, aunque aquel es manhwa y este es novela en tapa blanda de 294 páginas de Sandra Rein.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387918552",
+        "isbn-9791399124552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04137142bd7bd4b8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0ffa05034469e992",
+  "origen": "meta-web"
 }

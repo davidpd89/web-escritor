@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi primera Biblia está orientado al público infantil que comienza a acercarse a los relatos y contenidos religiosos de la tradición bíblica. Por su temática, se diferencia de los libros infantiles centrados en aventuras de ficción sin contenido religioso. La edición de Gillian Doherty reúne 144 páginas en castellano.",
+      "texto": "Está dirigido a niños que comienzan a familiarizarse con las historias bíblicas y a familias que desean compartir lecturas de contenido religioso. Sus 40 relatos ilustrados responden a una finalidad introductoria, distinta de la lectura íntegra de los textos bíblicos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi primera Biblia se presenta en tapa dura, con 144 páginas editadas en castellano por Ediciones Usborne. La encuadernación rígida facilita conservar el libro y utilizarlo en lecturas compartidas o como ejemplar de regalo. Su formato físico permite consultar las páginas sin recurrir a una pantalla.",
+      "texto": "La tapa dura resulta práctica para conservar sus 144 páginas y consultarlas repetidamente durante las lecturas familiares. La encuadernación también protege las ilustraciones y facilita el uso continuado del volumen como recopilación de relatos.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A de amor, B de bondad: La palabra del Papa para niñas y niños (Libros de conocimiento) comparte con Mi primera Biblia el acercamiento infantil a contenidos religiosos. Se diferencian en su enfoque: la palabra del Papa frente a una recopilación de 40 narraciones bíblicas ilustradas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408204299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc66d8ecc1fbd117",
+  "fuente_hash": "f0aa218b2e1c41b9",
   "origen": "chatgpt-web"
 }

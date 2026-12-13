@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja especialmente con lectores de Rojo, blanco y sangre azul interesados en conocer la evolución de la pareja después de la historia original. Su estructura basada en comunicaciones personales resulta menos adecuada para quienes prefieren romances independientes narrados mediante capítulos convencionales.",
+      "texto": "Para quien leyó Rojo, blanco y sangre azul de Casey McQuiston y quiere seguir a Alex y Henry en su vida en común. No encaja con quien no ha leído el primer libro o no busca romance epistolar.",
       "evidencias": [
-        "titulo",
+        "autores",
         "sinopsis_editorial",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una continuación romántica de estructura epistolar que examina una relación sentimental a lo largo del tiempo. Las cartas, las postales y los diarios permiten abordar la intimidad de la pareja, sus proyectos familiares y la evolución de sus expectativas mediante distintas formas de escritura personal.",
+      "texto": "Propone una lectura de romance contada a través de cartas de amor escritas a mano, postales, páginas de diario y notas personales. Recorre veinte años juntos de Alex Claremont-Diaz y el príncipe Henry, tras jurar no volver a usar el email.",
       "evidencias": [
         "sinopsis_editorial",
         "categorias"
@@ -21,39 +21,46 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Molino presenta esta continuación en una edición de 296 páginas en castellano y tapa dura. Los cantos decorados y las guardas con motivos florales distinguen su presentación física, mientras el contenido incorpora correspondencia, postales y fragmentos de diarios.",
+      "texto": "Es la edición en tapa dura de Molino, con 296 páginas y cantos decorados y guardas florales. El título lo identifica como Un libro de Rojo, blanco y sangre azul y se presenta como continuación.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
+        "titulo",
+        "edicion",
         "formato_edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura conserva los elementos ornamentales de esta edición, especialmente las guardas florales y la decoración de los cantos. Sus 296 páginas reúnen materiales de naturaleza epistolar en un ejemplar físico orientado tanto a la lectura como al coleccionismo y al regalo.",
+      "texto": "En tapa dura de Molino, con 296 páginas, cantos decorados y guardas florales, funciona como objeto de colección y regalo dentro de Ficción crossover como libro de Rojo, blanco y sangre azul. En Kindle permite tener a mano las cartas de amor escritas a mano, postales y páginas de diario de Alex Claremont-Diaz y el príncipe Henry y releer los veinte años que recorre.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion",
+        "sinopsis_editorial",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rojo, blanco y sangre azul (Best Seller | Ficción), también de Casey McQuiston, constituye el antecedente narrativo directo de esta obra. Frente a la historia original de la pareja, la continuación examina su convivencia sentimental posterior mediante documentos personales y reflexiones sobre el futuro compartido.",
+      "texto": "Rojo, blanco y sangre azul (Best Seller | Ficción), de Casey McQuiston, es el libro previo cuya correspondencia privada continúa esta entrega de Molino en tapa dura. The Pairing (Menú para dos) Spanish Edition: Algunas cosas saben mejor juntas, de Casey McQuiston, comparte autora y romance, pero no retoma la vida en común contada en cartas de Alex Claremont-Diaz y el príncipe Henry.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "edicion",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387871659"
+        "isbn-9791387871659",
+        "isbn-9786073847872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd3f7586185e316e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "26bb502fd55eb4bf",
+  "origen": "meta-web"
 }

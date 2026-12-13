@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Locas furiosas y desmemoriadas: 63 (Narrativa pez de plata) se dirige a lectores de narrativa contemporánea en castellano que buscan una obra de extensión moderada. Sus 216 páginas permiten distinguirla de las novelas más extensas; por su clasificación editorial, no es una elección orientada a quien busca ensayo o manuales prácticos.",
+      "texto": "Para quien sigue narrativa contemporánea breve de Jessica Gómez en Locas furiosas y desmemoriadas: 63 (Narrativa pez de plata). La editorial la sitúa en narrativa contemporánea y sus 216 páginas apuntan a lectura en pocos días; no encaja con quien busca ensayo histórico o manual práctico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Locas furiosas y desmemoriadas: 63 (Narrativa pez de plata), con 216 páginas en castellano. La edición de Pez de Plata permite leer en papel y guardar el ejemplar en una estantería, sin depender de un dispositivo electrónico.",
+      "texto": "Solo consta en Tapa blanda. Con 216 páginas, la tapa blanda funciona bien para lectura seguida y para llevarlo fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte colección de relatos actuales con (A)típicas, ambas firmadas por autoras contemporáneas, pero (A)típicas es de Laura Távora de la Riva, Paula Domínguez Domínguez y esta es de Jessica Gómez. Con 25 últimos veranos (Memorias) coincide en narrativa centrada en vivencias personales, aunque una se presenta como memorias de Stephan Schäfer y otra como narrativa pez de plata de Jessica Gómez.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a36df193a9dd408",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f7b2feb3b2ddb5fa",
+  "origen": "meta-web"
 }

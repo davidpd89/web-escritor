@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la psicología existencial, la espiritualidad y el significado de la experiencia humana. Su orientación reflexiva responde a inquietudes distintas de las de quien busca una novela de ficción o entretenimiento narrativo.",
+      "texto": "Se dirige a lectores adultos interesados en la psicología existencial, la dimensión espiritual de la experiencia humana y las preguntas sobre el sentido de la vida. Su planteamiento analítico encaja menos con quienes buscan una narración autobiográfica o un programa de ejercicios de desarrollo personal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Viktor E Frankl aborda la búsqueda de significado desde el análisis existencial. La dimensión espiritual de la persona constituye otro eje de reflexión, situado en el terreno común de la psicología y la filosofía.",
+      "texto": "La obra de Viktor E Frankl aborda la búsqueda de sentido desde el análisis existencial y la dimensión espiritual de la conciencia. Su planteamiento conecta cuestiones psicológicas y filosóficas relacionadas con el significado que las personas atribuyen a su existencia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,28 +22,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 240 páginas en tapa blanda permiten una lectura pausada, distribuida en sesiones de reflexión. El soporte impreso también facilita el subrayado y la anotación de conceptos relacionados con el análisis existencial.",
+      "texto": "La edición en tapa blanda contiene 240 páginas en castellano y permite incorporar anotaciones manuscritas durante la lectura reflexiva. La versión Kindle facilita ajustar el tamaño de letra, localizar términos relacionados con el análisis existencial y recuperar fragmentos desde un dispositivo compatible.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde) en el interés por comprender la experiencia humana. La diferencia reside en el enfoque: Viktor E Frankl parte del análisis existencial y la espiritualidad, mientras que la otra obra relaciona las ciencias cognitivas con la fenomenología y las prácticas budistas.",
+      "texto": "De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde) comparte el interés por los fundamentos de la experiencia humana, pero establece conexiones con las ciencias cognitivas y la fenomenología. El descubrimiento de la vida interior: Sentir, pensar, decidir (Espasa Bienestar y Salud) aborda la introspección, mientras que Viktor E Frankl centra su reflexión en el sentido de la existencia y la conciencia espiritual.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425454851"
+        "isbn-9788425454851",
+        "isbn-9788467084528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f72fb7999f44090",
+  "fuente_hash": "6599ffda9acc1419",
   "origen": "chatgpt-web"
 }

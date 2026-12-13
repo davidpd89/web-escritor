@@ -4,46 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de narrativa romántica que buscan una obra de Danielle Baker en una edición física con cantos tintados. Su clasificación es romance, por lo que encaja menos con quienes prefieren una novela centrada en la investigación criminal, la fantasía o el ensayo.",
+      "texto": "Está dirigida a lectores que buscan ficción centrada en las relaciones sentimentales. La presentación con cantos tintados también responde al interés por las ediciones decorativas, mientras que su género se aleja de quienes buscan una lectura sin componente romántico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Incendio: Edición con cantos tintados: 3 (Ficción) se distingue por el acabado de sus cantos, anunciado expresamente en el título. Crossbooks la publica en castellano, en tapa blanda y con 416 páginas; el título la identifica con el número 3.",
+      "texto": "La edición de Crossbooks incorpora cantos tintados y una encuadernación en tapa blanda. Contiene 416 páginas en castellano y presenta un acabado decorativo en los bordes del papel.",
       "evidencias": [
         "titulo",
         "editorial",
-        "edicion",
         "numero_paginas",
+        "formato_edicion",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 416 páginas en papel y conservar el acabado de cantos tintados que identifica esta edición. Para quien quiera regalarla o colocarla junto a otros volúmenes de Danielle Baker, el aspecto físico del ejemplar forma parte de la elección.",
+      "texto": "El formato en tapa blanda combina las 416 páginas de la obra con el acabado de cantos tintados. Su presentación física permite apreciar ese elemento decorativo tanto en la estantería como al regalar el ejemplar.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte su orientación romántica con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain. Mientras este último anuncia una estructura vinculada a cartas y días, Incendio: Edición con cantos tintados: 3 (Ficción), de Danielle Baker, destaca en su presentación el número del volumen y el acabado de la edición.",
+      "texto": "La obra de Danielle Baker comparte el componente sentimental con 10 citas a ciegas (Ficción) y 24 historias para enamorarte en navidad: Relatos navideños. El primer título plantea encuentros románticos, mientras que el segundo reúne historias amorosas vinculadas a las celebraciones navideñas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408312604"
+        "isbn-9788408234401",
+        "isbn-9788409929177"
       ]
     }
   ],

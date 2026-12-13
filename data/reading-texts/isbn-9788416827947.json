@@ -1,45 +1,42 @@
 {
   "id": "isbn-9788416827947",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El príncipe y el mendigo: 89 (NUEVA FONTANA) se dirige a quienes buscan leer a Mark Twain en castellano y prefieren una edición de extensión intermedia. Con 256 páginas en tapa blanda, se distancia de las lecturas de historia concebidas como manuales de consulta o repertorios de preguntas.",
+      "texto": "Se dirige a lectores jóvenes interesados en las aventuras ambientadas en el pasado y en la narrativa de Mark Twain. Sus 256 páginas plantean una lectura más extensa que la de los cuentos infantiles breves.",
       "evidencias": [
-        "titulo",
         "autores",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El príncipe y el mendigo: 89 (NUEVA FONTANA) está editado en tapa blanda y reúne 256 páginas. Este formato permite leerlo en papel sin recurrir a un volumen de tapa dura, tanto en casa como durante los desplazamientos; la edición en castellano corresponde a Olmak Trade, S.l.",
+      "texto": "La tapa blanda contiene 256 páginas en castellano y resulta manejable para repartir la lectura entre casa y los desplazamientos. El soporte impreso permite marcar pasajes y recuperar fragmentos durante una lectura escolar o compartida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Tom Sawyer y El príncipe y el mendigo: 89 (NUEVA FONTANA) comparten autor, Mark Twain, por lo que permiten acercarse a dos títulos distintos de su obra. El primero está vinculado a uno de los personajes de la novela americana, mientras que el segundo plantea desde su propio título el contraste entre un príncipe y un mendigo.",
+      "texto": "Las aventuras de Tom Sawyer comparte autor con esta novela y permite continuar explorando la narrativa de Mark Twain a través de otros personajes. El príncipe y el mendigo (Clásicos), en cambio, presenta el mismo título principal dentro de otra edición.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408326656"
+        "isbn-9788408326656",
+        "isbn-9788412804607"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25e9b1e475971386",
+  "fuente_hash": "dc5c52238fd176b4",
   "origen": "chatgpt-web"
 }

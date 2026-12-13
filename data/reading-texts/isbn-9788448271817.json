@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Regina de Miguel: Aguas intoxicadas se dirige a lectores interesados en el arte y el diseño, especialmente en publicaciones centradas en una figura artística concreta. Su orientación temática lo aleja de los manuales generales de ocio y de las novelas de ficción.",
+      "texto": "Se dirige a lectores interesados en el arte y en las publicaciones dedicadas a Regina de Miguel. Su orientación artística e institucional responde a intereses diferentes de quienes buscan una narración de ficción o un manual de técnicas de diseño.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Regina de Miguel: Aguas intoxicadas se edita en tapa blanda, con 260 páginas en castellano. El volumen publicado por Generalitat Valenciana puede conservarse como referencia física dentro de una colección de libros de arte y diseño.",
+      "texto": "La edición en tapa blanda contiene 260 páginas y prescinde del peso adicional de una cubierta rígida. El formato permite manejar el volumen durante las consultas y conservarlo junto a otras publicaciones artísticas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Joana Vasconcelos: Floración y Regina de Miguel: Aguas intoxicadas comparten la autoría institucional del Instituto Valenciano de Arte Moderno y su dedicación al ámbito artístico. Cada publicación centra la atención en una artista diferente, lo que permite distinguirlas según el interés del lector por sus respectivas propuestas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448271954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd5a528b9247ae44",
+  "fuente_hash": "5cbd933d65445039",
   "origen": "chatgpt-web"
 }

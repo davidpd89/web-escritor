@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el estudio del colonialismo español en Filipinas y en la historia del pacifico entre 1521 y 1900; la obra de Jorge A. Liria ofrece un análisis académico con referencias a documentos de la época. Puede no resultar atractivo para quienes buscan ficción o temáticas contemporáneas.",
+      "texto": "Encaja con quien busca un estudio de Historia sobre Filipinas y el último colonialismo español en el pacifico (1521-1900), de Jorge A. Liria, editado por Mercurio Editorial. No encaja si espera novela o relato actual, porque la editorial lo incluye en historia y se publica en Tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "editorial",
+        "categorias",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, en que ambos presentan relatos históricos dirigidos a un público amplio y exploran mitos o hechos relevantes de un territorio colonizado. A diferencia de ese título, Filipinas y el último colonialismo español en el pacífico (1521-1900) se centra exclusivamente en Filipinas y abarca un periodo más extenso, con un tono más académico que el estilo más popular del libro mexicano.",
+      "texto": "Comparte interés por la Historia con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad) y con \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia). Se diferencia porque Filipinas y el último colonialismo español en el pacifico (1521-1900) de Jorge A. Liria aborda el intervalo 1521-1900 y no los marcos de 1350-1525 o 1428.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9786073848442"
+        "isbn-9791387694982",
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "58cf756a212d762c",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "meta-web"
 }

@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio interesados en continuar las historias de Pisano y Beltrán. El título identifica la obra como la segunda protagonizada por ambos, por lo que quienes prefieren comenzar una serie desde su primera entrega pueden consultar antes El secreto de la medusa (Pisano y Beltrán).",
+      "texto": "Es para quien sigue el misterio y quiere continuar con Pisano y Beltrán, pues el título lo identifica como La segunda de Pisano y Beltrán. Son 464 páginas de novela con ese equipo protagonista, firmadas por Ángel Sánchez de la Cruz. No encaja con quien busque una entrega autoconclusiva sin relación con casos anteriores.",
       "evidencias": [
         "titulo",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación rígida para conservar las 464 páginas de la edición impresa, especialmente si se destina a una colección personal o a un regalo. Kindle permite llevar la novela en un dispositivo electrónico y ajustar el tamaño de letra sin transportar el volumen físico.",
+      "texto": "En Tapa dura, sus 464 páginas aguantan la relectura y el préstamo entre lectores de la saga de Sunbell Ediciones. En Kindle se lleva entero en el móvil y permite avanzar sin cargar peso. El título es Que veinte años no es nada: La segunda de Pisano y Beltrán en ambos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La comparación más directa es con El secreto de la medusa (Pisano y Beltrán), también de Ángel Sánchez de la Cruz, por compartir autor y personajes. Frente a esa continuidad narrativa, 25 días hasta Navidad, de Per Jacobsen, plantea una lectura de suspense asociada al calendario de adviento.",
+      "texto": "El secreto de la medusa (Pisano y Beltrán) es del mismo autor, Ángel Sánchez de la Cruz, y del mismo equipo, por lo que comparte protagonistas y tipo de investigación con Que veinte años no es nada: La segunda de Pisano y Beltrán. Este segundo volumen presupone conocer la pareja, mientras que el otro funciona como entrada a la serie. Ambos están incluidos por la editorial en misterio.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788409930999",
-        "isbn-9788427055063"
+        "isbn-9788409930999"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c31957b74289530",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

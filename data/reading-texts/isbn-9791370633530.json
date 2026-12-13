@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa contemporánea interesados en cuestiones como el aprendizaje personal y la relación con las decisiones pasadas, sugeridas por el título. Encaja menos con quienes buscan específicamente un manual de desarrollo personal o una historia de aventuras.",
+      "texto": "No te pidas perdón por no saber lo que aún no habías aprendido, de Jesús Maestro, encaja con lectores de narrativa contemporánea que buscan una historia centrada en aprendizaje personal en 328 páginas. No encaja con quien espera biografía, manual o ensayo breve, porque su edición de Letrame Grupo Editorial se presenta como tapa blanda de ficción actual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 328 páginas en castellano y permite abordar la lectura en sesiones repartidas a lo largo de varios días. La cubierta flexible resulta práctica para quienes alternan la lectura doméstica con los desplazamientos habituales.",
+      "texto": "No te pidas perdón por no saber lo que aún no habías aprendido, de Jesús Maestro, está disponible en Tapa blanda con 328 páginas. Esa extensión en papel resulta cómoda para lectura seguida en casa y para llevarlo fuera sin depender de batería.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte espacio dentro de la narrativa contemporánea con (A)típicas y (In) esperado (Colección Titania NOVELA). La primera ofrece una autoría compartida entre Laura Távora de la Riva y Paula Domínguez Domínguez, mientras que la segunda y la obra de Jesús Maestro corresponden a autores individuales.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que plantea voces cruzadas, No te pidas perdón por no saber lo que aún no habías aprendido, de Jesús Maestro, mantiene una autoría única y un foco narrativo más íntimo. Con 25 últimos veranos (Memorias), de Stephan Schäfer, comparte el tono de balance vital, pero el segundo es memoria y el primero narrativa contemporánea.",
       "evidencias": [
-        "categorias",
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b10c0972ecbac85f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

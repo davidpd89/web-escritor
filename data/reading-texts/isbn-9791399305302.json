@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pasan vencejos: Antología poética de granada (1964-2026), de Jenaro Talens Carmona, está dirigida a lectores de poesía interesados en una antología vinculada a Granada. El periodo 1964-2026 figura en el título y delimita su presentación; no responde a la búsqueda de una novela con una trama continuada.",
+      "texto": "Encaja con lectores de poesía que siguen antologías de largo recorrido; Pasan vencejos: Antología poética de granada (1964-2026) reúne trabajo de Jenaro Talens Carmona entre 1964 y 2026. No encaja con quien busca novela o ensayo extenso, porque Puerta Granada la incluye en poesía y consta de 176 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pasan vencejos: Antología poética de granada (1964-2026) tiene una edición en tapa blanda de 176 páginas, publicada por Puerta Granada. Su extensión permite manejar el volumen en papel y regresar a poemas concretos sin necesidad de seguir una lectura lineal.",
+      "texto": "Está en Tapa blanda, con 176 páginas que permiten llevar la antología en bolso y leer poemas sueltos. La edición de Puerta Granada en tapa blanda facilita la lectura fragmentaria y el préstamo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(B)andadas comparte el formato de poesía en castellano, pero como libro de poemas propio, mientras Pasan vencejos: Antología poética de granada (1964-2026) reúne poemas de Jenaro Talens Carmona entre 1964 y 2026. 100 poemas para matar el tiempo coincide en la idea de antología breve para lectura fragmentaria, pero plantea cien piezas de distintos autores y momentos, no la trayectoria de un mismo poeta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "28d005de6ac5c883",
-  "origen": "chatgpt-web"
+  "fuente_hash": "28643dd65339de1f",
+  "origen": "meta-web"
 }

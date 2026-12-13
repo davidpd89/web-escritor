@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El reloj del minotauro: 6 (Artemisa de primer poemario), de Iskren Kirilov, corresponde a lectores que buscan poesía en castellano y volúmenes breves. Sus 60 páginas lo distinguen de las publicaciones extensas, y su clasificación poética lo separa de las novelas de argumento continuado.",
+      "texto": "El reloj del minotauro: 6 (Artemisa de primer poemario) de Iskren Kirilov encaja con quien lee poesía en formato breve y quiere asomarse a un primer poemario. Con 60 páginas, pide gusto por el verso concentrado; no encaja con quien busca novela o ensayo extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El reloj del minotauro: 6 (Artemisa de primer poemario) cuenta con una edición en tapa blanda de 60 páginas. Su extensión facilita llevar el volumen en papel y regresar a pasajes concretos durante distintas sesiones de lectura. La edición pertenece a Calixto Torres Perales.",
+      "texto": "El reloj del minotauro: 6 (Artemisa de primer poemario) está en Tapa blanda. En tapa blanda sus 60 páginas de Calixto Torres Perales se llevan en bolsillo y se leen de una sentada.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, El reloj del minotauro: 6 (Artemisa de primer poemario) comparte el género poesía pero difiere en alcance. Uno propone antología amplia de cien piezas; el de Iskren Kirilov es un poemario breve de 60 páginas con voz única.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "433848771431d2b2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "acecf20c9f113944",
+  "origen": "meta-web"
 }

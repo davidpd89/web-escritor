@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Y ahora... ¿qué? (Obras diversas) se sitúa en el ámbito del desarrollo personal y el tiempo libre, para lectores interesados en esas materias. Sus 320 páginas ofrecen una extensión considerable; no corresponde a quien busca una novela de aventuras o una obra de ficción narrativa.",
+      "texto": "Y ahora... ¿qué? (Obras diversas) de Adam J. Kurtz encaja con quien quiere un cuaderno para rellenar sobre presente y futuro sin juicios y no encaja con quien busque novela porque son 320 páginas para escribir y dibujar.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Y ahora... ¿qué? (Obras diversas) se presenta en tapa blanda, con 320 páginas publicadas por Plaza & Janés. Este formato permite subrayar, añadir notas y consultar pasajes en papel, además de guardarlo en una biblioteca personal.",
+      "texto": "Y ahora... ¿qué? (Obras diversas) consta solo en Tapa blanda en los formatos disponibles, con 320 páginas de Plaza & Janés. Ese acabado permite escribir, subrayar y volver al cuaderno pasado un tiempo, que es su uso previsto.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "70 Cosas Que Todo Adolescente Deberia Saber: Trucos y Consejos de vida | Reflexión y Empoderamiento Personal coincide en desarrollo personal y en tono de trucos y consejos para vida diaria, aunque es un listado para adolescentes y no un cuaderno para rellenar. Bajo el aro: Aprender del éxito y del fracaso (Best Seller | No Ficción) también trata desarrollo personal desde experiencia vital, pero desde el deporte y no como diario creativo de 320 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9798872697121",
+        "isbn-9788466369466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62093322396c80b1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1460319735e9b8a0",
+  "origen": "meta-web"
 }

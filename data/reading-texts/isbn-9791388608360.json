@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388608360",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en los tratamientos farmacológicos del cáncer de ovario y en la divulgación científica sobre oncología. Por su asunto específico, se aleja de las lecturas generales sobre salud y de las explicaciones introductorias sobre el funcionamiento del organismo.",
+      "texto": "Se orienta a profesionales sanitarios y estudiantes interesados en los inhibidores de PARP aplicados al cáncer de ovario. Su delimitación temática encaja menos con quienes buscan una introducción general a las enfermedades oncológicas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,30 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 64 páginas de Inhibidores de PARP en el cáncer de ovario en un volumen físico de extensión reducida. Este formato permite consultar el texto en papel, volver a sus apartados y conservarlo junto a otras publicaciones sobre cuestiones médicas.",
+      "texto": "La edición en tapa blanda tiene 64 páginas, una extensión manejable para la consulta durante el estudio. El ejemplar físico permite marcar términos técnicos y localizar posteriormente los pasajes de interés.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eficacia de la motivación, las terapias conductuales y los factores relacionados en la deshabituación tabáquica. comparte autoras y el interés por cuestiones sanitarias, pero aborda el abandono del tabaco en lugar del tratamiento oncológico. Intervenciones de enfermería en el paciente adulto en urgencias: cetoacidosis diabética. se centra, en cambio, en la atención urgente de una complicación metabólica.",
+      "texto": "Comparte equipo de autoría con Intervenciones de enfermería en técnicas de aplicación de plasma rico en plaquetas (PRP). Las dos publicaciones se ocupan de cuestiones sanitarias específicas, pero una se centra en los inhibidores de PARP en oncología y la otra en procedimientos de enfermería.",
       "evidencias": [
-        "titulo",
         "autores",
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388608377",
-        "isbn-9791388608322"
+        "isbn-9791388608353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1d0f6f07e379cb6f",
+  "fuente_hash": "b3e8c1102dbaf625",
   "origen": "chatgpt-web"
 }

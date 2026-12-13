@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre pinceles y misterios está orientado al público infantil que busca historias de aventuras. Sus 116 páginas permiten abordar una lectura de extensión moderada; encaja menos con quienes prefieren ensayos o narraciones dirigidas específicamente a adultos.",
+      "texto": "Encaja con lectores que disfrutan de las aventuras por museos y del misterio a partir de obras de arte, como plantea Entre pinceles y misterios de Belén Monreal con Iván, Ana y Adrián. No encaja con quien busca novela para adultos, porque la editorial la incluye en aventuras, infantil y tiene 116 páginas de trama viajera por diez ciudades.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Entre pinceles y misterios se presenta en tapa blanda y tiene 116 páginas en castellano. Su extensión y encuadernación permiten transportarlo en una mochila para leer fuera de casa, sin necesidad de un lector electrónico.",
+      "texto": "En Tapa blanda, formato de la edición, sus 116 páginas se llevan fácil en mochila para leer durante el viaje por museos que describe el libro. Es el único de los formatos disponibles, pensado para lectura infantil autónoma y para compartir en clase.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner al lado de Abril Abremundos 1 - El bosque susurrador (Montena) y de 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics). Coinciden en aventura para público infantil y juvenil, pero Entre pinceles y misterios centra el viaje en diez ciudades y diez obras de arte de España, con Iván, Ana y Adrián siguiendo el cuaderno del abuelo Rafael.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8031f5c4ac1a4f7d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5cabfa6e1bc94ba",
+  "origen": "meta-web"
 }

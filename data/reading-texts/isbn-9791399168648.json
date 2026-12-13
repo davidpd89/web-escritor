@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS), de Cristián Saracco, se dirige a lectores interesados en las marcas, el ensayo y la empresa. Su combinación declarada de novela y ensayo lo diferencia tanto de la ficción ajena al ámbito empresarial como de los manuales exclusivamente técnicos.",
+      "texto": "Encaja con quien busca una novela-ensayo de Cristián Saracco sobre marca y criterio dentro de Economía y empresa. No encaja con quien espera ficción pura o manual técnico corto, porque Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS) tiene 380 páginas y enfoque de ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS) se publica en tapa blanda, con 380 páginas en castellano. El formato físico permite mantener el texto a mano para consultar sus contenidos sobre branding y trabajar con una lectura que combina novela y ensayo.",
+      "texto": "En Tapa blanda, Branding con criterio: Una novela-ensayo que, como brújula de arena, nos interpela (TEMATICOS) reúne 380 páginas en un volumen de Libros de Cabecera manejable para lectura continuada. Al no haber otros formatos disponibles, es la opción para subrayar y llevar en mochila.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 99 fraudes: Así nos engañan, de Rubén Sánchez, comparte mirada crítica sobre economía y consumo, pero este lo hace desde la construcción de marca y no desde el fraude al consumidor. Frente a Auge y caída de las leyes generales del capitalismo (ENSAYO), de Daron Acemoglu, James A. Robinson, coincide en Ensayo y Economía y empresa, mientras aquel analiza leyes del capitalismo a gran escala.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9788412818772"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04d91631759dd4a4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a31e873ce4029657",
+  "origen": "meta-web"
 }

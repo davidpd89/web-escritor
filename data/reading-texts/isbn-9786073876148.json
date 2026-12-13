@@ -1,32 +1,44 @@
 {
   "id": "isbn-9786073876148",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La teoría sintérgica (Edición Tapa Dura ) / The Synergistic Theory se orienta a lectores interesados en el ensayo, la psicología y la divulgación científica. Sus 128 páginas ofrecen una extensión delimitada para abordar las ideas de Jacobo Grinberg-Zylberbaum, frente a quienes buscan ficción narrativa o un manual de actividades recreativas.",
+      "texto": "Para lectores que siguen a Jacobo Grinberg-Zylberbaum y quieren su planteamiento sobre la teoría sintérgica en 128 páginas. No es una introducción a la filosofía general, sino un texto centrado en la propuesta del autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Random House Grupo Editorial está encuadernada en tapa dura y tiene 128 páginas en castellano. Su extensión permite manejar el volumen como una obra de consulta relativamente breve, mientras que la cubierta rígida aporta protección durante el almacenamiento. Es una presentación física apropiada para conservar junto a otros ensayos del autor.",
+      "texto": "La teoría sintérgica (Edición Tapa Dura ) / The Synergistic Theory de Jacobo Grinberg-Zylberbaum figura solo en Tapa dura, con 128 páginas, en edición de Penguin Random House Grupo Editorial. La encuadernación rígida sostiene mejor una lectura de consulta de 128 páginas que se abre y cierra con frecuencia.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con El despertar de la Conciencia (No ficción), de Jacobo Grinberg-Zylberbaum, mantiene autor y línea de ensayo sobre conciencia. Frente a La construcción de la realidad (No ficción), de Jacobo Grinberg-Zylberbaum, comparte autor y editorial, con distinto foco temático dentro de su obra.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387905538",
+        "isbn-9791387905521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be5c949be10095dd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fd9f6368d2d0a7fc",
+  "origen": "meta-web"
 }

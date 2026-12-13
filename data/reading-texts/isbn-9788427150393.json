@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788427150393",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la oración ignaciana y su dimensión práctica dentro de la espiritualidad religiosa. Por su enfoque y sus 632 páginas, se aleja de quienes buscan una narración de ficción o una introducción breve a temas generales.",
+      "texto": "Se dirige a lectores interesados en la dimensión práctica de la oración ignaciana y en profundizar en la espiritualidad religiosa. Sus 632 páginas responden mejor a una búsqueda de lectura extensa que al interés por una introducción breve a la oración.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Oración ignaciana - Vol. 3 - Praxis: 95 (Manresa) se presenta en tapa blanda, con 632 páginas en castellano. Es una opción física para consultar distintos pasajes y conservar el volumen en una biblioteca de estudio, sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda de Ediciones Mensajero reúne 632 páginas en un volumen físico de cubierta flexible. Este formato permite subrayar pasajes, incorporar anotaciones personales y retomar fragmentos durante distintas sesiones de lectura o estudio.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Autobiografía de un yogui (Best Seller | No Ficción), de Paramahansa Yogananda, comparte con esta obra el interés por la espiritualidad. La diferencia reside en el enfoque: el relato autobiográfico de una tradición espiritual frente al tratamiento de la práctica de la oración ignaciana.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6863f809d5bc1f24",
+  "fuente_hash": "674d7799d08c1aaf",
   "origen": "chatgpt-web"
 }

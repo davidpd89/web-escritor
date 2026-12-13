@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a lectores infantiles interesados en la poesía acompañada de dibujos. Su combinación de expresión poética y contenido visual ofrece una experiencia diferente de la que buscan quienes prefieren cuentos con una trama continua.",
+      "texto": "Está dirigido a lectores infantiles que disfrutan de la poesía y el humor en formatos breves. Su combinación de poemas y dibujos lo distingue de las novelas de aventuras y de los poemarios satíricos concebidos para un público adulto.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 178 páginas de poemas y dibujos. Las cubiertas rígidas protegen el volumen durante las consultas repetidas y permiten conservarlo como libro de lectura compartida en casa.",
+      "texto": "La tapa dura reúne sus 178 páginas en un volumen resistente, adecuado para conservar y compartir. Es el formato disponible de esta edición de Vintage Espanol, publicada en castellano.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte su orientación hacia el público infantil. Mientras ese título aborda acontecimientos históricos desde la no ficción, Donde termina el camino / Where the Sidewalk Ends: Poems & Drawings reúne poesía y dibujos.",
+      "texto": "100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids) comparte la orientación humorística y el público infantil, aunque utiliza historias breves en lugar de poemas y dibujos. Toda la lana es pelos: Poesía satírica, burlesca y jocosa actual también combina poesía y humor, pero se dirige a otro ámbito lector.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9791388599026",
+        "isbn-9788427256774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99112b5a3bdd6bba",
+  "fuente_hash": "77401b3c9ecf2037",
   "origen": "chatgpt-web"
 }

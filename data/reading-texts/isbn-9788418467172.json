@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788418467172",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la teología tomista, la escatología y la relación entre ética y religión. Por su planteamiento de estudio, se aleja de las lecturas narrativas y de los libros de espiritualidad centrados en prácticas cotidianas.",
+      "texto": "Se orienta a lectores interesados en el pensamiento tomista y en las relaciones entre la ética y el destino último del ser humano. Su enfoque de estudio teológico responde a una búsqueda distinta de la espiritualidad práctica o los textos devocionales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura reúne 150 páginas en castellano, publicadas por Ediciones Cor Iesu. Es una opción física para consultar y conservar un estudio sobre escatología y ética, con encuadernación rígida para el uso repetido.",
+      "texto": "La edición en tapa dura reúne 150 páginas en un soporte resistente para conservar en una biblioteca de teología o filosofía. La cubierta rígida aporta protección durante las consultas y las relecturas propias del estudio de estas disciplinas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "categorias",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el estudio del pensamiento teológico cristiano con La doctrina de la gracia en san Agustín. La luz del 397. La filosofía primera y los misterios revelados (Fuera de Colección). Reinhard Hütter examina cuestiones escatológicas y éticas desde el tomismo, mientras que Ignacio Falgueras Salinas estudia la evolución de la doctrina agustiniana de la gracia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341824"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "efae8124487d04ef",
+  "fuente_hash": "b4751e720ac384a8",
   "origen": "chatgpt-web"
 }

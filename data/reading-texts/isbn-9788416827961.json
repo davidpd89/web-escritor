@@ -1,33 +1,42 @@
 {
   "id": "isbn-9788416827961",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La celestina: 91 (NUEVA FONTANA) encaja con quienes buscan leer una obra de Fernando de Rojas en castellano y en formato de bolsillo flexible. Sus 256 páginas en tapa blanda ofrecen una lectura en papel, distinta de la consulta de manuales históricos organizados por preguntas o acontecimientos.",
+      "texto": "Encaja con lectores interesados en la literatura dramática y en la obra de Fernando de Rojas. Quienes prefieren una novela convencional encontrarán una experiencia de lectura centrada en los intercambios verbales entre personajes.",
       "evidencias": [
-        "titulo",
         "autores",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La celestina: 91 (NUEVA FONTANA) cuenta con una edición en tapa blanda de 256 páginas, publicada por Olmak Trade, S.l. Es un formato físico que puede transportarse y guardarse sin la rigidez de una cubierta dura, con el texto presentado en castellano.",
+      "texto": "La tapa blanda reúne 256 páginas de literatura dramática en castellano. El soporte físico permite señalar intervenciones de los personajes, preparar lecturas en voz alta y conservar anotaciones para el estudio del texto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Celestina comparte autor y obra con esta edición, por lo que constituye una alternativa editorial para leer el mismo título. Abre el ojo: 312 (Teatro) permite continuar explorando la literatura dramática mediante una obra de Francisco de Rojas Zorrilla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789361904400",
+        "isbn-9788498162158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7733411e9bd9eff3",
+  "fuente_hash": "534269ce3e97e694",
   "origen": "chatgpt-web"
 }

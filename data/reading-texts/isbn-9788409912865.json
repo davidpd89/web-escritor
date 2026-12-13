@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788409912865",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "GED Complexity Index: La metodología para medir la complejidad de una interfaz se dirige a lectores interesados en la divulgación científica y en el análisis de interfaces. Sus 217 páginas se centran en una metodología de medición, por lo que su planteamiento corresponde a la no ficción técnica, no a una lectura narrativa.",
+      "texto": "Encaja con profesionales de producto y diseño que quieren medir complejidad de interfaz con el método de Antonio Santafé Castellar. No encaja con quien busca ficción o manuales de otra materia, porque es un texto técnico centrado en interfaz.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 217 páginas de GED Complexity Index: La metodología para medir la complejidad de una interfaz en un único volumen físico. Es la edición disponible para quien prefiera leer, consultar y conservar el contenido en papel, en lugar de utilizar un dispositivo electrónico.",
+      "texto": "GED Complexity Index: La metodología para medir la complejidad de una interfaz, de Antonio Santafé Castellar, solo está en Tapa blanda, con 217 páginas editadas por Greyframe_ en castellano. Ese volumen en tapa blanda permite tenerlo abierto sobre la mesa, subrayar definiciones y volver a los esquemas durante una auditoría de interfaz.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte con GED Complexity Index: La metodología para medir la complejidad de una interfaz el carácter de manual formativo, pero trata fiscalidad y no interfaz. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, también es de formación, con foco en talento y transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "24a18e0478933c38",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a6598b800bf8082a",
+  "origen": "meta-web"
 }

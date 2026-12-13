@@ -1,49 +1,46 @@
 {
   "id": "isbn-9791399064155",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias y relatos de vida contados por su protagonista, en este caso Mateo Cerdán Cárceles. Avante tiene 420 páginas y no encaja con quien espera ficción o un manual técnico.",
+      "texto": "Avante encaja con lectores de narrativa contemporánea que siguen historias con base en biografías y memorias y relatos, como lo cataloga la editorial. Tiene 420 páginas y lo firma Mateo Cerdán Cárceles en edición de Editorial Pando. No encaja con quien busque ensayo puro o novela de género con convenciones cerradas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Avante, de Mateo Cerdán Cárceles, está en tapa blanda de Editorial Pando y en Kindle, con 420 páginas y edición en castellano del 28 de noviembre de 2026. La tapa blanda permite tener a mano las 420 páginas para consulta y subrayado prolongado. En Kindle, el mismo texto en castellano se lleva entero en el móvil y deja buscar nombres y saltar entre capítulos.",
+      "texto": "En Tapa blanda, sus 420 páginas resultan cómodas para lectura prolongada y anotaciones al margen. En Kindle se lleva entero en el móvil y permite ajustar letra para sesiones largas. Ambos formatos corresponden a la edición en castellano de Editorial Pando.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "formato_edicion"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a 1 de 700. Mi historia, de Rocío Ortega López, ambos se inscriben en biografías y memorias con autoría en primera persona, aunque Avante es de Mateo Cerdán Cárceles y supera las cuatrocientas páginas. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, comparte el enfoque memorialístico, pero aquel es obra a dos manos.",
+      "texto": "25 últimos veranos (Memorias) comparte con Avante el componente de memoria personal, pero como memorias declaradas de Stephan Schäfer, mientras Avante lo combina con narrativa contemporánea y relatos según la editorial. (A)típicas también está en narrativa contemporánea, con autoría compartida, frente a la voz única de Mateo Cerdán Cárceles en este libro de 420 páginas.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "913f7be71d14f11b",
+  "fuente_hash": "2baf0ab8b2b85dbf",
   "origen": "meta-web"
 }

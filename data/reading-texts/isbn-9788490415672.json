@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en publicaciones de referencia sobre las artes escénicas y con quienes siguen colecciones periódicas de temática artística. El título lo identifica como el n.º 11, correspondiente a septiembre de 2026, por lo que responde a un interés distinto del de quien busca una obra teatral de ficción.",
+      "texto": "La obra encaja con quien busca ensayo y arte y diseño publicados por Instituto Artes Escenicas y Musica en tapa blanda. Quien espera narrativa o memoria personal no encontrará ese enfoque, porque la edición se presenta como guías y referencia y arte y diseño con 162 páginas.",
       "evidencias": [
-        "titulo",
         "editorial",
-        "categorias"
+        "categorias",
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 162 páginas en castellano. El formato físico permite conservar este número junto a otras entregas de la publicación, ordenar los ejemplares por fecha y recuperar contenidos mediante consultas posteriores.",
+      "texto": "Este número solo figura en Tapa blanda con 162 páginas en castellano dentro del catálogo. Ese formato facilita subrayar, archivar y llevar las 162 páginas como revista de consulta sin peso extra.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Beyoncé: La historia detrás de sus 381 canciones el interés por las manifestaciones artísticas. Mientras el volumen de septiembre de 2026 se vincula con las artes escénicas y las publicaciones de referencia, el libro de Benoit Clerc aborda la trayectoria musical de una cantante a través de su repertorio.",
+      "texto": "Frente a 1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, de Alberto Blanco, centrado en música, esta entrega se mantiene en arte y diseño. Con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos), de Richard Wagner, Miguel Ángel González Barrio, comparte interés por la creación, pero uno aborda escena y otro música.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388023828"
+        "isbn-9786073842242",
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "603720dfc5b37f2c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1e2eff586b61ad39",
+  "origen": "meta-web"
 }

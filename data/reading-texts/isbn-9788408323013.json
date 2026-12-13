@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Feliz Navidad, Geronimo!: 107 (Geronimo Stilton) encaja con lectores de literatura infantil que buscan una lectura relacionada con la Navidad. Sus 128 páginas ofrecen una extensión contenida; por su orientación infantil, se aleja de quienes prefieren narrativa adulta.",
+      "texto": "Encaja con lectores infantiles que siguen a Geronimo Stilton y buscan historia de Navidad con concurso entre familiares. ¡Feliz Navidad, Geronimo!: 107 (Geronimo Stilton), de Geronimo Stilton, tiene 128 páginas en tapa blanda; no encaja con quien evite el humor infantil.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Feliz Navidad, Geronimo!: 107 (Geronimo Stilton) puede leerse en tapa blanda o en Kindle. La edición impresa reúne 128 páginas y permite regalar un ejemplar físico, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro en papel.",
+      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de 128 páginas aguanta el trasiego de la saga 107; en Kindle, ¡Feliz Navidad, Geronimo!: 107 (Geronimo Stilton) se lleva en el móvil para leer en trayectos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El concurso de cupcakes: 106 (Geronimo Stilton), de Geronimo Stilton, comparte protagonista y numeración cercana dentro de la colección, pero ¡Feliz Navidad, Geronimo!: 107 (Geronimo Stilton) sitúa la trama en Navidad con 128 páginas. Con Los chistes más morrocotudos: 1 (Geronimo Stilton), de Geronimo Stilton, coincide en humor, pero el primero es historia navideña y el segundo recopilación de chistes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408321286",
+        "isbn-9788408262633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc87629e255c0723",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a501079ba9223e42",
+  "origen": "meta-web"
 }

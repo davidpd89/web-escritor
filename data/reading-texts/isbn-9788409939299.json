@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin filtro, de Guillermo Martínez Hernández, se dirige a lectores de biografías y memorias que prefieren libros de extensión contenida. Con 110 páginas, responde a una búsqueda de lectura autobiográfica o biográfica breve, pero no a la de una novela de fantasía o aventuras.",
+      "texto": "Para quien busca un testimonio directo contado en primera persona por su propio autor. Sin filtro, de Guillermo Martínez Hernández, se presenta con 110 páginas dentro de biografías y memorias. No encaja con quien espera ficción o un ensayo temático ajeno a la vida contada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sin filtro cuenta con una edición en tapa blanda de 110 páginas, publicada por Guillermo Martínez Hernandez. Su extensión facilita transportarlo y leerlo en varias sesiones sin manejar un volumen grande; también permite conservarlo como ejemplar físico.",
+      "texto": "Está disponible en Tapa blanda, formato que para 110 páginas resulta manejable para lectura seguida y para subrayar. Sin filtro, de Guillermo Martínez Hernández, se lee de una sentada y la edición en tapa blanda facilita llevarlo y prestarlo.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 1 de 700. Mi historia, de Rocío Ortega López, ambos se apoyan en el relato de una vida real en primera persona. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, comparte el enfoque memorialístico, pero Sin filtro concentra su extensión en 110 páginas de autoría individual de Guillermo Martínez Hernández.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ceea2b4d5170cc1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f0db0f8cf99f3676",
+  "origen": "meta-web"
 }

@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de literatura dramática interesados en las comedias de Francisco de Rojas Zorrilla. Su condición de volumen de obras completas responde a un interés literario diferente del de quienes buscan humor contemporáneo de entretenimiento.",
+      "texto": "Para lectores de Teatro y Ensayo que trabajan con ediciones de comedias. Encaja si buscan el Volumen X de Obras completas de Francisco de Rojas Zorrilla; no encaja si buscan una sola comedia breve para lectura rápida.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El contenido se centra en la producción teatral de Francisco de Rojas Zorrilla, concretamente en sus comedias. El título identifica esta entrega como el volumen X de sus obras completas, con una extensión de 624 páginas.",
+      "texto": "Reúne comedias de Francisco de Rojas Zorrilla dentro del Volumen X de Obras completas. El enfoque es de edición crítica a cargo de Rafael González Cañal y Almudena García González.",
       "evidencias": [
         "titulo",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar directamente sobre los textos dramáticos mediante anotaciones y separadores. Por sus 624 páginas, esta edición tiene un uso especialmente vinculado a la lectura reposada y la consulta en una biblioteca personal.",
+      "texto": "En Tapa blanda, con 624 páginas. El volumen grueso sirve para consulta continuada y para tener reunidas varias comedias en un solo tomo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS) comparte con este volumen el interés por la literatura teatral y la participación de Almudena García González. La diferencia reside en que aquella recopilación reúne comedias de distintos autores, mientras esta pertenece a las obras completas de Francisco de Rojas Zorrilla.",
+      "texto": "Respecto a Comedias áureas de varios ingenios. Tomo III: 35 (EDICIONES CRÍTICAS), de Almudena García González, Sergio Rodríguez Nicolás, Óscar García Fernández, comparte colección crítica de teatro áureo, pero aquel reúne varios ingenios y este se centra en Rojas Zorrilla. Frente a Abre el ojo: 312 (Teatro), de Francisco de Rojas Zorrilla, la diferencia es que Abre el ojo es una pieza concreta y este volumen X reúne varias comedias.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788490447765"
+        "isbn-9788490447765",
+        "isbn-9788498162158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba9abfd31caab732",
-  "origen": "chatgpt-web"
+  "fuente_hash": "58de4a1e7f402807",
+  "origen": "meta-web"
 }

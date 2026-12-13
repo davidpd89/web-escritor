@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil), de Gillian Anderson, se presenta como continuación de QUIERO y está clasificado entre las biografías y memorias. Se dirige a lectores interesados en esa modalidad de no ficción, más que a quienes buscan una novela fantástica o de aventuras.",
+      "texto": "Encaja con quien busca una obra de Gillian Anderson en castellano, con 312 páginas y sello de Ediciones Camelot0, dentro de ensayo. No encaja con quien espera novela, porque el propio título indica que continúa QUIERO y la editorial la ubica en biografías y memorias.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) publicada por Ediciones Camelot0 consta de 312 páginas en tapa blanda. Este formato permite leer y conservar el volumen en papel, además de colocarlo junto a otros libros de memorias.",
+      "texto": "En los formatos disponibles solo figura Tapa blanda, en edición de Ediciones Camelot0 en castellano. Con 312 páginas, esa tapa blanda permite llevar MÁS (la continuación del bestseller del Sunday Times QUIERO) (Literatura Juvenil) en la mochila y abrirlo con una mano. Al ser la única edición listada, es también la que concentra fecha de publicación 2026-11-19 y editorial.",
       "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
         "titulo",
         "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "fecha_publicacion",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98ec141dd3f0d04b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "96e284e7796a3358",
+  "origen": "meta-web"
 }

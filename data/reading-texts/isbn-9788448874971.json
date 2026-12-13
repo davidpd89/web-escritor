@@ -1,30 +1,43 @@
 {
   "id": "isbn-9788448874971",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Malvhadas 2. Muerte por sapo (Mi primer cómic) está orientado a lectores que buscan aventuras fantásticas contadas mediante el lenguaje del cómic. Por su combinación de fantasía y narración gráfica, se distancia de las novelas realistas y de quienes prefieren una lectura formada únicamente por texto.",
+      "texto": "Malvhadas 2. Muerte por sapo (Mi primer cómic), de Huw Aaron, encaja con quien disfruta de cómic con hadas malvadas, humor y acción, siguiendo a Pip en una misión de rescate cuando Palito es secuestrado. Quien no busque ilustraciones gamberras y una segunda entrega con viejos y nuevos enemigos encontrará otras propuestas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Malvhadas 2. Muerte por sapo (Mi primer cómic) puede leerse en tapa blanda o Kindle. La edición física de Beascoa reúne 272 páginas y permite recorrer el cómic en papel; Kindle ofrece la alternativa de llevar la lectura en un dispositivo compatible, con posibilidad de ampliar la visualización según sus funciones.",
+      "texto": "En Tapa blanda, las 272 páginas en formato cómic se manejan fácil y aguantan la relectura. En Kindle se lleva en el móvil para leer la aventura de Pip y Palito sin cargar el papel.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "edicion",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cómic Moztruos 1: Un amigo muy espacial, Malvhadas 2. Muerte por sapo (Mi primer cómic) comparte el formato de cómic para lectores jóvenes pero se centra en hadas malvadas. Frente a Emilio y Margot 8 Monstruos a la vista, ambos combinan humor y monstruos, pero este título es la segunda entrega de Huw Aaron con 272 páginas y la misión de rescate de Pip y Palito.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410558618",
+        "isbn-9791387744359"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa69b3ef1effb0c9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c50a4dcf80e214e5",
+  "origen": "meta-web"
 }

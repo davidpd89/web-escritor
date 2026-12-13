@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Si escuchas el llanto de las Dalias Negras... se dirige a lectores de terror que también buscan elementos de misterio. La combinación de ambos géneros se aleja de las lecturas centradas en conflictos cotidianos sin componentes inquietantes.",
+      "texto": "Para lectores que buscan terror y misterio en castellano y aceptan una novela de 266 páginas en tapa blanda. Si escuchas el llanto de las Dalias Negras..., de Ana María Rodríguez Jiménez, no encaja con quien evita atmósferas de tensión y con quien quiere un relato breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Si escuchas el llanto de las Dalias Negras..., con 266 páginas en castellano. Permite leer la obra en papel y conservarla en una estantería sin recurrir a una edición de tapa dura.",
+      "texto": "Está en Tapa blanda. Con 266 páginas, la edición resulta ligera para leer en trayectos y fácil de prestar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, thriller de adviento con marco navideño, Si escuchas el llanto de las Dalias Negras... se mantiene en terror y misterio sin calendario. Con A ciegas: 51 (Noches Negras) comparte género, pero cada título de Ana María Rodríguez Jiménez y de Josh Malerman plantea su propia amenaza.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427055063",
+        "isbn-9791387690458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4fc6a7b5f606313",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1ec35533803f60ec",
+  "origen": "meta-web"
 }

@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esmaltes y camafeos, de Theophile Gautier, se dirige a lectores interesados en la poesía y en dedicar tiempo a un volumen de cierta extensión. Sus 386 páginas lo alejan de las recopilaciones poéticas breves y de quienes buscan una novela con una trama narrativa continuada.",
+      "texto": "Para quien lee Poesía en castellano y quiere un volumen amplio de Theophile Gautier. Con 386 páginas, no encaja con quien busca narrativa o un poemario muy breve para una sola tarde.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esmaltes y camafeos está disponible en tapa blanda, con 386 páginas en castellano. Esta edición de Hiperion, Ediciones permite leer el volumen en papel y volver a sus páginas durante distintas sesiones de lectura.",
+      "texto": "Solo figura Tapa blanda. Con 386 páginas, la tapa blanda de Hiperion, Ediciones facilita la lectura continuada y la consulta de poemas sueltos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo y 12 sones para 12 poetas coinciden con Esmaltes y camafeos en el trabajo en poesía. El primero reúne una antología breve, el segundo cruza poesía y música, mientras Esmaltes y camafeos presenta el corpus de Theophile Gautier en 386 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef07ca4cb4577151",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1e05d1842345dba1",
+  "origen": "meta-web"
 }

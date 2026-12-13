@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la narrativa contemporánea y en la producción literaria de María Antonia García de León. Responde menos a quienes buscan una lectura centrada en la divulgación científica, la formación profesional o la consulta práctica.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano de 232 páginas firmada por María Antonia García de León. No encaja con quien busca romance o cómic, porque la editorial la incluye en narrativa contemporánea y la edición es de Ondina Ediciones en tapa blanda.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las negritas de Antonieta se presenta en tapa blanda con 232 páginas. Es un formato de cubierta flexible que facilita su transporte y permite distribuir la lectura entre varias sesiones.",
+      "texto": "Consta en el catálogo solo en Tapa blanda, con 232 páginas, un formato manejable para lectura diaria y para anotaciones a lápiz. La edición de Ondina Ediciones en tapa blanda contiene el texto completo en español.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa, Las negritas de Antonieta puede compararse con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo. Son obras de distinta autoría, con María Antonia García de León al frente de la primera y una identificación expresa como novela en el título de la segunda.",
+      "texto": "(A)típicas comparte con Las negritas de Antonieta el enfoque en relatos de corte contemporáneo firmados por autoras españolas, pero el primero está escrito a cuatro manos por Laura Távora de la Riva y Paula Domínguez Domínguez. 25 últimos veranos (Memorias) también parte de vivencias personales, aunque como memorias de Stephan Schäfer, mientras que el libro de María Antonia García de León se presenta como narrativa contemporánea en tapa blanda.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388058615"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f5fdf373af979370",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

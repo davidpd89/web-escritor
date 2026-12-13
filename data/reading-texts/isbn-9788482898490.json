@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788482898490",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida secreta de Papá Noel, de Rena Ortega, se dirige al público infantil y juvenil interesado en historias relacionadas con Papá Noel. Sus 48 páginas plantean una lectura de extensión reducida, menos ajustada a quienes buscan una novela larga o una obra de temática adulta.",
+      "texto": "Está dirigido a niños que disfrutan imaginando cómo se organiza la Navidad y explorando libros mediante ilustraciones y documentos ficticios. Encaja menos con quienes prefieren cuentos protagonizados por personajes que viven una aventura con un conflicto central.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida secreta de Papá Noel se presenta en tapa dura, con 48 páginas en castellano. La encuadernación rígida de esta edición de Edicións Do Cumio favorece su conservación y permite regalar un ejemplar físico de extensión breve.",
+      "texto": "La edición en tapa dura reúne 48 páginas que combinan ilustraciones, planos y documentos del universo navideño. Su encuadernación favorece la consulta repetida, la lectura compartida en familia y su conservación como regalo de Navidad.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El sorprendente libro de las profundidades marinas comparte la autoría de Rena Ortega y el interés por explorar entornos poco accesibles. Frente a la temática marina de ese título, La vida secreta de Papá Noel desarrolla un escenario imaginario vinculado a las tradiciones navideñas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370341893"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "482713de58d79bc8",
+  "fuente_hash": "409c04895b5112cf",
   "origen": "chatgpt-web"
 }

@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791370383824",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los espacios culturales en la redefinición de las políticas culturales de las ciudades (Plural) se dirige a lectores interesados en la gestión cultural y las políticas urbanas desde una perspectiva ensayística. Con 588 páginas, requiere una dedicación prolongada y se aleja de las lecturas breves centradas en una trama de ficción.",
+      "texto": "Los espacios culturales en la redefinición de las políticas culturales de las ciudades (Plural) de Tony Ramos Murphy encaja con lectores de política y actualidad que trabajan con manuales y formación sobre gestión cultural. Con 588 páginas de desarrollo, resulta menos afín para quien busca relato breve sin marco de políticas públicas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los espacios culturales en la redefinición de las políticas culturales de las ciudades (Plural) se publica en tapa blanda, con 588 páginas en castellano. Por su extensión, puede resultar más cómodo leerlo sobre una mesa y conservarlo para consultas posteriores que transportarlo habitualmente.",
+      "texto": "Los espacios culturales en la redefinición de las políticas culturales de las ciudades (Plural) de Tony Ramos Murphy figura en Tapa blanda en este catálogo, con 588 páginas que requieren lectura por capítulos. La edición de Tirant Humanidades en tapa blanda facilita el marcado y la consulta prolongada.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los espacios culturales en la redefinición de las políticas culturales de las ciudades (Plural) de Tony Ramos Murphy comparte ámbito con Aportaciones del exilio español a la esfera pública francesa (Ciencia Política - Semilla y Surco) por centrarse en esfera pública y procesos culturales. Frente a Crisis de la democracia representativa: parlamentarismo y democracia abierta (Exedra), desplaza el eje de la democracia representativa a los espacios culturales.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430995233",
+        "isbn-9788425921582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b81e8d3ef0ca5beb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9081bd7c8c34922a",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía de raíz popular, la musicalidad del verso y las imágenes simbólicas. Resulta menos cercano a quienes buscan una narración lineal o prefieren textos que expresan sus ideas de manera literal.",
+      "texto": "Encaja con lectores que disfrutan de la poesía simbólica, la musicalidad del verso y las composiciones vinculadas a la tradición popular. La presencia del amor, la marginación y la fatalidad ofrece una experiencia distinta de la lectura de una novela con argumento continuo.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,48 +12,50 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una lectura poética construida sobre la tradición del romance y el imaginario andaluz. Los elementos naturales adquieren significados simbólicos y sirven para abordar cuestiones relacionadas con el amor, la exclusión social y las amenazas contra la libertad.",
+      "texto": "Propone una lectura poética en la que los elementos naturales adquieren significado simbólico. Federico García Lorca reelabora la tradición del romance mediante imágenes que expresan el deseo, las amenazas contra la libertad y la fatalidad.",
       "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial publica este poemario en una edición especial de 120 páginas, con tapa dura y cantos tintados. El volumen recupera una obra publicada originalmente en 1928 dentro de una iniciativa conmemorativa de la Generación del 27.",
+      "texto": "Alianza Editorial presenta una edición especial en tapa dura de 120 páginas, identificada por sus cantos tintados. Forma parte de la recuperación editorial de las voces de la Generación del 27 con motivo de su centenario.",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura y los cantos tintados orientan esta edición hacia el regalo o la conservación como objeto de colección. Con 120 páginas, el volumen también permite una lectura pausada por poemas y facilita volver sobre determinados versos sin seguir un recorrido continuo.",
+      "texto": "La tapa dura de 120 páginas incorpora cantos tintados, un elemento físico relevante para quien busca un ejemplar de regalo o colección. Kindle permite consultar los poemas individualmente desde un dispositivo electrónico, sin transportar el volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) comparte la autoría de Federico García Lorca, pero reúne una selección de veinte textos en lugar de centrarse en el poemario publicado en 1928. La diferencia está entre recorrer una antología breve y leer una obra articulada alrededor de la tradición del romance.",
+      "texto": "Poesía completa (Obras Completas) comparte autoría con este poemario, pero abarca el conjunto de la producción poética de Federico García Lorca. Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) ofrece, en cambio, una selección de veinte textos frente a una obra centrada en la tradición del romance.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388306570"
+        "isbn-9791388306570",
+        "isbn-9791388236099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0848c05e1ba7a86e",
+  "fuente_hash": "42229f23f5585a3f",
   "origen": "chatgpt-web"
 }

@@ -1,39 +1,45 @@
 {
   "id": "isbn-9788428218061",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Reconocer Fácilmente los Hongos, Guía Ilustrada encaja con jóvenes interesados en aprender a distinguir hongos mediante una guía visual. Su finalidad práctica la diferencia de las novelas juveniles y de las lecturas destinadas exclusivamente al entretenimiento narrativo.",
+      "texto": "Encaja con quien busca Guías y referencia sobre hongos y sigue a Isabelle Jacob, Amélie Sander y Marc Giraud en Reconocer Fácilmente los Hongos, Guía Ilustrada. Quien no quiera una guía ilustrada breve y práctica no lo encontrará aquí.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 80 páginas en tapa blanda, esta guía ilustrada tiene una extensión reducida que facilita su transporte durante las salidas a la naturaleza. El ejemplar físico permite consultar las ilustraciones sin depender de un dispositivo electrónico.",
+      "texto": "Reconocer Fácilmente los Hongos, Guía Ilustrada, de Isabelle Jacob, Amélie Sander y Marc Giraud, está en Tapa blanda, con 80 páginas en edición de Omega en castellano. Como Guías y referencia, ese volumen fino se guarda junto a la guía de campo y se hojea con una mano mientras se compara el ejemplar.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Reconocer Fácilmente los Hongos, Guía Ilustrada y 31 días para enamorarte: Cada día, una carta (Destino Juvenil) se sitúan en el ámbito de las lecturas juveniles, pero responden a intereses diferentes. La guía aborda la identificación de hongos mediante ilustraciones, mientras que el otro título plantea una temática sentimental vinculada a las cartas.",
+      "texto": "Con 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) comparte el formato de miniguía de campo en tapa blanda, pero Reconocer Fácilmente los Hongos, Guía Ilustrada trata hongos y no flores de alta montaña. Frente a 1001 curiosidades de pkmn: 1ª generación, ambos son guías breves, aunque el segundo es de curiosidades de entretenimiento y no de identificación naturalista.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408312604"
+        "isbn-9791388074264",
+        "isbn-9788418735967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "607362b4ac34c5b2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0e673c752f28ce63",
+  "origen": "meta-web"
 }

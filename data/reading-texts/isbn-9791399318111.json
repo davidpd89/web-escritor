@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "SIZIGIA: El renacer de la leyenda: 1, de Tamara Allegue, encaja con lectores interesados en la fantasía, las aventuras y los relatos. El título lo identifica como el n.º 1 y cuenta con 300 páginas; no corresponde a quien busca una obra histórica documental o un ensayo de carácter académico.",
+      "texto": "Encaja con lectores que buscan fantasía y aventuras en castellano de la mano de Tamara Allegue. No encaja con quien quiere ensayo o romance sin elementos fantásticos, porque la obra se incluye en fantasía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "SIZIGIA: El renacer de la leyenda: 1 puede elegirse en tapa dura o tapa blanda, con una edición de referencia de 300 páginas. La tapa dura ofrece una cubierta rígida para conservar el ejemplar o regalarlo, mientras que la tapa blanda resulta más flexible para transportarlo y leerlo fuera de casa.",
+      "texto": "SIZIGIA: El renacer de la leyenda: 1, de Tamara Allegue, está en Tapa dura y Tapa blanda con 300 páginas. La Tapa dura aguanta mejor la relectura y el regalo; la Tapa blanda pesa menos para llevar.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) y SIZIGIA: El renacer de la leyenda: 1 comparten la filiación a fantasía y aventuras en tapa blanda, pero el primero se identifica por su número 9 y el segundo por el n.º 1 en el propio título. Uno se mueve en enseñanza mágica y el otro en el renacer de una leyenda.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e93dd2155026f32e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e4a135b382d72ea5",
+  "origen": "meta-web"
 }

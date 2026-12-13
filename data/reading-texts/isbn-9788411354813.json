@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788411354813",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a quienes buscan una lectura técnica sobre instalación y mantenimiento de redes 5G. Instalación y mantenimiento de redes 5G-ELES03 se distancia de los ensayos históricos y de la divulgación científica general, porque delimita su materia a una tecnología de comunicaciones concreta.",
+      "texto": "Responde a quien necesita el contenido de Instalación y mantenimiento de redes 5G-ELES03 para formación en telecomunicaciones. Sus 272 páginas de manual técnico de Beatriz Coronado García no encajan con quien busque divulgación general o narrativa sobre 5G.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Instalación y mantenimiento de redes 5G-ELES03 es de tapa blanda y contiene 272 páginas en castellano. El soporte físico permite consultar el volumen durante el estudio de cuestiones relacionadas con la instalación y el mantenimiento de redes 5G.",
+      "texto": "La edición en Tapa blanda de 272 páginas de Beatriz Coronado García permite consultar esquemas y anotar procedimientos de instalación. El título Instalación y mantenimiento de redes 5G-ELES03 se maneja como manual de trabajo en mesa, no como lectura breve en móvil.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en autoría y enfoque formativo con AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B, de Beatriz Coronado García y con Boletines derivados de una instalación-IMAI0010, de Beatriz Coronado García. Instalación y mantenimiento de redes 5G-ELES03 trata redes 5G-ELES03 frente a sanidad vegetal o tramitación de boletines, con la misma estructura didáctica de la autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370273101",
+        "isbn-9788411354790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6086967c1942f339",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6ca0c49d2da6ba07",
+  "origen": "meta-web"
 }

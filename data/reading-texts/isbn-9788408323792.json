@@ -4,53 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en comprender la relación entre el cerebro, el hambre y la alimentación desde una perspectiva divulgativa. Su planteamiento se diferencia del de los recetarios culinarios y los libros dedicados exclusivamente al ejercicio físico.",
+      "texto": "Encaja con lectores de salud que buscan información sobre alimentación y cerebro en clave divulgativa. No encaja con quien espera un recetario o un protocolo clínico, porque la editorial la incluye en salud dentro de Nutrición y bienestar y Divulgación científica.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Booket incorpora el libro de Boticaria García a su Colección Especial mediante una edición limitada de bolsillo. Publicada en julio de 2026, contiene 352 páginas en castellano y presenta una encuadernación en tapa blanda.",
+      "texto": "Esta edición es libro de bolsillo de Booket y se presenta como Edición limitada a precio especial (Colección Especial). Consta de 352 páginas y su publicación editorial es 2026-07-01.",
+      "evidencias": [
+        "edicion",
+        "formato_edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, el libro de bolsillo de Booket de Boticaria García reúne 352 páginas en castellano que se abren bien para consulta y se llevan en mochila o bolso. Al presentarse como Tu cerebro tiene hambre: Edición limitada a precio especial (Colección Especial), con publicación editorial 2026-07-01, resulta práctico para tener a mano y prestar. Es el único formato entre los disponibles y la editorial lo sitúa en salud, dentro de Nutrición y bienestar y Divulgación científica.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "edicion",
-        "sinopsis_editorial",
         "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "categorias",
+        "sinopsis_editorial",
         "formato_edicion"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa blanda de bolsillo permite llevar las 352 páginas de esta obra de divulgación sobre salud durante los desplazamientos. El soporte impreso también permite marcar pasajes y añadir anotaciones personales para consultarlos posteriormente.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Alimenta tu cerebro / Brain Maker el interés por la conexión entre la alimentación y el cerebro, aunque Boticaria García sitúa el hambre en el centro de su propuesta. Alto en mitos: Sobre medicina y alimentación. Derriba las creencias que te impiden tener una vida saludable (Bienestar, salud y vida sana) aborda un campo más amplio, centrado en las creencias sobre nutrición y medicina.",
+      "texto": "Con El jamón de york no existe: La guía para comprar saludable y descubrir los secretos del supermercado (BOLSILLO), de Boticaria García, comparte autora y el enfoque sobre compra saludable. Frente a Mujeres de hierro: Transforma tu perimenopausia y menopausia con hábitos estrella de alimentación y ejercicio que funcionan (No Ficción), que se centra en perimenopausia y menopausia, Tu cerebro tiene hambre pone el foco en el cerebro.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786073868433",
-        "isbn-9788425367564"
+        "isbn-9788413848303",
+        "isbn-9788408320715"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "760b8738945e48b9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

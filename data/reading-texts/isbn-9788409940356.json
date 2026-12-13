@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en gestionar sus pensamientos, emociones y conductas, con atención también al ámbito familiar. Por su enfoque de desarrollo personal y crianza, se aleja de las lecturas de ficción y de quienes buscan exclusivamente estudios científicos especializados.",
+      "texto": "Encaja con quien busca un manual práctico para gestionar mente, emociones y conducta firmado por Silvia Pérez Martín. No encaja con quien busca ficción o un ensayo histórico, porque el libro se presenta como trabajo sobre autoayuda, familia y crianza.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 331 páginas de ¿Qué hago con esto que me pasa?: Manual práctico para gestionar tu mente, tus emociones y tu conducta. Es una opción física para consultar sus contenidos sobre gestión emocional y conservar el volumen en la biblioteca personal.",
+      "texto": "¿Qué hago con esto que me pasa?: Manual práctico para gestionar tu mente, tus emociones y tu conducta de Silvia Pérez Martín solo figura en tapa dura, con 331 páginas en castellano publicadas por Silvia Pérez Martín. La tapa dura mantiene el bloque de 331 páginas abierto sobre mesa y resiste la consulta repetida por capítulos. Por su extensión, ocupa sitio en estantería y sirve como ejemplar de uso continuado en casa.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Amar no duele (No ficción), coincide en abordar vínculos y gestión emocional y se diferencia en que este propone un manual estructurado para mente y conducta. Con Anatomía de una relación tóxica: Como reconocerla, salir de ella y recuperar tu vida comparte el enfoque en relaciones y recuperación, pero este parte de un manual general de Silvia Pérez Martín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388139017",
+        "isbn-9788409923595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1005aa1c2ccc9e07",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d1264b1eb3c5b109",
+  "origen": "meta-web"
 }

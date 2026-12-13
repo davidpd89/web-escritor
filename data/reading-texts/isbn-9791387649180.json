@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791387649180",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Islam, autoritarismo y subdesarrollo (Jarana) se dirige a lectores interesados en las relaciones entre religión, poder político y desarrollo económico. Su temática se aleja de quienes buscan una lectura de espiritualidad personal o una guía de aplicación inmediata sobre cuestiones laborales.",
+      "texto": "Encaja con lectores interesados en las relaciones entre religión, poder político y desarrollo económico. Su planteamiento reúne cuestiones históricas, jurídicas y económicas, alejándose de las lecturas centradas exclusivamente en la práctica religiosa o la espiritualidad personal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Islam, autoritarismo y subdesarrollo (Jarana) está disponible en tapa dura, con 336 páginas en castellano. Esta encuadernación ofrece una cubierta rígida para conservar el ejemplar y consultarlo en papel, una característica útil en una obra que relaciona cuestiones religiosas, económicas y jurídicas.",
+      "texto": "La edición en tapa dura contiene 336 páginas y proporciona una encuadernación rígida para conservar el volumen. Por su temática interdisciplinar, este formato permite incorporarlo a una biblioteca de consulta sobre historia, religión y política.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Deconstruyendo el problema de la vivienda: Mitos, realidades y políticas para solucionarlo (Deusto) el interés por cuestiones económicas y políticas. Ahmet T. Kuru relaciona el islam con el autoritarismo y el subdesarrollo, mientras que Josep María Raya centra su atención en las dificultades de acceso a la vivienda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423441556"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e37444ff00ee683",
+  "fuente_hash": "2ef76a69bea6a8db",
   "origen": "chatgpt-web"
 }

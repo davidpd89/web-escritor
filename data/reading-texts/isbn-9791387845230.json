@@ -4,43 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en los secretos del pasado, la memoria infantil y las historias vinculadas al mundo editorial. Aunque incorpora un cuento de hadas, su tratamiento de la violencia y los recuerdos lo aleja de la literatura infantil.",
+      "texto": "Encaja con lectores de narrativa contemporánea que quieren una novela de 580 páginas sobre libros, infancia y un cuento de hadas olvidado ligado a un secreto en los Cotswolds. No encaja con quien busca relato corto o evita la intriga en torno a una escritora solitaria y una casita abandonada.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de narrativa contemporánea en la que el misterio nace alrededor de una obra literaria olvidada. La negativa de una escritora a vender sus derechos convierte una negociación profesional en una investigación sobre acontecimientos del pasado.",
+      "texto": "Propone una lectura de narrativa contemporánea centrada en Bel Wilder, editora australiana que viaja a los Cotswolds para visitar a Iris Archer, escritora solitaria. La historia gira en torno a los derechos de un cuento de hadas olvidado, El cuento del mirlo, y a una casita abandonada en un bosque milenario testigo de un acto de violencia, con los libros y la infancia como trasfondo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 580 páginas en un volumen pensado para conservar en la biblioteca personal. Su encuadernación rígida resulta práctica para una lectura prolongada en casa o para regalar.",
+      "texto": "En tapa dura, sus 580 páginas aguantan mejor la relectura y el regalo y sostienen una novela extensa de Suma de Letras; en Kindle se lleva entero en el móvil y facilita avanzar entre Cotswolds y el cuento del mirlo sin peso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El vínculo con la literatura permite establecer una comparación temática con 1+1 Clásicos POP, aunque las propuestas parten de autorías diferentes. Kate Morton firma una novela centrada en los secretos asociados a un cuento olvidado, mientras que 1+1 Clásicos POP reúne a Varios autores.",
+      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, centrada en ficción juvenil de citas, Los lazos invisibles (SUMA) trabaja desde editora y escritora adultas en torno a un cuento clásico y un secreto de bosque. Se parecen en la etiqueta de ficción del catálogo, se diferencian en público, tono y extensión.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387788476"
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "613a50b22ca484fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3d7551a61fe012db",
+  "origen": "meta-web"
 }

@@ -4,25 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren la narrativa contemporánea y aprecian historias sin componentes fantásticos; no es adecuada para quienes buscan fantasía, terror o ciencia ficción.",
+      "texto": "Encaja con lectores de narrativa contemporánea que siguen a Tilly Bagshawe y buscan una edición en tapa blanda de Suma de Letras. No encaja con quien busque poesía, ensayo o literatura infantil, por tema y enfoque.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede comparar con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, otro título de narrativa contemporánea del mismo catálogo, y con 13 Elefantes Rosados, de Gaba Agudo Adriani, que también pertenece a la selección afín; comparten el estilo de prosa y el enfoque en situaciones cotidianas, mientras que difieren en el tono y los temas específicos abordados.",
+      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte estante de narrativa actual pero desde autoría coral y no desde Tilly Bagshawe. 10 citas a ciegas (Ficción) también se mueve en ficción contemporánea, con otra autora y otro punto de partida distinto a Purasangre.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9789801883333"
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "783ca3b178d08871",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "meta-web"
 }

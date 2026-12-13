@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro olvidado: 1 (La saga de la luz) se dirige al público infantil y juvenil que busca lecturas de extensión breve. Sus 129 páginas permiten distinguirlo de obras más largas; no responde a quien busca narrativa dirigida específicamente a adultos. El título lo identifica como el n.º 1 de La saga de la luz.",
+      "texto": "El libro olvidado: 1 (La saga de la luz) encaja con lectores de infantil y juvenil que buscan Aventuras y Ciencia ficción con preguntas sobre libertad y sentido de la vida. KIN, Ana y el enigmático Jon dejan atrás un entorno de control para adentrarse en una realidad antigua olvidada. No encaja con quien evita distopías donde se han silenciado historias durante generaciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El libro olvidado: 1 (La saga de la luz) está disponible en tapa blanda, con 129 páginas en castellano. Esta edición de Cometas permite leerlo en papel y guardarlo sin el volumen de una obra extensa. Es una opción física tanto para la lectura habitual como para regalar.",
+      "texto": "El libro olvidado: 1 (La saga de la luz) está disponible en Tapa blanda en la edición de Cometas y consta de 129 páginas. Ese formato de tapa blanda se lleva en la mochila, permite subrayar y prestar sin depender de batería. Con esa extensión se lee en pocas tardes y ocupa poco en la estantería.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La promesa de la esperanza: 2 (La saga de la luz), El libro olvidado: 1 (La saga de la luz) presenta el inicio del mundo controlado de KIN, Ana y Jon, mientras el segundo continúa con la tecnocracia y los drones. Comparado con Antares, el libro de Vanesa Roca Pallarès mantiene el foco en historias silenciadas durante generaciones y en la pregunta por la verdad, con una estructura de saga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399300055",
+        "isbn-9791399126266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be2bfc17e98412da",
-  "origen": "chatgpt-web"
+  "fuente_hash": "19c9cc05f8535e75",
+  "origen": "meta-web"
 }

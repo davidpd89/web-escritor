@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Obra Literaria / Literary Work (Commemorative Edition), de Álvaro Cepeda Samudio, se orienta a quienes leen narrativa contemporánea y relatos. Su edición conmemorativa de 392 páginas responde a un interés por la obra literaria de un autor, más que por una novela presentada como aventura o fantasía.",
+      "texto": "Encaja con lectores de narrativa contemporánea y relatos que quieren la obra de Álvaro Cepeda Samudio reunida en edición conmemorativa. No encaja con quien busca manual o ensayo, porque es literatura en castellano de 392 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Obra Literaria / Literary Work (Commemorative Edition) se publica en tapa blanda, con 392 páginas en castellano bajo el sello Alfaguara. Es una edición física que permite mantener el volumen completo en una biblioteca personal y volver a sus páginas para consultas posteriores.",
+      "texto": "En tapa blanda, sus 392 páginas permiten una lectura seguida y el ejemplar queda bien como regalo de fondo editorial. Al ser el único formato disponible, es la versión para tener en estantería y llevar en bolsa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en fondo literario con Barbarismos: 200 (Voces / Literatura), de Andrés Neuman, por moverse entre narrativa y relatos. Se diferencia de Casi adultos (Áncora & Delfín), de Gabriela González, que se dirige a otro momento lector y no a la recuperación de una obra literaria conmemorativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788483932001",
+        "isbn-9788423369638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "98319ed56fdb8340",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9a09063145ce3758",
+  "origen": "meta-web"
 }

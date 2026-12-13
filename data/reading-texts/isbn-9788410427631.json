@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En noches solitarias, escribe: La aventura de entenderte a ti mismo (GRANDES ÉXITOS DE ASIA) se dirige a lectores interesados en el autoconocimiento y el desarrollo personal, con una perspectiva vinculada también a la familia. Por su planteamiento reflexivo, se aleja de quienes buscan una aventura infantil protagonizada por personajes de ficción.",
+      "texto": "Encaja con lectores de secundaria que alguna vez se han sentido fuera de lugar y quieren aprender a poner nombre a lo que sienten mediante la escritura. En noches solitarias, escribe: La aventura de entenderte a ti mismo (GRANDES ÉXITOS DE ASIA), de Fumitake Koga, cuenta la historia de Takojiro, el único pulpo de su instituto marino, y su aprendizaje con un cangrejo ermitaño a través de un diario. No encaja con quien busque solo una guía teórica sin fábula.",
       "evidencias": [
         "titulo",
         "autores",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y retomar sobre papel las 272 páginas de este libro de Fumitake Koga, publicado por Neko Books. Kindle ofrece el mismo título en formato digital, para leer desde un dispositivo compatible sin transportar el ejemplar físico. La elección depende de si se prefiere conservar el libro en papel o acceder a él electrónicamente.",
+      "texto": "En Tapa blanda, sus 272 páginas permiten subrayar y volver a ejercicios de diario; en Kindle, el mismo texto se lleva en el móvil y facilita retomar la lectura en noches solitarias y anotar pensamientos al momento.",
       "evidencias": [
-        "autores",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Atrévete a no gustar + Atrévete a ser feliz (Edición ómnibus) (Autoayuda y superación), de Ichiro Kishimi, Fumitake Koga, comparte autor y los temas de autoestima, aceptación y ser uno mismo, pero aquí se presentan mediante fábula y diario en lugar de diálogo filosófico. Difiere en público y formato narrativo al dirigirse a secundaria con personajes animales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408326014"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ccaca0bdee27b36",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3abebc66b4bdda72",
+  "origen": "meta-web"
 }

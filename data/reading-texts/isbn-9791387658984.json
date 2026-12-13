@@ -1,37 +1,42 @@
 {
   "id": "isbn-9791387658984",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por su título, se orienta hacia lectores interesados en la memoria local de Hondarribia y en el pasado de la localidad. Su interés es más específico que el de una lectura de ocio destinada a quienes buscan entretenimiento sin vinculación geográfica.",
+      "texto": "Encaja con quien quiere conocer la historia local de Hondarribia a través de imágenes y memoria de lugares desaparecidos. No encaja con quien busca una novela o una guía de viaje actual.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de 181 páginas en tapa dura favorece la conservación del ejemplar y protege mejor el interior frente al desgaste de la cubierta. Es un formato adecuado para incorporar el volumen a una biblioteca personal o entregarlo como regalo.",
+      "texto": "En tapa dura, sus 181 páginas de Hondarribia desaparecida resisten bien la consulta repetida y lucen como regalo de sobremesa. Al ser el único formato disponible, es la opción para lectura pausada de fotografías y textos históricos.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, por el interés retrospectivo que expresan ambos títulos. Hondarribia desaparecida centra su referencia en una localidad, mientras que la obra de Maite Martín aborda la trayectoria de una entidad deportiva.",
+      "texto": "Frente a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, comparte el enfoque histórico divulgativo, pero aquel gira en torno a un club de fútbol y este a Hondarribia. Con 366 historias del fútbol mundial que deberías conocer (Divulgación), de Alfredo Relaño, coincide en recopilación histórica, mientras Hondarribia desaparecida de Pedro Barruso Barés se centra en un municipio y su transformación.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418735479"
+        "isbn-9788418735479",
+        "isbn-9788467076899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7dd3cefc974fe84",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8ef4c0f8c41b7a6b",
+  "origen": "meta-web"
 }

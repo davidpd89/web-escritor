@@ -1,30 +1,44 @@
 {
   "id": "isbn-9788491926122",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fracturas abiertas :violencia y colonialidad en la literatura peruana contemporánea se dirige a lectores interesados en estudiar la violencia y la colonialidad desde la literatura peruana contemporánea. El ensayo de Oswaldo Estrada. tiene 326 páginas y encaja con una búsqueda de análisis literario, pero no con quien prefiere una novela de ficción o una lectura ajena a estas cuestiones.",
+      "texto": "Fracturas abiertas :violencia y colonialidad en la literatura peruana contemporánea, de Oswaldo Estrada., es un estudio incluido en ensayo sobre literatura peruana contemporánea. Encaja con quien investiga violencia y colonialidad en la literatura peruana contemporánea; no encaja con quien busca ficción narrativa o un manual práctico de otra materia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fracturas abiertas :violencia y colonialidad en la literatura peruana contemporánea está disponible en tapa blanda, con 326 páginas en castellano. Para una lectura de estudio, el ejemplar físico permite consultar pasajes anteriores, utilizar marcadores y mantener el volumen a mano durante el trabajo sobre literatura peruana.",
+      "texto": "Está disponible en tapa blanda y en Kindle, con 326 páginas en castellano. La tapa blanda sirve para subrayar y citar en trabajo académico; el Kindle permite llevar las 326 páginas en el móvil y buscar términos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que trata normativa fiscal, este libro es un ensayo sobre literatura peruana de Oswaldo Estrada.. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte la extensión de libro de estudio pero cambia de ámbito, de empresa a crítica literaria.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "686345ad9ac10317",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8960b7fb1215759f",
+  "origen": "meta-web"
 }

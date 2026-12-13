@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apela a lectores interesados en el poder y la política que siguen la actualidad del escenario global. No convence a quienes buscan narrativa de ficción o manuales de formación técnica, dado que la obra se clasifica claramente en política y actualidad.",
+      "texto": "Encaja con lectores que siguen la actualidad de la UE ante el nuevo escenario global y la materia de Poder y política que indica la editorial. No encaja con quien busca narrativa o guía de ocio, porque es un texto de Sinderesis encuadrado en Política y actualidad.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por las relaciones institucionales con «El espacio eurolatinoamericano II 2010-2026: El sinuoso camino de la Asociación Estratégica Birregional», aunque este último se centra en la birregión eurolatinoamericana. También dialoga con «Aportaciones del exilio español a la esfera pública francesa» en el análisis de la esfera pública, mientras que aquel obra examina el escenario global europeo.",
+      "texto": "Con Aportaciones del exilio español a la esfera pública francesa comparte el interés por procesos políticos europeos recientes, aunque aquel se centra en el exilio y este en la UE ante el nuevo escenario global. Con Crisis de la democracia representativa: parlamentarismo y democracia abierta coincide en el análisis institucional, pero aquel aborda el parlamentarismo en general y este el marco comunitario.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788430995233",
-        "isbn-9791370387266"
+        "isbn-9788425921582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e012124f23c6a50e",
-  "origen": "groq-api:qwen/qwen3.8-27b"
+  "origen": "meta-web"
 }

@@ -1,29 +1,47 @@
 {
   "id": "isbn-9791388436758",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lumo y los colores (LA MIRADA DE DANIEL) encaja con lectores interesados en obras breves relacionadas con la psicología y el desarrollo personal. Sus 36 páginas ofrecen una extensión reducida frente a los ensayos largos, por lo que no responde a quien busca un tratado extenso sobre estas materias.",
+      "texto": "Piensa en quien busca en castellano Lumo y los colores (LA MIRADA DE DANIEL), de Francisco Puebla Campos, con 36 páginas en tapa dura. No encaja con quien busca una novela juvenil larga o un libro de texto escolar.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lumo y los colores (LA MIRADA DE DANIEL) está disponible en tapa dura y contiene 36 páginas en castellano. La encuadernación rígida resulta práctica para conservar un volumen breve, manipularlo repetidamente o entregarlo como regalo físico.",
+      "texto": "Solo consta en tapa dura, 36 páginas, edición de Babidi-bu Libros de Lumo y los colores (LA MIRADA DE DANIEL), de Francisco Puebla Campos. La cubierta rígida resiste el uso repetido y mantiene abierto el libro para mostrar los colores con las dos manos libres.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, que funciona como repertorio de preguntas, Lumo y los colores (LA MIRADA DE DANIEL) es un relato corto de 36 páginas centrado en colores. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, comparte estante infantil, pero uno es álbum en tapa dura y el otro es historia de una revista.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "68f5d13b0db93ad5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "452543175adb56cb",
+  "origen": "meta-web"
 }

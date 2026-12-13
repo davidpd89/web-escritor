@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que disfrutan de las maldiciones, las búsquedas de personajes misteriosos y las criaturas capaces de hablar. Se distancia de quienes prefieren aventuras realistas, ya que los elementos sobrenaturales determinan las decisiones de la protagonista.",
+      "texto": "Encaja con quien quiere en La platera, de Alba Real, una historia donde Ezel entra como platera del Palacete de Robledales y acaba atrapada por una antigua maldición. No encaja con quien evita elementos como pájaro parlante y búsqueda de heredero misterioso en clave de fantasía.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una aventura fantástica en la que una maldición altera la vida cotidiana de la protagonista. El conflicto transforma su oficio de platera en una búsqueda relacionada con el heredero del palacete, guiada por las instrucciones de un ave capaz de hablar.",
+      "texto": "Propone una lectura de fantasía con aventuras, organizada alrededor de maldición y búsqueda. Sigue a Ezel, platera del Palacete de Robledales ligada a una colección de plata, que debe atender a un pájaro parlante y buscar a Nazael, heredero del palacete.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,29 +22,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas consta de 400 páginas. La cubierta flexible facilita sostener el volumen durante sesiones prolongadas de lectura, mientras que las solapas permiten marcar la página sin doblar las esquinas del papel.",
+      "texto": "En tapa blanda, sus 400 páginas en rústica con solapas de Ediciones Martínez Roca resultan cómodas para una lectura de fantasía con varios escenarios. En Kindle, esas 400 páginas se llevan completas en el móvil para avanzar entre trayectos.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
+        "edicion",
+        "editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La platera comparte con Abril Abremundos 1 - El bosque susurrador (Montena) la combinación de magia y aventura. Alba Real articula su historia alrededor de una maldición y la búsqueda de un heredero, mientras que Mar Benegas desarrolla una serie orientada al público infantil y con presencia expresa del humor.",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, que también propone magia, humor y aventuras en middle grade, La platera se sitúa en un palacete con oficio artesanal y maldición antigua. Con Academia Unicornio. El Lago Destellos: Narrativa 2, de Academia Unicornio, comparte la etiqueta de fantasía, pero Alba Real construye la búsqueda a partir del trabajo de platera y del heredero Nazael.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387972936"
+        "isbn-9791387972936",
+        "isbn-9788408314684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6a03174178df593",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d72473ed6458ac39",
+  "origen": "meta-web"
 }

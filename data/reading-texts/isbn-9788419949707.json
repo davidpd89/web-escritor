@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The pencil art OF Andrés Guinaldo (Comics europeos) se orienta a lectores interesados en el dibujo vinculado al cómic y en el trabajo gráfico de Andrés Guinaldo. Sus 96 páginas sitúan la obra en un volumen de extensión contenida. Por su enfoque artístico, se distingue de quienes buscan específicamente una novela en prosa o un ensayo ajeno al cómic.",
+      "texto": "Para quien busca el trabajo a lápiz de Andrés Guinaldo reunido en un volumen de Comics europeos. The pencil art OF Andrés Guinaldo (Comics europeos), de Andrés Guinaldo, entra en Arte y diseño y se presenta en 96 páginas, por lo que no encaja con quien espera una novela larga o una historia con guion continuado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The pencil art OF Andrés Guinaldo (Comics europeos) cuenta con una edición en tapa dura de 96 páginas, publicada por Tengu Ediciones. La encuadernación rígida ofrece una estructura estable para consultar el volumen sobre una mesa y conservarlo en una colección de libros de cómic. Está editado en castellano.",
+      "texto": "Solo está en Tapa dura, en edición de Tengu Ediciones. Con 96 páginas, la tapa dura protege el dibujo y funciona como libro de consulta visual y de regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), que parte de experiencias vitales, The pencil art OF Andrés Guinaldo (Comics europeos) se centra en el dibujo a lápiz dentro de Comics europeos. Respecto a 100 fotografías que remueven la conciencia, ambos son libros visuales de 96 páginas, pero uno trabaja con fotografía y el otro con ilustración de autor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66984dae6ea8f04d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9091d2cbc640d9a0",
+  "origen": "meta-web"
 }

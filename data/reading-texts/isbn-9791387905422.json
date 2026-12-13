@@ -4,32 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una novela extensa y disponen de tiempo para una lectura prolongada. Sus 592 páginas se alejan de las preferencias de quienes buscan ficción breve para terminar en pocas sesiones.",
+      "texto": "Encaja con quien busca narrativa contemporánea extensa en castellano, porque El lenguaje de los hilos (Novela) es de Mara Costa y tiene 592 páginas. No encaja si se quiere un relato corto o cómic, ya que es tapa blanda de Roca Editorial con una extensión larga.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "categorias",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar las 592 páginas de esta novela sin añadir la rigidez de una cubierta dura. Por su extensión, resulta un formato adecuado para repartir la lectura entre varias jornadas y utilizar un marcapáginas durante las interrupciones.",
+      "texto": "Solo está en Tapa blanda, con 592 páginas en edición de Roca Editorial. Esa tapa blanda de El lenguaje de los hilos (Novela) permite marcar páginas y retomar la lectura sin dispositivo, aunque pesa más que una edición breve.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El lenguaje de los hilos (Novela) comparte con (In) esperado (Colección Titania NOVELA) su presentación como obra novelística. Frente a 25 últimos veranos (Memorias), que se presenta bajo la denominación de memorias, la obra de Mara Costa se identifica expresamente como novela.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, El lenguaje de los hilos (Novela) comparte la adscripción a narrativa contemporánea pero con 592 páginas firmadas por Mara Costa en Roca Editorial. Con 25 últimos veranos (Memorias), de Stephan Schäfer, coincide en ser libro en castellano en tapa blanda, pero aquel se presenta como memorias y este es una novela de Mara Costa.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388058615",
+        "isbn-9791399148749",
         "isbn-9791388136023"
       ]
     }
@@ -37,5 +44,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "acf49cb78b64146b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,32 +1,40 @@
 {
   "id": "isbn-9789505187096",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Trabajo de lo negativo, el 2a ED (Psicologia y psicoanalisis) encaja con lectores interesados en la psicología, el psicoanálisis y el ensayo. Sus 416 páginas y su orientación temática lo distinguen de los libros centrados en ejercicios cotidianos de desarrollo personal o en consejos breves de bienestar.",
+      "texto": "Está dirigido a lectores interesados en el pensamiento psicoanalítico y el estudio de la psicología. Por su orientación temática, encaja menos con quienes buscan ejercicios de desarrollo personal o consejos prácticos para la vida cotidiana.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Trabajo de lo negativo, el 2a ED (Psicologia y psicoanalisis) reúne 416 páginas en castellano. El volumen de Amorrortu permite mantener una edición física para la lectura prolongada y la consulta posterior de cuestiones relacionadas con la psicología y el psicoanálisis.",
+      "texto": "La tapa blanda permite disponer de las 416 páginas en un volumen físico que admite anotaciones y subrayados. Por su extensión, resulta un formato adecuado para organizar la lectura en sesiones de estudio y volver sobre pasajes concretos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lenguaje en el psicoanalisis, el 2a ED (Psicologia y psicoanalisis) y La clínica psicoanalítica contemporánea (PSICOLOGIA Y PSICOANALISIS) comparten autor y disciplina con esta obra. Los tres títulos de André Green presentan enfoques diferenciados: el lenguaje, la práctica clínica contemporánea y el trabajo de lo negativo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789505182800",
+        "isbn-9789505182855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7340764552e3fef0",
+  "fuente_hash": "f485bc1e3f1ff6a2",
   "origen": "chatgpt-web"
 }

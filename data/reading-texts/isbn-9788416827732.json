@@ -1,46 +1,48 @@
 {
   "id": "isbn-9788416827732",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo mejor de Franz Kafka: 9 (UNIVERSO) se dirige a lectores interesados en la obra de Franz Kafka y en publicaciones vinculadas a la historia. Sus 512 páginas en castellano encajan con quien busca una lectura extensa, pero menos con quien prefiere libros breves o manuales de consulta rápida.",
+      "texto": "Para quien busca una antología amplia de Franz Kafka en un solo volumen en castellano. Quien prefiera un título suelto como La metamorfosis o El castillo, con edición específica, no lo encontrará aquí.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
+        "afines_catalogo",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lo mejor de Franz Kafka: 9 (UNIVERSO) está disponible en tapa blanda, con 512 páginas en castellano. Es una opción física para leer por partes, colocar en la biblioteca o regalar a quien colecciona obras de Franz Kafka.",
+      "texto": "Solo existe en tapa blanda dentro de la colección UNIVERSO de Olmak Trade, S.l. Con 512 páginas en castellano y publicación del 2026-10-31, es un volumen grueso que se abre bien para lectura continuada y resulta más manejable que una edición en tapa dura para llevar.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta al padre: Edición con prólogo y notas comparte con Lo mejor de Franz Kafka: 9 (UNIVERSO) la autoría de Franz Kafka. La primera se identifica por su título como una carta acompañada de prólogo y notas, mientras que la segunda se presenta como una selección vinculada al autor. Para quien compara ediciones, esta última cuenta con 512 páginas y está publicada por Olmak Trade, S.l.",
+      "texto": "Frente a El castillo (Austral Singular), de Franz Kafka, que recoge una sola novela, Lo mejor de Franz Kafka: 9 (UNIVERSO) reúne varios textos. Respecto a La metamorfosis y otros cuentos (edición especial con cantos pintados) (Campaña | Edición con cantos tintados), de Franz Kafka, este es tapa blanda y aquel es una edición especial en tapa dura con tres relatos.",
       "evidencias": [
         "titulo",
-        "autores",
         "afines_catalogo",
-        "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788410908239"
+        "isbn-9788408317319",
+        "isbn-9788466397148",
+        "isbn-9788491058168"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6074af4710f9ed9c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b9c444b51026de97",
+  "origen": "meta-web"
 }

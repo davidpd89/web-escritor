@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791388042669",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Po y Mo. La estrella de Navidad (COLECCIÓN INFANTIL) está dirigido al público infantil y gira, por su título, alrededor de un motivo navideño. Encaja con quienes buscan una lectura infantil relacionada con esa celebración, pero no responde a la búsqueda de una obra extensa para lectores adultos.",
+      "texto": "Encaja con lectores desde los 4 años que siguen Po y Mo. La estrella de Navidad (COLECCIÓN INFANTIL) de Elisabetta Gnone y disfrutan de fantasía con dos amigos que encuentran soluciones sencillas. No encaja con quien busca novela larga sin ilustración o historias sin la estrella del Gran Árbol de Navidad.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Po y Mo. La estrella de Navidad (COLECCIÓN INFANTIL) se publica en tapa dura y tiene 48 páginas. La encuadernación rígida resulta práctica para conservar el libro y regalarlo durante las fiestas navideñas, mientras que su extensión permite repartir la lectura en sesiones breves.",
+      "texto": "Está en Tapa dura, con 48 páginas. Esa encuadernación resiste el uso infantil y mantiene abiertas las páginas con ilustración.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años comparte franja infantil y formato de preguntas, pero es divulgativo, mientras Po y Mo. La estrella de Navidad (COLECCIÓN INFANTIL) es relato de fantasía. 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) también es infantil, pero explica historia, no una aventura navideña con la fórmula Pensemos un poco y busquemos un modo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "37ff8050239c4678",
-  "origen": "chatgpt-web"
+  "fuente_hash": "efa326447f9f3e6a",
+  "origen": "meta-web"
 }

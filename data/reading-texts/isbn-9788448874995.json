@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Historia de España en 5 cuentos de cinco minutos: Cuentos para leer antes de ir a dormir (Pequeños curiosos), de El Fisgón Histórico, está orientado al público infantil interesado en conocer la historia mediante relatos cortos. Su estructura de cuentos para antes de dormir se diferencia de los libros de historia concebidos para una consulta extensa y continuada.",
+      "texto": "Está dirigido a niños interesados en conocer acontecimientos históricos mediante cuentos breves, tanto en lectura autónoma como acompañada antes de dormir. Cada relato incorpora explicaciones complementarias y propuestas de reflexión, frente al tratamiento cronológico y exhaustivo de un manual escolar.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 128 páginas de La Historia de España en 5 cuentos de cinco minutos: Cuentos para leer antes de ir a dormir (Pequeños curiosos) en un libro físico que puede utilizarse durante la lectura compartida antes de acostarse. Kindle permite acceder a los cuentos en formato digital desde un dispositivo compatible, sin necesidad de llevar el volumen impreso.",
+      "texto": "La tapa dura contiene 128 páginas que combinan cinco cuentos, ilustraciones, explicaciones históricas y actividades. El ejemplar físico permite compartir las imágenes durante la lectura antes de dormir, mientras que Kindle facilita el acceso a los relatos desde un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Antigua Roma (Civilizaciones antiguas para niños) el propósito de acercar el pasado al público infantil. El volumen de DK explica la vida en una civilización determinada, mientras que el de El Fisgón Histórico presenta episodios de distintas épocas mediante cuentos acompañados de explicaciones y actividades.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9780241839362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3a9d3d65365ec122",
+  "fuente_hash": "0d2084011ca3d9a4",
   "origen": "chatgpt-web"
 }

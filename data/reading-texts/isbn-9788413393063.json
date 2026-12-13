@@ -1,32 +1,46 @@
 {
   "id": "isbn-9788413393063",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rostro del hombre, de Luigi Giussani, se dirige a lectores interesados en la identidad personal, la espiritualidad y las preguntas sobre el yo. Su clasificación juvenil y religiosa lo diferencia de las novelas de aventuras o fantasía centradas en la acción, por lo que encaja menos con quienes buscan esos géneros.",
+      "texto": "Para lectores interesados en religión y espiritualidad y en filosofía que quieran explorar las dimensiones reales del yo. El rostro del hombre: Las dimensiones reales de nuestro yo: 177, de Luigi Giussani, encaja con quien sigue reflexión existencial pausada; no encaja con quien busque una novela de trama ágil, aunque la editorial lo sitúe también en novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El rostro del hombre, de Luigi Giussani, está disponible en tapa blanda, con 244 páginas en castellano. La edición de Encuentro reúne el contenido en un volumen físico de extensión intermedia, que permite repartir la lectura en varias sesiones y volver a los pasajes sobre identidad y espiritualidad.",
+      "texto": "Solo está en Tapa blanda, con 244 páginas en la edición de Encuentro. Ese formato de Encuentro facilita subrayado y relectura en mesa, sin versión Kindle ni audiolibro en los formatos disponibles.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aforismos para reflexionar y meditar: 109 (Fragmentos), de Raimon Panikkar comparte con El rostro del hombre: Las dimensiones reales de nuestro yo: 177, de Luigi Giussani, el interés por el sentido y la interioridad desde una voz reflexiva. Se diferencia en la forma: anotaciones breves y fragmentarias en Panikkar frente a un desarrollo ensayístico de 244 páginas en la edición de Encuentro.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "afines_catalogo",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387548278",
+        "isbn-9791388381522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b3a630adea7524c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d7f41999c135abe",
+  "origen": "meta-web"
 }

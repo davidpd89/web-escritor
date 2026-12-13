@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la ciencia ficción combinada con aventuras e incógnitas por resolver. Sus 544 páginas ofrecen una lectura extensa, menos ajustada a quienes prefieren relatos breves o misterios ajenos a la ciencia ficción.",
+      "texto": "Encaja con lectores adultos que buscan una novela de ciencia ficción donde también tengan cabida las aventuras y el misterio. Sus 544 páginas corresponden a una lectura extensa, alejada de quienes prefieren relatos breves o intrigas sin elementos especulativos.",
       "evidencias": [
         "categorias",
         "numero_paginas"
@@ -12,44 +12,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial limitada se distingue por los cantos tintados y la encuadernación en tapa dura. Penguin Bolsillo presenta la obra de Andy Weir en un volumen de 544 páginas publicado en castellano.",
+      "texto": "Esta edición especial limitada de Penguin Bolsillo combina la encuadernación en tapa dura con los cantos tintados. Contiene 544 páginas en castellano y presenta un acabado físico diferenciado, pensado también para quienes prestan atención al aspecto exterior de sus ejemplares.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta rigidez a un volumen de 544 páginas y protege mejor las cubiertas durante las relecturas. Los cantos tintados añaden un acabado decorativo que tiene especial relevancia para quienes buscan un ejemplar de colección o para regalar.",
+      "texto": "La tapa dura conserva los cantos tintados y el acabado de la edición especial de 544 páginas, aspectos relevantes para el regalo o el coleccionismo. Kindle permite llevar la novela en un dispositivo electrónico sin cargar con el volumen físico. El audiolibro ofrece una alternativa para escuchar la narración durante desplazamientos o tareas cotidianas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El marciano (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte autoría, suspense y una presentación con cantos coloreados. Ambas son novelas de Andy Weir, mientras que esta edición de Proyecto Hail Mary también puede compararse con Proyecto Hail Mary (edición deluxe) (Nova), otra presentación de la misma obra.",
+      "texto": "Artemisa (edición limitada · cantos tintados) (Campaña | Edición con cantos tintados) comparte con esta novela la autoría de Andy Weir, la ciencia ficción y el acabado exterior de colección. Son obras narrativas distintas, por lo que la coincidencia de autor y presentación permite ampliar la lectura sin adquirir otra edición de la misma novela.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788413143781",
-        "isbn-9791388147272",
-        "isbn-9788410466876",
-        "isbn-9791388147494"
+        "isbn-9791388147470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "de2ee83047b97418",
+  "fuente_hash": "626dab7bc53ae0ca",
   "origen": "chatgpt-web"
 }

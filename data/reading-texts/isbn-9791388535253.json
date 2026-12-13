@@ -1,28 +1,29 @@
 {
   "id": "isbn-9791388535253",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la organización de centros de enseñanza secundaria y la innovación educativa. Su orientación hacia la gestión tecnológica y el diseño de procesos lo aleja de los manuales escolares destinados al alumnado.",
+      "texto": "Está pensado para equipos directivos y profesorado de secundaria interesados en modelos de gestión tecnológica y diseño de procesos. No encaja con quien busca una guía de aula de una asignatura concreta, porque aborda gobernanza educativa para la innovación en centros de enseñanza secundaria.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 80 páginas en castellano, una extensión que permite consultar el volumen completo sin manejar un libro especialmente grueso. Es una presentación física apropiada para conservar junto a otros textos de gestión educativa y revisar sus apartados sobre procesos y tecnología.",
+      "texto": "Se presenta en Tapa blanda, edición de Palmito Books, S.l., con 80 páginas que se leen en una tarde y se anotan con facilidad. Al ser breve, funciona para llevar a reuniones y consultar entre clases.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Digitalización en educación secundaria comparte autores y ámbito educativo, pero centra su título en la digitalización, mientras esta obra incorpora la gobernanza y el diseño de procesos. Las metodologías innovadoras en educación, también de los mismos autores, desplaza el foco hacia las metodologías educativas frente a la gestión institucional.",
+      "texto": "Con Digitalización en educación secundaria, de Aurelio Teruel Alamán, Víctor Borrego Fita, comparte autores y etapa, pero Gobernanza educativa para la innovación: modelos de gestión tecnológica y diseño de procesos en centros de enseñanza secundaria se centra en gestión y procesos, mientras aquel se centra en digitalización. Respecto a Las metodologías innovadoras en educación, ambos son manuales de los mismos autores para secundaria, uno sobre gobernanza y el otro sobre metodologías.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f122ffb268395756",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2476fe9c2e90eda9",
+  "origen": "meta-web"
 }

@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "María Ed. Especial / Maria se dirige a lectores de narrativa romántica que buscan una obra de Jorge Isaacs en una edición de Penguin Clásicos. Su propuesta literaria se aparta de los ensayos y de las lecturas de carácter práctico, con una extensión de 368 páginas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "María Ed. Especial / Maria cuenta con tapa dura, tapa blanda y audiolibro. La edición de Penguin Clásicos presenta 368 páginas en tapa dura, una opción para conservar en la biblioteca o regalar; la tapa blanda facilita el transporte y el audiolibro permite escuchar la obra durante otras actividades.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "María Ed. Especial / Maria y 9 de noviembre (Bestseller) comparten su orientación hacia la narrativa romántica, aunque corresponden a obras de Jorge Isaacs y Colleen Hoover, respectivamente. Frente a 24 historias para enamorarte en navidad: Relatos navideños, la obra de Jorge Isaacs se presenta como una novela individual y no como una recopilación de relatos.",
+      "texto": "María Ed. Especial / Maria, de Jorge Isaacs, es para lectores de Romance que buscan un clásico en castellano editado por Penguin Clásicos. No es para quien evita la novela sentimental de época ni para quien busca narrativa actual breve.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa dura, sus 368 páginas aguantan la relectura y el regalo; en Tapa blanda aligera el transporte. El Audiolibro de los formatos disponibles permite escuchar esa misma edición sin cargar con el volumen.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, comparte el eje amoroso, pero Patricia Bonet propone relatos cortos navideños y Jorge Isaacs una novela única de 368 páginas. Con 25 citas y un café (ACTUAL), de Laura Alonso, coincide en Romance, aunque Laura Alonso plantea citas contemporáneas y este mantiene el tono clásico de María.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788409929177",
-        "isbn-9788408328100"
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "22159a64e3f90fef",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

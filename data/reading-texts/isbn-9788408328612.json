@@ -1,28 +1,42 @@
 {
   "id": "isbn-9788408328612",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Ratitas 18. Aventura K-pop (Jóvenes influencers) se dirige a lectores de aventuras que buscan una historia vinculada al universo K-pop. Sus 144 páginas ofrecen una extensión relativamente breve; por su clasificación temática, no responde a quien busca narrativa histórica o ensayo.",
+      "texto": "Está dirigido a primeros lectores interesados en las aventuras ilustradas, la amistad, el baile y la música K-pop. La competición artística y la convivencia en un campamento forman parte del conflicto, frente a las historias infantiles centradas en criaturas fantásticas o fenómenos sobrenaturales.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 144 páginas de Las Ratitas 18. Aventura K-pop (Jóvenes influencers) en un volumen físico que puede guardarse en una estantería o regalarse. Kindle permite leer el mismo título en formato digital, sin transportar el ejemplar impreso.",
+      "texto": "La tapa dura reúne 144 páginas y ofrece un soporte físico resistente para la lectura infantil, el regalo y la conservación del volumen dentro de la colección. La edición Kindle permite llevar la aventura en un dispositivo electrónico, con un tamaño de visualización de las ilustraciones condicionado por la pantalla.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las Ratitas 18. Aventura K-pop (Jóvenes influencers) comparte colección y autoría con Las Ratitas 17. El misterio del mar (Jóvenes influencers). La diferencia temática está en el protagonismo del baile y la competición musical de la primera frente al misterio marítimo que anuncia el título de la segunda.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "551fb57cc8d7ed47",
+  "fuente_hash": "286e168402d37e8e",
   "origen": "chatgpt-web"
 }

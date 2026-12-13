@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes de archivística, profesionales de la documentación e investigadores interesados en fondos universitarios. Su atención a la clasificación documental lo distancia de las obras divulgativas sobre la vida universitaria o la historia general de las instituciones educativas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Agustín Vivas Moreno estudia la trayectoria histórica del archivo universitario salmantino y la organización de su patrimonio documental. El enfoque combina el conocimiento de la institución con el tratamiento archivístico de los fondos que conserva.",
+      "texto": "Está dirigido a lectores adultos interesados en archivística, biblioteconomía e historia de las instituciones universitarias. Su contenido técnico sobre organización documental no corresponde a una lectura de narrativa histórica ni a una introducción divulgativa a la historia de Salamanca.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,31 +12,40 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Ediciones Trea contiene 493 páginas en castellano y se presenta en tapa blanda. Por su extensión y especialización documental, el volumen físico permite trabajar con anotaciones y separadores durante consultas académicas o profesionales.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro estudia la historia del Archivo Histórico de la Universidad de Salamanca y la clasificación de sus fondos documentales. Su enfoque combina la perspectiva histórica de una institución universitaria con el tratamiento técnico de su patrimonio archivístico.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda reúne sus 493 páginas en un volumen físico adecuado para consultar y revisar contenidos especializados. Es el formato disponible de esta edición de Ediciones Trea, publicada en castellano.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y especialización archivística con El Archivo de la Catedral de Badajoz: Clasificación y descripción del fondo capitular (Ciencias y técnicas de la cultura). La diferencia reside en la procedencia de los documentos estudiados: fondos universitarios en esta obra y documentación capitular en el otro título.",
+      "texto": "El Archivo de la Catedral de Badajoz: Clasificación y descripción del fondo capitular (Ciencias y técnicas de la cultura) comparte el interés por ordenar y describir fondos documentales, aunque se centra en un archivo catedralicio. El fondo documental de la Orden de Alcántara en los Archivos Eclesiásticos de Mérida-Badajoz: clasificación y descripción aborda también la clasificación archivística, desde el ámbito de los archivos eclesiásticos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410263505"
+        "isbn-9788410263505",
+        "isbn-9788410066373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7f261268daf8fe3",
+  "fuente_hash": "7a5bb1c3a3c153a4",
   "origen": "chatgpt-web"
 }

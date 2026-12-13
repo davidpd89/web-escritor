@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791370474690",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la aplicación de las prácticas artísticas a la educación superior. Su relación con el bienestar, la inclusión y el desarrollo integral lo sitúa en el ámbito educativo, por lo que encaja menos con quien busca una guía de creación artística centrada exclusivamente en técnicas y materiales.",
+      "texto": "Encaja con lectores que buscan en castellano un manual sobre prácticas artísticas para el bienestar, la inclusión y el desarrollo integral en la educación superior. No encaja con quien no quiera un texto de Manuales y formación y Arte y diseño centrado en ese ámbito universitario.",
       "evidencias": [
         "titulo",
+        "idioma",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 198 páginas de esta obra en un volumen físico que permite consultar sus contenidos y volver a apartados concretos. Es una opción para mantenerlo entre los materiales de estudio o trabajo sobre educación superior, bienestar e inclusión, con la posibilidad de realizar anotaciones sobre papel.",
+      "texto": "En tapa blanda, sus 198 páginas de Editorial Dykinson, S.l. permiten subrayar y llevarlo a clase o a reuniones. Al estar disponible solo en ese formato, no hay versión Kindle ni audiolibro en los formatos disponibles para este título.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 77 preguntas sobre el espacio arquitectónico comparte la reflexión sobre espacio y formación desde la arquitectura, mientras que Prácticas artísticas para el bienestar, la inclusión y el desarrollo integral en la educación superior se centra en la educación superior y el bienestar. Con Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más coincide en la mirada al diseño, pero el segundo es un apunte de principios básicos y el primero un manual de prácticas artísticas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236518",
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e40a2f5ce1f274db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d2970a843e62d68b",
+  "origen": "meta-web"
 }

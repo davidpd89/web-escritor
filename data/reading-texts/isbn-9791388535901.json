@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791388535901",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interleuquina-25 en parasitosis intestinales. se orienta a lectores interesados en cuestiones científicas relacionadas con las interleuquinas y las parasitosis intestinales. Su temática especializada lo distancia de los libros de divulgación general sobre tecnología, naturaleza o curiosidades científicas.",
+      "texto": "Encaja con quien necesita un manual breve en castellano sobre Interleuquina-25 en parasitosis intestinales, con 48 páginas. No encaja con quien busca narrativa o ensayo general, porque la editorial lo incluye en ciencia y manuales y formación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Palmito Books, S.l. consta de 48 páginas en tapa blanda y está escrita en castellano. Su extensión permite manejarla como una publicación breve de consulta sobre la materia científica indicada en el título, con soporte físico para anotaciones.",
+      "texto": "Solo está en Tapa blanda, con 48 páginas, fácil de guardar junto a otros apuntes de Palmito Books, S.l. Ese formato corto se presta a consulta puntual y no tiene versión Kindle listada.",
       "evidencias": [
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "idioma",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, ambos son manuales de 2026 pero de materias distintas; Interleuquina-25 en parasitosis intestinales. es de María Gemma García Ferrer y se centra en ciencia. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte la etiqueta de manuales y formación aunque con enfoque sanitario y no empresarial.",
+      "evidencias": [
         "titulo",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d923012139a39f7b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63453c30a0d4f3e9",
+  "origen": "meta-web"
 }

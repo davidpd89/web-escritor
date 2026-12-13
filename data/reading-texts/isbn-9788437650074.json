@@ -1,0 +1,56 @@
+{
+  "id": "isbn-9788437650074",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con quien busque una biografía extensa de Cecilia Böhl Larrea, Fernán Caballero, en 520 páginas. No encaja con quien espere novela breve, porque se presenta en la colección Biografías de Ediciones Cátedra.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición es tapa blanda de Ediciones Cátedra, con 520 páginas y el subtítulo En cuadros vivos. Sale en castellano y figura en el fondo de biografías y memorias de la editorial.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "titulo",
+        "idioma",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda de Ediciones Cátedra, las 520 páginas de Cecilia Böhl Larrea, Fernán Caballero: En cuadros vivos se abren planas para tomar notas y llevar a archivo o clase. Al ser el formato disponible, es la versión pensada para lectura seguida y para anotación continua.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 1 de 700. Mi historia, de Rocío Ortega López, comparte estante de biografías y memorias pero cambia de protagonista y de autoría. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, mantiene el fondo biográfico con enfoque distinto al de Marieta Cantos Casenave.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "5dd7331dfc9a5a9d",
+  "origen": "meta-web"
+}

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personal limpieza y cocina Galicia. Test se dirige a quienes buscan material de preguntas para preparar pruebas relacionadas con limpieza y cocina en Galicia. Por su enfoque de test y sus 118 páginas, no responde a la búsqueda de un recetario doméstico ni de una guía de técnicas culinarias.",
+      "texto": "Encaja con aspirantes a Personal limpieza y cocina Galicia que buscan practicar con test en castellano. No encaja con quien busca cocina general o literatura; son 118 páginas centradas en evaluación tipo test.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,17 +13,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Personal limpieza y cocina Galicia. Test está disponible en tapa blanda, con 118 páginas en castellano. Esta edición permite consultar las preguntas, marcar respuestas y añadir anotaciones sobre el papel durante las sesiones de estudio.",
+      "texto": "La edición es en tapa blanda de Editorial MAD, con 118 páginas de Personal limpieza y cocina Galicia. Test. Con 118 páginas se subraya, se corrige a mano y se lleva a academia sin peso. Al ser solo test, se usa por bloques cortos como complemento del temario.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Administrativo/a temario 1 acceso libre, ambos son de Varios autores para oposiciones, pero uno es temario y este es un test de 118 páginas de Personal limpieza y cocina Galicia. Con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), coincide en ser material de estudio de Varios autores y se diferencia en materia y cuerpo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791370623234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2426a53b25789cec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "789b68ba19847203",
+  "origen": "meta-web"
 }

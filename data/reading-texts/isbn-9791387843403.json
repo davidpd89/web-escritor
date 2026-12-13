@@ -1,49 +1,52 @@
 {
   "id": "isbn-9791387843403",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a escritores interesados en trasladar sus obras a otros idiomas. Su propósito específico lo diferencia de los libros para aprender una lengua extranjera o desarrollar técnicas de escritura creativa.",
+      "texto": "Encaja con autores que necesitan una guía corta para plantear la traducción de su propio libro. No encaja con quien busca un tratado extenso de traductología o un manual general de escritura.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Dragón publica esta edición en castellano, con 76 páginas y encuadernación en tapa blanda. Su extensión corresponde al planteamiento de una guía breve para autores que anuncia el propio título.",
+      "texto": "Esta edición es tapa blanda de Editorial Dragón, en castellano, publicada el 2026-10-03, con 76 páginas. Cómo traducir tu libro: Una pequeña guía para autores, de Ramón Somoza, se presenta como guía breve para autores, no como antología ni como obra colectiva.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
-        "numero_paginas",
         "formato_edicion",
-        "titulo"
+        "fecha_publicacion",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite mantener las 76 páginas de la guía junto al manuscrito durante el trabajo editorial. Kindle ofrece una alternativa para consultar el texto desde el ordenador o el móvil mientras se trabaja con documentos digitales.",
+      "texto": "En tapa blanda, las 76 páginas se consultan rápido y sirven para anotar dudas de traducción. En Kindle, el mismo texto en castellano queda a mano en el móvil mientras se trabaja con el manuscrito.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la orientación hacia una actividad especializada con Auditoría de sistemas basada en datos: Ciencia de datos, evidencia digital y gobierno tecnológico para fortalecer el control interno. La diferencia reside en su ámbito de aplicación: Ramón Somoza se dirige a escritores interesados en la traducción, mientras que el otro título aborda la auditoría tecnológica.",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte formato de manual de 2026 pero cambia fiscalidad por traducción editorial para autores. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, coincide en etiqueta de formación y difiere en público: autores que traducen frente a gestión empresarial.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9786630029598"
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aed1ab6724f59a68",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8952babcc96d406c",
+  "origen": "meta-web"
 }

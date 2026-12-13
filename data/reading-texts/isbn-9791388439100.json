@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aitana Bonmatí y la pandilla Poti-poti 1. Las brujas se dirige al público infantil que busca aventuras y relatos con una pandilla de personajes. Su orientación infantil lo diferencia de la fantasía destinada a lectores adultos, y el título anuncia una historia relacionada con brujas.",
+      "texto": "Encaja con lectores de infantil y aventuras que buscan misterios en pandilla, con humor y leyendas sobre brujas. No encaja con quien quiere ensayo o manual, porque es una historia de 112 páginas donde Sekú pone patas arriba al grupo y se habla de valor, respeto y amistad.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 112 páginas y está publicada por Editorial Base (es). Es un volumen físico de extensión relativamente breve, que permite avanzar por la aventura en sesiones de lectura y volver a sus páginas sin utilizar pantallas.",
+      "texto": "En tapa blanda, con 112 páginas, es manejable para mochila escolar y lectura por capítulos. Al estar solo en este formato, permite llevarlo a clase y compartirlo sin depender de dispositivos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, por combinar magia, humor y aventuras en serie. Se diferencia de 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, que es historia de una revista y no una historia de pandilla con misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb737796850ef139",
-  "origen": "chatgpt-web"
+  "fuente_hash": "59ac45b6ebd8a304",
+  "origen": "meta-web"
 }

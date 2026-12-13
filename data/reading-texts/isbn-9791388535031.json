@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388535031",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guia para la elaboración de la documentación técnica de un sistema automatizado se dirige a lectores que necesitan abordar la documentación técnica de sistemas automatizados. Su ámbito es específico y se aleja de las lecturas de divulgación científica general o de introducción amplia a la tecnología.",
+      "texto": "Está dirigido a estudiantes de formación técnica y profesionales interesados en documentar sistemas automatizados. Su enfoque específico responde a necesidades de documentación industrial, frente a quienes buscan una introducción general a la automatización o a sus fundamentos científicos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 136 páginas de Guia para la elaboración de la documentación técnica de un sistema automatizado. El soporte físico permite consultar el contenido sobre documentación técnica y regresar a sus páginas durante el trabajo con un sistema automatizado.",
+      "texto": "La edición en tapa blanda reúne 136 páginas y permite consultar el contenido en papel mientras se trabaja con documentación técnica. Su extensión resulta manejable para alternar la lectura con ejercicios de formación o tareas profesionales, además de facilitar las anotaciones manuales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y ámbito técnico con Casos prácticos resueltos mediante GRAFCET: Lógica y Seguridad en la Automatización Industrial. Mientras este último aborda la lógica y la seguridad mediante casos prácticos, Guia para la elaboración de la documentación técnica de un sistema automatizado centra su atención en la preparación de documentos técnicos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388608025"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b83c038b492c96f",
+  "fuente_hash": "4ec7aef0ac0285b8",
   "origen": "chatgpt-web"
 }

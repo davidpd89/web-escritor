@@ -4,36 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores interesados en obras breves vinculadas a la narrativa contemporánea y al ensayo. Sus 86 páginas encajan menos con quienes buscan una novela extensa que ocupe numerosas sesiones de lectura.",
+      "texto": "Pensado para quien busca un texto breve en castellano sobre el propio acto de escribir. Un ejercicio de escritura, de Paco Pujante, tiene 86 páginas en tapa blanda y la editorial lo sitúa en narrativa contemporánea, ensayo. No encaja con quien quiera una novela larga de trama.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
         "sinopsis_editorial",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene un texto de 86 páginas, una extensión que facilita transportarlo y leerlo en sesiones cortas. La encuadernación flexible también permite manejar el ejemplar durante una lectura fuera de casa.",
+      "texto": "Figura únicamente Tapa blanda. Con 86 páginas se lee de una sentada y se guarda fácil. No hay tapa dura, Kindle ni audiolibro en esta ficha para otros usos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito de la narrativa contemporánea con (In) esperado (Colección Titania NOVELA). La diferencia editorial es que el título de Asier Olaizola Bermejo se presenta expresamente como novela, mientras que Un ejercicio de escritura también se adscribe al ensayo.",
+      "texto": "Junto a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte el enfoque contemporáneo en castellano, pero aquel es obra a dos manos y este es de Paco Pujante. Con 25 últimos veranos (Memorias), de Stephan Schäfer, coincide en lo narrativo breve, aunque aquel se encuadra como memorias y este como narrativa contemporánea y ensayo.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "sinopsis_editorial",
+        "autores",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388058615"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9775eeaafe59445b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

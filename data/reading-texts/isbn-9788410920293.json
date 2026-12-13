@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Gina, la jirafa que quería ser libre: 1 (Biblioteca de la Naturaleza) se dirige al público infantil y juvenil interesado en historias protagonizadas por animales y en la libertad como tema. Sus 44 páginas ofrecen una extensión breve frente a las lecturas juveniles más largas.",
+      "texto": "Encaja con lectores de infantil que siguen historias de animales y con quien busca el primer volumen de Biblioteca de la Naturaleza sobre Gina, la jirafa que quería ser libre. No encaja con quien busca una novela extensa para adultos, porque consta de 44 páginas y la editorial lo incluye en infantil.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Gina, la jirafa que quería ser libre: 1 (Biblioteca de la Naturaleza) está disponible en tapa blanda, con 44 páginas en castellano. Esta edición permite leer el libro en papel y manejarlo sin el peso de un volumen extenso.",
+      "texto": "Gina, la jirafa que quería ser libre: 1 (Biblioteca de la Naturaleza) de Sergi Castillo Lapeira solo está en tapa blanda, con 44 páginas en castellano de Bod - Books On Demand. Las 44 páginas en tapa blanda permiten la lectura en voz alta en una sentada y caben en mochila pequeña. El formato blando facilita pasar páginas a manos infantiles y llevarlo a biblioteca o parque.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), comparte la orientación infantil y se diferencia en que este se centra en la ficción de una jirafa y no en divulgación histórica. Con 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años coincide en público infantil y difiere en planteamiento, pregunta-respuesta frente a relato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b2a8543e386bc611",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aede3f24e4bde4b0",
+  "origen": "meta-web"
 }

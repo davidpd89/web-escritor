@@ -1,42 +1,44 @@
 {
   "id": "isbn-9791388034411",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras contadas mediante viñetas y acompañadas de humor. Sus 96 páginas ofrecen una alternativa a las novelas extensas en prosa, especialmente para quienes prefieren la narración visual.",
+      "texto": "Equipo Unicuerno, 4. Las criaturas de la Cueva Calavera (BOKATA BOOKS - Humor) está dirigido a lectores infantiles que buscan cómics de aventuras con humor. Sus 96 páginas y su pertenencia a una serie de varios volúmenes lo sitúan en la lectura gráfica por entregas, no en la narrativa juvenil extensa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 96 páginas del cómic durante las relecturas y el uso frecuente. Su extensión contenida permite manejar el volumen con comodidad y conservarlo junto a otras entregas de la colección.",
+      "texto": "La tapa dura presenta sus 96 páginas en un volumen físico con cubierta rígida, adecuado para conservar un cómic de lectura repetida. Es el formato disponible de esta edición de Hachette, publicada en castellano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "afines_catalogo"
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Equipo Unicuerno, 3. La guerra de los dientes (BOKATA BOOKS - Humor) comparte colección, autor y orientación humorística con este cómic. El título de cada volumen señala una aventura distinta y sitúa la acción temática de la nueva entrega en torno a las criaturas de una cueva.",
+      "texto": "Equipo Unicuerno, 3. La guerra de los dientes, de Alexis Frederick-Frost, comparte protagonistas y continuidad de serie con este cuarto volumen; permite seguir la misma colección desde su entrega anterior. Astérix y los normandos. Edición especial, de René Goscinny, también reúne aventuras en formato de cómic, aunque pertenece a otra serie y a otra autoría.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388034374"
+        "isbn-9791388034374",
+        "isbn-9788469646472"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9eb226c16699ee04",
+  "fuente_hash": "3790f0049a72a460",
   "origen": "chatgpt-web"
 }

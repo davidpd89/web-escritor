@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788416411993",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Charlotte Perriand. La libertad de repensar el mundo se dirige a lectores interesados en arte, diseño, historia y ensayo. Sus 148 páginas ofrecen una extensión contenida para acercarse a estas materias; no responde a quien busca una novela de ficción o una lectura centrada en la intriga.",
+      "texto": "Está orientado a lectores interesados en el arte, el diseño y la figura de Charlotte Perriand. Su planteamiento ensayístico y su dimensión histórica lo sitúan entre las lecturas culturales, más que entre los manuales prácticos de diseño o las obras de ficción.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Charlotte Perriand. La libertad de repensar el mundo está disponible en tapa dura, con 148 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca de arte y diseño y consultarlo de nuevo sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa dura tiene 148 páginas y está pensada para una lectura en soporte físico. La rigidez de la cubierta favorece su conservación como volumen de consulta dentro de una biblioteca dedicada al arte y al diseño, además de resultar adecuada para regalar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Chanel XXI (Divulgación) por su interés en el diseño y por tratarse de obras de autoría colectiva. El segundo aborda la evolución de las colecciones de moda de Chanel, mientras que Charlotte Perriand. La libertad de repensar el mundo centra su atención en otra figura del ámbito del diseño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410989726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdfb2d3c9f55762a",
+  "fuente_hash": "ebdc0b4f8e134d91",
   "origen": "chatgpt-web"
 }

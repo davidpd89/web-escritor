@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el teatro clásico y el estudio de textos dramáticos. Su carácter de edición crítica lo diferencia de las recopilaciones humorísticas destinadas al entretenimiento.",
+      "texto": "Está dirigido a lectores de teatro clásico y personas interesadas en el estudio de las comedias áureas. Su carácter de edición crítica responde a un interés literario y académico, distinto del de quienes buscan humor contemporáneo o una novela cómica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen reúne comedias áureas de distinta autoría bajo el planteamiento de una edición crítica. El título lo identifica como el tomo III de la recopilación, cuyo objeto de estudio pertenece a la literatura dramática.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El volumen reúne comedias áureas de diferentes autores desde una perspectiva de estudio literario. Su publicación en una colección de ediciones críticas sitúa la obra en el ámbito de la investigación y la consulta académica.",
-      "evidencias": [
-        "titulo",
-        "editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 863 páginas en un volumen físico destinado a la lectura y la consulta. Por su extensión, resulta más manejable sobre una mesa que durante desplazamientos frecuentes.",
+      "texto": "Sus 863 páginas en tapa blanda conforman un volumen de consulta y lectura prolongada. La edición física permite marcar intervenciones de los personajes, localizar pasajes dramáticos y tomar notas durante el estudio de las comedias.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Francisco de Rojas Zorrilla. Obras completas. Volumen X. Comedias** el interés por los textos dramáticos y la participación de Almudena García González; se distingue por reunir obras de diferentes dramaturgos en lugar de centrarse en uno solo.",
+      "texto": "Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas) comparte con este volumen el interés por la literatura dramática. La obra de Fernando Aguado aborda el teatro y los corrales, mientras que este tomo reúne comedias áureas de distintos autores en una edición crítica.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788490447505"
+        "isbn-9788419370396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f31521026e2de13",
+  "fuente_hash": "0da7a7e5b915114c",
   "origen": "chatgpt-web"
 }

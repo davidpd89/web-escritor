@@ -1,29 +1,40 @@
 {
   "id": "isbn-9791388449130",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los mundos de Ángeles se dirige a lectores de fantasía y aventuras que también se interesan por la narrativa contemporánea. Con 106 páginas, ofrece una extensión menor que la de una novela larga; quien busque una lectura histórica o un ensayo encontrará aquí una propuesta de ficción de otro género.",
+      "texto": "Encaja con lectores infantiles interesados en los viajes temporales y los secretos familiares. La posibilidad de conocer la infancia de una abuela introduce un componente fantástico que lo aleja de las aventuras estrictamente realistas.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los mundos de Ángeles está disponible en tapa blanda, con 106 páginas en castellano. Es una edición física de extensión breve que puede transportarse y leerse sin dispositivo electrónico; también permite conservar el ejemplar o entregarlo como regalo.",
+      "texto": "La edición en tapa blanda tiene 106 páginas, una extensión manejable para iniciarse en la lectura autónoma de aventuras fantásticas. Su encuadernación facilita llevar el libro al colegio o leerlo fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena) comparte con Los mundos de Ángeles la combinación de fantasía y aventuras. Mientras aquel incorpora magia y humor, este centra su componente fantástico en el pasado familiar y la veracidad de las historias de una abuela.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cee3e2109279c70c",
+  "fuente_hash": "58a234e8ac66818e",
   "origen": "chatgpt-web"
 }

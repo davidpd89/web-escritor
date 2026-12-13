@@ -4,57 +4,59 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de clásicos breves interesados en la soledad, el enamoramiento idealizado y las expectativas sentimentales. Se aleja de los romances centrados en la aventura o la acción, ya que concede mayor espacio a las confidencias, la intimidad emocional y la melancolía.",
+      "texto": "Encaja con quien quiere una novela corta romántica y melancólica ambientada en las noches blancas de San Petersburgo. No encaja con quien busca una novela larga o una historia con varios hilos.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura romántica e introspectiva ambientada en San Petersburgo. El conflicto nace de la distancia entre los deseos del protagonista y las circunstancias sentimentales de Nástenka, con especial atención a la soledad y a la interpretación de los gestos afectivos.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La aportación distintiva de esta edición son las ilustraciones de Nuria Riaza, que acompañan el mundo emocional del protagonista. Alianza Editorial presenta la novela corta en castellano, con encuadernación en tapa dura y una extensión de 112 páginas.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "editorial",
-        "idioma",
-        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de romance clásico en formato breve: durante cuatro noches, un joven solitario y Nástenka comparten paseos y confidencias en San Petersburgo. Habla de ilusionarse pronto y de confundir deseo con realidad.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición se distingue por ser la edición ilustrada por Nuria Riaza, dentro de Especial (Ilustrados), en tapa dura de Alianza Editorial. Consta de 112 páginas y su publicación editorial es 2027-03-11. El formato tapa dura preserva mejor las ilustraciones y la incluye en arte y diseño, clásicos y romance.",
+      "evidencias": [
+        "titulo",
+        "edicion",
+        "numero_paginas",
+        "fecha_publicacion",
+        "categorias",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 112 páginas y permite disfrutar de la propuesta ilustrada por Nuria Riaza sobre papel, además de conservar el volumen como objeto de colección. Kindle facilita la lectura del relato en dispositivos electrónicos y durante desplazamientos, sin necesidad de transportar el ejemplar físico.",
+      "texto": "En tapa dura, sus 112 páginas y las ilustraciones de Nuria Riaza se conservan mejor para relectura y regalo. En Kindle se lleva entero en el móvil y en audiolibro se escucha en una sola tarde.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El doble, también de Fiódor Dostoyevski, comparte la ambientación en San Petersburgo y el interés por personajes solitarios. Mientras aquella novela explora la inseguridad y la desconfianza de un funcionario, esta centra su conflicto psicológico en la idealización amorosa y la necesidad de correspondencia afectiva.",
+      "texto": "Frente a Crimen y castigo: Edición especial con cantos tintados (Alianza Clásicos), de Fiódor Dostoyevski, comparte autor pero no extensión ni enfoque: Noches blancas es una novela corta romántica de 112 páginas. Crimen y castigo plantea un conflicto moral largo, este título se centra en cuatro noches de encuentro.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388472152"
+        "isbn-9791370093303"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "136241a3fb3d3670",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f2e83913d1c5767d",
+  "origen": "meta-web"
 }

@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La luz que se escapa: 77 (Cadí) encaja con lectores de narrativa contemporánea que buscan una obra vinculada al romance. Sus 245 páginas permiten abordar una novela de extensión intermedia; no se orienta a quienes prefieren fantasía o aventuras como género principal.",
+      "texto": "Encaja con quien busca en castellano una historia de romance dentro de narrativa contemporánea firmada por José Antonio Ruiz Reina. No encaja con quien evita el romance como eje central, aunque le interese la narrativa contemporánea en general.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La luz que se escapa: 77 (Cadí) está disponible en tapa blanda, con 245 páginas en castellano. Esta edición física de Editorial Nazarí S.l. permite conservar el ejemplar en papel, prestarlo o regalarlo sin depender de un dispositivo de lectura.",
+      "texto": "La luz que se escapa: 77 (Cadí), de José Antonio Ruiz Reina, circula en Tapa blanda y suma 245 páginas. Ese formato único facilita la lectura seguida y el transporte sin decidir entre ediciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, que propone relatos breves, La luz que se escapa: 77 (Cadí) se presenta como novela unitaria en tapa blanda. Con 25 citas y un café (ACTUAL) comparte el foco en romance, pero este último llega con otro título y otra autoría dentro del mismo catálogo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5607d888059ad7c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "16dd7502932a5b4b",
+  "origen": "meta-web"
 }

@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madrid siglo 21: Arquitectura Urbanismo Paisaje se dirige a lectores interesados en la arquitectura, el urbanismo y el paisaje de Madrid. Sus 128 páginas y su clasificación en arte y diseño lo sitúan fuera de la novela de ficción; también se aparta de las guías centradas únicamente en actividades turísticas.",
+      "texto": "Madrid siglo 21: Arquitectura Urbanismo Paisaje, de Raul Rispa, Iñaki Abalos y otros, encaja con quien quiere un repaso visual y textual de arquitectura, urbanismo y paisaje centrado en Madrid. No encaja con quien busca novela o guía de viaje con itinerarios, porque es un volumen de 128 páginas incluido en arte y diseño.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Madrid siglo 21: Arquitectura Urbanismo Paisaje figura en tapa dura y tapa blanda, con 128 páginas. La tapa dura ofrece una encuadernación rígida para conservarlo y consultarlo, mientras que la tapa blanda facilita llevarlo en una bolsa; la edición identificada de Tanais.architecta corresponde a esta última.",
+      "texto": "Está disponible en Tapa dura y en Tapa blanda, con 128 páginas de Tanais.architecta. La tapa dura protege mejor planos y fotos para consulta y regalo; la tapa blanda aligera el peso para llevar a obra o clase.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, Madrid siglo 21: Arquitectura Urbanismo Paisaje comparte el enfoque en diseño, pero limita el tema a Madrid y reúne a Raul Rispa, Iñaki Abalos y otros autores. Con 100 fotografías que remueven la conciencia, de Varios autores, coincide en el peso de la imagen, aunque este último no se centra en arquitectura, urbanismo y paisaje de una sola ciudad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1bc031990917b2f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9d52a1437c1e754f",
+  "origen": "meta-web"
 }

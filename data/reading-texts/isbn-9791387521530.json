@@ -4,30 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en filosofía y ensayos críticos; la obra completa de Walter Benjamin satisface a quienes buscan análisis profundos. No es adecuada para niños ni para lectores que prefieren ficción ligera.",
+      "texto": "Para quien busca la Obra completa de Walter Benjamin en castellano y en tapa blanda. La edición de Abada, incluida en Filosofía y en Ensayo, encaja con lectores que trabajan con textos completos de este autor, no con quien busca ficción.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "editorial",
+        "idioma",
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se asemeja a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) de Pablo Gianera, ya que ambos pertenecen al ámbito del ensayo filosófico y comparten una intención reflexiva. A diferencia de Allegro ma non troppo (Fuera de Colección) de Carlo M. Cipolla, que aborda temas históricos con tono más divulgativo, la obra de Walter Benjamin mantiene un estilo más denso y académico.",
+      "texto": "Se acerca a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano) por tratar filosofía trascendental desde fuentes primarias, aunque con autor y época distintos. Con Acerca del alma: 027 (Biblioteca Clásica Gredos) comparte el fondo filosófico clásico, pero uno es obra completa contemporánea y el otro texto antiguo de la tradición.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399263213",
-        "isbn-9788484329077"
+        "isbn-9788431340995",
+        "isbn-9788424939397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c96a290a4c9e9240",
-  "origen": "groq-api:openai/gpt-oss-120b"
+  "origen": "meta-web"
 }

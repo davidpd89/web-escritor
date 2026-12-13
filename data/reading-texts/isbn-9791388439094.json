@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dinodisea 1. Amigos para siempre se dirige al público infantil interesado en el cómic y las historias de amistad. La obra de Gaët's tiene 56 páginas y pertenece al ámbito de la narrativa gráfica infantil; no responde a la búsqueda de una novela extensa escrita únicamente en prosa.",
+      "texto": "Encaja con lectores que buscan cómic de dinosaurios con pandilla de patosos y amenaza de bolas de fuego que caen del cielo. No encaja si quiere diario realista de campamento o texto sin viñetas, porque Veloz y Anky viven aventura jurásica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dinodisea 1. Amigos para siempre está disponible en tapa dura, con 56 páginas publicadas por Editorial Base (es). Es una edición física de extensión breve que permite recorrer sus páginas ilustradas y conservar el volumen en una colección de cómics infantiles.",
+      "texto": "Solo en Tapa dura, Dinodisea 1. Amigos para siempre tiene 56 páginas, formato que protege el color de viñeta y aguanta manos pequeñas. Al ser breve, se lee de una sentada y se guarda bien como primer tomo de colección.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T Sutherland, comparte cómic de aventuras con criaturas y pandilla de patosos. Dinodisea 1 Amigos para siempre cambia la profecía por bolas de fuego que caen del cielo y un velocirraptor expulsado. Con Alas de fuego (novela gráfica) 2 - La heredera perdida: La heredera perdida/ The Lost Heir (Ficción Kids) coincide en búsqueda de sabio y supervivencia entre depredadores.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427223516",
+        "isbn-9788427223523"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed7e9508807c5fa0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bddb80d60cc563ee",
+  "origen": "meta-web"
 }

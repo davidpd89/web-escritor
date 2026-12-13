@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las amantes encaja con lectores de romance y narrativa contemporánea que buscan una novela de extensión intermedia. La obra de Patricia Castro tiene 252 páginas; por su clasificación temática, queda fuera de las búsquedas centradas específicamente en fantasía o novela histórica.",
+      "texto": "Encaja con quien busca en Las amantes, de Patricia Castro, romance en castellano de 252 páginas editado por Editorial Dosmanos. No encaja con quien busca ensayo o infantil, porque la editorial lo incluye en narrativa contemporánea y romance.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las amantes se ofrece en tapa blanda, con 252 páginas en castellano. Esta edición física de Editorial Dosmanos permite leer la novela de Patricia Castro y conservarla en una estantería sin recurrir a un dispositivo electrónico.",
+      "texto": "En tapa blanda, las 252 páginas de Las amantes, de Patricia Castro, sirven para lectura continuada y para tener el ejemplar de Editorial Dosmanos en estantería. Al ser el formato disponible, es la vía para conservar el texto en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, que reúne relatos navideños, mientras Las amantes, de Patricia Castro, es una novela incluida en romance. Con 25 citas y un café (ACTUAL), de Laura Alonso, comparte romance, pero presenta estructura de citas frente a novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0258ea3b0a85671d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "37e72020c7425fd5",
+  "origen": "meta-web"
 }

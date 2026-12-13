@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Damián, de J O'Pater, se orienta a lectores de fantasía y aventuras que buscan una obra de extensión considerable. Sus 596 páginas plantean una lectura más larga que la de una novela breve. Por su clasificación temática, queda fuera de las búsquedas centradas en ensayo, divulgación o narrativa realista sin elementos fantásticos.",
+      "texto": "Damián encaja con lectores que buscan una obra extensa donde confluyan la fantasía, las aventuras y la historia. Sus 596 páginas se ajustan menos a quienes prefieren relatos breves o lecturas exclusivamente documentales sobre acontecimientos históricos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Damián se presenta en tapa blanda, con 596 páginas en castellano y edición de J. O. Este formato permite leer la obra en papel y mantenerla en la biblioteca sin recurrir a un dispositivo electrónico. Su extensión conviene tenerla presente al elegirlo para desplazamientos o sesiones de lectura prolongadas.",
+      "texto": "La tapa blanda contiene las 596 páginas de la obra en un volumen físico que permite incorporar marcadores durante la lectura. La edición Kindle evita transportar un libro de esa extensión y permite ajustar el tamaño de letra en dispositivos compatibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Damián admite una comparación temática con Castigados en la Edad Media. Castigados en la historia por su relación con la historia. Mientras que el título de Gabi Tormenta delimita su interés a los castigos históricos y medievales, Damián incorpora también elementos de fantasía y aventuras.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491226215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b33323046b7257ed",
+  "fuente_hash": "b0af743c1ba0f189",
   "origen": "chatgpt-web"
 }

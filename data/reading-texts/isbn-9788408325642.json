@@ -4,50 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Credence: Edición limitada a precio especial (Colección Especial) se dirige a lectores adultos que buscan una novela romántica extensa de Penelope Douglas. Sus 576 páginas y su clasificación romántica la diferencian de los relatos breves y de las lecturas centradas en otros géneros.",
+      "texto": "Encaja con lectores adultos interesados en las novelas románticas de Penelope Douglas y en historias de extensión considerable. Sus 576 páginas se alejan de lo que busca quien prefiere relatos románticos breves o lecturas centradas en otros géneros.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión de Credence se presenta como edición limitada a precio especial dentro de Colección Especial. Booket la publicó en castellano el 26 de agosto de 2026, en formato de bolsillo y con 576 páginas, bajo el ISBN 9788408325642.",
+      "texto": "Booket publica esta edición limitada dentro de su Colección Especial, en formato de bolsillo y en castellano. El volumen contiene 576 páginas y presenta la obra en una edición física de tapa blanda.",
       "evidencias": [
         "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
         "idioma",
-        "isbn13"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda de bolsillo, publicada por Booket y con 576 páginas. Este formato permite llevar una novela extensa en un volumen de dimensiones propias del bolsillo, aunque su número de páginas sigue siendo considerable.",
+      "texto": "La tapa blanda en formato de bolsillo permite disponer de las 576 páginas de la novela en un ejemplar pensado para la lectura física. Su presentación combina una extensión considerable con un formato que facilita llevar el libro durante los desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nightfall (Devil's Night, 4) (Novela) comparte con Credence: Edición limitada a precio especial (Colección Especial) la autoría de Penelope Douglas, pero su título la sitúa en una serie identificada. Por otra parte, 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, propone relatos románticos navideños frente al volumen extenso de Credence.",
+      "texto": "Comparte autoría con Five Brothers (Ficción) y Estuche Devil's night (Corrupt, Hideaway, Kill Switch y Nightfall) (Novela). Esta edición presenta una novela romántica en un volumen de bolsillo, mientras que el estuche reúne varias obras de Penelope Douglas. Five Brothers (Ficción) ofrece otro título de la misma autora para quienes desean continuar explorando su narrativa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788408325444",
-        "isbn-9788409929177"
+        "isbn-9788408326113",
+        "isbn-9788408318545",
+        "isbn-9788408319955",
+        "isbn-9788408325444"
       ]
     }
   ],

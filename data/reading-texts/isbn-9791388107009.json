@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Equipo capibara está dirigido al público infantil y juvenil, especialmente a quienes buscan libros de extensión reducida. Sus 32 páginas permiten organizar la lectura en sesiones cortas; por su clasificación editorial, no responde a la búsqueda de una novela adulta extensa.",
+      "texto": "Encaja con primeros lectores que buscan una historia de 32 páginas sobre selva y manada con invitación a participar. No encaja si espera capítulo largo o trama con texto denso, porque Editorial Sargantana lo incluye en infantil y lo plantea como búsqueda conjunta.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Equipo capibara cuenta con una edición en tapa dura de 32 páginas, publicada por Editorial Sargantana. La cubierta rígida protege el volumen durante su manipulación y permite conservarlo como libro físico para compartir o regalar; su extensión facilita leerlo en pocas sesiones.",
+      "texto": "En tapa dura, sus 32 páginas de Equipo capibara resisten el uso repetido y el paso de manos entre pequeños. Al estar solo en ese formato, queda bien como libro de mesilla para leer antes de dormir y guardar en estantería baja.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Conviértete en cíborg: 3 (Tú decides), de Leti Moregal, comparte autoría de Leti Moregal y formato breve infantil, pero aquel propone decisión interactiva sobre convertirse en cíborg y este es una búsqueda en la selva con capibaras. El enfoque cambia de juego de elecciones a aventura de manada.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399207521"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17998b6764a69da1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ab57f3826da5b533",
+  "origen": "meta-web"
 }

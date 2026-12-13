@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mona y Árzur encaja con lectores que buscan narrativa romántica de extensión moderada. Sus 202 páginas permiten abordar una lectura menos extensa que la de una novela larga, mientras que su género la aleja de quienes buscan principalmente aventuras o intriga.",
+      "texto": "Encaja con quien busca romance en castellano de 202 páginas firmado por Patricia María Gallardo Soriano y publicado por Faro de Tinta. Servicios Editoriales. No encaja con quien busca fantasía o terror, porque la editorial la incluye en romance y la edición figura como tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 202 páginas en castellano. Su extensión facilita llevar el ejemplar durante los desplazamientos y repartir la lectura en sesiones breves, además de conservarlo en una biblioteca personal.",
+      "texto": "En el catálogo consta solo en Tapa blanda, con 202 páginas. Con esa extensión, la tapa blanda pesa poco y cabe en bolso, y conserva el texto completo en castellano publicado por Faro de Tinta. Servicios Editoriales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mona y Árzur comparte el interés por la narrativa romántica con 9 de noviembre (Bestseller), de Colleen Hoover. Esta última desarrolla una relación amorosa entre un escritor y la mujer que inspira su trabajo, mientras que Mona y Árzur ofrece otra propuesta romántica firmada por Patricia María Gallardo Soriano.",
+      "texto": "25 citas y un café (ACTUAL) comparte con Mona y Árzur el género romance y el formato de relaciones en el presente, pero el primero se articula en torno a citas y el segundo lleva los nombres de Mona y Árzur en el título. 24 historias para enamorarte en navidad: Relatos navideños también es romance, aunque reúne relatos cortos de Patricia Bonet, mientras que Mona y Árzur es una novela de 202 páginas de una sola autora.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788408328100"
+        "isbn-9788409929177",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "66a56dffd86d45e8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

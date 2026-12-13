@@ -4,25 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un mundo ciego: La revolución de los niños, de Alberto Gussmann, se orienta a lectores de narrativa juvenil y contemporánea. Su título sitúa a los niños en el centro de una revolución; no responde a la búsqueda de un ensayo histórico o de una lectura exclusivamente adulta.",
+      "texto": "Para quien busca narrativa juvenil contemporánea con 132 páginas de lectura breve. Encaja con lectores de novela juvenil sobre infancia y revolución; no encaja con quien busque infantil ilustrado o ensayo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un mundo ciego: La revolución de los niños se ofrece en tapa blanda y Kindle. La edición impresa reúne 132 páginas para leer en papel, mientras que Kindle permite llevar el libro en un lector electrónico o en el móvil sin transportar el ejemplar físico.",
+      "texto": "En tapa blanda, la edición de Editorial Letra Minúscula en castellano tiene 132 páginas, manejable para leer en papel, subrayar y prestar entre lectores de narrativa juvenil. En Kindle se lleva entero en el móvil y ocupa poco, útil para leer fuera de casa o en trayectos sin añadir peso. Ambos recogen el mismo texto de Un mundo ciego: La revolución de los niños, de Alberto Gussmann, publicado el 2026-11-10.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion",
+        "idioma",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) es juvenil centrado en crecimiento personal, mientras Un mundo ciego: La revolución de los niños plantea una trama de revolución infantil. 31 días para enamorarte: Cada día, una carta (Destino Juvenil) comparte sello juvenil y formato de cartas, con enfoque romántico distinto al de Alberto Gussmann.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408246176",
+        "isbn-9788408312604"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "96af7c7a62e66375",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c0fb06b28f8c71f5",
+  "origen": "meta-web"
 }

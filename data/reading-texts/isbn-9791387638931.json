@@ -4,23 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de ficción de cierta extensión. Sus 426 páginas se ajustan menos a quienes prefieren relatos breves o lecturas que puedan completar en una sola sesión.",
+      "texto": "Encaja con lectores de Narrativa contemporánea en castellano que buscan una novela extensa. No encaja con quien busca ensayo, memorias o una lectura breve, porque El tejedor de mentiras de Carmen Montalvo Jiménez consta de 426 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 426 páginas para una lectura repartida en varias jornadas. Permite conservar el ejemplar en la biblioteca personal sin añadir la rigidez propia de una encuadernación en tapa dura.",
+      "texto": "Está disponible en Tapa blanda, con 426 páginas en la edición de Esstudio Ediciones. Ese formato sostiene la lectura larga en casa y fuera, sin depender de dispositivo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El tejedor de mentiras puede compararse con (A)típicas y (In) esperado (Colección Titania NOVELA) dentro de la narrativa contemporánea. La primera alternativa reúne a Laura Távora de la Riva y Paula Domínguez Domínguez, mientras que los otros títulos corresponden a Carmen Montalvo Jiménez y Asier Olaizola Bermejo, respectivamente.",
+      "texto": "A diferencia de (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que es obra a cuatro manos, El tejedor de mentiras de Carmen Montalvo Jiménez firma una sola autora. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, que se presenta como memorias, este título se encuadra en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,12 +34,12 @@
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1e60bfe0dda23b0a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

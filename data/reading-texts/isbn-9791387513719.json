@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en innovación empresarial, liderazgo y transformación de organizaciones, especialmente a quienes trabajan en gestión o quieren comprender cómo se desarrollan nuevas iniciativas dentro de una compañía. No es una novela sobre tecnología ni un manual centrado exclusivamente en herramientas informáticas.",
+      "texto": "Se dirige a profesionales, responsables de equipos y lectores interesados en comprender cómo se gestiona la innovación dentro de una empresa tecnológica. Quienes busquen formación técnica en programación encontrarán un contenido centrado en decisiones empresariales y estrategias organizativas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Innovación al estilo Microsoft (Liderazgo y gestión) propone una lectura empresarial basada en casos reales y entrevistas. Dean Carignan y Joann Garbin analizan decisiones relacionadas con Xbox, Windows Mobile y Bing para extraer enseñanzas aplicables a la gestión de la innovación, tanto a partir de resultados favorables como de iniciativas fallidas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,34 +21,22 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de gestión empresarial basada en experiencias reales de innovación y en las decisiones que acompañan sus resultados. Dean Carignan y Joann Garbin examinan casos relacionados con Xbox, Windows Mobile y Bing, combinando entrevistas con estrategias aplicables a organizaciones y equipos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 248 páginas en una edición física manejable para consultar y releer sus planteamientos de gestión. Es el formato disponible en esta edición de Conecta, por lo que no hay una alternativa Kindle, de tapa dura o audiolibro entre las opciones indicadas.",
+      "texto": "La tapa blanda contiene 248 páginas y permite anotar estrategias empresariales o consultar los casos durante sesiones de trabajo. Kindle facilita localizar fragmentos y conservar subrayados digitales. El audiolibro permite escuchar las experiencias corporativas durante desplazamientos o actividades que no requieren atención visual.",
       "evidencias": [
-        "formato_edicion",
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(ADGD352PO) Transformación digital de la empresa, de María José Rivas, comparte el interés por los cambios tecnológicos dentro de las organizaciones, aunque se centra en la transformación digital y no en los casos de innovación de Microsoft. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, también de María José Rivas, aborda la gestión de personas y las metodologías de trabajo, frente al análisis de estrategias de innovación empresarial de Dean Carignan y Joann Garbin.",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa y (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital el interés por los cambios tecnológicos dentro de las organizaciones. Frente a los ámbitos formativos que identifican los títulos de María José Rivas, Innovación al estilo Microsoft (Liderazgo y gestión) desarrolla su contenido mediante experiencias corporativas y entrevistas.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388334726",
@@ -50,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc48e8f498471173",
+  "fuente_hash": "3e24821135608200",
   "origen": "chatgpt-web"
 }

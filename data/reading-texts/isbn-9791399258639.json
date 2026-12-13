@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperanza, de Txema Sanz, se dirige a lectores que buscan fantasía, aventuras y relatos en un mismo volumen. Con 190 páginas, se sitúa entre las lecturas de extensión moderada y resulta menos afín a quienes prefieren ensayos o narrativa contemporánea ajena a lo fantástico.",
+      "texto": "Esperanza encaja con lectores interesados en los relatos de aventuras y fantasía de extensión contenida. Sus 190 páginas se ajustan menos a quienes buscan una narración fantástica de largo recorrido.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esperanza se ofrece en tapa blanda, en una edición de Servicios de Escritura Jphc de 190 páginas. Su extensión facilita transportarlo y leerlo en papel durante desplazamientos, además de conservarlo como volumen físico una vez terminado.",
+      "texto": "La tapa blanda permite disponer de un ejemplar físico de 190 páginas para conservar o regalar. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Esperanza y 1+1 Clásicos POP son opciones para lectores interesados en distintas propuestas narrativas. La diferencia está en la autoría: el primero pertenece a Txema Sanz y el segundo reúne a Varios autores.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387788476"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ecb416030b19d28",
+  "fuente_hash": "573f26fc9f299fc2",
   "origen": "chatgpt-web"
 }

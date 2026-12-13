@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras que buscan testimonios y memorias personales basadas en la experiencia biográfica. En cambio, no se ajusta a quien busque literatura fantástica infantil ni manuales de aprendizaje.",
+      "texto": "Encaja con quien busca Novela histórica en castellano en edición de Mercurio Editorial en tapa blanda firmada por Juan Jose Mendoza. No encaja con quien busque poesía, guía práctica o literatura infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, planteado como ficción infantil de magia, la obra de Juan Jose Mendoza sitúa su trama en el terreno de las memorias y la aventura para adultos. Asimismo, se aparta de A es por Activo: aventuras en finanzas, de Michelle C. Harvey, que utiliza situaciones de acción para explicar conceptos financieros.",
+      "texto": "1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, comparte fondo histórico y de aventuras pero desde el cómic europeo. 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, también parte de un episodio histórico, con otra autoría y otro formato narrativo que Honorables (Sin coleccion).",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798991815574",
-        "isbn-9791387972936"
+        "isbn-9788467985542",
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be0e06d56642d892",
-  "origen": "gemini-api:gemini-flash-latest"
+  "fuente_hash": "198ebfbc53235326",
+  "origen": "meta-web"
 }

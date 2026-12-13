@@ -4,53 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores de narrativa contemporánea que buscan una obra de extensión moderada y formato de bolsillo. Sus 256 páginas pueden encajar en periodos de lectura repartidos durante la semana, frente a las preferencias de quienes buscan sagas extensas o ficción fantástica.",
+      "texto": "Encaja con quien sigue la narrativa contemporánea en castellano y busca la voz de Henar Álvarez en formato de bolsillo. No encaja con quien espera ensayo académico, manual o literatura infantil.",
       "evidencias": [
         "categorias",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de una edición limitada de la obra de Henar Álvarez, integrada en la Colección Especial. Booket la publicó en junio de 2025, con 256 páginas en castellano y formato de bolsillo.",
+      "texto": "Esta es la edición de Booket en libro de bolsillo de Ansia: Edición limitada a precio especial (Colección Especial). Consta de 256 páginas y forma parte de la Colección Especial, lo que la distingue de otras ediciones en cartoné o tapa dura.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "edicion"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda reúne las 256 páginas en un formato pensado para facilitar el transporte. Su tamaño y extensión favorecen la lectura durante desplazamientos o en sesiones breves fuera de casa.",
+      "texto": "En tapa blanda, sus 256 páginas pesan poco y caben en bolso o mochila para trayectos y relecturas. Ese formato único de bolsillo prima la portabilidad frente a una edición de regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con (A)típicas y (In) esperado (Colección Titania NOVELA) como alternativas narrativas de distinta autoría. La obra de Henar Álvarez se distingue por su adscripción tanto a la narrativa contemporánea como al ensayo y por presentarse en una edición limitada de bolsillo.",
+      "texto": "Con (A)típicas comparte la adscripción a narrativa contemporánea, aunque su autoría y planteamiento son distintos de Ansia: Edición limitada a precio especial (Colección Especial). Con 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.) coincide en formato breve, pero difiere en tema y voz respecto a Ansia: Edición limitada a precio especial (Colección Especial).",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial",
-        "titulo",
-        "edicion"
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9788412983401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f345641f0815e6e2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

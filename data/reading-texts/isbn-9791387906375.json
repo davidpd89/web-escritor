@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791387906375",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Harry Potter y la piedra filosofal: (Edición serie) encaja con lectores de fantasía y aventuras que también buscan títulos considerados clásicos. Sus 288 páginas ofrecen una extensión moderada; resulta menos afín a quienes prefieren historias realistas sin elementos fantásticos.",
+      "texto": "Encaja con lectores que entran en fantasía con colegio de magia, cartas misteriosas y un protagonista de once años. No encaja con quien busca terror gráfico o romance adulto.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Harry Potter y la piedra filosofal: (Edición serie) puede leerse en tapa blanda o Kindle, y también está disponible como audiolibro. La edición física de Salamandra tiene 288 páginas y permite leer sin pantalla; Kindle facilita llevarlo en un dispositivo y el audiolibro permite escucharlo.",
+      "texto": "En tapa blanda, sus 288 páginas son la edición serie ligada a la nueva serie de HBO y funciona para relectura y préstamo. En Kindle se lleva entero en el móvil, y en audiolibro permite escuchar la historia sin pasar páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Animales fantásticos y dónde encontrarlos (Un libro de la biblioteca de Hogwarts) (Harry Potter), de J.K. Rowling, comparte universo y autora, pero este es novela de inicio y el otro es compendio de criaturas de Newt Scamander. Con Harry Potter y el legado maldito (Harry Potter 8): Partes uno y dos, de J.K. Rowling, coincide en personajes, aunque uno es la primera aventura en Hogwarts y el otro es obra dramática en dos partes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466395687",
+        "isbn-9788418796746",
+        "isbn-9788466393621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1409dd335f23d4d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3d62bbcc83a66bdc",
+  "origen": "meta-web"
 }

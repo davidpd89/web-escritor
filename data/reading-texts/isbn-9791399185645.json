@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en el siglo XX y en el estudio de las ciudades desde una perspectiva divulgativa. Una ciudad resilente a mediados del siglo XX. Tomo 1: El Puerto de Santa María, de Rafael Sánchez González, tiene 799 páginas, por lo que exige más tiempo de lectura que una introducción breve al periodo.",
+      "texto": "Encaja con lectores interesados en Historia y en Siglo XX que quieran el enfoque local de Una ciudad resilente a mediados del siglo XX. Tomo 1: El Puerto de Santa María de Rafael Sánchez González. No encaja con quien busque ficción breve, porque son 799 páginas de estudio histórico en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Una ciudad resilente a mediados del siglo XX. Tomo 1: El Puerto de Santa María se presenta en tapa blanda y contiene 799 páginas. Es un volumen físico extenso, pensado para consultar o leer en papel, con encuadernación flexible y texto en castellano.",
+      "texto": "Solo aparece Tapa blanda, con 799 páginas de Peripeciaslibros. Ese volumen pide mesa de trabajo y marca páginas, ya que la extensión dificulta llevarlo como lectura ligera.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Una ciudad resilente a mediados del siglo XX: El Puerto de Santa María, del mismo Rafael Sánchez González, comparte objeto y autor, pero el que nos ocupa se identifica como Tomo 1. Frente a 100 fotografías que remueven la conciencia, ambos miran al siglo XX, pero uno lo hace desde historia local de El Puerto de Santa María y el otro desde imágenes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399185652",
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e5a7a43551be961",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b38b7ee84a1407f2",
+  "origen": "meta-web"
 }

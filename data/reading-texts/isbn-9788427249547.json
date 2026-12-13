@@ -1,29 +1,46 @@
 {
   "id": "isbn-9788427249547",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público infantil que busca historias de fantasía en libros de extensión breve. La casa de Mamá Noela (Serres), de Leire Martín, tiene 48 páginas y se diferencia de las novelas extensas destinadas a lectores que prefieren tramas de mayor recorrido.",
+      "texto": "Encaja con lectores pequeños que disfrutan de la fantasía navideña y de historias en el Polo Norte con Mamá Noela y sus amiguitos Muérdago, Bastoncillo y Polvorón. No encaja con quien busca una novela larga, pues consta de 48 páginas en tapa dura.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 48 páginas de La casa de Mamá Noela (Serres) en un volumen físico resistente a las consultas repetidas y apropiado para regalar. La versión Kindle permite llevar el mismo título en un dispositivo compatible y leerlo sin transportar el libro impreso.",
+      "texto": "En Tapa dura, las 48 páginas de La casa de Mamá Noela (Serres) resisten mejor el uso infantil y funcionan como regalo navideño. En Kindle se lleva entero en el móvil para lectura en viaje.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), que recorre la historia de una revista, este de Leire Martín es un cuento de fantasía infantil navideño de 48 páginas. Frente a A bailar 6: Coppélia y el brujo, centrado en baile y brujería, este mantiene el foco en Mamá Noela y sus amiguitos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0904cc839e444249",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c791d11b5b06a837",
+  "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matar a un jabalí, de Juan Montojo Quadreny, se sitúa en el terreno del misterio y el thriller. Con 618 páginas, se dirige a lectores que buscan una obra extensa dentro de ese género, más que a quienes prefieren relatos breves o lecturas de temática ajena al suspense.",
+      "texto": "Es para quien busca misterio en novela larga y sostenida. Matar a un jabalí, de Juan Montojo Quadreny, con 618 páginas en tapa blanda, no encaja con quien quiere relatos breves infantiles o fantasía juvenil ligera.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Matar a un jabalí puede leerse en tapa blanda o en Kindle. La edición física reúne sus 618 páginas en un volumen de papel, mientras que Kindle permite llevar una obra de esa extensión en un lector electrónico o en la aplicación del móvil, sin cargar con el ejemplar impreso.",
+      "texto": "En Tapa blanda sus 618 páginas permiten lectura con marcadores y notas al margen. En Kindle, el mismo texto de Juan Montojo Quadreny se lleva completo en el móvil y permite buscar nombres y saltar entre capítulos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(In) esperado (Colección Titania NOVELA) comparte la estantería de novela larga, pero se aleja del misterio de Matar a un jabalí. 25 días hasta Navidad sí coincide en misterio y thriller, aunque plantea su intriga en torno al adviento, no en torno a un jabalí.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc3b4278738fd4b5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e554a6f31ab2cb11",
+  "origen": "meta-web"
 }

@@ -4,46 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela policial interesados en investigaciones que conectan delitos recientes con casos antiguos sin resolver. El cautiverio de un menor y las sospechas entre vecinos pueden resultar incómodos para quienes prefieren misterios alejados de la violencia familiar.",
+      "texto": "Encaja con quien busca novela policíaca de investigación en barrio adinerado, con mujer y niño hallados en un sótano y sin registros de desaparición. No encaja con quien quiere fantasía o romance, porque el peso está en interrogar vecinos, secretos bajo aire inocente y un caso del pasado sin resolver.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Cara Hunter plantea un misterio policial en el que identificar a las víctimas resulta tan importante como encontrar al responsable. La investigación de Adam Fawley combina las contradicciones del vecindario con la revisión de una desaparición anterior.",
+      "texto": "Propone una novela policíaca con investigación en un barrio adinerado de Oxford, donde aparecen una mujer y un niño sin identificar en un sótano. La mujer no habla, el propietario asegura no conocerlos y el inspector Adam Fawley sigue una pista ligada a un caso del pasado que quedó sin resolver.",
       "evidencias": [
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo de Duomo Ediciones reúne 416 páginas en tapa blanda. Su encuadernación flexible permite transportar la novela durante desplazamientos y distribuir una lectura de esta extensión entre varias jornadas.",
+      "texto": "En tapa blanda, sus 416 páginas son ligeras para leer del tirón y para llevar a cualquier parte. En Kindle, El sótano de Oxford (DUOMO BOLSILLO) cabe entero en el móvil y permite buscar detalles del barrio y del caso antiguo sin peso.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 25 días hasta Navidad el interés por mantener la incertidumbre propia del thriller. Mientras Per Jacobsen utiliza el adviento como marco de su propuesta, Cara Hunter centra el misterio en una investigación policial relacionada con una desaparición antigua.",
+      "texto": "Frente a 25 días hasta Navidad, El sótano de Oxford (DUOMO BOLSILLO) de Cara Hunter comparte el thriller, pero con investigación de sótano y desaparición en Oxford en lugar de intriga de adviento. Con (In) esperado (Colección Titania NOVELA) difiere en tono, ya que aquí prima el procedimiento policial y el vecindario con secretos.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00cd6a4bdaec91cf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2268117e1108770f",
+  "origen": "meta-web"
 }

@@ -4,27 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi escrito taurino, de José Campos Cañizares, se dirige a lectores interesados en el ensayo y, por su título, en la temática taurina. No está orientado a quien busca una novela de ficción romántica o una historia de misterio, ya que su clasificación editorial corresponde al ensayo.",
+      "texto": "Encaja con quien sigue el tema taurino y busca un ensayo en castellano centrado en Mi escrito taurino de José Campos Cañizares. No encaja con quien espera ficción o manual práctico, porque la editorial lo incluye en ensayo y su foco es taurino.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi escrito taurino se publica en tapa blanda bajo el sello Letras de Almagre. Con 179 páginas en castellano, ofrece una extensión relativamente breve para una lectura por sesiones y un ejemplar físico manejable para consultar o conservar.",
+      "texto": "Solo está disponible en tapa blanda, con 179 páginas, formato manejable para subrayar y llevar a la plaza o a clase. Al ser tapa blanda de Letras de Almagre, es una edición ligera pensada para lectura seguida, no para consulta pesada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ac302ac3398bc11",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2fade794f639912f",
+  "origen": "meta-web"
 }

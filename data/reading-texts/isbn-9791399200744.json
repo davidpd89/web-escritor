@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recuerdos, de Manuel Iborra, se dirige a quienes leen memorias y textos vinculados con el ámbito artístico. Su clasificación entre biografías, memorias y arte lo diferencia de las novelas de ficción y de los manuales técnicos dedicados a enseñar disciplinas artísticas.",
+      "texto": "Recuerdos encaja con lectores interesados en las memorias y su relación con el ámbito artístico. Su planteamiento biográfico ofrece una aproximación diferente de la que buscan quienes prefieren manuales de técnicas creativas o historias de ficción ambientadas en el mundo del arte.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Recuerdos se presenta en tapa blanda, con 300 páginas en castellano y edición de Ediciones Ocho y Medio SL. El volumen permite leer y conservar en papel el texto de Manuel Iborra, además de recuperar pasajes concretos mediante una consulta física de sus páginas.",
+      "texto": "La edición en tapa blanda consta de 300 páginas y facilita una lectura continuada en distintos lugares. Su soporte físico permite señalar pasajes biográficos o referencias artísticas para volver a consultarlos sin depender de un dispositivo electrónico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Recuerdos comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por la experiencia vital dentro de una lectura biográfica. El libro de Kent Nagano e Inge Kloepfer plantea esa experiencia desde el aprendizaje personal, mientras que el de Manuel Iborra se sitúa en el terreno de las memorias vinculadas al arte.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea5c17be90f44b29",
+  "fuente_hash": "341e5e32cfc7df57",
   "origen": "chatgpt-web"
 }

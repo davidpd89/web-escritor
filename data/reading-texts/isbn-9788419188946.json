@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea en castellano que prefieren obras de extensión intermedia. Sus 272 páginas permiten distribuir la lectura en varias sesiones, frente a quienes buscan relatos breves para terminar de una sentada.",
+      "texto": "La vida perra de Juanita Narboni (NARRATIVA), de Ángel Vázquez, encaja con lectores que buscan en castellano una novela de personaje y memoria para leer con calma a lo largo de 272 páginas. No encaja tanto con quien prefiere colecciones de piezas breves o ensayos documentales, porque su propuesta es ficción de largo aliento centrada en una sola voz.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "idioma",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 272 páginas para leer en casa o incorporar a una biblioteca personal. La versión Kindle permite alternar la lectura entre dispositivos compatibles y ajustar el tamaño de la letra sin transportar el ejemplar impreso.",
+      "texto": "Este título está en tapa blanda y en Kindle. En tapa blanda, sus 272 páginas de El Paseo Editorial funcionan para subrayar y prestar; en Kindle permite llevar las 272 páginas en el móvil y ajustar el tamaño de letra.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La vida perra de Juanita Narboni (NARRATIVA) puede compararse con (A)típicas y (In) esperado (Colección Titania NOVELA) por su pertenencia a la narrativa contemporánea. La obra de Ángel Vázquez tiene autoría individual, a diferencia de (A)típicas, firmada por Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "texto": "Respecto a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, La vida perra de Juanita Narboni (NARRATIVA), de Ángel Vázquez, coincide en narrativa contemporánea, con voces y estructuras diferentes. Con 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, se diferencia por ser inicio de serie enciclopédica frente a novela unitaria de 272 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388058615"
+        "isbn-9788412983401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "971ebd08027bccdd",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

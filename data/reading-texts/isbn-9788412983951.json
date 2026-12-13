@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando VII, sus comienzos se dirige a lectores de historia interesados en la figura de Fernando VII y sus primeros años. La obra de Marqués de Laserna ÍÑIGO MORENO DE ARTEAGA se aparta de las lecturas centradas en otros periodos o personajes históricos y de quienes buscan ficción en lugar de un libro de historia.",
+      "texto": "Para quien lee historia y biografías y memorias en castellano y quiere acercarse a Fernando VII, sus comienzos de Marqués de Laserna ÍÑIGO MORENO DE ARTEAGA. Con 234 páginas, encaja en lecturas de historia centradas en una figura; no encaja con quien busca ciencia ficción o desarrollo personal.",
       "evidencias": [
+        "categorias",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fernando VII, sus comienzos está editado en tapa blanda y tiene 234 páginas en castellano. Su extensión permite abordar el tema en un volumen físico de tamaño contenido, que puede transportarse y consultarse sin depender de un dispositivo electrónico.",
+      "texto": "Solo aparece en Tapa blanda. Sus 234 páginas de Real de Catorce aguantan el uso con marcadores y notas al margen, sin necesidad de dispositivo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo) comparte el enfoque biográfico e histórico, aunque Fernando VII, sus comienzos se centra en un monarca español y tiene 234 páginas. Frente a Algo quedará de mí: Historia de diez heroínas de la Resistencia en el campo de Ravensbrück (Ensayo), ambos son historia en castellano, pero el de Marqués de Laserna ÍÑIGO MORENO DE ARTEAGA es una biografía individual.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388032813",
+        "isbn-9791387605735"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc53f9bdacbd58f0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "516beb8b5793c318",
+  "origen": "meta-web"
 }

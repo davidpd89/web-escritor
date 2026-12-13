@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Confrontación en el Adriático: La guerra naval de 1866 entre Austria e Italia: La batalla de Lissa está dirigido a lectores interesados en historia militar y enfrentamientos navales. Sus 442 páginas se centran, según el título, en un conflicto histórico concreto; no es una obra orientada a quien busca ficción bélica.",
+      "texto": "Confrontación en el Adriático: La guerra naval de 1866 entre Austria e Italia: La batalla de Lissa, de José Manuel de la Rubia Comos, encaja con quien busca un estudio detallado de la batalla de Lissa y del choque entre Austria e Italia. No encaja con quien espera ficción ligera o lectura corta, por su extensión de 442 páginas y su enfoque en historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Confrontación en el Adriático: La guerra naval de 1866 entre Austria e Italia: La batalla de Lissa se publica en tapa blanda, con 442 páginas. El volumen físico permite consultar pasajes y volver a los acontecimientos históricos tratados, aunque su extensión hace menos cómodo llevarlo encima que un libro breve.",
+      "texto": "Este título solo está en Tapa blanda, con 442 páginas en edición de Punto Rojo Libros S.l.. Ese formato facilita subrayar, llevarlo en mochila y consultarlo por capítulos sin depender de dispositivos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), de Álvaro Adot Lerga, Óscar Villarroel González, que trata diplomacia medieval, Confrontación en el Adriático: La guerra naval de 1866 entre Austria e Italia: La batalla de Lissa se centra en guerra naval contemporánea. Comparten base histórica y trabajo con fuentes, pero uno mira embajadas y otro, combate en el mar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387694982"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2eb047debc228ace",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4e11f7630021a5ed",
+  "origen": "meta-web"
 }

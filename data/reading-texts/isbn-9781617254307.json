@@ -1,49 +1,39 @@
 {
   "id": "isbn-9781617254307",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien necesita una base de álgebra explicada en castellano y con estructura de libro de estudio. Álgebra Elemental, de Ernesto Sixto Calero Llavona, consta de 332 páginas y no encaja con quien busca ficción o biografía.",
+      "texto": "Está orientado a estudiantes y lectores que necesitan adquirir o repasar conocimientos básicos de álgebra. Por su temática específica, encaja menos con quienes buscan una lectura divulgativa sobre distintas ramas de las matemáticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Álgebra Elemental, de Ernesto Sixto Calero Llavona, figura en tapa blanda de Editorial Panamericana, con 332 páginas y edición en castellano del 28 de noviembre de 2026. Con ese grosor se apoya abierto sobre la mesa para copiar ejercicios y volver atrás a definiciones. La tapa blanda admite marcadores y notas al margen sin depender de batería.",
+      "texto": "Sus 332 páginas en tapa blanda permiten utilizar el manual como material de estudio habitual. El ejemplar físico facilita alternar la consulta del contenido con anotaciones y operaciones matemáticas en papel.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, ambos tratan ciencia en castellano, pero Álgebra Elemental es un texto específico de Ernesto Sixto Calero Llavona y el otro es divulgación general. Respecto a 50 cosas que hay que saber sobre IA, de Keith Mansfield, coincide en el área de ciencia y difiere en tema y autoría.",
+      "texto": "Álgebra Elemental comparte una finalidad formativa con (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas. La diferencia está en la materia y el nivel anunciado: fundamentos algebraicos frente a formación avanzada en transformación digital.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466368216",
-        "isbn-9788434441309"
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "457c128755754e96",
-  "origen": "meta-web"
+  "fuente_hash": "5ba26df9a3949e34",
+  "origen": "chatgpt-web"
 }

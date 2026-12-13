@@ -1,32 +1,36 @@
 {
   "id": "isbn-9791388535420",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enfermería en atención primaria ante la obesidad y el sobrepeso: prevención y educación nutricional se dirige a lectores adultos interesados en la prevención sanitaria y la educación alimentaria. Su enfoque en la enfermería de atención primaria lo aleja de los libros de recetas y de la narrativa sobre experiencias personales.",
+      "texto": "Encaja con quien estudia o trabaja con Aida Sánchez Pérez, Yurema García Cortés, Pilar Ramos Búrdalo y Daniel Sánchez Solís y necesita Enfermería en atención primaria ante la obesidad y el sobrepeso: prevención y educación nutricional. No encaja con quien busca lectura literaria; son 184 páginas de Manuales y formación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda y reúne 184 páginas en castellano. Este formato permite consultar físicamente los apartados dedicados a prevención y educación nutricional, así como volver a ellos durante el estudio o la lectura profesional.",
+      "texto": "Solo figura en Tapa blanda, con 184 páginas en tapa blanda. Volumen manejable para llevar a consulta y revisar prevención y educación nutricional. Lo publica Palmito Books, S.l. en castellano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formato_edicion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Enfermería pediátrica en atención primaria: crecimiento, vacunación y educación familiar comparte con esta obra la atención primaria y sus cuatro autores. La diferencia está en el ámbito de intervención: aquella se ocupa del crecimiento infantil, la vacunación y la educación familiar, mientras que esta se concentra en el sobrepeso, la obesidad y la educación nutricional.",
+      "texto": "Es continuación temática directa de Enfermería pediátrica en atención primaria: crecimiento, vacunación y educación familiar, con los mismos cuatro autores y mismo sello, cambiando el foco de pediatría a obesidad y sobrepeso. Mantiene enfoque preventivo y educación nutricional frente a crecimiento y vacunación.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791388535437"
@@ -35,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f38cbd0d21473cbe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2ed62805ac3d2469",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en la muerte, la memoria y las consecuencias de la tecnología sobre la identidad. Se distancia del misterio convencional al relacionar una investigación personal con fenómenos científicos, creencias antiguas y entornos digitales.",
+      "texto": "Encaja con lectores de narrativa contemporánea que quieren una búsqueda sobre voz, memoria y tecnología a partir de grabaciones y cartas. No encaja con quien espera una novela lineal realista o evita referencias a experimentos nucleares y mitologías del inframundo.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,27 +12,31 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela de investigación literaria que relaciona la desaparición de una persona con la conservación de su voz. Los documentos personales, los fenómenos radiactivos y las identidades digitales establecen conexiones entre la pérdida física y distintas formas de permanencia.",
+      "texto": "Propone lectura que arranca con la pérdida de voz de Ágata y la revisión de grabaciones, cartas y relatos. El recorrido lleva a cuevas, minas, experimentos nucleares, organismos ligados a radiación, internet y bots, mirando el presente desde el subsuelo.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 272 páginas. El formato impreso facilita volver a fragmentos anteriores y señalar las conexiones entre documentos personales, referencias científicas y elementos mitológicos que intervienen en la investigación.",
+      "texto": "En tapa blanda, la edición de Reservoir Books con 272 páginas resulta cómoda para lectura atenta, anotar conexiones entre cuevas, minas y bots y volver atrás. En Kindle, No descendáis (Reservoir Narrativa) queda a mano en el móvil para releer cartas, grabaciones y referencias a experimentos nucleares sin cargar peso.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, permite establecer una comparación desde el interés por el pasado que sugiere el título. La particularidad de la obra de Raúl E. Asencio reside en abordar la memoria de una persona fallecida mediante registros de su voz, fenómenos científicos y formas de identidad artificial.",
+      "texto": "Con 25 últimos veranos (Memorias), de Stephan Schäfer comparte el trabajo con memoria y huella personal. Se diferencia porque No descendáis (Reservoir Narrativa) lo lleva al terreno de la narrativa contemporánea con inframundo, radiación y vida digital.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -42,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "af0a5ace7f9b934f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4747cb8451b1ea7a",
+  "origen": "meta-web"
 }

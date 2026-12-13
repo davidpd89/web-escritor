@@ -1,29 +1,46 @@
 {
   "id": "isbn-9791388414114",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Lo esencial de grafología y Sueños (PRÁCTICA) se dirige a lectores interesados en la grafología y los sueños desde una perspectiva práctica. La propuesta de Clara Tahoces se aparta de la novela de ficción y, con 824 páginas, también de quienes buscan una lectura breve.",
+      "texto": "Encaja con quien busca en Estuche Lo esencial de grafología y Sueños (PRÁCTICA) de Clara Tahoces un estuche para acercarse a lo que deja el inconsciente al escribir y al soñar. No encaja con quien espera novela, porque la obra reúne material de consulta dentro de Desarrollo personal y Guías y referencia y consta de 824 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche Lo esencial de grafología y Sueños (PRÁCTICA) se comercializa en tapa blanda y reúne 824 páginas. El formato de estuche permite tener juntos los contenidos dedicados a grafología y sueños, y su presentación física puede resultar útil para regalar o consultar en casa.",
+      "texto": "Estuche Lo esencial de grafología y Sueños (PRÁCTICA) de Clara Tahoces está disponible en Tapa blanda y reúne 824 páginas en un volumen pensado para consulta y regalo. Al figurar solo Tapa blanda, no existe en esta edición alternativa en tapa dura, Kindle o audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "edicion"
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El jardín de las brujas (Best Seller | Ficción) de Clara Tahoces, Estuche Lo esencial de grafología y Sueños (PRÁCTICA) de Clara Tahoces comparte autora pero cambia de ficción a estuche práctico. El segundo, El jardín de las brujas (Grandes novelas), también de Clara Tahoces, es novela, mientras que este estuche reúne grafología y sueños como manual de consulta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466396905",
+        "isbn-9788466687232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56e67d1a512a0e3c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "df87fbe64654557c",
+  "origen": "meta-web"
 }

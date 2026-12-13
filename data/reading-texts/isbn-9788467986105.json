@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituales de cómic interesados en la obra de Sui Ishida, especialmente quienes siguen esta colección. El título lo identifica como el n.º 13, por lo que resulta menos adecuado para quienes buscan iniciarse en ella desde su primer volumen.",
+      "texto": "Tokyo ghoul, 13 (Nuevo precio ) es para quien sigue la serie de Sui Ishida y lee cómic y novela gráfica de terror y ciencia ficción. No es un punto de entrada si no se han leído los tomos anteriores, porque el título lo identifica como el n.º 13.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,29 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en un volumen que puede guardarse junto al resto de la colección. La lectura en papel permite apreciar la distribución de las viñetas y avanzar entre páginas sin depender de una pantalla.",
+      "texto": "Solo aparece Tapa blanda entre los formatos disponibles. Con 192 páginas, es un tomo ligero para leer de una sentada y coleccionar. La edición es de Norma Editorial en tapa blanda.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "titulo"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Choujin X 13 comparte autoría con Tokyo ghoul, 13 (Nuevo precio ), pues ambos están firmados por Sui Ishida. Los títulos corresponden a colecciones distintas, una diferencia relevante para quien busca continuar una serie concreta o explorar otra obra del mismo autor.",
+      "texto": "Choujin X 11, de Sui Ishida, comparte autor con Tokyo ghoul, 13 (Nuevo precio ) y el formato de cómic y novela gráfica, pero pertenece a otra serie del mismo autor. Black Paradox (Novela gráfica), de Junji Ito, coincide en terror y en novela gráfica, con autoría distinta y historia autoconclusiva frente a una entrega numerada.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467984194"
+        "isbn-9788467981582",
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "580292c8a03cce4c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b15c9c9d30b713f7",
+  "origen": "meta-web"
 }

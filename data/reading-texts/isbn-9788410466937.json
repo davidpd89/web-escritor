@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores de fantasía que disfrutan de los desplazamientos temporales, las ambientaciones históricas y las aventuras sobrenaturales. Los experimentos sobre víctimas y las amenazas físicas pueden resultar incómodos para quienes buscan historias fantásticas alejadas de la violencia.",
+      "texto": "Se dirige a lectores adultos de fantasía que disfrutan de las alteraciones temporales, la magia y las aventuras ambientadas en escenarios históricos. Los experimentos violentos y la presencia de criaturas sobrenaturales la alejan de quienes buscan ficción histórica realista o fantasía de tono amable.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina aventuras históricas y fantasía mediante una alteración temporal que sitúa al protagonista en el Londres de 1810. La hechicería y la posibilidad de modificar acontecimientos del pasado convierten la historia en parte activa del conflicto narrativo.",
+      "texto": "Combina fantasía histórica y aventuras con desplazamientos temporales al Londres de 1810. El conflicto reúne elementos sobrenaturales, como la hechicería y los cambios de cuerpo, con los intentos de modificar acontecimientos históricos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,32 +20,43 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La particularidad de esta edición de Nova es la incorporación de 10 ilustraciones de David Palumbo al texto de Tim Powers. El volumen, de 560 páginas en castellano y encuadernado en tapa dura, combina la lectura de la novela con el componente visual de su ambientación fantástica e histórica. Frente a una edición convencional sin ilustraciones, ofrece un formato físico orientado también al coleccionismo, al regalo y a la conservación en la biblioteca personal.",
+      "texto": "El principal elemento diferenciador de esta edición de Nova son las 10 ilustraciones realizadas por David Palumbo. La novela se presenta en tapa dura, en castellano y con 560 páginas, combinando la lectura del texto con el componente artístico del volumen.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
         "formato_edicion",
-        "sinopsis_editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura permite conservar conjuntamente la novela de 560 páginas y sus 10 ilustraciones. Su extensión y contenido gráfico favorecen el uso como ejemplar de biblioteca personal o de regalo frente a la necesidad de transportar el libro a diario.",
+      "texto": "La tapa dura permite disfrutar del acabado físico de la edición y apreciar las 10 ilustraciones de David Palumbo sobre papel. Kindle ofrece una alternativa para leer la novela sin transportar sus 560 páginas, con la posibilidad de ajustar la tipografía durante sesiones prolongadas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El portal de los dioses ferales (Carl el Mazmorrero 4) (Nova) comparte el marco fantástico y pertenece a la misma editorial, aunque su título lo identifica como el n.º 4 de una serie. La obra de Tim Powers se distingue por situar su aventura en el Londres de 1810 y vincular la hechicería con las alteraciones temporales.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "editorial",
+        "autores",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419260734",
+        "isbn-9788410466364"
       ]
     }
   ],
-  "descartados": [
-    "que_formato_elegir: repite otro bloque",
-    "faltan módulos: que_formato_elegir"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "f1dfae52fdbf817e",
+  "fuente_hash": "89dbfdaf1fbc28e6",
   "origen": "chatgpt-web"
 }

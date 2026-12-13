@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Camino a la felicidad: Segunda parte se dirige a lectores interesados en el desarrollo personal y en las biografías y memorias. Su orientación se centra en el crecimiento personal y las experiencias de vida, más que en la ficción narrativa.",
+      "texto": "Encaja con quien ya leyó la primera entrega y busca continuar una historia de vida orientada al desarrollo personal. Camino a la felicidad: Segunda parte, de Maria de los Angelres De Leon Mesa, con 168 páginas y foco en biografías y memorias, no encaja con quien busque novela o guía técnica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 168 páginas en un volumen físico manejable para leer en papel. Es el formato de esta edición de Asociación Alenda, con una presentación que permite conservar el libro en la biblioteca personal.",
+      "texto": "Solo está disponible en tapa blanda, con 168 páginas fáciles de llevar y anotar. Al ser la única edición de Asociación Alenda, no hay versión en Kindle o audiolibro para esta segunda parte.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
+        "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 de 700. Mi historia, coincide en la estructura de memoria personal con cifra vital como punto de partida, con distinto contexto. Respecto a Alzar el duelo: Cómo seguir viviendo para superar la ausencia y recuperar la calma (HARPERCOLLINS), comparte el tono de superación desde la experiencia vivida, pero Camino a la felicidad: Segunda parte se enmarca como continuación biográfica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9788410645813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1c574bf2adfc1ea1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2399c16e6f767ee5",
+  "origen": "meta-web"
 }

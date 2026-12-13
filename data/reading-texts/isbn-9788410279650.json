@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con lo que queda, de Calixto Torres, está dirigido a lectores que buscan poesía en castellano y prefieren un volumen de extensión reducida. Sus 90 páginas y su clasificación poética lo diferencian de las novelas largas y de los libros de divulgación.",
+      "texto": "Con lo que queda está dirigido a lectores interesados en la expresión poética y en una lectura que admite pausas entre textos. Sus 90 páginas ofrecen una extensión contenida para quienes prefieren la poesía frente a las narraciones con una trama continuada.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 90 páginas de poesía en castellano. Su extensión y encuadernación flexible favorecen el transporte del ejemplar y permiten alternar la lectura pausada de los poemas con la relectura de fragmentos concretos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con Con lo que queda el interés por la lectura poética. El primero plantea una colección con una cantidad concreta de poemas anunciada en su título, mientras que el volumen de Calixto Torres se presenta como una obra de 90 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con lo que queda se publica en tapa blanda y reúne 90 páginas, una extensión que permite transportarlo sin ocupar demasiado espacio. El formato físico facilita abrirlo por distintos pasajes, releerlos y hacer anotaciones en papel.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16c0d267217d9e94",
+  "fuente_hash": "ebcc8e6302f79403",
   "origen": "chatgpt-web"
 }

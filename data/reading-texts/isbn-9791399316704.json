@@ -1,28 +1,41 @@
 {
   "id": "isbn-9791399316704",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos interesados en aplicar la inteligencia artificial a su trabajo, mejorar la productividad y explorar nuevas fuentes de ingresos sin conocimientos de programación. Su orientación económica y práctica lo aleja de las lecturas centradas exclusivamente en los fundamentos científicos de esta tecnología.",
+      "texto": "IA práctica para crear ingresos: Cómo convertir la inteligencia artificial en tiempo, productividad y nuevas fuentes de ingresos sin ser programador, de S.L. Alesia Ventures, encaja con quien quiere aplicar la inteligencia artificial al trabajo sin programar. No encaja con quien busque tratado académico, porque la editorial la incluye en ciencia, economía con 375 páginas de manual práctico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 375 páginas en castellano y permite consultar sus contenidos sobre inteligencia artificial y productividad en un volumen físico. Es una opción para quienes prefieren leer en papel y volver a apartados concretos durante la aplicación de las ideas.",
+      "texto": "Está en Tapa blanda, con 375 páginas en la edición Tapa blanda · Alesia Books. Ese volumen en papel facilita subrayar procesos y volver atrás, frente a una lectura rápida en pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el enfoque de transformación digital para empresa, pero desde gestión del talento y no desde ingresos con IA. (ADGD352PO) Transformación digital de la empresa, de María José Rivas, también trata digitalización empresarial, mientras que IA práctica para crear ingresos se centra en productividad y nuevas fuentes de ingresos sin ser programador.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ff17335451732965",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cb272712c0433465",
+  "origen": "meta-web"
 }

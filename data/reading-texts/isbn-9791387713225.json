@@ -4,64 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de ensayos sobre libros y lectura escritos a partir de artículos, conferencias y prólogos. No encaja con quien busca una novela o un manual con estructura académica de tratado filológico.",
+      "texto": "Encaja con lectores interesados en la crítica literaria desde la perspectiva personal de un escritor. La variedad de artículos, prólogos y conferencias responde mejor a ese interés que a la búsqueda de un tratado académico sistemático.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La caza sutil (caja baja) aborda la lectura entendida como caza sutil, según la expresión tomada de Ernst Jünger. Reúne ensayos que perfilan la autobiografía lectora del autor, con piezas breves como artículo, conferencia, prólogo y paseo.",
+      "modulo": "esta_edicion",
+      "texto": "La Caja Books reúne en este volumen la producción crítica de Julio Ramón Ribeyro desarrollada durante cuarenta años. Sus 440 páginas recuperan los ensayos publicados inicialmente en 1976 y los escritos posteriores, en una edición en castellano y tapa blanda.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial",
-        "categorias"
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La crítica literaria se aborda desde la experiencia individual de quien lee y escribe. Julio Ramón Ribeyro recurre a formatos breves, como el artículo y el prólogo, para desarrollar sus reflexiones al margen de los procedimientos académicos.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta Tapa blanda. Con 440 páginas, resulta manejable para llevar y anotar en una edición pensada para lectura continuada de ensayos.",
+      "texto": "La tapa blanda permite consultar y anotar directamente los distintos ensayos de un volumen de 440 páginas. La edición Kindle facilita la lectura por separado de artículos, conferencias y prólogos desde un dispositivo electrónico.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 historias breves sobre diseño, ambos son ensayos breves sobre cultura, uno centrado en diseño y otro en lectura a partir de artículos, conferencias y prólogos. Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, los dos son no ficción de fondo histórico y cultural, con autoría y ámbito distintos, uno sobre México y otro sobre la autobiografía lectora de Julio Ramón Ribeyro.",
+      "texto": "Comparte el estudio de la literatura con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia). Este último aborda la relación entre lenguaje y territorio en la escritura colonial, mientras que Julio Ramón Ribeyro desarrolla una reflexión personal sobre sus lecturas mediante artículos, conferencias y prólogos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419555601",
-        "isbn-9786073848442"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de La Caja Books reúne en un solo volumen la labor crítica de Julio Ramón Ribeyro desarrollada a lo largo de cuarenta años. Sus 440 páginas recuperan íntegramente la obra publicada inicialmente en 1976 y continuada hasta 1994, en una edición española en tapa blanda.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "isbn-9788491925422"
       ]
     }
   ],
-  "descartados": [
-    "esta_edicion: copia 8 palabras seguidas de la sinopsis",
-    "faltan módulos: esta_edicion"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "fae4f4d04e4e54e1",
-  "origen": "meta-web"
+  "fuente_hash": "13f5bab31677cd46",
+  "origen": "chatgpt-web"
 }

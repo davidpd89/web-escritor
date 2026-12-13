@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los europeos: 73 (Ficción) se dirige a lectores de narrativa contemporánea interesados en la obra de Rafael Azcona. Su clasificación como ficción lo distingue de los manuales y textos de consulta, por lo que no responde a una búsqueda de contenido técnico o jurídico.",
+      "texto": "Encaja con lectores de narrativa contemporánea interesados en el componente humorístico de la ficción de Rafael Azcona. Su orientación literaria lo diferencia de los libros de chistes y de las publicaciones humorísticas concebidas para consultas puntuales.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los europeos: 73 (Ficción) está disponible en tapa blanda, con 272 páginas publicadas por Pepitas de calabaza. Es una edición física en castellano que permite leer la obra sin dispositivo electrónico y conservar el volumen junto a otros títulos de Rafael Azcona.",
+      "texto": "La edición de Pepitas de calabaza ofrece 272 páginas en castellano y encuadernación en tapa blanda. Es un volumen que permite distribuir la lectura narrativa entre varias jornadas, con la ventaja de una cubierta flexible para transportarlo y leer fuera de casa.",
+      "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando el toro se llama Felipe seguido de Memorias de un señor bajito: 68 (Ficción) permite continuar la lectura de Rafael Azcona dentro de la misma colección editorial. La diferencia que anuncia su título es la reunión de textos diferenciados, frente a la presentación de Los europeos: 73 (Ficción) bajo un único título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418998829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2fc0c44d8bc72786",
+  "fuente_hash": "c964f236806aee36",
   "origen": "chatgpt-web"
 }

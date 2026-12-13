@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ofelia ya duerme (DOS BIGOTES), de Lucía Lara Gavilán, se dirige a lectores de narrativa contemporánea en castellano. Sus 160 páginas permiten abordar la obra en una extensión relativamente breve; por género, se aleja de las lecturas centradas en el misterio y el thriller.",
+      "texto": "Ofelia ya duerme (DOS BIGOTES), de Lucía Lara Gavilán, encaja con quien busca Narrativa contemporánea en castellano en una novela corta de 160 páginas. No encaja con quien busca un manual extenso o un álbum infantil, porque su extensión y su sello editorial apuntan a ficción para adulto.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ofelia ya duerme (DOS BIGOTES) está disponible en tapa blanda y Kindle. La edición física de Editorial Dos Bigotes reúne 160 páginas y permite conservar o prestar el ejemplar; Kindle ofrece la alternativa de leerlo en un dispositivo compatible sin transportar el libro impreso.",
+      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda de Editorial Dos Bigotes conserva bien las 160 páginas para prestar; el Kindle lleva Ofelia ya duerme (DOS BIGOTES) en el móvil y permite cambiar tipografía.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, Ofelia ya duerme (DOS BIGOTES) comparte la adscripción a narrativa centrada en memoria personal pero se diferencia en que uno es ficción y el otro se presenta como memorias. Con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide en el sello de narrativa actual y se separa por autoría y por extensión.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "919a3d0d5c530ebb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "324896d29e632631",
+  "origen": "meta-web"
 }

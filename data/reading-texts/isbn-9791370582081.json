@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Cómic y novela gráfica que siguen la línea de Panini DC y quieren la entrega de Titanes. No encaja con quien no lea cómic de superhéroes, porque consta en Aventuras y cómic y novela gráfica y tiene 144 páginas.",
+      "texto": "Encaja con lectores de cómics de aventuras interesados en la colección de los Titanes. Sus 144 páginas pertenecen al formato de narrativa gráfica, distinto de las novelas de aventuras escritas exclusivamente en prosa.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda, en formato Tapa blanda (Bunko) de Panini DC. Con 144 páginas, esa blanda es manejable para lectura por entregas y para guardar en colección de grapas y tomos.",
+      "texto": "La edición en tapa blanda de Panini DC presenta 144 páginas en formato bunko. Permite transportar el volumen y conservar la disposición original de las páginas durante la lectura en papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dc premiere. amanecer de dc. titanes 04. resentimientos es ficción de superhéroes de 144 páginas frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) que es historia de revista y frente a Ace of Spades que es cómic de otro equipo",
+      "texto": "Comparte con 100% Marvel masacre-gwen. completamente nueva, completamente mortífera el formato de cómic vinculado a personajes de colecciones de aventuras. La diferencia está en los personajes y en la autoría: John Layman y Pete Woods firman el volumen de los Titanes, mientras que Cavan Scott y Stefano Nesi firman el de masacre-gwen.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9791370520021"
+        "isbn-9791370134945"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "383402b1bc58dcb7",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

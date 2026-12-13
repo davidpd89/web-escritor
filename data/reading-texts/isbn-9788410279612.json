@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La yedra se dirige a quienes buscan poesía contemporánea en castellano y prefieren libros de extensión contenida. Sus 64 páginas la diferencian de las recopilaciones poéticas voluminosas; no responde a la búsqueda de una novela con una trama narrativa extensa.",
+      "texto": "Encaja con lectores interesados en la poesía en castellano y en obras de extensión reducida. Sus 64 páginas ofrecen una alternativa a quienes prefieren la lectura poética frente a la narrativa extensa.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La yedra está publicada en tapa blanda y tiene 64 páginas, por lo que puede llevarse en un bolso y consultarse en papel sin cargar con un volumen grande. Esta edición de Calixto Torres Perales permite conservar los poemas en un ejemplar físico para volver a ellos en distintas sesiones de lectura.",
+      "texto": "La yedra, de Elena Cobos Ruiz, se presenta en tapa blanda, una encuadernación ligera para quienes acostumbran a leer fuera de casa. Sus 64 páginas de poesía en castellano permiten alternar sesiones breves de lectura con relecturas más pausadas. El soporte en papel también facilita subrayar versos y añadir anotaciones personales.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "editorial",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La yedra comparte género literario con 100 poemas para matar el tiempo, de Manuel Vivanco, y (B)andadas, de David Rejas Plazas. Las tres obras permiten acercarse a la poesía desde autorías diferentes, con una extensión de 64 páginas en el caso del libro de Elena Cobos Ruiz.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8e1385c1bac7d13",
+  "fuente_hash": "29e9e387a90d229e",
   "origen": "chatgpt-web"
 }

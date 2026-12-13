@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388489006",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eibar desaparecida se dirige principalmente a lectores interesados en el pasado de la localidad que da nombre al libro. Su temática local resulta más específica que la de una obra dedicada a la historia general.",
+      "texto": "Encaja con quien sigue la historia local y quiere ver la transformación de Eibar desaparecida a través de memoria visual y tiempo libre. No encaja con quien busca una novela o una guía de viaje actual sin foco histórico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,28 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 184 páginas en un volumen pensado para conservar en la biblioteca personal. La cubierta rígida proporciona protección adicional durante las consultas y permite entregarlo como regalo relacionado con Eibar.",
+      "texto": "En tapa dura, sus 184 páginas de Eibar desaparecida aguantan el paso por fotografías antiguas y comparativas sin doblarse. Al ser el único formato disponible, es la edición pensada para consulta y exposición en casa.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, comparte con Eibar desaparecida el interés por un pasado vinculado a una identidad colectiva. Mientras el primero aborda la trayectoria de una entidad deportiva, el título de Josean Blanco sitúa el interés en una localidad.",
+      "texto": "Frente a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, comparte el interés por historia local con base documental, pero aquel es deportivo y este es urbano e industrial de Eibar. Con 366 historias del fútbol mundial que deberías conocer (Divulgación), de Alfredo Relaño, coincide en divulgar pasado con anécdotas, mientras Eibar desaparecida de Josean Blanco se centra en un territorio concreto y su memoria visual.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418735479"
+        "isbn-9788418735479",
+        "isbn-9788467076899"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3016fe886c72068a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e87c2bcd5891c3cb",
+  "origen": "meta-web"
 }

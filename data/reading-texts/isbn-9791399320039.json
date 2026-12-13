@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rosa, el unicornio Arconio y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 12 (Rosa y el gato Rosalino) se dirige a lectores infantiles interesados en cuentos para antes de dormir. Sus 28 páginas permiten una lectura corta, distinta de la extensión habitual de una novela juvenil.",
+      "texto": "Encaja con lector infantil que busca cuento para dormir de pocas páginas con animales fantásticos. Rosa, el unicornio Arconio y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 12 (Rosa y el gato Rosalino), de David Valcárcel Crespo, con 28 páginas, no encaja con quien quiere novela juvenil o libro de desarrollo personal.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este cuento de David Valcárcel Crespo se presenta en tapa blanda, con 28 páginas en castellano. Su extensión facilita manejarlo durante una lectura compartida antes de acostarse y conservarlo como ejemplar físico.",
+      "texto": "Rosa, el unicornio Arconio y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 12 (Rosa y el gato Rosalino), de David Valcárcel Crespo, está en Tapa blanda, con 28 páginas, en edición Tapa blanda · Valcar Ediciones en castellano del 2026-11-08. La tapa blanda de Valcar Ediciones de 28 páginas se abre con una mano para la lectura en voz alta y ocupa poco en la mesita. Al ser tan breve, se lee entero en una sentada y queda listo para la rutina de noche.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rosa, el unicornio Arconio y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 12 (Rosa y el gato Rosalino) comparte autor y personajes con Rosa, la dragona Ramona y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 11. Ambos pertenecen a los cuentos para dormir de David Valcárcel Crespo; el título de uno presenta al unicornio Arconio y el del otro a la dragona Ramona.",
+      "texto": "Rosa, la dragona Ramona y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 11 comparte colección, autora y protagonistas, cambiando dragona por unicornio. Rosa, el dinosaurio Hilario y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 9 (Rosa y el gato Rosalino) mantiene la misma fórmula para dormir con otro ser fantástico.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9791399320008",
         "isbn-9791399320022"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62f5f24c3aed1c3d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dc6f8ca3e39d8080",
+  "origen": "meta-web"
 }
