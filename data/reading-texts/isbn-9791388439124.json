@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de historia política interesados en el comunismo durante el franquismo y en las formas de identidad militante. Su atención a símbolos y culturas políticas lo distancia de los manuales generales de historia del siglo XX y de los libros centrados en técnicas electorales.",
+      "texto": "Encaja con quien sigue la historia del siglo XX y las culturas militantes bajo el franquismo, con interés por poder y política y por símbolos e identidades. No encaja con quien busca ficción o una introducción general sin foco en el comunismo.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Base (es) se presenta en tapa blanda y contiene 320 páginas en castellano. Este formato permite llevar el volumen a sesiones de estudio o consulta y marcar pasajes sobre culturas militantes, símbolos e identidades políticas.",
+      "texto": "En tapa blanda, sus 320 páginas resultan manejables para subrayar y llevar a clase o al archivo. La edición de Editorial Base (es) facilita la consulta continuada y el transporte sin peso extra.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aportaciones del exilio español a la esfera pública francesa (Ciencia Política - Semilla y Surco), Comunistas bajo el franquismo: Culturas militantes, símbolos e identidades: 29 (Base Hispánica) se centra en la militancia interior bajo el franquismo y no en el exilio. Comparte con Barcelona/Madrid. Un diálogo crítico entre dos ciudades (Historia de tres ciudades) el trabajo histórico, pero deja la escala urbana para centrarse en identidades de David Ginard Féron.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430995233",
+        "isbn-9791370382124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "468bfdfe83f8e9be",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9fd92206853e6502",
+  "origen": "meta-web"
 }

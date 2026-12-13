@@ -4,43 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La conjura de los necios (Sillón Orejero) está dirigida a lectores de cómic y novela gráfica que buscan una obra en castellano. Sus 240 páginas, firmadas por Albert Monteys y John Kennedy Toole, corresponden a una edición de Astiberri Ediciones; se aleja de quienes prefieren una novela presentada únicamente como texto.",
+      "texto": "Es para quien disfruta del humor en cómic y novela gráfica y quiere la versión de Albert Monteys y John Kennedy Toole de una novela conocida. No encaja con quien busca un manual práctico o una novela sin imágenes, porque La conjura de los necios (Sillón Orejero) es una edición en tapa dura de Astiberri Ediciones con 240 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La conjura de los necios (Sillón Orejero) se publica en tapa dura, con 240 páginas. Esta encuadernación de Astiberri Ediciones ofrece un volumen rígido para conservar en la estantería y consultar durante sucesivas lecturas, una característica pertinente en una obra de cómic y novela gráfica.",
+      "texto": "Solo está disponible en tapa dura, con 240 páginas editadas por Astiberri Ediciones, un soporte que protege el dibujo y aguanta mejor la relectura y el regalo. Al ser la única opción, no hay versión en tapa blanda ni en Kindle para este título.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La conjura de los necios (Sillón Orejero) puede compararse con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica) por su vinculación al cómic. La primera está firmada por Albert Monteys y John Kennedy Toole, mientras que la segunda corresponde a Francisco Ibáñez y se identifica en su título con la colección Súper Humor Mortadelo.",
+      "texto": "Con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica) comparte la etiqueta de Humor, pero aquel es de Francisco Ibáñez en Bruguera Clásica y La conjura de los necios (Sillón Orejero) es de Albert Monteys y John Kennedy Toole en Astiberri Ediciones. Frente a A calzón quitado (La Volátil) (Lumen Gráfica) coincide en estar en cómic y novela gráfica, aunque aquel es de Agustina Guerrero y este reúne dos autores en una edición de 240 páginas.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
+        "editorial",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788402431790"
+        "isbn-9788402431790",
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e334930c5c536a1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d8def65b01bbc8b4",
+  "origen": "meta-web"
 }

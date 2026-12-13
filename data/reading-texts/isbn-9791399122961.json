@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ladrones de ojos: 5 (Acción 2.0) se dirige a lectores de fantasía y aventuras que buscan una obra de 450 páginas. El título lo identifica con el n.º 5 de Acción 2.0, por lo que puede interesar a quienes siguen esa denominación; encaja menos con quienes prefieren ensayos o lecturas de extensión breve.",
+      "texto": "Encaja con lector juvenil que busca Ladrones de ojos: 5 (Acción 2.0), de Guillermo Conde García, con aventuras, fantasía y relatos. No encaja si quiere ensayo breve, pues consta de 450 páginas en tapa blanda dentro de Juvenil y Ocio y aficiones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 450 páginas de Ladrones de ojos: 5 (Acción 2.0) están disponibles en una edición de tapa blanda publicada por Con Pluma y Píxel. Este formato permite leer la obra en papel, conservarla en la estantería y señalar el avance con un marcapáginas durante una lectura prolongada.",
+      "texto": "En Tapa blanda, Ladrones de ojos: 5 (Acción 2.0) ofrece 450 páginas para lectura seguida; el título lo identifica como el n.º 5. Es la única opción disponible de Con Pluma y Píxel en castellano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias de un Rayo centenario: 36 (Cien x 100), ambos están en Ocio y aficiones, pero Ladrones de ojos: 5 (Acción 2.0), de Guillermo Conde García, es ficción de aventuras y fantasía. Con 100 motivos para que te guste el rugby: 38 (Cien x 100) comparte el área de Ocio y aficiones, aunque uno es divulgación de rugby y el otro relato juvenil.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9788418735837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd4ae872868c2f2a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40f1bc97ce974cf5",
+  "origen": "meta-web"
 }

@@ -1,28 +1,43 @@
 {
   "id": "isbn-9791388586361",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fundamentos de robótica-FMEM0004 se orienta a quienes buscan una lectura técnica sobre las bases de la robótica, dentro del ámbito de la divulgación científica. No responde al mismo interés que una obra centrada en aplicaciones agrícolas o energías renovables, aunque comparta con ellas un enfoque técnico.",
+      "texto": "Encaja con quien inicia FMEM0004 y necesita fundamentos de robótica con Elsa Rubio Duce. No encaja con quien busca novela o divulgación sin objetivo formativo, porque Fundamentos de robótica-FMEM0004 está en manuales y formación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y consultar en papel las 218 páginas de Fundamentos de robótica-FMEM0004. Es una extensión que admite una lectura por sesiones y el uso de marcadores físicos para localizar apartados durante el estudio.",
+      "texto": "En tapa blanda, las 218 páginas de Fundamentos de robótica-FMEM0004 permiten estudiar con esquemas y anotaciones a mano. Es el único formato disponible en Ediciones Playa Blanca.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se aproxima a Abonado y fertilización en agricultura ecológica-AGAU001PO por ser manual de Elsa Rubio Duce de formación profesional, pero aquel trata agricultura ecológica y este robótica FMEM0004. Frente a ADG_A_0649_01. Mantenimiento básico de equipos, aplicaciones y red. ADG_C_004_5B, ambos comparten estructura formativa de la misma autora, aunque uno es informática básica y el otro robótica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586422",
+        "isbn-9791370274542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44ff0769c83b5198",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cef711580085003d",
+  "origen": "meta-web"
 }

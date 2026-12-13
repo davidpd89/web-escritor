@@ -1,34 +1,34 @@
 {
   "id": "isbn-9791388464362",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro de Miguel Ángel Ladrón Jiménez está dirigido a quienes estudian seguridad vial y preparan el Certificado de Aptitud de profesor de formación vial. Su contenido se centra en una materia profesional específica, por lo que se aleja de las lecturas generales sobre desarrollo personal.",
+      "texto": "Encaja con quien prepara el Certificado de Aptitud de profesor de formación vial y necesita el módulo SSC_B_1657 de Miguel Ángel Ladrón Jiménez. No encaja con quien busca una novela o divulgación general, porque son 387 páginas de manual técnico.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tutor Formación está disponible en tapa blanda y contiene 387 páginas en castellano. Este formato permite estudiar sobre papel, subrayar conceptos y localizar apartados durante el repaso de los contenidos de seguridad vial.",
+      "texto": "Solo está en tapa blanda, 387 páginas de Tutor Formación para el certificado SSC_B_1657. El papel permite subrayar normativa y llevarlo a clase.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Seguridad vial comparte autor y ámbito profesional con Didáctica de la formación para la seguridad vial. SSC_B_1658. (Certificado de Aptitud de profesor de formación vial). Ambas obras de Miguel Ángel Ladrón Jiménez se relacionan con la formación vial, pero la primera aborda la seguridad vial y la segunda se centra en su enseñanza.",
+      "texto": "Con Didáctica de la enseñanza práctica de la conducción y con Didáctica de la formación para la seguridad vial. SSC_B_1658. (Certificado de Aptitud de profesor de formación vial), ambos de Miguel Ángel Ladrón Jiménez, comparte familia de certificados SSC_C_016_5B. Este título se centra en seguridad vial SSC_B_1657, los otros en didáctica.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388464386"
@@ -37,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1484ddf959e6484c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3d773fd78cf74449",
+  "origen": "meta-web"
 }

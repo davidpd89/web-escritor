@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en las relaciones artísticas entre la Argentina y España durante el periodo 1880-1930. Su delimitación geográfica y cronológica lo separa de los panoramas generales del arte contemporáneo y de los libros dedicados a un único creador.",
+      "texto": "Encaja con quien estudia arte y diseño y quiere seguir itinerarios entre la Argentina y España entre 1880 y 1930. No encaja con quien busca narrativa de ficción o una guía práctica de creación artística.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Universidad de Granada tiene 180 páginas en castellano y se presenta en tapa blanda. Su extensión permite consultar por sesiones un volumen sobre conexiones artísticas entre la Argentina y España, además de conservar anotaciones en papel.",
+      "texto": "En tapa blanda, sus 180 páginas se leen en una tarde y sirven para consultar imágenes y referencias. La edición de Editorial Universidad de Granada facilita llevarlo a clase o a sala de estudio.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "idioma",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, Itinerarios artísticos entre la Argentina y España (1880-1930) no recopila imágenes sueltas, sino un recorrido histórico entre dos países entre 1880 y 1930. Comparte con Banksy: I want to be what you saw in me (MISCELANEAS) el foco en arte y diseño, pero aquí la autoría es de Varios autores y el arco temporal es académico.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9789509509504"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35ee4f360af6aada",
-  "origen": "chatgpt-web"
+  "fuente_hash": "76ec43e81fc50ebf",
+  "origen": "meta-web"
 }

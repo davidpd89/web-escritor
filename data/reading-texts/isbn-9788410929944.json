@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El caballero inventor de la corte: Jerónimo de Ayanz. Aprovechando que el Pisuerga pasa por Valladolid se dirige a lectores interesados en narrativa vinculada a personajes y referencias históricas. Manuel Sánchez Valiente firma una obra de 430 páginas que combina en su título la figura de un inventor con un entorno cortesano. No responde a la búsqueda de un manual técnico de inventos ni de una lectura breve.",
+      "texto": "Encaja con quien disfruta de Novela histórica y Aventuras con trasfondo de inventos en la corte, como propone El caballero inventor de la corte: Jerónimo de Ayanz. Aprovechando que el Pisuerga pasa por Valladolid de Manuel Sánchez Valiente. No encaja con quien busca ensayo histórico puro o relato contemporáneo sin ambientación de época.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El caballero inventor de la corte: Jerónimo de Ayanz. Aprovechando que el Pisuerga pasa por Valladolid está disponible en tapa dura, tapa blanda y Kindle. Para sus 430 páginas, la tapa dura ofrece una encuadernación rígida apropiada para conservar el ejemplar, mientras que la blanda aporta flexibilidad. Kindle permite leer la obra en formato digital y transportarla sin el peso del volumen impreso.",
+      "texto": "En Tapa dura sus 430 páginas resisten mejor la relectura y queda como regalo; en Tapa blanda pesa menos para llevar. En Kindle se lleva entero en el móvil para consultas rápidas, con el mismo texto de Bod - Books On Demand.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a El elegido (Novela histórica) en encuadre de Novela histórica, pero este se centra en Jerónimo de Ayanz y aquel en otro protagonista. Con El espía de Gibraltar (Novela histórica) comparte el cruce de historia y misterio, con diferencia de época y escenario que marca el título de Manuel Sánchez Valiente.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788425374241",
+        "isbn-9788425374425"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3446c9528134de3e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1b8943621cf7aae6",
+  "origen": "meta-web"
 }

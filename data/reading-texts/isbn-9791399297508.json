@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aberración está dirigida a lectores que buscan misterio en una obra de extensión relativamente breve. Con 162 páginas, se diferencia de las novelas de intriga más largas y no responde a quienes buscan principalmente fantasía épica, romance o divulgación.",
+      "texto": "Encaja con quien busca Misterio y thriller con toques de Ciencia ficción en lectura breve y directa, de Santiago López de Hoyos. Quien espere una trama extensa con múltiples investigaciones encontrará que Aberración, con 162 páginas, propone otro alcance.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aberración cuenta con una edición en tapa blanda de 162 páginas, publicada en castellano por Ápeiron Ediciones. Su extensión permite abordar el libro en papel sin manejar un volumen especialmente largo, tanto para una lectura continuada como para repartirla en varias sesiones.",
+      "texto": "Está solo en Tapa blanda en castellano, con 162 páginas en la edición de Ápeiron Ediciones. Al ser tapa blanda y breve, se lleva en mano y se lee en pocas sentadas, sin el peso de un volumen de Misterio y thriller más extenso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "edicion",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Animal colonial (Hispánica) de Rodrigo Rey Rosa y a Animales difíciles: La Humanidad está en juego: 4 (Novela) de Rosa Montero, Aberración comparte la etiqueta de misterio con giro especulativo. Se diferencia por extensión y enfoque: 162 páginas centradas en un caso, mientras los otros títulos del catálogo despliegan universos más amplios.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791387846251",
+        "isbn-9788432249280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bb46304253c5c8eb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f579808f12a0c771",
+  "origen": "meta-web"
 }

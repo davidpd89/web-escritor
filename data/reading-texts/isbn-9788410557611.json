@@ -1,0 +1,50 @@
+{
+  "id": "isbn-9788410557611",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de infantil y juvenil que buscan un álbum breve de Fran Pintadera. No encaja con quien necesita una novela larga, porque consta de 14 páginas en tapa dura editada por Ediciones SM.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Antón Piñón huye del jabón, de Fran Pintadera, solo está en Tapa dura, con 14 páginas en castellano de Ediciones SM. Con tan pocas páginas, la tapa dura permite abrirlo plano para lectura compartida y soporta el manejo repetido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El pulpo asesino (Universo Espanto #2) comparte autor, Fran Pintadera, y el ámbito infantil y juvenil, con distinta extensión y serie. Frente a Terrible monstruo enorme (LIBRE ALBEDRIO), ambos son álbumes del mismo autor para público infantil, pero Antón Piñón huye del jabón suma 14 páginas y pertenece a otra colección de Ediciones SM.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387614218",
+        "isbn-9791399056877"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "cb9ec8407954b2f6",
+  "origen": "meta-web"
+}

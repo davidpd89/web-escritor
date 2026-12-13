@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Personal, de Manuel Bellido, se dirige a lectores interesados en las biografías y memorias, con presencia también en la narrativa juvenil. Sus 210 páginas en castellano ofrecen una extensión intermedia para quienes buscan lecturas de este ámbito, frente a quienes prefieren obras centradas en la divulgación científica o técnica.",
+      "texto": "Para lectores que quieren un relato personal de Manuel Bellido contado en primera persona, con 210 páginas en tapa blanda. No encaja con quien busca ficción o un ensayo académico ajeno a biografías y memorias y novela juvenil que indica la editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Personal se publica en tapa blanda, con 210 páginas en castellano. Esta edición de Platero CoolBooks permite leerlo en papel y transportarlo sin recurrir a un volumen de tapa dura. Su extensión también permite distribuir la lectura en varias sesiones.",
+      "texto": "En tapa blanda, las 210 páginas de Platero CoolBooks permiten subrayar y llevar el libro en la mochila sin añadir peso. Al ser el único formato, funciona tanto para lectura seguida como para consulta por capítulos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se emparenta con 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección) y con Navigatio Vitae, ambos de Manuel Bellido. Personal comparte autor y tono de memoria con esos dos, mientras 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección) es una conversación coral y Navigatio Vitae toma otro rumbo temático dentro del mismo autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419132697",
+        "isbn-9791388290640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ed7a4aac47aced6e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6654bf913b140a6f",
+  "origen": "meta-web"
 }

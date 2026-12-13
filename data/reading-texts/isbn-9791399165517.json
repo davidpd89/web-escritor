@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa literaria en castellano que buscan una obra de extensión moderada. Sus 216 páginas permiten abordar una lectura menos prolongada que la de una novela extensa, frente a quienes prefieren relatos breves o géneros como la fantasía.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano firmada por Carmen de Burgos. La edición de Wallace & Co. Ediciones en tapa blanda con 216 páginas propone una lectura breve. No encaja con quien evita las segundas partes sin haber leído la primera.",
       "evidencias": [
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Wallace & Co. Ediciones contiene 216 páginas. Su encuadernación flexible y su extensión moderada favorecen el transporte habitual del libro y la lectura durante desplazamientos.",
+      "texto": "En tapa blanda, La malcasada: 2 (Las olvidadas) de Carmen de Burgos ofrece 216 páginas manejables para leer y subrayar. Al ser el único formato disponible entre los listados, concentra la compra, el préstamo y la anotación en el mismo ejemplar.",
       "evidencias": [
-        "editorial",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a La malcasada, de Carmen de Burgos, el título lo identifica como el n.º 2 y continúa la misma historia. Con La rampa: Mujeres en busca de independencia, de Carmen de Burgos, comparte autora y editorial en narrativa contemporánea, pero aborda otro título de la serie Las olvidadas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399337655",
+        "isbn-9791399337686"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8e5e48dc073de083",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

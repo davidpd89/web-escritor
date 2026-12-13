@@ -4,50 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la filosofía del lenguaje y en cómo las palabras condicionan el razonamiento. Queda fuera de las lecturas orientadas al aprendizaje de idiomas o a la mejora de la expresión escrita.",
+      "texto": "Encaja con lectores interesados en filosofía y en cómo el lenguaje condiciona el pensamiento. No encaja con quien busque una narración de ficción o una introducción breve a un autor concreto.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Editorial Rosamerón, publicada el 23 de septiembre de 2026, presenta en castellano el ensayo de Alejandro Villamor Iglesias sobre los problemas filosóficos que genera el lenguaje. Sus 304 páginas en tapa blanda permiten distinguirla, por extensión, de una introducción breve a esta materia. La encuadernación facilita el manejo del ejemplar durante una lectura de estudio que combine anotaciones, subrayados y relecturas.",
+      "texto": "Esta edición es la de tapa blanda de Editorial Rosamerón publicada el 2026-09-23. Consta de 304 páginas en castellano y es la versión recogida en el catálogo bajo ensayo y filosofía.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
+        "edicion",
         "fecha_publicacion",
-        "idioma",
         "numero_paginas",
-        "formato_edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite trabajar sobre las 304 páginas del ensayo mediante subrayados y anotaciones. Es un formato adecuado para detenerse en los argumentos y recuperar pasajes durante la relectura.",
+      "texto": "Cantos de sirena: Cómo el lenguaje nos crea trampas filosóficas de Alejandro Villamor Iglesias solo está en tapa blanda de Editorial Rosamerón, con 304 páginas. La extensión y el papel de tapa blanda permiten subrayar y volver a pasajes sobre lenguaje y filosofía, y llevarlo a clase o a grupo de lectura sin volumen excesivo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, comparte con este libro el interés por las cuestiones filosóficas. La diferencia reside en el objeto de reflexión: el alma en el primero y los problemas que genera el lenguaje en el segundo.",
+      "texto": "Frente a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, Cantos de sirena: Cómo el lenguaje nos crea trampas filosóficas se centra en el lenguaje como fuente de confusión filosófica. La diferencia está en el objeto: uno aborda un autor del canon trascendental y el otro, el mecanismo lingüístico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788424939397"
+        "isbn-9788431340995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8ce0ee3ec39358e9",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

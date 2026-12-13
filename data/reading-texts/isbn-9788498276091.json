@@ -1,33 +1,34 @@
 {
   "id": "isbn-9788498276091",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tratado de Francisco Fajardo Ruiz encaja con estudiantes y profesionales interesados en profundizar en osteopatía, posturología y anatomía de la pelvis. Sus 760 páginas y la especialización de las materias lo alejan de las lecturas introductorias sobre salud y bienestar general.",
+      "texto": "Para estudiantes y profesionales que necesitan la Historia de la osteopatía, la Posturología y el abordaje de las disfunciones miofasciales con foco en la pelvis. No encaja con quien busca divulgación general, por sus 760 páginas y su enfoque técnico del Tomo 1.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 760 páginas de este tratado de Francisco Fajardo Ruiz en un volumen físico de consulta. Por su extensión, resulta más adecuado para mantenerlo sobre una mesa de estudio, revisar apartados concretos y tomar notas aparte que para sostenerlo durante desplazamientos prolongados.",
+      "texto": "En tapa blanda, este Tomo 1 reúne 760 páginas sobre Historia de la osteopatía, Posturología y Abordaje osteopático de las disfunciones miofasciales con La pelvis I: ilíaco y pubis. El formato rústico de Editorial Dilema queda abierto sobre mesa de estudio y permite subrayar sin miedo al peso.",
       "evidencias": [
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tratado de osteopatía Tomo 3 (rústica): Las líneas de gravedad del cuerpo humano. La columna torácica. Las costillas. La columna cervical: Sistema cervical alto y Sistema cervical bajo comparte autoría con el volumen inicial de Francisco Fajardo Ruiz, pero amplía el estudio anatómico hacia la columna y las costillas frente al contenido dedicado a la pelvis, la posturología y las alteraciones miofasciales del tomo inicial.",
+      "texto": "Tratado de osteopatía Tomo 3 (rústica): Las líneas de gravedad del cuerpo humano. La columna torácica. Las costillas. La columna cervical: Sistema cervical alto y Sistema cervical bajo comparte autoría con este Tomo 1 de 760 páginas sobre Historia de la osteopatía y pelvis y lleva el foco a columna y líneas de gravedad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788498276121"
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d4c616d171eab06",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7184dd7d8f25bab5",
+  "origen": "meta-web"
 }

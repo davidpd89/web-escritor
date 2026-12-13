@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mitra y loriga: El obispo de Barcelona Berenguer de Palou II (c. 1197-1241): 4 (Tempus) se dirige a lectores interesados en la historia de Barcelona y en las figuras eclesiásticas del periodo comprendido entre 1197 y 1241. Su enfoque en un obispo concreto lo aleja de quienes buscan acontecimientos contemporáneos o novelas de ficción histórica.",
+      "texto": "Se dirige a lectores adultos interesados en las biografías medievales y la historia eclesiástica. El estudio del obispo Berenguer de Palou II ofrece una perspectiva centrada en una figura histórica concreta, frente a quienes buscan una introducción general a la historia medieval.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mitra y loriga: El obispo de Barcelona Berenguer de Palou II (c. 1197-1241): 4 (Tempus) se presenta en tapa blanda y consta de 336 páginas. Esta edición física permite consultar los pasajes dedicados al obispo de Barcelona y conservar el libro para posteriores lecturas sobre historia medieval.",
+      "texto": "La edición en tapa blanda contiene 336 páginas en castellano. El soporte impreso permite marcar referencias cronológicas, anotar nombres y recuperar pasajes concretos durante la consulta de esta biografía histórica.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Su comparación más directa es El Cardenal Antonio Despuig y Dameto (1745-1813): Patronazgo y Clientela: 30 (El Tall del temps maior), por el estudio de una personalidad eclesiástica desde la historia. La diferencia reside en el periodo y la figura estudiada: Martín Alvira Cabrer se ocupa de un obispo medieval, mientras que el otro libro aborda el patronazgo y las relaciones de clientela de un cardenal de época posterior.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399124927"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fa8cf39df76db59f",
+  "fuente_hash": "98edbe86e37062d0",
   "origen": "chatgpt-web"
 }

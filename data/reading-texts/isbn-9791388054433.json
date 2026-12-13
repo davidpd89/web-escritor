@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fechas lejanas (Narrativa) se dirige a lectores interesados en biografías y memorias, especialmente en obras de extensión moderada. Carmen Gauger firma un volumen de 202 páginas que se aparta de los manuales técnicos y de los libros centrados en instrucciones prácticas.",
+      "texto": "Encaja con lectores de biografías y memorias que siguen a Carmen Gauger y buscan un relato en castellano de 202 páginas. No encaja con quien espera manual técnico o ficción de género, porque Fechas lejanas (Narrativa) se encuadra en biografías y memorias según su edición.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fechas lejanas (Narrativa) está disponible en tapa blanda, con 202 páginas publicadas por Editorial Pre-Textos. La extensión permite llevar el ejemplar físico para leer fuera de casa y conservarlo como parte de una biblioteca de biografías y memorias.",
+      "texto": "Está disponible únicamente en Tapa blanda, en la edición de Editorial Pre-Textos, con 202 páginas. Ese formato resulta cómodo para lectura seguida y para anotaciones al margen. No consta en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa), de Juan Vallejo Llanos, coincide en el rótulo de narrativa pero se separa por objeto: memoria personal frente a relato de viajes. Con 1 de 700. Mi historia, de Rocío Ortega López, comparte el foco biográfico de Fechas lejanas (Narrativa), aunque con autoría y recorrido distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788482169446",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d5846b5c1e862cb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "53cbffcc9bc9f040",
+  "origen": "meta-web"
 }

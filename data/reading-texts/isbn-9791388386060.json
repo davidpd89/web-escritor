@@ -1,30 +1,32 @@
 {
   "id": "isbn-9791388386060",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fugitivo de mí se dirige a lectores de narrativa contemporánea que también tienen interés por el ensayo. Su clasificación editorial lo aleja de los manuales prácticos y de las obras centradas exclusivamente en contenidos técnicos.",
+      "texto": "Encaja con quien quiere leer a Sergio Royo Bueno en un texto de 244 páginas incluido en ensayo y en biografías y memorias. No encaja con quien busca una novela de ficción o un manual técnico, porque Fugitivo de mí parte de una experiencia personal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fugitivo de mí se presenta en tapa blanda, con 244 páginas en castellano. La edición de Pregunta Ediciones ofrece una lectura en papel de extensión contenida y permite conservar el volumen para posteriores consultas o relecturas.",
+      "texto": "Fugitivo de mí de Sergio Royo Bueno está en tapa blanda, 244 páginas en edición de Pregunta Ediciones. El formato en papel sostiene la lectura seguida de un texto que la editorial incluye en ensayo y narrativa contemporánea y permite marcar pasajes de memoria.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "sinopsis_editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "70eef32c61648fc2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "45c937c43d8db205",
+  "origen": "meta-web"
 }

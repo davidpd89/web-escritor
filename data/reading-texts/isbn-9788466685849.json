@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ojalá leas esto desde el infierno (Ediciones B), de Mackenzie Reed, encaja con lectores que buscan romance combinado con misterio y aventuras. Su mezcla de géneros se aleja de las historias centradas exclusivamente en una relación sentimental o en la resolución de un enigma.",
+      "texto": "Encaja con quien busca romance con aventuras y fantasía en la línea de Ojalá leas esto desde el infierno (Ediciones B) de Mackenzie Reed. No encaja con quien quiere ensayo, cocina o relato realista, porque Ediciones B lo incluye en Fantasía, Romance y Aventuras.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Ojalá leas esto desde el infierno (Ediciones B) reúne sus 352 páginas en un volumen físico publicado por Ediciones B. La edición Kindle permite leer el mismo título en un dispositivo electrónico o en el móvil, sin transportar el ejemplar impreso.",
+      "texto": "En Tapa blanda, las 352 páginas de Ojalá leas esto desde el infierno (Ediciones B) de Mackenzie Reed, edición de Ediciones B del 2026-10-22, dan cuerpo para lectura seguida y quedan bien como regalo. En Kindle se lleva entero en el móvil, permite avanzar sin lámpara por la noche y llevar las 352 páginas en el bolsillo.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "autores",
         "editorial",
+        "edicion",
+        "fecha_publicacion",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede cotejar con Barbie dreamscape, que plantea futuros escritos excepto el propio, y con Corazón de acero (OZ EDITORIAL). Comparten la presencia de fantasía, pero Ojalá leas esto desde el infierno (Ediciones B) combina ese marco con romance y aventuras en edición de Ediciones B.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388277481",
+        "isbn-9788418431340"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86241508992a83a3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d266aff7e45481a1",
+  "origen": "meta-web"
 }

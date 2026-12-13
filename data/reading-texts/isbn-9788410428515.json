@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ojalá lo hubiera sabido antes: Las claves para mejorar tu vida (Kitaeru Libros) se dirige a lectores interesados en el desarrollo personal y la autoayuda. Sus 312 páginas abordan ese ámbito desde una obra firmada por Álex Rovira, Francesc Miralles y Antoni Bolinches; no responde a la búsqueda de ficción narrativa.",
+      "texto": "Encaja con quien sigue a Álex Rovira, Francesc Miralles y Antoni Bolinches y busca claves para mejorar su vida desde la autoayuda. No encaja con quien quiere novela o ensayo histórico, porque Ojalá lo hubiera sabido antes: Las claves para mejorar tu vida (Kitaeru Libros) pertenece a Desarrollo personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar en papel las 312 páginas de Ojalá lo hubiera sabido antes: Las claves para mejorar tu vida (Kitaeru Libros). Por su extensión y temática de desarrollo personal, esta edición de Kitaeru Libros puede utilizarse para leer por apartados y volver a consultar pasajes.",
+      "texto": "En tapa blanda, sus 312 páginas permiten subrayar y llevar marca; en Kindle, el mismo texto de Kitaeru Libros se lleva entero en el móvil para consultas cortas. Los dos formatos recogen la edición publicada el 2026-10-01 con idéntico contenido.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Ecos del Olimpo: Sabiduría eterna para mejorar y transformar tu vida (Autoayuda y superación) comparte autoría de Álex Rovira y el enfoque de mejora personal, aunque aquel parte de la mitología y Ojalá lo hubiera sabido antes: Las claves para mejorar tu vida (Kitaeru Libros) reúne a tres autores. Frente a El ikigai del dinero: Los secretos para crear riqueza con propósito (Best Seller | No Ficción) coincide en Francesc Miralles, pero ese centra el propósito en el dinero y este en claves generales de vida.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408307020",
+        "isbn-9788466392747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "289ccf51cb484906",
-  "origen": "chatgpt-web"
+  "fuente_hash": "68663be792847eba",
+  "origen": "meta-web"
 }

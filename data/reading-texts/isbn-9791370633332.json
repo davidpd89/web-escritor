@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Corona por corona: 01 (Religión y Espiritualidad) se dirige a lectores interesados en obras de temática religiosa y espiritual. Por su clasificación, se diferencia de las novelas contemporáneas y de los manuales prácticos centrados en cuestiones técnicas.",
+      "texto": "Corona por corona: 01 (Religión y Espiritualidad), de María Gabriela López Silveira, encaja con quien busca una lectura breve de Religión y espiritualidad. No encaja con quien espera una novela o un manual técnico, porque la obra se inscribe en religión y espiritualidad y cuenta con 90 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Corona por corona: 01 (Religión y Espiritualidad) está editado en tapa blanda y consta de 90 páginas. La edición de Letrame S.l. ofrece un volumen físico breve, manejable para llevar consigo y consultar en papel. El título lo identifica como el n.º 01.",
+      "texto": "Solo consta en Tapa blanda, la edición de Letrame S.l. publicada el 2026-10-25. Con 90 páginas, ese formato se maneja con facilidad y sirve tanto para lectura en mesa como para préstamo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, que propone estudio de obras doctrinales, Corona por corona: 01 (Religión y Espiritualidad) se presenta como título de la serie 01. Frente a 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, ambos comparten enfoque en religión y espiritualidad, pero el segundo aborda intimidaciones ligadas a la evangelización.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781955761604",
+        "isbn-9798988975045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2804db38a24d3c79",
-  "origen": "chatgpt-web"
+  "fuente_hash": "848e264ebcac5edf",
+  "origen": "meta-web"
 }

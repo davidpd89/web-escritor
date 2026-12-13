@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes leen biografías y libros sobre figuras de la cultura y las artes, Quentin Tarantino: Mantener fuera del alcance de los niños (Alianza Pop) aborda una figura del cine desde la no ficción. No responde a la búsqueda de una novela ni de un manual práctico de creación cinematográfica.",
+      "texto": "Es para quien sigue biografías y memorias y arte y diseño alrededor del cine y quiere leer Quentin Tarantino: Mantener fuera del alcance de los niños (Alianza Pop) de Rubén de la Prida. No es para quien busca filmografía técnica completa, guion o novela de ficción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Quentin Tarantino: Mantener fuera del alcance de los niños (Alianza Pop) está disponible en tapa blanda, con 368 páginas en castellano. Es una opción física para leer, consultar y conservar en la estantería, sin el peso habitual de una encuadernación rígida.",
+      "texto": "Está en Tapa blanda y Kindle, con 368 páginas en la edición de Alianza Editorial. En tapa blanda aguanta mejor la relectura y el préstamo; en Kindle permite llevar las 368 páginas en el móvil y buscar nombres.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) y con Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción). Con el primero comparte colección Alianza Pop y el formato de biografías y memorias vinculadas a música y creación; con el segundo, el retrato de trayectoria artística, mientras Quentin Tarantino: Mantener fuera del alcance de los niños se centra en un cineasta.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e74bc95add16f07c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c648736f97e74cff",
+  "origen": "meta-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack rhonda se orienta a lectores interesados en cómic, novela gráfica y arte y diseño. La obra de VANO tiene 144 páginas y se presenta en tapa dura, por lo que encaja menos con quienes buscan una novela exclusivamente textual o una edición flexible de bolsillo.",
+      "texto": "Para quien sigue Cómic y novela gráfica dentro de Misterio y thriller y Arte y diseño, Pack rhonda de VANO encaja por ser pack en tapa dura de 144 páginas. No encaja con quien busca novela solo textual, porque la editorial lo incluye en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack rhonda se ofrece en tapa dura, con 144 páginas en castellano. La encuadernación rígida favorece su conservación y presentación como regalo, especialmente para quien reúne publicaciones de cómic y arte y diseño. Su extensión es relativamente breve para un volumen de estas características.",
+      "texto": "En este catálogo está en Tapa dura, el formato de su edición de Trilita Ediciones. Con 144 páginas, la tapa dura protege mejor el pack para colección y regalo, y mantiene el pliego de arte y diseño.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Black lagoon 12, Pack rhonda comparte el territorio de cómic y novela gráfica con foco en acción y thriller, pero difiere en autoría y en que Pack rhonda es un pack. Con Devorar al casuario coincide en el formato de cómic, aunque este último parte de un cuaderno heredado y cambia el tono.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467971651",
+        "isbn-9791388495250"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4946a8a36ec6bfbd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f4e16f052de73ac1",
+  "origen": "meta-web"
 }

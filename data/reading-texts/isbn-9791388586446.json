@@ -1,31 +1,34 @@
 {
   "id": "isbn-9791388586446",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 se dirige a quienes buscan estudiar la rentabilidad económica aplicada al sector hotelero. Su enfoque empresarial y sectorial lo distingue de los libros sobre atención al cliente, turismo recreativo o divulgación económica general.",
+      "texto": "Encaja con profesionales y estudiantes que buscan Economía y empresa y Manuales y formación centrados en establecimientos hoteleros. No encaja con quien quiere narrativa o recetas de gestión general, porque Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 es un manual específico de 154 páginas.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 se presenta en tapa blanda y tiene 154 páginas. El formato impreso permite consultar el contenido por apartados y conservar el volumen como material de referencia para el estudio.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 tiene una referencia cercana en Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 (v2), también de José Antonio Vela Martín. Los títulos comparten autor y asunto, aunque el segundo se identifica expresamente como una versión v2. Otra obra del autor, Confianza y seguridad en los establecimientos de restauración: la recepción y atención al cliente-HOTA14, se ocupa de la atención al cliente en restauración y no del análisis de rentabilidad hotelera.",
+      "modulo": "que_formato_elegir",
+      "texto": "Se presenta en Tapa blanda, con 154 páginas, según los formatos disponibles y la edición de Ediciones Playa Blanca. La tapa blanda facilita el uso en aula y la consulta rápida durante el trabajo, sin edición en tapa dura recogida aquí.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conviene verlo junto a Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 (v2) y a Confianza y seguridad en los establecimientos de restauración: la recepción y atención al cliente-HOTA14. Con la versión v2 comparte autor, José Antonio Vela Martín, y el mismo objeto de estudio sobre rentabilidad hotelera, con edición actualizada. Con el segundo comparte hostelería y enfoque profesional, aunque aquel se centra en restauración, recepción y atención al cliente.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788411354684",
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3735337eed86940",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f407ec0cb3ecb1da",
+  "origen": "meta-web"
 }

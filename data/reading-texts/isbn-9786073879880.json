@@ -4,36 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público juvenil que busca una novela donde coincidan la fantasía y el romance. Sus 720 páginas corresponden a una lectura extensa, alejada de las preferencias de quienes buscan historias breves o relaciones sentimentales sin elementos fantásticos.",
+      "texto": "La Muerte del Tiempo / The Dead of Time (Time Keeper), de Iria G. Parente, encaja con lectores de fantasía y romance juvenil que siguen sagas largas. No encaja con quien evite entregas extensas o busque no ficción, porque la edición en tapa blanda consta de 720 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 720 páginas forman un volumen de considerable extensión para conservar en la biblioteca personal. La edición Kindle permite continuar la lectura en dispositivos electrónicos sin transportar el ejemplar físico.",
+      "texto": "En tapa blanda sus 720 páginas piden sitio en estantería y aguantan mejor la relectura de saga. En Kindle aligera el peso y permite buscar nombres y saltar capítulos sin cargar el volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Dentro de la narrativa fantástica, puede compararse con A una traición de perdernos (SIREN FANTASY), de Lidia Castillo. La Muerte del Tiempo / The Dead of Time (Time Keeper) combina fantasía y romance desde la perspectiva creativa de Iria G Parente y se dirige al público juvenil.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9791387864293"
+        "numero_paginas",
+        "formato_edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a368654b234a1861",
-  "origen": "chatgpt-web"
+  "fuente_hash": "41047c48a9369761",
+  "origen": "meta-web"
 }

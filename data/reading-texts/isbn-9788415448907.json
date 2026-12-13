@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788415448907",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La NBA de los setenta (Baloncesto para leer) se dirige a lectores interesados en el baloncesto y en una etapa concreta de la NBA. Ignacio Morejón Guerrero y Marc Bret Cano firman un volumen de 528 páginas cuyo enfoque deportivo lo aleja de los libros de pasatiempos o de actividades manuales.",
+      "texto": "La NBA de los setenta (Baloncesto para leer) se dirige a aficionados interesados en la historia del baloncesto profesional. Su delimitación temporal encaja menos con quienes buscan información sobre competiciones actuales o ejercicios para mejorar su técnica deportiva.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La NBA de los setenta (Baloncesto para leer) se presenta en tapa blanda, con 528 páginas en castellano. La edición de Ediciones JC permite abordar una lectura extensa en papel y utilizar el volumen para consultar distintos pasajes, sin la rigidez de una cubierta dura.",
+      "texto": "La tapa blanda evita añadir el peso de una cubierta rígida a un volumen de 528 páginas. Por su extensión, resulta apropiado para una lectura repartida en varias sesiones y para conservarlo como parte de una biblioteca deportiva.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 366 historias del fútbol mundial que deberías conocer (Divulgación) y 95 Temporadas del Real Betis Balompié en la Liga el interés por el pasado del deporte. Ambos títulos se ocupan del fútbol, mientras que la obra de Ignacio Morejón Guerrero y Marc Bret Cano aborda el baloncesto de los setenta.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467076899",
+        "isbn-9791388049668",
+        "isbn-9791388049583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e5c28329a33d2b3",
+  "fuente_hash": "c0880ff16611c9ab",
   "origen": "chatgpt-web"
 }

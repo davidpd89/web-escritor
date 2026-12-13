@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo que buscan De las profundas tinieblas de Tartessos: 9 (La Zambrana) de Juan Gavilán, en castellano y con 326 páginas. No encaja con quien espera ficción histórica, porque la editorial la incluye en ensayo y forma parte de la colección La Zambrana.",
+      "texto": "De las profundas tinieblas de Tartessos: 9 (La Zambrana) de Juan Gavilán encaja con quien busca ensayo en castellano sobre Tartessos. No encaja con quien quiere ficción histórica novelada o una guía de viaje práctica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De las profundas tinieblas de Tartessos: 9 (La Zambrana) aparece solo en Tapa blanda, en edición de El Toro Celeste en castellano. Son 326 páginas del número 9 de La Zambrana, manejables en blanda para ir y venir entre capítulos y notas. Esa edición concentra los datos de fecha 2026-11-19 y editorial.",
+      "texto": "Está disponible en tapa blanda, con 326 páginas en edición de El Toro Celeste. Ese formato sostiene bien una lectura de ensayo extensa y permite llevarlo sin el peso de la tapa dura.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "formato_edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), De las profundas tinieblas de Tartessos: 9 (La Zambrana) coincide en tratar territorio e historia desde el ensayo, con autoría distinta. El primero se centra en textos coloniales y el segundo en Tartessos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
       ]
     }
   ],

@@ -4,29 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tontos (CHAI EDITORA), de Joan Silber, se sitúa en la narrativa contemporánea y encaja con lectores que buscan ficción de este ámbito. Sus 260 páginas en castellano suponen una extensión intermedia; quien prefiera poesía o ensayos históricos encontrará aquí una propuesta de otro género.",
+      "texto": "Encaja con quien busca relatos y narrativa contemporánea en una extensión media de 260 páginas; Los tontos (CHAI EDITORA), de Joan Silber, entra ahí. No encaja con quien busque novela histórica larga o manual formativo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Los tontos (CHAI EDITORA) es en tapa blanda y reúne 260 páginas. Publicada por Chai Editora en castellano, permite leer la obra en papel y llevarla en el bolso o la mochila; su extensión admite repartir la lectura en varias sesiones.",
+      "texto": "Solo consta en Tapa blanda, con 260 páginas en edición de Chai Editora en castellano, formato que aguanta bien la lectura fragmentada propia de relatos. Al ser tapa blanda, pesa poco y se abre cómodo para sesiones cortas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet por reunir historias breves en castellano; Los tontos (CHAI EDITORA), de Joan Silber, suma 260 páginas de autoría individual. Frente a 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, comparte estructura de relatos pero no temática centrada en amor y poema.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d8e3cf802b02431",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5c64f31a0962f35",
+  "origen": "meta-web"
 }

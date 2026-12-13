@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las memorias de artistas y en la formación de una cantante. El enfoque biográfico de Renee Fleming se aleja de los manuales de técnica vocal y de las novelas de ficción musical.",
+      "texto": "Encaja con quien quiere conocer la formación de una cantante lírica desde dentro. LA VOZ INTERIOR: La formación de una cantante (LIBROS SINGULARES), de Renee Fleming, relata en 256 páginas un recorrido vital ligado a arte y diseño, menos para quien busque novela o manual técnico de canto.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 256 páginas en castellano y permite leer la obra en papel. Es una opción para conservar las memorias de Renee Fleming en una estantería o llevarlas durante los desplazamientos, sin recurrir a un dispositivo electrónico.",
+      "texto": "Solo figura en Tapa blanda, con 256 páginas en edición tapa blanda. Ese tamaño permite lectura pausada y anotaciones, sin edición en tapa dura, Kindle o audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se alinea con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer y con Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción), de Fernando Navarro. Los tres son relatos de vida vinculados a la música, pero este de Renee Fleming se centra en la voz interior de una cantante, mientras los afines abordan dirección orquestal y banda pop.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6488a1d1c95949f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1f01b3b2bfb2737c",
+  "origen": "meta-web"
 }

@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La otra historia de la doble hélice: Ciencia, rivalidades y memoria en el descubrimiento del ADN, de Fermín Mar Aguilar, se dirige a lectores interesados en la historia de la ciencia y las relaciones humanas que rodean los descubrimientos. Su enfoque histórico se aleja de quienes buscan un manual de genética o una explicación exclusivamente técnica del ADN.",
+      "texto": "Se dirige a lectores interesados en la historia de la genética y en las rivalidades que acompañan a los descubrimientos científicos. Sus 105 páginas ofrecen una aproximación breve al descubrimiento del ADN desde una perspectiva histórica, más cercana a las relaciones entre investigadores que a la formación técnica en biología molecular.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La otra historia de la doble hélice: Ciencia, rivalidades y memoria en el descubrimiento del ADN se ofrece en tapa blanda y Kindle. La edición física tiene 105 páginas, una extensión breve para consultar en papel; Kindle permite llevar el texto en formato digital y leerlo desde un dispositivo compatible.",
+      "texto": "La tapa blanda resulta manejable para una obra de 105 páginas y permite subrayar o incorporar anotaciones durante la lectura. La edición Kindle facilita la consulta desde dispositivos electrónicos, el ajuste del tamaño de letra y la búsqueda de términos relacionados con la historia del ADN.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Breve Historia de la alquimia: Desde el fuego sagrado a la ciencia moderna el interés por los antecedentes históricos del conocimiento científico. Mientras Luis Claret aborda la evolución de la alquimia hacia la química, Fermín Mar Aguilar concentra su atención en el descubrimiento del ADN y las rivalidades asociadas a este episodio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413055473"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c1d51fe899b72688",
+  "fuente_hash": "2eccd70d502ebb4f",
   "origen": "chatgpt-web"
 }

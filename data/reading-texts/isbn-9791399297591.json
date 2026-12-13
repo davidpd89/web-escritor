@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "César Vallejo como profeta andino está dirigido a lectores de ensayo interesados en aproximarse a César Vallejo desde la perspectiva anunciada en el título. Sus 146 páginas ofrecen una extensión delimitada para abordar esa lectura; no responde a la búsqueda de una novela de ficción o de una antología poética.",
+      "texto": "Encaja con lectores de Ensayo interesados en César Vallejo como profeta andino y en la lectura de Abdennur Prado en castellano. No encaja con quien busca novela o un texto extenso, porque son 146 páginas centradas en ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "César Vallejo como profeta andino se publica en tapa blanda, con 146 páginas en castellano. Es una edición física que puede transportarse para leer fuera de casa y conservarse como material de consulta; su extensión permite distribuir la lectura del ensayo en varias sesiones.",
+      "texto": "En Tapa blanda, César Vallejo como profeta andino reúne sus 146 páginas en una edición ligera de Ápeiron Ediciones, fácil de llevar y anotar. Al figurar solo Tapa blanda, no hay alternativa en tapa dura, Kindle o audiolibro para esta fecha de publicación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formatos_disponibles",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano), con el que coincide en Ensayo y en edición en castellano. César Vallejo como profeta andino de Abdennur Prado se centra en Vallejo como profeta andino, mientras el otro aborda metafísica y filosofía del lenguaje.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4a11a018bef73387",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cd9d5acf07e522fa",
+  "origen": "meta-web"
 }

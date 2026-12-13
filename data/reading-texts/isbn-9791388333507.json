@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Yo, animal, de Nery Santos Gómez, se dirige a lectores que buscan poesía contemporánea en castellano. Con 148 páginas, ofrece una extensión acotada para leer en papel; por su clasificación poética, encaja menos con quienes prefieren una novela histórica o un ensayo.",
+      "texto": "Encaja con quien busca poesía en castellano de Nery Santos Gómez y prefiere un volumen breve de 148 páginas en tapa blanda editado por Pigmalion. No encaja con quien espera novela o ensayo extenso y quiere alejarse de la poesía que la editorial asigna a este título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Yo, animal cuenta con una edición en tapa blanda de 148 páginas, publicada por Pigmalion. Su extensión permite llevar el volumen en el bolso o la mochila y volver a sus páginas durante distintas sesiones de lectura; el papel facilita marcar pasajes y consultarlos después.",
+      "texto": "Solo figura como Tapa blanda, con 148 páginas en edición de Pigmalion. Ese soporte sirve para lectura pausada, para subrayar versos y para tener el libro a mano, sin versión en otros formatos en esta ficha.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yo, animal puede ponerse junto a La vaca que quería ser un pez, ya que Nery Santos Gómez figura en la autoría de ambos libros. La diferencia está en que Yo, animal aparece clasificado como poesía y firmado únicamente por Nery Santos Gómez, mientras que La vaca que quería ser un pez también acredita a Pedro Gabriel Gómez Santos.",
+      "texto": "Coincide con Almazuela: Fronteras desdibujadas II y con ¡Pruébame!: Desdibujando fronteras, de Nery Santos Gómez, en autoría y en la inclusión en poesía. Cada título es una entrega distinta de la misma autora, y Yo, animal consta de 148 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788419928535"
+        "isbn-9788418888182",
+        "isbn-9788410389298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0b92da68410547fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "838df8903d89cfa0",
+  "origen": "meta-web"
 }

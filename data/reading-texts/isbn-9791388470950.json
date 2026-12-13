@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El embrujo esmeralda encaja con quien busca una lectura breve de narrativa contemporánea firmada por Carlos García Rodríguez. Consta de pocas páginas en tapa blanda y tono de clásico contemporáneo. No encaja con quien necesita una novela extensa o un manual de formación.",
+      "texto": "El embrujo esmeralda encaja con lectores de narrativa contemporánea que buscan una obra literaria breve. Sus 44 páginas permiten plantear la lectura en una sola sesión y se alejan de las preferencias de quienes buscan novelas extensas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "formato_edicion",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El embrujo esmeralda se ofrece en Tapa blanda con 44 páginas, formato que permite una lectura seguida y conservar el ejemplar. Al ser la única entrada, no existe edición en tapa dura, Kindle o audiolibro.",
+      "texto": "La edición en tapa blanda contiene 44 páginas en castellano. Su reducida extensión facilita el transporte del ejemplar físico y permite reservarlo para una lectura breve fuera de casa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El embrujo esmeralda y (A)típicas ofrecen propuestas de lectura dentro de la narrativa. La primera es una obra de 44 páginas firmada por Carlos García Rodríguez, mientras que la segunda presenta una autoría compartida entre Laura Távora de la Riva y Paula Domínguez Domínguez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f873bf1dbe2d710",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

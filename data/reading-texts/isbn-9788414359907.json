@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este libro de Christopher Edge se dirige al público infantil interesado en Papá Noel y los elfos. Sus 22 páginas ofrecen una lectura breve relacionada con las celebraciones navideñas, mientras que su planteamiento encaja menos con quienes buscan novelas juveniles extensas o historias sin temática festiva.",
+      "texto": "Encaja con niños que disfrutan de las historias navideñas y sienten curiosidad por los preparativos de Papá Noel. El humor surge de las tareas de los elfos, el entrenamiento de los renos y los contratiempos del reparto de regalos. Su enfoque fantástico responde a intereses distintos de los de quienes buscan conocer el origen histórico de las tradiciones navideñas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne las 22 páginas de este libro infantil de Christopher Edge. La encuadernación rígida permite conservarlo para futuras lecturas y resulta apropiada para entregarlo como regalo físico. Su extensión facilita compartirlo en sesiones cortas.",
+      "texto": "La edición en tapa dura contiene 22 páginas e incorpora el cascabel de Rodolfo, un complemento físico vinculado a la temática navideña. Su extensión permite compartir la lectura en una sesión breve, mientras que la encuadernación rígida favorece su conservación como libro de regalo para sucesivas celebraciones.",
       "evidencias": [
-        "titulo",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 juegos divertidos- princesas y unicornios el público infantil y el interés por el entretenimiento relacionado con personajes fantásticos. El libro de BALLON propone juegos alrededor de princesas y unicornios, mientras que Christopher Edge desarrolla situaciones humorísticas sobre los preparativos navideños e incorpora el cascabel de Rodolfo.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be07823248d620ac",
+  "fuente_hash": "2558279be4e39ba0",
   "origen": "chatgpt-web"
 }

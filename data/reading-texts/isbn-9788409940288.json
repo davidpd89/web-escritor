@@ -4,33 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El relato de La vaca Marina se dirige al público infantil y a quienes buscan un libro breve en castellano. Sus 29 páginas permiten plantear una lectura de poca extensión; no responde a la búsqueda de una novela juvenil larga.",
+      "texto": "Está dirigido a niños pequeños interesados en los animales marinos y a familias que buscan cuentos sobre el cuidado de la naturaleza. Su combinación de ficción ilustrada y curiosidades zoológicas responde mejor a estos intereses que a los de quienes buscan exclusivamente un libro científico sobre el océano.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "idioma",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El relato de La vaca Marina está disponible en tapa blanda, con 29 páginas en castellano. Esta edición de Asenet Ángeles Chirino Campos permite manejar el libro en papel y guardarlo sin el volumen de una obra extensa.",
+      "texto": "La edición en tapa blanda tiene 29 páginas, una extensión adecuada para compartir el cuento en una sesión de lectura familiar. El soporte impreso permite observar las ilustraciones y consultar después el apartado educativo dedicado al molusco protagonista.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El relato de La vaca Marina y 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años comparten orientación infantil. El primero es un relato de Doña Asenet Chirino Campos; el segundo, de Spaulding C Crystal, plantea preguntas para explorar el mundo.",
+      "texto": "Comparte con 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años el propósito de estimular la curiosidad infantil. La diferencia está en que el cuento de Doña Asenet Chirino Campos utiliza una aventura ilustrada para introducir conocimientos sobre la fauna marina, frente al planteamiento de preguntas y respuestas del otro libro.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788353755235"
@@ -39,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a361a829ffba10c",
+  "fuente_hash": "c704a6be3d622763",
   "origen": "chatgpt-web"
 }

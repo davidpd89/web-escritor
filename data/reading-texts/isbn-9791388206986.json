@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Boda para ocho, de Manuel Rodríguez Barba, se dirige a lectores de narrativa contemporánea interesados en historias vinculadas, por su título, a una boda. Sus 300 páginas ofrecen una extensión mayor que la de una novela corta. Por su clasificación editorial, no se presenta como un manual de organización de celebraciones.",
+      "texto": "Para quien busca una novela de narrativa contemporánea de 300 páginas sobre una boda, escrita por Manuel Rodríguez Barba en castellano. No encaja con quien espera ensayo, biografía o un libro de arte y diseño; el volumen se centra en trama de ficción.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Boda para ocho está disponible en tapa blanda, con 300 páginas en castellano. La edición de Avant Editorial permite leer la novela en papel y conservarla en una estantería sin el peso habitual de una encuadernación rígida. Su extensión favorece repartir la lectura entre varias sesiones.",
+      "texto": "En tapa blanda, las 300 páginas de Avant Editorial permiten marcar capítulos y llevarlo de viaje sin volumen extra. Al ser el único formato, es el que sirve para lectura en casa y para regalo sin complicaciones de formato.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, y con 10 citas a ciegas (Ficción), de Ashley Elston. Boda para ocho comparte con ambos la etiqueta de narrativa contemporánea en el catálogo, pero se distingue por ser una novela de Manuel Rodríguez Barba centrada en una boda, frente a la coautoría de (A)típicas y al registro de ficción de 10 citas a ciegas (Ficción).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8059dd7a33791f75",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2a40cedbc3f72571",
+  "origen": "meta-web"
 }

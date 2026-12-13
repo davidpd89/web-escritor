@@ -1,29 +1,42 @@
 {
   "id": "isbn-9791259578662",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores que quieren conocer la orquesta mediante una obra musical concreta: la Sinfonía n.º 5 de Beethoven. Su orientación divulgativa y sus 32 páginas lo diferencian de los manuales extensos de interpretación instrumental y de las novelas ambientadas en el mundo de la música.",
+      "texto": "Está pensado para niños que sienten curiosidad por la música clásica y quieren familiarizarse con la orquesta mediante una composición de Beethoven. Por su carácter introductorio y sus 32 páginas, encaja menos con lectores que buscan formación musical especializada.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura tiene 32 páginas en castellano, una extensión que permite recorrer el contenido en sesiones breves. Su encuadernación rígida facilita conservar el volumen y utilizarlo como libro de consulta o regalo relacionado con la música orquestal.",
+      "texto": "La tapa dura favorece el uso repetido del libro durante las actividades de iniciación musical. Sus 32 páginas permiten plantear sesiones breves de lectura compartida en familia o utilizarlo como apoyo durante la escucha de la composición.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A Mateo le gusta el Bolero de Ravel (MUSICA MAESTRO) comparte el acercamiento a la música clásica mediante una composición concreta. El libro de Carolyn Sloan y James Williamson se distingue por utilizar una sinfonía de Beethoven para acercar al público infantil al funcionamiento de la orquesta.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388310805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "14b3fc66af2fbfc7",
+  "fuente_hash": "465bad2879e10997",
   "origen": "chatgpt-web"
 }

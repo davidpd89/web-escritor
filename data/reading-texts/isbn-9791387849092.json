@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nosotras. Historia ilustrada del feminismo (Libro de conocimientos) se orienta a lectores infantiles y juveniles interesados en conocer la historia del feminismo mediante una obra ilustrada. Sus 48 páginas permiten abordar un tema histórico y social en un volumen breve; no responde a la búsqueda de una novela de aventuras o fantasía.",
+      "texto": "Encaja con lectores que buscan una historia ilustrada del feminismo en formato de libro de conocimientos, de 48 páginas. No encaja con quien espera un ensayo extenso para adultos, porque es una edición en tapa dura de Litera Libros pensada como introducción visual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nosotras. Historia ilustrada del feminismo (Libro de conocimientos) está disponible en tapa dura, con 48 páginas y edición de Litera Libros. La encuadernación rígida facilita conservar el ejemplar y utilizarlo en consultas repetidas, mientras que su extensión permite manejarlo como un libro ilustrado de conocimientos de tamaño contenido en páginas.",
+      "texto": "En tapa dura, sus 48 páginas aguantan mejor la manipulación y el regalo. Al ser el único formato disponible, es el que presenta Nosotras. Historia ilustrada del feminismo (Libro de conocimientos) de Raquel Calvo tal como lo edita Litera Libros.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
+        "autores",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte enfoque con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) y con 101 mujeres que cambiaron el mundo (No ficción infantil), ambos centrados en referentes femeninos. Se diferencia porque Nosotras. Historia ilustrada del feminismo (Libro de conocimientos) aborda el feminismo como movimiento histórico, no solo biografías sueltas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427215023",
+        "isbn-9788427256729"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9f69bce62981f26",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6972b9773c677f83",
+  "origen": "meta-web"
 }

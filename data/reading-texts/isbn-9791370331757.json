@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El metal y su ciclo productivo se dirige a lectores interesados en la historia y en el estudio de los procesos productivos relacionados con el metal. Por su enfoque temático, se aleja de las lecturas centradas en personajes, tramas de ficción o conflictos narrativos.",
+      "texto": "Encaja con quien busca El metal y su ciclo productivo de Maria Isabel Molina Campuzano para entender procesos de historia en 208 páginas. No encaja con quien espera ficción o poesía, porque el libro se mueve en Historia y Manuales y formación y es un texto de no ficción.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El metal y su ciclo productivo está disponible en tapa blanda, con 208 páginas en castellano. Esta edición de Comares permite consultar el contenido en papel, volver a apartados anteriores y conservar el volumen como material de lectura o consulta.",
+      "texto": "En Tapa blanda, El metal y su ciclo productivo presenta sus 208 páginas en un volumen manejable para subrayar y consultar en mesa. Entre los formatos disponibles solo figura Tapa blanda, así que la lectura es en papel y sin alternativa digital en esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner al lado de Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX (Sociedad y Ciencias Sociales), que también analiza explotación de recursos en la península, mientras El metal y su ciclo productivo se centra en el metal. Frente a Afroespañolidad: Colonialismos y disidencias en los siglos XX y XXI: 1 (Serie Biblioteca Hispanoafricana), este título deja el debate cultural y se queda en el ciclo productivo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370182601",
+        "isbn-9788491597582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c806622dafec662c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f4d6aa983cb5b5e9",
+  "origen": "meta-web"
 }

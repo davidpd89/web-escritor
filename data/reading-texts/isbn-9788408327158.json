@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) está dirigido a quienes buscan libros de cocina y recetarios. Sus 264 páginas reúnen una propuesta gastronómica de Varios autores vinculada al aniversario de Planeta Gastro. No responde a la búsqueda de una novela o de una obra de ficción.",
+      "texto": "Encaja con quien sigue recetas de Grandes chefs y busca un recetario de Cocina y Ocio y tiempo libre para cocinar en casa. No encaja con quien busca narrativa o una guía ligera, porque es un volumen de 264 páginas de Planeta Gastro centrado en cocina.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este recetario conmemorativo de Planeta Gastro se presenta en tapa dura y tiene 264 páginas. El formato físico permite mantenerlo a mano en la cocina, consultar sus páginas y colocarlo en una estantería junto a otros libros gastronómicos. También puede entregarse como regalo en su edición encuadernada.",
+      "texto": "Solo está en Tapa dura, así que la elección es ese formato. Sus 264 páginas en tapa dura resisten el uso en la cocina y funcionan bien como regalo; 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) se consulta de pie y se guarda en la estantería.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dulces caseros (Gastronomía y cocina) y JOSPER: Pasión por las brasas (Tendencias gastronómicas) comparten con el recetario del aniversario de Planeta Gastro la temática culinaria y la autoría colectiva. Los dos primeros delimitan su contenido mediante los dulces y las brasas, respectivamente. El volumen conmemorativo se distingue por su planteamiento de aniversario y su referencia general al recetario.",
+      "texto": "Frente a Dulces caseros (Gastronomía y cocina), que se centra en repostería casera, este título de Varios autores reúne recetas de Grandes chefs de todo el recetario. Con Platos de cuchara (Gastronomía y cocina) comparte el enfoque de cocina, pero aquel va a guisos y potajes reconfortantes y este a un repertorio variado por su aniversario.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791370310547",
-        "isbn-9788408327295"
+        "isbn-9791370310554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bac65f025234f374",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7a73de3767848ae4",
+  "origen": "meta-web"
 }

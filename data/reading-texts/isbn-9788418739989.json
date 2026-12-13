@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ooku: Los Aposentos Privados, vol. 9, de Fumi Yoshinaga, está dirigido a lectores de cómic y novela gráfica en castellano. El título lo identifica como el volumen 9, un dato relevante para quienes siguen una colección; no responde a la búsqueda de una novela convencional escrita únicamente en prosa.",
+      "texto": "Encaja con lectores de cómic y novela gráfica y de novela histórica que siguen Ooku: Los Aposentos Privados, vol. 9, de Fumi Yoshinaga. No encaja con quien busque un tomo autoconclusivo sin conocer la serie, pues el título lo identifica como el n.º 9.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ooku: Los Aposentos Privados, vol. 9 se presenta en tapa blanda, con una edición de 416 páginas publicada por Tomodomo. Es un volumen físico que puede guardarse junto a otros tomos de la colección y consultarse directamente en papel, sin necesidad de un dispositivo de lectura digital.",
+      "texto": "Solo está en tapa blanda, con 416 páginas que en manga requieren buen lomo para apertura y conservación. Al ser una edición de Tomodomo en castellano, se guarda bien en colección junto a otros volúmenes.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ooku: Los Aposentos Privados, vol. 10, de Fumi Yoshinaga, comparte autora, universo y formato manga, y continúa la numeración que marca este vol. 9. Frente a Tamaki y Amane (Manga Josei), de Fumi Yoshinaga, que también es de la misma autora y demografía josei, este tomo pertenece explícitamente a la serie Ooku.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399277777",
+        "isbn-9791387918859"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dd79694cb764cd0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "379535f25926adc8",
+  "origen": "meta-web"
 }

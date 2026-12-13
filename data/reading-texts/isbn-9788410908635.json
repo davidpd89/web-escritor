@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción que siguen a Antonio Rubio Hernández y buscan cinco miradas sobre un mismo horizonte. No es para quien espera ensayo científico o manual, porque la editorial lo incluye en ciencia ficción y se presenta como ficción especulativa.",
+      "texto": "El quinto horizonte: Cinco miradas, un mismo horizonte de Antonio Rubio Hernández encaja con quien busca ciencia ficción en castellano con cinco miradas sobre un mismo horizonte. No encaja con quien quiere un ensayo científico puro o una novela histórica documental.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda y consta de 208 páginas en la edición de Editorial Letra Minúscula. Con esa extensión corta, el formato en tapa blanda permite lectura rápida y transporte sencillo.",
+      "texto": "Está en tapa blanda y en Kindle, con 208 páginas en edición de Editorial Letra Minúscula. La tapa blanda facilita la lectura lineal de 208 páginas; el Kindle permite llevarla entera en el móvil y ajustar tipografía.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El mundo después del mundo, de Antonio Rubio Hernández y La ciencia del espíritu: Conciencia, información y energía, de Antonio Rubio Hernández, comparte autoría de Antonio Rubio Hernández y fondo especulativo. Se diferencia porque El quinto horizonte: Cinco miradas, un mismo horizonte plantea cinco visiones narrativas en 208 páginas, mientras los otros títulos del mismo autor exploran mundo futuro y conciencia desde otros ángulos.",
+      "texto": "Frente a El mundo después del mundo del mismo Antonio Rubio Hernández, comparte autoría y encuadre de ciencia ficción, pero El quinto horizonte: Cinco miradas, un mismo horizonte se presenta con cinco miradas y un mismo horizonte. Con La ciencia del espíritu: Conciencia, información y energía, también de Antonio Rubio Hernández, coincide en autor, aunque aquel título se orienta a conciencia e información y no a relato de ciencia ficción.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788410908642",
@@ -38,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa18c34a2ebd622c",
+  "fuente_hash": "47793db734bdc002",
   "origen": "meta-web"
 }

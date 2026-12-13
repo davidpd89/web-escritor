@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788447179268",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de cómic y novela gráfica que siguen a Spiderman y buscan una entrega de aventuras en castellano. No encaja con quien busca narrativa sin imágenes, porque Spiderman: Cacería macabra es una edición de Salvat de 240 páginas en formato cómic.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa dura, con 240 páginas, edición de Salvat. Esa encuadernación aguanta mejor el paso de páginas y el coleccionado, y el volumen único se guarda y regala con más presencia que una grapa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Daredevil, de Salvat, comparte editorial, formato y colección, pero cambia protagonista y enfoque urbano. Con Los Vengadores, de Salvat, también de Salvat y 240 páginas, coincide en formato de equipo frente a la historia centrada en Spiderman.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "editorial",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788447179282",
+        "isbn-9788447179299"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "cb36d222e1268f0e",
+  "origen": "meta-web"
+}

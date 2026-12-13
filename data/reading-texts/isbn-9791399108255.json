@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791399108255",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El monje y la isla serena.: 3 (Tradición Theravada), de Master Maitri, se dirige a lectores interesados en espiritualidad, religión y reflexión filosófica vinculadas a la tradición Theravada. Por su orientación temática, se aleja de las lecturas centradas en economía, ciencia aplicada o ficción de misterio.",
+      "texto": "Para quien busca una lectura corta de 130 páginas sobre Tradición Theravada, en castellano. El monje y la isla serena.: 3 (Tradición Theravada), de Master Maitri, se encuadra en Desarrollo personal y Religión y espiritualidad, no para quien espera novela o manual extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El monje y la isla serena.: 3 (Tradición Theravada) cuenta con una edición en tapa blanda de 130 páginas, publicada por Www.edicionesamara.com. Su extensión permite distribuir la lectura en sesiones breves y conservar el ejemplar en papel para volver a los pasajes de interés.",
+      "texto": "El libro está disponible en Tapa blanda, en edición de Www.edicionesamara.com, con 130 páginas que se leen de una sentada. El título lo identifica como el n.º 3, lo que ayuda a seguir el orden de Tradición Theravada.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Anatomía del corazón: Compasión budista para transformar tu vida / A Fearless Heart: How the Courage to Be Compassionate Can Transform Our Lives, de Thupten Jinpa, coincide en el ámbito de compasión budista, pero El monje y la isla serena.: 3 (Tradición Theravada) es obra de Master Maitri y más breve. Frente a Aprender a ser valiente / How We Learn to Be Brave, de Mariann Edgar Budde, comparte Desarrollo personal y Religión y espiritualidad con distinta tradición y enfoque.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786073864572",
+        "isbn-9786073865227"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c8e39dc6badd614",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1995a30fe7b66cd5",
+  "origen": "meta-web"
 }

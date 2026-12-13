@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388586507",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la atención al cliente dentro de los establecimientos de restauración. Confianza y seguridad en los establecimientos de restauración: la recepción y atención al cliente-HOTA14 aborda una actividad profesional concreta; no está orientado a recetas de cocina ni a relatos sobre gastronomía.",
+      "texto": "Está orientado a profesionales de la restauración y personas que se forman en atención al público. Su temática se concentra en la confianza y la seguridad durante el trato con la clientela, por lo que responde a necesidades diferentes de las de quienes buscan formación culinaria.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda, con 104 páginas en castellano. Su extensión permite manejarlo como material físico de consulta sobre recepción, atención al cliente, confianza y seguridad en restauración, tanto para una lectura seguida como para volver a cuestiones concretas.",
+      "texto": "La tapa blanda contiene 104 páginas y permite manejar el manual durante sesiones de formación profesional. Su extensión facilita alternar la lectura con la toma de apuntes y recuperar contenidos concretos en consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Análisis de la rentabilidad en los establecimientos hoteleros-ADGD08 comparte autoría con este manual de José Antonio Vela Martín y aborda otro aspecto del sector hostelero. La diferencia reside en el objetivo formativo: el análisis económico de los hoteles frente a la seguridad y la confianza en el servicio al cliente de restauración.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586446",
+        "isbn-9788411354684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfea569ec90e9841",
+  "fuente_hash": "080c6fac40353018",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance en castellano que buscan una novela extensa de 426 páginas como Centro de gravedad, de Avril Bauer. No encaja con quien evita el romance como género principal o prefiere relatos breves.",
+      "texto": "Está pensado para lectores que buscan ficción romántica y prefieren dedicar varias sesiones a una misma obra. Con 426 páginas, se aleja de las preferencias de quienes buscan historias sentimentales de extensión reducida.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Centro de gravedad está en Tapa blanda y en Kindle. La tapa blanda, con 426 páginas, funciona para regalo y lectura sin pantalla; el Kindle permite llevar las 426 páginas en el móvil y ajustar letra.",
+      "texto": "La tapa blanda ofrece una edición física de 426 páginas para conservar en la biblioteca personal. El formato Kindle permite llevar la obra completa en un dispositivo compatible y ajustar el tamaño de letra sin transportar el volumen impreso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito de la ficción romántica con 24 historias para enamorarte en navidad: Relatos navideños y 30 relatos de amor y 1 poema desesperado. Frente a esas propuestas de piezas independientes, Centro de gravedad ofrece una obra de 426 páginas firmada por Avril Bauer.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "58499ac3b8b788a9",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

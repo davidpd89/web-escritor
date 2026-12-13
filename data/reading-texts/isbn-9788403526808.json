@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788403526808",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde me lleven tus huellas está dirigido a adultos que han perdido un animal de compañía, anticipan esa despedida o desean acompañar a otra persona durante el duelo. Su contenido gira alrededor de la pérdida y la memoria afectiva, por lo que no responde a quien busca una historia de aventuras protagonizada por animales.",
+      "texto": "Se dirige a adultos que atraviesan el duelo por la pérdida de un animal de compañía, anticipan su despedida o desean apoyar a alguien en esa situación. El contenido se centra en el vínculo afectivo y la conservación de los recuerdos, por lo que responde a una necesidad emocional distinta de la búsqueda de consejos veterinarios o de cuidados animales.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Donde me lleven tus huellas puede leerse en tapa blanda o en Kindle, según se prefiera conservar un ejemplar físico o utilizar un dispositivo electrónico. La edición impresa de Aguilar tiene 232 páginas y solapas, una presentación apropiada para guardar el libro o entregarlo como regalo. Kindle permite llevar la lectura en el móvil sin transportar el volumen.",
+      "texto": "La tapa blanda con solapas contiene 232 páginas y ofrece un ejemplar físico que puede conservarse como recuerdo o regalarse a alguien que atraviesa la pérdida de un animal querido. La versión Kindle permite realizar una lectura más privada desde el móvil o un lector electrónico, con posibilidad de guardar fragmentos para volver a ellos durante el duelo.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde me lleven tus huellas comparte con Neurocambios la atención al bienestar emocional y a la gestión de experiencias difíciles. Neurocambios aborda la modificación de patrones mentales perjudiciales, mientras que Yhong-Hee Shim se concentra en una circunstancia específica: afrontar la separación de un animal querido y preservar su recuerdo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408325291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "946bc11f5312d25b",
+  "fuente_hash": "764203e7543255cd",
   "origen": "chatgpt-web"
 }

@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores jóvenes que disfrutan de las novelas románticas ambientadas en contextos contemporáneos. Encaja menos con quienes buscan historias centradas en aventuras fantásticas o acontecimientos históricos.",
+      "texto": "Se dirige a lectores juveniles interesados en las historias románticas de ambientación contemporánea y las publicaciones vinculadas a Wattpad. Encaja menos con quienes buscan una novela centrada en conflictos históricos o elementos fantásticos.",
       "evidencias": [
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Montena incorpora una revisión del texto realizada por Ariana Godoy. Publicada el 21 de julio de 2022, contiene 336 páginas en castellano y se presenta en tapa blanda.",
+      "texto": "El rasgo que distingue esta edición es la revisión del texto por la propia Ariana Godoy, un dato relevante para quienes ya hayan leído la novela en una versión anterior. Montena publicó este volumen en castellano el 21 de julio de 2022, dentro de su línea Wattpad. La edición impresa consta de 336 páginas en tapa blanda, características que permiten identificar el ejemplar concreto al comparar distintas versiones de la obra.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "sinopsis_editorial",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
         "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite repartir sus 336 páginas entre sesiones de lectura en casa o durante los desplazamientos. Es un formato físico flexible para quienes prefieren leer en papel y conservar el ejemplar.",
+      "texto": "La tapa blanda permite leer las 336 páginas en papel y conservar el ejemplar en una biblioteca personal. Kindle facilita continuar la lectura desde el móvil, mientras que el audiolibro permite seguir la narración durante desplazamientos o tareas cotidianas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -31,20 +33,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora con Mi amor de Wattpad (Ficción) y Black & Blue: No debí retarlo (Lo más visto). Frente a estos títulos de Ariana Godoy, este volumen se distingue por incorporar una revisión del texto realizada por la propia escritora.",
+      "texto": "Comparte autora y vinculación con Wattpad con Fleur. Mi desesperada decisión (edición revisada por la autora) (DARKS 0) (Wattpad). Ambas publicaciones incorporan una revisión de Ariana Godoy, pero esta novela se presenta como una lectura romántica juvenil, mientras que la otra pertenece a la serie DARKS.",
       "evidencias": [
-        "autores",
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387724153",
-        "isbn-9788408253426"
+        "isbn-9788418798719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99dbb5e71248b971",
+  "fuente_hash": "db9a24c876a8d58a",
   "origen": "chatgpt-web"
 }

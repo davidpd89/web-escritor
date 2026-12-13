@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The World is Dancing Vol. 2 se dirige a lectores de cómic y novela gráfica que buscan una lectura extensa en castellano. Sus 594 páginas y su presentación como volumen 2 pueden encajar menos con quienes prefieren obras breves o títulos que no indiquen una numeración.",
+      "texto": "Para lectores de Juvenil que siguen Cómic y novela gráfica de corte Novela histórica, The World is Dancing Vol. 2 de Kazuto Mihara continúa la serie; el título lo identifica como el n.º 2. No encaja con quien busca inicio autoconclusivo, porque exige conocer lo anterior.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The World is Dancing Vol. 2 está disponible en tapa blanda, con 594 páginas publicadas por Moztros Producciones SL. Es una edición física que permite consultar y releer las páginas sin dispositivo electrónico, aunque su extensión supone más volumen para transportarla.",
+      "texto": "En este catálogo figura en Tapa blanda, que es el formato de su edición de Moztros Producciones SL. Con 594 páginas, The World is Dancing Vol. 2 de Kazuto Mihara es un tomo grueso de Cómic y novela gráfica y Novela histórica donde la tapa blanda reduce peso para llevarlo y leerlo por bloques. En castellano y con esa extensión, la blanda permite abrirlo cómodo en mesa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "The World is Dancing Vol. 1 es el antecedente directo de The World is Dancing Vol. 2 y comparte autor Kazuto Mihara y formato de cómic y novela gráfica. Frente a 36-39: Malos tiempos: Edición total (Reservoir Gráfica), que también es memoria histórica en viñetas, cambia el contexto y la autoría.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387953782",
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15454925a2d9749d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e0939606219de7ff",
+  "origen": "meta-web"
 }

@@ -4,27 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Marmota Y El Tejon Patinan En Invierno (El Delfín. Primeras lecturas) se dirige al público infantil que busca historias breves relacionadas con animales y actividades de invierno. Sus 24 páginas y su pertenencia a la colección Primeras lecturas lo distinguen de las novelas juveniles extensas.",
+      "texto": "Encaja con quien busca en castellano La Marmota Y El Tejon Patinan En Invierno de Pep Molist para primeras lecturas de la colección El Delfín. Con 24 páginas y edición en tapa blanda, funciona para lectura compartida breve. No encaja con quien busque novela extensa o texto sin apoyo visual.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Marmota Y El Tejon Patinan En Invierno (El Delfín. Primeras lecturas) se presenta en tapa blanda, con 24 páginas en castellano. Esta edición de Algar permite manejar un volumen breve en papel, tanto para leerlo de una vez como para volver a sus páginas durante las primeras prácticas de lectura.",
+      "texto": "Solo está disponible en Tapa blanda. Sus 24 páginas se hojean fácil y pesan poco en mochila o biblioteca de aula. La edición de Algar en tapa blanda mantiene el formato de colección.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El gigante de la nieve (ILUSTRADOS) comparte con La Marmota Y El Tejon Patinan En Invierno (El Delfín. Primeras lecturas) la autoría de Pep Molist y una referencia al invierno. La diferencia está en el enfoque anunciado por los títulos: uno gira alrededor de un gigante y el otro presenta animales que patinan, dentro de una colección de primeras lecturas.",
+      "texto": "Comparado con El gigante de la nieve (ILUSTRADOS), de Pep Molist, comparte autor y público infantil. El gigante de la nieve (ILUSTRADOS) parte de una pareja de campesinos en los Pirineos, mientras que La Marmota Y El Tejon Patinan En Invierno se centra en marmota y tejón patinando en invierno. Ambos son relatos breves del mismo autor en castellano.",
       "evidencias": [
         "titulo",
         "autores",
@@ -37,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb20a67bf2607c89",
-  "origen": "chatgpt-web"
+  "fuente_hash": "daa9ae6fb54c75fc",
+  "origen": "meta-web"
 }

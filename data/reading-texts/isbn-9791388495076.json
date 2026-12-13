@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "TÚ y yo somos polos opuestos, vol 8 se dirige a lectores de cómic y novela gráfica que buscan obras de Kocha Agasawa editadas en castellano. El título lo identifica como el volumen 8, por lo que no es la entrega inicial para quien pretenda empezar por el comienzo. Tampoco responde al formato narrativo de una novela escrita únicamente en prosa.",
+      "texto": "Encaja con lectores juveniles que buscan historias románticas contadas mediante viñetas y con presencia del humor. El título lo identifica como el n.º 8, un dato relevante para quienes prefieren comenzar una colección desde su primer volumen en lugar de incorporarse a una numeración avanzada.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "TÚ y yo somos polos opuestos, vol 8 cuenta con una edición de tapa blanda de 224 páginas, publicada por Milky Way Ediciones. El volumen físico puede guardarse junto a otras entregas y consultarse sin dispositivo electrónico. Para este título, la modalidad disponible es la tapa blanda en castellano.",
+      "texto": "La edición en tapa blanda contiene 224 páginas en castellano y permite incorporar el volumen a una colección física de cómics. Su encuadernación flexible facilita el transporte, mientras que el soporte impreso permite apreciar la composición de las viñetas sin depender del tamaño de una pantalla.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "TÚ y yo somos polos opuestos, vol. 7 comparte autoría y colección con este volumen, aunque ocupa una posición anterior en la numeración. Rompiendo el hielo 09: 9 también pertenece a Kocha Agasawa y permite explorar otra serie del mismo autor sin continuar la colección de TÚ y yo somos polos opuestos, vol 8.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467980417",
+        "isbn-9791388055836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "df17ecd773a2841c",
+  "fuente_hash": "c36381f8d01c791d",
   "origen": "chatgpt-web"
 }

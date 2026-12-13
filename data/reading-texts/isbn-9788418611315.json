@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sierra del cuervo se dirige a lectores de narrativa contemporánea en castellano. Sus 350 páginas permiten distinguirla de las lecturas breves; por su clasificación editorial, no es la opción más ajustada para quien busca un manual práctico o un ensayo especializado.",
+      "texto": "La sierra del cuervo encaja con lectores habituales de narrativa contemporánea que buscan una obra de extensión media. Sus 350 páginas se alejan de las preferencias de quienes buscan cuentos breves o lecturas para una sola sesión.",
       "evidencias": [
         "titulo",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sierra del cuervo está disponible en tapa blanda, con 350 páginas en castellano. Esta edición de La Rosa de Papel permite leer en papel y transportarla sin la rigidez de una cubierta dura; también puede colocarse en una biblioteca junto a otras novelas.",
+      "texto": "La edición en tapa blanda reúne las 350 páginas en un volumen de cubierta flexible. Este formato facilita llevar el libro durante los desplazamientos y continuar la lectura fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La sierra del cuervo comparte espacio dentro de la narrativa contemporánea con (A)típicas y 10 citas a ciegas (Ficción). La diferencia comprobable está en la autoría: Juan Gil Palao firma su obra individualmente, mientras que (A)típicas tiene dos autoras y 10 citas a ciegas (Ficción) pertenece a Ashley Elston.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c18ac47aefad3a9c",
+  "fuente_hash": "153e03a73c5d0779",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mirlo blanco, palomas negras encaja con lectores interesados en el misterio y el thriller dentro de la narrativa contemporánea. Con 450 páginas, propone una lectura extensa; resulta menos adecuado para quienes prefieren relatos breves o buscan una obra ajena al suspense.",
+      "texto": "Encaja con lectores de misterio que buscan una novela de L. J. Pruneda en tapa blanda y con trama de narrativa contemporánea. No encaja con quien evita las historias de 450 páginas o quien busca otro género distinto a misterio.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mirlo blanco, palomas negras se presenta en tapa blanda, con 450 páginas en castellano. La edición de Real Noir permite leer una novela extensa en papel sin recurrir a una encuadernación rígida, tanto en casa como durante los desplazamientos.",
+      "texto": "Mirlo blanco, palomas negras está en Tapa blanda en edición de Real Noir y suma 450 páginas en castellano. Ese volumen en tapa blanda aguanta bien la lectura continuada de misterio y permite subrayar y llevarlo en mochila sin funda rígida.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "edicion",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(In) esperado (Colección Titania NOVELA) es de Asier Olaizola Bermejo, mientras Mirlo blanco, palomas negras es de L. J. Pruneda y se mueve en misterio. 25 días hasta Navidad también aparece junto a él en este catálogo y su descripción habla de thriller de adviento, con título y autoría diferentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "271d860bfbf4a3d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ad47387d6a7ecb82",
+  "origen": "meta-web"
 }

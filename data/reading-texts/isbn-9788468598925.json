@@ -1,31 +1,45 @@
 {
   "id": "isbn-9788468598925",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de curar, de Alexios, se dirige a lectores interesados en el ensayo y la filosofía. Sus 336 páginas en castellano permiten abordar una lectura de reflexión, más cercana a la no ficción que a una novela de aventuras o misterio.",
+      "texto": "Encaja con quien busca narrativa contemporánea de Alexios de 336 páginas que toca filosofía y ensayo según la editorial. No encaja con quien espera manual clínico puro, porque es ficción contemporánea editada por Bubok Publishing.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El arte de curar está disponible en tapa blanda y Kindle. La edición física de Bubok Publishing reúne 336 páginas y permite consultar el texto en papel; Kindle ofrece una alternativa digital para leerlo en el móvil o en un dispositivo compatible.",
+      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda de 336 páginas aguanta subrayado y préstamo; Kindle permite llevar las 336 páginas en el móvil y ajustar letra para lectura nocturna.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se vincula directamente con La medicina al desnudo por compartir autor, Alexios, y ámbito de medicina. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, que es obra a dos manos, El arte de curar mantiene autoría individual y edición de Bubok Publishing en tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788468598789",
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3c7a7b0b6ced32c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9db966d6bdc2afc3",
+  "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores que estudian morfología general y buscan un manual de nivel académico, identificado en el título con MÁSTER. No responde al mismo interés que una obra de creación literaria o un libro de técnicas de escritura narrativa, pues su asunto central es la morfología.",
+      "texto": "Encaja con estudiantes del MÁSTER que necesitan base en morfología general y con quien prepara lingüística con enfoque académico. No encaja con quien busca divulgación ligera o ejercicios de lengua para secundaria, porque es un manual universitario de Uned.",
       "evidencias": [
         "titulo",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Uned tiene 203 páginas y está escrita en castellano. Puede utilizarse como volumen físico de estudio, con espacio para marcar pasajes y consultar contenidos de morfología general durante el trabajo académico.",
+      "texto": "Está en Tapa blanda, con 203 páginas de Uned pensadas para estudio del MÁSTER, con margen para notas y para llevar a tutorías. Ese tamaño de Manual de morfología general (MÁSTER) de Paolo Roseano permite trabajar capítulos completos sin el peso de un tratado y sin necesitar otro formato.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "titulo"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), que es manual de fiscalidad y empresa, mientras Manual de morfología general (MÁSTER) de Paolo Roseano se centra en lingüística teórica para máster. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte formato de manual de formación, pero cambia totalmente de disciplina y vocabulario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b23310412f339e49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f764f45a3f2aab4f",
+  "origen": "meta-web"
 }

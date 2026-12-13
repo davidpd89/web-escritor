@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388502040",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Protocolos más frecuentes de tomografía axial en el hospital se orienta a lectores interesados en los procedimientos de imagen médica utilizados en hospitales. Por su enfoque técnico y sus 64 páginas, queda fuera de la búsqueda de ficción o de una panorámica general de todas las disciplinas científicas.",
+      "texto": "Encaja con quien estudia o trabaja con tomografía axial y necesita repasar protocolos en el hospital, por el enfoque de Francisco José Cordones Hernández y Mihaela Narcisa Alergus. No encaja con quien busca narrativa o divulgación general, porque la obra está en Manuales y formación y ciencia.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Protocolos más frecuentes de tomografía axial en el hospital es de tapa blanda y tiene 64 páginas. Su extensión facilita llevar el volumen para consultar cuestiones relacionadas con la tomografía axial, mientras que la encuadernación permite guardarlo junto a otros materiales de estudio.",
+      "texto": "Está en Tapa blanda, con 64 páginas que caben en la bata y se consultan rápido entre turnos. Palmito Books, S.l. lo edita en ese formato para uso práctico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo aparece junto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. Aquellos tratan de fiscalidad y de gestión, mientras Protocolos más frecuentes de tomografía axial en el hospital se centra en procedimientos clínicos hospitalarios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b14197c018dded49",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb6f8c3ff0fb6f22",
+  "origen": "meta-web"
 }

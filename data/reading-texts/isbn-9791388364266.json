@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crash (Literaturas) encaja con lectores de misterio que prefieren dedicar varias sesiones a una misma obra. Sus 600 páginas se alejan de lo que busca quien prefiere relatos breves o lecturas de una tarde.",
+      "texto": "Crash (Literaturas) se dirige a lectores habituales de novelas de misterio que disfrutan de lecturas extensas. Sus 600 páginas requieren mayor dedicación que una novela breve, por lo que encaja menos con quienes buscan resolver una intriga en pocas sesiones.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,7 +13,7 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 600 páginas en un único volumen. La cubierta flexible favorece una lectura prolongada en casa, aunque su extensión merece tenerse en cuenta si se pretende llevar el libro a diario.",
+      "texto": "La tapa blanda permite incorporar a la biblioteca personal una novela de 600 páginas sin recurrir a una encuadernación rígida. Kindle facilita su lectura durante los desplazamientos, reduce el peso que debe transportar el lector y permite ajustar el tamaño de letra.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -21,12 +21,12 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) comparte autor y género con Crash (Literaturas). La diferencia editorial está en el acabado de los cantos del primero frente a la presentación en tapa blanda del segundo.",
+      "texto": "La verdad sobre el caso Harry Quebert (edición limitada cantos tintados) (Campaña | Edición con cantos tintados) comparte con Crash (Literaturas) la autoría de Joël Dicker y su orientación hacia el misterio. La diferencia editorial está en los cantos tintados de aquella edición frente a la presentación en tapa blanda y la alternativa digital de Crash (Literaturas).",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
         "categorias",
+        "afines_catalogo",
         "formatos_disponibles"
       ],
       "enlaces": [
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1535c2aa591346d",
+  "fuente_hash": "468e0082c059c777",
   "origen": "chatgpt-web"
 }

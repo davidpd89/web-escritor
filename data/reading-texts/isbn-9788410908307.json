@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788410908307",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dios existe: Estas son algunas pruebas, de Gabriel Arba, se dirige a lectores interesados en cuestiones religiosas y en argumentos sobre la existencia de Dios. Por el tema anunciado en el título, encaja menos con quienes buscan ficción narrativa o una aproximación centrada en prácticas espirituales cotidianas.",
+      "texto": "Encaja con lectores que buscan argumentos sobre la existencia de Dios desde religión y espiritualidad y filosofía. Con 158 páginas, propone lectura directa y breve. No encaja con quien busca novela, terror o cómic.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dios existe: Estas son algunas pruebas cuenta con 158 páginas y puede leerse en tapa blanda o Kindle. La edición física permite consultar y señalar pasajes en papel, mientras que Kindle facilita llevar la lectura en el móvil o en un dispositivo electrónico.",
+      "texto": "Está en Tapa blanda y Kindle, con 158 páginas en edición de Editorial Letra Minúscula de 2026-10-19. En tapa blanda, las 158 páginas se subrayan y prestan con facilidad. En Kindle, el texto de Gabriel Arba se lleva entero en el móvil para consulta rápida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Advaita-Vedanta: Blanco y en botella., que también trata espiritualidad pero desde la tradición vedanta, mientras Dios existe: Estas son algunas pruebas plantea pruebas teístas. Frente a Aforismos para reflexionar y meditar: 109 (Fragmentos), de Raimon Panikkar, comparte el tono reflexivo pero con autoría de Gabriel Arba y enfoque argumentativo.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399101379",
+        "isbn-9791387548278",
+        "isbn-9791388381522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ff2eef92619014d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "18869d697293dbf6",
+  "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan lecturas prácticas sobre nutrición, alimentación cotidiana y bienestar. Reset alimentario: Nutrición del futuro para el día a día (Alienta), de Pablo Ojeda, aborda ese ámbito desde la divulgación; no responde a quien prefiera ficción o relatos gastronómicos.",
+      "texto": "Encaja con lectores que buscan una propuesta de nutrición del futuro para el día a día, dentro de cocina y salud, con el planteamiento de Pablo Ojeda. No encaja con quien espera recetario extenso de alta cocina, porque el texto se centra en hábitos y tiene 208 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 208 páginas de Reset alimentario: Nutrición del futuro para el día a día (Alienta) en papel, mientras que Kindle facilita llevar el texto en el móvil o lector electrónico. La edición física, publicada por Alienta Editorial, puede mantenerse a mano para volver a consultar cuestiones de alimentación.",
+      "texto": "En tapa blanda, las 208 páginas de Alienta Editorial se dejan abierta en la encimera para consultar mientras se cocina. En Kindle, ese mismo contenido de Reset alimentario: Nutrición del futuro para el día a día (Alienta) se lleva en el móvil para la compra o el trabajo.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Alimenta tu vida, de Pablo Ojeda, que comparte autor y el foco en alimentación cotidiana, pero con estructura y selección de temas distinta. Frente a 100 alimentos para mantenerse joven: 100 remedios para detener la edad (VIVIR MEJOR), de Sarah Merson, coincide en Nutrición y bienestar y se diferencia en que Reset alimentario plantea un reset integral y no un listado de alimentos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413443522",
+        "isbn-9788425340796"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a29561048ee651c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eea3d7755d65c2c9",
+  "origen": "meta-web"
 }

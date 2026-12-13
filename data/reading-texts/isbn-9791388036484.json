@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apapachar se dirige a lectores de poesía en castellano que buscan un libro breve de 60 páginas. Por su clasificación como poesía, encaja menos con quien prefiere una novela extensa o una lectura centrada en contenidos prácticos.",
+      "texto": "Encaja con lectores de poesía que prefieren volúmenes breves y sesiones de lectura pausadas. Sus 60 páginas ofrecen una experiencia distinta de la novela extensa y se alejan de las preferencias de quienes buscan principalmente una trama narrativa.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Apapachar está disponible en tapa blanda, con una extensión de 60 páginas. Esta edición de Cuatro Hojas permite llevar el libro en papel sin el volumen de una obra extensa y conservarlo en una estantería de poesía.",
+      "texto": "La tapa blanda reúne las 60 páginas en un volumen ligero que facilita su transporte y la lectura en distintos lugares. Su formato físico permite marcar los pasajes que el lector desea recuperar durante futuras relecturas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apapachar comparte el género poético con 100 poemas para matar el tiempo, de Manuel Vivanco. Andrea Bravo Camacho presenta una obra de 60 páginas, mientras que el otro título identifica expresamente su propuesta mediante una cantidad concreta de poemas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1fc44ddf38f62843",
+  "fuente_hash": "a12640d2757aa6fc",
   "origen": "chatgpt-web"
 }

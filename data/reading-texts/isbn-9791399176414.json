@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sueño con tsunamis: Crónicas desde el abismo se dirige a lectores interesados en las crónicas, las memorias y el ensayo, incluido el público juvenil. Sus 168 páginas ofrecen una extensión contenida dentro de la no ficción. Encaja menos con quienes buscan una novela de fantasía o una historia construida alrededor de aventuras imaginarias.",
+      "texto": "Encaja con lectores de crónicas personales que quieren un texto corto, de 168 páginas, situado entre biografías y memorias, ensayo y política y actualidad. No encaja con quien busca ficción extensa o un manual técnico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sueño con tsunamis: Crónicas desde el abismo está disponible en tapa blanda, con 168 páginas en castellano. La cubierta flexible facilita llevarlo en una mochila o bolso, mientras que su extensión permite distribuir la lectura en varias sesiones. Esta edición física está publicada por Editorial Manos de Pan.",
+      "texto": "Solo está en Tapa blanda. Con 168 páginas, se lee de una sentada y se guarda fácil en mochila; el formato de Editorial Manos de Pan facilita el préstamo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El traidor: El diario secreto del hijo del Mayo, el rey del narcotráfico (Ocio, entretenimiento y viajes), de Anabel Hernández, coincide en la crónica en primera persona pero cambia el foco del narcotráfico a las crónicas desde el abismo que indica su título. Respecto a Examen de mi padre (Mapa de las lenguas) (Hispánica), de Jorge Volpi, ambos parten de lo biográfico, pero este libro de Joaquín Sánchez Mariño se presenta como crónicas breves y no como examen familiar extenso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788425370779",
+        "isbn-9788420431420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cdcb2e957b88453",
-  "origen": "chatgpt-web"
+  "fuente_hash": "359e2ff457d1bfff",
+  "origen": "meta-web"
 }

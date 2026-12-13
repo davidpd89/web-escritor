@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aristóteles y los paraguas perdidos (VARIOS) encaja con lectores que prefieren el cómic y la novela gráfica frente a la narrativa presentada únicamente en texto. Matthew Dooley firma una obra de 224 páginas en castellano, una extensión que la diferencia de los volúmenes gráficos más largos.",
+      "texto": "Encaja con quien busca humor en cómic y novela gráfica y sigue a Matthew Dooley en una edición de 224 páginas. No encaja con quien quiere novela al uso o un ensayo sobre Aristóteles, porque la obra está en la órbita del cómic.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aristóteles y los paraguas perdidos (VARIOS) cuenta con una edición en tapa dura de 224 páginas. Este formato ofrece una cubierta rígida para conservar el cómic en una estantería o entregarlo como regalo físico. Errata naturae publica el volumen en castellano.",
+      "texto": "Solo está en Tapa dura, con 224 páginas que resisten mejor el paso de manos y el préstamo. Ese formato de Errata naturae funciona como ejemplar de estantería y para leer sin pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si vienes de 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), aquí el humor no es de serie clásica Bruguera sino de autor único, Matthew Dooley. Frente a Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto), comparte el dibujo secuencial pero apunta a otro lector que al middle-grade.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9791388222757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cddd8716d26b8746",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e5c987899ceeed94",
+  "origen": "meta-web"
 }

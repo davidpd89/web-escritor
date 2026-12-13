@@ -1,29 +1,41 @@
 {
   "id": "isbn-9791399077421",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes se interesan por la caza y por los recuerdos familiares asociados a esta actividad durante 30 años. Su planteamiento se distancia de los manuales de técnicas cinegéticas y de los libros de pasatiempos, ya que el título sitúa la memoria personal y familiar junto a la afición.",
+      "texto": "Encaja con lectores que siguen la caza como afición y con quienes buscan recuerdos de familia vinculados al campo, como propone Desde el llano del lobo: 30 años de caza, familia y recuerdos. No encaja con quien quiere manual técnico de gestión cinegética o guía de especies.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desde el llano del lobo: 30 años de caza, familia y recuerdos se presenta en tapa blanda, con 216 páginas en castellano. Esta edición física permite leer el volumen por sesiones, señalar pasajes y conservarlo junto a otros libros dedicados a las aficiones y las experiencias personales.",
+      "texto": "En Tapa blanda y con 216 páginas, se lee como memoria seguida y se guarda fácil en mochila de campo. Ese soporte de Montes Media Producciones SL acompaña lectura por capítulos cortos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a C'est Le Dakar: Historias de un periodista en la carrera más dura del mundo por el componente de memoria personal ligada a una práctica exigente, aunque aquí el eje es la caza y la familia, no el motor. Frente a Alpinismo de secano: La esencia de la escalada natural (Literatura no ficción Desnivel), comparte tiempo libre en naturaleza, pero cambia la escalada por 30 años de vivencias de Carlos Vignau Martínez-Pardo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788498297461",
+        "isbn-9791370633912"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c8f4f608eb27106",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b3502a76d67b66e7",
+  "origen": "meta-web"
 }

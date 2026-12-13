@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin aletas no hay paraíso, de Natalia Rodríguez Ruiz, se dirige a lectores interesados en divulgación científica en castellano. Por su clasificación temática, se aleja de las novelas de ficción y de los manuales centrados en una disciplina técnica concreta.",
+      "texto": "Encaja con quien busca ciencia en castellano sobre vida marina en un libro corto de 140 páginas de Natalia Rodríguez Ruiz. No encaja con quien espera manual técnico de inteligencia artificial o libro de productividad y no le interesa el ensayo de ciencia.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
+        "sinopsis_editorial",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La opción de compra en papel de Sin aletas no hay paraíso es la tapa blanda, con una extensión de 140 páginas. El volumen de Natalia Rodríguez Ruiz, publicado por Q-book Cultura Integral, S.l., permite mantener la lectura en formato físico y resulta manejable para transportarlo o consultarlo en distintos momentos.",
+      "texto": "Solo se ofrece en tapa blanda, con 140 páginas fáciles de anotar y de llevar fuera de casa. Al no existir otras opciones entre los formatos disponibles, la elección pasa por esa encuadernación para lectura y consulta.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD), que trata de inteligencia artificial y productividad, Sin aletas no hay paraíso se centra en ciencia natural. Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), que explica fenómenos con números, este libro de Natalia Rodríguez Ruiz mantiene un recorte temático marino.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "autores",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410360860",
+        "isbn-9788466368216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "914d6bac0fa76260",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a09cb2a40a13555",
+  "origen": "meta-web"
 }

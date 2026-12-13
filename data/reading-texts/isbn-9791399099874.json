@@ -4,21 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere en castellano un texto breve de psicología y ensayo sobre identidad, como propone Tu Tú no tú y tu yo real. No encaja con quien busca una novela larga o un manual clínico extenso.",
+      "texto": "Encaja con quien busca ensayo breve de psicología en castellano. Tu Tú no tú y tu yo real de Erika Serra López tiene 52 páginas en tapa blanda de Varia Editio. No encaja con quien prefiera un manual extenso.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 52 páginas en la edición de Varia Editio. Al ser corto, se lee de una sentada y se presta bien para anotar y releer.",
+      "texto": "En tapa blanda, Tu Tú no tú y tu yo real de Erika Serra López ofrece 52 páginas que se leen de una sentada y se transportan sin peso. Es el único formato entre los disponibles, por lo que concentra lectura, subrayado y préstamo en papel.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "formato_edicion"
       ]
     }

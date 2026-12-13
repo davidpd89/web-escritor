@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un secreto entre ella y yo nº 03/03: 3 (Manga Yuri) se dirige a lectores de manga juvenil interesados en el género yuri. Sus 352 páginas ofrecen una lectura gráfica extensa, distinta de una novela escrita únicamente en prosa. El título lo identifica como el n.º 3 de 3, un dato relevante para quienes buscan una entrega concreta.",
+      "texto": "Encaja con quien sigue Un secreto entre ella y yo nº 03/03: 3 (Manga Yuri) de Kashikaze y busca romance en cómic y novela gráfica dentro de novela juvenil; el título lo identifica como el n.º 03/03: 3. No encaja si no lee manga yuri ni historias centradas en romance juvenil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un secreto entre ella y yo nº 03/03: 3 (Manga Yuri) se publica en tapa blanda, con 352 páginas en castellano. La edición de Planeta Cómic permite leer y conservar el manga en papel, con una encuadernación flexible. Su extensión es un factor que considerar si se quiere llevar el volumen fuera de casa.",
+      "texto": "Solo está en Tapa blanda, con 352 páginas en edición de Planeta Cómic. Ese volumen de 352 páginas en tapa blanda se lleva fácil y ocupa poco en estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y continuidad con Un secreto entre ella y yo nº 01/03: 1 (Manga Yuri) y Un secreto entre ella y yo nº 02/03: 2 (Manga Yuri), ambos de Kashikaze, por lo que mantiene personajes y tono yuri. Frente a A Business Proposal nº 08: 8 (Manhwa), cambia de origen y de trama laboral a romance escolar, pero sigue dentro del romance en formato cómic.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387918897",
+        "isbn-9791387920708",
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "563a73b80cef9bf8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "91c838e61ac7573b",
+  "origen": "meta-web"
 }

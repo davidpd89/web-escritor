@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Temario Común Grupo profesional E1. Personal laboral fijo del Estado está dirigido a quienes buscan material de estudio sobre el temario común de ese grupo profesional. Su enfoque de preparación y consulta administrativa lo diferencia de los ensayos de actualidad política o de las narraciones de ficción.",
+      "texto": "Encaja con quien prepara oposiciones y necesita el Temario Común Grupo profesional E1. Personal laboral fijo del Estado, encuadrado en poder y política y en manuales y formación. No encaja con quien busque narrativa, ensayo divulgativo o cocina; su uso es de estudio.",
       "evidencias": [
         "titulo",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Temario Común Grupo profesional E1. Personal laboral fijo del Estado se presenta en tapa blanda y tiene 342 páginas. El formato impreso permite estudiar por apartados, marcar páginas y realizar anotaciones durante el repaso del temario.",
+      "texto": "En tapa blanda, sus 342 páginas permiten subrayar y llevar el temario a clase o a la biblioteca. Es el único formato recogido para esta edición. El texto se presenta en castellano.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría de Adams y planteamiento de temario para empleo público con Temario 1 Administrativos de la Comunidad de Madrid. Turno libre. La diferencia está en el ámbito, ya que Temario Común Grupo profesional E1. Personal laboral fijo del Estado se centra en el Estado y no en la Comunidad de Madrid.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370700140"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8ac42a0504e51f23",
-  "origen": "chatgpt-web"
+  "fuente_hash": "edfd1638478c70cf",
+  "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788409911356",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la toma de decisiones, la psicología aplicada y el trabajo policial. Sus 96 páginas y su enfoque ensayístico lo separan de los thrillers protagonizados por policías y de las novelas de investigación criminal.",
+      "texto": "Decidir en segundos: El conocimiento invisible detrás del trabajo policial, de Gerardo E. Robaina Pacheco, encaja con quien busca 96 páginas sobre toma de decisiones policiales en castellano. No encaja con quien espera un manual operativo extenso, porque su ficha lo ubica en poder y política, psicología y ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 96 páginas en castellano, adecuada para subrayar y consultar pasajes sobre la toma de decisiones policiales. La versión Kindle permite llevar el texto en un dispositivo compatible y acceder a su contenido sin transportar el ejemplar impreso.",
+      "texto": "En tapa blanda, sus 96 páginas se leen de una sentada y se guardan fácil en mochila de servicio; en Kindle, ese mismo texto de Decidir en segundos: El conocimiento invisible detrás del trabajo policial viaja en el móvil para consulta rápida. Ambos soportes aparecen para este título.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Psicología aplicada a la función policial en municipios rurales de Andalucía: Guía práctica de intervención, Decidir en segundos: El conocimiento invisible detrás del trabajo policial comparte el ámbito policial y psicológico y se diferencia por centrarse en el conocimiento invisible de la decisión en segundos. Con Adictos a la ansiedad / Addicted to Anxiety mantiene la base de psicología y cambia el contexto policial por ansiedad.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409927845",
+        "isbn-9786073866958"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ec1813bbba83f05",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6883a5872a8dba78",
+  "origen": "meta-web"
 }

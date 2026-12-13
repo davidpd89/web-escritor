@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia de España y en la dimensión religiosa de la Reconquista. Su perspectiva histórica y espiritual responde a intereses diferentes de los de quien busca una aventura medieval de ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda la Reconquista desde el papel atribuido a los santos en la formación histórica de España. Antonio Puente Mayor adopta una perspectiva que relaciona el pasado histórico con el protagonismo de las figuras religiosas.",
+      "texto": "Encaja con quien sigue a Antonio Puente Mayor en historia vinculada a religión y espiritualidad y quiere un recorrido por la Reconquista a través de sus santos. No encaja con quien busque ficción histórica o un repertorio de leyendas sin marco histórico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,29 +12,40 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la construcción de España durante la Reconquista explicada mediante la figura de los santos como ejército de Dios. El enfoque combina historia y religión y espiritualidad, tal como lo clasifica La Esfera de los Libros.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda comprende 288 páginas y resulta manejable para repartir la lectura en varias sesiones. El soporte físico permite señalar referencias históricas y recuperar fragmentos concretos durante consultas posteriores.",
+      "texto": "Está en tapa blanda con 288 páginas, que funciona bien para lectura seguida y consulta. En Kindle se lleva completo en el móvil para viajes, y en audiolibro permite escucharlo mientras se hacen otras tareas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guía de la España Histórica, Legendaria y Misteriosa (Enigma) comparte autoría e interés por el pasado de España. Mientras aquella guía combina historia, leyendas y misterio, este volumen de Antonio Puente Mayor delimita su temática a la Reconquista y sus figuras religiosas.",
+      "texto": "Comparte autor con Guía de la España Histórica, Legendaria y Misteriosa (Enigma) y con Historia de la Giralda, ambos de Antonio Puente Mayor. Con el primero coincide en la mezcla de historia y relato legendario, aunque este libro centra esa mezcla en santos y Reconquista; con el segundo comparte el corte histórico sevillano y nacional, aquí ampliado a todo el territorio.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788417229016"
+        "isbn-9788417229016",
+        "isbn-9788417936679"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09cc724558b33ace",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0a43d9180c8b3b67",
+  "origen": "meta-web"
 }

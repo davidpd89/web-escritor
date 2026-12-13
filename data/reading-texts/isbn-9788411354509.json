@@ -1,44 +1,41 @@
 {
   "id": "isbn-9788411354509",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manejo de maquinaria agrícola-AGAU40, de Elsa Rubio Duce, se dirige a lectores interesados en los aspectos técnicos de la maquinaria utilizada en agricultura. Sus 98 páginas y su clasificación en ensayo y divulgación científica lo diferencian de una novela rural o de una obra de ficción.",
+      "texto": "Encaja con quien busca Manejo de maquinaria agrícola-AGAU40 de Elsa Rubio Duce para iniciarse en el manejo de maquinaria agrícola con un texto breve y técnico. No encaja con quien quiere una lectura de ocio o una novela del campo, porque su tema es operativo, su tono es formativo y su público es de aprendizaje profesional.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Manejo de maquinaria agrícola-AGAU40 se publica en tapa blanda, con 98 páginas en castellano. Esta edición de Avanza Editorial ocupa poco espacio y permite consultar el contenido en papel, una característica práctica para un título técnico de extensión limitada.",
+      "texto": "Está disponible en Tapa blanda, en edición de Avanza Editorial. Con 98 páginas, es un formato ligero para consulta en taller o aula y para anotaciones directas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manejo de maquinaria agrícola-AGAU40 puede compararse con Abonado y fertilización en agricultura ecológica-AGAU001PO, también de Elsa Rubio Duce, por su relación con las actividades agrícolas. El primero trata la maquinaria y el segundo se centra en el abonado y la fertilización ecológica, de modo que abordan aspectos diferentes del trabajo agrario.",
+      "texto": "Abonado y fertilización en agricultura ecológica-AGAU001PO, de Elsa Rubio Duce, coincide en autoría y en ámbito agrario, pero se centra en fertilización. ADG_A_0649_01. Mantenimiento básico de equipos, aplicaciones y red. ADG_C_004_5B cambia de sector hacia mantenimiento informático, aunque mantiene la estructura de manual corto de la misma autora.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388586422"
+        "isbn-9791388586422",
+        "isbn-9791370274542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0bbb3f0cad58717",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0945356c390cfa0e",
+  "origen": "meta-web"
 }

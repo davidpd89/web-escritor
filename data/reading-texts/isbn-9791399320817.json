@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No deberías haberme buscado: La continuación de 'No podrás demostrar tu inocencia' se dirige a quienes buscan seguir la obra mencionada en su subtítulo. La relación de continuidad aparece expresamente en el título, por lo que no responde a la misma búsqueda que una lectura independiente. Sus 186 páginas están editadas en castellano.",
+      "texto": "Encaja con quien ya leyó No podrás demostrar tu inocencia y quiere continuar la historia que propone No deberías haberme buscado: La continuación de 'No podrás demostrar tu inocencia' de Inkgenium Books. No encaja con quien busca un manual técnico, porque la obra se incluye en Ocio y aficiones y Ocio y tiempo libre y tiene 186 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No deberías haberme buscado: La continuación de 'No podrás demostrar tu inocencia' está disponible en tapa blanda, con 186 páginas. La extensión permite llevar el volumen en papel y utilizar separadores para retomar la lectura. La edición en castellano está publicada por Inkgenium Books.",
+      "texto": "Solo está disponible en Tapa blanda, con 186 páginas que facilitan lectura seguida en una tarde. Ese formato de Inkgenium Books resulta manejable para llevar No deberías haberme buscado: La continuación de 'No podrás demostrar tu inocencia' y retomarlo sin peso extra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), comparte la mecánica de intriga breve, pero No deberías haberme buscado: La continuación de 'No podrás demostrar tu inocencia' es continuación de una trama y no colección de casos. Con 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION) coincide en encuadre de ocio, aunque aquel trata equitación y no narrativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9788419982919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bede5983b99724fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93066a1dc71bb546",
+  "origen": "meta-web"
 }

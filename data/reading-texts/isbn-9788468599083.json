@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esencia y sonoridad asturiana en la Orquesta Sinfónica. se orienta a lectores interesados en la música orquestal y su relación con la identidad asturiana. Su temática musical y artística encaja menos con quienes buscan narrativa de ficción o una introducción general a otras disciplinas artísticas.",
+      "texto": "Esencia y sonoridad asturiana en la Orquesta Sinfónica., de Eladio Díaz Arango, encaja con lectores de arte y diseño que siguen la sonoridad asturiana en la orquesta sinfónica y prefieren un texto específico de 71 páginas. No encaja con quien espera una partitura general o una obra de narrativa, porque su edición en tapa blanda de Bubok Publishing es de estudio musical concreto.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Esencia y sonoridad asturiana en la Orquesta Sinfónica. se presenta en tapa blanda y contiene 71 páginas en castellano. Es un volumen breve que puede transportarse y consultarse en papel para seguir el tema musical tratado.",
+      "texto": "Solo existe en Tapa blanda, con 71 páginas que se consultan y marcan con comodidad. Esencia y sonoridad asturiana en la Orquesta Sinfónica., de Eladio Díaz Arango, en este formato resulta manejable para atril o biblioteca personal.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Cancionero, de Eladio Díaz Arango, y con Un camino de exploración, de Eladio Díaz Arango, por lo que mantiene el mismo foco en creación musical asturiana. Frente a Cancionero, que recopila canciones, este título se centra en la orquesta sinfónica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468582115",
+        "isbn-9788468599144"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0967535bbb2c361a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c427a6ab20ef6458",
+  "origen": "meta-web"
 }

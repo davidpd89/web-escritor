@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guía para crear sabor de Noma. (NeoPerson Cook) está dirigida a lectores interesados en cocina y en la creación de sabores. Por su enfoque gastronómico y sus 504 páginas, se distancia de los recetarios breves destinados exclusivamente a resolver comidas rápidas.",
+      "texto": "Encaja con cocineros y curiosos de la creación de sabor que quieren un volumen de referencia de Noma. No encaja con quien busque recetarios breves de pescado o pasta o colecciones de recetas de cine. La guía para crear sabor de Noma. (NeoPerson Cook), de René Redzepi, es un libro de cocina extenso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La guía para crear sabor de Noma. (NeoPerson Cook) está editada en tapa dura y tiene 504 páginas. Su encuadernación rígida permite mantenerla como volumen de consulta gastronómica y favorece su conservación, aunque su extensión la hace menos cómoda para transportar a diario.",
+      "texto": "Solo en tapa dura, con 504 páginas de Neo Person en castellano, edición de 2026-10-23. La guía para crear sabor de Noma. (NeoPerson Cook), de René Redzepi, ocupa y pesa como libro de consulta, así que funciona mejor en encimera o estantería que en bolso. La encuadernación rígida resiste manchas y apertura frecuente.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "edicion",
+        "idioma",
+        "fecha_publicacion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 platos de pescado y marisco (SABORES), de Jeni Wright, ambos son cocina, pero uno es guía para crear sabor desde Noma y el otro es repertorio centrado en pescado y marisco. Frente a 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs), de Varios autores, comparte cocina de autor, aunque el primero es obra de René Redzepi y el segundo es recopilación coral.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788408327158",
+        "isbn-9788425342295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6738483215606ff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b57be6406a3d1494",
+  "origen": "meta-web"
 }

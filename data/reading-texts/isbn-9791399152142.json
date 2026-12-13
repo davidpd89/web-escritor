@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley, está dirigido a lectores interesados en el análisis político, la filosofía y los mecanismos de la propaganda. Es un ensayo de 328 páginas, por lo que se aleja de quienes buscan una novela de ficción o una lectura centrada en aventuras y personajes.",
+      "texto": "Encaja con lectores de ensayo y de política interesados en cómo opera el discurso público. Cómo funciona la propaganda: 16 (meta·polis), de Jason Stanley, tiene 328 páginas y se inscribe en ensayo, filosofía y política, no en manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo funciona la propaganda: 16 (meta·polis) se publica en tapa blanda, dentro de una edición en castellano de Bauplan. Sus 328 páginas reúnen el ensayo en un volumen físico de cubierta flexible, que puede transportarse y consultarse para revisar cuestiones relacionadas con la filosofía y la política.",
+      "texto": "Está disponible en Tapa blanda, con 328 páginas en la edición de Bauplan. Ese formato resulta cómodo para lectura seguida y anotaciones al margen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Borrar La Historia / Erasing History: How Fascists Rewrite the Past to Control the Future, de Jason Stanley, comparte autor, Jason Stanley, y el análisis del poder sobre el relato; este título se centra en propaganda. Respecto a Cómo ser un disidente (Letras de Crítica), de Gal Beckerman, ambos abordan resistencia al autoritarismo, uno desde los mecanismos del discurso y otro desde la identidad disidente.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387748913",
+        "isbn-9788491999232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d7c03d74e9c12ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8adc068ae0398429",
+  "origen": "meta-web"
 }

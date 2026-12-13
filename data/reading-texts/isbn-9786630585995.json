@@ -1,29 +1,45 @@
 {
   "id": "isbn-9786630585995",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nefrostomía convencional. Uropatía obstructiva de causa oncológica se dirige a lectores interesados en un asunto médico concreto: la nefrostomía ante una obstrucción urinaria de origen oncológico. Su enfoque temático y sus 52 páginas lo alejan de las obras generales sobre salud y de la narrativa de ficción.",
+      "texto": "Encaja con quien necesita Nefrostomía convencional. Uropatía obstructiva de causa oncológica como material breve de consulta de 52 páginas. Queda fuera de quien busca divulgación general o narrativa.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Nefrostomía convencional. Uropatía obstructiva de causa oncológica contiene 52 páginas en castellano. Su extensión permite manejar el volumen como una publicación física breve y localizar pasajes durante una consulta o estudio sobre el tema médico del título.",
+      "texto": "Nefrostomía convencional. Uropatía obstructiva de causa oncológica solo aparece en Tapa blanda dentro de Editorial Academica Espanola. Con 52 páginas de Arian Pupo Peña, se deja anotar en márgenes, guardar en el bolsillo de la bata y consultar entre turnos sin depender de conexión.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y Nefrostomía convencional. Uropatía obstructiva de causa oncológica pertenecen ambos a Manuales y formación, pero con objeto distinto. El primero aborda sistema fiscal; el segundo, de Arian Pupo Peña, trata nefrostomía y uropatía obstructiva oncológica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7af531f32df10ca4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "889ac4d18e0c3663",
+  "origen": "meta-web"
 }

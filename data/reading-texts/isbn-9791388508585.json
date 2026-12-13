@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La otra soledad se dirige a lectores que buscan narrativa contemporánea en castellano. Su clasificación la sitúa en la ficción actual, sin presentarla como ciencia ficción, fantasía o novela histórica. Por tanto, encaja menos con quienes seleccionan sus lecturas específicamente por esos géneros.",
+      "texto": "La otra soledad encaja con lectores adultos interesados en la narrativa contemporánea en castellano. Por su género, responde menos directamente a quienes buscan literatura fantástica, divulgación o lecturas específicamente infantiles.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La otra soledad está disponible en tapa blanda, con 264 páginas en castellano. La extensión permite distribuir su lectura en varias sesiones, y la cubierta flexible facilita llevar el volumen durante los desplazamientos. También es una edición física que puede prestarse o conservarse después de leerla.",
+      "texto": "La edición en tapa blanda de La otra soledad reúne 264 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y disponer de un ejemplar físico en el que señalar pasajes o incorporar anotaciones.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La otra soledad y 25 últimos veranos (Memorias), de Stephan Schäfer, ofrecen distintas opciones dentro de la lectura contemporánea. La obra de Alfonso Carpintero Fernández se presenta como narrativa, mientras que el segundo título incorpora una referencia expresa a las memorias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9496f1831797416c",
+  "fuente_hash": "22856dce1ca3a22a",
   "origen": "chatgpt-web"
 }

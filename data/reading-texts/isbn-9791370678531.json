@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan una novela que combine fantasía y aventuras. Su título anuncia una primera parte, por lo que responde menos a las preferencias de quienes evitan comenzar historias planteadas en varias entregas.",
+      "texto": "Encaja con lectores que combinan el interés por la fantasía con las historias de aventuras. Su presentación como primera parte responde a quienes desean comenzar una historia de mayor recorrido, frente a quienes buscan exclusivamente narrativa realista.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,19 +12,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 236 páginas de esta primera parte en castellano. El formato permite incorporar el volumen a una colección física y recuperar fragmentos durante la lectura de posteriores entregas.",
+      "texto": "La edición en tapa blanda reúne 236 páginas para quienes prefieren leer en papel y conservar el ejemplar. La versión Kindle permite acceder a esta primera parte desde dispositivos compatibles y ajustar el tamaño de la letra.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, en la combinación de elementos fantásticos y aventuras. La obra de Mar Benegas incorpora humor y se orienta al público infantil de edad intermedia, mientras que LAS ENTRAÑAS DEL MUNDO: Primera Parte: El Secreto de Lumin plantea el comienzo de otra historia fantástica.",
+      "texto": "Coincide con Abril Abremundos 1 - El bosque susurrador (Montena) en la combinación de fantasía y aventuras. La obra de Mar Benegas incorpora humor y se orienta al público infantil, mientras que la de Pavis Cristina Beiras Moran se presenta como la primera parte de una historia fantástica centrada en el secreto de Lumin.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "afines_catalogo"
       ],
@@ -35,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a5b6362ca5c5c6f6",
+  "fuente_hash": "e2fa6fe58de025b5",
   "origen": "chatgpt-web"
 }

@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Proypal Volumen 1: 44 (Likantro), de Patricia Martín Rodríguez, se dirige a lectores de cómic y novela gráfica que buscan una obra en papel. Con 216 páginas, encaja menos con quienes prefieren narrativa escrita exclusivamente en prosa o ensayos; el título identifica la entrega como Volumen 1.",
+      "texto": "Está dirigido a lectores que disfrutan de las historias románticas contadas mediante viñetas. Por su naturaleza gráfica, responde menos a quienes prefieren desarrollar la lectura de una relación sentimental exclusivamente a través de la prosa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Proypal Volumen 1: 44 (Likantro) se publica en tapa blanda, con 216 páginas en castellano. Esta edición de Editorial Drakul, S.l. ofrece un soporte físico para la lectura de cómic y novela gráfica, con una encuadernación flexible que facilita transportarlo y guardarlo.",
+      "texto": "La edición en tapa blanda contiene 216 páginas y facilita el manejo del volumen durante la lectura. El soporte impreso permite seguir la distribución de las viñetas y apreciar su composición gráfica sin depender de una pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A Business Proposal nº 08: 8 (Manhwa) por su pertenencia a la narrativa gráfica de temática sentimental. Mientras que este título corresponde a una entrega numerada avanzada, el título de la obra de Patricia Martín Rodríguez lo identifica como el n.º 1.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387781552"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "90296ad8292de1cf",
+  "fuente_hash": "cc31e9fdb81c8e0b",
   "origen": "chatgpt-web"
 }

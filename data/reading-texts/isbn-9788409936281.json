@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788409936281",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en sustituir las conexiones wifi por cable y explorar cuestiones de privacidad y bienestar digital. Apaga el wifi. Conéctate a un Internet saludable.: Cómo eliminar el wifi y navegar por cable sin radiaciones: más salud, más privacidad, la misma Internet, de Joan Carles López Sancho, aborda ese cambio tecnológico; no está planteado como una guía general de alimentación o ejercicio.",
+      "texto": "Está dirigido a usuarios interesados en sustituir las conexiones wifi por conexiones mediante cable y conocer el planteamiento del autor sobre privacidad y exposición a radiaciones. Su enfoque resulta menos adecuado para quienes buscan aprender programación o profundizar en el funcionamiento de las redes inalámbricas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 292 páginas de esta guía sobre conexiones a Internet por cable y permite consultar sus explicaciones en papel. La edición Kindle ofrece la misma obra en formato digital, una alternativa para leerla desde el móvil o un lector electrónico compatible.",
+      "texto": "La tapa blanda ofrece un ejemplar de 292 páginas que puede mantenerse junto al equipo informático mientras se consulta el contenido. Kindle facilita la búsqueda de términos relacionados con la conectividad y permite acceder al libro desde dispositivos compatibles sin ocupar espacio físico.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con (ADGD352PO) Transformación digital de la empresa en el interés por la aplicación práctica de la tecnología. Mientras María José Rivas aborda la digitalización empresarial, Joan Carles López Sancho centra su propuesta en las conexiones a Internet mediante cable y las cuestiones de privacidad asociadas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eed0bdb3f7d971d1",
+  "fuente_hash": "621131265e3755da",
   "origen": "chatgpt-web"
 }

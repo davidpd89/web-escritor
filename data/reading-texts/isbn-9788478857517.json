@@ -1,29 +1,45 @@
 {
   "id": "isbn-9788478857517",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía farmacológica Podología 2026 se orienta a lectores interesados en la farmacología aplicada a la podología y en las publicaciones de contenido científico. Por su materia especializada, se diferencia de los libros de divulgación general que abordan cuestiones científicas sin centrarse en una disciplina sanitaria concreta.",
+      "texto": "Encaja con profesionales y estudiantes que necesitan la Guía farmacológica Podología 2026 como consulta rápida de fármacos en podología, con 512 páginas firmadas por Santiago Gómez Ortiz y Santiago Gómez Facundo. No encaja con quien busca divulgación general de salud o un libro de narrativa, porque es un manual técnico.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guía farmacológica Podología 2026 cuenta con una edición en tapa blanda de 512 páginas, publicada en castellano por Grupo Aula Médica, S.l. El soporte impreso permite consultar físicamente una obra extensa y localizar de nuevo los apartados durante su uso.",
+      "texto": "Guía farmacológica Podología 2026 circula en Tapa blanda, con 512 páginas editadas por Grupo Aula Médica, S.l. El formato en papel sostiene el uso en consulta y el transporte entre clases, con resistencia para el manejo frecuente.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte formato de manual y formación con Guía farmacológica Podología 2026, pero aborda gestión del talento y transformación digital en lugar de farmacología. (ADGD352PO) Transformación digital de la empresa también es manual formativo, con foco en empresa digital, distinto del enfoque clínico de Santiago Gómez Ortiz y Santiago Gómez Facundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5d50dd824263338c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b99cdf6af23e581c",
+  "origen": "meta-web"
 }

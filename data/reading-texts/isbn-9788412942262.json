@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El marisco gallego: Excelencia atlántica (Varios) se dirige a lectores interesados en el marisco gallego y en publicaciones sobre gastronomía. Su temática es más específica que la de un libro de cocina general, por lo que encaja menos con quienes buscan recetas de distintas especialidades. La obra de Javier Ozores Marchesi tiene 150 páginas.",
+      "texto": "Es para quien cocina o estudia producto y quiere un monográfico sobre marisco gallego dentro de cocina y ocio y tiempo libre. No encaja con quien busca novela o recetario general de pescado, porque el foco es la excelencia atlántica del marisco gallego.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ézaro se presenta en tapa dura y reúne 150 páginas. La encuadernación rígida resulta práctica para conservar el volumen en una biblioteca gastronómica o entregarlo como regalo. Es un libro físico centrado en el marisco gallego.",
+      "texto": "Solo está en tapa dura, la edición de Ézaro en castellano con 150 páginas que recoge El marisco gallego: Excelencia atlántica (Varios) de Javier Ozores Marchesi. La tapa dura protege de salpicaduras, aguanta abierta sobre la encimera y conserva mejor las fotos de producto, útil para consultar en cocina. Por extensión y presentación funciona como libro de sobremesa y regalo, dentro de cocina y ocio y tiempo libre.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 platos de pescado y marisco (SABORES), que es un recetario variado de 101 elaboraciones, El marisco gallego: Excelencia atlántica (Varios) se centra en un único producto gallego. Respecto a 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs), que reúne a varios chefs, este título de Javier Ozores Marchesi acota el tema al marisco gallego.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408327158",
+        "isbn-9788425342295"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e91f1f108351c963",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6c4161bec31a5e8d",
+  "origen": "meta-web"
 }

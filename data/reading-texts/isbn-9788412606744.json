@@ -1,28 +1,46 @@
 {
   "id": "isbn-9788412606744",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Antropología y Sociología se orienta a lectores interesados en el ensayo y en las materias sociales que anuncia su título. Su clasificación también incluye literatura juvenil, aunque no establece una edad concreta; quien busque exclusivamente fantasía o aventuras encontrará aquí un enfoque temático distinto.",
+      "texto": "Encaja con estudiantes que necesitan una introducción clara a Antropología y Sociología de Juan Pedro Lobatón Cebrián, con 152 páginas en castellano. No encaja con quien busca una novela, porque la editorial lo incluye en ensayo y novela juvenil y su estructura es de manual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Antropología y Sociología, de Juan Pedro Lobatón Cebrián, cuenta con una edición en tapa blanda de 152 páginas. Su extensión permite organizar la lectura por sesiones y utilizar el ejemplar físico para consultar pasajes o tomar notas sobre los temas tratados.",
+      "texto": "Antropología y Sociología solo figura en Tapa blanda. Con 152 páginas, ese formato pesa poco en la mochila y permite subrayar y tomar notas al margen para clase.",
       "evidencias": [
         "titulo",
-        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que aborda fiscalidad, este título de Juan Pedro Lobatón Cebrián se centra en Antropología y Sociología para público juvenil. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte la etiqueta de formación, pero con otro ámbito disciplinar.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f881279f7784a054",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d560ba1b8bbe5429",
+  "origen": "meta-web"
 }

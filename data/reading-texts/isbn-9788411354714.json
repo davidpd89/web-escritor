@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788411354714",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curso básico de protección de datos-CTRG0012, de Elsa Rubio Duce, se dirige a lectores interesados en una introducción a la protección de datos desde el ámbito jurídico. Con 78 páginas, su extensión es reducida frente a la de un tratado amplio. Por su materia, no responde a la búsqueda de una novela ni de un manual sobre otras especialidades profesionales.",
+      "texto": "Encaja con quien busca un manual corto de protección de datos para formación, con 78 páginas en castellano ubicado por la editorial en derecho. No encaja con quien quiera narrativa larga o desarrollo ensayístico, porque Curso básico de protección de datos-CTRG0012 de Elsa Rubio Duce es un curso básico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Curso básico de protección de datos-CTRG0012 se ofrece en tapa blanda, con 78 páginas en castellano. La edición de Avanza Editorial permite consultar el contenido en papel y volver a apartados concretos durante el estudio. Su extensión facilita llevar el volumen junto con otros materiales de formación.",
+      "texto": "Solo está en Tapa blanda entre los formatos disponibles, en edición de Avanza Editorial de 2026-10-27. Con 78 páginas, resulta manejable para subrayar, llevar a clase y guardar como material de curso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Aprende a realizar tu declaración de la renta-ADGN10, de Elsa Rubio Duce, comparte autora y carácter de manual corto de Avanza Editorial, pero cambia de materia: uno es protección de datos y el otro es renta. Frente a Prevención de riesgos laborales y ergonomía en hostelería-SEAD02, de Elsa Rubio Duce, ambos son cursos breves de formación, con enfoque distinto en sector y normativa.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788411354646",
+        "isbn-9791388586651"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9aaf737fade15332",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9e6b7cbc2ecf2b6d",
+  "origen": "meta-web"
 }

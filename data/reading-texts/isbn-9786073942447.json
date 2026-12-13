@@ -4,46 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer la historia desde la experiencia personal y el testimonio autobiográfico. Queda fuera de las preferencias de quienes buscan ficción histórica o estudios políticos de carácter general.",
+      "texto": "Encaja con quien busca un testimonio directo en primera persona encuadrado en Historia y Biografías y memorias. No encaja con quien busca una novela o un manual, porque El Diario de Ana Frank. Edición Tapa Dura (Memorias) / The Diary of Anne Frank (a Memoir) es el diario de Ana Frank.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La obra reúne memoria personal, historia y política mediante el formato de diario. La perspectiva autobiográfica de Ana Frank distingue este texto de los estudios históricos centrados en acontecimientos colectivos.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura resulta adecuada para conservar el diario en una biblioteca personal o entregarlo como regalo. Sus 304 páginas quedan protegidas por una cubierta rígida que favorece la conservación durante sucesivas lecturas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El legendario comandante Robert Merriman: Vida y muerte del jefe del Batallón Lincoln que inspiró a Hemingway (Espasa Historia de España) comparte el interés por las experiencias individuales dentro de la historia. Frente al relato biográfico sobre otra persona, el diario de Ana Frank presenta una perspectiva autobiográfica.",
+      "texto": "Recoge el testimonio personal de Ana Frank presentado como memoria. Su contenido se encuadra en historia y política, además de memoria personal, según la clasificación de la editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo existe en tapa dura, con 304 páginas. Es un volumen pensado para conservar y prestar, editado en castellano por Planeta Mexicana.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), ambos se inscriben en biografías y memorias, pero aquí la voz es la de Ana Frank en su propio diario. Con Concepción Arenal: La caminante y su sombra (Españoles Eminentes) comparte el marco biográfico, aunque El Diario de Ana Frank. Edición Tapa Dura (Memorias) / The Diary of Anne Frank (a Memoir) ofrece testimonio directo y no semblanza escrita por otro autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788467083439"
+        "isbn-9788430628537",
+        "isbn-9788430619283"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d045afa8cc6338d1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

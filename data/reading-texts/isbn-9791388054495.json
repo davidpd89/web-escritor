@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un derramarse de pájaros (La Cruz del Sur), de Antonio Tápies Barba, encaja con lectores que buscan poesía en castellano y volúmenes de extensión reducida. Sus 64 páginas lo distinguen de una novela larga; quienes prefieran una narración extensa en prosa encontrarán aquí otro género literario.",
+      "texto": "Para quien busca poesía en castellano en formato corto, con 64 páginas. No encaja con quien quiere narrativa o un poemario extenso de varios cientos de páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un derramarse de pájaros (La Cruz del Sur) se publica en tapa blanda, con 64 páginas. Su extensión facilita llevar el volumen en una bolsa y volver a páginas concretas durante la lectura; la edición en papel de Editorial Pre-Textos permite consultarlo sin pantalla.",
+      "texto": "Solo está en Tapa blanda en Editorial Pre-Textos, con 64 páginas. Ese tamaño cabe en bolsillo y se lee en trayecto corto sin necesidad de marcapáginas. La edición de 2026-10-28 en castellano mantiene el texto de Antonio Tápies Barba en un cuaderno ligero.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en poesía en castellano, pero Un derramarse de pájaros (La Cruz del Sur) de Antonio Tápies Barba tiene 64 páginas frente a una antología más larga. Con 12 sones para 12 poetas, de Anthony Geist, Paco Díez, comparte el formato breve y de autoría colectiva frente a autoría individual, y cambia el eje temático del son.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6382a0d8ee278888",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e255ca2a93a95df0",
+  "origen": "meta-web"
 }

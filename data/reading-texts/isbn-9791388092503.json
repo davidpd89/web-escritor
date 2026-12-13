@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una solitaria voz humana (Láurea), de Svetlana Alexievich, se dirige a lectores de biografías, memorias, historia y ensayo. Sus 192 páginas ofrecen una extensión contenida para estos géneros; encaja menos con quien busca una novela fantástica o una lectura centrada en la ficción de aventuras.",
+      "texto": "Para quien lee historia y ensayo y quiere un volumen breve de Svetlana Alexievich como Una solitaria voz humana (Láurea). No encaja con quien busca novela de ficción o manual técnico, porque la editorial la incluye en historia y ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Una solitaria voz humana (Láurea) puede leerse en tapa dura o en Kindle. La edición física de Debate reúne 192 páginas y ofrece una encuadernación rígida para conservarla o regalarla; Kindle permite llevar la lectura en un dispositivo compatible sin cargar con el libro.",
+      "texto": "Una solitaria voz humana (Láurea) está en Tapa dura, con 192 páginas, formato que protege mejor el ejemplar de Debate para relectura y regalo. Kindle ofrece el mismo texto de 192 páginas en el móvil con tipografía ajustable. Ambos están entre los formatos disponibles de la ficha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una solitaria voz humana (Láurea) comparte autoría con Voces de Chernóbil: Crónica del futuro (Historia), también de Svetlana Alexievich, y ambas se sitúan en el ámbito histórico. La segunda identifica expresamente Chernóbil como asunto central, mientras que la primera presenta un título centrado en una voz individual. Las dos se relacionan con la historia y los testimonios personales desde sus respectivas clasificaciones y títulos.",
+      "texto": "Frente a Voces de Chernóbil: Crónica del futuro (Historia), de Svetlana Alexievich, Una solitaria voz humana (Láurea) coincide en autoría, Svetlana Alexievich, y en el tema de testimonios ligados a la historia reciente, aunque este libro tiene 192 páginas en tapa dura. Con Voces de Chernóbil (edición especial): Crónica del futuro (Best Seller | Ediciones Conmemorativas), de Svetlana Alexievich comparte autora y tono de crónica y se diferencia en extensión y presentación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
+        "formato_edicion",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788466387590",
         "isbn-9791388387937"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e50551fd0cd62289",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0109d3cd1d8976b4",
+  "origen": "meta-web"
 }

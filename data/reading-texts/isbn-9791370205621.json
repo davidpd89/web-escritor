@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Libro de la Ley: Liber AL vel Legis (Sapientia Aurea) se dirige a lectores interesados en obras relacionadas con la religión y la espiritualidad. Su clasificación temática encaja menos con quienes buscan una novela de aventuras o un libro de divulgación científica, ya que se sitúa en un ámbito de lectura diferente.",
+      "texto": "Encaja con quien quiere leer directamente El Libro de la Ley: Liber AL vel Legis (Sapientia Aurea) de Aleister Crowley en castellano, desde interés por religión y espiritualidad. No encaja con quien busque novela histórica o ensayo académico actual, porque es texto breve de 136 páginas en tapa blanda incluido en religión y espiritualidad.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 136 páginas de El Libro de la Ley: Liber AL vel Legis (Sapientia Aurea) en un ejemplar físico que facilita la consulta. Kindle permite leerlo en formato digital desde dispositivos compatibles, mientras que el audiolibro ofrece la posibilidad de escucharlo durante desplazamientos u otras actividades.",
+      "texto": "Se encuentra en Tapa blanda, Kindle y Audiolibro, con 136 páginas en edición de Almuzara. La tapa blanda es útil para anotar; el Kindle deja llevar el texto corto en el móvil y el audiolibro permite escucharlo sin sostener el libro.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion trata evangelización desde otra confesión, mientras El Libro de la Ley: Liber AL vel Legis (Sapientia Aurea) de Aleister Crowley presenta Liber AL vel Legis. 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas comparte el ámbito de religión y espiritualidad, pero como devocional cristiano, distinto en origen y uso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9798988975045",
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b739f63c5582611",
-  "origen": "chatgpt-web"
+  "fuente_hash": "04cf4a206e1f409c",
+  "origen": "meta-web"
 }

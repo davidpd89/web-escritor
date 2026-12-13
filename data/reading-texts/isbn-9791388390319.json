@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Peter Seilern interesados en economía y empresa que buscan una 3a ed. actualizada y ampliada. No encaja con quien busca ficción o manual técnico de otro sector, pues la editorial la incluye en economía.",
+      "texto": "Encaja con quien busca en economía y empresa un texto breve de gestión del rendimiento; Tan solo los mejores lo logran (3a ed. actualizada y ampliada) de Peter Seilern condensa la propuesta en 186 páginas. No encaja con quien espera narrativa o manual fiscal extenso.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "titulo"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 186 páginas resultan manejables para subrayar y llevar a reuniones, con edición de Profit en castellano. Al estar solo en tapa blanda disponible, la lectura es en papel, sin alternativa en otros soportes listados.",
+      "texto": "En Tapa blanda, sus 186 páginas se manejan fácil para subrayar y llevar a reuniones; la edición de Profit en tapa blanda ocupa poco en la mochila. En Kindle, de los formatos disponibles Tapa blanda y Kindle, se lee entero en el móvil y permite búsquedas rápidas.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, ambos tratan asuntos de empresa, pero Tan solo los mejores lo logran (3a ed. actualizada y ampliada) es obra de un solo autor, Peter Seilern, centrada en el logro empresarial y no en fiscalidad. Respecto a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte interés por la gestión y el trabajo en la empresa, con tono más orientado a habilidades y transformación digital frente a esta tercera edición actualizada y ampliada.",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que aborda normativa tributaria, Tan solo los mejores lo logran (3a ed. actualizada y ampliada) de Peter Seilern se centra en gestión y desempeño. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas comparte foco en personas, pero el primero es más breve y firmado por un solo autor.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788434440869",
@@ -38,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "44e27c83ed4dee3d",
+  "fuente_hash": "8f3b7249125deb9c",
   "origen": "meta-web"
 }

@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Metamorfosis encaja con quien busca Ensayo de Roque Gámbaro Royo para lectura reflexiva en castellano. Con 204 páginas en tapa blanda, no encaja con quien espera novela con personajes o guía práctica paso a paso.",
+      "texto": "Metamorfosis encaja con lectores que buscan una obra de ensayo antes que una historia de ficción. Sus 204 páginas ofrecen una extensión intermedia para quienes prefieren dedicar varias sesiones a una lectura de carácter reflexivo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda de Castellón Digital SL, con 204 páginas que caben en mochila y permiten anotar. Es el único, útil para lectura tranquila y subrayado; no hay edición en tapa dura para colección ni versión digital o sonora listada.",
+      "texto": "La tapa blanda reúne 204 páginas de ensayo en castellano. El soporte físico permite señalar pasajes, escribir observaciones en los márgenes y recuperar fragmentos durante posteriores consultas.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Metamorfosis comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el carácter ensayístico. La obra de Roque Gámbaro Royo presenta un título centrado en la transformación, mientras que la de Alejandro Llano Cifuentes delimita expresamente su campo de estudio filosófico.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "17b954c9f73a18ce",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

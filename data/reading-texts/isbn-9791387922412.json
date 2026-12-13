@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La noche me envuelve con su oscuridad (Ilustrados), de Emily Brontë, se dirige a lectores de poesía interesados en una edición ilustrada. Sus 160 páginas ofrecen una extensión delimitada para leer poesía, pero no responden a quien busca una novela de aventuras o una narración extensa.",
+      "texto": "La noche me envuelve con su oscuridad (Ilustrados) está dirigida a lectores adultos interesados en la poesía y en la obra de Emily Brontë. Sus 160 páginas se presentan en una edición ilustrada, diferenciada de las novelas de la misma autora que también aparecen en el catálogo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de La noche me envuelve con su oscuridad (Ilustrados) reúne 160 páginas y resulta adecuada para conservar el volumen en una biblioteca o regalarlo. La versión Kindle permite llevar la lectura en un dispositivo electrónico sin transportar el libro físico.",
+      "texto": "La tapa dura reúne las 160 páginas en un ejemplar físico, con una presentación adecuada para conservar junto a otras obras de Emily Brontë. Kindle ofrece una alternativa electrónica para leer el texto desde el móvil, la tableta o un lector digital.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cumbres borrascosas (CLASICOS), de Emily Brontë, permite establecer una comparación por autoría con La noche me envuelve con su oscuridad (Ilustrados). La diferencia está en la presentación y el género: este último figura como poesía y forma parte de una edición ilustrada de 160 páginas, mientras que Cumbres borrascosas aparece como otro título de la autora.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "edicion"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399060812",
+        "isbn-9791370311360",
+        "isbn-9788414065976",
+        "isbn-9788491057819"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "52b6ea5e3516f271",
+  "fuente_hash": "2caab955fbbe271e",
   "origen": "chatgpt-web"
 }

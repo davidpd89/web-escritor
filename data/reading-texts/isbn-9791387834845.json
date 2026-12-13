@@ -4,27 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran viaje (NUBEOCHO) está dirigido al ámbito de la lectura infantil. Sus 40 páginas ofrecen una extensión reducida frente a libros juveniles de varios cientos de páginas, por lo que encaja menos con quienes buscan novelas largas destinadas a lectores adultos.",
+      "texto": "El gran viaje (NUBEOCHO), de Chris Saunders, encaja con quien busca un libro en castellano de 40 páginas incluido en Infantil y juvenil. No encaja con quien busca una novela larga o un texto sin ilustración para lectura autónoma extensa.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El gran viaje (NUBEOCHO) se publica en tapa dura, con 40 páginas en castellano. Esta encuadernación proporciona una cubierta rígida para manipular y conservar el libro, y permite entregarlo como regalo en su edición física de Nubeocho.",
+      "texto": "En Tapa dura, El gran viaje (NUBEOCHO) ofrece sus 40 páginas en un volumen de Nubeocho que resiste el uso repetido y el regalo. Es el formato disponible para esta edición en castellano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El gran viaje (NUBEOCHO), de Chris Saunders, comparte público infantil con 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal. La diferencia está en el planteamiento anunciado: el segundo se centra en preguntas y respuestas para edades tempranas, mientras El gran viaje (NUBEOCHO) se presenta como un título infantil sobre un viaje.",
+      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal, El gran viaje (NUBEOCHO) comparte la orientación infantil, pero es obra de Chris Saunders centrada en relato y no en preguntas. Con 100 juegos divertidos - el fútbol, de BALLON, coincide en público infantil, aunque difiere en tema y en autoría.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,12 +35,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788353755235"
+        "isbn-9788353755235",
+        "isbn-9789403239484"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b9aeee484f571291",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee117b88ddc845cd",
+  "origen": "meta-web"
 }

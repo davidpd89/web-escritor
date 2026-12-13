@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en economía, empresa y métodos relacionados con las elecciones. Ganar antes de empezar: El método de las cuatro posiciones que deciden una elección (Plural -México-) aborda esta materia en 368 páginas; no responde a quien busca una novela de ficción.",
+      "texto": "Se dirige a lectores interesados en la estrategia electoral y los métodos de análisis político. Su planteamiento metodológico responde a intereses profesionales o formativos, más que a la búsqueda de una lectura de ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, publicada por Tirant Humanidades. Sus 368 páginas en papel permiten consultar el método de las cuatro posiciones y volver a los apartados durante la lectura.",
+      "texto": "La edición en tapa blanda reúne 368 páginas en castellano. La encuadernación flexible facilita su transporte y permite utilizar el ejemplar físico como material de estudio, con anotaciones y marcas de consulta.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
+        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la planificación electoral con Estrategia Política: Secretos de la Formulación, Estrategia Y Marketing Político 2a Ed. / Political Strategy: Strategic Planning and Political Marketing 2nd Edition. Mientras este último aborda también el marketing político, el libro de Cristhian Aldair Mercado Rivera y Dave Alexander López Mejía centra su propuesta en las posiciones que intervienen en una elección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786076393130"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c61c1d748f3f1f42",
+  "fuente_hash": "fb1fe6794be7e84f",
   "origen": "chatgpt-web"
 }

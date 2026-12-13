@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791399189926",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre la sombra y el fuego: Diario de un fotógrafo (NARRATIVA), de Isaac Flores, se orienta a lectores interesados en la fotografía y en los relatos vinculados al ámbito artístico. Su planteamiento de diario lo diferencia de los manuales de técnica fotográfica y de las obras centradas exclusivamente en otros campos del diseño.",
+      "texto": "Encaja con lectores que quieren memoria personal de fotógrafo y temas de arte y diseño en formato breve. Entre la sombra y el fuego: Diario de un fotógrafo (NARRATIVA), de Isaac Flores, suma 216 páginas en tapa blanda y figura en arte y diseño. No encaja con quien busca ficción inventada o guía técnica de objetivos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Egales S.l se publica en tapa blanda y reúne 216 páginas en castellano. Este formato permite leer el diario en papel y conservarlo junto a otros libros de narrativa y fotografía, con una cubierta flexible y una extensión intermedia para distribuir la lectura en varias sesiones.",
+      "texto": "En tapa blanda, Entre la sombra y el fuego: Diario de un fotógrafo (NARRATIVA) ofrece 216 páginas manejables para leer con cuaderno al lado y anotar referencias visuales. Al figurar solo Tapa blanda, es el formato previsto para lectura continua y transporte.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) y Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción), Entre la sombra y el fuego: Diario de un fotógrafo (NARRATIVA) coincide en memoria personal contada por su protagonista, pero se diferencia por centrarse en fotografía y arte y diseño y por la autoría de Isaac Flores en 216 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cfa4fa7d8f284969",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a20ffaa880fd5b0e",
+  "origen": "meta-web"
 }

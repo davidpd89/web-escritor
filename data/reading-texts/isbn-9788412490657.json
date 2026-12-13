@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788412490657",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Intervención en la atención sociosanitaria en instituciones (MF1018_2): MF1018-2 se dirige a lectores interesados en la atención sociosanitaria dentro de instituciones. Por su temática y sus 492 páginas, responde mejor a una búsqueda de contenido especializado que a la de relatos familiares o literatura infantil.",
+      "texto": "Encaja con quien prepara el módulo MF1018_2 de atención sociosanitaria en instituciones y necesita base normativa y procedimental. Su extensión de 492 páginas y su enfoque de manual lo alejan del entretenimiento. No encaja con quien busca narrativa o autoayuda breve.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -13,17 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 492 páginas de Intervención en la atención sociosanitaria en instituciones (MF1018_2): MF1018-2 en una edición física. Resulta útil para consultar apartados, realizar anotaciones en papel y estudiar el contenido de manera continuada, aunque su extensión supone un volumen considerable para transportarlo.",
+      "texto": "Solo aparece en Tapa blanda, con 492 páginas pensadas para subrayar y llevar a clase. Ese formato agrupa el contenido del código MF1018_2 en un único volumen de consulta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y familia con Apoyo psicosocial, atención relacional y comunicativa en instituciones (MF1019_2): MF1019_2: 5 (Certificados de profesionalidad), de María Dolores Salmerón Salmerón, que aborda la parte relacional del mismo certificado. Frente a Administración de alimentos y tratamientos a personas dependientes en el domicilio (UF0120): MF0249-2 - UF0120: 4 (Certificados de profesionalidad), de María Dolores Salmerón Salmerón, este libro se centra en instituciones y no en domicilio.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788412184419",
+        "isbn-9788412490664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eccd7f05125c995b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b2d8303c464c0c8e",
+  "origen": "meta-web"
 }

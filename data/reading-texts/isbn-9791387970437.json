@@ -1,29 +1,28 @@
 {
   "id": "isbn-9791387970437",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la relación entre la crisis ecológica, el cambio climático y la psicología humana. Por su enfoque de ensayo, encaja menos con quienes buscan una guía de ejercicios de desarrollo personal o una narración de ficción.",
+      "texto": "Para quien quiere entender la crisis ecológica y el cambio climático desde la psicología humana. Libro de Ensayo y Psicología con 304 páginas; no encaja con quien busca relato infantil o autoayuda centrada solo en relaciones personales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crisis ecológica, cambio climático y psicología humana se presenta en tapa blanda, con 304 páginas en castellano. Esta edición de Xoroi Ediciones permite consultar y releer sus contenidos en papel, con una extensión propia de un ensayo desarrollado.",
+      "texto": "Solo en Tapa blanda, con 304 páginas, en la edición de Xoroi Ediciones. La tapa blanda de ese grosor se maneja bien para lectura de estudio y transporte; las 304 páginas permiten desarrollo argumental sin dividir la lectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a63c658a417a7d5e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c9e49a14d3ba50d7",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elena, un futuro en borrador. Amistad en curso, de Raquel Arbeteta, se orienta a lectores interesados en historias sobre la amistad. Sus 184 páginas ofrecen una extensión intermedia, menos ajustada a quienes buscan una lectura centrada en otros temas o una obra especialmente larga.",
+      "texto": "Elena, un futuro en borrador. Amistad en curso encaja con lectoras de narrativa juvenil que siguen a Raquel Arbeteta y buscan historias de amistad y futuro en borrador; sus 184 páginas en tapa blanda funcionan para lectura entre clases. No encaja con quien busca ensayo, divulgación o narrativa para adultos.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elena, un futuro en borrador. Amistad en curso está disponible en tapa blanda y reúne 184 páginas en castellano. La edición física permite llevar el libro, prestarlo y conservarlo en papel para volver a una historia vinculada a la amistad.",
+      "texto": "En esta edición solo figura tapa blanda, con 184 páginas de Santillana Educación, S.l.; resulta ligera para mochila y préstamo. Al no haber Kindle ni audiolibro listados aquí, no hay opción de lectura en móvil o escucha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Un deseo por Navidad: 24 días para enamorarte (Lit - New Adult), de Raquel Arbeteta, Jon Azkueta, Paula Gallego, Nerea Llanes, Aloma Martínez, Rodrigo Paniagua, comparte autora y público juvenil, pero Elena, un futuro en borrador. Amistad en curso se centra en amistad y no en romance navideño coral. Frente a 10 citas a ciegas (Ficción), de Ashley Elston, ambos son narrativa para jóvenes, aunque el tono de Arbeteta parte de la vida escolar y no de citas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370310226",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41025fd4a213e89e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd3f604ae181cf77",
+  "origen": "meta-web"
 }

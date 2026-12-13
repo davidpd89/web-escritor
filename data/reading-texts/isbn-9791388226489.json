@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucrecia y aquellas mujeres nuestras, de Celia Rodríguez, encaja con lectores interesados en biografías, memorias y libros relacionados con experiencias personales. Sus 126 páginas en castellano ofrecen una extensión contenida; no corresponde a quien busca específicamente una novela de fantasía o aventuras.",
+      "texto": "Encaja con quien busca biografías y memorias sobre mujeres y quiere un relato breve y centrado. No encaja con quien espera novela o un manual histórico general, porque el libro se presenta desde la memoria personal.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Lucrecia y aquellas mujeres nuestras es en tapa blanda y tiene 126 páginas. Publicada por Ediciones CON M de Mujer, ofrece una lectura en papel de extensión moderada, manejable para llevar fuera de casa o conservar en una biblioteca personal.",
+      "texto": "Solo está en Tapa blanda, con 126 páginas que se llevan bien en bolso y se terminan en pocas sentadas. Ese acabado de Ediciones CON M de Mujer deja escribir al margen y compartir el ejemplar sin depender de dispositivos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 1 de 700. Mi historia, de Rocío Ortega López en que ambos se presentan en biografías y memorias centradas en una trayectoria personal. Se diferencia de 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, que aborda otra etapa vital, mientras Lucrecia y aquellas mujeres nuestras, de Celia Rodríguez mantiene el foco que indica su título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "435d2c8de91cb358",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ec90bc551c61d019",
+  "origen": "meta-web"
 }

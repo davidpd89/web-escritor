@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Iluminar la noche se dirige al público infantil y juvenil interesado en el arte, el diseño y la historia. Sus 64 páginas permiten abordar estos ámbitos en una lectura breve; encaja menos con quien busca una novela extensa o una historia centrada en personajes.",
+      "texto": "Encaja con lector infantil y juvenil interesado en arte y diseño e historia, con un volumen de 64 páginas. No encaja con quien busca narrativa contemporánea para adultos o un libro extenso de texto corrido.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Iluminar la noche reúne sus 64 páginas en un volumen físico apropiado para conservar o regalar. La edición Kindle permite leer el mismo título en un dispositivo compatible, sin ocupar espacio en la estantería. Ambas opciones corresponden a la obra de Arianna Squilloni y Nuria Solsona.",
+      "texto": "En tapa dura, Iluminar la noche ofrece 64 páginas de Zahorí Books, resistente al uso compartido y al regalo. En Kindle, esas 64 páginas se llevan en el móvil para consulta rápida, según lo listado.",
       "evidencias": [
         "titulo",
-        "autores",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Diseñar parques nacionales (Smithsonian®: Informational Text) en su enfoque divulgativo y visual de 64 páginas. Frente a Hacer música con imanes (Smithsonian®: Informational Text), ambos de corte informativo, Iluminar la noche se adscribe además a arte y diseño e historia desde Zahorí Books.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781087644486",
+        "isbn-9781087644509"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c3278e8d68dc10c6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "533ff6786f456c3f",
+  "origen": "meta-web"
 }

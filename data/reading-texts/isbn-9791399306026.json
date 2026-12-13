@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La empatía de mí mismo se dirige a quienes buscan poesía en castellano y prefieren la lectura literaria a una narración convencional. Por su clasificación como poesía, no responde a las expectativas de quien busca una novela con una trama continuada y capítulos narrativos.",
+      "texto": "Encaja con lectores de poesía que siguen a Jesús Rivas Melchor en Ediciones Filo Abierto. No encaja con quien busque un manual práctico o un ensayo sobre fiestas municipales, que son otros títulos del mismo autor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La empatía de mí mismo se presenta en tapa blanda, con 240 páginas publicadas por Ediciones Filo Abierto. El volumen físico permite conservar los textos reunidos y volver a ellos mediante una lectura por páginas, sin depender de un dispositivo electrónico.",
+      "texto": "Solo está en tapa blanda, con 240 páginas que en poesía permiten volver a poemas concretos y prestar el ejemplar. Al ser una edición de Ediciones Filo Abierto en castellano, resulta cómoda para lectura pausada y anotación.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hermano, yo si te creo: Hermanos que crecieron juntos cuando mamá se fue (Ser y estar), de Jesús Rivas Melchor, comparte autor y sello Ser y estar, pero es narrativa testimonial sobre hermanos y no poesía. Mamá, no me abandones: Un ensayo sobre el amor que se presume, el que se vive y el que se rompe (Ser y estar), de Jesús Rivas Melchor, también del mismo autor, se presenta como ensayo y no como poemario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399306088",
+        "isbn-9791399306064"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67a9bfab16511802",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6fb4a14b60c13d53",
+  "origen": "meta-web"
 }

@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Europeana: Una breve historia del siglo XX: 24 (Serie menor) se dirige a lectores interesados en el siglo XX y en el ensayo de temática histórica. Su planteamiento encaja menos con quienes buscan una novela de ficción centrada en una trama individual o una lectura ajena a los acontecimientos históricos.",
+      "texto": "Encaja con quien quiere una lectura breve sobre el siglo XX desde el ensayo y la historia, en 232 páginas de Patrik Ouredník. No encaja con quien busca una historia académica extensa o una novela del siglo XX.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Europeana: Una breve historia del siglo XX: 24 (Serie menor) se presenta en tapa blanda, con 232 páginas en castellano. Esta edición de Editorial Periférica permite leer y consultar el volumen en papel, con una extensión que facilita distribuir la lectura en varias sesiones.",
+      "texto": "Europeana: Una breve historia del siglo XX: 24 (Serie menor) de Patrik Ouredník está en Tapa blanda y Kindle. La tapa blanda de Editorial Periférica con 232 páginas funciona para tener el texto en papel; el Kindle lleva las 232 páginas en el móvil y permite búsquedas rápidas.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1927: La revolución de la cultura (Historia), ambos miran al siglo XX, pero Europeana: Una breve historia del siglo XX: 24 (Serie menor) es una breve historia en serie menor de 232 páginas. Respecto a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, comparte el interés por la historia, aunque uno se centra en México y el otro en el siglo XX europeo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073848442",
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "038b551d775b2fa1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0bafd35ba92c01fa",
+  "origen": "meta-web"
 }

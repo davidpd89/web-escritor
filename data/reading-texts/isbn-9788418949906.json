@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que buscan una historia romántica con elementos de aventura y continuidad entre entregas. El título lo identifica como el n.º 1 de una trilogía, una característica relevante para quienes prefieren novelas independientes.",
+      "texto": "Encaja con lectores juveniles que buscan una historia romántica con componentes de aventura y prefieren las narraciones extensas. Sus 496 páginas y su pertenencia a una trilogía lo alejan de las preferencias de quienes buscan relatos sentimentales breves.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 496 páginas y corresponde al comienzo de una trilogía. Su encuadernación flexible permite manejar un volumen extenso y conservarlo junto a las demás entregas de la serie en una biblioteca personal.",
+      "texto": "La edición en tapa blanda permite abordar sus 496 páginas en un formato físico más flexible que una encuadernación rígida. El título lo identifica como el n.º 1 de una trilogía, por lo que también permite comenzar una colección de sus volúmenes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por las relaciones sentimentales con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. La diferencia está en la estructura de lectura: Angie Ocampo presenta una novela de 496 páginas perteneciente a una trilogía, frente a una colección de relatos ambientados en Navidad.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],

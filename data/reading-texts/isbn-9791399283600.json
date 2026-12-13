@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que prefieren acercarse al pensamiento de un autor mediante una recopilación de artículos. El periodo comprendido entre 2013 y 2023 permite abordar sus textos desde una perspectiva temporal amplia, distinta de la lectura de una novela con argumento continuo.",
+      "texto": "Para lectores de ensayo que siguen artículos de opinión del periodo 2013-2023 y el trabajo de José Luis Reina Segura. No encaja con quien espera novela o relato de ficción, porque CON MANO IZQUIERDA: Artículos (2013-2023) (ENSAYOS) consta de 136 páginas en clave ensayística.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 136 páginas de artículos correspondientes al periodo 2013-2023. La extensión del volumen y su estructura recopilatoria permiten alternar sesiones breves de lectura con la consulta posterior de textos concretos.",
+      "texto": "Solo figura en tapa blanda y con 136 páginas, por lo que se lee por artículos y permite subrayar y anotar. La edición de La Lucerna,s.l mantiene ese corte breve sin versión Kindle entre los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano), comparte la etiqueta de Ensayo y cambia de objeto y autoría. CON MANO IZQUIERDA: Artículos (2013-2023) (ENSAYOS), de José Luis Reina Segura, reúne artículos del periodo 2013-2023 frente al enfoque metafísico del otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1752bcceac37d53a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

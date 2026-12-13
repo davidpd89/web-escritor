@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última princesa de Troya, de Paco Belda, se dirige a lectores interesados en el misterio y las aventuras. Sus 450 páginas plantean una lectura extensa, menos adecuada para quien busca una obra breve o un libro centrado en cuestiones prácticas.",
+      "texto": "Encaja con quien busca misterio y aventuras con un anclaje histórico como Troya, en una novela de 450 páginas en castellano de Paco Belda. No encaja con quien quiere un manual breve o lectura infantil, por la extensión y por estar editada por Editorial Letra Minúscula como narrativa adulta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La última princesa de Troya está disponible en tapa blanda y Kindle. La edición física de Editorial Letra Minúscula reúne 450 páginas y permite conservar el ejemplar en papel; Kindle facilita llevar la lectura en un dispositivo electrónico sin transportar ese volumen.",
+      "texto": "En Tapa blanda, las 450 páginas de La última princesa de Troya resultan manejables para lectura seguida en casa. En Kindle se transporta completa y permite ajustar el tamaño de letra en los capítulos más largos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Agente Stitch 4. Doble desafío: Narrativa (Disney. Lilo & Stitch), ambos se anuncian como narrativa de misterio y aventuras, pero uno es para público adulto y el otro es una licencia Disney. Con Amanda Black - Escape Book: El castillo del Vizconde comparten la etiqueta de enigmas, aunque La última princesa de Troya es novela y no libro de acertijos interactivos.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387901493",
+        "isbn-9788410269064",
+        "isbn-9788419048172"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6400cb8ecbdd3ef6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "210ca03230c4966d",
+  "origen": "meta-web"
 }

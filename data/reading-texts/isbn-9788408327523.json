@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este estuche se dirige a lectores de romance juvenil y narrativa contemporánea que buscan dos libros de Alice Kellen reunidos en una misma edición. Su orientación romántica lo aleja de quienes prefieren historias centradas en la aventura o la divulgación.",
+      "texto": "Encaja con lectores de Romance y Juvenil que quieren la bilogía Deja que ocurra reunida en Estuche Todo lo que nunca fuimos + Todo lo que somos juntos: Bilogía Deja que ocurra (Biblioteca Alice Kellen). No es para quien busque una obra infantil, es un volumen de 752 páginas de Alice Kellen publicado por Booket.",
       "evidencias": [
         "titulo",
+        "categorias",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es un estuche en tapa blanda de bolsillo que reúne Todo lo que nunca fuimos y Todo lo que somos juntos. Sus 752 páginas permiten conservar ambos títulos de Alice Kellen en un mismo conjunto físico, tanto para lectura como para regalo.",
+      "texto": "Solo está en Tapa blanda, en formato libro de bolsillo de Booket que reúne las 752 páginas del estuche. Con esa extensión, la tapa blanda facilita llevar Estuche Todo lo que nunca fuimos + Todo lo que somos juntos: Bilogía Deja que ocurra (Biblioteca Alice Kellen) en mochila.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Deja que ocurra: Todo lo que nunca fuimos + Todo lo que somos juntos (Planeta), de Alice Kellen, este estuche ofrece la misma historia en 752 páginas en edición de Booket. Con Donde todo brilla (Novela), también de Alice Kellen, comparte Romance y autora, pero uno es bilogía cerrada y el otro es novela independiente.",
       "evidencias": [
         "titulo",
-        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408317074",
+        "isbn-9788408283850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db666f791b617369",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1eccac5ba823f964",
+  "origen": "meta-web"
 }

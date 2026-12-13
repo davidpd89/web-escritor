@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Economía y empresa y Política y actualidad que quieren una aproximación breve a la oligarquía tecnológica; La nueva oligarquía tecnológica (HISTORIA URGENTE) es de Ariel Alejandro Goldstein. Con 152 páginas, no encaja con quien busque una novela o un manual técnico extenso.",
+      "texto": "Encaja con quien busca en castellano un ensayo breve de 152 páginas sobre la nueva oligarquía tecnológica desde economía y empresa y política y actualidad. No encaja con quien espera ficción o un manual técnico de plataformas, porque La nueva oligarquía tecnológica (HISTORIA URGENTE) es de Ariel Alejandro Goldstein y se encuadra en ciencia según la editorial Marea.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 152 páginas de Marea se leen en pocas sentadas y se llevan fácil. Al estar solo Tapa blanda entre los formatos disponibles, es la opción para anotar y prestar sin depender de dispositivos.",
+      "texto": "En tapa blanda, sus 152 páginas de Marea se leen en dos o tres sentadas y se marcan con notas. En Kindle, la edición en castellano de Ariel Alejandro Goldstein permite buscar conceptos y llevarla en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "formato_edicion"
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a 99 fraudes: Así nos engañan, coincide en el análisis de poder y engaño contemporáneo, pero se centra en la tecnología y no en el consumo. Frente a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), comparte el foco económico-político, con autoría distinta de Ariel Alejandro Goldstein.",
+      "texto": "Con 99 fraudes: Así nos engañan comparte interés por dinámicas de poder económico, pero La nueva oligarquía tecnológica (HISTORIA URGENTE) lo centra en el sector tecnológico. Frente a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), ambos son ensayo de economía y política, aunque desde enfoques distintos.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
         "categorias"
       ],
       "enlaces": [
@@ -39,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a1815ff28d5a25af",
+  "fuente_hash": "06affbd091eddb09",
   "origen": "meta-web"
 }

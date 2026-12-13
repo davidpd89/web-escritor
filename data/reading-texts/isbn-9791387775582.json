@@ -4,24 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Repostería disfrutona: Postres irresistibles sin complicaciones (Gastronomía y Nutrición) está dirigido a quienes buscan preparar postres y prefieren recetas planteadas sin complicaciones. Su temática se aleja de quienes necesitan un recetario centrado en platos salados o en cocina general.",
+      "texto": "Encaja con quien quiere postres sin complicaciones siguiendo Repostería disfrutona: Postres irresistibles sin complicaciones (Gastronomía y Nutrición) de Pamela Sánchez Sotomayor, con 224 páginas. No encaja con quien busca pescado, pasta o platos salados, porque la edición de Oberon se encuadra en Cocina y Ocio y tiempo libre.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Repostería disfrutona: Postres irresistibles sin complicaciones (Gastronomía y Nutrición) está disponible en tapa blanda y Kindle, con 224 páginas en la edición impresa. La tapa blanda permite consultar las recetas sobre una mesa de cocina y marcar páginas; Kindle facilita llevar el contenido en un lector electrónico o en el móvil.",
+      "texto": "En Tapa blanda, las 224 páginas en castellano de Repostería disfrutona: Postres irresistibles sin complicaciones (Gastronomía y Nutrición) de Pamela Sánchez Sotomayor, edición de Oberon en tapa blanda, quedan abiertas en la encimera y aguantan el uso repetido. En Kindle se lleva entero en el móvil, permite buscar un ingrediente y llevar la receta al supermercado sin cargar el libro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "editorial",
+        "edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte recetario con 101 platos de pescado y marisco (SABORES) y con 101 recetas de pasta (SABORES); los tres están en cocina. La diferencia está en el objeto: aquellos tratan pescado y pasta, mientras Repostería disfrutona: Postres irresistibles sin complicaciones (Gastronomía y Nutrición) trata postres.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425342295",
+        "isbn-9788425342738"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc70d3b811e62cf3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "095ae7987de21cf5",
+  "origen": "meta-web"
 }

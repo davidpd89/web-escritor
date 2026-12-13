@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Experticia, de Irene Arrans, encaja con lectores de narrativa contemporánea que prefieren libros de poca extensión. Sus 98 páginas permiten elegirlo frente a obras más largas, aunque no responde a quien busca específicamente fantasía o cómic.",
+      "texto": "Sirve a quien quiere relatos breves en castellano para leer en ratos cortos. Experticia, de Irene Arrans, tiene 98 páginas y es tapa blanda de Esdrujula Ediciones; no encaja con quien busca novela larga o cómic.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Experticia tiene una edición en tapa blanda de 98 páginas, publicada por Esdrujula Ediciones. Su extensión y encuadernación permiten llevarlo en papel con facilidad, especialmente para quienes prefieren libros cortos en castellano.",
+      "texto": "Está en tapa blanda y son 98 páginas, por lo que se lee en una tarde y se guarda sin ocupar sitio. La edición de Esdrujula Ediciones en castellano se maneja con una mano y es fácil de prestar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
         "idioma"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, ambos son libros de relatos en castellano en tapa blanda, pero Experticia es de Irene Arrans y tiene 98 páginas. Respecto a 30 relatos de amor y 1 poema desesperado, de Pere Ferrer Sanchis, coincide en la forma breve, pero difiere en autoría y en la selección de textos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f2adc68b7c8dc9ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "642aa50549f956d4",
+  "origen": "meta-web"
 }

@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788433877888",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mägo de Oz: Intertextualidad, imaginarios e identidades en la música metal (Musicología), de Diego García-Peinazo, está dirigido a quienes estudian la música metal desde el análisis cultural y musicológico. Su enfoque de ensayo sobre intertextualidad e identidades lo diferencia de una biografía convencional o de una novela ambientada en el mundo musical.",
+      "texto": "Se dirige a lectores interesados en la musicología, la cultura del metal y el estudio de las identidades musicales. Su perspectiva académica encaja menos con quienes buscan una biografía del grupo o un repertorio de canciones.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mägo de Oz: Intertextualidad, imaginarios e identidades en la música metal (Musicología) se publica en tapa blanda y consta de 220 páginas. Esta edición de Editorial Universidad de Granada permite leer y consultar en papel un ensayo centrado en el estudio de la música metal, sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda reúne 220 páginas de estudio musicológico en un volumen destinado a la lectura y la consulta. El papel facilita señalar pasajes y tomar anotaciones durante el análisis de los conceptos musicales y culturales.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 77 preguntas sobre el espacio arquitectónico el interés por estudiar una disciplina artística desde sus conceptos. Andrea Deplazes se ocupa del espacio en arquitectura, mientras que Diego García-Peinazo examina las relaciones entre referencias culturales, imaginarios e identidades dentro de la música metal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425236518",
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9f08d14701908a59",
+  "fuente_hash": "8165f9c0bca40f8d",
   "origen": "chatgpt-web"
 }

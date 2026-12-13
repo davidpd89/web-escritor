@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crecer sin calle: La educación que recibimos cuando la vida ocurría fuera de casa se dirige a lectores interesados en reflexionar sobre la educación y las experiencias vividas fuera del hogar. Su enfoque ensayístico encaja menos con quien busca un manual escolar de actividades o una guía de programación didáctica.",
+      "texto": "Encaja con adultos interesados en reflexionar sobre la infancia y el papel educativo de las experiencias fuera del hogar. Su planteamiento ensayístico se distancia de las lecturas destinadas al entretenimiento infantil o de quienes buscan una historia de ficción.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crecer sin calle: La educación que recibimos cuando la vida ocurría fuera de casa está disponible en tapa blanda y Kindle. Sus 80 páginas permiten llevar la edición física en un bolso pequeño, mientras que la digital facilita leerla desde el móvil o un lector electrónico compatible.",
+      "texto": "La tapa blanda permite conservar este ensayo de 80 páginas como ejemplar de consulta y realizar anotaciones sobre el papel. La edición Kindle facilita leerlo en el móvil y ajustar el tamaño de la letra durante la lectura.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Crecer sin calle: La educación que recibimos cuando la vida ocurría fuera de casa comparte su carácter ensayístico con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). La obra de Zaván Isidro Santana aborda la educación durante la infancia fuera del hogar, mientras que Alejandro Llano Cifuentes se ocupa de cuestiones metafísicas y lingüísticas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1390e0a8d7ec7d81",
+  "fuente_hash": "a6f6025c644cff75",
   "origen": "chatgpt-web"
 }

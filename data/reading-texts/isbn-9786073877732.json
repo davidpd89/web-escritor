@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y psicología interesados en qué hay en la mente de los asesinos más crueles, a partir del título Crímenes Atroces. No encaja con quien busca novela, memorias personales o manual clínico de intervención.",
+      "texto": "Se dirige a lectores adultos interesados en la psicología criminal y las motivaciones relacionadas con el asesinato. Su temática lo distancia de las lecturas sobre bienestar emocional o de las novelas policiacas de ficción.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,33 +12,29 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la pregunta por qué hay en la mente de los asesinos más crueles, a partir del título Crímenes Atroces. Se encuadra en ensayo y psicología y dedica 304 páginas a esa cuestión en formato bilingüe español-inglés.",
+      "texto": "El comportamiento homicida constituye el asunto central del libro, abordado desde una perspectiva psicológica. La pregunta que plantea su título orienta la lectura hacia los procesos mentales asociados a la violencia criminal.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda son 304 páginas de Penguin Random House Grupo Editorial, cómodas para anotar y llevar a estudio. En Kindle el mismo texto bilingüe de Crímenes Atroces: ¿Qué hay en la mente de los asesinos más crueles? se lleva entero en el móvil, con búsqueda por términos y ajuste de letra para lectura nocturna.",
+      "texto": "La edición en tapa blanda tiene 304 páginas y permite realizar anotaciones físicas durante la lectura. Kindle facilita la consulta de pasajes mediante búsquedas y marcadores digitales.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), centrado en rendimiento cognitivo, Crímenes Atroces se dirige a la comprensión de la crueldad extrema. Respecto a Amantes. Cómplices. Criminales: 10 casos de asesinato cometidos en pareja (Sin límites), ambos tratan crimen, pero este volumen de Enrique Zúñiga plantea la cuestión desde la mente del agresor y no desde la dinámica de pareja.",
+      "texto": "Amantes. Cómplices. Criminales: 10 casos de asesinato cometidos en pareja (Sin límites) comparte el interés por la conducta homicida. Jessica Crimi Jess delimita su temática a los delitos cometidos en pareja, mientras que Enrique Zúñiga plantea una cuestión más amplia sobre la mentalidad criminal.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467082128",
         "isbn-9791387949051"
       ]
     }
@@ -46,5 +42,5 @@
   "descartados": [],
   "version": 3,
   "fuente_hash": "4db218132e4e1202",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

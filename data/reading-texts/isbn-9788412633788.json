@@ -4,27 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ruleta suiza se dirige a lectores de narrativa contemporánea que buscan una obra de extensión moderada. Sus 140 páginas encajan con quien prefiere un libro más breve que una novela extensa, pero no con quien busca específicamente fantasía o un manual práctico.",
+      "texto": "La ruleta suiza encaja con lectores de narrativa contemporánea en castellano que prefieren obras de extensión contenida. Sus 140 páginas responden a un interés distinto del de quienes buscan lecturas narrativas de gran extensión.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La ruleta suiza se presenta en tapa blanda, con 140 páginas que permiten transportarla sin el volumen de una edición más extensa. Ápeiron Ediciones publica esta edición en castellano, destinada a la lectura en papel y fácil de incorporar a una biblioteca doméstica.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 140 páginas en tapa blanda permiten llevar el libro durante desplazamientos cotidianos sin recurrir a un volumen extenso. Es una edición física que también permite realizar anotaciones directamente sobre el papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Vecovurt es la comparación más directa con La ruleta suiza por compartir la autoría de Alba Ramírez Guijarro. La ruleta suiza pertenece a la narrativa contemporánea y tiene 140 páginas, dos referencias concretas para distinguirla al elegir entre ambos títulos de la misma autora.",
+      "texto": "Markos Pe (FONDO) y Secuestrados (Máscaras) permiten ampliar la lectura de la producción literaria de Alba Ramírez Guijarro. Frente a estos títulos de la misma autora, La ruleta suiza ofrece otra obra de narrativa contemporánea con una extensión de 140 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -33,12 +31,13 @@
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788412951059"
+        "isbn-9788417898694",
+        "isbn-9788494546242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ecc304a8a39ff3c",
+  "fuente_hash": "48a188286d90403d",
   "origen": "chatgpt-web"
 }

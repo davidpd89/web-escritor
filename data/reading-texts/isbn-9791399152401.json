@@ -1,33 +1,46 @@
 {
   "id": "isbn-9791399152401",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Voy a partirle la cara a mi jefe se dirige a lectores interesados en la psicología y el desarrollo personal a través del cómic y la novela gráfica. Por su clasificación editorial, se diferencia de los manuales de autoayuda presentados únicamente como texto y de las narraciones que no tratan cuestiones psicológicas.",
+      "texto": "Encaja con quien busca cómic y novela gráfica breve sobre el trabajo, con Voy a partirle la cara a mi jefe de Jose Ángel Ares, Abel Alves. No encaja con quien quiere novela extensa o manual de autoayuda al uso, porque consta de 136 páginas y Grafito Editorial lo encuadra en Cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Voy a partirle la cara a mi jefe está disponible en tapa blanda, con 136 páginas en castellano publicadas por Grafito Editorial. Esta edición física permite recorrer sus páginas como cómic o novela gráfica y conservar el volumen para posteriores consultas o relecturas.",
+      "texto": "Solo está en Tapa blanda: las 136 páginas de Voy a partirle la cara a mi jefe de Grafito Editorial se leen de una sentada y dejan ver el dibujo tal como lo edita Grafito Editorial. Con 136 páginas en castellano, es fácil de guardar, de prestar y de llevar en la mochila.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "edicion",
         "formatos_disponibles",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo aparece junto a Alice desde el espacio núm. 01: 1 y a Bakuman. Edición coleccionista 01: 1, ambos de la zona de cómic y manga. Comparten el lenguaje de viñeta, pero Voy a partirle la cara a mi jefe se centra en el entorno laboral contemporáneo, no en ciencia ficción infantil ni en la creación de manga.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387885755",
+        "isbn-9788467982732"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d787bb116791f4e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "97a4c12126ba1500",
+  "origen": "meta-web"
 }

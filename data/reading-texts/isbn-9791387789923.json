@@ -1,28 +1,46 @@
 {
   "id": "isbn-9791387789923",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Melopoéticas: Nuevos caminos en los estudios sobre música y literatura (Análisis y Crítica) se orienta a lectores adultos interesados en las relaciones entre las artes musicales y los estudios literarios. Su planteamiento crítico y académico encaja menos con quienes buscan una novela, una biografía de músicos o una guía práctica de interpretación musical.",
+      "texto": "Encaja con quien estudia la relación entre música y literatura y busca a Werner Wolf, Eric Prieto y otros autores en un volumen de 308 páginas. No encaja con quien quiere ficción, porque Melopoéticas: Nuevos caminos en los estudios sobre música y literatura (Análisis y Crítica) se encuadra en Manuales y formación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Melopoéticas: Nuevos caminos en los estudios sobre música y literatura (Análisis y Crítica) se publica en tapa blanda, con 308 páginas en castellano. Esta presentación permite consultar el volumen en papel y volver a sus apartados durante el estudio de las relaciones entre música y literatura.",
+      "texto": "Aquí consta solo en Tapa blanda, la edición de Guillermo Escolar Editor con 308 páginas para Melopoéticas: Nuevos caminos en los estudios sobre música y literatura (Análisis y Crítica). Para un trabajo de Werner Wolf, Eric Prieto, Ivan Delazari y otros, la tapa blanda aligera las 308 páginas, permite subrayar y llevarlo a clase o biblioteca en castellano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), coincide en ser un estudio extenso para público de formación, pero cambia de tema fiscal a música y literatura. Respecto a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, comparte tono didáctico y formato para consulta, con enfoque en talento en lugar de melopoética y con autoría de María José Rivas frente a Werner Wolf y Eric Prieto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2b9ffc028a5f3176",
-  "origen": "chatgpt-web"
+  "fuente_hash": "135556279f0b127c",
+  "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dimensión rompecabezas, de Juan Francisco Aceña Caballero, está dirigido a lectores de ensayo. Con 96 páginas, responde a quien busca una obra de no ficción relativamente breve, más que a quien desea una novela o una lectura narrativa extensa.",
+      "texto": "Dimensión rompecabezas encaja con lectores interesados en el ensayo que prefieren obras de extensión reducida. Sus 96 páginas permiten abordar una lectura breve frente a tratados más extensos; no responde a la búsqueda de una novela o de ficción narrativa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dimensión rompecabezas se presenta en tapa blanda y tiene 96 páginas. Su extensión permite llevar el ejemplar físico en un bolso o mochila y consultar pasajes en papel, mientras que la cubierta flexible facilita su manejo durante la lectura.",
+      "texto": "La edición en tapa blanda de Dimensión rompecabezas reúne 96 páginas en castellano. Su extensión reducida facilita el transporte y permite alternar la lectura con anotaciones personales sobre el papel.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dimensión rompecabezas comparte el género ensayístico con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). Mientras este último delimita su materia en torno a disciplinas filosóficas concretas, el libro de Juan Francisco Aceña Caballero ofrece una extensión de 96 páginas y un título de carácter menos especializado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "656f71d7adf272d5",
+  "fuente_hash": "6e24bf8cf9c009e8",
   "origen": "chatgpt-web"
 }

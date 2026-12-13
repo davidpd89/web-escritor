@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El alucinante libro de los inventos, de Ignacio Marqués Fernández, se dirige a lectores interesados en los inventos y la divulgación científica. Sus 120 páginas en castellano ofrecen una extensión moderada para acercarse al tema; encaja menos con quien busca ficción narrativa o un manual de formación profesional sobre una actividad concreta.",
+      "texto": "Encaja con quien busca El alucinante libro de los inventos, de Ignacio Marqués Fernández, entre Cómic y novela gráfica y Divulgación científica. No encaja con quien quiere una novela histórica o un manual universitario, porque son 120 páginas en tapa dura centradas en inventos.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El alucinante libro de los inventos está disponible en tapa dura, en una edición de Bombín Ediciones de 120 páginas. La encuadernación rígida resulta práctica para conservar el volumen, consultarlo en papel o entregarlo como regalo relacionado con la ciencia y los inventos.",
+      "texto": "Solo consta en Tapa dura. Con 120 páginas, el cartoné protege el interior ilustrado y funciona bien para consulta visual y para regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El pequeño libro de la ecologia, este libro de Ignacio Marqués Fernández mantiene la divulgación en formato gráfico pero centrada en inventos y no en ecología. Comparado con Sapiens. Una historia gráfica 1 - El nacimiento de la humanidad: ., El alucinante libro de los inventos comparte el lenguaje de cómic y novela gráfica, pero con autoría única y con 120 páginas dedicadas a historia de la técnica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788467949193",
+        "isbn-9788418006814"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "330ccc4e8e535e50",
-  "origen": "chatgpt-web"
+  "fuente_hash": "961118b6a9484d5a",
+  "origen": "meta-web"
 }

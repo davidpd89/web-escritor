@@ -4,44 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de filosofía política interesados en distinguir la autoridad colectiva de la imposición mediante la fuerza. Su carácter argumentativo responde a una búsqueda de reflexión conceptual, más que al interés por una crónica de enfrentamientos armados o movimientos revolucionarios.",
+      "texto": "Encaja con quien busca un ensayo breve de 144 páginas que distingue poder como acción colectiva y violencia como imposición, a partir de Hannah Arendt y su lectura de 1970 en plena Guerra Fría. No encaja con quien espera un manual extenso de historia con batallas o con quien evita filosofía política sobre protestas estudiantiles y conflictos armados.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la diferencia entre poder como acción colectiva y violencia como imposición de obediencia, y su lectura en 1970 en plena Guerra Fría. Lo hace desde la filosofía política, defendiendo que el futuro está abierto y que la historia la hacen quienes actúan juntos.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Hannah Arendt examina la diferencia entre el poder sustentado por la cooperación humana y la obediencia obtenida mediante la violencia. Publicado originalmente en 1970, el ensayo desarrolla esta distinción en un contexto marcado por la movilización estudiantil, las revoluciones y los enfrentamientos armados.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 144 páginas, una extensión reducida para un ensayo de filosofía política. La encuadernación rígida favorece su conservación como ejemplar de consulta y relectura, además de ofrecer una presentación adecuada para regalo.",
+      "texto": "En tapa dura, sus 144 páginas se conservan bien para anotar y releer. Al ser el único formato disponible, es la opción para tener Sobre la violencia (Urgentes) a mano como clásico breve.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la reflexión sobre la acción política y la resistencia con Cómo ser un disidente (Letras de Crítica), de Gal Beckerman. Hannah Arendt estudia las diferencias entre poder y violencia, mientras que Gal Beckerman centra su análisis en la identidad disidente frente al conformismo y el autoritarismo.",
+      "texto": "Comparte enfoque político con Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), aunque Sobre la violencia (Urgentes) parte de Hannah Arendt y de la distinción poder y violencia. Frente a Caminos opuestos: Contra el sionismo (Biblioteca Judith Butler), se centra en el concepto de poder colectivo en 1970 y no en el conflicto judeo-palestino.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491999232"
+        "isbn-9791388182457",
+        "isbn-9788449346071"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fadd6f148f8827e3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

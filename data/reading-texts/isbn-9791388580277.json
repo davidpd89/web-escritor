@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Concilio del futuro: un mundo sin eureka, de Alejandro Gutiérrez Bolívar, se dirige a lectores de ciencia ficción interesados en escenarios futuros. Sus 192 páginas corresponden a una extensión moderada, pero su orientación especulativa se aleja de quienes buscan relatos estrictamente realistas o ensayos científicos.",
+      "texto": "El Concilio del futuro: un mundo sin eureka se dirige a lectores interesados en la ciencia ficción y la exploración de escenarios futuros. Su propuesta parte de una realidad imaginada, frente a las preferencias de quienes buscan divulgación científica basada exclusivamente en hechos y descubrimientos documentados.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Concilio del futuro: un mundo sin eureka se encuentra en tapa blanda, con 192 páginas en castellano. Esta edición permite leerlo sin depender de dispositivos electrónicos y ofrece un volumen físico de extensión moderada, manejable para llevar durante los desplazamientos.",
+      "texto": "La edición en tapa blanda de 192 páginas ofrece un volumen de extensión contenida para abordar una lectura de ciencia ficción. Su encuadernación flexible facilita llevar el ejemplar durante los desplazamientos y alternar sesiones de lectura en casa con otras fuera de ella.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El Concilio del futuro: un mundo sin eureka comparte con 1984 (edición especial limitada con cantos tintados) el interés literario por imaginar realidades futuras. La obra de George Orwell desarrolla una sociedad sometida a la vigilancia del pensamiento, mientras que el título de Alejandro Gutiérrez Bolívar sitúa su propuesta alrededor de un concilio y un futuro sin descubrimientos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "21cf61a5134a3071",
+  "fuente_hash": "1faf157bc84ce4a2",
   "origen": "chatgpt-web"
 }

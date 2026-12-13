@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A noventa minutos de ti, de Laura Lastra, está dirigido a lectores de romance y narrativa juvenil. Sus 204 páginas en castellano encajan con quienes buscan una novela de extensión intermedia centrada en este género; no es una elección orientada a lectores de ensayo o divulgación.",
+      "texto": "Encaja con quien busca romance y novela juvenil en castellano, en un volumen breve de 204 páginas en tapa blanda de Libros Indie. No encaja con quien espera ensayo histórico o manual formativo, porque la editorial lo incluye en romance y novela juvenil y su estructura gira en torno al vínculo amoroso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "idioma",
+        "editorial",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "A noventa minutos de ti se presenta en tapa blanda, con 204 páginas en castellano. La edición de Libros Indie permite leer la novela en papel y transportarla sin el peso habitual de un volumen de gran extensión.",
+      "texto": "Solo está en Tapa blanda, con 204 páginas que se leen en un fin de semana y se guardan fácil. Ese formato de Libros Indie funciona bien para regalo y para llevarlo en la mochila del instituto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte planteamiento de romance con 10 citas a ciegas (Ficción), de Ashley Elston y con 25 citas y un café (ACTUAL), de Laura Alonso, que también parten de encuentros amorosos. Se diferencia en que A noventa minutos de ti, de Laura Lastra cuenta con 204 páginas y edición en tapa blanda, mientras los otros dos presentan estructuras de citas distintas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81353b6ca9b594ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f24ddbe79a7f247d",
+  "origen": "meta-web"
 }

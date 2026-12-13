@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde las grietas dejan entrar la luz encaja con lectores interesados en la narrativa contemporánea vinculada a la historia. Sus 296 páginas se alejan de las lecturas breves que pueden completarse en una única sesión.",
+      "texto": "Se dirige a lectores de narrativa contemporánea interesados también en la dimensión histórica de la literatura. Sus 296 páginas ofrecen una lectura de extensión media, frente a las preferencias de quienes buscan relatos breves o publicaciones especializadas en historia.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial",
         "numero_paginas"
@@ -14,10 +13,24 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 296 páginas, la edición en tapa blanda permite distribuir la lectura en varias sesiones y transportar el ejemplar entre distintos lugares. El papel también facilita conservar anotaciones y señalar fragmentos para futuras relecturas.",
+      "texto": "La edición en tapa blanda contiene 296 páginas en castellano y permite alternar la lectura doméstica con la lectura fuera de casa. La cubierta flexible facilita su transporte y el soporte físico permite señalar pasajes mediante anotaciones o marcapáginas.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Donde las grietas dejan entrar la luz y (A)típicas pertenecen a una selección de narrativa contemporánea. La diferencia comprobable reside en la autoría: Penélope Balaguer Gracia firma el primer libro, mientras que Laura Távora de la Riva y Paula Domínguez Domínguez comparten la autoría del segundo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749"
       ]
     }
   ],

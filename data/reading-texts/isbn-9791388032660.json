@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tigres entre dos imperios: Una aventura para salvar al tigre siberiano: 175 (El Ojo del Tiempo), de Jonathan C. Slaght, se dirige a lectores de ensayo interesados en la conservación del tigre siberiano. Con 480 páginas, requiere más tiempo de lectura que una obra breve y no está planteado editorialmente como novela de ficción.",
+      "texto": "Para quien sigue Historia y Divulgación científica y quiere un relato de campo sobre el tigre siberiano contado por Jonathan C. Slaght. No encaja con quien busca ficción, porque Tigres entre dos imperios: Una aventura para salvar al tigre siberiano: 175 (El Ojo del Tiempo) se presenta como ensayo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Este ensayo de Jonathan C. Slaght se publica en tapa blanda, con 480 páginas en castellano. La edición de Ediciones Siruela reúne el contenido en un volumen físico de extensión considerable, apropiado para leer por sesiones y consultar pasajes durante la lectura.",
+      "texto": "Solo está en Tapa blanda, con 480 páginas en la edición de Ediciones Siruela. Ese volumen se maneja bien para lectura continuada en casa y para subrayar, sin alternativa en otros formatos para este isbn.",
       "evidencias": [
-        "autores",
-        "categorias",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si te interesa el fondo natural y expedicionario, Anatomía de un naufragio: Shackleton, el Endurance y la fuerza del hielo comparte el enfoque de aventura documentada, pero centrado en hielo y naufragio en lugar de fauna. Armas, gérmenes y acero: Breve historia de la humanidad en los últimos trece mil años amplía la mirada histórica a trece mil años, mientras Tigres entre dos imperios: Una aventura para salvar al tigre siberiano: 175 (El Ojo del Tiempo) se concentra en una especie concreta.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387873141",
+        "isbn-9791388387692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "51c27350dbc33ed4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fd90efb532a26482",
+  "origen": "meta-web"
 }

@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vecovurt, de Alba Ramírez Guijarro, pertenece a la narrativa contemporánea y se dirige a quienes buscan ficción de ese género. No responde a la búsqueda de un ensayo histórico o de una obra de divulgación, ya que su clasificación editorial corresponde a narrativa.",
+      "texto": "Vecovurt se orienta hacia lectores de ciencia ficción interesados en la narrativa contemporánea en castellano. Con 174 páginas, encaja con quienes prefieren obras de extensión contenida frente a quienes buscan una lectura de varios cientos de páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Vecovurt se presenta en tapa blanda, con 174 páginas en la edición de Ápeiron Ediciones. Es una opción de lectura en papel que permite conservar el ejemplar y prestarlo sin depender de un dispositivo electrónico; su extensión también sirve para distinguirlo de una novela de varios centenares de páginas.",
+      "texto": "Sus 174 páginas se presentan en una edición en tapa blanda, de extensión contenida para una obra de ficción. Este formato permite transportarla durante los desplazamientos, marcar pasajes y conservar el ejemplar físico junto a otras publicaciones de Alba Ramírez Guijarro.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ruleta suiza y Markos Pe (FONDO) son otras obras de Alba Ramírez Guijarro que permiten continuar explorando su producción literaria. Frente a estos títulos, Vecovurt constituye una elección específicamente vinculada a la ciencia ficción y presenta una extensión de 174 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788412633788",
+        "isbn-9788417898694"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5a6dc90f48f4245a",
+  "fuente_hash": "19e19a2eafd01589",
   "origen": "chatgpt-web"
 }

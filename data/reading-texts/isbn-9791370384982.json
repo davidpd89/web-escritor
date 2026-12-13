@@ -1,32 +1,33 @@
 {
   "id": "isbn-9791370384982",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Psicometría avanzada con R (Plural -México-) se dirige a lectores interesados en la psicometría, la psicología y el uso de R. Su orientación temática y su nivel avanzado lo alejan de quienes buscan una introducción general al bienestar personal o una lectura de ficción.",
+      "texto": "Se dirige a estudiantes universitarios, investigadores y profesionales interesados en la medición psicológica mediante R. El nivel avanzado anunciado en el título orienta la lectura hacia quienes buscan profundizar en procedimientos psicométricos, antes que una introducción divulgativa a la psicología.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Psicometría avanzada con R (Plural -México-) está disponible en tapa blanda y Kindle. La edición impresa de Tirant Humanidades tiene 244 páginas y permite trabajar con el libro en papel; Kindle facilita su consulta desde un lector electrónico o un dispositivo compatible.",
+      "texto": "La tapa blanda reúne 244 páginas y facilita las anotaciones y la consulta del texto junto al ordenador durante el trabajo con R. La edición Kindle permite mantener el manual accesible desde dispositivos compatibles y ajustar la presentación del texto durante las sesiones de estudio.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Psicometría avanzada con R (Plural -México-) comparte sus cuatro autores con Arquitectura cognitivo-neuro sistémica de los falsos recuerdos (Plural -México-). Ambos títulos se relacionan con el estudio psicológico, pero el primero delimita su materia a la psicometría avanzada mediante R y el segundo se ocupa de los falsos recuerdos desde una perspectiva cognitivo-neuro sistémica.",
+      "texto": "Psicometría avanzada con R (Plural -México-) comparte equipo de autores con Arquitectura cognitivo-neuro sistémica de los falsos recuerdos (Plural -México-). Ambos libros abordan asuntos especializados de la psicología, pero el primero se centra en la medición psicométrica mediante R y el segundo en el estudio cognitivo y neurológico de los falsos recuerdos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa39875fb7e45da4",
+  "fuente_hash": "ee298b65add9c13b",
   "origen": "chatgpt-web"
 }

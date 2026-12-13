@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Grandes batallas: Godzilla vs. Manda está dirigido a lectores de cómic y novela gráfica interesados en enfrentamientos entre personajes. El título identifica a Godzilla y Manda como protagonistas del combate, mientras que sus 184 páginas lo sitúan en un formato distinto al de una novela convencional escrita únicamente en prosa.",
+      "texto": "Encaja con lectores que siguen cómic y novela gráfica de monstruos y batallas a gran escala. Grandes batallas: Godzilla vs. Manda reúne 184 páginas de aventuras y ciencia ficción, menos para quien busque novela sin imágenes o memorias de cantante.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Grandes batallas: Godzilla vs. Manda está disponible en tapa blanda, con 184 páginas en castellano. La edición física permite recorrer las páginas del cómic, consultar sus viñetas y conservar el volumen en una colección. Está publicada por Moztros Producciones SL.",
+      "texto": "Está en Tapa blanda, con 184 páginas en edición tapa blanda. Ese formato facilita ver las viñetas a doble página y guardarlo en estantería de cómic, sin alternativa en tapa dura, Kindle o audio entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Grandes batallas: Godzilla vs. Manda puede compararse con Cofre Especial El Último Ronin por su pertenencia al ámbito del cómic. Ambas obras incluyen a Tom Waltz entre sus autores, aunque cuentan con equipos creativos diferentes. La primera identifica un enfrentamiento entre Godzilla y Manda, mientras que la segunda se presenta como un cofre especial.",
+      "texto": "Comparte editorial de cómic y autores como Tom Waltz con Cofre Especial El Último Ronin y con Teenage Mutant Ninja Turtles: El último ronin - Día de entrenamiento. Todos son cómic y novela gráfica de franquicias conocidas, pero este título enfrenta a Godzilla y Manda, mientras los afines giran en torno a Tortugas Ninja.",
       "evidencias": [
         "titulo",
         "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9791388484025"
+        "isbn-9791388484025",
+        "isbn-9791388484001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8512601a986bccc6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4605c88b2ea20d51",
+  "origen": "meta-web"
 }

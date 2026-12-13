@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrapados por la prehistoria: Investigación sobre el arte y los tiempos modernos (PIGMALION) se dirige a lectores interesados en las relaciones entre historia, arte y conocimiento científico. Su objeto de estudio conecta la prehistoria con los tiempos modernos a lo largo de 404 páginas. No se plantea como una novela histórica ni como una guía práctica de técnicas artísticas.",
+      "texto": "Atrapados por la prehistoria: Investigación sobre el arte y los tiempos modernos (PIGMALION), de Maria Stavrinaki, encaja con lectores de ensayo interesados en historia y arte y diseño. Con 404 páginas de investigación, pide tiempo de lectura continuada. No encaja si buscas manual práctico o ficción.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Atrapados por la prehistoria: Investigación sobre el arte y los tiempos modernos (PIGMALION) está disponible en tapa blanda, con 404 páginas en castellano. Por su extensión y su carácter de investigación, el ejemplar impreso permite alternar lectura continuada, anotaciones y consultas de pasajes anteriores. Es un volumen para una lectura de largo recorrido.",
+      "texto": "Solo está en Tapa blanda. Con 404 páginas, es un volumen manejable para subrayar y llevar a clase o biblioteca. Al ser Sans Soleil Ediciones en tapa blanda, se abre bien para consulta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Miradas desde el margen: Disidencias culturales en prácticas performáticas contemporáneas, de Claudia Cabrera Sánchez, comparte el interés por el arte desde el ensayo, pero desde lo performático contemporáneo, no desde la prehistoria. 77 preguntas sobre el espacio arquitectónico, de Andrea Deplazes, también se mueve en arte y diseño, aunque centrado en arquitectura y no en los tiempos modernos.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781257861026",
+        "isbn-9788425236518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a0fd6308b86f31be",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c12fef0e6078a307",
+  "origen": "meta-web"
 }

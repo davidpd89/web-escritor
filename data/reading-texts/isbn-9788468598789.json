@@ -1,29 +1,40 @@
 {
   "id": "isbn-9788468598789",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La medicina al desnudo se dirige a lectores interesados en la historia y la divulgación científica, especialmente en asuntos relacionados con la medicina. Con 318 páginas, propone una lectura de cierta extensión; por su clasificación, queda fuera de las opciones centradas exclusivamente en ficción narrativa.",
+      "texto": "La medicina al desnudo encaja con lectores interesados en la medicina y en obras que reúnen intereses narrativos, históricos y científicos. Su orientación resulta menos cercana a quienes buscan exclusivamente ficción romántica o literatura fantástica.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La medicina al desnudo está editado en tapa blanda y tiene 318 páginas. Esta versión de Bubok Publishing permite consultar el contenido en papel y llevarlo de un lugar a otro, aunque su extensión aconseja contar con espacio para transportarlo.",
+      "texto": "La tapa blanda permite manejar sus 318 páginas con una cubierta flexible. Por su extensión, es un formato adecuado para distribuir la lectura en varias sesiones y transportar el volumen fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El arte de curar comparte con La medicina al desnudo la autoría de Alexios y una referencia al ámbito sanitario desde el propio título. La primera obra pone el acento en la acción de curar, mientras que la segunda presenta la medicina como asunto central y se sitúa entre la narrativa, la historia y la ciencia.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788468598925"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd48390f9d861e5d",
+  "fuente_hash": "c5a286c90db1ab8d",
   "origen": "chatgpt-web"
 }

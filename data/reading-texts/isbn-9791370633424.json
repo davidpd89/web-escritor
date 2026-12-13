@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Ensayo en castellano con mirada sociológica y notas breves. Marditoh roedoreh: Apuntes y cavilaciones de un sociólogo protestón: 01 (No ficción), de José Luis Palacios Gómez, con 200 páginas, no encaja con quien espera ficción o manual técnico.",
+      "texto": "Se dirige a lectores adultos interesados en la reflexión sociológica y el pensamiento crítico. Su planteamiento de apuntes y cavilaciones responde a intereses distintos de quienes buscan una historia de ficción o un manual académico de sociología.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa blanda. Con 200 páginas, la tapa blanda permite subrayar y llevar el volumen a clase o reunión.",
+      "texto": "La edición en tapa blanda contiene 200 páginas en castellano. Su extensión permite alternar sesiones de lectura con consultas posteriores, mientras que el soporte físico facilita señalar reflexiones y añadir anotaciones personales.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el interés por la reflexión intelectual. La diferencia reside en la perspectiva sociológica de José Luis Palacios Gómez frente al estudio de cuestiones metafísicas y lingüísticas de Alejandro Llano Cifuentes.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f3651d5f16c1659d",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

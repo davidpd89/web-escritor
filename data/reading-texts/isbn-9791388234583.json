@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Del planeta al universo, de Juan Pablo Moreno, una lectura breve incluida por Npq Editores en ensayo. No encaja con quien busca narrativa contemporánea o infantil y juvenil, porque la editorial lo sitúa en ensayo y su extensión es de 154 páginas.",
+      "texto": "Del planeta al universo encaja con lectores interesados en el ensayo y en títulos que plantean una perspectiva planetaria y universal. Sus 154 páginas permiten abordar una lectura de no ficción de extensión contenida, frente a quienes buscan una narración de aventuras o una novela.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 154 páginas de Del planeta al universo, de Juan Pablo Moreno, permiten subrayar y prestar el ejemplar de Npq Editores. En Kindle, el mismo texto se lleva completo en el móvil para consultas breves.",
+      "texto": "La tapa blanda permite leer las 154 páginas en papel, subrayar fragmentos y añadir anotaciones. La edición Kindle facilita la lectura desde dispositivos electrónicos y permite ajustar el tamaño de letra según las preferencias del lector.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Del planeta al universo comparte el ámbito del ensayo con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). El primero presenta desde su título una perspectiva planetaria y universal, mientras que el segundo delimita su materia a cuestiones metafísicas y lingüísticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a3ea12383a1b9fdc",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

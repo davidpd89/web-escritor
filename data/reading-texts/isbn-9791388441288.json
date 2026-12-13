@@ -1,32 +1,47 @@
 {
   "id": "isbn-9791388441288",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack 2 - quena y el sacramús, de Gos, está dirigido a quienes buscan cómic y novela gráfica en una edición física de tapa dura. Sus 320 páginas lo alejan de los álbumes de pocas páginas y de las novelas compuestas exclusivamente por prosa.",
+      "texto": "Pack 2 - quena y el sacramús de Gos encaja con lectores de Cómic y novela gráfica que buscan Aventuras y Ciencia ficción en un tomo de 320 páginas. No encaja si se busca solo texto sin viñetas, porque la editorial lo incluye en cómic y novela gráfica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack 2 - quena y el sacramús se publica en tapa dura y reúne 320 páginas en castellano. La encuadernación rígida protege mejor las cubiertas durante la consulta repetida y ofrece una presentación física apropiada para conservar el volumen en una colección de cómics.",
+      "texto": "Pack 2 - quena y el sacramús está en Tapa dura, con 320 páginas que aguantan mejor el uso compartido y la lectura en mesa. La edición de Plan B Publicaciones, S.l. mantiene el volumen plano y protege las páginas.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cleopatra en el espacio 1 - La profecía de las estrellas (Ficción Kids), Pack 2 - quena y el sacramús comparte el formato de cómic y la mezcla de Aventuras y Ciencia ficción, con autoría de Gos. Con Cleopatra en el espacio 2 - El ladrón y la espada (Ficción Kids) coincide en público de Ficción Kids y en tapa dura extensa, aunque el Pack 2 reúne 320 páginas en un solo tomo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788427222823",
+        "isbn-9788427222830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7cb9952760b17a4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "09062ddc683cc52e",
+  "origen": "meta-web"
 }

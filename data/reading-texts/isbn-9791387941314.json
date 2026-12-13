@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gato del color prohibido (Divulgación Científica) se dirige a lectores interesados en libros de ciencia y divulgación. Por su clasificación editorial, encaja menos con quienes buscan una novela protagonizada por animales o una historia de ficción basada únicamente en el título.",
+      "texto": "Encaja con quien busca divulgación en castellano sobre ciencia y curiosidad por el caso del gato del color prohibido. No encaja con quien quiera ficción narrativa o manual profesional, porque El gato del color prohibido (Divulgación Científica) de Antonio Cuesta es de Guadalmazán con 288 páginas y la editorial lo incluye en ciencia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer y consultar las 288 páginas de El gato del color prohibido (Divulgación Científica) en papel. Kindle ofrece una alternativa digital para quienes prefieren leer en el móvil o en un lector electrónico compatible, sin transportar el volumen físico.",
+      "texto": "Está en Tapa blanda y en Kindle, con 288 páginas en la edición de Guadalmazán. La tapa blanda sirve para lectura con marcadores; el Kindle permite llevar las 288 páginas en el móvil y buscar términos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción) comparte vocación divulgativa con El gato del color prohibido (Divulgación Científica), pero uno mira números y el otro un caso de ciencia. 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara) también divulga ciencia del cerebro, mientras el de Antonio Cuesta se centra en otro tema de ciencia.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466368216",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aa085dcc422eba71",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d7a260b6d458369",
+  "origen": "meta-web"
 }

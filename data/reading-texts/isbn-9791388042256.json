@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea relacionada con la novela histórica. Historia de dos almas. Cruces (NEFELIBATA), de Alex Landragin, tiene 400 páginas y se aleja de las lecturas breves o de los libros prácticos centrados en instrucciones y consejos.",
+      "texto": "Historia de dos almas. Cruces (NEFELIBATA), de Alex Landragin, encaja con quien busca novela histórica con elementos de Fantasía y Romance. Con 400 páginas en tapa blanda de Duomo Ediciones, no encaja con quien quiere ensayo puro o lectura muy breve de una sola sentada.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historia de dos almas. Cruces (NEFELIBATA) se presenta en tapa blanda, con 400 páginas en castellano. Es una edición física para una lectura de cierta extensión, que puede transportarse y guardarse sin las características de una cubierta rígida. Está publicada por Duomo Ediciones.",
+      "texto": "En Tapa blanda, sus 400 páginas de Duomo Ediciones permiten lectura seguida en casa y guardan bien la relectura. Al estar disponible solo en Tapa blanda, no hay opción Kindle ni audiolibro para llevar entero en el móvil o escuchar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "759f0a662b3fb1a9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d49bc1889995ed6d",
+  "origen": "meta-web"
 }

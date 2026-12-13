@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nahash: Tormento del Diablo se dirige a lectores de fantasía juvenil que buscan aventuras dentro de una narración extensa. Sus 435 páginas encajan menos con quienes prefieren novelas breves o lecturas alejadas de los mundos fantásticos.",
+      "texto": "Encaja con quien disfruta de la fantasía con aventuras y con tono juvenil, alrededor de un tormento ligado al diablo. No encaja con quien busca un manual o una historia real breve, porque Nahash: Tormento del Diablo, de Alex Rdz. Cambrón, tiene 435 páginas de trama inventada.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nahash: Tormento del Diablo está disponible en tapa blanda, con 435 páginas en castellano. Esta edición permite leer una novela extensa en papel sin recurrir a un volumen de cubierta rígida y resulta práctica para llevarla entre distintas sesiones de lectura.",
+      "texto": "Consta en Tapa blanda y en Kindle. La Tapa blanda, con 435 páginas, deja margen para marcar y releer pasajes de fantasía; el Kindle lleva las 435 páginas en el móvil y permite ajustar letra y leer a oscuras.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ace of Spades comparte el componente de fantasía y aventura, pero desde autores distintos a Alex Rdz. Cambrón y con estructura de novela gráfica o ilustrada. Adria y la esfera en el espejo (La trilogía de las esferas) también se mueve en fantasía juvenil con esferas y trilogía, mientras que Nahash: Tormento del Diablo plantea un tormento ligado al diablo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370520021",
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b59a6d484e250c8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "18e19e34929b48ef",
+  "origen": "meta-web"
 }

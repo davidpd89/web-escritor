@@ -4,24 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Valentina Marquez y quiere un texto breve de 124 páginas sobre cómo hablamos de inteligencia artificial y aprendizaje en el umbral. No encaja con quien busca un manual paso a paso para programar modelos, porque el planteamiento es ensayístico y centrado en pedagogía.",
+      "texto": "La IA no sabe decir \"No se\". Pedagogias del Umbral en tiempos de algoritmos, de Valentina Marquez, encaja con lectores de ensayo interesados en inteligencia artificial y pedagogía. No encaja con quien busque ficción o un manual de programación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La IA no sabe decir \"No se\". Pedagogias del Umbral en tiempos de algoritmos solo circula en tapa blanda, con 124 páginas en edición de Homo Sapiens Argentina de 2026-11-11. Esas 124 páginas en tapa blanda permiten subrayar y llevar el volumen en la mochila para clase, sin depender de batería ni de visor.",
+      "texto": "Está en Tapa blanda entre los formatos disponibles. Con 124 páginas, editado por Homo Sapiens Argentina, resulta un ensayo breve para llevar y anotar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) comparte con La IA no sabe decir \"No se\". Pedagogias del Umbral en tiempos de algoritmos el formato de ensayo. Se diferencia porque uno trata metafísica y lenguaje y el otro trata algoritmos y pedagogías del umbral.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],

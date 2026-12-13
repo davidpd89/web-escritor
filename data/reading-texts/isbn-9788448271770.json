@@ -1,29 +1,44 @@
 {
   "id": "isbn-9788448271770",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la radio como práctica creativa y en sus relaciones con la educación y la comunidad. Por su orientación hacia el ensayo y el arte, se aparta de las lecturas centradas en la ficción o el entretenimiento narrativo.",
+      "texto": "Conecta con quien trabaja en radio creativa y educación transversal y busca REC: Radio creativa, educación transversal, comunidad sonora / Ràdio creativa, educació transversal, comunitat sonora de Clara Molinicos. No conecta con quien busca un manual jurídico o técnico puro, porque la obra se sitúa en Arte y diseño y ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar en papel las 242 páginas de esta obra sobre radio, educación y comunidad sonora. Es una edición de Generalitat Valenciana en castellano, adecuada para mantenerla como volumen físico de consulta.",
+      "texto": "En Tapa blanda, sus 242 páginas permiten consultar proyectos sonoros y llevar el libro a talleres y aulas. La edición de Generalitat Valenciana en castellano funciona como material de trabajo para documentar y compartir.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
         "editorial",
-        "idioma",
-        "titulo"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "77 preguntas sobre el espacio arquitectónico comparte el ámbito de arte y diseño, pero desde la arquitectura y no desde la radio comunitaria. Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más también es diseño, con enfoque en interiores frente al enfoque sonoro y educativo de REC: Radio creativa, educación transversal, comunidad sonora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425236518",
+        "isbn-9789587713718",
+        "isbn-9791388247361"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "23fdef4b818c5608",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de55042994ae9772",
+  "origen": "meta-web"
 }

@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flores de plástico: XXIX Premio de Poesía Ciudad de Salamanca: 115 (Los Versos de Cordelia) está dirigido a lectores de poesía en castellano. Sus 88 páginas corresponden a una obra poética de José María Higuera, no a una novela de desarrollo narrativo extenso.",
+      "texto": "Encaja con lectores interesados en la poesía de autor y en colecciones dedicadas al género. Sus 88 páginas permiten alternar la lectura de versos con otras obras, frente a quienes buscan una novela con personajes y una trama desarrollada.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Flores de plástico: XXIX Premio de Poesía Ciudad de Salamanca: 115 (Los Versos de Cordelia) se publica en tapa blanda. Con 88 páginas, ofrece un volumen físico breve para leer poemas en distintas sesiones y volver a ellos sin necesidad de un dispositivo electrónico.",
+      "texto": "La tapa blanda resulta manejable para llevar este volumen de 88 páginas durante los desplazamientos. El formato en papel permite marcar versos, volver sobre determinadas páginas y realizar anotaciones durante las relecturas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 poemas para matar el tiempo el interés por la lectura poética de un único autor, aunque pertenecen a autores distintos: José María Higuera y Manuel Vivanco, respectivamente. Frente a la estructura de cien poemas anunciada por este último título, la obra de José María Higuera se presenta dentro de la colección Los Versos de Cordelia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "341d0c5dfe67e220",
+  "fuente_hash": "1a5153e05d091073",
   "origen": "chatgpt-web"
 }

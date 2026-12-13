@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un otoño en Ceapaire, de Begoña F. Baílez, se dirige a lectores de romance que buscan una novela de extensión media. Sus 392 páginas la sitúan lejos de los relatos breves; por su género, encaja menos con quienes prefieren ensayos o historias centradas en otros temas.",
+      "texto": "Encaja con quien sigue el romance contemporáneo de Begoña F. Baílez y quiere una historia de 392 páginas para lectura continuada. No encaja si busca ensayo o guía práctica, porque Un otoño en Ceapaire se presenta en romance y en formato de novela.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un otoño en Ceapaire está disponible en tapa blanda, con 392 páginas en castellano. Esta edición de Ediciones Kiwi permite leerla en papel y colocarla en una biblioteca sin el volumen habitual de una tapa dura; también puede regalarse como libro físico.",
+      "texto": "Está en Tapa blanda y Kindle. La tapa blanda de 392 páginas funciona para conservar y prestar; en Kindle se lee completo en el móvil y permite ajustar letra para sesiones largas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora con Diario de una periodista (ROMANTICA), de Begoña F. Baílez y con Horneando la Navidad, de Begoña F. Baílez, ambas de la misma escritora. Frente a Diario de una periodista, Un otoño en Ceapaire plantea otro escenario estacional, y frente a Horneando la Navidad, mantiene el tono romántico pero con extensión distinta de 392 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410479845",
+        "isbn-9788410479531"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6000c7b05ff00641",
-  "origen": "chatgpt-web"
+  "fuente_hash": "781dbfa46a4bc290",
+  "origen": "meta-web"
 }

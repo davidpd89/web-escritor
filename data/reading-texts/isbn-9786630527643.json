@@ -1,28 +1,42 @@
 {
   "id": "isbn-9786630527643",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige principalmente a profesionales sanitarios y estudiantes de medicina interesados en las alteraciones miocárdicas de origen neurológico durante la infancia. Su especialización temática lo aleja de quienes buscan una introducción general a la salud infantil.",
+      "texto": "Encaja con quien busca Manuales y formación sobre aturdimiento miocárdico neurogénico en pediatría. No encaja con quien espera narrativa o un manual de otra rama ajena a la pediatría y a la ciencia",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 76 páginas en castellano dedicadas a una cuestión médica especializada. Su extensión permite utilizar el ejemplar físico como material de consulta y realizar anotaciones durante el estudio.",
+      "texto": "En Tapa blanda, sus 76 páginas se llevan y consultan con facilidad entre clases y guardias. Es el único formato listado y concentra la edición en castellano de Editorial Académica Española",
       "evidencias": [
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte la condición de manual universitario y profesional, pero este título se centra en pediatría y no en fiscalidad. Respecto a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, coincide en formato de formación, pero cambia el ámbito clínico por el de empresa",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85c4b82c7d82feff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4c19caac83ff0e3f",
+  "origen": "meta-web"
 }

@@ -1,29 +1,43 @@
 {
   "id": "isbn-9791388282850",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "LAIdership: Gestiona como una máquina, lidera como un humano se dirige a lectores interesados en la gestión empresarial y en la relación entre tecnología y liderazgo. Sus 130 páginas plantean una extensión breve dentro de la divulgación económica y científica; no responde al enfoque de quien busca una novela o un tratado académico extenso.",
+      "texto": "LAIdership: Gestiona como una máquina, lidera como un humano de Francesc Xavier Galván París encaja con quien busca economía y empresa centrada en gestión y liderazgo. Quien no quiera un texto de 130 páginas sobre esa intersección entre ciencia y economía encontrará poco aquí.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "LAIdership: Gestiona como una máquina, lidera como un humano está disponible en tapa blanda, con 130 páginas en castellano. Su extensión permite llevarlo al trabajo o leerlo por sesiones breves, y el formato físico facilita consultar de nuevo los apartados relacionados con la gestión y el liderazgo.",
+      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles, con 130 páginas en castellano de Aliar 2015 Ediciones, S.l. Es un volumen manejable para subrayar y llevar a reuniones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, aunque aquel aborda fiscalidad y este se centra en liderazgo. También roza (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, que trata talento y transformación digital desde otro ángulo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6d9c01e2d564675",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c451c5a64b74ec4d",
+  "origen": "meta-web"
 }

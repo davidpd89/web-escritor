@@ -1,27 +1,44 @@
 {
   "id": "isbn-9791388502842",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Matemáticas que se tocan: Grupos interactivos con materiales manipulativos para comprender las matemáticas. se dirige a lectores interesados en la enseñanza de las matemáticas mediante actividades grupales y materiales físicos. Por su enfoque educativo, se aleja de las lecturas centradas en ficción o entretenimiento narrativo.",
+      "texto": "Encaja con docentes que quieren trabajar Grupos interactivos con materiales manipulativos para comprender las matemáticas. No encaja con quien busca ficción o fiscalidad, porque es un manual de 112 páginas de Raquel Collado Sánchez encuadrado en Manuales y formación.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Matemáticas que se tocan: Grupos interactivos con materiales manipulativos para comprender las matemáticas. tiene 112 páginas. El soporte impreso permite consultar el contenido durante la preparación de actividades y mantener el libro a mano en contextos educativos.",
+      "texto": "En tapa blanda de Palmito Books, S.l., con 112 páginas, sirve como guía de aula para consultar y fotocopiar actividades. Al estar disponible solo en Tapa blanda, concentra el uso práctico en un ejemplar que se lleva a clase y se anota.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, y a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte la etiqueta de formación. El primero es temario fiscal y el segundo gestión empresarial, mientras que Matemáticas que se tocan: Grupos interactivos con materiales manipulativos para comprender las matemáticas. propone didáctica de matemáticas con materiales manipulativos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b195f1e2b5c176f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "59e8b987bbb1bee7",
+  "origen": "meta-web"
 }

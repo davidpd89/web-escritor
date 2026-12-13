@@ -4,56 +4,66 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en mejorar sus conocimientos sobre persuasión, negociación y relaciones comerciales mediante una lectura breve. Se aleja de quienes buscan una obra centrada exclusivamente en la salud mental o en los fundamentos teóricos de la psicología.",
+      "texto": "Encaja con quien busca un libro breve sobre persuasión, detección de mentiras, ventas y negociación. No encaja con quien espera manual extenso o novela, porque consta de 96 páginas y la editorial lo incluye en economía y empresa.",
       "evidencias": [
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura de no ficción centrada en la influencia interpersonal y su relación con las ventas. Combina cuestiones comerciales, como la negociación, con aspectos del comportamiento humano relacionados con la persuasión y la identificación de posibles engaños.",
+      "texto": "Propone una lectura breve de economía y empresa centrada en técnicas aplicables. Agrupa en 96 páginas persuasión, detección de mentiras, ventas y negociación, pensado para consulta directa.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Blurb reúne el contenido en 96 páginas encuadernadas en tapa blanda. El texto castellano procede de una traducción realizada mediante un traductor en línea, una característica relevante para quienes valoran especialmente la redacción y la precisión terminológica.",
+      "texto": "Esta edición es Tapa blanda de Blurb, de 96 páginas, con fecha de publicación 2026-11-19 y traducción al español con traductor en línea. Consta en castellano con ISBN 9798234208057.",
       "evidencias": [
-        "editorial",
+        "edicion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "editorial",
+        "isbn13"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y sus 96 páginas permiten manejar el volumen durante desplazamientos o sesiones breves de lectura. El soporte impreso también facilita subrayar conceptos sobre negociación y persuasión para consultarlos posteriormente.",
+      "texto": "Solo consta Tapa blanda en esta ficha de Blurb. Con 96 páginas, la tapa blanda de GANANDO EL JUEGO  El Libro Que Te Libra  de Maxwel José Martins se lleva en mano y permite repasar rápido persuasión, ventas y negociación. Su extensión breve encaja con lectura directa y consulta puntual.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "EL LIBRO DEL NEUROMARKETING: La emoción decide, la razón justifica, de Pablo Ferreirós Bennett, comparte con la obra de Maxwel José Martins el interés por la influencia sobre las decisiones. Mientras aquel centra su planteamiento en el neuromarketing y la relación entre emoción y razón, este aborda también la negociación y la detección de engaños.",
+      "texto": "Frente a ALQUIMIA: El sorprendente poder de las ideas que no tienen ningún sentido y Adicciones en el trabajo: Guía práctica. Alcohol, fármacos, drogas, juego y pantallas: prevenir, detectar y actuar en la empresa sin estigmatizar, GANANDO EL JUEGO  El Libro Que Te Libra  de Maxwel José Martins coincide en economía y empresa y psicología, pero en formato corto. Se diferencia por centrarse en persuasión, detección de mentiras y negociación en 96 páginas.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791387868710"
+        "isbn-9791399320756",
+        "isbn-9791399087222"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a366601b8c2080c4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

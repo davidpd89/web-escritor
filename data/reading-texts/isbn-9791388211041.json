@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobre la quema de libros encaja con lectores interesados en ensayos sobre los libros y su destrucción como asunto cultural. Sus 128 páginas ofrecen una extensión contenida frente a estudios de mayor volumen. No responde a la búsqueda de una novela de ficción ni de una guía práctica de lectura.",
+      "texto": "Está destinado a lectores interesados en la censura cultural, la destrucción de libros y sus implicaciones históricas y políticas. Su naturaleza ensayística lo distingue de las novelas que utilizan la persecución de la cultura como argumento de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobre la quema de libros puede leerse en tapa blanda o en Kindle. La edición física reúne 128 páginas, una extensión manejable para transportar y consultar en papel; Kindle permite llevar el texto en un dispositivo compatible y ajustar la presentación de la lectura. La elección depende de si se prefiere conservar el ensayo en la estantería o leerlo en pantalla.",
+      "texto": "La tapa blanda ofrece un volumen breve de 128 páginas que facilita la lectura y las anotaciones en papel. La edición Kindle permite consultar el ensayo desde dispositivos compatibles y ajustar el tamaño del texto según las preferencias de lectura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Caciquismo, cuestión social y regeneracionismo: Escritos políticos y sociales, 1903-1926: 11 (Cuadernos Insulanos) el interés por cuestiones de alcance histórico y político. Erich Kästner concentra su atención en la quema de libros, mientras que Pedro Pérez Díaz aborda cuestiones sociales y políticas desde el regeneracionismo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399234633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2c5c0f823279abb",
+  "fuente_hash": "1106877bb428e684",
   "origen": "chatgpt-web"
 }

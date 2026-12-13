@@ -4,44 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las consecuencias históricas de las guerras sobre la sociedad y el conocimiento científico. Su perspectiva se distingue de la búsqueda de una narración centrada exclusivamente en batallas y operaciones militares.",
+      "texto": "Encaja con quien sigue libros de historia, poder y política y quiere entender la relación entre guerra, ciencia y sociedad. No encaja con quien busca una novela bélica o un manual técnico, porque el enfoque es de crónica histórica y ensayo.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la relación entre los enfrentamientos armados, los avances científicos y las transformaciones sociales. El enfoque conecta la historia militar con la evolución tecnológica y las cuestiones relacionadas con el poder político.",
+      "texto": "Aborda el papel de los conflictos bélicos en el desarrollo científico-tecnológico y en el cambio social. Lo hace desde la colección Crónicas de la historia, de Editorial Edaf, como un ensayo histórico de 544 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 544 páginas, una extensión que permite distribuir la lectura en distintas sesiones. El ejemplar físico facilita el uso de marcadores y anotaciones para relacionar cuestiones históricas, científicas y sociales.",
+      "texto": "Está solo en tapa blanda, edición de Editorial Edaf en castellano con 544 páginas. Al ser un ensayo de historia, poder y política sobre el papel de los conflictos bélicos en el desarrollo científico-tecnológico, el formato blando permite subrayar y llevarlo en mochila para consulta continuada.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
+        "formato_edicion",
+        "categorias",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Sombra y asombro: Manifiesto contra el utilitarismo en la ciencia (Decir) el interés por la relación entre la actividad científica y sus aplicaciones. Fernando Pasquín Agero estudia esa relación desde los conflictos armados, mientras que Miguel Peiró aborda el utilitarismo científico desde una perspectiva crítica.",
+      "texto": "Cuatro fronteras: Una reinterpretación de la geopolítica europea, de Sergi Lara comparte el interés por poder y territorio, pero se centra en geopolítica europea actual y no en la historia de la tecnología militar. 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno revisa episodios históricos nacionales con estructura de mitos, mientras que Elogio de la guerra. El papel de los conflictos bélicos en el desarrollo científico-tecnológico y el cambio social (Crónicas de la historia) sigue un hilo temático sobre guerra y cambio social.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399111033"
+        "isbn-9786073848442",
+        "isbn-9788417951665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b5aa8f037c3a580",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3b81b5f4e24180ff",
+  "origen": "meta-web"
 }

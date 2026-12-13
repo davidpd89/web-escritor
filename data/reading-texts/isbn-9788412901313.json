@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788412901313",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Blackberry winter: Mis años jóvenes: 5 (Meridianos), de Margaret Mead, se dirige a quienes buscan lecturas vinculadas a los viajes y a las experiencias personales. Sus 352 páginas en castellano ofrecen una extensión considerable; por su clasificación temática, no responde a la búsqueda de una guía práctica de destinos.",
+      "texto": "Encaja con quien busca en Blackberry winter: Mis años jóvenes: 5 (Meridianos) el relato de una vida contada por Margaret Mead desde el viaje y la memoria. No encaja con quien espera una guía práctica de viajes, porque la obra se encuadra en Biografías y memorias y en Viajes como testimonio personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Blackberry winter: Mis años jóvenes: 5 (Meridianos) está disponible en tapa blanda, con 352 páginas en castellano. Este formato permite llevar el volumen en una bolsa y consultarlo sin depender de dispositivos electrónicos; su extensión también permite repartir la lectura entre varias sesiones.",
+      "texto": "Solo está en Tapa blanda, con 352 páginas en la edición de La Línea del Horizonte Ediciones. Ese volumen se lleva bien en mochila y se maneja para lectura continuada, y conserva el formato habitual de la colección Meridianos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al andar: Vivencias del Camino de Santiago comparte el componente de viaje vivido, pero lo centra en el Camino contado en kilómetros y personas, mientras Blackberry winter: Mis años jóvenes: 5 (Meridianos) parte de la mirada de Margaret Mead sobre sus años jóvenes. Cartas desde Estambul: 3 (Meridianos) también es memoria epistolar de viaje, aunque con la voz de Lady Mary Wortley Montagu y otro siglo, frente al tono autobiográfico de Mead.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388099496",
+        "isbn-9791399142549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6b749804bda4acc7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "68de833357ac7165",
+  "origen": "meta-web"
 }

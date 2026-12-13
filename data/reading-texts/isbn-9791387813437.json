@@ -1,30 +1,41 @@
 {
   "id": "isbn-9791387813437",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anticiparse al futuro: Pensamiento estratégico y liderazgo anticipador, de Miquel Lladó, se orienta a lectores interesados en el liderazgo, la planificación estratégica y el desarrollo personal aplicado al ámbito empresarial. Por su enfoque temático, queda fuera de las lecturas centradas en la ficción o en el entretenimiento narrativo.",
+      "texto": "Está dirigido a profesionales interesados en el liderazgo y la planificación estratégica ante escenarios futuros. Su temática se distancia de las publicaciones centradas exclusivamente en contabilidad, fiscalidad o finanzas personales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Anticiparse al futuro: Pensamiento estratégico y liderazgo anticipador se presenta en tapa blanda, publicada por Plataforma Editorial. Sus 256 páginas permiten manejarlo como un volumen físico de extensión intermedia, con una cubierta flexible que facilita transportarlo para leer o consultar sus contenidos sobre liderazgo.",
+      "texto": "La edición en tapa blanda contiene 256 páginas y permite realizar anotaciones directamente sobre el papel durante la lectura. El formato Kindle facilita consultar el contenido desde el móvil o un lector electrónico durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte interés por la gestión empresarial con (ADGD352PO) Transformación digital de la empresa, de María José Rivas. Miquel Lladó centra su obra en la anticipación estratégica y el liderazgo, mientras que la otra publicación aborda específicamente la transformación digital empresarial.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "720dc59d951d121e",
+  "fuente_hash": "c8a0fc84e915b8b4",
   "origen": "chatgpt-web"
 }

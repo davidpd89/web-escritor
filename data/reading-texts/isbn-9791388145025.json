@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crochet inspiración Susimiu: Todo lo que me hubiera gustado saber cuando empecé a tejer (LAROUSSE - Libros Ilustrados/ Prácticos), de Laura Carmona, está dirigido a personas interesadas en aprender sobre crochet y tejido. Por su planteamiento introductorio, se relaciona con quienes empiezan esta afición; no está orientado a lectores que buscan ficción narrativa o poesía.",
+      "texto": "Es para quien empieza a tejer y quiere un libro ilustrado en castellano de 200 páginas sobre crochet. No encaja si buscas novela o teoría general de Ocio y tiempo libre sin práctica de ganchillo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Crochet inspiración Susimiu: Todo lo que me hubiera gustado saber cuando empecé a tejer (LAROUSSE - Libros Ilustrados/ Prácticos) es de tapa blanda y tiene 200 páginas. El papel permite consultar el contenido durante las sesiones de tejido y volver a apartados anteriores sin utilizar una pantalla.",
+      "texto": "Solo consta en tapa blanda de Larousse, con 200 páginas en formato de Libros Ilustrados/ Prácticos pensado para tener las fotos y patrones a la vista mientras tejes.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), de Foro De Opinión El Caballo Español, que trata sobre equitación, este título de Laura Carmona aborda el crochet. Se distancia también de 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, centrado en fútbol, mientras que aquí el foco es el aprendizaje práctico del ganchillo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9788418735479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2698b94c1d13fce5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d2cc5459ae97f2d9",
+  "origen": "meta-web"
 }

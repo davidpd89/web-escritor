@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El peculiar charfolé, de Enrique Jorge Montenegro Rúa, se orienta a lectores interesados en biografías y memorias. Con 514 páginas, exige más tiempo que una lectura breve y se aparta de las novelas de ficción o de los manuales de consulta práctica.",
+      "texto": "Para quien quiere una memoria extensa en castellano, con 514 páginas, centrada en una vida. No encaja con quien busca ficción breve o un ensayo de actualidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El peculiar charfolé es de tapa blanda y reúne 514 páginas en castellano. El volumen de Ondina Ediciones permite avanzar por sesiones de lectura y consultar páginas anteriores en papel, aunque su extensión implica manejar un libro relativamente largo.",
+      "texto": "Solo está en Tapa blanda en Ondina Ediciones, con 514 páginas. Ese grosor pide atril o mesa y marca de lectura, porque no es un tomo para llevar entero en el móvil. La edición de 2026-10-28 en castellano concentra el texto de Enrique Jorge Montenegro Rúa en un solo volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
         "idioma",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, ambos son relatos de vida, pero El peculiar charfolé de Enrique Jorge Montenegro Rúa no se centra en Françafrique. Respecto a 1 de 700. Mi historia, de Rocío Ortega López, comparte el enfoque autobiográfico, aunque difiere en extensión y en el recorrido personal que aborda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9782315023707",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a9c1b64ab024ffb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "31462cd8722954fa",
+  "origen": "meta-web"
 }

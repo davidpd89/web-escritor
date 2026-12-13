@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Temporada de cosecha: Trilogía Masacre 2 (Contraluz) se orienta a lectores de romance que buscan una obra vinculada a una serie. El título la identifica como el n.º 2 de Trilogía Masacre; sus 444 páginas no encajan con quien prefiere relatos románticos breves o libros independientes de una saga.",
+      "texto": "Encaja con lectores de Temporada de cosecha: Trilogía Masacre 2 (Contraluz), de Brynne Weaver, que siguen romance con elementos de misterio y humor; el título lo identifica como el n.º 2. No encaja con quien busca ensayo histórico o guía práctica, porque la edición de Contraluz es ficción romántica en 444 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Contraluz contiene 444 páginas y permite conservar Temporada de cosecha: Trilogía Masacre 2 (Contraluz) en papel. Kindle ofrece una alternativa digital para leerla en el móvil o en un lector electrónico compatible, sin transportar el volumen físico.",
+      "texto": "En Tapa blanda, las 444 páginas de Temporada de cosecha: Trilogía Masacre 2 (Contraluz) se conservan mejor para relectura y préstamo; en Kindle se lleva entera en el móvil y facilita continuar la trilogía. La elección depende de si se quiere objeto o lectura ligera en desplazamiento.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Leather & Lark: La trilogía del amor caótico, 2 (Novela romántica) es de la misma autora, Brynne Weaver, y comparte tono entre romance y humor oscuro, aunque pertenece a otra trilogía. Scythe & Sparrow: La trilogía del amor caótico, 3 (Novela romántica) continúa esa línea caótica, mientras que Temporada de cosecha: Trilogía Masacre 2 (Contraluz) avanza la Trilogía Masacre como segundo volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387739379",
+        "isbn-9791387739621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "607e5013e0a505e4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fd8f8858130f6b73",
+  "origen": "meta-web"
 }

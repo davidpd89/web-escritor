@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Príncipe valiente integral: 1950-1957 se dirige a quienes leen cómics y novelas gráficas y buscan una recopilación vinculada a un periodo concreto. Sus 360 páginas en tapa dura responden a una lectura gráfica extensa, no a la de una novela convencional compuesta únicamente por texto.",
+      "texto": "Encaja con lectores de aventuras y de cómic y novela gráfica que siguen la obra de Harold Foster en Príncipe valiente integral: 1950-1957. No encaja con quien busca novela escrita o una historia autoconclusiva breve, porque es una edición integral de 360 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 360 páginas de Príncipe valiente integral: 1950-1957 en un solo volumen. Su encuadernación rígida favorece la conservación en una biblioteca y resulta práctica para quienes desean guardar y consultar una recopilación gráfica de esta extensión.",
+      "texto": "Solo consta en Tapa dura. Con 360 páginas, Príncipe valiente integral: 1950-1957 aguanta mejor el peso del papel y la lectura en mesa, y queda ordenado en estantería como tomo de archivo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) comparte la mirada histórica sobre el medio, pero estudia una revista frente a la recuperación de tiras de aventura de Príncipe valiente integral. 6. Corto Maltés En Siberia (B/N) coincide en aventuras en cómic y novela gráfica, con otro autor y otro contexto geográfico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9788467944372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66df3d92ddecd417",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bf41143e9ba858e4",
+  "origen": "meta-web"
 }

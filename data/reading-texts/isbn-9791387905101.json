@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Querida Srta. Santa Clausura (Novela) se dirige a quienes buscan narrativa romántica y prefieren una lectura de cierta extensión. Sus 440 páginas la sitúan lejos de los relatos breves, mientras que quienes busquen un thriller o un ensayo histórico encontrarán aquí otro género.",
+      "texto": "Encaja con quien disfruta de historias de amor contemporáneas y busca una novela de Silvia Sáez en castellano de 440 páginas. No encaja con quien necesita un manual técnico o un ensayo, porque es una narración centrada en relaciones personales.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Querida Srta. Santa Clausura (Novela) cuenta con una edición en tapa blanda de 440 páginas publicada por Roca Editorial. Es una opción para leer en papel, llevar en una bolsa y conservar en la estantería, aunque su extensión supone un volumen mayor que el de una novela corta.",
+      "texto": "En Tapa blanda, sus 440 páginas se leen cómodas en casa y quedan bien para regalo. Al estar solo en ese formato, no hay opción Kindle ni audiolibro para elegir.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Querida Srta. Santa Clausura (Novela) puede compararse con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, por su vinculación con el romance y las referencias navideñas de sus títulos. La obra de Silvia Sáez se presenta como novela, mientras que la de Patricia Bonet se identifica expresamente como una colección de relatos.",
+      "texto": "Comparado con 10 citas a ciegas (Ficción), de Ashley Elston, comparte tono romántico contemporáneo, pero Querida Srta. Santa Clausura (Novela) mantiene el foco navideño del título. Frente a 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, coincide en ambiente navideño y romance y se diferencia en que es una novela de 440 páginas y no una antología de relatos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788408234401",
         "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c8ce4305dd098cd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d7ff3d24e0828e4b",
+  "origen": "meta-web"
 }

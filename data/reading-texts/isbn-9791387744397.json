@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Animal Jack 1. El corazón del bosque, de Kid Toussaint, está dirigido a lectores infantiles y juveniles que prefieren las aventuras narradas mediante cómics. Sus 104 páginas lo sitúan entre las lecturas gráficas de extensión contenida, mientras que quienes busquen una novela escrita únicamente en prosa encontrarán un formato narrativo diferente.",
+      "texto": "Encaja con lectores infantiles que buscan cómic y novela gráfica de aventuras y fantasía con 104 páginas. No encaja con quien quiere ensayo o novela solo textual, porque Animal Jack 1. El corazón del bosque está incluido por Kómikids en cómic.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Animal Jack 1. El corazón del bosque se presenta en tapa blanda, con 104 páginas en castellano. El papel permite seguir la narración gráfica pasando las páginas y observar las viñetas directamente en el ejemplar. Su extensión facilita llevarlo para leer durante desplazamientos o conservarlo junto a otros cómics de la colección.",
+      "texto": "En tapa blanda, las 104 páginas de Animal Jack 1. El corazón del bosque se manejan bien para lectura en mesa y préstamo entre hermanos. Es el formato disponible en esta edición de Kómikids.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Animal Jack 2 la montaña mágica comparte autor y serie con Animal Jack 1. El corazón del bosque, ambos de Kid Toussaint. El primero continúa la historia en otro escenario, la montaña mágica, mientras este abre la serie con el corazón del bosque.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387744410"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0b301b4d427d411",
-  "origen": "chatgpt-web"
+  "fuente_hash": "769c207b11da93c4",
+  "origen": "meta-web"
 }

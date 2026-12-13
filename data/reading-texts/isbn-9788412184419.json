@@ -1,28 +1,43 @@
 {
   "id": "isbn-9788412184419",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Administración de alimentos y tratamientos a personas dependientes en el domicilio (UF0120): MF0249-2 - UF0120: 4 (Certificados de profesionalidad) se dirige a lectores interesados en la atención domiciliaria a personas dependientes y en la formación profesional relacionada. Su contenido temático se aparta de los libros generales de crianza y de las lecturas recreativas sobre la vida familiar.",
+      "texto": "Es para quien prepara certificados de profesionalidad y busca Administración de alimentos y tratamientos a personas dependientes en el domicilio (UF0120): MF0249-2 - UF0120: 4 (Certificados de profesionalidad) de María Dolores Salmerón Salmerón. No encaja con quien quiere ficción o con quien no trabaja contenidos de familia y crianza en formato manual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 412 páginas en castellano y permite trabajar con el libro sobre una mesa o consultar sus apartados durante el estudio. Su formato físico resulta práctico para señalar páginas y regresar a los contenidos relacionados con la alimentación y los tratamientos domiciliarios.",
+      "texto": "En tapa blanda, sus 412 páginas permiten subrayar y llevar el manual a prácticas en domicilio. Al ser el único entre los formatos disponibles, resulta más práctico en papel que en móvil.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Apoyo domiciliario y alimentación familiar (MF0251_2): MF0251-2: 7 (Cerfificados de profesionalidad), de María Dolores Salmerón Salmerón, comparte autora, editorial y serie de certificados, aunque este se centra en administración de alimentos y tratamientos en el domicilio. Con Apoyo psicosocial, atención relacional y comunicativa en instituciones (MF1019_2): MF1019_2: 5 (Certificados de profesionalidad), de María Dolores Salmerón Salmerón, coincide en manuales y formación, pero difiere en enfoque institucional.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412490688",
+        "isbn-9788412490664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bc5175c013ffe98",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a62231b619edb8ba",
+  "origen": "meta-web"
 }

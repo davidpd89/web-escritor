@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias de sobremesa: 93 (NoFicción) se dirige a lectores interesados en las memorias, el ensayo y los asuntos relacionados con el arte. Sus 224 páginas pertenecen al ámbito de la no ficción, por lo que no responde a la búsqueda de una novela de argumento inventado.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Memorias de sobremesa: 93 (NoFicción) se publica en tapa blanda, con 224 páginas en castellano bajo el sello Pepitas de calabaza. Este formato permite manejar el volumen durante la lectura y guardarlo en una estantería sin la rigidez ni el peso adicional habitual de una encuadernación en tapa dura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cuando el toro se llama Felipe seguido de Memorias de un señor bajito: 68 (Ficción) comparte con Memorias de sobremesa: 93 (NoFicción) la firma de Rafael Azcona, aunque se presenta como ficción frente al carácter memorialístico y ensayístico de esta obra. El pisito: 70 (Ficción), también de Rafael Azcona, permite seguir al mismo autor desde otro género, sin la autoría compartida con Manuel Vicent y Ángel S. Harguindey.",
+      "texto": "Encaja con lectores de Memorias de sobremesa: 93 (NoFicción) de Manuel Vicent, Ángel S. Harguindey, Rafael Azcona que disfrutan de biografías y memorias y ensayo. La editorial lo incluye también en arte y diseño, por lo que no encaja con quien busca solo ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda, con 224 páginas en castellano de Pepitas de calabaza, el formato de Memorias de sobremesa: 93 (NoFicción). Ese volumen ligero de 224 páginas se abre bien para leer por sobremesas y se lleva fuera sin añadir peso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "titulo",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una historia particular (Hispánica) es del mismo Manuel Vicent y mantiene el enfoque de memoria personal. Cuando el toro se llama Felipe seguido de Memorias de un señor bajito: 68 (Ficción) es de Rafael Azcona y, frente a este título de no ficción, se mueve en ficción.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788418998829",
-        "isbn-9788418998904"
+        "isbn-9788420477268",
+        "isbn-9788418998829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b639ef360392d5c8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d32ee576361b9b4",
+  "origen": "meta-web"
 }

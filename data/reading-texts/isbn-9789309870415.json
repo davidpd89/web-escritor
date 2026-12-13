@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciencia de la quietud: Neurociencia del silencio, el espacio y la claridad interior se dirige a lectores interesados en el silencio desde la psicología, la filosofía y el desarrollo personal. Su enfoque temático se aparta de los libros centrados exclusivamente en técnicas de productividad o gestión empresarial.",
+      "texto": "Para quien busca en castellano una explicación sobre silencio, espacio y claridad interior desde la neurociencia. La ciencia de la quietud: Neurociencia del silencio, el espacio y la claridad interior se incluye en autoayuda, filosofía y psicología, pero por enfoque no es un libro de casos clínicos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ciencia de la quietud: Neurociencia del silencio, el espacio y la claridad interior está publicado en tapa blanda, con 218 páginas en castellano. La edición física permite consultar pasajes y volver a ellos mediante marcas o notas personales sobre el papel.",
+      "texto": "Está disponible en Tapa blanda. La edición de Mindful Pages en castellano consta de 218 páginas, una extensión contenida para un texto sobre neurociencia del silencio, el espacio y la claridad interior, que en tapa blanda permite subrayar y llevarlo a mano.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "titulo",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cerebro activo, vida feliz: Transforma tu cuerpo y tu mente y vive mejor (Portátiles), ambos exploran cerebro y bienestar, pero este se centra en silencio, espacio y claridad interior. Con El cerebro enamorado comparte la base de neurociencia, con un tema distinto, el amor y sus cambios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788449345692",
+        "isbn-9788408324874"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73f35ca2a733d641",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2d68b22116a190ec",
+  "origen": "meta-web"
 }

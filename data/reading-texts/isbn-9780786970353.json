@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes buscan ampliar sus actividades de ocio con un libro de expansión de juego de D&D en español. Por su orientación al juego, no responde a la búsqueda de una novela convencional ni de una lectura narrativa independiente.",
+      "texto": "Encaja con quien juega a Dungeons & Dragons y busca material de Ravenloft en versión en español. No encaja con quien espera novela o cómic, porque es un libro de expansión de juego de Wizards of the Coast.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible para esta expansión de juego, publicada en castellano por Wizards Of The Coast. Sus 288 páginas permiten conservar el volumen como libro físico de consulta durante las partidas.",
+      "texto": "Está en Tapa dura de Wizards Of The Coast, edición en castellano de 288 páginas publicada el 2026-10-20. Ese formato protege las tablas y la apertura continua en mesa de Dungeons & Dragons Ravenloft: The Horrors Within | Libro de expansión de juego de D&D (Versión en Español) de Wizards of the Coast.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "editorial",
+        "formato_edicion",
         "numero_paginas",
         "idioma",
-        "titulo"
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, que trata el juego como vínculo para la convivencia, este título es un manual específico de Dungeons & Dragons. Con 100 motivos para que te guste el rugby: 38 (Cien x 100), coincide en estar en ocio y aficiones, pero uno explica un deporte y el otro amplia reglas y ambientación para partidas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418735837",
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "84c1150798709e4e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2e1ca7a8a0f5f38d",
+  "origen": "meta-web"
 }

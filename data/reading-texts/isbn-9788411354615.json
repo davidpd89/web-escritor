@@ -1,32 +1,33 @@
 {
   "id": "isbn-9788411354615",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes buscan contenidos sobre procedimientos generales de seguridad vial, con una orientación vinculada al ámbito normativo. Por su temática, encaja menos con lectores interesados en relatos de conducción, viajes por carretera o narrativa de ficción.",
+      "texto": "Encaja con quien prepara el certificado TMVI0024 o trabaja en formación vial y necesita procedimientos generales sobre seguridad vial. No encaja con quien busca una novela o ensayo divulgativo, porque es un manual de 136 páginas encuadrado en derecho.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Procedimientos generales sobre seguridad vial-TMVI0024 se presenta en tapa blanda, con 136 páginas en castellano. Es una edición física que permite consultar apartados sobre seguridad vial, tomar notas por separado y utilizar el volumen como material de estudio.",
+      "texto": "Está disponible en Tapa blanda, edición de Avanza Editorial en castellano. Sus 136 páginas permiten subrayar y llevarlo a clase o al centro de trabajo sin depender de dispositivos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gestión de la PRL en Pymes y MicroPymes-SEAD097PO (v2) comparte con este título el interés por la seguridad y los procedimientos, aunque se ocupa de la prevención de riesgos laborales en pequeñas empresas. Procedimientos generales sobre seguridad vial-TMVI0024 se centra en el ámbito vial y está firmado por Alejandro Téllez Aragón y Avanza Editorial.",
+      "texto": "Frente a Gestión de la PRL en Pymes y MicroPymes-SEAD097PO (v2), de Francisco Javier Moreno Arrebola, Avanza Editorial, ambos son manuales de Avanza Editorial orientados a formación profesional. Este título trata seguridad vial-TMVI0024, el otro prevención de riesgos laborales en pymes, por lo que cambian normativa y entorno de aplicación.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791388586835"
@@ -35,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83fddb38a262c75f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4352b3784be4d77d",
+  "origen": "meta-web"
 }

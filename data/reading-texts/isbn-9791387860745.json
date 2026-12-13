@@ -1,29 +1,44 @@
 {
   "id": "isbn-9791387860745",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La nación sin autoestima: 7 (Sapientia Cordis) se orienta a lectores interesados en historia y desarrollo personal. Sus 296 páginas permiten abordar estos ámbitos en una obra de extensión media; no corresponde a quien busca una novela o un manual centrado exclusivamente en ejercicios prácticos.",
+      "texto": "Para quien sigue debates sobre identidad nacional y política actual desde la historia y el ensayo. La nación sin autoestima: 7 (Sapientia Cordis), de Rafael Núñez Huesca, con 296 páginas, no encaja con quien busque ficción o manual técnico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La nación sin autoestima: 7 (Sapientia Cordis) se ofrece en tapa blanda, con 296 páginas en castellano. Esta edición permite leer y consultar el texto en papel, además de transportarlo con una cubierta flexible; su extensión resulta manejable para organizar la lectura en varias sesiones.",
+      "texto": "Solo en Tapa blanda, edición de CEU Ediciones en castellano, con 296 páginas. La nación sin autoestima: 7 (Sapientia Cordis), de Rafael Núñez Huesca, es un volumen de historia y ensayo que permite tanto lectura seguida como consulta por capítulos. En papel resulta fácil de transportar, subrayar y anotar al margen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo se acerca a Bases conceptuales y evolución histórica del pensamiento panibérico, de Pablo González Velasco, por abordar construcción nacional desde la historia. La diferencia está en el foco: La nación sin autoestima: 7 (Sapientia Cordis) se centra en el caso español contemporáneo, mientras el otro recorre el paniberismo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788411024730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d6db01f44d9c8ba5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4f1ed446cb4db09",
+  "origen": "meta-web"
 }

@@ -4,29 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La piedad (Biblioteca Breve), de Jorge Begega, se dirige a lectores de narrativa contemporánea en castellano. Sus 240 páginas ofrecen una extensión intermedia; por su clasificación, encaja menos con quienes buscan específicamente ciencia ficción o manuales prácticos.",
+      "texto": "Encaja con quien sigue a Jorge Begega y quiere una novela de 240 páginas publicada por Seix Barral. No encaja si busca otro tipo de relato o una lectura muy extensa, porque La piedad (Biblioteca Breve) se mantiene en ese tono y en esa extensión contenida.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La piedad (Biblioteca Breve) está disponible en tapa blanda y Kindle. La edición física de Seix Barral reúne 240 páginas y permite conservar el ejemplar en papel; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro.",
+      "texto": "En tapa blanda, La piedad (Biblioteca Breve) mantiene sus 240 páginas en la edición de Seix Barral para anotar y guardar en estantería. En Kindle, esas mismas 240 páginas se llevan completas en el móvil y ocupan menos sitio en desplazamientos.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide en el fondo de narrativa contemporánea pero cambia la doble autoría por la firma única de Jorge Begega. Respecto a 10 citas a ciegas (Ficción), de Ashley Elston, se diferencia en tono y en tipo de historia, al ser La piedad (Biblioteca Breve) una propuesta de Seix Barral para lector adulto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "544ca83e9e57bd2b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c30c3e81e8a3483d",
+  "origen": "meta-web"
 }

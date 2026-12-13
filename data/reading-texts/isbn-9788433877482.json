@@ -1,29 +1,39 @@
 {
   "id": "isbn-9788433877482",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Oralidad de las imágenes: etnografía visual en las comunidades rurales sicilianas (Antropología y Estudios Culturales) se orienta a lectores adultos interesados en antropología, cultura rural y métodos de estudio visual. Su temática especializada y sus 302 páginas lo alejan de una introducción infantil a las costumbres populares o de una narración de ficción.",
+      "texto": "Está orientado a estudiantes de antropología y lectores adultos interesados en la relación entre las imágenes y la cultura de las comunidades rurales. Su atención a la etnografía visual siciliana delimita un ámbito de estudio concreto, alejado de los intereses de quien busca una introducción general a la fotografía.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Oralidad de las imágenes: etnografía visual en las comunidades rurales sicilianas (Antropología y Estudios Culturales) cuenta con una edición en tapa blanda de 302 páginas. El volumen impreso permite mantener juntas las referencias de una lectura académica y regresar a apartados concretos durante el estudio de la etnografía visual.",
+      "texto": "La edición en tapa blanda reúne 302 páginas en un volumen de encuadernación flexible. El soporte impreso permite incorporar anotaciones en los márgenes y utilizar marcadores durante las sesiones de estudio o consulta.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Su punto de contacto con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, es el interés por el estudio especializado de actividades humanas. Rosario Perricone centra su obra en la cultura visual de comunidades rurales, mientras que María José Rivas aborda la gestión del talento en el ámbito profesional.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ccb7c84991e3dd4",
+  "fuente_hash": "50c474e8ff058308",
   "origen": "chatgpt-web"
 }

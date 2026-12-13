@@ -1,34 +1,32 @@
 {
   "id": "isbn-9791370385545",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un acercamiento a la Fisiotecnia Vegetal (Plural -México-) se dirige a lectores adultos interesados en el estudio científico de los vegetales. Sus 102 páginas y su orientación temática lo distinguen de los libros de jardinería doméstica o de las narraciones sobre la naturaleza.",
+      "texto": "Encaja con estudiantes de agronomía y lectores adultos interesados en el funcionamiento fisiológico de las plantas desde una perspectiva técnica. Su materia se diferencia de las guías domésticas de jardinería y de los libros dedicados a identificar especies vegetales.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y marcar sobre papel las 102 páginas de Un acercamiento a la Fisiotecnia Vegetal (Plural -México-). La edición Kindle ofrece esa misma extensión en formato digital, apropiado para llevar la lectura en el móvil o consultar el contenido sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda ofrece un volumen de 102 páginas que permite estudiar la materia y realizar anotaciones directamente sobre el papel. La edición Kindle facilita llevar el texto en un dispositivo compatible y consultarlo durante sesiones de estudio fuera de casa.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sostenibilidad: Encrucijadas de un desarrollo cuestionable (Plural -México-) comparte con Un acercamiento a la Fisiotecnia Vegetal (Plural -México-) la atención a cuestiones relacionadas con el entorno y la participación de José Luis Gutiérrez Liñán. El primero plantea la sostenibilidad desde su propio título, mientras que el segundo concentra su objeto de estudio en la fisiotecnia vegetal.",
+      "texto": "Comparte autoría de José Luis Gutiérrez Liñán con Sostenibilidad: Encrucijadas de un desarrollo cuestionable (Plural -México-). Ambas obras presentan temáticas relacionadas con el ámbito ambiental, aunque Un acercamiento a la Fisiotecnia Vegetal (Plural -México-) delimita su materia al estudio vegetal, frente a la perspectiva más amplia del desarrollo sostenible.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370383961"
@@ -37,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5eab15c3f8e43579",
+  "fuente_hash": "621e140654fdae2d",
   "origen": "chatgpt-web"
 }

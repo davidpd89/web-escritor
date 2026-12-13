@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tetti la cigarra ibérica, de Sonia Quilón Sánchez, está dirigido al público infantil interesado en los animales y en temas relacionados con la ciencia. Con 36 páginas, se diferencia de los manuales científicos extensos y de las lecturas juveniles de mayor longitud.",
+      "texto": "Es para lectores de Infantil y juvenil que quieren una historia corta sobre una cigarra ibérica, con 36 páginas en tapa blanda de Sonia Quilón Sánchez. No encaja con quien busque una novela extensa o un texto sin base en Divulgación científica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Tetti la cigarra ibérica cuenta con una edición en tapa blanda de 36 páginas, publicada en castellano. Su extensión permite manejar el libro durante lecturas compartidas y volver a sus páginas para comentar el tema de la cigarra ibérica.",
+      "texto": "Solo figura Tapa blanda, de 36 páginas, manejable para manos pequeñas y lectura compartida. Al ser edición de Sonia Quilón Sánchez en ese formato, se guarda fácil y no requiere dispositivo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte divulgación para público infantil con Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), aunque Tetti la cigarra ibérica se centra en un animal concreto y no en el cuerpo. Con Aprende ciencia con Mon. Las estaciones (Aprende con Mon) coincide en formato breve y enfoque explicativo, pero cambia el tema de estaciones a fauna ibérica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408294825",
+        "isbn-9788408295709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6334e95823ff1abb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ab57305f83365916",
+  "origen": "meta-web"
 }

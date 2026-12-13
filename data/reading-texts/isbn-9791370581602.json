@@ -4,44 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en historias sentimentales que abordan la enfermedad y la mortalidad. Se aleja de las preferencias de quienes buscan romances ligeros o conflictos amorosos sin componentes trágicos.",
+      "texto": "Para lectores de Cómic y novela gráfica y Romance que sigan historias de instituto marcadas por un diario personal. No encaja con quien evite el tema de la enfermedad terminal en compañeras de clase o prefiera una novela solo en texto.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una historia romántica narrada mediante el lenguaje del cómic, con la enfermedad terminal como condicionante de las relaciones personales. El descubrimiento de un diario privado introduce un conflicto entre la intimidad y la confianza.",
+      "texto": "Propone una lectura de Cómic y novela gráfica con fondo de Romance. Un joven halla en el hospital un diario titulado Conviviendo con la enfermedad que pertenece a su compañera Sakura, descrita como amable y extrovertida, mientras afronta una enfermedad terminal en el páncreas.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una edición de 444 páginas adecuada para conservar en la biblioteca personal o regalar. Kindle evita transportar un volumen de esa extensión y permite acceder a la obra desde dispositivos compatibles.",
+      "texto": "Está en Tapa dura y Kindle. La tapa dura de Panini Comics, de 444 páginas, aguanta mejor la relectura y el regalo de una colección manga; el Kindle permite llevar el tomo completo en el móvil y ajustar el tamaño de viñeta.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Akira fracasa en el amor Núm. 02: 2 el interés por las relaciones sentimentales dentro de la narrativa gráfica. La diferencia está en el conflicto específico de Quiero comerme tu pancreas, donde una enfermedad terminal condiciona la relación entre los protagonistas.",
+      "texto": "Se puede situar junto a A Business Proposal nº 08: 8 (Manhwa) y Abandonados (Sillón Orejero). El primero comparte formato de cómic romántico seriado, pero en clave laboral adulta; el segundo también es cómic, aunque de autores como Dani Rovira, Tirso Cons, David Muñoz y con otro tono, mientras Quiero comerme tu pancreas gira en torno al diario hospitalario.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370520106"
+        "isbn-9791387781552",
+        "isbn-9788410332720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "579680dfb5c70b8b",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,27 +1,44 @@
 {
   "id": "isbn-9786630572872",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro de Preguntas del Examen Mir: Recopilación Oficial de Preguntas por Bloques de ContenidoConvocatorias 2020 - 2025 está dirigido a quienes preparan el examen MIR y necesitan practicar con preguntas de convocatorias anteriores. Su organización por contenidos lo separa de una lectura introductoria sobre medicina destinada al público general.",
+      "texto": "Encaja con quien prepara el MIR y quiere Libro de Preguntas del Examen Mir: Recopilación Oficial de Preguntas por Bloques de ContenidoConvocatorias 2020 - 2025 como cuaderno de repaso de 56 páginas. No encaja con quien busca narrativa o ensayo general.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta las 56 páginas de Libro de Preguntas del Examen Mir: Recopilación Oficial de Preguntas por Bloques de ContenidoConvocatorias 2020 - 2025 en papel. Permite señalar preguntas, añadir anotaciones y revisar los bloques de contenido sin depender de una pantalla.",
+      "texto": "Libro de Preguntas del Examen Mir: Recopilación Oficial de Preguntas por Bloques de ContenidoConvocatorias 2020 - 2025 está en Tapa blanda de Editorial Academica Espanola y consta de 56 páginas. Ese grosor permite tenerlo abierto sobre apuntes, marcar bloques y moverlo de casa a biblioteca sin cargar con pantalla.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Fluidoterapia y alteraciones hidroelectrolíticas en pediatría: Guía práctica clínica comparte autoría de Enrique Gómez Imbernón y enfoque clínico con Libro de Preguntas del Examen Mir: Recopilación Oficial de Preguntas por Bloques de ContenidoConvocatorias 2020 - 2025. Uno es guía práctica pediátrica; el otro, recopilación por bloques del examen MIR.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786630452365"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f8193c021102b94",
-  "origen": "chatgpt-web"
+  "fuente_hash": "814be2a5cd7ec806",
+  "origen": "meta-web"
 }

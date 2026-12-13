@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el ensayo y la espiritualidad, especialmente a quienes busquen una lectura vinculada a la reflexión religiosa. Su clasificación temática lo aleja de las novelas de ficción y de los manuales centrados en habilidades profesionales. Es una obra de Pedro Ortega Ulloa publicada en castellano.",
+      "texto": "La soledad sonora, de Pedro Ortega Ulloa, encaja con quien lee religión y espiritualidad y biografías y memorias en formato corto. Son 207 páginas, lectura abordable para quien busca reflexión espiritual sin novela larga. No encaja si buscas manual doctrinal o ficción histórica.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 207 páginas de La soledad sonora en un volumen físico que puede conservarse y consultarse. Kindle permite leer el ensayo en dispositivos electrónicos, incluido el móvil, sin transportar el ejemplar impreso. Los dos formatos ofrecen alternativas para una lectura centrada en la reflexión espiritual.",
+      "texto": "Figuran Tapa blanda y Kindle. La tapa blanda de Editorial Letra Minúscula sirve para tener las 207 páginas a mano y regalar; el Kindle permite llevar el texto en el móvil y ajustar letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), de Emilia Robles, coincide en religión y espiritualidad y en el formato de memoria biográfica, pero centrado en una trayectoria personal concreta. Autobiografía de un yogui (Best Seller | No Ficción), de Paramahansa Yogananda, también es relato de espiritualidad en primera persona, aunque desde otra tradición distinta a La soledad sonora.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425439919",
+        "isbn-9791388147838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd1d7ac399fb30f3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1a917c2e6e211bf2",
+  "origen": "meta-web"
 }

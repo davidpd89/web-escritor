@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "CIE-11 se orienta a lectores interesados en publicaciones del ámbito científico y en obras de consulta extensas. Sus 736 páginas lo alejan de quienes buscan una lectura breve de ocio o una introducción de pocas páginas.",
+      "texto": "Encaja con quien necesita la CIE-11 en castellano como obra de consulta, en tapa blanda de Panamericana con 736 páginas. No encaja con quien busca ficción o divulgación ligera, porque es un manual de referencia de ciencia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Panamericana ofrece 736 páginas en tapa blanda, con texto en castellano. Por su extensión, resulta más apropiada para mantenerla en un lugar habitual de consulta que para transportarla continuamente; el papel permite localizar y revisar apartados sin utilizar dispositivos electrónicos.",
+      "texto": "Solo está en Tapa blanda, con 736 páginas que exigen mesa de trabajo y marcapáginas para consulta prolongada. Ese volumen de Panamericana se maneja mejor en papel que en lectura rápida.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Administrativo/a seguridad social 2027 temario especifico 1 por ser de Varios autores y manual extenso en tapa blanda. Se diferencia de Administrativo/a temario 1 acceso libre por objeto, ya que CIE-11 es clasificación de Panamericana con 736 páginas y el otro es temario de acceso libre.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
         "editorial",
         "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791370623111",
+        "isbn-9791370623234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7d218ba6955eaf4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "17c56108bab4b492",
+  "origen": "meta-web"
 }

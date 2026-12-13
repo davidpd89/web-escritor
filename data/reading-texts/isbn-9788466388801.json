@@ -4,50 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance y narrativa contemporánea que busquen a Sally Rooney en formato bolsillo de 256 páginas. No encaja con quien busque ensayo o infantil, porque la editorial lo incluye en narrativa contemporánea, romance.",
+      "texto": "Para quien sigue a Sally Rooney y quiere romance en clave contemporánea, con 256 páginas. No es para quien busque fantasía o ensayo, porque la editorial lo incluye en narrativa contemporánea y romance.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición corresponde a Gente normal (edición limitada · Verano) (Campaña | Ahora por menos), en libro de bolsillo de Penguin Bolsillo. Tiene 256 páginas y aparece catalogada dentro de narrativa contemporánea y romance.",
+      "texto": "Esta edición es Gente normal (edición limitada · Verano) (Campaña | Ahora por menos), en libro de bolsillo de Penguin Bolsillo. Consta de 256 páginas y su publicación editorial es 2026-05-06, en castellano.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
+        "edicion",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda de libro de bolsillo, las 256 páginas de Gente normal (edición limitada · Verano) ocupan poco y viajan bien en verano. En Kindle se lleva entero en el móvil y permite buscar y marcar pasajes, y en audiolibro deja avanzar sin tener las manos ocupadas.",
+      "texto": "En tapa blanda de bolsillo, las 256 páginas se meten en cualquier bolso y aguantan el uso diario. En Kindle se lleva entero en el móvil; en audiolibro permite avanzar sin pasar páginas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "edicion"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Conversaciones entre amigos (Best Seller | Ficción), de Sally Rooney, comparte autora, Sally Rooney, y el registro de narrativa contemporánea, pero son títulos distintos. Frente a After. Almas perdidas (Serie After, 3) (Bestseller), de Anna Todd, coincide en romance, con diferente autoría y tono.",
+      "texto": "Si te interesa Gente normal (edición limitada · Verano) (Campaña | Ahora por menos), el espejo más directo es Conversaciones entre amigos (Best Seller | Ficción), también de Sally Rooney, con mismo tono íntimo pero distinta pareja protagonista. Frente a 10 citas a ciegas (Ficción), que propone una estructura de citas, este título mantiene el romance contemporáneo sin artificio de calendario.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
         "isbn-9788466353618",
-        "isbn-9788408320128"
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f09bedb7b973162",
+  "fuente_hash": "fd1f1b941dbbe908",
   "origen": "meta-web"
 }

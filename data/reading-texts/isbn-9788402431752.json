@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La España que no nos contaron: De los íberos a Franco y más allá: 30 mitos que han conformado nuestra identidad (Bruguera Tendencias), de Belén Bricio, se dirige a lectores interesados en la historia de España y en los relatos que han influido en su identidad colectiva. Su enfoque histórico y sus 280 páginas lo separan de una novela ambientada en el pasado o de una lectura centrada exclusivamente en una época.",
+      "texto": "Encaja con lectores que quieren revisar La España que no nos contaron: De los íberos a Franco y más allá: 30 mitos que han conformado nuestra identidad (Bruguera Tendencias), de Belén Bricio, desde historia y ensayo. No encaja con quien busca novela o memorias personales, porque la obra de Bruguera articula 30 mitos desde los íberos a Franco en 280 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La España que no nos contaron: De los íberos a Franco y más allá: 30 mitos que han conformado nuestra identidad (Bruguera Tendencias) es de tapa blanda y reúne 280 páginas. Permite leer en papel un recorrido por 30 mitos históricos y volver a los distintos asuntos tratados sin necesidad de consultar una pantalla.",
+      "texto": "Está en Tapa blanda en formatos disponibles, con 280 páginas que permiten una lectura manejable y subrayado cómodo. Ese formato de Bruguera resulta práctico para llevar y consultar los 30 mitos sin depender de dispositivo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 coincide en el enfoque de desmontar mitos nacionales, pero sobre México y no sobre España. 1927: La revolución de la cultura (Historia) también revisa historia cultural española, aunque concentrado en un año clave y no en el arco de los íberos a Franco.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073848442",
+        "isbn-9788430631100"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d4c33968e776fa0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7f649f9fb05537b4",
+  "origen": "meta-web"
 }

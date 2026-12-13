@@ -1,30 +1,42 @@
 {
   "id": "isbn-9788492026531",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los situacionistas, de Éric Brun, se dirige a lectores interesados en el pensamiento político y las cuestiones relacionadas con el poder. Con 456 páginas, responde a una búsqueda de lectura extensa sobre ese ámbito, no a quien pretende encontrar una novela de aventuras o una guía práctica de otro tema.",
+      "texto": "Encaja con quien sigue temas de poder y política e historia y busca un volumen de 456 páginas en tapa blanda. No encaja con quien quiere ficción o manual breve, porque Los situacionistas se encuadra en Historia y Política y actualidad.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los situacionistas cuenta con una edición en tapa blanda de 456 páginas, publicada en castellano. El volumen impreso permite seguir la lectura en papel, señalar pasajes y recuperar secciones para su posterior consulta.",
+      "texto": "Está disponible en Tapa blanda, con 456 páginas en edición de Irrecuperables - Jarramplas. Ese formato permite consulta prolongada y anotaciones, más cómodo que el móvil para un texto de este tamaño.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Aportaciones del exilio español a la esfera pública francesa (Ciencia Política - Semilla y Surco) por tratar procesos políticos y culturales recientes con base histórica, pero Los situacionistas aborda un movimiento internacional específico. Respecto a Revolución y movimientos sociales en las relaciones internacionales: De la Revolución cubana al movimiento alterglobalización: 579 (Investigación y Debate), comparte el interés por movimientos sociales, con foco distinto en el tiempo y los actores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430995233",
+        "isbn-9788410677517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80fbe62bcb816b9b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e46852201c5c06f9",
+  "origen": "meta-web"
 }

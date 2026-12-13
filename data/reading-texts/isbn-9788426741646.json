@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788426741646",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Altas Capacidades (SENTILIBROS), de Esther Secanilla, se dirige a lectores interesados en psicología y desarrollo personal. Por su enfoque de ensayo, encaja menos con quienes buscan una novela de ficción o una historia protagonizada por personajes.",
+      "texto": "Se dirige a lectores adultos interesados en comprender las altas capacidades desde una perspectiva psicológica, incluidas familias y personas interesadas en la educación. Su temática específica encaja menos con quienes buscan una introducción general a la psicología o actividades recreativas de entrenamiento mental.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las Altas Capacidades (SENTILIBROS) está disponible en tapa blanda, con 184 páginas en castellano. Es una edición física de Marcombo que permite consultar distintos pasajes, volver a ellos y hacer anotaciones durante la lectura.",
+      "texto": "La edición en tapa blanda presenta 184 páginas en castellano, una extensión que permite distribuir la lectura en sesiones de estudio. El ejemplar físico facilita señalar conceptos relacionados con las altas capacidades, incorporar anotaciones personales y recuperar pasajes durante consultas posteriores.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial), de Enrique Rojas, comparte el interés por las capacidades intelectuales. Esther Secanilla aborda específicamente las altas capacidades, mientras Enrique Rojas orienta su obra hacia el desarrollo de la inteligencia mediante consejos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c52acc82c4daff6",
+  "fuente_hash": "3d10840af882d1c8",
   "origen": "chatgpt-web"
 }

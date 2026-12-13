@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Boni vs. Mono 1-2 se dirige a lectores infantiles que buscan aventuras y quieren reunir varias entregas de una misma serie. El título identifica los números 1 y 2, con una extensión conjunta de 504 páginas. No responde tanto a la búsqueda de una historia independiente como a la de un estuche con dos entregas.",
+      "texto": "Estuche Boni vs. Mono 1-2 encaja con lectores infantiles que disfrutan de las aventuras contadas mediante viñetas y situaciones cómicas. Se dirige a quienes prefieren la narrativa gráfica frente a los cuentos tradicionales en prosa, y permite reunir las primeras entregas de una misma colección.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estuche Boni vs. Mono 1-2 se ofrece en tapa dura, con 504 páginas en castellano. La edición de Destino Infantil & Juvenil reúne las dos entregas indicadas en el título y permite conservarlas juntas. Por su extensión, está pensado para una lectura repartida en varias sesiones o para regalar el conjunto.",
+      "texto": "La edición en tapa dura reúne 504 páginas de cómic en un estuche pensado para conservar las primeras entregas juntas. La encuadernación rígida favorece el uso repetido durante la infancia y resulta práctica para mantener la colección ordenada en una estantería o entregarla como regalo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El estuche comparte autoría, aventuras y humor con Boni vs. Mono 9. Boni Bonanza, de Jamie Smart. La diferencia está en el punto de entrada a la colección: el estuche reúne las entregas iniciales, mientras que el otro título corresponde a la novena.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408331131"
       ]
     }
   ],
-  "descartados": [
-    "lecturas_afines: más de cuatro frases",
-    "faltan módulos: lecturas_afines"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "0fcf06ef1d6b95e4",
+  "fuente_hash": "8346da22c9cd0cef",
   "origen": "chatgpt-web"
 }

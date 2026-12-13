@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Skip and loafer, vol. 13 se orienta a quienes leen cómic y novela gráfica y siguen publicaciones de Misaki Takamatsu en castellano. El título lo identifica como el volumen 13, una consideración relevante para quien busque empezar una colección desde el principio. No corresponde a una novela de texto continuo.",
+      "texto": "Encaja con quien sigue Skip and loafer, vol. 13 de Misaki Takamatsu y busca romance en formato cómic y novela gráfica de instituto. No encaja con quien rechace las entregas numeradas; el título lo identifica como el n.º 13.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Skip and loafer, vol. 13 es de tapa blanda y contiene 176 páginas, una extensión concreta para calcular el espacio que ocupará en una colección. Milky Way Ediciones lo publica en castellano y el formato físico permite mantener juntos los volúmenes. La opción disponible es la edición impresa en tapa blanda.",
+      "texto": "En tapa blanda, sus 176 páginas se llevan con facilidad y mantienen la continuidad de la colección de Milky Way Ediciones. Al ser el único de los formatos disponibles, es la opción para lectura y para completar la serie en estantería.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A Business Proposal nº 08: 8 (Manhwa), comparte formato manhwa/manga y el eje romántico, pero Skip and loafer, vol. 13 se ambienta en vida escolar frente a entorno laboral. Respecto a Afterimage slow motion, vol 2, ambos son continuaciones numeradas de romance en cómic, aunque con autoría y tono distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387781552",
+        "isbn-9791388495366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4ff1e50482599b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "81def9f6f4e84ed8",
+  "origen": "meta-web"
 }

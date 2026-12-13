@@ -1,42 +1,43 @@
 {
   "id": "isbn-9789403247557",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mis dibujos mágicos - coloreo con agua - ¡Feliz navidad! está pensado para quienes buscan una actividad de coloreado con temática navideña. Sus 16 páginas lo sitúan entre los libros de actividades breves, no entre las novelas destinadas a una lectura continuada.",
+      "texto": "Está pensado para niños que disfrutan coloreando, buscando elementos escondidos en dibujos y realizando actividades de temática navideña. Su funcionamiento requiere participación manual, por lo que responde a una necesidad distinta de la de quienes buscan un cuento para escuchar antes de dormir.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Mis dibujos mágicos - coloreo con agua - ¡Feliz navidad! contiene 16 páginas y está publicada por Ballon. El soporte físico permite utilizar el libro como actividad de coloreado con agua y conservarlo junto a otros materiales navideños. Su extensión es reducida frente a la de un cuaderno de actividades largo.",
+      "texto": "La edición en tapa dura reúne 16 páginas destinadas a colorearse con agua mediante un rotulador. Los colores desaparecen al secarse las superficies, lo que permite repetir las actividades y aprovechar el mismo ejemplar durante distintas sesiones de juego.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mis dibujos mágicos - coloreo con agua - ¡Feliz navidad! comparte la autoría de BALLON con La magia de las luces - el baile de las princesas y La magia de las luces - un dia con los bomberos. Los títulos distinguen sus propuestas: el primero se centra en colorear con agua durante la Navidad, mientras que los otros hacen referencia a luces, princesas y bomberos. Son alternativas temáticas dentro de las publicaciones de BALLON.",
+      "texto": "100 juegos divertidos - el fútbol y Descubro y escucho - la naturaleza (Descubro y escucho - libro sonoro) comparten autoría con esta propuesta de BALLON. El primero plantea juegos relacionados con el deporte y el segundo incorpora la escucha, mientras que el libro navideño utiliza el agua para colorear repetidamente sus dibujos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789403247854",
-        "isbn-9789403247878"
+        "isbn-9789403239484",
+        "isbn-9789403238555",
+        "isbn-9789403238562"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dba1771e52c232d7",
+  "fuente_hash": "cce94bb3e9c61b35",
   "origen": "chatgpt-web"
 }

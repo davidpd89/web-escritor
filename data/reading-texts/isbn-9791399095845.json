@@ -4,29 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Leer la odisea en tiempos iletrados encaja con lectores interesados en los clásicos y en el ensayo, más que con quienes buscan una novela de aventuras. Juan José Gómez Cadenas firma este volumen de 308 páginas en castellano, cuyo título sitúa la lectura de la odisea en el centro de su planteamiento.",
+      "texto": "Encaja con lectores interesados en Clásicos y Ensayo que quieran leer Leer la odisea en tiempos iletrados de Juan José Gómez Cadenas. Con 308 páginas, pide tiempo para un ensayo de fondo y no para una lectura breve. No encaja con quien busque poesía o ficción infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Leer la odisea en tiempos iletrados está disponible en tapa blanda, con 308 páginas en castellano. La edición de JOT Down Books reúne el texto en un volumen físico que puede consultarse por partes o leerse de forma continuada. Su cubierta flexible facilita llevarlo en una bolsa o mochila.",
+      "texto": "Solo está disponible en Tapa blanda. Las 308 páginas de la edición en tapa blanda de JOT Down Books se llevan en mano y ocupan poco en la estantería. No hay edición en tapa dura, Kindle o audiolibro entre los formatos listados.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería de Clásicos y Ensayo con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia), de Carlos Brito Díaz, Antonio Cano Ginés, María del Cristo Rodríguez Gómez, ambos en castellano. Uno toma la Odisea y el otro textos coloniales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e58900d73e18b8fc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "21b813393426508d",
+  "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388586422",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a quienes quieren leer sobre abonado y fertilización aplicados a la agricultura ecológica. Su temática concreta encaja con intereses relacionados con el manejo agrícola, pero queda fuera de las búsquedas de divulgación científica general o de ensayos alejados de la producción agraria.",
+      "texto": "Está dirigido a personas interesadas en adquirir conocimientos sobre fertilización dentro de la agricultura ecológica. Su ámbito temático es más específico que el de una introducción general a la jardinería o a las actividades agrícolas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 106 páginas en castellano y está publicada por Ediciones Playa Blanca. Su extensión permite manejar el volumen como material físico de consulta sobre fertilización ecológica, tanto durante el estudio como para volver a cuestiones relacionadas con el abonado.",
+      "texto": "Sus 106 páginas en tapa blanda permiten disponer de un manual de extensión reducida para el estudio presencial. La edición impresa en castellano facilita el subrayado y la incorporación de notas durante la formación.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "idioma",
-        "editorial",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cultivo bajo abrigo-AGAJ002PO comparte la autoría de Elsa Rubio Duce y el interés por las técnicas agrícolas. La diferencia reside en la materia estudiada: el cultivo en condiciones protegidas frente al abonado y la fertilización en agricultura ecológica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411354585"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88a7a76d0e3463c3",
+  "fuente_hash": "b2ba6c4a358f62c3",
   "origen": "chatgpt-web"
 }

@@ -1,28 +1,44 @@
 {
   "id": "isbn-9786316636287",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre música, lenguaje, tecnología y estética. Su planteamiento de apuntes sobre estas materias encaja con la lectura de reflexión artística, no con quien busca una novela musical o un manual de interpretación instrumental.",
+      "texto": "Encaja con quien sigue ensayos sobre lenguaje, tecnología y estética musical y quiere notas sobre cómo cambia la ciudad. Su enfoque de arte y diseño, con 352 páginas, pide lectura pausada. No encaja con quien busca relatos infantiles o novela de trama.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La música cambia, la ciudad tiembla: Apuntes sobre lenguaje, tecnología y estética se presenta en tapa blanda, con 352 páginas en castellano. La edición impresa permite consultar y releer sus apuntes sobre cuestiones musicales, tecnológicas y estéticas sin depender de un dispositivo electrónico.",
+      "texto": "Está en Tapa blanda, en edición de Gourmet Musical Ediciones con 352 páginas y fecha 2026-10-19. Las 352 páginas en tapa blanda permiten subrayar y volver atrás en los apuntes sobre lenguaje y estética, y el volumen se apoya bien en mesa de trabajo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1966. El año del nacimiento del rock / 1966. The Year Rock Was Born, que se centra en un año concreto del rock, La música cambia, la ciudad tiembla: Apuntes sobre lenguaje, tecnología y estética amplía la mirada hacia lenguaje y estética urbana. Con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) comparte el ensayo musical, pero Eduardo Berti pone el foco en ciudad y tecnología.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073842242",
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc2f8c39a491661f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7eb9dee99e72021b",
+  "origen": "meta-web"
 }

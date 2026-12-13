@@ -1,32 +1,39 @@
 {
   "id": "isbn-9791387574772",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El husky solitario (COLECCIÓN INFANTIL), de Hannah Gold, se orienta al público interesado en libros de colección infantil, con un título centrado en la figura de un husky. Sus 352 páginas pueden influir en la elección según el hábito lector; no responde a la búsqueda de un manual técnico o de actividades didácticas para profesionales.",
+      "texto": "Encaja con lectores infantiles aficionados a las aventuras y atraídos por los títulos protagonizados por animales. Sus 352 páginas requieren más dedicación que una lectura infantil breve, por lo que resulta menos adecuado para quienes están empezando a leer de forma autónoma.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El husky solitario (COLECCIÓN INFANTIL) se ofrece en tapa dura, con 352 páginas en castellano. Esta edición de Duomo Ediciones proporciona una encuadernación rígida para conservar el ejemplar, colocarlo en una biblioteca infantil o entregarlo como regalo físico.",
+      "texto": "La edición en tapa dura ofrece una encuadernación rígida para proteger sus 352 páginas durante el uso habitual. Es un formato apropiado para conservar el ejemplar en la biblioteca familiar o entregarlo como regalo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte su orientación hacia el entretenimiento infantil con Detective Flory en el misterio de los juegos perdidos (WOOOBOOKS). Mientras este último anuncia una investigación detectivesca desde su título, El husky solitario (COLECCIÓN INFANTIL) dirige la atención hacia un animal.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388436581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9629f16788a3bc3f",
+  "fuente_hash": "3322a36481f026ab",
   "origen": "chatgpt-web"
 }

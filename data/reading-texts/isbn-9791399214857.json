@@ -4,20 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En honor a la esperanza encaja con lectores interesados en el género romántico que buscan una lectura de extensión reducida. Sus 112 páginas se ajustan menos a quienes prefieren novelas románticas de largo recorrido.",
+      "texto": "Se ajusta a lectores de ficción romántica que prefieren obras breves o disponen de poco tiempo para leer. Sus 112 páginas ofrecen una extensión menor que la habitual en las novelas románticas de varios centenares de páginas.",
       "evidencias": [
-        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 112 páginas en castellano. Su extensión facilita llevar el ejemplar durante los desplazamientos y alternar la lectura con otras actividades cotidianas.",
+      "texto": "La edición en tapa blanda contiene 112 páginas. Su extensión reducida facilita transportar el volumen físico durante desplazamientos y dedicarle sesiones de lectura relativamente cortas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en la temática sentimental con 24 historias para enamorarte en navidad: Relatos navideños. La diferencia está en el planteamiento que presentan sus títulos: Patricia Bonet reúne historias amorosas vinculadas a las fiestas navideñas, mientras que Michel Pérez Tolosa sitúa la esperanza como referencia temática de su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177"
       ]
     }
   ],

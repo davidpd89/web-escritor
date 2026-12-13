@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788410356467",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cine y guerra: De la prehistoria al siglo XXI (Chaplin) se dirige a lectores interesados en la relación entre el cine, la guerra y las manifestaciones artísticas a lo largo de la historia. Su recorrido temporal, desde la prehistoria hasta el siglo XXI, encaja menos con quienes buscan una obra limitada a una época concreta o alejada de los temas cinematográficos.",
+      "texto": "Se dirige a lectores interesados en las relaciones entre el cine, la guerra y la historia. Su amplitud cronológica, desde la prehistoria hasta el siglo XXI, encaja menos con quienes buscan un estudio dedicado exclusivamente a un conflicto bélico concreto.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Berenice se presenta en tapa blanda y contiene 272 páginas en castellano. Es una opción de papel para consultar el recorrido histórico y cinematográfico del libro, con una encuadernación flexible que facilita transportarlo.",
+      "texto": "La edición en tapa blanda permite manejar con comodidad sus 272 páginas durante la lectura. Es un formato adecuado para transportar el volumen y realizar anotaciones durante su consulta.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por relacionar las imágenes con la historia. Mientras este último se centra en fotografías de la época contemporánea, Hilario J. Rodríguez aborda la guerra desde su relación con el cine y con un horizonte cronológico más amplio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "83605d0540dfffee",
+  "fuente_hash": "3ab8b6a7c1e13449",
   "origen": "chatgpt-web"
 }

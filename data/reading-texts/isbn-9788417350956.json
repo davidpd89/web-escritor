@@ -4,28 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno frida khalo, de Varios autores, pertenece al ámbito del ocio y las aficiones. Por su presentación como cuaderno y sus 144 páginas, se orienta a quienes buscan un producto de esta clase, no a lectores que esperan una biografía extensa o una novela.",
+      "texto": "Encaja con quien busca un cuaderno de 144 páginas en tapa blanda de Boncahier vinculado a tiempo libre y de Varios autores. No encaja con quien espera una novela o un ensayo extenso, porque su planteamiento es de ocio y aficiones.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuaderno frida khalo se presenta en tapa blanda, con 144 páginas en castellano. La edición de Boncahier ofrece un formato físico manejable para llevar el cuaderno o tenerlo a mano, sin necesidad de utilizar una pantalla.",
+      "texto": "Solo está en Tapa blanda, con 144 páginas en castellano editadas por Boncahier. Ese volumen de Cuaderno frida khalo, de Varios autores, está pensado para escribir y llevar encima, con tapa que protege el interior en mochila o bolso. No hay versión Kindle ni audiolibro, así que no es para leer en móvil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) por ser de Varios autores y propuesta de ocio breve. Se diferencia de Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, que detalla letras con diagramas, mientras Cuaderno frida khalo es un cuaderno en tapa blanda.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788419982919",
+        "isbn-9788498748208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9b3d718335676fb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "22ad0612cbd12c15",
+  "origen": "meta-web"
 }

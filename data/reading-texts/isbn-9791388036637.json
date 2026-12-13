@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Calma desinquieta está dirigido a quienes buscan leer poesía en castellano y prefieren un volumen de extensión contenida. Por su género, no responde a la búsqueda de una novela con una trama narrativa continuada.",
+      "texto": "Para lectores de poesía en castellano que buscan una obra breve. Calma desinquieta, de Carmen María Berjano Rodríguez, se edita en tapa blanda y, por su planteamiento, se aparta de antologías extensas o de libros prácticos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Calma desinquieta cuenta con una edición en tapa blanda de 116 páginas, publicada por Cuatro Hojas. Su extensión permite llevar el libro en papel y regresar a sus páginas durante distintas sesiones de lectura.",
+      "texto": "Solo se ofrece en Tapa blanda. La edición de Cuatro Hojas en castellano consta de 116 páginas y, como libro de poesía en tapa blanda, entra en un bolso y se lee en ratos cortos sin necesidad de Kindle.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma",
+        "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si lo pones junto a 100 poemas para matar el tiempo, ambos son libros de poemas, pero este lleva el nombre de su autora en portada y no se presenta como recuento numerado. Con (B)andadas comparte la etiqueta de poesía en el catálogo, con autoría y propuesta diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f5e48cb760cc5f6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5c57bcc6ec3af44",
+  "origen": "meta-web"
 }

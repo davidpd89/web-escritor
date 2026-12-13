@@ -4,49 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinada a viajeros que desean preparar una estancia en California mediante una guía de consulta extensa. Sus 820 páginas se ajustan menos a quienes prefieren una publicación breve para una escapada puntual o buscan únicamente una introducción cultural al destino.",
+      "texto": "Encaja con quien prepara rutas, mapas y consejos prácticos para moverse por California y quiere todo en un solo volumen. No encaja con quien busca narrativa o ficción, porque California 4 (Guías de País Lonely Planet) es una guía encuadrada en viajes.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura turística centrada específicamente en California, elaborada por un equipo de autores. La extensión de 820 páginas permite abordar la preparación del viaje mediante consultas selectivas, según los lugares que formen parte del recorrido previsto.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 820 páginas en castellano, una extensión que conviene tener presente al preparar el equipaje. La encuadernación flexible permite manejar el volumen durante la planificación y marcar las páginas que se quieran consultar posteriormente.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte colección y la participación de Andrea Schulte-Peevers con Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), aunque cambia el destino turístico. Berlín de cerca 7 (Guías De cerca Lonely Planet) comparte también esa autora, pero concentra la consulta en una ciudad frente al ámbito geográfico más amplio de este volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de consulta y planificación, no seguida de principio a fin. California 4 (Guías de País Lonely Planet), de Brett Atkinson, Andrew Bender y otros autores, reúne en 820 páginas información para organizar itinerarios por el estado dentro de la colección Guías de País Lonely Planet.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, sus 820 páginas se consultan bien sobre mesa y aguantan el uso como libro de viaje. En Kindle se lleva entero en el móvil y permite buscar direcciones o capítulos sin cargar peso.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte colección y estructura con Alemania 7: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) y con Argentina y Uruguay 7 (Guías de País Lonely Planet). Frente a ellos cambia el territorio cubierto, aquí California 4 (Guías de País Lonely Planet), manteniendo el mismo tipo de guía de país.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408288367",
-        "isbn-9788408269908"
+        "isbn-9788408193678"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e676962f2571d3e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bef2e090503f05e8",
+  "origen": "meta-web"
 }

@@ -4,39 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El puente donde habitan las mariposas: Biosofía de la respiración: 160 (El Ojo del Tiempo) se dirige a lectores interesados en la respiración desde una perspectiva relacionada con la psicología y la divulgación científica. Por su enfoque ensayístico, se aleja de las lecturas de ficción centradas en personajes y tramas narrativas.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de El puente donde habitan las mariposas: Biosofía de la respiración: 160 (El Ojo del Tiempo) es de tapa dura y contiene 280 páginas. El formato encuadernado en cubierta rígida resulta apropiado para conservar el volumen en una biblioteca y consultarlo en distintas sesiones de lectura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El puente donde habitan las mariposas: Biosofía de la respiración: 160 (El Ojo del Tiempo) comparte autoría y orientación científica con Un regalo de los dioses: Neurociencia de la lectura: 96 (Biblioteca de Ensayo / Serie menor). Nazareth Castellanos firma el primero y participa junto a Antonio Basanta en el segundo; uno aborda la respiración y el otro, la lectura desde la neurociencia.",
+      "texto": "Encaja con quien busca El puente donde habitan las mariposas: Biosofía de la respiración: 160 (El Ojo del Tiempo) de Nazareth Castellanos y quiere ensayo sobre ciencia y psicología. No encaja con quien busca ficción o un texto breve, porque son 280 páginas de Ediciones Siruela.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa dura, con 280 páginas que en esta edición de Ediciones Siruela aguantan mejor la relectura y las notas al margen. Al ser tapa dura resulta más estable para consulta y para tenerlo a mano como volumen de referencia.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Un regalo de los dioses: Neurociencia de la lectura: 96 (Biblioteca de Ensayo / Serie menor), El puente donde habitan las mariposas: Biosofía de la respiración: 160 (El Ojo del Tiempo) mantiene a Nazareth Castellanos como autora pero cambia el foco hacia la respiración. Frente a El cerebro en danza: 39 (ensayo), coincide en autoría y en ensayo, aunque este volumen es de Ediciones Siruela y tiene 280 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791388289088",
+        "isbn-9788418657887",
         "isbn-9788466393317"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "67a24b406642f870",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d3b281dc76eb9bd9",
+  "origen": "meta-web"
 }

@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arquitectura. Toda la historia se dirige a lectores interesados en estudiar la arquitectura desde una perspectiva histórica y artística. Sus 576 páginas permiten plantear una lectura extensa sobre la materia, distinta de la búsqueda de una guía breve sobre un edificio o un destino concreto.",
+      "texto": "Es para quien quiere recorrer Arquitectura. Toda la historia en castellano en un solo volumen de consulta. Quien busca una novela o un manual técnico breve no encaja, porque son 576 páginas de historia, arte y diseño de Blume (naturart).",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Arquitectura. Toda la historia es de tapa blanda y contiene 576 páginas en castellano. Su extensión permite dedicarle varias sesiones de lectura y conservarla como volumen de consulta; conviene tener en cuenta el número de páginas si se pretende transportarla habitualmente.",
+      "texto": "Solo aparece en tapa blanda. Con 576 páginas, ese formato aligera el peso en lectura prolongada y facilita abrir pliegos de imágenes respecto a una tapa dura más voluminosa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con 100 fotografías que remueven la conciencia, que también propone un repaso visual por historia contemporánea, pero desde la fotografía y no desde edificios. Frente a 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958, que es un rescate documental acotado a un género musical, Arquitectura. Toda la historia de Denna Jones ofrece una panorámica cronológica de estilos y obras.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9791399183030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bbfb05f8b762da1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4c480dcb48caff53",
+  "origen": "meta-web"
 }

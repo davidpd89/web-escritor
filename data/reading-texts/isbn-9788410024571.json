@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Expresionismo Español en tres actos.: Goya, Gutiérrez Solana, Rando. (Libros de autor) se dirige a lectores interesados en el arte español y el expresionismo. Antonio López Vega organiza el tema alrededor de tres figuras identificadas en el título. Su enfoque artístico lo distancia de los manuales prácticos de creación y de las novelas históricas.",
+      "texto": "Para quien sigue el expresionismo español a través de Goya, Gutiérrez Solana y Rando. Expresionismo Español en tres actos.: Goya, Gutiérrez Solana, Rando. (Libros de autor), de Antonio López Vega, se encuadra en arte y diseño. No encaja con quien busca narrativa o ensayo político.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Expresionismo Español en tres actos.: Goya, Gutiérrez Solana, Rando. (Libros de autor) se publica en tapa dura, con 160 páginas en castellano. La encuadernación rígida facilita conservar el volumen en una biblioteca de arte y consultarlo repetidamente. Es una edición de La Fábrica Editorial.",
+      "texto": "Solo está disponible en tapa dura, con 160 páginas. Esa edición de La Fábrica Editorial aguanta bien la consulta de imágenes y el regalo. No hay versión en Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 historias breves sobre diseño, de Cristóbal Páez, por compartir foco en arte y diseño, aunque uno recorre tres autores españoles y el otro repasa casos breves. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), centrado en música y memoria personal, este volumen se mantiene en el análisis de pintores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370092962",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91a5e12554b26c76",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b514c75cf62640c7",
+  "origen": "meta-web"
 }

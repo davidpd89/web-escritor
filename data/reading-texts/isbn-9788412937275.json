@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los mares falsos se dirige a lectores de misterio y thriller que buscan una novela de extensión considerable. Sus 460 páginas encajan con quienes prefieren dedicar varias sesiones a una misma lectura, mientras que quienes buscan una obra breve o de otro género encontrarán una propuesta distinta.",
+      "texto": "Encaja con quien busca misterio y thriller largo, de 460 páginas, con edición en castellano de Goodbooks Editorial. No encaja con quien quiere relato breve o no ficción, porque Los mares falsos está incluido por la editorial en misterio.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los mares falsos está disponible en tapa blanda y Kindle, dos opciones para leer sus 460 páginas. La edición física de Goodbooks Editorial permite conservar el volumen en papel, mientras que Kindle facilita llevar la novela en un lector electrónico o dispositivo compatible sin cargar con el libro.",
+      "texto": "En tapa blanda, las 460 páginas dan un volumen manejable para leer seguido y conservar en estantería. En Kindle, el mismo texto se lleva entero en el móvil y permite búsquedas rápidas, útil en una trama extensa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte género con 25 días hasta Navidad, que también se presenta como thriller. Se diferencia de (In) esperado (Colección Titania NOVELA), que se mueve como novela, mientras Los mares falsos consta de 460 páginas y se incluye en misterio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef7521a5e442dd5d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f16896bb313b451",
+  "origen": "meta-web"
 }

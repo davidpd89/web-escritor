@@ -1,40 +1,43 @@
 {
   "id": "isbn-9791388586095",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para lectores interesados en los métodos de producción ecológica, integrada y biodinámica dentro del ámbito agrícola. Su orientación hacia prácticas de producción lo distingue de los ensayos sobre cuestiones sociales o de las lecturas científicas sin relación con la agricultura.",
+      "texto": "Encaja con quien se forma en agricultura ecológica, integrada y biodinámica y necesita el código AGAU41. No encaja con quien busca recetas o jardinería doméstica, porque Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41 es un manual de 90 páginas incluido en ensayo, ciencia.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 90 páginas de Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41 en un volumen físico de extensión reducida. Esta edición de Ediciones Playa Blanca permite consultar el contenido en papel y llevarlo junto a otros materiales de formación agrícola.",
+      "texto": "Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41 se presenta en tapa blanda con 90 páginas, fácil de llevar al campo y subrayar. Es el único formato entre los formatos disponibles, pensado para consulta rápida.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Formación integral para agricultores-AGAU27 comparte autor, Félix Sánchez Paredes, y su vinculación con la actividad agrícola. La diferencia está en el alcance anunciado por los títulos: aquella obra plantea una formación general para agricultores, mientras que Prácticas y métodos de producción ecológica, integrada y biodinámica-AGAU41 delimita su atención a tres enfoques de producción.",
+      "texto": "Formación integral para agricultores-AGAU27, de Félix Sánchez Paredes coincide en autor y en público agrícola, pero plantea formación integral y no prácticas de producción ecológica, integrada y biodinámica. Distribución, reparto y recogida de productos alimenticios a domicilio-COML0010, de Félix Sánchez Paredes también es de Félix Sánchez Paredes y versa sobre logística alimentaria, frente al enfoque agronómico de este manual.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
         "autores"
       ],
       "enlaces": [
+        "isbn-9791388586545",
         "isbn-9791388586286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5cc300c5a50a1d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fc8665b58d25f3cd",
+  "origen": "meta-web"
 }

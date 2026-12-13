@@ -1,28 +1,48 @@
 {
   "id": "isbn-9791388586248",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Uso eficiente del agua en el sector agrario-AGAU020PO se orienta a lectores interesados en la gestión del agua aplicada a la agricultura. Su enfoque sectorial y su clasificación como ensayo y divulgación científica lo alejan de las lecturas de entretenimiento y de los estudios sobre recursos hídricos sin relación agraria.",
+      "texto": "Encaja con lectores de Manuales y formación que necesitan el contenido AGAU020PO de Elsa Rubio Duce sobre uso eficiente del agua en el sector agrario. No encaja con quien busca narrativa o ensayo general, porque son 182 páginas técnicas en castellano editadas por Ediciones Playa Blanca.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Uso eficiente del agua en el sector agrario-AGAU020PO se ofrece en tapa blanda, con 182 páginas. Su extensión permite utilizar el volumen como lectura de estudio y volver a los apartados relacionados con la gestión del agua en el ámbito agrario.",
+      "texto": "En Tapa blanda, Uso eficiente del agua en el sector agrario-AGAU020PO ofrece sus 182 páginas en un manual de Ediciones Playa Blanca pensado para consulta en campo y subrayado. Al constar solo Tapa blanda, no hay edición en tapa dura, Kindle o audiolibro para este título.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se alinea con Abonado y fertilización en agricultura ecológica-AGAU001PO, también de Elsa Rubio Duce y de Ediciones Playa Blanca, con el que comparte sector agrario y formato de manual, aunque uno trata agua y el otro abonado. Con ADG_A_0649_01. Mantenimiento básico de equipos, aplicaciones y red. ADG_C_004_5B comparte autora y colección formativa, pero cambia de ámbito desde agrario a mantenimiento de equipos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586422",
+        "isbn-9791370274542"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "573df2888369188d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2ee8b90cc48047e6",
+  "origen": "meta-web"
 }

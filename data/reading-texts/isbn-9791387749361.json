@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de relatos macabros que buscan historias de fantasía y aventuras reunidas en un mismo volumen. Sus diez relatos permiten una lectura por piezas independientes, frente a quienes prefieren seguir una única narración extensa de principio a fin.",
+      "texto": "Encaja con lectores de terror que prefieren alternar historias breves escritas por distintos autores. Su carácter macabro y su estructura de antología se alejan de las preferencias de quienes buscan una novela extensa con una única trama.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Noches oscuras: Diez relatos macabros (Umbriel narrativa) se publica en tapa blanda, con 288 páginas en castellano. El volumen reúne diez relatos en un formato flexible, que permite alternar su lectura sin cargar con una encuadernación rígida.",
+      "texto": "La edición en tapa blanda reúne los relatos en 288 páginas. Su encuadernación facilita el transporte, mientras que la división en historias permite distribuir la lectura en sesiones independientes.",
       "evidencias": [
         "titulo",
-        "edicion",
         "numero_paginas",
-        "idioma",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría con Ilusiones que matan (Umbriel narrativa), de Tiffany Calligaris, y Espíritu salvaje (Books4pocket narrativa), de Adriana Criado. Frente a estas obras de autoría individual, la antología reúne distintas firmas alrededor de la narrativa breve de carácter macabro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388001369",
+        "isbn-9791387749149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "88d6fca73bf2c4e1",
+  "fuente_hash": "a8b1896f11ccb464",
   "origen": "chatgpt-web"
 }

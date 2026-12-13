@@ -1,28 +1,41 @@
 {
   "id": "isbn-9786630544725",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Deterioro cognitivo en adultos mayores en Guerrero: Deterioro cognitivo en adultos mayores en dos comunidades de Guerrero, México se dirige a lectores interesados en el envejecimiento y la salud cognitiva. Su delimitación geográfica y sus 52 páginas lo diferencian de los manuales generales de medicina y de las lecturas narrativas.",
+      "texto": "Encaja con quien necesita una aproximación breve a Deterioro cognitivo en adultos mayores en Guerrero centrada en dos comunidades de Guerrero, México. No encaja con quien busca novela o un manual general de neurología.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 52 páginas de Deterioro cognitivo en adultos mayores en Guerrero: Deterioro cognitivo en adultos mayores en dos comunidades de Guerrero, México en un volumen físico. Este formato permite consultar apartados, marcar páginas y conservar el ejemplar como referencia de lectura o estudio.",
+      "texto": "En Tapa blanda, Deterioro cognitivo en adultos mayores en Guerrero tiene 52 páginas que se consultan rápido y se pueden llevar a campo. Al ser el único formato disponible, es el que sirve para anotar y compartir en equipos de trabajo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), que sistematiza normativa fiscal, este se centra en salud comunitaria en Guerrero. Comparado con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, difiere en ámbito y uso, porque uno es un estudio localizado de 52 páginas y el otro aborda gestión empresarial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30c63037c6638ff0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ffa09949cc8ac641",
+  "origen": "meta-web"
 }

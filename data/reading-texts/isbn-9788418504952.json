@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los expatriados: 112 (Candaya Narrativa), de Miguel Serrano Larraz, pertenece a la narrativa contemporánea y se orienta a quienes buscan ficción literaria en castellano. Sus 160 páginas ofrecen una extensión menor que la de muchas novelas largas; por su clasificación, encaja menos con búsquedas de ensayo o literatura infantil.",
+      "texto": "Encaja con lectores de relatos y narrativa contemporánea que prefieren formatos breves de 160 páginas en castellano. No encaja con quien busca novela extensa, porque Los expatriados: 112 (Candaya Narrativa) de Miguel Serrano Larraz se presenta como libro corto de la colección Candaya Narrativa.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los expatriados: 112 (Candaya Narrativa) se publica en tapa blanda y reúne 160 páginas. La edición de Candaya ofrece un volumen físico de extensión contenida, que puede guardarse o transportarse sin utilizar dispositivos electrónicos para la lectura.",
+      "texto": "Solo está en Tapa blanda, con 160 páginas de la edición de Candaya. Ese volumen ligero facilita llevarlo en el bolso y leerlo en trayectos cortos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede contrastar con 30 relatos de amor y 1 poema desesperado porque ambos son colecciones de relatos breves en castellano, aunque Los expatriados: 112 (Candaya Narrativa) es de Miguel Serrano Larraz y con otro enfoque temático. Frente a 24 historias para enamorarte en navidad: Relatos navideños, comparte formato de antología corta, pero difiere en marco temporal y autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2654a63d92cb1273",
-  "origen": "chatgpt-web"
+  "fuente_hash": "42e8ba34746071a1",
+  "origen": "meta-web"
 }

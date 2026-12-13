@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Patlabor nº 04: 4 (Manga Shonen) se dirige a lectores de manga juvenil que buscan una obra gráfica de extensión considerable. Sus 536 páginas y su identificación como Manga Shonen lo separan de la novela convencional en prosa y de los cómics breves. El título lo identifica como el n.º 4.",
+      "texto": "Encaja con quien sigue Patlabor nº 04: 4 (Manga Shonen) de Masami Yuuki y busca ciencia ficción en manga. La editorial lo incluye en cómic y novela gráfica y novela juvenil, por lo que no encaja con quien no quiere series largas en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Patlabor nº 04: 4 (Manga Shonen) está editado en tapa blanda y contiene 536 páginas en castellano. Esta edición de Planeta Cómic permite recorrer el manga en papel y consultar sus páginas ilustradas sin depender de una pantalla. Por su extensión, conviene tener en cuenta el espacio que ocupará al transportarlo.",
+      "texto": "Está en Tapa blanda, con 536 páginas, un tomo grueso de Planeta Cómic que concentra mucho material en un solo volumen. Ese formato facilita seguir la serie sin cambiar de tomo a mitad de arco.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Patlabor nº 02: 2 (Manga Shonen) es del mismo Masami Yuuki y forma parte de la misma serie, por lo que mantiene autor y universo mecánico. 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) también es ciencia ficción en cómic, pero adapta a George Orwell y no comparte autor ni continuidad con Patlabor.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387919085",
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "825c60848e561718",
-  "origen": "chatgpt-web"
+  "fuente_hash": "44b229d0c0f8918a",
+  "origen": "meta-web"
 }

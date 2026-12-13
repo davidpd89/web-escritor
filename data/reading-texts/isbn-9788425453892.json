@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teología de la esperanza (Biblioteca Herder) se dirige a lectores interesados en la reflexión teológica y en la esperanza como cuestión religiosa. Su enfoque encaja menos con quienes buscan una novela de ficción o una lectura sobre espiritualidad centrada en horóscopos y rituales.",
+      "texto": "Se dirige a lectores interesados en comprender la esperanza desde una perspectiva teológica. Su enfoque religioso lo distingue de las obras que abordan la esperanza exclusivamente desde la psicología, el desarrollo personal o la ficción.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Teología de la esperanza (Biblioteca Herder) puede leerse en tapa blanda o Kindle. La edición en papel de Herder Editorial tiene 168 páginas y permite consultar el texto físicamente; Kindle ofrece una alternativa digital para leerlo en un dispositivo compatible sin llevar el libro.",
+      "texto": "La tapa blanda ofrece 168 páginas que pueden anotarse y consultarse durante la lectura reflexiva. Kindle permite acceder al mismo título desde dispositivos compatibles, modificar el tamaño de letra y realizar búsquedas dentro del texto.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana) comparte con Teología de la esperanza (Biblioteca Herder) el interés por el pensamiento religioso. El primero centra su atención en las perspectivas de futuro de la Iglesia, mientras que Emmanuel Durand aborda específicamente la esperanza desde la teología.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788413686349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f536b3fdc4d801f0",
+  "fuente_hash": "bd364b205f383d48",
   "origen": "chatgpt-web"
 }

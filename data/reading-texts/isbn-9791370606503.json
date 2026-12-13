@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte huele a violetas, de R. Curiaqui, se sitúa en la ciencia ficción y se dirige a lectores que buscan narrativa de ese género. Con 168 páginas, presenta una extensión relativamente breve; no responde a la búsqueda de un ensayo científico ni de una obra divulgativa.",
+      "texto": "La muerte huele a violetas encaja con quien busca ciencia ficción breve firmada por R. Curiaqui. No encaja con quien quiere saga larga o ensayo técnico, porque consta de 168 páginas y la editorial la incluye en ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La muerte huele a violetas está disponible en tapa blanda, con 168 páginas en castellano. Es una edición física que permite leer y conservar la novela en papel, con una extensión inferior a la de muchas obras de varios cientos de páginas.",
+      "texto": "En Tapa blanda, sus 168 páginas hacen una lectura contenida que cabe en cualquier bolsa. Es el único formato recogido y sirve para lectura lineal sin aparatos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 1984 (Austral Mínima), de George Orwell y 1984 (edición especial limitada con cantos tintados), de George Orwell, comparte la adscripción a ciencia ficción distópica. Se diferencia porque La muerte huele a violetas es de R. Curiaqui y tiene 168 páginas, mientras los otros son la novela de Orwell con larga tradición editorial.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce6eefbe62fe7406",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d67f55bf9b12fa99",
+  "origen": "meta-web"
 }

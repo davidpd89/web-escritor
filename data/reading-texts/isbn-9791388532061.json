@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Impactos, de Sharon Díez, se dirige a lectores interesados en la poesía contemporánea en castellano. Con 128 páginas, ofrece una extensión relativamente breve dentro del género; no corresponde a quien busca una novela de misterio o un manual de carácter práctico.",
+      "texto": "Encaja con lectores de Poesía que buscan un libro breve de Sharon Díez en castellano. No encaja con quien busca novela histórica o manual extenso, porque consta de 128 páginas y la editorial lo incluye en poesía.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,17 +15,32 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Impactos se presenta en tapa blanda y reúne 128 páginas. Su extensión permite transportarlo con facilidad y consultar distintos pasajes en papel, una opción para quienes prefieren leer poesía sin utilizar una pantalla.",
+      "texto": "En tapa blanda de Editorial Autografía, sus 128 páginas se leen en una tarde y se guardan sin ocupar sitio. Al estar solo en Tapa blanda, todo el contenido de Impactos permanece en papel, útil para relectura y anotación breve.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "titulo",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con (B)andadas, de David Rejas Plazas, y con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en formato breve y adscripción a poesía. (B)andadas explora un título de autor único con juego tipográfico y 100 poemas para matar el tiempo propone una antología de cien piezas, mientras que Impactos es un poemario de 128 páginas firmado por Sharon Díez.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "609c84e16de8cc33",
-  "origen": "chatgpt-web"
+  "fuente_hash": "743c1a7972b53a43",
+  "origen": "meta-web"
 }

@@ -1,29 +1,45 @@
 {
   "id": "isbn-9791387985233",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hidrógeno, elemento génesis, de Susana Castilla González, se orienta a lectores interesados en la divulgación científica y, en particular, en el hidrógeno. Su planteamiento temático se distancia de los libros de ficción y de las lecturas centradas en experiencias personales.",
+      "texto": "Se dirige a lectores con interés formativo en la ciencia y, particularmente, en el estudio del hidrógeno. Sus 428 páginas corresponden a una lectura de mayor extensión que la de una introducción breve destinada a resolver consultas científicas ocasionales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hidrógeno, elemento génesis está disponible en tapa blanda y tiene 428 páginas. Esta extensión permite plantear una lectura prolongada sobre su materia científica, con la posibilidad de consultar páginas anteriores directamente en el ejemplar físico.",
+      "texto": "La edición en tapa blanda contiene 428 páginas en castellano, una extensión que favorece su uso como material de estudio en papel. El ejemplar permite incorporar anotaciones, señalar conceptos científicos y mantener abiertas distintas secciones durante las sesiones de consulta.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hidrógeno, elemento génesis comparte la finalidad formativa de (ADGD352PO) Transformación digital de la empresa. Sus ámbitos de aprendizaje son distintos: Susana Castilla González aborda una materia científica centrada en el hidrógeno, mientras que María José Rivas se ocupa de la digitalización empresarial.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1faee1769c49feae",
+  "fuente_hash": "72e817c04960dfbc",
   "origen": "chatgpt-web"
 }

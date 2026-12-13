@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack biografias en viñetas se dirige a quienes buscan biografías contadas mediante cómic y novela gráfica. Su enfoque combina la narración visual con contenidos biográficos, por lo que se aleja de las novelas de ficción y de los ensayos presentados únicamente en prosa.",
+      "texto": "Encaja con quien disfruta de las biografías contadas en viñetas y quiere acercarse a vidas reales en formato gráfico. No encaja con quien espera un ensayo solo de texto o una ficción dibujada, porque Pack biografias en viñetas se presenta como biografías y memorias en cómic.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack biografias en viñetas está disponible en tapa dura, con 256 páginas en castellano. Esta encuadernación permite conservar juntos los contenidos biográficos ilustrados y resulta práctica para consultar o releer distintas partes del volumen.",
+      "texto": "Solo está en tapa dura, con 256 páginas que sostienen bien la lectura visual y el color. Ese acabado protege el dibujo en estantería, facilita el préstamo y permite abrir el libro en mesa para ver las páginas completas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Pack heroes de leyenda, comparte autoría de Varios autores y el formato de recopilación en viñetas, pero Pack biografias en viñetas se centra en biografías y memorias. Frente a Chanel (Divulgación), coincide en retratar vidas reales en cómic, aunque aquí el foco no es una sola figura de la moda.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399295221",
+        "isbn-9788410989672"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9678a5f40fbf151b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "84f4480de201f8dd",
+  "origen": "meta-web"
 }

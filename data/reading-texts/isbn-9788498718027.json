@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Tira que Tira! (colección O) se sitúa en la literatura infantil y juvenil, por lo que se orienta a lectores de ese ámbito y a quienes buscan libros para compartir con ellos. Sus 48 páginas permiten distinguirlo de las novelas juveniles extensas; no responde a la búsqueda de un ensayo o de narrativa dirigida específicamente a adultos.",
+      "texto": "Encaja con lectores que buscan ¡Tira que Tira! (colección O), de Charo Pita Villares, dentro de Infantil y juvenil y con formato de álbum breve. Sus 48 páginas funcionan para lectura compartida en casa o en el aula, no para quien espera una novela juvenil extensa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "¡Tira que Tira! (colección O) cuenta con una edición en tapa dura de OQO Editora. Sus 48 páginas forman un volumen físico relativamente breve, manejable para consultar y compartir en papel; la encuadernación rígida también resulta pertinente cuando se busca un libro infantil para regalar o conservar.",
+      "texto": "Solo está disponible en Tapa dura, que es el formato recogido. Con 48 páginas, el cartoné resiste mejor el uso repetido y se deja abierto para mirar las ilustraciones con calma.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si vienes de 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, aquí hay menos preguntas y respuestas y más relato ilustrado de Charo Pita Villares. Frente a 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), ¡Tira que Tira! (colección O) no explica hechos históricos y se centra en la experiencia de lectura infantil en 48 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788353755235",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f30eb424f6273a9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee7fa2aeb22ee10c",
+  "origen": "meta-web"
 }

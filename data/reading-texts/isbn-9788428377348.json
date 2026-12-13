@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788428377348",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MP 1782. Nivel básico de Prevención de riesgos laborales (Química) está dirigido a quienes necesitan formación básica en prevención de riesgos laborales dentro del ámbito químico. Su enfoque se diferencia de los manuales generales de divulgación científica porque se centra en la seguridad laboral aplicada a un sector concreto, no en la exploración de disciplinas científicas diversas.",
+      "texto": "MP 1782. Nivel básico de Prevención de riesgos laborales (Química), de Javier Rodrigo Agulló, sirve a quien estudia el módulo de nivel básico de Prevención de riesgos laborales en Química. No encaja con quien busca narrativa contemporánea, porque es un texto de formación de 152 páginas de Ediciones Paraninfo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 152 páginas en una edición física de Ediciones Paraninfo. Es la única opción de formato para este título y permite conservar el contenido en papel para consultas y estudio, sin depender de un dispositivo electrónico.",
+      "texto": "Está únicamente en tapa blanda, formato que para un manual de 152 páginas de Ediciones Paraninfo permite subrayar y llevar a clase. Al no haber versión digital listada, el uso es el propio del papel: consulta en aula y prácticas.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "edicion",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "MP 1782. Nivel básico de Prevención de riesgos laborales (Química) comparte planteamiento formativo y autor con MP 1782. Nivel básico de Prevención de riesgos laborales (Hostelería y Turismo), de Javier Rodrigo Agulló. La diferencia está en el ámbito profesional que identifica cada título: el primero se centra en Química y el segundo en Hostelería y Turismo; ambos permiten comparar la formación preventiva entre sectores.",
+      "texto": "MP 1724. Prevención de riesgos laborales en construcción (Edificación y Obra Civil), de Javier Rodrigo Agulló trata la prevención en construcción, mientras el de Química se centra en Química. MP 1782. Nivel básico de Prevención de riesgos laborales (Hostelería y Turismo), de Javier Rodrigo Agulló comparte código y nivel básico y cambia de sector.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788428377355"
+        "isbn-9788428377270",
+        "isbn-9788428377379",
+        "isbn-9788428377355",
+        "isbn-9788428377416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "92a9d2e8d8958665",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c3f73e13d7025152",
+  "origen": "meta-web"
 }

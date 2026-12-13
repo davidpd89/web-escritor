@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sombra del Tigre 2025 encaja con lectores que buscan relatos reunidos en un volumen de autoría colectiva. No está planteado como una novela atribuida a un único escritor, ya que figura firmado por Varios autores.",
+      "texto": "Está orientado a quienes disfrutan de la narrativa breve y prefieren alternar textos de diferentes autores. Su extensión de 84 páginas y su carácter colectivo encajan menos con quienes buscan una novela larga centrada en una única historia.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La sombra del Tigre 2025 se ofrece en tapa blanda y reúne 84 páginas. Es un volumen físico de extensión reducida, adecuado para llevar en el bolso o consultar durante desplazamientos sin transportar una obra larga.",
+      "texto": "La edición en tapa blanda reúne los relatos de distintos autores en un volumen de 84 páginas. Su extensión facilita transportarlo, distribuir la lectura en sesiones cortas y marcar los textos a los que se quiera regresar.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la narrativa breve y la autoría colectiva con Antología del cuento grotesco: 1 (Clásica) y Cuentos victorianos de fantasmas para Navidad (Clásica). Estos títulos ofrecen criterios temáticos concretos de selección, respectivamente lo grotesco y los fantasmas de tradición victoriana, mientras que La sombra del Tigre 2025 se presenta como un volumen colectivo de relatos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467026191",
+        "isbn-9788445022955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b516e0445177d738",
+  "fuente_hash": "ba302514058f037d",
   "origen": "chatgpt-web"
 }

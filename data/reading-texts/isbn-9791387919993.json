@@ -4,26 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de manga shonen y cómic juvenil que prefieren la narración gráfica a la novela convencional. El título identifica esta entrega como el n.º 08, por lo que quien busque comenzar una serie desde su primer volumen encontrará aquí una entrega posterior.",
+      "texto": "Dragon Quest: The Hero Avan and the Dark Lord of Hellfire nº 08: 8 (Manga Shonen), de Riku Sanjo, Yusaku Shibata, encaja con quien sigue en castellano una saga de manga shonen de fantasía y aventuras. Con 200 páginas y publicación de Planeta Cómic en tapa blanda, entra en cómic y novela gráfica. No encaja con quien no quiera continuidad, pues el título lo identifica como el n.º 08.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "idioma",
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 200 páginas en castellano, publicadas por Planeta Cómic. Es una opción física para leer y conservar este volumen de manga shonen, con una encuadernación flexible frente a la rigidez de una tapa dura.",
+      "texto": "Solo consta en Tapa blanda. Son 200 páginas en castellano de Planeta Cómic, en tapa blanda, el formato habitual de colección para estantería. No hay Kindle ni audiolibro listados para este número.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
         "editorial",
+        "formato_edicion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Dragon Quest: The Hero Avan and the Dark Lord of Hellfire nº 09: 9 (Manga Shonen), este título es la entrega anterior de la misma obra de Riku Sanjo y Yusaku Shibata. Frente a Dragon Quest The Adventure of Dai nº 06/25: Los discípulos de Aván I: 6 (Manga Shonen), comparte universo Dragon Quest y edición de Planeta Cómic en tapa blanda, pero con protagonistas distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788410492684",
+        "isbn-9788491747116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "699e0ec7318cbbd0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "55e19f6ea045a73b",
+  "origen": "meta-web"
 }

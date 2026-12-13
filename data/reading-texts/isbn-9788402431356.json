@@ -4,10 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El regalo de la sensibilidad se dirige a adultos interesados en comprender sus reacciones emocionales y aprender a regularlas. Dra. Sasha Hamdani aborda la sensibilidad desde la psiquiatría y la neurociencia, con atención a la autoestima y al miedo al rechazo. No está orientado a quienes buscan una novela de ficción.",
+      "texto": "Se dirige a adultos que experimentan emociones intensas ante el rechazo, los malentendidos o los cambios de tono. Su enfoque combina explicaciones biológicas con recursos de regulación emocional, por lo que responde a una búsqueda de autocuidado más que de formación clínica especializada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -15,19 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El regalo de la sensibilidad está disponible en tapa blanda, Kindle y audiolibro. La edición de Bruguera tiene 352 páginas y solapas, para quienes prefieren consultar los ejercicios y las explicaciones en papel; Kindle permite llevar el texto en el móvil y el audiolibro ofrece la opción de escucharlo durante los desplazamientos.",
+      "texto": "La tapa blanda con solapas permite subrayar y consultar las explicaciones distribuidas en sus 352 páginas. Kindle facilita la búsqueda de conceptos y la consulta desde el móvil. El audiolibro permite escuchar el contenido durante desplazamientos o actividades cotidianas.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Abraza a tu niño interior: Nunca es tarde para sanar tu infancia el interés por comprender las propias respuestas emocionales. Victoria Cadarso centra su planteamiento en las experiencias infantiles, mientras que Dra. Sasha Hamdani aborda la sensibilidad desde la neurociencia, la psiquiatría y la regulación del sistema nervioso.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410944206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c48401a4beaee5d",
+  "fuente_hash": "b019ba53b998fc3d",
   "origen": "chatgpt-web"
 }

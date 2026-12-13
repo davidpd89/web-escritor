@@ -1,31 +1,44 @@
 {
   "id": "isbn-9788411354752",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guion, contenido y publicidad en redes sociales-ADGG12, de Elsa Rubio Duce, se dirige a quienes buscan formación sobre creación de contenidos y publicidad en redes sociales. Sus 82 páginas sitúan la obra entre los materiales de extensión breve. Por su enfoque empresarial, encaja menos con lectores interesados en ficción o en estudios jurídicos especializados.",
+      "texto": "Encaja con quien necesita un manual breve de guion, contenido y publicidad en redes, con 82 páginas en castellano situado en economía y empresa. No encaja con quien busque ficción o ensayo largo, porque Guion, contenido y publicidad en redes sociales-ADGG12 de Elsa Rubio Duce es formación práctica.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Guion, contenido y publicidad en redes sociales-ADGG12 está disponible en tapa blanda. La edición de Avanza Editorial tiene 82 páginas en castellano y permite consultar el material sobre papel durante la preparación de contenidos. Su extensión hace posible transportarlo y utilizarlo como referencia física.",
+      "texto": "Solo figura en Tapa blanda, edición de Avanza Editorial de 2026-10-27. Con 82 páginas, sirve para anotar y llevar a clase, sin versión digital o audio en la lista disponible.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "editorial",
-        "numero_paginas",
-        "idioma"
+        "fecha_publicacion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Inteligencia artificial en el marketing digital, de Elsa Rubio Duce, comparte autora y ámbito de marketing digital, pero uno trata guion, contenido y publicidad en redes sociales-ADGG12 y el otro inteligencia artificial en el marketing. Frente a Psicología de ventas en pequeños establecimientos comerciales-COMT0107, de Elsa Rubio Duce, ambos son manuales breves de la misma autora, con canal distinto: redes sociales frente a pequeño comercio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788411354653",
+        "isbn-9788411354721"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0c0f2f0fc6becdb6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5c21c89e37625b11",
+  "origen": "meta-web"
 }

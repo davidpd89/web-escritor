@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perfecta: Infertilidad, pérdida y superación del ideal femenino (Decir), de Livia Mirón, aborda cuestiones relacionadas con la infertilidad, la pérdida y las expectativas sobre las mujeres. Por su enfoque autobiográfico y sus 256 páginas, se orienta a quienes buscan lecturas sobre experiencias personales, más que ficción de entretenimiento.",
+      "texto": "Encaja con quien lee Biografías y memorias de 256 páginas centradas en infertilidad y pérdida, como Perfecta: Infertilidad, pérdida y superación del ideal femenino (Decir), de Livia Mirón. Quien no busque memorias personales o una edición en tapa blanda de Rosita y Amparo Editores no encontrará aquí su lectura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perfecta: Infertilidad, pérdida y superación del ideal femenino (Decir) está editado en tapa blanda y tiene 256 páginas. La encuadernación flexible facilita llevar el libro en el bolso o la mochila, mientras que su extensión permite distribuir la lectura en varias sesiones.",
+      "texto": "Solo figura en Tapa blanda. Con 256 páginas, ese formato de Rosita y Amparo Editores permite subrayar y retomar capítulos con calma.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "titulo",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 de 700. Mi historia, de Rocío Ortega López, comparte el marco de Biografías y memorias en primera persona y se diferencia en el tema específico de Livia Mirón sobre el ideal femenino. Respecto a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, coincide en la mirada retrospectiva y cambia el foco musical por la experiencia de infertilidad y pérdida.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a281211a6012210f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "76eccc302c9da4f5",
+  "origen": "meta-web"
 }

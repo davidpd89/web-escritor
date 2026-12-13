@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Albus cambia el mundo, vol. 4 se dirige a lectores de cómic y novela gráfica interesados en una obra identificada por volúmenes. El título lo identifica como el n.º 4, por lo que quien busque una lectura sin referencia a entregas numeradas puede preferir otro tipo de publicación.",
+      "texto": "Encaja con lectores juveniles interesados en la fantasía de aventuras y en las historias desarrolladas mediante viñetas. El título lo identifica como el n.º 4, circunstancia que conviene considerar cuando se busca el comienzo de una colección.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Albus cambia el mundo, vol. 4 es de tapa blanda y reúne 192 páginas en castellano. Milky Way Ediciones lo publica en un volumen físico que puede guardarse y consultarse sin dispositivo electrónico.",
+      "texto": "El volumen cuenta con 192 páginas en tapa blanda, una encuadernación flexible para llevarlo fuera de casa. La edición física en castellano permite conservarlo junto a los demás tomos y consultar sus viñetas durante futuras relecturas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las referencias más próximas son Albus cambia el mundo vol.1 y Albus cambia el mundo vol. 3, que comparten colección y la participación de Akihisa Maki. Sus respectivas numeraciones permiten distinguir el comienzo de la serie y un volumen anterior al que ocupa esta edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388055898",
+        "isbn-9791388055478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3419017348925ed8",
+  "fuente_hash": "b477dd2e45390ba1",
   "origen": "chatgpt-web"
 }

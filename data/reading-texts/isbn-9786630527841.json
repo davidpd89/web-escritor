@@ -1,28 +1,41 @@
 {
   "id": "isbn-9786630527841",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores con interés académico o profesional en los sistemas agroforestales y silvopastoriles. Su especialización temática lo aleja de las lecturas generalistas sobre naturaleza y de los libros de entretenimiento relacionados con el medio rural.",
+      "texto": "Se orienta a lectores adultos con intereses académicos o profesionales en los sistemas agroforestales y silvopastoriles. La especialización temática lo diferencia de las lecturas recreativas sobre naturaleza y de las guías domésticas de jardinería.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda comprende 164 páginas y está publicada en castellano. La encuadernación flexible facilita transportar el volumen entre espacios de estudio y trabajo, así como realizar anotaciones durante su consulta.",
+      "texto": "Sus 164 páginas se presentan en una edición en tapa blanda catalogada en castellano. El formato físico permite utilizar el volumen durante sesiones de estudio, incorporar notas terminológicas y marcar contenidos relacionados con los sistemas agroforestales y silvopastoriles.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sistema Agroforestal y Silvopastoril: Perspektywa neoinstytucjonalistyczna w komunikacji korporacyjnej zorientowanej na interesariuszy comparte la orientación formativa especializada con (ADGD352PO) Transformación digital de la empresa. Sus materias son diferentes: el primero anuncia contenidos agroforestales y silvopastoriles, mientras que el segundo aborda la digitalización empresarial.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f19d080b929f8f98",
+  "fuente_hash": "920c2f5b52697e37",
   "origen": "chatgpt-web"
 }

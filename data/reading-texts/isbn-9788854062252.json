@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Perú - Guía National National Geographic Traveler, de Rob Rachowiecki, se dirige a quienes buscan una guía de viajes dedicada a Perú. Sus 336 páginas en castellano responden a un interés por consultar un destino concreto, en lugar de leer una novela o un relato de ficción.",
+      "texto": "Encaja con lectores que buscan una guía de Perú para organizar visitas por regiones, que es lo que ofrece Perú - Guía National National Geographic Traveler de Rob Rachowiecki. No encaja con quien quiere una novela o un diario personal, porque el libro está planteado como obra de consulta incluida en Viajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Perú - Guía National National Geographic Traveler se publica en tapa blanda, con 336 páginas. La cubierta flexible permite transportarla durante un viaje y consultar el volumen en distintos momentos; también puede mantenerse como referencia física para preparar una visita a Perú.",
+      "texto": "Figura solo en Tapa blanda, con 336 páginas en la edición de National Geographic. Ese formato es el habitual para guías que se meten en la mochila y se abren sobre la marcha, y aguanta el uso en ruta mejor que un libro más voluminoso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA) en el formato de lista de planes por hacer, pero Perú - Guía National National Geographic Traveler cubre todo un país con estructura de guía National Geographic, no una sola ciudad. Respecto a 33 islas: Un periplo mediterráneo. De Marettimo a Venecia., ambos pertenecen a Viajes, pero el segundo narra un recorrido insular mediterráneo mientras este ordena información práctica de Perú.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388015946",
+        "isbn-9791387873127",
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e70ac70a1aa2fd1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e45c83a1948afe2f",
+  "origen": "meta-web"
 }

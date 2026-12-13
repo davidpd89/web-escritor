@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Arquitectura del Talento se dirige a lectores interesados en el talento desde el ámbito de la economía y la empresa. Por su enfoque temático y sus 72 páginas, encaja menos con quienes buscan una novela extensa o una lectura centrada en la ficción.",
+      "texto": "La Arquitectura del Talento, de Chema Martínez-priego, encaja con quien quiere una lectura breve de 72 páginas sobre talento en clave de economía y empresa, en edición en tapa blanda de Bubok Publishing. Quien busque un manual extenso de gestión o una obra de ficción no encaja aquí, porque es un texto corto publicado el 2026-10-16.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "formato_edicion",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La Arquitectura del Talento está disponible en tapa blanda, con 72 páginas en castellano. Su extensión permite llevar el ejemplar en papel y consultar sus contenidos sin manejar un volumen largo.",
+      "texto": "Está disponible en Tapa blanda, con 72 páginas que se leen de una sentada y se subrayan con facilidad. La Arquitectura del Talento, de Chema Martínez-priego, en este formato sirve para anotar y llevar a reuniones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, por abordar el talento desde empresa, pero este es un texto de autor de 72 páginas y no un programa formativo. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que trata normativa fiscal, aquí el tema es la arquitectura del talento.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b5fbec44c810d6a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "65b9254fba3136ad",
+  "origen": "meta-web"
 }

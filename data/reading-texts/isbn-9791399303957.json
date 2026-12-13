@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La memoria de las cosas, de Aga López, se dirige a lectores interesados en los relatos y en volúmenes de extensión contenida. Sus 114 páginas permiten abordar el libro sin asumir la duración de una novela larga. No responde al formato de una obra narrativa extensa de varios cientos de páginas.",
+      "texto": "Encaja con lectores que prefieren la narrativa breve y disponen de momentos de lectura repartidos a lo largo del día. Sus 114 páginas responden a un formato literario distinto del que buscan quienes prefieren novelas extensas con una trama continuada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La memoria de las cosas se publica en tapa blanda, en una edición de Lula Editorial de 114 páginas. Su extensión facilita transportarlo y leerlo en distintas sesiones sin cargar con un volumen grueso. Es una edición física en castellano para quienes prefieren conservar sus libros en papel.",
+      "texto": "La tapa blanda presenta las 114 páginas en un volumen físico de extensión reducida. Permite transportar el ejemplar con facilidad, señalar los pasajes de interés y distribuir la lectura en sesiones independientes aprovechando su naturaleza de narrativa breve.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "24 historias para enamorarte en navidad: Relatos navideños y 30 relatos de amor y 1 poema desesperado comparten con la obra de Aga López el formato de narrativa breve. Los primeros delimitan sus propuestas mediante el romance y la Navidad o la combinación de relatos amorosos y poesía, mientras que el título de Aga López remite a la memoria.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f36f247e29e1726e",
+  "fuente_hash": "7f816f6b2b4d9658",
   "origen": "chatgpt-web"
 }

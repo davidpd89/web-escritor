@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Protocolo del cuerpo y otras ceremonias del bajo vientre se sitúa en el ámbito del arte y el diseño, con el cuerpo como asunto señalado en el título. Firmado por Varios autores, se dirige a lectores interesados en publicaciones artísticas de autoría colectiva, más que a quienes buscan una novela atribuida a un único escritor.",
+      "texto": "Encaja con quien busca Protocolo del cuerpo y otras ceremonias del bajo vientre de Varios autores y quiere teatro breve en 172 páginas. No encaja con quien espera novela extensa, porque el libro se encuadra en Humor, Teatro y Arte y diseño y consta de 172 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Protocolo del cuerpo y otras ceremonias del bajo vientre está editado en tapa blanda, con 172 páginas en castellano. La publicación de Lastura Editorial permite leer el contenido en papel y consultar distintas partes del volumen. Su extensión facilita distribuir la lectura entre varias sesiones.",
+      "texto": "En Tapa blanda, Protocolo del cuerpo y otras ceremonias del bajo vientre ofrece 172 páginas fáciles de llevar a un ensayo o lectura. Solo aparece Tapa blanda, así que la edición de Lastura Editorial se maneja en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en planteamiento con Adolescentes. Antología de obras breves teatrales, al reunir piezas cortas de varios autores como Protocolo del cuerpo y otras ceremonias del bajo vientre. Frente a El tamaño no importa 16, mantiene la antología breve pero con otro recorte temático dentro del mismo catálogo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417481896",
+        "isbn-9788496837546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0e613cf1f137ef1c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "780d22ea717dc811",
+  "origen": "meta-web"
 }

@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hélder cámara, de Francisco Rey Alamillo, se dirige a lectores interesados en las biografías y las memorias de personas concretas. Su clasificación lo sitúa en la no ficción biográfica, por lo que encaja menos con quienes buscan novelas, relatos fantásticos o manuales prácticos.",
+      "texto": "Encaja con quien lee vidas reales ligadas a la fe y busca el relato de Francisco Rey Alamillo sobre Hélder cámara. No encaja con quien quiere una novela romántica o un manual de instrucciones, porque es un libro de 157 páginas centrado en una trayectoria personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hélder cámara cuenta con una edición en tapa blanda de 157 páginas, publicada en castellano por Emmanuel Mounier, Fundacion. Su extensión permite manejar el volumen sin el peso de una biografía de gran tamaño. El papel facilita conservarlo y consultar pasajes concretos.",
+      "texto": "En Tapa blanda, sus 157 páginas se leen en una tarde y se llevan fácil en bolso o mochila. Al figurar solo ese formato, no hay alternativa en tapa dura, Kindle o audio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Alberto Iniesta, la caricia de Dios en las periferias (fuera de colección), de Emilia Robles, comparte enfoque biográfico vinculado a religión y espiritualidad, pero Hélder cámara se centra en otra figura. Frente a Benedicto XVI. El Papa de la razón (vol. III): El pontificado, la renuncia y el retiro (2005-2022): 3 (Biblioteca Ratzinger), de Pablo Blanco Sarto, coincide en memoria eclesial y se diferencia en protagonista y extensión de 157 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425439919",
+        "isbn-9788428576116"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "969f4fc4732f1a8c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c0cd0c6d25efb1c2",
+  "origen": "meta-web"
 }

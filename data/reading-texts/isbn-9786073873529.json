@@ -4,31 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi Vida En La Escuela / The New School (El Diario de Wiska) se dirige a lectores infantiles interesados en la fantasía y las historias ambientadas en el colegio. Sus 208 páginas ofrecen una extensión intermedia dentro de la lectura infantil; no responde a quien busca narrativa adulta o una historia ajena a la fantasía.",
+      "texto": "Encaja con lectores que siguen a Harriet Muncaster y buscan fantasía infantil ambientada en la escuela. No encaja con quien quiere un ensayo o una novela adulta, porque Mi Vida En La Escuela / The New School (El Diario de Wiska) se publica en Alfaguara Infantil con 208 páginas.",
       "evidencias": [
+        "autores",
         "titulo",
         "categorias",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mi Vida En La Escuela / The New School (El Diario de Wiska) está disponible en tapa blanda, con 208 páginas en castellano. Esta edición de Alfaguara Infantil permite leerlo en papel y transportarlo sin el peso habitual de una encuadernación rígida.",
+      "texto": "Solo está en Tapa blanda, con 208 páginas en castellano de Alfaguara Infantil. Ese volumen de Mi Vida En La Escuela / The New School (El Diario de Wiska), de Harriet Muncaster, publicado el 2026-10-20, resulta manejable para llevar al colegio y para lectura por entregas sin depender de batería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El diario de Wiska 2 - Un secreto entre amigas comparte con Mi Vida En La Escuela / The New School (El Diario de Wiska) la autoría de Harriet Muncaster y el personaje de Wiska presente en sus títulos. Isadora Moon 1 - Isadora Moon va al colegio (edición 10º aniversario): ¡Un libro mágico con purpurina en la cubierta! (Harriet Muncaster) también es de Harriet Muncaster y aborda el entorno escolar, pero pertenece a otra protagonista.",
+      "texto": "El diario de Wiska 2 - Un secreto entre amigas, de Harriet Muncaster, continúa la misma serie y autora, por lo que mantiene el universo y el formato de diario. Isadora Moon 1 - Isadora Moon va al colegio (edición 10º aniversario): ¡Un libro mágico con purpurina en la cubierta! (Harriet Muncaster), de la misma autora, también es fantasía infantil escolar, pero parte de otra protagonista con estructura de primeras lecturas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791388277023",
@@ -38,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97d890a6ab65fe98",
-  "origen": "chatgpt-web"
+  "fuente_hash": "323a31ac0edf05b7",
+  "origen": "meta-web"
 }

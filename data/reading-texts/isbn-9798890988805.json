@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores infantiles que buscan historias contadas mediante viñetas y personajes recurrentes. Su presentación como cómic lo distingue de una novela escrita únicamente en prosa, por lo que encaja menos con quienes prefieren narraciones sin ilustraciones.",
+      "texto": "Encaja con lectores que siguen a Barbara Park y buscan humor en cómic y novela gráfica infantil, con 160 páginas en castellano editadas por Beascoa. No encaja con quien quiere una novela sin imágenes o un texto sin humor, porque la edición de Beascoa en tapa blanda del 2026-10-20 está incluida en cómic y novela gráfica, humor e infantil y juvenil.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "formato_edicion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Beascoa reúne 160 páginas en castellano y permite leer el cómic en papel. Es una opción para conservarlo en una estantería, prestarlo o regalar un ejemplar físico.",
+      "texto": "Está en Tapa blanda, con 160 páginas en castellano editadas por Beascoa el 2026-10-20. El papel de ese formato facilita pasar viñetas, anotar a lápiz y compartir la lectura en voz alta sin pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
         "editorial",
-        "idioma"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junie B. Jones y el autobús apestoso (Junie B. Jones [el cómic]) (Mi primer cómic) comparte autora, Barbara Park, y formato de cómic infantil con el mismo personaje. Se diferencia en que corresponde a otra aventura y no a la de la gran bocota",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788448872649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b216366d4da04b6e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6b7a16468d071994",
+  "origen": "meta-web"
 }

@@ -1,40 +1,40 @@
 {
   "id": "isbn-9791370274641",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta obra de Beatriz Coronado García está dirigida a lectores adultos interesados en la identificación de invertebrados y los servicios de control de plagas. Su orientación técnica la diferencia de los libros sobre animales destinados al entretenimiento infantil o a la divulgación general.",
+      "texto": "Encaja con quien necesita el contenido de identificación de diferentes grupos de invertebrados dentro de servicios de control de plagas. No encaja con quien busca una guía de campo divulgativa sin vinculación a SEA_C_001_4B.",
       "evidencias": [
-        "autores",
         "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra se ofrece en tapa blanda y Kindle, con una extensión de 124 páginas. La edición en papel de IC Editorial permite consultar el contenido en un volumen físico, mientras que Kindle facilita acceder al texto desde dispositivos electrónicos durante el estudio o la consulta.",
+      "texto": "En Tapa blanda, las 124 páginas de IC Editorial se manejan como material de aula y permiten anotaciones sobre grupos de invertebrados. En Kindle, el mismo título de Beatriz Coronado García se consulta en campo sin cargar peso.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esta obra y Boletines derivados de una instalación-IMAI0010 comparten la autoría de Beatriz Coronado García y una orientación hacia conocimientos técnicos. La primera trata la identificación de invertebrados en el control de plagas, mientras que la segunda se ocupa de boletines relacionados con instalaciones.",
+      "texto": "Boletines derivados de una instalación-IMAI0010, de Beatriz Coronado García comparte autora con este título, pero cambia de ámbito a instalación frente a identificación de invertebrados. AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B mantiene el formato formativo con foco en plantas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791370273101",
         "isbn-9788411354790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6c65a0cfecf604e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6c3b5102061d9793",
+  "origen": "meta-web"
 }

@@ -4,28 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano los escritos sobre música de Benito Jerónimo Feijoo reunidos bajo el título Sobre la música: Escritos de musicología (MUSICA). No encaja con quien espera una novela o una guía práctica de interpretación, porque la edición se incluye en ensayo y arte y diseño.",
+      "texto": "Encaja con lectores interesados en escritos de musicología de Benito Jerónimo Feijoo reunidos en un volumen de 104 páginas. No encaja con quien busca una biografía del autor o un manual práctico para tocar un instrumento.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobre la música: Escritos de musicología (MUSICA) de Benito Jerónimo Feijoo solo está en tapa blanda, con 104 páginas en castellano editadas por Casimiro el 2026-11-09. Ese volumen breve de 104 páginas se lleva sin peso, se abre bien para consulta de los escritos de musicología y permite subrayado directo en papel. La edición en tapa blanda de Casimiro ocupa poco en estantería junto a otros títulos de arte y diseño y no requiere dispositivo.",
+      "texto": "Solo está disponible en tapa blanda, con 104 páginas que facilitan la lectura en una tarde y la anotación al margen. El formato breve lo hace manejable para consulta directa sin necesidad de edición electrónica.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion",
         "formatos_disponibles",
-        "formato_edicion",
-        "categorias",
-        "edicion"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Colección Feijoo. Teatro crítico universal.: Tomo II es del mismo autor, Benito Jerónimo Feijoo, y pertenece al mismo corpus de teatro crítico, aunque centrado en otro tomo y no en música. Colección Feijoo. Teatro crítico universal: Tomo III también es de Benito Jerónimo Feijoo y comparte planteamiento ensayístico, con contenido distinto al de los escritos de musicología.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9781978071186",
+        "isbn-9781978078192",
+        "isbn-9781978042810"
       ]
     }
   ],

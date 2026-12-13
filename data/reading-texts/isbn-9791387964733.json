@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El maestro de amor: 402 (Narrativa del Acantilado), de Mauricio Wiesenthal, se dirige a lectores interesados en la narrativa contemporánea y en obras vinculadas también con la filosofía y el ensayo. Por su clasificación temática, se aleja de quienes buscan específicamente aventuras, terror o narrativa juvenil.",
+      "texto": "Se dirige a lectores adultos interesados en la literatura contemporánea y su relación con el pensamiento filosófico. Por su orientación hacia la narrativa y el ensayo, encaja menos con quienes buscan un manual práctico sobre relaciones sentimentales.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El maestro de amor: 402 (Narrativa del Acantilado) está disponible en tapa blanda, con 336 páginas en castellano. Esta edición de Editorial Acantilado permite leerlo en papel y transportarlo sin el peso habitual de una encuadernación rígida. Su extensión también permite organizar la lectura en varias sesiones.",
+      "texto": "La edición en tapa blanda de Editorial Acantilado tiene 336 páginas en castellano. Su extensión permite alternar sesiones de lectura con pausas para reflexionar sobre el contenido, mientras que el soporte físico facilita el subrayado y las anotaciones al margen.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 25 últimos veranos (Memorias) su proximidad a la literatura de reflexión, aunque este último se presenta como un libro de memorias. Frente a 10 citas a ciegas (Ficción), la obra de Mauricio Wiesenthal incorpora una orientación filosófica y ensayística.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "360285987142cf03",
+  "fuente_hash": "cf0b26de7b66dfd5",
   "origen": "chatgpt-web"
 }

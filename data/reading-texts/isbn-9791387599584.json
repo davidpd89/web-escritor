@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia) se dirige a lectores interesados en los relatos de viajes por Europa y los desplazamientos en motocicleta. José Suárez Arias-Cachero firma una obra de 352 páginas, alejada por su planteamiento de las guías centradas en información práctica sobre destinos.",
+      "texto": "Encaja con quien quiere leer Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia) de José Suárez Arias-Cachero y disfruta de los relatos de viaje. No encaja con quien busca una guía con horarios y mapas, porque es literatura de viajes en 352 páginas.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia) es de tapa dura y reúne 352 páginas. Publicada por Reino de Cordelia S.l., ofrece un volumen físico de cubierta rígida para leer, conservar o regalar a quienes se interesan por los libros de viajes.",
+      "texto": "Azul, amarillo, Danubio: Un viaje en Vespa por el corazón de Europa: 232 (Literatura de Cordelia) está en Tapa dura en edición de Reino de Cordelia S.l., con 352 páginas. La tapa dura resiste mochila y mesilla durante una lectura larga, y el volumen sostiene mapas y notas de ruta mejor que un blando.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA) también es de Viajes, pero como listado urbano, no como travesía larga. 33 islas: Un periplo mediterráneo. De Marettimo a Venecia. comparte el formato de periplo, y se diferencia por centrarse en islas mediterráneas frente al viaje en Vespa por el corazón de Europa.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388015946",
+        "isbn-9791387873127",
+        "isbn-9791387873103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6569bc8d7f8c6051",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1d8b6d02e7d8cb8e",
+  "origen": "meta-web"
 }

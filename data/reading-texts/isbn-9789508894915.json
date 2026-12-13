@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en preguntas filosóficas sobre la obediencia y las razones para aceptar una autoridad. Sus 64 páginas ofrecen una extensión breve para acercarse al ensayo filosófico. No responde a la búsqueda de una novela de aventuras ni de una narración de ficción.",
+      "texto": "Encaja con quien busca en ¿Por qué obedecemos? (EN POCAS PALABRAS), de Jean Luc Nancy, una introducción breve a filosofía en 64 páginas. No encaja con quien busca una obra extensa o un tema ajeno a filosofía y ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de La Marca Editora se presenta en tapa blanda y reúne 64 páginas en castellano. Su extensión permite llevar el libro en papel y consultar fragmentos concretos durante una lectura o actividad de reflexión filosófica.",
+      "texto": "En tapa blanda, ¿Por qué obedecemos? (EN POCAS PALABRAS) tiene 64 páginas de La Marca Editora, un volumen fino que se lee en una sentada y se guarda en cualquier bolsillo. Al estar solo en tapa blanda entre los formatos disponibles, conserva la maquetación de la colección EN POCAS PALABRAS.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir el enfoque en filosofía práctica, pero ¿Por qué obedecemos? (EN POCAS PALABRAS), de Jean Luc Nancy, se concentra en 64 páginas en la cuestión de la obediencia. Frente a Acerca del alma: 027 (Biblioteca Clásica Gredos), de Aristóteles, ambos pertenecen a filosofía, aunque uno es un clásico y el otro una síntesis contemporánea breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887",
+        "isbn-9788424939397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "54a06f9db30598e8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

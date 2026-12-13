@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que no se ve (Novela) encaja con lectores que buscan romance y misterio dentro de una novela contemporánea. Sus 432 páginas permiten una lectura de cierta extensión; se aleja de las preferencias de quienes buscan relatos breves o ficción sin componente romántico.",
+      "texto": "Lo que no se ve (Novela) de Andrea Zambrano encaja con quien busca Misterio y thriller con 432 páginas y lectura continuada. No encaja si se quiere solo romance sin intriga, porque la editorial lo incluye en misterio, narrativa contemporánea, romance con peso del misterio.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Lo que no se ve (Novela) ofrece 432 páginas impresas en una edición de Roca Editorial. Kindle permite llevar esa extensión en el móvil o en un lector electrónico, mientras que el papel ofrece un ejemplar físico para conservar o regalar.",
+      "texto": "Lo que no se ve (Novela) está en Tapa blanda y en Kindle. En tapa blanda, sus 432 páginas de Roca Editorial se sostienen bien para sesiones largas; en Kindle se lleva completo y se puede ajustar letra para leer de noche.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), Lo que no se ve (Novela) comparte el cruce de misterio y romance, pero con autoría de Andrea Zambrano y 432 páginas en tapa blanda de Roca Editorial. Con 25 días hasta Navidad coincide en la etiqueta de thriller, aunque el libro de Andrea Zambrano se presenta como novela de 432 páginas y no como thriller de adviento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "97f70c22a49b4c7e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9382abcb605a1c09",
+  "origen": "meta-web"
 }

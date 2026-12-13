@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ante la libertad se dirige a lectores interesados en la filosofía y las cuestiones de poder y política. Es una obra de Kenyi Martin Alcántara de 117 páginas, por lo que encaja con quien busca un texto de extensión contenida, pero no con quien espera una novela de ficción.",
+      "texto": "Ante la libertad se dirige a lectores adultos interesados en la reflexión filosófica sobre la libertad y el poder político. Sus 117 páginas ofrecen una lectura de extensión reducida para quienes prefieren el ensayo frente a la ficción o los manuales de aplicación práctica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ante la libertad está disponible en tapa dura y Kindle. La edición física tiene 117 páginas y ofrece una encuadernación rígida para conservar el ejemplar o regalarlo; Kindle permite leer el texto en formato digital y prescindir del libro físico.",
+      "texto": "La tapa dura ofrece una edición de 117 páginas en castellano, con una encuadernación rígida para conservar el ejemplar y consultarlo posteriormente. La versión Kindle permite realizar anotaciones digitales, ajustar el tamaño de letra y recuperar pasajes durante la relectura.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ante la libertad comparte con Cómo ser un disidente (Letras de Crítica), de Gal Beckerman, el interés por cuestiones relacionadas con el poder político y la libertad individual. Mientras Kenyi Martin Alcántara aborda la libertad desde el ámbito filosófico, Gal Beckerman centra su análisis en la identidad disidente y la resistencia frente al autoritarismo.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491999232"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7b1eb11052e1133f",
+  "fuente_hash": "8e5fa33f2998e2f0",
   "origen": "chatgpt-web"
 }

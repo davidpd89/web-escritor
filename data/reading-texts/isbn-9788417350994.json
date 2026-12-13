@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno cubismo está dirigido a personas interesadas en el cubismo y en publicaciones relacionadas con el ocio artístico. Su edición en castellano tiene 144 páginas y pertenece al ámbito de las aficiones; no corresponde a una novela ni a una obra centrada en contar una historia de ficción.",
+      "texto": "Quien busca un cuaderno de Ocio y aficiones sobre cubismo encuentra en Cuaderno cubismo, de Varios autores, 144 páginas en tapa blanda. No encaja para quien quiere ficción o ensayo histórico, porque está incluido en tiempo libre.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuaderno cubismo se edita en tapa blanda, con 144 páginas en castellano y el sello Boncahier. La encuadernación flexible facilita guardarlo y transportarlo, mientras que la extensión permite calcular el volumen de papel que se adquiere para uso personal o como regalo.",
+      "texto": "Cuaderno cubismo solo existe en Tapa blanda, con 144 páginas editadas por Boncahier. Al ser tapa blanda, se abre con comodidad para trabajar en mesa y se transporta sin peso extra.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si lo pones al lado de Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, comparten autoría de Varios autores y perfil de ocio manual, pero Cuaderno cubismo se dedica al cubismo. Con Bloc de Crucigramas 20 comparte la condición de pasatiempo de 144 páginas en tapa blanda, aunque uno es artístico y otro es de crucigramas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788498748208",
+        "isbn-9789493361928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "074dd1e805def904",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b930805cff91b9bf",
+  "origen": "meta-web"
 }

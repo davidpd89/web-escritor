@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memento Contable 2027, de Lefebvre-El Derecho, se dirige a lectores interesados en el ámbito contable y jurídico. Sus 2354 páginas lo sitúan entre las obras de consulta extensas, frente a las lecturas breves o de carácter narrativo.",
+      "texto": "Memento Contable 2027 de Lefebvre-El Derecho encaja con quien trabaja con derecho contable y necesita un manual de referencia de 2354 páginas en castellano; quien busque divulgación breve o novela no encaja con este volumen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Memento Contable 2027 está disponible en tapa blanda, con 2354 páginas en castellano. Por su extensión, resulta más apropiado para consultar sobre una mesa que para llevarlo habitualmente en el bolso o leerlo durante desplazamientos.",
+      "texto": "Solo está en tapa blanda, edición de Editorial en castellano; las 2354 páginas de Memento Contable 2027 de Lefebvre-El Derecho lo hacen un manual de mesa para consulta de derecho y economía y empresa. Con ese grosor, la tapa blanda permite abrirlo por el apartado y marcar con pestañas, aunque no es cómodo para llevar a diario y no figura entre los formatos disponibles ni Kindle ni audiolibro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "idioma",
+        "categorias",
+        "formato_edicion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte sello y enfoque práctico con Crisis financieras, cambio social y derecho de sociedades, de Lefebvre-El Derecho, aunque Memento Contable 2027 concentra normativa contable de 2027. Frente a Pack Memento Auditoría de Cuentas 2025-2026 y Casos Prácticos Auditoría 2027, de Lefebvre-El Derecho, que une auditoría y casos prácticos, este título es un único volumen de 2354 páginas dedicado a contabilidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388366109",
+        "isbn-9791388366406"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f6072f07557a5a9c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "15f98a21f4c1e5e7",
+  "origen": "meta-web"
 }

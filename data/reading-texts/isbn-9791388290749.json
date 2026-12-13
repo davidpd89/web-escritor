@@ -4,26 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soñaré con galápagos se dirige a lectores de narrativa juvenil que también buscan historias de corte contemporáneo. Por su clasificación editorial, se sitúa fuera de la narrativa histórica y del ensayo, y no responde a una búsqueda centrada en esos géneros.",
+      "texto": "Encaja con lectores de Soñaré con galápagos que buscan narrativa con tono de humor, en una novela de 218 páginas de Anabel Caride. No encaja con quien busca un manual o una guía práctica, porque es una obra incluida por la editorial en narrativa contemporánea.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Soñaré con galápagos es de tapa blanda y tiene 218 páginas en castellano. Su extensión permite organizar la lectura en varias sesiones y el formato físico facilita llevar el ejemplar en una mochila o consultarlo sin dispositivos electrónicos.",
+      "texto": "Soñaré con galápagos, de Anabel Caride, solo está en tapa blanda en la edición de Platero CoolBooks en castellano, con 218 páginas. Ese formato en tapa blanda facilita subrayar y llevar la novela, incluida por la editorial en narrativa contemporánea y novela juvenil, sin depender de batería. Al estar solo en formatos disponibles como Tapa blanda, es la opción para lectura seguida y para dejar en estantería.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), que es ficción breve para reír en capítulos cortos, Soñaré con galápagos es una novela continua de 218 páginas. Con 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados) comparte el humor, pero aquel es un recopilatorio de chistes y este es narrativa.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427256774",
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10a7a405c4395e9d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4f61166cff0426d",
+  "origen": "meta-web"
 }

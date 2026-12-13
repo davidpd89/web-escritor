@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Chainsaw man 23 se dirige a lectores de cómic y novela gráfica interesados en continuar una colección numerada. El título lo identifica como el n.º 23, por lo que encaja menos con quienes buscan una obra presentada como volumen independiente o prefieren narrativa exclusivamente en prosa.",
+      "texto": "Chainsaw man 23 de Tatsuki Fujimoto encaja con lectores que siguen cómic y novela gráfica de terror y fantasía en formato juvenil. Quien no siga series de 184 páginas por entregas o busque narrativa solo en texto puede quedarse fuera.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Chainsaw man 23 está disponible en tapa blanda, con 184 páginas en castellano. Esta edición de Norma Editorial permite conservar el volumen en papel junto a otros números de la colección y leerlo sin necesidad de dispositivos electrónicos.",
+      "texto": "En Tapa blanda, Chainsaw man 23 mantiene las 184 páginas de Norma Editorial listas para colección y lectura rápida. Al ser el único entre los formatos disponibles, concentra la edición en castellano en un tomo ligero.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Chainsaw man 21, Chainsaw man 23 de Tatsuki Fujimoto continúa la misma serie del mismo autor y mismo sello. Frente a After God 7 (Shônen), comparte terror distópico en formato shônen pero con autoría y universo distintos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467982114",
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0dd6b610c857e2d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "38b83ffbb0e63343",
+  "origen": "meta-web"
 }

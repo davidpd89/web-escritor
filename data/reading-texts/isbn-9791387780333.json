@@ -1,45 +1,44 @@
 {
   "id": "isbn-9791387780333",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Detective Conan II nº 111 (Manga Shonen), de Gosho Aoyama, se dirige a lectores de manga y cómic juvenil, especialmente a quienes siguen los títulos de Detective Conan. Sus 184 páginas lo sitúan entre las lecturas gráficas de extensión contenida; encaja menos con quienes prefieren novelas escritas exclusivamente en prosa.",
+      "texto": "Encaja con lectores de manga shonen que siguen casos cerrados con investigación, por su encuadre en misterio y thriller. No encaja con quien evita el formato cómic o busca novela sin imágenes, porque Detective Conan II nº 111 (Manga Shonen) es una entrega en tapa blanda de 184 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Detective Conan II nº 111 (Manga Shonen) está disponible en tapa blanda, en una edición de Planeta Cómic. Sus 184 páginas permiten leerlo y conservarlo como volumen físico, una opción práctica para quienes reúnen tomos de manga en papel.",
+      "texto": "En tapa blanda, sus 184 páginas de Planeta Cómic resultan ligeras para llevar en mochila y leer por capítulos. Es el único formato recogido, coherente con una serie que se colecciona número a número.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detective Conan II nº 111 (Manga Shonen) se relaciona directamente con Detective Conan: The Complete Color Works (30.º Aniversario) (Manga Shonen), también de Gosho Aoyama. Ambos comparten autoría y el nombre Detective Conan, pero el primero se identifica como el n.º 111, mientras que el segundo se presenta como una obra conmemorativa de aniversario dedicada al color.",
+      "texto": "Frente a Detective conan (Nueva edición) n? 53 (Manga Shonen), de Gosho Aoyama, Detective Conan II nº 111 (Manga Shonen) mantiene autor y género pero el título lo identifica como el n.º 111 de una línea distinta. Frente a Detective Conan: The Complete Color Works (30.º Aniversario) (Manga Shonen), de Gosho Aoyama, la diferencia está en el tipo de volumen: uno es entrega narrativa, el otro es recopilación de ilustraciones.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "categorias"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388101229",
         "isbn-9791388103247"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "488b358cf5be1a6a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "103d1ded2945b5de",
+  "origen": "meta-web"
 }

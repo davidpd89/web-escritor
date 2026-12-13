@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo que no le cuento a mamá: El diario de Lina se sitúa entre las lecturas infantiles y juveniles relacionadas con la familia. Su planteamiento de diario y sus 56 páginas lo diferencian de los libros de crianza dirigidos específicamente a adultos; no está enfocado en temas históricos o técnicos.",
+      "texto": "Lo que no le cuento a mamá: El diario de Lina encaja con lectores infantiles interesados en las relaciones familiares y la expresión de la intimidad. Su planteamiento en torno a un diario personal y sus 56 páginas lo diferencian de los libros infantiles centrados en grandes aventuras o mundos imaginarios.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,18 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo que no le cuento a mamá: El diario de Lina se publica en tapa blanda, con 56 páginas en castellano. Es una edición física de extensión reducida que permite leer y conservar el diario en papel, sin necesidad de utilizar un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 56 páginas en castellano y presenta una encuadernación flexible. Su extensión permite organizar la lectura en sesiones breves, tanto de manera autónoma como en compañía de un adulto, según la capacidad lectora del niño.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "formatos_disponibles"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que no le cuento a mamá: El diario de Lina y Abuelas Y Abuelos (Álbumes Ilustrados castellano), de Helene Delforge, comparten la temática de los vínculos familiares. El libro de María R se presenta desde la perspectiva de un diario personal, mientras que el de Helene Delforge aborda la relación afectiva entre los abuelos y los niños.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491429586"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc0694225b5cb530",
+  "fuente_hash": "0137189dd3122fbf",
   "origen": "chatgpt-web"
 }

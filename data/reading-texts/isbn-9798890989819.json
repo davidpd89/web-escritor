@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sanguinaria / Daggermouth (Corazón), de H M Wolfe, encaja con lectores interesados en novelas que combinan romance y ciencia ficción. Sus 608 páginas plantean una lectura extensa, menos ajustada a quien busca una obra breve o una historia centrada exclusivamente en uno de esos géneros.",
+      "texto": "Encaja con lectores de Romance y de Ciencia ficción que siguen a H M Wolfe y buscan una novela larga en castellano. No encaja con quien evita las historias de 608 páginas o no quiere cruces de género entre romance y ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Sanguinaria / Daggermouth (Corazón) reúne 608 páginas en castellano. El formato permite conservar la novela en papel, aunque su extensión supone un volumen considerable para transportarlo durante los desplazamientos diarios.",
+      "texto": "En Tapa blanda, Sanguinaria / Daggermouth (Corazón) ofrece 608 páginas en la edición de Plaza & Janés, manejable para subrayar y prestar. Al ser el único formato entre los formatos disponibles, concentra toda la circulación actual del libro.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al despertar, rompe el cascarón (Runas) comparte con Sanguinaria / Daggermouth (Corazón) el tema de ciencia ficción con las estrellas como escenario, pero el libro de H M Wolfe añade una trama romántica. Aunque se acabe el mundo también plantea que parte de la humanidad deja de ser humana, con un tono más apocalíptico, mientras el de H M Wolfe centra el peso en la relación entre sus protagonistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370093488",
+        "isbn-9788427255968"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "818f8f5d196eeacb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "26d4e0d9cd431383",
+  "origen": "meta-web"
 }

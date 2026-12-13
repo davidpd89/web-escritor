@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los cuadernos de viaje, las memorias personales y la escritura vinculada a un territorio. Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor), de Antonio Moreno, combina los ámbitos de las memorias, el ensayo y los viajes, por lo que se aleja de las guías prácticas centradas en rutas y servicios turísticos.",
+      "texto": "Atrae a lectores de Biografías y memorias y de Viajes que sigan a Antonio Moreno y el formato cuaderno asturiano de la Biblioteca de la Memoria. No encaja con quien busque novela histórica o guía turística convencional sin componente memorialístico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,17 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor) está editado en tapa blanda y tiene 228 páginas. Su extensión permite llevar este cuaderno de Antonio Moreno durante un desplazamiento o leerlo por etapas, conservando un ejemplar físico para posteriores consultas.",
+      "texto": "En tapa blanda, Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor) tiene 228 páginas cómodas para lectura en ruta y anotación. Al estar solo en Tapa blanda, funciona como cuaderno de viaje para llevar en mochila.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Pais del noroeste, de Antonio Moreno, comparte autor Antonio Moreno, pero Ruta del alba: (Cuaderno asturiano): 160 (Biblioteca de la Memoria, Serie Menor) se presenta con 228 páginas como cuaderno y no como país. Con Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, coincide en el viaje contado desde la experiencia personal, con recorridos y memorias distintos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399011883",
+        "isbn-9791388099496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dd5b35f1a2737b8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "abf84ef7a76f7d9d",
+  "origen": "meta-web"
 }

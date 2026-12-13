@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tu risa me hace libre (ESPASA NARRATIVA) está dirigido a lectores de novela histórica que prefieren desarrollar una lectura a lo largo de muchas páginas. La obra de José Antonio Lucero tiene 608 páginas, una extensión menos adecuada para quien busca una novela corta o una lectura de una sola sesión.",
+      "texto": "Encaja con quien sigue a José Antonio Lucero y busca novela histórica extensa; consta de 608 páginas y la editorial la incluye en novela histórica. No encaja si se busca relato breve infantil o ensayo de arte, por género y extensión.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de Tu risa me hace libre (ESPASA NARRATIVA) ofrece un ejemplar físico de 608 páginas, pensado para conservarlo en la biblioteca o entregarlo como regalo. Kindle evita transportar ese volumen y permite continuar la lectura en un dispositivo compatible. La diferencia práctica está en el peso y la presencia física frente a la portabilidad digital.",
+      "texto": "En tapa dura, sus 608 páginas de Tu risa me hace libre (ESPASA NARRATIVA) quedan protegidas para relectura y para regalo, con la encuadernación de Editorial Espasa. En Kindle, esas mismas 608 páginas se llevan en el móvil sin cargar peso y se puede ajustar letra y buscar nombres, práctico para una novela histórica larga.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "formato_edicion",
         "formatos_disponibles",
-        "edicion"
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El alumno (Best Seller | Ficción), comparte autor, José Antonio Lucero, y género de novela histórica, con distinta historia y extensión. Con La maestra (Best Seller | Ficción) coincide también en autoría y sello, aunque cada título aborda otro momento histórico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387871161",
+        "isbn-9788410381919"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "959753eff54303c8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "37c152aaf61879df",
+  "origen": "meta-web"
 }

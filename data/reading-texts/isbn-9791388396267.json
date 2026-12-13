@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes buscan lecturas de desarrollo personal relacionadas con la psicología y la filosofía, especialmente alrededor del sexto sentido. No responde a la búsqueda de una novela de ficción ni de un manual centrado en economía o política.",
+      "texto": "Se dirige a lectores adultos interesados en la intuición, la sensibilidad emocional y las interpretaciones espirituales de la percepción humana. Su planteamiento participativo, vinculado al mentalismo y a las supuestas capacidades extrasensoriales, encaja menos con quienes buscan un manual de psicología clínica o una explicación exclusivamente científica de la empatía.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 272 páginas de Émpathas: La verdadera naturaleza del sexto sentido (Desarrollo personal) en un volumen físico. Este formato permite consultar y señalar pasajes durante la lectura, sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda reúne 272 páginas e incorpora un test relacionado con las supuestas capacidades extrasensoriales. El soporte físico permite alternar la lectura con anotaciones sobre experiencias personales, registrar reflexiones y volver a los pasajes dedicados a la percepción y la espiritualidad.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por el autoconocimiento con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir. Mientras este último aborda la incertidumbre y la sabiduría cotidiana, Javier Botía explora la intuición desde el mentalismo y la espiritualidad, con un test sobre supuestas capacidades extrasensoriales.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c4eee3e0c7033ece",
+  "fuente_hash": "283edd5021dc4a23",
   "origen": "chatgpt-web"
 }

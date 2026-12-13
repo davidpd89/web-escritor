@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Biografías y memorias e Historia interesados en las memorias de un militar alemán. No encaja con quien busca ficción bélica ligera, porque son 704 páginas de memorias editadas por El Desvelo.",
+      "texto": "Encaja con quien busca biografías y memorias ligadas a historia y a poder y política, contado desde dentro. No encaja con quien prefiera una introducción breve o ajena al testimonio militar, porque Recuerdos de un soldado: Las memorias del militar alemán que cambió la forma de hacer la guerra: 23 (Malentendido) de Heinz Guderian suma 704 páginas.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata los recuerdos de un soldado presentados como las memorias del militar alemán que cambió la forma de hacer la guerra. El enfoque es autobiográfico y pertenece a la colección Malentendido, incluida en biografías y memorias, historia y poder y política.",
+      "texto": "Aborda las memorias de un militar alemán presentadas como quien cambió la forma de hacer la guerra, desde la mirada autobiográfica. El enfoque es el del propio protagonista, Heinz Guderian, en edición de El Desvelo incluida en biografías y memorias, historia y poder y política.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda dentro de los formatos disponibles, con 704 páginas. Ese volumen en tapa blanda facilita la lectura por bloques y las anotaciones de una memoria extensa.",
+      "texto": "Solo consta en Tapa blanda. Con 704 páginas, esa encuadernación resulta manejable para la lectura continuada y para subrayar en papel, con el volumen completo en un solo tomo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -32,15 +34,16 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Antonio Gramsci: Vidas Rebeldes (Rebel Lives), ambos son biografías, pero este se centra en un militar alemán y el otro en una figura política e intelectual. Frente a El Diario de Ana Frank. Edición Tapa Dura (Memorias) / The Diary of Anne Frank (a Memoir), comparten el formato de memorias, con enfoque distinto: uno desde el frente militar y el otro desde el testimonio civil.",
+      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, que se centra en Adolfo Suárez, Recuerdos de un soldado: Las memorias del militar alemán que cambió la forma de hacer la guerra: 23 (Malentendido) de Heinz Guderian presenta memorias de un militar alemán. Respecto a Concepción Arenal: La caminante y su sombra (Españoles Eminentes), de Anna Caballé, comparte la inclusión en biografías y memorias, pero cambia de protagonista y de contexto histórico.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9781920888596",
-        "isbn-9786073942447"
+        "isbn-9788430628537",
+        "isbn-9788430619283"
       ]
     }
   ],

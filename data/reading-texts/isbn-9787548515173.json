@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El coleccionista de sombras: Las crónicas de Blackwood Bay se dirige a lectores de fantasía y ciencia ficción que buscan una obra de extensión breve. José María Ávila Pérez firma un libro de 136 páginas; no corresponde a quien busca una novela realista ajena a estos géneros.",
+      "texto": "Encaja con quien busca Terror y Fantasía en una lectura corta en castellano, con el sello de Punto Rojo Libros S.l. No encaja con quien evita las historias ambientadas en torno a colecciones de sombras y crónicas de un lugar concreto como Blackwood Bay.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El coleccionista de sombras: Las crónicas de Blackwood Bay se publica en tapa blanda y tiene 136 páginas. La edición de Punto Rojo Libros S.l. permite leerlo en papel y transportarlo con relativa facilidad, sin el volumen que supondría una novela de varios centenares de páginas.",
+      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles, con 136 páginas en la edición de Punto Rojo Libros S.l. Ese formato ligero facilita llevarlo y guardarlo, sin alternativas de tapa dura o digital en esta ficha.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formato_edicion",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner al lado de After God 7 (Shônen) y de Biblioteca vertigo the sandman 01. preludios y nocturnos. Con el primero comparte fantasía oscura en mundo amenazado y con el segundo comparte lo sobrenatural, con diferencia de formato porque uno es shônen y el otro es cómic y novela gráfica",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387962388",
+        "isbn-9791370580674"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc7887a01cfb4699",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b2133f21391bd865",
+  "origen": "meta-web"
 }

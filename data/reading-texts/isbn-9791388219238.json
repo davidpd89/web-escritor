@@ -1,27 +1,41 @@
 {
   "id": "isbn-9791388219238",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuestionario etnográfico sobre las tradiciones y formas de vida de los extremeños se dirige a lectores interesados en la etnografía, las costumbres y las formas de vida tradicionales. Su enfoque ensayístico se aleja de quienes buscan una novela de aventuras o una guía turística centrada en itinerarios.",
+      "texto": "Encaja con quien investiga tradiciones y formas de vida de los extremeños y quiere un cuestionario etnográfico de Javier Marcos Arévalo para trabajo de campo. Tiene 124 páginas y lo publica Editamás, Edición de Contenidos Digitales; no encaja con quien busca novela o memoria personal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuestionario etnográfico sobre las tradiciones y formas de vida de los extremeños cuenta con una edición en tapa blanda de 124 páginas. Su extensión facilita manejarlo como material de consulta en papel y transportarlo sin el volumen de una obra de investigación más extensa.",
+      "texto": "Se ofrece solo en Tapa blanda, con 124 páginas que se llevan a entrevistas y archivo. El formato de Editamás, Edición de Contenidos Digitales permite anotar respuestas al margen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en estante con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores y (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas. Aquellos son manuales de empresa, mientras que Cuestionario etnográfico sobre las tradiciones y formas de vida de los extremeños es un instrumento para recoger datos sobre cultura local.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7e2817d63e23f981",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6dec6d9a4afd7481",
+  "origen": "meta-web"
 }

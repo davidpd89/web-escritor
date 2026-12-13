@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica) se dirige a lectores infantiles y juveniles interesados en historias sobre cambios de colegio y nuevas amistades. Su formato de novela gráfica encaja con quienes prefieren seguir una historia mediante viñetas, pero menos con quienes buscan una narración exclusivamente en prosa.",
+      "texto": "Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica), de Gale Galligan, encaja con quien busca una novela gráfica en castellano sobre cambio de colegio y nuevos amigos. Entra en cómic y novela gráfica, infantil y no encaja con quien no quiera ese formato, por la edición de Maeva Ediciones en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "editorial",
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica) contiene 288 páginas. Al tratarse de una novela gráfica, el soporte impreso permite seguir la narración visual directamente sobre el papel y consultar las páginas anteriores sin utilizar una pantalla.",
+      "texto": "Solo figura en Tapa blanda. Con 288 páginas de Maeva Ediciones, resulta manejable como libro físico para llevar y guardar. No hay versión Kindle ni audiolibro entre los formatos listados para este título.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), Empezar de cero: Nuevo colegio Nuevos amigos Nuevos retos (Novela gráfica) no hace historia de una cabecera, sino que cuenta cambio de centro en novela gráfica de Gale Galligan. Frente a 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), comparte estante de cómic y novela gráfica en tapa blanda pero cambia humor de agentes por vida escolar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788402425171",
+        "isbn-9788402431790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3a69998590a950a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63ec456c119d813e",
+  "origen": "meta-web"
 }

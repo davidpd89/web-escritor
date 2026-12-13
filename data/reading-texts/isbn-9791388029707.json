@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elric 06. la hechicera durmiente se dirige a lectores de cómic y novela gráfica que buscan una obra de 56 páginas. Está firmado por Julien Blondel, Jean-Luc Cano y Valentin Secher; por su formato, se aleja de quien prefiere una novela extensa escrita principalmente en prosa.",
+      "texto": "Encaja con lectores de cómic fantástico interesados en la hechicería y las colecciones de narrativa gráfica. Su pertenencia a una serie numerada resulta menos adecuada para quienes buscan una obra independiente o prefieren la fantasía narrada exclusivamente en prosa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elric 06. la hechicera durmiente se presenta en tapa dura, con una extensión de 56 páginas. La edición de Yermo Ediciones permite conservar el volumen en formato físico y consultarlo sin pantalla; es una opción de regalo para quien colecciona cómics encuadernados en tapa dura.",
+      "texto": "Yermo Ediciones presenta este álbum de 56 páginas en tapa dura y en castellano. La encuadernación rígida protege el volumen durante las relecturas y facilita su conservación junto a otras entregas numeradas, especialmente cuando se adquiere como parte de una colección de cómics.",
       "evidencias": [
         "titulo",
-        "edicion",
         "editorial",
         "numero_paginas",
         "formatos_disponibles",
+        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Dark souls redemption 02: 2 la participación de Julien Blondel y su presentación como entrega numerada. La diferencia reside en los equipos creativos, ya que este volumen cuenta también con Jean-Luc Cano y Valentin Secher, lo que permite explorar otras colaboraciones del autor.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467976496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6d4944ca157ad66e",
+  "fuente_hash": "048ff4331e3388dd",
   "origen": "chatgpt-web"
 }

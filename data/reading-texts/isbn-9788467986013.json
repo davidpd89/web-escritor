@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los días se dirige a quienes buscan cómic y novela gráfica en castellano, con una extensión de 136 páginas. No responde a la búsqueda de una novela escrita únicamente en prosa ni de una lectura de gran extensión.",
+      "texto": "Los días encaja con lectores interesados en la ciencia ficción contada mediante narrativa gráfica. Sus 136 páginas se ajustan a quienes buscan una lectura de extensión moderada, frente a quienes prefieren novelas largas escritas exclusivamente en prosa.",
       "evidencias": [
         "titulo",
         "categorias",
-        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los días está disponible en tapa dura, con 136 páginas publicadas por Norma Editorial. Es una edición física que permite conservar el volumen en una estantería y consultarlo sin depender de dispositivos electrónicos.",
+      "texto": "La edición en tapa dura reúne 136 páginas y permite conservar la obra con una cubierta rígida que protege el interior. Es un formato físico adecuado para la lectura en casa, la relectura y la conservación en una colección de narrativa gráfica.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los días puede compararse con Bolsa Fiódor Dostoievski por compartir la autoría de Agustin Comotto. La diferencia identificable está en sus títulos; para elegir entre ambos por argumento o tono haría falta conocer el contenido de cada obra.",
+      "texto": "Los días comparte con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) el interés por la ciencia ficción en formato gráfico. También tiene un vínculo con Lenin: El hombre que cambió el mundo (Coedición con Capitán Swing) por su autor, Agustin Comotto, aunque este último título se centra en una figura histórica.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388306341"
+        "isbn-9788410200388",
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9a5c31ed8d166a8b",
+  "fuente_hash": "4ac3857b8aaad296",
   "origen": "chatgpt-web"
 }

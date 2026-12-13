@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela histórica que buscan aventuras, traiciones y venganzas ambientadas en las Indias. DESTERRADOS DE CASTILLA: Aventura, traición y venganza en las Indias, de Antonio Ortega Castro, combina ese marco histórico con elementos de misterio, por lo que se aparta de las novelas contemporáneas sin componente histórico.",
+      "texto": "Encaja con quien busca novela histórica de aventuras con traición y venganza en las Indias, de 342 páginas, de Antonio Ortega Castro. Quien no busca novela histórica o no le interesan las aventuras en ese marco puede no encontrar lo que busca.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer y conservar físicamente las 342 páginas de DESTERRADOS DE CASTILLA: Aventura, traición y venganza en las Indias. La edición Kindle ofrece la misma obra en formato digital para llevarla en un lector electrónico o consultarla desde el móvil, sin cargar con el volumen impreso.",
+      "texto": "Está en tapa blanda y en Kindle. La tapa blanda sostiene las 342 páginas de DESTERRADOS DE CASTILLA: Aventura, traición y venganza en las Indias para leer y prestar; en Kindle se lleva entero en el móvil y permite buscar nombres y lugares.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, que recrea el mundo antiguo mediterráneo, este libro de Antonio Ortega Castro se sitúa en las Indias con desterrados de Castilla. Ambos comparten aventura histórica, pero cambian época, geografía y eje del conflicto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786287897090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd8d9ff863e51ac9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d72fe94ae8ddf51",
+  "origen": "meta-web"
 }

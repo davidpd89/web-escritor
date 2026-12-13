@@ -4,29 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Labia (Narrativa), de Eloy Tizón, se dirige a lectores de narrativa contemporánea en castellano. Sus 184 páginas ofrecen una extensión relativamente breve; no responde a la búsqueda de una novela juvenil o de un libro de divulgación.",
+      "texto": "Encaja con quien lee en castellano narrativa contemporánea breve, Labia (Narrativa) de Eloy Tizón, con 184 páginas en tapa blanda de Galaxia Gutenberg. Sirve para quien quiere una edición de 2026-10-07 centrada en narrativa contemporánea. No encaja con quien busca poesía, ensayo o un manual extenso de otro género.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "formato_edicion",
         "idioma",
-        "numero_paginas"
+        "categorias",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Labia (Narrativa) está disponible en tapa blanda, con 184 páginas en castellano. Esta edición de Galaxia Gutenberg permite llevar el libro en el bolso o la mochila y leerlo en papel sin el volumen habitual de una obra extensa.",
+      "texto": "En tapa blanda, Labia (Narrativa) reúne 184 páginas de Galaxia Gutenberg, ligero para llevar y subrayar. Al figurar solo Tapa blanda, no hay alternativa en dura, Kindle o audiolibro en esta ficha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte tono de narrativa con (A)típicas, pero Labia (Narrativa) firma como autor Eloy Tizón y consta de 184 páginas. Frente a 25 últimos veranos (Memorias), ambos en prosa contemporánea, el primero se presenta como narrativa y el segundo como memorias.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "528c46758c293824",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ab41ddb7c95aa288",
+  "origen": "meta-web"
 }

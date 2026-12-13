@@ -1,26 +1,42 @@
 {
   "id": "isbn-9788410908536",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "HUMINT para principiantes: cómo conseguir que la gente hable: Lo que nadie te cuenta sobre reclutar fuentes humanas, sobrevivir al proceso y no volverte loco se dirige a lectores interesados en la psicología y las relaciones de poder. Por su enfoque en la obtención de información mediante fuentes humanas, queda fuera de una búsqueda centrada exclusivamente en el bienestar personal.",
+      "texto": "Se dirige a adultos que desean iniciarse en la obtención de información mediante fuentes humanas y comprender las dificultades personales asociadas a esa actividad. Su planteamiento reúne cuestiones de inteligencia y psicología interpersonal, por lo que responde a intereses formativos antes que a la búsqueda de una novela de espionaje.",
       "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda contiene 386 páginas y permite realizar anotaciones durante el estudio de la captación de fuentes humanas. La versión Kindle facilita la búsqueda de términos, el subrayado digital y la consulta desde dispositivos electrónicos, funciones útiles cuando la lectura tiene una finalidad formativa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar el contenido en papel y volver a pasajes concretos mediante marcadores físicos. La edición Kindle facilita buscar términos, subrayar fragmentos y llevar la lectura en un dispositivo electrónico, sin transportar el volumen impreso.",
+      "modulo": "lecturas_afines",
+      "texto": "Arte Universal De La Guerra comparte con la obra de Lucky B. M. el interés por cuestiones relacionadas con el poder y la estrategia. Sus enfoques se distinguen por el objeto de estudio: la guerra en el primero y la obtención de información a través del contacto interpersonal en el segundo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "afines_catalogo",
+        "autores",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781021170354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5cffb488c684a83",
+  "fuente_hash": "f52683adde28c178",
   "origen": "chatgpt-web"
 }

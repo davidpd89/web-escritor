@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "SAN JUAN DE LA CRUZ: Valor literarito y autobiográfico de sus poemas, de Ciro García Fernández, es un ensayo de 62 páginas sobre poemas. Encaja con quien estudia poesía en castellano en edición de Rico Adrados, S.l. de 2026-11-27. No es una antología completa de poemas ni una novela.",
+      "texto": "El libro se dirige a lectores adultos interesados en estudiar la poesía desde una perspectiva literaria y autobiográfica. Su enfoque corresponde al análisis de los poemas, frente a la lectura recreativa de una colección de versos.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 62 páginas editadas por Rico Adrados, S.l. en castellano. Al ser breve, se lleva fácil y se consulta con lápiz al margen.",
+      "texto": "Con 62 páginas, la edición en tapa blanda presenta una extensión reducida para la lectura y la consulta literaria. El soporte impreso permite marcar fragmentos y añadir observaciones durante el estudio.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el carácter ensayístico y el interés por el lenguaje desde perspectivas distintas. Ciro García Fernández estudia la dimensión literaria y autobiográfica de los poemas, mientras que Alejandro Llano Cifuentes aborda cuestiones filosóficas y metafísicas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431341046"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3d33d19cf79dfd41",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

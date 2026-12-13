@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Libro de san frutos encaja con lectores interesados en publicaciones del ámbito artístico y en ediciones físicas de extensión contenida. San Frutos Frutos firma este volumen de 150 páginas publicado por Ediciones Derviche. Por su clasificación editorial, no está orientado a quien busque específicamente una guía de derecho o un manual de psicología.",
+      "texto": "Libro de san frutos se dirige a lectores adultos interesados en publicaciones de temática artística. Su orientación hacia el arte y el diseño responde a intereses distintos de los de quienes buscan novelas románticas o relatos de aventuras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Libro de san frutos se presenta en tapa dura, con 150 páginas en castellano. Esta encuadernación proporciona cubiertas rígidas para proteger el ejemplar durante su consulta y conservación. Su extensión permite mantenerlo como volumen independiente en una biblioteca de publicaciones artísticas.",
+      "texto": "La edición en tapa dura reúne 150 páginas en castellano. Las cubiertas rígidas proporcionan protección adicional al volumen durante su conservación en una biblioteca personal y su consulta repetida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Libro de san frutos comparte el ámbito artístico con 100 fotografías que remueven la conciencia y 100 historias breves sobre diseño. El primero de estos títulos se centra en la fotografía histórica y el segundo aborda el diseño mediante historias breves, mientras que el volumen de San Frutos Frutos pertenece a una propuesta editorial de distinta autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8dfbdff1b7a2c1b3",
+  "fuente_hash": "03cf5238ab2be776",
   "origen": "chatgpt-web"
 }

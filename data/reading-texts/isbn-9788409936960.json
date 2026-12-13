@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Morir en Madrid encaja con lectores que buscan misterio y thriller en una extensión de 240 páginas. Por su clasificación editorial, se orienta menos a quienes prefieren novelas centradas en el romance o la fantasía.",
+      "texto": "Encaja con lectores que buscan una novela de misterio en castellano ambientada en Madrid y firmada por Óscar Revuelta, con 240 páginas de trama contenida. Quien espera un libro de tiempo libre o de arte y diseño, que es otra de las líneas del catálogo, no encontrará aquí ese enfoque. La edición en tapa blanda de Unai Goikoetxea Blanco la hace manejable para llevar en mochila.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Morir en Madrid está disponible en tapa blanda y Kindle, con una extensión de 240 páginas. La edición impresa permite leerlo y conservarlo en papel; Kindle facilita llevar el texto en el móvil o en un lector electrónico sin cargar con el ejemplar físico.",
+      "texto": "En tapa blanda, Morir en Madrid, de Óscar Revuelta conserva sus 240 páginas en un volumen manejable para préstamo y estantería. En Kindle se lleva completo en el móvil y permite la búsqueda rápida de nombres propios.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, Morir en Madrid comparte la adscripción a misterio pero cambia el marco de adviento por la ciudad del título. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, la diferencia es de público y tono, al moverse el segundo hacia novela romántica.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3fd4ba7480f243c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e360df3491c611a3",
+  "origen": "meta-web"
 }

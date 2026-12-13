@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los récords del fútbol contados por los Futbolísimos se orienta al público infantil y juvenil interesado en el fútbol y sus récords. Sus 156 páginas se centran en una temática deportiva, por lo que se aleja de los libros de ocio dedicados a manualidades, cocina u otras actividades.",
+      "texto": "Encaja con lectores que siguen a los Futbolísimos y quieren datos de récords, pues Los récords del fútbol contados por los Futbolísimos de Varios autores tiene 156 páginas en tapa dura. No encaja con quien busque una novela de ficción sin datos deportivos ni guías de referencia.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los récords del fútbol contados por los Futbolísimos se publica en tapa dura, con 156 páginas en castellano. La cubierta rígida resulta adecuada para conservar el libro y consultarlo de nuevo cuando se quiera revisar su temática futbolística. Esta edición física pertenece al catálogo de Ediciones SM.",
+      "texto": "En tapa dura, sus 156 páginas de Ediciones SM aguantan el uso repetido y la consulta de récords en casa. Es el único formato disponible, pensado para hojear, marcar páginas y prestar entre amigos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el enfoque de recopilatorio de marcas del fútbol con World Football Records 2017 (Libros ilustrados). Ambos recogen récords en formato ilustrado para público infantil y juvenil. Los récords del fútbol contados por los Futbolísimos aporta 156 páginas en tapa dura y el sello de los Futbolísimos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788490438534"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4eae043edcd87f9a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e2995bb071a5ab08",
+  "origen": "meta-web"
 }

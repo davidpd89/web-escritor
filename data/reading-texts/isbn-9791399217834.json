@@ -4,29 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La escalera de harina, de Teresa Agustin, encaja con lectores que buscan poesía en castellano y prefieren volúmenes breves. Sus 70 páginas ofrecen una extensión reducida frente a una novela larga; por su clasificación, resulta menos afín a quienes buscan narrativa histórica o textos de estudio.",
+      "texto": "Encaja con quien busca poesía en castellano de Teresa Agustin en un volumen corto de 70 páginas en tapa blanda. No encaja con quien espera novela larga o quiere alejarse de la poesía que Olifante, Ediciones de Poesia asigna a este título.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La escalera de harina está disponible en tapa blanda, con 70 páginas. La edición de Olifante, Ediciones de Poesia, reúne el volumen en un formato físico breve, cómodo para llevar y consultar en distintas sesiones; también permite señalar versos directamente sobre el papel.",
+      "texto": "Consta solo como Tapa blanda, con 70 páginas editado por Olifante, Ediciones de Poesia. El papel facilita la lectura breve, el préstamo y la anotación al margen sin otras ediciones recogidas en esta ficha.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco y a 12 sones para 12 poetas, de Anthony Geist, Paco Díez, La escalera de harina coincide en la adscripción a poesía. Se diferencia por autoría y por extensión: este es un título de 70 páginas de Teresa Agustin, mientras los afines son antologías y colaboraciones de otros autores.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b9f2c39a44d19a8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "41c49b371ec40b7a",
+  "origen": "meta-web"
 }

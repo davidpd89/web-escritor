@@ -1,29 +1,44 @@
 {
   "id": "isbn-9789564242224",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De aprender medicina a ser médico: Del rol técnico al liderazgo en salud se orienta a lectores interesados en la práctica médica, el liderazgo sanitario y la reflexión filosófica. Por su enfoque en el paso de la formación técnica al ejercicio profesional, se aleja de las lecturas centradas exclusivamente en procedimientos clínicos.",
+      "texto": "Encaja con quien estudia manuales y formación y quiere pasar del rol técnico al liderazgo en salud, en 264 páginas de Alejandro Torres Valenzuela. No encaja con quien busca ficción o divulgación general sin enfoque profesional, porque De aprender medicina a ser médico: Del rol técnico al liderazgo en salud se define como texto de formación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de De aprender medicina a ser médico: Del rol técnico al liderazgo en salud es de tapa blanda y tiene 264 páginas. Publicada por Caduceus en castellano, permite una lectura en papel con espacio para marcar pasajes o volver a consultar apartados sobre la profesión sanitaria.",
+      "texto": "En Tapa blanda, las 264 páginas de De aprender medicina a ser médico: Del rol técnico al liderazgo en salud sirven para subrayar y llevar a clase o a guardia. En Kindle, esa misma edición de Caduceus permite buscar términos y continuar la lectura en el móvil sin cargar el libro.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el tema de las habilidades profesionales y el tono didáctico para público en formación, pero De aprender medicina a ser médico: Del rol técnico al liderazgo en salud está firmado por Alejandro Torres Valenzuela y se centra en salud. Con (ADGD352PO) Transformación digital de la empresa, de María José Rivas, coincide en el público que busca actualizarse en gestión y en el enfoque práctico, aunque aquel trata empresa en general y este aborda el paso al liderazgo médico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fae4027e318d841e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f44aec05f15a4275",
+  "origen": "meta-web"
 }

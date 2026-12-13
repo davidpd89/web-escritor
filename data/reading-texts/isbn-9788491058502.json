@@ -4,31 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estuche Dostoievski (contiene: Los hermanos Karamazov | Crimen y castigo) (Ediciones Conmemorativas) encaja con lectores que quieren tener en tapa dura de Penguin Clásicos los dos títulos de Fiódor M. Dostoievski en castellano. No encaja con quien busca una sola novela suelta o una edición de bolsillo.",
+      "texto": "Encaja con quien quiere tener juntos Los hermanos Karamazov y Crimen y castigo en castellano en una sola compra. No encaja con quien busca una novela suelta o una novedad actual, porque Estuche Dostoievski (contiene: Los hermanos Karamazov | Crimen y castigo) (Ediciones Conmemorativas) es una edición de clásicos en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
         "formato_edicion",
-        "categorias",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura de Penguin Clásicos el estuche protege dos novelas largas y funciona como regalo y para conservar en estantería. En Kindle se accede al texto sin ocupar sitio, útil si se lee a ratos en el móvil y se prefiere no manejar el estuche físico.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "titulo",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen y castigo (edición especial conmemorativa) (Ediciones Conmemorativas), de Fiódor M. Dostoievski, contiene uno de los dos textos del estuche, por lo que sirve si solo se busca ese título. Crimen y castigo: Ediciones icónicas (Penguin Clásicos | Vintage), de Fiódor M. Dostoievski, ofrece el mismo texto en otra colección de Penguin Clásicos, sin el formato estuche de dos obras.",
+      "texto": "Respecto a Crimen y castigo (edición especial conmemorativa) (Ediciones Conmemorativas), de Fiódor M. Dostoievski, este estuche añade Los hermanos Karamazov en el mismo volumen de Penguin Clásicos. Frente a El doble, de Fiódor M. Dostoievski, la diferencia es que aquí se reúnen dos títulos principales bajo el rótulo Ediciones Conmemorativas, no un único relato.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788491056270",
-        "isbn-9788491057314"
+        "isbn-9788491057314",
+        "isbn-9788491058571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fba5c347768afb8a",
+  "fuente_hash": "340b1f9ed40ab65c",
   "origen": "meta-web"
 }

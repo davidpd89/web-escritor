@@ -1,30 +1,44 @@
 {
   "id": "isbn-9791388023644",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En torno a los árboles ancestrales encaja con lectores interesados en los árboles y en dedicar parte de su tiempo libre a conocerlos. Es una obra de Valerie Trouet de 224 páginas, menos orientada a quienes buscan actividades de resolución de enigmas o ejercicios prácticos.",
+      "texto": "Encaja con quien disfruta de naturaleza y ciencia en formato de ensayo en castellano. Quien espera una novela o una guía práctica de campo no encuentra ese enfoque, porque la edición de Blume (naturart) se incluye en tiempo libre con 224 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En torno a los árboles ancestrales se presenta en tapa dura, con 224 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca personal y consultarlo en distintas ocasiones; también ofrece una presentación física para regalar.",
+      "texto": "Solo consta en tapa dura. Con 224 páginas, esa edición de Blume (naturart) soporta mejor las imágenes de árboles y la consulta repetida que una rústica ligera.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse al lado de Al encuentro del zorro: Rastros y leyendas de un animal esquivo (Colección Naturaleza Salvaje), que también trata fauna y naturaleza desde la observación, aunque centrado en un mamífero. Frente a Al gato lo que es del gato: La guía definitiva para entender lo que dice, siente y necesita tu amigo felino (Divulgación), comparte interés por seres vivos, pero En torno a los árboles ancestrales de Valerie Trouet se centra en árboles y no en comportamiento doméstico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399115949",
+        "isbn-9788408310471"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ea0d3a8484bd7cec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a9110533eecc6d10",
+  "origen": "meta-web"
 }

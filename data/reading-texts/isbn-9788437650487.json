@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788437650487",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Canciones de inocencia y de experiencia (Letras Universales) se dirige a lectores interesados en la poesía de William Blake y en su relación con la historia y el arte. Quien busque una narración extensa en prosa encontrará una propuesta distinta, organizada alrededor de la escritura poética.",
+      "texto": "Se dirige a lectores de poesía interesados en el contraste entre la inocencia y la experiencia. También encaja con quienes buscan una aproximación literaria vinculada al arte, pero no con quienes prefieren una novela de argumento continuo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Canciones de inocencia y de experiencia (Letras Universales) está disponible en tapa blanda, con 272 páginas en castellano. La encuadernación permite manejar el volumen durante la lectura y volver a los poemas sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 272 páginas y permite alternar la lectura continuada con la consulta de composiciones concretas. Su cubierta flexible facilita el transporte del volumen y su utilización como ejemplar de lectura o estudio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Su comparación más directa es con Cantos de experiencia, también de William Blake. Ambos títulos comparten autoría y el interés por la experiencia, aunque Canciones de inocencia y de experiencia (Letras Universales) plantea desde su título un marco temático más amplio al incorporar también la inocencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412085464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f47c87324d6a4cf",
+  "fuente_hash": "04710508fc9cc362",
   "origen": "chatgpt-web"
 }

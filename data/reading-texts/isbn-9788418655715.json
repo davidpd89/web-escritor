@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788418655715",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lesiones en el triatlón se dirige a lectores interesados en el deporte y en el estudio de las lesiones relacionadas con el triatlón. La obra de Hugo Ogando Berea y Javier Gómez Noya tiene 154 páginas y se sitúa entre el tiempo libre y la divulgación científica, lejos de la ficción deportiva.",
+      "texto": "Cuadra con quien practica triatlón y busca en castellano un libro de 154 páginas sobre lesiones, incluido en tiempo libre y ciencia. No cuadra con quien busca ficción o un texto ajeno a nutrición y bienestar y ocio.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lesiones en el triatlón se publica en tapa blanda, con 154 páginas editadas por Ediciones Tutor, S.a. El formato impreso permite tener el volumen a mano para consultar cuestiones relacionadas con el deporte y volver a determinados apartados durante su lectura.",
+      "texto": "En tapa blanda, Lesiones en el triatlón suma 154 páginas de Ediciones Tutor, S.a., cómodo para consulta junto a la pista o en casa. Al aparecer solo Tapa blanda, no hay versión en tapa dura, Kindle o audiolibro en esta ficha.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "categorias"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Estiramientos 50+: In Programa De Ejercicios Para Incrementar La Flexibilidad, Evitar Lesions Y Disfrutar De Una Vida Activa (Vida activa y deporte) por tratar flexibilidad y lesiones, pero el de Hugo Ogando Berea y Javier Gómez Noya se centra en triatlón. Frente a Sin cadena hasta la meta: Guía para que los ciclistas mayores de cuarenta puedan seguir rodando más rápido y más lejos (Guías Singulares), comparte enfoque deportivo y 154 páginas frente a una guía de ciclismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788416895496",
+        "isbn-9791387915124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "495112acfc4b3367",
-  "origen": "chatgpt-web"
+  "fuente_hash": "34e67449c146f507",
+  "origen": "meta-web"
 }

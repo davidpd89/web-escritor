@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Drácula (Edición Z deluxe) se dirige a lectores de cómic y novela gráfica interesados en el misterio. Por su clasificación editorial, encaja menos con quienes buscan una novela convencional escrita únicamente en prosa.",
+      "texto": "Encaja con lectores de terror que prefieren las historias contadas mediante viñetas. Quienes buscan una novela convencional en prosa encontrarán una propuesta narrativa diferente en esta obra de James Tynion Iv y Martin Simmonds.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta edición de Drácula (Edición Z deluxe) se publica en tapa dura y reúne 176 páginas en castellano. La encuadernación rígida resulta adecuada para conservar el volumen y consultarlo repetidamente, especialmente por tratarse de una obra gráfica.",
+      "texto": "La edición en tapa dura reúne 176 páginas en castellano. Su encuadernación rígida favorece la conservación del ejemplar y resulta práctica para quienes coleccionan cómics o desean regalar una edición física.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con El depravado. Edición de lujo: 1 la participación de James Tynion Iv y el interés por el terror, aunque esta última obra presenta crímenes violentos en un contexto navideño. Monstruos de Universal: El fantasma de la ópera ofrece otra referencia para quienes buscan trabajos de Martin Simmonds con un personaje distinto.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467986198",
+        "isbn-9791388484155"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9ccecf46442057c8",
+  "fuente_hash": "709f189aea6f4d7d",
   "origen": "chatgpt-web"
 }

@@ -1,42 +1,48 @@
 {
   "id": "isbn-9791388101656",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "One Piece Academia nº 06: 6 (Manga Shonen) está dirigido a lectores infantiles y juveniles que buscan manga y narración mediante viñetas. El título lo identifica como el n.º 6, por lo que encaja menos con quienes desean empezar por un volumen identificado como inicial o prefieren novelas sin formato de cómic.",
+      "texto": "Encaja con quien sigue One Piece Academia nº 06: 6 (Manga Shonen) de Eiichiro Oda y busca humor en formato manga. La edición de Planeta Cómic lo sitúa en cómic y novela gráfica e infantil y juvenil, por lo que no encaja con quien evita el manga shonen en tapa blanda.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "One Piece Academia nº 06: 6 (Manga Shonen) se publica en tapa blanda y tiene 176 páginas en castellano. Su encuadernación flexible permite transportarlo y leerlo como volumen físico, además de incorporarlo a una colección de manga en papel.",
+      "texto": "Solo está en Tapa blanda, con 176 páginas en castellano de Planeta Cómic, la edición de One Piece Academia nº 06: 6 (Manga Shonen) de Eiichiro Oda publicada el 2026-10-14. Es un tomo fino en tapa blanda que ocupa poco junto al resto y se lleva en mochila sin añadir peso para leer del tirón.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "editorial",
+        "titulo",
+        "autores",
+        "fecha_publicacion",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece Academia nº 07: 7 (Manga Shonen) comparte autor y colección con One Piece Academia nº 06: 6 (Manga Shonen), pero sus títulos los identifican como los números 7 y 6, respectivamente. One Piece nº 114 (Manga Shonen) también es de Eiichiro Oda, aunque pertenece a la serie titulada One Piece y no a One Piece Academia.",
+      "texto": "One Piece Academia nº 05: 5 (Manga Shonen) es el volumen anterior de la misma serie de Eiichiro Oda y mantiene equipo creativo y formato. One Piece Academia nº 07: 7 (Manga Shonen) continúa la colección con nueva alumna, por lo que cambia el foco dentro de la misma etapa escolar.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388103827",
-        "isbn-9791388102271"
+        "isbn-9791387919931",
+        "isbn-9791388103827"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f292124637b8e135",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a56a598e674bb68",
+  "origen": "meta-web"
 }

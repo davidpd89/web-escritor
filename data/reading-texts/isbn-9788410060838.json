@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El rey de la farándula, de Angel Ruiz, se dirige a lectores interesados en publicaciones del ámbito artístico y cultural. Con 60 páginas, corresponde a una lectura breve en castellano, distinta de los libros extensos de narrativa o de los manuales especializados de gran volumen.",
+      "texto": "Encaja con lectores de literatura dramática interesados en el ámbito de la farándula. Sus 60 páginas ofrecen una extensión adecuada para quienes buscan una lectura teatral breve en lugar de una novela extensa.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 60 páginas en castellano en un volumen de extensión reducida. El soporte impreso permite marcar intervenciones, incorporar anotaciones y consultar el texto durante actividades de lectura teatral.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Adolescentes. Antología de obras breves teatrales comparte con El rey de la farándula el interés por la literatura dramática de extensión reducida. La diferencia está en la autoría: la antología reúne textos de distintos autores, mientras que el volumen de Angel Ruiz presenta una obra de autor individual.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El rey de la farándula se publica en tapa blanda, con 60 páginas editadas por Ediciones Antígona. Su formato físico y extensión reducida permiten leerlo y guardarlo sin ocupar el espacio de un volumen extenso; también puede incorporarse a una colección de publicaciones sobre arte.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8b0117464c27bd2",
+  "fuente_hash": "5bad23164b3b2770",
   "origen": "chatgpt-web"
 }

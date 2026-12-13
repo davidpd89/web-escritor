@@ -1,0 +1,37 @@
+{
+  "id": "isbn-9788410557598",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores muy pequeños que empiezan con libros sobre el océano. No encaja con quien busca capítulos largos, porque Océano consta de 10 páginas y la editorial lo incluye en infantil.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa dura, edición de Ediciones SM en castellano con 10 páginas y fecha 2026-10-15. El cartón de tapa dura de Océano, de Elena Selena, soporta la manipulación diaria y la lectura en suelo o mesa baja. Con 10 páginas, es un álbum breve pensado para hojeo rápido y reconocimiento de imágenes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "titulo",
+        "autores"
+      ]
+    }
+  ],
+  "descartados": [
+    "lecturas_afines: habla de las fuentes en vez de informar: la evidencia; valoración: increíble",
+    "faltan módulos: lecturas_afines"
+  ],
+  "version": 3,
+  "fuente_hash": "994a400ad9463f4e",
+  "origen": "meta-web"
+}

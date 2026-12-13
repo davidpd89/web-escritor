@@ -1,30 +1,41 @@
 {
   "id": "isbn-9788411680448",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes estudian metodología de investigación en psicología y buscan seguir las etapas de un trabajo de investigación. Su enfoque metodológico se diferencia de los libros centrados en consejos de desarrollo personal o en la exposición de tratamientos psicológicos.",
+      "texto": "Encaja con quien cursa Psicología y necesita ordenar una investigación paso a paso, como indica Metodología de la psicología: Una investigación, paso a paso: 116 (Documentos de Trabajo). No encaja con quien busca intervención clínica o relatos de casos, porque el foco es metodológico.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 86 páginas en castellano y pertenece a la colección Documentos de Trabajo de UAM Ediciones. Su extensión permite manejar el volumen durante el estudio y volver a los distintos pasos de una investigación sin recurrir a un manual de mayor tamaño.",
+      "texto": "Solo está en Tapa blanda, con 86 páginas de UAM Ediciones, un volumen corto que se subraya, anota y lleva en carpeta a clase o a prácticas. Esa extensión de Metodología de la psicología: Una investigación, paso a paso: 116 (Documentos de Trabajo) lo hace manejable para consulta en mesa y para repasar el procedimiento sin cargar con un manual grande.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia, que se centra en un trastorno clínico concreto, mientras este título explica el método general de Hilda Gambara D'Errico e Ignacio Montero García-Celay. También con A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), que aborda violencia y vivencia, frente a un manual de procedimiento investigador.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388501142",
+        "isbn-9788425455070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "306ab5fd53acfc48",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a541b58cbda366bc",
+  "origen": "meta-web"
 }

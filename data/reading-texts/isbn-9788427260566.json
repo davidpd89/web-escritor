@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Enola Holmes 5 - El caso del pictograma (Ficción juvenil), de Nancy Springer, está orientado a lectores de ficción juvenil que buscan misterio y aventuras con componentes históricos. El título lo identifica como el n.º 5; por su género, encaja menos con quienes prefieren relatos centrados exclusivamente en el romance o la vida cotidiana.",
+      "texto": "Las aventuras de Enola Holmes 5 - El caso del pictograma (Ficción juvenil), de Nancy Springer, encaja con lectores que buscan misterio y aventura con marco de novela histórica y protagonista juvenil que resuelve casos. Sus 192 páginas en formato de investigación cerrada no encajan con quien evita las series o prefiere thriller sin componente juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las aventuras de Enola Holmes 5 - El caso del pictograma (Ficción juvenil) se publica en tapa dura, tapa blanda y Kindle. Sus 192 páginas pueden leerse en una edición rígida para conservar en papel, una flexible para transportar o una digital para consultar desde un lector electrónico o móvil compatible.",
+      "texto": "En tapa dura, las 192 páginas resisten mejor el traslado en mochila y la relectura dentro de la saga; en tapa blanda mantiene el formato de la edición de Molino. En Kindle se lleva completo en el móvil y permite retomar la investigación sin cargar con el libro.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y serie con Las aventuras de Enola Holmes 1 - El caso del marqués desaparecido (Ficción juvenil) y con Las aventuras de Enola Holmes 3 - El caso de los extraños ramos de flores (Ficción juvenil), por lo que repite estructura de caso y ambientación histórica. El título lo identifica como el n.º 5, así que avanza más en la continuidad que el n.º 1 y ofrece otro misterio independiente respecto al n.º 3.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427214613",
+        "isbn-9788427258259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dab139bf39d4f025",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1029572af6e19700",
+  "origen": "meta-web"
 }

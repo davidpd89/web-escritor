@@ -4,52 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía épica y los clásicos literarios. El conflicto bélico de Troya y su desenlace trágico responden a intereses distintos de los de quien busca una novela contemporánea de lectura ligera.",
+      "texto": "Encaja con quien quiera leer Ilíada (edición especial conmemorativa) (Ediciones Conmemorativas) de Homero en castellano, dentro de clásicos y poesía. No encaja con quien busque narrativa contemporánea actual, porque se trata del poema épico de Homero en edición de Penguin Clásicos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "afines_catalogo"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial conmemorativa de la obra de Homero pertenece a la colección Ediciones Conmemorativas de Penguin Clásicos. Publicada el 11 de junio de 2026, reúne 568 páginas en castellano bajo una cubierta rígida. Frente a ILÍADA Liberada (edición portátil) (Clásicos Liberados), se distingue por su presentación conmemorativa en tapa dura, orientada a la conservación en una biblioteca personal o al regalo.",
+      "texto": "Esta edición es Tapa dura de Penguin Clásicos, identificada como edición especial conmemorativa dentro de Ediciones Conmemorativas. Consta de 568 páginas y fecha editorial 2026-06-11, distinta de la tapa blanda o de las portátiles que circulan de Homero.",
       "evidencias": [
         "titulo",
-        "autores",
         "editorial",
-        "numero_paginas",
+        "edicion",
         "formato_edicion",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una cubierta rígida para un volumen de 568 páginas. Su encuadernación resulta apropiada para conservar el clásico en una biblioteca personal, regalarlo o realizar lecturas sucesivas.",
+      "texto": "Solo figura en Tapa dura. Con 568 páginas, esa encuadernación protege mejor el lomo para relecturas y para tener el texto a mano en estantería, sin depender de batería.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ILÍADA Liberada (edición portátil) (Clásicos Liberados) presenta la misma obra de Homero con un planteamiento editorial orientado al transporte. Esta edición conmemorativa apuesta por la tapa dura, mientras que Estuche Ilíada & Odisea. Edición limitada con cantos decorados reúne ambas obras en una presentación conjunta.",
+      "texto": "Frente a Ilíada (Austral Singular), de Homero, que ofrece el mismo texto en otra colección de bolsillo, esta entrega de Penguin Clásicos apuesta por tapa dura y carácter conmemorativo. Respecto a Estuche Ilíada & Odisea. Edición limitada con cantos decorados, de Homero, la diferencia está en que aquí se presenta solo la Ilíada, con 568 páginas, y no el estuche conjunto.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788408322610",
-        "isbn-9791388154713"
+        "isbn-9788467055214"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e970f1bc330cdab",
-  "origen": "chatgpt-web"
+  "fuente_hash": "057b3862be54cc01",
+  "origen": "meta-web"
 }

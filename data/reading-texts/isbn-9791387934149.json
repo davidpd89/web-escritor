@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Japón (VIAJES), de Natasha Penot, está orientado a quienes buscan lecturas sobre Japón dentro del ámbito de los viajes y el tiempo libre. Por su enfoque geográfico, encaja menos con lectores interesados exclusivamente en novelas de ficción o en destinos distintos del país indicado en el título.",
+      "texto": "Encaja con quien busca Japón (VIAJES), de Natasha Penot, un volumen de viajes en tapa dura editado por Cinco Tintas. No encaja con quien quiere narrativa de ficción ambientada en Japón y no un libro incluido en tiempo libre, viajes.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Japón (VIAJES) se publica en tapa dura, con 290 páginas en castellano. Esta edición de Cinco Tintas ofrece una cubierta rígida que protege el volumen durante las consultas y resulta adecuada para conservarlo en una biblioteca personal o entregarlo como regalo.",
+      "texto": "Japón (VIAJES) circula en Tapa dura y consta de 290 páginas, formato resistente para consulta frecuente y para regalo. Al ser la única edición listada, es la que sirve tanto para mesa como para estantería de viajes.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Costa amalfitana (VIAJES), de la misma Natasha Penot, comparte colección, editorial Cinco Tintas y enfoque de viajes, cambiando Italia por Japón. Con Nueva York (VIAJES), también de Natasha Penot, mantiene el formato de guía visual pero sobre destino distinto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
         "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387934156",
+        "isbn-9791387934132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfcb11bb8ad2ae33",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f66c70d493179654",
+  "origen": "meta-web"
 }

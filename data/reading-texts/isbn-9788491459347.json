@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Buenas noches, hada se dirige al público infantil interesado en cuentos de fantasía ambientados en mundos mágicos. La historia acompaña a un hada por bosques floridos y escenarios celestes, con una estructura inspirada en la melodía de Estrellita ¿dónde estás? y orientada a la lectura antes de dormir. Se diferencia de las narraciones centradas en enfrentamientos, peligros o aventuras extensas.",
+      "texto": "Sirve para familias que buscan un cuento de 7 páginas con un hada que vuela por bosques floridos y cielos resplandecientes, con texto apoyado en Estrellita ¿dónde estás?. No es para quien quiera capítulo largo o trama con conflicto extenso.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Buenas noches, hada se ofrece en tapa dura, en una edición de Picarona de 7 páginas. Su extensión permite recorrer el cuento en una sesión breve de lectura en papel, mientras que la cubierta rígida facilita conservarlo entre las lecturas habituales de la noche. El texto está publicado en castellano.",
+      "texto": "En tapa dura, Buenas noches, hada de Jeffrey Burton, Zoe Waring aguanta la lectura nocturna repetida y el manejo de manos pequeñas en 7 páginas. Al estar solo en ese formato, es el pensado para mesilla y regalo, sin versión digital listada.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Buenas noches, hada comparte autoría con Buenas noches, robot: ambos están firmados por Jeffrey Burton y Zoe Waring y se dirigen al ámbito infantil. El primero desarrolla una escena de despedida del día entre hadas y paisajes mágicos, con una cadencia inspirada en una canción de cuna; el segundo presenta una propuesta relacionada con robots y un despegue.",
+      "texto": "Frente a Buenas noches, robot, de Jeffrey Burton, Zoe Waring, comparte autores, extensión de 7 páginas y base en Estrellita ¿dónde estás?, pero Buenas noches, hada de Jeffrey Burton, Zoe Waring presenta hada y bosque florido en lugar de robot y galaxia. Ambos funcionan como cuento para cerrar el día, con distinto protagonista y escenario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491459354"
@@ -40,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4aa3e49db2ab8e27",
-  "origen": "chatgpt-web"
+  "fuente_hash": "86063f468f385863",
+  "origen": "meta-web"
 }

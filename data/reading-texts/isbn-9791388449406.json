@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Océano, de Margarita Barbáchano Gracia, se sitúa en la narrativa contemporánea y se dirige a quienes buscan ficción de este ámbito. No responde a la búsqueda de un manual práctico ni de una obra de divulgación, pues su clasificación editorial es narrativa.",
+      "texto": "Es para quien busca una historia de 276 páginas publicada por Avant Editorial bajo el título Océano y encuadrada en Romance. Encaja con lectoras y lectores que siguen a Margarita Barbáchano Gracia y quieren una novela en castellano en tapa blanda; no encaja con quien busca ensayo o poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Avant Editorial está publicada en tapa blanda y contiene 276 páginas en castellano. Es una opción de lectura en papel para quien prefiera manejar un volumen físico de extensión intermedia.",
+      "texto": "Está disponible en tapa blanda. Con 276 páginas, se lee en pocos días y resulta fácil de llevar en bolso o mochila. El formato en tapa blanda permite subrayar y prestar el ejemplar sin depender de dispositivo.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 citas a ciegas (Ficción), ambos se encuadran en romance, pero Océano es obra de Margarita Barbáchano Gracia con 276 páginas y título propio, mientras el otro parte de citas a ciegas. Con 25 citas y un café (ACTUAL) comparte el motivo de los encuentros, aunque aquel se presenta con etiqueta ACTUAL y este se presenta como Océano en edición en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9da170ecd81fd32",
-  "origen": "chatgpt-web"
+  "fuente_hash": "90ed81ba61398c12",
+  "origen": "meta-web"
 }

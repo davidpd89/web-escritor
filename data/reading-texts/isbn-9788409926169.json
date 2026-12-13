@@ -4,38 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes disfrutan del terror vinculado al folclore y sienten interés por su vertiente aragonesa. Su estructura de relatos encaja menos con lectores que buscan una novela extensa o prefieren evitar historias de miedo.",
+      "texto": "Encaja con quien lee relatos de fantasía con raíz local y quiere folk horror aragonés en castellano. No encaja con quien busca novela larga o prefiere fantasía sin componente de terror rural.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en un volumen manejable. La estructura de relatos permite distribuir la lectura en distintas sesiones y retomar el libro entre historias.",
+      "texto": "En tapa blanda, sus 192 páginas de Tozal Editorial se subrayan y prestan con facilidad. En Kindle, el mismo libro de Mariano Aspas ocupa poco y permite llevar los relatos en el móvil.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Antología de la literatura fantástica: 45 (Pocket) comparte el interés por la ficción fantástica, aunque reúne textos de distintos autores. Bajo cielos oscuros: Relatos de folk horror aragoneses concentra su propuesta en el terror de raíz folclórica aragonesa bajo la autoría de Mariano Aspas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9788435017947"
+        "formatos_disponibles",
+        "editorial",
+        "autores"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6ba9d2a0d6966126",
-  "origen": "chatgpt-web"
+  "fuente_hash": "100e951b31624e1d",
+  "origen": "meta-web"
 }

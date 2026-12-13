@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ver fútbol, sentir el fútbol (Confluencias) se dirige a quienes buscan una lectura sobre fútbol desde el ámbito de la historia y el tiempo libre. Por su orientación temática, no responde a quien prefiera una novela deportiva de ficción.",
+      "texto": "Va para lectores de ensayo sobre fútbol que quieren mirar el juego desde la historia y el tiempo libre, según la edición de José Luis Ibáñez Salas. No es para quien busca crónica de partidos o biografía de jugadores.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Ver fútbol, sentir el fútbol (Confluencias) está disponible en tapa blanda, con 162 páginas en castellano. Esta edición de Marcial Pons Ediciones de Historia permite leerlo en papel y consultar distintos pasajes sin depender de un dispositivo electrónico.",
+      "texto": "En Tapa blanda, sus 162 páginas se leen en pocas sesiones y se llevan fácilmente. Al ser un ensayo breve de Marcial Pons Ediciones de Historia, el papel facilita el subrayado y la vuelta a capítulos concretos.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antimadridismo, de Carlos Agrasar Celemín, que aborda el fenómeno desde la rivalidad de club, Ver fútbol, sentir el fútbol (Confluencias) propone una lectura más general sobre ver y sentir el juego. Con Antropología del fútbol: La cara oculta del jugador: 18 (Base Deportes), comparte el foco en el fútbol, pero uno lo mira desde el ensayo histórico y el otro desde la mirada sobre el jugador.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409916955",
+        "isbn-9788410043275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b31ca449bd2b74d4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "80fb99e93195200c",
+  "origen": "meta-web"
 }

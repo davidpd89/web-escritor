@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370386085",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el Camino de Santiago como experiencia vinculada a la reflexión personal y al cambio vital. Por su planteamiento, se distancia de quienes buscan exclusivamente información logística sobre rutas o una obra centrada en cuestiones jurídicas.",
+      "texto": "Encaja con lectores adultos interesados en el crecimiento personal y en la dimensión reflexiva del Camino de Santiago. Su planteamiento se orienta hacia los cambios vitales asociados a esta experiencia, frente a las necesidades de quien busca información práctica sobre etapas, distancias o alojamientos.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,20 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tirant Humanidades se ofrece en tapa blanda y castellano. Con 192 páginas, permite llevar las reflexiones de Jorge Ramos Campirán en formato físico y recuperar fragmentos durante una lectura pausada o relacionada con el Camino de Santiago.",
+      "texto": "La edición en tapa blanda consta de 192 páginas en castellano, una extensión que permite distribuir la lectura en sesiones breves. Su encuadernación flexible facilita llevar el ejemplar durante el Camino de Santiago y realizar anotaciones personales relacionadas con las reflexiones del autor.",
+      "evidencias": [
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Bajo el aro: Aprender del éxito y del fracaso (Best Seller | No Ficción) el interés por extraer aprendizajes aplicables a la vida. Jorge Ramos Campirán vincula la transformación personal al Camino de Santiago, mientras que Pau Gasol plantea el aprendizaje a partir del éxito y los contratiempos en el ámbito deportivo.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466369466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "56b264160ddadc23",
+  "fuente_hash": "6a94f30268899b99",
   "origen": "chatgpt-web"
 }

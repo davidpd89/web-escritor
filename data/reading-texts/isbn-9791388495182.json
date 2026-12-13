@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La boda de las luciérnagas, vol.11 está dirigida a lectores de cómic y novela gráfica en castellano que buscan una entrega numerada de Oreco Tachibana. El título la identifica como el volumen 11, por lo que quien quiera comenzar por una primera entrega deberá distinguirla de esta edición. No está planteada como una novela convencional en prosa.",
+      "texto": "Encaja con quien sigue La boda de las luciérnagas, vol.11 de Oreco Tachibana y busca romance en formato cómic y novela gráfica con trasfondo histórico. No encaja con quien evita las series largas; el título lo identifica como el n.º 11 y exige conocer la trama previa.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La boda de las luciérnagas, vol.11 está disponible en tapa blanda, con 192 páginas impresas en castellano. Es la edición física publicada por Milky Way Ediciones y permite conservar el volumen junto a otros ejemplares de la colección. La oferta de formatos recogida para este título se limita a tapa blanda.",
+      "texto": "En tapa blanda, sus 192 páginas se transportan y guardan sin ocupar mucho y es el formato en el que Milky Way Ediciones publica esta entrega. Al ser el único de los formatos disponibles, resuelve a la vez la lectura diaria y la conservación en estantería.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "idioma"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Los hijos del Imperio nº 02 (Novela gráfica), coincide en ser novela gráfica con peso histórico y componente romántico, pero La boda de las luciérnagas, vol.11 avanza una saga ya en el vol.11. Respecto a A Sir Phillip con amor (Titania época), ambos trabajan romance histórico, aunque uno desde el cómic y otro desde la novela de época.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387919207",
+        "isbn-9788410391536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bad0e259ae56a1ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eaa82971706645fd",
+  "origen": "meta-web"
 }

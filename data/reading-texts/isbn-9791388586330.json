@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388586330",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Monitorización agrícola e IOT-AGAU45 se dirige a lectores interesados en la tecnología aplicada al ámbito agrícola y en la divulgación científica. Por su enfoque temático, encaja menos con quienes buscan narrativa de ficción o una lectura centrada exclusivamente en las labores tradicionales del campo.",
+      "texto": "Su temática encaja con profesionales del sector agrícola y estudiantes interesados en la aplicación de tecnologías conectadas al seguimiento de la actividad agraria. Responde a una necesidad de formación técnica diferente de la que tienen los aficionados a la jardinería doméstica.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Monitorización agrícola e IOT-AGAU45 está disponible en tapa blanda, con 160 páginas en castellano. Esta edición permite consultar el contenido en papel y volver a determinados apartados durante el estudio, sin depender de una pantalla.",
+      "texto": "El manual se presenta en tapa blanda y tiene 160 páginas. El formato físico permite distribuir el estudio en varias sesiones, marcar términos técnicos y mantener el ejemplar a mano durante actividades de formación.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abonado y fertilización en agricultura ecológica-AGAU001PO comparte con este manual la autoría de Elsa Rubio Duce y su orientación hacia la formación agrícola. Ambos se distinguen por su especialización: la fertilización de cultivos ecológicos frente al seguimiento tecnológico de la actividad agraria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388586422"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "06adb8da743c363f",
+  "fuente_hash": "5a1f198283681228",
   "origen": "chatgpt-web"
 }

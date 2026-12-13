@@ -1,32 +1,35 @@
 {
   "id": "isbn-9788418255861",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marco teórico y principios normativos de la Calidad en la Edificación se orienta a lectores adultos interesados en los fundamentos técnicos y normativos de la construcción. Por su materia especializada, encaja menos con quienes buscan una introducción general al diseño artístico o a la divulgación científica.",
+      "texto": "Encaja con quien necesita un marco teórico y principios normativos sobre calidad en la edificación, de Alejandra Vidales Barriguete. Quien no busca un texto técnico de 77 páginas o no trabaja en edificación encontrará un contenido demasiado específico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física de Marco teórico y principios normativos de la Calidad en la Edificación tiene 77 páginas y encuadernación en espiral. Este tipo de encuadernación permite mantener el volumen abierto durante la consulta, algo práctico para trabajar con contenidos técnicos.",
+      "texto": "Solo está en tapa blanda, con 77 páginas en encuadernación en espiral. Ese formato permite tener Marco teórico y principios normativos de la Calidad en la Edificación abierto sobre la mesa de trabajo y consultarlo mientras se revisa normativa.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Gestión y verificación de la calidad en la edificación (Grado en Edificación y Doble Grado en Edificación y ADE) comparte autora y ámbito técnico con Marco teórico y principios normativos de la Calidad en la Edificación. La diferencia está en el asunto anunciado: el primero se centra en gestión y verificación, mientras que el segundo trata los fundamentos teóricos y normativos.",
+      "texto": "Frente a Gestión y verificación de la calidad en la edificación (Grado en Edificación y Doble Grado en Edificación y ADE), también de Alejandra Vidales Barriguete, este título de 77 páginas se centra en el marco teórico y los principios normativos. Uno avanza hacia la verificación aplicada; el otro establece las bases conceptuales y regulatorias.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788418255892"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5639644ddcffd9df",
-  "origen": "chatgpt-web"
+  "fuente_hash": "25f38d2ed56ed2cc",
+  "origen": "meta-web"
 }

@@ -1,30 +1,43 @@
 {
   "id": "isbn-9791399182224",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Toby Tyler: Aventuras en el gran circo encaja con lectores interesados en relatos de aventuras ambientados en el mundo circense. Sus 208 páginas ofrecen una lectura de mayor extensión que un cuento breve; por su planteamiento, resulta menos afín a quienes buscan ensayos o historias centradas en la vida cotidiana.",
+      "texto": "Encaja con lector infantil y juvenil que busca aventuras en el circo, con una novela de 208 páginas en castellano. No encaja con quien quiere arte y diseño como manual técnico, aunque la editorial la incluye ahí. Es lectura lineal de largo medio.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Toby Tyler: Aventuras en el gran circo está disponible en tapa blanda, con 208 páginas en castellano. La encuadernación flexible permite transportarlo y leerlo por tramos, una opción práctica para seguir una aventura circense en papel sin utilizar dispositivos electrónicos.",
+      "texto": "Solo consta en tapa blanda, en edición de Nipho Publicaciones & Comunicación S.l. Con 208 páginas, resulta cómodo para llevar y para leer por capítulos. Es el formato recogido.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cornelia Circus 2 - La fiesta sorpresa: Aventuras y volteretas a la luz de las estrellas (Circo Mágico) comparte el entorno de circo y la etiqueta de aventuras, con otra autoría y otra serie. Cornelia Circus 3 - La troupe secreta (Circo Mágico) mantiene ese mismo mundo circense, pero es otro número de la colección Circo Mágico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419688408",
+        "isbn-9788419688712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3989467f704ba57b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "24aea78324c0f2b0",
+  "origen": "meta-web"
 }

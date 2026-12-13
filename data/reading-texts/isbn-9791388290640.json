@@ -4,42 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navigatio Vitae, de Manuel Bellido, se dirige a lectores de poesía en castellano que buscan una obra de extensión breve. Sus 110 páginas permiten abordar el libro en sesiones cortas; no responde a quien busca una novela de narrativa continua.",
+      "texto": "Quien busque poesía en castellano de Manuel Bellido encaja con Navigatio Vitae, un volumen en tapa blanda de 110 páginas de Platero CoolBooks. No encaja con quien busque narrativa o ensayo, porque la editorial lo incluye solo en poesía.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Navigatio Vitae se publica en tapa blanda, con 110 páginas y edición de Platero CoolBooks. Es un volumen físico de extensión reducida que puede transportarse y consultarse sin necesidad de un dispositivo electrónico.",
+      "texto": "En tapa blanda, Navigatio Vitae de Manuel Bellido reúne sus 110 páginas en un formato ligero de Platero CoolBooks, fácil de llevar y de subrayar. Es la única opción recogida, por lo que no hay alternativa en Kindle o tapa dura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Personal comparte autor con Navigatio Vitae: ambos son títulos de Manuel Bellido. La diferencia comprobable está en la identificación editorial de Navigatio Vitae como poesía y en sus 110 páginas, mientras que Personal permite continuar con otra obra del mismo escritor.",
+      "texto": "Frente a 25 de 25: Conversaciones sobre el primer cuarto de siglo XXI (Fuera de colección), de Manuel Bellido, comparte autor pero Navigatio Vitae es poesía de 110 páginas y no conversación ensayística. Frente a Personal, de Manuel Bellido, la coincidencia es de autoría y sello en castellano, y la diferencia es de género, al ser este un poemario en tapa blanda.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
+        "isbn-9788419132697",
         "isbn-9791388290626"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eea2732c214d20ed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "afe545dfb727172b",
+  "origen": "meta-web"
 }

@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Confesiones, de San Agustin, se dirige a lectores interesados en obras vinculadas con la historia y en ediciones extensas. Sus 576 páginas en castellano requieren una lectura más prolongada que la de un volumen breve; no responde a la búsqueda de una obra corta.",
+      "texto": "Confesiones, de San Agustin, encaja con lectores adultos interesados en Filosofía y Religión y espiritualidad narradas como recorrido vital en primera persona. Sus 576 páginas de reflexión sostenida no encajan con quien busca Biografías y memorias breves o una introducción ligera.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Confesiones está disponible en tapa dura y Kindle. La edición física de Ediciones Mi-lla SL reúne 576 páginas y permite conservar el volumen en una biblioteca; Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el libro impreso.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, las 576 páginas de la edición de Ediciones Mi-lla SL aguantan mejor la lectura anotada y la consulta recurrente. En Kindle permite llevar el texto completo en el móvil y buscar pasajes sin cargar el volumen.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Confesiones y Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage) comparten la autoría de San Agustin. La diferencia identificable está en la edición: Confesiones figura con 576 páginas en tapa dura de Ediciones Mi-lla SL, mientras que el otro título se presenta como una edición de Penguin Clásicos | Vintage.",
+      "texto": "Comparte autor y materia con Confesiones de un pecador: Ediciones icónicas (Penguin Clásicos | Vintage), de San Agustin, que recoge la misma obra de San Agustin en una presentación distinta. Frente a Las confesiones: Edición Lux (Clásicos cristianos LUX), de Agustín, santo, obispo de Hipona, mantiene la misma autoría y el mismo relato en primera persona, con otro diseño de edición.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas",
-        "edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491058687",
-        "isbn-9788408329695"
+        "isbn-9788428575928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5e2fba5a4f13830",
-  "origen": "chatgpt-web"
+  "fuente_hash": "99070fd3f0718342",
+  "origen": "meta-web"
 }

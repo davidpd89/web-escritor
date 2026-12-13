@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Acaba de decir si quiero cuando desperté se dirige a lectores de poesía y narrativa juvenil. Por su clasificación, encaja menos con quienes buscan un ensayo o una novela dirigida específicamente al público adulto.",
+      "texto": "Acaba de decir si quiero cuando desperté se dirige a lectores jóvenes interesados en la poesía y la narrativa juvenil. Su doble adscripción literaria encaja menos con quienes buscan exclusivamente novelas convencionales en prosa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Acaba de decir si quiero cuando desperté está disponible en tapa blanda, con 132 páginas en castellano. Esta edición de Editorial Cuadranta permite llevar el volumen en el bolso o consultarlo en papel sin el peso habitual de un libro extenso.",
+      "texto": "Con 132 páginas, la edición en tapa blanda de Acaba de decir si quiero cuando desperté resulta manejable para llevarla en una mochila. El formato impreso también permite marcar pasajes y volver a ellos durante la relectura.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Acaba de decir si quiero cuando desperté comparte el ámbito poético con 100 poemas para matar el tiempo, de Manuel Vivanco, y 12 sones para 12 poetas, de Anthony Geist y Paco Díez. La particularidad de la obra de Rox es su vinculación editorial con la narrativa juvenil, frente al planteamiento expresamente poético que anuncian los otros títulos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f0fdb18ab8dff1b0",
+  "fuente_hash": "9f0b0d6fe4495f85",
   "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La República (Hispánica) se dirige a lectores de narrativa contemporánea que también buscan elementos de misterio y thriller. Jorge Volpi firma una obra de 280 páginas, por lo que se aleja de las preferencias centradas exclusivamente en romance, fantasía o literatura infantil.",
+      "texto": "Encaja con quien busca misterio y thriller con base en ciencia ficción y sigue a Jorge Volpi. La República (Hispánica) tiene 280 páginas en tapa blanda, por lo que no encaja con quien necesita un ensayo breve o una lectura infantil.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,19 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La República (Hispánica) se ofrece en tapa blanda, con 280 páginas en castellano y edición de Alfaguara. El formato permite llevar el libro en desplazamientos cotidianos y guardarlo sin el volumen de una cubierta rígida. Es una edición física para leer y conservar en papel.",
+      "texto": "Solo aparece Tapa blanda. Para La República (Hispánica), con 280 páginas, facilita la lectura seguida y el transporte sin añadir peso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La República / The Republic, de Jorge Volpi, comparte título y autor, Jorge Volpi, por lo que es la misma obra en otra edición del catálogo. Frente a Examen de mi padre (Mapa de las lenguas) (Hispánica), del mismo autor, cambia el foco: ambos son de Jorge Volpi y constan como hispánica, pero La República (Hispánica) se alinea con misterio y thriller y 280 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786073879668",
+        "isbn-9788420431420"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3d61ec23d8e2623",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f380715f62daa97c",
+  "origen": "meta-web"
 }

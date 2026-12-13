@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Senderos de caza se dirige a lectores interesados en la caza y en publicaciones relacionadas con el ocio y las aficiones. Por su orientación temática, se distancia de las lecturas centradas en actividades recreativas distintas, como los pasatiempos de lógica o las manualidades.",
+      "texto": "Encaja con quien busca Senderos de caza de Marqués de la Serna Íñigo Moreno de Arteaga y quiere un texto de Ocio y tiempo libre en castellano de Real de Catorce. No encaja con quien evita el tiempo libre ligado a la caza o prefiere una extensión distinta a 281 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Senderos de caza cuenta con una edición en tapa blanda de 281 páginas, publicada por Real de Catorce. La cubierta flexible permite transportar el volumen para leerlo fuera de casa, mientras que su extensión ofrece material para repartir la lectura entre varias sesiones.",
+      "texto": "Solo está en Tapa blanda, con 281 páginas que en la edición de Real de Catorce se manejan bien para lectura por tramos y anotaciones. Ese formato ligero permite llevarlo al campo y consultarlo sin necesidad de soporte rígido.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION), Senderos de caza mantiene el eje de Ocio y aficiones pero desde la caza y con autoría de Marqués de la Serna Íñigo Moreno de Arteaga. Con 100 motivos para que te guste el rugby: 38 (Cien x 100) comparte la inclusión en tiempo libre, aunque este título de Real de Catorce tiene 281 páginas y otro enfoque temático.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9788418735837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f20e126c671f118",
-  "origen": "chatgpt-web"
+  "fuente_hash": "58fd7b2627bbf9ba",
+  "origen": "meta-web"
 }

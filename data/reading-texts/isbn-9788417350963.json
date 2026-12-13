@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno inspiracion gaudi se dirige a quienes buscan un cuaderno relacionado con una referencia artística dentro del ámbito del ocio y las aficiones. Sus 144 páginas y su edición en tapa blanda lo separan de una novela convencional; no responde a una búsqueda centrada en ficción narrativa.",
+      "texto": "Encaja con quien busca un cuaderno de Ocio y tiempo libre y de Ocio y aficiones de 144 páginas en tapa blanda, como Cuaderno inspiracion gaudi de Varios autores. No encaja si esperas una novela o un ensayo extenso, porque es un producto de tiempo libre editado por Boncahier.",
       "evidencias": [
         "titulo",
         "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cuaderno inspiracion gaudi se presenta en tapa blanda, con 144 páginas y edición en castellano. El formato físico permite tenerlo a mano en una mesa de trabajo o trasladarlo entre distintos espacios, mientras que su extensión debe tenerse en cuenta al elegirlo para regalar.",
+      "texto": "Cuaderno inspiracion gaudi solo figura en Tapa blanda, con 144 páginas. Ese acabado deja escribir, dibujar y transportarlo plegado en mochila, y sirve igual para uso personal que para regalo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, comparte la autoría de Varios autores y el enfoque de ocio manual, pero Cuaderno inspiracion gaudi mantiene su propio tema dentro de tiempo libre. Frente a Bloc de Crucigramas 12 (\"Desafío\"), coincide en ser pasatiempo en tapa blanda de Varios autores, aunque uno propone inspiración artística y otro crucigramas.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788498748208",
+        "isbn-9789493361850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afe96c7a93adab75",
-  "origen": "chatgpt-web"
+  "fuente_hash": "25894d526d4a5a5d",
+  "origen": "meta-web"
 }

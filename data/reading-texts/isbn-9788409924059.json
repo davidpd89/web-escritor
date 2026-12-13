@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788409924059",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coaching desde el Self: Método estructurado de trabajo con partes internas, desarrollo de autoliderazgo y acompañamiento en procesos de cambio. se dirige a lectores interesados en el coaching, la psicología aplicada y los procesos de cambio personal. Su planteamiento metodológico lo diferencia de los libros centrados exclusivamente en experiencias narrativas o testimonios personales.",
+      "texto": "Está pensado para quien trabaja con partes internas, autoliderazgo y procesos de cambio y quiere un método estructurado, como indica Coaching desde el Self: Método estructurado de trabajo con partes internas, desarrollo de autoliderazgo y acompañamiento en procesos de cambio. No encaja con quien busca una novela o un relato breve, porque es un texto de 334 páginas incluido en psicología y manuales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Anima Papilio se presenta en tapa blanda y contiene 334 páginas en castellano. Para un método de trabajo con partes internas y autoliderazgo, el papel facilita consultar apartados, tomar notas y regresar a los conceptos durante su aplicación.",
+      "texto": "Coaching desde el Self: Método estructurado de trabajo con partes internas, desarrollo de autoliderazgo y acompañamiento en procesos de cambio. solo está en tapa blanda, edición de Anima Papilio con 334 páginas. El papel facilita subrayar el método de Beatriz García Saez y volver a los ejercicios de trabajo con partes internas durante sesiones.",
       "evidencias": [
-        "editorial",
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Adicciones en el trabajo: Guía práctica. Alcohol, fármacos, drogas, juego y pantallas: prevenir, detectar y actuar en la empresa sin estigmatizar y a Burnout en el trabajo: Guía práctica para trabajadores, mandos y empresas: prevenirlo, detectarlo y actuar, que abordan problemáticas concretas en la empresa, Coaching desde el Self de Beatriz García Saez propone un marco más amplio de trabajo con partes internas y autoliderazgo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399320756",
+        "isbn-9791399320725"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bec623898660917d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ae7c70f9d2919f41",
+  "origen": "meta-web"
 }

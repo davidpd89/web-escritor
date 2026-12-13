@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788426742698",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desarrollo de agentes de IA con Claude Code (INFORMATICA) se dirige a lectores interesados en el desarrollo de agentes de inteligencia artificial y en Claude Code. Sus 376 páginas, firmadas por Eden Marco, lo alejan de una introducción breve o de una lectura de ficción; el enfoque anunciado es tecnológico.",
+      "texto": "Desarrollo de agentes de IA con Claude Code (INFORMATICA) de Eden Marco encaja con quien necesita un manual práctico de 376 páginas sobre creación de agentes con Claude Code; quien busque novela, ensayo general o introducción sin base técnica no encaja con este enfoque.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Desarrollo de agentes de IA con Claude Code (INFORMATICA) cuenta con una edición en tapa blanda de 376 páginas. El ejemplar en papel permite consultar contenidos durante el trabajo con el ordenador y regresar a secciones anteriores sin cambiar de pantalla; Marcombo publica esta edición en castellano.",
+      "texto": "Solo está en tapa blanda; las 376 páginas de Desarrollo de agentes de IA con Claude Code (INFORMATICA) permiten tener el código a mano junto al teclado y subrayar pasos de Eden Marco, sin depender de batería.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en familia formativa con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, pero este último trata gestión del talento y no desarrollo de agentes. Frente a (ADGD352PO) Transformación digital de la empresa, de María José Rivas, que aborda transformación digital de empresa en general, Desarrollo de agentes de IA con Claude Code (INFORMATICA) concreta herramienta y lenguaje: Claude Code.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae576b8c9e1699cd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5c424126a02aad7",
+  "origen": "meta-web"
 }

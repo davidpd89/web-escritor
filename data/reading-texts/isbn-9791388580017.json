@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elyria se dirige a lectores de fantasía y ciencia ficción que buscan una obra de extensión moderada. Sus 220 páginas en castellano ofrecen una alternativa a los volúmenes largos del género, pero no responden a quien busca narrativa realista o documentación histórica.",
+      "texto": "Elyria encaja con lectores interesados en la literatura fantástica y su proximidad a la ciencia ficción. Su planteamiento se sitúa fuera de la narrativa estrictamente realista, por lo que responde a intereses distintos de quienes buscan historias limitadas a situaciones cotidianas y reconocibles.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Elyria está disponible en tapa blanda, con 220 páginas publicadas por Punto Rojo Libros S.l. Esta edición en papel permite llevar la obra durante los desplazamientos y guardarla sin el peso habitual de una encuadernación rígida de extensión semejante.",
+      "texto": "Elyria se presenta en tapa blanda con una extensión de 220 páginas. La edición física permite repartir la lectura en sesiones de distinta duración, señalar pasajes con marcadores y conservar la obra de María Canto Rodríguez junto a otros títulos de fantasía.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elyria comparte el componente fantástico con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán. La obra de María Canto Rodríguez se aproxima también a la ciencia ficción, mientras que el título de Sergio Sánchez Morán remite expresamente a la enseñanza de la magia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "50fa5758f8493377",
+  "fuente_hash": "e7fa224f2b366423",
   "origen": "chatgpt-web"
 }

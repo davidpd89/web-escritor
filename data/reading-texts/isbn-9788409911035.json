@@ -1,43 +1,44 @@
 {
   "id": "isbn-9788409911035",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tales OF audry´s Manor 2 se sitúa entre las publicaciones de cómic y novela gráfica, con una vinculación adicional al arte y el diseño. Se dirige a lectores interesados en obras gráficas de autoría colectiva, más que a quienes buscan una biografía en prosa.",
+      "texto": "Para lectores de cómic y novela gráfica que buscan entregas cortas de terror en formato colectivo. Tales OF audry´s Manor 2 tiene 92 páginas y funciona como segunda entrega coral, por lo que no encaja con quien espera una novela larga de texto corrido con un único autor.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Raccoona Ediciones contiene 92 páginas en castellano. El formato impreso permite recorrer sus páginas gráficas en un volumen físico relativamente breve y conservarlo junto a otras publicaciones de cómic y novela gráfica.",
+      "texto": "Está disponible solo en tapa blanda de Raccoona Ediciones, con 92 páginas que se leen en una sesión y se guardan sin ocupar mucho espacio. Ese formato ligero hace que sea fácil llevarlo a una quedada y prestar el ejemplar.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El vampiro de j. W. Polidori (Otranto grafica), de Miguel Babiano y Domingo Giner, comparte la participación de Miguel Babiano, aunque presenta una autoría distinta. La muerte de Penélope (Poesía), de Carolina Corvillo, permite seguir a otra de las autoras de Tales OF audry´s Manor 2, esta vez en una obra identificada como poesía.",
+      "texto": "Coincide en autoría con Gwalarn (Novela Gráfica), de Vanesa Figal, por lo que comparte formato de novela gráfica, pero Tales OF audry´s Manor 2 reúne a seis autores y mantiene continuidad de serie. Respecto a El vampiro de j. W. Polidori (Otranto grafica), de Miguel Babiano, Domingo Giner, ambos trabajan el terror en cómic, pero este segundo título adapta un clásico y no una saga coral como Tales OF audry´s Manor 2.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788412835618",
-        "isbn-9791387838928"
+        "isbn-9788410287594"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5deb8d8180de61c5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "23344b52bbbca1fa",
+  "origen": "meta-web"
 }

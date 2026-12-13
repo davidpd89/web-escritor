@@ -4,21 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vallisoletanías II (Clásicos del siglo XXIII) encaja con lectores de ensayo interesados en títulos de orientación local. Sus 274 páginas ofrecen una extensión intermedia para quienes acostumbran a leer no ficción, frente a quienes buscan una novela o una guía práctica de consulta rápida.",
+      "texto": "Se orienta a lectores de ensayo interesados en asuntos de ámbito vallisoletano, tal como anticipa el título. Queda fuera de las preferencias de quienes buscan ficción narrativa o una lectura infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Difácil reúne 274 páginas. Es un formato que permite distribuir la lectura del ensayo en varias sesiones, conservar anotaciones al margen y señalar pasajes para volver a ellos sin depender de un dispositivo electrónico.",
+      "texto": "La tapa blanda contiene 274 páginas y permite combinar la lectura doméstica con el transporte habitual del ejemplar. El formato impreso facilita marcar fragmentos y volver sobre ellos en posteriores consultas.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Vallisoletanías II (Clásicos del siglo XXIII) comparte la vertiente humanística del ensayo con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia). Sus títulos apuntan a intereses territoriales distintos: el ámbito vallisoletano en el primero y la relación entre territorio y escritura colonial en el segundo.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491925422"
       ]
     }
   ],

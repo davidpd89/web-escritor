@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sigo estando aquí / Fake: 289 (Teatro) se orienta a lectores de textos teatrales y personas interesadas en las artes escénicas. Su identificación como teatro lo diferencia de una novela convencional, por lo que encaja menos con quien busque una narración extensa en prosa.",
+      "texto": "Está dirigido a lectores de literatura dramática y personas interesadas en las artes escénicas. Su pertenencia al teatro lo diferencia de las obras destinadas a quienes buscan una narración convencional en prosa.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,16 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Sigo estando aquí / Fake: 289 (Teatro) es de tapa blanda y contiene 166 páginas en castellano. Su extensión permite manejar el volumen durante la lectura y regresar a fragmentos concretos en papel, tanto para una lectura individual como para trabajar con el texto.",
+      "texto": "La edición en tapa blanda reúne 166 páginas en un volumen manejable para la lectura individual o el trabajo con textos teatrales. El papel permite marcar intervenciones y añadir anotaciones relacionadas con la interpretación.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sigo estando aquí / Fake: 289 (Teatro), de Claudine Galea, puede compararse con Ahorcados, de Miguel Ávila Cabezas, por su presencia en un catálogo de obras relacionadas con el arte. La diferencia verificable está en que el primero se identifica expresamente como teatro, mientras que el título del segundo no señala una modalidad artística concreta.",
+      "texto": "Comparte el género dramático con 1936: 278 (Teatro) y Adolescentes. Antología de obras breves teatrales. Frente a la autoría colectiva de estos títulos, Sigo estando aquí / Fake: 289 (Teatro) permite acercarse a la escritura teatral de una sola autora, Claudine Galea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +29,13 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399276725"
+        "isbn-9788410060739",
+        "isbn-9788417481896"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91d219095c88592e",
+  "fuente_hash": "dfe4da074c37c763",
   "origen": "chatgpt-web"
 }

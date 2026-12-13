@@ -1,31 +1,42 @@
 {
   "id": "isbn-9791388243523",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ni tribus ni esclavos crianza imaginativa: Teoría e historia de los cuidados infantiles se dirige a lectores interesados en comprender la crianza desde una perspectiva teórica e histórica. Patricia Quiroga y Jon Igelmo abordan los cuidados infantiles en una obra de 234 páginas, distinta de los libros centrados exclusivamente en actividades para niños.",
+      "texto": "Encaja con quien quiere leer Ni tribus ni esclavos crianza imaginativa: Teoría e historia de los cuidados infantiles de Patricia Quiroga y Jon Igelmo desde la mirada de Ensayo y Filosofía. No encaja con quien busca un manual práctico de crianza con pautas diarias, porque plantea teoría e historia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Ni tribus ni esclavos crianza imaginativa: Teoría e historia de los cuidados infantiles es de tapa blanda y tiene 234 páginas. Publicada por Universo de Letras en castellano, permite leer y consultar en papel sus contenidos sobre teoría e historia de los cuidados infantiles.",
+      "texto": "Se ofrece en Tapa blanda en edición de Universo de Letras, con 234 páginas. Ese volumen se presta a lectura con subrayado y a llevarlo en mochila, sin opciones de audiolibro o tapa dura en los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano) comparte el terreno filosófico, pero se centra en Kant. Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) también es ensayo teórico, mientras que Ni tribus ni esclavos crianza imaginativa acota su objeto a los cuidados infantiles.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ec9d4aa65ee0e0c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d139983d4ec61b59",
+  "origen": "meta-web"
 }

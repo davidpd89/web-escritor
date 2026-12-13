@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El escombro perfecto, de Miguel Ángel Cañada, se dirige a quienes buscan poesía contemporánea en castellano y prefieren libros de extensión reducida. Sus 98 páginas lo alejan de las lecturas narrativas largas y de los libros centrados en desarrollar una trama novelesca.",
+      "texto": "Para quien lee poesía actual y busca un libro corto de 98 páginas como El escombro perfecto, de Miguel Ángel Cañada. Al ser poesía, encaja menos con quien espera narrativa lineal o manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El escombro perfecto se presenta en tapa blanda, con 98 páginas. Su extensión permite llevar el ejemplar en un bolso y consultar sus páginas en distintos momentos, sin necesidad de reservar sesiones largas de lectura.",
+      "texto": "El escombro perfecto, de Miguel Ángel Cañada, está en tapa blanda en Eris Ediciones SL con 98 páginas. Al ser el único formato, la tapa blanda facilita llevarlo en bolsillo y releer poemas sueltos. Las 98 páginas en castellano de 2026-10-24 se leen de una sentada y se anotan sin romper el lomo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, ambos son de poesía pero El escombro perfecto es más breve con 98 páginas. Comparado con (B)andadas, de David Rejas Plazas, comparte autoría única contemporánea, mientras el primero mantiene un título unitario y no antología numerada.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e221852d822da063",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cdd3d6efccac7bd5",
+  "origen": "meta-web"
 }

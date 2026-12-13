@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Voces y vida se dirige a quienes leen narrativa contemporánea y ciencia ficción en castellano. Sus 304 páginas ofrecen una extensión intermedia; por su clasificación temática, se aleja de las lecturas exclusivamente realistas y de los ensayos divulgativos.",
+      "texto": "Encaja con lectores que buscan relatos en castellano, con incursiones en ciencia ficción y narrativa contemporánea. Voces y vida, de Miguel Antonio Del Valle Pelaez, no encaja con quien quiere solo novela larga de un único arco, porque su estructura es de relatos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 304 páginas de Voces y vida en papel, sin depender de una pantalla. Es una edición física de extensión intermedia que puede transportarse para leer fuera de casa y conservarse después en la biblioteca.",
+      "texto": "Solo figura en tapa blanda, edición de Punto Rojo Libros S.l., con 304 páginas para leer por bloques. Al no incluir Kindle ni audiolibro entre los formatos disponibles, la lectura es en papel.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede contrastar con 30 relatos de amor y 1 poema desesperado, que también reúne piezas breves, pero Voces y vida amplía el foco hacia ciencia ficción según la editorial. Frente a 24 historias para enamorarte en navidad: Relatos navideños, comparte el formato de relatos y cambia en tema y temporalidad.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788409929177",
+        "isbn-9791388234095"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef93380f699c513b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "08d31ff132fc1544",
+  "origen": "meta-web"
 }

@@ -1,32 +1,33 @@
 {
   "id": "isbn-9791388535215",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la formación digital del profesorado de Educación Física en Educación Secundaria Obligatoria. Su orientación hacia las competencias profesionales y las nuevas tecnologías lo distingue de los libros dedicados a ejercicios físicos o actividades deportivas para alumnos.",
+      "texto": "Encaja con docentes de Educación Física en Secundaria que investigan competencias digitales, pues el libro trata Evolución de las competencias digitales y uso de las nuevas tecnologías en el perfil del docente de Educación Física en Educación Secundaria Obligatoria. No encaja con quien busca ficción o un manual general de pedagogía, ya que consta de 56 páginas y enfoque específico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 56 páginas del estudio de Gabriel González Rojo sobre competencias digitales docentes. Su extensión permite manejarlo como volumen de consulta sobre tecnología y Educación Física, además de transportarlo junto con otros materiales de trabajo.",
+      "texto": "Se ofrece en Tapa blanda, con 56 páginas en edición de Palmito Books, S.l. Ese tamaño cabe en una carpeta de aula y se consulta rápido entre clases.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "autores",
-        "titulo",
-        "formatos_disponibles"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Educación Física en Secundaria: planificación curricular y propuestas para el aula, de Gabriel González Rojo, comparte autor y etapa educativa, pero se centra en la planificación curricular y las propuestas didácticas. El poder de la tecnología en el aula. ¿Es necesario un marco de competencia digital? Catalogación de herramientas digitales, estudio de diseño de herramientas, usos potenciales, usos peligrosos., también de Gabriel González Rojo, amplía el foco hacia las herramientas digitales y sus posibles usos y riesgos.",
+      "texto": "Con Educación Física en Secundaria: planificación curricular y propuestas para el aula, de Gabriel González Rojo, comparte autor y etapa de Secundaria, pero este título se centra en competencias digitales y nuevas tecnologías. Con El poder de la tecnología en el aula. ¿Es necesario un marco de competencia digital? Catalogación de herramientas digitales, estudio de diseño de herramientas, usos potenciales, usos peligrosos., de Gabriel González Rojo, coincide en tecnología en el aula y difiere en que aquí el perfil analizado es el docente de Educación Física.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388535642",
@@ -36,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0ccb91ab2e7ae70d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aac339171ec48d29",
+  "origen": "meta-web"
 }

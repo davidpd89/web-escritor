@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El faro de las almas perdidas: 3 (Serie Anaïs Stewart) se dirige a lectores de misterio que buscan una entrega identificada dentro de una serie. El título la señala como el n.º 3, de modo que quienes prefieren empezar por una primera entrega pueden optar por otra lectura. Sus 203 páginas ofrecen una extensión relativamente breve.",
+      "texto": "Encaja con lectores de misterio y thriller que siguen series y quieren continuar con la entrega que el título identifica como el n.º 3, la Serie Anaïs Stewart. No encaja con quien evita las sagas a medias, porque requiere conocer el recorrido previo de la protagonista.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para esta edición de 203 páginas publicada por HF Books. Permite leerla en papel y transportarla sin recurrir a una encuadernación rígida. Es una opción física para quien quiere conservar esta entrega de la Serie Anaïs Stewart.",
+      "texto": "En tapa blanda, con 203 páginas, es una edición ligera para leer de una sentada y fácil de guardar en la estantería de serie. La edición de HF Books mantiene el formato habitual de la colección.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), que pertenece a novela romántica contemporánea, El faro de las almas perdidas: 3 (Serie Anaïs Stewart) se mantiene en misterio y thriller de Helen Flix. Respecto a 25 días hasta Navidad, que plantea un thriller de adviento autoconclusivo, este título exige seguir el orden de la Serie Anaïs Stewart que marca el título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c82863f44e965bd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d0479dc42fc67703",
+  "origen": "meta-web"
 }

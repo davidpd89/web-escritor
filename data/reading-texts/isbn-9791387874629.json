@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos se dirige a lectores interesados en aplicar la inteligencia artificial en pequeñas y medianas empresas. La obra de David García Martín aborda herramientas, planes de acción y casos prácticos, por lo que no responde a quien busca ficción o una introducción exclusivamente literaria al tema.",
+      "texto": "Encaja con quien gestiona una pyme y necesita planes de acción y herramientas de IA, dentro de economía y empresa. IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos, de David García Martín, es un manual práctico, no una novela ni un ensayo teórico. No encaja con quien busque programación avanzada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos se presenta en tapa blanda, con 238 páginas en castellano. La edición de Marge Books permite consultar en papel sus apartados sobre herramientas, planes de acción y casos prácticos, y volver a ellos durante el trabajo.",
+      "texto": "En tapa blanda, sus 238 páginas permiten subrayar casos prácticos y llevar el manual a reuniones. Es el único formato disponible para esta edición de Marge Books en castellano, pensada para consulta en el trabajo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital y (ADGD352PO) Transformación digital de la empresa, comparte el eje de transformación digital en la empresa. IA. Guía práctica para pymes: Planes de acción, herramientas y casos prácticos, de David García Martín, se diferencia al centrarse en pymes con planes y casos prácticos de IA.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2c851607675014f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cccfb694d7c5c7c5",
+  "origen": "meta-web"
 }

@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788467985986",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los pitufos 43. Los pitufos y la capa mágica está dirigido a quienes buscan historietas de Los pitufos en formato de álbum. Con 48 páginas, responde a una preferencia por lecturas gráficas breves, no a la búsqueda de una novela extensa en prosa; el título lo identifica como el n.º 43.",
+      "texto": "Encaja con lectores que siguen a PEYO y a Culliford y Garay Jost y disfrutan de la fantasía y el humor en cómic y novela gráfica. El título lo identifica como el n.º 43 y es de Infantil y juvenil, así que quien no conozca a Los pitufos puede empezar por entregas anteriores.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los pitufos 43. Los pitufos y la capa mágica se publica en tapa dura, con 48 páginas en castellano. La encuadernación rígida protege las páginas durante la consulta y facilita conservar el álbum en una colección o entregarlo como regalo.",
+      "texto": "Está en Tapa dura, con 48 páginas que resisten el uso repetido y quedan bien a la vista. Norma Editorial lo publica en tapa dura para álbum infantil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Cómic Moztruos 1: Un amigo muy espacial y con Emilio y Margot 3 Un jaleo monstruoso. Comparten tono humorístico y público de álbum ilustrado breve con aventuras fantásticas, y se diferencian por universo y autoría, al estar firmada esta entrega por PEYO y Culliford y Garay Jost.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788410558618",
+        "isbn-9788419183262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f85406f0d157c444",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d907233d17ecbf90",
+  "origen": "meta-web"
 }

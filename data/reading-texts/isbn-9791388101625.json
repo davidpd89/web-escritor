@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pelo negro mojado (Novela gráfica) se orienta a lectores que buscan terror contado mediante imágenes y texto. Su clasificación como novela gráfica de terror la diferencia de las obras centradas en el romance o de las novelas de miedo desarrolladas exclusivamente en prosa.",
+      "texto": "Encaja con quien busca Pelo negro mojado (Novela gráfica) de Mimika Ito y lee terror en cómic y novela gráfica en formato corto. No encaja si evita relatos de terror gráfico y prefiere novela juvenil amable.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pelo negro mojado (Novela gráfica) tiene una edición en tapa dura de 192 páginas, publicada en castellano por Planeta Cómic. Este formato permite conservar las páginas de la novela gráfica en un volumen rígido, adecuado para guardarlo en una biblioteca personal.",
+      "texto": "Solo está en Tapa dura, con 192 páginas en edición de Planeta Cómic. La tapa dura de 192 páginas sostiene bien la ilustración y funciona como volumen de relatos para relectura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se alinea con Fragmentos del mal (Novela gráfica) de Junji Ito y Carne desgarrada de Taro Bonten por temática de terror en novela gráfica, con historias breves e imágenes inquietantes. Frente a Cthulhu 34 de Varios autores, que recopila varios autores en torno a un mito, aquí hay una sola autora, Mimika Ito.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387995416",
+        "isbn-9791387995454",
+        "isbn-9791388101120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d8f3bc434b5aa9fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "509f5623d8249892",
+  "origen": "meta-web"
 }

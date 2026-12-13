@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un enigma anónimo (Shh!), de Estela Bescós, encaja con lectores juveniles interesados en aventuras y narrativa contemporánea. Sus 358 páginas corresponden a una novela de cierta extensión, menos ajustada a quienes buscan relatos breves o historias centradas exclusivamente en la fantasía.",
+      "texto": "Un enigma anónimo (Shh!), de Estela Bescós, encaja con lector que busca romance con misterio en formato juvenil contemporáneo. No encaja con quien evita tramas de instituto con intriga, porque la editorial lo incluye en aventuras, narrativa contemporánea y novela juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un enigma anónimo (Shh!) se presenta en tapa blanda, con 358 páginas en castellano. El formato permite leer una novela juvenil de aventuras en un único volumen físico y conservarla para posteriores lecturas.",
+      "texto": "Se encuentra en Tapa blanda, con 358 páginas de Shh!. Esa extensión media funciona para lectura seguida en papel y para llevar en mochila, sin pasar a digital.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 27 Fragmentos, de Sara Traver, Tatiana Salgado, comparte tono joven y formato de Tapa blanda, pero Un enigma anónimo (Shh!), de Estela Bescós, se articula alrededor de un enigma anónimo en 358 páginas. Frente a Ace & Ember, de Kate Crew, coincide en público joven y en trama con tensión afectiva, mientras se diferencia en escenario, ya que Ace & Ember parte de moteros y este título se publica en Shh!.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791399342208",
+        "isbn-9791370310189"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99bf41a3a613cfbe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "919854acdcbe3129",
+  "origen": "meta-web"
 }

@@ -4,27 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La muerte de Penélope (Poesía) se dirige a lectores de poesía, especialmente a quienes buscan obras vinculadas al ámbito juvenil. Carolina Corvillo firma un volumen de 80 páginas, menos orientado a quienes prefieren novelas extensas con una trama desarrollada en numerosos capítulos.",
+      "texto": "Encaja con quien busca a Carolina Corvillo en formato breve y quiere poesía en castellano. No encaja con quien espera novela larga, porque La muerte de Penélope (Poesía) consta de 80 páginas y la editorial la ubica en Poesía.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La muerte de Penélope (Poesía) se publica en tapa blanda, con 80 páginas en castellano. Su extensión facilita llevar el libro en el bolso y volver a sus páginas en distintas sesiones, sin el volumen físico de una edición poética más extensa.",
+      "texto": "Aquí consta solo en Tapa blanda, la edición de Loto Azul con 80 páginas para La muerte de Penélope (Poesía), de Carolina Corvillo. Son 80 páginas que se leen de una sentada, fáciles de llevar y de guardar, con el formato habitual de poesía en castellano publicado el 2026-10-19.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "titulo",
+        "autores",
+        "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Tales OF audry´s Manor 2, que reúne a varios autores entre ellos Carolina Corvillo, La muerte de Penélope (Poesía) es obra de autoría individual de la misma autora y centrada en poesía. Frente a (B)andadas, de David Rejas Plazas, comparte estante de poesía pero cambia de voz y de proyecto.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409911035",
+        "isbn-9791388532122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f18a2790c9f07190",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cc256181f4a56f7e",
+  "origen": "meta-web"
 }

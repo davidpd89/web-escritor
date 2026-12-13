@@ -4,34 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan historias donde la fantasía comparte protagonismo con las relaciones románticas. Su combinación de géneros se aleja tanto de la narrativa realista como de la fantasía centrada exclusivamente en la aventura.",
+      "texto": "Encaja con quien busca fantasía con romance en castellano, en una edición de Montena de 528 páginas firmada por Nía Blanco. No encaja con quien quiera ensayo o realismo contemporáneo sin elementos fantásticos, porque Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados (Montena) se mueve en fantasía y narrativa juvenil.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta edición especial de Montena. Sus 528 páginas en castellano forman un volumen que combina la lectura de la obra con el interés por conservar una edición decorativa en la biblioteca personal.",
+      "texto": "Esta edición es tapa dura de Montena, publicada el 2025-05-08, con 528 páginas y con cantos pintados, identificada como edición especial. Se distingue por ese acabado y por el subtítulo Con Cantos Tintados, frente a otras tiradas sin ese detalle.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "numero_paginas",
+        "edicion",
         "formato_edicion",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Kindle facilita la lectura fuera de casa sin transportar un volumen de 528 páginas y permite ajustar el tamaño de la letra. La tapa dura responde mejor a quienes prefieren conservar sus novelas en papel, consultarlas de nuevo o entregarlas como regalo.",
+      "texto": "En tapa dura, sus 528 páginas y los cantos pintados aguantan mejor el uso y el regalo, y mantienen el acabado especial. En Kindle se lleva entero en el móvil para leer sin peso, dentro de los formatos disponibles de Piel de cuervo (edición especial con cantos pintados): Con Cantos Tintados (Montena).",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora con Sangre de cuervo (Serie Infinita), de Nía Blanco, por lo que mantiene el universo y el tono de fantasía con romance de Nía Blanco, pero esta ficha es la edición especial con cantos pintados de Piel de cuervo. Frente a Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), de Nerea Llanes, coincide en ser edición limitada juvenil de fantasía, pero con autoría y saga distintas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387972639",
+        "isbn-9788408325635"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "89dde52dd3753fe2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

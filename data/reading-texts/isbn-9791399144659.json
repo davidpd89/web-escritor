@@ -1,31 +1,46 @@
 {
   "id": "isbn-9791399144659",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La psicología del poder, de Sergio Herrero Rosario, se dirige a lectores interesados en la psicología y el desarrollo personal desde una perspectiva de ensayo. Sus 158 páginas encajan con quien busca una lectura de no ficción relativamente breve, pero no con quien prefiere una novela de aventuras.",
+      "texto": "Encaja con quien quiere en castellano un análisis breve, de 158 páginas, sobre poder desde la psicología, firmado por Sergio Herrero Rosario. No encaja con quien espere una novela o un tratado extenso de teoría política ajeno a la psicología.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La psicología del poder está disponible en tapa blanda, con 158 páginas en castellano. Esta edición de Editorial Vinatea S.l. permite consultar y releer pasajes en papel sin manejar un volumen especialmente extenso.",
+      "texto": "La psicología del poder de Sergio Herrero Rosario circula en Tapa blanda, con 158 páginas de Editorial Vinatea S.l. que permiten subrayar y llevarlo en la mochila. Ese formato sostiene la lectura lineal y la consulta rápida sin pantalla.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La mente de los justos: Por qué la política y la religión dividen a la gente sensata (Ciencias Humanas y Sociales), de Jonathan Haidt, comparte el cruce de psicología y política, aunque ese título pone el foco en religión y división. Frente a El dominio mental: La geopolítica de la mente. Edición limitada (Colección Especial), de Pedro Baños, ambos tratan mente y poder, pero La psicología del poder de Sergio Herrero Rosario se presenta como volumen de 158 páginas centrado en psicología.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408278528",
+        "isbn-9788423440924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "305e2bd9cd9f7fdd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "60344596c554cb8d",
+  "origen": "meta-web"
 }

@@ -4,28 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Solo. pisar sin levantar polvo está orientado a lectores de cómic y novela gráfica que buscan una obra de Oscar Martín. Con 96 páginas, se ajusta a quien prefiere un volumen gráfico de extensión contenida, pero menos a quien busca una novela larga en prosa.",
+      "texto": "Encaja con quien busca cómic y novela gráfica de ciencia ficción en formato breve y contundente. No encaja con quien quiere novela larga sin viñetas, porque son 96 páginas en tapa dura centradas en la imagen.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura presenta las 96 páginas de Solo. pisar sin levantar polvo en una encuadernación rígida, pensada para la lectura física y la conservación en estantería. La edición en castellano corre a cargo de Ominiky y permite reunir el contenido en un único volumen de extensión breve.",
+      "texto": "Solo consta en Tapa dura, con 96 páginas de la edición de Ominiky. El cartoné protege el dibujo de Oscar Martín y facilita regalarlo o tenerlo a mano; por su extensión cabe en cualquier bolso pese a ser dura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "autores",
         "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf41aaa9da17c68f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a360b53aec70a96a",
+  "origen": "meta-web"
 }

@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de novela juvenil que buscan terror y fantasía en el instituto, de Rubén Benítez Bravo. No encaja con quien evite ambientación escolar con muertos, porque El instituto de los muertos consta de 116 páginas y la editorial lo incluye en fantasía, terror, aventuras, novela juvenil.",
+      "texto": "Encaja con lectores de terror y fantasía en clave juvenil que buscan una historia de instituto con muertos. No encaja con quien evita ambientación escolar o prefiere novela sin elementos fantásticos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 116 páginas, la edición de Autoeditado se lee en una tarde y se guarda sin peso en la mochila.",
+      "texto": "Solo consta en tapa blanda, en edición de Autoeditado en castellano, con 116 páginas. Ese volumen corto de Rubén Benítez Bravo cabe en mochila y se presta bien para lectura en clase. El instituto de los muertos no tiene edición en Kindle ni audiolibro en los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Los fantasmas de Marley (Monstruos y adolescentes) comparte autor, Rubén Benítez Bravo, y la mezcla de terror y adolescencia. Frente a Conflicto (Crónicas vampíricas, 2) (Novela), que es segunda entrega de una saga vampírica, El instituto de los muertos se presenta como título único centrado en un instituto.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409958870",
+        "isbn-9788408316374"
       ]
     }
   ],

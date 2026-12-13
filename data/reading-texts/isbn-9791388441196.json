@@ -4,30 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pack - mutts, de Patrick McDonnell, encaja con lectores interesados en el cómic y la novela gráfica que buscan una edición en papel de extensión considerable. Sus 320 páginas lo distinguen de los cómics breves; no está dirigido a quienes prefieren exclusivamente novelas escritas en prosa.",
+      "texto": "Encaja con quien busca humor en cómic y novela gráfica en castellano. Pack - mutts, de Patrick McDonnell, tiene 320 páginas y es tapa blanda de Plan B Publicaciones, S.l.; no encaja con quien busca solo narrativa sin ilustración.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pack - mutts se ofrece en tapa blanda, con 320 páginas en castellano. La edición de Plan B Publicaciones, S.l. permite conservar y consultar el contenido en papel, aunque su extensión supone un volumen mayor que el de un cómic corto.",
+      "texto": "Solo está en tapa blanda, con 320 páginas que se prestan a leer por tiras y a la relectura suelta. En castellano y con ese grosor, se hojea con rapidez y permite volver atrás a una viñeta concreta sin perder el hilo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), de Francisco Ibáñez, coincide en humor y en cómic y novela gráfica en castellano, pero Pack - mutts es de Patrick McDonnell y tiene 320 páginas. Frente a A calzón quitado (La Volátil) (Lumen Gráfica), de Agustina Guerrero, comparte formato tapa blanda y tono de humor, pero difiere en autoría y en el tipo de tiras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788402431790",
+        "isbn-9788426403377"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "646285b45db54840",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be99d6b6d65ed214",
+  "origen": "meta-web"
 }

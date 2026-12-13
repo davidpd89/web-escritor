@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791388101878",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dragon Ball Z Anime Androides nº 02: 2 (Manga Shonen), de Akira Toriyama, se dirige al público infantil y juvenil que lee manga. El título lo identifica como el n.º 2 de Androides, de modo que resulta más pertinente para quien sigue esa numeración que para quien busca un relato independiente o una novela en prosa.",
+      "texto": "Para seguidores de Cómic y novela gráfica y Ciencia ficción que leen a Akira Toriyama y quieren el arco de androides. No es punto de entrada si no se conoce la serie, porque Dragon Ball Z Anime Androides nº 02: 2 (Manga Shonen) indica continuación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,31 +13,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dragon Ball Z Anime Androides nº 02: 2 (Manga Shonen) tiene una edición en tapa blanda de 176 páginas. Publicado por Planeta Cómic en castellano, es un volumen físico de extensión contenida que puede guardarse junto a otras entregas de la misma línea.",
+      "texto": "Solo aparece en Tapa blanda, con 176 páginas en la edición de Planeta Cómic. Ese tamaño se lee en una sentada y se guarda fácil con el resto de tomos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "afines_catalogo"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Z Anime Androides nº 02: 2 (Manga Shonen) se relaciona directamente con Dragon Ball Z Anime Androides nº 03: 3 (Manga Shonen), también de Akira Toriyama. Comparten autor y denominación de serie, pero el primero lleva el n.º 2 y el segundo el n.º 3; la diferencia permite distinguir las entregas al elegir cuál comprar.",
+      "texto": "Dragon Ball Z Anime Androides nº 03: 3 (Manga Shonen) continúa directamente la trama de androides imparables del tomo 02. Dragon Ball Color Origen nº 2/8 (Manga Shonen) pertenece al mismo autor, Akira Toriyama, pero revisita el origen en color, no el arco de Z.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388103636"
+        "isbn-9791388103636",
+        "isbn-9788416889884"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a5819c6cad003d3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f07829beed4756f0",
+  "origen": "meta-web"
 }

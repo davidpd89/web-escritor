@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Huellas Eternas, de Giovanna B. Mireles, se dirige a lectores interesados en publicaciones relacionadas con el ocio y las aficiones. Sus 114 páginas plantean una extensión relativamente breve; por su clasificación temática, no es la elección más directa para quien busca una novela de romance o una obra técnica especializada.",
+      "texto": "Encaja con quien busca relatos cortos en castellano y tiempo libre de lectura ligera con Giovanna B. Mireles. No encaja con quien quiere novela larga o manual técnico; Huellas Eternas consta de 114 páginas en tapa blanda de Palibrio.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 114 páginas de Huellas Eternas en un volumen físico de extensión reducida. La edición Kindle ofrece el mismo título en formato digital para leerlo en un móvil o dispositivo compatible, sin necesidad de transportar el ejemplar impreso.",
+      "texto": "Está en Tapa blanda y en Kindle, con 114 páginas en edición de Palibrio. En tapa blanda ocupa poco en bolso para 114 páginas; en Kindle se lleva entero en el móvil y permite ajustar letra.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos y Reflexión... por la radio, de José Ricardo Lucks, ambos son relatos breves, pero Huellas Eternas de Giovanna B. Mireles suma 114 páginas en edición Palibrio con enfoque de tiempo libre. Frente a El gato que decía adiós (Narrativa), de Hiro Arikawa, aquel es narrativa traducida y este es relato corto original en castellano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9789870539223",
+        "isbn-9788426428929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7bd52325ae31ca65",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5ac7c3b93f55fbc",
+  "origen": "meta-web"
 }

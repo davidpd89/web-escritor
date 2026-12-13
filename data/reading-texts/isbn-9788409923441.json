@@ -4,24 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El año en que perdí mi nombre se dirige a lectores interesados en la narrativa contemporánea y los relatos. Su clasificación literaria lo diferencia de las obras centradas en mundos fantásticos o aventuras de género, por lo que encaja menos con quienes buscan específicamente esas lecturas.",
+      "texto": "Para quien busca narrativa contemporánea y relatos en castellano, como El año en que perdí mi nombre de J.A. Iáñez Fernández. No encaja si quiere divulgación científica o infantil, porque consta de 255 páginas y la editorial lo incluye en narrativa contemporánea, relatos.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El año en que perdí mi nombre puede leerse en tapa blanda o en Kindle. La edición física reúne 255 páginas y permite conservar el libro en papel, mientras que Kindle facilita llevar la lectura en un dispositivo compatible sin transportar el volumen.",
+      "texto": "En tapa blanda, las 255 páginas de El año en que perdí mi nombre se llevan con poco peso para lectura continuada. En Kindle, al figurar entre los formatos disponibles, permite llevar el texto completo en el móvil y ajustar tipografía.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Animal print (Reservoir Narrativa), de Irene Cuevas, El año en que perdí mi nombre de J.A. Iáñez Fernández coincide en narrativa contemporánea y se diferencia por autoría y por edición de José Antonio Iáñez Fernández. Frente a Casi adultos (Áncora & Delfín), de Gabriela González, comparte el terreno de la narrativa y se distingue por número de páginas, 255, y por encuadre en relatos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410352346",
+        "isbn-9788423369638"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb3dad00e33b987c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7551b24cae4f80a0",
+  "origen": "meta-web"
 }

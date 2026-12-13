@@ -4,51 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que buscan una novela contemporánea en la que el componente sentimental ocupa un lugar central. Sus 384 páginas ofrecen una lectura de extensión media, menos ajustada a quienes prefieren relatos breves o ficción sin protagonismo de las relaciones amorosas.",
+      "texto": "Encaja con lectores de Romance que siguen a Megan Maxwell y quieren la historia en una edición de colección. No encaja con quien evite la narrativa romántica contemporánea, pues Las ranas también se enamoran. Edición especial. pertenece a ese registro.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición especial pertenece a la Biblioteca Megan Maxwell y fue publicada por Editorial Espasa el 15 de abril de 2026. Reúne 384 páginas en castellano con encuadernación en tapa dura.",
+      "texto": "Esta edición es la Edición especial. dentro de Biblioteca Megan Maxwell, en Tapa dura por Editorial Espasa, con 384 páginas y fecha de 2026-04-15. Se distingue por el sello de biblioteca de autora y el acabado en tapa dura.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "fecha_publicacion",
+        "edicion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura aporta rigidez y protección a un volumen de 384 páginas destinado a la lectura prolongada. Es una presentación pensada para quienes desean conservar el ejemplar, incorporarlo a una colección personal o entregarlo como regalo.",
+      "texto": "En Tapa dura, sus 384 páginas aguantan mejor la relectura y luce como regalo dentro de Biblioteca Megan Maxwell. Es el formato disponible entre los formatos disponibles para esta edición especial.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y colección con Hola, ¿te acuerdas de mí?. Edición especial. (Biblioteca Megan Maxwell). También guarda relación con Estuche Megan Maxwell (Biblioteca Megan Maxwell) por su orientación sentimental, aunque presenta una novela individual en lugar de una edición en estuche.",
+      "texto": "Se puede comparar con Melocotón loco. Edición especial. (Biblioteca Megan Maxwell), también de Megan Maxwell y en la misma colección de ediciones especiales. Ambos comparten autora y presentación, pero cada título desarrolla una trama romántica distinta dentro del catálogo de Biblioteca Megan Maxwell.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467081640",
-        "isbn-9788408329008"
+        "isbn-9788467081664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1072a5033ee36d5e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e0db59e712f98bc2",
+  "origen": "meta-web"
 }

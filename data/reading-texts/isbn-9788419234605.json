@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viaje a través del sentimiento: Arthur russell, una vida (Bihotza) se dirige a quienes buscan biografías vinculadas al ámbito artístico. King Richard firma una obra de 320 páginas centrada, según su título, en la vida de Arthur russell; no responde a la búsqueda de una novela de ficción.",
+      "texto": "Está dirigido a lectores adultos interesados en las biografías de figuras del ámbito artístico. Su enfoque en una trayectoria individual responde mejor a ese interés que a la búsqueda de un manual de técnicas artísticas o de una obra de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Viaje a través del sentimiento: Arthur russell, una vida (Bihotza) está disponible en tapa dura. Esta edición de Liburuak reúne 320 páginas en castellano y permite conservar la biografía en un volumen encuadernado con cubierta rígida, una característica pertinente para el regalo o la consulta posterior.",
+      "texto": "La edición en tapa dura resulta adecuada para conservar el volumen en una biblioteca personal o entregarlo como regalo. Sus 320 páginas cuentan con una cubierta rígida que ofrece mayor protección durante las sucesivas consultas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Alfredo Kraus: El hombre que cantaba por amor: 13 (Nuestro ilustres canarios) el interés por las trayectorias personales vinculadas al arte. El libro de Santiago Gil se centra específicamente en un tenor lírico, mientras que King Richard dedica su biografía a Arthur russell.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494723797"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a7c046da1c003a4f",
+  "fuente_hash": "21a1bd38f874f802",
   "origen": "chatgpt-web"
 }

@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida buena: Ver de otra manera (Conversaciones con mis hijos) se dirige a lectores interesados en el desarrollo personal, la filosofía y la psicología. Sus 398 páginas responden a una búsqueda de reflexión extensa sobre estas materias, no a quien prefiera una novela de ficción o una lectura de pocas páginas.",
+      "texto": "Encaja con quien busca reflexionar sobre la vida buena desde otra mirada en clave de Conversaciones con mis hijos, de la autora Silvia Caselles. No encaja con quien busque novela o ensayo académico puro, porque la editorial lo incluye en autoayuda, filosofía, psicología.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La vida buena: Ver de otra manera (Conversaciones con mis hijos) está editado en tapa blanda y castellano, con una extensión de 398 páginas. El volumen físico permite volver a los apartados que interesen y realizar anotaciones durante una lectura centrada en el desarrollo personal y la reflexión filosófica.",
+      "texto": "Solo consta en Tapa blanda, con 398 páginas según la edición de Ediciones Conversaciones. Ese volumen en tapa blanda facilita la lectura pausada y la relectura de capítulos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, que propone cinco pilares de sabiduría frente a las conversaciones familiares de Silvia Caselles. Y con Arte de ser feliz (3ª ed.): Explicado en cincuenta reglas para la vida (fuera de colección), de Arthur Schopenhauer, que plantea cincuenta reglas desde la filosofía clásica, distinto tono que Ver de otra manera.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887",
+        "isbn-9788425438929"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef0006aa78bd3e95",
-  "origen": "chatgpt-web"
+  "fuente_hash": "981cd1f0fb7eccc1",
+  "origen": "meta-web"
 }

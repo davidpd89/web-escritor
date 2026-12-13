@@ -1,29 +1,41 @@
 {
   "id": "isbn-9788409930005",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda se dirige a lectores interesados en aplicar los cuentos a las relaciones de ayuda y al ámbito social. Por su vinculación con la psicología y la familia, se aparta de una búsqueda centrada únicamente en relatos de entretenimiento. Sus 296 páginas están publicadas en castellano.",
+      "texto": "Encaja con profesionales de la intervención social y la relación de ayuda que quieren usar el cuento como herramienta, como propone Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda de Marian López Muñoz. No encaja con quien busca solo lectura de cuentos sin aplicación profesional, porque se incluye en Manuales y formación, Familia y Poder y política.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece una encuadernación más rígida para consultar repetidamente las 296 páginas; la tapa blanda resulta más flexible al transportar el volumen. Kindle permite llevar el contenido en un lector electrónico o en el móvil y localizar pasajes mediante búsquedas. Las tres opciones corresponden a Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda.",
+      "texto": "Se puede elegir entre Tapa dura, Tapa blanda y Kindle; los tres recogen las 296 páginas de la edición de María Ángeles López Muñoz. La Tapa blanda aligera el transporte a sesiones, la Tapa dura resiste uso continuo en consulta y Kindle permite llevar Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda en el móvil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Juegos y terapia para adolescentes: 150 actividades para mejorar la autoestima, la comunicación y aprender a afrontar los desafíos, comparte el uso de recursos lúdicos para intervenir, pero Cuentoterapia social: El cuento como herramienta en la intervención social y la relación de ayuda se centra en el cuento y no en 150 juegos para adolescentes. Con Arte Universal De La Guerra coincide en formato de manual, aunque trata guerra y no intervención social.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791387974435",
+        "isbn-9781021170354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3088280dc5edab22",
-  "origen": "chatgpt-web"
+  "fuente_hash": "68c16fa5e309dc0a",
+  "origen": "meta-web"
 }

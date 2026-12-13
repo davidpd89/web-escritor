@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca narrativa contemporánea con fondo romántico encuentra El abismo del placer, de Jonathan Turrientes Roldán. Con 368 páginas en tapa blanda de Avant Editorial, se mueve en el ámbito adulto; no encaja con quien espera novela histórica o un ensayo breve.",
+      "texto": "El abismo del placer se dirige a lectores interesados en la narrativa romántica contemporánea. Sus 368 páginas corresponden a una lectura de extensión media, distinta de lo que buscan quienes prefieren relatos breves o ficción centrada en otros géneros.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El abismo del placer figura solo en Tapa blanda. Sus 368 páginas lo hacen ligero para llevar y para anotar, sin el peso de la tapa dura y sin opciones de Kindle o audio en esta ficha.",
+      "texto": "La tapa blanda permite disponer de las 368 páginas de El abismo del placer en un ejemplar físico para leer en casa o transportar durante los desplazamientos. La encuadernación flexible también facilita su incorporación a una colección personal de narrativa romántica.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El abismo del placer y 10 citas a ciegas (Ficción) pueden compararse por su proximidad temática a las relaciones sentimentales. Sus títulos sugieren enfoques distintos: el primero alude al placer, mientras que el segundo remite a los encuentros entre personas que buscan conocerse.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "243fb816bc8f9582",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

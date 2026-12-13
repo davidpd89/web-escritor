@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788410943896",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El perdón: Una sabiduría silenciosa (ENSAYO) se dirige a lectores interesados en el perdón desde el ensayo, el desarrollo personal y la espiritualidad. Con 200 páginas, se aparta de las lecturas de ficción y de los manuales centrados exclusivamente en cuestiones prácticas o técnicas.",
+      "texto": "Encaja con quien lee Ensayo, Filosofía y Religión y espiritualidad y quiere una reflexión de 200 páginas firmada por Rafael Domingo Osle. No encaja con quien busca novela o guía práctica; el texto es argumentativo y centrado en el perdón como sabiduría silenciosa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de La Esfera de los Libros reúne las 200 páginas de El perdón: Una sabiduría silenciosa (ENSAYO) en una edición física que permite consultar y marcar pasajes. Kindle ofrece el mismo título en formato digital, con la posibilidad de leerlo en un dispositivo electrónico o en el móvil.",
+      "texto": "En Tapa blanda, El perdón: Una sabiduría silenciosa (ENSAYO) tiene 200 páginas en edición de La Esfera de los Libros, cómoda para anotar y dejar en la mesilla. En Kindle se transporta sin peso y deja buscar pasajes.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El imperio de lo sucedáneo, de Ángel Nuño López, ambos están en Ensayo, pero uno trata lo sucedáneo y este trata el perdón desde la religión y espiritualidad. Respecto a El poder de las ideas: Palabras de FE y sabiduria, comparte el fondo de fe y pensamiento, pero cambia autoría y recorte temporal.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791399069457",
+        "isbn-9788419426574"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "623baad463ec9c2d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a396e45c1eaa7c35",
+  "origen": "meta-web"
 }

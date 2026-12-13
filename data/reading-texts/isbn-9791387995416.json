@@ -4,30 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carne desgarrada, de Taro Bonten, se dirige a lectores que buscan cómic o novela gráfica en castellano. Sus 240 páginas y su edición en tapa blanda (Bunko) lo sitúan en un formato distinto al de una novela convencional escrita únicamente en prosa.",
+      "texto": "Carne desgarrada encaja con lectores de cómic de terror que disfrutan de las historias breves. Su temática y la referencia al daño corporal presente en el título pueden resultar poco adecuadas para quienes prefieren lecturas alejadas de contenidos perturbadores.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "edicion",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Carne desgarrada está disponible en tapa blanda, con una edición identificada como Bunko por Diabolo Ediciones. Sus 240 páginas forman un volumen físico que puede guardarse junto a otros cómics y consultarse sin depender de un dispositivo de lectura.",
+      "texto": "La tapa blanda en formato bunko ofrece una presentación compacta para leer Carne desgarrada en papel. Sus 240 páginas permiten distribuir la lectura de los relatos de terror entre distintas sesiones.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Carne desgarrada se aproxima a Fragmentos del mal (Novela gráfica) por su relación con el terror narrado mediante imágenes. Ambas obras ofrecen perspectivas de autores diferentes: Taro Bonten en Carne desgarrada y Junji Ito en Fragmentos del mal (Novela gráfica).",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388101120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "262a3a4a5aa9c762",
+  "fuente_hash": "46686cdd9293b675",
   "origen": "chatgpt-web"
 }

@@ -1,27 +1,47 @@
 {
   "id": "isbn-9791388586057",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Organización de caterings y eventos-HOTR0040 encaja con lectores interesados en la organización de servicios de catering y eventos desde una perspectiva profesional. Su temática se sitúa en la gestión de actividades, por lo que no está orientado a quien busca únicamente recetas o técnicas de cocina.",
+      "texto": "Encaja con quien prepara el módulo Organización de caterings y eventos-HOTR0040 y necesita contenidos de Economía y empresa. No encaja con quien busca una novela o recetas, porque es un manual de formación de Elsa Rubio Duce.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 168 páginas de Organización de caterings y eventos-HOTR0040 se presentan en tapa blanda, una opción física para leer y consultar el contenido en papel. Su extensión permite repartir la lectura en varias sesiones y conservar anotaciones o señales entre páginas.",
+      "texto": "Organización de caterings y eventos-HOTR0040, de Elsa Rubio Duce, solo está en Tapa blanda, con 168 páginas en castellano. Es la edición Tapa blanda · Ediciones Playa Blanca, de Ediciones Playa Blanca, con publicación editorial 2026-10-15. Ese formato permite subrayar procedimientos de Economía y empresa y llevar el manual a clase y a prácticas de sala.",
       "evidencias": [
         "titulo",
+        "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma",
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con ADG_A_0649_02. Mecanografía. ADG_C_004_5B, de Elsa Rubio Duce, comparte autora y enfoque de manual, pero aquel trata organización de espacios de trabajo y no caterings. Frente a Compras de energía-ELEE024PO, de Elsa Rubio Duce, coincide en colección formativa y difiere en sector, uno en hostelería y otro en energía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370274849",
+        "isbn-9788411354707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f4c35533e3fc9f1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "203c03c4412a3a9a",
+  "origen": "meta-web"
 }

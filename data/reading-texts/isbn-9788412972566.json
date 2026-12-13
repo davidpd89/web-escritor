@@ -4,22 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el tema taurino y busca un ensayo en castellano centrado en Mi escrito taurino de José Campos Cañizares. No encaja con quien espera ficción o manual práctico, porque la editorial lo incluye en ensayo y su foco es taurino.",
+      "texto": "Es para quien busca ensayo en castellano sobre tema taurino, como Mi escrito taurino de José Campos Cañizares. Quien no quiera ensayo taurino o prefiera otro género encontrará menos encaje.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 179 páginas, formato manejable para subrayar y llevar a la plaza o a clase. Al ser tapa blanda de Letras de Almagre, es una edición ligera pensada para lectura seguida, no para consulta pesada.",
+      "texto": "Está en Tapa blanda, con 179 páginas en la edición de Letras de Almagre en castellano, publicada el 2026-11-10. Para Mi escrito taurino, de José Campos Cañizares, ese formato de ensayo breve facilita llevarlo, subrayar y volver a pasajes concretos. No figura en Kindle ni en otros soportes dentro de los formatos disponibles.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "editorial",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
+        "categorias",
+        "formatos_disponibles",
         "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia) coincide con Mi escrito taurino en ser ensayo, pero estudia palabra y territorio en textos coloniales mientras José Campos Cañizares centra su escrito en tema taurino. (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) también es ensayo, con objeto filosófico, frente al objeto taurino de Mi escrito taurino.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788491925422",
+        "isbn-9788431341046"
       ]
     }
   ],

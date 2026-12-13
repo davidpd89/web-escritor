@@ -4,29 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La herencia del odio, de Sergio Moreno López, se orienta al público juvenil que busca historias de misterio y thriller. Sus 414 páginas plantean una lectura de cierta extensión dentro de la narrativa juvenil, menos ajustada a quienes prefieren relatos breves o libros de carácter divulgativo.",
+      "texto": "Para quien busca misterio y thriller en castellano con 414 páginas. La herencia del odio, de Sergio Moreno López, encaja con lectores de suspense, no con quien busca ensayo, teatro o lectura infantil breve.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La herencia del odio se presenta en tapa blanda, con 414 páginas en castellano, bajo el sello Editorial Cuadranta. El formato permite leer una novela juvenil extensa en papel y conservar el ejemplar para futuras lecturas, aunque requiere más espacio que un libro de menor paginación.",
+      "texto": "Está en Tapa blanda, con 414 páginas de Editorial Cuadranta que permiten lectura continuada sin depender de batería. Es un volumen que ocupa en estantería y se presta bien como ejemplar único de misterio.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial",
-        "categorias"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, ambos son narrativa en castellano en tapa blanda, pero La herencia del odio, de Sergio Moreno López, tiene 414 páginas y se encuadra en Misterio y thriller. Con 25 días hasta Navidad, de Per Jacobsen, coincide en el ámbito de thriller, con distinta autoría y planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab3fc3580b97f0e9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0978cd767e801030",
+  "origen": "meta-web"
 }

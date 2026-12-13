@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la serie Digimon Adventure y buscan fantasía de batalla cibernética con Taichi y Zeromaru. No encaja con quien no conozca el Digimundo ni con quien busque cómic autoconclusivo, porque es el volumen 8 y continúa la trama de Neo.",
+      "texto": "Está dirigido a lectores jóvenes aficionados al cómic de aventuras, los combates y las criaturas digitales. Es el octavo volumen de una historia cuyo conflicto gira alrededor de la supervivencia del Digimundo. Se aleja de quienes buscan relatos cotidianos sin enfrentamientos ni amenazas.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda con 160 páginas, edición de Norma Editorial en castellano. Ese formato ligero se lee en una sentada y pesa poco para llevar en mochila, y en estantería ocupa lo mismo que los otros tomos de Digimon Adventure v-tamer 08: 8 de Tenya Yabuno, Hiroshi Izawa y Akiyoshi Hongo.",
+      "texto": "La edición en tapa blanda reúne 160 páginas de cómic en castellano. El soporte físico permite apreciar la composición de las viñetas y conservar el octavo volumen junto a las entregas anteriores de la serie.",
       "evidencias": [
-        "formato_edicion",
         "numero_paginas",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "idioma",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Digimon Adventure v-tamer 01: 1 y Digimon Adventure v-tamer 04: 4 pertenecen a la misma serie y comparten el equipo de autores. Frente a esas entregas anteriores, Digimon Adventure v-tamer 08: 8 sitúa el conflicto en la amenaza de destrucción del Digimundo y los enfrentamientos contra Neo.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788467967272",
+        "isbn-9788467982053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f9e723c2f8b0f484",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

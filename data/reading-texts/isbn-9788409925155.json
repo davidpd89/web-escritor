@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788409925155",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ciencia del fútbol para niños: El libro de los porqués del fútbol: 145 curiosidades, preguntas y retos para niños y niñas futboleros de 8 a 12 años (La ciencia del deporte para niños) está dirigido a niños y niñas de 8 a 12 años interesados en el fútbol. Sus preguntas y retos se centran en este deporte, por lo que no responde a quien busque una lectura sobre otras disciplinas deportivas.",
+      "texto": "Está pensado para niños y niñas de 8 a 12 años interesados en comprender la ciencia relacionada con el fútbol. Sus 145 propuestas combinan curiosidades, interrogantes y retos, por lo que responde menos a quienes buscan una novela deportiva o una narración protagonizada por futbolistas.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ciencia del fútbol para niños se ofrece en tapa blanda, con 100 páginas para consultar sus preguntas, curiosidades y retos en papel. Este formato permite utilizar el libro durante actividades relacionadas con el fútbol y volver a sus contenidos sin necesidad de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda contiene 100 páginas en castellano dedicadas a cuestiones científicas relacionadas con el fútbol. La combinación de preguntas y retos permite realizar consultas puntuales, repartir las actividades entre distintas sesiones o compartirlas durante el tiempo libre.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La ciencia del baloncesto para niños: El libro de los porqués del baloncesto: 145 curiosidades, preguntas y retos para niños y niñas amantes del ... a 12 años (La ciencia del deporte para niños) comparte autoría y estructura divulgativa con este libro. La diferencia está en la disciplina deportiva que sirve de punto de partida para las explicaciones y actividades: baloncesto frente a fútbol.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409945122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbee13e154b5f256",
+  "fuente_hash": "be7d00d6a91e1f88",
   "origen": "chatgpt-web"
 }
