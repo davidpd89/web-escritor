@@ -803,6 +803,33 @@ class SemillasAutores(unittest.TestCase):
         self.assertEqual([c[0] for c in prov.calls], ['Ana Ruiz', 'Nuevo Autor', 'Benito Pérez Galdós'])
         self.assertIn('n-' + ca.key('Nuevo Autor'), state['autores'])
 
+    def test_a_prolific_author_continues_where_it_stopped_until_exhausted(self):
+        def page(n):
+            return [item(ean=isbn('9788%04d%04d' % (n, i)), asin='%d-%d' % (n, i), authors=(('Ruiz, Ana', 'Autor'),))
+                    for i in range(10)]
+        prov = self.Prov({('Ana Ruiz', 1): page(1), ('Ana Ruiz', 2): page(2), ('Ana Ruiz', 3): page(3),
+                          ('Ana Ruiz', 4): page(4)[:4]})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            one = ca.semillas_autores(prov, 'tag-21', '2026-12-13', set(), self.AUTHORS[1:], pages=2)
+            self.assertEqual((one['autores'], one['nuevas']), (0, 20))   # 2 páginas llenas: sigue mañana
+            two = ca.semillas_autores(prov, 'tag-21', '2026-12-14', set(), self.AUTHORS[1:], pages=2)
+            state = json.loads((Path(tmp) / 'semillas.json').read_text(encoding='utf-8'))
+        self.assertEqual((two['autores'], two['nuevas']), (1, 14))       # páginas 3 y 4, la 4 corta: completo
+        self.assertEqual(prov.calls, [('Ana Ruiz', 1), ('Ana Ruiz', 2), ('Ana Ruiz', 3), ('Ana Ruiz', 4)])
+        self.assertEqual(state['paginas'], {})
+        self.assertEqual(state['autores'], {'ana-ruiz': '2026-12-14'})
+
+    def test_an_author_with_a_new_release_is_searched_again_after_a_week_not_two_months(self):
+        prov = self.Prov({})
+        first = [{'slug': 'ana-ruiz', 'nombre': 'Ana Ruiz'}]
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.semillas_autores(prov, 'tag-21', '2026-12-01', set(), self.AUTHORS, first=first)
+            ca.semillas_autores(prov, 'tag-21', '2026-12-05', set(), self.AUTHORS, first=first)   # 4 días: no
+            ca.semillas_autores(prov, 'tag-21', '2026-12-10', set(), self.AUTHORS, first=first)   # 9 días: sí
+        self.assertEqual(len([c for c in prov.calls if c[0] == 'Ana Ruiz']), 2)
+
     def test_takes_turns_and_an_author_cut_by_the_budget_repeats(self):
         full = [item(ean=isbn('97884100%04d' % n), asin=str(n), authors=(('Ruiz, Ana', 'Autor'),)) for n in range(10)]
         prov = self.Prov({('Ana Ruiz', 1): full})

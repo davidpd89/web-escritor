@@ -490,6 +490,8 @@ def discard_seed(queue, isbn, day, motivo):
 
 
 AUTHOR_SEED_SKIP = {'ebook', 'audiolibro'}
+AUTHOR_MAX_PAGE = 10   # tope de páginas de una búsqueda de SearchItems
+URGENT_DAYS = 7        # un autor con novedad vuelve a buscarse a los 7 días (el resto, a los 60)
 
 
 def author_seed_isbns(item, wanted):
@@ -539,20 +541,27 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, 
     state = read_json(seeds_path(), {})
     queue = state.setdefault('cola', {})
     searched = state.setdefault('autores', {})
+    resume = state.setdefault('paginas', {})   # página donde se quedó un autor con más obra de la que cupo
     cutoff = (date.fromisoformat(day) - timedelta(days=days)).isoformat()
+    recent = (date.fromisoformat(day) - timedelta(days=URGENT_DAYS)).isoformat()   # una novedad reabre al autor antes
     urgent = {a['slug'] for a in first}
     authors = list(first) + [a for a in authors if a.get('slug') not in urgent]
     turn = sorted((a['slug'] not in urgent, searched.get(a['slug'], ''), a['slug'], a['nombre']) for a in authors
-                  if a.get('slug') and a.get('nombre') and searched.get(a['slug'], '') <= cutoff)
+                  if a.get('slug') and a.get('nombre')
+                  and (a['slug'] in resume or searched.get(a['slug'], '') <= (recent if a['slug'] in urgent else cutoff)))
     skip = known | set(queue) | discarded_isbns()
     used = done = added = foreign = errors = 0
     for _, _, slug, name in turn:
         if used >= max_requests or errors >= 3:  # Amazon falla seguido: mañana más
             break
         wanted, complete = key(name), True
-        for page in range(1, pages + 1):
+        start = resume.get(slug, 1)
+        for page in range(start, start + pages):
+            if page > AUTHOR_MAX_PAGE:  # Amazon no sirve más páginas de una búsqueda
+                break
             if used >= max_requests:  # cupo agotado a mitad: el autor repite turno mañana
                 complete = False
+                resume[slug] = page
                 break
             used += 1
             try:
@@ -578,10 +587,16 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, 
                     added += 1
             if len(items) < 10:
                 break
+            if page == start + pages - 1 and page < AUTHOR_MAX_PAGE:  # página llena y sin más cupo por pasada
+                complete = False
+                resume[slug] = page + 1   # el autor sigue donde lo dejó, no empieza de nuevo
         if complete:
             searched[slug] = day
+            resume.pop(slug, None)
             done += 1
-    state['autores'] = {s: d for s, d in searched.items() if s in {a.get('slug') for a in authors}}
+    names = {a.get('slug') for a in authors}
+    state['autores'] = {s: d for s, d in searched.items() if s in names}
+    state['paginas'] = {s: p for s, p in resume.items() if s in names}
     write_json(seeds_path(), state)
     return {'peticiones': used, 'autores': done, 'pendientes': len(turn) - done, 'nuevas': added, 'descartados': foreign, 'errores': errors}
 
@@ -1545,6 +1560,7 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None):
     fondo, del más vendido en Amazon al menos (sin ranking, al final y por fecha). El resto se aplaza (vuelve a la
     cola de pendientes). Para que el fondo no espere para siempre detrás de las novedades, una cuarta parte del
     cupo es de los que llevan aplazados desde antes (`waiting`: ASIN → primer día en cola)."""
+    from reading_intake_core import normalize_text
     today = date.fromisoformat(day)
     waiting, since = waiting or {}, {}
     for record in candidates:
@@ -1572,14 +1588,13 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None):
     # completando autores (las fichas de texto salen mejor por autor). Sin autor, cada libro va solo.
     def author_of(record):
         names = record.get('autores') or []
-        return names[0] if names else ''
+        return normalize_text(names[0]) if names else ''   # «H.P. Lovecraft» y «H. P. Lovecraft» son un autor
     best = {}
     for record in old_books:
         if author_of(record):
             best[author_of(record)] = min(best.get(author_of(record), float('inf')), sales_rank(record))
     # Escalones del fondo (13/12): 0 autores de las novedades de esta pasada (traer toda su obra), 1 autores que
     # ya tienen ficha, 2 autores nuevos: presente-futuro → su autor → autores con ficha → descubrir autores.
-    from reading_intake_core import normalize_text
     fresh_names = {normalize_text(a) for r in candidates if is_fresh(r) for a in (r.get('autores') or [])}
     known_names = {normalize_text(a) for a in (known_authors or ())}
 
