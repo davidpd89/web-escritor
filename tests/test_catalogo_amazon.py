@@ -790,6 +790,19 @@ class SemillasAutores(unittest.TestCase):
         self.assertEqual(state['autores'], {'benito-perez-galdos': '2026-11-23', 'ana-ruiz': '2026-11-23'})
         self.assertEqual(prov.calls, [('Ana Ruiz', 1), ('Benito Pérez Galdós', 1)])  # página corta: no pide la 2
 
+    def test_authors_of_new_releases_go_first_even_without_a_page(self):
+        books = [{'fecha_publicacion': '2026-12-20', 'autores': ['Ana Ruiz', 'Nuevo Autor']},
+                 {'fecha_publicacion': '2001-01-01', 'autores': ['Benito Pérez Galdós']}]
+        first = ca.autores_de_novedades(books, self.AUTHORS, '2026-12-13')
+        self.assertEqual([a['slug'] for a in first], ['ana-ruiz', 'n-' + ca.key('Nuevo Autor')])
+        prov = self.Prov({})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.semillas_autores(prov, 'tag-21', '2026-12-13', set(), self.AUTHORS, max_requests=10, first=first)
+            state = json.loads((Path(tmp) / 'semillas.json').read_text(encoding='utf-8'))
+        self.assertEqual([c[0] for c in prov.calls], ['Ana Ruiz', 'Nuevo Autor', 'Benito Pérez Galdós'])
+        self.assertIn('n-' + ca.key('Nuevo Autor'), state['autores'])
+
     def test_takes_turns_and_an_author_cut_by_the_budget_repeats(self):
         full = [item(ean=isbn('97884100%04d' % n), asin=str(n), authors=(('Ruiz, Ana', 'Autor'),)) for n in range(10)]
         prov = self.Prov({('Ana Ruiz', 1): full})
