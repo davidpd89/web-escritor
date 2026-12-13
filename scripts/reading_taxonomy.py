@@ -266,7 +266,7 @@ def non_reading_reason(title: str, nodes=()) -> str | None:
     text = normalize_text(title)
     # «Agenda 2027 Mr. Wonderful» es un producto; «Agenda España: políticas y reformas…» (ensayo, 25.198 títulos del
     # catálogo revisados el 13/12) lleva subtítulo tras dos puntos: la agenda desnuda solo cuenta sin él.
-    if re.match(r'\s*agenda[^:]*$', title or '', re.I):
+    if re.match(r'\s*agenda\b[^:]*$', title or '', re.I):
         return 'agenda'
     for pattern, why in NON_READING_TITLE:
         if re.search(pattern, text):
