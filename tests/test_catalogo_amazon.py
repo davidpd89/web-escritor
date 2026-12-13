@@ -851,6 +851,22 @@ class SemillasAutores(unittest.TestCase):
             ca.semillas_autores(prov, 'tag-21', '2026-12-13', set(), self.AUTHORS, max_requests=10)
         self.assertEqual(prov.calls, [('Benito Pérez Galdós', 3), ('Ana Ruiz', 1)])
 
+    def test_undated_seeds_go_by_stored_tier_not_by_entry_night(self):
+        queue = {'a': {'primera': '2026-12-13', 'escalon': 1}, 'b': {'primera': '2026-12-01', 'escalon': 0},
+                 'c': {'primera': '2026-12-13'}, 'd': {'primera': '2026-12-12', 'escalon': 1}}
+        self.assertEqual(ca.seed_order(queue, list(queue), '2026-12-13'), ['b', 'a', 'd', 'c'])
+
+    def test_author_seeds_store_their_tier(self):
+        books = [{'fecha_publicacion': '2026-12-20', 'autores': ['Ana Ruiz']}]
+        first = ca.autores_de_novedades(books, self.AUTHORS, '2026-12-13')
+        prov = self.Prov({('Ana Ruiz', 1): [item(ean=isbn('978841000011'), authors=(('Ruiz, Ana', 'Autor'),))],
+                          ('Benito Pérez Galdós', 1): [item(ean=isbn('978841000012'), authors=(('Pérez Galdós, Benito', 'Autor'),))]})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.semillas_autores(prov, 'tag-21', '2026-12-13', set(), self.AUTHORS, max_requests=10, first=first)
+            state = json.loads((Path(tmp) / 'semillas.json').read_text(encoding='utf-8'))
+        self.assertEqual({r['autor']: r['escalon'] for r in state['cola'].values()}, {'ana-ruiz': 0, 'benito-perez-galdos': 1})
+
     def test_an_author_with_a_new_release_is_searched_again_after_a_week_not_two_months(self):
         prov = self.Prov({})
         first = [{'slug': 'ana-ruiz', 'nombre': 'Ana Ruiz'}]
