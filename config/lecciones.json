@@ -9,6 +9,13 @@
       "estado": "automatica"
     },
     {
+      "id": "pruebas-formatos-no-desplazan-compra",
+      "clase": "contenido secundario antes del CTA de compra",
+      "invariante": "Los enlaces KU y Audible permanecen dentro de formatos sin empujar Comprar fuera de la primera pantalla de 900 px a 320, 390, 768, 1024 y 1440 px.",
+      "control": ["qa/reading-catalogue-v2-browser.mjs"],
+      "estado": "automatica"
+    },
+    {
       "id": "respaldo-textos-reclama-bajo-reserva",
       "clase": "concurrencia de proveedores y cola persistente",
       "invariante": "El enrutador reclama SQLite antes de red, solo despacha sus turnos privados bajo las reservas del bucle y los cancela sin transición reclamable antes de liberarlas. No roba trabajos en curso ni activa respaldo por rechazos del validador. Las pausas usan metadatos estructurados, nunca prosa de errores. JSON malformado permite rotar; el respaldo conserva diagnóstico saneado del principal.",

@@ -21,6 +21,22 @@ BOOK = {'id': 'lib-1', 'titulo': 'El volumen del tiempo', 'autores': ['Solvej Ba
 
 
 class FormatBoxTest(unittest.TestCase):
+    def test_trial_line_is_inside_formats_before_the_purchase_button(self):
+        # lib-0001: render de ficha completa sin requerir todas las portadas del checkout.
+        data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
+        original = next(b for b in data['libros'] if b['id'] == 'lib-0001')
+        book = {**original, 'formatos_compra': [*original.get('formatos_compra', []), {
+            'formato': 'ebook', 'url': URL, 'precio_centimos': 999}]}
+        template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+        html = m.render_book(data, book, template)
+        formats = html.index('<section class="catalogue-formats"')
+        trial = html.index('data-gc="kindle-unlimited-prueba-ficha"')
+        self.assertLess(formats, trial)
+        self.assertLess(trial, html.index('</section>', formats))
+        self.assertLess(trial, html.index('class="catalogue-buy-link"'))
+        self.assertEqual(html.count('data-gc="kindle-unlimited-prueba-ficha"'), 1)
+        self.assertIn('se renuevan de pago', html[formats:html.index('</section>', formats)])
+
     def test_audible_trial_only_with_a_checked_audiobook(self):
         self.assertNotIn('audible-prueba-ficha', m.format_box(BOOK))
         audio = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
