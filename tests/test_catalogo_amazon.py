@@ -493,7 +493,7 @@ class Priorizar(unittest.TestCase):
         for malo in ('2026-11-31', '2027-02-29', '2026-13-01'):
             with self.subTest(fecha=malo):
                 buena = ca.to_record({'item': item(asin='B000000002', ean=isbn('978841234568'))}, '2026-11-06')
-                rota = dict(buena, asin='B000000003', fecha_publicacion_edicion=malo)
+                rota = dict(buena, asin='B000000003', isbn13='9788412345999', fecha_publicacion_edicion=malo)
                 chosen, deferred = ca.priorizar([rota, buena], '2026-11-06', 1)
                 self.assertEqual([r['asin'] for r in chosen], ['B000000002'])
                 with self.assertRaises(ca.Rejected):
@@ -575,6 +575,18 @@ class Priorizar(unittest.TestCase):
                 row('obra', 'Novel', '2001-01-01', 9000), row('hoy', 'Novel', '2026-11-10', 5)]
         chosen, _ = ca.priorizar(rows, '2026-11-06', 4, None, ['Fichada'])
         self.assertEqual([r['isbn13'] for r in chosen], ['hoy', 'obra', 'ficha', 'nuevo'])
+
+    def test_negative_quota_takes_nothing_and_defers_everything(self):
+        rows = [{'isbn13': 'x1', 'fecha_publicacion_edicion': '2001-01-01'}, {'isbn13': 'x2', 'fecha_publicacion_edicion': '2001-01-01'}]
+        chosen, deferred = ca.priorizar(rows, '2026-11-06', -1)
+        self.assertEqual((chosen, len(deferred)), ([], 2))
+
+    def test_a_repeated_isbn_takes_one_slot_and_an_impossible_date_is_not_fresh(self):
+        rows = [{'isbn13': 'r1', 'fecha_publicacion_edicion': '2026-11-10'}, {'isbn13': 'r1', 'fecha_publicacion_edicion': '2026-11-10'},
+                {'isbn13': 'bad', 'fecha_publicacion_edicion': '2026-11-31'}, {'isbn13': 'r2', 'fecha_publicacion_edicion': '2026-11-12'}]
+        chosen, deferred = ca.priorizar(rows, '2026-11-06', 3)
+        self.assertEqual([r['isbn13'] for r in chosen], ['r1', 'r2', 'bad'])
+        self.assertEqual(deferred, [])
 
     def test_a_quarter_of_the_quota_goes_to_the_longest_waiting(self):
         # Sin esto, un libro de fondo aplazado perdería siempre frente a las novedades de cada noche.
