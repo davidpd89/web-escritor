@@ -4245,6 +4245,13 @@ def authors_page_url(number):
     return catalogue_page_url(number, AUTHORS_BASE)
 
 
+def hub_page_size(spec):
+    """Fichas por página estática del índice. Autores: CATALOGUE_PAGE_SIZE. Editoriales: una sola página (`page_size` en su
+    spec): sus páginas 2..N serían una clase de URL nueva que los globs de los workflows (congelados hasta el 18/12) no
+    excluyen y que tests/test-ci-content-lane.py rechaza; con unos centenares de sellos cabe en una página."""
+    return spec.get('page_size') or CATALOGUE_PAGE_SIZE
+
+
 def hub_page_url(spec, number):
     return catalogue_page_url(number, spec['base'])
 
@@ -4255,14 +4262,15 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     paginar de 24 en 24. Es el ÚNICO constructor: autores y editoriales solo aportan su `spec` (textos, tarjeta, orden),
     así que un arreglo aquí llega a los dos índices (tests/test_indices_componente_comun.py lo comprueba)."""
     base, noun1, nounn = spec['base'], spec['noun_one'], spec['noun_many']
-    page_count = max(1, math.ceil(len(rows) / CATALOGUE_PAGE_SIZE))
+    size = hub_page_size(spec)
+    page_count = max(1, math.ceil(len(rows) / size))
     require(type(page_number) is int and 1 <= page_number <= page_count, 'Página de ' + nounn + ' fuera de rango')
-    offset = (page_number - 1) * CATALOGUE_PAGE_SIZE
-    visible = rows[offset:offset + CATALOGUE_PAGE_SIZE]
+    offset = (page_number - 1) * size
+    visible = rows[offset:offset + size]
     canonical = SITE + hub_page_url(spec, page_number)
     all_cards = [spec['card'](r, i > 3) for i, r in enumerate(rows)]
     version = hashlib.sha256(''.join(all_cards).encode()).hexdigest()[:16]
-    cards = all_cards[offset:offset + CATALOGUE_PAGE_SIZE]
+    cards = all_cards[offset:offset + size]
     first = page_number == 1
     filters = render_hub_filters(data, rows, hub_facet_counts(rows), spec) if first else ''
     sort = ('<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled>' + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in spec['sorts'](rows)) + '</select></label>') if first else ''
@@ -4322,13 +4330,17 @@ def render_authors_index(authors, books, template, data=None, page_number=1, pub
 
 
 PUBLISHERS_BASE = '/recomendaciones/editoriales/'
+PUBLISHER_SEARCH_BOOKS = 10
 PUBLISHER_HUB_SORTS = (('editorial', 'Último libro · más reciente primero'), ('destacados', 'Destacados · próximos y novedades'), ('nombre', 'Nombre · A–Z'))
 
 
 def publisher_card(r, lazy=True):
     p, bs = r['p'], r['books']
-    titles = ' '.join(b['titulo'] for b in bs)
-    isbns = ' '.join(b['isbn13'] for b in bs if b.get('isbn13'))
+    # Búsqueda por título e ISBN de los PUBLISHER_SEARCH_BOOKS libros más recientes: con los 895 de Penguin Bolsillo la
+    # página pesaba 935 KB (14/12); el resto se encuentra desde la ficha del sello.
+    searchable = bs[:PUBLISHER_SEARCH_BOOKS]
+    titles = ' '.join(b['titulo'] for b in searchable)
+    isbns = ' '.join(b['isbn13'] for b in searchable if b.get('isbn13'))
     attrs = (f'data-catalogue-book data-group="{" ".join(r["groups"])}" data-book-id="{esc(p["slug"])}" data-categories="{esc(" ".join(r["categories"]))}" data-title="{esc(p["nombre"])}"'
              f' data-sort-name="{esc(p["nombre"].casefold())}" data-score="{r["score"]}" data-search="{esc(p["nombre"] + " " + r["owner"] + " " + titles + " " + isbns)}" data-books="{len(bs)}"'
              + (f' data-dates="{" ".join(r["dates"])}"' if r['dates'] else '') + (f' data-published="{r["latest"]}"' if r['latest'] else ''))
@@ -4353,7 +4365,7 @@ def publisher_card(r, lazy=True):
 
 
 def publisher_hub_spec():
-    return {'key': 'editoriales', 'hub_class': 'catalogue-publishers-hub', 'base': PUBLISHERS_BASE, 'noun_one': 'sello', 'noun_many': 'sellos', 'crumb': 'Editoriales del catálogo', 'h1': 'Editoriales del catálogo', 'h2': 'Los sellos', 'eyebrow': 'Catálogo · Editoriales',
+    return {'key': 'editoriales', 'hub_class': 'catalogue-publishers-hub', 'page_size': 100000, 'base': PUBLISHERS_BASE, 'noun_one': 'sello', 'noun_many': 'sellos', 'crumb': 'Editoriales del catálogo', 'h1': 'Editoriales del catálogo', 'h2': 'Los sellos', 'eyebrow': 'Catálogo · Editoriales',
             'lead': 'Editoriales de los libros recomendados: qué publican, sus últimos y próximos libros, y los autores con los que trabajan.',
             'quiz': '', 'min_owners': 2, 'search_label': 'Buscar por sello, título o ISBN', 'search_placeholder': 'Sello, libro o ISBN',
             'title': 'Editoriales de los libros recomendados | David Porto Díaz', 'description': '{n} editoriales de los libros recomendados: filtra por tipo de libro, género y grupo editorial, y descubre sus últimos y próximos lanzamientos.',
@@ -4463,7 +4475,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         outputs[author_url(a).lstrip('/') + 'index.html'] = render_author(a, data, books, template, active_authors, anchor)
     catalogue_publishers = all_publisher_records(root)
     author_pages = max(1, math.ceil(len(author_rows(active_authors, books, data, catalogue_publishers, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
-    publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
+    publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / hub_page_size(publisher_hub_spec())))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(active_authors, books, template, data, number, catalogue_publishers)
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
