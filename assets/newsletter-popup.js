@@ -231,10 +231,22 @@
     return d;
   }
 
+  // Control de entrada, o dentro de filtros, buscador o paginación del catálogo: el usuario está operando ahí.
+  function userIsInteracting() {
+    const active = document.activeElement;
+    if (!(active instanceof HTMLElement) || active === document.body) return false;
+    if (active.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName)) return true;
+    return Boolean(active.closest('[data-catalogue-filters], [data-catalogue-refine], .catalogue-pagination, [role="search"]'));
+  }
+
   function showPopup() {
     if (shown || dialog?.open) return false;
     // No apilar un segundo modal sobre Explorar, compra u otro <dialog> nativo.
     if (document.querySelector("dialog[open]")) return false;
+
+    // No robar el foco a quien está escribiendo o usando filtros, buscador o paginación (el modal salía al llegar al
+    // final del listado y se llevaba el teclado). Los triggers siguen armados: volverá a intentarlo en el siguiente scroll.
+    if (userIsInteracting()) return false;
 
     const active = document.activeElement;
     returnFocus = active instanceof HTMLElement && active !== document.body && active !== document.documentElement

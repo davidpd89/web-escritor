@@ -101,7 +101,7 @@ TRACKED_ASSETS = {
     "v1-editorial.css": "4",
     "v1-editorial.js": "4",
     "newsletter-popup.css": "4",
-    "newsletter-popup.js": "9",
+    "newsletter-popup.js": "10",
     "v1-no-js-pending.css": "1",
     "cuaderno-index.css": "1",
     "editoriales.css": "4",
