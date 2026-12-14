@@ -25,6 +25,8 @@ from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+from author_names import author_key  # noqa: E402
 WORKS = 'data/reading-works.json'
 # Una de estas en el título y la «edición» ya no es el mismo texto: adaptación, resumen, versión ilustrada para
 # niños… Se agrupa (para revisarla) pero no se publica como la misma obra.
@@ -53,7 +55,7 @@ def groups(books, builder):
     by_authors = defaultdict(list)
     for b in books:
         if b.get('autores'):
-            by_authors[frozenset(b['autores'])].append(b)
+            by_authors[frozenset(author_key(n) for n in b['autores'])].append(b)
     out = []
     for same in by_authors.values():
         for main, others in builder.group_editions(same):

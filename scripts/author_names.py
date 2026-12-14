@@ -1,0 +1,143 @@
+"""Nombre de autor: una sola normalización para la carga, el builder y las páginas de autor.
+
+Hasta el 14/12/2026 cada sitio tenía la suya: `reading_intake_core._fold` (carga), la comparación exacta de
+`nombre` en `build-reading-catalogue.py` (páginas de autor) y la de `reading_telegram_worker.author_key`. Una firma
+«García Márquez, Gabriel» o «J. R. R. Tolkien» creaba una ficha nueva o dejaba el libro sin enlace a la ficha
+existente de «Gabriel García Márquez» / «J.R.R. Tolkien».
+
+- `author_key(nombre)`: clave de identidad. Sin tildes, mayúsculas, espacios ni signos; «Apellidos, Nombre» →
+  «Nombre Apellidos» («H. P. Lovecraft» = «HP Lovecraft»). No ordena palabras ni quita apellidos.
+- `is_collective(nombre)`: «Varios autores», «Anónimo», vacío.
+- `work_key(titulo)`: clave de obra para agrupar ediciones (título sin tildes, sin marcas de edición ni paréntesis
+  de edición ni subtítulo tras «:» o « - »).
+- `resolve_author(nombre, index)`: nombre de la ficha cuando solo una tiene esa clave; si no, el nombre tal cual.
+"""
+from __future__ import annotations
+
+import re
+import unicodedata
+
+COLLECTIVE_FOLDS = frozenset({
+    'aavv', 'vvaa', 'varios', 'variosautores', 'vautores', 'vvautores', 'autoresvarios', 'anonimo', 'anonima',
+    'anonymous', 'variosautoresas', 'variosautoras', 'autoresvariosas',
+})
+
+def _plain(text: str) -> str:
+    folded = unicodedata.normalize('NFKD', str(text).casefold())
+    return ''.join(ch for ch in folded if not unicodedata.combining(ch))
+
+
+def fold(text: str) -> str:
+    """Solo letras y cifras, sin tildes: la clave plegada de siempre (`reading_intake_core._fold`)."""
+    return ''.join(ch for ch in _plain(text) if ch.isalnum())
+
+
+def collective_fold(name) -> str:
+    """Clave plegada de una firma colectiva, también con el nombre repetido («Vv.aa. Vv.aa.», «Vvaa Vvaa»); '' si no lo es."""
+    key = fold(name or '')
+    half = len(key) // 2
+    if half and key[:half] == key[half:] and key[:half] in COLLECTIVE_FOLDS:
+        key = key[:half]
+    return key if key in COLLECTIVE_FOLDS else ''
+
+
+def is_collective(name) -> bool:
+    return not fold(name or '') or bool(collective_fold(name))
+
+
+# Firmas que no son personas: sin ficha de autor aunque firmen muchos libros (departamentos, sellos, colecciones).
+NOT_A_PERSON = re.compile(
+    r'\b(departamento|editorial|ediciones|coleccionables|equipo|grupo|instituto|asociaci[oó]n|fundaci[oó]n|universidad|'
+    r'ministerio|consejo|comit[eé]|redacci[oó]n|colectivo|lefebvre|wolters|kluwer|aranzadi|iberley|studios?|'
+    r'entertainment|publishing|press|comics|magazine|s\.\s?[al](?=\.?\s*$)|ltd|inc|gmbh)\b', re.I)
+
+
+def may_have_card(name) -> bool:
+    """Una persona con nombre: ni colectivo («Varios autores») ni entidad («Departamento…», «… Editorial S.L.»)."""
+    return bool(name) and not is_collective(name) and not NOT_A_PERSON.search(name)
+
+
+_PARTICLES_UPPER = frozenset({'De', 'Del', 'La', 'Las', 'Los', 'Y', 'Van', 'Von', 'Da', 'Di'})
+
+
+def preferred_name(signatures) -> str:
+    """Grafía de una persona que escriben de varias formas: sin gritar en mayúsculas, sin coma («Nombre Apellidos»),
+    con más tildes, sin partículas en mayúscula («De Quevedo») y la más usada; después, orden alfabético (determinista). `signatures`: {grafía: libros}."""
+    def rank(item):
+        name, count = item
+        words = name.split()
+        shout = any(len(w) > 3 and w.isupper() for w in words)       # «THUILLIER»; las siglas cortas («NCT») no
+        particles = sum(w in _PARTICLES_UPPER for w in words[1:])     # «De Quevedo», «Del Río»: mal escrito
+        accents = sum(ord(c) > 127 for c in name)
+        return (shout, ',' in name, -accents, particles, -count, name)
+    return min(signatures.items(), key=rank)[0]
+
+
+def _reorder(name: str) -> str:
+    """«García Márquez, Gabriel» → «Gabriel García Márquez». Solo con una coma y dos tramos no vacíos: «Lucía Ruiz
+    Lafita, Delirium» (tres palabras + seudónimo) son dos firmas, las separa `split_authors`, no esta función."""
+    parts = [p.strip() for p in str(name).split(',')]
+    if len(parts) == 2 and all(parts) and len(parts[0].split()) <= 2 and len(parts[1].split()) <= 3:
+        return parts[1] + ' ' + parts[0]
+    return str(name)
+
+
+def author_key(name) -> str:
+    """Clave de identidad de una persona: sin tildes, mayúsculas, espacios ni signos, y con «Apellidos, Nombre» puesto
+    en orden. Es la `_fold` de siempre más el orden; idempotente sobre su propia entrada. «H. P. Lovecraft», «H.P.
+    Lovecraft» y «HP Lovecraft» coinciden. No ordena palabras ni quita apellidos: dos personas no coinciden por azar."""
+    return fold(_reorder(name or ''))
+
+
+# Marcas de edición y paréntesis: mismo criterio que `build-reading-catalogue.edition_key`, que delega aquí.
+EDITION_NOISE = re.compile(
+    r'\([^)]*\)|\[[^\]]*\]|edicion (?:especial|limitada|de bolsillo|ilustrada|de coleccionista|exclusiva)[^.:]*'
+    r'|coleccion especial|ediciones? iconicas?|con prologo de .*|incluye prologo.*|basado en la obra de .*')
+_SUBTITLE = re.compile(r'\s*(?::|\s[-–—]\s)\s*.*$')
+
+
+def work_key(title, *, subtitle=True) -> str:
+    """Misma obra en otra edición: «Coraline (Bolsillo)», «Coraline: edición ilustrada» → «coraline».
+
+    Con `subtitle=False` conserva lo que sigue a «:» (así lo usa la agrupación pública, que no debe fundir
+    «Dune: Mesías» con «Dune»); con `subtitle=True` es la clave de MEDICIÓN de duplicados probables."""
+    t = EDITION_NOISE.sub(' ', _plain(title or ''))
+    if subtitle:
+        t = _SUBTITLE.sub('', t)
+    return re.sub(r'[^a-z0-9]+', ' ', t).strip() or str(title)
+
+
+def author_index(names) -> dict:
+    """Clave de identidad -> nombres de ficha con esa clave."""
+    index: dict = {}
+    for n in names:
+        index.setdefault(author_key(n), set()).add(n)
+    return index
+
+
+def resolve_author(name, index) -> str:
+    hits = index.get(author_key(name), ())
+    return next(iter(hits)) if len(hits) == 1 else name
+
+
+def canonical_map(card_names, signature_counts) -> dict:
+    """{firma: grafía canónica} para las firmas de libros que difieren de la de su persona.
+
+    Con ficha, manda el nombre de la ficha. Sin ficha, la grafía preferida entre las firmas de esa clave. Las
+    colectivas no se tocan. Con dos fichas de la misma clave se queda la mejor escrita (`preferred_name`) y la otra queda huérfana: el normalizador la retira."""
+    cards = author_index(card_names)
+    groups: dict = {}
+    for sig, count in signature_counts.items():
+        if not is_collective(sig):
+            groups.setdefault(author_key(sig), {})[sig] = count
+    out = {}
+    for key, sigs in groups.items():
+        hits = cards.get(key, ())
+        if len(hits) == 1:
+            target = next(iter(hits))
+        elif hits:   # dos fichas de la misma persona («Hyūga Natsu» / «Hyuganatsu»): una sola, la mejor escrita
+            target = preferred_name({h: sigs.get(h, 0) for h in hits})
+        else:
+            target = preferred_name(sigs)
+        out.update({s: target for s in sigs if s != target})
+    return out

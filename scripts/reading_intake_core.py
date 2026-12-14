@@ -14,6 +14,10 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlencode
 
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent))  # cargado por ruta (tests): el hermano no está en sys.path
+from author_names import author_index as _author_index, collective_fold, resolve_author
+
 _ISBN13 = re.compile(r"97[89]\d{10}\Z")
 _ISBN10 = re.compile(r"\d{9}[\dX]\Z")
 _ASIN = re.compile(r"[A-Z0-9]{10}\Z")
@@ -153,7 +157,7 @@ _COLLECTIVE = {"aavv": "Varios autores", "vvaa": "Varios autores", "varios": "Va
 
 def _collective(name: str) -> str:
     """«AA. VV.», «V. Autores», «VV.AA.» → «Varios autores»; «ANÓNIMO» → «Anónimo». Una sola ficha por forma."""
-    return _COLLECTIVE.get(_fold(name), name)
+    return _COLLECTIVE.get(collective_fold(name), name)
 
 
 def _drop_concatenated(name: str) -> str:
@@ -241,7 +245,7 @@ def split_authors(names) -> list[str]:
     out: list[str] = []
     for raw in names or []:
         for piece in _AUTHOR_SEPARATOR.split(_drop_role(_HANDLE.sub("", str(raw)))):
-            for pair in _split_pair(clean_title(piece), r"\s+y\s+"):
+            for pair in _split_pair(clean_title(piece), r"\s+(?:y|&|and)\s+"):
                 for part in _split_pair(pair, r"\s*,\s+"):
                     name = _collective(_drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/"))))))
                     if name and _fold(name) not in {_fold(n) for n in out}:
@@ -302,8 +306,7 @@ def canonical_authors(names, index=None) -> list[str]:
         index = author_index()
     out: list[str] = []
     for name in names or []:
-        hits = index.get(_fold(name), ())
-        name = next(iter(hits)) if len(hits) == 1 else name
+        name = resolve_author(name, index)
         if name not in out:
             out.append(name)
     return out
@@ -312,10 +315,7 @@ def canonical_authors(names, index=None) -> list[str]:
 def author_index(names=None) -> dict:
     """Clave plegada -> nombres de ficha. Sin `names`, los del registro de autores del repositorio."""
     if names is not None:
-        index: dict = {}
-        for n in names:
-            index.setdefault(_fold(n), set()).add(n)
-        return index
+        return _author_index(names)
     path = Path(__file__).resolve().parents[1] / "data/reading-authors.json"
     if not path.exists():
         return {}
