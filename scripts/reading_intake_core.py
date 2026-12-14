@@ -33,6 +33,38 @@ def normalize_text(value: str) -> str:
 
 
 _SPACE_RUN = re.compile(r"\s{2,}")
+# «A bordo de sí misma :los relatos…», «The Hidden Society : Sueños»: el espacio va después de los dos puntos, no antes.
+# Solo entre letras: «1 : 2», «Re:Zero» y las horas no se tocan.
+_LETTER = re.compile(r"[^\W\d_]")
+
+
+def _glue_colons(text: str) -> str:
+    """«letra  :: sub» → «letra: sub» en una pasada lineal (sin regex con retroceso, Sonar S8786).
+
+    Exige letra antes del hueco y, tras los dos puntos y sus espacios, un carácter que no sea espacio ni «)».
+    """
+    out, i, n = [], 0, len(text)
+    while i < n:
+        if text[i].isspace() and i and _LETTER.match(text[i - 1]):
+            j = i
+            while j < n and text[j].isspace():
+                j += 1
+            k = j
+            while k < n and text[k] == ":":
+                k += 1
+            m = k
+            while m < n and text[m].isspace():
+                m += 1
+            if k > j and m < n and text[m] != ")":
+                out.append(": ")
+                i = m
+            else:
+                out.append(text[i:j])
+                i = j
+            continue
+        out.append(text[i])
+        i += 1
+    return "".join(out)
 _SPACE_BEFORE_PUNCT = re.compile(r"(?<=\w)[ \t\u00a0]+(?=[,.;:)!?])")  # mismo criterio que test_reading_full_synopsis_taxonomy
 
 
@@ -64,9 +96,9 @@ def decode_text_entities(value: str) -> str:
 
 def clean_title(value: str) -> str:
     """Texto público de título: colapsa secuencias de 2+ espacios (incluidos los
-    Unicode) en un único espacio y recorta los bordes. Idempotente; un espacio
+    Unicode) en un único espacio, recorta los bordes y pega los dos puntos a la palabra anterior («tema :sub» → «tema: sub»). Idempotente; un espacio
     suelto (p. ej. NBSP legítimo), la puntuación, tildes y demás Unicode no se tocan."""
-    return _SPACE_RUN.sub(" ", str(value)).strip()
+    return _glue_colons(_SPACE_RUN.sub(" ", str(value))).strip()
 
 
 _NAME_PARTICLES = {"de", "del", "la", "las", "los", "y", "van", "von", "der", "da", "di", "du", "le"}

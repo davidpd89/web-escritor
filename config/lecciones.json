@@ -473,6 +473,15 @@
         "tests/test_catalogue_oracle_desempate.py"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "titulo-con-espacio-antes-de-dos-puntos",
+      "clase": "datos",
+      "invariante": "Un título público no lleva espacio antes de «:» («A bordo de sí misma :los relatos…»): las fuentes lo traen así y clean_title solo colapsaba espacios. clean_title pega los dos puntos entre letras y el test recorre todo el catálogo publicado (14/12).",
+      "control": [
+        "tests/test_titulo_dos_puntos.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [

@@ -31,7 +31,7 @@ DATA_CONTRACTS = (
     'test_reading_catalogue_navigation_ux', 'test_reading_collection_lastmod', 'test_reading_editorial_shouting',
     'test_reading_formats', 'test_reading_text_encoding', 'test_reading_title_only_fiction.PublishedCatalogueTests', 'test_reading_full_synopsis_taxonomy', 'test_reading_itemlist_detail_title_parity',
     'test_reading_llms_index', 'test_reading_multibook_ics_page_parity', 'test_reading_open_graph_book',
-    'test_reading_pvp_coherence', 'test_reading_related_books', 'test_reading_taxonomy_derived',
+    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos', 'test_reading_pvp_coherence', 'test_reading_related_books', 'test_reading_taxonomy_derived',
     'test_reading_intake_pipeline.ContractTests.test_catalogue_titles_are_bounded_distinct_and_name_the_author',
     'test_reading_author_split', 'test_published_book_author_parity', 'test_published_book_jsonld_identity_parity',
     'test_published_isbn_schema_parity', 'test_book_title_schema_consistency', 'test_reading_category_invariants', 'test_book_heading_unique',
