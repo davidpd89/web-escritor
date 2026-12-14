@@ -658,11 +658,11 @@ html.v1 .quick-genres .genres-sheet__head strong{font:700 1.1rem/1.2 var(--font-
 @media(max-width:700px){html.v1 .catalogue-mobile-tools{left:.5rem;right:.5rem;transform:none;width:fit-content;max-width:calc(100vw - 1rem);margin-inline:auto;justify-content:center;box-sizing:border-box;}html.v1 .reading-catalogue .catalogue-mobile-tools button{flex:1 1 auto;min-width:0;}}
 
 /* Tarjetas (14/12/2026): filas de igual altura, portada en proporción fija, precios de papel en una línea, editorial/páginas en una línea. */
-html.v1 .catalogue-card[data-card="libro"] .catalogue-card__cover{align-items:center;justify-content:center;overflow:hidden;background:#f3f0ea;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-card__cover{align-items:center;justify-content:center;min-height:0;background:#f3f0ea;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)){display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:0;box-shadow:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)) img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(23,20,18,.22));}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;overflow-wrap:normal;}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{display:inline;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{display:flex;min-width:0;max-width:100%;overflow:hidden;white-space:nowrap;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>*{flex:none;white-space:nowrap;}html.v1 .catalogue-card[data-card="libro"] .catalogue-byline>:first-child{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card{margin-top:auto;padding-top:.35rem;}
 html.v1 .catalogue-formats--card .catalogue-format-pair{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:.4rem;min-height:40px;padding:.25rem .4rem;border:1px solid var(--catalogue-gold);border-radius:6px;background:#fffaf0;font:600 .62rem/1.25 var(--font-ui);color:#5a5650;white-space:nowrap;}
 html.v1 .catalogue-formats--card .catalogue-format-pair__label{overflow:hidden;text-overflow:ellipsis;}

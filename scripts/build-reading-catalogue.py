@@ -1694,7 +1694,8 @@ def release_line(b, upcoming=False, ribbon=False):
 
 def byline(b):
     """Editorial y páginas justo debajo del autor, sin etiquetas."""
-    parts = [publisher_link(b), ('<span class="catalogue-pages">' + esc(b['numero_paginas']) + ' páginas</span>') if b.get('numero_paginas') else '']
+    pub = publisher_link(b)
+    parts = [pub if pub.startswith('<') else ('<span class="catalogue-publisher">' + pub + '</span>' if pub else ''), ('<span class="catalogue-pages">' + esc(b['numero_paginas']) + ' páginas</span>') if b.get('numero_paginas') else '']
     full = ' · '.join(x for x in (b.get('editorial') or '', (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if x)
     return '<p class="catalogue-byline" title="' + esc(full) + '">' + '<span aria-hidden="true"> · </span>'.join(x for x in parts if x) + '</p>' if any(parts) else ''
 
