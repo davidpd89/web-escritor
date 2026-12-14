@@ -171,7 +171,7 @@ def resume_pending(branch):
         raise ValueError('Only generated reading-catalogue branches are accepted')
     repo = publication.gh('repo', 'view', '--json', 'nameWithOwner', '--jq', '.nameWithOwner')
     pr = json.loads(publication.gh('pr', 'view', branch, '--json',
-                                  'number,headRefOid,baseRefName,state'))
+                                  'number,headRefOid,baseRefName,state,mergeable'))
     if pr['state'] != 'OPEN' or pr['baseRefName'] != 'main':
         raise ValueError('Expected an open PR targeting main')
     comparison = publication.comparar(repo, 'main', pr['headRefOid'])
@@ -191,12 +191,33 @@ def resume_pending(branch):
     current = json.loads(publication.gh('pr', 'view', branch, '--json', 'headRefOid'))
     if current['headRefOid'] != pr['headRefOid']:
         raise ValueError('Pending proposal changed during validation')
+    if not failed and al_dia_con_update_branch(pr, paths):
+        # Tras el corte del HTML (ADR 0002) la PR solo lleva datos y portadas: ir por detrás de main no deja nada
+        # obsoleto (el despliegue materializa desde main fusionado). run() hace update-branch y sigue su CI.
+        # Trasladarla igual hacía que, con decenas de fusiones al día en main y horas de CI, cada lote rehiciera
+        # el anterior: ninguna PR de datos se fusionó del 12/12 al 14/12 (#2208 → #2215 → #2247 → #2253).
+        run(branch)
+        return 'resumed'
     if not failed or comparison['behind_by']:
         return 'carry'
     close_proposal(pr['number'], 'Falló la verificación (' + ', '.join(failed) + ') tras su reintento. Se conserva esta propuesta y su rama '
                    'como referencia; el escritor diario vuelve a consultar las fuentes y regenera los artefactos con el código actual. '
                    'No se fusionan páginas ni índices obsoletos.')
     return 'regenerate'
+
+
+def al_dia_con_update_branch(pr, paths, *, versionado=None):
+    """¿Basta poner la PR al día con main (update-branch) en vez de trasladar sus datos y reconstruirla?
+
+    Sí tras el corte (lo generado fuera de git) si GitHub la da por fusionable y no lleva ninguna salida de builder:
+    solo esas se quedan viejas cuando main avanza (lo mismo que decide main_cambio_entradas). Un estado UNKNOWN o
+    CONFLICTING sigue el traslado de siempre: run() lanzaría StaleMerge y la siguiente carga repetiría lo mismo.
+    """
+    versionado = publication.materializar.versionado if versionado is None else versionado
+    if pr.get('mergeable') != 'MERGEABLE' or versionado():
+        return False
+    return not any(publication.materializar.generado(name) for item in paths
+                   for name in (item['filename'], item.get('previous_filename')) if name)
 
 
 # bot_identity (refresh-reading-catalogue.py) firma cada commit de la carga con esta identidad, sea cual sea el

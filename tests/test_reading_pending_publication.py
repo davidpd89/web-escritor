@@ -16,7 +16,7 @@ class PendingPublicationTests(unittest.TestCase):
     BOT_EMAIL = '41898282+github-actions[bot]@users.noreply.github.com'
 
     def check_case(self, *, behind=1, bot=True, paths=None, changed=False, failed=False, commit_email=None,
-                   commits=None):
+                   commits=None, mergeable=None):
         calls = []
         # El login del autor de la PR ya no decide nada (lo fija el token que abre la PR); lo que manda es quién
         # firma los commits. Por defecto los firma la carga aunque la abriera una credencial de usuario.
@@ -27,6 +27,8 @@ class PendingPublicationTests(unittest.TestCase):
         pr = {'number': 674, 'headRefOid': 'a' * 40, 'baseRefName': 'main',
               'state': 'OPEN', 'author': {'is_bot': bot,
                   'login': 'app/github-actions' if bot else 'davidpd89'}}
+        if mergeable:
+            pr['mergeable'] = mergeable
 
         def gh(*args):
             calls.append(args)
@@ -93,6 +95,39 @@ class PendingPublicationTests(unittest.TestCase):
             self.assertEqual(publisher.resume_pending(BRANCH), 'carry')
         run.assert_not_called()
         self.assertFalse(any(c[:2] == ('pr', 'close') for c in calls))
+
+    DATOS = ['data/reading-catalogue/libros/03.json', 'data/reading-authors.json', 'mapa-del-sitio/index.html',
+             'assets/reading-covers/isbn-9788401000000.webp']
+
+    def resume(self, *, versionado=False, **case):
+        calls, gh = self.check_case(**case)
+        with patch.object(publisher.publication, 'gh', side_effect=gh), patch.object(publisher, 'run') as run, \
+                patch.object(publisher.publication.materializar, 'versionado', return_value=versionado):
+            action = publisher.resume_pending(BRANCH)
+        self.assertFalse(any(c[:2] == ('pr', 'close') for c in calls))
+        return action, run
+
+    def test_data_only_batch_behind_main_is_updated_not_rebuilt(self):
+        """12-14/12: main avanza más rápido que dura la CI de la PR de datos; trasladarla cada vez que iba por
+        detrás rehizo los mismos 994 libros cuatro veces sin fusionar ninguna. Tras el corte solo lleva datos."""
+        action, run = self.resume(behind=7, paths=self.DATOS, mergeable='MERGEABLE')
+        self.assertEqual(action, 'resumed')
+        run.assert_called_once_with(BRANCH)
+
+    def test_behind_batch_is_still_carried_when_updating_is_not_enough(self):
+        casos = {'salida generada': dict(paths=self.DATOS + ['recomendaciones/libros/prueba/index.html'], mergeable='MERGEABLE'),
+                 'conflicto': dict(paths=self.DATOS, mergeable='CONFLICTING'),
+                 'sin calcular': dict(paths=self.DATOS, mergeable='UNKNOWN'),
+                 'rojo': dict(paths=self.DATOS, mergeable='MERGEABLE', failed=True)}
+        for nombre, caso in casos.items():
+            with self.subTest(nombre):
+                action, run = self.resume(behind=3, **caso)
+                self.assertEqual(action, 'carry')
+                run.assert_not_called()
+        with self.subTest('antes del corte'):
+            action, run = self.resume(behind=3, paths=self.DATOS, mergeable='MERGEABLE', versionado=True)
+            self.assertEqual(action, 'carry')
+            run.assert_not_called()
 
     def test_red_batch_is_regenerated_instead_of_retested(self):
         calls, gh = self.check_case(behind=0, failed=True)
