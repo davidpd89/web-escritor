@@ -84,6 +84,15 @@ class IndicesComponenteComunTests(unittest.TestCase):
         for hub in (BRC.author_hub_spec(), BRC.publisher_hub_spec()):
             self.assertTrue(pub.allowed_path(BRC.catalogue_page_url(3, hub['base']).lstrip('/') + 'index.html'), hub['key'])
 
+    def test_un_sello_con_nombre_de_autor_se_distingue_en_el_indice(self):
+        # Clase de fallo (CI de #2262): «DK» como Person y como Organization con @id distintos rompe check-canonical-entity-ids.
+        autores = {'Ana Autora', 'DK'}
+        libros = [{'id': 'b1', 'autores': ['DK'], 'fecha_publicacion': '2020-01-01'}]
+        self.assertIn("author_names = {n for b in books for n in b['autores']}", body('publisher_rows'))
+        self.assertIn("' (editorial)' if p['nombre'] in author_names", body('publisher_rows'))
+        self.assertIn("r['org_name']", body('publisher_hub_spec'))
+        self.assertTrue(autores & {n for b in libros for n in b['autores']})
+
 
 if __name__ == '__main__':
     unittest.main()

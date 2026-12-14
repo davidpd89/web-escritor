@@ -4118,6 +4118,7 @@ def publisher_owner(p):
 
 
 def publisher_rows(publishers, books, data, anchor):
+    author_names = {n for b in books for n in b['autores']}
     """Una fila por sello con libros en el catálogo, con la misma forma que las de autores."""
     index = category_index(data)
     by_slug = {}
@@ -4132,7 +4133,9 @@ def publisher_rows(publishers, books, data, anchor):
         owner = publisher_owner(p)
         extra = ['editorial-' + slugify(owner)]
         names = {n for b in bs for n in b['autores']}
-        rows.append({**stats, 'p': p, 'name': p['nombre'], 'owner': owner, 'owners': [owner], 'authors': len(names), 'categories': stats['categories'] + extra,
+        # Un sello que comparte nombre con un autor («DK», «Susaeta Ediciones») se distingue como en su ficha: el mismo nombre
+        # con dos @id distintos rompe check-canonical-entity-ids (CI de #2262).
+        rows.append({**stats, 'p': p, 'name': p['nombre'], 'org_name': p['nombre'] + ' (editorial)' if p['nombre'] in author_names else p['nombre'], 'owner': owner, 'owners': [owner], 'authors': len(names), 'categories': stats['categories'] + extra,
                      'pairs': stats['pairs'] + [('editorial', v) for v in extra]})
     return sort_hub_rows(rows)
 
@@ -4356,7 +4359,7 @@ def publisher_hub_spec():
             'title': 'Editoriales de los libros recomendados | David Porto Díaz', 'description': '{n} editoriales de los libros recomendados: filtra por tipo de libro, género y grupo editorial, y descubre sus últimos y próximos lanzamientos.',
             'other_link': '<a class="text-action" href="/recomendaciones/autores/">Autores</a>',
             'card': publisher_card, 'sorts': lambda rows: PUBLISHER_HUB_SORTS,
-            'schema_item': lambda r: {'@type': 'Organization', '@id': SITE + publisher_url(r['p']) + '#org', 'name': r['p']['nombre'], 'url': SITE + publisher_url(r['p'])}}
+            'schema_item': lambda r: {'@type': 'Organization', '@id': SITE + publisher_url(r['p']) + '#org', 'name': r['org_name'], 'url': SITE + publisher_url(r['p'])}}
 
 
 def render_publishers_index(catalogue_publishers, books, template, data=None, page_number=1):
