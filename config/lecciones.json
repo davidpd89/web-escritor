@@ -320,9 +320,10 @@
     {
       "id": "gritos-titulos",
       "clase": "datos",
-      "invariante": "Títulos con inicial caída (dERMATOLOGÍA) cuentan como gritos para el contrato y el normalizador.",
+      "invariante": "Títulos con inicial caída (dERMATOLOGÍA) o que abren gritando tres palabras («FEMINISMOS ENEMIGOS: TERFs, …») cuentan como gritos para el contrato y el normalizador: una sola regla (reading_titles.SHOUT_INICIO) que el contrato importa y tidy_title repara al entrar.",
       "control": [
-        "tests/test_reading_editorial_shouting.py"
+        "tests/test_reading_editorial_shouting.py",
+        "tests/test_reparar_en_origen.py"
       ],
       "estado": "automatica"
     },
@@ -463,6 +464,13 @@
       "clase": "CI",
       "invariante": "Un workflow que falla por el resultado de otras ejecuciones escribe en el registro (no solo en GITHUB_STEP_SUMMARY, que `gh run view --log-failed` no trae) cada hija como «<workflow>.yml failed (<id>)», y la autorreparación la sigue. La auditoría nocturna solo decía «exit code 1» y costó cuatro intentos de reparación a ciegas (run 48666552883, 11/12).",
       "control": ["tests/test_orquestador_nombra_el_fallo.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "reparar-en-origen",
+      "clase": "datos",
+      "invariante": "Un fallo de datos visto una vez no vuelve a pasar: toda regla reparable del contrato de datos tiene su reparador en scripts/reparar_en_origen.py (corre al entrar el dato, con el mismo detector que el contrato) y todo contrato de DATA_CONTRACTS está clasificado como reparable o no. Lo irreparable va a cuarentena y queda en data/reading-reglas-por-reparar.json como regla nueva por reparar.",
+      "control": ["tests/test_reparar_en_origen.py"],
       "estado": "automatica"
     }
   ],
