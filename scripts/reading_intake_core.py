@@ -33,6 +33,9 @@ def normalize_text(value: str) -> str:
 
 
 _SPACE_RUN = re.compile(r"\s{2,}")
+# «A bordo de sí misma :los relatos…», «The Hidden Society : Sueños»: el espacio va después de los dos puntos, no antes.
+# Solo entre letras: «1 : 2», «Re:Zero» y las horas no se tocan.
+_COLON_BEFORE = re.compile(r"(?<=[^\W\d_])\s+:+\s*(?=[^\s):])")
 _SPACE_BEFORE_PUNCT = re.compile(r"(?<=\w)[ \t\u00a0]+(?=[,.;:)!?])")  # mismo criterio que test_reading_full_synopsis_taxonomy
 
 
@@ -64,9 +67,9 @@ def decode_text_entities(value: str) -> str:
 
 def clean_title(value: str) -> str:
     """Texto público de título: colapsa secuencias de 2+ espacios (incluidos los
-    Unicode) en un único espacio y recorta los bordes. Idempotente; un espacio
+    Unicode) en un único espacio, recorta los bordes y pega los dos puntos a la palabra anterior («tema :sub» → «tema: sub»). Idempotente; un espacio
     suelto (p. ej. NBSP legítimo), la puntuación, tildes y demás Unicode no se tocan."""
-    return _SPACE_RUN.sub(" ", str(value)).strip()
+    return _COLON_BEFORE.sub(": ", _SPACE_RUN.sub(" ", str(value))).strip()
 
 
 _NAME_PARTICLES = {"de", "del", "la", "las", "los", "y", "van", "von", "der", "da", "di", "du", "le"}
