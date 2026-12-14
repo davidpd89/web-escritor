@@ -464,6 +464,15 @@
       "invariante": "Un workflow que falla por el resultado de otras ejecuciones escribe en el registro (no solo en GITHUB_STEP_SUMMARY, que `gh run view --log-failed` no trae) cada hija como «<workflow>.yml failed (<id>)», y la autorreparación la sigue. La auditoría nocturna solo decía «exit code 1» y costó cuatro intentos de reparación a ciegas (run 48666552883, 11/12).",
       "control": ["tests/test_orquestador_nombra_el_fallo.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "oraculo-de-paridad-distinto-del-motor",
+      "clase": "QA",
+      "invariante": "El oráculo de paridad del catálogo (qa/catalogue-filter-reference.mjs) desempata igual que el motor del navegador. #2238 cambió el motor y no el oráculo; la paridad solo corre en el carril de datos y no se vio hasta que la carga nocturna abrió su PR (20 de 160 consultas, 14/12). El control compara los criterios de desempate de ambos.",
+      "control": [
+        "tests/test_catalogue_oracle_desempate.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
