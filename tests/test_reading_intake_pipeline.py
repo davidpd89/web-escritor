@@ -15,6 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import reparar_en_origen  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -273,14 +274,11 @@ class ContractTests(unittest.TestCase):
     def test_catalogue_titles_are_bounded_distinct_and_name_the_author(self):
         data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
         books = [b for b in data['libros'] if b['estado'] == 'publicado']
-        # Agrupado por firma una vez, como same_author_books en la build (su caché solo vive dentro de main()):
+        # Agrupado por primer firmante una vez, como title_siblings en la build (su caché solo vive dentro de main()):
         # pasar la lista entera por libro era cuadrático y el test se llevaba 381 s de la puerta (05/12).
-        firmas = collections.defaultdict(list)
-        for b in books:
-            firmas[tuple(b['autores'])].append(b)
-        titles = {b['id']: builder.book_title(b, firmas[tuple(b['autores'])]) for b in books}
-        repeated = collections.Counter(titles.values())
-        incumplen('título único', {i: f'título repetido: {t}' for i, t in titles.items() if repeated[t] > 1})
+        # titulos_repetidos es el detector que también usa el reparador de entrada (reparar_en_origen).
+        titles = reparar_en_origen.titulos_de(books, builder.book_title)
+        incumplen('título único', reparar_en_origen.titulos_repetidos(titles))
         incumplen('título de 75 caracteres como mucho', {i: f'{len(t)} caracteres: {t}' for i, t in titles.items() if len(t) > 75})
         anonymous = {b['id']: f'sin autor en el título: {titles[b["id"]]}' for b in books if not builder.author_in_title(b, titles[b['id']])}
         incumplen('ningún título sin autor (ni abreviado)', anonymous)

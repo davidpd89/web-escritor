@@ -25,6 +25,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+from datetime import date
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Optional
@@ -175,9 +176,90 @@ def repara_dos_puntos(book, ctx):
     return cambiar_titulo(book, _glue_colons(_titulo(book)))
 
 
+# --- precios y fechas de oferta (test_market_published_offer_chronology.test_price_dates) ---------------------------
+PRECIO_MINIMO_CENTIMOS = 100  # por debajo es un precio mal leído (99 de un ebook: 10 de las últimas 14 cargas)
+
+
+def _fecha(texto):
+    try:
+        return date.fromisoformat(texto)
+    except (TypeError, ValueError):
+        return None
+
+
+def precio_incumple(book, option, hoy=None):
+    """Motivo si la oferta con precio incumple la cronología/valor del contrato, None si cumple. La MISMA función la
+    usa el contrato (tests/test_market_published_offer_chronology.py) y el reparador de entrada."""
+    hoy = hoy or date.today()
+    comprobada, revision = _fecha(option.get('fecha_verificacion')), _fecha(book.get('precios_amazon_revision'))
+    if comprobada and revision and comprobada > revision:
+        return 'precio posterior a la última revisión'
+    if revision and revision > hoy:
+        return 'revisión en el futuro'
+    precio = option.get('precio_centimos')
+    if not isinstance(precio, int) or isinstance(precio, bool):
+        return 'precio no entero'
+    if precio < PRECIO_MINIMO_CENTIMOS:
+        return 'precio sospechoso'
+    return None
+
+
+def _ofertas_con_precio(book):
+    return [o for o in book.get('formatos_compra') or () if isinstance(o, dict) and 'precio_centimos' in o]
+
+
+def detecta_precios(book, hoy=None):
+    for opcion in _ofertas_con_precio(book):
+        if motivo := precio_incumple(book, opcion, hoy):
+            return f'{book.get("id")}/{opcion.get("formato")}: {motivo}'
+    return None
+
+
+def repara_precios(book, ctx, hoy=None):
+    """Un precio que no es de fiar se retira (la oferta sigue, sin precio, hasta que el barrido traiga otro) y las
+    fechas se acotan: verificación ≤ revisión ≤ hoy. Nunca se inventa un precio."""
+    hoy = hoy or date.today()
+    cambios = 0
+    revision = _fecha(book.get('precios_amazon_revision'))
+    if revision and revision > hoy:
+        book['precios_amazon_revision'], revision = hoy.isoformat(), hoy
+        cambios += 1
+    for opcion in _ofertas_con_precio(book):
+        comprobada = _fecha(opcion.get('fecha_verificacion'))
+        if comprobada and revision and comprobada > revision:
+            opcion['fecha_verificacion'] = revision.isoformat()
+            cambios += 1
+        precio = opcion['precio_centimos']
+        if not isinstance(precio, int) or isinstance(precio, bool) or precio < PRECIO_MINIMO_CENTIMOS:
+            opcion.pop('precio_centimos')
+            opcion.pop('precio_referencia_centimos', None)  # una referencia sin precio no se puede mostrar
+            cambios += 1
+    return cambios
+
+
+# --- título único (tests/test_reading_intake_pipeline.py: «título único») -----------------------------------------
+def titulos_de(libros, titulo_de):
+    """{id: <title>} de las fichas publicadas. `titulo_de(libro, hermanos)` es builder.book_title; se agrupa por primer
+    firmante una vez (la cola «Autor y otros» es común a firmas distintas; por libro sería cuadrático)."""
+    publicados = [b for b in libros if b.get('estado') == 'publicado']
+    firmas = {}
+    for b in publicados:
+        firmas.setdefault(b['autores'][0], []).append(b)
+    return {b['id']: titulo_de(b, firmas[b['autores'][0]]) for b in publicados}
+
+
+def titulos_repetidos(titulos):
+    """{id: motivo} de las fichas cuyo <title> coincide con el de otra. Mismo detector que el contrato."""
+    veces = {}
+    for t in titulos.values():
+        veces[t] = veces.get(t, 0) + 1
+    return {i: f'título repetido: {t}' for i, t in titulos.items() if veces[t] > 1}
+
+
 REGLAS = {
-    'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
+    'precios': Regla('precios', detecta_precios, repara_precios),
+    'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
     'mojibake': Regla('mojibake', detecta_mojibake, _repara_con(reading_normalizar.normalizar_titulo)),
@@ -190,6 +272,16 @@ REGLAS = {
     'fechas_urls': Regla('fechas_urls', _detecta_con(lambda b: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
                          lambda b, ctx: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
 }
+
+# Reglas que miran el LOTE (un título repetido lo es respecto a otra ficha): la reparación no está en el dato sino en
+# la función que genera el valor comparado, y es la misma que usa el contrato (builder.book_title). Una causa de
+# cuarentena «título único» vista una vez se corrige ahí y deja de apartar; el contrato la sigue vigilando.
+REGLAS_DE_LOTE = {
+    'titulo_unico': 'scripts/build-reading-catalogue.py: book_title/title_siblings (cola «Autor y otros» común a firmas '
+                    'distintas con el mismo primer autor); detector: titulos_repetidos',
+}
+# Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
+FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios'}
 
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.
@@ -204,8 +296,6 @@ CONTRATOS = {
     'test_book_modified_date_parity.ModifiedDateParity.test_dates_match_published_pages': 'fechas_urls',
     'test_reading_display_title.DisplayTitleTest.test_siempre_prefijo_y_nunca_vacio_en_el_catalogo': 'titulo_vacio',
     'test_reading_intake_pipeline.ContractTests.test_catalogue_titles_are_bounded_distinct_and_name_the_author': 'titulo_largo',
-    # Se repara al entrar en clean_title (reading_intake_core), no con una regla de este registro.
-    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': None,
     # Sin reparación de entrada: comparan páginas, índices o relaciones DERIVADAS del catálogo (se regeneran), o
     # exigen una decisión editorial/comercial que ningún script puede tomar.
     'test_reading_affiliate_card_ux': None, 'test_reading_card_contract': None, 'test_reading_catalogue_geo': None,

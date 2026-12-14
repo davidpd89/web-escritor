@@ -162,7 +162,9 @@ def resume_pending(branch):
     current main and rebuilds pages and indices, without querying the sources again; the PR stays open until the
     replacement exists; also red but behind main: the fix may already be in main, so its data is rebuilt with the
     new code instead of being queried again, 06/11: one failed test discarded 181 accepted books) or 'regenerate'
-    (red after its rerun and already on current main: closed, the caller runs the full intake).
+    (red after its rerun and already on current main: closed, the caller runs the full intake) or 'esperar_main'
+    (red AND main-contratos is red on main: the failure is code in main, not this data; nothing is closed,
+    carried or regenerated, the data stay untouched until main is green again).
     Old HTML/indices may conflict with a newer renderer or lack new workflows, so stale output is never merged.
     Never close a human PR or a proposal containing non-generated changes (generated_by_bot lo decide por los
     commits, no por quién abrió la PR).
@@ -191,6 +193,10 @@ def resume_pending(branch):
     current = json.loads(publication.gh('pr', 'view', branch, '--json', 'headRefOid'))
     if current['headRefOid'] != pr['headRefOid']:
         raise ValueError('Pending proposal changed during validation')
+    if failed and main_en_rojo():
+        # 14/12: una PR de datos roja por un contrato que también falla en main se cerraba y se regeneraba (otra
+        # consulta a las fuentes) para caer en la misma puerta. Un rojo de código no se arregla con datos nuevos.
+        return 'esperar_main'
     if not failed and al_dia_con_update_branch(pr, paths):
         # Tras el corte del HTML (ADR 0002) la PR solo lleva datos y portadas: ir por detrás de main no deja nada
         # obsoleto (el despliegue materializa desde main fusionado). run() hace update-branch y sigue su CI.
@@ -204,6 +210,21 @@ def resume_pending(branch):
                    'como referencia; el escritor diario vuelve a consultar las fuentes y regenera los artefactos con el código actual. '
                    'No se fusionan páginas ni índices obsoletos.')
     return 'regenerate'
+
+
+def main_en_rojo():
+    """True si main-contratos acabó en rojo en main (rojo de CÓDIGO: lo mismo caería en la puerta de cualquier PR de
+    datos). Abierto ante cualquier duda: sin flujo, sin gh o sin ejecuciones terminadas es «no sé» = False, y la PR
+    sigue el camino de siempre. Misma regla que main_verde (la que decide antes de consultar las fuentes)."""
+    try:
+        import sys
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        import main_verde
+        runs = json.loads(publication.gh('run', 'list', '--workflow', main_verde.FLUJO, '--branch', 'main', '--limit', '20',
+                                         '--json', 'databaseId,status,conclusion,headSha,createdAt'))
+        return main_verde.estado(runs)[0] == 'rojo'
+    except Exception:  # noqa: BLE001 - falla abierto
+        return False
 
 
 def al_dia_con_update_branch(pr, paths, *, versionado=None):

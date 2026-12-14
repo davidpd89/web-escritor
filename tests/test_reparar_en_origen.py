@@ -12,11 +12,14 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reparar_en_origen as origen  # noqa: E402
+import reading_quarantine  # noqa: E402
+build_catalogo = reading_quarantine.build  # el módulo build-reading-catalogue.py ya cargado por la cuarentena
 from reading_titles import SHOUT_INICIO, grita_al_inicio, tidy_title, titulo_legible  # noqa: E402
 
 
@@ -49,7 +52,7 @@ class ClasificacionDelContrato(unittest.TestCase):
         self.assertEqual(huerfanas, [], 'contrato clasificado que ya no está en la puerta')
 
     def test_toda_regla_reparable_tiene_reparador(self):
-        for contrato, regla in {**origen.CONTRATOS, **origen.FAMILIAS}.items():
+        for contrato, regla in {**origen.CONTRATOS, **origen.FAMILIAS, **origen.FAMILIAS_ESPECIFICAS}.items():
             if regla is None:
                 continue
             self.assertIn(regla, origen.REGLAS, contrato)
@@ -63,6 +66,94 @@ class ClasificacionDelContrato(unittest.TestCase):
     def test_las_familias_de_la_puerta_estan_clasificadas(self):
         for familia in _puerta().DATA_FAMILIES:
             self.assertIn(familia, origen.FAMILIAS)
+
+
+    def test_contratos_sueltos_de_familia_existen_y_las_reglas_de_lote_dicen_donde_estan(self):
+        for contrato in origen.FAMILIAS_ESPECIFICAS:
+            self.assertTrue((ROOT / 'tests' / f'{contrato}.py').is_file(), contrato)
+        for regla, donde in origen.REGLAS_DE_LOTE.items():
+            self.assertTrue((ROOT / donde.split(':')[0]).is_file(), regla)
+
+
+def _libro_ebook_99():  # isbn-9791370093549 y otros 9: «precio sospechoso» en 10 de las últimas 14 cargas
+    return {'id': 'isbn-9791370093549', 'estado': 'publicado', 'precios_amazon_revision': '2026-12-12',
+            'formatos_compra': [
+                {'fecha_verificacion': '2026-12-12', 'formato': 'tapa-dura', 'precio_centimos': 1515, 'precio_referencia_centimos': 1595},
+                {'fecha_verificacion': '2026-12-12', 'formato': 'ebook', 'precio_centimos': 99, 'precio_referencia_centimos': 433},
+                {'fecha_verificacion': '2026-12-12', 'formato': 'audiolibro', 'precio_centimos': 503}]}
+
+
+# Cuarentenas reales de las cargas 09–14/12/2026 (PR automation/reading-catalogue-*): firmas distintas, mismo primer autor.
+_TITULOS_REALES = [  # (autores, título) tal como estaban en la cuarentena
+    (['Ubaldo Cuesta', 'Almudena Barrientos-Báez', 'Victoria CUESTA DIAZ'],
+     'Neurocomunicación y neuromarketing: nuevos escenarios y tendencias.: 3 (Comunicación, Neurocomunicación y Salud)'),
+    (['Ubaldo Cuesta', 'Almudena Barrientos-Báez'],
+     'Neurocomunicación y neuromarketing: nuevos desarrollos y avances en el siglo XXI: 5 (Comunicación, Neurocomunicación y Salud)'),
+    (['Francisco Alejo Fernández', 'Alberto del Campo Tejedor', 'Josefina Prado Aragonés', 'Mª del Valle Ojeda Calvo', 'Mª Jesús Bajo Martínez'],
+     'Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 2. MASTER-D'),
+    (['Francisco Alejo Fernández', 'Alberto del Campo Tejedor', 'Josefina Prado Aragones', 'Mª del Valle Ojeda Calvo', 'Mª Jesús Bajo Martínez'],
+     'Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario. Volumen 3'),
+    (['Francisco Alejo Fernández', 'José Manuel Camacho Delgado', 'Alberto del Campo Tejedor', 'Victoria Estevez Mejias', 'José Jurado Morales',
+      'Catalina Quesada Gómez', 'Mª del Valle Ojeda Calvo', 'Mª Jesús Bajo Martínez'],
+     'Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario Volumen 4'),
+    (['Agurtzane Paz Moro', 'Igor Santos Salazar', 'Lucía Lahoz Gutiérrez', 'Emiliana Ramos', 'Consuelo Villacorta Macho', 'Ana Galdós Monfort', 'José Ramón Díaz de Durana'],
+     '«Libros de Cámara del Concejo». Actas Municipales de Vitoria (1481-1482): 19 (Inéditos de Historia)'),
+]
+
+
+def _libros_titulo_repetido():
+    return [{'id': f'isbn-97800000000{i}', 'estado': 'publicado', 'titulo': titulo, 'autores': autores}
+            for i, (autores, titulo) in enumerate(_TITULOS_REALES)]
+
+
+class CasosRealesDeCuarentena(unittest.TestCase):
+    """Cada causa de las cuarentenas de las últimas 10+ cargas (scripts/cuarentenas_historicas.py) es un caso aquí."""
+
+    def test_ebook_a_99_centimos_pierde_el_precio_y_el_contrato_ya_no_lo_marca(self):
+        libro = _libro_ebook_99()
+        self.assertIn('precio sospechoso', origen.detecta_precios(libro, date(2026, 12, 14)))
+        self.assertEqual(origen.reparar([libro]).get('precios'), 1)
+        ebook = next(o for o in libro['formatos_compra'] if o['formato'] == 'ebook')
+        self.assertNotIn('precio_centimos', ebook)
+        self.assertNotIn('precio_referencia_centimos', ebook)
+        self.assertEqual([o.get('precio_centimos') for o in libro['formatos_compra'] if o['formato'] != 'ebook'], [1515, 503])
+        self.assertIsNone(origen.detecta_precios(libro))
+
+    def test_fechas_de_precio_se_acotan_y_un_precio_no_entero_se_retira(self):
+        libro = {'id': 'x', 'precios_amazon_revision': '2099-01-01',
+                 'formatos_compra': [{'formato': 'ebook', 'fecha_verificacion': '2099-02-01', 'precio_centimos': '5,99'},
+                                     {'formato': 'tapa-blanda', 'fecha_verificacion': '2099-02-01', 'precio_centimos': 1200}]}
+        self.assertEqual(origen.reparar([libro]), {'precios': 1})
+        self.assertIsNone(origen.detecta_precios(libro))
+        self.assertLessEqual(libro['precios_amazon_revision'], date.today().isoformat())
+        self.assertNotIn('precio_centimos', libro['formatos_compra'][0])
+        self.assertEqual(libro['formatos_compra'][1]['precio_centimos'], 1200)
+
+    def test_espacio_antes_de_dos_puntos_se_repara_con_el_mismo_detector_del_contrato(self):
+        libro = {'id': 'x', 'titulo': 'A bordo de sí misma :los relatos', 'descripcion_breve': 'A bordo de sí misma :los relatos, de Ana. Edición.'}
+        self.assertTrue(origen.detecta_dos_puntos(libro))
+        origen.reparar([libro])  # (normalizar ya lo pega; la regla garantiza el mismo detector que el contrato)
+        self.assertEqual(libro['titulo'], 'A bordo de sí misma: los relatos')
+        self.assertTrue(libro['descripcion_breve'].startswith(libro['titulo']))
+        self.assertIsNone(origen.detecta_dos_puntos(libro))
+
+    def test_precio_limpio_no_se_toca(self):
+        libro = {'id': 'x', 'precios_amazon_revision': '2026-12-12',
+                 'formatos_compra': [{'formato': 'ebook', 'fecha_verificacion': '2026-12-12', 'precio_centimos': 100}]}
+        copia = json.loads(json.dumps(libro))
+        self.assertEqual(origen.reparar([libro]), {})
+        self.assertEqual(libro, copia)
+
+    def test_titulos_repetidos_de_las_cuarentenas_reales_ya_no_se_repiten(self):
+        libros = _libros_titulo_repetido()
+        # Con el generador de antes (hermanos solo de la misma firma exacta) chocaban; con el de ahora no.
+        antes = origen.titulos_repetidos({b['id']: build_catalogo.book_title(b, [x for x in libros if x['autores'] == b['autores']]) for b in libros})
+        self.assertTrue(antes, 'el caso real ya no reproduce el fallo original: revisa el fixture')
+        titulos = origen.titulos_de(libros, build_catalogo.book_title)
+        self.assertEqual(origen.titulos_repetidos(titulos), {})
+        for b in libros:
+            self.assertLessEqual(len(titulos[b['id']]), 75)
+            self.assertTrue(build_catalogo.author_in_title(b, titulos[b['id']]), titulos[b['id']])
 
 
 class CasosReales(unittest.TestCase):
