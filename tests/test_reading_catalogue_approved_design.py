@@ -67,8 +67,8 @@ def test_author_and_publisher_filters_use_the_same_panel_and_valid_form_ownershi
     data = reading_catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     builder.index_categories(data)
     authors = builder.render_author_filters(data, [], {})
-    publishers = builder.filter_panel('<label>Buscar<input name="q"></label>', '', '', index=True)
-    for markup, form_id in [(authors, 'catalogue-search-form'), (publishers, 'catalogue-index-form')]:
+    publishers = builder.render_hub_filters(data, [], {}, builder.publisher_hub_spec())
+    for markup, form_id in [(authors, 'catalogue-search-form'), (publishers, 'catalogue-search-form')]:
         assert f'input form="{form_id}"' in markup
         assert f'form id="{form_id}"' in markup
         assert '<div class="catalogue-refine"' in markup
