@@ -24,6 +24,9 @@ import zipfile
 from collections import Counter
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import gh_listas  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = 'reading-catalogue-sync.yml'
 # Fallos de CÓDIGO del propio flujo (no del dato): trazas de Python o de los pasos de QA/CI.
@@ -114,8 +117,7 @@ def gh(*args: str, binario: bool = False):
 def run_con_artefacto(run_id: str | None):
     if run_id:
         return run_id
-    salida = gh('run', 'list', '-w', WORKFLOW, '-L', '8', '--json', 'databaseId,status,conclusion')
-    for r in json.loads(salida or '[]'):
+    for r in gh_listas.ultimas(gh, 'run', 'list', '-w', WORKFLOW, '--json', 'databaseId,status,conclusion', n=8):
         if r['status'] == 'completed':
             return str(r['databaseId'])
     return None
@@ -152,7 +154,7 @@ def main(argv=None) -> int:
                     informe = json.loads(z.read('publisher-report.json')) if 'publisher-report.json' in nombres else {}
     pr = None
     rama = informe.get('trasladada_de') or f'automation/reading-catalogue-%-{run_id}'
-    prs = json.loads(gh('pr', 'list', '--state', 'all', '-L', '30', '--json', 'number,state,mergeStateStatus,headRefName') or '[]')
+    prs = gh_listas.ultimas(gh, 'pr', 'list', '--state', 'all', '--json', 'number,state,mergeStateStatus,headRefName', n=30)
     for p in prs:
         if p['headRefName'].startswith('automation/reading-catalogue-') and (p['headRefName'].endswith(run_id) or p['headRefName'] == rama):
             pr = p

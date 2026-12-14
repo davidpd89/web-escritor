@@ -31,6 +31,7 @@ from typing import Callable, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
+from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import grita_al_inicio, is_shouting, tidy_title, titulo_legible  # noqa: E402
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
@@ -186,21 +187,21 @@ def repara_precio_sospechoso(book, ctx):
     return len(opciones)
 
 
-def detecta_espacio_dos_puntos(book):
-    """«A bordo de sí misma :los relatos»: la misma limpieza que usa la entrada (clean_title) es la que detecta."""
-    from reading_intake_core import clean_title
-    return 'espacio antes de «:»' if _titulo(book) and clean_title(_titulo(book)) != _titulo(book) else None
+def detecta_dos_puntos(book):
+    """Espacio antes de «:» en el título («tema :sub»). Mismo criterio que clean_title (_glue_colons): lo usa el
+    contrato tests/test_titulo_dos_puntos.py, así que reparar y vetar nunca discrepan."""
+    titulo = _titulo(book)
+    return 'espacio antes de «:» en el título' if titulo and _glue_colons(titulo) != titulo else None
 
 
-def repara_espacio_dos_puntos(book, ctx):
-    from reading_intake_core import clean_title
-    return cambiar_titulo(book, clean_title(_titulo(book)))
+def repara_dos_puntos(book, ctx):
+    return cambiar_titulo(book, _glue_colons(_titulo(book)))
 
 
 REGLAS = {
-    'espacio_dos_puntos': Regla('espacio_dos_puntos', detecta_espacio_dos_puntos, repara_espacio_dos_puntos),
     'precio_sospechoso': Regla('precio_sospechoso', detecta_precio_sospechoso, repara_precio_sospechoso),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
+    'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
     'mojibake': Regla('mojibake', detecta_mojibake, _repara_con(reading_normalizar.normalizar_titulo)),
@@ -217,8 +218,8 @@ REGLAS = {
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.
 CONTRATOS = {
-    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'espacio_dos_puntos',
     'test_reading_editorial_shouting': 'gritos',
+    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
     'test_reading_author_split': 'autores',
     'test_published_book_author_parity': 'autores',
@@ -227,6 +228,8 @@ CONTRATOS = {
     'test_book_modified_date_parity.ModifiedDateParity.test_dates_match_published_pages': 'fechas_urls',
     'test_reading_display_title.DisplayTitleTest.test_siempre_prefijo_y_nunca_vacio_en_el_catalogo': 'titulo_vacio',
     'test_reading_intake_pipeline.ContractTests.test_catalogue_titles_are_bounded_distinct_and_name_the_author': 'titulo_largo',
+    # Se repara al entrar en clean_title (reading_intake_core), no con una regla de este registro.
+    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': None,
     # Sin reparación de entrada: comparan páginas, índices o relaciones DERIVADAS del catálogo (se regeneran), o
     # exigen una decisión editorial/comercial que ningún script puede tomar.
     'test_reading_affiliate_card_ux': None, 'test_reading_card_contract': None, 'test_reading_catalogue_geo': None,
