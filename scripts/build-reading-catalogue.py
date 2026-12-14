@@ -1695,7 +1695,8 @@ def release_line(b, upcoming=False, ribbon=False):
 def byline(b):
     """Editorial y páginas justo debajo del autor, sin etiquetas."""
     parts = [publisher_link(b), ('<span class="catalogue-pages">' + esc(b['numero_paginas']) + ' páginas</span>') if b.get('numero_paginas') else '']
-    return '<p class="catalogue-byline">' + '<span aria-hidden="true"> · </span>'.join(x for x in parts if x) + '</p>' if any(parts) else ''
+    full = ' · '.join(x for x in (b.get('editorial') or '', (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if x)
+    return '<p class="catalogue-byline" title="' + esc(full) + '">' + '<span aria-hidden="true"> · </span>'.join(x for x in parts if x) + '</p>' if any(parts) else ''
 
 
 BOX_ORDER = ('tapa-dura', 'tapa-blanda', 'ebook', 'audiolibro')
@@ -1764,6 +1765,29 @@ def trial_links(b, by_format):
     return '<p class="catalogue-formats__audible"><small>' + anchors + ' · ' + TRIAL_NOTICE + '</small></p>'
 
 
+PAPER_PAIR = ('tapa-dura', 'tapa-blanda')
+
+
+def paper_pair_cell(b, by_format, own, anchor):
+    """Tarjeta: tapa dura y blanda en UNA fila («Tapa dura / blanda · 10 € / 12 €»). Si falta uno, un guion en su sitio.
+    Cada precio sigue siendo un enlace con su `data-purchase-format`; el lector de pantalla oye cada formato por separado."""
+    prices = []
+    for f in PAPER_PAIR:
+        o = by_format.get(f)
+        if not o and f == own and b.get('amazon_busqueda_isbn'):
+            o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
+        if not o:
+            prices.append(f'<span class="catalogue-format is-missing" data-pair-missing="{f}"><strong aria-hidden="true">—</strong><span class="sr-only">{FORMATS[f]}: sin precio comprobado</span></span>')
+            continue
+        price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver'
+        found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
+        badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
+        said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
+        prices.append(f'<a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><strong>{price}{badge}</strong><span class="sr-only"> {FORMATS[f]}{said} (otra pestaña)</span></a>')
+    return ('<li class="catalogue-format-pair"><span class="catalogue-format-pair__label"><span class="catalogue-format-pair__tapa">Tapa </span>dura / blanda</span>'
+            '<span class="catalogue-format-pair__prices">' + '<span aria-hidden="true">/</span>'.join(prices) + '</span></li>')
+
+
 def format_box(b, compact=False, anchor=None, trial=True):
     """Los cuatro formatos siempre en el mismo orden.
 
@@ -1776,6 +1800,10 @@ def format_box(b, compact=False, anchor=None, trial=True):
     own = b.get('formato_edicion')
     cells = []
     for f in BOX_ORDER:
+        if compact and f in PAPER_PAIR:
+            if f == PAPER_PAIR[0]:
+                cells.append(paper_pair_cell(b, by_format, own, anchor))
+            continue
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}

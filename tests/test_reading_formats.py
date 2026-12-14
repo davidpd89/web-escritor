@@ -147,6 +147,26 @@ class FormatBoxTest(unittest.TestCase):
         for f in m.BOX_ORDER:
             self.assertIn(f, m.MISSING_LABEL)
 
+    def test_card_paper_prices_share_one_line_with_a_dash_when_one_is_missing(self):
+        # 14/12 (samuel32): tapa dura y blanda en una sola fila; la tarjeta no crece cuando falta uno.
+        both = {**BOOK, 'formatos_compra': [
+            {**BOOK['formatos_compra'][0], 'formato': 'tapa-dura', 'precio_centimos': 2000},
+            {**BOOK['formatos_compra'][0], 'formato': 'tapa-blanda', 'precio_centimos': 1200}]}
+        box = m.format_box(both, compact=True)
+        self.assertEqual(box.count('class="catalogue-format-pair"'), 1)
+        self.assertRegex(box, r'data-purchase-format="tapa-dura"[^>]*><strong>20,00 €</strong>.*data-purchase-format="tapa-blanda"[^>]*><strong>12,00 €</strong>')
+        only_soft = {**both, 'formatos_compra': both['formatos_compra'][1:], 'formato_edicion': None, 'amazon_busqueda_isbn': None}
+        box = m.format_box(only_soft, compact=True)
+        self.assertEqual(box.count('class="catalogue-format-pair"'), 1)
+        self.assertIn('data-pair-missing="tapa-dura"><strong aria-hidden="true">—</strong>', box)
+        self.assertIn('data-purchase-format="tapa-blanda"', box)
+        # La ficha (no compacta) sigue con las cuatro casillas.
+        self.assertNotIn('catalogue-format-pair', m.format_box(both))
+
+    def test_card_byline_keeps_the_full_text_in_title(self):
+        book = {**BOOK, 'editorial': 'Editorial con un nombre larguísimo', 'numero_paginas': 321}
+        self.assertIn('title="Editorial con un nombre larguísimo · 321 páginas"', m.byline(book))
+
     def test_amazon_links_ask_for_spanish(self):
         self.assertEqual(m.amazon_es(URL), URL + '&language=es_ES')
         self.assertEqual(m.amazon_es('https://www.amazon.es/dp/X'), 'https://www.amazon.es/dp/X?language=es_ES')
