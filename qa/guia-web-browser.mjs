@@ -36,8 +36,8 @@ const OBLIGATORIOS = {
   ficha: {exacto: false, escritorio: ['La ficha del libro']},
   generos: {exacto: true, escritorio: ['Libros por género', 'Elige un género', '¿Prefieres filtrar?']},
   genero: {exacto: false, escritorio: ['Este género']},
-  // En móvil el buscador de sellos va en el cajón «Filtrar» (#2134) y su paso se salta (pendiente: paso que señale el botón).
-  sellos: {exacto: true, escritorio: ['Las editoriales', 'Encuentra un sello', 'Elige uno'], movil: ['Las editoriales', 'Elige uno']},
+  // Desde #2242 (editoriales con el diseño de la tarjeta de libro) el buscador de sellos también está a la vista en móvil.
+  sellos: {exacto: true, escritorio: ['Las editoriales', 'Encuentra un sello', 'Elige uno']},
   sello: {exacto: false, escritorio: ['Esta editorial', 'Sus libros']},
   atlas: {exacto: true, escritorio: ['El atlas literario', 'Busca un lugar', 'Los lugares']},
   // «Cerradas» solo sale si hay convocatorias cerradas a la vista.
