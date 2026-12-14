@@ -197,6 +197,8 @@ CONTRATOS = {
     'test_reading_title_only_fiction.PublishedCatalogueTests': None, 'test_reading_full_synopsis_taxonomy': None,
     'test_reading_itemlist_detail_title_parity': None, 'test_reading_llms_index': None,
     'test_reading_multibook_ics_page_parity': None, 'test_reading_open_graph_book': None,
+    'test_author_names.DatosReales': None,   # una persona con una grafía: lo unifica normalize-reading-authors
+    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': None,
     'test_reading_pvp_coherence': None, 'test_reading_related_books': None, 'test_reading_taxonomy_derived': None,
     'test_published_book_jsonld_identity_parity': None, 'test_book_title_schema_consistency': None,
     'test_reading_category_invariants': None, 'test_book_heading_unique': None,
