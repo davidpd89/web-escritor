@@ -16,7 +16,13 @@ import urllib.request
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 
 
+ORIGENES = ('https://davidportodiaz.com/', 'https://www.davidportodiaz.com/')
+
+
 def get(url, timeout=30):
+    # Solo la web propia: --base y las URL del sitemap no pueden llevar a otro host (Sonar S8703).
+    if not url.startswith(ORIGENES):
+        raise ValueError(f'URL fuera de la web: {url}')
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'es'})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -31,9 +37,9 @@ def fichas(base, n, semilla):
     urls = []
     for h in hijos:
         if '/sitemap' in h and 'libros' in h:
-            urls += re.findall(r'<loc>([^<]*/recomendaciones/libros/[^<]+)</loc>', get(h)[1])
+            urls += [u for u in re.findall(r'<loc>([^<]+)</loc>', get(h)[1]) if '/recomendaciones/libros/' in u]
     if not urls:  # sitemap plano
-        urls = re.findall(r'<loc>([^<]*/recomendaciones/libros/[^<]+)</loc>', idx)
+        urls = [u for u in hijos if '/recomendaciones/libros/' in u]
     random.Random(semilla).shuffle(urls)
     return urls[:n]
 
