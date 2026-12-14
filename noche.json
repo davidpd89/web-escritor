@@ -1,41 +1,17 @@
 {
- "dia": "2026-12-13",
+ "dia": "2026-12-14",
  "intentos": [
   {
-   "run": 49045146958,
+   "run": 49184414269,
    "intento": 1,
-   "sha": "2be9f258029b3ff82ef5159965b9bac41e386bfd",
+   "sha": "66a09f53ee250cc19cb69bc3465acdc2e2c5848b",
    "motivo": "respaldo",
-   "inicio": "2026-12-13T00:25:43Z",
-   "fin": "2026-12-13T04:21:38Z",
-   "resultado": "aplazado",
+   "inicio": "2026-12-14T00:30:11Z",
+   "fin": null,
+   "resultado": "en_curso",
    "clase": null,
    "firma": null,
-   "codigo": "e7e9751213efe4bc6059db53c055c12004491562"
-  },
-  {
-   "run": 49053189785,
-   "intento": 1,
-   "sha": "38cdb94ac84eed7446bb8396116bf4429e073e28",
-   "motivo": "cadena",
-   "inicio": "2026-12-13T04:25:12Z",
-   "fin": "2026-12-13T06:35:23Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "regla: rutas no permitidas",
-   "codigo": "a245b34192989f2a27a6eef19bf384038d5eab8d"
-  },
-  {
-   "run": 49084220846,
-   "intento": 1,
-   "sha": "ff0ddb84a5d053b6dfd4b85e20d374d80830d261",
-   "motivo": "manual",
-   "inicio": "2026-12-13T08:03:09Z",
-   "fin": "2026-12-13T11:53:10Z",
-   "resultado": "aplazado",
-   "clase": null,
-   "firma": null,
-   "codigo": "fe71ff617cba6c96dcddc6ac1ff45d1648950b4f"
+   "codigo": "7d6779be0ca9c4200c4d9cbcd8c224d92cd6652a"
   }
  ]
 }
