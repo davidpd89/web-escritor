@@ -13,7 +13,7 @@ import re
 import time
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, build_opener, HTTPRedirectHandler
 from urllib.robotparser import RobotFileParser
@@ -147,8 +147,23 @@ class _Redirects(HTTPRedirectHandler):
         return redirected
 
 
+STALE_MAX_SEGUNDOS = 30 * 86400  # una copia más vieja que esto ya no sustituye a una fuente caída
+
+
+def _es_caida(exc):
+    """Fallo de la fuente o de la red (no una decisión nuestra: robots, host no permitido, presupuesto, tamaño)."""
+    if isinstance(exc, HTTPError):
+        return exc.code == 429 or exc.code >= 500
+    if isinstance(exc, SourceError):
+        return str(exc) == 'Respuesta editorial incompleta'
+    return True  # URLError, timeout, conexión cortada
+
+
 class CachedHTTP:
     """Every physical request counts; one attempt, then next-run backoff.
+
+    Fuente caída (5xx, 429, red, corte): con una copia conocida de menos de 30 días se sirve esa copia caducada
+    (`self.stale` la cuenta) en vez de fallar; sin copia, el error sigue siendo el de siempre.
 
     Fixed reviewed hosts also constrain redirects. Cache holds public responses
     in local/Actions cache only, never in the published dataset or artifacts.
@@ -160,7 +175,7 @@ class CachedHTTP:
         self.budget = budget
         self.delay = delay
         self.now = now or time.time
-        self.requests = self.hits = 0
+        self.requests = self.hits = self.stale = 0
         self.last_request = 0.0
         self.robots = {}
         self.opener = build_opener(_Redirects(self.hosts, self._before_request))
@@ -173,6 +188,18 @@ class CachedHTTP:
             time.sleep(pause)
         self.requests += 1
         self.last_request = time.monotonic()
+
+    def _descargar(self, req, limit):
+        with self.opener.open(req, timeout=25) as response:
+            allowed_url(response.url, self.hosts)
+            content = response.read(limit + 1)
+            if len(content) > limit:
+                raise SourceError('Respuesta editorial demasiado grande')
+            expected = response.headers.get('Content-Length', '')
+            # A connection cut mid-body must not be cached as the page for 30 days.
+            if expected.isdigit() and len(content) < int(expected):
+                raise SourceError('Respuesta editorial incompleta')
+        return content
 
     def get(self, url, *, ttl=86400, limit=5_000_000, robots=True):
         allowed_url(url, self.hosts)
@@ -193,6 +220,7 @@ class CachedHTTP:
                 raise SourceError('La fuente no permite esta ruta en robots.txt')
         key = hashlib.sha256(url.encode()).hexdigest()
         body, stamp = self.cache / (key + '.body'), self.cache / (key + '.json')
+        age = None
         if body.is_file() and stamp.is_file():
             # Una entrada dañada (runner muerto a mitad, caché restaurada rota) es un fallo de caché, no de la
             # fuente: se vuelve a pedir (R3-06 de GPT, 25/11). Antes fallaba en cada carga aunque la web respondiera.
@@ -203,18 +231,19 @@ class CachedHTTP:
                     self.hits += 1
                     return content
             except (ValueError, KeyError, TypeError, OSError):
-                pass
+                age = None
         self._before_request()
         req = Request(url, headers={'User-Agent': AGENT, 'Accept': 'text/html, image/*;q=0.9, */*;q=0.5'})
-        with self.opener.open(req, timeout=25) as response:
-            allowed_url(response.url, self.hosts)
-            content = response.read(limit + 1)
-            if len(content) > limit:
-                raise SourceError('Respuesta editorial demasiado grande')
-            expected = response.headers.get('Content-Length', '')
-            # A connection cut mid-body must not be cached as the page for 30 days.
-            if expected.isdigit() and len(content) < int(expected):
-                raise SourceError('Respuesta editorial incompleta')
+        try:
+            content = self._descargar(req, limit)
+        except (HTTPError, URLError, TimeoutError, ConnectionError, SourceError) as exc:
+            # Fuente caída (5xx, 429, red, corte a mitad) con una copia caducada pero conocida: se sirve esa copia
+            # (hasta STALE_MAX_SEGUNDOS) en vez de perder el libro esta noche. Sin petición extra: el reintento real
+            # sigue siendo el de la carga siguiente, cuando la copia caducada vuelva a intentar la fuente.
+            if _es_caida(exc) and age is not None and 0 <= age < STALE_MAX_SEGUNDOS and body.stat().st_size <= limit:
+                self.stale += 1
+                return body.read_bytes()
+            raise
         tmp = body.with_suffix('.tmp')
         tmp.write_bytes(content)
         tmp.replace(body)
