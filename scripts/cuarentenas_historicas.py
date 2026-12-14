@@ -12,6 +12,8 @@ import subprocess
 import sys
 from collections import defaultdict
 
+from gh_listas import ultimas
+
 
 def gh(*args):
     return subprocess.run(['gh', *args], capture_output=True, text=True, check=True, encoding='utf-8').stdout
@@ -27,8 +29,8 @@ def cuarentena_de(sha):
 
 def main(argv):
     n = int(next((a for a in argv if a.isdigit()), 10))
-    prs = json.loads(gh('pr', 'list', '--state', 'all', '--limit', str(n), '--search', 'head:automation/reading-catalogue-',
-                        '--json', 'number,headRefName,headRefOid,createdAt'))
+    prs = ultimas(lambda *a: gh(*a), 'pr', 'list', '--state', 'all', '--search', 'head:automation/reading-catalogue-',
+                  '--json', 'number,headRefName,headRefOid,createdAt', n=n)
     causas = defaultdict(dict)
     for pr in prs:
         libros = cuarentena_de(pr['headRefOid'])

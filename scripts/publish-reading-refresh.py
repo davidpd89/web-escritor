@@ -220,8 +220,9 @@ def main_en_rojo():
         import sys
         sys.path.insert(0, str(ROOT / 'scripts'))
         import main_verde
-        runs = json.loads(publication.gh('run', 'list', '--workflow', main_verde.FLUJO, '--branch', 'main', '--limit', '20',
-                                         '--json', 'databaseId,status,conclusion,headSha,createdAt'))
+        from gh_listas import ultimas
+        runs = ultimas(publication.gh, 'run', 'list', '--workflow', main_verde.FLUJO, '--branch', 'main',
+                       '--json', 'databaseId,status,conclusion,headSha,createdAt', n=20)
         return main_verde.estado(runs)[0] == 'rojo'
     except Exception:  # noqa: BLE001 - falla abierto
         return False
