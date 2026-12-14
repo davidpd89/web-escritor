@@ -1,53 +1,17 @@
 {
- "dia": "2026-12-14",
+ "dia": "2026-12-15",
  "intentos": [
   {
-   "run": 49184414269,
+   "run": 49401953712,
    "intento": 1,
-   "sha": "158b44f008e817e333ba22fa5f48bc755412098d",
-   "motivo": "respaldo",
-   "inicio": "2026-12-14T00:30:11Z",
-   "fin": "2026-12-14T04:22:36Z",
-   "resultado": "aplazado",
+   "sha": "f7233f0544dc38dcfaa08b05dfc6d8f4a55dbec4",
+   "motivo": "manual",
+   "inicio": "2026-12-14T23:06:41Z",
+   "fin": null,
+   "resultado": "en_curso",
    "clase": null,
    "firma": null,
-   "codigo": "5f55f0994d28fb080ed156ca059eedcd1c9d1f6d"
-  },
-  {
-   "run": 49194337627,
-   "intento": 1,
-   "sha": "125b69fe7c4261d988560a34749fede78fc65653",
-   "motivo": "cadena",
-   "inicio": "2026-12-14T04:23:22Z",
-   "fin": "2026-12-14T07:41:31Z",
-   "resultado": "fallido",
-   "clase": null,
-   "firma": null,
-   "codigo": "9bcf807bf9888015a88ada579fde48c630d435bf"
-  },
-  {
-   "run": 49287482587,
-   "intento": 1,
-   "sha": "7c81d4d23592540eeef92f7a36ebcdc4358e3b6a",
-   "motivo": "manual",
-   "inicio": "2026-12-14T12:48:08Z",
-   "fin": "2026-12-14T12:48:32Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "main rojo: tests/test_reparar_en_origen.py",
-   "codigo": "2d829d34da78b50676a7e346c282beaf0a765e1b"
-  },
-  {
-   "run": 49306223561,
-   "intento": 1,
-   "sha": "562914265bcfc1d12f64613111c5877cce06413b",
-   "motivo": "manual",
-   "inicio": "2026-12-14T14:51:13Z",
-   "fin": "2026-12-14T17:48:06Z",
-   "resultado": "fallido",
-   "clase": "determinista",
-   "firma": "regla: rutas no permitidas",
-   "codigo": "0c8beb378d79fc0f3c2d394ef173d0779475368b"
+   "codigo": "d258e12b4be743cf828032a3967162cd85f0cf38"
   }
  ]
 }
