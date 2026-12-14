@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_clock import site_today  # noqa: E402
 from site_shell import inject_shell_auto  # noqa: E402
 from reading_publisher_links import render_books  # noqa: E402
+from editoriales_wikidata import wikidata_url  # noqa: E402
 from genre_families import families_for, families_json, genre_select_options, load_families  # noqa: E402
 
 STATUS_LABELS = {
@@ -546,7 +547,7 @@ def render_detail(site: str, record: dict, today: date) -> str:
                 "inLanguage": "es",
                 "isPartOf": {"@id": f"{site}/#website"},
                 "author": {"@id": f"{site}/#author"},
-                "about": {"@type": "Organization", "name": record["name"], **({"url": record["website_url"]} if record["website_url"] not in record.get("unavailable_urls", []) else {})},
+                "about": {"@type": "Organization", "name": record["name"], **({"url": record["website_url"]} if record["website_url"] not in record.get("unavailable_urls", []) else {}), **({"sameAs": [wikidata_url(record["slug"])]} if wikidata_url(record["slug"]) else {})},
             },
             breadcrumb_jsonld(site, [
                 ("Inicio", f"{site}/"),
