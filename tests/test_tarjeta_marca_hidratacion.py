@@ -13,7 +13,7 @@ class MarcaDeTarjetaTest(unittest.TestCase):
         self.assertEqual(marca, '<li class="catalogue-card" data-catalogue-book')
         # El builder pone data-catalogue-book a continuación de la clase (dentro de {attrs}); lo que se añada va después.
         builder = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
-        self.assertIn("attrs = f'data-catalogue-book data-group=", builder)
+        self.assertIn("return 'data-catalogue-book' + ", builder)
         self.assertIn('<li class="catalogue-card" {attrs} data-card="libro">', builder)
 
 
