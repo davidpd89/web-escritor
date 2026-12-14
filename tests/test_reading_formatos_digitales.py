@@ -172,6 +172,12 @@ class Provider:
 
 
 class DiscoveryTests(unittest.TestCase):
+    def setUp(self):
+        # Estos casos hablan del cambio de método del 12/12; el de hoy (getVariations) lo prueban test_formatos_variaciones.
+        patcher = patch.object(m, 'DISCOVERY_METHOD_DAY', date(2026, 12, 12))
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def test_a_book_priced_by_its_intake_today_is_searched_tonight(self):
         """«Sigue adelante» entró con precio del día y sin búsqueda de formatos: su Kindle esperó a la noche siguiente."""
         new = dict(book(id='isbn-9788409905829', isbn13='9788409905829', fecha_publicacion='2026-12-10'),

@@ -20,9 +20,9 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_amazon_market as m  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
-# El relleno son 1200 libros al día: tarda semanas en pasar por los ~20 000 sin Kindle. Pasado este plazo desde el cambio de
-# método, un libro que aún espera el método nuevo indica que el relleno se atascó.
-GRACIA_DIAS = 45
+# El relleno gasta el cupo de Amazon de cada noche (1-2 peticiones por libro): unos días para los ~24 000 libros sin Kindle o
+# sin audiolibro. Pasado este plazo desde el cambio de método, un libro que aún espera el método nuevo indica que el relleno se atascó.
+GRACIA_DIAS = 14
 
 
 def report(books, today):
@@ -52,7 +52,7 @@ def report(books, today):
         'pendientes_por_motivo': dict(reasons),
         'ejemplos': dict(sample),
         'cobertura_por_anio': {y: coverage[y] for y in sorted(coverage) if '2022' <= y <= '2027'},
-        'relleno_dias_restantes_aprox': -(-reasons.get('metodo', 0) // m.BACKFILL_BOOKS_PER_DAY),
+        'relleno_dias_restantes_aprox': -(-reasons.get('metodo', 0) // (m.BACKFILL_BOOKS_PER_DAY // 2)),
     }
 
 

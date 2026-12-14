@@ -32,7 +32,7 @@ from typing import Callable, Optional
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import grita_al_inicio, is_shouting, tidy_title, titulo_legible  # noqa: E402
+from reading_titles import grita_al_inicio, is_shouting, tidy_title, titulo_legible, titulo_sin_editorial  # noqa: E402
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
 
@@ -175,7 +175,19 @@ def repara_dos_puntos(book, ctx):
     return cambiar_titulo(book, _glue_colons(_titulo(book)))
 
 
+def detecta_editorial_en_titulo(book):
+    """La editorial del libro pegada al final del título entre paréntesis: ensucia la ficha y la consulta a Amazon."""
+    limpio = titulo_sin_editorial(_titulo(book), book.get('editorial'))
+    return f'editorial en el título: {_titulo(book)[-60:]}' if limpio else None
+
+
+def repara_editorial_en_titulo(book, ctx):
+    limpio = titulo_sin_editorial(_titulo(book), book.get('editorial'))
+    return cambiar_titulo(book, limpio) if limpio else 0
+
+
 REGLAS = {
+    'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,

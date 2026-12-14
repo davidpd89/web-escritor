@@ -219,3 +219,26 @@ def tidy_title(title, proper=None):
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
+
+
+_COLA_ENTRE_PARENTESIS = re.compile(r'\s*\(([^()]*)\)\s*$')
+
+
+def _clave_editorial(texto):
+    sin_tildes = unicodedata.normalize('NFD', str(texto or '').lower()).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9 ]', '', sin_tildes).strip()
+
+
+def titulo_sin_editorial(titulo, editorial):
+    """El título sin la editorial que la fuente le dejó al final entre paréntesis («Sangre roja y poder azul: (El
+    reinado de Alfonso XIII, 1902-1931) (INCIPIT EDITORES)»), o None si no la lleva. Solo vale la editorial del propio
+    libro, igual sin mayúsculas ni tildes: «(Serie ENDEBATE)» o «(Edición limitada)» no son la editorial y se quedan.
+    La usan la regla de reparar_en_origen y su contrato (tests/test_titulo_sin_editorial.py): una sola definición."""
+    if not isinstance(titulo, str) or not isinstance(editorial, str):
+        return None
+    clave = _clave_editorial(editorial)
+    cola = _COLA_ENTRE_PARENTESIS.search(titulo)
+    if not clave or not cola or _clave_editorial(cola.group(1)) != clave:
+        return None
+    limpio = titulo[:cola.start()].rstrip()
+    return limpio if len(limpio) >= 3 else None

@@ -490,6 +490,13 @@
         "tests/test_titulo_dos_puntos.py"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "formato-amazon-perdido-por-busqueda-textual",
+      "clase": "datos",
+      "invariante": "Un libro publicado no se queda sin Kindle, Audible o tapa dura que Amazon vende (enlaces de afiliado = ingresos). Los formatos hermanos se leen de getVariations desde el ASIN del libro, una petición, sin depender del título ni del autor; si faltan, la búsqueda del Kindle repite solo con el título cuando la del autor viene vacía; el relleno de libros ya buscados con el método anterior no tiene tope propio (solo el cupo de Amazon y el 429); la editorial pegada al final del título se quita al entrar (reparar_en_origen: editorial_en_titulo, mismo detector que su contrato). Muestra real del 14/12: 40 de 240 libros (16,7 %) perdían un formato; la carga con el método nuevo recuperó los 44 formatos. Una consulta accesoria que falla con un 400 aparta el libro, no la carga.",
+      "control": ["tests/test_formatos_verificados.py", "tests/test_formatos_variaciones.py"],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
