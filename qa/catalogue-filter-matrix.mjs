@@ -50,7 +50,7 @@ try {
   });
   assert.ok(scenarios.single.length>=40,`solo ${scenarios.single.length} opciones`);
 
-  const run=state=>page.evaluate(state=>{
+  const run=state=>page.evaluate(async state=>{
     const root=document.querySelector('[data-reading-catalogue]'), form=document.querySelector('[data-catalogue-filters]');
     const fields=[...document.querySelectorAll('[data-filter]')].filter(f=>f.form===form||form.contains(f)||f.getAttribute('form')===form.id);
     for(const f of fields) if(f.dataset.filter!=='orden') { if(f.type==='checkbox') {f.checked=false;f.value='1';} else f.value=''; }
@@ -60,6 +60,8 @@ try {
       else {const field=document.querySelector(`[data-filter="${k}"]`);field.value=v;if(field.type==='checkbox')field.checked=!!v;}
     }
     document.querySelector('[data-filter="q"]').dispatchEvent(new Event('input',{bubbles:true}));
+    // Las fichas del índice compacto (#2241) se rellenan tras filtrar: se espera a que el motor quite `data-catalogue-painting`.
+    await new Promise((ok,ko)=>{const t0=performance.now();const t=()=>!root.dataset.cataloguePainting?ok():performance.now()-t0>30000?ko(new Error('pintado sin terminar')):setTimeout(t,20);t();});
     // Reglas independientes, solo con los data-* publicados. Sin «precio en», el precio se mira en los formatos marcados.
     const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid'}).format(new Date());  // el «hoy» de Madrid, como la página
     const bounds=c=>{const p=c.dataset.published,m=c.dataset.publishedMonth,y=c.dataset.year;

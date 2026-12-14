@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "tests"))
 from contrato_libros import incumplen  # noqa: E402
 from reading_intake_core import clean_author, strip_shouting  # noqa: E402
+from reading_titles import SHOUT_INICIO  # noqa: E402
 
 PLOT = "Tiene siete años y ya conoce el hambre. En la noche polar, su madre ablanda la cuerda."
 
@@ -71,7 +72,7 @@ class CleanAuthorTests(unittest.TestCase):
 
 
 class PublishedCatalogueTests(unittest.TestCase):
-    SHOUT = r"^(?:\S*[A-ZÁÉÍÓÚÑ]{2,}\S*\s+){3}"
+    SHOUT = SHOUT_INICIO.pattern  # la misma regla que repara tidy_title al entrar (reading_titles)
 
     @classmethod
     def setUpClass(cls):

@@ -63,7 +63,12 @@
     layout.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'), true);
     layout.addEventListener('click', e => { if (mobile.matches && e.target === panel) { const r = panel.getBoundingClientRect(); if (e.clientY < r.top) close(); } });
     layout.querySelector('[data-catalogue-fold]').addEventListener('click', () => fold(true));
-    layout.querySelector('[data-catalogue-apply]').addEventListener('click', close);
+    layout.querySelector('[data-catalogue-apply]').addEventListener('click', () => {
+      close();
+      // Los resultados quedan a la vista: antes el cierre dejaba la página donde estaba y había que subir a mano.
+      const head = layout.querySelector('.catalogue-results-head') || document.querySelector('.catalogue-results-head');
+      setTimeout(() => head?.scrollIntoView({block: 'start', behavior: 'smooth'}), 60);
+    });
     layout.querySelectorAll('[data-catalogue-unfold]').forEach(button => button.addEventListener('click', () => {
       fold(false);
       const key = button.dataset.catalogueUnfold;
@@ -592,7 +597,8 @@ const readingOffers = (() => {
     for (const card of cards) { const hide = !shown.has(card); if (card.hidden !== hide) card.hidden = hide; }
     // Con tarjetas del índice aún sin HTML, la paginación (y con ella «lista») espera a que se pinten.
     const paint = ++paintJob;
-    if (fills.length) paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) renderPagination(pages); }); else { paintDone = Promise.resolve(); renderPagination(pages); }
+    // `data-catalogue-painting` marca ese hueco: la QA (y cualquier lector del DOM) espera a que desaparezca.
+    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
@@ -938,6 +944,12 @@ const readingOffers = (() => {
       currentPage = 1; apply();
 
       if (b.dataset.facet === 'grupo' && b.checked) for (const group of form.querySelectorAll('[data-facet-group]')) if (group.dataset.facetGroup !== 'grupo') group.open = group.dataset.facetGroup === 'genero' || group.querySelector('input:checked') !== null;
+      // Al marcar una opción se despliega el siguiente bloque de filtros, para no abrirlo a mano (petición de David, 14/12).
+      if (b.checked) {
+        const sections = [...form.querySelectorAll('details.catalogue-facet')], here = sections.indexOf(b.closest('details.catalogue-facet'));
+        const next = here >= 0 ? sections[here + 1] : null;
+        if (next && !next.open) { next.open = true; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }
+      }
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
     form.addEventListener('submit', event => { event.preventDefault(); currentPage = 1; apply(); }); form.addEventListener('reset', () => setTimeout(() => { currentPage = 1; apply(); }, 0)); window.addEventListener('hashchange', restore);
@@ -962,4 +974,57 @@ const readingOffers = (() => {
   const quizBox = root.querySelector('.catalogue-quiz');
   if (quizBox?.open) quizBox.dispatchEvent(new Event('toggle'));
   ready = true; markReady();
+})();
+
+// Compartir la ficha de un libro: hoja nativa del móvil y, sin ella, copia el enlace (delegado: sirve para tarjetas pintadas después).
+(() => {
+  let toast = null, timer = 0;
+  const say = text => {
+    if (!toast) { toast = document.createElement('div'); toast.className = 'catalogue-toast'; toast.setAttribute('role', 'status'); document.body.append(toast); }
+    toast.textContent = text; toast.classList.add('is-on');
+    clearTimeout(timer); timer = setTimeout(() => toast.classList.remove('is-on'), 2200);
+  };
+  document.addEventListener('click', async event => {
+    const button = event.target.closest?.('.catalogue-share');
+    if (!button) return;
+    event.preventDefault(); event.stopPropagation();
+    const link = new URL(button.dataset.shareUrl, location.origin);
+    if (link.origin !== location.origin) return;
+    const data = {title: button.dataset.shareTitle, url: link.href};
+    try {
+      if (navigator.share) { await navigator.share(data); return; }
+      await navigator.clipboard.writeText(link.href); say('Enlace copiado');
+    } catch (error) {
+      if (error?.name === 'AbortError') return;
+      say('No se pudo compartir');
+    }
+  });
+})();
+
+// Hoja «Todos los géneros»: abre/cierra el diálogo y filtra la cuadrícula al escribir (los enlaces ya están en el HTML).
+(() => {
+  const norm = t => (t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  document.addEventListener('click', e => {
+    const open = e.target.closest('[data-genres-open]');
+    if (open) {
+      const sheet = open.closest('.quick-genres')?.querySelector('.genres-sheet');
+      if (sheet?.showModal) { sheet.showModal(); sheet.querySelector('[data-genres-search]')?.focus(); }
+      return;
+    }
+    const sheet = e.target.closest('.genres-sheet') || (e.target.matches?.('.genres-sheet') ? e.target : null);
+    if (e.target.closest('[data-genres-close]')) e.target.closest('.genres-sheet')?.close();
+    else if (e.target.matches?.('.genres-sheet')) e.target.close();
+    else if (sheet && e.target.closest('a')) sheet.close();
+  });
+  document.addEventListener('input', e => {
+    const box = e.target.closest?.('[data-genres-search]');
+    if (!box) return;
+    const sheet = box.closest('.genres-sheet'), q = norm(box.value);
+    let shown = 0;
+    sheet.querySelectorAll('.genres-sheet__grid li').forEach(li => {
+      const ok = !q || norm(li.querySelector('a')?.dataset.genreName).includes(q);
+      li.hidden = !ok; if (ok) shown++;
+    });
+    sheet.querySelector('.genres-sheet__empty').hidden = shown > 0;
+  });
 })();
