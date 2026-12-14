@@ -54,7 +54,8 @@ class AltaAutores(unittest.TestCase):
         self.assertEqual(stats, {'altas': 2, 'actualizados': 0})
         lorca = autores['autores'][0]
         self.assertEqual(lorca['slug'], 'federico-garcia-lorca')
-        self.assertEqual([f['url'] for f in lorca['fuentes']], ['https://www.amazon.es/dp/8400000001', 'https://www.amazon.es/dp/8400000002'])
+        # 14/12: «Federico Garcia Lorca» (sin tilde) es la misma persona: sus libros suman en la única ficha.
+        self.assertEqual([f['url'] for f in lorca['fuentes']], [f'https://www.amazon.es/dp/84{n:08d}' for n in (1, 2, 9, 10)])
 
     def test_las_altas_pasan_el_contrato_del_builder(self):
         autores = {'schema_version': 1, 'autores': []}

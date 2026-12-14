@@ -1594,7 +1594,7 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_
     fondo, del más vendido en Amazon al menos (sin ranking, al final y por fecha). El resto se aplaza (vuelve a la
     cola de pendientes). Para que el fondo no espere para siempre detrás de las novedades, una cuarta parte del
     cupo es de los que llevan aplazados desde antes (`waiting`: ASIN → primer día en cola)."""
-    from reading_intake_core import normalize_text
+    from author_names import author_key
     today = date.fromisoformat(day)
     limit = max(0, limit)   # un cupo negativo recortaría por el final con [:-n] y se llevaría casi todo
     seen_isbn, unique = set(), []
@@ -1632,7 +1632,7 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_
     # completando autores (las fichas de texto salen mejor por autor). Sin autor, cada libro va solo.
     def author_of(record):
         names = record.get('autores') or []
-        return normalize_text(names[0]) if names else ''   # «H.P. Lovecraft» y «H. P. Lovecraft» son un autor
+        return author_key(names[0]) if names else ''   # «H.P. Lovecraft» y «H. P. Lovecraft» son un autor
     best = {}
     for record in old_books:
         if author_of(record):
@@ -1648,14 +1648,14 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_
         if is_fresh(r):
             distance = closeness(r)[0]
             for a in r.get('autores') or []:
-                near[normalize_text(a)] = min(near.get(normalize_text(a), distance), distance)
+                near[author_key(a)] = min(near.get(author_key(a), distance), distance)
     for a, distance in dict(novelty_authors or {}).items():
-        near[normalize_text(a)] = min(near.get(normalize_text(a), distance), distance)
+        near[author_key(a)] = min(near.get(author_key(a), distance), distance)
     fresh_names = set(near)
-    known_names = {normalize_text(a) for a in (known_authors or ())}
+    known_names = {author_key(a) for a in (known_authors or ())}
 
     def tier(record):
-        names = {normalize_text(a) for a in (record.get('autores') or [])}
+        names = {author_key(a) for a in (record.get('autores') or [])}
         if names & fresh_names:
             return 0, min(near[n] for n in names & fresh_names)
         return (1 if names & known_names else 2), 0
@@ -1730,6 +1730,8 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
                                      for p in allowed], store['editoriales'])
     known_authors = {a['nombre'] for a in
                      read_json(root / 'data/reading-authors.json', {'autores': []}).get('autores', [])}
+    from author_names import author_key
+    known_author_keys = {author_key(n) for n in known_authors}
     waiting = read_json(pending_creation_path(), {'editoriales': {}, 'autores': {}})
     pending_keys = {}
     for pending in waiting['editoriales']:
@@ -1886,7 +1888,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
         if not book.get('editorial_slug') and not book.get('editorial_catalogo_slug'):
             note('editoriales', book['editorial'], book['isbn13'])
         for author in book['autores']:
-            if author not in known_authors:  # el builder enlaza por nombre exacto
+            if author_key(author) not in known_author_keys:  # misma identidad que la carga y el builder
                 note('autores', author, book['isbn13'])
     write_json(pending_creation_path(), waiting)
     report = summarize(failures)

@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from reading_intake_core import strip_shouting, decode_text_entities
 from reading_titles import display_title
+from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
 import portada_provisional
 import reading_author_links as third_party_links
@@ -2933,7 +2934,7 @@ def author_faq(a, selected, genres, anchor):
 
 
 EDITION_WORDS = re.compile(r'edicion|ed\.|bolsillo|ilustrad[ao]|coleccionista|limitad[ao]|especial|exclusiva|aniversario|rustica|tapa (?:dura|blanda)|cartone|estuche|best ?seller|booket|debolsillo|movie tie|serie de netflix')
-EDITION_NOISE = re.compile(r'\([^)]*\)|\[[^\]]*\]|edicion (?:especial|limitada|de bolsillo|ilustrada|de coleccionista|exclusiva)[^.:]*|coleccion especial')
+EDITION_NOISE = EDITION_NOISE_SHARED
 BRACKETS = re.compile(r'\(([^)]*)\)|\[([^\]]*)\]')
 
 
@@ -2944,8 +2945,7 @@ def _plain(title):
 def edition_key(title):
     """Misma obra en otra edición: título sin acentos, sin marcas de edición ni paréntesis («(Bolsillo)»,
     «(Biblioteca Agatha Christie)»). Los paréntesis que distinguen obras los separa `group_editions`."""
-    t = EDITION_NOISE.sub(' ', _plain(title))
-    return re.sub(r'[^a-z0-9]+', ' ', t).strip() or title
+    return work_key(title, subtitle=False)
 
 
 def edition_subject(title):

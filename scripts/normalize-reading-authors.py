@@ -12,6 +12,7 @@ su página se borra para que el build no la tome por una ficha huérfana.
 from __future__ import annotations
 
 import argparse
+import collections
 import json
 import sys
 from datetime import date
@@ -85,25 +86,27 @@ def remove_retired_pages(retired, recorded, root=ROOT):
     return removed
 
 
+def work_key(book, names):
+    """La clave que el contrato de datos exige única: título y autores."""
+    return book['titulo'].strip().casefold(), tuple(sorted(n.strip().casefold() for n in names))
+
+
 def unify_variants(catalogue, authors):
     """Una grafía por persona en todo el catálogo: «Andres Guinaldo» y «Andrés Guinaldo» (1 libro cada una) no
     llegaban a ficha (pide 2) y «Hyuganatsu»/«Hyūga Natsu» tenían dos. Devuelve (id, antes, después) por libro cambiado."""
     books = [b for b in catalogue['libros'] if b['estado'] == 'publicado']
     mapping = unify_spellings([b['autores'] for b in books], [a['nombre'] for a in authors['autores']],
                               [a['nombre'] for a in authors['autores'] if a.get('tipo') != 'bibliografico'])
-    def work(book, names):  # La clave que el contrato de datos exige única: título y autores.
-        return book['titulo'].strip().casefold(), tuple(sorted(n.strip().casefold() for n in names))
-
     taken = {}
     for b in catalogue['libros']:
-        taken[work(b, b['autores'])] = taken.get(work(b, b['autores']), 0) + 1
+        taken[work_key(b, b['autores'])] = taken.get(work_key(b, b['autores']), 0) + 1
     changed = []
     for book in books:
         fixed = list(dict.fromkeys(mapping.get(n, n) for n in book['autores']))
         if fixed != book['autores']:
             # Si al unificar la grafía dos ediciones quedaran con el mismo título y autores, la segunda se queda
             # como estaba: el contrato las pide en una sola ficha y eso lo decide la carga, no esta normalización.
-            old, new = work(book, book['autores']), work(book, fixed)
+            old, new = work_key(book, book['autores']), work_key(book, fixed)
             if new != old and new in taken:
                 continue
             taken[old] -= 1
@@ -122,9 +125,17 @@ def main():
     cat_path, auth_path = ROOT / 'data/reading-catalogue.json', ROOT / 'data/reading-authors.json'
     catalogue, authors = catalogue_store.load(cat_path), read(auth_path)
     changed = []
+    taken = collections.Counter(work_key(b, b['autores']) for b in catalogue['libros'])
     for book in catalogue['libros']:
         fixed = canonical_authors(split_authors(book['autores']))
         if fixed != book['autores']:
+            # Como en `unify_variants`: si la grafía de la ficha dejara dos ediciones con el mismo título y autores,
+            # esta se queda como estaba (el contrato las pide en una ficha; lo decide la carga). 14/12: isbn-9788419356871.
+            old_key, new_key = work_key(book, book['autores']), work_key(book, fixed)
+            if new_key != old_key and taken[new_key]:
+                continue
+            taken[old_key] -= 1
+            taken[new_key] += 1
             changed.append((book['id'], book['autores'], fixed))
             book['autores'] = fixed
     split_ids = {ident for ident, _, _ in changed}

@@ -24,6 +24,7 @@ from zoneinfo import ZoneInfo
 
 from PIL import Image, ImageOps
 from reading_editorial_sources import CachedHTTP, SourceError, penguin_edition, product_links, publisher_author_bio
+from author_names import NOT_A_PERSON as _NOT_A_PERSON, author_key, may_have_card, preferred_name
 from reading_intake_core import affiliate_destination, author_index, canonical_authors, clean_author, clean_title, split_authors, normalize_text, publisher_slug, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
 from reading_intake_publishers import resolve_publishers
@@ -365,9 +366,7 @@ def update_authors(payload, catalogue, new_books, today):
 
 # Firmas que no son personas: sin ficha de autor aunque firmen muchos libros (departamentos, sellos, colecciones).
 COLLECTIVE_AUTHORS = frozenset({'Varios autores', 'Anónimo', 'Anonimo', 'VV.AA.', 'VV. AA.', 'AA.VV.', 'Autores varios'})
-NOT_A_PERSON = re.compile(r'\b(departamento|editorial|ediciones|coleccionables|equipo|grupo|instituto|asociaci[oó]n|'
-                          r'fundaci[oó]n|universidad|ministerio|consejo|comit[eé]|redacci[oó]n|colectivo|lefebvre|'
-                          r'wolters|kluwer|aranzadi|iberley|studios?|entertainment|publishing|press|comics|magazine|s\.\s?[al](?=\.?\s*$)|ltd|inc|gmbh)\b', re.I)
+NOT_A_PERSON = _NOT_A_PERSON
 MIN_BOOKS_NEW_AUTHOR = 2
 
 
@@ -377,31 +376,49 @@ def alta_autores(payload, catalogue, today, minimo=MIN_BOOKS_NEW_AUTHOR):
 
     05/12: desde el 06/11 las altas llegan por catalogo_amazon, que no crea autores (solo los anota), y la ingesta
     editorial que llamaba a `update_authors` ya no corre: 15.288 de 17.288 libros publicados no tenían ningún autor
-    con ficha (García Lorca, Dickens, Quino…). Las fichas manuales (sin `tipo` bibliográfico) no se tocan; un
-    nombre que solo difiere en tildes o mayúsculas de una ficha existente tampoco se duplica."""
+    con ficha (García Lorca, Dickens, Quino…). Las fichas manuales (sin `tipo` bibliográfico) no se tocan.
+
+    14/12: la identidad de un autor es `author_key` (la misma de la carga y del builder), no el nombre exacto: una
+    persona escrita de varias formas («Geoff Johns» / «Johns, Geoff» / «Gastón Leroux» / «Gaston Leroux») suma sus
+    libros en UNA ficha, con la grafía preferida (`preferred_name`) y sin duplicar una ficha existente. Los autores
+    que la carga anota en `pendientes-creacion.json` siguen esta misma regla (no hay segunda vía ni biografías
+    inventadas: la ficha es bibliográfica) y la clave impide crear una segunda ficha de la misma persona."""
     index = books_by_author(catalogue)
+    people = {}
+    for name, books in index.items():
+        people.setdefault(author_key(name), {})[name] = books
     known = {a['nombre']: a for a in payload['autores']}
-    folded = {normalize_text(n) for n in known}
+    by_key = {}
+    for a in payload['autores']:
+        by_key.setdefault(author_key(a['nombre']), []).append(a)
     used = {a['slug'] for a in payload['autores']}
     stats = {'altas': 0, 'actualizados': 0}
-    for name, books in index.items():
-        old = known.get(name)
-        if old is not None:
-            if old.get('tipo') != 'bibliografico':
-                continue
-            record = author_record(name, old['slug'], books, today)
-            if (record['descripcion'], record['fuentes']) != (old['descripcion'], old['fuentes']):
-                old.update(record)
-                stats['actualizados'] += 1
+    for key, signatures in people.items():   # en el orden del catálogo: fija qué ficha se queda un slug
+        books, seen = [], set()
+        for name in signatures:
+            for book in signatures[name]:
+                if book['id'] not in seen:
+                    seen.add(book['id'])
+                    books.append(book)
+        cards = by_key.get(key, [])
+        if cards:
+            for old in cards:
+                if old.get('tipo') != 'bibliografico':
+                    continue
+                record = author_record(old['nombre'], old['slug'], books, today)
+                if (record['descripcion'], record['fuentes']) != (old['descripcion'], old['fuentes']):
+                    old.update(record)
+                    stats['actualizados'] += 1
             continue
-        key = normalize_text(name)
-        if (len(books) < minimo or name in COLLECTIVE_AUTHORS or NOT_A_PERSON.search(name) or not slug(name)
-                or key in folded):
+        name = preferred_name({n: len(b) for n, b in signatures.items()})
+        works = {(b['titulo'].strip().casefold(), tuple(sorted(author_key(n) for n in b['autores']))) for b in books}
+        # dos ISBN de la misma obra (título y autores iguales) cuentan como un libro: no bastan para una ficha
+        if len(works) < minimo or not may_have_card(name) or name in COLLECTIVE_AUTHORS or not slug(name):
             continue
         record = author_record(name, _new_author_slug(name, used), books, today)
         payload['autores'].append(record)
         known[name] = record
-        folded.add(key)
+        by_key[key] = [record]
         used.add(record['slug'])
         stats['altas'] += 1
     return stats
