@@ -93,6 +93,17 @@ class IndicesComponenteComunTests(unittest.TestCase):
         self.assertIn("r['org_name']", body('publisher_hub_spec'))
         self.assertTrue(autores & {n for b in libros for n in b['autores']})
 
+    def test_la_portada_de_la_tarjeta_es_un_enlace_con_alt(self):
+        # Clase de fallo (pa11y de #2262, H30.2): una imagen que es lo único del enlace con alt vacío. 77 errores en el índice.
+        libro = {'id': 'b1', 'titulo': 'Libro de prueba', 'edicion': 'Rústica', 'isbn13': '9780000000002', 'portada_local': '/assets/reading-covers/isbn-9780000000002.webp',
+                 'portada_ancho': 360, 'portada_alto': 545}
+        fila = {'p': {'slug': 'sello', 'nombre': 'Sello', 'grupo': 'Sello'}, 'books': [libro], 'groups': ['novela'], 'categories': ['novela'], 'genres': [], 'dates': [],
+                'latest': '', 'upcoming': [], 'latest_label': '', 'upcoming_label': '', 'score': 1, 'owner': 'Sellos independientes', 'authors': 1}
+        html = BRC.publisher_card(fila, True)
+        enlace = re.search(r'<a class="catalogue-card__cover".*?</a>', html, re.S).group(0)
+        self.assertRegex(enlace, r'alt="[^"]+"')
+        self.assertNotIn('alt=""', enlace)
+
 
 if __name__ == '__main__':
     unittest.main()
