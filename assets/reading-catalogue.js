@@ -206,6 +206,7 @@ const readingOffers = (() => {
     return job;
   };
   const lazyCards = new WeakMap();
+  let paintJob = 0, paintDone = Promise.resolve();
   const hydrate = async () => {
     const localCards = [...root.querySelectorAll('[data-catalogue-book]')];
 
@@ -408,14 +409,14 @@ const readingOffers = (() => {
     const lazy = lazyCards.get(card);
     if (lazy === undefined) return;
     if (typeof lazy === 'string') { lazyCards.delete(card); fillCard(card, lazy); return; }
-    if (lazy.loading) return;
-    lazy.loading = true; card.style.minHeight = '14rem';
-    pageHtml(lazy.page).then(cards => {
+    if (lazy.promise) return lazy.promise;
+    card.style.minHeight = '14rem';
+    return lazy.promise = pageHtml(lazy.page).then(cards => {
       const html = cards.get(card.dataset.bookId);
       if (html === undefined) throw new Error('Card missing');
       lazyCards.delete(card); fillCard(card, html);
     }).catch(() => {
-      lazy.loading = false; card.style.minHeight = '';
+      lazy.promise = null; card.style.minHeight = '';
       if (!card.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; card.append(title); }
     });
   };
@@ -584,10 +585,12 @@ const readingOffers = (() => {
     const shownPage = Math.min(currentPage, pages);
     const page = found.slice((shownPage - 1) * pageSize, shownPage * pageSize), shown = new Set(page);
 
-    page.forEach(materialize);
+    const fills = page.map(materialize).filter(Boolean);
     if (grid && page.some((card, i) => grid.children[i] !== card)) grid.prepend(...page);
     for (const card of cards) { const hide = !shown.has(card); if (card.hidden !== hide) card.hidden = hide; }
-    renderPagination(pages, visible);
+    // Con tarjetas del índice aún sin HTML, la paginación (y con ella «lista») espera a que se pinten.
+    const paint = ++paintJob;
+    if (fills.length) paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) renderPagination(pages, visible); }); else { paintDone = Promise.resolve(); renderPagination(pages, visible); }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
@@ -882,7 +885,7 @@ const readingOffers = (() => {
     market = { offers: payload.offers.filter(known), ratings: payload.ratings.filter(known), sales_ranks: (Array.isArray(payload.sales_ranks) ? payload.sales_ranks : []).filter(known) };
   };
 
-  const markReady = () => { if (ready && !readingOffers.pending) root.dataset.catalogueReady = 'true'; };
+  const markReady = () => { if (ready && !readingOffers.pending) paintDone.then(() => { root.dataset.catalogueReady = 'true'; }); };
   const refresh = () => { pruneOffers(); renderNovelty(); renderMarket(); if (ready) apply(false); };
   readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
