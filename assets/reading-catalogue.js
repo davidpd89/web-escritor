@@ -177,8 +177,9 @@ const readingOffers = (() => {
   // Índice compacto (recomendaciones/indice-catalogo.json): los atributos de todas las tarjetas sin bajar las páginas.
   const readIndex = async () => {
     const url = new URL(root.dataset.catalogueIndex, location.href);
-    if (url.origin !== location.origin || url.pathname !== BASE + 'indice-catalogo.json' || url.hash) throw new Error('Invalid catalogue index');
-    const response = await fetch(url.href, { signal: AbortSignal.timeout(30000) });
+    if (url.origin !== location.origin || url.pathname !== BASE + 'indice-catalogo.json' || url.hash || !/^(\?v=[0-9a-f]{1,32})?$/.test(url.search)) throw new Error('Invalid catalogue index');
+    // Ruta fija más la versión ya validada: nada del atributo llega tal cual a fetch.
+    const response = await fetch(BASE + 'indice-catalogo.json' + url.search, { signal: AbortSignal.timeout(30000) });
     if (!response.ok) throw new Error('Catalogue index unavailable');
     const data = await response.json();
     if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
@@ -590,7 +591,7 @@ const readingOffers = (() => {
     for (const card of cards) { const hide = !shown.has(card); if (card.hidden !== hide) card.hidden = hide; }
     // Con tarjetas del índice aún sin HTML, la paginación (y con ella «lista») espera a que se pinten.
     const paint = ++paintJob;
-    if (fills.length) paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) renderPagination(pages, visible); }); else { paintDone = Promise.resolve(); renderPagination(pages, visible); }
+    if (fills.length) paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) renderPagination(pages); }); else { paintDone = Promise.resolve(); renderPagination(pages); }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');
@@ -885,7 +886,7 @@ const readingOffers = (() => {
     market = { offers: payload.offers.filter(known), ratings: payload.ratings.filter(known), sales_ranks: (Array.isArray(payload.sales_ranks) ? payload.sales_ranks : []).filter(known) };
   };
 
-  const markReady = () => { if (ready && !readingOffers.pending) paintDone.then(() => { root.dataset.catalogueReady = 'true'; }); };
+  const markReady = () => { if (ready && !readingOffers.pending) paintDone.then(() => { root.dataset.catalogueReady = 'true'; }, () => { root.dataset.catalogueReady = 'true'; }); };
   const refresh = () => { pruneOffers(); renderNovelty(); renderMarket(); if (ready) apply(false); };
   readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
