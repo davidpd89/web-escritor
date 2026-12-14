@@ -32,6 +32,7 @@ import portada_provisional
 import reading_author_links as third_party_links
 import site_clock
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from editoriales_wikidata import wikidata_url  # noqa: E402
 
 _tildes_spec = importlib.util.spec_from_file_location('check_copy_tildes', Path(__file__).resolve().parent / 'check-copy-tildes.py')
 copy_tildes = importlib.util.module_from_spec(_tildes_spec)
@@ -3463,6 +3464,8 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     # Un sello que comparte nombre con un autor (p. ej. «DK») se distingue para no mezclar entidades.
     org_name = p['nombre'] + ' (editorial)' if p['nombre'] in author_names else p['nombre']
     org = {'@type': 'Organization', '@id': base + '#org', 'name': org_name, 'url': base}
+    if wikidata_url(p['slug']):
+        org['sameAs'] = [wikidata_url(p['slug'])]
     if not publisher_is_independent(p):
         org['parentOrganization'] = {'@type': 'Organization', 'name': p['grupo']}
     if own:
