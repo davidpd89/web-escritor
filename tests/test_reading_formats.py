@@ -133,7 +133,11 @@ class FormatBoxTest(unittest.TestCase):
         # 14/12: la casilla sin precio decía «Buscar» a secas. Ahora nombra la tienda (Kindle, Audible, Amazon) y
         # lleva la búsqueda etiquetada de su sección; vale para la tarjeta y para la ficha (misma función).
         book = {**BOOK, 'formatos_compra': [], 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=9788433929000&tag=davidporto-21'}
-        for compact in (False, True):
+        # En la tarjeta (compact) un formato sin precio comprobado no ocupa hueco (#2250): solo la ficha lo enlaza.
+        card = m.format_box(book, compact=True)
+        self.assertNotIn('<strong>Buscar</strong>', card)
+        self.assertNotIn('data-missing-format', card)
+        for compact in (False,):
             box = m.format_box(book, compact=compact)
             self.assertNotIn('<strong>Buscar</strong>', box)
             self.assertIn('data-missing-format="ebook" href="https://www.amazon.es/s?k=', box)
