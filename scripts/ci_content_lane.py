@@ -96,6 +96,7 @@ CONTENT_GLOBS = (
     'recomendaciones/llms/*.txt',
     'recomendaciones/ofertas.json',
     'recomendaciones/ofertas-estado.json',
+    'recomendaciones/indice-catalogo.json',
     'editoriales/*/index.html',
     'editoriales-sitemap.xml',
     'editoriales/index.html',

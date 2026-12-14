@@ -63,6 +63,8 @@ try {
     await context.addInitScript(() => { localStorage.setItem('nl-popup-ts', String(Date.now())); });
     const page = await context.newPage();
     let fetched = 0;
+    // Este escenario prueba la ruta de respaldo (páginas HTML); con el índice no se descarga la página 2 al filtrar.
+    await page.route('**/recomendaciones/indice-catalogo.json*', route => route.abort());
     await page.route('**/recomendaciones/pagina/2/', async route => {
       if (route.request().resourceType() === 'document') return route.continue();
       fetched++;

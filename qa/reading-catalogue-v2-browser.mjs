@@ -174,7 +174,7 @@ try {
     const context=await catalogueContext(); const page=await context.newPage();
     await page.clock.install({time:new Date(time)});
     const dates=[0,29,30,31,45].map(days=>new Date(Date.parse(today+'T00:00:00Z')-days*86400000).toISOString().slice(0,10));
-    await context.route('**/reading-boundary/',r=>r.fulfill({contentType:'text/html',body:'<main data-reading-catalogue>'+dates.map(date=>'<span class="catalogue-novelty" data-release-label="'+date+'" hidden>Novedad</span>').join('')+'</main><script src="/assets/reading-catalogue.js?v=78"></script>'}));
+    await context.route('**/reading-boundary/',r=>r.fulfill({contentType:'text/html',body:'<main data-reading-catalogue>'+dates.map(date=>'<span class="catalogue-novelty" data-release-label="'+date+'" hidden>Novedad</span>').join('')+'</main><script src="/assets/reading-catalogue.js?v=81"></script>'}));
     await page.goto(base+'/reading-boundary/');
     assert.deepEqual(await page.locator('[data-release-label]').evaluateAll(es=>es.map(e=>e.hidden)),[false,false,false,true,true]);
     await page.clock.fastForward(86400000);
@@ -226,6 +226,7 @@ try {
   const noveltyFont=(await fs.readFile('assets/reading-catalogue.css','utf8')).match(/font-family:CatalogueNovelty;src:url\('([^']+)'/)[1];
   await cold.route('**'+noveltyFont,route=>route.abort());
   await coldPage.goto(base+'/recomendaciones/#estado=todos',{waitUntil:'networkidle'});
+  await coldPage.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
   assert(await coldPage.locator('main').evaluate(el=>el.classList.contains('catalogue-fonts-failed')),'Font failure must preserve a stable visible badge');
   assert(await coldPage.locator('[data-release-label]:not([hidden])').first().isVisible());
   assert.equal(await coldPage.locator('[data-release-label]').first().textContent(),'Próximamente');
