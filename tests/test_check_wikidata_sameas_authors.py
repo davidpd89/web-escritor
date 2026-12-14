@@ -27,3 +27,25 @@ def test_author_qid_accepted_only_on_its_own_verified_page(tmp_path):
 
 def test_missing_report_accepts_nothing(tmp_path):
     assert module.verified_authors(tmp_path / "missing.json") == {}
+
+
+def test_publisher_qid_accepted_only_on_its_own_confirmed_page(tmp_path):
+    report = tmp_path / "p.json"
+    report.write_text(json.dumps({"editoriales": {
+        "lumen": {"qid": "Q88979926", "confirmado_por": "isbn"},
+        "dudosa": {"qid": "Q2", "confirmado_por": "nombre"},
+    }}), encoding="utf-8")
+    publishers = module.verified_publishers(report)
+    assert publishers == {"lumen": "Q88979926"}
+    own = [(Path("recomendaciones/editoriales/lumen/index.html"), 39), (Path("editoriales/lumen/index.html"), 55),
+           (Path("recomendaciones/editoriales/lumen/pagina/2/index.html"), 39)]
+    assert module.publisher_verified("Q88979926", own, publishers)
+    assert not module.publisher_verified("Q1212", own, publishers)
+    assert not module.publisher_verified("Q88979926", [(Path("recomendaciones/editoriales/otra/index.html"), 1)], publishers)
+    assert not module.publisher_verified("Q88979926", own + [(Path("recomendaciones/index.html"), 5)], publishers)
+    assert not module.publisher_verified("Q2", [(Path("recomendaciones/editoriales/dudosa/index.html"), 1)], publishers)
+    assert not module.publisher_verified("Q88979926", [], publishers)
+
+
+def test_missing_publisher_report_accepts_nothing(tmp_path):
+    assert module.verified_publishers(tmp_path / "missing.json") == {}

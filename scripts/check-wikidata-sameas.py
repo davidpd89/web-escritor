@@ -89,6 +89,34 @@ def author_verified(qid, locations, authors):
     return bool(locations)
 
 
+# Las fichas de editorial reciben su QID de scripts/editoriales_wikidata.py, que solo lo guarda con nombre exacto Y una
+# segunda señal independiente (un ISBN del catálogo con el prefijo de editor de esa entidad, o la misma web oficial).
+# Es la verificación que esta tabla pide a una persona, así que un QID de editorial se acepta si solo aparece en la
+# página de esa editorial (o sus páginas de continuación) y coincide con data/editoriales-wikidata.json.
+PUBLISHER_REPORT = ROOT / "data" / "editoriales-wikidata.json"
+PUBLISHER_VERIFIED = {"isbn", "web"}
+PUBLISHER_PAGE_RE = re.compile(r"^(?:recomendaciones/)?editoriales/([^/]+)/(?:pagina/\d+/)?index\.html$")
+
+
+def verified_publishers(path=PUBLISHER_REPORT):
+    """slug -> QID confirmado por dos señales (vacío si no hay informe)."""
+    try:
+        report = json.loads(path.read_text(encoding="utf-8"))["editoriales"]
+    except (FileNotFoundError, KeyError):
+        return {}
+    return {slug: row["qid"] for slug, row in report.items()
+            if isinstance(row, dict) and row.get("qid") and row.get("confirmado_por") in PUBLISHER_VERIFIED}
+
+
+def publisher_verified(qid, locations, publishers):
+    """True si cada referencia está en la página propia de una editorial confirmada con este QID."""
+    for path, _line in locations:
+        match = PUBLISHER_PAGE_RE.match(Path(path).as_posix())
+        if not match or publishers.get(match.group(1)) != qid:
+            return False
+    return bool(locations)
+
+
 def git_tracked_html():
     for rel in arbol_publicado.listar(ROOT, "*.html"):
         yield ROOT / rel
@@ -134,6 +162,7 @@ def main() -> int:
 
     refs = find_references()
     authors = verified_authors()
+    publishers = verified_publishers()
     errors = []
 
     print(f"Found {len(refs)} distinct Wikidata QID(s) referenced in tracked HTML.\n")
@@ -144,6 +173,9 @@ def main() -> int:
             continue
         if qid not in KNOWN_GOOD and author_verified(qid, locations, authors):
             print(f"  {qid}: OK (author verified by enrich-reading-authors) — {where}")
+            continue
+        if qid not in KNOWN_GOOD and publisher_verified(qid, locations, publishers):
+            print(f"  {qid}: OK (publisher verified by editoriales_wikidata) — {where}")
             continue
         if qid not in KNOWN_GOOD:
             errors.append(f"{qid} is not in KNOWN_GOOD — verify it manually against Wikidata and add it to scripts/check-wikidata-sameas.py, referenced at {where}")
