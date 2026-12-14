@@ -31,9 +31,20 @@ class DosPuntos(unittest.TestCase):
         self.assertEqual(clean_title(t), t)
 
     def test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos(self):
+        # Mismo detector que el reparador de la entrada (reparar_en_origen.detecta_dos_puntos).
+        from reparar_en_origen import detecta_dos_puntos
         malos = [b['id'] + ': ' + b['titulo'] for b in store.load(ROOT / 'data/reading-catalogue.json')['libros']
-                 if ANTES_DE_DOS_PUNTOS.search(b['titulo'])]
+                 if detecta_dos_puntos(b) or ANTES_DE_DOS_PUNTOS.search(b['titulo'])]
         self.assertEqual(malos[:5], [], f'{len(malos)} títulos con espacio antes de «:»')
+
+    def test_el_reparador_de_la_entrada_lo_corrige(self):
+        from reparar_en_origen import reparar, sin_reparar
+        libro = {'id': 'isbn-x', 'titulo': 'A bordo de sí misma :los relatos',
+                 'descripcion_breve': 'A bordo de sí misma :los relatos, de Ana. Edición de X.'}
+        reparar([libro])  # lo arregla normalizar() o, si no, la regla dos_puntos
+        self.assertEqual(libro['titulo'], 'A bordo de sí misma: los relatos')
+        self.assertTrue(libro['descripcion_breve'].startswith('A bordo de sí misma: los relatos, de Ana'))
+        self.assertEqual(sin_reparar(libro), [])
 
 
 if __name__ == '__main__':
