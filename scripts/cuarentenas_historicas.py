@@ -1,6 +1,6 @@
 """Resume las cuarentenas de las últimas N cargas (PR automation/reading-catalogue-*): causas y libros.
 
-    python scripts/cuarentenas_historicas.py [N] [--json salida.json]
+    python scripts/cuarentenas_historicas.py [N] [--json salida.json  (se escribe en el directorio actual)]
 
 Baja data/reading-quarantine.json de la cabeza de cada PR con `gh api` (sin clonar nada) y agrupa por causa. Sirve
 para el paso «cada caso real de cuarentena pasa a ser un test que el reparador arregla» (reparar_en_origen)."""
@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import base64
 import json
+import os
 import subprocess
 import sys
 from collections import defaultdict
@@ -41,7 +42,8 @@ def main(argv):
     for causa, ids in sorted(causas.items(), key=lambda kv: -len(kv[1])):
         print(f'{len(ids)} × {causa[:150]}')
     if '--json' in argv:
-        ruta = argv[argv.index('--json') + 1]
+        # Solo el nombre del fichero: se escribe siempre en el directorio actual (sin recorrer rutas).
+        ruta = os.path.join(os.getcwd(), os.path.basename(argv[argv.index('--json') + 1]))
         with open(ruta, 'w', encoding='utf-8') as fh:
             json.dump(causas, fh, ensure_ascii=False, indent=1)
 
