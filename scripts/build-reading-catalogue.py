@@ -2114,7 +2114,7 @@ def genre_menu(hubs, top=6):
     return '<nav class="quick-genres" aria-label="Géneros">' + pills + more + '</nav>'
 
 
-def filter_panel(search, facets, controls, quick='', index=False):
+def filter_panel(search, facets, controls, quick=''):
     """Un panel para libros, autores y sellos; los motores conservan sus propios filtros."""
     form_id = 'catalogue-search-form'
     attributes = 'data-catalogue-filters'
