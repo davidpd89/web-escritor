@@ -35,7 +35,8 @@ def normalize_text(value: str) -> str:
 _SPACE_RUN = re.compile(r"\s{2,}")
 # «A bordo de sí misma :los relatos…», «The Hidden Society : Sueños»: el espacio va después de los dos puntos, no antes.
 # Solo entre letras: «1 : 2», «Re:Zero» y las horas no se tocan.
-_COLON_BEFORE = re.compile(r"(?<=[^\W\d_])\s+:+\s*(?=[^\s):])")
+# Cuantificadores posesivos (Python 3.11+): mismo resultado sin retroceso superlineal (Sonar S5852).
+_COLON_BEFORE = re.compile(r"(?<=[^\W\d_])\s++:++\s*+(?=[^\s):])")
 _SPACE_BEFORE_PUNCT = re.compile(r"(?<=\w)[ \t\u00a0]+(?=[,.;:)!?])")  # mismo criterio que test_reading_full_synopsis_taxonomy
 
 
