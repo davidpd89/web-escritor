@@ -31,6 +31,7 @@ from typing import Callable, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
+from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import grita_al_inicio, is_shouting, tidy_title, titulo_legible  # noqa: E402
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
@@ -163,8 +164,20 @@ def detecta_mojibake(book):
     return None
 
 
+def detecta_dos_puntos(book):
+    """Espacio antes de «:» en el título («tema :sub»). Mismo criterio que clean_title (_glue_colons): lo usa el
+    contrato tests/test_titulo_dos_puntos.py, así que reparar y vetar nunca discrepan."""
+    titulo = _titulo(book)
+    return 'espacio antes de «:» en el título' if titulo and _glue_colons(titulo) != titulo else None
+
+
+def repara_dos_puntos(book, ctx):
+    return cambiar_titulo(book, _glue_colons(_titulo(book)))
+
+
 REGLAS = {
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
+    'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
     'mojibake': Regla('mojibake', detecta_mojibake, _repara_con(reading_normalizar.normalizar_titulo)),
@@ -182,6 +195,7 @@ REGLAS = {
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.
 CONTRATOS = {
     'test_reading_editorial_shouting': 'gritos',
+    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
     'test_reading_author_split': 'autores',
     'test_published_book_author_parity': 'autores',
