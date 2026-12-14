@@ -87,7 +87,7 @@ class CatalogueIndexTest(unittest.TestCase):
         js = (ROOT / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
         # El índice sustituye a la descarga de todas las páginas; sin índice o si falla, sigue la ruta de páginas.
         self.assertIn('root.dataset.catalogueIndex', js)
-        self.assertIn("BASE + 'indice-catalogo.json'", js)
+        self.assertIn("/recomendaciones/indice-catalogo.json", js)
         self.assertIn('Promise.all(continuation.map(link => readPage(link)))', js, 'la ruta sin índice se conserva')
         # El HTML de la tarjeta se pide a su página al pintarla (una vez por página), no al arrancar.
         self.assertIn('pageHtml(lazy.page)', js)

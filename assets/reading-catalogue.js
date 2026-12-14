@@ -177,9 +177,10 @@ const readingOffers = (() => {
   // Índice compacto (recomendaciones/indice-catalogo.json): los atributos de todas las tarjetas sin bajar las páginas.
   const readIndex = async () => {
     const url = new URL(root.dataset.catalogueIndex, location.href);
-    if (url.origin !== location.origin || url.pathname !== BASE + 'indice-catalogo.json' || url.hash || !/^(\?v=[0-9a-f]{1,32})?$/.test(url.search)) throw new Error('Invalid catalogue index');
+    if (url.origin !== location.origin || url.pathname !== '/recomendaciones/indice-catalogo.json' || url.hash || !/^(\?v=[0-9a-f]{1,32})?$/.test(url.search)) throw new Error('Invalid catalogue index');
+    const indexVersion = /^\?v=([0-9a-f]{1,32})$/.exec(url.search)?.[1];
     // Ruta fija más la versión ya validada: nada del atributo llega tal cual a fetch.
-    const response = await fetch(BASE + 'indice-catalogo.json' + url.search, { signal: AbortSignal.timeout(30000) });
+    const response = await fetch('/recomendaciones/indice-catalogo.json' + (indexVersion ? '?v=' + encodeURIComponent(indexVersion) : ''), { signal: AbortSignal.timeout(30000) });
     if (!response.ok) throw new Error('Catalogue index unavailable');
     const data = await response.json();
     if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
