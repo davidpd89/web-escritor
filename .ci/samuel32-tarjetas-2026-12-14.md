@@ -10,7 +10,7 @@
 ## Comprobado (local)
 - #2250 y #2255 MERGED. Rebase sobre origin/main hecho.
 - `tests.test_reading_formats`: 14 tests; el único fallo (arriba) corregido y verificado aislado.
-- `check-asset-versions.py --solo-versionado`: OK (reading-catalogue.css?v=99).
+- `check-asset-versions.py --solo-versionado`: OK (reading-catalogue.css?v=100).
 - Catálogo regenerado en local; QA con servidor local: `catalogue-filter-matrix` PASS, `catalogue-sequence-fuzz` PASS, `catalogue-device-matrix` PASS (11 perfiles; requirió generar `page-order.generated.js` en el worktree).
 - Medidas 390 y 1440: filas de tarjetas de igual altura, byline de 17 px (una línea) en todas.
 - Capturas: `.ci/samuel32-tarjetas-capturas-2026-12-14/` (antes/despues, 390x844 y 1440).
