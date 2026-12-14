@@ -261,10 +261,10 @@
     "altas": 1000,
     "notes": "Fuente de altas nocturnas: scripts/catalogo_amazon.py (semillas ISBN del sitemap de todostuslibros y novedades por sello en Creators API). Estado entre noches en la rama catalogo-estado (scripts/catalogo_estado.py), guardado solo tras poner los libros a salvo en una rama de datos. altas acota cada PR (1000: aplicar cuesta ~0,7 s por libro y el resto de la tanda, build, QA y precios, es fijo; con 200 la noche se iba en tandas casi vacías); la cadena nocturna lanza otro lote mientras entren libros. Sustituye a la ingesta editorial y al radar.",
     "semillas_fechas": {
-      "peticiones": 450,
-      "adelante": 30,
+      "peticiones": 1500,
+      "adelante": 183,
       "atras": 60,
-      "notes": "Listados por fecha de todostuslibros, por rondas de cercanía a hoy (hoy y mañana antes que nada). El futuro (hoy+30) ya está cubierto; atras=60 rellena el pasado con el cupo que sobra. Coincide con la ventana de resolución (−60/+183)."
+      "notes": "Listados por fecha de todostuslibros, por rondas de cercanía a hoy (hoy y mañana antes que nada). La ventana es la de novedades (FRESH_BACK/FRESH_AHEAD de catalogo_amazon.py, −60/+183; un test lo exige): hasta el 14/12 iba a +30 con 450 peticiones y dejaba 8 listados sin terminar y sin semillas lo anunciado a más de un mes. Una vez al día, con pausa de 1 s: el tope solo acota el tiempo."
     },
     "semillas_autores": {
       "peticiones": 100,

@@ -493,6 +493,7 @@ def discard_seed(queue, isbn, day, motivo):
                               'intentos': row['intentos'], 'errores': row.get('errores', 0)}, ensure_ascii=False) + '\n')
 
 
+FRESH_BACK, FRESH_AHEAD = 60, 183   # ventana de novedades: la misma para descubrir, resolver y priorizar
 AUTHOR_SEED_SKIP = {'ebook', 'audiolibro'}
 AUTHOR_MAX_PAGE = 10   # tope de páginas de una búsqueda de SearchItems
 URGENT_DAYS = 7        # un autor con novedad vuelve a buscarse a los 7 días (el resto, a los 60)
@@ -516,7 +517,7 @@ def author_seed_isbns(item, wanted):
     return {i for i in isbns if i.startswith(('97884', '97913'))}
 
 
-def autores_de_novedades(books, authors, day, back=60, ahead=183):
+def autores_de_novedades(books, authors, day, back=FRESH_BACK, ahead=FRESH_AHEAD):
     """Autores (con o sin ficha) de los libros publicados entre `back` días atrás y `ahead` días vista: su obra
     completa es lo siguiente que se trae tras las novedades. Sin ficha, el slug es `n-<clave>` (solo sirve para
     llevar el turno de búsqueda: el catálogo no crea fichas)."""
@@ -823,7 +824,7 @@ def retry_order(rows, day):
     un libro de mañana aplazado ayer no volvía a pedirse a tiempo."""
     try:
         today = date.fromisoformat(day)
-        window = (today - timedelta(days=60), today + timedelta(days=183))
+        window = (today - timedelta(days=FRESH_BACK), today + timedelta(days=FRESH_AHEAD))
     except ValueError:
         today = window = None
     groups = {}
@@ -1610,7 +1611,7 @@ def priorizar(candidates, day, limit, waiting=None, known_authors=None, novelty_
         days = [waiting[a] for a in record_asins(record) if a in waiting and waiting[a] < day]
         if days:
             since[id(record)] = min(days)
-    window = ((today - timedelta(days=60)).isoformat(), (today + timedelta(days=183)).isoformat())
+    window = ((today - timedelta(days=FRESH_BACK)).isoformat(), (today + timedelta(days=FRESH_AHEAD)).isoformat())
 
     def is_fresh(record):
         published = dia_valido(record.get('fecha_publicacion_edicion'))   # fecha imposible (2026-11-31): no es novedad
@@ -2085,7 +2086,7 @@ def main(argv=None):
         if dated.get('peticiones', 300):  # lo que sale cada día, sin depender de qué sellos conozcamos
             try:
                 report['semillas_fechas'] = semillas_fechas(http_get, args.dia, known, dated.get('peticiones', 300),
-                                                            dated.get('adelante', 30), dated.get('atras', 7))
+                                                            dated.get('adelante', FRESH_AHEAD), dated.get('atras', FRESH_BACK))
             except (OSError, ValueError) as exc:  # sin listados hoy: la cola de días anteriores sigue valiendo
                 report['semillas_fechas'] = {'error': str(exc)[:120]}
         added = 0
