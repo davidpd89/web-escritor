@@ -348,6 +348,8 @@ def update_authors(payload, catalogue, new_books, today):
     index = books_by_author(catalogue)
     for book in new_books:
         for name in book['autores']:
+            if name in COLLECTIVE_AUTHORS:
+                continue  # Una firma colectiva no es una persona: sin ficha (como en alta_autores).
             if name in known and known[name].get('tipo') != 'bibliografico':
                 continue  # Manual biography and birth date are pinned.
             old = known.get(name)

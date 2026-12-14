@@ -134,6 +134,39 @@ def _drop_concatenated(name: str) -> str:
     return name
 
 
+_SURNAME_FIRST = re.compile(r"^(?P<last>[^\W\d_][^,()\d]*?)\s*,\s+(?P<first>[^\W\d_][^,()\d]*)$")
+_NOT_A_GIVEN_NAME = {"jr", "sr", "ii", "iii", "sl", "sa", "slu", "inc", "ltd", "dr", "dra", "y", "e", "varios", "autores", "antiguos"}
+
+
+def _surname_first(name: str) -> str:
+    """«Adlard, Charlie» → «Charlie Adlard»: la fuente escribe «Apellido, Nombre» y la persona acaba con dos
+    firmas (y dos fichas o ninguna). Solo con una coma, apellido de 1-3 palabras y nombre de 1-3; los sufijos
+    («Jacob, Jr»), las razones sociales («Diseño, S.L.») y las firmas colectivas se quedan como vienen."""
+    match = _SURNAME_FIRST.match(name)
+    if not match:
+        return name
+    last, first = match["last"].split(), match["first"].split()
+    if not (1 <= len(last) <= 3 and 1 <= len(first) <= 3):
+        return name
+    if any(_fold(w) in _NOT_A_GIVEN_NAME for w in last + first) or _collective(" ".join(last)) != " ".join(last):
+        return name
+    if not all(w[0].isupper() for w in last + first if w.lower() not in _NAME_PARTICLES):
+        return name
+    return " ".join(first + last)
+
+
+def _drop_repeated(name: str) -> str:
+    """«Vvaa Vvaa», «Anonimo Anonimo»: la fuente escribe dos veces seguidas una firma colectiva. Se queda una.
+    Solo colectivas: «Asato Asato» o «Yi Yi» son seudónimos reales que se escriben repetidos."""
+    words = name.split(" ")
+    half = len(words) // 2
+    if len(words) % 2 == 0 and half and _fold(" ".join(words[:half])) == _fold(" ".join(words[half:])):
+        once = " ".join(words[:half])
+        if _collective(once) != once:
+            return once
+    return name
+
+
 # Autor corporativo con enumeración propia: «Área de Gobierno de Urbanismo, Medio Ambiente y Movilidad» es una
 # entidad, no «Área de Gobierno de Urbanismo» + «Medio Ambiente y Movilidad». Entidad + «de» + lista que acaba en «y X».
 _ENTITY_HEAD = (r"(?:área|area|ministerio|consejería|consejeria|departamento|secretaría|secretaria|dirección general|"
@@ -178,10 +211,48 @@ def split_authors(names) -> list[str]:
         for piece in _AUTHOR_SEPARATOR.split(_drop_role(_HANDLE.sub("", str(raw)))):
             for pair in _split_pair(clean_title(piece), r"\s+y\s+"):
                 for part in _split_pair(pair, r"\s*,\s+"):
-                    name = _collective(_drop_concatenated(clean_author(part.strip(" ,;/"))))
+                    name = _collective(_drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/"))))))
                     if name and _fold(name) not in {_fold(n) for n in out}:
                         out.append(name)
     return out
+
+
+def _spelling_rank(name: str, books: int, has_record: bool, pinned: bool = False) -> tuple:
+    """Orden de preferencia entre grafías de una misma persona (menor es mejor): la de más libros, la que ya tiene
+    ficha, la más acentuada, sin partículas con mayúscula («De» tras el primer nombre) ni palabras GRITADAS o con mayúsculas dentro («AtOLOnia»), con más signos («E. Frankl»), y por
+    último el orden alfabético para que el resultado no dependa del orden de lectura."""
+    words = name.split(" ")
+    accents = sum(1 for ch in unicodedata.normalize("NFD", name) if unicodedata.combining(ch))
+    capital_particles = sum(1 for w in words[1:] if w.lower() in _NAME_PARTICLES and w != w.lower())
+    shouted = sum(1 for w in words if len(w) >= 4 and w.isupper())
+    camel = sum(1 for w in words if re.search(r"[a-zà-ÿ][A-ZÀ-Þ]", w))
+    marks = sum(1 for ch in name if not ch.isalnum() and ch != " ")  # «E. Frankl» antes que «E Frankl»
+    initials = len(re.findall(r"\.[a-zà-ÿ]", name))  # «E.t.a.» antes que «E.T.A.» no
+    return (not pinned, -books, not has_record, shouted, -accents, capital_particles, camel, initials, -marks, name)
+
+
+def unify_spellings(signatures, records=(), pinned=()) -> dict:
+    """Firma → grafía única para las firmas que solo difieren en tildes, mayúsculas, guiones, puntos o espacios
+    («Andres Guinaldo»/«Andrés Guinaldo», «Santa Teresa De Jesus»/«Santa Teresa de Jesús»). La clave es la de
+    `split_authors` (`_fold`). `signatures` es una lista de listas de autores (una por libro) y `records` los nombres
+    de ficha (`pinned`: las de fichas escritas a mano, que mandan). Gana la grafía con más libros, luego la que ya tiene ficha, la más acentuada y la mejor escrita; así
+    las variantes de 1 libro dejan de quedar sin ficha (la ficha pide 2) y no hay dos fichas de la misma persona.
+    Devuelve solo las firmas que cambian. Idempotente."""
+    counts: dict[str, int] = {}
+    for names in signatures:
+        for name in dict.fromkeys(names):
+            counts[name] = counts.get(name, 0) + 1
+    recorded = set(records)
+    groups: dict[str, set] = {}
+    for name in counts.keys() | recorded:
+        if _fold(name):
+            groups.setdefault(_fold(name), set()).add(name)
+    mapping = {}
+    for names in groups.values():
+        if len(names) > 1:
+            best = min(names, key=lambda n: _spelling_rank(n, counts.get(n, 0), n in recorded, n in pinned))
+            mapping.update({n: best for n in names if n != best and n in counts})
+    return mapping
 
 
 _AUTHOR_INDEX: dict = {}

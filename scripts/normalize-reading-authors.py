@@ -23,9 +23,9 @@ RETIREMENTS = ROOT / 'data/reading-author-retirements.json'
 AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from reading_intake_core import canonical_authors, split_authors  # noqa: E402
+from reading_intake_core import canonical_authors, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
-from reading_intake_pipeline import update_authors  # noqa: E402
+from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
 from reading_ratings_refresh import write_changed  # noqa: E402
 
 
@@ -70,6 +70,36 @@ def remove_retired_pages(retired, recorded, root=ROOT):
     return removed
 
 
+def unify_variants(catalogue, authors):
+    """Una grafía por persona en todo el catálogo: «Andres Guinaldo» y «Andrés Guinaldo» (1 libro cada una) no
+    llegaban a ficha (pide 2) y «Hyuganatsu»/«Hyūga Natsu» tenían dos. Devuelve (id, antes, después) por libro cambiado."""
+    books = [b for b in catalogue['libros'] if b['estado'] == 'publicado']
+    mapping = unify_spellings([b['autores'] for b in books], [a['nombre'] for a in authors['autores']],
+                              [a['nombre'] for a in authors['autores'] if a.get('tipo') != 'bibliografico'])
+    def work(book, names):  # La clave que el contrato de datos exige única: título y autores.
+        return book['titulo'].strip().casefold(), tuple(sorted(n.strip().casefold() for n in names))
+
+    taken = {}
+    for b in catalogue['libros']:
+        taken[work(b, b['autores'])] = taken.get(work(b, b['autores']), 0) + 1
+    changed = []
+    for book in books:
+        fixed = list(dict.fromkeys(mapping.get(n, n) for n in book['autores']))
+        if fixed != book['autores']:
+            # Si al unificar la grafía dos ediciones quedaran con el mismo título y autores, la segunda se queda
+            # como estaba: el contrato las pide en una sola ficha y eso lo decide la carga, no esta normalización.
+            old, new = work(book, book['autores']), work(book, fixed)
+            if new != old and new in taken:
+                continue
+            taken[old] -= 1
+            if not taken[old]:
+                del taken[old]
+            taken[new] = taken.get(new, 0) + 1
+            changed.append((book['id'], book['autores'], fixed))
+            book['autores'] = fixed
+    return changed
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
@@ -82,6 +112,8 @@ def main():
         if fixed != book['autores']:
             changed.append((book['id'], book['autores'], fixed))
             book['autores'] = fixed
+    split_ids = {ident for ident, _, _ in changed}
+    changed += unify_variants(catalogue, authors)
     if args.check:
         for ident, old, new in changed:
             print(f'{ident}: {old} -> {new}')
@@ -94,10 +126,14 @@ def main():
         print('Nada que normalizar')
         return 0
     used = {name for book in catalogue['libros'] for name in book['autores']}
-    retired = [a for a in authors['autores'] if a.get('tipo') == 'bibliografico' and a['nombre'] not in used]
-    authors['autores'] = [a for a in authors['autores'] if a['nombre'] in used or a.get('tipo') != 'bibliografico']
-    ids = {ident for ident, _, _ in changed}
-    update_authors(authors, catalogue, [b for b in catalogue['libros'] if b['id'] in ids], date.today().isoformat())
+    # Solo se retiran las fichas que este cambio deja sin libros; una huérfana por otra causa (libros en cuarentena)
+    # no se toca: su ficha vuelve a servir cuando el libro se libera.
+    replaced = {name for _, old, _ in changed for name in old}
+    gone = lambda a: a.get('tipo') == 'bibliografico' and a['nombre'] not in used and a['nombre'] in replaced  # noqa: E731
+    retired = [a for a in authors['autores'] if gone(a)]
+    authors['autores'] = [a for a in authors['autores'] if not gone(a)]
+    update_authors(authors, catalogue, [b for b in catalogue['libros'] if b['id'] in split_ids], date.today().isoformat())
+    alta_autores(authors, catalogue, date.today().isoformat())  # las grafías unificadas: ficha desde 2 libros, sin sellos
     # Mismo serializador que el refresco de precios: conserva el orden de claves del catálogo.
     catalogue_store.save(cat_path, catalogue)
     write_if_changed(auth_path, authors)
