@@ -35,16 +35,18 @@ def test_header_keeps_breadcrumb_schema_and_moves_intro_below_catalogue():
 
 def test_views_are_in_results_bar_and_channels_keep_real_invitations():
     page = hub()
-    row = re.search(r'<div class="catalogue-view-row">(.*?)</div></div>', page).group(1)
-    assert 'data-catalogue-view=' not in row
+    assert 'catalogue-view-row' not in page
+    row = ''
+    assert 'data-catalogue-view=' not in re.search(r'<header class="catalogue-heading">(.*?)</header>', page).group(1)
     bar = page.split('<div class="catalogue-results-head">', 1)[1].split('<ul class="catalogue-grid">', 1)[0]
     assert re.findall('data-catalogue-view="([^"]+)"', bar) == ['publicados', 'novedades', 'proximos', 'todos']
     assert 'data-catalogue-count' in bar
     assert 'Más recientes' in bar
-    assert 'Resumen de la semana' in row
-    assert 'Sigue las novedades' not in row
+    heading = re.search(r'<header class="catalogue-heading">(.*?)</header>', page).group(1)
+    assert 'Resumen de la semana' in heading
+    assert 'Sigue las novedades' not in heading
     for url in builder.catalogue_channels().values():
-        assert url in row
+        assert url in heading
     assert 'data-catalogue-daily hidden' in page
     assert 'hidden aria-label="Vista del catálogo"' in page
 
