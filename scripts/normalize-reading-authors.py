@@ -37,6 +37,20 @@ def write(path, payload):
     path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
 
 
+def resolve_heir_chains(payload):
+    """Una ficha ya retirada puede haber sido heredera de otra anterior: la baja antigua pasa a apuntar a las
+    herederas de la nueva, y nunca a una página que ya no existe."""
+    heirs_of = {r['url']: r['sustituidaPor'] for r in payload['retiradas']}
+
+    def live(url, path=()):
+        if url not in heirs_of or url in path:
+            return [url]
+        return [h for heir in heirs_of[url] for h in live(heir, path + (url,))]
+
+    for record in payload['retiradas']:
+        record['sustituidaPor'] = sorted({h for heir in record['sustituidaPor'] for h in live(heir, (record['url'],))} - {record['url']})
+
+
 def record_retirements(retired, changed, authors, today):
     slugs = {a['nombre']: a['slug'] for a in authors['autores']}
     payload = read(RETIREMENTS) if RETIREMENTS.exists() else {'retiradas': []}
@@ -48,6 +62,7 @@ def record_retirements(retired, changed, authors, today):
         if url not in known and heirs:
             payload['retiradas'].append({'url': url, 'nombre': author['nombre'], 'retirada': today,
                                          'sustituidaPor': heirs})
+    resolve_heir_chains(payload)
     payload['retiradas'].sort(key=lambda r: r['url'])
     write(RETIREMENTS, payload)
     return {r['url'] for r in payload['retiradas']}

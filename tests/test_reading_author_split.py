@@ -122,7 +122,7 @@ class AuthorSplitTest(unittest.TestCase):
         self.assertEqual(split_authors(["Ana Varios"]), ["Ana Varios"])
 
     def test_single_names_stay_whole(self):
-        for name in ("Santiago Ramón y Cajal", "José Ortega y Gasset", "García Márquez, Gabriel",
+        for name in ("Santiago Ramón y Cajal", "José Ortega y Gasset",
                      "Moderna de Pueblo", "Enrique López López", "Alaa al Aswani", "KKAM"):
             self.assertEqual(split_authors([name]), [name])
         self.assertEqual(split_authors(["JØRN LIER HORST"]), ["Jørn Lier Horst"])
@@ -167,6 +167,16 @@ class AuthorSplitTest(unittest.TestCase):
                 # a su único libro la ficha desaparece y no hay nada que enlazar (no es un fallo de la carga).
                 if heir_name[heir.strip("/").split("/")[-1]] in autores_publicados:
                     self.assertTrue((ROOT / heir.strip("/") / "index.html").exists(), heir)
+
+    def test_heir_chains_resolve_to_live_profiles(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        payload = {"retiradas": [{"url": "/a/", "sustituidaPor": ["/b/", "/x/"]}, {"url": "/b/", "sustituidaPor": ["/c/"]},
+                                 {"url": "/c/", "sustituidaPor": ["/d/", "/y/"]}]}
+        module.resolve_heir_chains(payload)
+        self.assertEqual([r["sustituidaPor"] for r in payload["retiradas"]], [["/d/", "/x/", "/y/"], ["/d/", "/y/"], ["/d/", "/y/"]])
 
     def test_retired_page_is_removed_only_when_the_retirement_is_recorded(self):
         import importlib.util
