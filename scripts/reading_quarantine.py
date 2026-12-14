@@ -514,8 +514,8 @@ def unprice(book):
 def repair_normalizar(books, root, today):
     """Reescribe lo que la fuente trajo sucio (autor en mayúsculas, mojibake, HTML, ISBN con guiones, fecha d/m/a, URL
     http, sinopsis gritada o desmesurada) en vez de parar la carga o apartar el libro. Ver reading_normalizar.py."""
-    import reading_normalizar
-    return reading_normalizar.normalizar(books)
+    import reparar_en_origen  # el módulo único de reparación: reading_normalizar + reglas del contrato
+    return sum(reparar_en_origen.reparar(books, previos=LAST.get('previos')).values())
 
 
 REPAIRS = (repair_catalogue_publishers, repair_normalizar, repair_titles, repair_title_accents, repair_retire_non_reading,
@@ -575,6 +575,8 @@ def apply(root=ROOT, today=None, flagged=None):
     data = catalogue_store.load(path)
     original = json.loads(json.dumps(data))
     held = json.loads(held_path.read_text(encoding='utf-8'))['libros'] if held_path.exists() else []
+    # Ficha previa por ISBN: de ahí se recupera un título que la fuente trajo vacío (reparar_en_origen).
+    LAST['previos'] = {b['isbn13']: b for b in (published or {}).get('libros', []) if b.get('isbn13')}
     for repair in REPAIRS:
         repair(data['libros'] + [h['libro'] for h in held], root, today)
     # Después de las reparaciones: el género de respaldo por sello cuenta solo lo que sigue publicado.
@@ -594,6 +596,9 @@ def apply(root=ROOT, today=None, flagged=None):
     drop_retired_pages(clean, root)
     for h in out:
         print(f"Cuarentena: {h['libro']['id']} — {h['motivo']}", flush=True)
+    # Aprendizaje: lo apartado que ninguna regla de reparar_en_origen explica queda registrado como regla nueva.
+    import reparar_en_origen
+    reparar_en_origen.registrar_reglas_nuevas(root, out, today)
     return out
 
 
@@ -614,6 +619,9 @@ def report(root=ROOT):
     for (where, why), books in sorted(groups.items(), key=lambda kv: -len(kv[1])):
         lines.append(f"[{where}] {len(books)} × {why}")
         lines += [f"    {b}" for b in books[:5]] + ([f"    … y {len(books) - 5} más"] if len(books) > 5 else [])
+    import reparar_en_origen
+    if nuevas := reparar_en_origen.informe_reglas_nuevas(root):
+        lines.append(nuevas)
     return '\n'.join(lines) or 'Sin incidencias.'
 
 

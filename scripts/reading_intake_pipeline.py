@@ -36,7 +36,7 @@ from reading_catalogue_publishers import catalogue_publisher, PublisherError
 from reading_generic_source import generic_edition, generic_links, reviewed_hosts
 from reading_planeta_source import COVER_HOSTS as PLANETA_COVER_HOSTS, planeta_edition, planeta_links
 from reading_ttl_source import consulta_ttl, ttl_sinopsis, sitemap_children, sitemap_products, ttl_edition, ttl_url, typographic_cover, url_isbn
-from reading_titles import proper_words, tidy_title
+from reading_titles import proper_words, tidy_title, titulo_legible
 from urllib.parse import urlsplit
 from reading_author_wikipedia import WikipediaSummaries, fill_missing_bios
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -869,6 +869,8 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                 record['autores'] = canonical_authors(split_authors(record['autores']), author_index(a['nombre'] for a in authors['autores']))
                 # Misma norma que la vía de Amazon: las fichas CEGAL llegan en mayúsculas («DESTAPE GAY, EL»).
                 record['titulo'] = tidy_title(record['titulo'], proper)
+                if not titulo_legible(record['titulo']):
+                    raise SourceError('Título vacío o ilegible')
                 work = work_key(record['titulo'], record['autores'])
                 if work in works and (not refresh or work != work_key(old_book['titulo'], old_book['autores'])):
                     raise SourceError('Otra edición de una obra ya incluida; no se duplica la URL')
