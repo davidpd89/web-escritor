@@ -11,7 +11,65 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 sys.path.insert(0, str(ROOT / "tests"))
 from contrato_libros import incumplen  # noqa: E402
-from reading_intake_core import author_index, canonical_authors, split_authors  # noqa: E402
+from reading_intake_core import author_index, canonical_authors, split_authors, unify_spellings  # noqa: E402
+
+
+class AuthorVariantsTest(unittest.TestCase):
+    """Una persona, una firma: la clase de fallo es «la misma persona con dos grafías», no un nombre concreto."""
+
+    def test_surname_first_becomes_given_name_first(self):
+        for raw, expected in (("Adlard, Charlie", "Charlie Adlard"), ("Byers, Richard Lee", "Richard Lee Byers"),
+                              ("Salvatore, R. A.", "R. A. Salvatore"), ("García-García , David", "David García-García"),
+                              ("García Márquez, Gabriel", "Gabriel García Márquez")):
+            self.assertEqual(split_authors([raw]), [expected])
+            self.assertEqual(split_authors(split_authors([raw])), [expected])  # idempotente
+
+    def test_surname_first_leaves_suffixes_companies_and_collectives(self):
+        for raw in ("Jacob, Jr", "Diseño, S.L.", "Varios Autores, AA.VV", "autores antiguos, Varios", "Fresno, Carlos y Luis"):
+            self.assertEqual(split_authors([raw]), [raw])
+        self.assertEqual(split_authors(["Lucía Ruiz Lafita, Delirium"]), ["Lucía Ruiz Lafita", "Delirium"])
+
+    def test_collective_signature_written_twice_is_one_collective(self):
+        self.assertEqual(split_authors(["Vv.aa. Vv.aa."]), ["Varios autores"])
+        self.assertEqual(split_authors(["Anonimo Anonimo"]), ["Anónimo"])
+        # Seudónimos reales escritos repetidos no son colectivos ni se tocan.
+        self.assertEqual(split_authors(["Asato Asato"]), ["Asato Asato"])
+        self.assertEqual(split_authors(["Yi Yi"]), ["Yi Yi"])
+
+    def test_spellings_unify_by_accents_case_and_punctuation(self):
+        sigs = [["Andres Guinaldo"], ["Andrés Guinaldo"], ["Papa Leon XIV"], ["Papa León XIV"], ["papa León XIV"],
+                ["Santa Teresa De Jesus"], ["Santa Teresa de Jesús"], ["Viktor E Frankl"], ["Viktor E. Frankl"],
+                ["Arthur POWELL"], ["Arthur Powell"], ["Rafael Gomez Perez"], ["Rafael GÓMEZ PÉREZ"]]
+        mapping = unify_spellings(sigs)
+        self.assertEqual(mapping["Andres Guinaldo"], "Andrés Guinaldo")
+        self.assertEqual(mapping["Papa Leon XIV"], "Papa León XIV")
+        self.assertEqual(mapping["papa León XIV"], "Papa León XIV")
+        self.assertEqual(mapping["Santa Teresa De Jesus"], "Santa Teresa de Jesús")
+        self.assertEqual(mapping["Viktor E Frankl"], "Viktor E. Frankl")
+        self.assertEqual(mapping["Arthur POWELL"], "Arthur Powell")
+        self.assertEqual(mapping["Rafael GÓMEZ PÉREZ"], "Rafael Gomez Perez")
+        # Idempotente: con las firmas ya unificadas no queda nada que cambiar.
+        again = [[mapping.get(n, n) for n in s] for s in sigs]
+        self.assertEqual(unify_spellings(again), {})
+
+    def test_most_books_then_existing_record_decide(self):
+        sigs = [["Equipo San Pablo"]] * 4 + [["Equipo SAN PABLO"]]
+        self.assertEqual(unify_spellings(sigs), {"Equipo SAN PABLO": "Equipo San Pablo"})
+        self.assertEqual(unify_spellings([["Ana Perez"], ["Ana Pérez"]], pinned=["Ana Perez"]), {"Ana Pérez": "Ana Perez"})
+
+    def test_published_catalogue_has_one_spelling_per_person(self):
+        """Contrato de datos: salvo dos ediciones que quedarían con título y autores idénticos (las reúne la carga)."""
+        catalogue = catalogue_store.load(ROOT / "data/reading-catalogue.json")
+        authors = json.loads((ROOT / "data/reading-authors.json").read_text(encoding="utf-8"))["autores"]
+        published = [b for b in catalogue["libros"] if b["estado"] == "publicado"]
+        mapping = unify_spellings([b["autores"] for b in published], [a["nombre"] for a in authors])
+        pending = []
+        for b in published:
+            fixed = [mapping.get(n, n) for n in b["autores"]]
+            if fixed != b["autores"] and not any(o is not b and o["titulo"].strip().casefold() == b["titulo"].strip().casefold()
+                                                 and o["autores"] == fixed for o in published):
+                pending.append((b["id"], b["autores"], fixed))
+        self.assertEqual(pending, [], "grafías sin unificar; ejecutar scripts/normalize-reading-authors.py")
 
 
 class AuthorSplitTest(unittest.TestCase):
@@ -22,7 +80,8 @@ class AuthorSplitTest(unittest.TestCase):
                             "Departamento de Cultura, Educación, Deportes. Gobierno de Navarra."):
             for tail in ([], people, ["Ana Gil y Luis Paz"], ["García Márquez, Gabriel"]):
                 raw = ", ".join([institution] + tail)
-                expected = [institution] + (["Ana Gil", "Luis Paz"] if tail == ["Ana Gil y Luis Paz"] else tail)
+                expected = [institution] + (["Ana Gil", "Luis Paz"] if tail == ["Ana Gil y Luis Paz"] else
+                                            ["Gabriel García Márquez"] if tail == ["García Márquez, Gabriel"] else tail)
                 self.assertEqual(split_authors([raw]), expected)
                 self.assertEqual(split_authors(expected), expected)
 
@@ -63,7 +122,7 @@ class AuthorSplitTest(unittest.TestCase):
         self.assertEqual(split_authors(["Ana Varios"]), ["Ana Varios"])
 
     def test_single_names_stay_whole(self):
-        for name in ("Santiago Ramón y Cajal", "José Ortega y Gasset", "García Márquez, Gabriel",
+        for name in ("Santiago Ramón y Cajal", "José Ortega y Gasset",
                      "Moderna de Pueblo", "Enrique López López", "Alaa al Aswani", "KKAM"):
             self.assertEqual(split_authors([name]), [name])
         self.assertEqual(split_authors(["JØRN LIER HORST"]), ["Jørn Lier Horst"])
@@ -108,6 +167,16 @@ class AuthorSplitTest(unittest.TestCase):
                 # a su único libro la ficha desaparece y no hay nada que enlazar (no es un fallo de la carga).
                 if heir_name[heir.strip("/").split("/")[-1]] in autores_publicados:
                     self.assertTrue((ROOT / heir.strip("/") / "index.html").exists(), heir)
+
+    def test_heir_chains_resolve_to_live_profiles(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        payload = {"retiradas": [{"url": "/a/", "sustituidaPor": ["/b/", "/x/"]}, {"url": "/b/", "sustituidaPor": ["/c/"]},
+                                 {"url": "/c/", "sustituidaPor": ["/d/", "/y/"]}]}
+        module.resolve_heir_chains(payload)
+        self.assertEqual([r["sustituidaPor"] for r in payload["retiradas"]], [["/d/", "/x/", "/y/"], ["/d/", "/y/"], ["/d/", "/y/"]])
 
     def test_retired_page_is_removed_only_when_the_retirement_is_recorded(self):
         import importlib.util
