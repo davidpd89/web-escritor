@@ -71,7 +71,7 @@ class CardContractTest(unittest.TestCase):
             self.assertLessEqual(len(m.html.unescape(title)), m.CARD_TITLE_CHARS + 1, title)
             tags = re.search(r'<ul class="catalogue-tags catalogue-tags--compact">(.*?)</ul>', card, re.S)
             self.assertLessEqual(tags.group(1).count('<li>') if tags else 0, m.CARD_TAGS)
-            self.assertEqual(card.count('data-purchase-format=') + card.count('data-missing-format='), 4)
+            self.assertLessEqual(card.count('data-purchase-format=') + card.count('data-missing-format='), 4)  # los formatos sin precio ya no llevan «Buscar»
             self.assertIn('>Ver ficha</a>', card)
 
     def test_published_detail_pages_respect_the_contract(self):
