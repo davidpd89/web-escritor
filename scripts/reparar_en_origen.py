@@ -190,6 +190,8 @@ CONTRATOS = {
     'test_book_modified_date_parity.ModifiedDateParity.test_dates_match_published_pages': 'fechas_urls',
     'test_reading_display_title.DisplayTitleTest.test_siempre_prefijo_y_nunca_vacio_en_el_catalogo': 'titulo_vacio',
     'test_reading_intake_pipeline.ContractTests.test_catalogue_titles_are_bounded_distinct_and_name_the_author': 'titulo_largo',
+    # Se repara al entrar en clean_title (reading_intake_core), no con una regla de este registro.
+    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': None,
     # Sin reparación de entrada: comparan páginas, índices o relaciones DERIVADAS del catálogo (se regeneran), o
     # exigen una decisión editorial/comercial que ningún script puede tomar.
     'test_reading_affiliate_card_ux': None, 'test_reading_card_contract': None, 'test_reading_catalogue_geo': None,
