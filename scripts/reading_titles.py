@@ -20,6 +20,21 @@ SENTENCE_START = re.compile(r'(^|[.:!?¡¿«"(]\s*)(\w)')
 
 
 SHOUT_SHARE = 0.7
+# Regla única de «arranca gritando»: tres palabras seguidas con racha de 2+ mayúsculas. La usan el contrato del
+# catálogo publicado (tests/test_reading_editorial_shouting.py) y el normalizador de entrada (tidy_title): una
+# sola definición, para que lo que el contrato rechaza sea exactamente lo que se repara al entrar (14/12/2026,
+# isbn-9791387639624 «FEMINISMOS ENEMIGOS: TERFs, policías…»: gritaba al inicio, pero is_shouting no llegaba al 70 %).
+SHOUT_INICIO = re.compile(r"^(?:\S*[A-ZÁÉÍÓÚÑ]{2,}\S*\s+){3}")
+
+
+def grita_al_inicio(text):
+    return bool(SHOUT_INICIO.match(text))
+
+
+def titulo_legible(title):
+    """Un título tiene al menos dos letras o cifras («A», «.» o vacío no identifican un libro; «76» o «6:01» sí). Misma prueba en el contrato
+    (test_amazon_published_copy_smoke) y en la entrada (catalogo_amazon): lo ilegible no se publica."""
+    return isinstance(title, str) and sum(c.isalnum() for c in title) >= 2
 
 
 def is_shouted(word):
@@ -168,16 +183,22 @@ def tidy_title(title, proper=None):
     names = getattr(proper, 'names', set())
     title = fix_mojibake(title).lstrip(' .,;:')  # un punto delante no es parte del título: la tarjeta lo recorta
     title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title)).rstrip()).rstrip() or title
-    if is_shouting(title):
+    entero = is_shouting(title)
+    if entero or grita_al_inicio(title):
         words = []
         parts = title.split(' ')
         cores = [re.sub(r'^\W+|\W+$', '', w) for w in parts]
+        en_racha = True  # solo si no grita entero: se baja la racha inicial y el resto se respeta («TERFs»)
 
         def known(i):
             return 0 <= i < len(cores) and cores[i] and key(cores[i]) in proper
 
         for i, (word, core) in enumerate(zip(parts, cores)):
-            if not (core.isupper() or is_shouted(core)):
+            if not entero and core and not (core.isupper() or is_shouted(core)):
+                en_racha = False
+            if not entero and (not en_racha or (i and core and not core.isupper())):
+                words.append(word)
+            elif not (core.isupper() or is_shouted(core)):
                 words.append(word)  # lo que ya viene en minúscula o mixto se respeta: «Vol.», «Nº», «(Andalucía)»
             elif core and ROMAN.match(core) and len(core) <= 4 and core.lower() not in {'mi', 'di', 'li', 'ci'}:
                 words.append(word)

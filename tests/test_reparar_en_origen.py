@@ -1,0 +1,153 @@
+"""Control de clase de «reparar en origen» (scripts/reparar_en_origen.py).
+
+1. Cada contrato de DATA_CONTRACTS está clasificado (reparable por una regla o irreparable con motivo) y toda regla
+   reparable tiene reparador: añadir un contrato sin decidirlo falla aquí.
+2. Los casos reales (los dos ISBN de la carga 49194337627 y los de config/lecciones.json de datos) pasan por el
+   reparador y el contrato, con la MISMA función de detección, ya no los marca.
+3. Lo que no se repara sigue a cuarentena y queda registrado como regla nueva por reparar.
+"""
+import importlib.util
+import itertools
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import reparar_en_origen as origen  # noqa: E402
+from reading_titles import SHOUT_INICIO, grita_al_inicio, tidy_title, titulo_legible  # noqa: E402
+
+
+def _puerta():
+    spec = importlib.util.spec_from_file_location('check_reading_data', ROOT / 'scripts/check-reading-data.py')
+    modulo = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(modulo)
+    return modulo
+
+
+def _libro_gritado():  # isbn-9791387639624, carga 49194337627 (14/12/2026)
+    titulo = 'FEMINISMOS ENEMIGOS: TERFs, policías y jefas contra la liberación (Serie General Universitaria)'
+    return {'id': 'isbn-9791387639624', 'isbn13': '9791387639624', 'titulo': titulo, 'autores': ['Sophie Lewis'],
+            'descripcion_breve': f'{titulo}, de Sophie Lewis. Edición de Bellaterra Edicions en castellano, en tapa blanda.'}
+
+
+def _libro_vacio():  # isbn-9781329655430, misma carga: la fuente trajo «A», de «a»
+    return {'id': 'isbn-9781329655430', 'isbn13': '9781329655430', 'titulo': 'A', 'autores': ['a'],
+            'descripcion_breve': 'A, de a. Edición de Lulu Press en castellano, en tapa blanda. Consta de 102 páginas.'}
+
+
+class ClasificacionDelContrato(unittest.TestCase):
+    def test_todo_contrato_esta_clasificado(self):
+        sin_decidir = [c for c in _puerta().DATA_CONTRACTS if c not in origen.CONTRATOS]
+        self.assertEqual(sin_decidir, [], 'contrato nuevo sin decidir si es reparable en origen: añádelo a '
+                                         'reparar_en_origen.CONTRATOS (regla que lo repara, o None)')
+
+    def test_no_hay_clasificaciones_huerfanas(self):
+        huerfanas = [c for c in origen.CONTRATOS if c not in _puerta().DATA_CONTRACTS]
+        self.assertEqual(huerfanas, [], 'contrato clasificado que ya no está en la puerta')
+
+    def test_toda_regla_reparable_tiene_reparador(self):
+        for contrato, regla in {**origen.CONTRATOS, **origen.FAMILIAS}.items():
+            if regla is None:
+                continue
+            self.assertIn(regla, origen.REGLAS, contrato)
+            self.assertIsNotNone(origen.REGLAS[regla].repara, f'{contrato}: regla reparable sin reparador')
+
+    def test_toda_regla_sin_reparador_dice_por_que(self):
+        for regla in origen.REGLAS.values():
+            if regla.repara is None:
+                self.assertTrue(regla.motivo_sin_reparar, regla.id)
+
+    def test_las_familias_de_la_puerta_estan_clasificadas(self):
+        for familia in _puerta().DATA_FAMILIES:
+            self.assertIn(familia, origen.FAMILIAS)
+
+
+class CasosReales(unittest.TestCase):
+    def test_titulo_gritado_de_la_carga_49194337627_se_repara_y_el_contrato_ya_no_lo_marca(self):
+        libro = _libro_gritado()
+        self.assertTrue(grita_al_inicio(libro['titulo']))  # el contrato lo rechazaba…
+        self.assertEqual(origen.reparar([libro]).get('gritos'), 1)  # …y ahora se repara al entrar
+        self.assertFalse(SHOUT_INICIO.match(libro['titulo']))
+        self.assertFalse(SHOUT_INICIO.match(libro['descripcion_breve']))
+        self.assertTrue(libro['descripcion_breve'].startswith(libro['titulo']))
+        self.assertEqual(libro['titulo'][:30], 'Feminismos enemigos: TERFs, po')
+        self.assertEqual(origen.sin_reparar(libro), [])
+
+    def test_titulo_vacio_se_recupera_de_la_ficha_previa_o_de_otra_fuente(self):
+        previo = {'isbn13': '9781329655430', 'titulo': 'Aire', 'autores': ['Ana Pérez']}
+        libro = _libro_vacio()
+        origen.reparar([libro], previos={'9781329655430': previo})
+        self.assertEqual((libro['titulo'], libro['autores']), ('Aire', ['Ana Pérez']))
+        self.assertTrue(libro['descripcion_breve'].startswith('Aire, de Ana Pérez. Edición de Lulu Press'))
+        self.assertEqual(origen.sin_reparar(libro), [])
+        otro = _libro_vacio()
+        origen.reparar([otro], recuperadores=[lambda b: {'titulo': 'Mar', 'autores': ['Luis Gil']}])
+        self.assertEqual(otro['titulo'], 'Mar')
+
+    def test_titulo_vacio_sin_fuente_sigue_a_cuarentena_y_la_fuente_caida_no_tumba(self):
+        def caida(book):
+            raise OSError('sin red')
+        libro = _libro_vacio()
+        self.assertEqual(origen.reparar([libro], recuperadores=[caida]), {})
+        self.assertEqual([r for r, _ in origen.sin_reparar(libro)], ['titulo_vacio'])
+
+    def test_lecciones_de_datos_gritos_titulos(self):
+        lecciones = json.loads((ROOT / 'config/lecciones.json').read_text(encoding='utf-8'))['lecciones']
+        leccion = next(l for l in lecciones if l['id'] == 'gritos-titulos')
+        self.assertIn('tests/test_reparar_en_origen.py', leccion['control'])
+        for crudo in ('dERMATOLOGÍA GENERAL BÁSICA', 'DERMATOLOGÍA GENERAL BÁSICA', 'hISTORIA DE LA FILOSOFÍA'):
+            libro = {'titulo': crudo, 'descripcion_breve': f'{crudo}, de Juan Ferrando Barberá. Edición de Grupo Aula Médica.'}
+            origen.reparar([libro])
+            self.assertEqual(origen.sin_reparar(libro), [], crudo)
+            self.assertFalse(SHOUT_INICIO.match(libro['descripcion_breve']), crudo)
+
+    def test_ningun_titulo_sale_gritando_sea_cual_sea_la_entrada(self):
+        fichas = ('FILOSOFÍA&CO', 'L\'ESPRIT', 'ESPECIAL', 'FOUCAULT:', '2024', 'Y', 'GRAN', 'NOVELA', 'TERFs,', 'dERMATOLOGÍA')
+        colas = ('', 'policías y jefas', '(Serie General)')
+        for n in (3, 4):
+            for combo in itertools.permutations(fichas, n):
+                for cola in colas:
+                    titulo = tidy_title((' '.join(combo) + ' ' + cola).strip())
+                    self.assertFalse(SHOUT_INICIO.match(titulo + ' x'), titulo)
+
+    def test_idempotente_y_un_libro_limpio_sale_igual(self):
+        libro = {'id': 'x', 'titulo': 'Cien años de soledad', 'autores': ['Gabriel García Márquez'],
+                 'descripcion_breve': 'Cien años de soledad, de Gabriel García Márquez. Edición en castellano.'}
+        copia = json.loads(json.dumps(libro))
+        self.assertEqual(origen.reparar([libro]), {})
+        self.assertEqual(libro, copia)
+        gritado = _libro_gritado()
+        origen.reparar([gritado])
+        despues = json.loads(json.dumps(gritado))
+        self.assertEqual(origen.reparar([gritado]), {})
+        self.assertEqual(gritado, despues)
+
+    def test_titulo_legible(self):
+        for malo in (None, '', ' ', 'A', '.', '-'):
+            self.assertFalse(titulo_legible(malo), malo)
+        self.assertTrue(titulo_legible('It'))
+        self.assertTrue(titulo_legible('76'))
+
+
+class Aprendizaje(unittest.TestCase):
+    def test_lo_que_ninguna_regla_explica_queda_como_regla_nueva(self):
+        raro = {'id': 'isbn-1', 'titulo': 'Un título normal', 'autores': ['Ana Pérez']}
+        apartado = {'libro': raro, 'causa': 'contrato de datos test_regla_inventada: AssertionError', 'motivo': 'isbn-1: algo raro'}
+        irreparable = {'libro': _libro_vacio(), 'causa': 'contrato de datos test_published_commercial_cards_have_real_copy', 'motivo': 'x'}
+        with tempfile.TemporaryDirectory() as tmp:
+            salida = origen.registrar_reglas_nuevas(tmp, [apartado, irreparable], '2026-12-14')
+            self.assertEqual([e['regla'] for e in salida], ['test_regla_inventada'])  # la irreparable ya tiene regla
+            self.assertIn('regla nueva por reparar', origen.informe_reglas_nuevas(tmp))
+            guardado = json.loads((Path(tmp) / origen.REGISTRO).read_text(encoding='utf-8'))
+            self.assertEqual(guardado['reglas'][0]['desde'], '2026-12-14')
+            origen.registrar_reglas_nuevas(tmp, [apartado], '2026-12-20')  # sigue: conserva «desde»
+            self.assertEqual(json.loads((Path(tmp) / origen.REGISTRO).read_text(encoding='utf-8'))['reglas'][0]['desde'], '2026-12-14')
+            origen.registrar_reglas_nuevas(tmp, [], '2026-12-21')  # ya no se aparta: sale del registro
+            self.assertEqual(origen.informe_reglas_nuevas(tmp), '')
+
+
+if __name__ == '__main__':
+    unittest.main()

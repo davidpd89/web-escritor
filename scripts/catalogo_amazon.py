@@ -56,7 +56,7 @@ from reading_amazon_radar import BOOKS_NODE, SPANISH  # noqa: E402
 from reading_ratings_refresh import isbn13, key  # noqa: E402
 from reading_taxonomy import node_audience, node_root, non_reading_reason  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
-from reading_titles import proper_words, tidy_title  # noqa: E402,F401
+from reading_titles import proper_words, tidy_title, titulo_legible  # noqa: E402,F401
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 WORK = ROOT / '.local/catalogo'
@@ -1394,7 +1394,7 @@ def to_record(entry, day, proper=None):
     if not langs and not isbn.startswith(('97884', '97913')):
         raise Rejected('sin idioma y con ISBN extranjero')
     title = tidy_title(text(info.get('title')), proper)
-    if not title:
+    if not title or not titulo_legible(title):  # misma prueba que el contrato: «A» o «.» no identifican un libro
         raise Rejected('sin título')
     byline = amazon_dict(info.get('byLineInfo'))
     contributors = [amazon_dict(c) for c in amazon_list(byline.get('contributors'))]

@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from reading_titles import titulo_legible  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOGUE = ROOT / 'data/reading-catalogue.json'
@@ -19,7 +20,7 @@ class PublishedCommercialCopySmoke(unittest.TestCase):
             with self.subTest(book=book.get('id')):
                 title = book.get('titulo')
                 self.assertIsInstance(title, str, f"{book.get('id')}: título ausente")
-                self.assertGreaterEqual(len(title.strip()), 2, f"{book['id']}: título vacío o ilegible")
+                self.assertTrue(titulo_legible(title), f"{book['id']}: título vacío o ilegible")  # misma regla que la entrada
                 description = book.get('descripcion_breve') or book.get('sinopsis_breve')
                 self.assertIsInstance(description, str, f"{book['id']}: falta descripción comercial")
                 self.assertGreaterEqual(len(description.strip()), 35, f"{book['id']}: descripción insuficiente: {description!r}")
