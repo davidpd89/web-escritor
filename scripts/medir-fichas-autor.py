@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mide el estado de las fichas de autor y de la agrupación por autor sobre los datos reales.
 
-  python scripts/medir-fichas-autor.py [--json RUTA]
+  python scripts/medir-fichas-autor.py 
 
 Cifras (solo libros `publicado`):
 - libros con algún autor sin ficha enlazada (por nombre exacto) y cuántos enlazaría la clave canónica;
@@ -102,16 +102,12 @@ def pending_names(root=ROOT):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument('--json')
-    ap.add_argument('--root', default=str(ROOT))
     args = ap.parse_args(argv)
-    root = Path(args.root)
+    root = ROOT
     books = store.load(root / 'data/reading-catalogue.json')['libros']
     authors = json.loads((root / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']
     result = medir(books, authors, pending_names(root))
     text = json.dumps(result, ensure_ascii=False, indent=2)
-    if args.json:
-        Path(args.json).write_text(text + '\n', encoding='utf-8')
     print(text)
 
 

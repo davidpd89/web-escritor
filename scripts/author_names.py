@@ -92,7 +92,7 @@ def author_key(name) -> str:
 # Marcas de edición y paréntesis: mismo criterio que `build-reading-catalogue.edition_key`, que delega aquí.
 EDITION_NOISE = re.compile(
     r'\([^)]*\)|\[[^\]]*\]|edicion (?:especial|limitada|de bolsillo|ilustrada|de coleccionista|exclusiva)[^.:]*'
-    r'|coleccion especial|ediciones? iconicas?|con prologo de [^:]*|incluye prologo[^:]*|basado en la obra de .*')
+    r'|coleccion especial|ediciones? iconicas?|con prologo de .*|incluye prologo.*|basado en la obra de .*')
 _SUBTITLE = re.compile(r'\s*(?::|\s[-–—]\s)\s*.*$')
 
 

@@ -2,8 +2,8 @@
 """Comprueba en producción (UA de navegador) que la ficha de un autor lista todos sus libros del catálogo y que
 cada libro enlaza de vuelta a la ficha.
 
-  python scripts/comprobar-fichas-autor-produccion.py [--autores 10] [--muestra 6] [--base https://davidportodiaz.com]
-                                                      [--nombres "Jane Austen,George Orwell"] [--json RUTA]
+  python scripts/comprobar-fichas-autor-produccion.py [--autores 10] [--muestra 6]
+                                                      [--nombres "Jane Austen,George Orwell"]
 
 Toma los autores con más libros y ficha del catálogo local. Un libro «listado» es el que aparece como enlace
 `/recomendaciones/libros/<slug>/` en la ficha, o dentro de una «otra edición» agrupada (su ISBN en la página).
@@ -26,6 +26,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_catalogue_store as store  # noqa: E402
 from author_names import is_collective  # noqa: E402
 
+BASE = 'https://davidportodiaz.com'
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) '
       'Chrome/131.0.0.0 Safari/537.36')
 
@@ -50,9 +51,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('--autores', type=int, default=10)
     ap.add_argument('--muestra', type=int, default=6)
-    ap.add_argument('--base', default='https://davidportodiaz.com')
     ap.add_argument('--nombres')
-    ap.add_argument('--json')
     args = ap.parse_args(argv)
     books = [b for b in store.load(ROOT / 'data/reading-catalogue.json')['libros'] if b.get('estado') == 'publicado']
     cards = {a['nombre']: a['slug'] for a in
@@ -71,19 +70,19 @@ def main(argv=None):
     for name in chosen:
         slug = cards[name]
         expected = by_author[name]
-        status, html = fetch(f'{args.base}/recomendaciones/autores/{slug}/')
+        status, html = fetch(f'{BASE}/recomendaciones/autores/{slug}/')
         listed = [b for b in expected if b['isbn13'] in html or f'/recomendaciones/libros/{b["slug"]}' in html]
         missing = [b for b in expected if b not in listed]
         unpublished = []
         for b in missing:
-            code, _ = fetch(f'{args.base}/recomendaciones/libros/{b["slug"]}/')
+            code, _ = fetch(f'{BASE}/recomendaciones/libros/{b["slug"]}/')
             if code == 404:
                 unpublished.append(b['isbn13'])
         step = max(1, len(listed) // args.muestra)
         sample = listed[::step][:args.muestra]
         no_backlink = []
         for b in sample:
-            code, page = fetch(f'{args.base}/recomendaciones/libros/{b["slug"]}/')
+            code, page = fetch(f'{BASE}/recomendaciones/libros/{b["slug"]}/')
             if code != 200 or f'/recomendaciones/autores/{slug}/' not in page:
                 no_backlink.append([b['isbn13'], code])
         report.append({'autor': name, 'slug': slug, 'http': status, 'libros_catalogo': len(expected),
@@ -94,8 +93,6 @@ def main(argv=None):
         print(json.dumps(report[-1], ensure_ascii=False))
     bad = [r for r in report if r['http'] != 200 or r['faltan'] or r['sin_enlace_de_vuelta']]
     print(f'{len(report)} autores comprobados; con problemas: {len(bad)}')
-    if args.json:
-        Path(args.json).write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return 1 if bad else 0
 
 
