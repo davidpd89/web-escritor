@@ -171,12 +171,21 @@ const readingOffers = (() => {
       return readPage(link, 1);
     }
   };
+  // En móvil «Filtrar» abre un diálogo: recargar con él abierto lo cierra de golpe (la página «se recarga» en la cara del lector).
+  // La recarga espera a que se cierre; el estado elegido ya viaja en el hash.
+  let reloadPending = false;
+  const reloadWhenPanelClosed = () => {
+    reloadPending = true;
+    const panel = () => document.querySelector('[data-catalogue-refine]');
+    if (!panel()?.open) { location.reload(); return; }
+    document.addEventListener('close', function again() { if (!panel()?.open) { document.removeEventListener('close', again, true); location.reload(); } }, true);
+  };
   // La web cambió mientras se leía: se recarga una vez; true = recargando.
   const stale = version => {
     const target = String(version);
     let retry = false;
     try { retry = sessionStorage.getItem('catalogue-reload') !== target; sessionStorage.setItem('catalogue-reload', target); } catch {   }
-        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (!location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } location.reload(); return true; }
+        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (!location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } reloadWhenPanelClosed(); return true; }
     throw new Error('Catalogue changed');
   };
   // Índice compacto (recomendaciones/indice-catalogo.json): los atributos de todas las tarjetas sin bajar las páginas.
@@ -924,7 +933,12 @@ const readingOffers = (() => {
     });
     const count = root.querySelector('[data-catalogue-count]');
     if (count) count.textContent = 'Preparando la búsqueda en todo el catálogo…';
-    if (!await hydrate()) { enableControls(false); return; }
+    if (!await hydrate()) {
+      // «Ver resultados» vive dentro del fieldset: con él deshabilitado y el diálogo abierto el lector quedaba atrapado.
+      // Si la página va a recargarse, los controles siguen vivos hasta que cierre el panel; si no, el panel se cierra.
+      if (!reloadPending) { enableControls(false); const open = document.querySelector('[data-catalogue-refine]'); if (open?.open) open.close(); }
+      return;
+    }
 
     const pause = () => new Promise(resolve => setTimeout(resolve, 0));
     hydrated = true; await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
