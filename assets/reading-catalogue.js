@@ -216,9 +216,9 @@ const readingOffers = (() => {
     try {
       let parts = null, data = null;
       if (root.dataset.catalogueIndex) { try { data = await readIndex(); } catch { data = null; } }
+      // Un índice de otra versión o con otro total no se usa: se lee de las páginas, que ya saben recargar si la web cambió.
+      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || localCards.length !== Math.min(data.page_size, data.rows.length))) data = null;
       if (data) {
-        if (data.version !== root.dataset.catalogueVersion && stale(data.version)) return false;
-        if (data.rows.length !== Number(root.dataset.catalogueTotal) || localCards.length !== Math.min(data.page_size, data.rows.length)) throw new Error('Incomplete catalogue');
         parts = cardsFromIndex(data);
       } else {
         const pages = await Promise.all(continuation.map(link => readPage(link)));

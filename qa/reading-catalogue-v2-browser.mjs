@@ -226,6 +226,7 @@ try {
   const noveltyFont=(await fs.readFile('assets/reading-catalogue.css','utf8')).match(/font-family:CatalogueNovelty;src:url\('([^']+)'/)[1];
   await cold.route('**'+noveltyFont,route=>route.abort());
   await coldPage.goto(base+'/recomendaciones/#estado=todos',{waitUntil:'networkidle'});
+  await coldPage.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
   assert(await coldPage.locator('main').evaluate(el=>el.classList.contains('catalogue-fonts-failed')),'Font failure must preserve a stable visible badge');
   assert(await coldPage.locator('[data-release-label]:not([hidden])').first().isVisible());
   assert.equal(await coldPage.locator('[data-release-label]').first().textContent(),'Próximamente');
