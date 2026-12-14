@@ -110,7 +110,7 @@ class AffiliateNavigationTest(unittest.TestCase):
         html = builder.render_hub(self.data, books, self.template)
         self.assertGreaterEqual(html.count('class="catalogue-tags'), 2)
         self.assertEqual(builder.publication_date_label(self.coraline), "1 de junio de 2009")
-        self.assertIn('<p class="catalogue-byline">', html)
+        self.assertIn('<p class="catalogue-byline" title="', html)  # 14/12: texto completo en title (una línea con puntos suspensivos)
         self.assertNotIn('catalogue-facts', html)
         self.assertIn(self.imported["editorial"], html)
         if self.imported.get("numero_paginas"):
