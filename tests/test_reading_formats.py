@@ -133,13 +133,16 @@ class FormatBoxTest(unittest.TestCase):
         # 14/12: la casilla sin precio decía «Buscar» a secas. Ahora nombra la tienda (Kindle, Audible, Amazon) y
         # lleva la búsqueda etiquetada de su sección; vale para la tarjeta y para la ficha (misma función).
         book = {**BOOK, 'formatos_compra': [], 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=9788433929000&tag=davidporto-21'}
-        for compact in (False, True):
-            box = m.format_box(book, compact=compact)
-            self.assertNotIn('<strong>Buscar</strong>', box)
-            self.assertIn('data-missing-format="ebook" href="https://www.amazon.es/s?k=', box)
-            self.assertRegex(box, r'data-missing-format="ebook"[^>]*i=digital-text[^>]*tag=davidporto-21[^>]*>.*?<strong>En Kindle</strong>')
-            self.assertRegex(box, r'data-missing-format="audiolibro"[^>]*i=audible[^>]*tag=davidporto-21[^>]*>.*?<strong>En Audible</strong>')
-            self.assertEqual(box.count('<strong>En Amazon</strong>'), 1)  # la otra tapa es la edición propia: «Ver precio»
+        box = m.format_box(book)
+        self.assertNotIn('<strong>Buscar</strong>', box)
+        self.assertIn('data-missing-format="ebook" href="https://www.amazon.es/s?k=', box)
+        self.assertRegex(box, r'data-missing-format="ebook"[^>]*i=digital-text[^>]*tag=davidporto-21[^>]*>.*?<strong>En Kindle</strong>')
+        self.assertRegex(box, r'data-missing-format="audiolibro"[^>]*i=audible[^>]*tag=davidporto-21[^>]*>.*?<strong>En Audible</strong>')
+        self.assertEqual(box.count('<strong>En Amazon</strong>'), 1)  # la otra tapa es la edición propia: «Ver precio»
+        # En la tarjeta (compact) un formato sin precio no ocupa hueco (14/12, David): ni «Buscar» ni casillas vacías.
+        tarjeta = m.format_box(book, compact=True)
+        self.assertNotIn('<strong>Buscar</strong>', tarjeta)
+        self.assertNotIn('data-missing-format', tarjeta)
         for f in m.BOX_ORDER:
             self.assertIn(f, m.MISSING_LABEL)
 

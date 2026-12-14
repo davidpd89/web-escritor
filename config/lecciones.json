@@ -519,7 +519,7 @@
         "tests/test_reparar_en_origen.py"
       ],
       "estado": "automatica"
-    }
+    },{"id": "test-de-tarjeta-contradice-el-render-compacto", "clase": "codigo", "invariante": "Dos PRs que tocan format_box a la vez no pueden dejar un test que exija en la tarjeta (compact) lo que el render compacto omite por decision de David (14/12): el test de formatos sin precio comprueba las casillas con enlace solo en la ficha y exige su ausencia en la tarjeta.", "control": ["tests/test_reading_formats.py"], "estado": "automatica"}
   ],
   "prohibido_en_instrucciones": [
     {
