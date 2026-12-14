@@ -1718,6 +1718,10 @@ def _search_query(raw, words):
     return (quote_plus(words), quote_plus(tag)) if tag else None
 
 
+# Texto discreto del enlace de un formato sin precio comprobado (antes un «Buscar» suelto): el nombre de la tienda.
+MISSING_LABEL = {'ebook': 'En Kindle', 'audiolibro': 'En Audible', 'tapa-dura': 'En Amazon', 'tapa-blanda': 'En Amazon'}
+
+
 def amazon_format_search(b, f):
     """Búsqueda etiquetada por título y autor en la sección del formato: no se afirma que exista ni que falte."""
     words = ' '.join([b.get('titulo', '')] + list(b.get('autores', [])[:1])).strip()
@@ -1785,7 +1789,7 @@ def format_box(b, compact=False, anchor=None, trial=True):
         elif compact:
             continue  # en la tarjeta, un formato sin precio comprobado no ocupa hueco (14/12, David)
         elif (search := amazon_format_search(b, f)):
-            cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>Buscar</strong><span class="sr-only"> en Amazon, sin precio comprobado (otra pestaña)</span></a></li>')
+            cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{MISSING_LABEL[f]}</strong><span class="sr-only"> en Amazon, sin precio comprobado (otra pestaña)</span></a></li>')
         else:
             cells.append(f'<li><span class="catalogue-format is-missing" data-missing-format="{f}"><span>{FORMATS[f]}</span> <strong aria-hidden="true">—</strong><span class="sr-only">: sin precio comprobado en Amazon</span></span></li>')
     if compact:
