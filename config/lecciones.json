@@ -472,6 +472,15 @@
       "invariante": "Un fallo de datos visto una vez no vuelve a pasar: toda regla reparable del contrato de datos tiene su reparador en scripts/reparar_en_origen.py (corre al entrar el dato, con el mismo detector que el contrato) y todo contrato de DATA_CONTRACTS está clasificado como reparable o no. Lo irreparable va a cuarentena y queda en data/reading-reglas-por-reparar.json como regla nueva por reparar.",
       "control": ["tests/test_reparar_en_origen.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "oraculo-de-paridad-distinto-del-motor",
+      "clase": "QA",
+      "invariante": "El oráculo de paridad del catálogo (qa/catalogue-filter-reference.mjs) desempata igual que el motor del navegador. #2238 cambió el motor y no el oráculo; la paridad solo corre en el carril de datos y no se vio hasta que la carga nocturna abrió su PR (20 de 160 consultas, 14/12). El control compara los criterios de desempate de ambos.",
+      "control": [
+        "tests/test_catalogue_oracle_desempate.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [

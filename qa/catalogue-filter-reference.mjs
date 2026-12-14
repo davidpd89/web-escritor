@@ -112,7 +112,10 @@ export function filtrar(libros, consulta, ctx = {}) {
     if (failing.length > 1 || !facetMatch(b, 'formato')) continue;
     for (const k of failing.length ? failing : FACETS.filter(f => f !== 'formato')) { const c = counts.get(k); for (const x of facetValues(b, k)) c.set(x, (c.get(x) || 0) + 1); }
   }
-  found.sort((a, b) => compare(a, b) || original.get(a) - original.get(b));
+  // Mismo desempate que el motor (assets/reading-catalogue.js, #2238): ante un empate, los libros con portada real antes que los de
+  // portada provisional (data-no-cover), y después el orden de hidratación. tests/test_catalogue_oracle_desempate.py lo vigila.
+  const sinPortada = b => ('noCover' in b ? 1 : 0);
+  found.sort((a, b) => compare(a, b) || (sinPortada(a) - sinPortada(b)) || original.get(a) - original.get(b));
   return {
     ids: found.map(b => b.bookId),
     total: found.length,
