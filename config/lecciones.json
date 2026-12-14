@@ -490,6 +490,35 @@
         "tests/test_titulo_dos_puntos.py"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "titulo-repetido-y-otros-entre-firmas-distintas",
+      "clase": "datos",
+      "invariante": "El título de ficha con «primer autor y otros» no distingue listas de firmas distintas: book_title compara hermanos por primer autor, no por lista entera (6 libros a cuarentena por «título repetido» en la carga del 14/12, PR #2253).",
+      "control": [
+        "tests/test_reading_intake_pipeline.py",
+        "tests/test_resumen_carga.py"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "umbral-de-precio-del-contrato-igual-al-minimo-real",
+      "clase": "datos",
+      "invariante": "El contrato de precios no puede rechazar un precio que Amazon sirve de verdad: 0,99 € es el mínimo de un ebook (10 libros a cuarentena con umbral 100). El umbral vive en reparar_en_origen.PRECIO_MINIMO_CENTIMOS y el contrato lo importa; por debajo se quita el precio, no el libro.",
+      "control": [
+        "tests/test_reparar_en_origen.py",
+        "tests/test_market_published_offer_chronology.py"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "contrato-nuevo-sin-regla-de-origen",
+      "clase": "datos",
+      "invariante": "Todo contrato de datos nuevo se clasifica en reparar_en_origen.CONTRATOS el mismo día (el de espacio antes de «:» entró sin clasificar y dejó roja test_todo_contrato_esta_clasificado).",
+      "control": [
+        "tests/test_reparar_en_origen.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [

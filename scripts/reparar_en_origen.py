@@ -163,7 +163,43 @@ def detecta_mojibake(book):
     return None
 
 
+PRECIO_MINIMO_CENTIMOS = 99    # 0,99 € es el mínimo real de un Kindle; el contrato (test_market_published_offer_chronology) importa este umbral
+
+
+def _opciones_baratas(book):
+    return [o for o in book.get('formatos_compra') or ()
+            if isinstance(o, dict) and isinstance(o.get('precio_centimos'), (int, float))
+            and not isinstance(o.get('precio_centimos'), bool) and o['precio_centimos'] < PRECIO_MINIMO_CENTIMOS]
+
+
+def detecta_precio_sospechoso(book):
+    """Un precio por debajo de 0,99 € es un error de lectura (0,00 / 0,01 de gratuitos o de la oferta rota de Amazon)."""
+    return f'{len(baratas)} precio(s) por debajo de {PRECIO_MINIMO_CENTIMOS} céntimos' if (baratas := _opciones_baratas(book)) else None
+
+
+def repara_precio_sospechoso(book, ctx):
+    """Quita el precio dudoso (el enlace de compra se queda): el barrido nocturno trae el real si existe."""
+    opciones = _opciones_baratas(book)
+    for opcion in opciones:
+        opcion.pop('precio_centimos', None)
+        opcion.pop('precio_referencia_centimos', None)
+    return len(opciones)
+
+
+def detecta_espacio_dos_puntos(book):
+    """«A bordo de sí misma :los relatos»: la misma limpieza que usa la entrada (clean_title) es la que detecta."""
+    from reading_intake_core import clean_title
+    return 'espacio antes de «:»' if _titulo(book) and clean_title(_titulo(book)) != _titulo(book) else None
+
+
+def repara_espacio_dos_puntos(book, ctx):
+    from reading_intake_core import clean_title
+    return cambiar_titulo(book, clean_title(_titulo(book)))
+
+
 REGLAS = {
+    'espacio_dos_puntos': Regla('espacio_dos_puntos', detecta_espacio_dos_puntos, repara_espacio_dos_puntos),
+    'precio_sospechoso': Regla('precio_sospechoso', detecta_precio_sospechoso, repara_precio_sospechoso),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
@@ -181,6 +217,7 @@ REGLAS = {
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.
 CONTRATOS = {
+    'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'espacio_dos_puntos',
     'test_reading_editorial_shouting': 'gritos',
     'test_reading_text_encoding': 'mojibake',
     'test_reading_author_split': 'autores',
@@ -213,7 +250,7 @@ CONTRATOS = {
 # Familias (DATA_FAMILIES): humo y mercado por libro. Cada una dice qué regla repara lo que detecta.
 FAMILIAS = {
     'test_amazon_published_copy_smoke': 'titulo_vacio',
-    'test_market_*.py': None,   # precios y mercado: los reescribe el refresco, no la entrada
+    'test_market_*.py': 'precio_sospechoso',   # precios y mercado: el único que rechaza la entrada es el precio < 0,99 €
     'test_*_smoke.py': None,    # resto de humo: derivados o datos que solo un humano decide
 }
 

@@ -277,13 +277,26 @@ class ContractTests(unittest.TestCase):
         # pasar la lista entera por libro era cuadrático y el test se llevaba 381 s de la puerta (05/12).
         firmas = collections.defaultdict(list)
         for b in books:
-            firmas[tuple(b['autores'])].append(b)
-        titles = {b['id']: builder.book_title(b, firmas[tuple(b['autores'])]) for b in books}
+            firmas[tuple(b['autores'][:1])].append(b)
+        titles = {b['id']: builder.book_title(b, firmas[tuple(b['autores'][:1])]) for b in books}
         repeated = collections.Counter(titles.values())
         incumplen('título único', {i: f'título repetido: {t}' for i, t in titles.items() if repeated[t] > 1})
         incumplen('título de 75 caracteres como mucho', {i: f'{len(t)} caracteres: {t}' for i, t in titles.items() if len(t) > 75})
         anonymous = {b['id']: f'sin autor en el título: {titles[b["id"]]}' for b in books if not builder.author_in_title(b, titles[b['id']])}
         incumplen('ningún título sin autor (ni abreviado)', anonymous)
+
+    def test_titulos_con_y_otros_no_chocan_entre_firmas_distintas_con_el_mismo_primer_autor(self):
+        # Clase (14/12, carga #2253): 6 libros a cuarentena por «título repetido». «Primer autor y otros» borra la
+        # diferencia entre listas de firmas distintas; el choque se mira por primer autor, no por lista entera.
+        t = 'Cuerpo de Profesores de Enseñanza Secundaria. Orientación Educativa. Temario Volumen %d'
+        largos = ['Francisco Alejo Fernández', 'Ana María Pérez Domínguez', 'Luis Gómez Rodríguez de la Vega']
+        libros = [{**self.book, 'id': f'isbn-{i}', 'isbn13': f'97884142100{i:02d}', 'titulo': t % i, 'autores': a}
+                  for i, a in ((1, largos), (2, largos[:2] + ['Otro Autor Largo Apellido']), (3, largos[:2] + ['Pepe Sánchez Ruiz del Valle']))]
+        titulos = [builder.book_title(b, libros) for b in libros]
+        self.assertEqual(len(set(titulos)), 3, titulos)
+        for b, titulo in zip(libros, titulos):
+            self.assertLessEqual(len(titulo), 75, titulo)
+            self.assertTrue(builder.author_in_title(b, titulo), titulo)
 
     def test_partial_publication_never_gets_fake_day(self):
         self.record.update(precision_fecha='mes', fecha_publicacion_edicion='2026-10')

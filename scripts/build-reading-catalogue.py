@@ -1274,6 +1274,17 @@ def same_author_books(data, b):
     return cached(data, 'by_signature', group).get(tuple(b['autores']), [])
 
 
+def same_lead_books(data, b):
+    """Publicados con el mismo primer autor: con «primer autor y otros» en el título (guías colectivas) pueden chocar
+    aunque su lista de firmas sea distinta (la carga apartaba 6 libros por «título repetido», 14/12)."""
+    def group():
+        groups = {}
+        for x in published_books(data):
+            groups.setdefault(tuple(x['autores'][:1]), []).append(x)
+        return groups
+    return cached(data, 'by_lead', group).get(tuple(b['autores'][:1]), [])
+
+
 def book_title(b, books=()):
     """Título SEO de hasta 75 caracteres que conserva el autor; el ISBN solo entra si el título corto choca con otra ficha."""
     if isinstance(books, dict):
@@ -1283,6 +1294,12 @@ def book_title(b, books=()):
     clash = {x['titulo'].casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
     clash |= {t.casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores'] for t in short_titles(x['titulo'])}
     clash |= {display_title(x['titulo']).casefold() for x in books if x['id'] != b['id'] and x['autores'] == b['autores']}
+    # Con la cola «primer autor y otros» (o su forma corta) la firma ya no distingue: chocan también los que
+    # comparten primer autor aunque firmen distinto.
+    clash_lead = set(clash)
+    for x in books:
+        if x['id'] != b['id'] and x['autores'][:1] == b['autores'][:1]:
+            clash_lead |= {x['titulo'].casefold(), display_title(x['titulo']).casefold(), *(t.casefold() for t in short_titles(x['titulo']))}
     names = short_titles(b['titulo'])
     # 08/12: el <title> llevaba el paréntesis de colección o campaña de Amazon («(Best Seller | Ficción)») siempre que
     # cupiera. Va primero el título limpio, el del H1, salvo que otra ficha del mismo autor quede con el mismo.
@@ -1303,13 +1320,14 @@ def book_title(b, books=()):
         if len(tail) > 54:
             continue  # Con una firma tan larga, el corte negativo devolvería el título entero.
         cut = b['titulo'][:74-len(tail)].rsplit(' ', 1)[0].rstrip(' -–—:.,')
-        if len(cut) >= 12 and not any(t.startswith(cut.casefold()) for t in clash):
+        pool = clash if tail == ' · ' + authors else clash_lead
+        if len(cut) >= 12 and not any(t.startswith(cut.casefold()) for t in pool):
             return cut + '…' + tail
     # Firma institucional demasiado larga para cualquier cola (p. ej. «Grupo Andaluz de Trabajo en Endometriosis de la SAGO»):
     # se abrevia en vez de perder el autor, que es lo que se busca (la carga apartaba estos libros por «sin autor en el título»).
     stub = ' · ' + author_stub(b['autores'][0])
     cut = b['titulo'][:74-len(stub)].rsplit(' ', 1)[0].rstrip(' -–—:.,')
-    if len(cut) >= 12 and not any(t.startswith(cut.casefold()) for t in clash):
+    if len(cut) >= 12 and not any(t.startswith(cut.casefold()) for t in clash_lead):
         return cut + '…' + stub
     suffix = ' · ' + (b.get('isbn13') or hashlib.sha256(b['id'].encode()).hexdigest()[:8])
     # Con hermanos de título casi idéntico y firma larga, la forma corta del autor acompaña al ISBN: nunca queda sin autor.
@@ -2542,7 +2560,7 @@ def isbn_facts_block(data, b, _pilot=False):
 
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
-    title=book_title(b,same_author_books(data,b))
+    title=book_title(b,same_lead_books(data,b))
     description=own_meta_description(b,data) or book_meta_description(data,b)
     own_before=own_text_section(b,data)
     cats=categories(data,b)

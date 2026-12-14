@@ -76,6 +76,16 @@ class CasosReales(unittest.TestCase):
         self.assertEqual(libro['titulo'][:30], 'Feminismos enemigos: TERFs, po')
         self.assertEqual(origen.sin_reparar(libro), [])
 
+    def test_precio_de_ebook_099_es_real_y_no_se_aparta_pero_uno_roto_se_quita(self):
+        # Clase (14/12): 10 libros a cuarentena por «precio sospechoso» con ebook a 99 céntimos, el mínimo real de
+        # Amazon: el umbral del contrato (100) era el error, no el dato. Por debajo de 99 se quita el precio, no el libro.
+        libro = {'formatos_compra': [{'formato': 'ebook', 'precio_centimos': 99, 'precio_referencia_centimos': 433},
+                                     {'formato': 'tapa-dura', 'precio_centimos': 1}]}
+        self.assertEqual(origen.reparar([libro]).get('precio_sospechoso'), 1)
+        self.assertEqual(libro['formatos_compra'][0]['precio_centimos'], 99)
+        self.assertNotIn('precio_centimos', libro['formatos_compra'][1])
+        self.assertIsNone(origen.detecta_precio_sospechoso(libro))
+
     def test_titulo_vacio_se_recupera_de_la_ficha_previa_o_de_otra_fuente(self):
         previo = {'isbn13': '9781329655430', 'titulo': 'Aire', 'autores': ['Ana Pérez']}
         libro = _libro_vacio()
