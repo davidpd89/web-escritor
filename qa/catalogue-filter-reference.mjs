@@ -6,7 +6,7 @@
 //
 // filtrar(libros, consulta, ctx) → { ids, total, facetas }
 //   libros: [{ bookId, title, author, isbn, search, published, publishedMonth, year, pages, categories, formats,
-//              group, formatPrices, formatDiscounts }] en el orden del DOM al hidratar (el orden original).
+//              group, formatPrices, formatDiscounts, noCover? }] en el orden del DOM al hidratar (el orden original).
 //   consulta: { q, estado, orden, paginas, novedad, desde, hasta, valoracion, precio_min, precio_max, precio_formato,
 //               descuento, formato: [], grupo: [], genero: [], edad: [] }
 //   ctx: { today: 'AAAA-MM-DD', offersChecked: 'AAAA-MM-DD' (último barrido), offersFor(id) → [{formato, pct}], ratingFor(id) → nota|null, rankFor(id) → puesto|null }
@@ -112,7 +112,10 @@ export function filtrar(libros, consulta, ctx = {}) {
     if (failing.length > 1 || !facetMatch(b, 'formato')) continue;
     for (const k of failing.length ? failing : FACETS.filter(f => f !== 'formato')) { const c = counts.get(k); for (const x of facetValues(b, k)) c.set(x, (c.get(x) || 0) + 1); }
   }
-  found.sort((a, b) => compare(a, b) || original.get(a) - original.get(b));
+  // Mismo desempate que el motor (#2238): a igualdad, las fichas con portada propia antes que las de portada
+  // provisional (`data-no-cover`, presente sin valor) y después el orden original.
+  const noCover = b => ('noCover' in b ? 1 : 0);
+  found.sort((a, b) => compare(a, b) || noCover(a) - noCover(b) || original.get(a) - original.get(b));
   return {
     ids: found.map(b => b.bookId),
     total: found.length,

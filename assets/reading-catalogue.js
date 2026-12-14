@@ -592,7 +592,8 @@ const readingOffers = (() => {
     for (const card of cards) { const hide = !shown.has(card); if (card.hidden !== hide) card.hidden = hide; }
     // Con tarjetas del índice aún sin HTML, la paginación (y con ella «lista») espera a que se pinten.
     const paint = ++paintJob;
-    if (fills.length) paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) renderPagination(pages); }); else { paintDone = Promise.resolve(); renderPagination(pages); }
+    // `data-catalogue-painting` marca ese hueco: la QA (y cualquier lector del DOM) espera a que desaparezca.
+    if (fills.length) { root.dataset.cataloguePainting = 'true'; paintDone = Promise.allSettled(fills).then(() => { if (paint === paintJob) { renderPagination(pages); delete root.dataset.cataloguePainting; } }); } else { paintDone = Promise.resolve(); renderPagination(pages); delete root.dataset.cataloguePainting; }
     if (form) {
       const refineCount = root.querySelector('[data-catalogue-refine-count]');
       const upcomingLink = root.querySelector('[data-catalogue-upcoming]'); if (upcomingLink) upcomingLink.hidden = v.estado === 'proximos' || v.estado === 'todos' || !!root.querySelector('[data-catalogue-views]');

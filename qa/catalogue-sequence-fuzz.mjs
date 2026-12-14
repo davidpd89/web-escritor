@@ -11,7 +11,7 @@ const rng=()=>{s=(s+0x6D2B79F5)>>>0;let t=s;t=Math.imul(t^t>>>15,t|1);t^=t+Math.
 const pick=xs=>xs[Math.floor(rng()*xs.length)];
 const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.QA_CHROMIUM_EXECUTABLE_PATH}:{})});
 const errors=[], trace=[];
-const settle=page=>page.waitForFunction(()=>{const r=document.querySelector('[data-reading-catalogue]');return r?.dataset.catalogueReady&&!r.dataset.facetsPending;},null,{timeout:90000});
+const settle=page=>page.waitForFunction(()=>{const r=document.querySelector('[data-reading-catalogue]');return r?.dataset.catalogueReady&&!r.dataset.facetsPending&&!r.dataset.cataloguePainting;},null,{timeout:90000});
 async function check(page,label){
   const st=await page.evaluate(()=>{
     const root=document.querySelector('[data-reading-catalogue]');
