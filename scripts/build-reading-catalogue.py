@@ -1356,8 +1356,31 @@ def author_records(root=ROOT):
     key = (str(path), stat.st_mtime_ns, stat.st_size)
     if key not in AUTHOR_CACHE:
         AUTHOR_CACHE.clear()
-        AUTHOR_CACHE[key] = load_author_records(path)
+        AUTHOR_CACHE[key] = sin_fotos_sin_fichero(load_author_records(path), root)
     return AUTHOR_CACHE[key]
+
+
+FOTOS_SIN_FICHERO = []  # slugs cuya foto no está en el repo ni en el almacén: la ficha sale sin foto (15/12)
+
+
+def sin_fotos_sin_fichero(authors, root=ROOT):
+    """Ninguna página enlaza una foto de autor que no exista (disco o almacén): sin fichero, la ficha cae a las iniciales.
+
+    15/12 (run 49441665706, lote 3): cinco fotos de autor llegaron a data/reading-authors.json sin su fichero ni su alta en
+    el manifiesto (la recuperación del punto de guardado fusiona la ficha, no las portadas) y check-local-assets tumbó el
+    lote. La ficha se conserva; solo la foto se omite aquí y la carga la vuelve a pedir (enrich-reading-authors)."""
+    FOTOS_SIN_FICHERO.clear()
+    if not (root / 'assets/reading-covers').is_dir():
+        return authors
+    out = []
+    for a in authors:
+        if a.get('foto') and not cover_store.exists(a['foto']['url'], root):
+            FOTOS_SIN_FICHERO.append(a['slug'])
+            a = {k: v for k, v in a.items() if k != 'foto'}
+        out.append(a)
+    if FOTOS_SIN_FICHERO:
+        print(f'Aviso fotos de autor: {len(FOTOS_SIN_FICHERO)} sin fichero ni alta en el almacén; sus fichas salen sin foto: {", ".join(FOTOS_SIN_FICHERO[:10])}', file=sys.stderr)
+    return out
 
 
 # Hosts cuya página identifica a la persona (sameAs). Una ficha de editorial o una reseña habla de ella pero no

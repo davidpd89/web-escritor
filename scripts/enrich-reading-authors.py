@@ -371,6 +371,22 @@ def photo_file(title: str, slug: str, root: Path) -> dict | None:
     return result
 
 
+def soltar_fotos_sin_fichero(payload: dict, report: dict, root: Path) -> int:
+    """Quita de la ficha una foto cuyo fichero no está en el repo ni en el almacén y borra la marca de búsqueda hecha,
+    para que la pasada la vuelva a pedir. 15/12 (run 49441665706): cinco fotos llegaron a la ficha sin sus bytes (la
+    recuperación del punto de guardado fusiona la ficha, no las portadas) y la web enlazaba ficheros inexistentes."""
+    if not (root / 'assets/reading-covers').is_dir():
+        return 0
+    n = 0
+    for author in payload['autores']:
+        foto = author.get('foto')
+        if foto and not cover_store.exists(foto['url'], root):
+            del author['foto']
+            (report.get(author['slug']) or {}).pop('fotos', None)
+            n += 1
+    return n
+
+
 def unfinished(author: dict, entry: dict | None, photos: bool, today: dt.date) -> bool:
     """Qué autores mirar en esta pasada: nuevos, casados a medias, sin foto con una búsqueda de foto anterior, y los
     que Wikidata no conocía hace más de RECHECK_DAYS días (entradas sin fecha cuentan como viejas)."""
@@ -397,6 +413,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     report = json.loads(report_path.read_text(encoding='utf-8')) if report_path.is_file() else {}
     if photos is None:
         photos = cover_store.store_dir() is not None
+    stats_sueltas = soltar_fotos_sin_fichero(payload, report, root)
     nuevas = altas(payload, root, today) if new_authors and not only else {'altas': 0, 'actualizados': 0}
     pending = [a for a in payload['autores'] if a['nombre'] not in COLLECTIVE
                and (a['slug'] in only if only else unfinished(a, report.get(a['slug']), photos, today))]
@@ -405,7 +422,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     if limit:
         pending = pending[:limit]
     titles = titles_by_author(root) if photos else {}
-    stats = {**nuevas, 'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
+    stats = {**nuevas, 'fotos_sin_fichero': stats_sueltas, 'pendientes': len(pending), 'mirados': 0, 'casados': 0, 'fotos': 0, 'amazon': 0, 'vida': 0, 'descripciones': 0, 'sin casar': 0}
     # Biografías por identidad Wikidata, antes del bucle: con cientos de altas el bucle agota el plazo de la noche y
     # las dejaría sin turno (también las de autores casados en pasadas anteriores, que el bucle ya no mira).
     bios = WikipediaSummaries(budget=10 ** 6)
