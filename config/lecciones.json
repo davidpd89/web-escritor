@@ -2,6 +2,13 @@
   "_doc": "Registro de lecciones (docs/decisiones/0001-metodo-de-trabajo.md). Una lección solo está 'automatica' si un control que existe en el repo detecta que se repite; si no, 'revision-manual' y sale en el arranque de cada sesión (scripts/agente/inicio.py) hasta que tenga control. Lo valida tests/test_lecciones.py. prohibido_en_instrucciones: textos que no pueden volver a aparecer en AGENTS.md, CLAUDE.md ni en las skills porque mandan hacer algo ya descartado.",
   "lecciones": [
     {
+      "id": "catalogo-movil-recarga-con-panel-abierto",
+      "clase": "autorrecarga o bloqueo del catálogo mientras el lector tiene abierto el panel Filtrar en móvil",
+      "invariante": "Con el panel Filtrar abierto la página no se recarga sola (la recarga por versión desfasada espera a que se cierre) y «Ver resultados» nunca queda deshabilitado dentro del diálogo; una secuencia táctil de abrir, marcar, ordenar, paginar, Atrás y recargar no provoca load inesperado, bloqueos de 5 s ni errores de consola.",
+      "control": ["qa/catalogue-mobile-filter-stress.mjs"],
+      "estado": "automatica"
+    },
+    {
       "id": "instant-prosa-breve-terminada",
       "clase": "detección de final de respuesta por longitud mínima",
       "invariante": "El conductor admite prosa breve no vacía al aparecer el control Copiar de una respuesta nueva, con estabilidad y sin generación activa; no exige 1500 caracteres.",
