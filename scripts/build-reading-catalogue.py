@@ -2198,20 +2198,24 @@ def facet_group(key, label, options, opened=False, counts=None):
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
-def genre_menu(hubs, top=6):
-    """Géneros: píldoras con los más grandes y «Todos los géneros» (hoja con buscador y cuadrícula). Todo son enlaces HTML."""
+# Géneros que no se ofrecen como atajo aunque sean grandes: son residuales o no son un género de lectura. Siguen en el desplegable.
+QUICK_GENRES_SKIP = {'manuales-y-formacion', 'guias-y-referencia', 'ocio-y-aficiones', 'sin-genero'}
+
+
+def genre_menu(hubs, top=8):
+    """Géneros: desplegable «Género: Todos» (hoja con buscador y todos los géneros con libros) y, debajo, los atajos
+    de los géneros con más libros (el orden sale de los datos; el JS recorta a dos líneas). Todo son enlaces HTML."""
     if not hubs:
         return ''
-    pills = ''.join(f'<a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a>' for c, _ in hubs[:top])
-    more = ''
-    if len(hubs) > top:
-        grid = ''.join(f'<li><a href="{genre_url(c)}"{genre_attr([c])} data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in hubs)
-        more = (f'<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog">Todos los géneros <span>{len(hubs)}</span></button>'
-                '<dialog class="genres-sheet" aria-label="Todos los géneros"><div class="genres-sheet__head"><strong>Géneros</strong>'
-                '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
-                '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
-                f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
-    return '<nav class="quick-genres" aria-label="Géneros">' + pills + more + '</nav>'
+    popular = [(c, n) for c, n in hubs if c['id'] not in QUICK_GENRES_SKIP and n > 0][:top]
+    pills = ''.join(f'<a href="{genre_url(c)}">{esc(c["nombre"])}</a>' for c, _ in popular)
+    grid = ''.join(f'<li><a href="{genre_url(c)}" data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in hubs if n > 0)
+    more = ('<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Género: <strong>Todos</strong> <span aria-hidden="true">▾</span></button>'
+            '<dialog class="genres-sheet" aria-label="Elegir género"><div class="genres-sheet__head"><strong>Género</strong>'
+            '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
+            '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
+            f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
+    return '<nav class="quick-genres" aria-label="Géneros">' + more + '<div class="quick-genres__chips">' + pills + '</div></nav>'
 
 
 def filter_panel(search, facets, controls, quick=''):
@@ -2253,7 +2257,8 @@ def render_filters(data, type_options, counts=None, quick=()):
         choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
         if not choices:
             continue
-        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE else [])
+        # «Sin género indicado» / «Sin edad indicada» solo si algún libro de la vista por defecto los tiene: un valor con 0 resultados no se ofrece.
+        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and (counts is None or counts.get((kind, NO_VALUE[kind]['id']), 0) > 0) else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
