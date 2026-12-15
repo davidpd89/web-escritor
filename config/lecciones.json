@@ -499,6 +499,25 @@
         "tests/test_carga_escribe_solo_lo_publicable.py"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "formato-digital-perdido-por-busqueda-de-titulo",
+      "clase": "datos",
+      "invariante": "Ningún libro publicado se queda sin el Kindle, el audiolibro o la tapa que Amazon vende (enlaces de afiliado = ingresos): los formatos de un libro se sacan de su FAMILIA (getVariations del ASIN de la edición, una petición, sin depender del título ni del autor) y no adivinando por búsqueda de título. Caso de control isbn-9788417528973 (título con editorial y colección: la búsqueda no casaba y el Kindle B0HS6PV9TV no entraba). El relleno de libros buscados con un método anterior corre mientras quede tiempo de la carga (BACKFILL_MINUTES), sin tope de libros: solo el 1 por segundo y el 429 de Amazon. Una muestra verificada contra la ficha (tests/fixtures/formatos-amazon-verificados.json) falla si un formato que existe no llega al libro, si la carga inventa uno o si el caso de control pierde su Kindle (14/12).",
+      "control": [
+        "tests/test_amazon_formatos_verificados.py",
+        "tests/test_amazon_variaciones_formatos.py"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "editorial-pegada-al-titulo",
+      "clase": "datos",
+      "invariante": "El título público no lleva la editorial o la colección entre paréntesis al final («… (INCIPIT EDITORES)», «… (Nova)»): 1631 libros publicados lo traían de la fuente. reading_titles.editorial_al_final es el detector único y reparar_en_origen.editorial_en_titulo lo repara en cada carga con la descripción breve; el control recorre el catálogo real tras el reparador (14/12).",
+      "control": [
+        "tests/test_reading_title_editorial.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [

@@ -23,6 +23,18 @@ NOW = datetime(2026, 12, 12, 3, tzinfo=timezone.utc)
 TAG = 'contrato-21'
 
 
+def setUpModule():
+    # Estas pruebas son del cambio de método del 12/12 (consulta corta + audio); el del 15/12 (getVariations) tiene las suyas
+    # en test_amazon_variaciones_formatos.py.
+    global _method
+    _method = patch.object(m, 'DISCOVERY_METHOD_DAY', date(2026, 12, 12))
+    _method.start()
+
+
+def tearDownModule():
+    _method.stop()
+
+
 def book(**extra):
     return {'id': 'isbn-9788417860790', 'estado': 'publicado', 'isbn13': '9788417860790',
             'titulo': 'El infinito en un junco: La invención de los libros en el mundo antiguo',
@@ -210,20 +222,22 @@ class DiscoveryTests(unittest.TestCase):
         old['formatos_amazon_buscados'] = '2026-12-12'
         self.assertIsNone(m.discovery_reason(old, NOW))
 
-    def test_the_backfill_is_capped_per_day_and_newest_first(self):
+    def test_the_backfill_lists_every_old_search_newest_first_and_never_by_count(self):
+        """El relleno no tiene tope de libros (solo el tiempo de la carga y el 429 de Amazon): salen todos, los recientes antes."""
         books = [dict(book(id=f'lib-{i}', fecha_publicacion=(date(2026, 1, 1) + timedelta(days=i)).isoformat()),
                       formatos_amazon_buscados='2026-12-08') for i in range(30)]
-        with patch.object(m, 'BACKFILL_BOOKS_PER_DAY', 10):
-            queue = m.discovery_queue(books, NOW, '2026-12-12')
-            self.assertEqual([b['id'] for b in queue], [f'lib-{i}' for i in range(29, 19, -1)])
-            for b in queue[:4]:
-                b['formatos_amazon_buscados'] = '2026-12-12'  # otra carga del mismo día ya gastó 4
-            self.assertEqual(len(m.discovery_queue(books, NOW, '2026-12-12')), 6)
+        queue = m.discovery_queue(books, NOW, '2026-12-12')
+        self.assertEqual([b['id'] for b in queue], [f'lib-{i}' for i in range(29, -1, -1)])
+        for b in queue[:4]:
+            b['formatos_amazon_buscados'] = '2026-12-12'  # otra carga del mismo día ya los buscó
+        self.assertEqual(len(m.discovery_queue(books, NOW, '2026-12-12')), 26)
 
-    def test_new_books_and_release_days_are_never_capped(self):
-        books = [dict(book(id=f'lib-{i}'), formatos_amazon_buscados=None) for i in range(25)]
-        with patch.object(m, 'BACKFILL_BOOKS_PER_DAY', 3):
-            self.assertEqual(len(m.discovery_queue(books, NOW, '2026-12-12')), 25)
+    def test_new_books_and_release_days_come_before_the_backfill(self):
+        books = [dict(book(id=f'old-{i}'), formatos_amazon_buscados='2026-12-08') for i in range(5)]
+        books += [dict(book(id=f'new-{i}'), formatos_amazon_buscados=None) for i in range(3)]
+        queue = m.discovery_queue(books, NOW, '2026-12-12')
+        self.assertEqual({b['id'] for b in queue[:3]}, {'new-0', 'new-1', 'new-2'})
+        self.assertEqual(len(queue), 8)
 
 
 if __name__ == '__main__':

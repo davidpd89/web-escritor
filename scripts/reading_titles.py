@@ -219,3 +219,40 @@ def tidy_title(title, proper=None):
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
+
+
+# Detector del contrato test_titulo_dos_puntos y de la regla `dos_puntos` de reparar_en_origen (misma expresión).
+ANTES_DE_DOS_PUNTOS = re.compile(r"(?<=[^\W\d_])\s+:(?=[^\s):])")
+
+
+# Editorial o colección que la fuente pegó al final del título entre paréntesis: «Sangre roja y poder azul: (El reinado de
+# Alfonso XIII, 1902-1931) (INCIPIT EDITORES)». No es del título: la ficha ya dice la editorial, y buscar el Kindle o el
+# audiolibro en Amazon con ella no casa (14/12). 1631 libros publicados lo traían.
+GRUPO_FINAL = re.compile(r'\s*\(([^()]{2,60})\)\s*$')
+PALABRAS_DE_SELLO = frozenset({'editorial', 'editores', 'editor', 'ediciones', 'edicion', 'libros', 'grupo', 'serie', 'coleccion',
+                               'de', 'del', 'la', 'el', 'los', 'las', 'y', 'e', 'publishing', 'books', 'press'})
+
+
+def _nucleo_de_sello(texto):
+    return {w for w in key(texto).split() if w not in PALABRAS_DE_SELLO and len(w) >= 3}
+
+
+def editorial_al_final(titulo, editorial):
+    """El paréntesis final del título si nombra la editorial del libro (o su colección: «Salamandra Miradas»); None si no.
+    Cuenta cuando las palabras propias de uno están dentro de las del otro («SUMA» / «Suma de Letras»)."""
+    if not isinstance(titulo, str) or not isinstance(editorial, str):
+        return None
+    hallado = GRUPO_FINAL.search(titulo)
+    if not hallado or not titulo[:hallado.start()].strip(' :.'):
+        return None
+    grupo, sello = _nucleo_de_sello(hallado.group(1)), _nucleo_de_sello(editorial)
+    if grupo and sello and (grupo <= sello or sello <= grupo):
+        return hallado.group(1)
+    return None
+
+
+def sin_editorial_en_titulo(titulo, editorial):
+    """El título sin los paréntesis finales que son la editorial; sin los dos puntos que quedan delante de otro paréntesis."""
+    while editorial_al_final(titulo, editorial):
+        titulo = GRUPO_FINAL.sub('', titulo)
+    return re.sub(r'\s*:\s*(?=\()', ' ', titulo).strip()

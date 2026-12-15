@@ -5,6 +5,7 @@ from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+from reparar_en_origen import precio_incumple  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -24,12 +25,9 @@ class PublishedOfferChronology(unittest.TestCase):
         for book, option in priced():
             label = f'{book["id"]}/{option["formato"]}'
             with self.subTest(price=label):
-                checked = date.fromisoformat(option['fecha_verificacion'])
-                revision = date.fromisoformat(book['precios_amazon_revision'])
-                self.assertLessEqual(checked, revision, f'{label}: precio posterior a la última revisión')
-                self.assertLessEqual(revision, today, f'{label}: revisión en el futuro')
-                self.assertIsInstance(option['precio_centimos'], int, f'{label}: precio no entero')
-                self.assertGreaterEqual(option['precio_centimos'], 100, f'{label}: precio sospechoso')
+                # Mismo detector que el reparador de entrada (scripts/reparar_en_origen.py): lo que se rechaza aquí es
+                # exactamente lo que se repara al entrar el dato.
+                self.assertIsNone(precio_incumple(book, option, today), f'{label}: {precio_incumple(book, option, today)}')
 
 if __name__ == '__main__':
     unittest.main()

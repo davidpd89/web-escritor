@@ -34,7 +34,7 @@ class PrAbiertaNoEsPublicada(unittest.TestCase):
         return guardado
 
     def test_the_waiting_clock_takes_over_the_open_pr(self):
-        for clave in ('pr_abierta', 'traslado_aplazado'):
+        for clave in ('pr_abierta', 'traslado_aplazado', 'rojo_de_codigo_en_main'):
             with self.subTest(clave):
                 libro = self.cierra(json.dumps({clave: 'CI timed out', 'stats': {}}))
                 self.assertEqual([i['resultado'] for i in libro['intentos']], ['aplazado'])

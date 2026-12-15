@@ -13,8 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import reading_catalogue_store as store  # noqa: E402
 from reading_intake_core import clean_title  # noqa: E402
+from reading_titles import ANTES_DE_DOS_PUNTOS  # noqa: E402 — el mismo detector que usa reparar_en_origen
 
-ANTES_DE_DOS_PUNTOS = re.compile(r"(?<=[^\W\d_])\s+:(?=[^\s):])")
 
 
 class DosPuntos(unittest.TestCase):

@@ -305,7 +305,7 @@ def amazon_list(value):
     return value if isinstance(value,list) else []
 
 
-def select_offers(book,payload,tag,now,mismatches=None):
+def select_offers(book,payload,tag,now,mismatches=None,family=None):
     if not re.fullmatch(r'[A-Za-z0-9-]+',tag):
         raise ValueError('Invalid partner tag')
     now=now.astimezone(timezone.utc)
@@ -318,6 +318,8 @@ def select_offers(book,payload,tag,now,mismatches=None):
     if not wanted:
         return []
     known=verified_formats(book)
+    # Los hermanos que Amazon agrupa con la edición del libro (getVariations) son sus formatos: no se vuelve a juzgar su título.
+    known={**(family or {}),**known}
     for item in amazon_list(container.get('items')):
         if not isinstance(item,dict):
             continue
@@ -348,6 +350,8 @@ def select_offers(book,payload,tag,now,mismatches=None):
             # Kindle y audiolibro no tienen ISBN: el mismo título con otra serie o subtítulo es el mismo libro si el autor
             # coincide (11/12: 9 de 60 fichas sin el Kindle que Amazon vende).
             title_ok=relaxed=digital_title_matches(title,book['titulo'])
+        if family and asin in family:
+            title_ok=author_ok=True
         if not (title_ok and author_ok):
             continue
         # Con el EAN exacto el ASIN es esta edición: si Amazon la encuaderna con un nombre que no traducimos («Libro
@@ -470,7 +474,7 @@ class CreatorsPrices:
     def _post(self,url,payload,headers=None,retries=3):
         attempt,refreshed=0,False
         while True:
-            time.sleep(max(0,1.1-(time.monotonic()-self.last)))
+            time.sleep(max(0,SECONDS_PER_REQUEST-(time.monotonic()-self.last)))
             self.last=time.monotonic()
             request=Request(url,data=json.dumps(payload).encode(),method='POST',
                             headers={'Content-Type':'application/json',**(headers or {})})
@@ -560,6 +564,19 @@ class CreatorsPrices:
             'currencyOfPreference':'EUR','resources':RESOURCES,
             'itemIds':list(asins)[:10],'itemIdType':'ASIN'},self.headers())
 
+    def variations(self,asin):
+        # Todos los formatos de un libro con su ASIN en UNA petición (getVariations): Kindle, Audible, tapa dura y blanda
+        # que Amazon agrupa en su ficha. No depende del título ni del autor, que es lo que perdía los Kindle de
+        # «Sangre roja y poder azul» (título con editorial y colección; 14/12). Se devuelve con la forma de getItems.
+        payload=self.post('https://creatorsapi.amazon/catalog/v1/getVariations',{
+            'marketplace':'www.amazon.es','partnerTag':self.tag,'condition':'New','currencyOfPreference':'EUR',
+            'resources':RESOURCES+['itemInfo.contentInfo'],'asin':asin,'variationCount':10},self.headers())
+        result=amazon_dict(payload.get('variationsResult'))
+        out={'itemsResult':{'items':amazon_list(result.get('items'))}} if result.get('items') else {}
+        if payload.get('errors'):
+            out['errors']=payload['errors']
+        return out
+
     def discover(self,book):
         # Kindle editions have their own ASIN and no ISBN: they are searched in the Kindle store itself (ten results
         # across all departments miss the Kindle of a saga's later volumes). The query is the short title plus the
@@ -578,6 +595,43 @@ class CreatorsPrices:
             'currencyOfPreference':'EUR','resources':RESOURCES+['itemInfo.contentInfo'],
             'keywords':search_title(book)+' '+book['autores'][0]+' audible','searchIndex':'Books','itemCount':10},
             self.headers())
+
+
+def family_of(book,payload,anchor):
+    """{asin: formato} de los hermanos de una respuesta de getVariations, o {} si no se puede dar por buena: el ASIN
+    preguntado debe estar en la respuesta y ser esta edición (su EAN exacto) o uno ya verificado del libro. Amazon
+    agrupa en la ficha todos los formatos de la obra: no hace falta que el título del Kindle se parezca al nuestro."""
+    container=amazon_dict(amazon_dict(payload).get('itemsResult'))
+    items={i['asin']:i for i in amazon_list(container.get('items'))
+           if isinstance(i,dict) and isinstance(i.get('asin'),str) and re.fullmatch(r'[A-Z0-9]{10}',i['asin'])}
+    head=items.get(anchor)
+    if not head:
+        return {}
+    if anchor not in verified_formats(book) and not item_isbn_match(amazon_dict(head.get('itemInfo')),isbn13(book.get('isbn13'))):
+        return {}
+    family={}
+    for asin,item in items.items():
+        binding=amazon_dict(amazon_dict(amazon_dict(item.get('itemInfo')).get('classifications')).get('binding')).get('displayValue')
+        if isinstance(binding,str) and (fmt:=BINDINGS.get(key(binding))):
+            family[asin]=fmt
+    return family
+
+
+def add_unpriced_digital(book,family,tag,day):
+    """Kindle y audiolibro que Amazon agrupa con la edición (getVariations) pero sin oferta con precio (Audible casi nunca
+    la da; un Kindle sin stock): el enlace es igual de válido que el de la lectura de la ficha y el precio llega cuando
+    Amazon lo dé. Sin esto, un libro con Kindle y sin precio quedaba sin él (control 14/12)."""
+    options=book.setdefault('formatos_compra',[])
+    have={o['formato'] for o in options}
+    added=0
+    for asin,fmt in (family or {}).items():
+        if fmt in ('ebook','audiolibro') and fmt not in have and re.fullmatch(r'B[A-Z0-9]{9}',asin):
+            options.append({'formato':fmt,'url':f'https://www.amazon.es/dp/{asin}?tag={tag}',
+                            'fuente_url':f'https://www.amazon.es/dp/{asin}','fecha_verificacion':day})
+            have.add(fmt)
+            added+=1
+    options.sort(key=lambda o:FORMAT_ORDER.index(o['formato']))
+    return added
 
 
 def store_prices(book,offers,day):
@@ -655,11 +709,14 @@ def release_checkpoints(book):
 
 # Día en que la búsqueda de formatos pasó a la consulta corta y a la búsqueda de audiolibros (11/12). Un libro buscado antes
 # de ese día sin Kindle o sin audiolibro se vuelve a buscar una vez con el método nuevo, sin esperar los 90 días.
-DISCOVERY_METHOD_DAY=date(2026,12,12)
-# Libros que se vuelven a buscar por cambio de método al día. Cada uno cuesta hasta tres peticiones (ISBN si no tiene ASIN,
-# Kindle y audio; dos en lo normal): 1200 libros son ≤3600 peticiones y dejan el resto de las 8640 de Amazon para el barrido de
-# precios. Los más recientes primero.
-BACKFILL_BOOKS_PER_DAY=1200
+DISCOVERY_METHOD_DAY=date(2026,12,15)
+# Tiempo de cada carga que se dedica al relleno de los libros buscados con un método anterior. No es un tope de peticiones (el
+# único es el de Amazon: 1 por segundo y 8640 al día, más el 429): es lo que cabe en la ventana del job (240 min con el barrido de
+# precios, portadas y publicación). Cada libro cuesta una petición (getVariations) y, si tiene Kindle y no audio, otra del
+# audio: ~1,4 peticiones a 1,1 s. Los más recientes primero; lo que no cabe vuelve la noche siguiente.
+BACKFILL_MINUTES=90
+SECONDS_PER_REQUEST=1.1
+BACKFILL_BOOKS_PER_DAY=int(BACKFILL_MINUTES*60/(1.4*SECONDS_PER_REQUEST))  # estimación para el informe de pendientes
 
 
 def discovery_reason(book,now):
@@ -695,15 +752,13 @@ def wants_audio_search(book,found):
 
 def discovery_queue(books,now,day):
     """Libros a los que hoy se les busca Kindle y audiolibro, por orden: primero los nuevos, hitos y esperas cumplidas
-    (todos), luego los de cambio de método, los más recientes primero y solo hasta BACKFILL_BOOKS_PER_DAY menos los ya
-    buscados hoy (varias cargas el mismo día no gastan más de lo previsto)."""
+    (todos), luego todos los de cambio de método, los más recientes primero; refresh_offers corta el relleno por tiempo
+    (BACKFILL_MINUTES), no por número de libros. Los ya buscados hoy no vuelven a salir (varias cargas el mismo día no repiten)."""
     reasons={b['id']:discovery_reason(b,now) for b in books}
     natural=[b for b in books if reasons[b['id']] in ('nuevo','hito','espera')]
     backfill=sorted((b for b in books if reasons[b['id']]=='metodo'),
                     key=lambda b:str(b.get('fecha_publicacion') or ''),reverse=True)
-    today=sum(1 for b in books if b.get('formatos_amazon_buscados')==day)
-    room=max(0,BACKFILL_BOOKS_PER_DAY-today)
-    return natural+backfill[:room]
+    return natural+backfill
 
 
 RELEASE_WATCH_DAYS=3
@@ -1309,12 +1364,17 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
     # its release-day announcement only links an Amazon product checked in the last two days.
     due+=[b for b in books[share:] if b.get('precios_amazon_revision')!=day and releases_soon(b,now)]
     searching=set()
+    backfill=set()
+    unpriced={}
+    started=time.monotonic()
     if hasattr(provider,'discover'):
         # A missing Kindle or audiobook is looked for the first night, not when the price turn comes: a book that came in
         # today (priced by its intake, so not due) is searched tonight too, not tomorrow (11/12, «Sigue adelante»).
         queue=discovery_queue(books,now,day)
         searching={b['id'] for b in queue}
         taken={b['id'] for b in due}
+        # Relleno por cambio de método: solo mientras quede tiempo de la ventana (BACKFILL_MINUTES); lo demás vuelve mañana.
+        backfill={b['id'] for b in queue if discovery_reason(b,now)=='metodo' and b['id'] not in taken}
         due+=[b for b in queue if b['id'] not in taken]
     stats={'attempted':0,'updated':0,'prices':0,'requests':0,'formats_added':0,'failures':[],'sin_oferta':[],'errores_amazon':{},'formato_discrepante':[],'portadas_api':0}
     answers={}
@@ -1345,17 +1405,24 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
     # Un dato raro en la respuesta de un libro (tipo cambiado, campo que falta) aparta ese libro, no el barrido: solo
     # una llamada que falla (ask) es el proveedor caído. Sin fecha de revisión, el libro vuelve mañana (R2-02 GPT, 26/11).
     DATA_ERRORS=(AttributeError,IndexError,KeyError,TypeError,ValueError,InvalidOperation)
-    def keep(found,book,payload):
+    def keep(found,book,payload,family=None):
         if book['id'] in broken:
             return
         try:
-            read_answer(found,book,payload)
+            read_answer(found,book,payload,family)
         except DATA_ERRORS as exc:
             broken.add(book['id'])
             stats['failures'].append({'book_id':book['id'],'error':f'datos: {type(exc).__name__}: {exc}'[:140]})
 
-    def read_answer(found,book,payload):
+    def read_answer(found,book,payload,family=None):
         answers.setdefault(book['id'],[]).append(payload)
+        if family:
+            # Los formatos hermanos solo aportan sus ofertas: su cubierta, público y puesto no son los de la edición.
+            for offer in select_offers(book,payload,tag,now,stats['formato_discrepante'],family):
+                best=found.get(offer['formato'])
+                if not best or best['precio_centimos']>offer['precio_centimos']:
+                    found[offer['formato']]=offer
+            return
         if book['id'] not in covers and (url:=item_cover_url(book,payload)):
             covers[book['id']]=url
         if why:=item_non_reading(book,payload):
@@ -1380,6 +1447,11 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
     batched=hasattr(provider,'items')
     for start in range(0,len(due),PRICE_GROUP):
         group=due[start:start+PRICE_GROUP]
+        if backfill and time.monotonic()-started>BACKFILL_MINUTES*60:
+            stats['relleno_cortado_por_tiempo']=True
+            group=[b for b in group if b['id'] not in backfill]
+            if not group:
+                continue
         found={b['id']:{} for b in group}
         current,priced=group[0],False
         try:
@@ -1391,8 +1463,18 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
                     # (9788491459866 sells as 8497174585). The ASIN found is kept for getItems.
                     keep(found[current['id']],current,ask(provider,current))
                 if hasattr(provider,'discover') and current['id'] in searching:
-                    # Kindle and audiobook editions have their own ASIN and no ISBN.
-                    keep(found[current['id']],current,ask(provider.discover,current))
+                    # Kindle and audiobook editions have their own ASIN and no ISBN. Amazon agrupa los formatos de un libro
+                    # en su ficha: con el ASIN de la edición (o su ISBN-10) getVariations los da todos sin buscar por título.
+                    family={}
+                    anchor=page_asin(current) or next((a for o in found[current['id']].values() if (a:=asin_from_url(o.get('url')))),None)
+                    if anchor and hasattr(provider,'variations'):
+                        payload=ask(provider.variations,anchor)
+                        family=family_of(current,payload,anchor)
+                        if family:
+                            keep(found[current['id']],current,payload,family)
+                            unpriced[current['id']]=family
+                    if not family:
+                        keep(found[current['id']],current,ask(provider.discover,current))
                     if hasattr(provider,'discover_audio') and current['id'] not in broken and wants_audio_search(current,found[current['id']]):
                         keep(found[current['id']],current,ask(provider.discover_audio,current))
                     if current['id'] not in broken:  # una respuesta rara no cuenta como búsqueda hecha (CodeRabbit #1595)
@@ -1429,6 +1511,7 @@ def refresh_offers(catalogue,market,provider,tag,now,budget=AMAZON_DAILY_LIMIT,s
             candidate=copy.deepcopy(book)
             try:
                 added=store_prices(candidate,found[book['id']].values(),day)
+                added+=add_unpriced_digital(candidate,unpriced.get(book['id']),tag,day)
                 candidate['precios_amazon_revision']=day
             except DATA_ERRORS as exc:
                 stats['failures'].append({'book_id':book['id'],'error':f'guardar: {type(exc).__name__}: {exc}'[:140]})
