@@ -15,12 +15,12 @@ spec.loader.exec_module(ecm)
 class Api:
     """Respuestas por consulta: cada llamada a caches/runs toma la siguiente de su lista (la última se repite)."""
 
-    def __init__(self, caches, runs):
-        self.caches, self.runs, self.rutas = list(caches), list(runs), []
+    def __init__(self, caches, runs, jobs=({'jobs': []},)):
+        self.caches, self.runs, self.jobs, self.rutas = list(caches), list(runs), list(jobs), []
 
     def __call__(self, ruta):
         self.rutas.append(ruta)
-        cola = self.caches if '/caches?' in ruta else self.runs
+        cola = self.caches if '/caches?' in ruta else self.jobs if '/jobs' in ruta else self.runs
         valor = cola.pop(0) if len(cola) > 1 else cola[0]
         if isinstance(valor, Exception):
             raise valor
@@ -71,13 +71,70 @@ class Esperar(unittest.TestCase):
         api = Api([cache('generados-v3-abcd')], [runs()])
         self.assertEqual(self.correr(api), 'sin-productor')
 
-    def test_plazo_vencido(self):
+    def test_productor_en_cola_no_retiene_el_runner(self):
         api = Api([cache()], [runs('queued')])
-        self.assertEqual(self.correr(api, plazo=60), 'plazo')
+        self.assertEqual(self.correr(api, plazo=60), 'productor-en-cola')
 
     def test_api_caida_o_sin_permiso_no_bloquea(self):
         api = Api([subprocess.CalledProcessError(1, 'gh')], [runs()])
         self.assertTrue(self.correr(api).startswith('error'))
+
+
+def constructor(estado, arranque='2026-12-15T19:14:53Z', nombre='Construir generados'):
+    return {'jobs': [{'name': 'Comprobaciones previas', 'status': 'completed'},
+                     {'name': nombre, 'status': estado, 'started_at': arranque}]}
+
+
+class EsperaPorEstado(unittest.TestCase):
+    """15/12: el plazo fijo (15 min desde que llegaba el consumidor) vencía con `construir` aún en cola y el job
+    construía otros 15 min; content-indexes (catalogo) se cancelaba a los 40 (run 49619166275)."""
+
+    ARRANQUE = 1_800_000_000.0
+
+    def correr(self, api, ahora_inicial, **kw):
+        t = [0.0]
+        return ecm.esperar(api, 'o/r', 'generados-v3-abc', 'sha1', cada=20,
+                           dormir=lambda s: t.__setitem__(0, t[0] + s), reloj=lambda: t[0],
+                           ahora=lambda: ahora_inicial + t[0], **kw), t[0]
+
+    def iso(self, ts):
+        from datetime import datetime, timezone
+        return datetime.fromtimestamp(ts, timezone.utc).isoformat().replace('+00:00', 'Z')
+
+    def test_caso_15_12_constructor_en_cola_construye_a_los_4_min(self):
+        api = Api([cache()], [runs('in_progress')], [{'jobs': [{'name': 'Comprobaciones previas', 'status': 'queued'}]}])
+        motivo, espera = self.correr(api, self.ARRANQUE)
+        self.assertEqual(motivo, 'productor-en-cola')
+        self.assertLessEqual(espera, ecm.PLAZO_COLA_S + 20)
+
+    def test_constructor_en_marcha_se_espera_mas_alla_de_15_min(self):
+        # Arrancó hace 10 min; la caché llega 12 min después (22 min de construcción): antes vencía a los 15.
+        llegadas = [cache()] * 36 + [cache('generados-v3-abc')]
+        api = Api(llegadas, [runs('in_progress')], [constructor('in_progress', self.iso(self.ARRANQUE - 600))])
+        motivo, espera = self.correr(api, self.ARRANQUE)
+        self.assertEqual(motivo, 'hay')
+        self.assertGreater(espera, 11 * 60)
+
+    def test_constructor_en_marcha_demasiado_tiempo(self):
+        api = Api([cache()], [runs('in_progress')], [constructor('in_progress', self.iso(self.ARRANQUE - 20 * 60))])
+        motivo, espera = self.correr(api, self.ARRANQUE)
+        self.assertEqual(motivo, 'plazo')
+        self.assertLessEqual(espera, 5 * 60 + 20)
+
+    def test_constructor_acabado_sin_cache_no_espera(self):
+        api = Api([cache()], [runs('in_progress')], [constructor('completed')])
+        self.assertEqual(self.correr(api, self.ARRANQUE)[0], 'sin-productor')
+
+    def test_productor_de_main_tambien_se_reconoce(self):
+        api = Api([cache(), cache('generados-v3-abc')], [runs('in_progress')],
+                  [constructor('in_progress', self.iso(self.ARRANQUE), 'Construir y guardar los generados')])
+        self.assertEqual(self.correr(api, self.ARRANQUE)[0], 'hay')
+
+    def test_los_nombres_de_los_constructores_empiezan_por_el_prefijo(self):
+        import yaml
+        for fichero, job in (('required-merge-gate.yml', 'construir'), ('generados-main.yml', 'construir')):
+            wf = yaml.safe_load((RAIZ / '.github/workflows' / fichero).read_text(encoding='utf-8'))
+            self.assertTrue(wf['jobs'][job]['name'].startswith(ecm.CONSTRUCTOR), fichero)
 
 
 class EsperaSinRunner(unittest.TestCase):

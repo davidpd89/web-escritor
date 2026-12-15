@@ -8,8 +8,15 @@ que dispara arrancaban a la vez, fallaban la caché `generados-v3-<huella>` y co
 una PR no sirve en main (ámbito por ref). generados-main.yml la construye una vez y la guarda en main: esperar a que acabe sale
 más barato que repetir la construcción.
 
-No espera si nadie la está construyendo (el productor no corre en este commit), si vence el plazo o si la API
-falla (sin `actions: read`, por ejemplo): entonces el job construye por su cuenta, como antes.
+15/12: el plazo fijo de 15 min se agotaba con el constructor aún EN COLA (Actions saturado: `construir` de la puerta
+arrancó 27 min después de crearse el run 49619166433) y después el job construía otros 15 min: content-indexes
+(catalogo) sumaba ~31 min de Materializar y se cancelaba a los 40 (run 49619166275 y otros cuatro ese día). Ahora la
+espera sigue el estado real del job constructor:
+- CONSTRUYENDO: se le espera hasta que acabe; el plazo cuenta desde su arranque, no desde que llegó este job.
+- EN COLA (sin runner): como mucho PLAZO_COLA_S; después este job construye ya en vez de ocupar un runner parado.
+- Sin run activo, o el constructor ya terminó en ese run: no hay nada que esperar.
+
+No espera si la API falla (sin `actions: read`, por ejemplo): entonces el job construye por su cuenta, como antes.
 
 Uso (lo llama .github/actions/materializar): CLAVE, SHA, GITHUB_REPOSITORY y GH_TOKEN en el entorno; PRODUCTOR
 (fichero del workflow) y REF (ámbito de la caché) opcionales, por defecto los de main.
@@ -22,11 +29,14 @@ import os
 import subprocess
 import sys
 import time
+from datetime import datetime
 
 PRODUCTOR = 'generados-main.yml'
 REF = 'refs/heads/main'
-PLAZO_S = 15 * 60   # el productor tarda 6-7 min en construir; un margen holgado sigue saliendo más barato
+PLAZO_S = 25 * 60        # desde que el constructor ARRANCA: tardaba 15 min el 15/12 y crece con el catálogo
+PLAZO_COLA_S = 4 * 60    # constructor sin runner: esperar parado más que esto cuesta más que construir aquí
 CADA_S = 20
+CONSTRUCTOR = 'Construir'  # prefijo del job que guarda la caché («Construir generados», «Construir y guardar…»)
 
 
 def gh_api(ruta: str) -> dict:
@@ -39,26 +49,52 @@ def hay_cache(api, repo: str, clave: str, ref: str = REF) -> bool:
     return any(c.get('key') == clave for c in datos.get('actions_caches') or [])
 
 
-def productor_en_marcha(api, repo: str, sha: str, productor: str = PRODUCTOR) -> bool:
+def _instante(texto) -> float | None:
+    try:
+        return datetime.fromisoformat(str(texto).replace('Z', '+00:00')).timestamp() if texto else None
+    except ValueError:
+        return None
+
+
+def estado_productor(api, repo: str, sha: str, productor: str = PRODUCTOR) -> tuple[str, float | None]:
+    """('construyendo', arranque) si el constructor corre; ('en-cola', None) si un run activo aún no lo ha
+    terminado ni arrancado; ('nada', None) si no hay run activo o el constructor ya acabó (la caché está o no
+    llegará)."""
     datos = api(f'repos/{repo}/actions/workflows/{productor}/runs?head_sha={sha}')
-    return any(r.get('status') != 'completed' for r in datos.get('workflow_runs') or [])
+    activos = [r for r in datos.get('workflow_runs') or [] if r.get('status') != 'completed']
+    hay_en_cola = False
+    for run in activos:
+        jobs = api(f'repos/{repo}/actions/runs/{run.get("id")}/jobs').get('jobs') or []
+        constructores = [j for j in jobs if str(j.get('name', '')).startswith(CONSTRUCTOR)]
+        for job in constructores:
+            if job.get('status') == 'in_progress':
+                return 'construyendo', _instante(job.get('started_at'))
+        if constructores and all(j.get('status') == 'completed' for j in constructores):
+            continue
+        hay_en_cola = True   # run en cola, o el constructor aún sin runner (o sin crear: espera a `previa`)
+    return ('en-cola', None) if hay_en_cola else ('nada', None)
 
 
 def esperar(api, repo, clave, sha, plazo=PLAZO_S, cada=CADA_S, dormir=time.sleep, reloj=time.monotonic,
-            productor=PRODUCTOR, ref=REF) -> str:
+            productor=PRODUCTOR, ref=REF, plazo_cola=PLAZO_COLA_S, ahora=time.time) -> str:
     """'hay' si la caché llegó; si no, el motivo por el que se deja de esperar."""
-    fin = reloj() + plazo
+    inicio = reloj()
     try:
         while True:
             if hay_cache(api, repo, clave, ref):
                 return 'hay'
-            if not productor_en_marcha(api, repo, sha, productor):
+            estado, arranque = estado_productor(api, repo, sha, productor)
+            if estado == 'nada':
                 # Pudo guardarla entre las dos consultas.
                 return 'hay' if hay_cache(api, repo, clave, ref) else 'sin-productor'
-            if reloj() >= fin:
+            if estado == 'en-cola' and reloj() - inicio >= plazo_cola:
+                return 'productor-en-cola'
+            if estado == 'construyendo' and arranque is not None and ahora() - arranque >= plazo:
+                return 'plazo'
+            if reloj() - inicio >= plazo + plazo_cola:   # tope absoluto (arranque ilegible, estados alternos)
                 return 'plazo'
             dormir(cada)
-    except (subprocess.SubprocessError, OSError, ValueError) as exc:
+    except (subprocess.SubprocessError, OSError, ValueError, AttributeError) as exc:
         return f'error: {type(exc).__name__}'
 
 
