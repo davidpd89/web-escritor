@@ -25,7 +25,7 @@ from __future__ import annotations
 import json
 import re
 import sys
-from datetime import date
+from datetime import date, timedelta
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Optional
@@ -249,6 +249,57 @@ def repara_precios(book, ctx, hoy=None):
     return cambios
 
 
+# --- fecha de publicación imposible (15/12/2026) ------------------------------------------------------------------
+# Medido en data/reading-catalogue: 15 libros con fecha ≥ 2028 (2105-07-17, 2107-12-15, 2030-01-01 y siete «2028-01-01»
+# de relleno de la editorial) y NINGUNO entre 2027-11-16 y 2028-01-01. Las preventas reales de Amazon.es llegan a ~12
+# meses (las 19 fechas de 2027 del catálogo, todas ≤ 11 meses): más de un año por delante de hoy no es un lanzamiento
+# anunciado sino un dato mal volcado. todostuslibros por ISBN trae la MISMA fecha (probado con los 15), así que no hay
+# otra fuente: se retira la fecha, nunca se inventa. Sin fecha el libro sigue publicado (hay 9 así) y no aparece como
+# «próximo lanzamiento» ni en el calendario .ics.
+HORIZONTE_PUBLICACION_DIAS = 365
+PUBLICACION_EN_TEXTO = re.compile(r'\s*Publicación editorial: (?:\d{4}-\d{2}-\d{2}|\d{1,2} de [a-záéíóú]+ de \d{4})\.?', re.I)
+
+
+def fecha_publicacion_imposible(book, hoy=None):
+    """Motivo si la fecha de publicación (exacta, mes o año) está más de HORIZONTE_PUBLICACION_DIAS por delante de
+    hoy. La MISMA función la usa el contrato (tests/test_fecha_publicacion_smoke.py) y el reparador de entrada."""
+    limite = (hoy or date.today()) + timedelta(days=HORIZONTE_PUBLICACION_DIAS)
+    exacta = _fecha(book.get('fecha_publicacion'))
+    if exacta and exacta > limite:
+        return f'fecha de publicación imposible: {exacta.isoformat()}'
+    parcial = book.get('fecha_publicacion_parcial')
+    if isinstance(parcial, str) and (mes := _fecha(parcial + '-01')) and mes > limite:
+        return f'mes de publicación imposible: {parcial}'
+    anio = book.get('anio_publicacion')
+    if isinstance(anio, int) and not isinstance(anio, bool) and anio > limite.year:
+        return f'año de publicación imposible: {anio}'
+    return None
+
+
+def detecta_fecha_imposible(book):
+    return fecha_publicacion_imposible(book)
+
+
+def repara_fecha_imposible(book, ctx):
+    """Ficha previa con fecha posible → se restaura; si no, se retira fecha, mes y año y la frase «Publicación
+    editorial: …» de la descripción (la repite). No se inventa ninguna fecha."""
+    previo = ctx.previos.get(book.get('isbn13')) or {}
+    if previo.get('fecha_publicacion') and not fecha_publicacion_imposible(previo) and previo.get('fecha_publicacion') != book.get('fecha_publicacion'):
+        book['fecha_publicacion'] = previo['fecha_publicacion']
+        book.pop('fecha_publicacion_parcial', None)
+        if previo.get('anio_publicacion'):
+            book['anio_publicacion'] = previo['anio_publicacion']
+        else:
+            book.pop('anio_publicacion', None)
+    else:
+        for clave in ('fecha_publicacion', 'fecha_publicacion_parcial', 'anio_publicacion'):
+            book.pop(clave, None)
+    for clave in ('descripcion_breve', 'sinopsis_breve'):
+        if isinstance(book.get(clave), str):
+            book[clave] = PUBLICACION_EN_TEXTO.sub('', book[clave])
+    return 1
+
+
 # --- título único (tests/test_reading_intake_pipeline.py: «título único») -----------------------------------------
 def titulos_de(libros, titulo_de):
     """{id: <title>} de las fichas publicadas. `titulo_de(libro, hermanos)` es builder.book_title; se agrupa por primer
@@ -271,6 +322,7 @@ def titulos_repetidos(titulos):
 REGLAS = {
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'precios': Regla('precios', detecta_precios, repara_precios),
+    'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
@@ -296,7 +348,7 @@ REGLAS_DE_LOTE = {
                     'distintas con el mismo primer autor); detector: titulos_repetidos',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
-FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios'}
+FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible'}
 
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.

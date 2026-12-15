@@ -45,7 +45,12 @@ class CatalogueNavigationUX(unittest.TestCase):
     def test_genre_filter_ends_with_unknown_and_every_book_has_a_genre_value(self):
         group = re.search(r'data-facet-group="genero".*?</details>', self.hub, re.S).group(0)
         ids = re.findall(r'value="([^"]+)" data-facet="genero"', group)
-        self.assertEqual(ids[-1], 'sin-genero', '«Sin género indicado» va el último')
+        # «Sin género indicado» solo se ofrece si algún libro de la vista por defecto lo tiene (un valor con 0 resultados no se ofrece);
+        # si se ofrece, va el último.
+        self.assertNotIn('sin-genero', ids[:-1], '«Sin género indicado», si está, va el último')
+        if 'sin-genero' not in ids:
+            self.assertFalse([f for f in re.findall(r'data-categories="([^"]*)"', self.hub) if 'sin-genero' in f.split()],
+                             'hay fichas sin género pero el filtro no ofrece «Sin género indicado»')
         genres = {c['id'] for c in self.data['categorias'] if c['tipo'] == 'genero'} | {'sin-genero'}
         for found in re.findall(r'data-categories="([^"]*)"', self.hub):
             self.assertTrue(genres & set(found.split()), 'ficha sin ningún valor de género: ' + found)
