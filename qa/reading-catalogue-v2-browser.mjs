@@ -56,6 +56,10 @@ try {
     assert(ms<500,`filter ${count} books took ${ms}ms`);
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(),1);
     assert.match(await page.locator('[data-catalogue-book]:visible h3').textContent(),/099/);
+    // Extensiones sin libros con los filtros actuales: desactivadas; solo queda la del libro que sale.
+    await page.waitForFunction(()=>!document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
+    const onlyRange=await page.locator('[data-catalogue-book]:visible').evaluate(e=>{const n=Number(e.dataset.pages);return !n?'':n<200?'breve':n<400?'media':n<600?'larga':'muy-larga';});
+    assert.deepEqual(await page.locator('[data-filter="paginas"] option:not([value=""]):not(:disabled)').evaluateAll(os=>os.map(o=>o.value)),onlyRange?[onlyRange]:[],'extensiones sin libros siguen activas');
     await page.getByRole('button',{name:'Restablecer',exact:true}).click();
     await page.waitForFunction(()=>document.querySelector('[data-filter="q"]').value==='');
     await page.locator('[data-filter="paginas"]').selectOption('breve');
