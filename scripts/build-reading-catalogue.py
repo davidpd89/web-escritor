@@ -3545,6 +3545,18 @@ def _breadcrumb_schema(trail):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': label, 'item': SITE + href} for i, (label, href) in enumerate(trail)]}
 
 
+# Fichas finas (15/12): un sello con tan pocos libros, sin texto propio y sin próximos lanzamientos no ofrece nada que
+# una búsqueda no encuentre ya en las fichas de sus libros. Sale «noindex,follow», fuera del sitemap y del índice de
+# búsqueda, pero la página existe y los libros siguen enlazándola. Al crecer (más libros, texto o lanzamiento) se indexa sola.
+PUBLISHER_THIN_MAX_BOOKS = 2
+
+
+def publisher_is_thin(p, books, anchor):
+    every = publisher_books(p, books)
+    return (len(every) <= PUBLISHER_THIN_MAX_BOOKS and p['slug'] not in PUBLISHER_TEXTS
+            and not publisher_release_blocks(every, anchor)[0])
+
+
 def render_publisher(p, data, books, template, author_names=(), authors=(), page_number=1):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Ficha de un sello que aparece en el catálogo (distinta del directorio de manuscritos).
     Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/: cada página lista solo sus libros (issue #1828)."""
@@ -3624,7 +3636,10 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
         meta = fill_meta(meta, [('Autores: ' + _join_es(authors[:3]) + '.') if authors else '', ('Géneros: ' + _join_es(topic_names) + '.') if topic_names else '', _years_phrase(every)])
     else:
         meta = 'Página ' + str(page_number) + ' de ' + str(pages) + ' de los libros de ' + p['nombre'] + ' en el catálogo, de los más recientes a los más antiguos.'
-    return render_detail_page(template, cuerpo, canonical, name + ' | David Porto Díaz', meta, schema, selected[0] if selected else None)
+    page = render_detail_page(template, cuerpo, canonical, name + ' | David Porto Díaz', meta, schema, selected[0] if selected else None)
+    if publisher_is_thin(p, books, data_anchor(books)):
+        page = page.replace('<meta name="robots" content="index,follow,max-image-preview:large" />', '<meta name="robots" content="noindex,follow" />', 1)
+    return page
 
 
 # Páginas de género rastreables. Las etiquetas del catálogo filtran con un fragmento (#genero=…) que ningún buscador ni
@@ -4636,7 +4651,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     previous = list(registry['entries'])
     registry['entries'] = registry_entries(books)
     registry['entries'] += [{'id': 'reading-author-' + a['slug'], 'url': author_url(a), 'label': a['nombre'], 'shortLabel': a['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': author_url(a).lstrip('/') + 'index.html'} for a in active_authors]
-    registry['entries'] += [{'id': 'reading-publisher-' + p['slug'], 'url': publisher_url(p), 'label': p['nombre'], 'shortLabel': p['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': publisher_url(p).lstrip('/') + 'index.html'} for p in active_publishers]
+    registry['entries'] += [{'id': 'reading-publisher-' + p['slug'], 'url': publisher_url(p), 'label': p['nombre'], 'shortLabel': p['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': publisher_url(p).lstrip('/') + 'index.html', **({'searchIndex': False} if publisher_is_thin(p, books, anchor) else {})} for p in active_publishers]
     registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
     registry['entries'] += [{'id': 'reading-genre-' + c['slug'], 'url': genre_url(c), 'label': 'Libros de ' + _genre_label(c), 'shortLabel': c['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': genre_url(c).lstrip('/') + 'index.html'} for c, _ in hubs]
     if hubs:
