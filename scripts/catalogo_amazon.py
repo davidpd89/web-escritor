@@ -557,13 +557,18 @@ def autores_de_altas(books, intake, day, days=14):
     return [{'slug': None, 'clave': k, 'nombre': v['nombre']} for k, v in sorted(found.items())]
 
 
-def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, days=60, first=(), altas=()):
+def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=AUTHOR_MAX_PAGE, days=60, first=(), altas=(),
+                     cobertura=None):
     """Libros en Amazon de los autores que ya tienen ficha → cola de semillas (`fuente: autor`). La ficha del autor
     no crea nada: lo que falte entra por el camino normal (cuarentena, contrato) como cualquier otra semilla.
     Por turnos: primero los nunca buscados, luego los buscados hace más de `days` días, del más antiguo al más
     reciente; cada autor gasta hasta `pages` peticiones (orden de Amazon: relevancia, lo más vendido delante).
     `first`: autores de las novedades y futuros (con o sin ficha) que pasan delante de todos: su obra completa
-    es la segunda prioridad tras las novedades."""
+    es la segunda prioridad tras las novedades.
+    `cobertura`: libros del catálogo por autor (clave del normalizador) → entre los que tocan, los menos cubiertos
+    primero (15/12): la ficha con 1-2 libros se completa antes que la que ya tiene veinte. Sin tope propio: el
+    cupo es el de la noche y el 429/Retry-After lo gestiona el cliente (`errors`)."""
+    cobertura = cobertura or {}
     state = read_json(seeds_path(), {})
     queue = state.setdefault('cola', {})
     searched = state.setdefault('autores', {})
@@ -579,7 +584,7 @@ def semillas_autores(prov, tag, day, known, authors, max_requests=100, pages=2, 
     # Autor activo (13/12): tras las novedades, el que quedó a medias va delante del resto aunque su última búsqueda
     # sea reciente: un autor prolífico se termina antes de abrir otro y no se pierde si cambia el cupo.
     turn = sorted((place.get(a['slug'], len(place)), a['slug'] not in resume, a['slug'] in recent_authors,
-                   searched.get(a['slug'], ''), a['slug'], a['nombre'])
+                   cobertura.get(key(person(a.get('nombre') or '')), 0), searched.get(a['slug'], ''), a['slug'], a['nombre'])
                   for a in authors
                   if a.get('slug') and a.get('nombre')
                   and (a['slug'] in resume or searched.get(a['slug'], '') <= (recent if a['slug'] in urgent else cutoff)))
@@ -2096,17 +2101,20 @@ def main(argv=None):
                 added = semillas_ttl(http_get, args.dia, known, cfg.get('semillas_sitemaps', 2))
             except (OSError, ValueError) as exc:  # sin sitemap hoy: la cola de días anteriores sigue valiendo
                 added = f'error: {str(exc)[:120]}'
-        by_author = cfg.get('semillas_autores', {})
-        if backlog < 3 * limit and by_author.get('peticiones', 0) and budget > 0:  # catálogo de los autores con ficha
+        by_author = cfg.get('semillas_autores')
+        if backlog < 3 * limit and by_author is not None and budget > 0:  # catálogo de los autores con ficha
             authors = [a for a in read_json(ROOT / 'data/reading-authors.json', {}).get('autores', [])
                        if person(a.get('nombre') or '') not in {'Varios autores', 'Anónimo'}]
-            report['semillas_autores'] = semillas_autores(provider(tag), tag, args.dia, known, authors,
-                                                          min(by_author['peticiones'], max(budget, 0)), by_author.get('paginas', 2),
-                                                          by_author.get('dias', 60),
-                                                          first=autores_de_novedades(catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros'],
-                                                                                     authors, args.dia),
-                                                          altas=autores_de_altas(catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros'],
-                                                                                 read_json(ROOT / 'data/reading-intake-state.json', {}), args.dia))
+            books = catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']
+            covered = Counter(key(person(n)) for b in books for n in b.get('autores') or [])
+            # Sin `peticiones` propias: lo que quede de la noche tras reintentos, menos la mitad que se guarda para
+            # resolver lo que esta fuente encole (semillas y sellos). El 429 lo para el propio cliente.
+            share = min(by_author['peticiones'], budget) if by_author.get('peticiones') else budget // 2
+            report['semillas_autores'] = semillas_autores(provider(tag), tag, args.dia, known, authors, share,
+                                                          by_author.get('paginas', AUTHOR_MAX_PAGE), by_author.get('dias', 60),
+                                                          first=autores_de_novedades(books, authors, args.dia),
+                                                          altas=autores_de_altas(books, read_json(ROOT / 'data/reading-intake-state.json', {}), args.dia),
+                                                          cobertura=covered)
             budget -= report['semillas_autores']['peticiones']
         with raw.open('a', encoding='utf-8') as out:
             # Las semillas rinden ~98 %: van primero y a los sellos se les guarda solo una reserva. Con la cola de

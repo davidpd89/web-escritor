@@ -582,8 +582,13 @@
   // TRACKED_ASSETS entry in check-asset-versions.py whenever either file's
   // content changes.
   const HOME_EDITORIAL_SRC = '/assets/v1-home-editorial-v3.js?v=14';
+<<<<<<< HEAD
   const EDITORIAL_INTERIOR_SRC = '/assets/v1-editorial-interior-v4.js?v=17';
   const GUIA_WEB_SRC = '/assets/guia-web.js?v=8';
+=======
+  const EDITORIAL_INTERIOR_SRC = '/assets/v1-editorial-interior-v4.js?v=16';
+  const GUIA_WEB_SRC = '/assets/guia-web.js?v=9';
+>>>>>>> origin/main
   const root = document.documentElement;
   const houseSvg = `
     <svg aria-hidden="true" viewBox="0 0 24 24" focusable="false">
