@@ -1,7 +1,9 @@
 """Caja de formatos de Amazon, enlace en español y calendario de lanzamientos con enlace de compra."""
 import importlib.util
 import json
+import re
 import unittest
+from urllib.parse import parse_qs, urlparse
 from pathlib import Path
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
@@ -43,7 +45,7 @@ class FormatBoxTest(unittest.TestCase):
             {'formato': 'audiolibro', 'url': URL.replace('B0TEST1234', 'B0AUDIO123'), 'precio_centimos': 1999}]}
         box = m.format_box(audio)
         self.assertIn('data-gc="audible-prueba-ficha"', box)
-        self.assertIn('membership/plus?actionCode=AMSTM1450129210001&amp;tag=davidporto-21', box)
+        self.assertIn('mdp/discovery?actionCode=AMSTM1450129210001&amp;tag=davidporto-21', box)
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', box)
         self.assertNotIn('audible-prueba-ficha', m.format_box(audio, compact=True))
         no_price = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [
@@ -163,14 +165,13 @@ class FormatBoxTest(unittest.TestCase):
             {**BOOK['formatos_compra'][0], 'formato': 'tapa-blanda', 'precio_centimos': 1200}]}
         box = m.format_box(both, compact=True)
         self.assertEqual(box.count('class="catalogue-format-pair"'), 1)
-        self.assertRegex(box, r'data-purchase-format="tapa-dura"[^>]*><strong>20,00 €</strong>.*data-purchase-format="tapa-blanda"[^>]*><strong>12,00 €</strong>')
+        self.assertRegex(box, r'data-purchase-format="tapa-dura"[^>]*><span>Tapa dura</span> <strong>20,00 €</strong>.*data-purchase-format="tapa-blanda"[^>]*><span>Tapa blanda</span> <strong>12,00 €</strong>')
         only_soft = {**both, 'formatos_compra': both['formatos_compra'][1:], 'formato_edicion': None, 'amazon_busqueda_isbn': None}
         box = m.format_box(only_soft, compact=True)
-        self.assertEqual(box.count('class="catalogue-format-pair"'), 1)
-        # 15/12 (David): «— / 21,03 €» se leía roto; con una sola tapa la fila la nombra y no hay guion.
+        # 15/12 (David): con una sola tapa, fila normal (etiqueta a la izquierda, precio a la derecha), sin guion.
+        self.assertNotIn('catalogue-format-pair', box)
         self.assertNotIn('—', box)
-        self.assertNotIn('dura / blanda', box)
-        self.assertIn('<span class="catalogue-format-pair__label">Tapa blanda</span>', box)
+        self.assertIn('<span>Tapa blanda</span> <strong>', box)
         self.assertIn('data-purchase-format="tapa-blanda"', box)
         no_paper = {**both, 'formatos_compra': [], 'formato_edicion': None, 'amazon_busqueda_isbn': None}
         self.assertNotIn('catalogue-format-pair', m.format_box(no_paper, compact=True))
@@ -189,6 +190,18 @@ class FormatBoxTest(unittest.TestCase):
         untagged = {**no_kindle, 'formatos_compra': [], 'formato_edicion': None, 'amazon_busqueda_isbn': None, 'url_amazon_afiliada': None}
         self.assertNotIn('data-trial-format', m.format_box(untagged, compact=True))
         self.assertNotIn('data-trial-format', m.format_box(no_kindle))  # la ficha conserva sus casillas y su aviso
+
+    def test_trial_links_always_carry_the_affiliate_tag_and_the_official_shape(self):
+        # 15/12 (David): una prueba gratis sin tag no acredita la recompensa; Audible usa la URL de la tabla oficial.
+        self.assertIn('/hz/audible/mlp/mdp/discovery?actionCode=AMSTM1450129210001', m.AUDIBLE_TRIAL)
+        self.assertEqual(m.KINDLE_UNLIMITED_TRIAL, 'https://www.amazon.es/kindleunlimited')
+        no_kindle = {**BOOK, 'formatos_compra': [o for o in BOOK['formatos_compra'] if o['formato'] != 'ebook']}
+        both = {**BOOK, 'formatos_compra': BOOK['formatos_compra'] + [{**BOOK['formatos_compra'][0], 'formato': 'audiolibro', 'precio_centimos': 900}]}
+        for html in (m.format_box(BOOK, compact=True), m.format_box(no_kindle, compact=True), m.format_box(both)):
+            hrefs = re.findall(r'href="([^"]*(?:kindleunlimited|audible/mlp)[^"]*)"', html)
+            self.assertTrue(hrefs)
+            for href in hrefs:
+                self.assertEqual(parse_qs(urlparse(href.replace('&amp;', '&')).query).get('tag'), ['davidporto-21'], href)
 
     def test_card_byline_keeps_the_full_text_in_title(self):
         book = {**BOOK, 'editorial': 'Editorial con un nombre larguísimo', 'numero_paginas': 321}

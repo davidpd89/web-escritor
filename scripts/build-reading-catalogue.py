@@ -1774,7 +1774,9 @@ def amazon_format_search(b, f):
 
 
 # Bonus fijo del plan de Afiliados (ratePlan, 10/12/2026): 10 € por prueba gratis de Audible desde esta página.
-AUDIBLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/membership/plus?actionCode=AMSTM1450129210001'
+# URL de la tabla oficial de recompensas de Amazon Afiliados (mdp/discovery); Amazon la redirige a membership/plus y
+# conserva actionCode y tag (comprobado con GET el 15/12; ver .ci/samuel48-2026-12-15.md).
+AUDIBLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/mdp/discovery?actionCode=AMSTM1450129210001'
 
 
 # Prueba gratis de Kindle Unlimited (3 € por alta en la tabla de comisiones, 12/12/2026).
@@ -1810,10 +1812,10 @@ PAPER_PAIR = ('tapa-dura', 'tapa-blanda')
 
 
 def paper_pair_cell(b, by_format, own, anchor):
-    """Tarjeta: tapa dura y blanda en UNA fila («Tapa dura / blanda · 10 € / 12 €»). Si solo hay una, la fila la nombra
-    sola («Tapa blanda · 21,03 €»): un guion en el hueco («— / 21,03 €») se leía como precio roto (David, 15/12).
-    Sin ninguna, no hay fila. Cada precio es un enlace con su `data-purchase-format`."""
-    prices = []
+    """Tarjeta, papel. Dos formatos (tapa dura y blanda): un bloque por formato, etiqueta arriba y precio justo debajo,
+    pegados. Un solo formato: la fila habitual, etiqueta a la izquierda y precio a la derecha (como Kindle o Audible).
+    Sin ninguno, no hay fila. Cada precio es un enlace con su `data-purchase-format` (David, 15/12, móvil de 390 px)."""
+    cells = []
     for f in PAPER_PAIR:
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
@@ -1824,15 +1826,12 @@ def paper_pair_cell(b, by_format, own, anchor):
         found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
         badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
         said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
-        prices.append((f, f'<a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><strong>{price}{badge}</strong><span class="sr-only"> {FORMATS[f]}{said} (otra pestaña)</span></a>'))
-    if not prices:
+        cells.append(f'<a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} (otra pestaña)</span></a>')
+    if not cells:
         return ''
-    if len(prices) == 1:
-        label = FORMATS[prices[0][0]]
-    else:
-        label = '<span class="catalogue-format-pair__tapa">Tapa </span>dura / blanda'
-    return ('<li class="catalogue-format-pair"><span class="catalogue-format-pair__label">' + label + '</span>'
-            '<span class="catalogue-format-pair__prices">' + '<span aria-hidden="true">/</span>'.join(p for _, p in prices) + '</span></li>')
+    if len(cells) == 1:
+        return '<li>' + cells[0] + '</li>'
+    return '<li class="catalogue-format-pair">' + ''.join(cells) + '</li>'
 
 
 # Tarjeta sin Kindle o sin audiolibro comprobado (David, 15/12): la fila no desaparece, ofrece la prueba gratuita del
