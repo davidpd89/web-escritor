@@ -2,6 +2,7 @@ name: Check content indexes
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   workflow_dispatch:
 
 concurrency:
@@ -35,6 +36,11 @@ jobs:
       matrix:
         grupo: ${{ fromJSON(needs.plan.outputs.omitidos) }}
     steps:
+      - name: Borrador sin CI pesada
+        if: needs.plan.outputs.borrador == 'true'
+        run: |
+          echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
+          exit 1
       - name: Nada que comprobar en este grupo
         run: echo "La PR no cambia nada que lean los chequeos de ${{ matrix.grupo }} (plan de CI, suite indices)."
 
@@ -44,7 +50,7 @@ jobs:
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     name: content-indexes (${{ matrix.grupo }})
     needs: plan
-    if: ${{ !cancelled() }}
+    if: ${{ !cancelled() && needs.plan.outputs.borrador != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 40
     # 10/12: los chequeos de un grupo corren a la vez (scripts/ci_fondo.py). El paso «Lanzar chequeos en paralelo»
