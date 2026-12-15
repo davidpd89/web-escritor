@@ -146,6 +146,23 @@ def ttl_publication_date(document: str) -> str | None:
     return stamp
 
 
+def ttl_publisher(document: str) -> tuple[str, str]:
+    """(sello, empresa) de una ficha: el sello tal como lo escribe la librería y, de «Datos del fabricante»
+    (seguridad de producto), la empresa responsable de la edición. Cadenas vacías si la ficha no los trae."""
+    publisher = LEGAL.sub('', _dd(document, 'Editorial')).strip()
+    maker = MAKER.search(document)
+    group = LEGAL.sub('', re.sub(r'\s*\(.*?\)', '', html.unescape(maker.group(1)))).strip(' ,') if maker else ''
+    return publisher, group
+
+
+def ttl_canonical(document: str) -> str:
+    """Dirección canónica de la ficha de producto, o '' si la página no es una ficha de todostuslibros."""
+    canonical = re.search(r'<link rel="canonical" href="([^"]+)"', document)
+    page = html.unescape(canonical.group(1)) if canonical else ''
+    parts = urlsplit(page)
+    return page if parts.scheme == 'https' and parts.hostname == HOST and PRODUCT_PATH.fullmatch(parts.path) else ''
+
+
 def ttl_edition(document: str, url: str) -> dict:
     """Edición de una ficha de todostuslibros; lanza SourceError si falta algo comprobable."""
     book = _book(document)
@@ -166,10 +183,7 @@ def ttl_edition(document: str, url: str) -> dict:
         raise SourceError('Edición no identificada como castellano')
     title = clean_title(html.unescape(str(book.get('name', ''))))
     authors = _authors(book, document)
-    publisher = LEGAL.sub('', _dd(document, 'Editorial')).strip()
-    # «Datos del fabricante» (seguridad de producto): la empresa responsable de la edición.
-    maker = MAKER.search(document)
-    group = LEGAL.sub('', re.sub(r'\s*\(.*?\)', '', html.unescape(maker.group(1)))).strip(' ,') if maker else ''
+    publisher, group = ttl_publisher(document)
     if not (title and authors and publisher):
         raise SourceError('Faltan título, autoría o sello')
     day = re.fullmatch(r'(\d{2})-(\d{2})-(20\d{2})', _dd(document, 'Fecha publicación'))
