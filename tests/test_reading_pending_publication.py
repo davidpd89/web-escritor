@@ -139,6 +139,41 @@ class PendingPublicationTests(unittest.TestCase):
         self.assertFalse(any('--delete-branch' in c for c in calls))
         self.assertIn('reflow-sitewide', close[0][-1])
 
+    def con_main(self, conclusion, **caso):
+        """resume_pending con main-contratos en `conclusion` en main (None = sin ejecuciones legibles)."""
+        calls, gh = self.check_case(**caso)
+
+        def gh_con_runs(*args):
+            if args[:2] == ('run', 'list'):
+                if conclusion is None:
+                    raise RuntimeError('sin gh')
+                return json.dumps([{'databaseId': 1, 'status': 'completed', 'conclusion': conclusion,
+                                    'headSha': 'c' * 40, 'createdAt': '2026-12-14T08:00:00Z'}])
+            return gh(*args)
+        with patch.object(publisher.publication, 'gh', side_effect=gh_con_runs), patch.object(publisher, 'run') as run:
+            return publisher.resume_pending(BRANCH), calls, run
+
+    def test_red_of_code_in_main_is_not_a_data_failure_and_touches_nothing(self):
+        # 14/12: PR de datos roja + main-contratos rojo en main = rojo de CÓDIGO. Antes la PR se cerraba (y se volvía a
+        # consultar a las fuentes) o se trasladaba para caer en la misma puerta. Ahora los datos no se tocan.
+        for behind in (0, 3):
+            with self.subTest(behind=behind):
+                action, calls, run = self.con_main('failure', behind=behind, failed=True)
+                self.assertEqual(action, 'esperar_main')
+                run.assert_not_called()
+                self.assertFalse(any(c[:2] == ('pr', 'close') for c in calls))
+
+    def test_red_batch_with_green_or_unreadable_main_is_still_a_data_failure(self):
+        for conclusion, accion in (('success', 'regenerate'), (None, 'regenerate')):
+            with self.subTest(conclusion=conclusion):
+                action, calls, run = self.con_main(conclusion, behind=0, failed=True)
+                self.assertEqual(action, accion)
+                self.assertEqual(len([c for c in calls if c[:2] == ('pr', 'close')]), 1)
+
+    def test_green_batch_ignores_a_red_main(self):
+        action, calls, run = self.con_main('failure', behind=0)
+        self.assertEqual(action, 'resumed')
+
     def test_red_batch_behind_main_keeps_its_data_for_the_new_code(self):
         # 06/11: a test fixed in main afterwards must not cost the 181 accepted books of the red batch.
         calls, gh = self.check_case(behind=2, failed=True)

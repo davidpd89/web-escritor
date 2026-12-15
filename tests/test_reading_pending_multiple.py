@@ -117,6 +117,14 @@ class MultiplePendingTests(unittest.TestCase):
         resume.assert_called_once_with(NEW)
         report.assert_called_once_with(0, reanudada=NEW)
 
+    def test_red_of_code_in_main_leaves_the_data_alone_and_reports_it(self):
+        opened = [{'headRefName': NEW}]
+        with patch.object(refresh.subprocess, 'check_output', return_value=''),                 patch.object(refresh, 'read_json', return_value={'autopublish': True}),                 patch.object(refresh, 'reconcile_deploy'),                 patch.object(refresh.publisher.publication, 'gh', return_value=json.dumps(opened)),                 patch.object(refresh, 'reconcile_pending', return_value=NEW),                 patch.object(refresh.publisher, 'resume_pending', return_value='esperar_main'),                 patch.object(refresh, 'carry') as carry, patch.object(refresh, 'checkpoints') as checkpoints,                 patch.object(refresh.publisher, 'close_proposal') as close,                 patch.object(refresh, 'chain_report') as report:
+            refresh.refresh(publish=True)
+        for tocado in (carry, checkpoints, close):
+            tocado.assert_not_called()
+        report.assert_called_once_with(0, rojo_de_codigo_en_main=NEW, clase_rojo='codigo')
+
 
 if __name__ == '__main__':
     unittest.main()

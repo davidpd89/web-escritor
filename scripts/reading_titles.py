@@ -219,3 +219,7 @@ def tidy_title(title, proper=None):
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
+
+
+# Detector del contrato test_titulo_dos_puntos y de la regla `dos_puntos` de reparar_en_origen (misma expresión).
+ANTES_DE_DOS_PUNTOS = re.compile(r"(?<=[^\W\d_])\s+:(?=[^\s):])")

@@ -395,7 +395,7 @@ def _aplazada(informe=None):
         return True
     try:
         datos = json.loads((informe or INFORME).read_text(encoding='utf-8'))
-        return bool(datos.get('pr_abierta') or datos.get('traslado_aplazado'))
+        return bool(datos.get('pr_abierta') or datos.get('traslado_aplazado') or datos.get('rojo_de_codigo_en_main'))
     except (OSError, ValueError, AttributeError):
         return False
 

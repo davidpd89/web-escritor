@@ -487,6 +487,14 @@ def refresh(*, publish=False):
             if publish:
                 chain_report(0, reanudada=current)
             return
+        if action == 'esperar_main':
+            # Rojo de CÓDIGO en main (no de datos): no se cierra, traslada ni regenera nada y no se consultan las
+            # fuentes; los datos quedan como están hasta que main-contratos vuelva a verde.
+            print(f'::warning title=Rojo de código en main::{current} está en rojo por un contrato que también falla en main: '
+                  'no es un fallo de datos. Los datos no se tocan; la carga espera a que main vuelva a verde.', flush=True)
+            if publish:
+                chain_report(0, rojo_de_codigo_en_main=current, clase_rojo='codigo')
+            return
         if action == 'carry':
             if sin_tiempo_para_trasladar(current):
                 return
