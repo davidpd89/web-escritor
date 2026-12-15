@@ -543,7 +543,14 @@
       "tests/test_foto_autor_sin_fichero.py"
     ],
     "estado": "automatica"
-  }
+  },
+    {
+      "id": "borrador-sin-ci-pesada",
+      "clase": "ci",
+      "invariante": "Una PR en borrador no gasta runners pesados y no puede fusionarse sin la CI completa (ADR 0008 F2). ci-plan da borrador=true y run=false; el check obligatorio de cada workflow pesado FALLA en borrador (un check saltado cuenta como superado); los workflows escuchan ready_for_review y converted_to_draft, así que `gh pr ready` relanza la CI entera. Caso 15/12: con 6-8 PR de trabajadores empujando cada pocos minutos, cada push lanzaba ~11 workflows pesados y Actions no avanzó en todo el día.",
+      "control": ["tests/test_ci_borradores.py"],
+      "estado": "automatica"
+    }
   ],
   "prohibido_en_instrucciones": [
     {
