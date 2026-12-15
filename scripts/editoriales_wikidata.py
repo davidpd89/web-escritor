@@ -76,7 +76,7 @@ def descargar():
             if a and a not in e['alias']:
                 e['alias'].append(a)
     lista = sorted((e for e in entidades.values() if e['prefijos']), key=lambda e: e['qid'])
-    FUENTE.write_text(json.dumps({'fuente': 'Wikidata P3035 (CC0)', 'entidades': lista}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
+    FUENTE.write_text(json.dumps({'fuente': 'Wikidata P3035 (CC0)', 'entidades': lista}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8', newline='\n')
     print(f'{len(lista)} entidades con prefijo de editor guardadas')
 
 
@@ -129,7 +129,7 @@ def emparejar():
         editoriales.setdefault(r['slug'], {'slug': r['slug'], 'name': r['nombre'], 'website_url': None})
     resultado, sin_confirmar, sin_candidato = emparejar_datos(entidades, [editoriales[k] for k in sorted(editoriales)], libros)
     SALIDA.write_text(json.dumps({'fuente': 'Wikidata (CC0), propiedad P3035', 'editoriales': resultado, 'sin_confirmar': sin_confirmar,
-                                  'sin_candidato': sin_candidato}, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
+                                  'sin_candidato': sin_candidato}, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
     print(f'{len(resultado)} confirmadas, {len(sin_confirmar)} sin confirmar, {len(sin_candidato)} sin candidato de {len(editoriales)}')
 
 

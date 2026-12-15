@@ -1774,7 +1774,9 @@ def amazon_format_search(b, f):
 
 
 # Bonus fijo del plan de Afiliados (ratePlan, 10/12/2026): 10 € por prueba gratis de Audible desde esta página.
-AUDIBLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/membership/plus?actionCode=AMSTM1450129210001'
+# URL de la tabla oficial de recompensas de Amazon Afiliados (mdp/discovery); Amazon la redirige a membership/plus y
+# conserva actionCode y tag (comprobado con GET el 15/12; ver .ci/samuel48-2026-12-15.md).
+AUDIBLE_TRIAL = 'https://www.amazon.es/hz/audible/mlp/mdp/discovery?actionCode=AMSTM1450129210001'
 
 
 # Prueba gratis de Kindle Unlimited (3 € por alta en la tabla de comisiones, 12/12/2026).
@@ -1810,10 +1812,10 @@ PAPER_PAIR = ('tapa-dura', 'tapa-blanda')
 
 
 def paper_pair_cell(b, by_format, own, anchor):
-    """Tarjeta: tapa dura y blanda en UNA fila («Tapa dura / blanda · 10 € / 12 €»). Si solo hay una, la fila la nombra
-    sola («Tapa blanda · 21,03 €»): un guion en el hueco («— / 21,03 €») se leía como precio roto (David, 15/12).
-    Sin ninguna, no hay fila. Cada precio es un enlace con su `data-purchase-format`."""
-    prices = []
+    """Tarjeta, papel. Dos formatos (tapa dura y blanda): un bloque por formato, etiqueta arriba y precio justo debajo,
+    pegados. Un solo formato: la fila habitual, etiqueta a la izquierda y precio a la derecha (como Kindle o Audible).
+    Sin ninguno, no hay fila. Cada precio es un enlace con su `data-purchase-format` (David, 15/12, móvil de 390 px)."""
+    cells = []
     for f in PAPER_PAIR:
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
@@ -1824,15 +1826,12 @@ def paper_pair_cell(b, by_format, own, anchor):
         found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
         badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
         said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
-        prices.append((f, f'<a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><strong>{price}{badge}</strong><span class="sr-only"> {FORMATS[f]}{said} (otra pestaña)</span></a>'))
-    if not prices:
+        cells.append(f'<a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} (otra pestaña)</span></a>')
+    if not cells:
         return ''
-    if len(prices) == 1:
-        label = FORMATS[prices[0][0]]
-    else:
-        label = '<span class="catalogue-format-pair__tapa">Tapa </span>dura / blanda'
-    return ('<li class="catalogue-format-pair"><span class="catalogue-format-pair__label">' + label + '</span>'
-            '<span class="catalogue-format-pair__prices">' + '<span aria-hidden="true">/</span>'.join(p for _, p in prices) + '</span></li>')
+    if len(cells) == 1:
+        return '<li>' + cells[0] + '</li>'
+    return '<li class="catalogue-format-pair">' + ''.join(cells) + '</li>'
 
 
 # Tarjeta sin Kindle o sin audiolibro comprobado (David, 15/12): la fila no desaparece, ofrece la prueba gratuita del
@@ -2198,20 +2197,24 @@ def facet_group(key, label, options, opened=False, counts=None):
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
-def genre_menu(hubs, top=6):
-    """Géneros: píldoras con los más grandes y «Todos los géneros» (hoja con buscador y cuadrícula). Todo son enlaces HTML."""
+# Géneros que no se ofrecen como atajo aunque sean grandes: son residuales o no son un género de lectura. Siguen en el desplegable.
+QUICK_GENRES_SKIP = {'manuales-y-formacion', 'guias-y-referencia', 'ocio-y-aficiones', 'sin-genero'}
+
+
+def genre_menu(hubs, top=8):
+    """Géneros: desplegable «Género: Todos» (hoja con buscador y todos los géneros con libros) y, debajo, los atajos
+    de los géneros con más libros (el orden sale de los datos; el JS recorta a dos líneas). Todo son enlaces HTML."""
     if not hubs:
         return ''
-    pills = ''.join(f'<a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a>' for c, _ in hubs[:top])
-    more = ''
-    if len(hubs) > top:
-        grid = ''.join(f'<li><a href="{genre_url(c)}"{genre_attr([c])} data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in hubs)
-        more = (f'<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog">Todos los géneros <span>{len(hubs)}</span></button>'
-                '<dialog class="genres-sheet" aria-label="Todos los géneros"><div class="genres-sheet__head"><strong>Géneros</strong>'
-                '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
-                '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
-                f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
-    return '<nav class="quick-genres" aria-label="Géneros">' + pills + more + '</nav>'
+    popular = [(c, n) for c, n in hubs if c['id'] not in QUICK_GENRES_SKIP and n > 0][:top]
+    pills = ''.join(f'<a href="{genre_url(c)}">{esc(c["nombre"])}</a>' for c, _ in popular)
+    grid = ''.join(f'<li><a href="{genre_url(c)}" data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in hubs if n > 0)
+    more = ('<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Género: <strong>Todos</strong> <span aria-hidden="true">▾</span></button>'
+            '<dialog class="genres-sheet" aria-label="Elegir género"><div class="genres-sheet__head"><strong>Género</strong>'
+            '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
+            '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
+            f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
+    return '<nav class="quick-genres" aria-label="Géneros">' + more + '<div class="quick-genres__chips">' + pills + '</div></nav>'
 
 
 def filter_panel(search, facets, controls, quick=''):
@@ -2253,7 +2256,8 @@ def render_filters(data, type_options, counts=None, quick=()):
         choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
         if not choices:
             continue
-        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE else [])
+        # «Sin género indicado» / «Sin edad indicada» solo si algún libro de la vista por defecto los tiene: un valor con 0 resultados no se ofrece.
+        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and (counts is None or counts.get((kind, NO_VALUE[kind]['id']), 0) > 0) else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)

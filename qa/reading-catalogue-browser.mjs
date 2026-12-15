@@ -128,14 +128,14 @@ try {
     await page.locator('[data-panel-section="precio"]').evaluate(d => { d.open = true; });
     const discountBox = page.locator('[data-filter="descuento"]');
     await discountBox.check();
-    await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent), best.filter(pct => pct >= 1).length);
+    await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '')), best.filter(pct => pct >= 1).length);
     assert.equal(new URLSearchParams(new URL(page.url()).hash.slice(1)).get('descuento'), '1');
     await discountBox.uncheck();
     // Los enlaces antiguos mantienen sus umbrales aunque el control visible sea una casilla.
     for (const threshold of [5, 10, 25, 50]) {
       await page.evaluate(v => { const hash = new URLSearchParams(location.hash.slice(1)); hash.set('descuento', v); location.hash = hash.toString(); }, String(threshold));
       const expected = best.filter(pct => pct >= threshold).length;
-      await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
+      await page.waitForFunction(n => new RegExp('^' + n + ' libros?(?: |$)').test(document.querySelector('[data-catalogue-count]').textContent.replace(/\./g, '')) || (n === 0 && !document.querySelector('[data-catalogue-empty]').hidden), expected);
       console.log(`descuento >= ${threshold} %: ${expected} libros`);
     }
     // Las ofertas se filtran solo con «Ofertas» (descuento de Amazon); no hay temporadas propias (David, 08/11).

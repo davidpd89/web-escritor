@@ -223,6 +223,48 @@ class CasosReales(unittest.TestCase):
         self.assertTrue(titulo_legible('76'))
 
 
+def _libro_fecha(fecha, anio, texto):
+    return {'id': 'isbn-9788416534128', 'isbn13': '9788416534128', 'titulo': 'Drenaje biliar percutaneo', 'autores': ['a'],
+            'fecha_publicacion': fecha, 'anio_publicacion': anio, 'fuente_publicacion_url': 'https://x.es/',
+            'descripcion_breve': f'Drenaje biliar, de a. Consta de 49 páginas. La editorial la incluye en ciencia. {texto}'}
+
+
+class FechaImposible(unittest.TestCase):
+    """15/12/2026: 15 libros con fecha ≥ 2028 (2105-07-17 Diego Marín, 2107-12-15 ICM, 2030-01-01 Jonglez, 2028-01-01
+    de relleno de Grijalbo…) y la frase «Publicación editorial: …» repetida en la descripción."""
+    HOY = date(2026, 12, 15)
+
+    def test_umbral_un_ano_por_delante(self):
+        limite = '2027-12-15'
+        self.assertIsNone(origen.fecha_publicacion_imposible({'fecha_publicacion': limite}, self.HOY))
+        self.assertIsNone(origen.fecha_publicacion_imposible({'fecha_publicacion': '2027-11-16', 'anio_publicacion': 2027}, self.HOY))
+        for malo in ({'fecha_publicacion': '2027-12-16'}, {'fecha_publicacion': '2105-07-17'}, {'fecha_publicacion_parcial': '2028-01'},
+                     {'anio_publicacion': 2028}):
+            self.assertTrue(origen.fecha_publicacion_imposible(malo, self.HOY), malo)
+
+    def test_fecha_imposible_se_retira_con_su_frase_y_el_contrato_ya_no_la_marca(self):
+        for fecha, texto in (('2105-07-17', 'Publicación editorial: 2105-07-17.'), ('2028-11-23', 'Publicación editorial: 23 de noviembre de 2028.')):
+            libro = _libro_fecha(fecha, int(fecha[:4]), texto)
+            self.assertTrue(origen.detecta_fecha_imposible(libro))
+            self.assertEqual(origen.reparar([libro]).get('fecha_imposible'), 1)
+            for clave in ('fecha_publicacion', 'anio_publicacion', 'fecha_publicacion_parcial'):
+                self.assertNotIn(clave, libro)
+            self.assertNotIn('Publicación editorial', libro['descripcion_breve'])
+            self.assertTrue(libro['descripcion_breve'].endswith('en ciencia.'), libro['descripcion_breve'])
+            self.assertIsNone(origen.detecta_fecha_imposible(libro))
+            self.assertEqual(origen.reparar([libro]), {})  # idempotente
+
+    def test_la_ficha_previa_con_fecha_posible_se_restaura_y_una_fecha_posible_no_se_toca(self):
+        libro = _libro_fecha('2105-07-17', 2105, 'Publicación editorial: 2105-07-17.')
+        previo = {'fecha_publicacion': '2026-03-01', 'anio_publicacion': 2026}
+        origen.reparar([libro], previos={libro['isbn13']: previo})
+        self.assertEqual((libro['fecha_publicacion'], libro['anio_publicacion']), ('2026-03-01', 2026))
+        bueno = _libro_fecha('2027-07-08', 2027, 'Publicación editorial: 2027-07-08.')
+        copia = json.loads(json.dumps(bueno))
+        self.assertEqual(origen.reparar([bueno]), {})
+        self.assertEqual(bueno, copia)
+
+
 class Aprendizaje(unittest.TestCase):
     def test_lo_que_ninguna_regla_explica_queda_como_regla_nueva(self):
         raro = {'id': 'isbn-1', 'titulo': 'Un título normal', 'autores': ['Ana Pérez']}

@@ -79,14 +79,20 @@
     layout.querySelector('[data-catalogue-mobile-sort]').addEventListener('click', () => {
       const original = layout.querySelector('[data-filter="orden"], [data-index-filter="orden"]');
       if (!original) return;
-      const sheet = document.createElement('dialog'), title = document.createElement('h2'), select = original.cloneNode(true), done = document.createElement('button');
-      sheet.className = 'catalogue-sort-sheet'; sheet.setAttribute('aria-label', 'Ordenar');
-      title.textContent = 'Ordenar'; done.textContent = 'Cerrar'; done.type = 'button';
+      const sheet = document.createElement('dialog'), head = document.createElement('div'), title = document.createElement('h2'), select = original.cloneNode(true), done = document.createElement('button');
+      sheet.className = 'catalogue-sort-sheet'; sheet.setAttribute('aria-label', 'Ordenar'); head.className = 'catalogue-sort-sheet__head';
+      title.textContent = 'Ordenar'; done.textContent = '×'; done.type = 'button'; done.setAttribute('aria-label', 'Cerrar');
       for (const attr of ['id', 'name', 'form', 'data-filter', 'data-index-filter']) select.removeAttribute(attr);
       select.setAttribute('aria-label', 'Ordenar por'); select.value = original.value;
-      select.addEventListener('change', () => { original.value = select.value; original.dispatchEvent(new Event('input',{bubbles:true})); original.dispatchEvent(new Event('change',{bubbles:true})); sheet.close(); });
+      // Elegir un orden cierra la hoja, lo aplica y lleva al inicio de los resultados (como «Filtrar»).
+      select.addEventListener('change', () => {
+        sheet.close();
+        original.value = select.value; original.dispatchEvent(new Event('input',{bubbles:true})); original.dispatchEvent(new Event('change',{bubbles:true}));
+        (layout.querySelector('.catalogue-results-head') || document.querySelector('.catalogue-results-head'))?.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+      });
       done.addEventListener('click', () => sheet.close()); sheet.addEventListener('close', () => sheet.remove());
-      sheet.append(title,select,done); layout.append(sheet); sheet.showModal();
+      head.append(title,done);
+      sheet.append(head,select); layout.append(sheet); sheet.showModal();
     });
   }
 })();
@@ -128,7 +134,7 @@ const readingOffers = (() => {
 
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
-  const noun = n => n + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
+  const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
@@ -545,9 +551,9 @@ const readingOffers = (() => {
         const total = totals.has(box.value);
         const count = counts.get(box.value) || 0, label = box.closest('label');
 
-        const hide = (!total || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
+        const hide = (!total || (!count && box.value.startsWith('sin-')) || (typed && k !== 'grupo' && !count) || (query && !normalize(label.textContent).includes(query) && !(queryFlat && compact(label.textContent).includes(queryFlat)))) && !box.checked;
         if (label.hidden !== hide) label.hidden = hide;
-        const badge = label.querySelector('[data-facet-count]'), text = '(' + count + ')';
+        const badge = label.querySelector('[data-facet-count]'), text = '(' + fmt(count) + ')';
         if (badge.textContent !== text) badge.textContent = text;
         const off = !count && !box.checked;
         if (box.disabled !== off) box.disabled = off;
@@ -1045,7 +1051,7 @@ const readingOffers = (() => {
     const open = e.target.closest('[data-genres-open]');
     if (open) {
       const sheet = open.closest('.quick-genres')?.querySelector('.genres-sheet');
-      if (sheet?.showModal) { sheet.showModal(); sheet.querySelector('[data-genres-search]')?.focus(); }
+      if (sheet?.showModal) { sheet.showModal(); open.setAttribute('aria-expanded', 'true'); sheet.querySelector('[data-genres-search]')?.focus(); }
       return;
     }
     const sheet = e.target.closest('.genres-sheet') || (e.target.matches?.('.genres-sheet') ? e.target : null);
@@ -1053,6 +1059,14 @@ const readingOffers = (() => {
     else if (e.target.matches?.('.genres-sheet')) e.target.close();
     else if (sheet && e.target.closest('a')) sheet.close();
   });
+  document.addEventListener('close', e => e.target.matches?.('.genres-sheet') && e.target.parentElement.querySelector('[data-genres-open]')?.setAttribute('aria-expanded', 'false'), true);
+  // Los atajos de género ocupan como mucho dos líneas: los que caen en una tercera se ocultan.
+  const trim = () => document.querySelectorAll('.quick-genres__chips').forEach(box => {
+    const chips = [...box.children]; chips.forEach(a => { a.hidden = false; });
+    const tops = [...new Set(chips.map(a => a.offsetTop))].sort((x, y) => x - y);
+    if (tops.length > 2) chips.forEach(a => { a.hidden = a.offsetTop > tops[1]; });
+  });
+  trim(); addEventListener('resize', trim); document.fonts?.ready.then(trim, () => {});
   document.addEventListener('input', e => {
     const box = e.target.closest?.('[data-genres-search]');
     if (!box) return;
