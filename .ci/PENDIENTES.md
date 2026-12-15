@@ -1,0 +1,44 @@
+# Pendientes (lista viva) — actualizada 14/12 06:30
+
+## Formatos Kindle/Audible: SISTEMA, no parche (David 14/12) — encargado a samuel35
+Caso: «Sangre roja y poder azul» (9788417528973, ASIN 8417528970) tiene Kindle en Amazon y la web no lo enseña.
+Causas: el título trae «(… ) (INCIPIT EDITORES)» y la búsqueda título+autor en KindleStore no casa; la lectura de la
+página de producto va a 60 libros/día y este nunca se leyó. Sistema: verificador de todos los publicados (API + página),
+contrato «ningún libro sin un formato que existe» con muestra verificada, reparador en origen del título, cifras antes/después.
+
+## Catálogo móvil: petición de David 14/12 (con capturas)
+Hechas por Claude desde la sesión principal, salvo lo marcado.
+
+1. Cabecera: «Catálogo» y debajo «Resumen de la semana» + iconos Telegram/Discord queda feo. Poner los iconos al lado del título o moverlos a la guía; comprobar que no afecta a SEO (el h1 sigue siendo texto).
+2. Buscador: usar «Buscar por título, autor o ISBN» como placeholder en vez de «¿Qué te apetece leer?» y quitar la línea de encima (mantener label accesible/oculto). Botón/círculo de buscar en azul de la web.
+3. Etiquetas de género (Infantil y juvenil, Ensayo, Cómic…): el scroll lateral no se lee bien, no están todas y no son bonitas. Nuevo formato fácil de seleccionar. **Esperando que David elija entre referencias** (portodiaz: `.ci/referencias-menu-categorias.md`).
+4. Filtros/ordenar:
+   - Pulsar «Filtrar» recarga la página y a veces se queda pillado → testeo a fondo (móvil).
+   - Al elegir el primer filtro, desplegar automáticamente el siguiente.
+   - Botones «Ordenar / Filtrar» en azul, no negro; con filtros activos el texto se rompe («Filtr ar · 8 activo s»).
+   - «No hay libros con estos filtros»: el bloque «Cuaderno» no pinta nada ahí; quitarlo si no aporta SEO. Al aplicar filtros no sube a los resultados: llevar al inicio de los resultados.
+   - Filtros dependientes: desactivar (o marcar con 0) los valores que no tienen libros dado lo ya elegido, para filtrar solo sobre lo que existe.
+5. Botón compartir en cada libro (icono típico), donde encaje sin tapar nada; comparte la ficha (Web Share API, con copia de enlace de respaldo).
+6. El «-X %» de descuento debe salir en rojo.
+7. Formatos no disponibles muestran «Buscar»: no tiene sentido. Quitarlos o aprovechar el hueco para enlaces de afiliado propios (Kindle, Audible).
+
+## Principio de David 14/12: un fallo visto una vez no vuelve a pasar
+- Corregir los datos al entrar, no apartarlos después: un único reparador comparte detectores con el contrato. Lo que no se pueda reparar va a cuarentena, el lote publica igual y la regla nueva queda registrada para convertirla en reparador. Encargado a samuel29 (`tarea-samuel29.txt`, 14/12), informe en `.ci/samuel29-reparar-en-origen-2026-12-14.md`.
+- Un fallo que no es de datos (QA de código rojo en main) no debe hacer perder la carga: #2259 hace que la PR de datos se reanude en vez de rehacerse. Falta además que un cambio de motor no entre con el QA de navegador rojo; se revisa tras el 18/12, cuando la CI deje de estar congelada.
+
+## Arrastrado de la noche
+- Samuel (tarea-samuel24.txt, lanzado 06:20): medición de #2241, carga nocturna (run 01:50 atascado, #2247 DIRTY, nodos_sin_mapear, orden por autor, fichas, fotos), fuente de editoriales, ficha del libro, rondas GPT 3-10, gh pr list vacío, informe final `.ci/samuel24-final-2026-12-14.md`.
+- Limpieza de worktrees (`descubrir`, `escalon`, `hidratar`, `jer2`, `edit`, `s22-indice`) y Edge 9239.
+- Codex sin cuota; cuenta2 96 % hasta 16/12; samuel 1 %; davidpd 28 % (tope 60 %).
+
+## 14/12 mañana — catálogo móvil
+- Hecho en PR #2250 (auto-merge): cabecera, buscador azul, compartir, -X % rojo, sin "Buscar" en tarjeta, Cuaderno quitado, siguiente filtro se abre solo, scroll a resultados.
+- Falta: formato de etiquetas de género (esperar referencias de portodiaz y que David elija), testeo móvil de filtros en producción tras deploy, huecos Kindle/Audible con enlaces propios, avisar a David.
+
+## REVISAR 17/12 (no olvidar)
+- [ ] Medir otra vez la CI: python .ci/medir-ci.py. Hipotesis:  0e fallos de Required merge gate bajo de 55 % (12/22) a <25 % con el hook pre-push (.git/hooks/pre-push, automatico en todos los worktrees). Si no baja, revisar con esos datos.
+- [ ] 18/12 CI descongelada: por que el gate tarda 42 min; docs-only sin Reflow/Pa11y/Lighthouse; merge queue para choques tipo #2250/#2255. Un cambio cada vez, con cifra previa.
+- [ ] Codex sin cuota (usage_limit_exceeded 14/12): mirar ~/.codex/sessions por rate_limits cada cierto tiempo; la tarea tarea-codex-catalogo-movil.txt sigue sin ejecutar.
+- [ ] Informe .ci/cuello-botella-ci-2026-12-14.md y .ci/medir-ci.py sin commitear: subirlos dentro de la proxima PR de codigo.
+
+- [ ] #2277 (filtros móvil): `reflow shard 2/3` falla (15/12 00:55) por text-resilience: /recomendaciones/pagina/65 clips=4 en 320/390/768 con resize-text-200 y text-spacing. #2280 (CLEAN) pasa → causa probable en #2277 (tarjeta/panel). Comprobar al acabar el run; si es suyo, arreglar el recorte (min-width:0/overflow-wrap en la pieza que recorta) y no relanzar a ciegas.
