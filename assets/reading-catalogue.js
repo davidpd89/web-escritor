@@ -498,7 +498,9 @@ const readingOffers = (() => {
     const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), others = FACETS.filter(k => k !== 'formato');
     const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
     const pagesField = form.querySelector('select[data-filter="paginas"]'), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
+    let anyRange = false;
     for (const card of cards) {
+      if (pagesField && rangeOf(card)) anyRange = true;
       for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
       const failing = others.filter(k => !facetMatch(card, v, k));
       if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
@@ -506,8 +508,8 @@ const readingOffers = (() => {
       if (failing.length > 1 || !facetMatch(card, v, 'formato') || !baseMatch(card, v)) continue;
       for (const k of failing.length ? failing : others) for (const x of facetValues(card, k)) bump(k, x);
     }
-    // Extensiones sin ningún libro con el resto de filtros: no se ofrecen (la elegida se conserva para poder quitarla).
-    if (pagesField) for (const o of pagesField.options) if (o.value) { const off = !pageCounts.get(o.value) && !o.selected; if (o.disabled !== off) o.disabled = off; }
+    // Extensiones sin ningún libro con el resto de filtros: no se ofrecen (la elegida se conserva para poder quitarla). Si ningún libro del catálogo declara páginas no hay nada que discriminar y no se desactiva ninguna.
+    if (pagesField) for (const o of pagesField.options) if (o.value) { const off = anyRange && !pageCounts.get(o.value) && !o.selected; if (o.disabled !== off) o.disabled = off; }
     for (const k of FACETS) {
 
       const group = form.querySelector('[data-facet-group="' + k + '"]');

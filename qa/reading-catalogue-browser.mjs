@@ -337,6 +337,7 @@ try {
   }
   await page.locator('[data-panel-section="paginas"]').evaluate(d => { d.open = true; });
   // Las extensiones sin libros están desactivadas: se elige la primera que tenga alguno.
+  assert((await page.locator('[data-filter="paginas"] option:not([value=""]):not(:disabled)').count()) > 0, 'el filtro de páginas nunca se queda sin opciones activas'); // fixture sin páginas: nada que discriminar
   await page.locator('[data-filter="paginas"]').selectOption(await page.locator('[data-filter="paginas"] option:not([value=""]):not(:disabled)').first().getAttribute('value'));
   await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('a');
