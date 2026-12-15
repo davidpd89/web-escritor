@@ -811,6 +811,14 @@ class SemillasAutores(unittest.TestCase):
         self.assertEqual(state['autores'], {'benito-perez-galdos': '2026-11-23', 'ana-ruiz': '2026-11-23'})
         self.assertEqual(prov.calls, [('Ana Ruiz', 1), ('Benito Pérez Galdós', 1)])  # página corta: no pide la 2
 
+    def test_least_covered_authors_go_first_among_those_due(self):
+        prov = self.Prov({})
+        cobertura = {ca.key('Benito Pérez Galdós'): 20, ca.key('Ana Ruiz'): 1}
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.semillas_autores(prov, 'tag-21', '2026-12-15', set(), self.AUTHORS, max_requests=10, cobertura=cobertura)
+        self.assertEqual([c[0] for c in prov.calls], ['Ana Ruiz', 'Benito Pérez Galdós'])
+
     def test_authors_of_new_releases_go_first_even_without_a_page(self):
         books = [{'fecha_publicacion': '2026-12-20', 'autores': ['Ana Ruiz', 'Nuevo Autor']},
                  {'fecha_publicacion': '2001-01-01', 'autores': ['Benito Pérez Galdós']}]
