@@ -33,8 +33,8 @@ from typing import Callable, Optional
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import (editorial_al_final, grita_al_inicio, is_shouting, sin_editorial_en_titulo, tidy_title,  # noqa: E402
-                            titulo_legible)
+from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, sin_basura_de_fuente,  # noqa: E402
+                            sin_editorial_en_titulo, tidy_title, titulo_legible)
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
 
@@ -94,6 +94,32 @@ def detecta_editorial_en_titulo(book):
 
 def repara_editorial_en_titulo(book, ctx):
     return cambiar_titulo(book, sin_editorial_en_titulo(_titulo(book), book.get('editorial')))
+
+
+# --- basura de la fuente en título o autor («: null», «#¡REF!», «Bach NULL») -----------------------------------------
+def detecta_basura_fuente(book):
+    titulo = basura_de_fuente(_titulo(book))
+    if titulo:
+        return f'basura de la fuente en el título: «{titulo}»'
+    for autor in book.get('autores') or []:
+        if basura_de_fuente(autor, autor=True):
+            return f'basura de la fuente en el autor: «{autor}»'
+    return None
+
+
+def repara_basura_fuente(book, ctx):
+    """Quita el valor vacío del título y del autor, y lo mismo de la descripción que los repite. No inventa nada: si
+    quitar la basura dejara el campo en blanco, no se toca (queda a cuarentena por título/autor vacío)."""
+    cambios = cambiar_titulo(book, sin_basura_de_fuente(_titulo(book)))
+    autores = [a for a in book.get('autores') or [] if isinstance(a, str)]
+    nuevos = [sin_basura_de_fuente(a, autor=True) for a in autores]
+    for viejo, nuevo in zip(autores, nuevos):
+        if nuevo != viejo and isinstance(book.get('descripcion_breve'), str):
+            book['descripcion_breve'] = book['descripcion_breve'].replace(f', de {viejo}', f', de {nuevo}')
+    if nuevos != autores:
+        book['autores'] = nuevos
+        cambios += 1
+    return cambios
 
 
 # --- título/autor vacío o ilegible ---------------------------------------------------------------------------------
@@ -323,6 +349,7 @@ REGLAS = {
     'precios': Regla('precios', detecta_precios, repara_precios),
     'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
+    'basura_fuente': Regla('basura_fuente', detecta_basura_fuente, repara_basura_fuente),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
@@ -345,7 +372,8 @@ REGLAS_DE_LOTE = {
                     'distintas con el mismo primer autor); detector: titulos_repetidos',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
-FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible'}
+FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
+                        'test_basura_fuente_smoke': 'basura_fuente'}
 
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.

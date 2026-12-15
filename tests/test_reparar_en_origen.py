@@ -265,6 +265,42 @@ class FechaImposible(unittest.TestCase):
         self.assertEqual(bueno, copia)
 
 
+class BasuraDeLaFuente(unittest.TestCase):
+    """15/12/2026, lector real: «Sin Prestar Atención: null» (h1 y <title>), «Seguros de responsabilidad Civil:
+    #¡REF! (Estudios…)» y autoras «Bach NULL» / «María del Rosario Acosta López NULL»."""
+    CASOS = (
+        ({'titulo': 'Sin Prestar Atención: null', 'autores': ['Rick Arellano'],
+          'descripcion_breve': 'Sin Prestar Atención: null, de Rick Arellano. Edición de X.'},
+         'Sin Prestar Atención', ['Rick Arellano'], 'Sin Prestar Atención, de Rick Arellano. Edición de X.'),
+        ({'titulo': 'Seguros de responsabilidad Civil: #¡REF! (Estudios y Comentario)', 'autores': ['Abel B. Veiga Copo'],
+          'descripcion_breve': 'Seguros de responsabilidad Civil: #¡REF! (Estudios y Comentario), de Abel B. Veiga Copo. Edición de X.'},
+         'Seguros de responsabilidad Civil (Estudios y Comentario)', ['Abel B. Veiga Copo'],
+         'Seguros de responsabilidad Civil (Estudios y Comentario), de Abel B. Veiga Copo. Edición de X.'),
+        ({'titulo': 'Cerrar sesión (La otra h)', 'autores': ['Bach NULL'],
+          'descripcion_breve': 'Cerrar sesión (La otra h), de Bach NULL. Edición de La Otra H.'},
+         'Cerrar sesión (La otra h)', ['Bach'], 'Cerrar sesión (La otra h), de Bach. Edición de La Otra H.'),
+    )
+
+    def test_se_quita_la_basura_con_el_mismo_detector_del_contrato(self):
+        for libro, titulo, autores, breve in self.CASOS:
+            self.assertTrue(origen.detecta_basura_fuente(libro), libro['titulo'])
+            self.assertEqual(origen.reparar([libro]).get('basura_fuente'), 1)
+            self.assertEqual((libro['titulo'], libro['autores'], libro['descripcion_breve']), (titulo, autores, breve))
+            self.assertIsNone(origen.detecta_basura_fuente(libro))
+            self.assertNotIn('basura_fuente', origen.reparar([libro]))  # idempotente
+
+    def test_lo_que_parece_basura_pero_es_del_libro_no_se_toca(self):
+        for titulo, autor in (('Nulo y vacío: la nada', 'Dr. Null'), ('El número null en medio', 'Ana Pérez')):
+            libro = {'titulo': titulo, 'autores': [autor], 'descripcion_breve': f'{titulo}, de {autor}. Edición de X.'}
+            copia = json.loads(json.dumps(libro))
+            self.assertIsNone(origen.detecta_basura_fuente(libro), titulo)
+            origen.reparar([libro])
+            self.assertEqual(libro, copia)
+
+    def test_nunca_deja_un_titulo_en_blanco(self):
+        self.assertEqual(origen.sin_basura_de_fuente('#REF!'), '#REF!')
+
+
 class Aprendizaje(unittest.TestCase):
     def test_lo_que_ninguna_regla_explica_queda_como_regla_nueva(self):
         raro = {'id': 'isbn-1', 'titulo': 'Un título normal', 'autores': ['Ana Pérez']}
