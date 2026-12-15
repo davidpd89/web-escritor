@@ -158,10 +158,28 @@ class FormatBoxTest(unittest.TestCase):
         only_soft = {**both, 'formatos_compra': both['formatos_compra'][1:], 'formato_edicion': None, 'amazon_busqueda_isbn': None}
         box = m.format_box(only_soft, compact=True)
         self.assertEqual(box.count('class="catalogue-format-pair"'), 1)
-        self.assertIn('data-pair-missing="tapa-dura"><strong aria-hidden="true">—</strong>', box)
+        # 15/12 (David): «— / 21,03 €» se leía roto; con una sola tapa la fila la nombra y no hay guion.
+        self.assertNotIn('—', box)
+        self.assertNotIn('dura / blanda', box)
+        self.assertIn('<span class="catalogue-format-pair__label">Tapa blanda</span>', box)
         self.assertIn('data-purchase-format="tapa-blanda"', box)
+        no_paper = {**both, 'formatos_compra': [], 'formato_edicion': None, 'amazon_busqueda_isbn': None}
+        self.assertNotIn('catalogue-format-pair', m.format_box(no_paper, compact=True))
         # La ficha (no compacta) sigue con las cuatro casillas.
         self.assertNotIn('catalogue-format-pair', m.format_box(both))
+
+    def test_card_offers_kindle_unlimited_and_audible_trials_when_the_book_lacks_them(self):
+        # 15/12 (David): Kindle y Audible no desaparecen de la tarjeta; sin precio, prueba gratis con la etiqueta del libro.
+        card = m.format_box(BOOK, compact=True)  # BOOK tiene Kindle con precio y no tiene audiolibro
+        self.assertIn('<span>Kindle</span> <strong>10,44 €</strong>', card)
+        self.assertNotIn('data-trial-format="ebook"', card)
+        self.assertRegex(card, r'data-trial-format="audiolibro"[^>]*href="https://www\.amazon\.es/hz/audible/[^"]*&amp;tag=davidporto-21"')
+        self.assertIn('<span>Audible</span> <strong>Prueba gratis</strong>', card)
+        no_kindle = {**BOOK, 'formatos_compra': [o for o in BOOK['formatos_compra'] if o['formato'] != 'ebook']}
+        self.assertRegex(m.format_box(no_kindle, compact=True), r'data-trial-format="ebook"[^>]*href="https://www\.amazon\.es/kindleunlimited\?tag=davidporto-21"')
+        untagged = {**no_kindle, 'formatos_compra': [], 'formato_edicion': None, 'amazon_busqueda_isbn': None, 'url_amazon_afiliada': None}
+        self.assertNotIn('data-trial-format', m.format_box(untagged, compact=True))
+        self.assertNotIn('data-trial-format', m.format_box(no_kindle))  # la ficha conserva sus casillas y su aviso
 
     def test_card_byline_keeps_the_full_text_in_title(self):
         book = {**BOOK, 'editorial': 'Editorial con un nombre larguísimo', 'numero_paginas': 321}

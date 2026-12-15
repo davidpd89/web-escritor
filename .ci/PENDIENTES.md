@@ -6,6 +6,22 @@
 - [ ] Samuel43 (07:51): filtros numéricos sin libros + coste del primer filtro móvil, cifra antes/después.
 - [ ] Carga 15→16/12: sin 422 de despacho (lote 2) ni fotos de autor (lote 3); liberadas las dos fichas; #2285 cerrada o sustituida.
 
+## David 15/12 mañana (con capturas) — NO OLVIDAR
+Tarjeta del libro:
+- [x] (PR fix/tarjeta-precio-formatos) Caja de precio rota: «Tapa dura / blanda — / 21,03 €». Dura y blanda juntas; sin «—» cuando falta un precio.
+- [x] (PR fix/tarjeta-precio-formatos) Caja de precio en tono marrón/crema: pasar a azul de la web (al menos el borde).
+- [x] (PR fix/tarjeta-precio-formatos) Kindle sale sin caja y Audible no sale: deben salir siempre; sin libro → enlace de prueba gratis (Kindle Unlimited / Audible) de afiliado.
+- [x] (PR fix/tarjeta-precio-formatos) «· 320 páginas» desalineado (tarjeta de «Debate»).
+- [x] (PR fix/tarjeta-precio-formatos) Cinta «PRÓXIMAMENTE» sobre la portada ilegible/cortada.
+Filtros:
+- [ ] Chips de género con colores mezclados y sin gusto: botones más elegantes y cómodos, color único de la web.
+- [ ] «Todos los géneros» no se entiende como desplegable: usar un desplegable que se lea como filtro; si quedan chips, solo los más usados (Romance, Fantasía, Thriller…, no Manuales), máximo 2 líneas.
+- [ ] Modal «Ordenar»: el botón CERRAR queda mal bajo/sobre el select; tras ordenar, llevar al inicio de los resultados.
+Procesos:
+- [ ] Testeo de la web en vivo (1.ª ronda GPT hecha: .ci/gpt-prueba-vivo-2026-12-15.md; falta Playwright de interacciones) (GPT Instant + Playwright), con lista de fallos y arreglo.
+- [ ] Carga: falta la fuente 2 «completar bibliografía de autores ya en el catálogo» (solo existe presente/futuro por fechas + semillas TTL).
+- [ ] Editoriales: crear página para las que no la tienen, enlazarlas desde fichas/tarjetas y añadir su información (Wikidata/web).
+
 ## Formatos Kindle/Audible: SISTEMA, no parche (David 14/12) — encargado a samuel35
 Caso: «Sangre roja y poder azul» (9788417528973, ASIN 8417528970) tiene Kindle en Amazon y la web no lo enseña.
 Causas: el título trae «(… ) (INCIPIT EDITORES)» y la búsqueda título+autor en KindleStore no casa; la lectura de la
