@@ -1,4 +1,10 @@
-# Pendientes (lista viva) — actualizada 14/12 06:30
+# Pendientes (lista viva) — actualizada 15/12 08:10
+
+## 15/12 mañana (jefe) — ver .ci/jefe-2026-12-15-manana.md
+- [x] #2286 fusionada 06:44 UTC. Samuel42 acabado; worktree borrado.
+- [x] Cuarentena lote 1 «título repetido» (9788470749919, 9788413197845): la carga corrió antes de #2269; con main dan 0 repetidos. Se liberan en la próxima carga, sin regla nueva. 9781329655430 (título «A») se queda en cuarentena a propósito.
+- [ ] Samuel43 (07:51): filtros numéricos sin libros + coste del primer filtro móvil, cifra antes/después.
+- [ ] Carga 15→16/12: sin 422 de despacho (lote 2) ni fotos de autor (lote 3); liberadas las dos fichas; #2285 cerrada o sustituida.
 
 ## Formatos Kindle/Audible: SISTEMA, no parche (David 14/12) — encargado a samuel35
 Caso: «Sangre roja y poder azul» (9788417528973, ASIN 8417528970) tiene Kindle en Amazon y la web no lo enseña.
@@ -42,3 +48,9 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 - [ ] Informe .ci/cuello-botella-ci-2026-12-14.md y .ci/medir-ci.py sin commitear: subirlos dentro de la proxima PR de codigo.
 
 - [ ] #2277 (filtros móvil): `reflow shard 2/3` falla (15/12 00:55) por text-resilience: /recomendaciones/pagina/65 clips=4 en 320/390/768 con resize-text-200 y text-spacing. #2280 (CLEAN) pasa → causa probable en #2277 (tarjeta/panel). Comprobar al acabar el run; si es suyo, arreglar el recorte (min-width:0/overflow-wrap en la pieza que recorta) y no relanzar a ciegas.
+
+- [ ] Carga 15/12: lote 2 (run 49428211342) falló al despachar broken-links.yml sobre una rama de datos ya borrada (HTTP 422 No ref found). Encargado en tarea-samuel41.txt (lanzar cuando acabe samuel40). Comprobar que el reintento dejó los datos y que el lote 3/4 pasan.
+
+- [ ] Carga 14-15/12 lote 1 (run 49401953712, PR #2281 fusionada): 994 ediciones verificadas; 3 en cuarentena: isbn-9788470749919 y isbn-9788413197845 (contrato título único: título repetido) e isbn-9781329655430 (título vacío/ilegible); 15 liberadas. El artefacto reading-intake-review NO trae nodos_sin_mapear (solo pr-body, publisher-report y carga-descargar). Comprobar si el reparador `titulo_unico` (#2269) las libera la próxima carga; si siguen en cuarentena, regla en origen. publisher-report: «CI timed out; PR left open: recommendations-browser-qa.yml» (la PR se fusionó luego a mano/auto).
+
+- [ ] Carga 15/12 lote 3 (run 49441665706) y PR de datos #2285 caen en content-indexes (paginas): 10 referencias a fotos de autores (autor-ai-yazawa, khalil-gibran, ludwig-wittgenstein, miguel-hernandez, william-blake .webp) que no existen en assets/reading-covers. Encargado a tarea-samuel42.txt (lanzado 06:55). Verificar que la próxima carga publica sin ese fallo y que #2285 se cierra o se sustituye.
