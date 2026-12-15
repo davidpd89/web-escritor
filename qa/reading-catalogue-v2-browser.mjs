@@ -60,6 +60,10 @@ try {
     await page.waitForFunction(()=>!document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
     const onlyRange=await page.locator('[data-catalogue-book]:visible').evaluate(e=>{const n=Number(e.dataset.pages);return !n?'':n<200?'breve':n<400?'media':n<600?'larga':'muy-larga';});
     assert.deepEqual(await page.locator('[data-filter="paginas"] option:not([value=""]):not(:disabled)').evaluateAll(os=>os.map(o=>o.value)),onlyRange?[onlyRange]:[],'extensiones sin libros siguen activas');
+    // Precio y fechas: los límites de los campos se ciñen a los libros que salen (nunca quedan vacíos si hay libros).
+    const limits=await page.evaluate(()=>{const e=document.querySelector('[data-catalogue-book]:not([hidden])'),f=n=>document.querySelector('[data-filter="'+n+'"]');const prices=(e.dataset.formatPrices||'').split(' ').filter(Boolean).map(x=>Number(x.split(':')[1]));return {prices,pmin:f('precio_min')?.min,pmax:f('precio_max')?.max,dmin:f('desde')?.min,dmax:f('hasta')?.max,dates:[e.dataset.published,e.dataset.publishedMonth,e.dataset.year]};});
+    if(limits.prices.length){assert.equal(Number(limits.pmin),Math.floor(Math.min(...limits.prices)/100),'precio mínimo ajustado');assert.equal(Number(limits.pmax),Math.ceil(Math.max(...limits.prices)/100),'precio máximo ajustado');}
+    if(limits.dates.some(Boolean)){assert.notEqual(limits.dmin,'1000-01-01','fecha mínima ajustada');assert.notEqual(limits.dmax,'2100-12-31','fecha máxima ajustada');}
     await page.getByRole('button',{name:'Restablecer',exact:true}).click();
     await page.waitForFunction(()=>document.querySelector('[data-filter="q"]').value==='');
     await page.locator('[data-filter="paginas"]').selectOption('breve');

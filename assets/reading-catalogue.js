@@ -283,7 +283,7 @@ const readingOffers = (() => {
     cards = [...root.querySelectorAll('[data-catalogue-book]')];
 
     searchIndex = new Map(cards.map(card => [card, normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.isbn || card.querySelector('[data-isbn]')?.dataset.isbn || ''}`)]));
-    compactIndex = new Map([...searchIndex].map(([card, text]) => [card, compact(text)]));
+    compactIndex = new Map();
     originalOrder = new Map(cards.map((card, i) => [card, i]));
     hasDiscounts = cards.some(card => card.dataset.formatDiscounts);
   };
@@ -466,12 +466,14 @@ const readingOffers = (() => {
 
   }
   let lastQuery = null, lastNormalized = [''];
+  // El texto sin signos solo se calcula si la búsqueda lo necesita (el texto del índice ya está normalizado).
+  const compactOf = card => { let t = compactIndex.get(card); if (t === undefined) compactIndex.set(card, t = searchIndex.get(card).replace(/[^\p{L}\p{N}]+/gu, '')); return t; };
   const queryOf = v => { const q = v.q || ''; if (q !== lastQuery) { lastQuery = q; lastNormalized = searchQuery(q).split(' ').map(term => [term, compact(term)]); } return lastNormalized; };
   const boundsOf = card => { const m = memoFor(card); if (m.lower == null) { const published = card.dataset.published, month = card.dataset.publishedMonth, year = card.dataset.year; m.lower = published || (month ? month + '-01' : year ? year + '-01-01' : ''); m.upper = published || (month ? new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10) : year ? year + '-12-31' : ''); } return m; };
   const lowerOf = card => boundsOf(card).lower;
   const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
 
-  const baseMatch = (card, v) => queryOf(v).every(([term, flat]) => searchIndex.get(card).includes(term) || (flat && compactIndex.get(card).includes(flat))) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  const baseMatch = (card, v) => queryOf(v).every(([term, flat]) => searchIndex.get(card).includes(term) || (flat && compactOf(card).includes(flat))) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -488,6 +490,7 @@ const readingOffers = (() => {
     const m = memoFor(card), key = k === 'grupo' ? 'groupSet' : 'catSet';
     return m[key] || (m[key] = new Set(k === 'grupo' ? cardGroups(card) : cardCategories(card)));
   }
+  let dateLimits = {low: '', high: ''}, syncDates = () => {};
   function renderFacets(v) {
     if (!form) return;
     const typed = pick(v.grupo).length > 0;
@@ -499,17 +502,28 @@ const readingOffers = (() => {
     const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
     const pagesField = form.querySelector('select[data-filter="paginas"]'), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
     let anyRange = false;
+    const priceField = form.querySelector('[data-filter="precio_min"]'), dateField = form.querySelector('[data-filter="desde"]');
+    const priceV = v.precio_min || v.precio_max ? {...v, precio_min: '', precio_max: ''} : v, dateV = v.desde || v.hasta ? {...v, desde: '', hasta: ''} : v, priceFmts = priceFormats(v);
+    let lowPrice = Infinity, highPrice = -Infinity, lowDate = '', highDate = '';
     for (const card of cards) {
       if (pagesField && rangeOf(card)) anyRange = true;
       for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
       const failing = others.filter(k => !facetMatch(card, v, k));
       if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
       if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
+      if (priceField && !failing.length && facetMatch(card, v, 'formato') && (priceV === v || baseMatch(card, priceV))) for (const [f, c] of formatPrices(card)) if (!priceFmts.length || priceFmts.includes(f)) { if (c < lowPrice) lowPrice = c; if (c > highPrice) highPrice = c; }
+      if (dateField && !failing.length && facetMatch(card, v, 'formato') && (dateV === v || baseMatch(card, dateV))) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
       if (failing.length > 1 || !facetMatch(card, v, 'formato') || !baseMatch(card, v)) continue;
       for (const k of failing.length ? failing : others) for (const x of facetValues(card, k)) bump(k, x);
     }
     // Extensiones sin ningún libro con el resto de filtros: no se ofrecen (la elegida se conserva para poder quitarla). Si ningún libro del catálogo declara páginas no hay nada que discriminar y no se desactiva ninguna.
     if (pagesField) for (const o of pagesField.options) if (o.value) { const off = anyRange && !pageCounts.get(o.value) && !o.selected; if (o.disabled !== off) o.disabled = off; }
+    // Precio y fechas: solo se ofrecen valores con algún libro entre los resultados actuales (sin ese mismo filtro); si no hay datos, no se limita nada.
+    if (priceField) {
+      const lo = lowPrice < Infinity ? Math.floor(lowPrice / 100) : 0, hi = highPrice > -Infinity ? Math.ceil(highPrice / 100) : 100000;
+      for (const [f, min, max] of [[priceField, lo, hi], [form.querySelector('[data-filter="precio_max"]'), lo, hi]]) if (f) { if (f.min !== String(min)) f.min = min; if (f.max !== String(max)) f.max = max; }
+    }
+    dateLimits = {low: lowDate, high: highDate}; if (dateField) syncDates();
     for (const k of FACETS) {
 
       const group = form.querySelector('[data-facet-group="' + k + '"]');
@@ -958,7 +972,8 @@ const readingOffers = (() => {
 
 
     const partialDate = f => f.type === 'date' && f.value !== '' && Number(f.value.slice(0, 4)) < 1000;
-    const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || '1000-01-01'; from.max = to.value || '2100-12-31'; };
+    const linkDates = (clamp = true) => { if (!from || !to) return; if (clamp && from.value && to.value && to.value < from.value) to.value = from.value; to.min = from.value || dateLimits.low || '1000-01-01'; from.max = to.value || dateLimits.high || '2100-12-31'; from.min = dateLimits.low || '1000-01-01'; to.max = dateLimits.high || '2100-12-31'; };
+    syncDates = () => linkDates(false);
     fields.forEach(f => f.addEventListener(f.type === 'date' ? 'change' : 'input', () => { if (partialDate(f)) return; linkDates(document.activeElement !== f); currentPage = 1; apply(); }));
     [from, to].forEach(f => f?.addEventListener('blur', () => { if (partialDate(f)) return; const before = to?.value; linkDates(); if (to && to.value !== before) { currentPage = 1; apply(); } }));
     boxes.forEach(b => b.addEventListener('change', () => {
