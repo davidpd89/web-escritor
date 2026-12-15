@@ -52,7 +52,8 @@ jobs:
     needs: plan
     if: ${{ !cancelled() && needs.plan.outputs.borrador != 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # 15/12: 50 (antes 40). Sin caché: espera <=4 min al constructor en cola + construir ~15 + chequeos ~15.
+    timeout-minutes: 50
     # 10/12: los chequeos de un grupo corren a la vez (scripts/ci_fondo.py). El paso «Lanzar chequeos en paralelo»
     # los arranca en segundo plano y este shell hace que cada paso espere y reproduzca su resultado; un paso que no
     # se lanzó corre aquí como con el bash por defecto. El texto de cada `run` no cambia.
