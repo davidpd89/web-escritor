@@ -19,6 +19,10 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Muestra verificada de Amazon guardada en tests/fixtures: prueban la carga con datos fijos, no un libro del catálogo.
+    'test_amazon_formatos_verificados.MuestraVerificada.test_la_muestra_es_real_y_suficiente',
+    'test_amazon_formatos_verificados.MuestraVerificada.test_el_caso_de_control_queda_con_kindle',
+    'test_amazon_formatos_verificados.NingunLibroSeQuedaAtras.test_el_relleno_cubre_el_catalogo_en_un_plazo_razonable',
     # Render de 5 fichas de autor (recuento bajo el h1): prueba de plantilla, no un contrato de datos por libro.
     'test_reading_author_count.AuthorCountTest.test_recuento_bajo_el_h1_igual_que_la_lista',
     # Página de la semana: comprueba el armado (lunes-domingo, ItemList, recuento), no un dato de un libro.

@@ -33,7 +33,8 @@ from typing import Callable, Optional
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import grita_al_inicio, is_shouting, tidy_title, titulo_legible  # noqa: E402
+from reading_titles import (editorial_al_final, grita_al_inicio, is_shouting, sin_editorial_en_titulo, tidy_title,  # noqa: E402
+                            titulo_legible)
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
 
@@ -83,6 +84,16 @@ def detecta_gritos(book):
 
 def repara_gritos(book, ctx):
     return cambiar_titulo(book, tidy_title(_titulo(book))) + reading_normalizar.normalizar_sinopsis(book)
+
+
+# --- editorial o colección pegada al título ----------------------------------------------------------------------------
+def detecta_editorial_en_titulo(book):
+    grupo = editorial_al_final(_titulo(book), book.get('editorial'))
+    return f'la editorial va en el título: «{grupo}»' if grupo else None
+
+
+def repara_editorial_en_titulo(book, ctx):
+    return cambiar_titulo(book, sin_editorial_en_titulo(_titulo(book), book.get('editorial')))
 
 
 # --- título/autor vacío o ilegible ---------------------------------------------------------------------------------
@@ -260,6 +271,7 @@ REGLAS = {
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'precios': Regla('precios', detecta_precios, repara_precios),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
+    'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
     'mojibake': Regla('mojibake', detecta_mojibake, _repara_con(reading_normalizar.normalizar_titulo)),
@@ -287,6 +299,7 @@ FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios'}
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.
 CONTRATOS = {
     'test_reading_editorial_shouting': 'gritos',
+    'test_reading_title_editorial.EditorialEnElTitulo.test_tras_reparar_ningun_libro_del_catalogo_conserva_su_editorial_en_el_titulo': 'editorial_en_titulo',
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
     'test_reading_author_split': 'autores',

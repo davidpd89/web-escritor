@@ -17,9 +17,9 @@ def book(i, searched, formats=('tapa-blanda',), published='2026-06-01'):
 
 class InformeTests(unittest.TestCase):
     def test_counts_reasons_and_coverage(self):
-        books = [book(1, None), book(2, '2026-12-01'), book(3, '2026-12-13', formats=('tapa-blanda', 'ebook')),
-                 book(4, '2026-12-13', formats=('ebook', 'audiolibro'))]
-        info = f.report(books, date(2026, 12, 14))
+        books = [book(1, None), book(2, '2026-12-01'), book(3, '2026-12-15', formats=('tapa-blanda', 'ebook')),
+                 book(4, '2026-12-15', formats=('ebook', 'audiolibro'))]
+        info = f.report(books, m.DISCOVERY_METHOD_DAY)
         self.assertEqual(info['pendientes_por_motivo'], {'nuevo': 1, 'metodo': 1})
         self.assertEqual((info['publicados'], info['con_ebook'], info['con_audiolibro']), (4, 2, 1))
         self.assertEqual(info['ejemplos']['nuevo'], ['isbn-1'])
