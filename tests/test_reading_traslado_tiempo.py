@@ -77,6 +77,8 @@ def falso_gh(main_files, llamadas, run_list=None, cancel=None):
         if args[:2] == ('pr', 'view'):
             return json.dumps({'number': 7, 'headRefOid': 'old', 'baseRefName': 'main', 'baseRefOid': 'b',
                                'state': 'OPEN'})
+        if args[0] == 'api' and '/git/ref/heads/' in args[1]:
+            return '{}'
         if args[0] == 'api' and '/compare/' in args[1]:
             return json.dumps({'ahead_by': 1, 'files': [{'filename': f} for f in main_files]})
         if args[:2] == ('run', 'list'):

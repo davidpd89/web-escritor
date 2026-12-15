@@ -36,6 +36,8 @@ class ReutilizaDespachada(unittest.TestCase):
                     return json.dumps({'state': 'MERGED', 'mergeCommit': {'oid': 'merged'}})
                 return json.dumps({'number': 7, 'headRefOid': 'sha', 'baseRefName': 'main', 'baseRefOid': 'b',
                                    'state': 'OPEN'})
+            if args[0] == 'api' and '/git/ref/heads/' in args[1]:
+                return '{}'
             if args[:2] == ('run', 'list'):
                 return json.dumps(runs if args[args.index('--event') + 1] == 'workflow_dispatch' else [])
             if args[:3] == ('api', '--method', 'POST') and args[3].endswith('/dispatches'):

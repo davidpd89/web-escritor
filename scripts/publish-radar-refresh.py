@@ -681,6 +681,34 @@ def admite_inputs(workflow):
                for linea, siguiente in zip(lineas, lineas[1:]))
 
 
+def estado_rama(repo, branch, number):
+    """'existe' | 'fusionada' | 'cerrada': qué fue de la rama de datos antes de despachar CI sobre ella.
+
+    15/12 (carga 49428211342): el lote 2 vio la PR #2281 abierta, esperó la CI de pull_request y, al despachar
+    broken-links.yml, la rama ya no existía (la PR se fusionó a los 10 s y su rama se borró): HTTP 422 «No ref found»
+    tumbó el lote entero. Despachar sobre una rama que ya no existe nunca es un fallo de la carga.
+    """
+    try:
+        gh('api', f'repos/{repo}/git/ref/heads/{branch}')
+        return 'existe'
+    except subprocess.CalledProcessError as exc:
+        # Solo «no existe» cuenta como rama desaparecida; un 5xx o un permiso se propagan.
+        if not any(m in (exc.stderr or '') for m in ('Not Found', 'HTTP 404', 'No ref found')):
+            raise
+    return 'fusionada' if json.loads(gh('pr', 'view', str(number), '--json', 'state'))['state'] == 'MERGED' else 'cerrada'
+
+
+def rama_desaparecida(repo, branch, number, workflow):
+    """La rama de datos se fusionó (sus datos ya están en main) o se cerró: no se despacha nada más sobre ella.
+
+    Fusionada: la carga sigue, sin error. Cerrada sin fusionar: StaleMerge, el flujo regenera desde main."""
+    estado = estado_rama(repo, branch, number)
+    print(f'::warning::La rama {branch} ya no existe ({estado}, PR #{number}); no se despacha {workflow} ni se espera su CI.',
+          flush=True)
+    if estado == 'cerrada':
+        raise StaleMerge(f'La PR #{number} se cerró sin fusionar y su rama desapareció; se regenera desde main')
+
+
 def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
                       ceder_a=(), qa_refreshes=QA_REFRESHES):
     # La rama acaba como argumento de `gh`: solo ramas generadas, sin espacios ni opciones.
@@ -744,7 +772,17 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
             print(f'REUSE workflow_dispatch run {previa} of {workflow} @ {sha}', flush=True)
         # Se fija por su id: el sondeo nunca salta a otra ejecución del mismo commit.
         source[workflow] = ('workflow_dispatch', frozenset())
-        pinned[workflow] = despachar(repo, workflow, branch) if previa is None else previa
+        if previa is None:
+            try:
+                if estado_rama(repo, branch, pr['number']) == 'existe':
+                    pinned[workflow] = despachar(repo, workflow, branch)
+                    continue
+            except subprocess.CalledProcessError as exc:
+                # La rama pudo desaparecer entre la comprobación y el POST: se vuelve a mirar antes de fallar.
+                if 'No ref found' not in (exc.stderr or '') or estado_rama(repo, branch, pr['number']) == 'existe':
+                    raise
+            return rama_desaparecida(repo, branch, pr['number'], workflow)
+        pinned[workflow] = previa
 
     deadline = recortar_al_job(time.monotonic() + timeout)
     if deadline <= time.monotonic():
@@ -761,6 +799,9 @@ def publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_b
             raise PrAbierta(f'CI timed out; PR left open: {sorted(pending)}')
         if time.monotonic() >= vigilar_en:
             vigilar_en = time.monotonic() + VIGILAR_MAIN
+            # Otra carga pudo fusionar la PR mientras se esperaba su CI: sin rama no hay nada que esperar.
+            if estado_rama(repo, branch, pr['number']) != 'existe':
+                return rama_desaparecida(repo, branch, pr['number'], 'la CI en curso')
             try:
                 entradas = main_cambio_entradas(repo, sha)
             except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ValueError) as error:
