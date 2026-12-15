@@ -1810,23 +1810,50 @@ PAPER_PAIR = ('tapa-dura', 'tapa-blanda')
 
 
 def paper_pair_cell(b, by_format, own, anchor):
-    """Tarjeta: tapa dura y blanda en UNA fila («Tapa dura / blanda · 10 € / 12 €»). Si falta uno, un guion en su sitio.
-    Cada precio sigue siendo un enlace con su `data-purchase-format`; el lector de pantalla oye cada formato por separado."""
+    """Tarjeta: tapa dura y blanda en UNA fila («Tapa dura / blanda · 10 € / 12 €»). Si solo hay una, la fila la nombra
+    sola («Tapa blanda · 21,03 €»): un guion en el hueco («— / 21,03 €») se leía como precio roto (David, 15/12).
+    Sin ninguna, no hay fila. Cada precio es un enlace con su `data-purchase-format`."""
     prices = []
     for f in PAPER_PAIR:
         o = by_format.get(f)
         if not o and f == own and b.get('amazon_busqueda_isbn'):
             o = {'formato': f, 'url': b['amazon_busqueda_isbn']}
         if not o:
-            prices.append(f'<span class="catalogue-format is-missing" data-pair-missing="{f}"><strong aria-hidden="true">—</strong><span class="sr-only">{FORMATS[f]}: sin precio comprobado</span></span>')
             continue
         price = money(o['precio_centimos']) if o.get('precio_centimos') else 'Ver'
         found = price_discount(b, o, anchor) if anchor and o.get('fecha_verificacion') else None
         badge = f' <em class="catalogue-format__off"{offer_checked_attr(o)}>-{found[1]} %</em>' if found else ''
         said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
-        prices.append(f'<a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><strong>{price}{badge}</strong><span class="sr-only"> {FORMATS[f]}{said} (otra pestaña)</span></a>')
-    return ('<li class="catalogue-format-pair"><span class="catalogue-format-pair__label"><span class="catalogue-format-pair__tapa">Tapa </span>dura / blanda</span>'
-            '<span class="catalogue-format-pair__prices">' + '<span aria-hidden="true">/</span>'.join(prices) + '</span></li>')
+        prices.append((f, f'<a class="catalogue-format" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><strong>{price}{badge}</strong><span class="sr-only"> {FORMATS[f]}{said} (otra pestaña)</span></a>'))
+    if not prices:
+        return ''
+    if len(prices) == 1:
+        label = FORMATS[prices[0][0]]
+    else:
+        label = '<span class="catalogue-format-pair__tapa">Tapa </span>dura / blanda'
+    return ('<li class="catalogue-format-pair"><span class="catalogue-format-pair__label">' + label + '</span>'
+            '<span class="catalogue-format-pair__prices">' + '<span aria-hidden="true">/</span>'.join(p for _, p in prices) + '</span></li>')
+
+
+# Tarjeta sin Kindle o sin audiolibro comprobado (David, 15/12): la fila no desaparece, ofrece la prueba gratuita del
+# servicio. Se nombra el servicio, no el libro, para no afirmar que esta obra está en Kindle Unlimited o en Audible.
+CARD_TRIALS = {'ebook': ('Kindle Unlimited', KINDLE_UNLIMITED_TRIAL + '?tag=', 'kindle-unlimited-prueba-tarjeta'),
+               'audiolibro': ('Audible', AUDIBLE_TRIAL + '&tag=', 'audible-prueba-tarjeta')}
+
+
+def book_tag(b, by_format):
+    """Etiqueta de afiliado del propio libro (la de cualquiera de sus enlaces de compra); '' si no hay."""
+    for raw in [o.get('url') for o in by_format.values()] + [b.get('amazon_busqueda_isbn'), b.get('url_amazon_afiliada')]:
+        if tag := _trial_tag({'url': raw}):
+            return tag
+    return ''
+
+
+def card_trial_cell(f, tag):
+    name, base, gc = CARD_TRIALS[f]
+    return (f'<li><a class="catalogue-format is-trial" data-trial-format="{f}" data-gc="{gc}" href="{esc(base + quote_plus(tag))}" '
+            f'target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{name}</span> <strong>Prueba gratis</strong>'
+            f'<span class="sr-only"> (suscripción de Amazon que se renueva de pago; otra pestaña)</span></a></li>')
 
 
 def format_box(b, compact=False, anchor=None, trial=True):
@@ -1856,7 +1883,11 @@ def format_box(b, compact=False, anchor=None, trial=True):
             said = f', {found[1]} % de descuento sobre {money(found[0])}' if found else ''
             cells.append(f'<li><a class="catalogue-format{" is-primary" if f == main else ""}" data-purchase-format="{f}" href="{esc(amazon_es(o["url"]))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{price}{badge}</strong><span class="sr-only">{said} en Amazon (otra pestaña)</span></a></li>')
         elif compact:
-            continue  # en la tarjeta, un formato sin precio comprobado no ocupa hueco (14/12, David)
+            # En la tarjeta, Kindle y audiolibro sin precio comprobado ofrecen la prueba del servicio (15/12, David);
+            # las tapas sin precio no ocupan hueco (14/12).
+            if f in CARD_TRIALS and (tag := book_tag(b, by_format)):
+                cells.append(card_trial_cell(f, tag))
+            continue
         elif (search := amazon_format_search(b, f)):
             cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{MISSING_LABEL[f]}</strong><span class="sr-only"> en Amazon, sin precio comprobado (otra pestaña)</span></a></li>')
         else:
