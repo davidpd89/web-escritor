@@ -57,6 +57,15 @@ class LigeroTest(unittest.TestCase):
         self.assertFalse((self.repo / 'fuera.html').exists())
         self.assertEqual(git(self.repo, 'diff', '--cached', '--name-only').split(), ['fuera.html'])
 
+    def test_conserva_skip_worktree_y_un_add_a_no_lo_borra(self):
+        # #2314 (15/12/2026): --cacheinfo quitaba el bit skip-worktree; el fichero ausente pasaba a verse borrado
+        # y el `git add -A` del trabajador commiteó el borrado de tres páginas a mano.
+        bump.patch_index_only('fuera.html', re.compile(rb'x\.js\?v=1'), b'x.js?v=2')
+        self.assertTrue(git(self.repo, 'ls-files', '-v', 'fuera.html').startswith('S '))
+        self.assertEqual(git(self.repo, 'status', '--porcelain', '--', 'fuera.html').strip(), 'M  fuera.html')
+        git(self.repo, 'add', '-A')
+        self.assertIn('x.js?v=2', git(self.repo, 'show', ':fuera.html'))
+
     def test_sin_coincidencias_no_toca_el_indice(self):
         self.assertEqual(bump.patch_index_only('fuera.html', re.compile(rb'y\.js\?v=1'), b'y.js?v=2'), 0)
         self.assertEqual(git(self.repo, 'diff', '--cached', '--name-only'), '')
