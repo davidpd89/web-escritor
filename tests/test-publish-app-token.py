@@ -88,6 +88,8 @@ def publish(event):
         if args[0] == 'api' and args[1].split('?')[0].endswith('/jobs'):
             return json.dumps({'jobs': [{'name': name, 'status': 'completed', 'conclusion': 'success', 'html_url': 'job'}
                                         for name in module.REQUIRED_JOBS[workflow]]})
+        if args[0] == 'api' and '/git/ref/heads/' in args[1]:
+            return '{}'
         if args[0] == 'api' and '/compare/' in args[1]:
             return json.dumps({'ahead_by': 0, 'files': []})
         if args[:2] in {('pr', 'merge'), ('run', 'view')}:
