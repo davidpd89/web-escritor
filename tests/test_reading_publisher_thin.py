@@ -67,6 +67,14 @@ class PublisherThinTest(unittest.TestCase):
         self.assertIn('index,follow,max-image-preview:large', page)
         self.assertFalse(builder.publisher_is_thin(PUB, libros(3), '2026-12-15'))
 
+    def test_el_mapa_del_sitio_no_enlaza_el_sello_fino(self):
+        # Un sello noindex queda fuera del sitemap; si el mapa lo enlazara, el chequeo de cobertura lo marcaría «excluded article linked».
+        original = '<main><!-- reading-catalogue-map:start --><!-- reading-catalogue-map:end --></main>'
+        for books, enlazado in ((libros(1), False), (libros(3), True)):
+            with mock.patch.object(builder, 'data_anchor', return_value='2026-12-15'):
+                bloque = builder.render_map(original, books, (), [PUB], 1, (), 1)
+            self.assertEqual('/recomendaciones/editoriales/sello-sur/' in bloque, enlazado)
+
 
 if __name__ == '__main__':
     unittest.main()
