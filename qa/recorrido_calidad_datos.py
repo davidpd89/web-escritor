@@ -49,8 +49,9 @@ def cargar():
     almacen = json.load(open(RAIZ / 'data/reading-covers-store.json', encoding='utf-8'))
     # Las portadas viven en dos sitios: el almacén externo (data/reading-covers-store.json) y el propio repo
     # (assets/reading-covers/, que el worktree ligero no descarga: git ls-files lo lista igual).
-    en_repo = subprocess.run(['git', 'ls-files', 'assets/reading-covers'], cwd=RAIZ, capture_output=True, text=True,
-                             encoding='utf-8').stdout.splitlines()
+    sys.path.insert(0, str(RAIZ / 'scripts'))
+    import arbol_publicado
+    en_repo = arbol_publicado.versionados(RAIZ, 'assets/reading-covers')
     nombres = set(almacen.get('archivos', [])) | {f.rsplit('/', 1)[-1] for f in en_repo if f}
     # El repo guarda «isbn-X-v1d5bdcb3.webp» (versión por contenido) y la ficha apunta a «isbn-X.webp».
     return libros, autores, nombres | {re.sub(r'-v[0-9a-f]{8}(?=\.)', '', n) for n in nombres}
