@@ -215,6 +215,14 @@ def repara_dos_puntos(book, ctx):
 
 # --- precios y fechas de oferta (test_market_published_offer_chronology.test_price_dates) ---------------------------
 PRECIO_MINIMO_CENTIMOS = 100  # por debajo es un precio mal leído (99 de un ebook: 10 de las últimas 14 cargas)
+# Por encima es una oferta de un vendedor externo, no el precio del libro (15/12/2026, lector real: «Culpa la tienes tú»
+# de Quico Espino a 531,00 € y «Magritte» en tapa blanda a 1000,00 €). Medido en los 32.190 precios del catálogo: la
+# tapa blanda, el ebook y el audiolibro reales llegan a 495 € (diccionario jurídico) y la tapa dura a 700 € (fotolibro).
+PRECIO_MAXIMO_CENTIMOS = {'tapa-blanda': 50000, 'ebook': 50000, 'audiolibro': 50000, 'tapa-dura': 100000}
+
+
+def precio_fuera_de_rango(precio, formato):
+    return precio < PRECIO_MINIMO_CENTIMOS or precio > PRECIO_MAXIMO_CENTIMOS.get(formato, 100000)
 
 
 def _fecha(texto):
@@ -236,7 +244,7 @@ def precio_incumple(book, option, hoy=None):
     precio = option.get('precio_centimos')
     if not isinstance(precio, int) or isinstance(precio, bool):
         return 'precio no entero'
-    if precio < PRECIO_MINIMO_CENTIMOS:
+    if precio_fuera_de_rango(precio, option.get('formato')):
         return 'precio sospechoso'
     return None
 
@@ -267,7 +275,7 @@ def repara_precios(book, ctx, hoy=None):
             opcion['fecha_verificacion'] = revision.isoformat()
             cambios += 1
         precio = opcion['precio_centimos']
-        if not isinstance(precio, int) or isinstance(precio, bool) or precio < PRECIO_MINIMO_CENTIMOS:
+        if not isinstance(precio, int) or isinstance(precio, bool) or precio_fuera_de_rango(precio, opcion.get('formato')):
             opcion.pop('precio_centimos')
             opcion.pop('precio_referencia_centimos', None)  # una referencia sin precio no se puede mostrar
             cambios += 1

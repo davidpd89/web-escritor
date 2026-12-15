@@ -20,6 +20,7 @@ import glob
 import json
 import random
 import re
+import subprocess
 import sys
 import time
 import unicodedata
@@ -31,6 +32,7 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / 'scripts'))
+import author_names  # noqa: E402
 import reading_titles  # noqa: E402
 import reparar_en_origen  # noqa: E402
 from reading_normalizar import normalizar_isbn  # noqa: E402
@@ -45,7 +47,13 @@ def cargar():
         libros += json.load(open(f, encoding='utf-8'))
     autores = json.load(open(RAIZ / 'data/reading-authors.json', encoding='utf-8'))['autores']
     almacen = json.load(open(RAIZ / 'data/reading-covers-store.json', encoding='utf-8'))
-    return libros, autores, set(almacen.get('archivos', []))
+    # Las portadas viven en dos sitios: el almacén externo (data/reading-covers-store.json) y el propio repo
+    # (assets/reading-covers/, que el worktree ligero no descarga: git ls-files lo lista igual).
+    en_repo = subprocess.run(['git', 'ls-files', 'assets/reading-covers'], cwd=RAIZ, capture_output=True, text=True,
+                             encoding='utf-8').stdout.splitlines()
+    nombres = set(almacen.get('archivos', [])) | {f.rsplit('/', 1)[-1] for f in en_repo if f}
+    # El repo guarda «isbn-X-v1d5bdcb3.webp» (versión por contenido) y la ficha apunta a «isbn-X.webp».
+    return libros, autores, nombres | {re.sub(r'-v[0-9a-f]{8}(?=\.)', '', n) for n in nombres}
 
 
 def plegar(texto):
@@ -71,17 +79,19 @@ def clase_portada(libros, archivos):
         if not loc:
             yield b, 'sin portada_local'
         elif loc not in archivos:
-            yield b, f'{loc} no está en el almacén de portadas'
+            yield b, f'{loc} no está ni en el almacén ni en el repo'
         elif (b.get('portada_ancho') or 0) < 60 or (b.get('portada_alto') or 0) < 80:
             yield b, f'portada diminuta {b.get("portada_ancho")}x{b.get("portada_alto")}'
 
 
 def clase_autor_sin_pagina(libros, autores):
+    """La ficha de autor se crea con 2 libros publicados (contrato test_author_names): con uno, enlaza al buscador."""
     nombres = {plegar(a['nombre']) for a in autores}
+    libros_de = collections.Counter(a for b in publicados(libros) for a in dict.fromkeys(b.get('autores') or []))
     for b in publicados(libros):
         for a in b.get('autores') or []:
-            if plegar(a) not in nombres:
-                yield b, f'autor sin página: {a}'
+            if libros_de[a] >= 2 and plegar(a) not in nombres and author_names.may_have_card(a):
+                yield b, f'autor con {libros_de[a]} libros y sin página: {a}'
 
 
 def clase_autor_duplicado(libros, autores):
@@ -104,10 +114,10 @@ def clase_autor_duplicado(libros, autores):
 def clase_fecha_futura(libros):
     for b in publicados(libros):
         f = b.get('fecha_publicacion') or ''
-        if f and f[:10] > HOY.isoformat():
-            yield b, f'fecha_publicacion {f} > hoy'
-        if (b.get('anio_publicacion') or 0) > HOY.year:
-            yield b, f'anio_publicacion {b["anio_publicacion"]} > hoy'
+        # Hasta un año por delante es una preventa («Próximamente»); más allá es un dato mal volcado (regla fecha_imposible).
+        motivo = reparar_en_origen.fecha_publicacion_imposible(b)
+        if motivo:
+            yield b, motivo
 
 
 def clase_precio(libros):
@@ -139,11 +149,12 @@ def clase_sinopsis_repetida(libros):
 def clase_titulo(libros):
     for b in publicados(libros):
         t = b.get('titulo') or ''
-        for nombre, f in (('grita', reparar_en_origen.detecta_gritos), ('editorial', reparar_en_origen.detecta_editorial_en_titulo),
+        # «editorial en el título» no cuenta: el builder ya la quita al pintar (h1 y <title> salen limpios).
+        for nombre, f in (('grita', reparar_en_origen.detecta_gritos), ('basura de la fuente', reparar_en_origen.detecta_basura_fuente),
                           ('vacío', reparar_en_origen.detecta_titulo_vacio), ('mojibake', reparar_en_origen.detecta_mojibake)):
             if f(b):
                 yield b, f'título {nombre}: {t[:70]}'
-        if re.search(r'\s{2,}|^\W|[<>{}\\]|&[a-z]+;|\bundefined\b|\bnull\b|\(\s*\)', t) or t != t.strip():
+        if re.search(r'\s{2,}|^[^\w¿¡«"\'(\[]|[<>{}\\]|&[a-z]+;|\bundefined\b|\(\s*\)', t) or t != t.strip():
             yield b, f'título con basura: {t[:70]!r}'
 
 

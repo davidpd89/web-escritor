@@ -119,6 +119,27 @@ class CasosRealesDeCuarentena(unittest.TestCase):
         self.assertEqual([o.get('precio_centimos') for o in libro['formatos_compra'] if o['formato'] != 'ebook'], [1515, 503])
         self.assertIsNone(origen.detecta_precios(libro))
 
+    def test_precio_de_vendedor_externo_se_retira_y_un_libro_caro_de_verdad_no(self):
+        # 15/12/2026: «Culpa la tienes tú» a 531,00 € y «Magritte» (tapa blanda) a 1000,00 € en la ficha; los 700 € de
+        # un fotolibro en tapa dura son reales.
+        def libro(formato, precio):
+            return {'id': 'x', 'precios_amazon_revision': '2026-12-13',
+                    'formatos_compra': [{'formato': formato, 'fecha_verificacion': '2026-12-13', 'precio_centimos': precio,
+                                         'precio_referencia_centimos': precio + 100}]}
+        for formato, precio in (('tapa-blanda', 53100), ('tapa-blanda', 100000), ('ebook', 60000), ('tapa-dura', 120000)):
+            malo = libro(formato, precio)
+            self.assertIn('precio sospechoso', origen.detecta_precios(malo, date(2026, 12, 15)), (formato, precio))
+            self.assertEqual(origen.reparar([malo]).get('precios'), 1)
+            self.assertNotIn('precio_centimos', malo['formatos_compra'][0])
+            self.assertNotIn('precio_referencia_centimos', malo['formatos_compra'][0])
+            self.assertIsNone(origen.detecta_precios(malo))
+        for formato, precio in (('tapa-blanda', 49499), ('tapa-dura', 70000), ('ebook', 24898)):
+            bueno = libro(formato, precio)
+            copia = json.loads(json.dumps(bueno))
+            self.assertIsNone(origen.detecta_precios(bueno, date(2026, 12, 15)), (formato, precio))
+            self.assertEqual(origen.reparar([bueno]), {})
+            self.assertEqual(bueno, copia)
+
     def test_fechas_de_precio_se_acotan_y_un_precio_no_entero_se_retira(self):
         libro = {'id': 'x', 'precios_amazon_revision': '2099-01-01',
                  'formatos_compra': [{'formato': 'ebook', 'fecha_verificacion': '2099-02-01', 'precio_centimos': '5,99'},
