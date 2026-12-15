@@ -66,6 +66,21 @@ class CataloguePublisherTests(unittest.TestCase):
             with self.subTest(bad=bad):
                 self.assertEqual(clean_group(bad), '')
 
+    def test_real_names_from_the_bookshop_are_accepted(self):
+        # 15/12: 18 sellos confirmados por todostuslibros se quedaban sin ficha por el paréntesis, la forma
+        # jurídica, las letras catalanas o la «/» del nombre.
+        for raw, want in (('BLUME (Naturart)', 'Blume'),
+                          ('Esdrújula Ediciones (2020)', 'Esdrújula Ediciones'),
+                          ('PORTAL DERECHO, S.A. (IUSTEL)', 'Portal Derecho'),
+                          ('Universitat Politècnica de València', 'Universitat Politècnica de València'),
+                          ('Ed. Xavier Mollà i Revert', 'Ed. Xavier Mollà i Revert'),
+                          ('Editorial Ledoria / Jesús Muñoz Romer', 'Editorial Ledoria / Jesús Muñoz Romer')):
+            with self.subTest(raw=raw):
+                self.assertEqual(make(raw)[0]['nombre'], want)
+        for bad in ('(2020)', 'Sociedad Científica Sanitaria Europea de Investigación y Divulgación Médica', 'Sello_raro'):
+            with self.subTest(bad=bad), self.assertRaises(PublisherError):
+                make(bad)
+
     def test_slug_collision_with_directory_is_refused(self):
         with self.assertRaises(PublisherError):
             make('Grijalbo!', slugs={'grijalbo'}, names=set())

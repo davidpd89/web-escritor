@@ -12,13 +12,27 @@ from urllib.parse import urlsplit
 
 from reading_intake_core import normalize_text
 
-SMALL_WORDS = {'de', 'del', 'la', 'las', 'el', 'los', 'y', 'e', 'en', 'para', 'a'}
+SMALL_WORDS = {'de', 'del', 'la', 'las', 'el', 'los', 'y', 'e', 'en', 'para', 'a', 'i'}
 GROUPS = {'www.penguinlibros.com': 'Penguin Random House Grupo Editorial', 'www.planetadelibros.com': 'Grupo Planeta'}
 # Fuentes que no son de una editorial: el grupo lo da la propia ficha (datos del fabricante).
 SOURCE_TITLES = {'www.todostuslibros.com': 'Ficha del libro en todostuslibros.com (CEGAL)',
                  'www.amazon.es': 'Ficha del libro en Amazon.es (datos del fabricante)'}
-_VALID_NAME = re.compile(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9][A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9 &.,'’·-]{1,58}\Z")
+# Letras de cualquier lengua (catalán, gallego, euskera: «Politècnica», «Mollà») y «/» de los sellos compartidos.
+_VALID_NAME = re.compile(r"[^\W_](?:[^\W_]|[ &.,'’·/-]){1,58}\Z")
 _GENERIC = {'editorial', 'varios', 'sin editorial', 'desconocida', 'n/a'}
+# Forma jurídica al final («, S.A.», «S.L.U.»). La clave de casado (catalogo_amazon.publisher_key) ya la ignora.
+LEGAL_FORM = re.compile(r'[\s,]+(?:(?i:s\.\s?[alc]\.?(?:\s?[asup]\.?)?|s\s?[alc]\.(?:\s?[asup]\.?)?|c\.\s?b\.?'
+                        r'|ltd\.?|inc\.?|llc|gmbh)|S[ALC][ASUP]?|CB)\s*$')
+# Paréntesis final: año, país, sello matriz o razón social («BLUME (Naturart)», «Esdrújula Ediciones (2020)»).
+_TRAILING_PAREN = re.compile(r'\s*\([^()]*\)\s*$')
+
+
+def bare_name(raw: str) -> str:
+    """El nombre del sello sin el paréntesis ni la forma jurídica del final, como lo casa publisher_key."""
+    text = ' '.join(str(raw or '').split())
+    for _ in range(2):
+        text = LEGAL_FORM.sub('', _TRAILING_PAREN.sub('', text)).strip(' ,')
+    return text
 # Grupo editorial: texto de nombre, no código. La ficha de todostuslibros de Ediciones La Librería traía su propio
 # <script> dentro de «Datos del fabricante» y el grupo llegó a ser «document.documentElement.className = 'js';» (09/12).
 # Otras fichas traen un BOM delante («﻿EDICIONES OBELISCO») o la etiqueta pegada («Nombre de la empresa: …»).
@@ -66,7 +80,7 @@ def catalogue_publisher(raw_name: str, store: dict, source_url: str, today: str,
     `directory_names` son los nombres/alias normalizados de TODO el directorio: si el nombre ya
     está ahí no se duplica (el sello debe resolverse por alias, no por una ficha nueva).
     """
-    name = display_name(raw_name)
+    name = display_name(bare_name(raw_name))
     key = normalize_text(name)
     if not key or key in _GENERIC or not _VALID_NAME.fullmatch(name):
         raise PublisherError('Nombre de sello no válido para una ficha automática')
