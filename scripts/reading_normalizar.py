@@ -137,6 +137,9 @@ def normalizar_urls(book):
     return cambios
 
 
+UNA_PAGINAS = re.compile(r'(?<![\d.,])1 páginas')  # «Consta de 1 páginas»: el singular concuerda
+
+
 def normalizar_sinopsis(book):
     cambios = 0
     for key, limite in (('descripcion_breve', DESCRIPCION_MAX), ('sinopsis_breve', 700), ('sinopsis_completa', 4500)):
@@ -146,7 +149,7 @@ def normalizar_sinopsis(book):
             letras = [c for c in limpio if c.isalpha()]
             if letras and sum(c.isupper() for c in letras) / len(letras) > 0.6:  # gritada entera: solo entonces
                 limpio = strip_shouting(limpio)
-            limpio = recortar(limpio, limite)
+            limpio = UNA_PAGINAS.sub('1 página', recortar(limpio, limite))
             cambios += _set(book, key, limpio)
     return cambios
 
