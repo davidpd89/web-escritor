@@ -41,7 +41,7 @@ await Promise.all(Array.from({ length: 8 }, async () => {
   }
 }));
 const elegidas = [];
-const tomar = (pred, n) => { for (const f of feats.filter(pred)) { if (elegidas.length >= N || n <= 0) break; if (!elegidas.includes(f.u)) { elegidas.push(f.u); n--; } } };
+const tomar = (pred, n) => { for (const f of feats.filter((f) => pred(f))) { if (elegidas.length >= N || n <= 0) break; if (!elegidas.includes(f.u)) { elegidas.push(f.u); n--; } } };
 tomar((f) => f.sinPortada, 8); tomar((f) => f.saga, 8); tomar((f) => f.preventa, 8);
 tomar((f) => f.sinPrecio, 8); tomar((f) => f.largo, 8); tomar(() => true, N);
 
@@ -270,7 +270,7 @@ for (const vp of process.env.QA_SOLO_LISTADOS ? [] : vps) {
     await cerrarPopup(page, vp, url);
     if (n <= 25) await foco(page, vp, url);
     // captura si algo raro en esta página
-    const raros = hallazgos.filter((h) => h.url === new URL(url, origin).pathname && h.vp === vp.nombre && !/^http-|enlace-roto/.test(h.tipo) && !h.shot);
+    const raros = hallazgos.filter((h) => h.url === new URL(url, origin).pathname && h.vp === vp.nombre && !/(?:^http-)|(?:enlace-roto)/.test(h.tipo) && !h.shot);
     if (raros.length) { const f = `${out}/${vp.nombre}-${new URL(url, origin).pathname.split("/").filter(Boolean).pop().slice(0, 60)}.png`; await page.screenshot({ path: f, fullPage: true }).catch(() => {}); raros.forEach((h) => (h.shot = f)); }
     await page.close();
   }
@@ -325,7 +325,7 @@ for (const vp of vps) {
       if ((await page.evaluate(() => document.querySelectorAll("main .catalogue-card, main ul.catalogue-author-books > li").length)) === 0 && cuenta.tarjetas) anota({ tipo: "volver-atras-pierde-listado", url: pagina, vp: vp.nombre, detalle: "" });
     }
     await foco(page, vp, url);
-    const raros = hallazgos.filter((h) => h.url === pagina && h.vp === vp.nombre && !/^http-|enlace-roto/.test(h.tipo) && !h.shot);
+    const raros = hallazgos.filter((h) => h.url === pagina && h.vp === vp.nombre && !/(?:^http-)|(?:enlace-roto)/.test(h.tipo) && !h.shot);
     if (raros.length) { const f = `${out}/L-${vp.nombre}-${pagina.split("/").filter(Boolean).slice(-2).join("-").slice(0, 60)}.png`; await page.screenshot({ path: f, fullPage: true }).catch(() => {}); raros.forEach((h) => (h.shot = f)); }
     await page.close();
   }
