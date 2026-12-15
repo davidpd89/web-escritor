@@ -15,10 +15,17 @@ class SalidaQaTest(unittest.TestCase):
         self.assertEqual(salida_qa.ruta('../../etc/x.json'), salida_qa.DIR / 'x.json')
         self.assertEqual(salida_qa.ruta('C:/Windows/y.json'), salida_qa.DIR / 'y.json')
 
+    def test_directorio_dentro_de_qa_artifacts(self):
+        d = salida_qa.directorio('../fuera/.tmp-recorrido')
+        self.assertEqual(d, salida_qa.DIR / '.tmp-recorrido')
+        self.assertTrue(d.is_dir())
+
     def test_nombre_vacio_falla(self):
         for malo in ('', '..', 'a/..'):
             with self.assertRaises(ValueError):
                 salida_qa.ruta(malo)
+            with self.assertRaises(ValueError):
+                salida_qa.directorio(malo)
 
 
 if __name__ == '__main__':
