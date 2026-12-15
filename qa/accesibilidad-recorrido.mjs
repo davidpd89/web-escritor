@@ -5,8 +5,9 @@
 import { chromium } from 'playwright';
 import { createServer } from 'node:http';
 import { readFile, stat, writeFile, mkdir } from 'node:fs/promises';
-import { resolve, extname, sep, join } from 'node:path';
+import { resolve, extname, join } from 'node:path';
 import { createRequire } from 'node:module';
+import { publicFile } from './lib/public-path.mjs';
 import { readdirSync } from 'node:fs';
 
 const require = createRequire(import.meta.url);
@@ -36,9 +37,8 @@ export function paginas() {
 
 const server = createServer(async (req, res) => {
   try {
-    let p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
-    let file = resolve(ROOT, '.' + p);
-    if (!file.startsWith(ROOT + sep) && file !== ROOT) { res.writeHead(403).end(); return; }
+    let file = publicFile(ROOT, new URL(req.url, 'http://x').pathname);
+    if (!file) { res.writeHead(403).end(); return; }
     let s = await stat(file).catch(() => null);
     if (s?.isDirectory()) { file = join(file, 'index.html'); s = await stat(file).catch(() => null); }
     if (!s) throw new Error('404');
