@@ -336,7 +336,8 @@ try {
     await checkCatalogueDateInput(page);
   }
   await page.locator('[data-panel-section="paginas"]').evaluate(d => { d.open = true; });
-  await page.locator('[data-filter="paginas"]').selectOption({ index: 1 });
+  // Las extensiones sin libros están desactivadas: se elige la primera que tenga alguno.
+  await page.locator('[data-filter="paginas"]').selectOption(await page.locator('[data-filter="paginas"] option:not([value=""]):not(:disabled)').first().getAttribute('value'));
   await closeFilters(page);
   await page.locator('[data-filter="q"]').fill('a');
   // Solo las etiquetas de filtros activos: con 0 resultados, las sugerencias «Quitar…» también son .catalogue-chip.
