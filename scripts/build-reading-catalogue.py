@@ -3023,7 +3023,7 @@ def author_faq(a, selected, genres, anchor):
     if released:
         b = released[0]
         when = publication_date_label(b)
-        out.append((f'¿Cuál es el último libro de {name} publicado en España?', f'La edición más reciente es «{b["titulo"]}»' + (', publicada ' + _on_date(when) if when else '') + (f' por {b["editorial"].rstrip(".")}' if b.get('editorial') else '') + '.'))
+        out.append((f'¿Cuál es el último libro de {name} publicado en España?', f'En este catálogo, la edición más reciente es «{b["titulo"]}»' + (', publicada ' + _on_date(when) if when else '') + (f' por {b["editorial"].rstrip(".")}' if b.get('editorial') else '') + '.'))
     if a.get('nacimiento'):
         answer = _on_date(life_date_label(a['nacimiento']))
         if a.get('fallecimiento'):
@@ -3033,9 +3033,14 @@ def author_faq(a, selected, genres, anchor):
         names = [g['nombre'].lower() for g in genres[:3]]
         out.append((f'¿Qué tipo de libros escribe {name}?', 'En este catálogo, sobre todo ' + (', '.join(names[:-1]) + ' y ' + names[-1] if len(names) > 1 else names[0]) + '.'))
     titles = ', '.join('«' + b['titulo'] + '»' for b in selected[:3])
-    cta = {'Sus libros en Amazon': ', y el botón «Sus libros en Amazon» abre su página de autor en Amazon',
-           'Un libro en Amazon': ', y el botón de la cabecera abre la ficha de uno de sus libros',
-           'Buscar en Amazon': ', y el botón de la cabecera busca sus libros por nombre'}[amazon_author_label(a, selected)]
+    label = amazon_author_label(a, selected)
+    if label == 'Un libro en Amazon':
+        # El botón lleva a Amazon, no a una ficha de esta web: se nombra el libro (prueba en vivo GPT 15/12, hallazgo 7).
+        book = next(b for b in _newest_first(list(selected)) if amazon_asin(amazon_destination(b)))
+        cta = f', y el botón «Un libro en Amazon» abre en Amazon.es «{book["titulo"]}», su libro más reciente con enlace comprobado'
+    else:
+        cta = {'Sus libros en Amazon': ', y el botón «Sus libros en Amazon» abre su página de autor en Amazon',
+               'Buscar en Amazon': ', y el botón «Buscar en Amazon» busca sus libros por nombre en Amazon.es'}[label]
     out.append((f'¿Dónde comprar los libros de {name}?', 'Las fichas del catálogo incluyen enlaces a Amazon.es cuando están disponibles' + (f' ({titles}' + (' y más)' if len(selected) > 3 else ')') if titles else '') + cta + '.'))
     return out
 
