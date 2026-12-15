@@ -59,6 +59,52 @@ class Detector(unittest.TestCase):
         self.assertIsNone(corte.sinopsis_cortada(PLANETA_CORTADA, TODOS))
 
 
+class PalabraCortadaSinPistas(unittest.TestCase):
+    """Falsos negativos (15/12): última palabra que no existe y es el comienzo de una que sí (vocabulario del catálogo)."""
+    CORTADAS = [  # (ficha, final real)
+        ('isbn-9791399116830', 'Cuenta su vida. A través de numerosas entrev'),
+        ('isbn-9791388366390', 'Casos Prácticos Auditoría. Un enfoque metodol'),
+        ('isbn-9791370580780', 'Además, ¿cómo se relaciona el Rey de los Monst'),
+        ('isbn-9788367600729', 'Las explicaciones sencillas presentan característi'),
+        ('isbn-9798237729597', 'Estas páginas te recordarán la fidelidad de Aquel que prome'),
+        ('isbn-9788409929764', 'Una aventura coral donde lo cotidiano se abre a lo impo'),
+        ('isbn-9791370632496', 'Una vida auténtica con Dios, sin intermediarios y sin cadenas, porq'),
+    ]
+    NO_MARCAR = [
+        'Una historia en la que ya nadie recuerda quién fue la autora del best seller Grit',   # título/nombre corto
+        'Un ensayo con prólogos de varios autores contemporáneos –Francisco Ayala, Pedro Laín, José Luis Ara',  # lista
+        'Una novela con frases largas que acaban bien.\n\nTEMA: SEINEN',                                       # rótulo
+        'Una novela con frases largas que acaban bien.\n\nHEINRICH BÖLL, premio nobel de literatura',          # firma
+        'Una novela con frases largas que acaban bien.\n\nOtros títulos: Memento, Prácticas, Resumen',        # índice
+    ]
+
+    def test_palabra_truncada_se_marca(self):
+        for ficha, texto in self.CORTADAS:
+            self.assertEqual(corte.sinopsis_cortada('Una historia larga y emocionante. ' + texto, TODOS),
+                             'palabra cortada a mitad', ficha)
+
+    def test_nombres_listas_y_firmas_no_se_marcan(self):
+        for texto in self.NO_MARCAR:
+            self.assertIsNone(corte.sinopsis_cortada(texto, TODOS), texto[-40:])
+
+    def test_sin_vocabulario_no_se_marca_nada_nuevo(self):
+        corte._vocabulario.cache_clear()
+        anterior = corte.VOCABULARIO
+        corte.VOCABULARIO = ROOT / 'no-existe.txt'
+        try:
+            self.assertIsNone(corte.sinopsis_cortada('Una aventura coral donde lo cotidiano se abre a lo impo', TODOS))
+        finally:
+            corte.VOCABULARIO = anterior
+            corte._vocabulario.cache_clear()
+
+    def test_reparacion_recorta_a_la_frase_y_es_estable(self):
+        libro = {'sinopsis_completa': 'Una frase completa y bastante larga que cuenta el argumento del libro con detalle '
+                                      'suficiente para publicarse. Un viaje a lo impo', 'sinopsis_fuente_url': TODOS}
+        self.assertEqual(corte.repara_sinopsis_cortada(libro), 1)
+        self.assertTrue(libro['sinopsis_completa'].endswith('para publicarse.'))
+        self.assertEqual(corte.repara_sinopsis_cortada(libro), 0)
+
+
 class Reparador(unittest.TestCase):
     def test_antequera_se_recorta_a_la_ultima_frase_completa(self):
         libro = {'sinopsis_completa': ANTEQUERA, 'sinopsis_fuente_url': TODOS}
