@@ -32,6 +32,7 @@ jobs:
           sparse-checkout: |
             scripts/merge_controller.py
             scripts/cola_fusiones.py
+            scripts/checks_vigentes.py
             scripts/gh_listas.py
             scripts/app_token.mjs
             config/ruleset-esperado.json
