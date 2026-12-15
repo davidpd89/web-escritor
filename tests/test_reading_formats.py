@@ -147,6 +147,15 @@ class FormatBoxTest(unittest.TestCase):
         for f in m.BOX_ORDER:
             self.assertIn(f, m.MISSING_LABEL)
 
+    def test_missing_format_screen_reader_text_does_not_repeat_amazon(self):
+        # 15/12 (prueba en vivo GPT): el lector de pantalla leía «En Amazon en Amazon» / «En Kindle en Amazon».
+        book = {**BOOK, 'formatos_compra': [], 'amazon_busqueda_isbn': 'https://www.amazon.es/s?k=9788433929000&tag=davidporto-21'}
+        box = m.format_box(book)
+        self.assertIn('data-missing-format="ebook" href=', box)
+        for label in set(m.MISSING_LABEL.values()):
+            self.assertNotIn(f'<strong>{label}</strong><span class="sr-only"> en Amazon', box)
+        self.assertIn('<span class="sr-only">, sin precio comprobado (otra pestaña)</span>', box)
+
     def test_card_paper_prices_share_one_line_with_a_dash_when_one_is_missing(self):
         # 14/12 (samuel32): tapa dura y blanda en una sola fila; la tarjeta no crece cuando falta uno.
         both = {**BOOK, 'formatos_compra': [

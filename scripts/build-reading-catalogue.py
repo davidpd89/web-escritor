@@ -1889,12 +1889,12 @@ def format_box(b, compact=False, anchor=None, trial=True):
                 cells.append(card_trial_cell(f, tag))
             continue
         elif (search := amazon_format_search(b, f)):
-            cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{MISSING_LABEL[f]}</strong><span class="sr-only"> en Amazon, sin precio comprobado (otra pestaña)</span></a></li>')
+            cells.append(f'<li><a class="catalogue-format is-missing" data-missing-format="{f}" href="{esc(amazon_es(search))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><span>{FORMATS[f]}</span> <strong>{MISSING_LABEL[f]}</strong><span class="sr-only">, sin precio comprobado (otra pestaña)</span></a></li>')
         else:
             cells.append(f'<li><span class="catalogue-format is-missing" data-missing-format="{f}"><span>{FORMATS[f]}</span> <strong aria-hidden="true">—</strong><span class="sr-only">: sin precio comprobado en Amazon</span></span></li>')
     if compact:
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
-        cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' en Amazon, sin precio comprobado (otra pestaña)', ', sin precio comprobado (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
+        cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
     heading = '' if compact else '<h2>Formatos y precios en Amazon</h2>'
     trial_html = '' if compact or not trial else trial_links(b, by_format)
     return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + '</section>'
