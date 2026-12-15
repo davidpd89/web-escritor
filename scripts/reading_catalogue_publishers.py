@@ -24,14 +24,14 @@ _GENERIC = {'editorial', 'varios', 'sin editorial', 'desconocida', 'n/a'}
 LEGAL_FORM = re.compile(r'[\s,]+(?:(?i:s\.\s?[alc]\.?(?:\s?[asup]\.?)?|s\s?[alc]\.(?:\s?[asup]\.?)?|c\.\s?b\.?'
                         r'|ltd\.?|inc\.?|llc|gmbh)|S[ALC][ASUP]?|CB)\s*$')
 # Paréntesis final: año, país, sello matriz o razón social («BLUME (Naturart)», «Esdrújula Ediciones (2020)»).
-_TRAILING_PAREN = re.compile(r'\s*\([^()]*\)\s*$')
+_TRAILING_PAREN = re.compile(r'\([^()]*\)\s*$')  # sin espacio delante: lineal (Sonar); bare_name hace el strip
 
 
 def bare_name(raw: str) -> str:
     """El nombre del sello sin el paréntesis ni la forma jurídica del final, como lo casa publisher_key."""
     text = ' '.join(str(raw or '').split())
     for _ in range(2):
-        text = LEGAL_FORM.sub('', _TRAILING_PAREN.sub('', text)).strip(' ,')
+        text = LEGAL_FORM.sub('', _TRAILING_PAREN.sub('', text).rstrip()).strip(' ,')
     return text
 # Grupo editorial: texto de nombre, no código. La ficha de todostuslibros de Ediciones La Librería traía su propio
 # <script> dentro de «Datos del fabricante» y el grupo llegó a ser «document.documentElement.className = 'js';» (09/12).
