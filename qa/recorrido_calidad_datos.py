@@ -18,6 +18,7 @@ import argparse
 import collections
 import glob
 import json
+import salida_qa
 import random
 import re
 import subprocess
@@ -250,7 +251,7 @@ def main():
             print(f'  - {b.get("isbn13") or b.get("id")} {m}')
     if a.json:
         json.dump({k: [{'id': b.get('isbn13') or b.get('id'), 'motivo': m} for b, m in v] for k, v in res.items()},
-                  open(a.json, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+                  open(salida_qa.ruta(a.json), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     if a.web:
         total, n, malos, ej = recorrido_web(a.web)
         print(f'\n## web: {n} de {total} URLs del sitemap, no-200: {dict(malos)}')
