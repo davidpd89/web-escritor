@@ -380,8 +380,10 @@ const readingOffers = (() => {
   const cardGroups = card => { const m = memoFor(card); return m.groups || (m.groups = (card.dataset.group || '').split(' ')); };
 
   const cardDates = card => { const m = memoFor(card); return m.dates || (m.dates = (card.dataset.dates || '').split(/\s+/).filter(d => Number.isFinite(exactDay(d))).sort()); };
-  const hasReleased = card => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= today());
-  const hasUpcoming = card => card.dataset.dates === undefined ? !released(lowerOf(card)) : cardDates(card).some(d => d > today());
+  const releasedBy = (card, day) => card.dataset.dates === undefined ? released(lowerOf(card)) : !cardDates(card).length || cardDates(card).some(d => d <= day);
+  const upcomingBy = (card, day) => card.dataset.dates === undefined ? !released(lowerOf(card)) : cardDates(card).some(d => d > day);
+  const hasReleased = card => { const m = memoFor(card), day = today(); if (m.relDay !== day) { m.relDay = day; m.rel = releasedBy(card, day); m.upc = upcomingBy(card, day); } return m.rel; };
+  const hasUpcoming = card => { hasReleased(card); return memoFor(card).upc; };
 
   const inWeek = s => { const days = ageDays(s); return days >= 0 && days < 7; };
   const isFresh = card => card.dataset.dates === undefined ? inWeek(card.dataset.published) : cardDates(card).some(inWeek);
@@ -495,13 +497,17 @@ const readingOffers = (() => {
 
     const perFormat = !v.precio_formato && Boolean(v.descuento || v.precio_min || v.precio_max), others = FACETS.filter(k => k !== 'formato');
     const bump = (k, x) => { const counts = countsBy.get(k); counts.set(x, (counts.get(x) || 0) + 1); };
+    const pagesField = form.querySelector('select[data-filter="paginas"]'), pageV = v.paginas ? {...v, paginas: ''} : v, pageCounts = new Map();
     for (const card of cards) {
       for (const k of FACETS) for (const x of facetValues(card, k)) totalsBy.get(k).add(x);
       const failing = others.filter(k => !facetMatch(card, v, k));
+      if (pagesField && !failing.length && facetMatch(card, v, 'formato') && baseMatch(card, pageV)) { const r = rangeOf(card); if (r) pageCounts.set(r, (pageCounts.get(r) || 0) + 1); }
       if (!failing.length && FACETS.includes('formato')) for (const x of facetValues(card, 'formato')) if (baseMatch(card, perFormat ? {...v, formato: [x]} : v)) bump('formato', x);
       if (failing.length > 1 || !facetMatch(card, v, 'formato') || !baseMatch(card, v)) continue;
       for (const k of failing.length ? failing : others) for (const x of facetValues(card, k)) bump(k, x);
     }
+    // Extensiones sin ningún libro con el resto de filtros: no se ofrecen (la elegida se conserva para poder quitarla).
+    if (pagesField) for (const o of pagesField.options) if (o.value) { const off = !pageCounts.get(o.value) && !o.selected; if (o.disabled !== off) o.disabled = off; }
     for (const k of FACETS) {
 
       const group = form.querySelector('[data-facet-group="' + k + '"]');
@@ -564,7 +570,7 @@ const readingOffers = (() => {
   function apply(save = true) {
     const v = values();
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
-    const authorDate = card => { const d = cardDates(card), now = today(); const pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); return pick ? Date.parse(pick) : null; };
+    const authorDate = card => { const m = memoFor(card), now = today(), key = (v.estado === 'proximos' ? 'p' : 'r') + now; if (m.adKey !== key) { const d = cardDates(card), pick = v.estado === 'proximos' ? d.find(x => x > now) : d.filter(x => x <= now).pop(); m.adKey = key; m.ad = pick ? Date.parse(pick) : null; } return m.ad; };
     const dateOf = card => { if (card.dataset.dates !== undefined) return authorDate(card); const m = memoFor(card); if (m.date === undefined) m.date = card.dataset.published || card.dataset.publishedMonth || card.dataset.year ? Date.parse(card.dataset.published || (card.dataset.publishedMonth ? card.dataset.publishedMonth + '-01' : card.dataset.year + '-01-01')) : null; return m.date; };
     const rating = card => ratingFor(card.dataset.bookId)?.puntuacion ?? null;
     const compare = (a, b) => {
