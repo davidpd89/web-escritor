@@ -15,6 +15,7 @@ import json
 import re
 import sys
 from pathlib import Path
+import salida_qa  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import recorrido_lector as base_mod  # noqa: E402
@@ -464,7 +465,7 @@ def main() -> int:
     ap.add_argument('--puerto', type=int, default=9373)
     ap.add_argument('--salida', default='.tmp-recorrido-int')
     a = ap.parse_args()
-    salida = Path(a.salida); salida.mkdir(parents=True, exist_ok=True)
+    salida = salida_qa.directorio(a.salida)
     srv = base_mod.servir(a.puerto)
     base = f'http://127.0.0.1:{a.puerto}'
     from playwright.sync_api import sync_playwright

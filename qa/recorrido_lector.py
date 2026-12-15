@@ -7,7 +7,7 @@ peticiones 4xx/5xx, desbordamiento horizontal, elementos fuera de pantalla, imá
 
     python qa/recorrido_lector.py [--puerto 9372] [--salida .tmp-recorrido] [--max 400]
 
-Solo escribe en --salida (capturas + resultados.json). Cierra el navegador y el servidor siempre.
+Solo escribe en qa-artifacts/<--salida> (capturas + resultados.json). Cierra el navegador y el servidor siempre.
 """
 from __future__ import annotations
 
@@ -20,6 +20,9 @@ import socketserver
 import sys
 import threading
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import salida_qa  # noqa: E402
 from urllib.parse import urldefrag, urljoin, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -213,8 +216,7 @@ def main() -> int:
     ap.add_argument('--por-familia', type=int, default=8)
     ap.add_argument('--extra', action='store_true', help='solo los viewports extra (320, apaisado, tableta)')
     a = ap.parse_args()
-    salida = Path(a.salida)
-    salida.mkdir(parents=True, exist_ok=True)
+    salida = salida_qa.directorio(a.salida)
     rutas = urls_del_sitio(a.max, a.por_familia)
     srv = servir(a.puerto)
     base = f'http://127.0.0.1:{a.puerto}'
