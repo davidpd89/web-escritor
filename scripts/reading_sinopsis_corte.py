@@ -40,9 +40,10 @@ def _host(url):
 
 
 def _frases(texto):
-    """Finales de frase reales: «Dr.», «No.», «W.» (abreviatura o inicial en mayúscula) no cierran frase."""
+    """Finales de frase reales: «Dr.», «No.», «W.» (abreviatura o inicial en mayúscula) y «...» no cierran frase."""
     return [m for m in FRASE_FIN.finditer(texto)
-            if not re.search(r'(?<![^\W\d_])(?:[A-ZÁÉÍÓÚÑ]|Dra?|Sra?|Prof|No|Nº|Fr|Mons)\.$', texto[:m.end()])]
+            if texto[m.start() - 1:m.start()] != '.'   # «fueres...» no cierra frase: es el adelanto cortado
+            and not re.search(r'(?<![^\W\d_])(?:[A-ZÁÉÍÓÚÑ]|Dra?|Sra?|Prof|No|Nº|Fr|Mons)\.$', texto[:m.end()])]
 
 
 def _cola(texto):
