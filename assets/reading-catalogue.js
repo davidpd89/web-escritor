@@ -134,7 +134,7 @@ const readingOffers = (() => {
 
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
-  const fmt = n => String(n).replace(/\B(?=(\d{3})+$)/g, '.'), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
+  const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
@@ -1066,7 +1066,7 @@ const readingOffers = (() => {
     const tops = [...new Set(chips.map(a => a.offsetTop))].sort((x, y) => x - y);
     if (tops.length > 2) chips.forEach(a => { a.hidden = a.offsetTop > tops[1]; });
   });
-  trim(); addEventListener('resize', trim); document.fonts?.ready.then(trim);
+  trim(); addEventListener('resize', trim); document.fonts?.ready.then(trim, () => {});
   document.addEventListener('input', e => {
     const box = e.target.closest?.('[data-genres-search]');
     if (!box) return;
