@@ -127,11 +127,10 @@ def main(argv=None):
     # «→» en la consola cp1252 de Windows con la salida redirigida: UnicodeEncodeError (puerta previa 07/12).
     for flujo in (sys.stdout, sys.stderr):
         flujo.reconfigure(encoding='utf-8', errors='replace')
-    if not regenerar(raiz):
-        print('Ningún asset versionado cambió sin subir versión')
-        return 0
-    # Recién cargado: TRACKED_ASSETS ya trae las versiones nuevas y registra solo esas.
-    return versiones(raiz / 'scripts/check-asset-versions.py').update_hashes()
+    # ADR 0006 fase 2 (16/12/2026): ya no se suben versiones. El ?v= del repo queda fijo y el publicado es la huella
+    # del contenido (scripts/huella_assets.py); subirlo aquí era lo que hacía chocar a las PR entre sí.
+    print('Versiones congeladas (ADR 0006 fase 2): no se sube ningún ?v=')
+    return 0
 
 
 if __name__ == '__main__':

@@ -111,7 +111,7 @@ class IndicesComponenteComunTests(unittest.TestCase):
         rows = [{'latest': '2020-01-01'}] * 1500 + [{'latest': ''}] * 3
         self.assertEqual(BRC.hub_static_count(rows, 'sello', 'sellos', True, 0, 96), '1.500 sellos')
         self.assertEqual(BRC.hub_static_count(rows[:1], 'sello', 'sellos', True, 0, 1), '1 sello')
-        self.assertEqual(BRC.hub_static_count(rows, 'sello', 'sellos', False, 96, 96), 'Mostrando 97–192 de 1503 sellos')
+        self.assertEqual(BRC.hub_static_count(rows, 'sello', 'sellos', False, 96, 96), 'Mostrando 97–192 de 1.503 sellos')  # miles con punto como «1.500 sellos» (ronda 88)
         self.assertIn('hub_static_count(rows, noun1, nounn, first, offset, len(visible))', body('render_hub_index'))
         self.assertNotIn('Mostrando', body('render_hub_index'))
 

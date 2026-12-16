@@ -336,7 +336,7 @@ def page_shell(*, title: str, description: str, canonical: str, main_html: str, 
 
     <footer class="site-footer"></footer>
 
-    <script defer src="/assets/v1-shell.js?v=50"></script>
+    <script defer src="/assets/v1-shell.js?v=51"></script>
     {script}
 </body>
 </html>
@@ -477,14 +477,32 @@ def detail_title_for(record: dict) -> str:
     return f"{record['name']}: manuscritos | David Porto Díaz"
 
 
+MESES_ES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre")
+
+
+def fecha_larga_es(iso: str) -> str:
+    """«2026-10-04» -> «4 de octubre de 2026»; lo que no es una fecha ISO válida se devuelve tal cual."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", str(iso or ""))
+    return f"{int(m[3])} de {MESES_ES[int(m[2]) - 1]} de {m[1]}" if m and 1 <= int(m[2]) <= 12 else str(iso or "")
+
+
+def render_history(record: dict) -> str:
+    """Historial de comprobaciones: la fecha se lee en español; `datetime=` conserva el ISO."""
+    return "".join(
+        f'<li><time datetime="{esc(event["date"])}">{esc(fecha_larga_es(event["date"]))}</time> — {esc(event["event"])} {source_link(record, event["source_url"], "Fuente")}</li>'
+        for event in sorted(record["history"], key=lambda e: e["date"], reverse=True)
+    )
+
+
 def detail_description(record: dict) -> str:
     channel = (record.get("submission_channel") or "").strip()
     parts = [f"{record['name']}: {SNIPPET_BY_STATUS[record['status']]}."]
     if record["status"] == "open" and channel:
         parts.append(f"Canal: {channel.lower()}.")
-    parts.append(f"Requisitos y fuente oficial, comprobado el {record['verified_at']}.")
+    verified = fecha_larga_es(record["verified_at"])
+    parts.append(f"Requisitos y fuente oficial, comprobado el {verified}.")
     text = " ".join(parts)
-    text = text if len(text) <= 160 else f"{record['name']}: {SNIPPET_BY_STATUS[record['status']]}. Requisitos y fuente oficial, comprobado el {record['verified_at']}."
+    text = text if len(text) <= 160 else f"{record['name']}: {SNIPPET_BY_STATUS[record['status']]}. Requisitos y fuente oficial, comprobado el {verified}."
     # Bing marcaba la mitad de estas fichas como «meta demasiado corta» (02/12/2026): se añaden géneros y plazo reales
     # mientras quepan, sin cortar frases.
     genres = [g for g in record.get("genres") or [] if g][:3]
@@ -504,10 +522,7 @@ def render_detail(site: str, record: dict, today: date) -> str:
         f'<li>{source_link(record, source["url"], source["label"])}{" · fuente primaria" if source.get("primary") else ""}</li>'
         for source in record["sources"]
     )
-    history = ''.join(
-        f'<li><time datetime="{esc(event["date"])}">{esc(event["date"])}</time> — {esc(event["event"])} {source_link(record, event["source_url"], "Fuente")}</li>'
-        for event in sorted(record["history"], key=lambda e: e["date"], reverse=True)
-    )
+    history = render_history(record)
     genre_tags = ''.join(f'<span class="editorial-genre">{esc(g)}</span>' for g in record["genres"])
     email = record.get("submission_email")
     email_html = f'<a href="mailto:{esc(email)}">{esc(email)}</a>' if email else "No se publica un correo de envío para el estado actual."
