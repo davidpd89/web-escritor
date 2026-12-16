@@ -14,6 +14,19 @@
   // stray character). Stripped once here so every derived count (words,
   // chars, sentences) agrees with what the writer actually sees.
   const INVISIBLE_RE = /[\u200B-\u200D\uFEFF]/g;
+  const HAS_LETTER_OR_DIGIT = /[\p{L}\p{N}]/u;
+
+  // Se cuentan los caracteres que ve el escritor, no unidades UTF-16: un emoji pesa 1, no 2.
+  // Sin marcas combinantes, ZWJ, selectores de variaci\u00F3n ni pares sustitutos, longitud = caracteres.
+  const NEEDS_SEGMENTING = /[\u0300-\u036F\u200D\uFE00-\uFE0F\uD800-\uDFFF]/;
+  const SEGMENTER = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('es', { granularity: 'grapheme' }) : null;
+  function visibleLength(str) {
+    if (!NEEDS_SEGMENTING.test(str)) return str.length;
+    if (!SEGMENTER) return Array.from(str).length;
+    let n = 0;
+    for (const _ of SEGMENTER.segment(str)) n += 1;
+    return n;
+  }
 
   function count(text) {
     // NFC vs NFD affects charsWithSpaces directly, not just word-splitting:
@@ -25,14 +38,21 @@
     const raw = String(text ?? '').normalize('NFC').replace(INVISIBLE_RE, '');
     const trimmed = raw.trim();
 
-    const words = trimmed ? (trimmed.match(/[\p{L}\p{N}'’-]+/gu) || []) : [];
+    // Una palabra lleva al menos una letra o cifra: un guion o apóstrofo suelto («a - b»,
+    // «- Hola» como raya de diálogo) no cuenta, igual que en las demás herramientas.
+    const words = trimmed ? (trimmed.match(/[\p{L}\p{N}'’-]+/gu) || []).filter(w => HAS_LETTER_OR_DIGIT.test(w)) : [];
     const wordCount = words.length;
 
-    const charsWithSpaces = raw.length;
-    const charsNoSpaces = raw.replace(/\s/g, '').length;
+    // El ZWJ (U+200D) se quitó arriba para no partir palabras, pero une los emojis compuestos
+    // (👨‍👩‍👧): para los caracteres se conserva y el segmentador lo une al anterior.
+    const forChars = String(text ?? '').normalize('NFC').replace(/[​‌﻿]/g, '');
+    const charsWithSpaces = visibleLength(forChars);
+    const charsNoSpaces = visibleLength(forChars.replace(/\s/g, ''));
 
-    const sentences = trimmed ? (trimmed.match(/[^.!?…]+[.!?…]+/gu) || (trimmed ? [trimmed] : [])) : [];
-    const sentenceCount = Math.max(sentences.length, trimmed ? 1 : 0);
+    // Una frase = una racha de .!?… precedida de algo que no lo sea. Patrón lineal:
+    // `[^.!?…]+[.!?…]+` reintentaba desde cada posición y un texto largo sin puntuación final
+    // (un poema, subtítulos, 80.000 caracteres) tardaba segundos y congelaba la página.
+    const sentenceCount = trimmed ? Math.max((trimmed.match(/[^.!?…][.!?…]+/gu) || []).length, 1) : 0;
 
     const paragraphs = trimmed ? trimmed.split(/\n\s*\n+/).map(p => p.trim()).filter(Boolean) : [];
     const paragraphCount = paragraphs.length;
