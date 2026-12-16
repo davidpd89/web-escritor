@@ -3,8 +3,10 @@
 mayúsculas gritadas, sinopsis cortadas, comillas sin cerrar, espacios antes de signos, plurales («1 libros»),
 cifras sin separador de miles, etiquetas huérfanas («Páginas: ») y alt de portadas vacío o repetido.
 
-    python qa/textos_renderizados_lector.py [--origen https://davidportodiaz.com] [--fichas 80] [--autores 20]
-        [--editoriales 15] [--salida qa-artifacts/textos-renderizados] [--capturas]
+    python qa/textos_renderizados_lector.py [--origen publicada|local] [--fichas 80] [--autores 20]
+        [--editoriales 15] [--salida textos-renderizados] [--capturas]
+
+El origen es uno conocido (ORIGENES), nunca una URL libre de la línea de órdenes (SonarCloud: SSRF).
 
 Navegador: chromium.launch() sin opciones (se cierra siempre). Solo escribe en qa-artifacts/<salida>.
 Salida: hallazgos.json (+ capturas de lo raro con --capturas). Código de salida 1 si hay hallazgos
@@ -29,18 +31,42 @@ REGLAS_TEXTO = [
     ('mojibake', re.compile(r'Ã[¡-¿]|â€|Â[ -¿]|�')),
     ('valor-tecnico', re.compile(r'\b(?:undefined|NaN|null|Invalid Date)\b|\[object |\{\{|\}\}')),
     ('plural-1', re.compile(r'(?<![\d.,/])1 (?:libros|páginas|autores|reseñas|valoraciones|ediciones|resultados|editoriales|opiniones)\b')),
-    ('plural-n', re.compile(r'(?<![\d.,/])(?:[2-9]|\d{2,}) (?:libro|página|autor|reseña|valoración|edición|resultado|editorial|opinión)\b')),
+    ('plural-n', re.compile(r'(?<![\d.,/])(?![01] )\d+ (?:libro|página|autor|reseña|valoración|edición|resultado|editorial|opinión)\b')),
     ('fecha-ingles', re.compile(rf'\b{MESES_EN}\s+\d{{1,2}}(?:st|nd|rd|th)?,?\s+\d{{4}}\b|\b\d{{1,2}}\s+{MESES_EN}\s+\d{{4}}\b')),
     ('fecha-iso-visible', re.compile(r'(?<![\w/-])\d{4}-\d{2}-\d{2}(?:T\d{2}:\d{2}\S*)?(?![\w/-])')),
-    ('puntos-dobles', re.compile(r'\.{4,}|…\s?\.{2,}|\.{3}\s?…|…{2,}|\.\.\.\.')),
+    ('puntos-dobles', re.compile(r'\.{4,}|…\s?\.{2,}|\.{3}\s?…|…{2,}')),
     ('espacio-antes-signo', re.compile(r'[\wáéíóúñ»”)] [,;.!?](?=\s|$)(?<!\.\.\.)(?<! \.\.)')),
     ('espacio-doble', re.compile(r'\S {3,}\S')),
     ('cifra-sin-miles', re.compile(r'(?<![\d.,/:-])\d{5,9}(?![\d.,/:-])(?!\s?(?:px|ms|KB|MB))')),
     ('etiqueta-huerfana', re.compile(r'(?m)^\s*(?:Páginas|Editorial|Año|Fecha|Idioma|Formato|ISBN|Autor|Autora|Precio|Género|Géneros|Saga|Serie|Publicación|Traductor|Ilustrador)\s*:\s*$')),
     ('ingles-ui', re.compile(r'\b(?:Read more|Show more|Load more|Buy now|Add to cart|Learn more|Sign up|Loading\.\.\.|Click here|Pages:|Published:|Publisher:|Language:|Author:|Genres?:|Reviews?:|Ratings?:|Related books|Next|Previous|Search results)\b')),
 ]
-# Texto en MAYÚSCULAS sostenido (3+ palabras seguidas de 3+ letras) fuera de siglas cortas
-GRITADO = re.compile(r'(?:\b[A-ZÁÉÍÓÚÑ]{3,}\b[ ,]+){3,}\b[A-ZÁÉÍÓÚÑ]{3,}\b')
+# Texto en MAYÚSCULAS sostenido (4+ palabras de 3+ letras separadas solo por espacios o comas) fuera de siglas
+# cortas. Sin una regex de repeticiones anidadas (SonarCloud: backtracking): se recorren las palabras una vez.
+PALABRA = re.compile(r'\w+')
+MAYUSCULAS = re.compile(r'[A-ZÁÉÍÓÚÑ]{3,}')
+
+
+def gritado(texto: str) -> str | None:
+    """Primer tramo de 4+ palabras en mayúsculas seguidas (separadas por «,» o espacios), o None."""
+    inicio = fin = None
+    n = 0
+    for m in PALABRA.finditer(texto):
+        if not MAYUSCULAS.fullmatch(m.group(0)):
+            if n >= 4:
+                break
+            n = 0
+            continue
+        if n and texto[fin:m.start()].strip(' ,') == '':
+            n += 1
+            fin = m.end()
+            continue
+        if n >= 4:
+            break
+        inicio, fin, n = m.start(), m.end(), 1
+    return texto[inicio:fin] if n >= 4 else None
+
+
 FIN_OK = re.compile(r'[.!?…»”"\')\]]$')
 
 
@@ -65,9 +91,9 @@ def detectar(texto: str, alts: list[str] | None = None, sinopsis: list[str] | No
             a, b = max(0, m.start() - 40), min(len(texto), m.end() + 40)
             res.append({'regla': regla, 'muestra': texto[a:b].replace('\n', ' ⏎ ')})
             break
-    m = GRITADO.search(texto)
-    if m:
-        res.append({'regla': 'mayusculas-gritadas', 'muestra': m.group(0)[:100]})
+    g = gritado(texto)
+    if g:
+        res.append({'regla': 'mayusculas-gritadas', 'muestra': g[:100]})
     for linea in texto.split('\n'):
         for r in _comillas(linea):
             res.append({'regla': r, 'muestra': linea[:120]})
@@ -84,7 +110,12 @@ def detectar(texto: str, alts: list[str] | None = None, sinopsis: list[str] | No
     return res
 
 
+ORIGENES = {'publicada': 'https://davidportodiaz.com', 'local': 'http://127.0.0.1:4173'}
+
+
 def _get(url: str) -> str:
+    if not any(url.startswith(o + '/') for o in ORIGENES.values()):
+        raise ValueError(f'origen no permitido: {url[:60]}')
     with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'qa-textos'}), timeout=30) as r:
         return r.read().decode('utf-8', 'replace')
 
@@ -140,7 +171,7 @@ JS_EXTRAE = r'''() => {
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument('--origen', default='https://davidportodiaz.com')
+    ap.add_argument('--origen', choices=sorted(ORIGENES), default='publicada')
     ap.add_argument('--fichas', type=int, default=80)
     ap.add_argument('--autores', type=int, default=20)
     ap.add_argument('--editoriales', type=int, default=15)
@@ -148,6 +179,7 @@ def main() -> int:
     ap.add_argument('--salida', default='textos-renderizados')
     ap.add_argument('--capturas', action='store_true')
     a = ap.parse_args()
+    a.origen = ORIGENES[a.origen]
     salida = (ROOT / 'qa-artifacts' / Path(a.salida).name)
     salida.mkdir(parents=True, exist_ok=True)
     urls = muestra_urls(a.origen, a.fichas, a.autores, a.editoriales, a.semilla)

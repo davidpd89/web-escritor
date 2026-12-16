@@ -85,16 +85,49 @@ def normalizar_autores(book):
 
 # Amazon deja el subtítulo vacío como «Vol. 4: .», «tomo I:» o «Título: . (Colección)», y a veces un espacio antes de la
 # coma o del punto final («La gotita , la esencia», «Las alas invisibles .»). Visto en 25 fichas el 16/12/2026.
-SUBTITULO_VACIO = re.compile(r'\s*:\s*\.(?=\s*\(|\s*$|,\s+de\s)|\s*:\s*$')
+# Sin regex de espacios opcionales alrededor de «:» (SonarCloud: backtracking): se recorre el texto una vez.
 ESPACIO_ANTES_COMA = re.compile(r'(?<=\S)\s+(?=[,;](?:\s|$))')
-PUNTO_SUELTO_FINAL = re.compile(r'(?<=\S)\s+\.\s*$')
+COMA_DE = re.compile(r',\s+de\s')
+
+
+def _sin_subtitulo_vacio(texto):
+    """Quita «: .» delante de «(», «, de » o del final, y los «:» finales, con los espacios que los rodean."""
+    trozos, i = [], 0
+    while (j := texto.find(':', i)) >= 0:
+        k = j + 1
+        while k < len(texto) and texto[k].isspace():
+            k += 1
+        hasta = None
+        if k == len(texto):
+            hasta = k
+        elif texto[k] == '.':
+            tras = texto[k + 1:]
+            if tras.lstrip()[:1] in ('', '(') or COMA_DE.match(tras):
+                hasta = k + 1
+        if hasta is None:
+            trozos.append(texto[i:j + 1])
+        else:
+            trozos.append(texto[i:j].rstrip())
+        i = j + 1 if hasta is None else hasta
+    trozos.append(texto[i:])
+    return ''.join(trozos)
+
+
+def _sin_punto_suelto_final(texto):
+    """«Las alas invisibles .» -> «Las alas invisibles»."""
+    recortado = texto.rstrip()
+    if not recortado.endswith('.'):
+        return texto
+    cuerpo = recortado[:-1]
+    sin = cuerpo.rstrip()
+    return sin if sin and sin != cuerpo else texto
 
 
 def signos_sueltos(texto):
     """Quita el subtítulo vacío y el espacio antes de «,» «;» o del punto final. Idempotente."""
-    texto = SUBTITULO_VACIO.sub('', texto)
+    texto = _sin_subtitulo_vacio(texto)
     texto = ESPACIO_ANTES_COMA.sub('', texto)
-    return PUNTO_SUELTO_FINAL.sub('', texto).strip() or texto
+    return _sin_punto_suelto_final(texto).strip() or texto
 
 
 def normalizar_titulo(book):
