@@ -12,6 +12,7 @@ no el código de salida:
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 - `main_rojo`: el último veredicto de algún workflow en main es un fallo (cancelados y saltados no cuentan; `ignorar`
   excluye por nombre). Los QA que solo corren tras fusionar dejaron main en rojo horas sin aviso (09/12).
+- `bugs_web`: la cola de issues `bug-web` abiertas crece `dias` (3) días seguidos (scripts/bugs_web.py, jefe16).
 - `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
   cayó así sin aviso. Credenciales: CLOUDFLARE_ANALYTICS_TOKEN o la sesión OAuth de wrangler (`wrangler login`).
@@ -210,6 +211,40 @@ def chequear_main_rojo(c, t, runs=None):
     return True, f'{len(ultimo)} workflows con último veredicto verde'
 
 
+def issues_bug_web(repo):
+    """Issues `bug-web` (abiertas y cerradas) con fecha de alta y cierre."""
+    return gh_listas.lista(_gh, 'issue', 'list', '-R', repo, '--label', 'bug-web', '--state', 'all',
+                           '--json', 'createdAt,closedAt', tope=2000)
+
+
+def abiertas_por_dia(issues, hoy, dias):
+    """Bugs abiertos al final de cada uno de los últimos `dias`+1 días (UTC), del más viejo al de hoy.
+
+    Se deduce de las fechas de alta y cierre de las issues: no hace falta guardar ninguna serie aparte."""
+    serie = []
+    for k in range(dias, -1, -1):
+        corte = dt.datetime.combine(hoy - dt.timedelta(days=k), dt.time.max, tzinfo=dt.timezone.utc)
+        serie.append(sum(1 for i in issues if _fecha(i['createdAt']) <= corte
+                         and (not i.get('closedAt') or _fecha(i['closedAt']) > corte)))
+    return serie
+
+
+def chequear_bugs_web(c, t, issues=None):
+    """Avisa si la cola de bug-web crece `dias` días seguidos (3 por defecto): (bien, texto).
+
+    El bucle cerrado (scripts/bugs_web.py) solo sirve si se arregla más de lo que aparece."""
+    dias = c.get('dias', 3)
+    try:
+        lista = (issues or issues_bug_web)(c.get('repo', 'davidpd89/web-escritor'))
+    except RuntimeError as e:
+        return None, f'gh no responde: {e}'
+    serie = abiertas_por_dia(lista, t.astimezone(dt.timezone.utc).date(), dias)
+    texto = f"bug-web abiertos, últimos {dias + 1} días: " + ' → '.join(map(str, serie))
+    if all(b > a for a, b in zip(serie, serie[1:])):
+        return False, f'la cola crece {dias} días seguidos. ' + texto
+    return True, texto
+
+
 def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
     """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
     try:
@@ -390,6 +425,8 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_workflow(c, t, exito)
             elif 'main_rojo' in c:
                 resultados[n] = chequear_main_rojo(c, t)
+            elif 'bugs_web' in c:
+                resultados[n] = chequear_bugs_web(c, t)
             elif 'cupo_workers' in c:
                 resultados[n] = chequear_cupo_workers(c, t, cupo)
         except Exception as e:  # una comprobación rota se avisa como tal, no tumba las demás
