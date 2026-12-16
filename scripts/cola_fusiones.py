@@ -31,6 +31,9 @@ import time
 from pathlib import Path
 
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from checks_vigentes import vigentes  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 REPO = 'davidpd89/web-escritor'
 LISTA, ROJAS, LOG = ROOT / '.ci/cola.txt', ROOT / '.ci/cola-rojas.txt', ROOT / '.ci/cola.log'
@@ -48,7 +51,8 @@ def estado_checks(rollup, requeridos):
     reflow corren por shards y publican el agregado al final; `gh pr checks --required` no los lista hasta entonces)."""
     estado = {}
     # Un check relanzado aparece varias veces: manda el último que empezó.
-    for c in sorted(rollup, key=lambda c: c.get('startedAt') or c.get('createdAt') or ''):
+    # Un rojo de un run ya sustituido por otro del mismo workflow no cuenta (scripts/checks_vigentes.py).
+    for c in sorted(vigentes(rollup), key=lambda c: c.get('startedAt') or c.get('createdAt') or ''):
         nombre = c.get('name') or c.get('context')
         valor = (c.get('conclusion') or c.get('state') or '').upper()
         if c.get('status') and c['status'].upper() != 'COMPLETED':
