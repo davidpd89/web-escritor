@@ -1573,10 +1573,13 @@ def author_links(b, authors=None):
 
 def more_author_link(data, b):
     """«Más del autor» en la ficha de un autor con una sola ficha publicada: sin lista propia que enseñar, el enlace
-    lleva a Autores ya filtrado por su nombre. Con varias fichas no se añade nada: sus libros ya salen en relacionados."""
+    lleva a Autores ya filtrado por su nombre (solo si el autor tiene ficha en ese índice). Con varias fichas no se añade nada: sus libros ya salen en relacionados."""
     if len(b['autores']) != 1:
         return ''
     name = b['autores'][0]
+    # Sin ficha de autor el índice de Autores no lo lista: el enlace llevaría a «0 autores» (16/12, 55 % de 40 fichas).
+    if name not in author_index(author_records()):
+        return ''
     def counts():
         c = {}
         for x in published_books(data):
