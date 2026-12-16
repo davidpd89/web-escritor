@@ -7,7 +7,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
-const base = BASES[process.argv[2]];
+const base = Object.hasOwn(BASES, process.argv[2]) ? BASES[process.argv[2]] : undefined;
 if (!base) { console.error('Base desconocida: usa publicada o local'); process.exit(2); }
 const nombreInforme = path.basename(process.argv[3] || 'autores-sellos-recorrido.json');
 if (['', '.', '..'].includes(nombreInforme)) { console.error('Nombre de informe no válido'); process.exit(2); }
