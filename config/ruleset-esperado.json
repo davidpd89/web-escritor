@@ -1,0 +1,16 @@
+{
+  "_doc": "Ruleset efectivo de main que el controlador de fusión (scripts/merge_controller.py) da por bueno. Si GitHub dice otra cosa, el controlador se detiene sin fusionar (ADR 0008, CI08). Se cambia el ruleset y este fichero en la misma PR.",
+  "strict_required_status_checks_policy": false,
+  "required_status_checks": [
+    "Compare against committed baselines",
+    "Marcadores de salto de CI",
+    "Required merge gate",
+    "content-indexes (catalogo)",
+    "content-indexes (general)",
+    "content-indexes (paginas)",
+    "lighthouse",
+    "pa11y-baseline",
+    "public-artifact-contract",
+    "reflow-sitewide"
+  ]
+}
