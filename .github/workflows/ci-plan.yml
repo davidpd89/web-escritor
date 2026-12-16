@@ -42,6 +42,9 @@ on:
       omitidos:
         description: 'suite indices: JSON con los grupos sin nada que comprobar'
         value: ${{ jobs.plan.outputs.omitidos }}
+      borrador:
+        description: "'true' en una PR en borrador (ADR 0008 F2): run=false y el check obligatorio falla a propósito"
+        value: ${{ jobs.plan.outputs.borrador }}
 
 permissions:
   contents: read
@@ -51,7 +54,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     outputs:
-      run: ${{ steps.plan.outputs.run }}
+      run: ${{ steps.borrador.outputs.run || steps.plan.outputs.run }}
       shards: ${{ steps.plan.outputs.shards }}
       total: ${{ steps.plan.outputs.total }}
       lane: ${{ steps.plan.outputs.lane }}
@@ -59,9 +62,26 @@ jobs:
       force: ${{ steps.plan.outputs.force }}
       routes: ${{ steps.plan.outputs.routes }}
       grupos: ${{ steps.plan.outputs.grupos }}
-      omitidos: ${{ steps.plan.outputs.omitidos }}
+      omitidos: ${{ steps.borrador.outputs.omitidos || steps.plan.outputs.omitidos }}
+      borrador: ${{ steps.borrador.outputs.borrador || 'false' }}
     steps:
+      # ADR 0008 F2: una PR en borrador no gasta runners pesados. Los workflows obligatorios escuchan
+      # ready_for_review, así que `gh pr ready` relanza la CI completa sobre el mismo commit. Los checks obligatorios
+      # FALLAN en borrador (no se saltan): un check saltado cuenta como superado y, al pasar a lista, el auto-merge
+      # podría fusionar antes de que arranque la CI de verdad.
+      - name: Borrador
+        id: borrador
+        if: github.event_name == 'pull_request' && github.event.pull_request.draft
+        env:
+          SUITE: ${{ inputs.suite }}
+        run: |
+          echo 'PR en borrador: sin CI pesada hasta `gh pr ready` (ADR 0008 F2)'
+          { echo run=false; echo borrador=true; } >> "$GITHUB_OUTPUT"
+          # content-index-check: los tres grupos salen por `omitido`, que falla en borrador.
+          [ "$SUITE" != indices ] || echo 'omitidos=["catalogo", "paginas", "general"]' >> "$GITHUB_OUTPUT"
+
       - name: Checkout (solo scripts, sin blobs)
+        if: steps.borrador.outcome != 'success'
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -70,6 +90,7 @@ jobs:
 
       - name: Plan
         id: plan
+        if: steps.borrador.outcome != 'success'
         env:
           SUITE: ${{ inputs.suite }}
           EVENT_NAME: ${{ github.event_name }}
