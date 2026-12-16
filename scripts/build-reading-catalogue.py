@@ -2799,6 +2799,9 @@ def related_pool(data):
     if indexed:
         _RELATED_POOL.clear()
         _RELATED_POOL.update(pool, index=CATEGORY_INDEX)
+        # El mismo dict que las llamadas siguientes: devolver la copia local dejaba su pool['final'] fuera de la
+        # caché y related_reciprocal se calculaba dos veces por build (52.250 fichas para 26.125 libros, 16/12/2026).
+        return _RELATED_POOL
     return pool
 
 
@@ -2821,9 +2824,61 @@ RELATED_LIMIT = 6        # huecos del carrusel
 RELATED_RECIPROCAL = 5   # huecos como maximo que un libro cede a otros que lo tienen entre sus afines (de los 6)
 RELATED_WEAK = 2         # solo se refuerza a libros con 2 entrantes o menos
 RELATED_ROUNDS = 5       # pasadas de reparto: cada una cuenta con el reparto de la anterior
+RELATED_SHARED_TOP = 64  # filas ajenas guardadas por clave compartida (si no bastan, se calcula la ficha entera)
 
 
-def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
+def _related_shared_head(pool, shared, book, wanted, own_public, age, authors, weight):
+    """Las RELATED_LIMIT*4 primeras filas del orden de _related_base, con la puntuación compartida entre libros.
+
+    Dentro del pool, la puntuación de un candidato ajeno y el filtro de público y edad solo dependen de (categorías
+    buscadas, público, edad mínima): 26.125 libros comparten 1.996 claves (16/12/2026) y puntuar cada ficha por
+    separado era la fase dominante del build (941 s de 1.540 en local). Se guarda por clave el principio del orden
+    ajeno; los libros del mismo autor (siempre delante) se puntúan aparte con las mismas sumas en el mismo orden, así
+    que salen los mismos floats. None si las filas guardadas no bastan: entonces se calcula como siempre."""
+    books_,ties,order=pool['books'],pool['ties'],sorted(wanted)
+    key=(frozenset(wanted),own_public,age)
+    rows=shared.get(key)
+    if rows is None:
+        publics,ages=pool['publics'],pool['ages']
+        score={}
+        for c in order:
+            w=weight[c]
+            for n in pool['by_cat'].get(c,()):
+                score[n]=score.get(n,0)+w
+        ranked=[]
+        for n,s in score.items():
+            cid=books_[n]['id']
+            other,other_age=publics[cid],ages[cid]
+            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
+                continue
+            ranked.append((0,-round(s,9),ties[n],n))
+        rows=shared[key]=(heapq.nsmallest(RELATED_SHARED_TOP,ranked),len(ranked)>RELATED_SHARED_TOP)
+    same=set()
+    for name in authors:
+        same.update(pool['by_author'].get(name,()))
+    head=[]
+    for n in same:
+        candidate=books_[n]
+        if candidate['id']==book['id']:
+            continue
+        theirs,s=pool['cats'][candidate['id']],0
+        for c in order:
+            if c in theirs:
+                s=s+weight[c]
+        head.append((-1,-round(s,9),ties[n],n))
+    head.sort()
+    del head[RELATED_LIMIT*4:]
+    top,truncated=rows
+    for row in top:
+        if len(head)>=RELATED_LIMIT*4:
+            return head
+        candidate=books_[row[3]]
+        if candidate['id']!=book['id'] and authors.isdisjoint(candidate['autores']):
+            head.append(row)
+    return head if len(head)>=RELATED_LIMIT*4 or not truncated else None
+
+
+def _related_base(data, book, wider=None, shared=None):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     # Cada categoría compartida pesa por lo rara que es («Hockey» dice más que «Romance») y no se cruzan públicos.
     mine=categories(data,book)
     own={c['id'] for c in mine}
@@ -2835,6 +2890,34 @@ def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refa
     own_public,age=audience(own),min_age(book)
     authors=set(book['autores'])
     weight={c:math.log(total/df[c]) for c in wanted}  # mismo valor y mismo orden de suma que antes
+    head=_related_shared_head(pool,shared,book,wanted,own_public,age,authors,weight) if shared is not None and inside else None
+    if head is None:
+        head=_related_head(pool,book,wanted,own_public,age,authors,weight)
+    # r30 (02/12): otra edición de la misma obra no es una recomendación (347 fichas se recomendaban a sí mismas
+    # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
+    # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
+    # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
+    books_=pool['books']
+    anchor=related_work(book)
+    seen=[]
+    picked=[]
+    for row in head:
+        candidate=books_[row[3]]
+        w=related_work(candidate)
+        if same_work_as(anchor,w) or w in seen:
+            continue
+        seen.append(w)
+        if wider is not None:
+            wider.append(candidate)
+        if len(picked)<RELATED_LIMIT:
+            picked.append(candidate)
+        if len(picked)==RELATED_LIMIT and wider is None:
+            break
+    return picked,(authors,weight,mine)
+
+
+def _related_head(pool, book, wanted, own_public, age, authors, weight):
+    """Las RELATED_LIMIT*4 primeras filas (autor propio primero, más puntuación, título, id) de una ficha, sin compartir."""
     # Puntuación acumulada por categoría en orden fijo: cada candidato suma sus categorías compartidas en el mismo
     # orden que sum(weight[c] for c in sorted(shared)), así que da los mismos floats sin intersecar un conjunto por
     # candidato (las categorías comunes traen miles: 308 s del build con 17.290 libros, 04/12/2026). Orden fijo y
@@ -2861,26 +2944,7 @@ def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refa
                 continue
         # Clave de orden ya montada: (autor propio primero, más puntuación, título, id), como la key de antes.
         ranked.append((-same_author,-round(score.get(n,0),9),ties[n],n))
-    # r30 (02/12): otra edición de la misma obra no es una recomendación (347 fichas se recomendaban a sí mismas
-    # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
-    # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
-    # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
-    anchor=related_work(book)
-    seen=[]
-    picked=[]
-    for row in heapq.nsmallest(RELATED_LIMIT*4,ranked):
-        candidate=books_[row[3]]
-        w=related_work(candidate)
-        if same_work_as(anchor,w) or w in seen:
-            continue
-        seen.append(w)
-        if wider is not None:
-            wider.append(candidate)
-        if len(picked)<RELATED_LIMIT:
-            picked.append(candidate)
-        if len(picked)==RELATED_LIMIT and wider is None:
-            break
-    return picked,(authors,weight,mine)
+    return heapq.nsmallest(RELATED_LIMIT*4,ranked)
 
 
 def related_work(b):
@@ -2934,10 +2998,10 @@ def related_reciprocal(data, pool):
     if 'final' in pool:
         return pool['final']
     books=pool['books']
-    base,wider={},{}
+    base,wider,shared={},{},{}
     for x in books:
         extra=[]
-        base[x['id']]=_related_base(data,x,wider=extra)
+        base[x['id']]=_related_base(data,x,wider=extra,shared=shared)
         wider[x['id']]=extra
     by_id={x['id']:x for x in books}
     work={x['id']:related_work(x) for x in books}
