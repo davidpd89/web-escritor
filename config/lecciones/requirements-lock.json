@@ -1,0 +1,9 @@
+{
+  "id": "requirements-lock",
+  "clase": "dependencias",
+  "invariante": "scripts/requirements.lock corresponde a scripts/requirements.txt.",
+  "control": [
+    "tests/test_requirements_lock.py"
+  ],
+  "estado": "automatica"
+}

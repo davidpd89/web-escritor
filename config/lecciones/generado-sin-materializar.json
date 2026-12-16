@@ -1,0 +1,11 @@
+{
+  "id": "generado-sin-materializar",
+  "clase": "despliegue",
+  "invariante": "Ningún workflow sirve o empaqueta el sitio sin materializar antes lo generado (preparación del corte del HTML fuera de git).",
+  "control": [
+    "tests/test_corte_generados.py",
+    "tests/test_materializar_generados.py"
+  ],
+  "adr": "docs/decisiones/0002-html-generado-fuera-de-git.md",
+  "estado": "automatica"
+}
