@@ -20,15 +20,22 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 import sys
 import unicodedata
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(os.environ.get("PAGE_ORDER_ROOT") or Path(__file__).resolve().parents[1])
 OUTPUT = ROOT / "assets" / "page-order.generated.js"
 PREFIX = "/* Generado por scripts/build-page-order.py: no editar a mano. */\nwindow.DP_PAGE_ORDER="
 SUFFIX = ";\n"
+PART_PREFIX = "/* Generado por scripts/build-page-order.py: no editar a mano. */\nwindow.DP_PAGE_ORDER_PART="
+# Cada ficha descarga solo su trozo: 512 ficheros con los vecinos de las rutas cuyo hash cae en él.
+PARTS_DIR = ROOT / "recomendaciones" / "page-order"
+PARTS_URL = "/recomendaciones/page-order/"
+BUCKETS = 512
+MAX_PART_BYTES = 64 * 1024
 
 # prefix, hub label, order ("alpha" | "hub"), pages that are sub-hubs and not siblings
 FAMILIES = (
@@ -106,23 +113,63 @@ def build() -> dict:
     return {"schema_version": 1, "families": families}
 
 
+def bucket_of(href: str, buckets: int = BUCKETS) -> int:
+    """FNV-1a de 32 bits sobre las unidades UTF-16 de la ruta; assets/v1-editorial-interior-v4.js calcula lo mismo."""
+    h = 2166136261
+    data = href.encode("utf-16-le")
+    for i in range(0, len(data), 2):
+        h = ((h ^ (data[i] | data[i + 1] << 8)) * 16777619) & 0xFFFFFFFF
+    return h % buckets
+
+
 def render(data: dict) -> str:
-    return PREFIX + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + SUFFIX
+    """Manifiesto pequeño: familias, totales y nº de trozos. Los vecinos van en render_parts()."""
+    manifest = {"schema_version": 2, "buckets": BUCKETS, "parts": PARTS_URL, "families": [
+        {"prefix": f["prefix"], "hub": f["hub"], "total": len(f["items"])} for f in data["families"]]}
+    return PREFIX + json.dumps(manifest, ensure_ascii=False, separators=(",", ":")) + SUFFIX
+
+
+def render_parts(data: dict) -> dict[str, str]:
+    """{nombre de fichero: texto}. Entrada por ruta: [familia, posición, ant. href, ant. título, sig. href, sig. título]."""
+    fams = [[f["prefix"], f["hub"]["href"], f["hub"]["label"], len(f["items"])] for f in data["families"]]
+    parts: list[dict] = [{} for _ in range(BUCKETS)]
+    for fi, family in enumerate(data["families"]):
+        items = family["items"]
+        for pos, (href, _title) in enumerate(items):
+            prev = items[pos - 1] if pos > 0 else ["", ""]
+            nxt = items[pos + 1] if pos + 1 < len(items) else ["", ""]
+            parts[bucket_of(href)][href] = [fi, pos, prev[0], prev[1], nxt[0], nxt[1]]
+    return {f"{n:03d}.js": PART_PREFIX + json.dumps({"f": fams, "e": e}, ensure_ascii=False, separators=(",", ":")) + SUFFIX
+            for n, e in enumerate(parts)}
+
+
+def parts_up_to_date(parts: dict[str, str]) -> bool:
+    on_disk = sorted(p.name for p in PARTS_DIR.glob("*.js")) if PARTS_DIR.is_dir() else []
+    return on_disk == sorted(parts) and all((PARTS_DIR / n).read_text(encoding="utf-8") == t for n, t in parts.items())
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="No escribe: falla si el fichero no está al día")
     args = parser.parse_args()
-    text = render(build())
+    data = build()
+    text = render(data)
+    parts = render_parts(data)
     if args.check:
-        if not OUTPUT.is_file() or OUTPUT.read_text(encoding="utf-8") != text:
+        if not OUTPUT.is_file() or OUTPUT.read_text(encoding="utf-8") != text or not parts_up_to_date(parts):
             print("FAIL: assets/page-order.generated.js no está al día; ejecuta python scripts/build-page-order.py", file=sys.stderr)
             return 1
         print("CHECK: assets/page-order.generated.js al día")
         return 0
     OUTPUT.write_text(text, encoding="utf-8", newline="\n")
-    print(f"GENERATED: {OUTPUT.relative_to(ROOT)} ({len(text) // 1024} KiB)")
+    PARTS_DIR.mkdir(parents=True, exist_ok=True)
+    for stale in PARTS_DIR.glob("*.js"):
+        if stale.name not in parts:
+            stale.unlink()
+    for name, body in parts.items():
+        (PARTS_DIR / name).write_text(body, encoding="utf-8", newline="\n")
+    biggest = max(len(t.encode("utf-8")) for t in parts.values())
+    print(f"GENERATED: {OUTPUT.relative_to(ROOT)} ({len(text)} B) + {len(parts)} trozos en {PARTS_DIR.relative_to(ROOT)} (máx. {biggest // 1024} KiB)")
     return 0
 
 

@@ -18,6 +18,23 @@ class ContextTests(unittest.TestCase):
         self.assertEqual(tildes.restore_accents(text), text)
         self.assertEqual(self.flagged('Una obra de Frances Bianchi'), [])
 
+    def test_title_case_cut_by_the_label_keeps_its_verdict(self):
+        # #2314 (15/12): build-page-order.shorten() corta el título y la palabra de detrás desaparece.
+        spec_po = importlib.util.spec_from_file_location('page_order', ROOT / 'scripts/build-page-order.py')
+        po = importlib.util.module_from_spec(spec_po)
+        spec_po.loader.exec_module(po)
+        full = ('Casa De Cabrera En Cordoba: Obra Genealogica Histórica, Dedicada A El Señor D. Fernando De Cabrera, '
+                'Mendez De Sotomayor ... Que Lleva En Cordoba La Unica Linea De Varones Agnados De Esta Casa')
+        cut = po.shorten(full)
+        self.assertTrue(cut.endswith('Linea…'))
+        self.assertEqual(self.flagged(cut), self.flagged(full))
+        # Cualquier corte en palabra de un título en mayúsculas da el mismo veredicto que el título entero.
+        words = full.split(' ')
+        for n in range(2, len(words)):
+            self.assertEqual(self.flagged(' '.join(words[:n]) + '…'), [], ' '.join(words[:n]))
+        # En minúscula sigue siendo falta aunque esté cortada.
+        self.assertEqual(self.flagged('Una sola linea…'), ['linea'])
+
     def test_first_name_mid_sentence_is_a_name(self):
         # #1980 (08/12): la biografía de Poe tumbó la publicación de textos de las 21 h.
         text = 'fue acogido por el comerciante John Allan y su esposa Frances en Richmond, Virginia.'
