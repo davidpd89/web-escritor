@@ -8,9 +8,9 @@ const codigo = fs.readFileSync(new URL("../assets/404-redirect.js", import.meta.
 async function ejecutar(pathname, { existentes = [], search = "", hash = "" } = {}) {
   const pedidas = [];
   let destino = null;
-  const location = { pathname, search, hash, replace: u => { destino = u; } };
+  const location = { origin: "https://davidportodiaz.com", pathname, search, hash, replace: u => { destino = u; } };
   const fetch = async (u, opts) => { pedidas.push([u, opts.method]); return { ok: existentes.includes(u) }; };
-  vm.runInNewContext(codigo, { location, fetch });
+  vm.runInNewContext(codigo, { location, fetch, URL });
   await new Promise(r => setTimeout(r, 0));
   return { destino, pedidas };
 }
@@ -28,4 +28,10 @@ assert.deepEqual(r.pedidas, []);
 // Dominio delante (comportamiento anterior intacto, también con mayúsculas en el dominio).
 assert.equal((await ejecutar("/davidportodiaz.com/cuaderno/", { search: "?q=1" })).destino, "/cuaderno/?q=1");
 assert.equal((await ejecutar("/www.DavidPortoDiaz.com")).destino, "/");
+// Nunca sale del origen: ni protocolo-relativo ni con dominio ajeno detrás.
+for (const p of ["//Evil.com/x", "/davidportodiaz.com//evil.com/", "/davidportodiaz.com///evil.com/"]) {
+  r = await ejecutar(p, { existentes: ["//evil.com/x"] });
+  assert.equal(r.destino, null, p);
+  assert.deepEqual(r.pedidas, [], p);
+}
 console.log("test-404-redirect: PASS");

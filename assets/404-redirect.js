@@ -3,15 +3,26 @@
 //    GoatCounter: reenviamos a la ruta real conservando query y hash.
 // 2) Rutas con mayúsculas ("/Recomendaciones/Autores/"): todas las URL del sitio son minúsculas; si la versión en
 //    minúsculas existe (HEAD 2xx) reenviamos a ella. La minúscula no vuelve a entrar aquí (no tiene mayúsculas).
+// Solo se reenvía dentro del propio origen: una ruta como "//otro.com/" nunca sale del sitio (redirección abierta).
 (function () {
   var loc = location;
+  function interno(ruta) {
+    if (ruta.charAt(0) !== "/" || ruta.charAt(1) === "/" || ruta.charAt(1) === "\\") return null;
+    var u = new URL(ruta, loc.origin);
+    return u.origin === loc.origin ? u.pathname : null;
+  }
   var m = loc.pathname.match(/^\/(?:www\.)?(?:davidportodiaz\.com|david-porto-preview\.[a-z0-9.-]*workers\.dev)(\/.*)?$/i);
-  if (m) { loc.replace((m[1] || "/") + loc.search + loc.hash); return; }
+  if (m) {
+    var real = interno(m[1] || "/");
+    if (real) loc.replace(real + loc.search + loc.hash);
+    return;
+  }
   var path = loc.pathname;
   var lower = path.toLowerCase();
   if (lower === path || typeof fetch !== "function") return;
-  var tail = loc.search + loc.hash;
-  fetch(lower, { method: "HEAD", credentials: "omit", redirect: "follow" }).then(function (r) {
-    if (r.ok) loc.replace(lower + tail);
+  var destino = interno(lower);
+  if (!destino) return;
+  fetch(destino, { method: "HEAD", credentials: "omit", redirect: "follow" }).then(function (r) {
+    if (r.ok) loc.replace(destino + loc.search + loc.hash);
   }, function () {});
 })();
