@@ -32,7 +32,7 @@ async function urlsDeSitemap(request, prefijo) {
       if (resto && resto.endsWith('/') && !resto.slice(0, -1).includes('/')) out.push(p);
     }
   }
-  return [...new Set(out)].sort();
+  return [...new Set(out)].sort((a, b) => a.localeCompare(b));
 }
 
 const navegador = await chromium.launch();
