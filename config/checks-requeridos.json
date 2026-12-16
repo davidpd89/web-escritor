@@ -1,0 +1,47 @@
+{
+  "_doc": "Única fuente de qué corre en la PR y qué corre tras fusionar (ADR 0009). tests/test_ci_arquitectura.py la compara con el ruleset (config/ruleset-esperado.json) y con los disparadores de los workflows. Cambiar un check de sitio = cambiar este fichero.",
+  "pr": {
+    "_doc": "Contextos obligatorios de la PR: solo lo que caza fallos reales (scripts/ci_valor_checks.py) y cuesta poco.",
+    "requeridos": [
+      "Compare against committed baselines",
+      "Marcadores de salto de CI",
+      "Required merge gate",
+      "content-indexes (catalogo)",
+      "content-indexes (general)",
+      "content-indexes (paginas)",
+      "public-artifact-contract"
+    ],
+    "workflows": [
+      "content-index-check.yml",
+      "pr-marcadores.yml",
+      "required-merge-gate.yml",
+      "visual-regression-qa.yml"
+    ],
+    "suites_ci_plan": ["visual", "indices"],
+    "presupuesto_jobs": 21
+  },
+  "postmerge": {
+    "_doc": "QA pesada: en main (push, coalescente: un run activo y como mucho uno pendiente, el último commit) y de noche. Un rojo en main lo recoge la autorreparación (scripts/main_verde.py) y el pulso.",
+    "workflows": [
+      "lighthouse-ci.yml",
+      "pa11y-baseline.yml",
+      "sitewide-reflow-qa.yml"
+    ],
+    "sin_valor_dias": 30
+  },
+  "transicion": {
+    "_doc": "Mientras el ruleset siga exigiendo los contextos de abajo, sus workflows conservan pull_request y terminan en segundos (ci_plan.py los da por no aplicables en la PR), así la propia PR de workflows puede fusionarse. Tras cambiar el ruleset (scripts/ruleset_aplicar.py) se vacía esta sección y se quita pull_request de esos workflows.",
+    "contextos_aun_en_el_ruleset": ["lighthouse", "pa11y-baseline", "reflow-sitewide"],
+    "workflows_pr_transitorios": [
+      "lighthouse-ci.yml",
+      "pa11y-baseline.yml",
+      "sitewide-reflow-qa.yml"
+    ]
+  },
+  "slo": {
+    "_doc": "PR pequeña (<= 10 ficheros y <= 300 líneas, sin bots) de creación a fusión, últimos 30 días. El pulso avisa si se incumple dos días seguidos.",
+    "p50_min": 30,
+    "p90_min": 60,
+    "dias": 30
+  }
+}

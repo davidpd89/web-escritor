@@ -102,6 +102,10 @@ FULL_SHARDS = {'reflow': 4, 'pa11y': 4}
 # el doble que la puerta de fusión). Con 3 baja a ~14 min con la misma muestra; cuesta un arranque de runner más.
 PR_SHARDS = {'reflow': 3, 'pa11y': 4}
 DETAIL_BUDGET_MAIN, DETAIL_BUDGET_PR = 1000, 250
+# ADR 0009: qué suites corren en la PR lo dice config/checks-requeridos.json (`pr.suites_ci_plan`). Las demás
+# (Pa11y, Lighthouse, reflow) corren en main y de noche; en la PR su job obligatorio, si el ruleset aún lo exige,
+# termina en segundos con run=false. La lista se lee de la BASE: una PR no puede cambiar a la vez qué corre en ella.
+CHECKS_CONFIG = 'config/checks-requeridos.json'
 
 # Suite `indices` (content-index-check.yml, 06/12/2026): 100 jobs medidos de 4,8 min de media, tres por PR aunque la
 # PR solo toque docs, tests o scripts de CI (23 de 35 PR fusionadas). Cada grupo de la matriz corre solo si algún
@@ -249,6 +253,14 @@ def plan(suite: str, event: str, base: str, head: str, ref: str, *,
     if event != 'pull_request' or not base:
         out['reason'] = f'evento {event or "desconocido"}: suite completa'
         return out
+    leer = leer or (lambda path: git('show', f'{base}:{path}'))
+    try:
+        en_pr = set(json.loads(leer(CHECKS_CONFIG))['pr']['suites_ci_plan'])
+    except Exception:  # noqa: BLE001 - cualquier fallo al leer la lista = suite completa
+        en_pr = None  # sin lista legible, suite completa: falla hacia lo seguro
+    if en_pr is not None and suite not in en_pr:
+        return {**out, 'run': False, 'shards': [0], 'lane': 'postmerge',
+                'reason': f'ADR 0009: {suite} corre en main y de noche, no en la PR'}
     try:
         files = changed_files(base, head) if files is None else files
     except subprocess.CalledProcessError as exc:

@@ -38,6 +38,25 @@ name: Lighthouse CI
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'assets/**/*.css'
+      - 'assets/**/*.js'
+      - 'assets/**/*.mjs'
+      - 'data/content-registry.json'
+      - 'data/navigation.json'
+      - 'scripts/build-*.py'
+      - 'scripts/site_shell.py'
+      - 'lighthouserc.json'
+      - '.lighthouserc*.json'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/lighthouse-ci.yml'
+  schedule:
+    # ADR 0009: auditoría completa de main fuera del camino de cada PR.
+    - cron: '47 3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -45,7 +64,9 @@ permissions:
 
 concurrency:
   # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  # ADR 0009: en main y de noche la QA pesada coalesce: un run activo (no se cancela) y como mucho uno pendiente,
+  # el del último commit; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'schedule' && 'noche' || 'main') }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:

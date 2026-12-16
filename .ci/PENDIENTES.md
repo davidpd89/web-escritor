@@ -118,3 +118,13 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 - [ ] #2285 (datos 15/12) rojo = 10 fotos de autor enlazadas sin fichero (run 49441665706). Causa ya arreglada en main por #2286 (soltar_fotos_sin_fichero). No parchear a mano: la carga 15→16/12 genera la nueva PR; entonces cerrar #2285 como sustituida.
 - [ ] 15/12 20:00 ARQUITECTURA CI (prioridad 1, pedido de David): solución total y duradera, no parches. Causa estructural: lo obligatorio por PR son ~22 jobs (gate 12 + content-indexes 3 + Pa11y 4 + Reflow 2 + Lighthouse + visual) con 20 runners de cuenta -> techo ~4 pushes de PR/h. Método skill cambio-arquitectura: GPT High (r-ci-arq-1) + crítica, ADR 0008, fases con cuarentena/paridad, contratos sobre YAML, métrica diaria con aviso. Sin tocar workflows hasta el ADR.
 - [x] 15/12 19:45 #2314 segundo rojo: v1-shell.js sin subir ?v= -> 48 (4e1fad29113). Run zombi 43671627810 ya estaba terminado.
+
+## Jefe 16/12
+- [ ] Fusionar RRSS #251 (enlace de Pinterest, con la sesión del Edge 9227).
+- [ ] `cola.ps1` arreglada: log compartido, `tail` de huérfanos y RAM con 0 procesos vivos.
+- [ ] RAM: VS Code ocupa 2,8 GB; David cierra las ventanas que no usa.
+- [ ] 21 PR abiertas que se vacían con el controlador de fusión en modo real (ADR 0008 F1, #2350).
+- [ ] jefe05 en espera de #2340 y #2328.
+- [ ] Tras el controlador real: borrar los worktrees fusionados uno a uno, sin `--force`.
+- [ ] ADR 0009 (jefe15, `.ci/jefe15-ci-puerta-rapida-2026-12-16.md`): tras fusionar su PR, `python scripts/ruleset_aplicar.py --aplicar --guardar .ci/ruleset-aplicado-<fecha>.json` (quita lighthouse, pa11y-baseline y reflow-sitewide de los obligatorios); después vaciar `transicion` de `config/checks-requeridos.json` y quitar `pull_request` de esos tres workflows (lo exige `tests/test_ci_arquitectura.py`).
+- [ ] Strict en el ruleset solo cuando el controlador esté en modo real y los auto-merge nativos estén vacíos.

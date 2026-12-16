@@ -128,6 +128,20 @@
    "nombre": "smoke producción",
    "workflow": "production-smoke-monitor.yml",
    "max_horas": 13
+  },
+  {
+   "nombre": "SLO de CI: PR pequeña de creación a fusión",
+   "slo_ci": true,
+   "p50_min": 30,
+   "p90_min": 60,
+   "dias": 30,
+   "postmerge": [
+    "lighthouse-ci.yml",
+    "pa11y-baseline.yml",
+    "sitewide-reflow-qa.yml"
+   ],
+   "sin_valor_dias": 30,
+   "_motivo": "ADR 0009: avisa si el SLO se incumple dos días seguidos o si un check posterior a la fusión pasa 30 días sin cazar nada. Umbrales = config/checks-requeridos.json (lo exige tests/test_ci_arquitectura.py)."
   }
  ]
 }
