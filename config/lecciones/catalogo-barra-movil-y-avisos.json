@@ -1,0 +1,9 @@
+{
+  "id": "catalogo-barra-movil-y-avisos",
+  "clase": "interfaz compartida",
+  "invariante": "Los avisos flotantes de ayuda dejan accesible la barra móvil de ordenar y filtrar en todos los listados que comparten panel.",
+  "control": [
+    "qa/catalogue-mobile-discovery.mjs"
+  ],
+  "estado": "automatica"
+}

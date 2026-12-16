@@ -1,0 +1,9 @@
+{
+  "id": "catalogo-movil-recarga-con-panel-abierto",
+  "clase": "autorrecarga o bloqueo del catálogo mientras el lector tiene abierto el panel Filtrar en móvil",
+  "invariante": "Con el panel Filtrar abierto la página no se recarga sola (la recarga por versión desfasada espera a que se cierre) y «Ver resultados» nunca queda deshabilitado dentro del diálogo; una secuencia táctil de abrir, marcar, ordenar, paginar, Atrás y recargar no provoca load inesperado, bloqueos de 5 s ni errores de consola.",
+  "control": [
+    "qa/catalogue-mobile-filter-stress.mjs"
+  ],
+  "estado": "automatica"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "qa-salida-por-argumento",
+  "clase": "seguridad (Sonar path traversal)",
+  "invariante": "Ningún script qa/*.mjs escribe en la ruta que le llega por argumento o entorno: los informes van a qa-artifacts/ con rutaInforme/directorioInforme (del argumento solo cuenta el nombre) y una ruta completa pasa por rutaSalidaSegura, que la resuelve y lanza si sale del repo o de la carpeta permitida (../, absoluta fuera, otra unidad). Todo vive en qa/lib/salida-qa.mjs, gemelo de qa/salida_qa.py; la validación ['', '.', '..'] a mano está prohibida. Sonar lo marcó en 4 PR (#2326, #2327 y siguientes) porque cada script repetía la comprobación por su cuenta.",
+  "control": [
+    "tests/test_salida_qa_js.py",
+    "qa/lib/salida-qa.test.mjs",
+    "tests/test_salida_qa.py"
+  ],
+  "estado": "automatica"
+}
