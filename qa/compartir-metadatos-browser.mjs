@@ -211,7 +211,7 @@ async function revisar(page, url, esFicha) {
   }
   page.off('console', alErr);
   page.off('response', alResp);
-  const utiles = errores.filter((e) => !/analytics|googletagmanager|cloudflareinsights|beacon/i.test(e) && !(es404 && /^404 |status of 404/.test(e)));
+  const utiles = errores.filter((e) => !/analytics|googletagmanager|cloudflareinsights|beacon/i.test(e) && !(es404 && /(?:^404 )|(?:status of 404)/.test(e)));
   if (utiles.length) fallo(url, 'consola-o-red', utiles.slice(0, 3).join(' | '));
 }
 
