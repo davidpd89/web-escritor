@@ -593,6 +593,13 @@
       "invariante": "Un enlace interno a una vista filtrada solo se emite si el filtro puede devolver resultados: «Más del autor» (/recomendaciones/autores/#q=nombre) exige que el autor tenga ficha en el índice de Autores. Caso 16/12 (samuel83): 27 de 60 fichas llevaban a «0 autores».",
       "control": ["tests/test-reading-more-author-link-needs-author-page.py", "qa/enlaces_internos_fichas.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "catalogo-movil-tactil-hover-teclado-carga",
+      "clase": "estados del catálogo que solo existen con ratón y teclado de escritorio: :hover residual, viewport sin teclado, índice ya cargado",
+      "invariante": "En táctil un :hover no pinta chips ni botones (todo efecto de fondo por :hover va en @media (hover:hover)); la hoja «Género» sube sobre el teclado virtual (visualViewport) y deja a la vista el campo y los resultados; y una pestaña de vista («Próximos») cambia al primer toque aunque el índice tarde o la página se recargue por versión desfasada (el hash manda desde el principio). Caso 16/12 (jefe09): chip azul pegado tras Atrás, hoja bajo el teclado y «Próximos» sin responder en Android.",
+      "control": ["qa/catalogo-movil-chip-hoja-pestana.mjs", "tests/test_catalogo_movil_tactil_hover_teclado.py"],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
