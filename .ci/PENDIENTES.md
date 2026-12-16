@@ -64,7 +64,7 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 - Falta: formato de etiquetas de género (esperar referencias de portodiaz y que David elija), testeo móvil de filtros en producción tras deploy, huecos Kindle/Audible con enlaces propios, avisar a David.
 
 ## REVISAR 17/12 (no olvidar)
-- [ ] Medir otra vez la CI: python .ci/medir-ci.py. Hipotesis:  0e fallos de Required merge gate bajo de 55 % (12/22) a <25 % con el hook pre-push (.git/hooks/pre-push, automatico en todos los worktrees). Si no baja, revisar con esos datos.
+- [x] Medir otra vez la CI: python .ci/medir-ci.py. Hipotesis:  0e fallos de Required merge gate bajo de 55 % (12/22) a <25 % con el hook pre-push (.git/hooks/pre-push, automatico en todos los worktrees). Si no baja, revisar con esos datos. RESULTADO 16/12: hipotesis NO confirmada (fallos gate 24 % antes vs 28 % despues; PR con >=1 fallo 23 % vs 34 %; push->verde mediana 34 -> 166 min; cola 110 vs 9 en curso). Ver .ci/medir-ci-prepush-2026-12-16.md
 - [ ] 18/12 CI descongelada: por que el gate tarda 42 min; docs-only sin Reflow/Pa11y/Lighthouse; merge queue para choques tipo #2250/#2255. Un cambio cada vez, con cifra previa.
 - [ ] Codex sin cuota (usage_limit_exceeded 14/12): mirar ~/.codex/sessions por rate_limits cada cierto tiempo; la tarea tarea-codex-catalogo-movil.txt sigue sin ejecutar. → 15/12: la tarea del catálogo móvil pasa a samuel53 (tras #2302).
 - [x] (15/12: ya en main) Informe .ci/cuello-botella-ci-2026-12-14.md y .ci/medir-ci.py sin commitear: subirlos dentro de la proxima PR de codigo.
