@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import contextlib
 import os
+import re
 import signal
 import socket
 import subprocess
@@ -69,12 +70,18 @@ def _vivo(pid: int) -> bool:
 
 
 def matar_arbol(pid: int) -> None:
-    """Mata el proceso y sus hijos. En Windows `terminate` deja huérfanos a los hijos: taskkill /T."""
+    """Mata el proceso y sus hijos. En Windows `terminate` deja huérfanos a los hijos: taskkill /T.
+
+    El pid también sale del fichero de marca: solo pasa un entero positivo de hasta 10 dígitos (Sonar S6350)."""
+    valido = re.fullmatch(r'[1-9]\d{0,9}', str(pid))
+    if not valido:
+        raise ValueError(f'pid no válido: {pid!r}')
+    texto = valido.group()
     if os.name == 'nt':
-        subprocess.run(['taskkill', '/PID', str(pid), '/T', '/F'], capture_output=True, check=False, **SIN_VENTANA)
+        subprocess.run(['taskkill', '/PID', texto, '/T', '/F'], capture_output=True, check=False, **SIN_VENTANA)
         return
     with contextlib.suppress(OSError):
-        os.killpg(os.getpgid(pid), signal.SIGKILL)
+        os.killpg(os.getpgid(int(texto)), signal.SIGKILL)
 
 
 def _ordenes(puerto: int) -> list[str]:

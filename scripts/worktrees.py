@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import re
 import shutil
 import stat
 import subprocess
@@ -250,6 +251,9 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
     return 0
 
 
+ARG_REENVIO = re.compile(r'[\w./\\:=,@ ~+-]+')
+
+
 def autoactualizar(argv: list[str]) -> int | None:
     """Si este script no es el de origin/main, vuelve a lanzarse con el de origin/main (devuelve su código de salida).
 
@@ -257,6 +261,10 @@ def autoactualizar(argv: list[str]) -> int | None:
     cada vez que creaban un worktree. WT_AUTOACTUALIZADO evita el bucle; sin red o sin la rama, sigue con la copia local.
     """
     if os.environ.get('WT_AUTOACTUALIZADO') or os.environ.get('WT_SIN_AUTOACTUALIZAR'):
+        return None
+    # Sonar S8705: solo se reenvían argumentos de aspecto normal; con otro, se sigue con la copia local.
+    seguros = [m.group() for a in argv if (m := ARG_REENVIO.fullmatch(a))]
+    if len(seguros) != len(argv):
         return None
     git('fetch', '-q', 'origin', 'main', check=False)
     nuevo_txt = git('show', 'origin/main:scripts/worktrees.py', check=False)
@@ -274,7 +282,7 @@ def autoactualizar(argv: list[str]) -> int | None:
             f.extractall(tmp, filter='data') if sys.version_info >= (3, 12) else f.extractall(tmp)
         env = {**os.environ, 'WT_AUTOACTUALIZADO': '1', 'WEB_ESCRITOR_REPO': str(REPO), 'PYTHONIOENCODING': 'utf-8'}
         # Se recoge y se reenvía la salida: con el flujo heredado un trabajador lanzado con -p no veía nada (16/12).
-        r = subprocess.run([sys.executable, str(Path(tmp) / 'scripts' / 'worktrees.py'), *argv], env=env,
+        r = subprocess.run([sys.executable, str(Path(tmp) / 'scripts' / 'worktrees.py'), *seguros], env=env,
                            capture_output=True, text=True, encoding='utf-8', errors='replace', check=False)
         sys.stdout.reconfigure(encoding='utf-8', errors='replace')
         sys.stderr.reconfigure(encoding='utf-8', errors='replace')

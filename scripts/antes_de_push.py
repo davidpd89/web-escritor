@@ -33,6 +33,8 @@ import time
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import git_estado  # noqa: E402  (lector único de listas de rutas de git, CI-027)
 BASE_TESTS = ('tests/test_reparar_en_origen.py', 'tests/test_check_reading_data_cobertura.py', 'tests/test_gh_listas.py')
 # Builders cuya salida está versionada y se comprueban solos (segundos). Son pasos de content-index-check.yml.
 BUILDERS_VERSIONADOS = (
@@ -68,8 +70,8 @@ def git(*args: str, cwd: Path = RAIZ) -> str:
 
 def cambiados(base: str = 'origin/main', cwd: Path = RAIZ) -> list[str]:
     desde = git('merge-base', 'HEAD', base, cwd=cwd) or base
-    vivos = git('diff', '--name-only', '--diff-filter=d', desde, cwd=cwd).splitlines()
-    sueltos = git('ls-files', '--others', '--exclude-standard', cwd=cwd).splitlines()
+    vivos = git_estado.nombres(cwd, 'diff', '--name-only', '--diff-filter=d', desde, check=False) or []
+    sueltos = [ruta for estado, ruta in git_estado.entradas(cwd) if estado == '??']   # lo no versionado y no ignorado
     return sorted(set(vivos) | set(sueltos))
 
 

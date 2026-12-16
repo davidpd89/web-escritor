@@ -14,6 +14,7 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import arbol_publicado  # noqa: E402
 
 
 def cargar(nombre):
@@ -29,9 +30,8 @@ wt = cargar('worktrees')
 class Ligero(unittest.TestCase):
     def test_ninguna_exclusion_tapa_una_fuente_versionada(self):
         excluidas = [p[2:] for p in wt.EXCLUIR if p.startswith('!/')]
-        versionados = subprocess.run(['git', 'ls-files', '-z'], cwd=ROOT, capture_output=True, text=True,
-                                     encoding='utf-8', check=True).stdout.split('\0')
-        tapados = [f for f in versionados if f and any(f.startswith(d) for d in excluidas)]
+        versionados = arbol_publicado.versionados(ROOT)
+        tapados = [f for f in versionados if any(f.startswith(d) for d in excluidas)]
         self.assertEqual(tapados, [], 'el checkout parcial esconde fuentes versionadas')
 
     def test_recomendaciones_no_se_excluye(self):
