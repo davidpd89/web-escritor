@@ -116,8 +116,12 @@ DETAIL_BUDGET_MAIN, DETAIL_BUDGET_PR = 1000, 250
 INDICES_WF = '.github/workflows/content-index-check.yml'
 INDICES_ACCION = '.github/actions/materializar/action.yml'
 INDICES_SIEMPRE = ('general',)
+# 16/12: también qa/*.py (QA en Python que ningún paso del grupo ejecuta), .claude/, .agents/ y la config de las
+# herramientas de los agentes (config/lecciones.json la toca toda PR que sigue la skill causa-raiz).
 INDICES_NO_PUBLICADO = re.compile(
-    r'^\.ci/|^docs/|^tests/|^[^/]+\.md$|^\.github/(?!workflows/content-index-check\.yml$|actions/)')
+    r'^\.ci/|^docs/|^tests/|^[^/]+\.md$|^\.claude/|^\.agents/|^qa/[^/]+\.py$'
+    r'|^config/(?:lecciones|agente|gpt-modos|pulso|ruleset-esperado|workers-reparto)\.json$'
+    r'|^\.github/(?!workflows/content-index-check\.yml$|actions/)')
 _GRUPO_PASO = re.compile(r"matrix\.grupo == '(\w+)'")
 
 

@@ -25,7 +25,7 @@
       dt.textContent = label; dd.textContent = value; box.append(dt, dd); summary.appendChild(box);
     });
     results.hidden = false;
-    status.textContent = `${fmt(r.wordCount)} palabras contadas. No se ha enviado ningún dato.`;
+    status.textContent = `${fmt(r.wordCount)} ${r.wordCount === 1 ? 'palabra contada' : 'palabras contadas'}. No se ha enviado ningún dato.`;
   }
 
   form.addEventListener('submit', e => { e.preventDefault(); render(); });
