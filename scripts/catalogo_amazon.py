@@ -1727,7 +1727,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     store = read_json(root / 'data/reading-publishers.json', {'schema_version': 1, 'editoriales': []})
     registry = read_json(root / 'data/editoriales.json')
     intake = read_json(root / 'data/reading-intake-config.json')
-    allowed = resolve_publishers(registry, intake.get('publisher_aliases', []))
+    allowed = resolve_publishers(registry, intake.get('publisher_aliases', []), include_existing=True)
     by_slug = {p['slug']: p for p in allowed}
     catalogue_names = {normalize_text(p['nombre']): p for p in store['editoriales']}
     catalogue_slugs = {p['slug']: p for p in store['editoriales']}

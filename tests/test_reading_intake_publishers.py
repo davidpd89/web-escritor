@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from reading_intake_publishers import relevant_publisher, resolve_publishers
+from reading_intake_publishers import linkable_publisher, relevant_publisher, resolve_publishers
 from reading_intake_core import publisher_slug
 
 
@@ -46,6 +46,24 @@ class PublisherRegistryTests(unittest.TestCase):
         self.assertFalse(relevant_publisher(item))
         item["publisher_type"] = "tradicional"
         self.assertTrue(relevant_publisher(item))
+
+    def test_existing_publisher_page_is_linkable_whatever_its_model(self):
+        for model in ("modelo editorial por verificar", "tradicional y coedición",
+                      "mixto: tradicional y autoedición"):
+            item = {"slug": "amarante", "name": "Amarante", "publish": True, "publisher_type": model}
+            self.assertFalse(relevant_publisher(item), model)
+            self.assertTrue(linkable_publisher(item), model)
+            registry = {"publishers": [item]}
+            self.assertEqual(resolve_publishers(registry), [])
+            linked = resolve_publishers(registry, include_existing=True)
+            self.assertEqual(publisher_slug("Amarante", linked), "amarante")
+        item["publish"] = False
+        self.assertFalse(linkable_publisher(item))
+
+    def test_real_registry_links_every_published_publisher(self):
+        linked = {p["slug"] for p in resolve_publishers(self.registry, include_existing=True)}
+        published = {p["slug"] for p in self.registry["publishers"] if p.get("publish")}
+        self.assertEqual(linked, published)
 
 
 if __name__ == "__main__":
