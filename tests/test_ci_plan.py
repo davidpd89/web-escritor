@@ -270,13 +270,13 @@ class Workflows(unittest.TestCase):
 
     def test_el_plan_solo_descarga_scripts_y_usa_la_copia_de_la_base(self):
         plan_wf = yaml.safe_load((ROOT / '.github/workflows/ci-plan.yml').read_text(encoding='utf-8'))
-        pasos = plan_wf['jobs']['plan']['steps']
+        pasos = [p for p in plan_wf['jobs']['plan']['steps'] if p.get('id') != 'borrador']  # ADR 0008 F2
         checkout = pasos[0]['with']
         self.assertEqual((checkout['filter'], checkout['sparse-checkout'], checkout['fetch-depth']), ('blob:none', 'scripts', 0))
         self.assertIn('git archive "${BASE_SHA:-origin/main}" scripts', pasos[1]['run'])
         salidas = set(plan_wf[True]['workflow_call']['outputs'])  # yaml lee la clave `on` como True
         self.assertEqual(salidas, {'run', 'shards', 'total', 'lane', 'detail_budget', 'force', 'routes', 'grupos',
-                                   'omitidos'})
+                                   'omitidos', 'borrador'})
         # La PR que estrena una suite se planifica con la base, que aún no la conoce (rc 2): suite completa, no rojo.
         self.assertIn('[ "$rc" -eq 2 ] || exit "$rc"', pasos[1]['run'])
 

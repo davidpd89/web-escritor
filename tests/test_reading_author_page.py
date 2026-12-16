@@ -26,6 +26,17 @@ class EditionGroupingTest(unittest.TestCase):
         groups = builder.group_editions(books)
         self.assertEqual([(m['id'], [o['id'] for o in rest]) for m, rest in groups], [('2', ['1']), ('3', ['4']), ('5', [])])
 
+    def test_an_adaptation_is_not_listed_as_another_edition_of_the_original(self):
+        # Ronda 86 (16/12): «Odisea (cómic)» (64 págs.) salía en «Otras ediciones» de «Odisea» (448 págs.); lo mismo con
+        # Don Quijote y La isla del tesoro. Un cómic con un cómic sí se agrupa; «(Mi primer cómic)» es una colección.
+        books = [{'id': '1', 'titulo': 'Odisea. Edición limitada con cantos decorados'}, {'id': '2', 'titulo': 'Odisea (cómic) (Austral Cómic)'},
+                 {'id': '3', 'titulo': 'Odisea'}, {'id': '4', 'titulo': 'Odisea (Cómic)'},
+                 {'id': '5', 'titulo': 'Pandilla Paloma 3'}, {'id': '6', 'titulo': 'Pandilla Paloma 3 (Mi primer cómic)'},
+                 {'id': '7', 'titulo': 'Croqueta 3'}, {'id': '8', 'titulo': 'Croqueta 3 (Novela grafica)'}]
+        groups = builder.group_editions(books)
+        self.assertEqual([(m['id'], [o['id'] for o in rest]) for m, rest in groups],
+                         [('1', ['3']), ('2', ['4']), ('5', ['6']), ('7', []), ('8', [])])
+
     def test_different_works_stay_apart(self):
         self.assertNotEqual(builder.edition_key('El resplandor'), builder.edition_key('Doctor Sueño'))
 

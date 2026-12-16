@@ -59,8 +59,8 @@ SHARE_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
 
 def share_button(b):
     """Botón de compartir la ficha del libro (Web Share API; sin ella copia el enlace). Lo gestiona reading-catalogue.js."""
-    return (f'<button type="button" class="catalogue-share" data-share-url="{esc(url(b))}" data-share-title="{esc(b["titulo"])}" '
-            f'aria-label="Compartir {esc(b["titulo"])}" title="Compartir">{SHARE_ICON}</button>')
+    return (f'<button type="button" class="catalogue-share" data-share-url="{esc(url(b))}" data-share-title="{esc(display_title(b["titulo"]))}" '
+            f'aria-label="Compartir {esc(display_title(b["titulo"]))}" title="Compartir">{SHARE_ICON}</button>')
 
 
 def catalogue_channel_links(icons=False):
@@ -1248,7 +1248,7 @@ def image(b, lazy=False, sizes='(max-width: 600px) 35vw, 260px', cls='catalogue-
     loading = 'loading="lazy"' if lazy else 'fetchpriority="high"'
     preview = b['portada_local'].replace('.webp', '-320.webp')
     responsive = f' srcset="{esc(preview)} 320w, {esc(b["portada_local"])} {b["portada_ancho"]}w" sizes="{esc(sizes)}"' if b['portada_local'].startswith('/assets/reading-covers/isbn-') else ''
-    alt = f'Portada de {b["titulo"]} — {b["edicion"]}' if alt is None else alt
+    alt = f'Portada de {display_title(b["titulo"])} — {b["edicion"]}' if alt is None else alt
     return f'<img class="{cls}" src="{esc(b["portada_local"])}"{responsive} alt="{esc(alt)}" width="{b["portada_ancho"]}" height="{b["portada_alto"]}" {loading} decoding="async">'
 
 
@@ -2206,7 +2206,8 @@ def facet_counts(data, books, anchor):
 
 def facet_group(key, label, options, opened=False, counts=None):
     def badge(v):
-        return f'({counts.get((key, v), 0)})' if counts is not None else ''
+        # mismo separador de miles que la web al filtrar (assets/reading-catalogue.js: fmt): «(19.980)», no «(19980)»
+        return f'({counts.get((key, v), 0):,})'.replace(',', '.') if counts is not None else ''
     # Dos nombres pueden dar el mismo valor («Grupo Anaya» y una variante): una casilla por valor, la primera,
     # o el id del input se repite (pa11y, #2042) y el filtro marca dos casillas a la vez.
     seen = set()
@@ -2537,7 +2538,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
         # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
         ribbon = novelty(b, '')
-        cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+        cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
     sort = '<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Más recientes</option><option value="fecha_asc">Más antiguos</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
     show = '<select hidden aria-label="Vista del catálogo" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>'
@@ -2684,7 +2685,8 @@ def isbn_facts_block(data, b, _pilot=False):
         who = ' de ' + ' y '.join(b['autores'][:2]) if b.get('autores') else ''
         facts.append('<p>' + esc(display_title(b['titulo']) + who) + ', esta edición: ' + esc('; '.join(own)) + '.</p>')
     key = edition_key(b['titulo'])
-    others = [x for x in same_author_books(data, b) if x['id'] != b['id'] and edition_key(x['titulo']) == key][:4]
+    own_key = work_group_key(b['titulo'])
+    others = [x for x in same_author_books(data, b) if x['id'] != b['id'] and work_group_key(x['titulo']) == own_key][:4]
     if others:
         facts.append('<p>' + esc(display_title(b['titulo'])) + ' también se publica en: ' + '; '.join(
             '<a href="' + url(x) + '">' + esc((x.get('edicion') or 'otra edición') + (f" ({x['anio_publicacion']})" if x.get('anio_publicacion') else '')) + '</a>' for x in others) + '.</p>')
@@ -2992,7 +2994,7 @@ def render_detail_page(template,main,canonical,title,description,schema,b=None):
     description=visible_meta(description)
     values={'description':description,'og:title':title,'og:description':description,'og:url':canonical,'twitter:title':title,'twitter:description':description}
     if b:
-        values.update({'og:image':SITE+b['portada_local'],'og:image:alt':'Portada de '+b['titulo'],'og:image:width':b['portada_ancho'],'og:image:height':b['portada_alto'],'twitter:image':SITE+b['portada_local'],'twitter:image:alt':'Portada de '+b['titulo']})
+        values.update({'og:image':SITE+b['portada_local'],'og:image:alt':'Portada de '+display_title(b['titulo']),'og:image:width':b['portada_ancho'],'og:image:height':b['portada_alto'],'twitter:image':SITE+b['portada_local'],'twitter:image:alt':'Portada de '+display_title(b['titulo'])})
     book=next((n for n in schema.get('@graph',[]) if n.get('@type')=='Book'),None)
     if book:
         values['og:type']='book'
@@ -3113,9 +3115,26 @@ def edition_key(title):
     return work_key(title, subtitle=False)
 
 
+# Paréntesis que, enteros, dicen que el libro es OTRA cosa que el texto original: «Odisea (cómic)» no es una edición de
+# «Odisea». Solo el paréntesis completo: «(Mi primer cómic)» es una colección y «Austral Cómic» un sello.
+ADAPTATION_BRACKET = re.compile(r'\((?:comic|novela grafica|manga|graphic novel|adaptad[ao][^)]{0,40}|'
+                                r'version (?:libre|juvenil|infantil)|resumen)\)')
+
+
+def adaptation_kind(title):
+    """'comic', 'novela grafica'… si el título lo marca como adaptación; '' si es el texto de siempre."""
+    hit = ADAPTATION_BRACKET.search(_plain(title))
+    return hit.group(0).strip('()') if hit else ''
+
+
+def work_group_key(title):
+    """Clave de «misma obra»: la de edición más el tipo de adaptación, para que un cómic no cuelgue de la novela."""
+    return edition_key(title), adaptation_kind(title)
+
+
 def edition_subject(title):
     """Lo que dicen los paréntesis que no son marca de edición: «(Química)» → «quimica»; «(Bolsillo)» → ''."""
-    parts = [a or b for a, b in BRACKETS.findall(_plain(title))]
+    parts = [a or b for a, b in BRACKETS.findall(ADAPTATION_BRACKET.sub(' ', _plain(title)))]  # la adaptación ya va en la clave
     return ' '.join(re.sub(r'[^a-z0-9]+', ' ', p).strip() for p in parts if not EDITION_WORDS.search(p)).strip()
 
 
@@ -3125,7 +3144,7 @@ def group_editions(selected):
     Turismo)») son obras distintas; uno solo (una colección, una serie) no separa nada."""
     groups = {}
     for b in selected:
-        groups.setdefault(edition_key(b['titulo']), []).append(b)
+        groups.setdefault(work_group_key(b['titulo']), []).append(b)
     out = []
     for g in groups.values():
         subjects = {edition_subject(b['titulo']) for b in g} - {''}
@@ -3523,7 +3542,7 @@ def release_milestones(selected, anchor):
         if pick:
             b = pick[0][1]
             day = publication_date_label(b)
-            rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(b['titulo']) + '</a>'
+            rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(display_title(b['titulo'])) + '</a>'
                         + (' <span class="catalogue-milestone-date">(' + esc(day) + ')</span>' if day else '') + '</li>')
     return ('<ul class="catalogue-milestones">' + ''.join(rows) + '</ul>') if rows else ''
 
@@ -3540,17 +3559,17 @@ def list_book(b, anchor, metadata, extra='', upcoming=False, new_tab=False):
     ficha_attrs = ' target="_blank" rel="noopener noreferrer"' if new_tab else ''
     ficha_tab = NEW_TAB if new_tab else ''
     if not buy:
-        return ('<li><a href="' + url(b) + '"' + ficha_attrs + '>' + image(b, True) + '<span>' + esc(b['titulo']) + '</span>' + ficha_tab + '</a><p>' + metadata + '</p>' + extra + '</li>')
+        return ('<li><a href="' + url(b) + '"' + ficha_attrs + '>' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span>' + ficha_tab + '</a><p>' + metadata + '</p>' + extra + '</li>')
     amazon = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
     suffix = '' if upcoming else buy_suffix(b, anchor)
     if upcoming:
-        text, label = 'Ver en Amazon', 'Ver «' + b['titulo'] + '» en Amazon (otra pestaña)'
+        text, label = 'Ver en Amazon', 'Ver «' + display_title(b['titulo']) + '» en Amazon (otra pestaña)'
     else:
         text = ('<span class="catalogue-list-buy__fmt">' + esc(suffix[3:]) + '</span> en Amazon') if suffix else 'Comprar en Amazon'
-        label = 'Comprar «' + b['titulo'] + '» en Amazon' + suffix + ' (otra pestaña)'
-    return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(b['titulo']) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span></a><p>' + metadata + '</p>' + extra
+        label = 'Comprar «' + display_title(b['titulo']) + '» en Amazon' + suffix + ' (otra pestaña)'
+    return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(display_title(b['titulo'])) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span></a><p>' + metadata + '</p>' + extra
             + '<p class="catalogue-list-actions"><a class="catalogue-list-buy" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(label) + '">' + text + ' <span aria-hidden="true">↗</span></a>'
-            + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(b['titulo']) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
+            + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(display_title(b['titulo'])) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
 
 
 def _book_items(selected, notes=None, anchor=None):
@@ -4516,12 +4535,12 @@ def publisher_card(r, lazy=True):
     count = len(bs)
     owner = '' if r['owner'] == 'Sellos independientes' else r['owner']
     names = r['authors']
-    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{image(bs[0], lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + bs[0]["titulo"])}</a>'
+    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{image(bs[0], lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(bs[0]["titulo"]))}</a>'
             + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
             + f'<h3><a {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{esc(p["nombre"])}</a></h3>'
             + f'<p class="author-book-count"><strong>{count}</strong> {"libro" if count == 1 else "libros"} en el catálogo · {names} {"autor" if names == 1 else "autores"}</p>'
             + (f'<p class="catalogue-author">{esc(owner)}</p>' if owner else '<p class="catalogue-author">Sello independiente</p>')
-            + f'<p class="catalogue-card__description">{esc(", ".join(b["titulo"] for b in bs[:2]))}{"…" if count > 2 else ""}</p>'
+            + f'<p class="catalogue-card__description">{esc(", ".join(display_title(b["titulo"]) for b in bs[:2]))}{"…" if count > 2 else ""}</p>'
             + f'<a class="text-action catalogue-card__ficha" href="{publisher_url(p)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(p["nombre"])} (se abre en otra pestaña)">Ver ficha</a>'
             + f'<a class="catalogue-buy-link catalogue-card__buy" {amazon} aria-label="Ver los libros de {esc(p["nombre"])} en Amazon (otra pestaña)">Sus libros en Amazon <span aria-hidden="true">↗</span></a></div></li>')
 

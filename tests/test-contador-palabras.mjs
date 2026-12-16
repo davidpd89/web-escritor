@@ -54,4 +54,29 @@ function ok(cond, msg) { if (!cond) throw new Error(msg); }
   ok(api.formatReadingTime(120) === '2 h', `formatReadingTime 120 -> obtenido ${api.formatReadingTime(120)}`);
 }
 
+// Guion, raya corta o apóstrofo sueltos no son palabras («- Hola» como diálogo, «a - b»).
+{
+  ok(api.count('a - b').wordCount === 2, `«a - b» debe dar 2 palabras, dio ${api.count('a - b').wordCount}`);
+  ok(api.count('- Hola\n- Adiós').wordCount === 2, 'rayas de diálogo con guion no cuentan como palabra');
+  ok(api.count("'' - ''").wordCount === 0, 'solo signos: 0 palabras');
+  ok(api.count("Ana-María d'Artagnan -y-").wordCount === 3, 'guion y apóstrofo dentro de la palabra sí cuentan');
+}
+
+// Un emoji (incluido el compuesto con ZWJ) es 1 carácter, no 2 unidades UTF-16.
+{
+  const r = api.count('😀😀 hi');
+  ok(r.charsWithSpaces === 5, `«😀😀 hi» debe medir 5 caracteres, midió ${r.charsWithSpaces}`);
+  ok(r.charsNoSpaces === 4, `sin espacios debe medir 4, midió ${r.charsNoSpaces}`);
+  ok(api.count('👨‍👩‍👧').charsWithSpaces === 1, 'familia con ZWJ = 1 carácter');
+}
+
+// Sin puntuación final no hay coste cuadrático: 200.000 caracteres sin un solo punto.
+{
+  const t0 = Date.now();
+  const r = api.count('palabra '.repeat(25000));
+  ok(Date.now() - t0 < 1500, `texto largo sin puntuación tardó ${Date.now() - t0} ms`);
+  ok(r.wordCount === 25000 && r.sentenceCount === 1, 'recuento correcto sin puntuación final');
+  ok(api.count('Uno... dos.').sentenceCount === 2 && api.count('Hola. Adiós!').sentenceCount === 2, 'frases con puntuación intactas');
+}
+
 console.log('tests/test-contador-palabras: OK');

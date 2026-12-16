@@ -50,13 +50,19 @@ class FacetCountTests(unittest.TestCase):
         self.assertIn('<span>Novela</span><small data-facet-count>(411)</small>', html)
         self.assertIn('<span>Poesía</span><small data-facet-count>(0)</small>', html)
 
+    def test_facet_box_separa_los_miles_como_la_web_al_filtrar(self):
+        html = m.facet_group('formato', 'Formato', [('tapa-blanda', 'Tapa blanda'), ('kindle', 'Kindle')],
+                             counts={('formato', 'tapa-blanda'): 19980, ('formato', 'kindle'): 999})
+        self.assertIn('<small data-facet-count>(19.980)</small>', html)
+        self.assertIn('<small data-facet-count>(999)</small>', html)
+
 
 class BuiltHubTests(unittest.TestCase):
     def test_built_hub_has_every_facet_counted(self):
         html = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
         boxes = re.findall(r'<small data-facet-count>([^<]*)</small>', html)
         self.assertTrue(boxes)
-        self.assertEqual([b for b in boxes if not re.fullmatch(r'\(\d+\)', b)], [])
+        self.assertEqual([b for b in boxes if not re.fullmatch(r'\((?:\d{1,3}(?:\.\d{3})*)\)', b)], [])
 
     def test_valor_repetido_una_sola_casilla(self):
         # #2042: dos nombres de grupo con el mismo slug repetían el id del input (pa11y en /autores/).

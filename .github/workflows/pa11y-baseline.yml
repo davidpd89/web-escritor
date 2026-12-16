@@ -2,6 +2,7 @@ name: Accessibility baseline (Pa11y)
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   push:
     branches: [main]
     paths:
@@ -206,6 +207,11 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
+      - name: Borrador sin CI pesada
+        if: needs.plan.outputs.borrador == 'true'
+        run: |
+          echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
+          exit 1
       - name: Aggregate shard results
         env:
           RESULT: ${{ needs.pa11y-shard.result }}
