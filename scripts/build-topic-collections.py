@@ -22,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto  # noqa: E402
+from fecha_es import fecha_larga  # noqa: E402
 
 SITE = "https://davidportodiaz.com"
 INDEX_URL = f"{SITE}/cuaderno/temas/"
@@ -493,7 +494,7 @@ def render_hub(coll: dict) -> str:
         # "lista de 4 elementos" en un <ul> y "lista ordenada" en un <ol>, que
         # es justo la diferencia que importa aqui.
         + f'<section class="cuaderno-topic-itinerary" aria-label="Piezas de la colección"><{"ol" if is_series else "ul"} class="cuaderno-topic-steps">{"".join(items_html)}</{"ol" if is_series else "ul"}></section>'
-        + f'<section class="cuaderno-topics-tail"><p class="cuaderno-topic-revision">Revisión de esta colección: <time datetime="{esc(coll["updated"])}">{esc(coll["updated"])}</time></p>'
+        + f'<section class="cuaderno-topics-tail"><p class="cuaderno-topic-revision">Revisión de esta colección: <time datetime="{esc(coll["updated"])}">{esc(fecha_larga(coll["updated"]))}</time></p>'
         + '<nav class="cuaderno-topics-tail__links" aria-label="Continuar en el Cuaderno"><a class="cuaderno-topics-link" href="/cuaderno/temas/">← Todas las colecciones</a><span aria-hidden="true">·</span><a class="cuaderno-topics-link" href="/cuaderno/">Volver al Cuaderno</a></nav></section>'
         + "</main>"
     )
