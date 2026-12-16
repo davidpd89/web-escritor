@@ -118,7 +118,7 @@ y la QA. Lo que queda es dejar de versionar y vigilar.
 - `tests/test_corte_generados.py`: todo workflow que sirve o empaqueta el sitio materializa antes.
 - `tests/test_materializar_generados.py`: las fuentes son el cierre de los builders.
 - Los `--check` de los builders en la CI: paridad de lo versionado mientras siga en git.
-- Lección `generado-sin-materializar` en `config/lecciones.json`.
+- Lección `generado-sin-materializar` en `config/lecciones/<id>.json`.
 
 ## Fuentes
 

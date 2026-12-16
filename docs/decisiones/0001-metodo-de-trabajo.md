@@ -32,7 +32,7 @@ David pide un método que se cumpla solo: «no quiero que seas un bebé siempre 
 
 Opción 3, mínima:
 
-- `config/lecciones.json`: registro de lecciones (id, clase, invariante, control, adr, estado). Una lección solo está
+- `config/lecciones/<id>.json`: registro de lecciones (id, clase, invariante, control, adr, estado). Una lección solo está
   **automatica** si un control que existe en el repo detecta que se repite; si no, **revision-manual**.
 - `tests/test_lecciones.py`: valida el registro (los controles existen), los ADR (secciones de la plantilla) y que
   AGENTS.md, CLAUDE.md y las skills no contengan instrucciones prohibidas.

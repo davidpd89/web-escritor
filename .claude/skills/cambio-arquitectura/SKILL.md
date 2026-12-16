@@ -25,6 +25,6 @@ ADR: `docs/decisiones/0001-metodo-de-trabajo.md`. Un arreglo corriente no pasa p
    `continue-on-error` o solo informe) hasta demostrar paridad con datos reales varios días. Solo entonces sustituye
    a lo viejo, en una PR aparte y reversible.
 6. **Control.** Lo que impide volver atrás sin darse cuenta (test, check, hook) entra con el cambio; si aún no
-   existe, lección `revision-manual` en `config/lecciones.json`.
+   existe, lección `revision-manual` en `config/lecciones/<id>.json`.
 
 No: rehacer a mano lo que funciona, cambiar varias piezas a la vez, ni cortar lo viejo sin la paridad.

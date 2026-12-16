@@ -37,9 +37,11 @@ def decisiones():
 
 def lecciones_manuales():
     try:
-        datos = json.loads((RAIZ / 'config' / 'lecciones.json').read_text(encoding='utf-8'))
-    except (OSError, ValueError):
-        return ['- (config/lecciones.json no se pudo leer)']
+        sys.path.insert(0, str(RAIZ / 'scripts' / 'agente'))
+        from lecciones import cargar
+        datos = cargar()
+    except (OSError, ValueError, KeyError, ImportError):
+        return ['- (config/lecciones/ no se pudo leer)']
     return [f"- {l['id']}: {l['invariante']}" for l in datos['lecciones'] if l['estado'] == 'revision-manual']
 
 
@@ -62,7 +64,7 @@ def informe():
     partes = ['## Método (docs/decisiones/0001-metodo-de-trabajo.md)',
               'Antes de arreglar: skill /causa-raiz. Antes de cambiar arquitectura: /cambio-arquitectura (rondas GPT + ADR).',
               'Para juntar PR: /integrar-lote. Una lección solo está cerrada si un control automático la detecta '
-              '(config/lecciones.json); guarda.py bloquea las órdenes ya registradas.']
+              '(config/lecciones/<id>.json); guarda.py bloquea las órdenes ya registradas.']
     for cabecera, filas in (('Decisiones (ADR)', decisiones()), ('Lecciones sin control automático', lecciones_manuales()),
                             ('Pendientes abiertos', pendientes()), ('Skills del repo', [', '.join(skills())])):
         if filas and any(filas):

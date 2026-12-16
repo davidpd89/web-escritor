@@ -30,7 +30,7 @@ Qué cambia, qué se rompe o se pierde, qué hay que vigilar. Fases si es increm
 ## Control automático
 
 Qué test, check o hook impide volver atrás sin darse cuenta. Si aún no existe, decirlo y abrir la lección en
-config/lecciones.json como revision-manual.
+config/lecciones/<id>.json como revision-manual.
 
 ## Fuentes
 

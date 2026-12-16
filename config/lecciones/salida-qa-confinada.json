@@ -1,0 +1,10 @@
+{
+  "id": "salida-qa-confinada",
+  "clase": "Scripts de qa/ que escriben el informe donde diga un argumento (--json RUTA, --salida DIR): SonarCloud lo marca como path traversal y la PR queda en rojo (cuatro PR seguidas, #2325-#2329).",
+  "invariante": "Los informes de QA solo usan el último componente del argumento y se escriben en qa-artifacts/ (qa/salida_qa.py, qa/lib/salida-qa.mjs) o en la carpeta fija del workflow.",
+  "control": [
+    "tests/test_qa_salida_confinada.py",
+    "qa/lib/salida-qa.mjs"
+  ],
+  "estado": "automatica"
+}

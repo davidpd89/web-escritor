@@ -2,7 +2,7 @@
 """Hook PreToolUse de Claude Code: bloquea las órdenes que ya rompieron algo y tienen lección registrada.
 
 El agente no tiene que acordarse: el hook lee la orden (Bash o PowerShell) antes de ejecutarla y, si choca con
-una lección de config/lecciones.json, sale con código 2 y el motivo en stderr (Claude Code lo bloquea y se lo
+una lección de config/lecciones/<id>.json, sale con código 2 y el motivo en stderr (Claude Code lo bloquea y se lo
 enseña al agente). Cualquier error interno deja pasar la orden: el hook no puede convertirse en un bloqueo nuevo.
 
 ADR: docs/decisiones/0001-metodo-de-trabajo.md. Configuración: .claude/settings.json.

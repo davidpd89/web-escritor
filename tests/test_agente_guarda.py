@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """scripts/agente/guarda.py: bloquea lo que tiene lección registrada y deja pasar todo lo demás.
 
-Cada bloqueo es una lección de config/lecciones.json convertida en barrera (docs/decisiones/0001-metodo-de-trabajo.md).
+Cada bloqueo es una lección de config/lecciones/<id>.json convertida en barrera (docs/decisiones/0001-metodo-de-trabajo.md).
 """
 import importlib.util
 import json

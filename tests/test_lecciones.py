@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
-"""config/lecciones.json y docs/decisiones/: el método se comprueba solo (docs/decisiones/0001-metodo-de-trabajo.md).
+"""config/lecciones/ y docs/decisiones/: el método se comprueba solo (docs/decisiones/0001-metodo-de-trabajo.md).
 
 - Cada lección tiene los campos del registro; una 'automatica' solo vale si todos sus controles existen en el repo
   (si alguien borra o renombra el control, esta prueba lo dice) y una 'revision-manual' explica qué falta.
 - Cada ADR numerado tiene las secciones de la plantilla y un estado válido.
 - AGENTS.md, CLAUDE.md y las skills no mandan hacer nada de prohibido_en_instrucciones.
 """
-import json
 import re
+import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
-datos = json.loads((RAIZ / 'config' / 'lecciones.json').read_text(encoding='utf-8'))
+sys.path.insert(0, str(RAIZ / 'scripts' / 'agente'))
+from lecciones import cargar  # noqa: E402
+
+# Un fichero por lección (lección lecciones-un-fichero): el viejo registro único no puede volver.
+assert not (RAIZ / 'config' / 'lecciones.json').exists(), 'config/lecciones.json volvió: pásalo a config/lecciones/<id>.json (una lección por fichero)'
+datos = cargar()
 
 CAMPOS = {'id', 'clase', 'invariante', 'control', 'estado'}
 ESTADOS = {'automatica', 'revision-manual'}
@@ -21,6 +26,7 @@ for l in datos['lecciones']:
     assert not falta, f"{l.get('id')}: faltan {sorted(falta)}"
     assert re.fullmatch(r'[a-z0-9-]+', l['id']), l['id']
     assert l['id'] not in vistos, f"id repetido: {l['id']}"
+    assert l['_fichero'] == f"{l['id']}.json", f"{l['_fichero']}: el nombre del fichero debe ser el id ({l['id']}.json)"
     vistos.add(l['id'])
     assert l['estado'] in ESTADOS, (l['id'], l['estado'])
     assert isinstance(l['control'], list) and l['control'], f"{l['id']}: control vacío"

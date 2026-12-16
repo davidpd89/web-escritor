@@ -126,7 +126,11 @@ export function runGate({ input = DEFAULT_INPUT, output = DEFAULT_OUTPUT, mode =
 const isCli = process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === import.meta.url;
 if (isCli) {
   const input = process.env.TEXT_RESILIENCE_REPORT || process.argv[2] || DEFAULT_INPUT;
-  const output = process.env.TEXT_RESILIENCE_GATE_OUT || process.argv[3] || DEFAULT_OUTPUT;
+  // Solo cuenta el nombre: el informe va siempre junto al de reflow (artifacts/sitewide-reflow/), que es lo que
+  // sube el workflow. Escribir donde diga el argumento es path traversal (lección salida-qa-confinada).
+  const nombre = path.basename(process.env.TEXT_RESILIENCE_GATE_OUT || process.argv[3] || DEFAULT_OUTPUT);
+  if (!nombre || nombre === '.' || nombre === '..') throw new Error('TEXT_RESILIENCE_GATE_OUT no válido');
+  const output = path.join(path.dirname(DEFAULT_OUTPUT), nombre);
   const mode = process.env.TEXT_RESILIENCE_GATE_MODE || 'report';
   runGate({ input, output, mode });
 }

@@ -13,7 +13,7 @@
 
 ## Método
 
-- Decisiones de arquitectura en `docs/decisiones/` (ADR); lecciones con su control en `config/lecciones.json`.
+- Decisiones de arquitectura en `docs/decisiones/` (ADR); lecciones con su control en `config/lecciones/<id>.json`.
   Ante un fallo: skill `causa-raiz`; ante un cambio de arquitectura: `cambio-arquitectura`; lotes: `integrar-lote`.
 - En Claude Code, `.claude/settings.json` carga el estado al empezar (`scripts/agente/inicio.py`) y bloquea las
   órdenes con lección registrada (`scripts/agente/guarda.py`). PR vetadas: `config/agente.json`.
