@@ -1,0 +1,9 @@
+{
+  "id": "formatos-digitales-se-encuentran-y-se-aceptan",
+  "clase": "carga",
+  "invariante": "El Kindle y el audiolibro que Amazon vende llegan a la ficha: se buscan con el título corto y el autor (el título entero con subtítulo y serie devolvía vacío), el audiolibro de Audible se busca aparte (índice Books con «audible»; el Kindle Store no lo trae) y su encuadernación «Audible Audiolibro» se traduce; el mismo título con otra serie o subtítulo vale si coincide el autor, y un Kindle a 0,99 € es un precio real. Un libro que entra con precio del día se busca esa misma noche. Una muestra real de 60 fichas (11/12) dio 9 libros sin su Kindle y 2 sin audio por estas causas.",
+  "control": [
+    "tests/test_reading_formatos_digitales.py"
+  ],
+  "estado": "automatica"
+}

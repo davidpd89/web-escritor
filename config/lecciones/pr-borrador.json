@@ -1,0 +1,11 @@
+{
+  "id": "pr-borrador",
+  "clase": "integración",
+  "invariante": "Las PR del agente se abren sin --draft: un borrador no se fusiona y el bot repite el fallo (#1617).",
+  "control": [
+    "scripts/agente/guarda.py",
+    "tests/test_agente_guarda.py"
+  ],
+  "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+  "estado": "automatica"
+}

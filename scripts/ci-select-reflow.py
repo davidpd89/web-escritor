@@ -51,7 +51,7 @@ SAFE_IGNORE = (
     "qa/*.py",
     ".claude/*",
     ".agents/*",
-    "config/lecciones.json",
+    "config/lecciones/*",
     "config/agente.json",
     "config/gpt-modos.json",
     "config/pulso.json",
