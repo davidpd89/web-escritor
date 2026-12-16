@@ -1,0 +1,188 @@
+"""Sinopsis cortadas por la FUENTE: detector y reparador únicos (15/12/2026).
+
+Dos cortes que no hacemos nosotros (medido sobre data/reading-catalogue/libros, ver
+.ci/samuel57-sinopsis-cortadas-2026-12-15.md):
+- Planeta sirve un adelanto de unos 400 caracteres que acaba en «...» (292 fichas).
+- todostuslibros/Penguin sirven el bloque visible de la sinopsis, cortado a mitad de palabra
+  («…sociedades ibér», caso Antequera, isbn-9791388381577).
+
+NO son cortes (y no se tocan): la sinopsis_breve acaba en «…» a propósito; un «...» de suspense en la
+sinopsis de otra editorial («...el humanitarismo...»); firmas, listas de reseñas, títulos o series sin punto final.
+
+Reparación: se recorta a la última frase completa; si queda demasiado corta, se descarta la sinopsis_completa
+(la ficha sigue con su sinopsis_breve). Lo mismo importa `reparar_en_origen` (regla `sinopsis_cortada`) y lo usa el
+contrato tests/test_reading_sinopsis_cortada.py: lo que el contrato rechaza es exactamente lo que se repara.
+
+Uso sobre los datos existentes (mismo código que la carga):
+    python scripts/reading_sinopsis_corte.py            # solo informa
+    python scripts/reading_sinopsis_corte.py --aplicar  # reescribe los trozos de data/reading-catalogue/libros
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from bisect import bisect_left
+from collections import Counter
+from functools import lru_cache
+from pathlib import Path
+from urllib.parse import urlsplit
+
+SALTO = chr(10)
+PUNTOS_SUSPENSIVOS = '...'
+LONGITUD_ADELANTO_PLANETA = 450   # los adelantos miden 200-400; más largo con «...» es suspense del texto
+MINIMO_TRAS_RECORTAR = 100        # caracteres: por debajo no hay sinopsis que merezca la pena publicar
+FRASE_FIN = re.compile(r'[.!?…][»”"’)\]]*(?=\s|$)')
+PALABRAS = re.compile(r'[^\W\d_]+(?:[-’\'][^\W\d_]+)*')
+# Palabras funcionales: un texto que acaba en una de ellas sin puntuación está cortado, no «acabado en nombre».
+VACIAS = frozenset('a al ante con contra de del desde e el en entre es ha hay la las le les lo los me mi mis ni no o para'
+                   ' por que se si sin sobre su sus te tu un una uno unos unas y ya'.split())
+VOCABULARIO = Path(__file__).resolve().parents[1] / 'config' / 'vocabulario-sinopsis.txt'
+MINIMO_VOCABULARIO = 5   # veces que una palabra aparece completa (no al final de un texto) para entrar en el vocabulario
+
+
+@lru_cache(maxsize=1)
+def _vocabulario():
+    """Palabras completas de las sinopsis (config/vocabulario-sinopsis.txt), ordenadas. Vacío si falta el fichero."""
+    try:
+        return tuple(sorted(set(VOCABULARIO.read_text(encoding='utf-8').split())))
+    except OSError:
+        return ()
+
+
+def _palabra_truncada(palabra):
+    """True si no es una palabra conocida pero sí el comienzo de una conocida («entrev» → «entrevistas»)."""
+    vocab = _vocabulario()
+    palabra = palabra.lower()
+    if len(palabra) < 3 or not vocab:
+        return False
+    i = bisect_left(vocab, palabra)
+    if i < len(vocab) and vocab[i] == palabra:
+        return False
+    return i < len(vocab) and vocab[i].startswith(palabra) and len(vocab[i]) >= len(palabra) + 2
+
+
+def _host(url):
+    return (urlsplit(url or '').hostname or '').removeprefix('www.')
+
+
+def _frases(texto):
+    """Finales de frase reales: «Dr.», «No.», «W.» (abreviatura o inicial en mayúscula) y «...» no cierran frase."""
+    return [m for m in FRASE_FIN.finditer(texto)
+            if texto[m.start() - 1:m.start()] != '.'   # «fueres...» no cierra frase: es el adelanto cortado
+            and not re.search(r'(?<![^\W\d_])(?:[A-ZÁÉÍÓÚÑ]|Dra?|Sra?|Prof|No|Nº|Fr|Mons)\.$', texto[:m.end()])]
+
+
+def _cola(texto):
+    """Lo que sigue a la última frase terminada del último párrafo, y si ese párrafo tiene alguna frase terminada."""
+    parrafo = texto.rsplit('\n\n', 1)[-1]
+    fines = _frases(parrafo)
+    if not fines:
+        return parrafo, False
+    return parrafo[fines[-1].end():], True
+
+
+def sinopsis_cortada(texto, fuente_url=''):
+    """Motivo si la sinopsis está cortada por la fuente; None si cumple o si no se puede asegurar."""
+    if not isinstance(texto, str):
+        return None
+    texto = texto.rstrip()
+    if (texto.endswith(PUNTOS_SUSPENSIVOS) and not texto.endswith('....') and _host(fuente_url) == 'planetadelibros.com'
+            and len(texto) <= LONGITUD_ADELANTO_PLANETA):
+        return 'adelanto de Planeta cortado con «...»'
+    if not texto or not (texto[-1].isalpha() or texto[-1] == ','):
+        return None   # acaba en puntuación o cifra (firma, serie, reseña): no hay corte demostrable
+    cola, hay_prosa = _cola(texto)
+    palabras = PALABRAS.findall(cola)
+    if (texto[-1].isalpha() and (hay_prosa and len(palabras) >= 3 or len(palabras) >= 6)
+            and not palabras[-1].isupper() and len(palabras) >= 2
+            and (palabras[-1][0].islower() or palabras[-2][0].islower())   # «José Luis Ara»: lista de nombres, no corte
+            and (palabras[-1][0].islower() or len(palabras[-1]) >= 5)   # «Grit», «Mac»: nombres cortos, se conservan
+            and _palabra_truncada(palabras[-1])):
+        return 'palabra cortada a mitad'   # «…numerosas entrev»: la última no existe y empieza una que sí
+    if texto[-1] not in 'abcdefghijklmnopqrstuvwxyzáéíóúüñç,':
+        return None   # acaba en mayúscula (firma, serie, reseña): no hay corte demostrable
+    if not hay_prosa or not palabras:
+        return None   # párrafo sin ninguna frase terminada: lista, título o firma
+    ultima = palabras[-1]
+    if not ultima[0].islower():
+        return None   # «… El País», «Resumen», «Filología Inglesa»: firma o rótulo, no una frase cortada
+    if len(palabras) >= 6 or texto[-1] == ',' or ultima.lower() in VACIAS:
+        return 'frase cortada sin puntuación final'
+    if len(palabras) >= 3 and len(ultima) <= 4:
+        return 'palabra cortada a mitad'
+    return None
+
+
+def recortar_a_frase(texto):
+    """La sinopsis hasta su última frase completa, o '' si queda demasiado corta."""
+    texto = texto.rstrip()
+    if texto.endswith(PUNTOS_SUSPENSIVOS):
+        texto = texto[:-len(PUNTOS_SUSPENSIVOS)].rstrip()
+    fines = _frases(texto)
+    corte = texto[:fines[-1].end()].rstrip() if fines else ''
+    return corte if len(corte) >= MINIMO_TRAS_RECORTAR else ''
+
+
+def detecta_sinopsis_cortada(book):
+    return sinopsis_cortada(book.get('sinopsis_completa'), book.get('sinopsis_fuente_url'))
+
+
+def repara_sinopsis_cortada(book, ctx=None):
+    """Recorta a la última frase completa o descarta la sinopsis_completa. Devuelve los campos cambiados."""
+    if not detecta_sinopsis_cortada(book):
+        return 0
+    arreglada = recortar_a_frase(book['sinopsis_completa'])
+    if arreglada:
+        book['sinopsis_completa'] = arreglada
+    else:
+        del book['sinopsis_completa']
+    return 1
+
+
+# --- datos existentes -----------------------------------------------------------------------------------------------
+def aplicar(raiz, escribir=False):
+    """Pasa el mismo reparador por cada trozo del catálogo. Devuelve (reparadas, descartadas, motivos, ids)."""
+    reparadas = descartadas = 0
+    motivos, ids = {}, []
+    for ruta in sorted((raiz / 'data/reading-catalogue/libros').glob('*.json')):
+        libros = json.loads(ruta.read_text(encoding='utf-8'))
+        cambiado = False
+        for libro in libros:
+            motivo = detecta_sinopsis_cortada(libro)
+            if not motivo:
+                continue
+            repara_sinopsis_cortada(libro)
+            motivos[motivo] = motivos.get(motivo, 0) + 1
+            ids.append(libro.get('id'))
+            descartadas += 'sinopsis_completa' not in libro
+            reparadas += 'sinopsis_completa' in libro
+            cambiado = True
+        if cambiado and escribir:
+            ruta.write_text(json.dumps(libros, ensure_ascii=False, sort_keys=True, indent=2) + '\n',
+                            encoding='utf-8', newline='\n')
+    return reparadas, descartadas, motivos, ids
+
+
+def generar_vocabulario(raiz):
+    """Escribe config/vocabulario-sinopsis.txt con las palabras completas (no finales de texto) de todas las sinopsis."""
+    veces = Counter()
+    for ruta in (raiz / 'data/reading-catalogue/libros').glob('*.json'):
+        for libro in json.loads(ruta.read_text(encoding='utf-8')):
+            texto = libro.get('sinopsis_completa')
+            if isinstance(texto, str) and texto.strip():
+                palabras = [p.lower() for p in PALABRAS.findall(texto.rstrip())]
+                veces.update(palabras[:-1] if texto.rstrip()[-1].isalpha() else palabras)
+    entran = sorted(p for p, n in veces.items() if n >= MINIMO_VOCABULARIO)
+    (raiz / 'config' / 'vocabulario-sinopsis.txt').write_text(SALTO.join(entran) + SALTO, encoding='utf-8', newline=SALTO)
+    return len(entran)
+
+
+if __name__ == '__main__':
+    if '--vocabulario' in sys.argv:
+        print(generar_vocabulario(Path(__file__).resolve().parents[1]))
+        sys.exit(0)
+    raiz = Path(__file__).resolve().parents[1]
+    reparadas, descartadas, motivos, ids = aplicar(raiz, escribir='--aplicar' in sys.argv)
+    print(json.dumps({'recortadas': reparadas, 'descartadas': descartadas, 'motivos': motivos,
+                      'aplicado': '--aplicar' in sys.argv}, ensure_ascii=False))
