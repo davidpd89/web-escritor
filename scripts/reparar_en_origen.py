@@ -34,8 +34,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import (editorial_al_final, grita_al_inicio, is_shouting, sin_editorial_en_titulo, tidy_title,  # noqa: E402
-                            titulo_legible)
+from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, sin_basura_de_fuente,  # noqa: E402
+                            sin_editorial_en_titulo, tidy_title, titulo_legible)
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
 
@@ -109,6 +109,32 @@ def detecta_editorial_en_titulo(book):
 
 def repara_editorial_en_titulo(book, ctx):
     return cambiar_titulo(book, sin_editorial_en_titulo(_titulo(book), book.get('editorial')))
+
+
+# --- basura de la fuente en título o autor («: null», «#¡REF!», «Bach NULL») -----------------------------------------
+def detecta_basura_fuente(book):
+    titulo = basura_de_fuente(_titulo(book))
+    if titulo:
+        return f'basura de la fuente en el título: «{titulo}»'
+    for autor in book.get('autores') or []:
+        if basura_de_fuente(autor, autor=True):
+            return f'basura de la fuente en el autor: «{autor}»'
+    return None
+
+
+def repara_basura_fuente(book, ctx):
+    """Quita el valor vacío del título y del autor, y lo mismo de la descripción que los repite. No inventa nada: si
+    quitar la basura dejara el campo en blanco, no se toca (queda a cuarentena por título/autor vacío)."""
+    cambios = cambiar_titulo(book, sin_basura_de_fuente(_titulo(book)))
+    autores = [a for a in book.get('autores') or [] if isinstance(a, str)]
+    nuevos = [sin_basura_de_fuente(a, autor=True) for a in autores]
+    for viejo, nuevo in zip(autores, nuevos):
+        if nuevo != viejo and isinstance(book.get('descripcion_breve'), str):
+            book['descripcion_breve'] = book['descripcion_breve'].replace(f', de {viejo}', f', de {nuevo}')
+    if nuevos != autores:
+        book['autores'] = nuevos
+        cambios += 1
+    return cambios
 
 
 # --- título/autor vacío o ilegible ---------------------------------------------------------------------------------
@@ -204,6 +230,14 @@ def repara_dos_puntos(book, ctx):
 
 # --- precios y fechas de oferta (test_market_published_offer_chronology.test_price_dates) ---------------------------
 PRECIO_MINIMO_CENTIMOS = 100  # por debajo es un precio mal leído (99 de un ebook: 10 de las últimas 14 cargas)
+# Por encima es una oferta de un vendedor externo, no el precio del libro (15/12/2026, lector real: «Culpa la tienes tú»
+# de Quico Espino a 531,00 € y «Magritte» en tapa blanda a 1000,00 €). Medido en los 32.190 precios del catálogo: la
+# tapa blanda, el ebook y el audiolibro reales llegan a 495 € (diccionario jurídico) y la tapa dura a 700 € (fotolibro).
+PRECIO_MAXIMO_CENTIMOS = {'tapa-blanda': 50000, 'ebook': 50000, 'audiolibro': 50000, 'tapa-dura': 100000}
+
+
+def precio_fuera_de_rango(precio, formato):
+    return precio < PRECIO_MINIMO_CENTIMOS or precio > PRECIO_MAXIMO_CENTIMOS.get(formato, 100000)
 
 
 def _fecha(texto):
@@ -225,7 +259,7 @@ def precio_incumple(book, option, hoy=None):
     precio = option.get('precio_centimos')
     if not isinstance(precio, int) or isinstance(precio, bool):
         return 'precio no entero'
-    if precio < PRECIO_MINIMO_CENTIMOS:
+    if precio_fuera_de_rango(precio, option.get('formato')):
         return 'precio sospechoso'
     return None
 
@@ -256,7 +290,7 @@ def repara_precios(book, ctx, hoy=None):
             opcion['fecha_verificacion'] = revision.isoformat()
             cambios += 1
         precio = opcion['precio_centimos']
-        if not isinstance(precio, int) or isinstance(precio, bool) or precio < PRECIO_MINIMO_CENTIMOS:
+        if not isinstance(precio, int) or isinstance(precio, bool) or precio_fuera_de_rango(precio, opcion.get('formato')):
             opcion.pop('precio_centimos')
             opcion.pop('precio_referencia_centimos', None)  # una referencia sin precio no se puede mostrar
             cambios += 1
@@ -338,6 +372,7 @@ REGLAS = {
     'precios': Regla('precios', detecta_precios, repara_precios),
     'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
+    'basura_fuente': Regla('basura_fuente', detecta_basura_fuente, repara_basura_fuente),
     'texto_nulo': Regla('texto_nulo', detecta_texto_nulo, repara_texto_nulo),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
@@ -363,7 +398,8 @@ REGLAS_DE_LOTE = {
                     'distintas con el mismo primer autor); detector: titulos_repetidos',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
-FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible'}
+FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
+                        'test_basura_fuente_smoke': 'basura_fuente'}
 
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.

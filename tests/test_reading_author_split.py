@@ -105,6 +105,21 @@ class AuthorSplitTest(unittest.TestCase):
         self.assertEqual(split_authors(["Hyūga Natsu Hyuganatsu / Touko Shino"]), ["Hyūga Natsu", "Touko Shino"])
         self.assertEqual(split_authors(["Ana López", "ANA LÓPEZ"]), ["Ana López"])
 
+    def test_barra_sin_espacios_separa_personas_y_los_anios_de_vida_no_son_del_nombre(self):
+        # 15/12/2026, lector real: «Cyril Lieron/Benoît Dahan» era una sola autora en la ficha y «José María 1860-1933
+        # Vargas Vila» no coincidía con la ficha «José María Vargas Vila».
+        for raw, esperado in (("Cyril Lieron/Benoît Dahan", ["Cyril Lieron", "Benoît Dahan"]),
+                              ("Delitte/ Baiguera", ["Delitte", "Baiguera"]),
+                              ("Juan Díaz Canales/ Rubén Pellejero", ["Juan Díaz Canales", "Rubén Pellejero"]),
+                              ("José María 1860-1933 Vargas Vila", ["José María Vargas Vila"]),
+                              ("Ramón de 1817-1901 Campoamor", ["Ramón de Campoamor"]),
+                              ("Ana López (1950-2001)", ["Ana López"])):
+            self.assertEqual(split_authors([raw]), esperado, raw)
+            self.assertEqual(split_authors(esperado), esperado)  # idempotente
+        # Un solo año o un número que es del nombre no se toca.
+        for raw in ("72 Kilos", "Animalize21", "Hà Nội 1988"):
+            self.assertEqual(split_authors([raw]), [raw])
+
     def test_roles_are_not_part_of_the_name(self):
         self.assertEqual(split_authors(["(Ed.) Jose Rico Paves"]), ["Jose Rico Paves"])
         self.assertEqual(split_authors(["Ana Gil (coord.)"]), ["Ana Gil"])
