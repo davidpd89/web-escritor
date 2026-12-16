@@ -381,8 +381,10 @@ const readingOffers = (() => {
     for (const k of FACETS) for (const x of v[k]) hash.append(k, x);
     return hash;
   }
-  const fieldValue = f => f.type === 'checkbox' ? (f.checked ? f.value : '') : f.value.trim();
-  const setField = (f, value) => { if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else f.value = value; };
+  // Un número fuera de su rango (min/max del campo) no es un filtro: «Desde -5 €» de un enlace compartido o escrito a mano dejaba fuera los libros sin precio.
+  const outOfRange = f => f.type === 'number' && (f.validity.rangeUnderflow || f.validity.rangeOverflow);
+  const fieldValue = f => f.type === 'checkbox' ? (f.checked ? f.value : '') : outOfRange(f) ? '' : f.value.trim();
+  const setField = (f, value) => { if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else { f.value = value; if (outOfRange(f)) f.value = ''; } };
   const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : fieldValue(f)])), ...Object.fromEntries(FACETS.map(k => [k, boxes.filter(b => b.dataset.facet === k && b.checked).map(b => b.value)]))});
   const formatDiscounts = card => (card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , checked]) => readingOffers.current(checked)).map(([formato, pct]) => ({formato, pct: Number(pct)}));
 
@@ -572,7 +574,12 @@ const readingOffers = (() => {
       labels.forEach((label, i) => { if (label.dataset.order == null) label.dataset.order = i; });
       const rank = label => label.querySelector('input').checked ? 0 : label.classList.contains('is-empty') ? 2 : 1;
       const ordered = [...labels].sort((a, b) => rank(a) - rank(b) || (FIXED_ORDER.includes(k) ? 0 : b.dataset.count - a.dataset.count) || a.dataset.order - b.dataset.order);
-      if (ordered.some((label, i) => list.children[i] !== label)) list.prepend(...ordered);
+      if (ordered.some((label, i) => list.children[i] !== label)) {
+        // Mover un nodo en el DOM le quita el foco: con el teclado, marcar una casilla (que sube a «elegidas») dejaba el foco en <body>.
+        const focused = list.contains(document.activeElement) ? document.activeElement : null;
+        list.prepend(...ordered);
+        if (focused && document.activeElement !== focused) focused.focus({preventScroll: true});
+      }
       const shown = ordered.filter(label => !label.hidden), limit = k === 'genero' ? 6 : 8, expanded = group.dataset.expanded === 'true' || Boolean(query);
       let more = group.querySelector('[data-facet-more]');
       if (shown.length > limit && !more) {
