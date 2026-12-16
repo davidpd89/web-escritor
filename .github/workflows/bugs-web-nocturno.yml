@@ -39,7 +39,7 @@ jobs:
           python-version: '3.12'
       - name: Instalar dependencias de los recorridos
         run: |
-          pip install --only-binary :all: requests
+          python -m pip install --only-binary :all: --require-hashes --requirement scripts/requirements.txt
       - name: Recorridos (un hallazgo no es un fallo del workflow)
         run: |
           python qa/enlaces_internos_recorrido.py --base publicada --max 1500 --out enlaces.json || echo "enlaces: salida $?"
@@ -51,7 +51,7 @@ jobs:
             --fuente seo=qa-artifacts/seo.json
       - name: Métrica diaria
         run: |
-          python scripts/bugs_web.py metricas --dir "$RUNNER_TEMP/metricas" | tee "$RUNNER_TEMP/bugs-web-hoy.json"
+          python scripts/bugs_web.py metricas | tee "$RUNNER_TEMP/bugs-web-hoy.json"
           num=$(gh api --paginate "repos/$GH_REPO/issues?labels=metricas-bug-web&state=open" -q '.[].number' | head -1)
           if [ -z "$num" ]; then
             gh label create metricas-bug-web --color 0E8A16 --description 'Métrica diaria de bugs de la web' 2>/dev/null || true

@@ -2,7 +2,7 @@
 """Bucle cerrado de bugs de la web (jefe16, 16/12/2026): hallazgos de los recorridos de QA -> issues `bug-web`.
 
     python scripts/bugs_web.py sincronizar --fuente lector=qa-artifacts/lector/resultados.json [--fuente ...] [--seco]
-    python scripts/bugs_web.py metricas [--dir .ci/metricas] [--repo OWNER/REPO]
+    python scripts/bugs_web.py metricas [--repo OWNER/REPO]
 
 Cada hallazgo se agrupa por causa (fuente + clase + detalle sin números ni URLs) y la agrupación lleva una huella
 estable `<!-- bug-web:huella=... -->` en el cuerpo de la issue: misma huella = una sola issue, no una por URL.
@@ -28,6 +28,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gh_listas  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
+METRICAS_DIR = ROOT / '.ci' / 'metricas'
 ETIQUETA = 'bug-web'
 ETIQUETA_DISENO = 'diseño-david'
 ETIQUETAS = {
@@ -232,7 +233,7 @@ def calcular_metricas(issues: list[dict], ahora: datetime) -> dict:
 def cmd_metricas(args) -> int:
     ahora = datetime.now(timezone.utc)
     m = calcular_metricas(issues_existentes(repo=args.repo), ahora)
-    destino = Path(args.dir) / 'bugs-web.json'
+    destino = METRICAS_DIR / 'bugs-web.json'   # ruta fija: ya no viene de argv (Sonar S8707)
     destino.parent.mkdir(parents=True, exist_ok=True)
     historia = json.loads(destino.read_text(encoding='utf-8')) if destino.is_file() else {}
     historia[date.today().isoformat()] = m
@@ -249,7 +250,6 @@ def main(argv=None) -> int:
     s.add_argument('--seco', action='store_true', help='solo muestra lo que haría')
     s.add_argument('--repo')
     m = sub.add_parser('metricas')
-    m.add_argument('--dir', default=str(ROOT / '.ci' / 'metricas'))
     m.add_argument('--repo')
     a = ap.parse_args(argv)
     return cmd_sincronizar(a) if a.orden == 'sincronizar' else cmd_metricas(a)
