@@ -2,7 +2,7 @@
 
 1. Cada contrato de DATA_CONTRACTS está clasificado (reparable por una regla o irreparable con motivo) y toda regla
    reparable tiene reparador: añadir un contrato sin decidirlo falla aquí.
-2. Los casos reales (los dos ISBN de la carga 49194337627 y los de config/lecciones.json de datos) pasan por el
+2. Los casos reales (los dos ISBN de la carga 49194337627 y los de config/lecciones/ de datos) pasan por el
    reparador y el contrato, con la MISMA función de detección, ya no los marca.
 3. Lo que no se repara sigue a cuarentena y queda registrado como regla nueva por reparar.
 """
@@ -207,7 +207,8 @@ class CasosReales(unittest.TestCase):
         self.assertEqual([r for r, _ in origen.sin_reparar(libro)], ['titulo_vacio'])
 
     def test_lecciones_de_datos_gritos_titulos(self):
-        lecciones = json.loads((ROOT / 'config/lecciones.json').read_text(encoding='utf-8'))['lecciones']
+        lecciones = json.loads((ROOT / 'config/lecciones/gritos-titulos.json').read_text(encoding='utf-8'))
+        lecciones = [lecciones]
         leccion = next(l for l in lecciones if l['id'] == 'gritos-titulos')
         self.assertIn('tests/test_reparar_en_origen.py', leccion['control'])
         for crudo in ('dERMATOLOGÍA GENERAL BÁSICA', 'DERMATOLOGÍA GENERAL BÁSICA', 'hISTORIA DE LA FILOSOFÍA'):

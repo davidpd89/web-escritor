@@ -1,0 +1,11 @@
+{
+  "id": "respaldo-textos-reclama-bajo-reserva",
+  "clase": "concurrencia de proveedores y cola persistente",
+  "invariante": "El enrutador reclama SQLite antes de red, solo despacha sus turnos privados bajo las reservas del bucle y los cancela sin transición reclamable antes de liberarlas. No roba trabajos en curso ni activa respaldo por rechazos del validador. Las pausas usan metadatos estructurados, nunca prosa de errores. JSON malformado permite rotar; el respaldo conserva diagnóstico saneado del principal.",
+  "control": [
+    "tests/test_texto_proveedores_integracion.py",
+    "tests/test_reading_texts.py"
+  ],
+  "estado": "automatica",
+  "adr": "docs/decisiones/0007-respaldo-textos-bajo-reserva.md"
+}
