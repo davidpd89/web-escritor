@@ -9,6 +9,12 @@ const BASE = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
 const OUT = process.env.RECOMMENDATIONS_ARTIFACT_DIR || '.ci/reading-catalogue';
 const publicData = readCatalogue();
 const realCount = publicData.libros.filter(b => b.estado === 'publicado').length;
+// En el DOM solo están las tarjetas de la página visible: el resto de libros (mismos data-*) sale del índice del catálogo.
+const allBooks = page => page.evaluate(async () => {
+  const root = document.querySelector('[data-reading-catalogue]');
+  const data = await (await fetch(new URL(root.dataset.catalogueIndex || '/recomendaciones/indice-catalogo.json', location.href))).json();
+  return data.rows.map(row => Object.fromEntries(data.cols.map((col, i) => [col, row[i]])));
+});
 await fs.mkdir(OUT, { recursive: true });
 const fixturePath = `${OUT}/fixture.json`;
 execFileSync(process.env.PYTHON || 'python', ['tests/test-reading-catalogue.py', '--browser-fixture', fixturePath], { stdio: 'inherit' });
@@ -113,12 +119,14 @@ try {
     await page.goto(`${BASE}/recomendaciones/`);
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     assert.equal(served, 2);
-    assert.equal(await page.locator('[data-catalogue-book]').count(), realCount);
+    // Solo la página visible tiene tarjetas en el DOM (buscador sin 26.125 <li>); el total sale del dato de la raíz.
+    assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount, 24));
+    assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(realCount));
     assert.doesNotMatch(await page.locator('[data-catalogue-count]').innerText(), /No se pudo/);
     // Discount filter over the whole catalogue: 5/10/25/50 % must match the red badges Amazon confirmed (static data only).
     const madrid = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Madrid' }).format(marketClock);
     // Las fichas hidratadas se rellenan al mostrarse: el descuento confirmado se lee de data-format-discounts («formato:%:fecha»).
-    const best = await page.locator('[data-catalogue-book]').evaluateAll((cards, [today, sweep]) => cards.map(card => Math.max(0, ...(card.dataset.formatDiscounts || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [madrid, sweep]);
+    const best = await allBooks(page).then(books => page.evaluate(([books, today, sweep]) => books.map(card => Math.max(0, ...(card['format-discounts'] || '').split(' ').filter(Boolean).map(x => x.split(':')).filter(([, , d]) => (Date.parse(today) - Date.parse(d || sweep)) / 864e5 <= 3).map(([, pct]) => Number(pct)))), [books, madrid, sweep]));
     await page.waitForFunction(() => document.querySelector('.catalogue-format__off.is-current'), null, { polling: 250 });
     const badges = await page.locator('[data-catalogue-book] .catalogue-format__off.is-current').count();
     assert.ok(badges > 0, 'no discount badges rendered');
@@ -153,13 +161,15 @@ try {
     await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });
     await openFilters(page);
     assert.match(await page.locator('h1').textContent(), /Catálogo/);
-    assert.equal(await page.locator('[data-catalogue-book]').count(), realCount);
+    // Solo la página visible tiene tarjetas en el DOM (buscador sin 26.125 <li>); el total sale del dato de la raíz.
+    assert.equal(await page.locator('[data-catalogue-book]').count(), Math.min(realCount, 24));
+    assert.equal(await page.locator('[data-reading-catalogue]').getAttribute('data-catalogue-total'), String(realCount));
     assert(await page.locator('[data-catalogue-empty]').isHidden());
     assert.deepEqual(await page.locator('.section-context__links a').allInnerTexts(), ['Catálogo', 'Géneros', 'Autores', 'Editoriales', 'Atlas literario', 'Concursos']);
     await page.locator('details[data-facet-group="genero"]').evaluate(d => { d.open = true; });
     // Solo se ofrecen categorías con libros publicados: ninguna casilla muerta.
     const offered = await page.locator('input[data-facet="genero"]').evaluateAll(xs => xs.map(x => x.value));
-    const counts = await page.locator('[data-catalogue-book]').evaluateAll(xs => xs.map(x => x.dataset.categories || '').join(' ').split(/\s+/));
+    const counts = (await allBooks(page)).map(x => x.categories || '').join(' ').split(/\s+/);
     // «Sin género indicado» y «Sin edad indicada» son valores de reserva permanentes: existen aunque hoy no quede ningún libro sin esa faceta.
     assert.deepEqual(offered.filter(v => !counts.includes(v) && !['sin-genero', 'sin-edad'].includes(v)), [], 'Categorías ofrecidas sin libros');
     // Romantasy (romance + fantasía) se deriva y aparece en cuanto hay libros de ambos géneros.

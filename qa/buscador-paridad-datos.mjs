@@ -1,13 +1,21 @@
 // Paridad del buscador del catálogo: mismas fichas y mismo orden con distintas versiones de assets/reading-catalogue.js.
 // Uso: node qa/buscador-paridad-datos.mjs <urlBase> <reading-catalogue.js> <salida.json>
+// Los ficheros (script de entrada, salida y comparación) viven en qa-artifacts/: se usa solo el nombre del fichero (Sonar S8707).
 // Carga la web indicada con el script local interceptado (mismos datos, solo cambia el JS) y recorre consultas, filtros,
 // órdenes y páginas. Se ejecuta con cada versión y se comparan las salidas con `node qa/buscador-paridad-datos.mjs --comparar a.json b.json`.
 import { createRequire } from 'node:module';
 import fs from 'node:fs';
+import path from 'node:path';
 const require = createRequire(import.meta.url);
+// Las rutas de argv se acotan a qa-artifacts/ (solo el nombre del fichero).
+const enArtifacts = (ruta) => {
+  const nombre = path.basename(String(ruta || ''));
+  if (['', '.', '..'].includes(nombre)) { console.error('nombre de fichero no válido'); process.exit(2); }
+  return path.join('qa-artifacts', nombre);
+};
 
 if (process.argv[2] === '--comparar') {
-  const [a, b] = process.argv.slice(3).map((f) => JSON.parse(fs.readFileSync(f, 'utf8')));
+  const [a, b] = process.argv.slice(3).map((f) => JSON.parse(fs.readFileSync(enArtifacts(f), 'utf8')));
   let malos = 0;
   for (const caso of Object.keys(a)) {
     if (JSON.stringify(a[caso]) !== JSON.stringify(b[caso])) { malos++; console.log('DIFIERE', caso, '\n  A', JSON.stringify(a[caso]).slice(0, 300), '\n  B', JSON.stringify(b[caso]).slice(0, 300)); }
@@ -18,8 +26,9 @@ if (process.argv[2] === '--comparar') {
 
 const { chromium } = require(process.env.PLAYWRIGHT_PATH || 'playwright');
 const base = (process.argv[2] || 'https://davidportodiaz.com').replace(/\/$/, '');
-const js = fs.readFileSync(process.argv[3], 'utf8');
-const salida = process.argv[4];
+const js = fs.readFileSync(enArtifacts(process.argv[3]), 'utf8');
+const salida = enArtifacts(process.argv[4]);
+fs.mkdirSync('qa-artifacts', { recursive: true });
 const UA = 'Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36';
 
 const browser = await chromium.launch({ headless: true });

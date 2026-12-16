@@ -666,8 +666,10 @@ const readingOffers = (() => {
       if (grid.children.length !== els.length || els.some((el, i) => grid.children[i] !== el)) {
         const added = els.filter(el => el.parentNode !== grid);
         grid.replaceChildren(...els);
-        for (const el of added) { el.hidden = false; pruneOffers(el); renderNovelty(el); renderRatingBoxes(el); }
+        for (const el of added) { pruneOffers(el); renderNovelty(el); renderRatingBoxes(el); }
       }
+      // Las tarjetas estáticas que la hidratación ocultó (más allá de la 24) también se muestran al llegarles el turno.
+      for (const el of els) if (el.hidden) el.hidden = false;
     }
     // Con tarjetas sin HTML, la paginación espera a que se pinten.
     const paint = ++paintJob;
