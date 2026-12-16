@@ -190,7 +190,7 @@ def main(argv=None):
     except Exception:
         publishers_path.write_text(original_store, encoding='utf-8', newline='\n')
         raise
-    catalogue_store.save(catalogue_path, catalogue, sort_keys=True)
+    catalogue_store.save(catalogue_path, catalogue)
     return 0
 
 

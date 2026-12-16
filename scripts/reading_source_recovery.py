@@ -332,7 +332,7 @@ def recover(root, source, base, latest, skipped=None):
         target = root / name
         target.parent.mkdir(parents=True, exist_ok=True)
         if name == catalogue_store.LEGACY:
-            catalogue_store.save(target, value, sort_keys=True)
+            catalogue_store.save(target, value)
             continue
         target.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8')
     for target, sha in entries:

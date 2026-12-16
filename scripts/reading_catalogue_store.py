@@ -48,7 +48,8 @@ def shard_name(book_id):
 
 
 def dumps(value):
-    return json.dumps(value, ensure_ascii=False, indent=2) + '\n'
+    # Forma canonica unica: claves siempre ordenadas, escriba quien escriba (diffs de datos minimos).
+    return json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
 
 
 def is_sharded(path):
@@ -147,13 +148,11 @@ def _write(target, text):
     os.replace(tmp, target)
 
 
-def save(path, data, sort_keys=False):
+def save(path, data):
     """Escribe el catálogo en la forma que tenga el árbol. Devuelve True si cambió algún fichero.
 
-    `sort_keys`: el escritor de siempre ordenaba las claves (la ingesta y `catalogo_amazon`); se conserva."""
+    Las claves salen siempre ordenadas (ver `dumps`): no hay parametro para elegirlo."""
     path = Path(path)
-    if sort_keys:
-        data = json.loads(json.dumps(data, ensure_ascii=False, sort_keys=True))
     folder = shard_dir(path)
     if not (folder / META).is_file():
         text = dumps(data)
