@@ -206,13 +206,32 @@ const readingOffers = (() => {
     if (data?.schema_version !== 1 || !Array.isArray(data.cols) || !Array.isArray(data.rows) || !Number.isSafeInteger(data.page_size) || data.page_size < 1 || !data.cols.includes('book-id') || !data.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid catalogue index');
     return data;
   };
-  const cardsFromIndex = data => data.rows.slice(data.page_size).map((row, k) => {
-    const card = document.createElement('li');
-    card.className = 'catalogue-card'; card.setAttribute('data-catalogue-book', ''); card.setAttribute('data-card', 'libro');
-    data.cols.forEach((col, c) => { if (row[c] !== '') card.setAttribute('data-' + col, col === 'no-cover' ? '' : String(row[c])); });
-    lazyCards.set(card, {page: Math.floor((k + data.page_size) / data.page_size) + 1});
-    return card;
-  });
+  // Cada libro es un registro de datos (`dataset` como el de una tarjeta); el <li> solo se crea para los libros de la página visible.
+  const camel = name => name.replace(/-([a-z])/g, (m, c) => c.toUpperCase());
+  class Card {
+    constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.search = undefined; this.compact = undefined; this.order = 0; }
+  }
+  const cardFromElement = el => { const card = new Card(el.dataset, el); card.isbn = el.querySelector('[data-isbn]')?.dataset.isbn || ''; return card; };
+  const elementOf = card => {
+    if (card.el) return card.el;
+    const el = document.createElement('li');
+    if (card.attrs) for (const [name, value] of card.attrs) el.setAttribute(name, value);
+    else {
+      el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); el.setAttribute('data-card', 'libro');
+      for (const key in card.dataset) el.setAttribute('data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()), card.dataset[key]);
+    }
+    return card.el = el;
+  };
+  const cardsFromIndex = data => {
+    const keys = data.cols.map(camel);
+    return data.rows.slice(data.page_size).map((row, k) => {
+      const dataset = {};
+      for (let c = 0; c < keys.length; c++) if (row[c] !== '') dataset[keys[c]] = keys[c] === 'noCover' ? '' : String(row[c]);
+      const card = new Card(dataset);
+      lazyCards.set(card, {page: Math.floor((k + data.page_size) / data.page_size) + 1});
+      return card;
+    });
+  };
   // El HTML de una tarjeta se pide a su página estática solo al pintarla.
   const pageCache = new Map();
   const pageHtml = page => {
@@ -228,9 +247,9 @@ const readingOffers = (() => {
     return job;
   };
   const lazyCards = new WeakMap();
-  let paintJob = 0, paintDone = Promise.resolve();
+  let paintJob = 0, paintDone = Promise.resolve(), fullCards = null;
   const hydrate = async () => {
-    const localCards = [...root.querySelectorAll('[data-catalogue-book]')];
+    const localCards = cards;
 
 
 
@@ -247,23 +266,21 @@ const readingOffers = (() => {
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
         if (other && stale(other.version)) return false;
         parts = pages.flatMap(page => page.cards).map(({attrs, html}) => {
-          const card = document.createElement('li');
-          for (const [name, value] of attrs) card.setAttribute(name, value);
+          const dataset = {};
+          for (const [name, value] of attrs) if (name.startsWith('data-')) dataset[camel(name.slice(5))] = value;
+          const card = new Card(dataset, null, attrs);
           lazyCards.set(card, html);
           return card;
         });
       }
       try { sessionStorage.removeItem('catalogue-reload'); } catch {   }
-      const original = [...root.querySelectorAll('[data-catalogue-book]')];
+      const original = localCards;
       const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
       if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
-      const fragment = document.createDocumentFragment();
-      for (const card of parts) { card.hidden = true; fragment.append(card); }
-      root.querySelector('.catalogue-grid').append(fragment);
-
-      localCards.slice(24).forEach(card => { card.hidden = true; });
+      fullCards = [...original, ...parts];
+      localCards.slice(24).forEach(card => { card.el.hidden = true; });
     } catch {
-      localCards.forEach(card => { card.hidden = false; });
+      localCards.forEach(card => { card.el.hidden = false; });
       const count = root.querySelector('[data-catalogue-count]');
       if (count) count.textContent = 'No se pudo preparar la búsqueda completa. Puedes recorrer las páginas del catálogo.';
       return false;
@@ -273,7 +290,7 @@ const readingOffers = (() => {
   };
   if (!continuation.length && staticNav) { staticNav.hidden = true; staticNav.classList.remove('catalogue-pagination'); }
   const FACET_SEARCH_FROM = 8;
-  const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
+  const normalize = s => (/^[\x00-\x7f]*$/.test(s) ? s : s.normalize('NFD').replace(/[\u0300-\u036f]/g, '')).toLocaleLowerCase('es').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
 
   const compact = s => normalize(s).replace(/[^\p{L}\p{N}]+/gu, '');
 
@@ -289,16 +306,15 @@ const readingOffers = (() => {
     return (words.length ? words : terms).map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
   };
   const form = root.querySelector('[data-catalogue-filters]');
-  let cards, searchIndex, compactIndex, originalOrder, hasDiscounts;
-  const indexCards = () => {
-    cards = [...root.querySelectorAll('[data-catalogue-book]')];
-
-    searchIndex = new Map(cards.map(card => [card, normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.isbn || card.querySelector('[data-isbn]')?.dataset.isbn || ''}`)]));
-    compactIndex = new Map();
-    originalOrder = new Map(cards.map((card, i) => [card, i]));
+  let cards, hasDiscounts;
+  // Texto normalizado de cada libro: se calcula la primera vez que una búsqueda lo necesita.
+  const searchOf = card => card.search ?? (card.search = normalize(card.dataset.search || `${card.dataset.title} ${card.dataset.author} ${card.dataset.isbn || card.isbn || ''}`));
+  const indexCards = list => {
+    cards = list;
+    cards.forEach((card, i) => { card.order = i; });
     hasDiscounts = cards.some(card => card.dataset.formatDiscounts);
   };
-  indexCards();
+  indexCards([...root.querySelectorAll('[data-catalogue-book]')].map(cardFromElement));
   const fields = form ? [...form.elements].filter(f => f.dataset.filter) : [];
 
 
@@ -437,16 +453,17 @@ const readingOffers = (() => {
   const materialize = card => {
     const lazy = lazyCards.get(card);
     if (lazy === undefined) return;
-    if (typeof lazy === 'string') { lazyCards.delete(card); fillCard(card, lazy); return; }
+    const el = elementOf(card);
+    if (typeof lazy === 'string') { lazyCards.delete(card); fillCard(el, lazy); return; }
     if (lazy.promise) return lazy.promise;
-    card.style.minHeight = '14rem';
+    el.style.minHeight = '14rem';
     return lazy.promise = pageHtml(lazy.page).then(cards => {
       const html = cards.get(card.dataset.bookId);
       if (html === undefined) throw new Error('Card missing');
-      lazyCards.delete(card); fillCard(card, html);
+      lazyCards.delete(card); fillCard(el, html);
     }).catch(() => {
-      lazy.promise = null; card.style.minHeight = '';
-      if (!card.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; card.append(title); }
+      lazy.promise = null; el.style.minHeight = '';
+      if (!el.firstChild) { const title = document.createElement('h3'); title.textContent = card.dataset.title || ''; el.append(title); }
     });
   };
   const ratingKeys = new WeakMap();
@@ -478,13 +495,13 @@ const readingOffers = (() => {
   }
   let lastQuery = null, lastNormalized = [''];
   // Texto sin signos: se calcula solo si la búsqueda lo necesita.
-  const compactOf = card => { let t = compactIndex.get(card); if (t === undefined) compactIndex.set(card, t = searchIndex.get(card).replace(/[^\p{L}\p{N}]+/gu, '')); return t; };
+  const compactOf = card => card.compact ?? (card.compact = searchOf(card).replace(/[^\p{L}\p{N}]+/gu, ''));
   const queryOf = v => { const q = v.q || ''; if (q !== lastQuery) { lastQuery = q; lastNormalized = searchQuery(q).split(' ').map(term => [term, compact(term)]); } return lastNormalized; };
   const boundsOf = card => { const m = memoFor(card); if (m.lower == null) { const published = card.dataset.published, month = card.dataset.publishedMonth, year = card.dataset.year; m.lower = published || (month ? month + '-01' : year ? year + '-01-01' : ''); m.upper = published || (month ? new Date(Date.UTC(Number(month.slice(0, 4)), Number(month.slice(5)), 0)).toISOString().slice(0, 10) : year ? year + '-12-31' : ''); } return m; };
   const lowerOf = card => boundsOf(card).lower;
   const rangeOf = card => { const pages = Number(card.dataset.pages); return !pages ? '' : pages < 200 ? 'breve' : pages < 400 ? 'media' : pages < 600 ? 'larga' : 'muy-larga'; };
 
-  const baseMatch = (card, v) => queryOf(v).every(([term, flat]) => searchIndex.get(card).includes(term) || (flat && compactOf(card).includes(flat))) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  const baseMatch = (card, v) => queryOf(v).every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat))) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   const facetMatch = (card, v, k) => {
     const chosen = pick(v[k]);
     if (!chosen.length) return true;
@@ -622,7 +639,7 @@ const readingOffers = (() => {
       }
     };
 
-    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || (a.hasAttribute('data-no-cover') - b.hasAttribute('data-no-cover')) || originalOrder.get(a) - originalOrder.get(b)), visible = found.length;
+    const grid = root.querySelector('.catalogue-grid'), found = cards.filter(card => matches(card, v)).sort((a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
 
     const job = ++facetJob;
     root.dataset.facetsPending = 'true';
@@ -632,11 +649,18 @@ const readingOffers = (() => {
     const held = !save && readingOffers.pending;
     if (!held) currentPage = Math.min(currentPage, pages);
     const shownPage = Math.min(currentPage, pages);
-    const page = found.slice((shownPage - 1) * pageSize, shownPage * pageSize), shown = new Set(page);
+    const page = found.slice((shownPage - 1) * pageSize, shownPage * pageSize);
 
     const fills = page.map(materialize).filter(Boolean);
-    if (grid && page.some((card, i) => grid.children[i] !== card)) grid.prepend(...page);
-    for (const card of cards) { const hide = !shown.has(card); if (card.hidden !== hide) card.hidden = hide; }
+    // Solo las tarjetas de la página visible existen en el DOM.
+    if (grid) {
+      const els = page.map(elementOf);
+      if (grid.children.length !== els.length || els.some((el, i) => grid.children[i] !== el)) {
+        const added = els.filter(el => el.parentNode !== grid);
+        grid.replaceChildren(...els);
+        for (const el of added) { el.hidden = false; pruneOffers(el); renderNovelty(el); renderRatingBoxes(el); }
+      }
+    }
     // Con tarjetas sin HTML, la paginación espera a que se pinten.
     const paint = ++paintJob;
     // `data-catalogue-painting` marca ese hueco (la QA espera a que desaparezca).
@@ -931,7 +955,7 @@ const readingOffers = (() => {
 
   const adoptMarket = () => {
     if (!payload) return;
-    const ids = new Set([...root.querySelectorAll('[data-catalogue-book]')].map(el => el.dataset.bookId)), known = x => x && typeof x === 'object' && ids.has(x.libro_id);
+    const ids = new Set(cards.map(card => card.dataset.bookId)), known = x => x && typeof x === 'object' && ids.has(x.libro_id);
     market = { offers: payload.offers.filter(known), ratings: payload.ratings.filter(known), sales_ranks: (Array.isArray(payload.sales_ranks) ? payload.sales_ranks : []).filter(known) };
   };
 
@@ -974,7 +998,7 @@ const readingOffers = (() => {
     }
 
     const pause = () => new Promise(resolve => setTimeout(resolve, 0));
-    hydrated = true; await pause(); indexCards(); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
+    hydrated = true; await pause(); indexCards(fullCards); pruneOffers(); await pause(); adoptMarket(); renderNovelty(); await pause(); renderMarket(); await pause();
   }
   if (form) {
     enableControls(true);
