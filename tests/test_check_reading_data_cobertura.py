@@ -52,6 +52,8 @@ CODIGO = {
     'test_reading_texts.ReadingTextsTest.test_book_page_renders_modules_before_editorial_synopsis',
     'test_reading_texts.ReadingTextsTest.test_affines_are_reused_between_batches_only_while_the_catalogue_is_the_same',
     'test_presupuesto_sitio.MedidaYRegistro.test_unreadable_or_incomplete_measurement_is_no_measurement',
+    # Control de la cuarentena por título repetido: lee data/reading-quarantine.json, no atribuye el fallo a un libro publicado.
+    'test_cuarentena_titulo_repetido.CuarentenaPorTituloRepetido.test_las_cuarentenas_por_titulo_repetido_del_dato_real_se_liberan_con_el_codigo_actual',
 }
 ITERABLES = ('published(', 'libros', 'books')
 UN_ARGUMENTO = ('assertTrue', 'assertFalse', 'assertIsNone', 'assertIsNotNone')
