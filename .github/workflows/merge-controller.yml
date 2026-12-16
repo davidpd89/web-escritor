@@ -1,0 +1,57 @@
+name: Controlador de fusión
+# ADR 0008, fase F1: una sola autoridad de fusión, en serie. Cada pasada relee GitHub y da UNA acción (actualizar,
+# esperar, fusionar o apartar) para la PR candidata más antigua (la de la carga nocturna primero). Ver
+# scripts/merge_controller.py y tests/test_merge_controller.py.
+#
+# Modo por la variable de repo MERGE_CONTROLLER_MODO:
+#   sombra (por defecto, o sin definir): solo decide y lo escribe en el resumen; el token es de solo lectura.
+#   real: ejecuta con el token de la App reparador (lo que fusiona GITHUB_TOKEN no dispara el despliegue de main).
+# Sin pull_request_target a propósito: secretos sobre eventos de PR están vetados
+# (tests/test_workflow_secret_boundaries.py). La pasada es por reloj y a mano.
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  # Una pasada cada vez y sin cancelar la que corre: una fusión a medias no se interrumpe.
+  group: merge-controller
+  cancel-in-progress: false
+
+jobs:
+  pasada:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts/merge_controller.py
+            scripts/cola_fusiones.py
+            scripts/checks_vigentes.py
+            scripts/gh_listas.py
+            scripts/app_token.mjs
+            config/ruleset-esperado.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Pasada del controlador
+        env:
+          MERGE_CONTROLLER_MODO: ${{ vars.MERGE_CONTROLLER_MODO || 'sombra' }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPARADOR_APP_ID: ${{ vars.MERGE_CONTROLLER_MODO == 'real' && vars.REPARADOR_APP_ID || '' }}
+          REPARADOR_APP_INSTALLATION_ID: ${{ vars.MERGE_CONTROLLER_MODO == 'real' && vars.REPARADOR_APP_INSTALLATION_ID || '' }}
+          REPARADOR_APP_PRIVATE_KEY: ${{ vars.MERGE_CONTROLLER_MODO == 'real' && secrets.REPARADOR_APP_PRIVATE_KEY || '' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ "$MERGE_CONTROLLER_MODO" = real ]; then
+            GH_TOKEN="$(node scripts/app_token.mjs)"
+            export GH_TOKEN
+          fi
+          python scripts/merge_controller.py

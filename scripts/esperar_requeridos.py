@@ -14,6 +14,10 @@ import json
 import subprocess
 import sys
 import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from checks_vigentes import vigentes  # noqa: E402
 
 REPO = 'davidpd89/web-escritor'
 
@@ -38,7 +42,8 @@ def obligatorios(rama: str = 'main') -> set[str]:
 
 def estado(pr: int, requeridos: set[str]) -> tuple[list[str], list[str]]:
     """(rojos, pendientes) entre los obligatorios. Un obligatorio que aún no aparece cuenta como pendiente."""
-    checks = json.loads(_checks(pr))
+    # 15/12 (#2323): el rojo de un run sustituido por otro del mismo workflow no cuenta (scripts/checks_vigentes.py).
+    checks = vigentes(json.loads(_checks(pr)), enlace='link', flujo='workflow')
     vistos: dict[str, str] = {}
     for c in checks:
         if c['name'] in requeridos:
@@ -55,7 +60,7 @@ def estado(pr: int, requeridos: set[str]) -> tuple[list[str], list[str]]:
 
 def _checks(pr: int) -> str:
     # gh pr checks sale con código 8 mientras hay pendientes y 1 con rojos: no es un error de la llamada.
-    r = subprocess.run(['gh', 'pr', 'checks', numero_pr(pr), '-R', REPO, '--json', 'name,bucket'],
+    r = subprocess.run(['gh', 'pr', 'checks', numero_pr(pr), '-R', REPO, '--json', 'name,bucket,link,workflow'],
                        capture_output=True, text=True, encoding='utf-8')
     return r.stdout or '[]'
 

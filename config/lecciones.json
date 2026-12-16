@@ -545,10 +545,21 @@
     "estado": "automatica"
   },
     {
-      "id": "borrador-sin-ci-pesada",
+      "id": "check-de-run-sustituido-no-cuenta",
       "clase": "ci",
-      "invariante": "Una PR en borrador no gasta runners pesados y no puede fusionarse sin la CI completa (ADR 0008 F2). ci-plan da borrador=true y run=false; el check obligatorio de cada workflow pesado FALLA en borrador (un check saltado cuenta como superado); los workflows escuchan ready_for_review y converted_to_draft, así que `gh pr ready` relanza la CI entera. Caso 15/12: con 6-8 PR de trabajadores empujando cada pocos minutos, cada push lanzaba ~11 workflows pesados y Actions no avanzó en todo el día.",
-      "control": ["tests/test_ci_borradores.py"],
+      "invariante": "Un check rojo o cancelado de un run más viejo que el último run de su mismo workflow en la PR no cuenta para decidir: el obligatorio queda pendiente hasta que el run nuevo publique el suyo. Lo aplican cola_fusiones.estado_checks (y con ella el controlador de fusión) y esperar_requeridos, por scripts/checks_vigentes.py. Caso 15/12, #2323: tras gh pr ready, Required merge gate y reflow-sitewide del run en borrador (49635778106, 49635777753) seguían en rojo mientras sus runs nuevos (49636043551, 49636043894) corrían; esperar_requeridos dio la PR por roja.",
+      "control": [
+        "tests/test_checks_vigentes.py"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "fusionar-solo-autoridad-de-fusion",
+      "clase": "ci",
+      "invariante": "Solo el controlador de fusión (scripts/merge_controller.py, ADR 0008) decide el orden: una acción por pasada, en serie, con la nocturna primero; aparta las rojas o con conflicto en vez de dejarlas ocupando la cola; se detiene si el ruleset difiere de config/ruleset-esperado.json (CI08) y nunca usa --admin (CI05). Caso 15/12: Actions apenas avanzó en todo el día con 5 de 6 PR con auto-merge en rojo y nadie apartándolas.",
+      "control": [
+        "tests/test_merge_controller.py"
+      ],
       "estado": "automatica"
     },
     {
@@ -556,6 +567,15 @@
       "clase": "ci",
       "invariante": "Un job que espera la caché de generados no ocupa un runner parado mientras el constructor está en cola: scripts/esperar_cache_main.py mira el estado real del job «Construir…» del productor; si construye, le espera hasta que acabe (plazo desde SU arranque); si sigue sin runner más de PLAZO_COLA_S (4 min), construye ya. Caso 15/12: con Actions saturado, `construir` de la puerta arrancó 27 min tarde (run 49619166433); content-indexes (catalogo) esperaba 15 min fijos, luego construía 15 y se cancelaba a los 40 min (run 49619166275 y otros cuatro: samuel47, 49, 57, 58). Ninguna PR que tocara el catálogo pasaba.",
       "control": ["tests/test_esperar_cache_main.py"],
+      "estado": "automatica"
+    },
+    {
+      "id": "borrador-sin-ci-pesada",
+      "clase": "ci",
+      "invariante": "Una PR en borrador no gasta runners pesados y no puede fusionarse sin la CI completa (ADR 0008 F2). ci-plan da borrador=true y run=false; el check obligatorio de cada workflow pesado FALLA en borrador (un check saltado cuenta como superado); los workflows escuchan ready_for_review y converted_to_draft, así que `gh pr ready` relanza la CI entera. Caso 15/12: con 6-8 PR de trabajadores empujando cada pocos minutos, cada push lanzaba ~11 workflows pesados y Actions no avanzó en todo el día.",
+      "control": [
+        "tests/test_ci_borradores.py"
+      ],
       "estado": "automatica"
     }
   ],
