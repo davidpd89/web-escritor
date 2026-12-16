@@ -26,7 +26,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from reading_intake_core import strip_shouting, decode_text_entities
-from reading_titles import display_title
+from reading_titles import display_title, etiqueta_paginas
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
 import portada_provisional
@@ -851,7 +851,7 @@ def edition_meta(b):
     única cada ficha. Solo hechos de la ficha. Cae en etapas: sin editorial, sin páginas, título más corto, autoría
     «y otros» y, al final, título recortado por palabra."""
     fmt = (b.get('formato_edicion') or '').replace('-', ' ')
-    pages = f"{b['numero_paginas']} páginas" if b.get('numero_paginas') else ''
+    pages = etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else ''
     publisher = b.get('editorial') or ''
     isbn = f"ISBN {b['isbn13'].strip()}"
     authors = [', '.join(b['autores'])] + ([b['autores'][0] + ' y otros'] if len(b['autores']) > 1 else [])
@@ -1165,7 +1165,7 @@ def _compute_shared_own_metas(data):
 
 def _own_meta(b, ident=''):
     t = OWN_TEXTS[b['id']]
-    fmt, pages, age = (b.get('formato_edicion', '').replace('-', ' '), f"{b['numero_paginas']} páginas" if b.get('numero_paginas') else '',
+    fmt, pages, age = (b.get('formato_edicion', '').replace('-', ' '), etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '',
                        age_phrase(b.get('edad_recomendada', '')))
     # Cabe en 160 sin cortar frases: primero cae el segundo tema y después la nota de edición o la serie del título;
     # si aún no cabe (autorías largas), los datos de la edición se recortan: páginas, formato y por último la edad.
@@ -1744,8 +1744,8 @@ def release_line(b, upcoming=False, ribbon=False):
 def byline(b):
     """Editorial y páginas justo debajo del autor, sin etiquetas."""
     pub = publisher_link(b)
-    parts = [pub if pub.startswith('<') else ('<span class="catalogue-publisher">' + pub + '</span>' if pub else ''), ('<span class="catalogue-pages">' + esc(b['numero_paginas']) + ' páginas</span>') if b.get('numero_paginas') else '']
-    full = ' · '.join(x for x in (b.get('editorial') or '', (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if x)
+    parts = [pub if pub.startswith('<') else ('<span class="catalogue-publisher">' + pub + '</span>' if pub else ''), ('<span class="catalogue-pages">' + esc(etiqueta_paginas(b['numero_paginas'])).replace(' ', ' ') + '</span>') if b.get('numero_paginas') else '']
+    full = ' · '.join(x for x in (b.get('editorial') or '', etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '') if x)
     return '<p class="catalogue-byline" title="' + esc(full) + '">' + '<span aria-hidden="true"> · </span>'.join(x for x in parts if x) + '</p>' if any(parts) else ''
 
 
@@ -2103,7 +2103,7 @@ def llms_book_lines(data, books, index=None):
         # Los datos de la edición van siempre enteros; los autores ceden sitio («y N más») y género, temas y edad
         # entran solo si caben. Lote 42436110753: una antología desbordó la línea (1224) y se revirtió la ingesta.
         edition = [b.get('editorial'), b.get('anio_publicacion') and str(b['anio_publicacion']), formats.get(b.get('formato_edicion')),
-                   b.get('numero_paginas') and f"{b['numero_paginas']} páginas", b.get('isbn13') and 'ISBN ' + b['isbn13']]
+                   b.get('numero_paginas') and etiqueta_paginas(b['numero_paginas']), b.get('isbn13') and 'ISBN ' + b['isbn13']]
         edition = '. '.join(f.rstrip('.') for f in edition if f)
         facts = llms_authors(b['autores'], max(40, LLMS_FACTS_END - len(head) - len(edition) - 4)) + '. ' + edition
         age = b.get('edad_recomendada') or ', '.join(c['nombre'] for c in cats if c['tipo'] == 'edad')
@@ -2674,7 +2674,7 @@ def isbn_facts_block(data, b, _pilot=False):
         return pilot_blocks(data).get(b['id'], '') if catalogue_cache(data) is not None else ''
     facts = []
     kind = (b.get('edicion') or '').split(' · ')[0]
-    own = [x for x in (kind and 'formato: ' + kind.lower(), b.get('numero_paginas') and f"{b['numero_paginas']} páginas",
+    own = [x for x in (kind and 'formato: ' + kind.lower(), b.get('numero_paginas') and etiqueta_paginas(b['numero_paginas']),
                        b.get('fecha_publicacion') and 'publicada el ' + fecha_es(b['fecha_publicacion'])) if x]
     if own:
         who = ' de ' + ' y '.join(b['autores'][:2]) if b.get('autores') else ''
@@ -3425,7 +3425,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     groups=group_editions(released)
     items=''
     for b,others in groups:
-        metadata=' · '.join(v for v in (edition_date_html(b),esc(b.get('editorial') or ''),(str(b['numero_paginas'])+' páginas') if b.get('numero_paginas') else '') if v)
+        metadata=' · '.join(v for v in (edition_date_html(b),esc(b.get('editorial') or ''),etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '') if v)
         more=('<p>Otras ediciones: '+', '.join('<a href="'+url(o)+'">'+esc(' · '.join(str(v) for v in (o.get('editorial'),publication_date_label(o)) if v) or o['titulo'])+'</a>' for o in others)+'</p>') if others else ''
         items+=list_book(b, anchor, metadata, more)
     coming=''
@@ -3553,7 +3553,7 @@ def _book_items(selected, notes=None, anchor=None):
     """Lista de libros; notes ({id: texto}) añade una línea editorial bajo los datos de la edición."""
     items = ''
     for b in selected:
-        metadata = ' · '.join(str(v) for v in (publication_date_label(b), b.get('editorial'), (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if v)
+        metadata = ' · '.join(str(v) for v in (publication_date_label(b), b.get('editorial'), etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '') if v)
         note = (notes or {}).get(b['id'])
         items += list_book(b, anchor, esc(metadata), ('<p class="genre-pick-why">' + esc(note) + '</p>') if note else '', new_tab=True)
     return items

@@ -87,6 +87,20 @@ def repara_gritos(book, ctx):
     return cambiar_titulo(book, tidy_title(_titulo(book))) + reading_normalizar.normalizar_sinopsis(book)
 
 
+# --- subtítulo «null» y «1 páginas» ----------------------------------------------------------------------------------
+def detecta_texto_nulo(book):
+    from reading_titles import SUBTITULO_NULO
+    if SUBTITULO_NULO.search(_titulo(book)):
+        return f'subtítulo nulo en el título: {_titulo(book)[:60]}'
+    if reading_normalizar.UNA_PAGINAS.search(book.get('descripcion_breve') or ''):
+        return 'descripción con «1 páginas»'
+    return None
+
+
+def repara_texto_nulo(book, ctx):
+    return cambiar_titulo(book, tidy_title(_titulo(book))) + reading_normalizar.normalizar_sinopsis(book)
+
+
 # --- editorial o colección pegada al título ----------------------------------------------------------------------------
 def detecta_editorial_en_titulo(book):
     grupo = editorial_al_final(_titulo(book), book.get('editorial'))
@@ -324,6 +338,7 @@ REGLAS = {
     'precios': Regla('precios', detecta_precios, repara_precios),
     'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
+    'texto_nulo': Regla('texto_nulo', detecta_texto_nulo, repara_texto_nulo),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
@@ -354,6 +369,7 @@ FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'te
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.
 CONTRATOS = {
     'test_reading_editorial_shouting': 'gritos',
+    'test_ficha_lector_exploratorio.CatalogoRealTest': 'texto_nulo',
     'test_reading_title_editorial.EditorialEnElTitulo.test_tras_reparar_ningun_libro_del_catalogo_conserva_su_editorial_en_el_titulo': 'editorial_en_titulo',
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
