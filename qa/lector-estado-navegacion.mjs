@@ -1,10 +1,15 @@
 import {chromium} from 'playwright';
 import fs from 'node:fs';
+import path from 'node:path';
 
 // Ronda exploratoria «lector real» (samuel80): recorridos encadenados sobre ESTADO e INTERACCIÓN del catálogo, fichas y
 // portada: filtros en la URL, Atrás/Adelante, recarga, enlaces compartidos, paginación, almacenamiento corrupto o
 // bloqueado, Escape en menús y service worker/offline. Cada recorrido devuelve fallos; salida: resumen + código 1 si hay.
 const BASE=(process.env.QA_ORIGIN||process.env.SITE_BASE_URL||'http://127.0.0.1:4173').replace(/\/$/,'');
+// Capturas siempre bajo qa-artifacts/ (nunca un directorio temporal compartido: SonarCloud).
+const CAPTURAS=path.join('qa-artifacts','lector-estado-navegacion');
+fs.mkdirSync(CAPTURAS,{recursive:true});
+const captura=nombre=>path.join(CAPTURAS,nombre.replace(/\W+/g,'_')+'.png');
 const browser=await chromium.launch();
 const fallos=[], log=[];
 const ruido=[/Failed to load resource|MIME type/,/page-order.generated/,/analytics-consent-banner/,/goatcounter/i,/favicon/];
@@ -22,8 +27,8 @@ async function estado(p){
   return p.evaluate(()=>{
     const r=document.querySelector('[data-reading-catalogue]'); if(!r)return null;
     const h=new URLSearchParams(location.hash.slice(1));
-    const boxes=[...r.querySelectorAll('input[data-facet]')].filter(b=>b.checked).map(b=>`${b.dataset.facet}=${b.value}`).sort();
-    const fromHash=[...h.entries()].filter(([k])=>['grupo','genero','edad','formato'].includes(k)).map(([k,v])=>`${k}=${v}`).sort();
+    const boxes=[...r.querySelectorAll('input[data-facet]')].filter(b=>b.checked).map(b=>`${b.dataset.facet}=${b.value}`).sort((a,b)=>a.localeCompare(b));
+    const fromHash=[...h.entries()].filter(([k])=>['grupo','genero','edad','formato'].includes(k)).map(([k,v])=>`${k}=${v}`).sort((a,b)=>a.localeCompare(b));
     const cards=[...r.querySelectorAll('.catalogue-card')].filter(c=>!c.hidden&&c.offsetParent!==null);
     const text=r.querySelector('[data-catalogue-count]')?.textContent||'';
     const pg=(r.querySelector('[data-catalogue-pagination] .catalogue-pagination__position')?.textContent||'').match(/Página (\d+) de (\d+)/);
@@ -45,9 +50,9 @@ async function ir(p,hash=''){await p.goto(BASE+'/recomendaciones/'+(hash?'#'+has
 async function paso(nombre,fn){
   const t=Date.now(); let p;
   try{ p=await nuevo(); const r=await fn(p); const extra=[...(Array.isArray(r)?r:[]),...p.errs];
-    if(extra.length){fallos.push({nombre,extra});console.log('✗',nombre,'\n   ',extra.slice(0,4).join('\n    '));try{await p.screenshot({path:`${process.env.QA_OUT||'/tmp/e80'}/${nombre.replace(/\W+/g,'_')}.png`});}catch{}}
+    if(extra.length){fallos.push({nombre,extra});console.log('✗',nombre,'\n   ',extra.slice(0,4).join('\n    '));try{await p.screenshot({path:captura(nombre)});}catch{}}
     else console.log('✓',nombre,`(${Date.now()-t} ms)`);
-  }catch(e){fallos.push({nombre,extra:[String(e.message).split('\n')[0]]});console.log('✗',nombre,'EXC',String(e.message).split('\n')[0]);try{await p?.screenshot({path:`${process.env.QA_OUT||'/tmp/e80'}/${nombre.replace(/\W+/g,'_')}.png`});}catch{}}
+  }catch(e){fallos.push({nombre,extra:[String(e.message).split('\n')[0]]});console.log('✗',nombre,'EXC',String(e.message).split('\n')[0]);try{await p?.screenshot({path:captura(nombre)});}catch{}}
   finally{await p?.context().close();}
 }
 const J=[];
@@ -113,7 +118,7 @@ j('30 salir con el panel de filtros abierto y volver',async p=>{await ir(p);awai
 j('31 el lector edita el hash a mano: el catálogo sigue',async p=>{await ir(p,'grupo=novela');const e=[];for(const h of ['grupo=poesia&formato=ebook','','pagina=2','grupo=novela&genero=terror&pagina=2']){await p.evaluate(x=>{location.hash=x;},h);await p.waitForTimeout(700);await settle(p);const s=await estado(p);e.push(...coherente(s).map(m=>`#${h}: ${m}`));}return e;});
 j('32 q + faceta + página 2: recarga y enlace compartido idénticos',async p=>{await ir(p,'q=el&grupo=novela&pagina=2');const a=await estado(p);const e=coherente(a);const p2=await nuevo();await ir(p2,a.hash.slice(1));const b=await estado(p2);await p2.context().close();if(JSON.stringify(a.ids)!==JSON.stringify(b.ids))e.push('enlace compartido muestra otras fichas');if(a.page!==2)e.push('página '+a.page);return e;});
 j('33 orden elegido: hash, recarga, Atrás',async p=>{await ir(p);const o=p.locator('[data-filter=orden]');if(!await o.count())return ['sin selector de orden'];const opts=await o.evaluate(s=>[...s.options].map(x=>x.value));const e=[];for(const v of opts.filter(x=>x&&x!=='editorial').slice(0,5)){await p.selectOption('[data-filter=orden]',v);await p.waitForTimeout(700);await settle(p);const s=await estado(p);e.push(...coherente(s).map(m=>`orden ${v}: ${m}`));await p.reload({waitUntil:'networkidle'});await settle(p);const t=await estado(p);const val=await o.evaluate(x=>x.value);if(val!==v)e.push(`orden ${v} se pierde al recargar (${val})`);if(JSON.stringify(s.ids)!==JSON.stringify(t.ids))e.push(`orden ${v}: otras fichas tras recargar`);}return e;});
-j('34 estado=proximos y descuento en el hash',async p=>{const e=[];for(const h of ['estado=proximos','descuento=1','novedad=30','paginas=corto']){await ir(p,h);const s=await estado(p);e.push(...coherente(s).map(m=>h+': '+m));if(!s.n&&!/^0\b|ning/.test(s.text))e.push(h+': sin fichas y recuento «'+s.text+'»');}return e;});
+j('34 estado=proximos y descuento en el hash',async p=>{const e=[];for(const h of ['estado=proximos','descuento=1','novedad=30','paginas=corto']){await ir(p,h);const s=await estado(p);e.push(...coherente(s).map(m=>h+': '+m));if(!s.n&&!/^0\b/.test(s.text)&&!s.text.includes('ning'))e.push(h+': sin fichas y recuento «'+s.text+'»');}return e;});
 j('35 doble Atrás rápido tras filtrar y paginar',async p=>{await ir(p);await marcar(p,'grupo','novela');const sig=()=>p.locator('[data-catalogue-pagination] :is(a,button):has-text("Siguiente")').first().click();await sig();await p.waitForTimeout(400);await sig();await p.waitForTimeout(400);await p.goBack();await p.goBack();await p.waitForTimeout(1200);await settle(p);const s=await estado(p);return [...coherente(s),...(s.page!==1?['tras 2 Atrás: página '+s.page]:[])];});
 j('36 compartir desde tarjeta con filtros: el enlace copiado abre lo mismo',async p=>{await p.context().grantPermissions(['clipboard-read','clipboard-write']);await ir(p,'grupo=novela');const b=p.locator('.catalogue-card [data-share]').first();if(!await b.count())return [];await b.click();await p.waitForTimeout(600);const t=await p.evaluate(()=>navigator.clipboard.readText().catch(()=>''));const e=[];if(t&&!/^https?:\/\//.test(t))e.push('enlace copiado raro: '+t.slice(0,80));if(t&&/\b(null|undefined)\b/.test(t))e.push('enlace con null: '+t);return e;});
 j('37 redimensionar con hoja abierta (móvil → escritorio)',async p=>{await p.setViewportSize({width:390,height:800});await p.goto(BASE+'/recomendaciones/',{waitUntil:'networkidle'});await p.getByRole('button',{name:/Filtrar/}).first().click();await p.waitForTimeout(500);await p.setViewportSize({width:1280,height:900});await p.waitForTimeout(600);const e=[];const info=await p.evaluate(()=>({dlg:[...document.querySelectorAll('dialog[open]')].filter(d=>d.checkVisibility()).length,bloq:getComputedStyle(document.documentElement).overflow+'|'+getComputedStyle(document.body).overflow,desb:document.documentElement.scrollWidth>document.documentElement.clientWidth+1}));if(info.desb)e.push('desborda tras redimensionar');if(info.dlg&&/hidden/.test(info.bloq))e.push('hoja abierta en escritorio bloqueando scroll: '+info.bloq);await p.keyboard.press('Escape');await p.waitForTimeout(400);const b2=await p.evaluate(()=>getComputedStyle(document.documentElement).overflow+'|'+getComputedStyle(document.body).overflow);if(/hidden/.test(b2))e.push('scroll bloqueado tras cerrar: '+b2);return e;});
