@@ -36,7 +36,7 @@ from reading_catalogue_publishers import catalogue_publisher, PublisherError
 from reading_generic_source import generic_edition, generic_links, reviewed_hosts
 from reading_planeta_source import COVER_HOSTS as PLANETA_COVER_HOSTS, planeta_edition, planeta_links
 from reading_ttl_source import consulta_ttl, ttl_sinopsis, sitemap_children, sitemap_products, ttl_edition, ttl_url, typographic_cover, url_isbn
-from reading_titles import proper_words, tidy_title, titulo_legible
+from reading_titles import etiqueta_paginas, proper_words, tidy_title, titulo_legible
 from urllib.parse import urlsplit
 from reading_author_wikipedia import WikipediaSummaries, fill_missing_bios
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -226,7 +226,7 @@ def make_book(record, publisher, tag, today, cover, dimensions):
     description = f'{clean_title(record["titulo"])}, de {", ".join(record["autores"])}. '
     description += f'Edición de {publisher["name"]} en castellano, en {record["encuadernacion"].lower()}.'
     if record.get('numero_paginas'):
-        description += f' Consta de {record["numero_paginas"]} páginas.'
+        description += f' Consta de {etiqueta_paginas(record["numero_paginas"])}.'
     subject = ', '.join(record['materias'])
     if subject:
         description += f' La editorial la incluye en {subject.lower()}.'
