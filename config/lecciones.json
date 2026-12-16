@@ -595,6 +595,15 @@
       "estado": "automatica"
     },
     {
+      "id": "numero-de-coleccion-no-separa-ediciones",
+      "clase": "relacionados",
+      "invariante": "Una ficha no recomienda otra edición de sí misma: frente al libro propio, el número entre paréntesis separa obras solo si los dos títulos lo llevan («(Game Changers 1)», «(13/20)», «(Books4pocket narrativa)» son colección). Con varias entradas de una saga con la misma clave, la posición se elige por el paréntesis. Caso 16/12 (samuel91): 15 fichas.",
+      "control": [
+        "tests/test_reading_related_books.py"
+      ],
+      "estado": "automatica"
+    },
+    {
       "id": "bump-indice-conserva-skip-worktree",
       "clase": "ci",
       "invariante": "Reescribir en el índice un fichero fuera del sparse checkout (bump-asset-version.patch_index_only) vuelve a marcarlo skip-worktree: `git update-index --cacheinfo` quita ese bit, el fichero ausente del disco pasa a verse borrado y el siguiente `git add -A` commitea el borrado. Caso 15/12, PR #2314 (commit 4e1fad29113): el bump de v1-shell.js a ?v=48 en el worktree ligero de samuel58 borró recomendaciones/magia-con-coste, portal-fantasy-espanol y politica-de-recomendaciones, y cayeron 11 checks por missing-source.",
@@ -611,6 +620,16 @@
         "tests/test_ci_arquitectura.py",
         "config/checks-requeridos.json",
         "tests/test_ci_valor_checks.py"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "precio-de-socio-audible-y-otra-edicion-en-papel",
+      "clase": "datos",
+      "invariante": "El precio publicado de un audiolibro es el público, sin suscripción: Creators da como precio el de socio de Audible (70 % del público, que llega en savingBasis) y precio_de_socio_audible lo detecta en un único sitio que usan la entrada (select_offers), el reparador (precio_incumple) y el contrato de datos. Y la búsqueda de formatos (discovery_reason) da un libro por completo solo con los cuatro formatos: con Kindle y audiolibro la otra edición en papel no se buscaba nunca. Caso 16/12 «Días en blanco» (isbn-9788401043116): audiolibro a 10,84 € frente a 15,48 € y solo tapa blanda; 438 audiolibros con precio de socio y 681 libros con ambos digitales y un solo papel.",
+      "control": [
+        "tests/test_audiolibro_precio_publico_y_formatos.py",
+        "tests/test_market_published_offer_chronology.py"
       ],
       "estado": "automatica"
     }

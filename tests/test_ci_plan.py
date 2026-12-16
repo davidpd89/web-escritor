@@ -30,6 +30,21 @@ class Plan(unittest.TestCase):
             r = plan(suite, ['docs/x.md', 'scripts/reading_algo.py', 'tests/test_x.py'])
             self.assertFalse(r['run'], suite)
 
+    def test_herramientas_de_agentes_y_qa_python_no_arrancan_ninguna_suite(self):
+        # Medido el 16/12: 4 de las últimas 30 PR de trabajadores solo tocaban esto y arrancaban reflow y contenidos.
+        for files in (['config/lecciones.json'], ['qa/seo_tecnico_recorrido.py'], ['.claude/skills/x/SKILL.md'],
+                      ['config/lecciones.json', 'qa/a.py', 'tests/test_a.py', 'docs/x.md']):
+            for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
+                self.assertFalse(plan(suite, files)['run'], (suite, files))
+            r = indices(files)
+            self.assertEqual((r['grupos'], sorted(r['omitidos'])), (['general'], ['catalogo', 'paginas']), files)
+
+    def test_config_que_alimenta_al_sitio_sigue_ejecutando(self):
+        self.assertTrue(plan('reflow', ['config/reading-moods.json'])['run'])
+        self.assertTrue(plan('reflow', ['config/lecciones.json', 'assets/styles.css'])['run'])
+        self.assertIn('catalogo', indices(['config/reading-moods.json'])['grupos'])
+        self.assertIn('catalogo', indices(['config/lecciones.json', 'data/content-registry.json'])['grupos'])
+
     def test_el_propio_plan_ejecuta_todo(self):
         for suite in ('reflow', 'pa11y', 'lighthouse', 'visual'):
             self.assertTrue(plan(suite, ['scripts/ci_plan.py'])['run'], suite)
