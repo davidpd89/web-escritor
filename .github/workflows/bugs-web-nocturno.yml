@@ -8,7 +8,7 @@ name: Bugs web nocturno
 
 on:
   schedule:
-    - cron: '30 6 * * *'    # tras los despliegues de la noche (22:05 y 23:05 UTC) y la carga nocturna
+    - cron: '30 5 * * *'    # madrugada (test-ci-pr-concurrency): tras los despliegues de la noche (22:05 y 23:05 UTC)
   workflow_dispatch:
 
 permissions:
@@ -33,7 +33,7 @@ jobs:
           python-version: '3.12'
       - name: Instalar dependencias de los recorridos
         run: |
-          pip install requests
+          pip install --only-binary :all: requests
       - name: Recorridos (un hallazgo no es un fallo del workflow)
         run: |
           python qa/enlaces_internos_recorrido.py --base publicada --max 1500 --out enlaces.json || echo "enlaces: salida $?"
