@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en la relación entre los algoritmos y la actividad económica. Su planteamiento temático encaja menos con quienes buscan aprender programación desde una perspectiva exclusivamente técnica.",
+      "texto": "Encaja con quien busca economía en castellano en una edición corta de 168 páginas de Varios autores. No encaja con quien busca narrativa o ficción, porque El algoritmo es el mercado se incluye en economía y empresa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de 168 páginas, de extensión contenida para llevar durante desplazamientos. El soporte físico permite subrayar conceptos económicos y añadir anotaciones para consultas posteriores.",
+      "texto": "En tapa blanda, El algoritmo es el mercado presenta 168 páginas en castellano, manejable para anotar y transportar. Al figurar como único formato entre los disponibles, resuelve tanto la lectura de mesa como el préstamo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias"
+        "idioma",
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Por que china esta ganando al resto del mundo el ámbito de la economía y la autoría colectiva. El algoritmo es el mercado plantea una relación entre los algoritmos y el mercado, mientras que el otro título centra su atención en la posición económica de un país frente al resto del mundo.",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte la autoría colectiva y la materia de economía y empresa, aunque aquel aborda fiscalidad y este el mercado. Con Empoderar a las personas en las organizaciones, de Varios autores, coincide en el enfoque organizativo desde economía, pero se diferencia por el objeto central, aquí el algoritmo como mercado.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388130236"
+        "isbn-9788434440869",
+        "isbn-9788497991872"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5ab25668f89d8fae",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3084edadc1634fe9",
+  "origen": "meta-web"
 }

@@ -4,44 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores interesados en el coleccionismo, el arte y los vínculos personales que se establecen con los objetos. Su perspectiva reflexiva se aleja de las necesidades de quienes buscan instrucciones para tasar, clasificar o comercializar piezas.",
+      "texto": "Encaja con quien disfruta de historias de objetos y de coleccionistas ilustres o anónimos contadas con dibujos. No encaja con quien busca una novela o un manual técnico, porque reúne semblanzas breves sobre colecciones creadas con terquedad y extravagancia.",
       "evidencias": [
+        "titulo",
+        "autores",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Pierre Le-Tan examina las motivaciones personales que llevan a reunir y conservar objetos. Combina retratos escritos, dibujos y observaciones sobre su propia colección para explorar el deseo de adquirir piezas y el significado emocional que llegan a tener.",
+      "texto": "Trata colecciones particulares a partir de objetos concretos como una caja de colillas, grabados, papeles, cerámica y figuras de vidrio. Algunos coleccionistas (Elba), de Pierre Le-Tan, las presenta con texto y dibujo, mostrando a quienes custodian mundos hechos de terquedad y extravagancia donde el objeto funciona como presencia tranquilizadora o inquietud.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda presenta un volumen de 128 páginas que puede manejarse con facilidad durante la lectura. El formato físico permite alternar la atención entre los retratos escritos y los dibujos de los objetos descritos.",
+      "texto": "Algunos coleccionistas (Elba), de Pierre Le-Tan, se publica en tapa blanda por Elba, con 128 páginas en castellano y edición del 2026-11-25. El papel muestra los dibujos del autor junto a los objetos descritos, desde la caja de colillas hasta las figuras de cristal de Murano. Facilita hojear semblanzas breves y volver a una ilustración concreta sin pantalla.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "idioma",
+        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) una aproximación reflexiva al ámbito artístico. La diferencia temática reside en el interés de Pierre Le-Tan por la posesión de objetos y las motivaciones del coleccionista, frente al tratamiento de la creatividad musical del otro volumen.",
+      "texto": "Frente a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, de enfoque más filosófico, este libro se centra en arte y diseño a través de objetos coleccionados. Con Abrazar al monstruo. (Blow Up), de Alberto Barreiro, comparte el vínculo con creación visual, pero aquí mediante semblanzas de coleccionistas y no como monografía de un tema musical o cinematográfico.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788419969323"
+        "isbn-9791387960407",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "755fec641a822868",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6d85d5f249af5ab",
+  "origen": "meta-web"
 }

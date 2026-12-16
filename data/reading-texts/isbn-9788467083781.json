@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ocho del 50 se dirige a lectores adultos interesados en la historia literaria y en las experiencias personales que marcaron a distintos novelistas. Su planteamiento comparativo, organizado en cuatro parejas, se aleja de la ficción narrativa y de los manuales generales de literatura.",
+      "texto": "Se dirige a lectores interesados en la literatura española y en conocer a los escritores de una misma generación desde una perspectiva conjunta. Su planteamiento ensayístico se aparta de lo que busca quien prefiere leer una novela de ficción con personajes y conflictos propios.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ocho del 50 examina una generación literaria a partir de las trayectorias de ocho novelistas. Antonio Soler reúne figuras como Carmen Martín Gaite, Juan Marsé, Ángel Vázquez y Concha Alós, junto con Jesús Pardo, Antonio Rabinad, José Manuel Caballero Bonald y Alfonso Grosso. El enfoque colectivo permite situar a estos escritores dentro de un marco generacional común.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,40 +21,34 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Antonio Soler examina las relaciones entre la trayectoria vital y la creación literaria de ocho novelistas. El análisis distribuye sus biografías en cuatro parejas y presta atención a los recuerdos personales y a las experiencias decisivas de cada autor, con especial presencia de la infancia.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 264 páginas de Ocho del 50 en una edición rústica con solapas, adecuada para consultar pasajes y comparar las trayectorias estudiadas. Kindle permite llevar el ensayo en un dispositivo electrónico y realizar la lectura sin transportar el volumen físico.",
+      "texto": "La edición en tapa blanda consta de 264 páginas y presenta una encuadernación con solapas que facilita su manejo durante la lectura y la consulta. Kindle permite localizar nombres mediante búsquedas internas y recuperar pasajes concretos al consultar información sobre los escritores tratados.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "edicion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ocho del 50 y Bandidos comparten el interés por interpretar experiencias humanas desde una perspectiva histórica y social. Antonio Soler se centra en las vidas de novelistas y su relación con la memoria, mientras Eric Hobsbawm estudia el papel histórico de los bandidos. El primero aborda la creación literaria; el segundo, un fenómeno social.",
+      "texto": "El día del lobo (Novela histórica) comparte la autoría de Antonio Soler, aunque pertenece a la ficción histórica frente al planteamiento ensayístico de Ocho del 50. Bandidos, de Eric Hobsbawm, ofrece otro acercamiento a un colectivo desde la no ficción, pero estudia el papel histórico de los bandidos en lugar de reunir figuras de una generación literaria.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467074475",
+        "isbn-9788467081190",
         "isbn-9788491999454"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c4d64ae2df5b5c3",
+  "fuente_hash": "a8376c1870a6c09f",
   "origen": "chatgpt-web"
 }

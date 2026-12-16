@@ -4,23 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Porqué Tú: Algunas respuestas es mejor no encontrarlas. de Aida Bertran encaja con quien sigue narrativa juvenil de misterio y quiere una historia cerrada en 314 páginas. No encaja con quien busque otro género o una extensión muy distinta, porque la editorial lo incluye en misterio, novela juvenil.",
+      "texto": "Para quien busca misterio y thriller en clave de narrativa juvenil. Porqué Tú: Algunas respuestas es mejor no encontrarlas., de Aida Bertran, tiene 314 páginas y se inscribe en misterio y novela juvenil. No encaja con quien busca ensayo o historias sin conflicto de investigación.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 314 páginas en edición de Aida Bertran Ruiz. Ese formato facilita llevarlo en mochila y subrayar, sin depender de dispositivo; ocupa lo habitual en estantería y sirve para préstamo.",
+      "texto": "La edición disponible es tapa blanda de Aida Bertran Ruiz, con 314 páginas. Ese volumen resulta manejable para lectura diaria y para llevar en mochila. Al ser el único formato listado, concentra la lectura completa sin alternativas de escucha.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Asesinato en el huerto de pepinos (Cozy Mystery Juvenil): Misterios de Flavia de Luce / Mysteries of Flavia de Luce Volume 1 comparte el misterio en registro juvenil, pero con estructura de cozy mystery y otra autoría. Cuatro Cristales Rotos: Los secretos pesan más que la nieve también gira en torno a secretos, aunque su planteamiento parte de otro autor y otro título de catálogo.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788419599537",
+        "isbn-9789564238357"
       ]
     }
   ],

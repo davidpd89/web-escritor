@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de intriga ambientada en Londres y siguen la obra de Felipe Pigna, con una novela de 344 páginas. No encaja con quien espera un ensayo documental, porque el libro de Editorial Planeta se presenta como ficción narrativa de largo recorrido.",
+      "texto": "Encaja con lectores de Novela histórica y Misterio y thriller que siguen a Felipe Pigna. No encaja si busca un ensayo historiográfico sin trama, porque la editorial lo incluye en narrativa contemporánea, novela histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 344 páginas se sostienen para una lectura seguida en casa; en Kindle, ese mismo texto de Felipe Pigna se lleva entero en el móvil y permite buscar nombres y lugares. Los dos formatos están para este título de Editorial Planeta.",
+      "texto": "Con 344 páginas en la edición de Editorial Planeta, la Tapa blanda es cómoda para lectura continua. En Kindle, también, se lleva Conspiración en Londres completo en el móvil y permite búsquedas de nombres y fechas.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 76, de Felipe Pigna, del mismo autor, Conspiración en Londres traslada la acción a otro escenario histórico manteniendo el sello de Felipe Pigna. A diferencia de Alarcón y el caso protestante, de Adrián Fonseca, que también es novela histórica con misterio, este título es de 344 páginas y edición de Editorial Planeta en tapa blanda.",
+      "evidencias": [
+        "titulo",
         "autores",
-        "editorial"
+        "numero_paginas",
+        "afines_catalogo",
+        "edicion"
+      ],
+      "enlaces": [
+        "isbn-9788408329695",
+        "isbn-9791388290671"
       ]
     }
   ],

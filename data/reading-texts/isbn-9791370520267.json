@@ -4,23 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores desde los 12 años que empiezan la ESO y quieren una historia sobre la regla y los cambios del cuerpo. Encaja con quien busca cómic con información detallada y consejos prácticos contado por Paloma Alma. No encaja con quien busque aventuras sin tema corporal o con lectores muy pequeños por lenguaje y situación escolar.",
+      "texto": "Encaja con lectoras de 12 años que empiezan la ESO y buscan en cómic y novela gráfica una historia sobre la regla y los cambios del cuerpo. No encaja con quien no quiere un cómic infantil de 128 páginas centrado en ese tema ni con quien busca texto sin ilustración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda de Devir, con 128 páginas. El formato blando facilita lectura por capítulos cortos y llevarlo en la mochila. Con esa extensión, se lee en ratos breves entre clases.",
+      "texto": "Solo está en Tapa blanda, edición de Devir en castellano con 128 páginas, manejable para llevar al instituto y para leer por capítulos cortos. Al ser cómic y novela gráfica, el papel conserva mejor las páginas que la lectura en pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "edicion",
         "numero_paginas",
-        "editorial"
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), ambos son cómic y novela gráfica en castellano, pero Lea: 1 se centra en el paso a la ESO y la menstruación. El libro de Paloma Alma tiene 128 páginas con información detallada y consejos prácticos, mientras el otro tira hacia el humor de Bruguera.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "idioma",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788402431790"
       ]
     }
   ],

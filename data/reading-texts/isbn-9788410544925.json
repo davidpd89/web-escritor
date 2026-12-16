@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a profesionales sanitarios y estudiantes interesados en el diagnóstico de enfermedades mieloproliferativas mediante el trabajo de laboratorio. Por su especialización temática, encaja menos con quienes buscan una introducción general al cáncer destinada a pacientes.",
+      "texto": "Encaja con profesionales y estudiantes de laboratorio clínico que necesitan diagnóstico de neoplasias mieloproliferativas crónicas. No encaja con lector general sin base sanitaria, porque Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico de Isabel Nieto Chacón y otros autores es un manual técnico de 50 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura técnica centrada en la identificación diagnóstica de las neoplasias mieloproliferativas crónicas. Su perspectiva corresponde al laboratorio clínico, con un ámbito de estudio más delimitado que el de un manual general de hematología.",
+      "texto": "Propone lectura de manual técnico centrado en el diagnóstico desde el laboratorio clínico. Neoplasias mieloproliferativas crónicas: diagnóstico desde el laboratorio clínico de Isabel Nieto Chacón, Alicia Hita Ruiz, Cristina Guirao Blázquez y otros autores estructura contenido breve y aplicado para uso en consulta de laboratorio.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 50 páginas de la edición en tapa blanda permiten incorporar el volumen a los materiales de consulta sobre diagnóstico clínico sin ocupar demasiado espacio. El ejemplar físico facilita marcar pasajes y añadir anotaciones durante el estudio de la materia.",
+      "texto": "Consta únicamente en Tapa blanda. Con 50 páginas, ese formato funciona como cuaderno de referencia rápida para tener a mano en el puesto de trabajo y hacer anotaciones.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Genética clínica del cáncer hereditario comparte parte del equipo de autores y el interés por el estudio especializado de las enfermedades oncológicas. Aquel volumen se centra en la dimensión hereditaria del cáncer, mientras que este delimita su materia al diagnóstico de las neoplasias mieloproliferativas crónicas mediante el laboratorio clínico.",
+      "texto": "Respecto a Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica, de Alicia Hita Ruiz, Cristina Guirao Blázquez, Sara Requena López y otros, comparte equipo autoral y enfoque de laboratorio, pero cambia autoinmunidad por neoplasias mieloproliferativas crónicas. Frente a Genética clínica del cáncer hereditario, de Mireia García López, Carlos Jiménez González y otros, coincide en cáncer y práctica clínica, aunque este título acota a diagnóstico de un grupo concreto desde el laboratorio.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788410545007",
         "isbn-9788410544956"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b94240ae7db1078",
-  "origen": "chatgpt-web"
+  "fuente_hash": "13687673c9403743",
+  "origen": "meta-web"
 }

@@ -1,28 +1,39 @@
 {
   "id": "isbn-9786073868983",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores adultos interesados en las reflexiones sobre la fuerza vital y el concepto de cielo anterior que plantea su título. Su clasificación como ensayo y divulgación científica lo diferencia de una novela de aventuras o de una historia de ciencia ficción centrada en personajes y acontecimientos imaginarios.",
+      "texto": "Su público potencial comprende lectores de ciencia ficción interesados también en la ciencia y el ensayo. Queda fuera de las preferencias de quienes buscan una lectura centrada exclusivamente en relaciones románticas o acontecimientos históricos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en tapa blanda y contiene 168 páginas en castellano. Su extensión permite transportar el volumen con facilidad y consultarlo por partes; frente a obras más largas del mismo autor, ocupa menos espacio y requiere manejar menos páginas.",
+      "texto": "Con 168 páginas, la edición en tapa blanda ofrece una extensión contenida para la lectura en papel. La encuadernación flexible facilita guardarla en una bolsa y leer durante los desplazamientos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "autores"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La expansión del presente / The Expansion of the Present y El cerebro consciente / The Conscious Brain pertenecen a la producción de Jacobo Grinberg-Zylberbaum. Frente a la fuerza vital que da nombre a esta obra, sus respectivos títulos remiten al tiempo presente y a la conciencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9786073871204",
+        "isbn-9786073861625"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6970ae7dc9aa8452",
+  "fuente_hash": "ddc19de80e45e227",
   "origen": "chatgpt-web"
 }

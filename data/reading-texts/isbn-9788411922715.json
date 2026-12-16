@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788411922715",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de economía y empresa que necesitan practicar operaciones algebraicas y procedimientos de cálculo. Su orientación matemática se aleja de los libros destinados a conocer la actualidad económica o la gestión empresarial desde una perspectiva general.",
+      "texto": "Es para estudiantes y profesionales de economía y empresa que necesitan ejemplos y ejercicios resueltos de álgebra y cálculo. MATEMÁTICAS APLICADAS A LA ECONOMÍA Y LA EMPRESA: Ejemplos y ejercicios resueltos de álgebra y cálculo (Libros profesionales de empresa), de Angeles Camara Sanchez, no encaja con quien busque narrativa o divulgación general sin base matemática.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 144 páginas y permite consultar los ejercicios mientras se trabaja sobre papel. Su extensión facilita llevar el manual a clase y utilizarlo junto con los apuntes de estudio.",
+      "texto": "Solo está en tapa blanda dentro de los formatos disponibles, con 144 páginas de Esic Editorial. Ese formato permite subrayar ejercicios, llevar anotaciones al margen y consultar fórmulas durante el estudio.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte ámbito de economía y empresa, pero MATEMÁTICAS APLICADAS A LA ECONOMÍA Y LA EMPRESA se centra en herramientas matemáticas y no en normativa fiscal. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, coincide en ser manual profesional, aunque aquel trata gestión y transformación digital y este, cálculo aplicado.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "aabcf6bda7e206db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e3cc7e2b1794594d",
+  "origen": "meta-web"
 }

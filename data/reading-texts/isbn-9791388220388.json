@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes aficionados al fútbol que buscan historias sobre competiciones deportivas, amistad y conflictos de equipo. Se aleja de quienes prefieren los manuales de técnica futbolística o las biografías de deportistas reales.",
+      "texto": "Encaja con lectores que siguen la Premier League y disfrutan de historias de equipo, vestuario y FIFA. No encaja con quien busca novela sin fútbol o sin conflicto deportivo y extradeportivo.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,36 +12,41 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la competición futbolística con una trama de suspense judicial. La amenaza del descenso mantiene la tensión deportiva, mientras las acusaciones de amaño introducen conflictos relacionados con la justicia, la confianza y la reputación colectiva.",
+      "texto": "Propone una lectura de narrativa juvenil vinculada a ocio y tiempo libre, centrada en una temporada marcada por una sanción de 15 puntos y una investigación por presunto amaño. El título lo identifica como el n.º 3 y continúa a Mamutland 1 y Mamutland 2.",
       "evidencias": [
+        "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Mamutland 3 (Lunwergg) se publica en tapa blanda con 200 páginas, una extensión manejable para lectores jóvenes que alternan la lectura con otras actividades. La cubierta flexible facilita su transporte en la mochila y su lectura durante los desplazamientos. El formato físico también permite incorporar esta tercera entrega a la colección junto a los volúmenes anteriores.",
+      "texto": "Solo está en tapa blanda, con 200 páginas en edición de Lunwerg Editores publicada el 2026-11-25. El volumen ligero cabe en mochila y se lee bien entre entrenos o desplazamientos, y al ser tapa blanda facilita el préstamo entre lectores de la saga Mamutland 3 (Lunwergg).",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "13: Nadie las enseñó a ser grandes. Tuvieron que aprender por su cuenta (Planeta) comparte el interés por el aprendizaje y la superación. La diferencia está en que Mamutland 3 (Lunwergg) desarrolla estos temas mediante una competición futbolística y una investigación judicial.",
+      "texto": "Mamutland 2. La lucha por el 10 (LunwerGG), de Kolderiu, comparte equipo y autor y avanza la misma trama deportiva; este tercer volumen añade la sanción federativa y el juicio. Gasolina en las venas (Alandar), de Arturo Padilla, Jordi Sierra i Fabra, también trata competición, pero con otro enfoque y autoría distinta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408246176"
+        "isbn-9791387761974",
+        "isbn-9788414073452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9618af2cdee6490f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fa9384235a1c2e39",
+  "origen": "meta-web"
 }

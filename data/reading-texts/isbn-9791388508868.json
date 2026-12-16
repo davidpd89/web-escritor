@@ -4,33 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca poesía en castellano de MJ Escosura para una lectura muy breve. Versátil suma 58 páginas en edición de Diversidad Literaria SL en tapa blanda, dentro de poesía, y no encaja con quien espera novela con trama o un manual técnico.",
+      "texto": "Encaja con lectores que disfrutan de la poesía en dosis breves y quieren probar la voz de MJ Escosura en Versátil. No encaja con quien busque una novela o una antología extensa, porque son 58 páginas de poesía.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, así que la elección es directa. Con 58 páginas resulta ligero para llevar y para anotar al margen.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero que se ajusta a sus 58 páginas y a la lectura en sesiones cortas. Se lleva bien en el bolso y se presta a la relectura de poemas sueltos.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(B)andadas, de David Rejas Plazas, comparte editorial en poesía y formato breve como Versátil, de MJ Escosura. 100 poemas para matar el tiempo, de Manuel Vivanco, también es poesía, pero su título indica una antología más extensa frente a las 58 páginas de Versátil.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, Versátil de MJ Escosura comparte el formato breve de poesía, pero con otra autoría y otra selección. Frente a (B)andadas, de David Rejas Plazas, también hay poesía contemporánea en tapa blanda, con un título y una propuesta distintos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388532122",
@@ -40,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7da1e66b3d145929",
+  "fuente_hash": "8f44736bb26488a2",
   "origen": "meta-web"
 }

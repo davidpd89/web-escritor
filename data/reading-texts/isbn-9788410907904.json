@@ -4,51 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa clásica interesados en el matrimonio y las relaciones familiares. Por su temática y extensión de 150 páginas, responde a una búsqueda distinta de la de quienes prefieren novelas centradas en grandes aventuras.",
+      "texto": "Encaja con lectores que quieren leer a Lev Tolstói en castellano en una edición corta de 150 páginas sobre matrimonio y vida conyugal. No encaja con quien busca novela extensa o ensayo actual, porque La felicidad conyugal: Edición con prólogo y notas es narrativa clásica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Editorial Letra Minúscula incorpora un prólogo y notas como complemento al texto de Lev Tolstói. El volumen en castellano tiene 150 páginas y está encuadernado en tapa blanda.",
+      "texto": "Esta edición es de Editorial Letra Minúscula, en tapa blanda y en castellano, con 150 páginas e incluye prólogo y notas. Se distingue por presentar La felicidad conyugal: Edición con prólogo y notas como volumen independiente dentro de su catálogo de clásicos.",
       "evidencias": [
         "titulo",
         "editorial",
-        "autores",
+        "formato_edicion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y sus 150 páginas permiten disponer de un volumen manejable para leer fuera de casa. El soporte impreso también facilita consultar las notas y regresar al prólogo durante la lectura.",
+      "texto": "En tapa blanda, único formato disponible, sus 150 páginas se leen de una sentada y se transportan sin peso. La edición de Editorial Letra Minúscula resulta adecuada para subrayar prólogo y notas sin buscar tapa dura o audiolibro en esta ficha.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas) comparte con esta obra la autoría de Lev Tolstói y el interés por las relaciones sentimentales. En aquella, el adulterio constituye un asunto central, mientras que aquí la felicidad dentro del matrimonio define el eje temático.",
+      "texto": "Frente a Anna Karénina (edición especial en tapa dura) (Ediciones Conmemorativas), de Lev Tolstói, que despliega una historia de adulterio extensa, La felicidad conyugal concentra el tema conyugal en 150 páginas. Con La muerte de Iván Ilich (Penguin Clásicos), de Lev Tolstói, comparte autoría y edición con aparato crítico, pero cambia el foco del final de la vida al inicio del matrimonio.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788491058397",
-        "isbn-9791388015878"
+        "isbn-9791388015878",
+        "isbn-9788491056218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "19ca52a895e2859d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "80a99471b07f5724",
+  "origen": "meta-web"
 }

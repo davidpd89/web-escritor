@@ -4,48 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en cocinar recetas relacionadas con los dibujos animados y combinar la gastronomía con una afición audiovisual. Por su enfoque culinario y sus 192 páginas, encaja menos con quienes buscan únicamente información sobre series de animación o una obra de ficción.",
+      "texto": "Encaja con lectores de cocina y tiempo libre que quieren reproducir platos vistos en dibujos animados. No encaja con quien busca manual técnico o recetario tradicional, porque parte de referentes de animación.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "El contenido gira alrededor de recetas de cocina vinculadas a dibujos animados. Sus 192 páginas reúnen una propuesta práctica que puede utilizarse para elegir preparaciones inspiradas en ese universo, más que para seguir una historia de principio a fin.",
+      "texto": "Incluye recetas de dibujos animados favoritos, como indica su título Foodanime: Las Recetas de tus Dibujos Animados Favoritos: 5 (Hobbies). Está organizado como libro de cocina en tapa dura de Libsa con 192 páginas, pensado para consulta por recetas.",
       "evidencias": [
         "titulo",
         "numero_paginas",
+        "formato_edicion",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 192 páginas en castellano. Su encuadernación rígida facilita conservar el recetario como libro de consulta y utilizarlo repetidamente al preparar platos relacionados con los dibujos animados.",
+      "texto": "Está en tapa dura de Libsa, con 192 páginas y publicación del 17 de mayo de 2023. El cartoné protege de salpicaduras y manchas al cocinar recetas de dibujos animados y mantiene el libro abierto sobre la encimera mejor que una edición blanda.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 Recetas de tus Series Favoritas: 2 (Recetas Animadas) comparte el planteamiento de trasladar referencias de la animación a la cocina, aunque su título se centra en series y el de Foodanime: Las Recetas de tus Dibujos Animados Favoritos: 5 (Hobbies) en dibujos animados. 101 recetas de pasta (SABORES) también es un recetario, pero organiza su propuesta alrededor de un tipo de plato, no de referencias audiovisuales.",
+      "texto": "En el catálogo aparece junto a 25 Recetas de tus Pelis Favoritas: 1 (Recetas Animadas) y 100 recetas especial niños: En un plis plas (LAROUSSE - Libros Ilustrados/ Prácticos - Gastronomía). El primero comparte la idea de cocinar ficción desde el cine y el segundo se orienta a recetas rápidas para niños, mientras Foodanime: Las Recetas de tus Dibujos Animados Favoritos: 5 (Hobbies) se centra en animación.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788425342738",
-        "isbn-9788466244688"
+        "isbn-9791387520885",
+        "isbn-9788466244671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8c6c6b04879e50cc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,28 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde se posan las mariposas encaja con lectores interesados en combinar elementos fantásticos y relaciones románticas dentro de una misma narración. Sus 162 páginas se ajustan menos a quienes buscan fantasía extensa o historias sentimentales exclusivamente realistas.",
+      "texto": "Encaja con lectores de fantasía y romance que quieren una novela corta en castellano; sus 162 páginas se leen en pocas sesiones. No encaja con quien busca manuales prácticos o ciencia ficción sin componente romántico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Donde se posan las mariposas está disponible en tapa blanda, en castellano, bajo el sello de Azur Grupo Editorial. Sus 162 páginas permiten llevar una lectura de fantasía romántica en el bolso o la mochila sin cargar con un volumen extenso. La edición física también permite señalar pasajes con un marcapáginas, realizar anotaciones y regalar el libro a lectores de romantasy.",
+      "texto": "Solo figura en tapa blanda, con 162 páginas de Donde se posan las mariposas, de Tamara Fernández Zamora, manejable para llevar y regalar. Entre los formatos disponibles no hay Kindle ni audiolibro, y la edición es de Azur Grupo Editorial.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "idioma",
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a A siete años de ti (Chi) (Titania fresh), de Ashley Poston, por el peso del romance, mientras Donde se posan las mariposas, de Tamara Fernández Zamora, figura en fantasía y romance con 162 páginas. Frente a A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, comparte fantasía con autoría distinta y edición de Azur Grupo Editorial.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566402756",
+        "isbn-9788410391154",
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "75c5ddd7c5587095",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

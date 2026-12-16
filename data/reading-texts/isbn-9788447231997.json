@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien necesita identificar Árboles y arbustos autóctonos del norte de África con detalle de consulta. De Jesús Charco, con 1232 páginas, encaja con lector de guías y manuales; no encaja si se busca ficción o lectura rápida.",
+      "texto": "Se dirige a lectores interesados en la botánica y el estudio de la vegetación autóctona del norte de África. Su extensión de 1232 páginas y su especialización geográfica encajan menos con quienes buscan una introducción breve a la naturaleza.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y son 1232 páginas, volumen de referencia para mesa de trabajo y salida al campo con marcapáginas. Al ser tapa blanda, pesa menos que una encuadernación rígida de ese grosor, pero sigue siendo un tomo de consulta más que de bolsillo.",
+      "texto": "La edición en tapa blanda reúne 1232 páginas de contenido botánico. Aunque prescinde del peso adicional de una cubierta rígida, su considerable extensión favorece la consulta sobre una mesa de estudio frente al transporte cotidiano.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Atlas de las praderas marinas de España el interés por la vegetación de una región geográfica concreta. La diferencia reside en el medio estudiado: la obra de Jesús Charco aborda especies arbóreas y arbustivas norteafricanas, mientras que el atlas se ocupa de comunidades vegetales marinas españolas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788400116415"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ac45a47d072a7167",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras fantásticas interesados en la figura del templario y en la narrativa breve. El título lo identifica como el n.º 2 de una trilogía, por lo que su planteamiento difiere del de una novela fantástica concebida expresamente como obra independiente.",
+      "texto": "Para quien sigue Trilogía el templario y quiere relatos fantásticos del último templario. El soplo del zigurat: Los cuentos fantásticos del último templario: 2 (Trilogía el templario), de Luis Javier Larraya Ruiz, se presenta con 105 páginas en tapa dura. No encaja con quien evita la fantasía episódica y prefiere novela larga autoconclusiva.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 105 páginas, una extensión reducida para un volumen perteneciente a una trilogía. La encuadernación rígida protege las páginas durante sucesivas lecturas y facilita su conservación como parte de una colección.",
+      "texto": "Está en tapa dura por El Sauce Editorial, con 105 páginas que resisten mejor el uso continuado de una saga. Al ser una entrega breve, el cartoné ayuda a conservarlo en estantería junto al volumen anterior. Es el único formato disponible para este título.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Jibik: Los cuentos fantásticos del último templario: 1 (Trilogía el templario), del mismo Luis Javier Larraya Ruiz, es el antecedente directo dentro de la misma trilogía, con continuidad de universo y autoría. Frente a Adviento Fantástico, que reúne varios autores, El soplo del zigurat mantiene una sola voz y una línea de cuentos del último templario.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399155228",
+        "isbn-9798298825436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9eb7b6100bdb93a5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b0ee292ecfedfbfb",
+  "origen": "meta-web"
 }

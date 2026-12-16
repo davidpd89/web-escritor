@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manuscrito (Thriller) el maestro del thriller europeo se dirige a lectores de misterio y thriller que también buscan elementos de aventura. Sus 416 páginas plantean una lectura extensa, menos ajustada a quienes prefieren historias breves o géneros alejados del suspense.",
+      "texto": "Encaja con lectores de Misterio y thriller que buscan un thriller en castellano de 416 páginas firmado por Franck Thilliez. No encaja con quien busca manual o relato breve, porque El manuscrito (Thriller) el maestro del thriller europeo se encuadra en misterio, aventuras.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura es el formato disponible de El manuscrito (Thriller) el maestro del thriller europeo, con 416 páginas en castellano. Esta encuadernación ofrece una cubierta rígida para conservar el ejemplar, colocarlo en una biblioteca o entregarlo como regalo.",
+      "texto": "En Tapa dura, con 416 páginas, aguanta bien la relectura y el transporte en mochila sin doblarse. Al ser el único formato, es el que ofrece Newton Compton Editores para esta edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro maldito comparte autor, Franck Thilliez, con El manuscrito (Thriller) el maestro del thriller europeo, y ambos se relacionan con el misterio. La diferencia está en su presentación: El libro maldito se describe mediante una historia dirigida a jóvenes, mientras que El manuscrito (Thriller) el maestro del thriller europeo figura como thriller y aventura de 416 páginas.",
+      "texto": "Comparte autor con El libro maldito, ambos de Franck Thilliez dentro del thriller. Se diferencia de (In) esperado (Colección Titania NOVELA), que pertenece a otra línea narrativa, mientras El manuscrito (Thriller) el maestro del thriller europeo se encuadra en misterio, aventuras con 416 páginas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791388042270"
+        "isbn-9791388042270",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ce60994ac0a9649d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "271e5339a2a21cc9",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Informe España 2026: 33 está dirigido a lectores adultos interesados en comprender los cambios políticos, económicos y sociales de España. Su enfoque aborda cuestiones como la vivienda, el empleo, la inmigración, la desigualdad y la transformación del sistema educativo, por lo que se aleja de la narrativa de ficción y de los manuales de consulta práctica.",
+      "texto": "Encaja con lectores que siguen la actualidad política, económica y social de España y quieren un análisis del cambio de época en 2026. Trata polarización, digitalización, vivienda, cuidados, descarbonización y España vaciada. No encaja con quien busque novela, relato personal o manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,39 +14,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Informe España 2026: 33 plantea un análisis de los principales cambios que afectan a la organización social y económica española. Agustín Blanco y Sebastián Mora abordan cuestiones como la transición hacia una sociedad postsalarial, el despoblamiento territorial, la descarbonización, la cooperación internacional y los derechos de las personas con discapacidad.",
+      "texto": "Propone una lectura de informe anual con 432 páginas que interpreta procesos disruptivos tras la Segunda Guerra Mundial. Combina diagnóstico de malestar, transición postsalarial, Ayuda Oficial al Desarrollo y retos territoriales y energéticos. Es un volumen de análisis colectivo, no una narración de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 432 páginas en un volumen físico de consulta y lectura continuada. Es el formato disponible de esta edición de Universidad Pontificia Comillas (publicaciones), publicada en castellano.",
+      "texto": "Solo está en tapa blanda, en edición de Universidad Pontificia Comillas (publicaciones), con 432 páginas. La tapa blanda facilita el subrayado, las notas al margen y el transporte para estudio. Para trabajo con marcadores y lectura por capítulos temáticos, resulta más manejable.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "edicion",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), de Miguel Anxo Bastos Boubeta, comparte el interés por las ideas económicas y políticas, aunque se centra en una corriente de pensamiento concreta. Informe España 2026: 33 amplía el foco hacia los cambios sociales, laborales y territoriales que afectan a España.",
+      "texto": "Frente a A toda máquina: China y la gran carrera por el futuro (PRINCIPAL DE LOS LIBROS), centrado en China y tecnología, Informe España 2026: 33 centra el foco en España y sus consensos sociales. Con Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo) comparte el interés por economía política, pero aquí el método es informe coral sobre sociedad vulnerable y transición, no introducción doctrinal.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9788410424470",
         "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "11cad45388e7e70e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "738f599bebbc261d",
+  "origen": "meta-web"
 }

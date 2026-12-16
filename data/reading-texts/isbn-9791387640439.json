@@ -4,8 +4,9 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de ficción histórica interesados en la resistencia civil y los dilemas morales bajo una ocupación militar. El protagonismo compartido entre los vecinos de un edificio lo acerca más a las historias de convivencia y supervivencia que a las novelas centradas en operaciones bélicas.",
+      "texto": "Plaza Brugmann, 33 encaja con lectores en edad Adultos que buscan una Novela histórica sobre la Bruselas ocupada contada desde un edificio. No encaja con quien quiere una trama fuera del inmueble o sin el peso de la ocupación, la colección de arte desaparecida y los dilemas entre vecinos.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -13,37 +14,40 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela histórica coral que examina las consecuencias de la ocupación alemana desde la intimidad de una comunidad vecinal. La desaparición de una colección artística introduce una incógnita, mientras la resistencia al régimen nazi plantea conflictos de confianza y responsabilidad entre los personajes.",
+      "texto": "Propone una lectura de Novela histórica coral ambientada en la Bruselas ocupada, con el apartamento 4L de Plaza Brugmann, 33 como centro. La historia parte de Charlotte Sauvin, estudiante criada por su padre arquitecto, y del vacío que deja la familia Raphaël y su colección de arte tras instalarse un funcionario en el edificio.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda con solapas contiene 384 páginas y permite conservar la novela como volumen físico de biblioteca. La versión Kindle facilita continuar la lectura durante desplazamientos y ajustar el tamaño de letra sin transportar el ejemplar impreso.",
+      "texto": "En Tapa blanda, sus 384 páginas en edición de Salamandra en tapa blanda con solapas aguantan bien la relectura y el préstamo entre vecinos de la ficha. En Kindle, esas mismas 384 páginas se llevan en el móvil para avanzar por capítulos sin cargar el volumen físico.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Plaza Brugmann, 33 comparte con 36-39: Malos tiempos: Edición total (Reservoir Gráfica) el interés por periodos históricos conflictivos. La diferencia está en el planteamiento narrativo: Alice Austen construye una historia colectiva alrededor de los habitantes de un edificio durante la ocupación de Bruselas, mientras la obra de Carlos Giménez pertenece a la narrativa gráfica.",
+      "texto": "Frente a 257: Camino a la Inmortalidad, Plaza Brugmann, 33 comparte la idea de supervivencia pero la traslada de un camino individual a la vida de vecinos bajo ocupación. Frente a 1898-El padre ausente, ambas miran a un episodio histórico desde lo doméstico, una desde la ausencia paterna y otra desde un bloque de Alice Austen.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387740245"
+        "isbn-9791387643850",
+        "isbn-9798951264879"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "e0cbae06e1546bda",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

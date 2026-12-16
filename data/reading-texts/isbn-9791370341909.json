@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños interesados en los animales polares, el clima y la geografía terrestre. Su contenido informativo e ilustrado encaja menos con quienes buscan una aventura protagonizada por personajes ficticios.",
+      "texto": "Encaja con lectores curiosos por el Polo Norte y la Antártida, osos polares, pingüinos y el sol que brilla todo el día en verano. El sorprendente libro de los polos, de Renata Ortega, explica en 48 páginas dos rincones fríos con ilustraciones a todo color. No encaja con quien busca una novela o un texto sin componente visual.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 48 páginas durante las consultas repetidas y la lectura compartida. Las ilustraciones en color permiten alternar la observación de imágenes con la lectura de curiosidades científicas.",
+      "texto": "Solo está en Tapa dura. Con 48 páginas e ilustraciones a todo color, el formato rígido protege el uso repetido y el repaso de datos y curiosidades. No hay edición en Kindle ni audiolibro para este título.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -21,19 +23,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Aprende ciencia con Mon. Las estaciones (Aprende con Mon) en el acercamiento a los fenómenos naturales. El libro de Renata Ortega concentra su atención en las regiones polares, sus habitantes y las particularidades de sus ciclos de luz.",
+      "texto": "Frente a A orillas del mar (A ver, a ver), de Anna MILBOURNE, que se centra en la costa, El sorprendente libro de los polos, de Renata Ortega, lleva el foco a los polos, a su hielo y a pueblos nativos que han aprendido a sobrevivir. Respecto a Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), que trata anatomía, este libro de Susaeta Ediciones se mantiene en geografía física y fauna polar.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial",
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408295709"
+        "isbn-9781474996495",
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "041d0252be904941",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

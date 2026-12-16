@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las relaciones entre el poder judicial y la política. Su temática jurídica lo sitúa fuera de las preferencias de quienes buscan ficción judicial o entretenimiento narrativo.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 168 páginas en castellano. La encuadernación rígida protege el volumen durante las consultas repetidas y permite conservarlo junto a otros ensayos jurídicos.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por el poder judicial con Asalto final a la justicia: Crónica de un juez en las trincheras, de Jesús M. Villegas. Este último aborda el funcionamiento de la justicia española, mientras que José Antonio Martín Pallín sitúa la cuestión judicial en el ámbito del derecho y la política.",
+      "texto": "El golpe de los jueces (RELECTURAS) de José Antonio Martín Pallín encaja con quien lee ensayo sobre derecho y poder y política y quiere un texto de 168 páginas. No encaja con quien busca ficción o manual técnico extenso, porque la editorial lo incluye en derecho, poder y política.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa dura, con 168 páginas, ofrece un volumen resistente para biblioteca y relectura; en Kindle se lleva en el móvil para consulta. La edición en tapa dura corresponde a Los Libros de la Catarata y está en los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Visto para sentencia: JUECES E IDEOLOGÍA EN LA JUSTICIA ESPAÑOLA: 1 (SINGULAR), de José Antonio Martín Pallín, ambos sobre jueces e ideología en la justicia española. Se diferencia en que El golpe de los jueces (RELECTURAS) es de 168 páginas en tapa dura dentro de RELECTURAS, mientras el otro pertenece a la colección SINGULAR.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788410944688"
+        "isbn-9788432321764"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "86c203385d196b38",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7db6ad774e1c06ca",
+  "origen": "meta-web"
 }

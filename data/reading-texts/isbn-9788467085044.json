@@ -4,45 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las memorias de figuras públicas y en la política española reciente. Resulta menos adecuado para quienes buscan un estudio académico de las instituciones, pues los acontecimientos se interpretan desde la experiencia personal del autor.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Combina el balance autobiográfico con reflexiones sobre la corrupción, la actualidad política y la influencia del poder económico y tecnológico. Miguel Ángel Revilla aborda estas cuestiones desde su experiencia pública y sus relaciones personales con otras figuras políticas.",
+      "texto": "Encaja con quien sigue la política española y quiere el balance personal de Miguel Ángel Revilla a sus ochenta y cuatro años. No encaja con quien busca ficción o prefiere mantenerse al margen de temas como la corrupción y los nuevos poderes económicos y tecnológicos.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 356 páginas y ofrece una encuadernación apropiada para conservar estas memorias en una biblioteca personal. Es un formato pensado para la lectura en casa y para quienes prefieren regalar libros con cubiertas rígidas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Por qué pasa lo que pasa (Actualidad) permite continuar leyendo al mismo autor, Miguel Ángel Revilla. El rasgo distintivo de Antes de irme (Espasa Actualidad) es su carácter retrospectivo, con recuerdos de la trayectoria política y una reflexión sobre el legado personal.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Recoge el repaso vital de Miguel Ángel Revilla sobre su dedicación al servicio público y su lectura de la España de hoy. Trata la corrupción, la coyuntura política y los nuevos poderes económicos y tecnológicos, evoca a presidentes y figuras que ha tratado y episodios recientes como la demanda del rey emérito, y traslada convicciones y aprendizajes a nuevas generaciones con dicción directa y próxima.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, las 356 páginas de Antes de irme (Espasa Actualidad) se sostienen mejor para la relectura y el regalo. En Kindle se lleva entero en el móvil para consultas sueltas o lectura en desplazamientos.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Por qué pasa lo que pasa (Actualidad), de Miguel Ángel Revilla comparte autor, editorial Espasa y foco en poder y política, con continuidad temática directa. \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal se diferencia por contar una trayectoria desde la Françafrique, no desde la política española, y por otra autoría.",
+      "evidencias": [
         "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467079340"
+        "isbn-9788467079340",
+        "isbn-9782315023707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "600491f3198567d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7a75c488c301511f",
+  "origen": "meta-web"
 }

@@ -1,29 +1,39 @@
 {
   "id": "isbn-9791387745653",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fernando Quiñones y el flamenco: 38 (Visor Literario) se dirige a lectores interesados en la relación entre literatura y flamenco desde el ensayo. José Jurado Morales y Alberto Romero Ferrer firman una obra menos orientada a quienes buscan ficción narrativa o una novela sobre músicos.",
+      "texto": "Se dirige a lectores adultos interesados en el flamenco y su relación con Fernando Quiñones. Su naturaleza ensayística lo aleja de quienes buscan una novela o un manual práctico de aprendizaje musical.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fernando Quiñones y el flamenco: 38 (Visor Literario) está disponible en tapa blanda, con 408 páginas en castellano. Su extensión permite organizar la lectura en varias sesiones, mientras que el ejemplar impreso facilita señalar páginas y consultar fragmentos durante el estudio.",
+      "texto": "La edición en tapa blanda reúne 408 páginas en un volumen físico. Este formato permite alternar la lectura prolongada con la consulta puntual y facilita la incorporación de anotaciones personales.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la autoría de José Jurado Morales con Cuerpo de Profesores de Enseñanza Secundaria. Lengua Castellana y Literatura. Temario Volumen 4. Mientras este último responde a una finalidad formativa, Fernando Quiñones y el flamenco: 38 (Visor Literario) aborda un tema cultural desde el ensayo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788414212264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5d43e289202ba2b",
+  "fuente_hash": "37057b37dbc7966b",
   "origen": "chatgpt-web"
 }

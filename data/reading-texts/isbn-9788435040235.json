@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía medieval que disfrutan de las leyendas caballerescas, los ideales heroicos y los conflictos amorosos. Se distancia de la novela histórica centrada exclusivamente en acontecimientos documentados por la presencia de personajes legendarios y elementos mágicos.",
+      "texto": "Los hechos del rey Arturo y sus nobles caballeros (Narrativas Históricas), de John Steinbeck, encaja con quien quiere leer la leyenda artúrica desde Malory con tono narrativo. No encaja con quien busca fantasía contemporánea de sistema mágico o novela histórica documental sin Merlín.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura combina fantasía medieval y aventuras caballerescas desde una perspectiva arraigada en la tradición literaria. John Steinbeck recrea las leyendas artúricas mediante episodios donde conviven los ideales de honor, las relaciones amorosas y la intervención de fuerzas mágicas.",
+      "texto": "Propone una lectura de fantasía y aventuras centrada en Arturo, Merlín, Ginebra y los caballeros de la Mesa Redonda. Parte del texto atribuido a Thomas Malory conservado en Winchester y recrea ambiente medieval y personajes.",
       "evidencias": [
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne 384 páginas e incorpora ilustraciones de Aubrey Beardsley, por lo que permite apreciar el componente gráfico de la edición en papel. Kindle ofrece una alternativa para leer en dispositivos electrónicos sin transportar el volumen físico.",
+      "texto": "En tapa dura, sus 384 páginas resisten la relectura y luce con los dibujos clásicos de Aubrey Beardsley. En Kindle se lleva entero para leer a ratos sin cargar volumen.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Abril Abremundos 1 - El bosque susurrador (Montena) comparte la presencia de magia y aventuras, pero pertenece a una serie destinada al público infantil y preadolescente. La novela de John Steinbeck se distingue por recuperar la tradición caballeresca medieval a partir de una fuente literaria anterior.",
+      "texto": "Con Al este del Edén. (Edición con cartel de serie): La novela en la que se basa la serie de Netflix (MAXI), de John Steinbeck, comparte autoría pero cambia materia artúrica por saga familiar de resonancias bíblicas. Frente a Academia Unicornio. Bajo la luna de las hadas: Cuento, de Academia Unicornio, ambas trabajan fantasía, con distinta edad lectora y tradición.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387972936"
+        "isbn-9788411078498",
+        "isbn-9788408323822"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfe2515fc8eb5d09",
-  "origen": "chatgpt-web"
+  "fuente_hash": "11c350af545e4543",
+  "origen": "meta-web"
 }

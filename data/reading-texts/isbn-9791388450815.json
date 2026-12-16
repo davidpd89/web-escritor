@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en las aventuras fantásticas y las convenciones de los juegos de rol. Se aleja de quienes prefieren historias realistas o ambientadas fuera de los mundos imaginarios.",
+      "texto": "Encaja con lectores juveniles aficionados a los cómics de fantasía, las mazmorras y los juegos de rol. Se aleja de las preferencias de quienes buscan aventuras realistas sin referencias a las convenciones de los videojuegos.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una aventura fantástica en formato de cómic que cuestiona una convención habitual de los juegos de rol. El origen de los tesoros repartidos por las mazmorras constituye el misterio de partida.",
+      "texto": "Propone una aventura fantástica que convierte una convención de los juegos de rol en el centro de un misterio. La aparición de cofres con recompensas en las mazmorras plantea un interrogante sobre el funcionamiento de estos escenarios, desde una perspectiva propia del cómic juvenil.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,21 +20,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda (Bunko) reúne 200 páginas en un formato físico compacto. Su presentación facilita el transporte y permite disfrutar de la narrativa gráfica sin recurrir a una pantalla.",
+      "texto": "La tapa blanda en formato bunko ofrece un volumen compacto de 200 páginas. Sus dimensiones favorecen el transporte y permiten incorporar la entrega a una colección física sin ocupar demasiado espacio.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con The bugle call, vol. 4 el interés por las aventuras en escenarios peligrosos. Mientras este último plantea una batalla por el control de una ciudad, Dungeon elf 03 explora el misterio que rodea los tesoros de las mazmorras.",
+      "texto": "Puede compararse con The bugle call, vol. 4 por la presencia de peligros y situaciones de aventura. La diferencia está en el origen del conflicto: aquí se cuestiona una convención de los juegos de rol, mientras que aquella obra presenta una lucha entre facciones por el control de una ciudad.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388495267"
@@ -43,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "10944158b5a77ba2",
+  "fuente_hash": "7e83b6ec4781a513",
   "origen": "chatgpt-web"
 }

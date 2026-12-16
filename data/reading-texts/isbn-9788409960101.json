@@ -4,19 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las novelas de aventuras de ambientación contemporánea. Su orientación hacia la ficción aventurera lo distancia de las lecturas destinadas a quienes buscan principalmente información documental o contenidos académicos.",
+      "texto": "El ojo de Neptuno (Equipo Bravante) encaja con lectores jóvenes que disfrutan de las novelas de aventuras. Sus 204 páginas ofrecen una extensión intermedia para quienes buscan una narración más desarrollada que un relato breve, frente a quienes prefieren lecturas informativas o de carácter documental.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 204 páginas en castellano y permite conservar el ejemplar en una biblioteca personal. La versión Kindle facilita continuar la lectura desde un dispositivo compatible o el móvil, además de ajustar el tamaño de letra sin transportar el libro físico.",
+      "texto": "La edición en tapa blanda reúne 204 páginas y permite conservar la novela en una biblioteca juvenil sin ocupar demasiado espacio. La versión Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra a las preferencias del lector.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El ojo de Neptuno (Equipo Bravante) comparte con Acero y magia 1 - El aprendiz de Argéntea (Roca Infantil y Juvenil) su orientación hacia lectores jóvenes. La diferencia está en el planteamiento: la obra de P. Sanmartín se presenta como narrativa de aventuras, mientras que la de Carlos Rubio Palao anuncia desde su título un componente mágico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387517175"
       ]
     }
   ],

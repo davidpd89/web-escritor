@@ -4,41 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca cómic y novela gráfica de Haruka Kawachi con base en Fantasía, Romantasy y Romance. No encaja con quien evita el formato viñeta, porque Pack Nieve en verano, vol. 1 y 2 se edita en tapa blanda y consta de 368 páginas.",
+      "texto": "Está dirigido a lectores de narrativa gráfica que buscan historias donde coinciden la fantasía y el romance. Su presentación en varios volúmenes encaja menos con quienes prefieren novelas en prosa o cómics de temática exclusivamente realista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Pack Nieve en verano, vol. 1 y 2 ofrece sus 368 páginas en un pack de Tomodomo pensado para leer seguido y conservar en estantería. Al ser el único, toda la lectura se hace en ese volumen.",
+      "texto": "La edición en tapa blanda de Ediciones Tomodomo reúne los volúmenes 1 y 2 de Haruka Kawachi, con 368 páginas en total y en castellano. El pack permite leer ambas entregas consecutivamente sin tener que adquirirlas por separado. Como edición de narrativa gráfica en papel, permite apreciar las viñetas y su composición sin depender del tamaño de una pantalla, además de conservar ambos volúmenes juntos en la biblioteca personal.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca en público y formato a Castillos en el mar, volumen 2 (Hachette COMICS - JUVENIL - Romantasy), de Wendy Martin: Castillos en el mar, volumen 2 (Hachette COMICS - JUVENIL - Romantasy), de Wendy Martin., por su etiqueta Romantasy en viñeta. Se diferencia de El dios de la muerte no puede matar (BL), de Mikka Mita: ¿Y si la Muerte se enamorara de su víctima?, que plantea un conflicto con la Muerte como figura central.",
+      "texto": "Comparte con Castillos en el mar, volumen 2 (Hachette COMICS - JUVENIL - Romantasy) la combinación de fantasía y romance en formato gráfico. La diferencia editorial está en que la obra de Haruka Kawachi reúne varias entregas, mientras que la de Wendy Martin corresponde a un volumen individual.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388034633",
-        "isbn-9791387962470"
+        "isbn-9791388034633"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7cefebc3331e2ce7",
-  "origen": "meta-web"
+  "fuente_hash": "3afed857fbe5c349",
+  "origen": "chatgpt-web"
 }

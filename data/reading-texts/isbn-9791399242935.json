@@ -1,0 +1,47 @@
+{
+  "id": "isbn-9791399242935",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores que buscan poesía breve en castellano y disfrutan de títulos de 96 páginas para leer en ratos cortos. No encaja con quien busque narrativa o manual, porque Canciones de una perdida, de Ada Christen, pertenece a Poesía y se edita en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, Canciones de una perdida presenta 96 páginas ligeras, cómodas para llevar y anotar a lápiz. Es el único formato disponible, Tapa blanda, publicado por Ápeiron Ediciones el 2026-09-05, lo que favorece la lectura pausada de poemas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en poemario breve en castellano, pero Canciones de una perdida, de Ada Christen, reúne 96 páginas de una sola autora. Frente a (B)andadas, de David Rejas Plazas, ambos son poesía en tapa blanda, aunque el de Ada Christen mantiene un título y autoría distintos en el catálogo de Ápeiron Ediciones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1066bd42f9b24404",
+  "origen": "meta-web"
+}

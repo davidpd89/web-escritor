@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Montearenas: El monte de los gigantes encaja con lectores interesados en la historia de lugares concretos y, especialmente, en Montearenas. Sus 64 páginas responden mejor a la búsqueda de una lectura histórica breve que a la de un tratado extenso de historia general.",
+      "texto": "Encaja con quien se interesa por la historia de un lugar concreto y quiere conocer el relato de Montearenas. No encaja con quien busque una novela o una guía de viaje, porque el libro de Lines y Cinín Rodríguez Blanco se presenta como historia.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 64 páginas de la obra de Lines y Cinín Rodríguez Blanco en castellano. Su extensión permite llevar el ejemplar durante los desplazamientos, completar la lectura en pocas sesiones y conservarlo como volumen dedicado a Montearenas.",
+      "texto": "Solo se ofrece en tapa blanda, así que la elección es tenerlo en papel o esperar a otra edición. Montearenas: El monte de los gigantes tiene 64 páginas en castellano, una extensión que se lee en dos o tres sesiones y que cabe en una bolsa junto a otros libros de historia. Su publicación es de 2026-10-23 y su contenido se sitúa en historia, por lo que la tapa blanda encaja con quien lo lee en casa y lo consulta después por un dato o un pasaje concreto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Montearenas: El monte de los gigantes y 100 fotografías que remueven la conciencia comparten el interés por el conocimiento histórico, aunque delimitan su materia de forma distinta. El primero centra su atención en Montearenas, mientras que el segundo aborda la historia contemporánea mediante una selección de fotografías.",
+      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, comparte el interés por recuperar una historia concreta, pero cambia el objeto: aquí el centro es un monte, no una revista. Quien busque historia cultural de publicaciones encontrará en ese otro título un enfoque distinto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef8ec65166a23d7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d8cc89fc43087dd2",
+  "origen": "meta-web"
 }

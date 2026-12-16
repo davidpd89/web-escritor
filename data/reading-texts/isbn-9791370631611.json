@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias y ensayo en primera persona, que es donde la editorial sitúa el libro de Marco Antonio Heredia Núñez. No encaja si se espera novela o un manual técnico, porque se trata de no ficción de 145 páginas editada por Letrame S.l.",
+      "texto": "«Mia» no es la culpa: 01 (No ficción), de Marco Antonio Heredia Núñez, encaja con quien busca un relato en primera persona en torno a la culpa y la memoria. Sus 145 páginas lo hacen abordable para quien prefiere lecturas breves y directas. Quien busque una novela de ficción o un ensayo académico encontrará otro tipo de libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 145 páginas se leen y se subrayan sin cuidado especial y pesan poco en la mochila. Al ser el único formato, es el que sirve tanto para lectura en casa como para préstamo o anotación.",
+      "texto": "La única opción es la tapa blanda de Letrame, en castellano, así que no hay que elegir entre formatos. Con 145 páginas es un volumen ligero para llevar en el bolso, subrayar y releer pasajes concretos. Su fecha de publicación es 2026-10-23, por lo que llega como edición reciente.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, el libro de Marco Antonio Heredia Núñez se centra en una experiencia personal concreta en lugar de recorrer varias figuras inconformistas. Frente a Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector), de Clarice Lispector, comparte el tono reflexivo, pero su materia es el relato biográfico y no la crónica literaria.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387964719",
+        "isbn-9788410415836"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53e34dd1aeb24561",
+  "fuente_hash": "eea2363ad79f3bc1",
   "origen": "meta-web"
 }

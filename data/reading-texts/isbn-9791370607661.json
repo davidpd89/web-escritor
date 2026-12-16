@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Molt, de Dukhas, encaja con quien lee Poesía y busca un libro de 136 páginas en castellano editado por Grupo Editorial Círculo Rojo SL en tapa blanda. Su extensión corta permite lecturas intermitentes de poemas sueltos y volver sobre ellos. No encaja con quien espere una novela con personajes y trama o un ensayo con desarrollo argumental.",
+      "texto": "Molt, de Dukhas, encaja con quien lee poesía en castellano y busca un libro breve para leer despacio. Sus 136 páginas lo hacen manejable para retomar entre lecturas más largas. Quien no suele leer poesía encontrará poco asidero narrativo en un poemario.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda y consta de 136 páginas. Con ese número de páginas la tapa blanda se lleva fácil en el bolsillo y permite la lectura en intervalos cortos sin depender de batería.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 136 páginas en el bolso o la mochila. Se lee bien en papel y se presta a la relectura en sesiones cortas. También funciona como regalo sencillo para alguien que ya lee poesía.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, que reúne cien piezas para lecturas sueltas, Molt de Dukhas propone un conjunto más corto de 136 páginas de un solo autor. Frente a (B)andadas, de David Rejas Plazas, también de poesía, la diferencia está en la voz y en la extensión, no en el género.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, Molt comparte el formato de poemario en castellano y una extensión contenida. El libro de Vivanco anuncia desde su título cien poemas, mientras que Molt se presenta como un único conjunto de Dukhas. Quien busque una colección numerosa puede preferir el primero; quien busque una voz concreta, el segundo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a635e1af6308bae9",
+  "fuente_hash": "5f921bf08f552772",
   "origen": "meta-web"
 }

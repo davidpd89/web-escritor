@@ -1,30 +1,49 @@
 {
   "id": "isbn-9798160962481",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano El Héroe: El arte de la excelencia personal, explicado y aplicado al S. XXI (Mentes Españolas), de Baltasar Gracián, dentro de ensayo y filosofía. No encaja con quien busca ficción narrativa o manual práctico actual, porque el libro se presenta en la línea de pensamiento de Baltasar Gracián.",
+      "texto": "Encaja con lectores que quieren leer a Baltasar Gracián en castellano con aplicación al siglo XXI; El Héroe: El arte de la excelencia personal, explicado y aplicado al S. XXI (Mentes Españolas) tiene 220 páginas y se mueve entre Desarrollo personal y Filosofía. No encaja con quien busque ficción narrativa o un manual técnico actual, porque su base es un texto clásico comentado.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 220 páginas permiten subrayar y volver a pasajes de El Héroe: El arte de la excelencia personal, explicado y aplicado al S. XXI (Mentes Españolas). En Kindle se lleva entero en el móvil para consulta breve, sin cambiar de contenido respecto a la edición de Independently Published.",
+      "texto": "En Tapa blanda, El Héroe: El arte de la excelencia personal, explicado y aplicado al S. XXI (Mentes Españolas) de Baltasar Gracián ofrece 220 páginas cómodas para subrayar y llevar en bolsa. En Kindle se lleva entero en el móvil y permite buscar pasajes de la edición de Independently Published.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El arte de la prudencia (Serie Great Ideas): Ediciones icónicas (Penguin Clásicos | Vintage), de Baltasar Gracián, El Héroe: El arte de la excelencia personal, explicado y aplicado al S. XXI (Mentes Españolas) repite autoría y fondo de filosofía práctica, pero se presenta con explicación aplicada al siglo XXI y 220 páginas. Con El Criticón: sabiduría práctica (Quintaesencia), de Baltasar Gracián, comparte autor y editorial de referencia distinta, y se diferencia en el título y en el enfoque de excelencia personal del primero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788491058670",
+        "isbn-9788434436770",
+        "isbn-9798846891456",
+        "isbn-9788441442221",
+        "isbn-9788427054790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9dc7fb5ccd636732",
+  "fuente_hash": "88939a75bfdb242f",
   "origen": "meta-web"
 }

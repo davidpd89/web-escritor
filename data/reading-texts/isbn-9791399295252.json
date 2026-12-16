@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados a la historia de la aviación que prefieren acercarse al tema mediante narrativa gráfica. La atención al bombardero identificado en el título delimita su interés frente a quienes buscan una panorámica general de la historia militar.",
+      "texto": "Encaja con quien sigue Historia en formato Cómic y novela gráfica y quiere una lectura corta sobre aviación firmada por Richard D. Nolane y Vladimir Aleksic. No encaja con quien busca un ensayo extenso sin viñetas o una novela de muchas páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 56 páginas de este volumen de temática histórica. Su extensión reducida permite abordarlo en pocas sesiones, mientras que la rigidez de la cubierta favorece su conservación y las consultas posteriores.",
+      "texto": "Warbirds 03. b-25 mitchell - tormenta sobre tokyo solo está en Tapa dura, con 56 páginas que se leen de una sentada sobre el b-25 Mitchell. El cartoné de 2026-12-03 de Cascaborra mantiene firme un volumen tan breve de Richard D. Nolane y Vladimir Aleksic y evita que se curve en la mochila.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "fecha_publicacion",
+        "editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Antiguas Civilizaciones en Cómic: 2 (Mi Primer Cómic) el tratamiento gráfico de asuntos históricos. La diferencia reside en el ámbito temático: Warbirds 03. b-25 mitchell - tormenta sobre tokyo se centra en la aviación, frente al estudio de las civilizaciones antiguas.",
+      "texto": "Comparte estantería con Cisneros por narrar episodios históricos en Cómic y novela gráfica, aunque Warbirds 03. b-25 mitchell - tormenta sobre tokyo se centra en un bombardero y en una acción aérea concreta. Frente a Che / Evita (Reservoir Gráfica), coincide en el uso del cómic para historia reciente y se diferencia en protagonistas y escenario.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466242660"
+        "isbn-9788419940568",
+        "isbn-9791399295290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e97a501b793f9c88",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1c26c4e189028974",
+  "origen": "meta-web"
 }

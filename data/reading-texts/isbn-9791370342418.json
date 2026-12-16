@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a niños pequeños que empiezan a familiarizarse con el entorno de la granja. Sus 10 páginas de cartón favorecen la lectura acompañada y la manipulación infantil, frente a los libros narrativos destinados a lectores autónomos.",
+      "texto": "Encaja con hogares con bebés que empiezan con Susaeta - En la granja (¿Quién habla?), un libro de cartón de 10 páginas de Susaeta Ediciones pensado para primera infancia. No encaja con quien busca narrativa con trama o texto largo, porque aquí manda la imagen y la interacción breve.",
       "evidencias": [
         "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "edicion",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse para jugar a identificar animales de granja y asociarlos con sus sonidos durante la lectura acompañada. Un adulto puede formular preguntas e imitar los sonidos mientras el niño explora las 10 páginas de cartón.",
+      "texto": "Se usa como libro de cartón de 10 páginas en castellano para señalar, nombrar y escuchar, con la propuesta de ¿Quién habla? centrada en la granja. Cada doble página permite jugar a reconocer el animal y repetir su sonido con el adulto.",
       "evidencias": [
-        "titulo",
+        "formato_edicion",
         "numero_paginas",
-        "edicion"
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición física de tapa dura está realizada en cartón y consta de 10 páginas. La rigidez de las hojas facilita que los niños pequeños las pasen con sus propias manos y ofrece mayor resistencia a la manipulación frecuente que las páginas convencionales de papel.",
+      "texto": "Está en Tapa dura como libro de cartón, con 10 páginas resistentes al uso repetido. El cartón aguanta manos pequeñas mejor que el papel y se limpia con facilidad.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Animales y Aprende a contar animales, ambos de Susaeta Ediciones, comparten con este libro la temática animal y el público infantil. El primero reúne seis cuentos ilustrados y el segundo introduce el aprendizaje numérico, mientras que este volumen centra la actividad de lectura en el entorno de la granja.",
+      "texto": "Frente a A dormir (Abrazalibro), de Susaeta Ediciones, Susaeta - En la granja (¿Quién habla?) comparte editorial y público de primera infancia. Se diferencia en que uno trabaja el momento de ir a dormir y el otro la identificación de animales de granja.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791370340629",
         "isbn-9791370341589",
-        "isbn-9791370341176"
+        "isbn-9791370343064"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97024878fbde55e8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

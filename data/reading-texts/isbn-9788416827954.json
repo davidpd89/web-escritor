@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El viajero y su sombra: 90 (NUEVA FONTANA) se dirige a lectores interesados en la filosofía y en el pensamiento de Friedrich Nietzsche. Sus 160 páginas permiten abordar una obra del autor de extensión contenida, frente a las preferencias de quienes buscan entretenimiento narrativo o contenidos prácticos.",
+      "texto": "Encaja con lectores adultos interesados en la filosofía de Friedrich Nietzsche y en la lectura pausada de textos breves. No encaja con quien busque una novela o una introducción ligera, porque es un texto filosófico de 160 páginas que pide atención.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 160 páginas en castellano y permite consultar el texto filosófico en papel. Su extensión facilita alternar la lectura con anotaciones, marcar pasajes y volver a fragmentos concretos durante el estudio.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El viajero y su sombra: 90 (NUEVA FONTANA) comparte autoría con Escritos sobre Wagner (Filosofía - Los esenciales de la Filosofía). Ambos permiten acercarse al pensamiento de Friedrich Nietzsche desde obras diferentes, aunque el segundo delimita expresamente su objeto de reflexión en torno a Wagner.",
+      "modulo": "que_formato_elegir",
+      "texto": "El viajero y su sombra: 90 (NUEVA FONTANA), de Friedrich Nietzsche, solo está disponible en tapa blanda en la edición de Olmak Trade en castellano. Sus 160 páginas hacen que el volumen sea ligero para llevarlo en el bolso y manejarlo con una mano, y que resulte cómodo para subrayar y volver a pasajes concretos. Al tratarse de la edición publicada el 2026-10-31, quien busque esta versión debe elegir la tapa blanda, porque no hay otra opción en los formatos disponibles.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Así habló Zaratustra: Un Libro Para Todos Y Para Ninguno (Penguin Clásicos), de Friedrich Nietzsche, El viajero y su sombra: 90 (NUEVA FONTANA) comparte autor y reflexión filosófica, pero ofrece un texto más breve y distinto en su forma. Quien quiera empezar por Nietzsche con 160 páginas tiene aquí una opción más acotada que Zaratustra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788430994182"
+        "isbn-9788491054313"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "475f7ee81f85c8f2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c479bbfca756023d",
+  "origen": "meta-web"
 }

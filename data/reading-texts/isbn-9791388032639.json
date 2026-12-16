@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La idea de volver: 583 (Nuevos Tiempos), de Diego del Alcázar, se sitúa en la narrativa contemporánea. Sus 272 páginas encajan con quien busca ficción de extensión contenida, pero no con quien prefiere específicamente ciencia ficción, fantasía o manuales prácticos.",
+      "texto": "Para quien busca narrativa contemporánea en castellano de Diego del Alcázar. Encaja con lectores que siguen la colección Nuevos Tiempos de Ediciones Siruela; no encaja con quien quiere un manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La idea de volver: 583 (Nuevos Tiempos) se publica en tapa blanda, con 272 páginas en castellano. La edición de Ediciones Siruela ofrece un volumen de cubierta flexible, apropiado para llevar durante los desplazamientos o incorporar a una biblioteca de narrativa contemporánea.",
+      "texto": "Está en Tapa blanda, con 272 páginas. Ese número de páginas se lee en pocos días y el formato blando facilita llevarlo en bolso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez y 25 últimos veranos (Memorias), de Stephan Schäfer aparecen en el mismo catálogo. La idea de volver: 583 (Nuevos Tiempos) es una novela de Diego del Alcázar incluida en narrativa contemporánea, mientras los otros son una obra coral y unas memorias, con enfoques distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0422dd6a24d592ca",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8021d8f06080ce91",
+  "origen": "meta-web"
 }

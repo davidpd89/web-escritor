@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tus alas, mi condena encaja con lectores de fantasía romántica que buscan una novela extensa donde confluyan ambos géneros. Sus 616 páginas y su componente fantástico la alejan de las preferencias de quienes buscan romances realistas o lecturas breves.",
+      "texto": "Para quien busca fantasía con romance y una historia larga de 616 páginas. Tus alas, mi condena de C. Pili entra en fantasía y romance; no encaja con quien evite tramas románticas con elementos fantásticos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 616 páginas en castellano y ofrece un volumen físico para conservar en la biblioteca personal. Kindle permite llevar la novela completa en un dispositivo electrónico sin transportar el peso de una edición impresa de esa extensión.",
+      "texto": "Está en tapa blanda y en Kindle. La tapa blanda sostiene mejor una novela de 616 páginas para relectura; en Kindle se lleva completa en el móvil y permite ajustar letra.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a A una traición de perdernos (SIREN FANTASY), de Lidia Castillo, comparte el cruce de fantasía y romance en edición extensa. Frente a A siete años de ti (Chi) (Titania fresh), de Ashley Poston, coincide en el componente romántico, pero Tus alas, mi condena de C. Pili incorpora alas y condena propias de mundo fantástico, mientras el otro se mueve en contemporáneo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789566402756",
+        "isbn-9788410391154",
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "47efd93b3544039c",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

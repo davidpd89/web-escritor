@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lecciones de Derecho Internacional Público está dirigido a lectores que estudian o trabajan con el Derecho Internacional Público. Su planteamiento jurídico y universitario no corresponde a quien busca una novela, una introducción narrativa al derecho o una lectura de entretenimiento.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Lecciones de Derecho Internacional Público propone una lectura académica centrada en el ámbito jurídico internacional. La obra pertenece a la Biblioteca Universitaria de Editorial Tecnos y reúne a nueve autores vinculados a su elaboración.",
+      "texto": "Encaja con estudiantes que necesitan Lecciones de Derecho Internacional Público (Derecho - Biblioteca Universitaria de Editorial Tecnos) y siguen a Ana Salinas de Frías, Joaquín Alcaide Fernández y resto de autores de Tecnos. No encaja con quien busca relato histórico novelado, porque es manual universitario de Derecho.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra las 432 páginas de Lecciones de Derecho Internacional Público en un volumen físico. Es el formato disponible para quienes necesitan consultar el contenido en papel y trabajar directamente con el libro.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone lectura de tipo manual universitario dentro de Derecho - Biblioteca Universitaria de Editorial Tecnos. La editorial la incluye en derecho y consta de 432 páginas en tapa blanda publicadas por Tecnos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "categorias",
         "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, con 432 páginas, es una edición de Tecnos pensada para subrayar y llevar a clase. El volumen único concentra las lecciones y no hay en este registro otra encuadernación disponible.",
+      "evidencias": [
         "formato_edicion",
-        "titulo"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Curso de Derecho de la Unión Europea comparte autores con Lecciones de Derecho Internacional Público, entre ellos Joaquín Alcaide Fernández y Ana Salinas de Frías, pero centra su materia en la Unión Europea. Bases de Derecho Comunitario Europeo también comparte la autoría de Ana Salinas de Frías y aborda un ámbito jurídico más específico.",
+      "texto": "Comparado con Bases de Derecho Comunitario Europeo: 81 (Manuales) y Curso de Derecho de la Unión Europea (Derecho - Biblioteca Universitaria de Editorial Tecnos), los tres comparten autoría de Ana Salinas de Frías y Joaquín Alcaide Fernández y colección de Tecnos. Lecciones de Derecho Internacional Público (Derecho - Biblioteca Universitaria de Editorial Tecnos) se centra en Derecho Internacional Público, mientras los otros se centran en Derecho de la Unión Europea.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788497471794",
@@ -47,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db9d8184c9798929",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6befec47a2474a23",
+  "origen": "meta-web"
 }

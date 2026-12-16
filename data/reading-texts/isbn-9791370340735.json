@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El extraordinario libro de la antigua Roma, de Blanca Millán, está orientado al público infantil interesado en la historia romana y las actividades manuales. Trata la vida cotidiana, el ejército y las costumbres de esta civilización, además de explicar cómo fabricar objetos inspirados en ella. No está planteado como una novela histórica con una trama de ficción.",
+      "texto": "Encaja con quien quiere conocer la antigua Roma, cómo vivían y la importancia de su ejército, y además hacer manualidades. El extraordinario libro de la antigua Roma, de Blanca Millán, tiene 48 páginas y da instrucciones para crear casco, armadura y arco romano. No encaja con quien busque solo cuentos de ficción sin parte práctica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El extraordinario libro de la antigua Roma se presenta en tapa dura, con 48 páginas en castellano. La edición física permite consultar las instrucciones para elaborar un casco, una armadura y un arco romano mientras se realizan las actividades. También puede utilizarse como libro de consulta sobre distintos aspectos de la civilización romana.",
+      "texto": "Se ofrece en Tapa dura. En tapa dura, sus 48 páginas aguantan el uso de taller y las instrucciones paso a paso. Es la edición en tapa dura de Susaeta Ediciones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El extraordinario libro de los piratas, de Blanca Millán, comparte autora y editorial y el formato de libro informativo para iniciarse, cambia Roma por piratas. Frente a El extraordinario libro de los vikingos, de Blanca Millán, también de Blanca Millán, mantiene el enfoque en historia, vida cotidiana y pasatiempos, pero centrado en vikingos en lugar de la antigua Roma.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410845848",
+        "isbn-9788410845855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d24e3d22c229600f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f5c9cc54f0bf9bbb",
+  "origen": "meta-web"
 }

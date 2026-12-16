@@ -4,40 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra en castellano de extensión moderada. Sus 212 páginas permiten abordar la lectura en varias sesiones y sitúan el libro fuera de las propuestas de consulta técnica o formación especializada.",
-      "evidencias": [
-        "categorias",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Ezaro presenta 212 páginas en tapa blanda y en castellano. Su extensión permite alternar sesiones de lectura en casa con otras fuera de ella, manteniendo las anotaciones y los marcadores en el mismo ejemplar.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cadaunadas (Narrativa) comparte el ámbito de la narrativa con (A)típicas y 1+1 Clásicos POP. La diferencia comprobable reside en la autoría: José Antonio Pastor Sáez firma su obra individualmente, mientras que los otros títulos corresponden a una autoría compartida y a varios autores, respectivamente.",
+      "texto": "Encaja con quien sigue la narrativa contemporánea en castellano y busca una lectura contenida de 212 páginas de José Antonio Pastor Sáez. No encaja con quien espera un manual o un ensayo, porque Cadaunadas (Narrativa) se encuadra en narrativa contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, Cadaunadas (Narrativa) ofrece 212 páginas en castellano para leer y subrayar sin funda. Al ser el único formato disponible entre los listados, es la opción para regalo y biblioteca personal.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte la adscripción a narrativa contemporánea y la autoría actual en castellano. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, coincide en el formato de tapa blanda, pero aquel se presenta como memorias y Cadaunadas (Narrativa) como narrativa contemporánea.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "formatos_disponibles"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791387788476"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5654c79a10ee327d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c2381cbb37cc37c2",
+  "origen": "meta-web"
 }

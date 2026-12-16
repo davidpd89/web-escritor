@@ -4,43 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos en castellano y sigue la obra de Miguel Sanfeliu Brell reunida en Sobre el final de algunas cosas. No encaja con quien busca una novela larga de género o un manual práctico, porque la editorial lo incluye en narrativa contemporánea y relatos.",
+      "texto": "Sobre el final de algunas cosas encaja con lectores de narrativa contemporánea que prefieren el formato del relato. Se dirige a quienes disfrutan de la ficción breve frente a quienes buscan desarrollar una lectura alrededor de una única trama extensa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobre el final de algunas cosas de Miguel Sanfeliu Brell solo está en tapa blanda, con 202 páginas en castellano editadas por Talentura. Las 202 páginas en tapa blanda se leen por relatos sin cargar peso y el libro se guarda fácil en bolso. La encuadernación blanda deja abrirlo en cualquier relato y retomarlo más tarde sin necesidad de dispositivo.",
+      "texto": "La edición en tapa blanda de Talentura reúne 202 páginas en castellano. Su extensión y encuadernación permiten llevar el volumen durante desplazamientos y alternar la lectura de relatos con otras obras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
         "editorial",
+        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "edicion"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 30 relatos de amor y 1 poema desesperado, comparte el formato de relatos y se diferencia en autoría y enfoque temático sobre finales. Con 24 historias para enamorarte en navidad: Relatos navideños coincide en estructura de relatos breves y se separa por ámbito, uno centrado en cierres y el otro en tema navideño.",
+      "texto": "Sobre el final de algunas cosas comparte el formato narrativo breve con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. Mientras este último presenta una temática romántica y navideña explícita en su título, la obra de Miguel Sanfeliu Brell se inscribe en la narrativa contemporánea.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177",
-        "isbn-9791388234095"
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "00583754c5bdbd49",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

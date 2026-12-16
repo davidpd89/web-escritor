@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes de ciencias sanitarias y profesionales interesados en profundizar en el estudio de la sepsis. Su especialización temática lo aleja de las lecturas generales sobre salud destinadas a pacientes y familiares.",
+      "texto": "Encaja con lectores de Manuales y formación que estudian la sepsis y necesitan entender la interacción microorganismo-huésped y el diagnóstico microbiológico. No encaja con quien busca una guía divulgativa para pacientes o una narrativa clínica sin base técnica.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra combina el estudio de la relación entre los microorganismos y el organismo infectado con la perspectiva del diagnóstico microbiológico. Su ámbito de estudio es la sepsis, lo que delimita el contenido frente a los manuales generales sobre enfermedades infecciosas.",
+      "texto": "Propone lectura técnica centrada en un cuadro concreto, Sepsis: interacción microorganismo-huésped y diagnóstico microbiológico. Son 60 páginas en tapa blanda de Monsalvez2007, un volumen breve pensado para repaso rápido y consulta en prácticas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 60 páginas en tapa blanda permiten utilizar el ejemplar como material complementario durante el estudio de las infecciones. El formato físico facilita marcar los apartados relacionados con el diagnóstico y añadir anotaciones junto al contenido.",
+      "texto": "Solo está en tapa blanda; con 60 páginas se maneja como manual de bolsillo que cabe junto al cuaderno de prácticas. Al no haber Kindle ni audiolibro, la consulta depende de tener el ejemplar físico a mano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Efecto de los nuevos fármacos inmunomoduladores en la infección comparte el interés por la relación entre infección y respuesta inmunitaria, pero centra su atención en los medicamentos. Bioestadística aplicada al laboratorio clínico aborda el análisis de datos sanitarios, frente al estudio específico de la sepsis y su diagnóstico que propone este manual.",
+      "texto": "Casos clínicos de Microbiología e Inmunología. Del microorganismo a la respuesta inmunitaria. Parte II, de Paula Moreno Reverte y otros, comparte autoría y enfoque por casos, mientras Sepsis se concentra en un síndrome específico. Efecto de los nuevos fármacos inmunomoduladores en la infección, de Marina Bueno Ferrando y otros, mantiene el ámbito de microbiología e inmunología pero desde la terapéutica, no desde el diagnóstico.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410544949",
+        "isbn-9788410544963",
         "isbn-9788410544895"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54f61560dd5eaeae",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dffc43c2ac4bb48a",
+  "origen": "meta-web"
 }

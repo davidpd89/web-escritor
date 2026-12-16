@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en reflexionar sobre la fragilidad humana y la dimensión ética del cuidado. Su orientación filosófica se distingue de la de los libros destinados a proporcionar instrucciones prácticas de desarrollo personal.",
+      "texto": "Encaja con quien busca ensayo breve de filosofía y ética sobre vulnerabilidad, virtud y cuidado. No encaja con quien espera manual de psicología aplicada o autoayuda directa, porque el planteamiento es reflexivo y de 142 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la vulnerabilidad humana en relación con la virtud y el cuidado desde una perspectiva antropológica y ética. El planteamiento pertenece al terreno de la reflexión filosófica sobre la condición humana.",
+      "texto": "Aborda vulnerabilidad, virtud y cuidado desde antropología y ética, según colección y título. Obra de José Manuel Giménez Amaya y Jorge Martín Montoya Camacho, editada en tapa blanda por Ediciones Universidad de Navarra, S.a.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 142 páginas en tapa blanda permiten distribuir la lectura en sesiones breves de reflexión. El soporte impreso también facilita marcar conceptos filosóficos y recuperar pasajes para su posterior consulta.",
+      "texto": "En Tapa blanda, sus 142 páginas se leen en pocas sesiones y caben en bolso para subrayar. Es el único formato que figura entre los disponibles, cómodo para llevar a clase o seminario.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) comparte el registro ensayístico filosófico, pero con foco en lenguaje y no en ética del cuidado. Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado) también es ensayo sobre formas de vida, con tono más histórico-cultural que el análisis de vulnerabilidad y virtud.",
+      "evidencias": [
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c4ccbe4c6511d3d2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

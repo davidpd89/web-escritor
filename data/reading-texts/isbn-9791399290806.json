@@ -4,32 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer La divina comedia de Dante Alighieri en castellano en edición íntegra de 444 páginas. Quien busque ensayo actual, manual práctico o narrativa breve no encaja, pues es poema clásico en tapa dura.",
+      "texto": "Encaja con quien busca leer La divina comedia de Dante Alighieri en castellano en una edición completa de 444 páginas. No encaja con quien prefiera una versión abreviada o adaptada, porque esta edición presenta la obra en su extensión íntegra.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, La divina comedia reúne 444 páginas de Ediciones Mi-lla SL con cuerpo suficiente para relectura y regalo y mejor resistencia en estantería. Al estar solo en este formato, no hay versión para llevar entera en el móvil ni escucha.",
+      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 444 páginas en la estantería y en la relectura. Esa misma encuadernación lo hace cómodo como ejemplar de consulta en casa, más que como lectura ligera de bolsillo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Divina comedia liberada. Infierno (Clásicos Liberados), que presenta solo el Infierno, mientras que La divina comedia reúne la obra completa en 444 páginas. Con Divina comedia liberada. Purgatorio (Clásicos Liberados) ocurre lo mismo: uno se ciñe al Purgatorio y el otro mantiene el conjunto.",
+      "texto": "Divina comedia liberada. Infierno (Clásicos Liberados), también de Dante Alighieri, se centra solo en el Infierno, mientras que esta edición abarca La divina comedia en un solo volumen. Divina comedia liberada. Purgatorio (Clásicos Liberados), del mismo autor, ofrece la otra parte del recorrido, frente a la lectura completa que propone este libro.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410025769",
@@ -39,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "99269fff5be82b4c",
+  "fuente_hash": "96152dc4b5fe55bc",
   "origen": "meta-web"
 }

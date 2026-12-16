@@ -4,32 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cloruro de polivinilo: 1 (Subversiva) está dirigido a lectores interesados en el ensayo y en obras de no ficción de extensión moderada. Sus 150 páginas lo alejan de los tratados extensos y de las novelas narrativas convencionales; el título lo identifica como el n.º 1 de Subversiva.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Cloruro de polivinilo: 1 (Subversiva) se presenta en tapa blanda y reúne 150 páginas en castellano. Es un volumen físico manejable para llevar consigo, consultar pasajes y conservar anotaciones durante la lectura de un ensayo.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Sintaxis de los lenguajes privados y Cloruro de polivinilo: 1 (Subversiva) comparten autor, Guillermo Lorenzo. La primera recoge palabras y construcciones verbales surgidas en distintos momentos, mientras que la segunda se presenta como un ensayo de 150 páginas, sin que su título delimite un tratamiento lingüístico equivalente.",
+      "texto": "Para lectores que siguen a Guillermo Lorenzo y buscan ensayo breve en castellano. Encaja con quien disfruta de la colección Subversiva de Pez de Plata; no encaja con quien busque novela o un manual extenso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa blanda, con 150 páginas. Ese tamaño se guarda y transporta sin bulto y funciona para subrayado y lectura seguida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sintaxis de los lenguajes privados, de Guillermo Lorenzo comparte autor y enfoque sobre el lenguaje. Cloruro de polivinilo: 1 (Subversiva) se presenta como primer volumen de una serie, mientras el otro recopila palabras y frases sobrevenidas; ambos son de Guillermo Lorenzo.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -39,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5063a2a0ee425b31",
-  "origen": "chatgpt-web"
+  "fuente_hash": "82bd7f8d6e25d779",
+  "origen": "meta-web"
 }

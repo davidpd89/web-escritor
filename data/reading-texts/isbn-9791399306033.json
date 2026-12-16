@@ -4,22 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca un ensayo sobre deseo y anonimato a partir de Glory Hole: Historia, deseo y anonimato: 1 (La distancia íntima), de Dante Soler. Encaja con lectores de ensayo y psicología interesados en historia y distancia íntima; no encaja con quien espera ficción o manual de crianza al uso.",
+      "texto": "Encaja con quien busca Ensayo y Psicología sobre historia, deseo y anonimato a partir de un caso concreto. No encaja con quien busca manuales de crianza o guías prácticas, aunque la editorial lo incluya también en familia y crianza.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 220 páginas. Ese formato de Ediciones Filo Abierto facilita el subrayado y la lectura seguida.",
+      "texto": "Se ofrece solo en Tapa blanda, con 220 páginas en castellano de Ediciones Filo Abierto, publicada el 1 de noviembre de 2026. Glory Hole: Historia, deseo y anonimato: 1 (La distancia íntima), de Dante Soler, al estar en tapa blanda, permite lectura discreta y anotaciones al margen. Pertenece a Ensayo, familia y crianza, psicología según la editorial, y el papel resulta cómodo para un texto de esta extensión.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "categorias",
+        "sinopsis_editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento), de Casilda Sánchez Varela, comparte el enfoque de Ensayo sobre experiencias íntimas. Glory Hole: Historia, deseo y anonimato: 1 (La distancia íntima) aborda deseo y anonimato desde un objeto histórico, mientras A veces nadie se centra en la soledad.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418967931"
       ]
     }
   ],

@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bellavista se dirige a lectores interesados en la poesía dentro del ámbito infantil y juvenil. Sus 22 páginas plantean una lectura breve, distinta de la que busca quien prefiere novelas extensas o relatos de aventuras desarrollados en varios capítulos.",
+      "texto": "Bellavista está dirigido al público infantil interesado en la poesía y las primeras experiencias con el lenguaje poético. Sus 22 páginas favorecen las sesiones breves de lectura compartida, frente a las historias narrativas de mayor extensión.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bellavista está publicado en tapa dura y tiene 22 páginas en castellano. Su extensión permite leerlo en sesiones cortas, mientras que la encuadernación rígida resulta práctica para conservarlo en una biblioteca infantil o entregarlo como regalo.",
+      "texto": "La edición en tapa dura protege las 22 páginas durante el manejo frecuente por parte de los pequeños lectores. Su encuadernación también resulta funcional para conservar el ejemplar en una biblioteca infantil o entregarlo como regalo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bellavista y Antonio Machado. Poemas (La aventura de LEER con Susaeta - nivel 3) comparten el acercamiento infantil a la poesía. La diferencia está en la autoría: el primero presenta la obra de Ana Barreiro, mientras que el segundo recoge poemas de Antonio Machado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467760149"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b3bf5909595213c7",
+  "fuente_hash": "1aa9f275e01b4c17",
   "origen": "chatgpt-web"
 }

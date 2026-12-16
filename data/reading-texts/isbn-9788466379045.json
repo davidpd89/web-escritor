@@ -1,0 +1,41 @@
+{
+  "id": "isbn-9788466379045",
+  "familia": "no_ficcion",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores interesados en la vida de Balzac contada por Stefan Zweig, con tiempo para una lectura larga. No encaja con quien busque una novela de Balzac o una introducción breve a su obra.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en libro de bolsillo de Penguin Bolsillo, un formato ligero para llevar sus 512 páginas en el bolso o la mochila. Esa edición en tapa blanda facilita leerlo a ratos y retomarlo sin perder el hilo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Nietzsche (Clásicos), de Stefan Zweig, comparte autor y retrato biográfico, pero cambia de personaje. Frente a Freud: Esbozo del alma: 14 (seriecero), de Stefan Zweig, también es un retrato de Stefan Zweig, con otro protagonista y otro enfoque.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399083750",
+        "isbn-9791388182563"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "36458e4fade07c56",
+  "origen": "meta-web"
+}

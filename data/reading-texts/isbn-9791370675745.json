@@ -4,35 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes interesados en las historias de vida y los recuerdos personales. Sus 138 páginas plantean una lectura de extensión moderada, distinta de las propuestas centradas en aventuras ficticias o mundos imaginarios.",
+      "texto": "Los lugares que dejamos, de Juanlu Ruiz, encaja con quien busca biografías y memorias vinculadas a viajes en 138 páginas. No encaja con quien evita los relatos personales breves centrados en lugares dejados atrás.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 138 páginas, una extensión que facilita llevar el ejemplar durante los desplazamientos. El soporte físico permite marcar pasajes y conservar el libro para futuras relecturas.",
+      "texto": "Solo está en tapa blanda, con 138 páginas que se leen en una o dos sentadas. Ese formato de Grupo Editorial Círculo Rojo resulta práctico para llevar de viaje y para subrayar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por las experiencias vitales. A diferencia del planteamiento organizado alrededor de lecciones personales de ese título, Los lugares que dejamos se presenta como una obra de memorias dirigida al público juvenil.",
+      "texto": "Respecto a Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, comparte el eje de viaje contado desde la experiencia personal, pero Los lugares que dejamos se centra en biografías y memorias más breves. Frente a Bajo este cielo abierto: Viajes, amor y revolución (Tezontle), de Gerardo Pisarello Prados, coincide en el componente viajero, con distinta autoría y extensión.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9791388099496",
+        "isbn-9788437508573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6a9dccbbb18581ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "00ef59135069bbba",
+  "origen": "meta-web"
 }

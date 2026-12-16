@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia que prefieren dedicar tiempo a obras extensas de no ficción. Sus 628 páginas encajan menos con quienes buscan una introducción histórica breve o una lectura de ficción.",
+      "texto": "Encaja con lectores adultos interesados en la historia que se reconstruye bajo la tierra. Sus 628 páginas piden una lectura pausada, así que no encaja con quien busque un resumen breve o una novela histórica.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite realizar anotaciones y utilizar marcadores durante la lectura. Con 628 páginas, resulta más manejable sobre una mesa que sosteniéndola durante sesiones prolongadas.",
+      "texto": "En tapa blanda, sus 628 páginas forman un volumen extenso pensado para leer en casa con calma. El formato permite avanzar por capítulos y volver atrás para releer pasajes sin depender de una pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -20,21 +21,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo la tierra, tras la historia y 100 fotografías que remueven la conciencia comparten el interés por el conocimiento del pasado. El segundo aborda la historia contemporánea mediante imágenes fotográficas, mientras que el primero presenta una obra histórica de autor individual y 628 páginas.",
+      "texto": "100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, también mira al pasado, pero se centra en una revista concreta. Bajo la tierra, tras la historia, de Miguel Angel Del Arco Blanco, aborda la historia desde lo que queda bajo la tierra y no desde la historia de una publicación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0bd65383858e543",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ffb62de0b7ab2bab",
+  "origen": "meta-web"
 }

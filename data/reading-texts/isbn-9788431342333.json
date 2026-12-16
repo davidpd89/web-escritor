@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia filosofía y quiere un volumen de 380 páginas sobre filosofía trascendental, metafísica y humanismo. Menos con quien busca narrativa o ensayo divulgativo breve; Filosofia trascendental metafisica y humanismo, de Jose M Torralba, está incluido en filosofía y manuales y formación.",
+      "texto": "Encaja con quien busca filosofía en castellano y quiere un volumen de 380 páginas sobre metafísica y humanismo. No encaja con quien busca cómic, narrativa juvenil o una guía práctica inmediata.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Figura como Tapa blanda, con 380 páginas y texto en castellano de Jose M Torralba. Ese soporte sirve para subrayar y para consulta prolongada en mesa de estudio.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "autores",
+        "titulo",
         "idioma"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparado con Acontecimientos del pensar, ambos tratan filosofía desde un enfoque académico, pero Filosofia trascendental metafisica y humanismo acota su objeto a trascendental, metafísica y humanismo. Frente a De cuerpo presente: Las ciencias cognitivas y la experiencia humana (Caja Verde), uno se centra en historia de la filosofía y el otro interrelaciona ciencia, fenomenología y prácticas budistas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Se ofrece en Tapa blanda, con 380 páginas publicadas por Ediciones Universidad de Navarra,s.a, útil para subrayar y consultar con calma. El soporte en papel facilita el estudio continuo de filosofía frente a la lectura rápida en pantalla.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Acontecimientos del pensar, ambos se sitúan en filosofía, pero Filosofia trascendental metafisica y humanismo añade el enfoque de metafísica y humanismo y las 380 páginas de Jose M Torralba. Con Biociencias y humanismo: Reflexiones sobre ética, tecnociencia y vida (Fuera de Colección) comparte el término humanismo, aunque el segundo une ética y tecnociencia mientras el de Ediciones Universidad de Navarra,s.a se centra en filosofía trascendental.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791370331689",
-        "isbn-9788425454851"
+        "isbn-9788431341398"
       ]
     }
   ],

@@ -1,42 +1,45 @@
 {
   "id": "isbn-9791370606947",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la pintura y en la influencia de determinados artistas sobre la evolución de las artes visuales. Su planteamiento ensayístico se distancia de la búsqueda de ejercicios prácticos para aprender técnicas pictóricas.",
+      "texto": "Encaja con quien quiere acercarse a Salvador Dalí, Joan Miro, Pablo Picasso y Vincent Van Gogh en un libro corto de 140 páginas. No encaja con quien busca una monografía extensa sobre un solo artista.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda desarrolla su aproximación a la pintura a lo largo de 140 páginas en castellano. El soporte físico permite tomar notas sobre los artistas tratados y recuperar pasajes concretos durante una lectura centrada en la historia del arte.",
+      "texto": "Solo está disponible en tapa blanda, un formato práctico para consultar las 140 páginas de Pinceladas de Eternidad Cuatro genios que transformaron el arte Salvador Dalí, Joan Miro, Pablo Picasso,- Vincent Van Gogh. Permite ir directamente al artista que interese sin recorrer todo el libro. La edición es de Grupo Editorial Círculo Rojo, en castellano, y salió el 2026-09-16.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo",
-        "categorias"
+        "editorial",
+        "idioma",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 historias breves sobre diseño el interés por las disciplinas creativas y visuales. Mientras Cristóbal Páez organiza su propuesta alrededor de historias relacionadas con el diseño, Vicente Martinez Ruiz concentra su ensayo en figuras de la pintura y su influencia artística.",
+      "texto": "Comparte el interés por el arte con 100 historias breves sobre diseño, de Cristóbal Páez, aunque este se centra en el diseño y no en cuatro pintores. Frente a 100 fotografías que remueven la conciencia, de Varios autores, el libro de Vicente Martinez Ruiz se organiza alrededor de Dalí, Miro, Picasso y Van Gogh.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791388023989",
         "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e8392d5bdbf6d6cf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a4b90301cae69628",
+  "origen": "meta-web"
 }

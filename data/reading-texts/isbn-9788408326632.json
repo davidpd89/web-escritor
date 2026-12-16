@@ -4,27 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta que nos quedemos sin estrellas (edición especial) se dirige a lectores desde los 16 años interesados en el romance juvenil y las relaciones condicionadas por la vida en redes sociales. La relación fingida de Liam y Michelle introduce un conflicto sentimental contemporáneo, alejado de las historias de fantasía o aventuras sobrenaturales.",
+      "texto": "Encaja con lectores desde los 16 años que disfrutan de las historias románticas juveniles con relaciones fingidas y vida en redes sociales. No encaja con quien busque una novela sin peso romántico, porque la relación entre Liam y Michelle ocupa el centro.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La editorial lo sitúa a partir de 16 años, dentro de su romántica juvenil. Liam ya no siente ilusión por las redes sociales y mantiene con Michelle un noviazgo fingido que condiciona su día a día, así que el peso de la historia está en esa relación y en la exposición pública.",
+      "evidencias": [
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Editorial Planeta recomienda Hasta que nos quedemos sin estrellas (edición especial) a partir de 16 años. La historia aborda una relación fingida y la pérdida de interés de Liam por las redes sociales, con conflictos sentimentales vinculados a su vida personal y pública.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela romántica juvenil de ambientación contemporánea que incorpora las redes sociales al conflicto de sus personajes. La situación de Liam, atrapado en una relación fingida con Michelle, sitúa las apariencias y los vínculos sentimentales en el centro de la lectura.",
+      "texto": "Propone una lectura romántica juvenil centrada en cómo una relación falsa altera la vida de Liam. El conflicto se mueve entre su desinterés por las redes y la situación que comparte con Michelle.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -32,45 +31,38 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Hasta que nos quedemos sin estrellas (edición especial), de Inma Rubiales, incluye ilustraciones de Vero Navarro. Editorial Planeta publica esta presentación en tapa dura con sobrecubierta, en castellano y con 600 páginas, diferenciándola mediante su formato físico y el material ilustrado.",
+      "texto": "Esta versión especial sale en tapa dura con sobrecubierta e incorpora dibujos de Vero Navarro. Tiene 600 páginas y es una novela de Inma Rubiales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "editorial",
         "edicion",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta es el formato disponible de Hasta que nos quedemos sin estrellas (edición especial). Sus 600 páginas y las ilustraciones de Vero Navarro forman parte de un volumen físico pensado para conservarse en la biblioteca personal o entregarse como regalo.",
+      "texto": "En tapa dura, las 600 páginas y las ilustraciones de Vero Navarro se disfrutan mejor en papel y sirven para regalo. Es el único formato disponible en los datos de esta ficha, así que la elección es entre esta edición y esperar a otra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "edicion",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de ser nosotros (edición especial) (Planeta) comparte autora, Inma Rubiales, y presentación como edición especial con Hasta que nos quedemos sin estrellas (edición especial). El arte de ser nosotros. Edición de bolsillo con cantos decorados (Colección Especial), también de Inma Rubiales, se distingue por su formato de bolsillo, frente a la tapa dura con sobrecubierta de esta obra.",
+      "texto": "El arte de ser nosotros (edición especial) (Planeta), de Inma Rubiales, comparte autora y formato de edición especial, aunque cuenta otra historia. Un amigo gratis (Planeta), de Inma Rubiales, también es de la misma autora y sirve para seguir su romántica juvenil con otros personajes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "edicion"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788408311140",
-        "isbn-9788408326830"
+        "isbn-9788408319917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "20bb2375491be8ee",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cda4a0c78c53d185",
+  "origen": "meta-web"
 }

@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los diarios personales y la escritura autobiográfica. Abarca el periodo comprendido entre septiembre de 2020 y diciembre de 2021, por lo que responde a una búsqueda distinta de la de una biografía que recorra toda una vida.",
+      "texto": "Encaja con quien sigue diarios personales y biografías y memorias centrados en el periodo que marca el título, septiembre de 2020 - diciembre de 2021, de Luis Bravo; con 92 páginas propone una lectura breve y fragmentaria. No encaja con quien busca novela o un relato largo, porque la obra se presenta como diario y como memoria.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 92 páginas, una extensión reducida para un volumen de diarios. Su encuadernación flexible facilita llevarlo consigo y repartir la lectura en sesiones cortas.",
+      "texto": "Solo está en Tapa blanda, y sus 92 páginas lo hacen ligero para llevar y anotar a mano. La Pipa de Kif lo edita en tapa blanda, útil para tener en mesa y guardar junto a otros diarios.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por la experiencia personal. Se distinguen por su planteamiento: Luis Bravo presenta diarios de un periodo delimitado, mientras que Kent Nagano e Inge Kloepfer organizan su propuesta alrededor de lecciones vitales.",
+      "texto": "Se puede poner al lado de 1 de 700. Mi historia, de Rocío Ortega López, porque ambos están en biografías y memorias y parten de experiencia personal; Casa de fieras: Diarios, septiembre de 2020 - diciembre de 2021: 6 (La Pipa de Kif) concentra ese yo en diarios fechados. Con \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal comparte el enfoque memorialístico, pero aquel se anuncia sobre Françafrique y este sobre vida cotidiana breve.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9782315023707",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "353613002a37f5f6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

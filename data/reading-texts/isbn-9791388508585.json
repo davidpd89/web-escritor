@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La otra soledad encaja con lectores adultos interesados en la narrativa contemporánea en castellano. Por su género, responde menos directamente a quienes buscan literatura fantástica, divulgación o lecturas específicamente infantiles.",
+      "texto": "La otra soledad, de Alfonso Carpintero Fernández, encaja con quien lee narrativa contemporánea en castellano. Con 264 páginas, se dirige a quien dispone de tiempo para una novela de esa extensión. Quien busque una lectura breve encontrará aquí una extensión mayor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de La otra soledad reúne 264 páginas en castellano. Su extensión permite distribuir la lectura en varias sesiones y disponer de un ejemplar físico en el que señalar pasajes o incorporar anotaciones.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 264 páginas en casa o fuera. Esa edición en tapa blanda sirve también para regalar sin complicaciones de formato.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La otra soledad y 25 últimos veranos (Memorias), de Stephan Schäfer, ofrecen distintas opciones dentro de la lectura contemporánea. La obra de Alfonso Carpintero Fernández se presenta como narrativa, mientras que el segundo título incorpora una referencia expresa a las memorias.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, La otra soledad, de Alfonso Carpintero Fernández, comparte la autoría en castellano y el marco de narrativa contemporánea. Se diferencia en que firma un solo autor y presenta una novela de 264 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388136023"
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22856dce1ca3a22a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "edbee0ad926e7091",
+  "origen": "meta-web"
 }

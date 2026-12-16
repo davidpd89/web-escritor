@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca terror, fantasía y narrativa contemporánea en castellano y acepta una lectura larga de 528 páginas. No encaja con quien evita esos géneros o necesita edición en otro idioma, porque la edición es de Editorial Numancia en tapa blanda.",
+      "texto": "Se dirige a lectores interesados en obras extensas que combinan fantasía, terror y narrativa contemporánea. Sus 528 páginas y su vinculación con el terror encajan menos con quienes buscan lecturas breves o prefieren evitar este género.",
       "evidencias": [
         "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Consta únicamente Tapa blanda, con 528 páginas que hacen de este volumen de Editorial Numancia un bloque consistente para lectura prolongada. Ese formato en castellano permite llevarlo sin cargador ni aplicación.",
+      "texto": "La edición en tapa blanda contiene 528 páginas y está pensada para la lectura en soporte físico. Por su extensión, resulta más manejable repartir la lectura en varias sesiones que reservar una única jornada para terminarla.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el componente fantástico con A bailar 6: Coppélia y el brujo y A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria). La obra de Xavier Camarasa Cachà se distingue por combinar la fantasía con el terror y la narrativa contemporánea, además de presentar una extensión de 528 páginas.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410558595",
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d1a34f7a37641b4e",
-  "origen": "meta-web"
+  "fuente_hash": "a7f5d97260556411",
+  "origen": "chatgpt-web"
 }

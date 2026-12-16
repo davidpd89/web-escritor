@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a Frankenstein (Novela gráfica): 1 (Obras maestras en novela gráfica) de Mary Shelley en formato cómic y novela gráfica, dentro de infantil y juvenil. No encaja con quien busca el texto íntegro de Mary Shelley, porque aquí la historia se cuenta en 160 páginas ilustradas.",
+      "texto": "Encaja con lectores infantiles que disfrutan de las historias de monstruos, experimentos científicos y aventuras narradas mediante imágenes. La apariencia inquietante de la criatura puede resultar incómoda para quienes prefieren relatos alejados del terror, aunque la historia también explora la sensibilidad que esconde su aspecto.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Frankenstein (Novela gráfica): 1 (Obras maestras en novela gráfica) de Mary Shelley solo figura en Tapa dura en esta edición de Editorial Base (es), con 160 páginas en castellano. La tapa dura protege mejor las páginas ilustradas de una novela gráfica incluida en cómic y novela gráfica y facilita que circule entre manos y mochila.",
+      "texto": "La edición en tapa dura reúne 160 páginas en castellano y presenta la historia en forma de novela gráfica. Las cubiertas rígidas ofrecen protección durante las relecturas y facilitan su conservación en una biblioteca infantil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "idioma",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Frankenstein, de Mary Shelley, esta versión condensa la trama del doctor y la criatura en novela gráfica. Frente a Frankenstein (CMYK), de David Sala, Mary Shelley, comparte base de Mary Shelley y formato visual, pero con autoría distinta y enfoque de colección infantil.",
+      "texto": "Frankenstein comparte autoría y argumento de origen con este volumen, cuya particularidad es presentar la historia mediante una novela gráfica destinada al público infantil y juvenil. Frankenstein (Tomás Hijo) (Minotauro Ilustrados) comparte la obra de Mary Shelley, pero incorpora a Tomás Hijo y pertenece a una colección de títulos ilustrados.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370310486",
@@ -42,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c3dc8f4ff21762a",
-  "origen": "meta-web"
+  "fuente_hash": "0e2d6e275e027584",
+  "origen": "chatgpt-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flux Rabiata: 131 (Alamut Serie Fantástica), de Alberto Moreno Pérez, está dirigido a lectores interesados en la ciencia ficción. Con 192 páginas, se ajusta a quienes buscan una extensión contenida y menos a quienes prefieren obras extensas de otros géneros.",
+      "texto": "Encaja con quien busca ciencia ficción breve en castellano; Flux Rabiata: 131 (Alamut Serie Fantástica), de Alberto Moreno Pérez, tiene 192 páginas y se mueve dentro de la ciencia ficción. No encaja con quien evita ese género o quiere una novela extensa.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,33 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Flux Rabiata: 131 (Alamut Serie Fantástica) es de tapa dura y reúne 192 páginas en castellano. Este formato proporciona una cubierta rígida para conservar el ejemplar, aunque resulta menos flexible que una encuadernación de tapa blanda para transportarlo.",
+      "texto": "Solo consta en Tapa dura; Flux Rabiata: 131 (Alamut Serie Fantástica) suma 192 páginas y la tapa dura aguanta mejor la relectura y el regalo. No hay edición alternativa en blanda, Kindle o audiolibro para este título concreto.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería con 1984 (Austral Mínima) y con 1984 (edición especial limitada con cantos tintados). Flux Rabiata: 131 (Alamut Serie Fantástica), de Alberto Moreno Pérez, es una obra de 192 páginas en tapa dura dentro de ciencia ficción, mientras que esos dos títulos son de George Orwell y pertenecen a otra época y autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "09e2a3d16bdd3ca7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6bc9d49f155a03e7",
+  "origen": "meta-web"
 }

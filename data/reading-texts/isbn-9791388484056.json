@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en los cómics de ciencia ficción, las aventuras espaciales y los conflictos entre fuerzas enfrentadas. Su planteamiento bélico se aleja de las historias centradas en la convivencia cotidiana o las relaciones sentimentales.",
+      "texto": "Encaja con lectores juveniles que siguen cómics de aventuras y ciencia ficción con batallas entre facciones y personajes en grupo. No encaja con quien busque una novela en prosa o un cómic autoconclusivo sin continuidad de serie.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una aventura de ciencia ficción narrada mediante viñetas, con una invasión que sitúa a Solila y Darak ante un conflicto bélico. El título lo identifica como el n.º 5, por lo que pertenece a una secuencia narrativa numerada.",
+      "texto": "Void Rivals Vol 5 - Universo Transformers, de Robert Kirkman, Andrei Bressan, propone un cómic de aventuras y ciencia ficción dentro del Universo Transformers. El título lo identifica como el n.º 5 y sitúa a Solila, Darak y sus aliados ante la invasión de los Quintesson.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 144 páginas de narrativa gráfica. El ejemplar físico permite apreciar la composición de las viñetas sobre el papel y recuperar escenas anteriores durante la lectura del conflicto.",
+      "texto": "En tapa blanda, sus 144 páginas se leen en una sesión y se guardan junto a los volúmenes anteriores de la serie. Es el único formato disponible entre los recogidos, así que la elección pasa por ese ejemplar en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Transformers vol. 5 comparte universo narrativo y la autoría de Robert Kirkman con este cómic. Los equipos creativos son distintos y Void Rivals Vol 5 - Universo Transformers centra su conflicto en la resistencia de Solila, Darak y sus aliados frente a una invasión.",
+      "texto": "Frente a Transformers vol. 5, de Robert Kirkman, Dan Mora, Jorge Corona, comparte autor y universo, pero este volumen sigue a Solila y Darak y no a los protagonistas de aquella serie. Frente a Invencible nº 04/06: 4 (Superhéroes), de Robert Kirkman, Ryan Ottley, Cory Walker, coincide en la autoría y en las escenas de enfrentamiento, aunque aquí la trama es de ciencia ficción espacial y no de superhéroes.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387953850"
+        "isbn-9788410471665",
+        "isbn-9791387953850",
+        "isbn-9791387921774"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cd1bf75d58f3609a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9d824434ec15f164",
+  "origen": "meta-web"
 }

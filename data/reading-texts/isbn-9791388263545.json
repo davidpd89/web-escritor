@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores juveniles que buscan una novela de extensión moderada. Sus 178 páginas permiten distribuir la lectura en varias sesiones sin asumir el compromiso de una narración especialmente larga. Encaja menos con quienes buscan poesía o textos de carácter divulgativo.",
+      "texto": "Encaja con quien busca narrativa juvenil breve, de 178 páginas, en tapa blanda. Catorce lunas: 246 (Narrativa), de Paz Martín-Pozuelo, se incluye en juvenil. No encaja con quien quiere ensayo histórico o poesía extensa, porque su encuadre editorial es narrativa.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 178 páginas en tapa blanda ofrecen un volumen manejable para alternar la lectura en casa con los desplazamientos cotidianos. La edición está escrita en castellano y su cubierta flexible facilita guardarla en una mochila.",
+      "texto": "Solo consta en Tapa blanda, con 178 páginas. Ese formato aligera el peso y facilita la lectura seguida. Al no listar tapa dura, no aporta la rigidez para regalo de vitrina, y no hay Kindle ni audiolibro recogidos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Canto de silencio (Poesía) permite acercarse a otra faceta literaria de Paz Martín-Pozuelo desde la misma autoría. La diferencia está en la forma de lectura: Catorce lunas: 246 (Narrativa) pertenece a la novela juvenil, mientras que Canto de silencio (Poesía) se sitúa en el terreno poético.",
+      "texto": "Se acerca a Canto de silencio (Poesía), de Paz Martín-Pozuelo por compartir autoría de Paz Martín-Pozuelo y público lector joven, aunque cambia de género. Se diferencia de 10 citas a ciegas (Ficción), de Ashley Elston, que es ficción juvenil centrada en citas, no en la propuesta de Catorce lunas. La extensión y el sello Loto Azul refuerzan su perfil de narrativa juvenil.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387838461"
+        "isbn-9791387838461",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f94afbbdbab653e0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "90ef953a69773ec9",
+  "origen": "meta-web"
 }

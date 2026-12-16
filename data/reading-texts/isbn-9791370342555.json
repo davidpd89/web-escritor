@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren acercarse a Canción de Navidad en versión adaptada por Olga M Yuste. No encaja con quien espera la novela completa para adultos, porque esta edición consta de 96 páginas y la editorial la incluye en infantil.",
+      "texto": "Encaja con lectores infantiles que quieren una versión accesible de Canción de Navidad en 96 páginas, firmada como Adaptación de Olga M Yuste. No encaja con quien busque el texto íntegro original o una lectura para adultos, porque Susaeta - Canción de Navidad (Nuevos clásicos juveniles) se presenta como adaptación en tapa dura dentro de infantil.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta - Canción de Navidad (Nuevos clásicos juveniles) solo está en tapa dura, edición de Susaeta Ediciones en castellano. Las 96 páginas en cartoné resisten la lectura compartida y el paso por biblioteca. Esa rigidez lo hace más adecuado para regalo que un libro blando.",
+      "texto": "Solo está en Tapa dura; Susaeta - Canción de Navidad (Nuevos clásicos juveniles) de Adaptación de Olga M Yuste suma 96 páginas en edición de Susaeta Ediciones, resistente al uso escolar y al préstamo. Ese acabado sostiene mejor la relectura en casa que un formato digital.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "formato_edicion",
+        "autores",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial",
-        "edicion",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se puede poner al lado de Susaeta - Colmillo Blanco (Nuevos clásicos juveniles), que comparte colección y adaptadora con Susaeta - Canción de Navidad (Nuevos clásicos juveniles). Con La Bella y la Bestia (Ya sé LEER con Susaeta - nivel 2) comparte adaptadora, aunque cambia de historia y de nivel de lectura dentro de la misma línea.",
+      "texto": "Si se compara con Susaeta - Alicia en el país de las maravillas: Leer Con Susaeta - Nivel 3 (La aventura de LEER con Susaeta - nivel 3), de Adaptación de Olga M Yuste, repite autora de adaptación, editorial Susaeta Ediciones y tapa dura, pero cambia de historia navideña a historia de fantasía. Con La Bella y la Bestia (Ya sé LEER con Susaeta - nivel 2), de Adaptación de Olga M Yuste, comparte el mismo tipo de adaptación infantil y se diferencia en el número de páginas y en el nivel de lectura propuesto.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "editorial",
+        "afines_catalogo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788467729733",
-        "isbn-9791370342647"
+        "isbn-9788467739831",
+        "isbn-9788467729733"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e03b6050531338c2",
+  "fuente_hash": "a038f6f0b8ae9e99",
   "origen": "meta-web"
 }

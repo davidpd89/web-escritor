@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que disfrutan de la narrativa gráfica con componentes fantásticos y humorísticos. Sus 72 páginas ofrecen una extensión reducida frente a otros tipos de lectura, especialmente para quienes prefieren el cómic a las novelas de fantasía escritas exclusivamente en prosa.",
+      "texto": "Encaja con lectores que disfrutan del humor y la fantasía en formato dibujado y en lecturas breves. No encaja con quien busque una novela extensa o un relato realista, porque Andanzas de una cabeza (BIBLIOTECA DIBUJADA), de Susana Benet Fayos, tiene 72 páginas.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 72 páginas en castellano y conserva la disposición impresa de la narrativa gráfica. Su extensión y encuadernación flexible permiten transportarla con facilidad y recorrer sus páginas en sesiones breves, manteniendo la relación entre texto e imagen.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, un formato adecuado para sus 72 páginas y para leerlo de una sentada. Su tamaño manejable facilita llevarlo en la mochila y compartirlo en casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Andanzas de una cabeza (BIBLIOTECA DIBUJADA) comparte el componente fantástico con Cabezones del universo. El volumen de Susana Benet Fayos combina fantasía y humor en 72 páginas, mientras que Enrique Vegas sitúa su propuesta en un escenario galáctico.",
+      "texto": "Como Babs nº 01: 1 (Humor), de Garth Ennis, Jacen Burrows, Andy Troy, Lee Loughridge, apuesta por el humor en cómic. Se diferencia porque Andanzas de una cabeza (BIBLIOTECA DIBUJADA), de Susana Benet Fayos, une ese humor con la fantasía en un volumen breve de 72 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "numero_paginas",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388441271"
+        "isbn-9791388101274"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b4ec1a1f08421ac",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4050effbef5eb16c",
+  "origen": "meta-web"
 }

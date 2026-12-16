@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos de novela gráfica interesados en la ficción criminal y las tensiones familiares. Encaja menos con quienes prefieren misterios ligeros o desean evitar historias que incluyen lesiones graves y comportamientos humanos perturbadores.",
+      "texto": "Encaja con lectores de Cómic y novela gráfica que siguen true crime italiano con familias corrientes como los Trevisan y los Zannoni. No encaja con quien busca aventura juvenil sin violencia, porque la historia arranca con artefacto explosivo y amputación.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina el thriller criminal con la exploración de las relaciones familiares. Un episodio violento relacionado con un precedente criminal italiano funciona como detonante de una crisis doméstica, donde las mentiras y los conflictos personales adquieren importancia narrativa.",
+      "texto": "Propone lectura de novela gráfica de 176 páginas en tapa blanda con caso de artefacto oculto en objeto cotidiano. El suceso hiere a un estudiante y evoca hechos sin resolver del noreste italiano de los noventa, atribuidos al Unabomber. A partir de ahí explora la crisis de dos familias aparentemente corrientes entre malentendidos y mentiras.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 176 páginas de novela gráfica. El formato impreso permite detenerse en la composición de las viñetas y volver a escenas anteriores durante la lectura del misterio.",
+      "texto": "En Tapa blanda, las 176 páginas de Ediciones la Cúpula, S.l. permiten apreciar viñeta y detalle gráfico en lectura en mesa. Al estar solo Tapa blanda, no hay edición en tapa dura, Kindle ni audiolibro para este título.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "American Caper nº 01: 1 (Thriller) comparte con la obra de Miguel Vila el terreno de la ficción criminal. Mientras aquel título se presenta como el comienzo de una serie, Miguel Vila centra su planteamiento en las consecuencias de un episodio violento sobre dos familias.",
+      "texto": "Con 1629... O la horrible historia de los náufragos del yakarta. Segunda parte: La isla roja, de Xavier Dorison, Thimothee Montaigne, comparte formato de cómic europeo; se diferencia porque Detonación (NOVELA GRAFICA), de Miguel Vila, aborda artefactos explosivos caseros ocultos en objetos cotidianos. Con American Caper nº 01: 1 (Thriller), de Dan Houser, Lazlow, David Lapham, Brent Anderson, coincide en ficción criminal en viñeta, pero este título sitúa la acción en Véneto y Friuli-Venecia Julia.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788467985542",
         "isbn-9788491738107"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f023b8ee5cbb8674",
-  "origen": "chatgpt-web"
+  "fuente_hash": "08d9d91b73efeac4",
+  "origen": "meta-web"
 }

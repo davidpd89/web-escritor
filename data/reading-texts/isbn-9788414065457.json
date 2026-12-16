@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que sienten curiosidad por los barcos y los medios de transporte. Su extensión de 8 páginas y su presentación en cartón responden a las necesidades de la primera infancia, antes que a las de quienes buscan historias largas.",
+      "texto": "Encaja con prelectores que reconocen familias y barcos en Familias a bordo: Barco de Seb Braun, Ruth Symons, Edelvives. No encaja con quien busca texto corrido, porque son 8 páginas en libro de cartón para mirar y nombrar.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "edicion",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "La lectura compartida puede servir para introducir conversaciones sobre los barcos y los desplazamientos por agua. Las 8 páginas de cartón permiten que el niño participe pasando las hojas mientras el adulto acompaña la actividad.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa dura y las páginas de cartón facilitan el manejo del libro por parte de los niños pequeños. Con 8 páginas, esta presentación física permite realizar lecturas cortas y repetirlas con frecuencia.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
+        "autores",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Familias a bordo: Autobús aborda los medios de transporte desde el mismo planteamiento temático que Familias a bordo: Barco. Ambos comparten autoría, pero permiten centrar la lectura infantil en vehículos terrestres o marítimos, respectivamente.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se usa como libro de cartón de 8 páginas para observar tripulaciones y familias a bordo del barco y señalar detalles. El soporte de Editorial Luis Vives permite manipularlo de pie, en alfombra o en trayecto corto.",
       "evidencias": [
         "titulo",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo en Tapa dura, como Libro de cartón de Editorial Luis Vives con 8 páginas. Familias a bordo: Barco, de Seb Braun, Ruth Symons, Edelvives, lleva páginas gruesas que aguantan tirones y mordidas, y un formato que el niño abre y cierra solo en alfombra, coche o mochila de viaje.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "numero_paginas",
+        "titulo",
         "autores",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Familias a bordo: Autobús, de Seb Braun, Ruth Symons, Edelvives comparte equipo autoral y formato de Editorial Luis Vives. La diferencia está en el medio de transporte, barco frente a autobús, manteniendo el mismo tipo de escena familiar.",
+      "evidencias": [
         "afines_catalogo",
-        "categorias"
+        "autores",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788414065440"
@@ -46,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bada6b8d194c65a1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d3c86e3aa6338996",
+  "origen": "meta-web"
 }

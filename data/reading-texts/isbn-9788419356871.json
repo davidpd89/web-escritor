@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia Histologia volumen II de Ms. Garcia Gomez de las Heras y necesita un manual en castellano de 387 páginas. No encaja con quien busca narrativa o divulgación ligera, porque la obra se encuadra en Manuales y formación.",
+      "texto": "Encaja con quien estudia histología y necesita el volumen II para seguir el temario. No encaja con quien busca una lectura general sobre el cuerpo, porque Histologia volumen II es un manual de 387 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 387 páginas, se maneja como manual de consulta y subrayado para clase. Es el único formato disponible en esta edición de Marban, pensado para llevar a prácticas y biblioteca.",
+      "texto": "Solo está disponible en tapa blanda, un formato que facilita llevar las 387 páginas a clase y subrayar durante el estudio. Quien prefiera una edición rígida para conservarla en la estantería no tiene aquí esa opción.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) comparte el carácter de manual técnico, pero cambia la materia a fiscalidad y deja la histología. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital también es formación profesional, con enfoque en habilidades y transformación digital frente al contenido biomédico de Histologia volumen II.",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el carácter de manual de formación, pero Histologia volumen II trata una materia de ciencia y no la gestión. Frente a (ADGD352PO) Transformación digital de la empresa, de María José Rivas, la diferencia es parecida: ambos sirven para aprender, con campos distintos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d76410909a41922f",
+  "fuente_hash": "f45281421e3493a0",
   "origen": "meta-web"
 }

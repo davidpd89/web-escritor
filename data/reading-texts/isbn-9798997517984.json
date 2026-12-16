@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa contemporánea interesados en cuestiones familiares y de desarrollo personal. Su orientación temática se distancia de las novelas centradas exclusivamente en la aventura o la acción.",
+      "texto": "Encaja con quien quiere una novela en castellano de narrativa contemporánea firmada por Angelica Lowe, con edición de Itan Grameno Media. No encaja con quien busca un ensayo breve, porque El Vestido de Santorini consta de 290 páginas y la editorial la encuadra también en autoayuda y familia y crianza.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 290 páginas en papel y conservar el ejemplar para futuras consultas. La versión Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra en dispositivos compatibles.",
+      "texto": "En Tapa blanda, El Vestido de Santorini ofrece 290 páginas para lectura pausada en casa. En Kindle, ese mismo texto de Angelica Lowe ocupa poco y se lee en el móvil en desplazamientos.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Vestido de Santorini comparte el ámbito de la ficción contemporánea con 10 citas a ciegas (Ficción). Mientras el título de Ashley Elston remite a los encuentros sentimentales, la obra de Angelica Lowe combina su orientación narrativa con intereses relacionados con la familia y el desarrollo personal.",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, comparte el territorio de las memorias personales, pero El Vestido de Santorini está catalogado como narrativa contemporánea y no como memorias. Con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, coincide en abordar vínculos familiares, aunque la autoría doble y el enfoque son distintos al de Angelica Lowe.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408234401"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c295ff3023675ab2",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

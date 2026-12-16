@@ -4,46 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de novela negra que disfrutan de los crímenes en comunidades pequeñas, los secretos vecinales y los escenarios claustrofóbicos. Encaja menos con quienes buscan misterios ligeros o prefieren investigaciones desarrolladas en grandes ciudades.",
+      "texto": "Encaja con quien disfruta del thriller rural y de la investigación en un pueblo cerrado, donde cada vecino puede ocultar algo. No encaja con quien busque una lectura ligera o sin muertes que resolver.",
       "evidencias": [
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Hielo plantea un thriller rural en el que el aislamiento geográfico condiciona el conflicto criminal. La incomunicación provocada por la nieve convierte a los treinta y nueve habitantes del pueblo en una comunidad cerrada. Una muerte ocurrida años atrás añade una dimensión temporal al misterio.",
+      "texto": "Hielo, de José Camacho, propone un thriller rural con atmósfera de noir nórdico. El relato se concentra en Villabismo, un pueblo aislado por la nieve, con dos cadáveres y treinta y nueve vecinos bajo sospecha.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición impresa presenta 288 páginas en rústica con solapas, una extensión manejable para alternar sesiones de lectura en casa y fuera de ella. Kindle permite continuar la investigación desde el móvil o un lector electrónico sin transportar el ejemplar.",
+      "texto": "La edición de Editorial Espasa en rústica con solapas se ofrece en tapa blanda y tiene 288 páginas, un volumen que se termina en pocas sesiones y se lleva bien en un desplazamiento. El ejemplar en papel permite volver atrás para repasar las pistas sobre los dos cadáveres y los treinta y nueve vecinos de Villabismo. En Kindle, el mismo texto cabe en el móvil y permite retomar la investigación en el pueblo aislado por la nieve en cualquier momento.",
       "evidencias": [
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "edicion",
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparte con Hielo el interés por la resolución de un crimen. Mientras la novela de Agatha Christie destaca por su planteamiento detectivesco, la de José Camacho sitúa la tensión en una comunidad rural incomunicada por la nieve.",
+      "texto": "El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparte la investigación detectivesca y la resolución de un enigma, aunque su escenario y su detective pertenecen a otra tradición. El enigmático míster Quin se acerca por el misterio y los personajes singulares, pero lo hace en doce relatos en lugar de en una sola novela cerrada.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788467083934"
+        "isbn-9788467083934",
+        "isbn-9788408331520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3f84288b805acf37",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9bd4a5ede36ae1ff",
+  "origen": "meta-web"
 }

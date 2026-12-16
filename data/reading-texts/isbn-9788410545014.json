@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al personal facultativo de laboratorio hospitalario interesado en la aplicación práctica de ISO 15189:2022. Su carácter profesional lo aleja de quienes buscan una introducción general a las ciencias sanitarias.",
+      "texto": "Encaja con facultativos de laboratorio hospitalario que deben implantar la norma ISO 15189:2022 en su día a día. No encaja con lectores que buscan microbiología clínica directa o narrativa, porque el título acota un manual de calidad.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,35 +12,38 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura técnica sobre la aplicación de ISO 15189:2022 en el entorno hospitalario. Su planteamiento corresponde a la formación profesional vinculada al funcionamiento del laboratorio.",
+      "texto": "Propone una lectura de manual práctico de 56 páginas sobre ISO 15189:2022 en la práctica: manual para el facultativo de laboratorio hospitalario. La editorial la incluye en ciencia y su edición es Tapa blanda · Monsalvez2007 S.l., lo que indica guía operativa.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 56 páginas en tapa blanda permiten disponer de un manual físico de extensión reducida. Este formato facilita el traslado entre espacios de trabajo y la incorporación de notas durante las consultas.",
+      "texto": "Consta en Tapa blanda, con 56 páginas. El soporte en papel facilita consultar requisitos, marcar checklist y compartirlo en el servicio.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bioestadística aplicada al laboratorio clínico comparte equipo de autores y ámbito profesional con este manual. La diferencia reside en el objeto de estudio: la aplicación de métodos estadísticos en aquel título y el uso práctico de ISO 15189:2022 en este.",
+      "texto": "Con Bioestadística aplicada al laboratorio clínico comparte equipo autoral de Lourdes González Muñoz y otros y el ámbito del laboratorio clínico, pero aquel aborda estadística y este gestión de calidad. Con Infecciones por bacilos gramnegativos multirresistentes en el paciente hematológico e inmunodeprimido coincide en público hospitalario, mas aquel trata infecciones y este normativa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410544949"
+        "isbn-9788410544949",
+        "isbn-9788410545021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2f53ec125600fd2b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "793c2927bb9ce4f4",
+  "origen": "meta-web"
 }

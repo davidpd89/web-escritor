@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las enseñanzas budistas y en incorporar la reflexión espiritual a su rutina diaria. Su planteamiento mediante extractos de textos religiosos se aleja de lo que busca quien prefiere una narración de ficción.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda contiene 260 páginas. Este formato permite señalar pensamientos concretos, añadir anotaciones personales y recuperar pasajes durante las lecturas diarias.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "UN PENSAMIENTO DEL BUDA PARA CADA DIA: Extracto de los sutras del Buda comparte con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas la orientación hacia la reflexión espiritual cotidiana. La diferencia reside en la tradición religiosa: Shravasti Dhammika recoge enseñanzas budistas, mientras que Clara Duarte plantea una práctica devocional cristiana.",
+      "texto": "Encaja con quien sigue a Shravasti Dhammika y quiere leer Un pensamiento del buda para cada dia: Extracto de los sutras del Buda como lectura diaria breve. No encaja con quien busque novela o ensayo histórico, porque el contenido gira en torno a religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 260 páginas permiten marcar páginas y tener el libro a mano cada día. Es el único formato entre los formatos disponibles de Www.edicionesamara.com para este título.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer coincide con Un pensamiento del buda para cada dia: Extracto de los sutras del Buda en religión y espiritualidad, con enfoque cristiano frente al budista de Shravasti Dhammika. 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte comparte el formato de lectura diaria, pero desde tradición cristiana y con 92 tarjetas bíblicas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9798988975045",
         "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ad3c7e1b0f5f171",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a96d2293e89ec3fd",
+  "origen": "meta-web"
 }

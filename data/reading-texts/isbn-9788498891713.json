@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luz: 130 (Alamut Serie Fantástica) está dirigido a lectores de ciencia ficción que buscan una novela de extensión intermedia. Con 320 páginas y una edición en tapa dura, responde a una preferencia por el género especulativo frente a la narrativa realista o los libros de divulgación.",
+      "texto": "Para quien sigue ciencia ficción en castellano y busca un volumen de 320 páginas de M. John Harrison. No encaja con quien necesite un ensayo corto o una guía, porque su edición es de Alamut en tapa dura.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Luz: 130 (Alamut Serie Fantástica) se publica en tapa dura bajo el sello Alamut. Sus 320 páginas forman un volumen de extensión intermedia, con una encuadernación rígida apropiada para conservarlo y prestarlo. También puede considerarse para regalo cuando se prefiere una edición física de ciencia ficción.",
+      "texto": "En tapa dura de Alamut, con 320 páginas, aguanta mejor la relectura y el préstamo dentro de Alamut Serie Fantástica. Al ser el único formato disponible, es el que mantiene la edición en castellano del 2026-09-17 de M. John Harrison.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "titulo",
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984 (Austral Mínima), de George Orwell, coincide en la adscripción a ciencia ficción distópica, pero Luz: 130 (Alamut Serie Fantástica) pertenece a la Serie Fantástica de Alamut y no a Austral. Con 1984 (edición especial limitada con cantos tintados) la diferencia es de edición y colección, manteniendo el mismo referente del género.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4867b4cb5878153c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "df9f7acf81300614",
+  "origen": "meta-web"
 }

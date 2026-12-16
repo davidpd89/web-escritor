@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un volumen visual sobre relojería vintage y arte y diseño para consulta o colección. No encaja con quien espera una novela o un manual técnico de reparación, porque el libro se presenta como recuento de colección.",
+      "texto": "Se dirige a aficionados al coleccionismo de relojes y a lectores interesados en el diseño de piezas Rolex de época. Su temática especializada encaja menos con quienes buscan una introducción general al diseño o una obra de entretenimiento narrativo.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,30 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, en edición de Cinco Tintas con 432 páginas. Ese acabado protege el papel y las imágenes y funciona mejor para tenerlo a mano y para regalo que una edición ligera.",
+      "texto": "La tapa dura proporciona una encuadernación rígida para proteger un volumen de 432 páginas durante las consultas repetidas. Por su extensión y presentación física, también permite destinar el ejemplar a una biblioteca personal o entregarlo como regalo.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte estantería con Combinaciones De Color: Un manual con más de 2.500 ejemplos de esquemas cromáticos, de Naomi Kuno, ambos pensados como manuales visuales de referencia. Frente a Aprender a dibujar Manga y Anime como un Pro: Como dibujar Manga - Aprende a dibujar paso a paso (regalos anime), de Maximiliano Ugarte, aquí no hay paso a paso para dibujar, sino inventario de piezas de Vintage Rolex: La mayor colección del mundo (CONOCIMIENTO), de David Silver.",
+      "texto": "Comparte con Combinaciones De Color: Un manual con más de 2.500 ejemplos de esquemas cromáticos el interés por el diseño. El libro de David Silver se centra en una colección de relojes Rolex de época, mientras que el de Naomi Kuno aborda las combinaciones cromáticas desde una perspectiva práctica.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788425236754",
-        "isbn-9783989294202"
+        "isbn-9788425236754"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2b9d78d49259640a",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

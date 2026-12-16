@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Metafísica Para Adolescentes, de Rafael Gomez Perez, se orienta a lectores adolescentes interesados en cuestiones filosóficas y metafísicas. Su planteamiento como ensayo de filosofía lo distingue de las novelas juveniles y de los libros centrados en ejercicios escolares.",
+      "texto": "Encaja con adolescentes que quieren acercarse a la metafísica con un texto de 194 páginas escrito para su edad. No encaja con quien busque un tratado académico extenso ni con lectores que prefieran la poesía de Rafael Gomez Perez.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Metafísica Para Adolescentes cuenta con una edición en tapa blanda de tipo bunko, publicada por Ideas y Libros Ediciones. Sus 194 páginas en castellano permiten una lectura en papel de extensión moderada, con posibilidad de regresar a conceptos y pasajes concretos.",
+      "texto": "Solo está disponible en tapa blanda, en edición bunko, un formato ligero para llevar sus 194 páginas al instituto o leer en casa. Al no haber otras ediciones, la tapa blanda es la opción para esta obra de Ideas y Libros Ediciones.",
       "evidencias": [
-        "titulo",
-        "edicion",
+        "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor con Poemas cotidianos, de Rafael Gomez Perez, pero cambia la poesía por la filosofía dirigida a adolescentes. Se aleja de (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, pensado para un lector con más recorrido en filosofía.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788417892852",
+        "isbn-9788431340995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4394b0da17b6fb3a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "617b1143c3b4dc4e",
+  "origen": "meta-web"
 }

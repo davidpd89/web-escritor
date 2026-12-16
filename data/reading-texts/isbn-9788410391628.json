@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un marido inventado (Titania época) encaja con lectores que buscan romance dentro de la novela histórica. Sus 320 páginas ofrecen una extensión intermedia para quienes prefieren historias de amor ambientadas en el pasado, pero se aleja de quienes buscan principalmente misterio o fantasía.",
+      "texto": "Se dirige a lectores adultos que disfrutan de las historias sentimentales ambientadas en otras épocas. Encaja menos con quienes buscan una novela histórica centrada en acontecimientos políticos o militares, sin protagonismo de las relaciones amorosas.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un marido inventado (Titania época) se publica en tapa dura, con 320 páginas en castellano bajo el sello Titania. La encuadernación rígida protege mejor las cubiertas durante el uso y resulta apropiada para conservar el libro en una estantería o entregarlo como regalo, aunque ocupa más espacio que una edición flexible.",
+      "texto": "La edición en tapa dura de 320 páginas favorece la conservación del ejemplar y su uso como regalo. La cubierta rígida aporta protección durante las relecturas, aunque resulta menos flexible para llevarla en el bolso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y orientación hacia el romance de época con Buscando esposa (Titania época) y A Sir Phillip con amor (Titania época). Mientras el primero anuncia una búsqueda matrimonial, Un marido inventado (Titania época) plantea desde su título la existencia de un esposo ficticio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410391536",
+        "isbn-9788410391611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bdfdfd35ab3fab48",
+  "fuente_hash": "7ccb80e181851e12",
   "origen": "chatgpt-web"
 }

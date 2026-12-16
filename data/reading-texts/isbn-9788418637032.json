@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que quieren una historia con puerta a otro hogar. La inclusión en terror puede no encajar con los más sensibles a atmósferas inquietantes.",
+      "texto": "Se dirige a lectores infantiles que disfrutan de las aventuras fantásticas con elementos de terror. Su pertenencia a la Colección Salamandra Middle Grade la sitúa entre las lecturas infantiles de narrativa, aunque encaja menos con quienes prefieren historias alejadas del miedo.",
       "evidencias": [
-        "categorias",
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta es la edición ilustrada en tapa dura de Salamandra, con 176 páginas y con ilustraciones de Aurélie Neyret junto al texto de Neil Gaiman. Se publicó el 14 de octubre de 2021 dentro de Colección Salamandra Middle Grade.",
+      "texto": "La participación de Aurélie Neyret distingue esta edición ilustrada de la obra de Neil Gaiman. Salamandra presenta el volumen en tapa dura, con 176 páginas en castellano, dentro de su colección de narrativa infantil.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "autores",
-        "fecha_publicacion",
         "titulo",
-        "editorial"
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 176 páginas y la ilustración aguantan mejor la relectura y el regalo. En Kindle se lleva entero para leer fuera de casa; en audiolibro se escucha sin necesidad de ver las ilustraciones.",
+      "texto": "La tapa dura permite disfrutar del componente gráfico de esta edición ilustrada y conservar el ejemplar físico. Kindle facilita la lectura portátil, mientras que el audiolibro ofrece acceso a la narración mediante la escucha, sin la experiencia visual del volumen impreso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Los diarios de Cereza 1 - El zoo petrificado, de Joris Chamblain, Aurélie Neyret, comparte ilustradora y público de Middle Grade, pero cambia la fantasía oscura por diario juvenil. Frente a Coraline, de Neil Gaiman, es la misma historia base de puerta a otra versión del hogar, aquí en edición ilustrada y en tapa dura.",
+      "texto": "Coraline, de Neil Gaiman, recoge la misma historia, mientras que esta edición incorpora la participación gráfica de Aurélie Neyret. Los diarios de Cereza 1 - El zoo petrificado comparte la autoría de Aurélie Neyret, pero corresponde a otra historia desarrollada junto a Joris Chamblain.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores"
       ],
       "enlaces": [
-        "isbn-9788420486291",
-        "lib-0001"
+        "lib-0001",
+        "isbn-9788420486291"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "968f79e04de2fe4f",
-  "origen": "meta-web"
+  "fuente_hash": "86ecd5f290ca92a2",
+  "origen": "chatgpt-web"
 }

@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en las novelas gráficas que combinan misterio y fenómenos aparentemente sobrenaturales. El hallazgo de un cadáver introduce un componente inquietante que lo distancia de las historias fantásticas centradas únicamente en la aventura.",
+      "texto": "Está dirigida a lectores juveniles interesados en las novelas gráficas de misterio que introducen elementos sobrenaturales en situaciones cotidianas. Encaja menos con quienes prefieren historias realistas o desean evitar argumentos relacionados con el hallazgo de cadáveres.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone un misterio gráfico construido alrededor del contraste entre las convicciones racionales de Blanca y sus experiencias inexplicables. La incertidumbre sobre una aparición que solo ella percibe convive con una muerte que introduce un conflicto tangible.",
+      "texto": "La lectura combina una investigación de carácter inquietante con la incertidumbre sobre la naturaleza de unas apariciones. El conflicto enfrenta el escepticismo de Blanca con experiencias que su entorno no comparte, mientras el descubrimiento de una joven fallecida introduce una amenaza concreta.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -20,22 +21,21 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 132 páginas de narrativa gráfica. Su extensión permite abordar la historia en sesiones de lectura relativamente breves y consultar las páginas anteriores para relacionar los elementos del misterio.",
+      "texto": "La tapa blanda reúne las 132 páginas de esta novela gráfica en un volumen manejable. La lectura en papel permite recorrer las viñetas y volver sobre los detalles visuales relacionados con el misterio.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nimio fantasía final (Novela grafica delirio grafico) comparte con esta obra la participación de Anabel Colazo y el formato de narrativa gráfica. La diferencia está en la autoría: aquel título reúne a varios creadores, mientras que esta historia de misterio corresponde únicamente a Anabel Colazo.",
+      "texto": "Comparte con Nimio fantasía final (Novela grafica delirio grafico) la participación de Anabel Colazo en el ámbito de la narrativa gráfica. En este caso, la autora firma individualmente una historia centrada en apariciones y una muerte, frente a la autoría compartida del otro título.",
       "evidencias": [
-        "afines_catalogo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788416400645"
@@ -44,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0591a4ff357cdbbb",
+  "fuente_hash": "2dd735ea9f815d9c",
   "origen": "chatgpt-web"
 }

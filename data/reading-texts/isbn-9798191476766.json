@@ -1,29 +1,40 @@
 {
   "id": "isbn-9798191476766",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la ingeniería de software y la inteligencia artificial aplicada al desarrollo con OpenCode. Es una obra de divulgación científica de 198 páginas, no una novela ni un libro de entretenimiento narrativo.",
+      "texto": "Encaja con quien quiere aprender desarrollo con agentes, como plantea Ingeniería de software agéntica con inteligencia artificial: Versión OpenCode de Enrique Barros Fernández. No encaja con quien busca novela o ensayo general, porque es un manual de 198 páginas incluido en Manuales y formación.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa blanda, con 198 páginas en castellano. Permite consultar el contenido en papel y volver a apartados concretos durante el estudio o el trabajo con herramientas de desarrollo.",
+      "texto": "Está en Tapa blanda. Con 198 páginas, ese formato permite tenerlo abierto junto al teclado mientras se prueba código.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, que aborda gestión y transformación en organizaciones, este libro de Enrique Barros Fernández se centra en ingeniería de software con agentes. Coincide con (ADGD352PO) Transformación digital de la empresa, de María José Rivas, en el interés por lo digital, pero aquel es gestión empresarial y este, desarrollo técnico.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388334726",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db81b10a07356f05",
-  "origen": "chatgpt-web"
+  "fuente_hash": "701527be985ac5c3",
+  "origen": "meta-web"
 }

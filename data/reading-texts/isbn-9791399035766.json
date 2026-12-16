@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Silk Road, de Angélica Liddell, encaja con lectores de narrativa contemporánea interesados en obras relacionadas con los viajes. Sus 456 páginas en castellano plantean una lectura de cierta extensión. Por su clasificación temática, se aleja de las búsquedas centradas exclusivamente en manuales prácticos o ensayos históricos.",
+      "texto": "Encaja con lectores interesados en la relación entre narrativa contemporánea y literatura de viajes. Su planteamiento literario responde menos a quienes buscan una guía turística destinada a organizar desplazamientos y visitas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Silk Road se publica en tapa blanda, con 456 páginas en castellano. Es una opción física para leer y transportar, aunque su extensión supone llevar un volumen considerable. La edición de Malas Tierras Editorial permite incorporarlo a una biblioteca personal sin recurrir a una encuadernación rígida.",
+      "texto": "La tapa blanda presenta las 456 páginas de la obra en un volumen con cubiertas flexibles. El formato permite realizar anotaciones directamente sobre el papel y evita la rigidez de las cubiertas propias de una encuadernación en tapa dura.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuentos atados a la pata de un lobo comparte con El Silk Road la autoría de Angélica Liddell. El primero se presenta como una obra de cuentos desde su título, mientras que El Silk Road combina la narrativa contemporánea con la temática de los viajes.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399035711"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ba52df95345e4dd",
+  "fuente_hash": "33c54bad922aae20",
   "origen": "chatgpt-web"
 }

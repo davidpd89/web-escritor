@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sevilla desaparecida encaja con lectores interesados en la historia local y el pasado de Sevilla. Su temática se aleja de quienes buscan una novela ambientada en la ciudad o una guía turística de lugares actuales.",
+      "texto": "Sevilla desaparecida, de Manuel Jesús Roldán Salgueiro, encaja con quien sigue la historia local de Sevilla y el ocio vinculado a la ciudad. No encaja con quien espera una guía actual de locales o una novela ambientada allí.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de 184 páginas resulta adecuada para conservar el volumen en una biblioteca de historia local. La encuadernación rígida favorece las consultas repetidas y su conservación a largo plazo.",
+      "texto": "Está en Tapa dura, con 184 páginas en edición de Editorial Efadós. La tapa dura protege mejor el ejemplar para consulta repetida y para regalo, aunque ocupa más en estantería.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "formato_edicion",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sevilla desaparecida comparte con 95 Temporadas del Real Betis Balompié en la Liga el interés por recuperar el pasado. Manuel Jesús Roldán Salgueiro aborda la memoria de una ciudad, mientras que Carlos Bellver Barrios se centra en la trayectoria deportiva de un club.",
+      "texto": "Frente a 100 historias de un Rayo centenario: 36 (Cien x 100), de Maite Martín, comparte el interés por memoria local, pero aquel se centra en un club deportivo y este en Sevilla. Con 366 (y más) historias de los Juegos Olímpicos que deberías conocer (NO FICCIÓN), de Alfredo Relaño, coincide en recopilar episodios del pasado, aunque ese volumen trata de competición olímpica y no de una ciudad concreta.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388049668",
-        "isbn-9791388049583"
+        "isbn-9788418735479",
+        "isbn-9788467072419"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbd71380e1357f6b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f17f2e6b91732376",
+  "origen": "meta-web"
 }

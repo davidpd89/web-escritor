@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El faro de la sirena (Best Seller | Ficción), de Lucía Lago, se dirige a lectores que alternan el misterio con la novela histórica. Sus 408 páginas corresponden a una novela de extensión media, menos apropiada para quienes buscan una lectura muy breve o centrada en la fantasía.",
+      "texto": "Encaja con quien busca novela histórica con componente de misterio y thriller, en la línea de lo que escribe Lucía Lago. No encaja con quien evita las tramas ambientadas en el pasado o quiere solo contemporánea sin intriga.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El faro de la sirena (Best Seller | Ficción) cuenta con tapa dura, tapa blanda y Kindle. La tapa dura ofrece una presentación rígida para conservar o regalar sus 408 páginas; la edición de bolsillo de Penguin Bolsillo facilita el transporte. Kindle permite leerla en formato digital sin ocupar espacio físico.",
+      "texto": "El faro de la sirena (Best Seller | Ficción) circula en Tapa dura, Tapa blanda y Kindle. Con 408 páginas, la tapa dura resiste mejor el traslado y el préstamo, la blanda de Penguin Bolsillo pesa menos en la mochila y el Kindle permite llevarlo entero en el móvil.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "formatos_disponibles"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las hijas del norte (SUMA), de la misma Lucía Lago, comparte autora y territorio de novela histórica, mientras El faro de la sirena (Best Seller | Ficción) se mueve en 408 páginas con misterio y thriller. Alarcón y el caso protestante mantiene el misterio, pero desde un caso con protagonista propio y sin el anclaje histórico costero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387512002",
+        "isbn-9791388290671"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0a4de6ec0bb46f47",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

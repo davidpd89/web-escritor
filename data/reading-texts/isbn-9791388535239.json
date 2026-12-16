@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a familias, docentes y lectores interesados en la relación entre las circunstancias familiares y el rendimiento escolar. Su enfoque educativo lo distancia de las lecturas recreativas destinadas directamente a los estudiantes.",
+      "texto": "Encaja con familias y docentes que quieren entender cómo el entorno de casa se relaciona con los resultados académicos de los hijos. Su enfoque es práctico y breve, pensado para quien busca orientarse sobre ese vínculo y no una novela ni un relato personal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 48 páginas en tapa blanda permiten abordar el tema en sesiones de lectura breves. El reducido volumen facilita su transporte y permite incorporar anotaciones personales durante la consulta.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para consultar y subrayar sus 48 páginas. Sirve para llevarlo a una reunión escolar o tenerlo a mano en casa sin depender de una pantalla.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Digitalización en educación secundaria y Las metodologías innovadoras en educación comparten autoría con este libro. Los dos títulos afines abordan cuestiones relacionadas con la tecnología y los métodos educativos, frente al interés de esta obra por la influencia de las circunstancias familiares en el rendimiento académico.",
+      "texto": "Comparte autores y ámbito escolar con Digitalización en educación secundaria, aunque este libro se centra en la familia y los resultados académicos y no en la tecnología en el aula. Frente a Las metodologías innovadoras en educación, también de los mismos autores, aquí el tema es el entorno familiar y no los métodos de enseñanza.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9791388535222",
@@ -34,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0a31e38ebfd8cf03",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a7f0141704edee7a",
+  "origen": "meta-web"
 }

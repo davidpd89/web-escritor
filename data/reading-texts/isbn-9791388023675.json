@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El código de los hongos. Redes ocultas está dirigido a lectores interesados en la naturaleza, la biología y el conocimiento de las setas. Su contenido permite acercarse a la micología desde cero o ampliar conocimientos sobre especies, formas de crecimiento y características de estos organismos; no es una guía de ficción ni un manual de identificación basado únicamente en fotografías.",
+      "texto": "Encaja con quien empieza en micología y con micófilos que quieren fichas claras de especies como Amanita muscaria, falos hediondos y hongos nido. Presenta morfogrupo, distribución, hábitat y tipo de sustrato con apoyo visual. No encaja con quien busque recetario de setas o guía de recolección comestible.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata por qué algunos hongos emiten luz, capturan nematodos o crecen en estiércol, y cómo han influido en la historia. El enfoque es interactivo y visual: introducción a la micología y fichas por especie con rueda para obtener datos clave, basado en investigaciones recientes de Britt A. Bunyard.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,40 +22,31 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda la diversidad de los hongos desde la micología y la descripción de especies. Explica aspectos como la distribución geográfica, el hábitat, el sustrato y los grupos morfológicos, además de cuestiones relacionadas con su biología y su relación con la historia humana. Combina una introducción general con fichas individuales que organizan la información mediante un sistema visual interactivo.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 192 páginas en un volumen físico, con espacio para consultar las fichas y volver a las especies descritas. Es el formato disponible para quienes prefieren una lectura en papel y una obra de consulta que puedan conservar junto a otros libros de naturaleza.",
+      "texto": "Está en tapa blanda, con 192 páginas en edición de Blume (naturart). El blanda aligera el manejo de un libro que invita a girar la rueda y saltar entre fichas. Para consulta en campo y transporte en mochila resulta más práctico que un cartoné pesado.",
       "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formato_edicion",
         "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, comparte el interés por explicar aspectos del mundo mediante conocimientos científicos y divulgativos. La diferencia está en el objeto de estudio: aquel se centra en el papel de los números, mientras que El código de los hongos. Redes ocultas se ocupa de organismos, especies y características micológicas.",
+      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), que explica fenómenos con estadística, El código de los hongos. Redes ocultas explica fenómenos con biología y fichas visuales. Con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara) comparte la divulgación accesible, pero aquí el objeto es el reino de los hongos, no el cerebro humano.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466368216"
+        "isbn-9788466368216",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dc467dc695da2a81",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5a59098972329ff",
+  "origen": "meta-web"
 }

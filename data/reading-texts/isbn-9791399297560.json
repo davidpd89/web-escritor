@@ -4,24 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El marido de la señora Hinojosa se dirige a lectores de narrativa de misterio y thriller. Por su clasificación temática, encaja menos con quienes buscan ensayo, divulgación o una historia centrada principalmente en el romance.",
+      "texto": "Encaja con lectores de misterio y thriller que busquen una historia en castellano como El marido de la señora Hinojosa, de Hernán Fontanet. No encaja con quien busca no ficción o lectura infantil, por género y extensión de 290 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El marido de la señora Hinojosa se ofrece en tapa blanda y reúne 290 páginas. Este formato permite llevar la novela en papel, utilizar un marcapáginas para interrumpir la lectura y conservar el ejemplar en una biblioteca doméstica.",
+      "texto": "Solo está en tapa blanda, edición de Ápeiron Ediciones en castellano. Con 290 páginas, la tapa blanda es ligera para leer fuera y para préstamo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, comparte la estantería de novela pero El marido de la señora Hinojosa, de Hernán Fontanet, está incluido por la editorial en misterio. Con 25 días hasta Navidad, de Per Jacobsen, coincide en el misterio y thriller, aunque aquel se presenta como thriller de adviento y este como caso independiente en tapa blanda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4539694dc8149b7c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f44ab61d9b8b9c95",
+  "origen": "meta-web"
 }

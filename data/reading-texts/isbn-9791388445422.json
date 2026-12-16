@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a quien quiere la historia de Fermín Requena contada por José Luis Sánchez-Garrido y Reyes en 238 páginas de biografía con contexto de Historia. No encaja con quien busca ficción o un panorama histórico general sin centrarse en una vida.",
+      "texto": "Se dirige a lectores interesados en conocer figuras individuales mediante la lectura biográfica y su relación con la historia. Su planteamiento se distancia de las novelas de conspiraciones, puesto que pertenece al ámbito de la no ficción biográfica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda en la edición de Exlibric, con 238 páginas fáciles de transportar para consulta y lectura seguida. Al ser tapa blanda, resulta más ligero para llevar que una edición en tapa dura.",
+      "texto": "Con 238 páginas y encuadernación en tapa blanda, el volumen resulta manejable para distribuir la lectura en varias sesiones. Las cubiertas flexibles facilitan su transporte y permiten incorporarlo a una colección de biografías en papel.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adolfo Suárez: La opción más difícil (Biografías) el enfoque biográfico centrado en una persona concreta. También guarda una relación de autoría con El grito desgarrado de la sedienta agricultura andaluza, aunque este último aborda cuestiones agrícolas en lugar de centrarse en una figura individual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388445576",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "692cba9856b905f9",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

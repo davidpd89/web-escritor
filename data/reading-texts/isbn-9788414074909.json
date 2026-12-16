@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Taller Verdefronda (Los cuentos de Bellacorteza) encaja con lectores de Infantil y juvenil que siguen historias breves de taller y naturaleza. Con 44 páginas en tapa dura, pide una lectura acompañada y no encaja con quien busca novela larga o juvenil autónoma.",
+      "texto": "Está dirigido al público infantil que busca cuentos de extensión reducida, tanto para leer en compañía de un adulto como para practicar la lectura autónoma. Sus 44 páginas ofrecen una alternativa a las narraciones largas destinadas a lectores con mayor experiencia.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Taller Verdefronda (Los cuentos de Bellacorteza) solo está en Tapa dura. Sus 44 páginas en tapa dura resisten el uso infantil y funcionan como regalo; al ser de Editorial Luis Vives (edelvives) mantiene el formato de álbum.",
+      "texto": "La edición en tapa dura reúne 44 páginas en castellano y proporciona una cubierta rígida que protege el ejemplar durante su manipulación. Su extensión permite organizar sesiones de lectura compartida y su encuadernación favorece la conservación en una biblioteca infantil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, El Taller Verdefronda (Los cuentos de Bellacorteza) comparte público infantil pero deja la divulgación para contar cuento. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) coincide en la edición en castellano, pero uno es álbum narrativo y el otro repasa una revista.",
+      "texto": "El Taller Verdefronda (Los cuentos de Bellacorteza) comparte público infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), aunque este último aborda contenidos históricos. Frente a 100 juegos divertidos- princesas y unicornios, ofrece una propuesta centrada en la lectura de cuentos en lugar de las actividades recreativas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788353755235",
-        "isbn-9788402425171"
+        "isbn-9789403239484",
+        "isbn-9789403239460",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd76489f68059bf3",
-  "origen": "meta-web"
+  "fuente_hash": "17b3897e5df33a0e",
+  "origen": "chatgpt-web"
 }

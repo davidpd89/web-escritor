@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga visita y representación de los campos de concentración desde arte y pensamiento. No encaja con quien busca novela histórica al uso, porque Un día en el campo: Visita y representación de los campos de concentración es un ensayo de 124 páginas de Goio Borge.",
+      "texto": "Encaja con lectores adultos interesados en el ensayo sobre la visita y la representación de los campos de concentración, con la mirada de Goio Borge. No encaja con quien busque una novela o un libro de divulgación ligera, porque el tema exige una lectura atenta.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 124 páginas ofrecen conservación y lectura de mesa para un libro de Arte y diseño y Ensayo. En Kindle, esas mismas 124 páginas se llevan en el móvil y permiten buscar pasajes sobre representación.",
+      "texto": "En tapa dura, sus 124 páginas se conservan bien y resultan adecuadas para la consulta y el regalo. En Kindle, el mismo texto se lleva en el móvil y permite leerlo en desplazamientos sin cargar el volumen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el terreno del ensayo filosófico, pero Un día en el campo: Visita y representación de los campos de concentración acota el objeto a campos de concentración. Frente a Filosofía, cámara y acción: Apuntes de Filosofía y cine, de Pablo Huerga Melcóm, ambos cruzan filosofía y mirada, aunque uno lo hace desde cine y el otro desde visita y representación.",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) comparte con Un día en el campo: Visita y representación de los campos de concentración el ensayo y la reflexión filosófica, aunque aborda otro objeto de estudio. El enredo: Cómo el arte y la filosofía nos hacen ser como somos (LA BALSA DE LA MEDUSA) también une arte y filosofía, pero con un enfoque distinto al de Goio Borge.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791399263213",
-        "isbn-9788412652758"
+        "isbn-9788477747413"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7579620b11d9e6ab",
+  "fuente_hash": "9877cdf7b184b32d",
   "origen": "meta-web"
 }

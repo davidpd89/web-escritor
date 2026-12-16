@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Busca que te busca. En la granja está pensado para lectores infantiles que disfrutan buscando objetos, observando dibujos y resolviendo diferencias. Sus actividades transcurren entre animales y espacios de una granja, por lo que encaja menos con quien busca un cuento narrativo o una lectura centrada en personajes y diálogos.",
+      "texto": "Es para quien busca un bloc de juego para reconocer animales de la granja como caballos, cerdos y gallinas y elementos del huerto. No es un cuento seguido, sino un material con 7 escenarios para buscar, señalar y luego intentar encontrar diferencias.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Busca que te busca. En la granja se ofrece en tapa blanda, con 48 páginas de actividades visuales. Su presentación en bloc con anillas y rotulador permite marcar los elementos encontrados, borrar las respuestas y repetir los ejercicios; es un formato físico pensado para manipularlo y transportarlo durante los desplazamientos.",
+      "texto": "En Tapa blanda son 48 páginas en bloc con anillas y rotulador, según Susaeta Ediciones. Ese formato permite señalar lo que se encuentra, borrar y volver a empezar, y llevarlo a cualquier parte sin piezas sueltas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte mecánica de buscar y entretener con 100 juegos divertidos - el fútbol y con 100 juegos divertidos- princesas y unicornios, ambos de la misma línea de juego. Se diferencia en el tema, aquí la granja y el huerto, mientras los otros se centran en fútbol y en princesas y unicornios, y en el soporte de bloc con rotulador borrable.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "139eaa81ff0f15dd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7b1b0d1a8b96bb3d",
+  "origen": "meta-web"
 }

@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el ensayo de temática literaria y en la reflexión alrededor de los libros. Por su planteamiento, se distancia de las lecturas destinadas exclusivamente al entretenimiento narrativo o a la formación infantil.",
+      "texto": "Encaja con lectores que disfrutan del ensayo sobre libros y de la mirada de Coral Del Castillo Vivancos sobre la lectura. No encaja con quien busca una novela, porque La mirada de los libros: 100 (EXCORDE) se presenta como ensayo.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 186 páginas en tapa blanda permiten leer el ensayo en un volumen físico de extensión moderada. La encuadernación flexible facilita llevarlo durante desplazamientos y utilizarlo como ejemplar de lectura personal en el que señalar pasajes o incorporar anotaciones.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "categorias"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para las 186 páginas de La mirada de los libros: 100 (EXCORDE). Ese ejemplar se presta a la lectura por partes y a volver sobre los pasajes dedicados a los libros.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La mirada de los libros: 100 (EXCORDE) comparte el interés por los textos literarios con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia). El primero anuncia una reflexión sobre los libros, mientras que el segundo circunscribe su estudio a la relación entre escritura y territorio durante la época colonial.",
+      "texto": "Frente a 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, La mirada de los libros: 100 (EXCORDE) comparte el número 100 en el título, aunque aplica esa cifra a los libros y no a la historia de México. Frente a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, se diferencia por el autor y por el objeto, ya que aquel trata a Kant y este trata los libros.",
       "evidencias": [
         "titulo",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491925422"
+        "isbn-9788431340995",
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f26b08944b728b87",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a9be1f11bb5fb4ae",
+  "origen": "meta-web"
 }

@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Naranjas a medias 1 y 2 encaja con lectores interesados en las biografías y las memorias. Se dirige a quienes buscan literatura de carácter biográfico antes que novelas de ficción.",
+      "texto": "Encaja con lectores de biografías y memorias interesados en la trayectoria de Antonio González Cerezo, con un volumen que reúne dos entregas. No encaja con quien busque ficción breve o ensayo temático, porque el contenido se presenta como memoria personal.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer sus 266 páginas en papel sin la rigidez de una encuadernación en tapa dura. Es un formato adecuado para alternar la lectura en casa con los desplazamientos.",
+      "texto": "Solo disponible en Tapa blanda, con 266 páginas en castellano bajo Equilibros Editorial. El formato sostiene bien un libro que agrupa 1 y 2 y se conserva como tomo de referencia en la colección.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las burbujas del agua al cocer II y Las burbujas del agua al cocer IV comparten autoría con Naranjas a medias 1 y 2. Los tres títulos pertenecen a la producción de Antonio González Cerezo, aunque presentan denominaciones y numeraciones distintas.",
+      "texto": "Frente a Las burbujas del agua al cocer IV, ambos son de Antonio González Cerezo y están en biografías y memorias, pero este reúne dos partes bajo un título distinto. Con Las burbujas del agua al cocer V comparte sello y autor, cambiando extensión y el arco temporal que abarca.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791399101089",
-        "isbn-9791399101010"
+        "isbn-9791399101010",
+        "isbn-9791399259605"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fe361c7c43d08648",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3c656c82ff22141c",
+  "origen": "meta-web"
 }

@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el pensamiento religioso cristiano y la lectura de tratados espirituales. Su extensión y organización en textos religiosos encajan menos con quienes buscan una novela o una introducción breve a la espiritualidad.",
+      "texto": "Encaja con quien sigue a Saint John (of Avila), José Fernández Montaña y Luis (De Granada) y busca textos incluidos en Religión y espiritualidad. No encaja con quien quiere narrativa de ficción, porque la obra reúne tratados espirituales y no novela.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura religiosa organizada en tratados, con atención específica al Espíritu Santo. La división en textos diferenciados permite abordar el contenido por materias y distribuir la lectura según los intereses del lector.",
+      "texto": "Propone lectura doctrinal organizada en Once Tratados y Cinco Tratados Para La Venida Del Espíritu Santo con Leídas Por El Maestro Avila Sobre La. Es una obra de Saint John (of Avila) incluida en Religión y espiritualidad y editada por Legare Street Press con 694 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 694 páginas en castellano. El ejemplar físico permite utilizar marcadores para separar los tratados y recuperar fragmentos durante las sesiones de lectura o estudio.",
+      "texto": "En Tapa blanda, con 694 páginas, resulta manejable para subrayado y lectura seguida de tratados extensos. Al estar solo en Tapa blanda, no hay alternativa en tapa dura o digital para este título.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la temática religiosa cristiana con 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana). Mientras este último título plantea perspectivas sobre la Iglesia, la recopilación reúne tratados espirituales con atención particular al Espíritu Santo.",
+      "texto": "Comparado con Guía De Pecadores: En La Cual Se Contiene Una Larga Y Copiosa Exhortación A La Virtud Y Guarda De Los Mandamientos Divinos... comparte autoría de Luis (De Granada) y temática de exhortación moral, pero aquí son Once Tratados y no una guía única. Frente a Estas doctrinas enseño: Guía de estudio para las Obras de Wesley, ambos son guías de estudio de obras clásicas, pero uno desde tradición católica y otro metodista.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788413686349"
+        "isbn-9781021247568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "639e4c050da652ea",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b13578bb41345250",
+  "origen": "meta-web"
 }

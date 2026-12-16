@@ -4,47 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que ya se enfrentan a libros de cierta extensión. Sus 120 páginas permiten plantear una lectura progresiva, distinta de los primeros acercamientos a los libros mediante textos muy breves.",
+      "texto": "Encaja con lectores de Infantil y juvenil que buscan Humor en formato corto. No encaja con quien busca novela larga o información factual. Mentiras Con Ruedas (Calcetín), de Mercedes M. Alfaya, funciona para lecturas de 120 páginas con capítulos breves.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede utilizarse para practicar la lectura autónoma o compartir sesiones de lectura en voz alta con un adulto. Sus 120 páginas permiten repartir la actividad entre varios días y conversar sobre lo leído al terminar cada sesión.",
+      "texto": "Se usa como libro de lectura autónoma en tapa blanda, de 120 páginas. La colección Calcetín indica capítulos manejables para leer a ratos. Al ser de Algar en castellano, sirve para llevar en mochila al colegio y retomar sin perder hilo.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda ofrece un ejemplar de 120 páginas para la lectura infantil. Su extensión y encuadernación favorecen el uso cotidiano, tanto en casa como durante los desplazamientos o las actividades escolares de lectura.",
+      "texto": "Solo está en Tapa blanda, en edición de Algar Editorial en castellano. Con 120 páginas, pesa poco para mochila y aguanta el uso diario en el aula. Mentiras Con Ruedas (Calcetín), de Mercedes M. Alfaya, en tapa blanda permite abrirlo del todo, señalar pasajes y prestarlo sin miedo a que se desencuaderne rápido.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "idioma",
         "numero_paginas",
-        "categorias"
+        "titulo",
+        "autores",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte público infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat. Este último aborda acontecimientos históricos desde la no ficción, mientras que Mentiras Con Ruedas (Calcetín) pertenece a la colección Calcetín y tiene 120 páginas.",
+      "texto": "Comparado con 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López, ambos tiran de Humor breve para Infantil y juvenil, pero este es de Mercedes M. Alfaya con 120 páginas. Frente a 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), de Francisco Ibáñez, comparte el registro cómico, aunque uno es libro de chistes y otro es historieta.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
+        "autores",
         "numero_paginas",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788427218062"
+        "isbn-9788419085665",
+        "isbn-9788402431790"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "accd114746ceac65",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5708d70a8f62e827",
+  "origen": "meta-web"
 }

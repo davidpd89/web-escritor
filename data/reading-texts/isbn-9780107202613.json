@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sendero de estrellas (Novela histórica) se orienta a quienes buscan ficción histórica y prefieren lecturas de cierta extensión. Con 512 páginas, encaja con lectores dispuestos a dedicar tiempo a una novela larga, pero menos con quienes buscan fantasía o una historia breve.",
+      "texto": "Encaja con lectores de novela histórica que prefieren dedicar varias sesiones a una misma obra de ficción. Sus 512 páginas se ajustan menos a quienes buscan una narración breve o una exposición documental de acontecimientos históricos.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sendero de estrellas (Novela histórica) se publica en tapa blanda, en una edición de 512 páginas de Ediciones Maeva. Este formato permite leerla en papel sin la rigidez de una cubierta dura, aunque la extensión hace que resulte menos ligera para llevar en el bolso o la mochila.",
+      "texto": "La tapa blanda reúne las 512 páginas de la novela en un único volumen. Su extensión favorece una lectura repartida en varias jornadas, con la posibilidad de utilizar un marcapáginas para retomar la narración.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la ficción histórica con 1629...O la horrible historia de los náufragos del yakarta. Primera parte: El boticario del diablo (Comic europeo). La diferencia principal está en el medio narrativo: Sendero de estrellas (Novela histórica) adopta la forma de novela, mientras que el otro título pertenece al cómic europeo y presenta una historia de naufragio.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467981971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3bb0e4901b92e915",
+  "fuente_hash": "368ab72961f98a19",
   "origen": "chatgpt-web"
 }

@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La energía que somos: Restaura tu salud desde otra frecuencia se dirige a lectores interesados en el desarrollo personal y el bienestar relacionados con la salud y la nutrición. Su planteamiento corresponde a un libro práctico de crecimiento personal, no a una novela ni a una obra de ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 312 páginas en un ejemplar físico, adecuado para quien prefiere leer y consultar el libro en papel. Kindle ofrece la alternativa digital de La energía que somos: Restaura tu salud desde otra frecuencia, de Laura Gámez, para leer en una pantalla.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La energía que somos: Restaura tu salud desde otra frecuencia puede compararse con 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito, de Liz Moody. Ambos títulos relacionan el bienestar con el cambio personal, aunque el de Laura Gámez pone el foco en la salud y la energía, mientras que el de Liz Moody amplía el planteamiento a las relaciones y la felicidad.",
+      "texto": "Encaja con lectores de Desarrollo personal y Nutrición y bienestar que buscan en La energía que somos: Restaura tu salud desde otra frecuencia (Espasa Crecimiento personal) de Laura Gámez un planteamiento de salud desde otra frecuencia. No encaja con quien quiere recetario o tratado médico, porque su foco editorial es autoayuda y salud en 312 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Están Tapa blanda y Kindle. La Tapa blanda de Editorial Espasa deja las 312 páginas a mano para consulta; el Kindle de La energía que somos: Restaura tu salud desde otra frecuencia (Espasa Crecimiento personal) permite llevarlo entero en el móvil.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito, que reúne cien estrategias, este título de Laura Gámez se centra en la energía como eje. Con A la mierda la dieta: Una guía sobre cómo sanar tu relación con la comida y tu cuerpo (Sin límites) comparte salud y bienestar, pero desde alimentación y cuerpo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798890981776"
+        "isbn-9798890981776",
+        "isbn-9791387949624"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94a2d27017e09c9b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "58c83233323162f6",
+  "origen": "meta-web"
 }

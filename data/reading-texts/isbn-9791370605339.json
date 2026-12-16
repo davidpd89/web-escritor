@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción en español y quiere leer Como diamantes entre café y asfalto de Juanjo Pasarríos. No encaja con quien evita la ciencia ficción o espera una novela romántica o histórica.",
+      "texto": "Como diamantes entre café y asfalto, de Juanjo Pasarríos, encaja con quien busca una novela de ciencia ficción en castellano y de extensión media. Sus 336 páginas piden una lectura continuada, así que no encaja con quien prefiera relatos breves o libros de consulta.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa blanda, con 336 páginas en edición de Grupo Editorial Círculo Rojo SL. Ese formato facilita subrayar y prestar y resiste la lectura continuada fuera de casa.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer en casa y llevar en el bolso. Sus 336 páginas lo hacen manejable para la lectura diaria sin necesidad de otro soporte.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, que se presenta como un thriller de adviento, Como diamantes entre café y asfalto se sitúa en la ciencia ficción según la editorial. Ambos son novelas en castellano, pero el primero se apoya en el suspense y el segundo en el marco de ciencia ficción.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1563a546d6f70c3",
+  "fuente_hash": "a3fbf6c85fdb40a4",
   "origen": "meta-web"
 }

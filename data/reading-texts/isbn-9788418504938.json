@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dormir fuera de casa: 110 (Candaya Narrativa), de Paula Hoyos, se dirige a quienes buscan narrativa contemporánea en una extensión breve. Sus 130 páginas encajan con una lectura de menor recorrido que una novela extensa, pero no con quien prefiera un libro de aventuras o un thriller.",
+      "texto": "Encaja con quien busca una narrativa contemporánea breve, de 130 páginas, para una lectura concentrada. No encaja con quien prefiera una novela larga con muchos personajes y tramas secundarias.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dormir fuera de casa: 110 (Candaya Narrativa) está disponible en tapa blanda, con 130 páginas en castellano. Esta edición de Candaya permite leerlo en papel y transportarlo sin el volumen de una novela de mayor extensión.",
+      "texto": "Solo existe en tapa blanda, así que la decisión no es entre formatos sino entre comprarlo en papel o esperar a otra edición. Con 130 páginas, Dormir fuera de casa: 110 (Candaya Narrativa) cabe en un bolso y se lee en dos o tres ratos, con la ventaja de hojear hacia atrás para retomar un pasaje. La edición de Candaya en tapa blanda lo hace manejable para llevarlo de viaje sin depender de batería ni pantalla.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "titulo",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Dormir fuera de casa: 110 (Candaya Narrativa) comparte el espacio de la narrativa contemporánea, pero se presenta como una obra individual de Paula Hoyos. Respecto a 25 últimos veranos (Memorias), de Stephan Schäfer, la diferencia está en el enfoque: uno es narrativa y el otro se anuncia como memorias.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "27515d8230bdec2b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb1f70fa8bdef784",
+  "origen": "meta-web"
 }

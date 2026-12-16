@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Curiosidades de los dinosaurios en 5 minutos está dirigido al público infantil y juvenil interesado en conocer datos sobre dinosaurios. Reúne más de 1.000 datos y plantea lecturas breves, incluso de una página al día; su planteamiento informativo se diferencia del de una novela de aventuras con una trama continuada.",
+      "texto": "Encaja con lectores que quieren aprender sobre dinosaurios en ratos de 5 minutos y con curiosidades sueltas. Curiosidades de los dinosaurios en 5 minutos, de Banfi Cristina, reúne más de 1.000 datos en 176 páginas y en tapa dura. Quien busque una novela con trama seguida y no una obra de divulgación por entradas encajará menos.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Curiosidades de los dinosaurios en 5 minutos se presenta en tapa dura, con 176 páginas dedicadas al mundo de los dinosaurios. El formato físico permite abrirlo para consultas breves y volver a sus datos en distintas sesiones, de acuerdo con su propuesta de lectura de 5 minutos.",
+      "texto": "Se ofrece en Tapa dura dentro de los formatos disponibles, con 176 páginas. Ese acabado resiste mejor el uso repetido y la consulta por entradas. La edición en tapa dura de Benvil permite abrirlo en cualquier página sin doblar lomo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), comparte enfoque divulgativo para infantil, pero uno se centra en dinosaurios y el otro en anatomía. Frente a Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros), ambos hablan de animales, aunque Curiosidades de los dinosaurios en 5 minutos lo hace desde datos y curiosidad histórica.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387664763",
+        "isbn-9788408294825"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "66536bbb55e3eb07",
-  "origen": "chatgpt-web"
+  "fuente_hash": "76380396eb2821a2",
+  "origen": "meta-web"
 }

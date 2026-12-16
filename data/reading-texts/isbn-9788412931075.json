@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la poesía y las publicaciones literarias de autoría colectiva. Su carácter antológico encaja menos con quienes buscan una novela de argumento continuo o la obra de un único poeta.",
+      "texto": "Encaja con lectores que buscan una antología firmada por Varios autores y clasificada en Poesía y Arte y diseño. No encaja con quien quiere novela lineal o evita los volúmenes colectivos.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 352 páginas en castellano. Su presentación física permite alternar la lectura de distintas composiciones con la anotación de versos y el regreso a textos concretos.",
+      "texto": "Está en Tapa blanda y suma 352 páginas en la edición de Revista Litoral. Ese formato sostiene la relectura de Antología final: 282 (LITORAL) y facilita subrayar y llevarlo a clase o taller.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 120 poemas para Pablo de Rokha la autoría colectiva y el interés por la poesía, aunque este último título centra su propuesta en una figura literaria concreta. También se aproxima a SURCO Cuadernos de poesía, 11: Nº 11 Invierno 2025 por su vinculación con las publicaciones poéticas numeradas.",
+      "texto": "Con 120 poemas para Pablo de Rokha, de Varios autores: 120 poemas para Pablo de Rokha, de Varios autores. y El mejor poema del mundo, 2026 (Poesía), de Varios autores: El mejor poema del mundo, 2026 (Poesía), de Varios autores. comparte la autoría colectiva de Varios autores y la presencia en Poesía. Difieren en el recorte: uno enfocado en un autor y otro como muestra anual, frente al carácter de antología final de LITORAL.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781312778887",
-        "isbn-9788412822229"
+        "isbn-9788484598275"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "01ed1ea760dee930",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

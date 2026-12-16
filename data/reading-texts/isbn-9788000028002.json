@@ -4,44 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca una revista breve de Arte y diseño y Ensayo de Varios autores y quiere un vistazo rápido de 6 páginas. No encaja con quien espera un libro desarrollado o una monografía extensa, porque es el número 28 de Revista minotauro.",
+      "texto": "Encaja con quien sigue publicaciones colectivas de arte y diseño y de ensayo, firmadas por Varios autores y editadas por La Fabrica en castellano. Con 6 páginas, esta entrega se consulta en una sola sentada y sirve para ponerse al día con un tema concreto. Quien busque un libro extenso o un desarrollo largo no encontrará aquí esa profundidad.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "autores",
+        "editorial",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda, con 6 páginas de folleto. Esa edición en tapa blanda de La Fabrica se hojea en pocos minutos y se archiva sin ocupar sitio.",
+      "texto": "Solo está disponible en tapa blanda, en la edición de La Fabrica, con 6 páginas en castellano. Esa brevedad permite consultarla en poco tiempo y guardarla junto a otras publicaciones sin ocupar espacio. El papel funciona bien para hojearla y volver a una página concreta, en lugar de leerla como un libro largo.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "editorial"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ANDALUCÍA: PUEBLO, CULTURA Y CONCIENCIA: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI también es de Varios autores y aborda expresiones culturales actuales, pero se centra en andalucismo y no en el formato breve de revista de arte. Ilusión y persuasión (Ensayos) comparte autoría coral y el encuadre de arte y diseño y ensayo, pero trata Barroco, ilusión y persuasión como lenguaje, distinto del carácter de revista corta de 6 páginas de La Fabrica.",
+      "texto": "Se acerca a Momentum, de Varios autores, por ser también una obra colectiva. Se diferencia de Andalucía: Pueblo, cultura y conciencia: Expresiones culturales actuales que dan forma al andalucismo del siglo XXI, de Varios autores, que aborda un ámbito cultural concreto.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791370201562",
-        "isbn-9788408327608"
+        "isbn-9789878272467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3ef1205dd619728f",
+  "fuente_hash": "c792679e8665b46d",
   "origen": "meta-web"
 }

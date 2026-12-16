@@ -4,20 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que alternan la novela histórica y la narrativa contemporánea y prefieren obras de extensión moderada. Sus 226 páginas se ajustan menos a quienes buscan una saga histórica de gran extensión o una lectura documental sobre el pasado.",
+      "texto": "La esclava de Judit: 12 (La Cervantina) se dirige a lectores de ficción histórica interesados también en la narrativa contemporánea. Sus 226 páginas ofrecen una extensión moderada para quienes buscan una novela antes que una reconstrucción documental del pasado.",
       "evidencias": [
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El Toro Celeste presenta 226 páginas en tapa blanda y en castellano. Es un formato pensado para la lectura en papel que permite alternar sesiones en casa con lecturas durante los desplazamientos sin recurrir a una encuadernación rígida.",
+      "texto": "La edición en tapa blanda reúne 226 páginas en castellano, una extensión manejable para distribuir la lectura entre varias jornadas. El formato físico permite conservar la obra de René Vázquez Díaz junto a otros títulos de narrativa histórica y señalar pasajes para releerlos.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "idioma",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La esclava de Judit: 12 (La Cervantina) puede compararse con El misterio de la pintora rebelde (Istoría) por su aproximación narrativa al pasado. Los títulos presentan figuras femeninas desde perspectivas diferentes: René Vázquez Díaz alude a la condición de esclavitud, mientras que Chiara Montani anuncia una intriga vinculada a una pintora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387714376"
       ]
     }
   ],

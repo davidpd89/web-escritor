@@ -4,47 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee narrativa contemporánea en castellano y busca una historia en formato breve. El fin de las lágrimas: 2 (Literatura Femenina), de Laura Domingo Agüero, tiene 210 páginas y forma parte de Literatura Femenina; quien busque poesía o un ensayo no encaja con lo que ofrece.",
+      "texto": "Encaja con quien busca narrativa contemporánea en castellano, en una novela de 210 páginas para leer en pocos días. No encaja con quien prefiera otros géneros o historias muy extensas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Circula únicamente en Tapa blanda, con 210 páginas en castellano en la edición Tapa blanda · Ediciones Orígenes, SL publicada el 2026-11-16. Es la presentación original de El fin de las lágrimas: 2 (Literatura Femenina), de Laura Domingo Agüero, que en este formato de 210 páginas cabe en bolso, permite subrayar y doblar esquina y resulta sencilla de prestar y reponer.",
+      "texto": "La tapa blanda de El fin de las lágrimas: 2 (Literatura Femenina), de Laura Domingo Agüero, resulta cómoda para llevar sus 210 páginas en el bolso o la mochila. Al haber un único formato disponible, la elección es esa edición en tapa blanda.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
         "titulo",
         "autores",
-        "formato_edicion"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, ambos aparecen en el catálogo cercano a narrativa contemporánea con autoría femenina, pero El fin de las lágrimas: 2 es obra de una sola autora, Laura Domingo Agüero. Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, el primero es ficción narrativa y el segundo es memoria, con distinto pacto de lectura.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva y Paula Domínguez Domínguez, El fin de las lágrimas: 2 (Literatura Femenina) comparte el espacio de la narrativa contemporánea con autoría femenina, pero se presenta como una novela individual. Quien busque una obra escrita a cuatro manos encontrará otra forma de autoría en (A)típicas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "94d8c369582759ad",
+  "fuente_hash": "2a729bcbd64b19e9",
   "origen": "meta-web"
 }

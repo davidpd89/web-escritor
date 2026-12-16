@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Retales de pandora encaja con lectores interesados en relatos de terror y ciencia ficción, dos géneros presentes en su clasificación editorial. Sus 254 páginas reúnen una propuesta narrativa distinta de una novela romántica o un ensayo, por lo que responde a otros intereses de lectura.",
+      "texto": "Encaja con quien busca relatos de terror y ciencia ficción reunidos en un volumen de Alejandro Cerrudo Concepción. No encaja con quien quiere una novela larga con un solo arco o evita el terror.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Retales de pandora cuenta con una edición en tapa dura de 254 páginas, publicada por Editorial Letra Minúscula. La encuadernación rígida resulta práctica para conservar el volumen en una biblioteca y volver a consultar sus relatos de terror y ciencia ficción.",
+      "texto": "Está en tapa dura y Kindle, con 254 páginas que se prestan a lectura fragmentada por relatos. La tapa dura protege la relectura y el regalo; en Kindle permite llevar todos los cuentos en el móvil.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte lo breve y oscuro con Canciones que cantan los muertos: 32 (Gigamesh Omnium), de George R. R. Martin, aunque aquí la autoría es de Alejandro Cerrudo Concepción y el conjunto es propio. Frente a Extinción: 47 (Las puertas de lo posible), de Armando Rosselot C., que también toca ciencia ficción, Retales de pandora se presenta como colección de relatos con terror más marcado.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418701177",
+        "isbn-9791387753771"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d691e300f5f78a19",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0df45dfa903b4aec",
+  "origen": "meta-web"
 }

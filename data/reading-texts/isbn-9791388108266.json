@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La estela de los naufragios: La maga y la sirena: libro 2 (Faeris Editorial) se dirige a lectores de fantasía romántica que buscan una historia con elementos mágicos y sentimentales. El título lo identifica como el n.º 2, por lo que quienes prefieran empezar una serie desde su primera entrega pueden optar por otra lectura.",
+      "texto": "La estela de los naufragios: La maga y la sirena: libro 2 (Faeris Editorial), de Kalie Cassidy, encaja con quien sigue sagas de fantasía con romance en tapa blanda. El título lo identifica como el n.º 2 y suma 480 páginas. No encaja con quien busca libro autoconclusivo corto sin continuidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 480 páginas de esta novela en papel y colocarla junto a otros volúmenes de la serie. La edición Kindle ofrece el mismo título en formato digital, con la posibilidad de llevarlo en el móvil o en un lector electrónico sin cargar con el ejemplar físico.",
+      "texto": "En Tapa blanda, sus 480 páginas de Faeris se leen como novela larga y se conservan como segundo volumen de saga. En Kindle, esas 480 páginas se llevan completas en el móvil y permiten buscar nombres. No hay audiolibro entre los formatos disponibles.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Adversaria del villano (Faeris Editorial), de Hannah Nicole Maehrer, comparte sello Faeris y mezcla de fantasía y romance, pero La estela de los naufragios: La maga y la sirena: libro 2 es continuación identificada en el título. Frente a Academia selentia, de Judith Camacho, ambos se mueven en fantasía, pero Academia selentia se sitúa en entorno académico y el otro en saga marina.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399059663",
+        "isbn-9791388108327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1980f8d348f2a1cc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ec90fece220d2da0",
+  "origen": "meta-web"
 }

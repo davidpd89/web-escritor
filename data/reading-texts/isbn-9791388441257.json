@@ -4,26 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que buscan misterio y thriller y aventuras firmados por Al Williamson y Archie Goodwin. Pack - agente secreto x-9 suma 320 páginas, así que no encaja con quien espera novela solo textual.",
+      "texto": "Encaja con lectores que disfrutan de los cómics de espionaje y aventura con dibujo clásico. Quien busque una novela extensa o un cómic infantil encontrará otra cosa en Pack - agente secreto x-9, de Al Williamson y Archie Goodwin.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura Tapa dura. Para Pack - agente secreto x-9, con 320 páginas, ese soporte aguanta mejor la lectura por entregas y la conservación en estantería.",
+      "texto": "Solo está disponible en tapa dura, un formato que protege bien sus 320 páginas y se presta a la lectura en casa y a la relectura. El tamaño del volumen invita a hojearlo con calma en lugar de llevarlo de un lado a otro.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Black candy (Comics autores españoles), de Alejandro Cruz Santana y Antonio Sachs, porque ambos se leen como cómic. El primero es Pack - agente secreto x-9, firmado por Al Williamson y Archie Goodwin, mientras el segundo reúne a otros autores y otro título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419949332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "861112294500802b",
+  "fuente_hash": "cfa48ada3073a185",
   "origen": "meta-web"
 }

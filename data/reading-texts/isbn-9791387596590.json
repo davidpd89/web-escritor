@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere leer Bajo el agua, de Tara Menon, novela incluida en Narrativa contemporánea. Encaja con lectores de narrativa contemporanea que prefieren ediciones en castellano de 232 páginas; no encaja con quien busque ensayo o manual.",
+      "texto": "Está dirigido a lectores interesados en narrativa contemporánea en castellano que prefieren obras de extensión moderada. Sus 232 páginas encajan menos con quienes buscan una lectura muy breve o una novela de gran volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "idioma",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esta en Tapa blanda y en Kindle. La tapa blanda de Adn Editorial Grupo Anaya mantiene las 232 páginas para lectura pausada; en Kindle se lleva entero en el movil y permite buscar texto.",
+      "texto": "Para quienes prefieren leer en papel, la tapa blanda reúne 232 páginas en una edición de cubierta flexible. La versión Kindle permite continuar la lectura en dispositivos compatibles y ajustar la presentación del texto.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, ambos estan en narrativa actual, pero Bajo el agua figura como titulo único de Tara Menon y no como obra en coautoria. Con 10 citas a ciegas (Ficción), de Ashley Elston, comparte la etiqueta de ficción contemporanea, aunque uno se presenta como novela y el otro como ficción centrada en citas.",
+      "texto": "Bajo el agua (AdN Editorial Grupo Anaya) y (A)típicas permiten ampliar las lecturas narrativas con obras de distintas autoras. La primera está firmada exclusivamente por Tara Menon; la segunda comparte la autoría entre Laura Távora de la Riva y Paula Domínguez Domínguez.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9788408234401"
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "fc0dcdaafef1cec1",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

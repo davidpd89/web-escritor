@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los testimonios personales relacionados con la ansiedad y la experiencia emocional. Su orientación biográfica lo distingue de los manuales de psicología destinados a proporcionar ejercicios terapéuticos o instrucciones clínicas.",
+      "texto": "Encaja con lectores de Biografías y memorias que quieran un testimonio en primera persona sobre ansiedad, como Confesiones de una mente ansiosa de Magdalena Willi. No encaja con quien busque manual clínico, novela o ensayo histórico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 198 páginas, la edición en tapa blanda permite leer el testimonio en sesiones breves y marcar físicamente los pasajes que susciten una reflexión personal. Kindle ofrece la posibilidad de guardar fragmentos destacados y recuperarlos posteriormente desde el dispositivo de lectura.",
+      "texto": "En tapa blanda, sus 198 páginas dan un volumen breve para anotar y releer. En Kindle, el libro de Grupo Editorial Libero se lleva entero en el móvil para lectura fragmentada.",
       "evidencias": [
-        "titulo",
-        "categorias",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Confesiones de una mente ansiosa coincide con 1 de 700. Mi historia y 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) en su aproximación a la experiencia personal. Magdalena Willi sitúa la ansiedad en el centro del título, mientras que las otras obras anuncian una historia individual y una reflexión sobre las enseñanzas de la vida, respectivamente.",
+      "texto": "\" Las victimas del ángel exterminador comparte el tono de relato personal, aunque su materia narrativa es distinta a la de Confesiones de una mente ansiosa. 1 de 700. Mi historia también se construye como memoria individual, pero con un punto de partida biográfico diferente al de Magdalena Willi.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9780557238149",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "48d2420b2ed19727",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

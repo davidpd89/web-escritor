@@ -1,31 +1,34 @@
 {
   "id": "isbn-9791370273101",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a las necesidades de estudiantes y profesionales interesados en identificar agentes relacionados con la salud vegetal. Su orientación técnica se centra en distinguir influencias beneficiosas y perjudiciales, en lugar de ofrecer una introducción general al cultivo ornamental o al cuidado doméstico de plantas.",
+      "texto": "Encaja con quien estudia AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B, de Beatriz Coronado García. No encaja con quien busca ensayo extenso, porque es un manual de 70 páginas.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 70 páginas, la edición en tapa blanda permite organizar el estudio mediante anotaciones y marcas sobre los conceptos de sanidad vegetal. El formato Kindle ofrece una alternativa digital para consultar el manual desde dispositivos compatibles sin transportar el ejemplar físico.",
+      "texto": "En tapa blanda, las 70 páginas de AGA_A_0409_03. Determinación de los agentes beneficiosos y los que provocan enfermedades y daños que afectan a las plantas. AGA_C_008_4B se leen en una sesión y se anotan. En Kindle, la misma edición de IC Editorial se consulta en el invernadero desde el móvil.",
       "evidencias": [
+        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guarda relación con AGA_A_0479_04. Preparación de productos químicos fitosanitarios. AGA_C_008_4B, también de Beatriz Coronado García, por su orientación hacia la formación agrícola. Este volumen estudia la identificación de agentes que benefician o perjudican a las plantas, mientras que el otro se ocupa específicamente de preparar sustancias fitosanitarias.",
+      "texto": "Comparte código y autora con AGA_A_0479_04. Preparación de productos químicos fitosanitarios. AGA_C_008_4B, de Beatriz Coronado García, mientras este de 70 páginas identifica agentes beneficiosos y daños en plantas y el otro se centra en preparar productos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791370273323"
@@ -34,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2be46f904d1a28f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3322729c330c24d8",
+  "origen": "meta-web"
 }

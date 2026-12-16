@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en la historia de las fundaciones y en conocer el nacimiento y la trayectoria de la Fundación Emet Arco Iris. Su enfoque institucional encaja menos con quienes buscan unas memorias centradas exclusivamente en la vida privada de una persona.",
+      "texto": "Para quien quiere conocer el origen y la historia de la Fundación Emet Arco Iris contada por Alfonso Fernández Zamorano. Encaja con lector de biografías y memorias que busca un relato de 298 páginas en castellano. No encaja con quien busca ficción o manual breve.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 298 páginas que permite conservar anotaciones y señalar episodios de la historia de la fundación. El formato Kindle facilita la consulta mediante búsquedas de términos y permite recuperar pasajes concretos sin recorrer manualmente el volumen.",
+      "texto": "En Tapa blanda, sus 298 páginas se leen como libro de consulta y archivo personal; es la edición de Almuzara. En Kindle, el mismo texto de 298 páginas se lleva entero en el móvil y permite búsqueda dentro del contenido.",
       "evidencias": [
         "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1 de 700. Mi historia y 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) comparten con este libro el interés por reconstruir trayectorias reales. Los dos títulos afines presentan una perspectiva personal, mientras que DONDE AÚN NADIE MIRABA: Origen e historia de la Fundación Emet Arco Iris (Memorias y biografías) sitúa en el centro la evolución de una institución.",
+      "texto": "Comparado con 1 de 700. Mi historia, de Rocío Ortega López, que también se presenta como historia personal, Donde aún nadie miraba: Origen e historia de la Fundación Emet Arco Iris (Memorias y biografías) se centra en la trayectoria de una fundación según su título. Comparado con \" Las victimas del ángel exterminador, de Rafael Salin-Pascual, que aborda otra memoria, este título de Alfonso Fernández Zamorano mantiene el foco en el origen institucional.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9780557238149",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5a146e2cdc0efb0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "779117eb194e53cb",
+  "origen": "meta-web"
 }

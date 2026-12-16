@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Darkness vol. 1 encaja con lectores de cómic que buscan elementos de terror y fantasía. Su clasificación temática lo aleja de quienes prefieren relatos realistas o lecturas sin componentes terroríficos.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "The Darkness vol. 1 se publica en tapa blanda y reúne 240 páginas en castellano. Es una edición física de extensión intermedia dentro del cómic, adecuada para quien prefiere leer y conservar las páginas impresas frente a utilizar una pantalla.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Cyberforce: Libro uno comparte con The Darkness vol. 1 la participación de Marc Silvestri, lo que permite compararlos por autoría. La diferencia identificable es que The Darkness vol. 1 figura expresamente como cómic de terror y fantasía, mientras que Cyberforce: Libro uno aparece como otra obra de Marc Silvestri.",
+      "texto": "Para quien busca Cómic y novela gráfica de Terror y Fantasía, The Darkness vol. 1 reúne a Marc Silvestri, Matt Hawkins, Ryan Cady y otros autores en un mismo volumen. La editorial lo incluye en cómic y novela gráfica, terror, así que no encaja con quien evita ese registro.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en Tapa blanda, en edición de Moztros Producciones SL con 240 páginas. Ese formato facilita llevarlo y guardarlo como lectura de cómic completa sin dividir la historia.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cyberforce: Libro uno comparte autor, Marc Silvestri, y el ámbito del cómic y novela gráfica, pero se centra en otro equipo y universo. After God 7 (Shônen) también se mueve en lo apocalíptico y el terror, aunque lo hace como shônen de supervivencia en Tokio y no como superhéroes oscuros.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387953751"
+        "isbn-9791387953751",
+        "isbn-9791387962388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c762cf0f812352bc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6eef3a19fc0d003",
+  "origen": "meta-web"
 }

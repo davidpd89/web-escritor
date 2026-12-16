@@ -4,25 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que disfrutan de las novelas románticas de ambientación histórica y de las series literarias. El título lo identifica como el n.º 4 de Bridgerton, por lo que también interesa a quienes siguen esta serie de Julia Quinn. Encaja menos con quienes buscan ficción histórica sin componente romántico.",
+      "texto": "Encaja con lectores de Romance y Novela histórica que quieren continuar Bridgerton con Julia Quinn. No encaja con quien busca ensayo o contemporánea, porque Seduciendo a MR. Bridgerton (Bridgerton 4) (Titania época) es romance histórico en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar sus 384 páginas con una encuadernación flexible, adecuada para la lectura cotidiana. La tapa dura ofrece mayor protección para conservar el ejemplar en una colección. Kindle permite leer la novela desde dispositivos compatibles y ajustar el tamaño de letra.",
+      "texto": "Está en Tapa dura, Tapa blanda y Kindle, con 384 páginas en la edición de Titania. La edición en tapa blanda resulta más ligera para leer 384 páginas seguidas; la dura resiste mejor la relectura; en Kindle permite ajustar letra y llevarlo en el móvil.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y serie con El vizconde que me amó (Bridgerton 2) (Titania época), de Julia Quinn. La diferencia está en la numeración: sus respectivos títulos los identifican como el n.º 4 y el n.º 2 de Bridgerton, lo que permite distinguir su posición dentro de la serie.",
+      "texto": "Con Bridgerton: Felices para siempre (Titania época), de Julia Quinn, comparte autora y colección Titania época, pero Felices para siempre reúne epílogos de la serie. Con El duque y yo (Bridgerton 1) (Titania época), de Julia Quinn, comparte tono romántico histórico, aunque el segundo es el primer volumen de Bridgerton y Seduciendo a MR. Bridgerton (Bridgerton 4) (Titania época) es el cuarto.",
       "evidencias": [
         "titulo",
         "autores",
@@ -30,12 +31,12 @@
       ],
       "enlaces": [
         "isbn-9788410391710",
-        "isbn-9788410391642"
+        "isbn-9788410391581"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "d463fe128d0016f1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

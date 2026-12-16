@@ -4,24 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la superación personal y en reflexionar sobre la vida que desean construir. Su orientación hacia la autoayuda lo diferencia de las lecturas destinadas principalmente al entretenimiento narrativo.",
+      "texto": "Encaja con lectores de desarrollo personal que buscan un texto breve de 242 páginas para ordenar hábitos y decisiones. No encaja con quien espera un manual técnico o una obra de ficción, porque la editorial lo incluye en autoayuda, familia y crianza.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite subrayar y anotar reflexiones durante sus 242 páginas. La edición Kindle facilita retomar la lectura desde el móvil y conservar anotaciones digitales sin transportar el ejemplar físico.",
+      "texto": "Está en tapa blanda y en Kindle, con 242 páginas. La tapa blanda de Francisco García Vena sirve para subrayar y prestar, con cuerpo suficiente para llevar anotaciones. En Kindle se lleva entero en el móvil y permite retomar capítulos breves entre tareas, útil para un texto de autoayuda, familia y crianza.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Quiérete Mucho: Y otros clichés, que aborda el autocuidado desde los tópicos del amor propio, Sigue adelante: Vive una vida de la que estés orgulloso pone el foco en sostener un proyecto vital con continuidad. Respecto a 100 formas de cambiar tu vida: La ciencia detrás de potenciar la salud, la felicidad, las relaciones y el éxito / 100 Ways to Change Your Life: La ... la felic idad, las relaciones y el éxito, ambos están en desarrollo personal, pero este es un relato en primera persona de Cisco García, no una recopilación de estrategias basada en estudios.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789561238459",
+        "isbn-9798890981776"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ace4e2b2652ca165",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b95e74ce61f6fd0d",
+  "origen": "meta-web"
 }

@@ -1,27 +1,41 @@
 {
   "id": "isbn-9786125258199",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Perú que podemos construir: Una guía para el desarrollo sostenible del turismo se orienta a lectores interesados en la relación entre turismo y sostenibilidad en Perú. Su planteamiento se aleja de las guías centradas en itinerarios, monumentos o recomendaciones para visitar destinos concretos.",
+      "texto": "Encaja con quien busca una guía breve sobre turismo sostenible centrada en Perú. El Perú que podemos construir: Una guía para el desarrollo sostenible del turismo, de Alexandra Cugler Dyrssen, consta de 64 páginas, así que es síntesis, no informe técnico largo.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 64 páginas, manejable para consultar o transportar durante los desplazamientos. Kindle permite llevar el contenido en un lector electrónico o en el móvil, sin necesidad de cargar con el ejemplar impreso.",
+      "texto": "Está en Tapa blanda y Kindle. En Tapa blanda, sus 64 páginas facilitan el préstamo; en Kindle se lleva entero en el móvil para consulta en viaje, en edición de Ediquid.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Descifrando Washington (Ciudades contadas) también trata de un territorio concreto, pero narra una ciudad desde el periodismo, mientras El Perú que podemos construir: Una guía para el desarrollo sostenible del turismo es guía práctica de turismo sostenible. Escritos 1789-1859, Volumen II (fuera de colección) es recopilación histórica, distinta en enfoque y época.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788408321491",
+        "isbn-9788425443305"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8f4d48b414c1277d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "53abe928e266ac79",
+  "origen": "meta-web"
 }

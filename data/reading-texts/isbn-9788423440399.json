@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando todo se tambalea: Gestionar lo imposible: crónica de una pandemia (Deusto) está dirigido a lectores interesados en la historia y la divulgación científica. Sus 208 páginas se presentan en una edición de Juan Abarca Cidón que aborda un acontecimiento sanitario desde una perspectiva relacionada con ambos campos; no es una novela de ficción.",
+      "texto": "Encaja con quien quiere una crónica sobre gestión durante una pandemia, desde el punto de vista de historia y ensayo. No encaja con quien busca un tratado médico o una novela, porque Cuando todo se tambalea: Gestionar lo imposible: crónica de una pandemia (Deusto) es una crónica de gestión.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de Cuando todo se tambalea: Gestionar lo imposible: crónica de una pandemia (Deusto). Con 208 páginas, esta edición permite leer el libro en papel y transportarlo sin el volumen de una obra extensa; pertenece a la edición publicada por Deusto.",
+      "texto": "En Tapa blanda, el libro de Juan Abarca Cidón tiene 208 páginas y permite lectura seguida con marcas a mano. En Kindle se lleva en el móvil y facilita retomar la crónica en trayectos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "editorial"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner al lado de 1927: La revolución de la cultura (Historia), que también es historia pero dedicada a un año cultural concreto, mientras que este título de Deusto se centra en una pandemia reciente. Con A treinta días del poder (Ensayo histórico) comparte el enfoque ensayístico sobre crisis, aunque aquel analiza el ascenso político en otro contexto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430631100",
+        "isbn-9788435027731"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e9a32d47d0240b55",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2b9a22d701ebd494",
+  "origen": "meta-web"
 }

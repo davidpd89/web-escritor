@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soy como como, de Núria Coll, está dirigido a adultos interesados en alimentación saludable y en desarrollar criterios propios sobre nutrición. Sus reflexiones y consejos encajan con quienes buscan orientación general, no con quienes necesitan exclusivamente un recetario o una dieta pautada.",
+      "texto": "Encaja con lectores adultos que quieren formar un criterio propio sobre la alimentación y dejar de depender de las dietas de moda. No encaja con quien busque un plan cerrado, porque el libro de Núria Coll plantea reflexiones y consejos basados en el sentido común.",
       "evidencias": [
         "titulo",
         "autores",
         "edad_recomendada",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soy como como está disponible en tapa blanda y Kindle. La edición de bolsillo reúne 200 páginas para leer y consultar en papel, mientras que Kindle permite llevar las reflexiones y consejos sobre alimentación en formato digital.",
+      "texto": "En tapa blanda, sus 200 páginas resultan manejables para leer y consultar en casa. En Kindle, el mismo contenido se lleva entero en el móvil para releer las reflexiones fuera de casa.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El mapa interno de tu salud: Guía práctica para reinterpretar tu salud y prevenir enfermedades (Bienestar, salud y vida sana) comparte autora con Soy como como, Núria Coll, y también aborda la salud desde una guía práctica. 365 desayunos o meriendas saludables se centra en cambio en desayunos y meriendas concretas, mientras Soy como como prioriza el criterio propio ante las dietas de moda.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788425373589",
+        "isbn-9788409945016"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e7ab1c2f3c340785",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2cd7e9fe435f325d",
+  "origen": "meta-web"
 }

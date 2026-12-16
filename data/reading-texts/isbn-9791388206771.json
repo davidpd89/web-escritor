@@ -4,24 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El multiverso y los portales mágicos encaja con lectores interesados en las aventuras fantásticas y los relatos sobre mundos alternativos. Se aleja de los gustos de quienes prefieren historias realistas o buscan exclusivamente novelas de ficción histórica.",
+      "texto": "El multiverso y los portales mágicos, de Héctor Belmar Garrido, encaja con quien busca fantasía y aventuras articuladas en relatos sobre portales y multiverso. Quien no disfrute de la fantasía con estructura de relatos puede preferir otro tipo de narrativa.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 280 páginas en castellano y permite llevar el libro durante desplazamientos cotidianos. Su extensión resulta manejable para alternar la lectura en casa con sesiones fuera de ella, mientras que la cubierta flexible facilita su transporte.",
+      "texto": "El multiverso y los portales mágicos está disponible en tapa blanda, con 280 páginas que lo hacen manejable para llevar y anotar. Es el único formato recogido, útil para lectura continuada y préstamo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: muletilla: un viaje por",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
-  "fuente_hash": "cabeac5d97cec2a1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de5b2b35c982b66d",
+  "origen": "meta-web"
 }

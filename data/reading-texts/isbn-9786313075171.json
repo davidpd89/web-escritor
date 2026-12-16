@@ -4,42 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Del otro lado del arcoíris de Beatrice Blue encaja con lectoras y lectores de 40 páginas que buscan fantasía en tapa dura. No encaja con quien necesita novela larga para adultos, porque la editorial lo incluye en infantil y tiene 40 páginas.",
+      "texto": "Está dirigido al público infantil que disfruta de las lecturas de fantasía y los elementos imaginarios. Sus 40 páginas permiten compartir la lectura con un adulto y ofrecen una extensión menor que la de una novela fantástica juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta Tapa dura, con 40 páginas que resisten el uso infantil y se abren bien para ilustraciones. Ese formato de Gato de Hojalata aguanta relecturas y sirve como regalo.",
+      "texto": "La edición en tapa dura reúne 40 páginas en castellano y facilita su conservación durante las lecturas repetidas. La extensión permite compartir el libro en sesiones breves, mientras que la encuadernación protege las páginas durante su manipulación.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) comparte con Del otro lado del arcoíris el enfoque en álbum ilustrado para público infantil, aunque uno es divulgación histórica y el otro es fantasía en 40 páginas. A bailar 6: Coppélia y el brujo también es infantil en tapa dura, pero desde danza y no desde mundo de arcoíris.",
+      "texto": "Comparte el interés por la fantasía infantil con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas. Frente a esa serie de aventuras mágicas destinada a lectores de narrativa juvenil, Beatrice Blue presenta una obra infantil de 40 páginas.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9788410558595"
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bb191e001f8b1656",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

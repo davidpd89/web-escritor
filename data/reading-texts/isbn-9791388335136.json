@@ -4,22 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las aventuras de Loki encaja con quien busca Aventuras en Infantil y juvenil con cuento muy breve de 36 páginas de Rocío Alba Martín. No encaja con quien necesita capítulo largo o lectura fuera del tramo infantil.",
+      "texto": "Encaja con quien busca una historia de aventuras breve dentro de lo infantil y juvenil, firmada por Rocío Alba Martín. Con 36 páginas en tapa dura, se presta a la lectura compartida. Quien busque una novela extensa o temas fuera de las aventuras no lo encontrará aquí.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 36 páginas de Las aventuras de Loki quedan protegidas y sirven para regalo y lectura compartida. En Kindle, ese mismo texto de Mr. Momo se lleva en el móvil sin ocupar sitio, según lo que recoge los formatos disponibles.",
+      "texto": "Las aventuras de Loki está en Tapa dura y en Kindle. En tapa dura, de Mr. Momo, sus 36 páginas quedan protegidas para la lectura compartida y el regalo. En Kindle se lleva entero en el móvil y ocupa poco para lecturas cortas de Rocío Alba Martín.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el enfoque de aventuras con 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, aunque aquel es un clásico de autoría distinta a Rocío Alba Martín. Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, que se presenta como serie middle grade, Las aventuras de Loki es una entrega única de Mr. Momo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9791387972936"
       ]
     }
   ],

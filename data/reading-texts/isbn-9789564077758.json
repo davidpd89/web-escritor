@@ -1,29 +1,46 @@
 {
   "id": "isbn-9789564077758",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Filosofia Del Derecho está dirigido a lectores interesados en los fundamentos filosóficos del derecho y en su estudio teórico. Su planteamiento temático se diferencia de los manuales centrados en una legislación concreta o en procedimientos jurídicos de aplicación inmediata.",
+      "texto": "Para quien sigue Filosofia Del Derecho de Luigi Miraglia y quiere un texto encuadrado en derecho, filosofía y manuales y formación. Quien no busque un manual de 522 páginas sobre fundamentos jurídicos no encaja con esta propuesta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Filosofia Del Derecho contiene 522 páginas y aparece identificada como Bunko. Su extensión favorece una lectura distribuida en varias sesiones y la consulta de apartados a lo largo del estudio, mientras que el soporte impreso permite realizar anotaciones sobre el ejemplar.",
+      "texto": "Filosofia Del Derecho de Luigi Miraglia solo figura en Tapa blanda, en edición Tapa blanda (Bunko) de Ediciones Olejnik con 522 páginas en castellano. El bunko aligera un manual de ese grosor y deja margen para subrayar y llevarlo a clase. Publicación editorial: 2026-09-21.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "edicion"
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Errores en la creación y aplicación del derecho (Filosofía y Derecho) comparte el enfoque de filosofía y derecho pero lo centra en errores de creación y aplicación. La dimensión performativa del razonamiento jurídico se parece por tratar el razonamiento jurídico y se diferencia por poner el foco en la dimensión performativa.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387913342",
+        "isbn-9791370475826"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6c908e61150ec89",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4fada68ed5190114",
+  "origen": "meta-web"
 }

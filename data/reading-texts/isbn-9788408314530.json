@@ -4,48 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien disfruta de biografías y memorias vinculadas a viajes y quiere saber lo que siempre quiso saber sobre los aviones contado por su comandante. No encaja con quien busca una novela o un tratado técnico de pilotaje.",
-      "evidencias": [
-        "categorias",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda cuestiones sobre aviones desde la experiencia de Ramon Vallès como comandante, en clave de biografía y viaje. El libro ¡Bienvenidos a bordo! Les escribe su comandante: Todo lo que siempre quisiste saber sobre los aviones (Varios) se presenta con ese enfoque vivencial.",
+      "texto": "Encaja con quien quiere saber sobre aviones contado por Ramon Vallès desde la experiencia de comandante y con interés en viajes. No encaja con quien busca novela o manual técnico extenso, porque consta de 224 páginas en tapa blanda centrado en lo que siempre quisiste saber sobre los aviones.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda todo lo que siempre quisiste saber sobre los aviones desde la voz de su comandante, según indica el título ¡Bienvenidos a bordo! Les escribe su comandante. La edición de Geoplaneta lo sitúa en biografías y memorias y en viajes, con 224 páginas en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda con 224 páginas y sinopsis editorial. Ese formato permite llevar ¡Bienvenidos a bordo! Les escribe su comandante en la maleta y consultarlo durante un vuelo.",
+      "texto": "Figura Tapa blanda, con 224 páginas en edición de Geoplaneta. Ese formato pesa poco para llevar en el equipaje de mano y consultar durante el vuelo.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al andar: Vivencias del Camino de Santiago, de Carlos Díaz Ballesta, también parte de vivencias de viaje pero a pie y centrado en personas y emociones del Camino. Cartas desde Estambul: 3 (Meridianos), de Lady Mary Wortley Montagu, comparte el cruce entre memorias y viajes, aunque desde correspondencia histórica y no desde la cabina de un avión.",
+      "texto": "Se acerca a Anatomía de un naufragio: Shackleton, el Endurance y la fuerza del hielo por el componente de relato vinculado a viajes y a condiciones extremas, pero uno mira a la aviación y otro a la navegación polar. Frente a La vuelta al mundo en 80 perros (Estilo de vida), ambos tratan viajes, aunque este lo hace desde la cabina del comandante y no desde la experiencia con animales.",
       "evidencias": [
         "afines_catalogo",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388099496",
-        "isbn-9791399142549"
+        "isbn-9791387873141",
+        "isbn-9791388155024"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1ad06740366e05c6",
+  "fuente_hash": "f6ceabc8e5f5b3e7",
   "origen": "meta-web"
 }

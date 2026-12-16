@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9788466388412",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Responde a los gustos de quienes buscan una novela de misterio protagonizada por un personaje recurrente y prefieren libros que puedan terminar en pocas sesiones. Con 168 páginas, se ajusta menos a las preferencias de quienes disfrutan de historias muy extensas o buscan otros géneros, como el romance.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Sus 168 páginas en tapa blanda forman un volumen de bolsillo en castellano que resulta fácil de transportar. Este formato permite reunir varias novelas de la misma serie en una estantería sin dedicar demasiado espacio a cada ejemplar.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edicion",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Maigret y el ladrón perezoso (Las novelas de Maigret) (Best Seller | Ficción) y Una confesión de Maigret (Las novelas de Maigret) (Best Seller | Ficción) pertenecen a la misma serie de Georges Simenon. Comparten personaje central, pero sus títulos sitúan el interés narrativo en asuntos distintos: un ladrón y una confesión, respectivamente, frente al protagonismo temático de los ancianos en este volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466388429",
+        "isbn-9788466388405"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "938ee6c0944bb840",
+  "origen": "chatgpt-web"
+}

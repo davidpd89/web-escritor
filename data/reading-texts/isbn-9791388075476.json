@@ -4,35 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere divulgación científica en formato corto, con interés por biografías y memorias y por la ciencia según la propia edición. No encaja con quien busca un manual técnico o una novela.",
+      "texto": "Encaja con quien disfruta de la ciencia contada a través de historias y curiosidades, en lecturas de 224 páginas. Quien busque un manual técnico o un tratado sistemático encontrará aquí un enfoque divulgativo, no académico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Dispone de tapa blanda y Kindle, con 224 páginas en la edición de Pinolia en castellano. Historias de la curiosidad cientifica, de Carly Anne York, incluida por la editorial en biografías y memorias y ciencia, se lee en papel para consulta por capítulos y en Kindle para llevar las 224 páginas en el móvil.",
+      "texto": "La edición en tapa blanda de Editorial Pinolia, con 224 páginas en castellano, se presta a leer con calma y a volver atrás para releer una historia concreta. En Kindle, ese mismo texto de Carly Anne York se lleva entero en el móvil, sin cargar con el volumen, y permite retomar la lectura en ratos cortos. Quien lea en casa y subraye preferirá el papel; quien lea en transporte o de viaje aprovechará más la versión digital.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "edicion",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "idioma"
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), comparte divulgación pero desde historias personales de curiosidad científica y no desde reglas numéricas. Con 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara) coincide en acercar ciencia al lector general, con distinta organización por casos.",
+      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, que explica el mundo desde los números, Historias de la curiosidad cientifica, de Carly Anne York, lo hace desde relatos de curiosidad. Frente a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, centrado en el cerebro y el día a día, el libro de York amplía el foco a la ciencia en general.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788466368216",
@@ -42,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e1b8f7e490121f55",
+  "fuente_hash": "7277bc20a47c9a68",
   "origen": "meta-web"
 }

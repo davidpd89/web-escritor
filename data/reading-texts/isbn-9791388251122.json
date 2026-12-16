@@ -4,16 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a personas interesadas en reconocer sus capacidades personales ante los cambios asociados a la inteligencia artificial. Su planteamiento se centra en identificar 12 talentos, por lo que responde a una búsqueda de desarrollo personal más que de formación técnica en programación.",
+      "texto": "Encaja con quien lee desarrollo personal y economía y empresa sobre talento e IA en formato corto de 200 páginas de Áurea Rodríguez. No encaja con quien busca novela histórica o narrativa contemporánea, porque es un práctico de Tibidabo Ediciones en tapa blanda sobre 12 talentos.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 200 páginas en un volumen físico que permite subrayar conceptos y anotar reflexiones sobre los talentos personales. Este formato facilita recuperar pasajes concretos durante consultas posteriores.",
+      "texto": "Solo está en Tapa blanda. Con 200 páginas, la tapa blanda facilita subrayar y llevarlo al trabajo. Al ser un libro de 12 talentos para aplicar, ese formato permite consultas rápidas sin necesidad de tapa dura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -22,11 +25,15 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con AQ: Agilidad mental, una nueva inteligencia para un mundo en constante cambio en el interés por las capacidades personales ante escenarios cambiantes. Áurea Rodríguez centra su propuesta en identificar 12 talentos ante la irrupción de la inteligencia artificial, mientras que Liz Tran pone el foco en la agilidad mental.",
+      "texto": "Frente a AQ: Agilidad mental, una nueva inteligencia para un mundo en constante cambio, de Liz Tran, ambos tratan inteligencia y cambio en mundo actual con enfoque práctico. El libro de Áurea Rodríguez centra el contenido en 12 talentos y tiene 200 páginas en tapa blanda de Tibidabo Ediciones. Comparten público de desarrollo personal y economía y empresa, pero difieren en autoría y recorte temático.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788410121508"
@@ -35,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "025cd5baa5a15975",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f8b55786ad21f8de",
+  "origen": "meta-web"
 }

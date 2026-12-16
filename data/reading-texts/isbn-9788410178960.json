@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dormida: 372 (Libros del Asteroide) se dirige a lectores de narrativa contemporánea que buscan una novela en castellano de extensión media. Sus 312 páginas permiten distinguirla de las obras más extensas; por su clasificación editorial, no responde a una búsqueda específica de fantasía o ensayo.",
+      "texto": "Dormida: 372 (Libros del Asteroide) encaja con lectores de Narrativa contemporánea que siguen a Honor Jones y quieren una novela de 312 páginas. No encaja con quien busca manual o ensayo, porque su edición es de Libros del Asteroide en narrativa.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de Dormida: 372 (Libros del Asteroide) reúne sus 312 páginas en un volumen físico que puede prestarse o colocarse en una biblioteca. La edición Kindle permite llevar el texto en un lector electrónico o consultarlo desde el móvil sin transportar el ejemplar impreso.",
+      "texto": "En Tapa blanda, sus 312 páginas aguantan la lectura reposada y el préstamo. En Kindle, se lleva entero en el móvil y permite ajustar letra para leer por la noche.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte la etiqueta de Narrativa contemporánea pero con autoría distinta y enfoque diferente. Con 25 últimos veranos (Memorias), de Stephan Schäfer, coincide en la forma narrativa, aunque este último parte de un relato memorialístico y no de la ficción firmada por Honor Jones.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7649797f3dae590",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ef5f01ae1f09b3dc",
+  "origen": "meta-web"
 }

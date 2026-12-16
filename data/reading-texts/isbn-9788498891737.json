@@ -4,25 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el terror que incorpora elementos de ciencia ficción y amenazas relacionadas con el cuerpo humano. Su planteamiento se aleja de las aventuras científicas centradas en la exploración tecnológica y de las historias fantásticas destinadas al público infantil.",
+      "texto": "Encaja con quien busca en castellano una novela de Terror y Ciencia ficción firmada por Jack Finney, La invasión de los ladrones de cuerpos: 132 (Alamut Serie Fantástica). No encaja con quien evita las historias de invasión y de pérdida de identidad propias del Terror.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 256 páginas en castellano. La cubierta rígida proporciona protección al volumen durante su conservación y relectura, mientras que su extensión permite abordar la novela sin el compromiso de lectura propio de obras mucho más voluminosas.",
+      "texto": "Solo está en Tapa dura, la edición de Alamut con 256 páginas. Ese acabado protege mejor el ejemplar para guardarlo y prestarlo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner al lado de Aniquilación III: La Isla de los Elegidos - Volumen II, que también mueve su trama en Ciencia ficción con amenaza colectiva, pero desde autoría española contemporánea frente a Jack Finney. Con Black Paradox (Novela gráfica) comparte el Terror, aunque este último lo cuenta en cómic y novela gráfica y no en novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788409947324",
+        "isbn-9791388100161"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "95bc21d8ae4fdc38",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

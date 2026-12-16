@@ -4,14 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para profesionales, responsables de equipos y emprendedores que quieren mejorar su organización laboral mediante inteligencia artificial. Su enfoque práctico resulta menos adecuado para quienes buscan aprender programación, desarrollar modelos de IA o profundizar en sus fundamentos técnicos.",
+      "texto": "Encaja con trabajadores que quieren usar la inteligencia artificial con criterio para reducir tareas de bajo valor y mejorar decisiones. No encaja con quien busque un manual técnico de IA, porque el enfoque es práctico y se apoya en Lean, Agile y Smart Working.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 193 páginas dedicadas a la productividad y la incorporación de inteligencia artificial al trabajo. El soporte físico facilita marcar los ejemplos y recuperar los modelos de organización cuando se necesita revisar un procedimiento laboral.",
+      "texto": "Está disponible en tapa blanda, con 193 páginas que permiten consultar modelos y ejemplos durante la jornada laboral. Esa edición impresa resulta cómoda para tenerlo a mano junto al ordenador, sin versión para móvil ni escucha indicada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -20,10 +22,10 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "AQ: Agilidad mental, una nueva inteligencia para un mundo en constante cambio comparte el interés por adaptarse a nuevas circunstancias. La propuesta de Liz Tran se centra en la agilidad mental, mientras que Iñaki Bustinduy Cruz aborda la organización laboral mediante asistentes, agentes y automatización de tareas.",
+      "texto": "AQ: Agilidad mental, una nueva inteligencia para un mundo en constante cambio presenta la agilidad mental como una inteligencia para un mundo en constante cambio. La gestión IA del tiempo: Productividad inteligente para afrontar la nueva era del trabajo, en cambio, se centra en combinar capacidades humanas e IA para reducir tareas de bajo valor y mejorar decisiones. La diferencia está en el objeto: uno nombra la agilidad mental, el otro organiza el trabajo con herramientas generativas, automatización y asistentes.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -33,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6fdca5e68a9212e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ea554113c0bb8d3c",
+  "origen": "meta-web"
 }

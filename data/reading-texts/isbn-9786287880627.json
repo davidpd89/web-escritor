@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores de narrativa contemporánea interesados en cuestiones relacionadas con el poder y la política. Sus 648 páginas plantean una lectura de mayor extensión que la buscada por quienes prefieren relatos breves.",
+      "texto": "Sin remedio / No Remedy de Antonio Caballero encaja con quien lee narrativa contemporánea con fondo de poder y política y busca una novela extensa. No encaja con quien busque un ensayo breve o una guía práctica sobre política.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 648 páginas en un volumen físico. Por su extensión, permite distribuir la lectura en varias sesiones y utilizar marcadores para retomar los pasajes anteriores.",
+      "texto": "Sin remedio / No Remedy está solo en Tapa blanda, con 648 páginas. Editado por Alfaguara en castellano e incluido en clásicos y narrativa contemporánea, el blando hace más llevadero un volumen largo de poder y política y permite abrirlo entero para lectura seguida.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "categorias",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con Días salvajes (Autores Españoles e Iberoamericanos) de David Jiménez, que también se mueve en narrativa contemporánea con trasfondo de poder, pero desde crónica periodística. Con El futuro es un lugar extraño (Random House) de Cynthia Rimsky comparte la etiqueta de narrativa contemporánea, mientras Sin remedio / No Remedy se sitúa en clásicos y poder y política según la editorial.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408287322",
+        "isbn-9788408304487",
+        "isbn-9788439745228"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6b387e2ef5d19ecc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

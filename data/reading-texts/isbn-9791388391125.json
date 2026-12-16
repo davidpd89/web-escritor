@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los cuadernos de Gala se dirige a lectores de narrativa juvenil y contemporánea que buscan una obra de extensión breve. Celia Fernández firma esta edición de 146 páginas en castellano. No corresponde a un manual práctico ni a una novela gráfica, y su clasificación juvenil no establece por sí sola una edad mínima concreta.",
+      "texto": "Se orienta a lectores jóvenes interesados en la narrativa contemporánea y en novelas de extensión contenida. Sus 146 páginas permiten abordar una lectura relativamente breve, frente a quienes buscan obras narrativas de mayor recorrido.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda tiene 146 páginas y está escrita en castellano. Su extensión contenida favorece el transporte cotidiano del ejemplar y permite distribuir la lectura en sesiones cortas.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "idioma"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Los cuadernos de Gala se publica en tapa blanda, con 146 páginas en castellano. La edición de Editorial Cuadranta combina una extensión breve con una encuadernación flexible, adecuada para transportar el libro y leerlo en papel. Su tamaño de lectura, medido por el número de páginas, es menor que el de muchas novelas extensas.",
+      "modulo": "lecturas_afines",
+      "texto": "Los cuadernos de Gala comparte el ámbito narrativo con (A)típicas y 25 últimos veranos (Memorias). La obra de Celia Fernández pertenece a la novela juvenil, mientras que el título de Stephan Schäfer remite a las memorias. (A)típicas presenta además una autoría compartida, frente a la autoría individual de Celia Fernández.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69173ab0a13f19bb",
+  "fuente_hash": "47bda7d3fabd9f2f",
   "origen": "chatgpt-web"
 }

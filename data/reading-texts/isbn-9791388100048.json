@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9791388100048",
+  "familia": "narrativa",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Para quien sigue antologías de Varios autores en cómic y novela gráfica y busca Planeta Manga nº 06: 6 (Universo Planeta Manga) con 144 páginas. Quien espere novela solo en texto o un volumen monográfico de un único autor no encaja aquí.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 144 páginas se leen en ratos cortos y pesan poco en mochila. Es el formato recogido para la edición de Planeta Cómic.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a As Old as Time nº 01: 1 (Disney Manga), comparte autoría de Varios autores y la etiqueta manga, pero uno es Planeta Manga nº 06: 6 (Universo Planeta Manga) y el otro pertenece a otra serie numerada. Con Belles Ruelles nº 01 (Manga Josei) coincide en autoría de Varios autores y en formato de antología, con distinto título de cabecera y distinta numeración dentro de su colección.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387920753",
+        "isbn-9791387919627"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "59342373ce217d99",
+  "origen": "meta-web"
+}

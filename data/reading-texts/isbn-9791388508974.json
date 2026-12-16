@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Inextricable encaja con lectores que disfrutan de la fantasía y buscan una lectura de cierta extensión, con 402 páginas. Se ajusta menos a quienes prefieren relatos breves o historias sujetas exclusivamente a las reglas del mundo real.",
+      "texto": "Inextricable, de Miriam Ubago Ruiz, encaja con quien lee fantasía en castellano y busca una novela de 402 páginas. La extensión indica una historia con desarrollo amplio, no una lectura de una tarde. Quien no lea fantasía o prefiera libros cortos puede dejarla para otro momento.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite abordar sus 402 páginas en un volumen de cubierta flexible. Es un formato pensado para la lectura física habitual, con la posibilidad de utilizar marcadores y distribuir la lectura en varias sesiones.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para una novela de 402 páginas. La edición es de Diversidad Literaria, en castellano. No hay otra opción de formato para comparar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inextricable comparte el ámbito de la fantasía con 6. ¡Vuelven las brujas! (Cómic. Las brujas de brooklyn), de Sophie Escabasse; frente al formato de cómic de este último, la obra de Miriam Ubago Ruiz ofrece una lectura de 402 páginas.",
+      "texto": "Frente a A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, comparte la presencia de lo mágico dentro de la fantasía. Inextricable, de Miriam Ubago Ruiz, se presenta como un título independiente, mientras el otro se identifica como el noveno de una serie. Quien busque empezar sin seguir una saga tiene aquí una opción distinta.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788468382968"
+        "isbn-9791399305517"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c2aa81a1d2497a3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "63bc5b11eafc5af6",
+  "origen": "meta-web"
 }

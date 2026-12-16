@@ -4,51 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Annie Ernaux que buscan notas breves sobre lo cotidiano como huella de tiempo y de historia. No encaja con quien espere novela con trama lineal o memorias centradas en un diario íntimo.",
+      "texto": "Encaja con quien lee a Annie Ernaux y busca una memoria hecha de escenas exteriores, no de diario íntimo. No encaja con quien quiere trama continua, porque avanza por fragmentos y huellas de tiempo.",
       "evidencias": [
         "autores",
-        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa blanda de Cabaret Voltaire, en castellano, con 160 páginas y fecha 2026-11-04. Se presenta dentro de narrativa contemporánea según la descripción editorial, diferenciándose de ediciones en otros sellos.",
+      "texto": "Esta edición es Tapa blanda · Cabaret Voltaire, en castellano, con 160 páginas y fecha de 2026-11-04. La publica Editorial Cabaret Voltaire dentro de narrativa contemporánea según su ficha.",
       "evidencias": [
         "edicion",
         "editorial",
+        "formato_edicion",
         "numero_paginas",
         "fecha_publicacion",
-        "idioma",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la vida exterior: escenas olvidadas, el paso del tiempo visto desde fuera, niños que crecen, vecinos que se marchan, comercios que cierran. El enfoque parte de notas tomadas al vivir, donde la autora traza su historia a través de lo que observa.",
+      "texto": "Aborda el paso del tiempo visto desde fuera: niños que crecen, vecinos que se marchan, comercios que cambian de nombre y objetos del supermercado que se mueven de sitio. El enfoque convierte notas de la vida exterior en historia personal, con fragmentos que escribimos todos al vivir.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 160 páginas se leen de una sentada y se subrayan sin reflejos. En Kindle, La vida exterior cabe en el bolsillo y permite buscar fragmentos sobre supermercados, panaderías o autoescuelas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 160 páginas permiten lectura intermitente y anotación al margen. En Kindle se lleva entero en el móvil y facilita releer pasajes cortos, útil para un libro hecho de escenas sueltas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El acontecimiento (Andanzas), que se centra en un episodio concreto de la vida de Annie Ernaux, La vida exterior trabaja con apuntes dispersos de lo cotidiano. Con El lugar (Andanzas) comparte el gesto autobiográfico, pero aquí la semejanza se busca en los otros, en la calle y no solo en la familia.",
+      "texto": "Con El acontecimiento (Andanzas), de Annie Ernaux, comparte autora y escritura autobiográfica, pero La vida exterior mira hacia la calle y el comercio, no hacia un episodio íntimo concreto. Frente a El lugar (Andanzas), de Annie Ernaux, este mantiene la observación de lo cotidiano, mientras aquel se centra en la figura familiar.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788490667569",
@@ -58,6 +55,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d50582cd9c009497",
+  "fuente_hash": "8b5bf2ce437caa0c",
   "origen": "meta-web"
 }

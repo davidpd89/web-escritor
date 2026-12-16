@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Paraíso Dragontino se dirige a lectores interesados en la literatura fantástica y en historias que se apartan de la representación realista del mundo. Sus 324 páginas ofrecen una extensión propia de una lectura continuada, frente a quienes buscan piezas narrativas breves.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 324 páginas en castellano. Las cubiertas rígidas proporcionan protección adicional al bloque de páginas durante su almacenamiento y manipulación, una característica relevante para quienes compran ejemplares destinados a conservarse en una biblioteca personal o regalarse.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Paraíso Dragontino comparte el componente fantástico con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria). La obra de Rod Saturnine presenta una referencia a los dragones desde su título, mientras que la de Sergio Sánchez Morán alude a la enseñanza de la magia.",
+      "texto": "Encaja con lectores de Fantasía que buscan una novela de 324 páginas de Rod Saturnine centrada en un paraíso con dragones, como anuncia Paraíso Dragontino. No encaja con quien busca ensayo o memoria real, porque se incluye en fantasía y se presenta como ficción.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo figura en Tapa dura, con 324 páginas. La edición de Editorial Ascendente en tapa dura protege mejor las 324 páginas y funciona para regalo y estantería; al ser tapa dura, aguanta relecturas de fantasía.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La oscuridad sobre mí (Ethisiel), de Rod Saturnine, comparte autoría y género Fantasía; Paraíso Dragontino plantea paraíso y La oscuridad sobre mí (Ethisiel) apunta a oscuridad desde el propio título. Con Los mundos elusivos, de Rod Saturnine, también de Rod Saturnine, la coincidencia es de autor y fantasía, pero uno se centra en dragones y el otro en mundos, según los títulos.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399305517"
+        "isbn-9789930965450",
+        "isbn-9789930965467"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "a7199596432a17a1",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

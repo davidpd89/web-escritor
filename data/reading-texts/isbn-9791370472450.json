@@ -1,27 +1,43 @@
 {
   "id": "isbn-9791370472450",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el dibujo como instrumento de pensamiento y reflexión sobre el presente. Su planteamiento se aleja de la búsqueda de ejercicios destinados exclusivamente a mejorar la técnica artística.",
+      "texto": "Encaja con quien dibuja, enseña o estudia arte y quiere pensar la contemporaneidad desde el dibujo. No encaja con quien busque un cuaderno de ejercicios o una novela, porque Un modo de pensar desde el dibujo. Propuestas gráficas para entender la contemporaneidad, de Margarita González Vázquez y Ricardo Horcajada González, propone reflexión gráfica en 458 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 458 páginas en un volumen físico. Por su extensión, permite distribuir la lectura en sesiones y conservar anotaciones junto a las propuestas gráficas.",
+      "texto": "Está disponible en tapa blanda, en la edición de Editorial Dykinson, S.l. Sus 458 páginas piden lectura pausada y consulta, con espacio para volver a las propuestas gráficas cuando haga falta.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "titulo"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, este libro de Margarita González Vázquez y Ricardo Horcajada González se centra en el dibujo como modo de pensar, no en anécdotas de diseño. Frente a 100 fotografías que remueven la conciencia, de Varios autores, comparte la mirada visual sobre lo contemporáneo, pero desde el dibujo y las propuestas gráficas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "467f6a6252779c45",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6e6b8243ca6087a2",
+  "origen": "meta-web"
 }

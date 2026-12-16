@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en la historia del arte, la caricatura y el trabajo de los artistas durante el sexenio revolucionario. Su atención a un oficio y un periodo histórico concretos lo aleja de los manuales generales de dibujo y de los panoramas artísticos que abarcan varias épocas.",
+      "texto": "Artistas semanales. El oficio de caricaturista en el sexenio revolucionario: 36 (De lo social), de Blanca Redondo González, encaja con quien sigue Historia y Arte y diseño y quiere entender el oficio de caricaturista en el sexenio revolucionario. No encaja con quien busca novela actual o guía práctica, porque la editorial lo incluye en arte y diseño, historia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Artistas semanales se presenta en tapa blanda y contiene 442 páginas en castellano. Por su extensión, permite una lectura continuada o la consulta de pasajes sobre el oficio de caricaturista y su contexto histórico, con la posibilidad de marcar páginas para volver a ellas.",
+      "texto": "Figura solo en Tapa blanda. Con 442 páginas, la edición de Libros Corrientes facilita la lectura de largo recorrido y la consulta de imágenes y notas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El cine según Saturnino Ulargui: De distribuidor a productor en un periodo político convulso (1926-1947), de Aitor Hernández Eguíluz, que estudia cine en un periodo convulso, este libro analiza la caricatura en el sexenio revolucionario. Frente a ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), de Marísa García Vergara, David Mesa Cedillo, Antonio Pizza, centrado en arquitectura y revistas, aquí el objeto es el oficio gráfico y lo social.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387634728",
+        "isbn-9788499602097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be2715e421527124",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8f8e7a91f0c0eca6",
+  "origen": "meta-web"
 }

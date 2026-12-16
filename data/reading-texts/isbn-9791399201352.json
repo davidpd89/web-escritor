@@ -4,35 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en reflexionar sobre los cuidados y su relación con el bienestar socioemocional. Por su naturaleza ensayística, se aleja de las preferencias de quienes buscan una historia de ficción.",
+      "texto": "Encaja con quien trabaja en educación o en acompañamiento y quiere leer De los cuidados al bienestar socioemocional de Jose Maria Aviles. No encaja con quien espera ficción o poemario, porque el libro se incluye en ensayo y aborda cuidados y bienestar socioemocional.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 206 páginas en un volumen manejable. El formato permite subrayar conceptos, incorporar anotaciones personales y recuperar pasajes durante posteriores consultas.",
+      "texto": "Solo está en tapa blanda en Horsori, con 206 páginas, manejable para subrayar y compartir en equipos docentes. Ese formato en castellano sostiene la lectura pausada y la consulta de capítulos sueltos.",
       "evidencias": [
+        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "editorial",
+        "edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte su carácter reflexivo con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). Mientras este último aborda cuestiones filosóficas y lingüísticas, De los cuidados al bienestar socioemocional centra su interés temático en los cuidados y el bienestar.",
+      "texto": "(A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, trata de Kant y filosofía trascendental, mientras De los cuidados al bienestar socioemocional de Jose Maria Aviles trata de cuidados y bienestar socioemocional. 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, de Francisco Martín Moreno, aborda historia de México, a diferencia de De los cuidados al bienestar socioemocional, que aborda cuidados.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9788431340995",
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "08e2abf85d518d73",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8db7337d4fd5b5af",
+  "origen": "meta-web"
 }

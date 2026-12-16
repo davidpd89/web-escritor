@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La guía Edimburgo (Guías Visuales TOP 10) está dirigida a quienes preparan una visita a la ciudad y buscan una publicación de consulta sobre el destino. Sus 160 páginas y su formato de tapa blanda permiten llevarla durante el viaje. No responde al propósito de quien busca una novela o una obra de ficción.",
+      "texto": "Encaja con quien necesita una guía visual de 160 páginas sobre Edimburgo firmada por DK y publicada por DK. No encaja con quien busca narrativa o ensayo, porque la editorial la incluye en viajes y su contenido es de Guías Visuales TOP 10.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Edimburgo (Guías Visuales TOP 10) está disponible en tapa blanda, publicada por DK. Sus 160 páginas forman un volumen físico que puede transportarse durante una visita a la ciudad y consultarse sin utilizar dispositivos electrónicos. También permite señalar páginas y conservar anotaciones para organizar el viaje.",
+      "texto": "En tapa blanda, con 160 páginas, se hojea con facilidad sobre la marcha y ocupa poco en la maleta. Es el formato disponible para la edición de DK en castellano.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "idioma",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Edimburgo (Guías Visuales TOP 10) puede compararse con Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK, por su enfoque visual y su autoría editorial compartida. La primera es una guía de viaje centrada en una ciudad, mientras que la segunda aborda una civilización antigua mediante un formato enciclopédico. Ambas permiten consultar contenidos relacionados con lugares, aunque responden a necesidades distintas.",
+      "texto": "Con Antigua Grecia (Civilizaciones antiguas) (Enciclopedia visual), de DK, comparte autoría de DK y el formato de enciclopedia visual, aunque aquel trata historia y no una ciudad. Con Antigua Roma (Civilizaciones antiguas para niños), de DK, la diferencia es de público y tema, manteniendo el sello DK.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "editorial",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9780241837610"
+        "isbn-9780241837610",
+        "isbn-9780241839362"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f17cfd75cc43f5c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b800f042fb73f428",
+  "origen": "meta-web"
 }

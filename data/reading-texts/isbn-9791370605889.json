@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una obra de ciencia ficción de extensión contenida, con 168 páginas frente a los volúmenes más extensos del género. Por su orientación literaria, responde a intereses distintos de los de quienes buscan divulgación científica o explicaciones técnicas sobre avances tecnológicos.",
+      "texto": "Encaja con quien busca ciencia ficción en castellano y prefiere una lectura de 168 páginas. Quien busque una novela larga o un relato de otro género puede no encontrar aquí lo que espera.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "sinopsis_editorial"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 168 páginas en castellano y permite distribuir la lectura en pocas sesiones. Su extensión hace que el ejemplar sea manejable para llevarlo durante los desplazamientos o intercalar su lectura entre otras obras de ciencia ficción más largas.",
+      "texto": "Solo existe en tapa blanda, en la edición de Grupo Editorial Círculo Rojo SL, con 168 páginas en castellano. Esa extensión sitúa El cómplice de korimaya, de Roma Galée, como una lectura de ciencia ficción que se puede terminar en pocos días. El papel resulta práctico para leer en casa y para llevarlo en la mochila sin que abulte.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "idioma",
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cómplice de korimaya puede situarse junto a 1984 (Platino Clásicos Ilustrados) dentro de la literatura de ciencia ficción. La obra de Roma Galée ofrece una alternativa de autoría distinta a la conocida distopía de George Orwell, publicada originalmente en 1949 y presentada en esa edición como un clásico ilustrado.",
+      "texto": "Comparte género con 1984 (Austral Mínima), de George Orwell, aunque El cómplice de korimaya, de Roma Galée, es una obra actual y mucho más breve. Quien venga de Orwell encontrará un punto de partida distinto, con otra autoría y otra extensión.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387952860"
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a13368d7cf287000",
-  "origen": "chatgpt-web"
+  "fuente_hash": "50da4afcc2c19682",
+  "origen": "meta-web"
 }

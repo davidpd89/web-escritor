@@ -1,41 +1,45 @@
 {
   "id": "isbn-9798905044250",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las relaciones entre el poder, el derecho y la producción literaria. Su enfoque alrededor de la obra de Jose Rafael Pocaterra lo distancia de las lecturas destinadas exclusivamente al aprendizaje de procedimientos jurídicos o al entretenimiento narrativo.",
+      "texto": "Encaja con quien investiga poder y derecho a través de la obra de Jose Rafael Pocaterra y firma Flavia Pesci Feltri. Son 412 páginas situadas en derecho e historia, así que no es para quien busca manual práctico o ficción.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 412 páginas en tapa blanda permiten abordar la lectura por sesiones y conservar referencias mediante notas o marcadores. El soporte físico resulta funcional para alternar la lectura de esta obra jurídica con la consulta de otros textos históricos y literarios.",
+      "texto": "Poder Y Derecho a Través de la Obra de Jose Rafael Pocaterra de Flavia Pesci Feltri está en Tapa blanda de Editorial Juridica Venezolana International con 412 páginas. Las 412 páginas en tapa blanda facilitan la anotación al margen y la consulta por capítulos, y al ser el único formato disponible no existe opción en digital o tapa dura para este estudio.",
       "evidencias": [
         "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Violaciones del derecho a la defensa en el procedimiento sancionatorio venezolano comparte autoría y temática jurídica con este volumen. En aquella obra, Flavia Pesci Feltri se centra en las garantías de defensa dentro de un procedimiento concreto, mientras que aquí aborda el poder y el derecho desde la producción literaria de Jose Rafael Pocaterra.",
+      "texto": "Violaciones del derecho a la defensa en el procedimiento sancionatorio venezolano, de Flavia Pesci Feltri, coincide en autora y enfoque de derecho, pero se ciñe al procedimiento sancionatorio. Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez, también es de derecho, aunque desplaza el foco hacia la profesión global y no hacia Pocaterra.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9798905290305"
+        "isbn-9798905290305",
+        "isbn-9791388078644"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "279b467834232852",
-  "origen": "chatgpt-web"
+  "fuente_hash": "028f28be4d09a47c",
+  "origen": "meta-web"
 }

@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue recetas de Grandes chefs y busca un recetario de Cocina y Ocio y tiempo libre para cocinar en casa. No encaja con quien busca narrativa o una guía ligera, porque es un volumen de 264 páginas de Planeta Gastro centrado en cocina.",
+      "texto": "Encaja con quien cocina siguiendo recetas de varios chefs y quiere un recetario de referencia de Planeta Gastro. No es un libro de técnica breve ni de una sola cocina; pide tiempo para 264 páginas de elaboraciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, así que la elección es ese formato. Sus 264 páginas en tapa dura resisten el uso en la cocina y funcionan bien como regalo; 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) se consulta de pie y se guarda en la estantería.",
+      "texto": "Solo consta en Tapa dura en edición de Planeta Gastro, con 264 páginas pensadas para consulta en encimera. El libro de Varios autores titulado 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) aguanta mejor manchas y apertura plana que un formato digital; está planteado para regalo y para tener a mano mientras se cocina.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "formato_edicion"
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Dulces caseros (Gastronomía y cocina), que se centra en repostería casera, este título de Varios autores reúne recetas de Grandes chefs de todo el recetario. Con Platos de cuchara (Gastronomía y cocina) comparte el enfoque de cocina, pero aquel va a guisos y potajes reconfortantes y este a un repertorio variado por su aniversario.",
+      "texto": "Comparte autoría coral con Dulces caseros (Gastronomía y cocina), de Varios autores y con Festival de tapas (Gastronomía y cocina), de Varios autores. Frente a esos monográficos de un solo tipo de plato, 10. El libro del 10º aniversario de Planeta Gastro: El mejor recetario del mundo (Grandes chefs) reúne recetas variadas por el aniversario de Planeta Gastro.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9791370310547",
-        "isbn-9791370310554"
+        "isbn-9791370310523"
       ]
     }
   ],

@@ -4,24 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer a Sergio Royo Bueno en un texto de 244 páginas incluido en ensayo y en biografías y memorias. No encaja con quien busca una novela de ficción o un manual técnico, porque Fugitivo de mí parte de una experiencia personal.",
+      "texto": "Para quien lee biografías y memorias y ensayo en castellano y busca la voz de Sergio Royo Bueno. Fugitivo de mí, con 244 páginas, pide interés por relato personal; no encaja si se busca solo ficción de género.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Fugitivo de mí de Sergio Royo Bueno está en tapa blanda, 244 páginas en edición de Pregunta Ediciones. El formato en papel sostiene la lectura seguida de un texto que la editorial incluye en ensayo y narrativa contemporánea y permite marcar pasajes de memoria.",
+      "texto": "Solo figura Tapa blanda. Con 244 páginas, la edición en tapa blanda de Pregunta Ediciones se maneja bien para lectura en casa y anotaciones al margen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner junto a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, que también explora trayectorias personales desde el ensayo, mientras Fugitivo de mí se centra en la memoria firmada por Sergio Royo Bueno. Con Barrio Moscardó: 17 (Candaya Abierta), de Sergio Galarza, comparte la mirada autobiográfica y contemporánea, pero difiere en enfoque y extensión, 244 páginas frente a otro proyecto de memorias.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387964719",
+        "isbn-9788418504815"
       ]
     }
   ],

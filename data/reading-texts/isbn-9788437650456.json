@@ -4,28 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca ensayos biográficos sobre españolas de los siglos XVI-XVII en castellano; son 468 páginas de Eloísa Gómez-Lucena con enfoque histórico. No encaja si buscas novela o memoria personal actual, porque es investigación con base documental de época.",
+      "texto": "Se dirige a lectores adultos interesados en la historia de las mujeres españolas durante los siglos XVI-XVII. Su estructura de ensayos biográficos responde a una búsqueda de conocimiento histórico, más que al interés por una novela de ambientación colonial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 468 páginas de Ediciones Cátedra piden atril o mesa y resisten anotaciones y subrayado para estudio. En Kindle se lleva la obra completa en el móvil y permite buscar nombres y fechas sin cargar el volumen.",
+      "texto": "La tapa blanda permite consultar y anotar sobre papel los ensayos reunidos en sus 468 páginas. La edición Kindle facilita transportar el volumen completo sin cargar con el ejemplar físico y ajustar el tamaño de letra durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil) el interés por las figuras femeninas de la historia, pero delimita su estudio a los siglos XVI-XVII y adopta una estructura ensayística. La obra de Sandra Elmert se distingue por su orientación hacia el público infantil.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788427215023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "371cc51fd67ad4f8",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

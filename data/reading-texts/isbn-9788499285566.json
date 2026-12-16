@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien empieza o retoma la costura y quiere un manual práctico firmado por Nora Abousteit y Alison Kelly bajo la marca BurdaStyle. No encaja si busca novela o ensayo sobre moda, porque es una guía de 208 páginas incluida en ocio y tiempo libre y arte y diseño.",
+      "texto": "Está dirigido a personas interesadas en aprender costura o ampliar sus conocimientos sobre esta actividad. Su naturaleza de manual práctico lo diferencia de los libros destinados a conocer la historia de la moda o las tendencias estéticas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 208 páginas que resisten el uso en mesa de corte y permiten abrir el libro plano para seguir patrones. Al ser tapa dura de Tikal, aguanta mejor el taller y el regalo que una edición de quiosco.",
+      "texto": "La tapa dura protege las 208 páginas de un manual destinado a consultarse durante la práctica de la costura. La encuadernación rígida ofrece mayor resistencia al manejo repetido y facilita conservar el ejemplar junto a los materiales de trabajo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la finalidad de aprendizaje práctico con Aprende a dibujar personajes en 50 modelos. Guías de dibujo paso a paso y Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos. La diferencia reside en la disciplina trabajada: la costura frente a la representación de personajes y el dibujo con tinta.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410650664",
+        "isbn-9788425236266"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a3f291edf59b2f7e",
-  "origen": "meta-web"
+  "fuente_hash": "afe9dd160b374ab0",
+  "origen": "chatgpt-web"
 }

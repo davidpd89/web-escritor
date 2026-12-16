@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El exorcismo de las hadas: Perversas realidades: libro 1 (Faeris Editorial), de J.L. Vampa, encaja con lectores de fantasía que buscan también una vertiente romántica. El título lo identifica como el n.º 1 y sus 416 páginas ofrecen una lectura extensa, alejada de la narrativa realista sin elementos fantásticos.",
+      "texto": "Se orienta a lectores de fantasía romántica interesados en el misterio y los elementos sobrenaturales. El título lo identifica como el n.º 1, y su combinación de géneros encaja menos con quienes buscan una historia sentimental estrictamente realista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 416 páginas de El exorcismo de las hadas: Perversas realidades: libro 1 (Faeris Editorial) en una edición física de Faeris. Kindle permite leer la misma obra en el móvil o lector electrónico, una opción para quienes prefieren no transportar un volumen de esa extensión.",
+      "texto": "La tapa blanda permite incorporar sus 416 páginas a una colección física de Perversas realidades. La edición Kindle facilita la lectura en el móvil o en un lector electrónico, con posibilidad de adaptar la tipografía a las preferencias personales.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "editorial",
         "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuando nadie mira: Una historia oscura de fantasía, romance y misterio sobrenatural.: 1 (Saga en las sombras) comparte la combinación de fantasía, relaciones sentimentales e intriga. La diferencia temática más visible es la presencia de las hadas y el exorcismo en el título de la obra de J.L. Vampa, frente al planteamiento sobrenatural más general del libro de Anaís Serrada.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409912780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "73714fcf6aafa93c",
+  "fuente_hash": "f7fefcc6434ca4e8",
   "origen": "chatgpt-web"
 }

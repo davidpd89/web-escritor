@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere conocer Madrid en la Guerra Civil a través de sus protagonistas y de historias personales, con el respaldo de Pedro Montoliú Camps. No encaja si busca ficción bélica breve, porque son 626 páginas de historia centradas en biografías y memorias del siglo XX.",
+      "texto": "Está dirigido a lectores interesados en la historia de Madrid durante la Guerra Civil y en las personas vinculadas a aquel periodo. Sus 626 páginas corresponden a una lectura extensa, alejada de las introducciones históricas breves y de la ficción ambientada en esa época.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda; sus 626 páginas piden lectura en mesa y marcapáginas, no de bolsillo. Esa edición en tapa blanda de Ediciones la Libreria sostiene bien un volumen extenso de consulta histórica.",
+      "texto": "La tapa blanda permite disponer de las 626 páginas en un volumen con cubiertas flexibles. Por su extensión, resulta más cómodo reservarlo para sesiones de lectura en casa o consultas sobre una mesa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con Adolfo Suárez: La opción más difícil (Biografías) en el interés por conocer la historia a través de sus protagonistas. El libro de Pedro Montoliú Camps aborda un periodo histórico desde una perspectiva colectiva y localizada en Madrid, mientras que el otro se centra en una figura individual.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c791092e1dbcae52",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

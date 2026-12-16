@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de Joyce Meyer se dirige a lectores interesados en la espiritualidad y en incorporar devociones a su rutina diaria. Su estructura de 365 lecturas se diferencia de una novela con argumento continuo y de un estudio bíblico organizado por sesiones.",
+      "texto": "Encaja con lectores que quieren una devoción breve cada día y un hábito de lectura espiritual durante todo el año. No encaja con quien busca una novela o un estudio bíblico largo, porque el libro se organiza en 365 devociones.",
       "evidencias": [
-        "autores",
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La obra de Joyce Meyer está disponible en tapa blanda, con 376 páginas en castellano. Esta edición de Plaza & Janés reúne las 365 devociones en un volumen físico que permite consultar cada lectura por separado y regresar a las anteriores.",
+      "texto": "Solo está en tapa blanda, un formato ligero para tenerlo a mano en la mesilla y abrirlo cada mañana. Con 376 páginas, permite avanzar una devoción al día sin cargar con un volumen pesado.",
       "evidencias": [
-        "autores",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La obra de devociones diarias de Joyce Meyer se relaciona con Vivir con confianza: Un estudio bíblico de 8 sesiones sobre conocer y amar quién eres / Living Confidently, de la misma autora. Ambos abordan la espiritualidad, pero el primero contiene 365 devociones y el segundo organiza su contenido en 8 sesiones de estudio bíblico. La diferencia está en la distribución de las lecturas y en el tipo de actividad que propone cada título.",
+      "texto": "Comparte autora con Deje que Dios pelee sus batallas: Mantenga Su Paz En La Tormenta, de Joyce Meyer, que aborda la vida espiritual desde la confianza en Dios. Frente a Vivir con confianza: Un estudio bíblico de 8 sesiones sobre conocer y amar quién eres / Living Confidently, de Joyce Meyer, este libro ofrece devociones diarias en lugar de un estudio en sesiones.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9781455532353",
         "isbn-9798890989994"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a4dcd5f6473f4183",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c772561ff0ed7806",
+  "origen": "meta-web"
 }

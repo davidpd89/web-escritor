@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791388054402",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Teoría de la cordura: y de los hábitos del corazón (Ensayo), de Higinio Marín Pedreño, se dirige a lectores interesados en la reflexión filosófica y el desarrollo personal. Su clasificación como ensayo lo diferencia de los manuales centrados en instrucciones prácticas y de las obras de ficción narrativa.",
+      "texto": "Encaja con lectores que buscan un Ensayo de Filosofía en castellano de 288 páginas firmado por Higinio Marín Pedreño. No encaja con quien no quiera ese enfoque ni Teoría de la cordura: y de los hábitos del corazón (Ensayo) en tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Teoría de la cordura: y de los hábitos del corazón (Ensayo) cuenta con una edición en tapa blanda de Editorial Pre-Textos. Sus 288 páginas en castellano permiten leer el ensayo en papel, subrayar pasajes y regresar a ellos durante una consulta posterior.",
+      "texto": "En Tapa blanda, la edición de Editorial Pre-Textos de 288 páginas resulta manejable para subrayar y transportar. Es la presentación registrada para Teoría de la cordura: y de los hábitos del corazón (Ensayo) y se ajusta a la lectura continuada de ensayo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
         "editorial",
         "numero_paginas",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte con Teoría de la cordura: y de los hábitos del corazón (Ensayo) la adscripción a Filosofía y Ensayo, pero con autor y planteamiento distintos. Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, también es ensayo, y se diferencia por centrarse en inconformistas y outsiders.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db08df4d09d824af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "189e372482d17e25",
+  "origen": "meta-web"
 }

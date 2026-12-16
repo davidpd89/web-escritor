@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esperando al diluvio (Crimen y misterio), de Dolores Redondo, se dirige a lectores de misterio y thriller que buscan una novela extensa. Con 576 páginas, encaja con quienes prefieren dedicar tiempo a una lectura larga, pero no con quienes buscan relatos breves o libros de contenido práctico.",
+      "texto": "Encaja con quien sigue a Dolores Redondo y busca en castellano una historia de Crimen y misterio con 576 páginas. No encaja con quien quiere un texto breve o ajeno al misterio, pues la editorial la incluye en misterio y supera las quinientas páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Esperando al diluvio (Crimen y misterio) ofrece tapa dura, tapa blanda, Kindle y audiolibro. Para sus 576 páginas, la tapa dura resulta una opción de conservación o regalo, mientras la blanda facilita el manejo del ejemplar; Kindle evita transportar el volumen y el audiolibro permite escucharlo durante otras actividades.",
+      "texto": "En tapa dura, las 576 páginas resisten mejor la relectura y el préstamo continuado; en tapa blanda, las mismas 576 páginas pesan menos en la mochila. En Kindle se lleva entero en el móvil y en audiolibro permite avanzar sin tener el libro a mano.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autora y colección con Las que no duermen NASH: Edición limitada a precio especial (Colección Especial), que también transcurre en misterios con secretos y verdades ocultas, pero con ambientación y extensión distintas a Esperando al diluvio (Crimen y misterio). Con Todo esto te daré: Premio Planeta 2016 (Crimen y misterio) coincide en autoría de Dolores Redondo y en etiqueta de Crimen y misterio, manteniendo trama y personajes propios de cada título.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788423371273",
+        "isbn-9788423369508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0224c579177e01ed",
-  "origen": "chatgpt-web"
+  "fuente_hash": "67cb9f642f3e86c7",
+  "origen": "meta-web"
 }

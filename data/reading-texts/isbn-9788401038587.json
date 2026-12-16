@@ -4,47 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan aventuras fantásticas con relaciones sentimentales integradas en la narración. El título lo identifica como el n.º 2 de El Rey de los Lobos, por lo que responde especialmente al interés de quienes ya conocen la saga.",
+      "texto": "Encaja con lectores de fantasía romántica interesados en historias que combinan relaciones sentimentales y aventuras. Su pertenencia a una serie también lo distingue de las novelas autoconclusivas y de las propuestas de fantasía centradas exclusivamente en la aventura.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Plaza & Janés presenta una edición especial limitada en tapa dura, con 440 páginas en castellano. El carácter limitado de la edición y su encuadernación constituyen sus principales rasgos identificativos para quienes coleccionan ejemplares de la saga.",
+      "texto": "Se trata de una edición especial limitada publicada por Plaza & Janés el 16 de julio de 2026, en castellano y con 440 páginas encuadernadas en tapa dura. El título lo identifica como el n.º 2 de El Rey de los Lobos, lo que permite situar el volumen dentro de la serie y distinguir esta presentación de otras ediciones.",
       "evidencias": [
         "titulo",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
-        "idioma"
+        "idioma",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida para proteger las 440 páginas durante su conservación y relectura. Su presentación como edición especial limitada responde al interés por los ejemplares de colección y los regalos literarios, aunque la encuadernación resulta menos flexible durante los desplazamientos.",
+      "texto": "La tapa dura proporciona una encuadernación rígida para las 440 páginas de esta edición especial limitada. Sus características físicas responden tanto al uso como ejemplar de lectura y relectura como al interés por conservar los volúmenes de la serie en una biblioteca personal.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El rey de los lobos: 1 (Éxitos) comparte autora y saga con esta obra de Lauren Palphreyman. La diferencia principal para el lector es el orden de lectura, pues los respectivos títulos identifican los volúmenes como el primero y el segundo de la serie.",
+      "texto": "Su comparación más directa es con El rey de los lobos: 1 (Éxitos), de Lauren Palphreyman, con el que comparte serie y autoría. El título lo identifica como el n.º 2 de El Rey de los Lobos, mientras que El Príncipe de la noche / The Night Prince (El Rey De Los Lobos) corresponde al mismo título presentado con su denominación inglesa.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9786073880435",
         "isbn-9788401038495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c03d22942a387bde",
+  "fuente_hash": "060527b6cb5bccc2",
   "origen": "chatgpt-web"
 }

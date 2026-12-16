@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de oro de séneca -XS encaja con lectores interesados en el pensamiento filosófico que prefieren acercarse a esta materia mediante el ensayo. Sus 192 páginas permiten abordar una lectura de extensión moderada, alejada de los intereses de quien busca una historia de ficción.",
+      "texto": "Encaja con quien sigue filosofía y ensayo en castellano y busca una lectura breve de 192 páginas de José Manuel García. No encaja con quien busca novela o manual técnico, porque El libro de oro de séneca -XS se incluye en filosofía y ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 192 páginas en castellano. Su extensión permite llevar el volumen durante los desplazamientos y alternar la lectura con anotaciones o consultas puntuales de los pasajes que susciten mayor interés filosófico.",
+      "texto": "En tapa blanda, El libro de oro de séneca -XS ofrece 192 páginas en castellano, cómodo para llevar y anotar. Al figurar como único formato entre los disponibles, sirve tanto para lectura diaria como para regalo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
         "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el tema filosófico y el tono ensayístico para lector interesado en ideas, con autoría individual en ambos casos. Frente a Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, coincide en el formato breve de 192 páginas y en el público que busca ensayo, aunque uno trata a Séneca y el otro a figuras inconformistas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "07f904fa22898497",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9dc26b86e49b4a48",
+  "origen": "meta-web"
 }

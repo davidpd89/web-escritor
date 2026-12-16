@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca teatro clásico en castellano y una lectura de 176 páginas firmada por Aristófanes; Las nubes (Textos Clásicos Gredos) se publica en tapa blanda por Gredos. No encaja con quien busque novela actual o ensayo contemporáneo.",
+      "texto": "Para quien quiere leer a Aristófanes en edición de Gredos en castellano, con Las nubes (Textos Clásicos Gredos) como comedia teatral. No encaja con quien busca narrativa actual o evita el teatro clásico en 176 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
         "editorial",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 176 páginas de la colección Textos Clásicos Gredos, cómoda para anotar intervenciones y llevar a clase. Al ser tapa blanda en castellano, resulta manejable para lectura seguida y para consulta puntual.",
+      "texto": "Las nubes (Textos Clásicos Gredos) circula en Tapa blanda. Con 176 páginas, la tapa blanda de Gredos resulta manejable para lectura anotada y para subrayar intervenciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
         "titulo",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "formato_edicion",
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas), de Fernando Aguado, ambos hablan de teatro, pero Las nubes (Textos Clásicos Gredos) es texto clásico de Aristófanes y el otro es ensayo contemporáneo sobre corrales. Respecto a El manual de la buena esposa: 142 (VdB Teatro S.XXI), comparten forma dramática, con distinta época y contexto de creación.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419370396",
+        "isbn-9791387644901"
       ]
     }
   ],

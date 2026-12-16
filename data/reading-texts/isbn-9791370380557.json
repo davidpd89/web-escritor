@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes, investigadores y profesionales interesados en la gestión del patrimonio cultural y en la participación de los sectores público y privado. Su orientación hacia el derecho, la política y el arte encaja menos con quienes buscan una guía turística de monumentos o una introducción exclusivamente artística.",
+      "texto": "Encaja con quien trabaja en gestión del Patrimonio Cultural y necesita claves de colaboración público-privada. No encaja con quien busque una guía de visita a monumentos o una historia del arte general.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,39 +12,38 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura especializada de carácter colectivo sobre los desafíos contemporáneos de la gestión del patrimonio cultural. Su enfoque reúne cuestiones jurídicas, políticas y artísticas alrededor de la intervención pública y privada, por lo que corresponde a una obra de estudio antes que a una narración literaria.",
+      "texto": "Propone una lectura de tipo manual colectivo, con 442 páginas que reúnen a más de treinta autores como Javier Sánchez-Rivas García y Luis Aguilar Carvajal. El subtítulo Plural y la inclusión en Derecho y Poder y política indican obra coral orientada a la práctica profesional.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "autores",
-        "categorias"
+        "categorias",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 442 páginas en castellano sobre gestión patrimonial. Su extensión y temática especializada permiten utilizar el ejemplar como material de estudio, marcar cuestiones jurídicas o administrativas y recuperar argumentos durante consultas académicas y profesionales.",
+      "texto": "Solo está en Tapa blanda, con 442 páginas editadas por Tirant Humanidades. Ese volumen se presta a la consulta por capítulos y al trabajo en mesa, propio de un manual de formación.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo",
-        "categorias"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la autoría colectiva y el interés por la gestión especializada con Técnicas y Herramientas para la Planificación y Gestión Económica de Destinos Turísticos (Estudios de economia y sociologia). Ambos volúmenes cuentan con la participación de José Luis Sánchez Ollero y Francisco Sánchez del Cubo, aunque uno aborda la planificación turística y el otro se centra en el patrimonio cultural y su gestión pública y privada.",
+      "texto": "Frente a Delitos contra el patrimonio y el orden público: 01 (Derecho), de Juan Antonio Castellanos Ramírez, comparte la materia patrimonial pero cambia la intervención policial por la gestión público-privada. Frente a Derecho, justicia y sostenibilidad económica (Estudios), de Alicia Gonzalez Navarro, Giovanni Fonte M, coincide en Derecho y se diferencia al centrarse en patrimonio cultural del siglo XXI.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791370386382"
+        "isbn-9791370633738",
+        "isbn-9791370610616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ddefef86ffa58b91",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d6866b3f5ef62da",
+  "origen": "meta-web"
 }

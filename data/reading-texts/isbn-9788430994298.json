@@ -1,37 +1,38 @@
 {
   "id": "isbn-9788430994298",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a profesionales del periodismo, estudiantes de comunicación y lectores interesados en las implicaciones éticas de la inteligencia artificial. Su orientación ensayística encaja menos con quienes buscan aprender a programar o manejar herramientas informáticas mediante ejercicios prácticos.",
+      "texto": "Se dirige a profesionales del periodismo, estudiantes de comunicación y lectores interesados en las implicaciones éticas de la inteligencia artificial. Su enfoque resulta menos adecuado para quienes buscan instrucciones de programación o aprender a manejar aplicaciones concretas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la relación entre la inteligencia artificial y el ejercicio del periodismo desde una perspectiva ética. La participación de numerosos autores configura una obra colectiva centrada en la reflexión sobre la tecnología aplicada a la comunicación.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura especializada sobre la relación entre inteligencia artificial, actividad periodística y ética profesional. La autoría colectiva permite abordar esa relación desde distintas perspectivas dentro del ámbito de la comunicación.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 304 páginas en castellano. El formato físico permite subrayar argumentos, incorporar anotaciones al margen y recuperar pasajes concretos durante el estudio de cuestiones relacionadas con la ética periodística.",
+      "texto": "La tapa blanda reúne 304 páginas en un volumen físico destinado a la lectura y la consulta. Su extensión permite emplearlo como material de estudio, subrayar argumentos y recuperar pasajes durante trabajos relacionados con la comunicación.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Opinión pública en la sociedad digital (Plural) comparte con este ensayo el interés por la comunicación en el entorno tecnológico y la participación de Ramón Salaverría. Mientras aquella obra aborda la opinión pública digital, este volumen delimita su campo de reflexión a la inteligencia artificial y la ética del periodismo.",
+      "texto": "Opinión pública en la sociedad digital (Plural) comparte el interés por la comunicación en entornos tecnológicos y cuenta también con Ramón Salaverría entre sus autores. La diferencia está en el objeto de estudio: la formación de la opinión pública frente a las implicaciones éticas de la inteligencia artificial aplicada al periodismo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -44,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca8e41aaa995141d",
+  "fuente_hash": "56d3d90b65786c5e",
   "origen": "chatgpt-web"
 }

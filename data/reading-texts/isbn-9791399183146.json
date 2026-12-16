@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Donde el agua trabaja encaja con quien lee Narrativa contemporánea en castellano y sigue a David Silva Rojas en edición de Editorial Almadía. No encaja con quien busca cómic, manual o literatura infantil, por el enfoque narrativo y el sello de la editorial.",
+      "texto": "Donde el agua trabaja encaja con lectores adultos interesados en la narrativa contemporánea en castellano. Se aleja de las necesidades de quienes buscan manuales prácticos, textos académicos o libros de consulta.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "editorial"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Donde el agua trabaja está en Tapa blanda y en Kindle. La edición en Tapa blanda de Editorial Almadía corresponde a la publicación de 2026-10-14 y mantiene la lectura lineal del texto de David Silva Rojas; el Kindle permite llevarlo entero y continuar en el móvil. Al ser una obra de Narrativa contemporánea, la tapa blanda queda en la estantería y el Kindle resuelve traslados y lecturas fragmentadas.",
+      "texto": "La tapa blanda permite incorporar Donde el agua trabaja a una biblioteca personal y prestar el ejemplar después de leerlo. La edición Kindle facilita la lectura durante los desplazamientos y permite ajustar el tamaño de la letra.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "autores",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas y a 10 citas a ciegas (Ficción), Donde el agua trabaja comparte el encuadre de ficción actual del catálogo. Se diferencia en que es una obra firmada solo por David Silva Rojas y no una coautoría o una ficción romántica juvenil, con otro tono y otro elenco.",
+      "texto": "Donde el agua trabaja y (A)típicas comparten un público interesado en la narrativa contemporánea. La diferencia comprobable está en la autoría: David Silva Rojas firma individualmente su obra, mientras que Laura Távora de la Riva y Paula Domínguez Domínguez comparten la firma de (A)típicas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9788408234401"
+        "isbn-9791399148749"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bc99f7c76502d452",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

@@ -4,34 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores que desean incorporar la oración cristiana a su rutina durante las principales celebraciones litúrgicas. Su finalidad es devocional, por lo que responde menos a quienes buscan una explicación histórica de las festividades religiosas o un estudio académico de teología.",
+      "texto": "Encaja con quien busca ayuda para la oración personal en Adviento, Navidad, Cuaresma, Semana Santa y Pascua. No encaja con quien busca ficción histórica o ensayo sin referencia litúrgica.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de religión y espiritualidad para acompañar la oración personal en los tiempos que indica el título. Cada entrega parte de las lecturas del día y plantea un apunte breve para escuchar y servir, apoyado en escritos de santos y pontífices de referencia.",
+      "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Está concebido para una lectura fragmentada, vinculada a las celebraciones del calendario litúrgico. Las reflexiones parten de los textos religiosos correspondientes a cada jornada e incorporan aportaciones de santos y papas, con una orientación práctica hacia la oración y la vida cotidiana.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 696 páginas y permite señalar las meditaciones que se desean recuperar en sucesivas celebraciones litúrgicas. Kindle facilita la consulta diaria desde dispositivos electrónicos sin necesidad de transportar el volumen físico.",
+      "texto": "En tapa blanda, sus 696 páginas de Ediciones Rialp S.a. aguantan el uso diario durante todo el año litúrgico. En Kindle, Meditaciones (I): Adviento, Navidad, Cuaresma, Semana Santa y Pascua (Religión. Fuera de Colección) de José María Álvarez de Toledo, Javier Yániz, Gerard Jiménez, Andrés Cárdenas Matute se consulta rápido por fechas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la finalidad devocional cristiana con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas. La diferencia está en la organización: este volumen sigue el calendario litúrgico, mientras que el libro de Clara Duarte plantea una práctica de duración delimitada centrada en la sanación personal.",
+      "texto": "Coincide con Estas doctrinas enseño: Guía de estudio para las Obras de Wesley, de William Jones en ofrecer guía de estudio para la vida cristiana. Se diferencia de 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, en que este volumen sigue el calendario de Adviento a Pascua y no un itinerario de 40 días con tarjetas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9798190512571"
@@ -40,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bacd757ce200ed44",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b5a68d45503c4da6",
+  "origen": "meta-web"
 }

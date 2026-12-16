@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Las aventuras de Sherlock Holmes (El Jardín Secreto), de Arthur Conan Doyle, con Misterio y thriller en formato de Relatos. Quien no disfrute de la narración breve o evite las investigaciones clásicas encajará menos.",
+      "texto": "Para quien quiere volver a los casos cortos de Arthur Conan Doyle en orden de lectura manejable. Las aventuras de Sherlock Holmes (El Jardín Secreto) es misterio en formato relato, con 304 páginas repartidas en piezas independientes. No encaja con quien espera novela larga con un solo caso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, Las aventuras de Sherlock Holmes (El Jardín Secreto) ofrece 304 páginas en edición de Editorial Alma, sólida para relectura y regalo. Es el único formato listado, pensado para conservar en estantería.",
+      "texto": "Solo está en tapa dura, con 304 páginas en la edición de Editorial Alma. Ese acabado protege las relecturas sueltas y queda bien como ejemplar de colección en estantería. No hay en esta referencia tapa blanda ni Kindle.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y personaje con El Misterio De Los Bailarines. Lucero De Plata (Colección Cucaña) - 9788468201108, que es un caso suelto frente a los varios relatos de Las aventuras de Sherlock Holmes (El Jardín Secreto). Con Las aventuras de Sherlock Holmes (Clasicos) el contenido es el mismo conjunto de relatos, cambia la presentación de la colección.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788468201108",
+        "isbn-9791399119756",
+        "isbn-9788415618829"
       ]
     }
   ],

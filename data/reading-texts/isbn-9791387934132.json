@@ -4,30 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nueva York (VIAJES) se dirige a lectores interesados en publicaciones de viajes centradas en una ciudad concreta. Su enfoque geográfico lo diferencia de los libros dedicados a varios destinos o de las lecturas que buscan una narración de ficción.",
+      "texto": "Para quien busca Nueva York (VIAJES) de Natasha Penot y quiere una guía en castellano de 290 páginas sobre la ciudad. Quien no esté interesado en viajes encontrará poco que le retenga.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nueva York (VIAJES) está disponible en tapa dura, con 290 páginas en castellano. Esta edición de Cinco Tintas reúne el contenido en un volumen de cubierta rígida, apropiado para conservarlo en una biblioteca de viajes o consultarlo en papel.",
+      "texto": "Nueva York (VIAJES) de Natasha Penot está en Tapa dura, 290 páginas, edición Tapa dura · Cinco Tintas en castellano. La tapa dura resiste el uso como libro de consulta y protege el ejemplar en desplazamientos. Publicación editorial: 2026-09-21.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "editorial",
+        "edicion",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nueva York (VIAJES) comparte autoría y orientación viajera con Costa amalfitana (VIAJES) y Japón (VIAJES), ambos de Natasha Penot. La diferencia principal está en el destino anunciado: una ciudad estadounidense frente a una región italiana y un país asiático.",
+      "texto": "Costa amalfitana (VIAJES) es de la misma autora, Natasha Penot, y comparte colección y temática de destinos, pero cambia Nueva York por la costa italiana. Japón (VIAJES) también es de Natasha Penot y mantiene el planteamiento de guía de viaje, con distinto ámbito geográfico.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791387934156",
@@ -37,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a449172ced272436",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8cdd266cc428820a",
+  "origen": "meta-web"
 }

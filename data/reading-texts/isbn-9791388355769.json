@@ -4,30 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "The Amazing Digital Circus 01 se dirige a lectores de cómic y novela gráfica que prefieren una narración presentada en viñetas. La obra de Sakura tiene 200 páginas y está publicada en castellano. No responde a la búsqueda de una novela escrita exclusivamente en prosa.",
+      "texto": "Encaja con lector juvenil que sigue Cómic y novela gráfica con Ciencia ficción y Humor. The Amazing Digital Circus 01, de Sakura, tiene 200 páginas, así que no encaja con quien busca novela sin imágenes o ensayo largo.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "The Amazing Digital Circus 01 se presenta en tapa blanda, con 200 páginas en castellano. Esta edición de Editorial Ivrea permite consultar las viñetas en papel y volver a páginas anteriores sin depender de una pantalla. La encuadernación flexible facilita su transporte frente a un volumen rígido.",
+      "texto": "The Amazing Digital Circus 01, de Sakura, solo está en Tapa blanda. Con 200 páginas y edición de Editorial Ivrea en castellano, es un tomo de cómic manejable para coleccionar, transportar y releer viñetas.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial",
-        "categorias"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Dai Dark 02: 2 por mezcla de acción oscura y humor, y a Gintama nº 09/26: 9 (Manga Shonen) por comedia episódica con trasfondo de ciencia ficción. The Amazing Digital Circus 01 inicia serie propia de Sakura, mientras los otros continúan sagas largas de sus autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788467981148",
+        "isbn-9791387919177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42aab1a8126982bc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7a92fcb39b26ba5e",
+  "origen": "meta-web"
 }

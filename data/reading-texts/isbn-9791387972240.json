@@ -4,40 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores infantiles interesados en los dinosaurios, los fósiles y el estudio de la vida del pasado. Su planteamiento de divulgación científica ilustrada responde a la curiosidad por la paleontología, frente a las historias de ficción protagonizadas por animales prehistóricos.",
+      "texto": "Encaja con lectores de Francesc Gascó que buscan no ficción ilustrados sobre dinosaurios, fósiles y paleontología. No encaja con quien quiera novela, porque son 160 páginas de Montena pensadas para público infantil y juvenil.",
       "evidencias": [
-        "titulo",
+        "autores",
         "categorias",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 160 páginas de divulgación científica ilustrada en castellano. El formato físico permite alternar la lectura autónoma con la observación compartida de las ilustraciones y volver a consultar los contenidos sobre dinosaurios y fósiles.",
+      "texto": "En tapa blanda, las 160 páginas de Montena se llevan con poco peso en la mochila y permiten subrayar y abrir el volumen de la colección No ficción ilustrados sin miedo a marcarlo. El libro de Francesc Gascó en castellano está pensado para consulta rápida de dinosaurios, fósiles y paleontología. Es el formato disponible para esta edición.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion",
+        "sinopsis_editorial",
+        "autores",
         "idioma",
-        "titulo"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon) comparte el propósito de acercar conocimientos científicos al lector, pero se ocupa de la anatomía humana. Animal: Troquelados para admirar una fauna asombrosa (Libros para los que aman los libros) aborda el mundo animal mediante troquelados, mientras que el libro de Francesc Gascó centra la atención en los fósiles y los dinosaurios.",
+      "texto": "Extinguiéndonos (Tendencias), de Francesc Gascó comparte autor y tema de paleontología con el libro de Francesc Gascó, pero con formato Tendencias en lugar de no ficción ilustrados. A orillas del mar (A ver, a ver), de Anna MILBOURNE coincide en no ficción ilustrada para lectores jóvenes, con foco en el mar y con otra autoría.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
+        "sinopsis_editorial",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791387664763",
-        "isbn-9788408294825"
+        "isbn-9788492917464",
+        "isbn-9781474996495"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c91ed59f01024931",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

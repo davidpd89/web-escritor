@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370205072",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lorca y el flamenco se orienta a lectores interesados en la relación entre una figura cultural y una expresión musical. Su temática artística lo aleja de las lecturas centradas en técnicas de interpretación instrumental o en relatos de ficción ajenos a la música.",
+      "texto": "Lorca y el flamenco se dirige a lectores interesados en las conexiones entre literatura y expresión musical. Su enfoque ensayístico encaja menos con quienes buscan una novela, un poemario o una lectura centrada exclusivamente en la ficción.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lorca y el flamenco puede leerse en tapa blanda o en Kindle. La edición impresa reúne 152 páginas y permite consultar el texto en papel; Kindle ofrece una alternativa digital para leerlo en un dispositivo compatible sin transportar el ejemplar físico.",
+      "texto": "La tapa blanda ofrece un volumen de 152 páginas que permite realizar anotaciones y señalar fragmentos durante la lectura. Kindle facilita la consulta de términos y el almacenamiento de pasajes destacados en formato digital.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A mis amigos: Reflexiones sobre la creatividad y la música: 81 (Periplos) comparte con Lorca y el flamenco el interés por la expresión artística y musical. La diferencia reside en el enfoque: la primera obra aborda la creatividad musical, mientras que Antonio Rodríguez Jiménez centra su atención en la relación entre Lorca y el flamenco.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "edicion"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419969323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38ae013fb339c392",
+  "fuente_hash": "00dc6b685ab6156f",
   "origen": "chatgpt-web"
 }

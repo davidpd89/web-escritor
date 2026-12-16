@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en el deseo entre mujeres, la intimidad y las relaciones marcadas por expectativas desiguales. Se distancia de las novelas románticas centradas en el cortejo correspondido, pues aborda la atracción desde el rechazo, la ansiedad y la fantasía sexual.",
+      "texto": "Para quien sigue a Sara Torres y busca La seducción (Best Seller | Ficción) tras Lo que hay. Encaja con lectores de narrativa contemporánea interesados en distancia, deseo y fantasía; no encaja con quien evite historias centradas en la tensión del deseo entre dos mujeres y en una convivencia marcada por el poder de las imágenes.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Es una novela contemporánea de exploración del deseo y de la distancia emocional entre sus protagonistas. La relación entre una fotógrafa y una escritora permite examinar cómo las imágenes imaginadas alimentan la atracción cuando el acercamiento físico y afectivo encuentra resistencia.",
-      "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Penguin Bolsillo presenta la novela en tapa blanda y 168 páginas, con un formato físico pensado para facilitar su transporte. Kindle permite leerla en dispositivos compatibles, ajustar el tamaño de letra y prescindir del ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "La seducción (Best Seller | Ficción) de Sara Torres propone una novela sobre distancia, deseo y fantasía contada a partir de una joven fotógrafa que contacta con una escritora veinte años mayor para unos retratos. Son 168 páginas en castellano donde la convivencia en la casa y la aparición de Greta tensan el deseo y el poder de las imágenes.",
       "evidencias": [
-        "editorial",
-        "edicion",
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Figura en Tapa blanda y en Kindle. La edición en libro de bolsillo de 168 páginas funciona para regalo y lectura en papel; en Kindle se lleva completo en el móvil y permite buscar correos y pasajes de la casa.",
+      "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Lo que hay (Best Seller | Ficción), también de Sara Torres, la exploración del deseo y los vínculos afectivos entre mujeres. Mientras aquel libro adopta la forma de una memoria que aborda el duelo y las relaciones familiares, esta novela examina la atracción, el rechazo y la fantasía sexual mediante la ficción.",
+      "texto": "Con La seducción (Reservoir Narrativa), de Sara Torres comparte autora y argumento de la fotógrafa y la escritora que trabaja en una novela titulada La seducción, variando la colección. Con Lo que hay (Best Seller | Ficción), de Sara Torres coincide en autora, Sara Torres, pero aquel se presenta como memoria sobre duelo y este como novela sobre distancia y fantasía sexual.",
       "evidencias": [
         "afines_catalogo",
         "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387740986",
         "isbn-9788466379830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "93baf063cee0a937",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cccb46ad8806589c",
+  "origen": "meta-web"
 }

@@ -1,52 +1,53 @@
 {
   "id": "isbn-9788411063371",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o ejerce en urología y busca un tratado completo de Javier Romero Otero y otros diez autores. No encaja con quien busca una lectura breve de divulgación, porque son 924 páginas de contenido técnico.",
+      "texto": "Tratado de Urología, de Javier Romero Otero, Borja García Gómez, Félix Campos y otros, encaja con quien estudia o ejerce urología y necesita un manual de referencia de 924 páginas. No encaja con quien busca novela o divulgación general, porque es un tratado editado por Editorial Médica Panamericana.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la urología como disciplina médica, recogida en el título Tratado de Urología. El enfoque es el de un tratado colectivo incluido por la editorial en ciencia, con estructura de obra de referencia.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone lectura de manual técnico, no de ficción, con estructura de tratado. Sus 924 páginas en tapa dura y su inclusión en ciencia indican consulta por capítulos y uso profesional.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
+        "formato_edicion",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa dura, que para 924 páginas ofrece resistencia al uso continuado en consulta o estudio. Ese formato facilita tenerlo abierto sobre mesa y conservarlo para relectura.",
+      "texto": "Solo está en Tapa dura y sus 924 páginas piden ese soporte para aguantar consulta y relectura en servicio y biblioteca. Para un tratado de Editorial Médica Panamericana S.a., la tapa dura facilita la apertura en mesa y la durabilidad.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 razones para recomendar Donna Plus Menocífuga, de Alejandra Herrera Muñoz, que se centra en un producto concreto, Tratado de Urología reúne a Javier Romero Otero y otros diez autores para cubrir una especialidad completa. Frente a (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD), de Beatriz Coronado García, uno es un tratado médico de 924 páginas y el otro un material formativo sobre inteligencia artificial generativa.",
+      "texto": "Frente a Criterios de derivación y manejo integral del paciente con STUI, de Antonio Alcántara Montero, Manuel Ramón Bernal Pacheco, Pedro Blasco Hernández y otros, ambos abordan urología, pero el Tratado de Urología cubre la especialidad completa en 924 páginas y el otro se centra en STUI y derivación.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
+        "titulo",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410360860",
-        "isbn-9788419461520"
+        "isbn-9788416831852"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faf8324c252b7405",
+  "fuente_hash": "2c6868eb6735de93",
   "origen": "meta-web"
 }

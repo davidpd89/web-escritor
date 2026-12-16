@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en Daniel Grau relatos breves dentro de narrativa contemporánea, con 132 páginas para una lectura concentrada. No encaja con quien quiere novela larga de aventuras o manual formativo, porque la editorial lo incluye en narrativa contemporánea y relatos.",
+      "texto": "El búfalo que solucionaba problemas se dirige a lectores interesados en los relatos contemporáneos y las obras de extensión reducida. Sus 132 páginas encajan menos con quienes buscan una novela larga o prefieren textos de carácter documental.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura solo Tapa blanda, con 132 páginas fáciles de llevar y leer del tirón. Ese formato en rústica resulta práctico para anotar y prestar entre lectores de relatos.",
+      "texto": "Las 132 páginas de la edición en tapa blanda permiten disponer de un ejemplar físico de extensión reducida. Es un formato manejable para alternar la lectura en casa con los desplazamientos cotidianos.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El búfalo que solucionaba problemas puede compararse con Cuando el mundo era de otros colores y Ecos del mañana por su pertenencia al ámbito narrativo. Frente a las obras de José Vázquez y Nayara Miranda Rodríguez, el rasgo distintivo del libro de Daniel Grau es su adscripción expresa a los relatos contemporáneos.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412680393",
+        "isbn-9791388477041"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a83ffa1631f0311",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

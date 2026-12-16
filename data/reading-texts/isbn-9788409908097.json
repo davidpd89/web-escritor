@@ -4,20 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con magia y diosas en una novela de 424 páginas de Mercedes Pérez Baena y Malena Lobo Selma. No encaja con quien quiere un ensayo o una guía práctica, porque El Aspecto de la Diosa es una historia inventada con mundo propio.",
+      "texto": "Para lectores que siguen la Fantasía extensa y quieren una historia de Mercedes Pérez Baena y Malena Lobo Selma con 424 páginas. No encaja con quien evita tramas largas en un solo volumen de fantasía.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 424 páginas de El Aspecto de la Diosa aguantan la lectura larga y el préstamo. En Kindle, el mismo texto se lleva entero en el móvil y permite buscar nombres sin cargar el volumen.",
+      "texto": "El Aspecto de la Diosa aparece en Tapa blanda y Kindle. La tapa blanda sostiene mejor sus 424 páginas en estantería y lectura pausada; en Kindle se transporta entero en el móvil y permite ajustar letra.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, El Aspecto de la Diosa coincide en incluir lo mágico, pero el primero se mueve en fantasía extensa de 424 páginas y el segundo en serie infantil de danza. Frente a A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, ambos usan magia, pero difieren en autoría y en enfoque de saga escolar.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410558595",
+        "isbn-9791399305517"
       ]
     }
   ],

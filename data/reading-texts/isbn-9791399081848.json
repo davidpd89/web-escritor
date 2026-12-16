@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la política, la soberanía y los acontecimientos relacionados con Ceuta. Por su orientación hacia la investigación y las cuestiones de poder, se aparta de las novelas de ficción y de los manuales jurídicos centrados en procedimientos prácticos.",
+      "texto": "Para quien sigue la actualidad de Ceuta y quiere una crónica sobre avalancha y soberanía desde el ensayo político. No encaja con quien busca una guía histórica general, porque se centra en un episodio concreto y en lectura de poder y política.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la situación de Ceuta a partir de una avalancha y su lectura en clave de farsa soberana. El enfoque es de investigación y ensayo sobre poder y política, con marco de derecho y política y actualidad, en 160 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,40 +20,31 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El eje del libro es la relación entre una avalancha en Ceuta y el ejercicio de la soberanía, planteada desde una perspectiva política. El subtítulo anuncia una crónica con una interpretación crítica de esos acontecimientos, dentro de una colección identificada como Investigación.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en tapa blanda, con 160 páginas en castellano publicadas por Foca Ediciones y Distribuciones Generales S.l. Es una edición física que permite consultar y marcar pasajes sobre las cuestiones políticas tratadas, además de conservar el volumen como referencia de lectura.",
+      "texto": "Solo en tapa blanda, sus 160 páginas hacen que sea ligero para llevar y subrayar. Es el formato habitual de la colección Investigación para lectura de ensayo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estado de golpe. Una historia de guerra sucia: 210 (Investigación) comparte el marco de investigación política, aunque su título sitúa el asunto en la guerra sucia y no en Ceuta. El golpe de los jueces (RELECTURAS) también trata cuestiones de poder, pero dirige la atención hacia los jueces, frente al problema de soberanía que plantea este volumen.",
+      "texto": "Comparado con El estado capturado: Cómo erradicar la corrupción sistémica en México, ambos tratan poder y política desde ensayo, pero Ceuta: Crónica de una avalancha y de una farsa soberana: 206 (Investigación) se centra en frontera y soberanía española. Frente a El golpe de los jueces (RELECTURAS), comparte el análisis jurídico-político, con un caso distinto y autoría de Luis Gonzalo Segura de Oro-Pulido.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788410677685",
-        "isbn-9791399081862"
+        "isbn-9786077136439",
+        "isbn-9788410677685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "104ac9682188b970",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

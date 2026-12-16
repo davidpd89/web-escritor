@@ -1,30 +1,46 @@
 {
   "id": "isbn-9788410287822",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Memorias del futuro (Spirou & Fantasio), de Olivier Schwartz, Sophie Guerrive y Benjamin Abitan, se encuadra en el cómic y la novela gráfica, con clasificación juvenil. Su formato narrativo es el cómic, no el ensayo biográfico convencional ni un libro de consulta.",
+      "texto": "Encaja con lectores juveniles que siguen a Spirou y Fantasio y disfrutan de las aventuras en cómic. No encaja con quien busque una novela sin dibujos, porque Memorias del futuro (Spirou & Fantasio) pertenece al cómic y la novela gráfica.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura ofrece 128 páginas en una edición impresa de cubierta rígida. Memorias del futuro (Spirou & Fantasio), de Olivier Schwartz, Sophie Guerrive y Benjamin Abitan, está disponible en este formato, que permite conservar el volumen como ejemplar físico.",
+      "texto": "Memorias del futuro (Spirou & Fantasio), de Olivier Schwartz, Sophie Guerrive y Benjamin Abitan, está en tapa dura, con 128 páginas en castellano, un álbum que se lee con las dos manos y se conserva bien en la estantería de cómics. La edición es de Nuevo Nueve Editores, con publicación el 2026-09-23. Como el único formato disponible es la tapa dura, quien lo quiera para coleccionar o regalar lo encuentra así y no en tapa blanda ni en digital.",
       "evidencias": [
         "titulo",
         "autores",
+        "formato_edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ace of Spades, de David Rubín, Benja Amorín, este volumen continúa las aventuras de Spirou y Fantasio, con otros autores y otro universo. Frente a 6. Corto Maltés En Siberia (B/N), de Hugo Pratt, Álvaro Pons, comparte el formato de álbum de aventuras, pero aquí los protagonistas son Spirou y Fantasio y la serie es Memorias del futuro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467944372",
+        "isbn-9791370520021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2ee1c23b7b0f4e3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e44533f1ac664361",
+  "origen": "meta-web"
 }

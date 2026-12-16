@@ -4,26 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gato negro y la biblioteca de los recuerdos (Grijalbo Narrativa) se dirige a lectores de narrativa contemporánea que también buscan aventuras y ciencia ficción. Sus 224 páginas ofrecen una extensión moderada; por su clasificación editorial, encaja menos con quien busca exclusivamente ensayo o narrativa histórica.",
+      "texto": "Para quien quiere una historia de 224 páginas con biblioteca y elementos fantásticos de Sanaka Hiiragi. No encaja con quien busque un manual o un ensayo, porque la edición de Grijalbo lo sitúa en aventuras y narrativa contemporánea.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El gato negro y la biblioteca de los recuerdos (Grijalbo Narrativa) está disponible en tapa blanda, publicada por Grijalbo. Sus 224 páginas permiten llevarla en el bolso o la mochila sin el volumen habitual de una novela extensa. Es una opción física para leer en desplazamientos o conservar en la estantería.",
+      "texto": "En tapa blanda de Grijalbo, con 224 páginas, se termina en un par de ratos y pesa poco para llevar en mochila. Al constar solo en tapa blanda, es el que conserva la edición Grijalbo Narrativa en castellano de Sanaka Hiiragi.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El pequeño estudio de los recuerdos perdidos (Grijalbo Narrativa) comparte autoría de Sanaka Hiiragi y el motivo de los recuerdos, con la misma editorial Grijalbo. El pequeño estudio de los recuerdos perdidos (Best Seller | Ficción) es el mismo texto en otro formato de colección, por lo que la diferencia está en la presentación y no en la historia.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788466393232",
+        "isbn-9788425366079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "34860a1e651cb80a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4669eb94e46c42df",
+  "origen": "meta-web"
 }

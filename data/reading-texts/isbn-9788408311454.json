@@ -4,27 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para jóvenes exploradores con curiosidad por geografía y naturaleza que quieren ver ciudades, monumentos y paisajes desde fotografías aéreas e imágenes de satélite. No encaja con quien busca narrativa o ficción; es un recorrido visual por continentes con mapas y explicaciones.",
+      "texto": "Está pensado para niños interesados en la geografía, los paisajes y las construcciones humanas, especialmente aquellos que disfrutan aprendiendo mediante imágenes. Su planteamiento educativo y fotográfico responde a intereses distintos de los lectores que buscan cuentos de ficción o instrucciones para organizar unas vacaciones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 144 páginas. Ese formato aligera el peso para llevarlo de un sitio a otro y pasar páginas con fotos grandes de la Gran Muralla, el Amazonas o las pirámides de Guiza.",
+      "texto": "La edición en tapa blanda contiene 144 páginas con mapas, fotografías tomadas desde el aire e imágenes obtenidas por satélite. El ejemplar físico permite compartir la lectura entre adultos y niños, detenerse en los detalles visuales y comparar diferentes paisajes.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Atlas de islas remotas (ed. actualizada) el interés por conocer lugares del planeta, aunque amplía su atención a ciudades, monumentos y paisajes continentales. Frente a Costa Rica 10: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet), su propósito es enseñar geografía a los niños mediante imágenes aéreas, en lugar de facilitar la planificación de un viaje.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387922429",
+        "isbn-9788408311812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "58f2b13a5c633042",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

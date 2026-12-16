@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de ensayo que siguen artículos de opinión del periodo 2013-2023 y el trabajo de José Luis Reina Segura. No encaja con quien espera novela o relato de ficción, porque CON MANO IZQUIERDA: Artículos (2013-2023) (ENSAYOS) consta de 136 páginas en clave ensayística.",
+      "texto": "Con mano izquierda: Artículos (2013-2023) (ENSAYOS) de José Luis Reina Segura encaja con lectores de Ensayo que siguen artículos de 2013 a 2023. Con 136 páginas en tapa blanda de La Lucerna,s.l, ofrece piezas breves y lectura fragmentada; quien busque novela o manual práctico no lo encuentra aquí.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura en tapa blanda y con 136 páginas, por lo que se lee por artículos y permite subrayar y anotar. La edición de La Lucerna,s.l mantiene ese corte breve sin versión Kindle entre los formatos disponibles.",
-      "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
+        "formato_edicion",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano), comparte la etiqueta de Ensayo y cambia de objeto y autoría. CON MANO IZQUIERDA: Artículos (2013-2023) (ENSAYOS), de José Luis Reina Segura, reúne artículos del periodo 2013-2023 frente al enfoque metafísico del otro título.",
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, sus 136 páginas de La Lucerna,s.l se leen por artículos y se transportan fácil en mochila. Es el formato disponible para Con mano izquierda: Artículos (2013-2023) (ENSAYOS) y permite subrayado directo.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte formato de ensayo con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 de Francisco Martín Moreno, ambos recopilaciones temáticas. Con mano izquierda: Artículos (2013-2023) (ENSAYOS) se diferencia por reunir artículos de actualidad entre 2013 y 2023 de José Luis Reina Segura y no historia de México.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1752bcceac37d53a",
+  "fuente_hash": "f04dad1b428c37d1",
   "origen": "meta-web"
 }

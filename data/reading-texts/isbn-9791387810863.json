@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dar el salto (Contraluz), de Carla Martí, está dirigido a lectores de novelas románticas que buscan una historia extensa. Sus 512 páginas lo sitúan entre las lecturas de mayor recorrido, por lo que encaja menos con quienes prefieren relatos breves o libros ajenos al romance.",
+      "texto": "Encaja con quien busca Dar el salto (Contraluz), de Carla Martí, una historia ubicada en romance con 512 páginas. No encaja si prefiere lecturas breves, géneros como misterio o ensayo, o una extensión menor para una sola tarde.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,17 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer Dar el salto (Contraluz) en papel, con sus 512 páginas reunidas en un solo volumen. Kindle ofrece una alternativa digital para avanzar en una novela de esta extensión desde el móvil o un lector electrónico, sin transportar el ejemplar físico.",
+      "texto": "Está en Tapa blanda y en Kindle. La tapa blanda sostiene bien sus 512 páginas para anotar y releer; el Kindle permite llevar ese volumen largo en el móvil y ajustar letra para sesiones prolongadas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "10 citas a ciegas (Ficción) coincide con Dar el salto (Contraluz) en romance centrado en citas, pero se presenta como ficción breve frente a las 512 páginas de Carla Martí en Contraluz. 25 citas y un café (ACTUAL) también gira en torno a citas y café, con enfoque ACTUAL, distinto de la historia larga de una sola autora en tapa blanda.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "edicion"
+        "editorial",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a49b155b1956f20b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47005112366942aa",
+  "origen": "meta-web"
 }

@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores interesados en la filosofía política, el poder y la relación entre religión y fundación política. Maquiavelo y sus enemigos.: Religión, filosofía y fundación política (Filosofía y Teoría Políticas), de Agustín Volco, se aleja de las lecturas centradas en consejos prácticos de gestión o desarrollo personal.",
+      "texto": "Encaja con lectores interesados en filosofía y en poder y política que quieran leer sobre Maquiavelo y sus enemigos.: Religión, filosofía y fundación política (Filosofía y Teoría Políticas), de Agustín Volco. No encaja con quien busca una novela histórica o un manual práctico breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar y subrayar las 219 páginas de este ensayo sobre filosofía política. La edición Kindle facilita llevar el texto en un dispositivo electrónico y consultar pasajes sin transportar el ejemplar impreso.",
+      "texto": "Sus 219 páginas en tapa blanda de Miño y Dávila resultan cómodas para lectura con notas al margen. En Kindle permite llevar el texto de 219 páginas y buscar términos de religión y fundación política sin cargar peso.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con La identidad del líder y su formación ética según Tomás de Aquino (Astrolabio Economía y Empresa), de Piotr Pawel Orlowski, comparte la reflexión sobre filosofía y poder político, pero Maquiavelo y sus enemigos.: Religión, filosofía y fundación política (Filosofía y Teoría Políticas), de Agustín Volco, se centra en Maquiavelo y no en Tomás de Aquino. Frente a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), de Miguel Anxo Bastos Boubeta, el tema es también teoría política, con un objeto histórico distinto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431341121",
+        "isbn-9791388182457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d2f24735dd645963",
-  "origen": "chatgpt-web"
+  "fuente_hash": "490d1dcd795d6919",
+  "origen": "meta-web"
 }

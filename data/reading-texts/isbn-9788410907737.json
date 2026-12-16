@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788410907737",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Navegantes de Grecia en marsella, de Mikel de Flandes, encaja con lectores interesados en historia y ensayo, especialmente si les atraen los asuntos relacionados con la navegación y Grecia. Sus 154 páginas ofrecen una extensión relativamente breve; no responde a la búsqueda de una obra larga de romance o fantasía.",
+      "texto": "Navegantes de Grecia en marsella, de Mikel de Flandes, encaja con quien busca novela histórica y aventuras con base en la antigüedad mediterránea. No encaja con quien evita relatos de navegación y fundaciones coloniales griegas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Navegantes de Grecia en marsella tiene una edición en tapa blanda de 154 páginas, publicada en castellano por Editorial Letra Minúscula. Su extensión facilita llevarlo en el bolso o la mochila y leerlo por sesiones cortas, manteniendo un ejemplar físico para consultas posteriores.",
+      "texto": "En tapa blanda, sus 154 páginas de Editorial Letra Minúscula se llevan y prestan con facilidad. En Kindle, el mismo texto de Mikel de Flandes queda a mano en el móvil para leer en trayectos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, comparte con Navegantes de Grecia en marsella, de Mikel de Flandes, el escenario del mundo griego antiguo, con distinto protagonista y alcance. Amazonas: Las reinas guereras (Narrativas Históricas), de Javier Pellicer, coincide en novela histórica y aventuras de raíz clásica, con otro territorio y otro colectivo central.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9786287897090",
+        "isbn-9788435065429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "76cf8203b8757e13",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ecbbb4f75df1df91",
+  "origen": "meta-web"
 }

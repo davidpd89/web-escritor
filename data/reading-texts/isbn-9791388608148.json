@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien trabaja en formación policial y necesita una metodología para la integración de la inteligencia artificial en la función policial. No encaja con quien busca narrativa de ciencia ficción o un ensayo general sobre IA sin aplicación operativa.",
+      "texto": "Está dirigido a profesionales y estudiantes interesados en incorporar la inteligencia artificial al ámbito policial. Su enfoque metodológico resulta menos pertinente para quienes buscan una introducción general a esta tecnología sin vinculación con una actividad profesional concreta.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 96 páginas en tapa blanda, funciona como cuaderno de trabajo breve para anotar y consultar en servicio, sin versión digital para lectura en el móvil ni escucha.",
+      "texto": "La edición en tapa blanda tiene 96 páginas y permite consultar la metodología en un volumen físico de extensión reducida. Facilita el subrayado, la incorporación de anotaciones y su utilización como material de consulta durante sesiones formativas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, ambos pertenecen al ámbito de Manuales y formación y transformación digital. El primero aplica esa transformación a la función policial con una metodología IA-POL concreta, mientras el segundo trata gestión del talento en organizaciones de forma más general.",
+      "texto": "Comparte con (ADGD352PO) Transformación digital de la empresa, de María José Rivas, el interés por incorporar tecnología a una actividad profesional. La diferencia reside en el ámbito de aplicación: Jesús Martínez Chamorro aborda específicamente la inteligencia artificial en el trabajo policial, frente al entorno empresarial del otro manual.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a896ab84d2a51155",
-  "origen": "meta-web"
+  "fuente_hash": "4a62868655e46828",
+  "origen": "chatgpt-web"
 }

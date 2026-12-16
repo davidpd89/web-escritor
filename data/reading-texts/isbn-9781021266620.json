@@ -4,35 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la literatura de reflexión filosófica y en la producción de Baltasar Gracián. Su carácter recopilatorio y sus 692 páginas se ajustan menos a quienes buscan una lectura breve de iniciación.",
+      "texto": "Para lectores de Ensayo y Filosofía interesados en Baltasar Gracián y en ediciones en castellano de 692 páginas. No encaja con quien busca una edición breve o un comentario actual, porque este volumen reúne el Tomo Primero bajo el rótulo Obras De Lorenzo Gracian.",
       "evidencias": [
-        "autores",
         "categorias",
-        "titulo",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Reúne textos literarios vinculados a la reflexión filosófica de Baltasar Gracián. El primer tomo contiene las tres partes de El Criticon junto con El Heroe, lo que permite abordar distintas obras del mismo autor dentro de un volumen.",
+      "texto": "Reúne obras de Lorenzo Gracian presentadas como Tomo Primero que contiene primera, segunda y tercera parte y otras piezas, según el título. El enfoque es de recopilación de obras en edición de Legare Street Press en castellano.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 692 páginas reúnen varias obras en un mismo ejemplar. El formato físico permite marcar el comienzo de cada texto y conservar anotaciones para sucesivas lecturas.",
+      "texto": "Solo está disponible en Tapa blanda, en la edición de Legare Street Press en castellano, con 692 páginas. Con ese volumen conviene leerlo en mesa, por partes y con marcapáginas, porque el lomo sufre si se abre del todo para una lectura seguida larga. No hay tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en autoría con El arte de la prudencia, de Baltasar Gracián, y con EL DISCRETO: Un ensayo moral sobre el juicio, el carácter y la vida en sociedad, de Baltasar Gracián. Frente a ellos, este tomo ofrece una reunión más amplia en un solo volumen de 692 páginas, mientras aquellos presentan tratados focalizados.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9798846891456",
+        "isbn-9788434400962",
+        "isbn-9791041807918"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "35e3685258aaef33",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

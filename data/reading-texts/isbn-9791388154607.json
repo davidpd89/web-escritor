@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La torre de marfil: Un viaje filosófico. Lecciones de vida de los grandes filósofos de la historia, de Masato Tanaka, se dirige a lectores interesados en filosofía, historia y ensayo. Sus 228 páginas plantean una lectura de extensión moderada sobre las enseñanzas de los filósofos. Encaja menos con quienes buscan una novela de ficción o una historia centrada en personajes inventados.",
+      "texto": "Está dirigido a quienes desean acercarse al pensamiento filosófico desde su relación con la vida cotidiana. Su planteamiento abarca distintos pensadores de la historia, frente a las necesidades de quienes buscan estudiar exclusivamente una corriente filosófica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La torre de marfil: Un viaje filosófico. Lecciones de vida de los grandes filósofos de la historia está disponible en tapa dura y Kindle. La edición física de Blackie Books reúne 228 páginas en una encuadernación rígida, apropiada para conservar o regalar. Kindle permite consultar la obra desde el móvil o un lector electrónico sin llevar el volumen impreso.",
+      "texto": "La tapa dura ofrece un volumen de 228 páginas con cubiertas rígidas para conservar y consultar en casa. Kindle facilita la lectura en dispositivos compatibles, con opciones de subrayado y búsqueda de términos.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto) el interés por aplicar el pensamiento a la vida. Masato Tanaka aborda las enseñanzas de distintos filósofos históricos, mientras que Frédéric Lenoir centra su propuesta en la comprensión personal y la gestión de la incertidumbre.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b891943d69f0193a",
+  "fuente_hash": "99df79c99ec11ebe",
   "origen": "chatgpt-web"
 }

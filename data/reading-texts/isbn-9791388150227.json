@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Por su orientación infantil y su extensión de 48 páginas, encaja con lectores que buscan una aventura breve. Se ajusta menos a quienes prefieren novelas extensas que requieren varias sesiones de lectura.",
+      "texto": "Encaja con lectores que buscan Candy: 0 (El gato León), de Ana Lojo Chan, en la línea de Aventuras e Infantil y juvenil. Por sus 48 páginas en tapa dura, no encaja con quien busca novela extensa para adultos.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 48 páginas en un volumen breve con una cubierta resistente. Este formato facilita su conservación entre lecturas compartidas y su incorporación a una biblioteca infantil.",
+      "texto": "Candy: 0 (El gato León), de Ana Lojo Chan, está en Tapa dura en la edición de Editorial Rimpompante, con 48 páginas en castellano. La tapa dura protege mejor el uso infantil y la lectura compartida, y el volumen corto se maneja con una mano y cabe en la mochila.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "editorial",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, que es un clásico de aventuras extenso, Candy: 0 (El gato León) ofrece 48 páginas en tapa dura para público infantil. Con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte la orientación middle grade y la aventura, pero el libro de Ana Lojo Chan parte de El gato León como serie.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4d04e83c7f7db8e8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

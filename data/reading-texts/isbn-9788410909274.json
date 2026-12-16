@@ -1,26 +1,41 @@
 {
   "id": "isbn-9788410909274",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a preparadores físicos, entrenadores y lectores interesados en los aspectos técnicos del rendimiento futbolístico. Su enfoque avanzado, con atención a la evaluación deportiva, la alimentación y la psicología, se aleja de una lectura recreativa sobre fútbol.",
+      "texto": "Encaja con entrenadores, preparadores físicos y estudiantes de ciencias del deporte que trabajan con fútbol y necesitan entrenamiento avanzado, evaluación y tests. No encaja con quien busca narrativa o un libro de afición general, porque es el Volumen 3 centrado en fútbol femenino, nutrición, suplementación y psicología.",
       "evidencias": [
-        "titulo"
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite marcar y consultar los contenidos técnicos distribuidos a lo largo de 286 páginas. Kindle facilita llevar el manual a las instalaciones deportivas y localizar términos concretos mediante la búsqueda de texto.",
+      "texto": "En tapa blanda, sus 286 páginas aguantan el uso en campo y permiten consultar tablas y tests. En Kindle se lleva entero en la tableta y facilita buscar un bloque concreto durante la sesión.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 juegos colaborativos: El juego como vínculo: herramientas para una convivencia plena, que propone dinámicas grupales para la convivencia, este volumen se centra en rendimiento, evaluación y planificación específica de fútbol. Comparado con Big Data y análisis avanzado en baloncesto: 15 (Innovación, investigación y deporte), ambos son manuales de rendimiento, pero aquí el foco es fútbol moderno y sus áreas asociadas, no el baloncesto.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399267525",
+        "isbn-9788491273417"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9bfe51ac0a189cec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "79053f588ed67878",
+  "origen": "meta-web"
 }

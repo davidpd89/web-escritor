@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en las biografías y su relación con el desarrollo personal. Su planteamiento biográfico se aleja de las lecturas que buscan entretenimiento mediante historias de ficción.",
+      "texto": "Encaja con lectores que buscan un relato en primera persona sobre el cuidado y la vida cotidiana, contado desde la experiencia de Carol Ëgea. No encaja con quien busque un manual con pautas generales, porque el libro se presenta como biografía.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer sus 326 páginas en papel sin añadir la rigidez de una cubierta dura. Es un formato que facilita alternar la lectura en casa con las sesiones fuera de ella.",
+      "texto": "Solo está disponible en tapa blanda, adecuado para una lectura seguida de sus 326 páginas en casa o en desplazamientos. El formato en papel facilita volver a pasajes concretos y marcarlos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -21,20 +21,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el enfoque personal de 1 de 700. Mi historia, de Rocío Ortega López. Mientras Carol Ëgea vincula las rutinas con el amor desde el título de su biografía, Rocío Ortega López presenta su obra como una historia propia.",
+      "texto": "Se acerca a 1 de 700. Mi historia por contar una historia personal en primera persona, aunque cada una parte de una vivencia distinta. Frente a Abrazando cada desafío: Después de 690 noches sin dormir, también centrado en una experiencia vital, este libro de Carol Ëgea se presenta como biografía y no como relato de un desafío concreto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388202933"
+        "isbn-9791388202933",
+        "isbn-9789993929697"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bcbc3af12e55022",
-  "origen": "chatgpt-web"
+  "fuente_hash": "77f9fdcb842e6dc5",
+  "origen": "meta-web"
 }

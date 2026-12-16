@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el futuro de la Iglesia y en la reflexión sobre la vida cristiana. Su planteamiento encaja menos con quienes buscan una lectura religiosa centrada exclusivamente en oraciones o ejercicios de devoción cotidiana.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite manejar con facilidad sus 256 páginas durante sesiones de lectura y reflexión. El ejemplar impreso también facilita el subrayado de pasajes y la incorporación de anotaciones personales sobre las cuestiones religiosas tratadas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la vida cristiana con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones. Este último plantea el estudio de una obra doctrinal concreta, mientras que Cardenal Robert Sarah centra su libro en las perspectivas de futuro de la Iglesia.",
+      "texto": "Encaja con lectores adultos interesados en la vida cristiana y en las perspectivas para la Iglesia que plantea Cardenal Robert Sarah. No encaja con quien busque una novela o una lectura infantil, porque 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana) es un texto religioso de 256 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana), de Cardenal Robert Sarah, solo se recoge en tapa blanda, en edición de Ediciones Palabra en castellano. Sus 256 páginas se prestan a una lectura pausada, con marcas y notas al margen, y a volver a un capítulo concreto. Quien lo use como lectura de reflexión en casa encontrará más cómodo el papel que una pantalla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas comparte con 2050: Perspectivas para la Iglesia (Palabra Hoy. Vida cristiana) la fe cristiana como centro. El primero propone un recorrido devocional de 40 días, mientras el segundo, de Cardenal Robert Sarah, mira hacia 2050 y la Iglesia.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781955761604"
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3cd9dce9b864a6cb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "985ba1aac22fd5c2",
+  "origen": "meta-web"
 }

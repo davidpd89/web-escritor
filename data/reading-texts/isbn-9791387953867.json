@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica que siguen series de aventuras en tapa blanda y buscan una entrega extensa; Copra: Libro 2 de Michael Fiffe suma 432 páginas. No encaja con quien busca libro infantil ilustrado o novela sin imagen, porque la edición es cómic en castellano.",
+      "texto": "Copra: Libro 2, de Michael Fiffe, encaja con lectores de cómic y novela gráfica que siguen una serie y quieren una lectura extensa. El título lo identifica como el Libro 2, así que quien empieza aquí se incorpora a una historia ya en marcha. No encaja con quien busca un primer volumen autoconclusivo o una lectura infantil breve.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Copra: Libro 2 ofrece 432 páginas más ligeras de sostener y de llevar que la tapa dura. Al estar disponible solo en Tapa blanda, es la opción para lectura seguida y para guardar en pila sin peso extra.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para un cómic de 432 páginas que se lee por entregas. La encuadernación blanda lo hace más cómodo de sostener durante sesiones largas que una edición rígida. Quien prefiere leer en el móvil o escuchar la historia no tiene aquí esa opción.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), Copra: Libro 2 es obra de autor único actual y no historia de revista. Con 100% Marvel masacre-gwen. completamente nueva, completamente mortífera comparte estantería de cómic, pero cambia el universo superheroico por aventuras de creación propia.",
+      "texto": "Frente a 100% Marvel masacre-gwen. completamente nueva, completamente mortífera, de Cavan Scott y Stefano Nesi, Copra: Libro 2 comparte el formato de cómic, pero no forma parte de ese universo de personajes. Frente a 6. Corto Maltés En Siberia (B/N), de Hugo Pratt y Álvaro Pons, también comparte el cómic de aventuras, aunque aquel es un sexto volumen en blanco y negro y este es el Libro 2 de Michael Fiffe.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9791370134945"
+        "isbn-9791370134945",
+        "isbn-9788467944372"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3255fc52ecfd8be",
+  "fuente_hash": "2f7fa940e5fd9b86",
   "origen": "meta-web"
 }

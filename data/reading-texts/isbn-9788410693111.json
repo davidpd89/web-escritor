@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atlas de animales con solapas (Atlas con solapas) está dirigido al público infantil interesado en los animales y en los libros que permiten explorar mediante elementos móviles. Su planteamiento de atlas interactivo se diferencia de los cuentos centrados en una narración continua.",
+      "texto": "Encaja con prelectores y primeros lectores que disfrutan señalando animales y levantando solapas. No encaja con quien busca texto largo, novela infantil o información detallada para trabajo escolar de secundaria.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "La lectura de Atlas de animales con solapas (Atlas con solapas) combina la observación de animales con la apertura de solapas. Se puede recorrer página a página, detenerse en cada elemento y levantar las solapas para explorar el contenido, sin necesidad de seguir una historia lineal.",
-      "evidencias": [
-        "titulo",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Atlas de animales con solapas (Atlas con solapas) se presenta en tapa dura, mediante una edición de cartón de Todolibro Ediciones. Sus 16 páginas permiten sesiones breves de exploración, mientras que el soporte físico facilita la manipulación de las solapas durante la lectura infantil.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Atlas del mundo (Atlas con sonidos), también de Equipo Todolibro, comparte el enfoque de atlas infantil, pero amplía el tema al mundo e incorpora sonidos en lugar de centrarse en animales y solapas. Blancanieves y los siete enanitos (Levanta las solapas) utiliza igualmente solapas, aunque parte de un cuento en vez de un atlas temático.",
+      "modulo": "como_se_utiliza",
+      "texto": "Es un atlas con solapas de 16 páginas en libro de cartón, pensado para manos pequeñas. Quien lee levanta cada solapa para ver el animal y su entorno, hojeando de forma autónoma y compartida con un adulto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa dura como libro de cartón de 16 páginas en la edición de Todolibro Ediciones. Ese cartón con solapas resiste tirones y uso repetido, y las 16 páginas se abren planas sobre la mesa para señalar animales y levantar con dedos pequeños.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "edicion",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte serie y equipo con Atlas del mundo (Atlas con sonidos), del Equipo Todolibro, que también es un atlas para los más pequeños. Se diferencia de Blancanieves y los siete enanitos (Levanta las solapas), que usa solapas para cuento clásico y no para repertorio de animales.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410696402",
@@ -44,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "150e5499e8f4917e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1da8364547b757b0",
+  "origen": "meta-web"
 }

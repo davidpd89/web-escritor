@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El humor de Borges: 103 (Los Cuatro Vientos), de Roberto Alifano, se dirige a lectores interesados en el humor vinculado a una figura literaria y en los textos de carácter biográfico y ensayístico. Su enfoque se diferencia de una recopilación de chistes sin un protagonista concreto. Las 236 páginas sitúan la obra en una extensión intermedia.",
+      "texto": "Encaja con lectores que siguen a Roberto Alifano y quieren leer sobre el humor de Borges desde la biografía y memorias. No encaja con quien espera una novela o un manual de chistes, porque el libro se encuadra en Biografías y memorias y Humor.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El humor de Borges: 103 (Los Cuatro Vientos) se publica en tapa blanda, con 236 páginas y edición de Editorial Renacimiento. Su formato físico permite leerlo por sesiones, conservarlo en una biblioteca y consultar de nuevo determinados pasajes. La cubierta flexible resulta menos rígida que una encuadernación en tapa dura.",
+      "texto": "Solo está en tapa blanda, con 236 páginas de Editorial Renacimiento, un tamaño manejable para anotar y transportar. La edición en tapa blanda facilita la lectura seguida sin el peso de la tapa dura.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Amores, del primero al penúltimo comparte el enfoque de memorias personales, pero centrado en relaciones, mientras El humor de Borges: 103 (Los Cuatro Vientos) se centra en el humor de un autor. Hoy caviar, mañana sardinas (ESPASA NARRATIVA) también es memoria en colaboración, con tono más narrativo de vida cotidiana frente al retrato de un escritor.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781291861334",
+        "isbn-9788467060805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "585da5aaeee17f47",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ee0461deb5142b08",
+  "origen": "meta-web"
 }

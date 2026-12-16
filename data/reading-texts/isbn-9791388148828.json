@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Allande en 28 historias se dirige a lectores interesados en la historia vinculada a un territorio concreto. Su ámbito temático resulta menos apropiado para quienes buscan una panorámica general de la historia universal.",
+      "texto": "Allande en 28 historias, de Armando Barredo Suárez, encaja con quien busca historia local en castellano contada en relatos cortos. No encaja con quien busca novela histórica inventada, porque la editorial la incluye en historia.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 152 páginas en tapa blanda, Allande en 28 historias presenta una extensión contenida para la lectura fuera de casa. Las cubiertas flexibles facilitan su transporte y permiten retomar el volumen en sesiones breves.",
+      "texto": "Está disponible en Tapa blanda. Con 152 páginas, la edición en tapa blanda de Uno Editorial resulta ligera para llevar a visitas o para consulta puntual.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 fotografías que remueven la conciencia comparte con Allande en 28 historias el interés por el conocimiento del pasado. La diferencia reside en el enfoque: el primero aborda la historia contemporánea mediante fotografías y el segundo delimita su atención a Allande.",
+      "texto": "Frente a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), que transcribe actas municipales, Allande en 28 historias, de Armando Barredo Suárez, reúne 28 historias de un concejo. Con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), comparte el fondo histórico, pero uno estudia embajadores medievales y el otro historia local en 152 páginas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
+        "numero_paginas",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791387694982",
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "bf45715a534ad621",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

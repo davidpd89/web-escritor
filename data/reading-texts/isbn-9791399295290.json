@@ -4,46 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que quieren acercarse a Cisneros en 64 páginas de tapa dura, con guion de Gol. Jota y dibujo de Juan Alvarez. No encaja con quien busca novela sin viñetas o un volumen largo de historia sin formato gráfico.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Cisneros está en Tapa dura, con 64 páginas que ganan en protección y apertura plana para viñeta. Ese acabado de Cascaborra Ediciones funciona bien para regalo y para conservar en estantería.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte formato biográfico dibujado con Diario de Anne Frank (edición ilustrada) (Lumen Gráfica), que también cuenta una vida en viñetas, mientras Cisneros de Gol. Jota y Juan Alvarez aborda otra figura en 64 páginas. Frente a Danubio rojo, que es relato de ficción histórica, este título de Cascaborra Ediciones es cómic en tapa dura centrado en biografía.",
+      "texto": "Es para lectores que quieren una biografía en viñetas sobre Cisneros, de Gol. Jota y Juan Alvarez. No es para quien busque una novela histórica extensa sin imágenes, porque son 64 páginas en cómic.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Cisneros solo está en tapa dura. Con 64 páginas en castellano, de Gol. Jota y Juan Alvarez, y edición de Cascaborra, es un volumen breve de cómic y novela gráfica que se guarda fácil y se consulta como biografía visual.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "idioma",
+        "autores",
+        "editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Che / Evita (Reservoir Gráfica) coincide en ser cómic y novela gráfica de biografías y memorias, como Cisneros. Einstein en el país de Kafka (Salamandra Graphic) también es biografía en viñetas, pero con otro protagonista y otro periodo dentro del mismo formato.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399175837",
-        "isbn-9788426432315",
-        "isbn-9788466374217"
+        "isbn-9788419940568",
+        "isbn-9788418621178"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0d4fa366b6743927",
+  "fuente_hash": "bef7d858dff5fac8",
   "origen": "meta-web"
 }

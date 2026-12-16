@@ -4,47 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en el pensamiento ilustrado y en conocer distintas voces de ese movimiento a través de sus autores. Sus 738 páginas responden mejor a una lectura detenida que a la búsqueda de una introducción histórica breve.",
+      "texto": "Encaja con lectores de Ensayo y Filosofía interesados en la Ilustración española a través de Benito Jerónimo Feijoo, José Cadalso y Melchor Gaspar Jovellanos. No encaja con quien busque una novela actual o un manual breve, por su extensión y su carácter antológico.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen aborda la Ilustración mediante las aportaciones de Benito Jerónimo Feijoo, José Cadalso y Melchor Gaspar Jovellanos. La presencia de estos autores permite aproximarse al movimiento desde diferentes perspectivas intelectuales dentro de una misma edición.",
+      "texto": "Reúne textos de Benito Jerónimo Feijoo, José Cadalso y Melchor Gaspar Jovellanos bajo el título Voces de la Ilustración. Feijoo, Cadalso, Jovellanos: 280 (Biblioteca Castro). Lo presenta la Fundación José Antonio de Castro dentro de la Biblioteca Castro, en 738 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La encuadernación en tapa dura aporta rigidez y protección exterior a un volumen de 738 páginas. Por su extensión, esta edición se presta más a la lectura doméstica, la consulta recurrente o el regalo que al transporte cotidiano.",
-      "evidencias": [
-        "formatos_disponibles",
+        "editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Cartas eruditas y curiosas, IV (Otros) y Sobre la música: Escritos de musicología (MUSICA) permiten profundizar en la producción de Benito Jerónimo Feijoo. Frente a esas lecturas centradas en un autor, este volumen incorpora también a José Cadalso y Melchor Gaspar Jovellanos para ampliar la perspectiva sobre la Ilustración.",
+      "modulo": "que_formato_elegir",
+      "texto": "Voces de la Ilustración. Feijoo, Cadalso, Jovellanos: 280 (Biblioteca Castro) solo está en Tapa dura, en edición de Fundación José Antonio de Castro. Con 738 páginas, la tapa dura sujeta mejor el peso y el lomo para consulta por autores y para tenerlo a mano en estantería.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se entiende junto a Cartas eruditas y curiosas, IV (Otros), del mismo Benito Jerónimo Feijoo, porque comparte autor y época, aunque aquel es un tomo específico de cartas. También enlaza con Colección Feijoo. Teatro crítico universal.: Tomo II, que recoge otra parte del Teatro crítico, con un recorte más acotado que los 738 páginas de esta antología de tres autores.",
+      "evidencias": [
+        "afines_catalogo",
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791387790745",
-        "isbn-9791387675295"
+        "isbn-9781978071186",
+        "isbn-9781978078192",
+        "isbn-9781978042810"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9cc4497c6c2b29a8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "191ba713f6c04c42",
+  "origen": "meta-web"
 }

@@ -4,48 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía que disfrutan de los conflictos imperiales, los poderes desconocidos y las historias de protagonistas alejados inicialmente del heroísmo. Se aparta de las preferencias de quienes buscan una novela romántica realista o una lectura breve.",
+      "texto": "Encaja con lectores adultos que disfrutan de la fantasía con imperios, guerra y protagonistas que no buscan ser héroes. Quien prefiera historias cortas o sin conflicto bélico puede no encajar, porque el libro plantea una guerra que no termina.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Héroes de ceniza propone una fantasía de ambientación imperial con componentes románticos y sobrenaturales. El conflicto parte del contraste entre las aspiraciones cotidianas de Drislán Delós y la aparición de recuerdos ajenos, dentro de un mundo marcado por la guerra.",
+      "texto": "Propone una lectura de fantasía sobre un joven campesino de veinticinco años que quiere una vida tranquila junto a los suyos. Durante la visita de la corte imperial a su localidad, aflora en él un recuerdo ajeno y una voz antigua que lo apartan de esa calma.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta ofrece una edición física de 712 páginas, adecuada para conservar en la biblioteca personal o regalar. Kindle permite leer esta novela extensa en dispositivos compatibles sin cargar con el volumen físico, especialmente durante desplazamientos.",
+      "texto": "En tapa dura con sobrecubierta, la edición de Minotauro en castellano sostiene bien las 712 páginas en lecturas largas y relecturas. En Kindle, ese mismo texto se lleva entero en el móvil y evita cargar con un tomo voluminoso en desplazamientos. Quien quiera marcar pasajes o volver a escenas concretas encontrará más cómodo el ejemplar físico; quien lea fuera de casa, la versión digital.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Héroes de ceniza comparte el ámbito de la fantasía con A una traición de perdernos (SIREN FANTASY), de Lidia Castillo. La propuesta de Fernando J. Múñez se distingue por situar el despertar sobrenatural de un campesino dentro de un conflicto imperial prolongado.",
+      "texto": "Se acerca a A una traición de perdernos (SIREN FANTASY) por compartir la fantasía romántica y el conflicto entre lealtades. Se diferencia de Academia selentia, de Judith Camacho, porque aquí el punto de partida es un campesino ante la corte imperial en Grensai, no una academia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387864293"
+        "isbn-9791387864293",
+        "isbn-9791399059663"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "840982e52dc36efd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a08d9329004b4177",
+  "origen": "meta-web"
 }

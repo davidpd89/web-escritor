@@ -4,47 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el arte y en comprender la figura de Goya mediante una lectura divulgativa. Su planteamiento se distancia del de quienes buscan entretenimiento basado en una historia de ficción.",
+      "texto": "Encaja con lectores adultos que quieran acercarse a Goya con un texto de divulgación firmado y accesible. No encaja con quien busque una biografía novelada extensa o un catálogo de reproducciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ofrece una aproximación divulgativa a la figura de Goya. Pertenece a una colección que apuesta por textos firmados por sus autores y por ampliar los conocimientos del lector mediante otras lecturas relacionadas.",
+      "texto": "Goya, claves para comprender a un genio, de Felíx Teira Cubel, propone una lectura de divulgación sobre la figura de Goya dentro de una colección de textos firmados por autores conocidos. El enfoque es explicar claves, no narrar una ficción sobre el pintor.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 154 páginas se presentan en tapa blanda, un formato manejable para la lectura habitual. La edición física permite incorporar anotaciones personales y conservar el volumen como parte de una biblioteca de arte.",
+      "texto": "En tapa blanda, sus 154 páginas se leen en pocas sesiones y se consultan con facilidad. Es el único formato disponible entre los recogidos, así que la elección pasa por ese ejemplar en papel.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 fotografías que remueven la conciencia comparte con este libro el interés por la cultura visual. Mientras aquel centra su atención en fotografías históricas, Felíx Teira Cubel dedica su volumen a comprender la figura de Goya.",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, comparte el interés por explicar claves creativas en textos breves, pero aquí el foco es un solo artista y no un panorama de piezas. Frente a 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, coincide en el tono divulgativo en primera persona indirecta, aunque este libro trata de pintura y no de trayectoria musical.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791370092962",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1049698fdde4cc01",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cff6018179b35600",
+  "origen": "meta-web"
 }

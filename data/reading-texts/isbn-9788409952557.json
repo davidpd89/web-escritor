@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con base romántica y toques de ciencia ficción, en la línea que la editorial asigna a Crónicas de Sophixia, de Hesperia Moreno. No encaja con quien evita el romance como eje dentro de mundos fantásticos; son 268 páginas en tapa blanda.",
+      "texto": "Se orienta a lectores que disfrutan de historias donde la fantasía comparte espacio con el romance y la ciencia ficción. Encaja menos con quienes prefieren una narración estrictamente realista o buscan ficción especulativa sin componente romántico.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crónicas de Sophixia circula en Tapa blanda, con 268 páginas que se sostienen bien para subrayar y prestar. Al ser el único formato entre los formatos disponibles, es el que sirve para lectura en casa y para regalo sin depender de dispositivo.",
+      "texto": "La tapa blanda reúne las 268 páginas de Crónicas de Sophixia en un formato manejable para la lectura cotidiana. Su extensión permite repartir la narración entre varias sesiones y llevar el ejemplar durante los desplazamientos.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Paradoja, de L.E. Coleman, ofrece un punto de comparación por su referencia a un concepto asociado a la ficción especulativa. Crónicas de Sophixia combina expresamente la ciencia ficción con elementos fantásticos y románticos, una mezcla que define su perfil de lectura.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781949545487"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4bae508834e02008",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

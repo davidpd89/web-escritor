@@ -4,45 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con aficionados al deporte interesados en recordar a sus grandes figuras y conocer referentes de épocas anteriores a las enciclopedias digitales. Se ajusta menos a lectores que buscan información sobre competiciones actuales, resultados recientes o métodos de entrenamiento.",
+      "texto": "Encaja con quien disfruta de biografías y memorias centradas en el deporte y sus mitos. No encaja con quien busque ficción o un manual de entrenamiento, porque Álbum de cromos: Héroes y mitos del deporte mundial en tiempos sin wikipedia (el paseo memoria) recopila semblanzas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Andrés Amorós aborda la memoria del deporte mundial a través de sus figuras más representativas. El planteamiento combina el interés biográfico con una mirada retrospectiva hacia una época en la que el acceso a la información deportiva era distinto del actual.",
+      "texto": "Trata héroes y mitos del deporte mundial en tiempos sin wikipedia, desde el enfoque de álbum de cromos. El subtítulo sitúa el contenido en la memoria deportiva y en el retrato de figuras.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 232 páginas y permite alternar la lectura en casa con los desplazamientos. El formato físico también facilita volver a pasajes concretos relacionados con las figuras deportivas que despierten mayor interés en cada lector.",
+      "texto": "Está solo en Tapa blanda, con 232 páginas en la edición de El Paseo Editorial en castellano. Al tratarse de Álbum de cromos: Héroes y mitos del deporte mundial en tiempos sin wikipedia (el paseo memoria), la estructura de entradas breves encaja con la lectura salteada y la consulta de semblanzas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
+        "editorial",
+        "idioma",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Maestros y amigos: Semblanzas y recuerdos: 48 (Periplos), también de Andrés Amorós, comparte el interés por recuperar personas y recuerdos mediante la escritura. La diferencia reside en el ámbito temático: este volumen centra su mirada en las figuras del deporte mundial, mientras que el otro parte de la relación con maestros y amigos.",
+      "texto": "Con El arte del toreo: Enciclopedia práctica de la lidia y de sus grandes maestros, del mismo Andrés Amorós, comparte autor y mirada enciclopédica pero cambia de ámbito del deporte mundial al toreo. Con Maestros y amigos: Semblanzas y recuerdos: 48 (Periplos), también de Andrés Amorós, coincide en la forma de semblanzas y recuerdos.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788413847818",
         "isbn-9788417425685"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d3b177923b39b30",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9f641d5a84e3f433",
+  "origen": "meta-web"
 }

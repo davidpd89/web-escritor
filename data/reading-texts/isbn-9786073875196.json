@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Enviado Especial / Special Correspondent, de Arturo Pérez-Reverte, se dirige a lectores interesados en historia y ensayo. Sus 616 páginas requieren tiempo para una lectura extensa, por lo que encaja menos con quienes buscan un libro breve o una novela centrada en el romance.",
+      "texto": "Se dirige a lectores adultos interesados en la historia, el ensayo y la perspectiva del corresponsal periodístico. Encaja menos con quienes buscan una narración de ficción o prefieren una lectura introductoria de extensión reducida, pues el volumen alcanza las 616 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Enviado Especial / Special Correspondent se presenta en tapa blanda, con 616 páginas en castellano publicadas por Alfaguara. Es un volumen extenso para leer en papel, transportar y guardar en una biblioteca personal; su longitud también conviene tenerla en cuenta al elegir una lectura para llevar fuera de casa.",
+      "texto": "La tapa blanda ofrece una cubierta flexible para un volumen de 616 páginas. Por su extensión, resulta especialmente práctica para una lectura repartida en sesiones y para retomar el contenido desde un punto marcado.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una historia de España (Best Seller | Ficción) comparte con Enviado Especial / Special Correspondent la autoría de Arturo Pérez-Reverte y el interés histórico. El primero delimita su asunto mediante una referencia geográfica concreta, mientras que el segundo sitúa el foco, desde su título, en la figura del corresponsal.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466359641",
+        "isbn-9788466390965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dfafaacfa2d36824",
+  "fuente_hash": "071798ea1a6bd00a",
   "origen": "chatgpt-web"
 }

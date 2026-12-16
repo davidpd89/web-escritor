@@ -4,38 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos con interés por el psicoanálisis y su consideración en el contexto contemporáneo. Se aleja de las lecturas de entretenimiento y de quienes buscan exclusivamente pautas prácticas de superación personal.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El psicoanalisis en tiempos de vertigo se publica en tapa blanda y tiene 152 páginas. La extensión permite organizar la lectura del ensayo en varias sesiones y utilizar el ejemplar físico para señalar conceptos que merezcan una segunda lectura.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la vida psicológica con Amar sin ansiedad: Cómo pasar de la inseguridad a la calma en tus relaciones (Autoayuda y superación). La diferencia reside en el enfoque temático: Julio Moreno sitúa el psicoanálisis en el centro del ensayo, mientras el otro título aborda la inseguridad en las relaciones.",
+      "texto": "Encaja con quien busca en castellano un ensayo breve sobre psicoanálisis contemporáneo; El psicoanalisis en tiempos de vertigo, de Julio Moreno, se inscribe en psicología y ensayo. No encaja con quien espere ficción o manual práctico, porque la edición es un texto reflexivo de 152 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, El psicoanalisis en tiempos de vertigo ofrece 152 páginas fáciles de subrayar y transportar. Al haber solo ese formato, no hay alternativa en tapa dura, Kindle o audiolibro para este título concreto.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento) comparte el enfoque ensayístico sobre malestares actuales, pero desde la soledad y no desde el psicoanálisis. Crisis ecológica, cambio climático y psicología humana coincide en el cruce entre psicología y ensayo, mientras El psicoanalisis en tiempos de vertigo, de Julio Moreno, se centra en la vertiente clínica del psicoanálisis.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408317562"
+        "isbn-9788418967931",
+        "isbn-9791387970437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4b636c755b106fa0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

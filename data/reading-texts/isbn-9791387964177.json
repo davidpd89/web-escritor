@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Moneo, construir las ideas: 530 (El Acantilado) encaja con lectores de ensayo, biografía y estudios sobre arte y diseño. Sus 736 páginas apuntan a una lectura extensa, menos adecuada para quien busca una introducción breve o un manual práctico de dibujo.",
+      "texto": "Se dirige a lectores interesados en el pensamiento creativo y la trayectoria de Rafael Moneo desde una perspectiva biográfica y artística. Sus 736 páginas corresponden a una lectura extensa, alejada de los perfiles biográficos breves o las introducciones generales al arte.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -13,17 +13,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Rafael Moneo, construir las ideas: 530 (El Acantilado) reúne 736 páginas en castellano. Por su extensión, resulta más apropiada para leer y consultar sobre una mesa que para llevar habitualmente en desplazamientos cortos.",
+      "texto": "La edición en tapa blanda contiene 736 páginas, una extensión que favorece la lectura repartida en varias sesiones. El soporte impreso permite incorporar anotaciones y señaladores para recuperar pasajes durante consultas posteriores.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por una figura vinculada a la creación artística con Número cero: Bob Dylan: retrato de un hombre invisible: 371 (Libros del Asteroide). La diferencia reside en el ámbito creativo abordado: Carmen Díez Medina se ocupa de Rafael Moneo y sus ideas constructivas, mientras que Eduardo Jordá centra su retrato en Bob Dylan.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388056192"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16498586803a770d",
+  "fuente_hash": "1d3866ae0d7ec7d7",
   "origen": "chatgpt-web"
 }

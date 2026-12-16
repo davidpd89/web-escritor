@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Elysia. La máquina y el sueño se ajusta a lectores habituales de ciencia ficción que buscan una obra de extensión media. Sus 376 páginas y su pertenencia a este género la alejan de las preferencias de quienes buscan narrativa breve o exclusivamente realista.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición física en tapa blanda reúne 376 páginas en un volumen pensado para una lectura continuada durante varias jornadas. Este formato permite utilizar marcadores y volver a fragmentos anteriores sin depender de un dispositivo electrónico.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito de la ficción especulativa con 1984 (Platino Clásicos Ilustrados), de George Orwell. El título de Héctor Díez Gutiérrez alude a las máquinas y al sueño, mientras que la obra de Orwell pertenece a la tradición literaria de las distopías.",
+      "texto": "Elysia. La máquina y el sueño, de Héctor Díez Gutiérrez, encaja con quien busca ciencia ficción en castellano publicada por Terra Ignota Ediciones. No encaja con quien no quiere una historia articulada alrededor de una máquina y un sueño en 376 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, con 376 páginas en edición de Terra Ignota Ediciones. Ese acabado ligero facilita la lectura seguida y el transporte, y mantiene el bloque compacto en la estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1984 (Austral Mínima), de George Orwell, comparte la adscripción a la ciencia ficción distópica, pero Elysia. La máquina y el sueño parte de otro autor y otro planteamiento centrado en la máquina y el sueño. Con 1984 (Vintage) coincide en el género, aunque se diferencia por idioma de edición original, autoría y contexto editorial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387952860"
+        "isbn-9788445021248",
+        "isbn-9791387788452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f3ec04fca39492f4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8b80d0ac96327b6f",
+  "origen": "meta-web"
 }

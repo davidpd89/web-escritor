@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amapolas de abril, de Javier Gartzia Lezaun, se dirige a lectores de narrativa juvenil en castellano. Sus 190 páginas permiten elegir una novela de extensión moderada; no responde a quien busca un ensayo histórico o un manual práctico.",
+      "texto": "Encaja con adolescentes interesados en la ficción histórica y con adultos que también leen narrativa juvenil. Su extensión de 190 páginas permite abordar una novela de recorrido más breve que las obras históricas de gran volumen.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Amapolas de abril está disponible en tapa blanda, con 190 páginas en castellano. Esta edición de Editorial Cuadranta permite llevar el libro en una mochila y leerlo en papel sin el volumen de una obra más extensa.",
+      "texto": "La edición en tapa blanda reúne 190 páginas en un volumen pensado para la lectura en papel. Su extensión facilita repartir la lectura entre varias sesiones y llevar el ejemplar durante los desplazamientos cotidianos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dentro de las lecturas de temática histórica, puede compararse con 36-39: Malos tiempos: Edición total (Reservoir Gráfica), de Carlos Giménez. La diferencia está en la forma de narrar: Amapolas de abril pertenece a la novela juvenil, mientras que la obra de Carlos Giménez utiliza el lenguaje de la narrativa gráfica.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387740245"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a015f1167574a3f",
+  "fuente_hash": "e9cbe987d23ba359",
   "origen": "chatgpt-web"
 }

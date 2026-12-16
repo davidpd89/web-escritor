@@ -4,20 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Risa, sonrisa, carcajada. La tragedia del homo ridens: 4 (Custodia), de Javier Barraycoa Martínez, encaja con lectores interesados en el ensayo sobre la risa y su dimensión filosófica. No encaja con quien busque humor práctico o anécdotas, porque es un texto de 338 páginas incluido en ensayo.",
+      "texto": "Para quien busca un ensayo sobre la risa y sus formas, firmado por Javier Barraycoa Martínez. Con 338 páginas y encuadre en ensayo, no encaja con quien espera chistes cortos o un manual de técnicas cómicas.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda con 338 páginas, un formato que facilita la lectura prolongada y el transporte. Al ser el único disponible, es el que sirve para estudio y para consulta en casa.",
+      "texto": "Solo está en tapa blanda según los formatos disponibles, con 338 páginas en la edición de CEU Ediciones de Javier Barraycoa Martínez. Con esa extensión, la blanda permite subrayar y llevar Risa, sonrisa, carcajada. La tragedia del homo ridens: 4 (Custodia) en mochila sin el peso de un cartoné, y deja sitio para notas al margen. Al ser el único formato para este título, no hay alternativa en tapa dura, Kindle o audiolibro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte el estante de ensayo y filosofía, pero Risa, sonrisa, carcajada. La tragedia del homo ridens: 4 (Custodia) es de Javier Barraycoa Martínez y centra el foco en risa, sonrisa y carcajada. Con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, también hay ensayo, aunque con otro tema y otra autoría.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],

@@ -1,29 +1,41 @@
 {
   "id": "isbn-9789878785196",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue el polo y quiere conocer la historia de la Polo Association of the River Plate en un volumen de ocio y tiempo libre. No encaja con quien busca novela, ficción o un manual práctico ajeno al deporte ecuestre, porque el foco es una asociación concreta.",
+      "texto": "Está orientado a aficionados al polo y lectores interesados en la historia de las instituciones deportivas. Su enfoque histórico e institucional resulta distinto del que buscan quienes necesitan aprender las reglas o la técnica de este deporte.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Historia de la Polo Association of the River Plate suma 226 páginas en edición de Editorial Autores de Argentina, cómoda para subrayar y guardar en estantería. El formato ligero facilita llevarlo al club o dejarlo como consulta.",
+      "texto": "Sus 226 páginas se presentan en una edición en tapa blanda y en castellano. El formato físico permite alternar la lectura continuada con consultas posteriores y marcar los pasajes de interés histórico.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide con 100 historias de un Rayo centenario: 36 (Cien x 100) y 95 Temporadas del Real Betis Balompié en la Liga en el interés por la historia de las entidades deportivas. La diferencia está en la disciplina estudiada: el polo frente al fútbol, con una asociación como centro del relato en lugar de un club.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418735479",
+        "isbn-9791388049668",
+        "isbn-9791388049583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f24b726ed671d755",
-  "origen": "meta-web"
+  "fuente_hash": "dc23569975ca5da4",
+  "origen": "chatgpt-web"
 }

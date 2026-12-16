@@ -1,32 +1,42 @@
 {
   "id": "isbn-9788467985566",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La verdadera historia del Far west: Fort alamo: 1 se dirige a lectores de cómic y novela gráfica interesados en títulos vinculados al oeste. La obra de AMEUR, GABELLA, TOULHOAT y MATINELLO tiene 56 páginas y se diferencia de una novela convencional por su formato de cómic.",
+      "texto": "Encaja con lectores adultos interesados en la historia del oeste americano contada mediante el cómic. Su extensión de 56 páginas y su formato gráfico responden a una experiencia de lectura distinta de la que busca quien prefiere estudios históricos extensos en prosa.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La verdadera historia del Far west: Fort alamo: 1 está disponible en tapa dura, con 56 páginas en castellano. La edición de Norma Editorial ofrece una encuadernación rígida para conservar y consultar el cómic en papel, con una extensión relativamente breve para su lectura completa.",
+      "texto": "La edición en tapa dura contiene 56 páginas y presenta la obra en un volumen de cubierta rígida. Este formato permite conservar el cómic en una colección física y proteger sus páginas durante las sucesivas consultas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La verdadera historia del Far west. Wild bill hikock y La verdadera historia del Far west: Jesse James (Comic europeo) comparten ambientación histórica, formato de cómic y la participación de AMEUR. Ambos centran sus títulos en figuras individuales del oeste americano, mientras que La verdadera historia del Far west: Fort alamo: 1 toma una fortificación como referente histórico.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "categorias"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467970715",
+        "isbn-9788467978698"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d933fba95ec28b67",
+  "fuente_hash": "172fd8bfbf8ec5e5",
   "origen": "chatgpt-web"
 }

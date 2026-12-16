@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que quieran una novela de 228 páginas firmada por Ana Rivero. No encaja si busca un manual o un relato breve alejado de lo que plantea Estado de intimidad.",
+      "texto": "Estado de intimidad encaja con lectores que buscan narrativa contemporánea en castellano. Con 228 páginas, se ajusta menos a quienes prefieren obras de gran extensión o buscan específicamente literatura fantástica.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Estado de intimidad está en Tapa blanda, con 228 páginas en la edición de Platero Ediciones. Ese formato concentra la lectura en papel y facilita llevar una novela de esa extensión en la mochila.",
+      "texto": "Estado de intimidad se presenta en tapa blanda y tiene 228 páginas. La cubierta flexible favorece el transporte cotidiano de una obra de extensión intermedia, tanto para leer durante los desplazamientos como en casa.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 25 días hasta Navidad, de Per Jacobsen, Estado de intimidad comparte el misterio en formato de 228 páginas, pero sin estructura de calendario. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, coincide en tono de thriller, aunque aquel se ubica en novela romántica y este se firma como Ana Rivero desde el misterio.",
+      "texto": "Estado de intimidad y 25 días hasta Navidad permiten comparar dos propuestas de ficción vinculadas al misterio. La obra de Ana Rivero se inscribe también en la narrativa contemporánea, frente al planteamiento de thriller de adviento del libro de Per Jacobsen.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388058615",
         "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "861b0605c8f35fe3",
-  "origen": "meta-web"
+  "fuente_hash": "2fcb03de6a9df7be",
+  "origen": "chatgpt-web"
 }

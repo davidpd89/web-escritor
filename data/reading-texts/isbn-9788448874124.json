@@ -4,48 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con niños pequeños que disfrutan de los juegos de encajar piezas y de la manipulación de libros. Su planteamiento como libro juguete se aleja de las lecturas infantiles destinadas a practicar textos extensos.",
+      "texto": "Encaja con lectores pequeños que empiezan con libros juguete y reconocen a Elmer, de David McKee. No es para quien busca texto largo, ya que consta de 16 páginas en libro de cartón.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "edicion"
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "La actividad consiste en resolver puzles mediante la manipulación y el encaje de piezas. El formato de libro juguete permite alternar la exploración de sus páginas con momentos de juego.",
+      "texto": "Se usa como libro puzle de la colección Pequeñas manitas: piezas para manipular y encajar. El formato libro de cartón de Beascoa permite abrir, montar y volver a empezar en lecturas cortas.",
       "evidencias": [
         "titulo",
-        "edicion"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de Beascoa utiliza páginas de cartón, más resistentes a la manipulación infantil que las de papel convencional. Sus 16 páginas permiten combinar la exploración del libro con sesiones breves de juego y resolución de puzles. Este formato físico favorece la participación directa del niño y permite compartir la actividad con un adulto, tanto en casa como durante las esperas fuera de ella.",
+      "texto": "Solo existe en tapa dura como libro de cartón de Beascoa, dentro de Pequeñas manitas. Con 16 páginas, está pensado para manipular a diario y resiste mejor que la tapa blanda el uso de Elmer. Elmer. El libro puzle (Pequeñas manitas).",
       "evidencias": [
-        "editorial",
-        "edicion",
         "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Animales en piedra (Mandalas en piedra) la participación manual del lector. La diferencia está en la actividad: el libro de David McKee propone resolver puzles, mientras que el de Katie Cameron plantea decorar piedras con materiales de pintura.",
+      "texto": "Frente a 100 juegos divertidos - el fútbol, que propone juegos temáticos, Elmer. Libro juguete - Elmer. El libro puzle (Pequeñas manitas) es un objeto manipulable con personaje. Comparado con 100 juegos divertidos- princesas y unicornios, coincide en ocio y aficiones para infantil, pero este es un puzle con historia de David McKee, no un libro de actividades.",
       "evidencias": [
         "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370345921"
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "135d0029d13d2045",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

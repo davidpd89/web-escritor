@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca divulgación en castellano de Silvia Leal Martín. Encaja con lectores que quieren un ensayo breve de 150 páginas titulado ¿Te vas a quedar mirando?; no encaja con quien busca ficción narrativa o poemario.",
+      "texto": "¿Te vas a quedar mirando?, de Silvia Leal Martín, encaja con quien busca una lectura breve de ciencia y reflexión en castellano. No encaja con quien busque ficción o un manual extenso, porque consta de 150 páginas y la editorial la incluye en ciencia.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 150 páginas es fácil de transportar y de anotar, edición de Punto Rojo Libros S.l. del 2026-10-01.",
+      "texto": "Solo está disponible en tapa blanda, así que la elección es ese formato. Sus 150 páginas permiten una lectura ligera y fácil de llevar, adecuada para leer en trayectos cortos o en casa.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Caos y Orden, de Antonio Escohotado, ¿Te vas a quedar mirando?, de Silvia Leal Martín, comparte el interés por las ideas y la ciencia, pero con una extensión mucho más breve. Quien prefiera una primera aproximación concisa encontrará en el libro de Silvia Leal Martín una entrada más corta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9781730958878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9deb9a62a299d8f5",
+  "fuente_hash": "fa17f263677ca59b",
   "origen": "meta-web"
 }

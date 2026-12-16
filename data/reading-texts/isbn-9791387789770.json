@@ -1,33 +1,42 @@
 {
   "id": "isbn-9791387789770",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nueva gramática de la lengua latina (Estudios clásicos) encaja con lectores interesados en el estudio gramatical del latín. Sus 720 páginas y su especialización lingüística responden menos a las necesidades de quien busca una lectura introductoria breve o una obra de ficción histórica.",
+      "texto": "Encaja con quien estudia latín y necesita una gramática de referencia en castellano. Nueva gramática de la lengua latina (Estudios clásicos), de Álvaro Cancela Cilleruelo, Eveling Garzón Fontalvo, Pedro Riesco García y otros, pertenece a Manuales y formación y acumula 720 páginas, así que no es una introducción breve.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Nueva gramática de la lengua latina (Estudios clásicos) se publica en tapa blanda, con 720 páginas en castellano. Esta edición de Guillermo Escolar Editor permite reunir el contenido gramatical en un único volumen físico para el estudio y las consultas sucesivas.",
+      "texto": "Solo está en Tapa blanda. Con 720 páginas es un volumen de consulta para tener en mesa y subrayar, publicado por Guillermo Escolar Editor el 2026-09-18.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para comparar, Texto y contexto en griego antiguo y latín (Estudios clásicos) comparte colección y autoría de Pedro Riesco García, pero se centra en texto y contexto, mientras que Nueva gramática de la lengua latina (Estudios clásicos) es gramática sistemática. Ambos están en Estudios clásicos y en castellano.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "idioma"
+      ],
+      "enlaces": [
+        "isbn-9791387789701"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "c506d679baf14add",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0ac5d63be4463fe2",
+  "origen": "meta-web"
 }

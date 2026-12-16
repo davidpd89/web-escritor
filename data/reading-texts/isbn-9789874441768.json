@@ -4,22 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ensayo y psicología interesados en familia, con Una familia no es un clan de Luciano Luterau en 148 páginas. No encaja con quien busque novela o manual práctico extenso.",
+      "texto": "Encaja con lectores que buscan en castellano el ensayo Una familia no es un clan de Luciano Luterau para pensar la familia desde la psicología. No encaja con quien espere una novela, una memoria familiar o un manual de ejercicios, porque la obra se inscribe en Ensayo y Psicología.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 148 páginas. Esa edición de Letras del SUR se maneja bien para lectura anotada y consulta breve.",
+      "texto": "Solo está en Tapa blanda, en edición de Letras del SUR de 148 páginas. Ese volumen ligero se guarda fácil y se transporta sin peso, y al ser tapa blanda resulta manejable para subrayado y lectura continuada.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El lado oscuro de la familia 4ª ED., del mismo Luciano Luterau, comparte autor y preocupación por la familia, pero Una familia no es un clan es un título distinto con paginación propia. Con A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento) coincide en el registro de ensayo, aunque aquel centra su tema en la soledad y no en la familia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789874441737",
+        "isbn-9788418967931"
       ]
     }
   ],

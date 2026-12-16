@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía de Luis García Montero y en obras literarias de extensión reducida. Sus 74 páginas ofrecen una lectura poética, distinta de la experiencia narrativa que busca quien prefiere una novela con una trama desarrollada.",
+      "texto": "Y ahora ya eres el dueño del puente de Brooklyn: 48 (Diástole), de Luis García Montero encaja con lectores adultos que disfrutan de la poesía en volúmenes cortos. Con 74 páginas, no encaja con quien busque una novela extensa o una lectura larga.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 74 páginas, la edición en tapa blanda resulta manejable para llevarla durante desplazamientos. El soporte impreso permite marcar versos y recuperar fragmentos concretos en sucesivas relecturas.",
-      "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Antología personal (Poesía) permite acercarse a una selección de la producción poética de Luis García Montero. Frente a esa perspectiva antológica, Y ahora ya eres el dueño del puente de Brooklyn: 48 (Diástole) ofrece una publicación concreta del mismo autor en 74 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está disponible en tapa blanda, un formato ligero para llevar sus 74 páginas y leerlo en ratos cortos. Esa brevedad lo hace cómodo para una lectura completa en una tarde y para volver a poemas concretos.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Antología personal (Poesía), de Luis García Montero comparte autor y forma con Y ahora ya eres el dueño del puente de Brooklyn: 48 (Diástole), aunque reúne poemas de distintas etapas en lugar de un solo conjunto breve. Prometeo (Hispánica), de Luis García Montero también es del mismo autor, por lo que la voz se mantiene, pero el libro y su materia cambian.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788437508535"
+        "isbn-9788437508535",
+        "isbn-9788420463056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "223d560b3721644c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "83991f152a489df8",
+  "origen": "meta-web"
 }

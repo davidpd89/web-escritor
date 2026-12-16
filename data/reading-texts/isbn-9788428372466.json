@@ -1,27 +1,46 @@
 {
   "id": "isbn-9788428372466",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "UF0897 - Montaje y mantenimiento de máquinas eléctricas rotativas (Electricidad y Electrónica) se orienta a lectores interesados en el montaje y mantenimiento de equipos eléctricos. Por su temática especializada, se distancia de los libros de ciencia general y de las lecturas centradas en cuestiones ajenas a la electricidad.",
+      "texto": "Encaja con quien cursa electricidad y electrónica y necesita montaje y mantenimiento de máquinas eléctricas rotativas, con 404 páginas de José Roldán Viloria. No encaja con quien busca narrativa o divulgación general, porque UF0897 - Montaje y mantenimiento de máquinas eléctricas rotativas (Electricidad y Electrónica) es un manual de formación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "UF0897 - Montaje y mantenimiento de máquinas eléctricas rotativas (Electricidad y Electrónica) se presenta en tapa blanda, con una extensión de 404 páginas. El soporte físico permite recorrer y consultar sus contenidos sobre máquinas eléctricas rotativas sin depender de una pantalla.",
+      "texto": "UF0897 - Montaje y mantenimiento de máquinas eléctricas rotativas (Electricidad y Electrónica) solo figura en Tapa blanda, con 404 páginas en castellano de Ediciones Paraninfo del 2026-08-21. Ese volumen único de José Roldán Viloria reúne esquemas y procedimientos para consulta continua en taller.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se alinea con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, por ser material de formación, aunque cambia electricidad por habilidades de gestión. Respecto a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte estructura de manual, pero uno trabaja máquinas rotativas y el otro sistema fiscal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85e20a81814cd330",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e09874ca285ce674",
+  "origen": "meta-web"
 }

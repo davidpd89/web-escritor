@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un instante eterno: Filosofía de la longevidad: 117 (Biblioteca de Ensayo / Serie mayor), de Pascal Bruckner, está dirigido a lectores interesados en la filosofía, el ensayo y la reflexión sobre la longevidad. Su planteamiento pertenece al pensamiento filosófico, por lo que se distancia de quienes buscan una narración de ficción o una guía práctica de consulta.",
+      "texto": "Encaja con quien busca en Ediciones Siruela una reflexión sobre longevidad firmada por Pascal Bruckner, dentro de filosofía y ensayo y con 204 páginas de lectura pausada. No encaja con quien espere relato biográfico, guía práctica o novela, porque el libro se mueve en el ensayo filosófico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "editorial",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda conserva las 204 páginas de Un instante eterno: Filosofía de la longevidad: 117 (Biblioteca de Ensayo / Serie mayor), de Pascal Bruckner, en una edición física. Kindle permite leerlo en dispositivos electrónicos, mientras que el audiolibro ofrece la posibilidad de escucharlo. Los tres formatos permiten acceder al mismo título mediante distintas formas de lectura.",
+      "texto": "En Tapa blanda, las 204 páginas de Un instante eterno: Filosofía de la longevidad: 117 (Biblioteca de Ensayo / Serie mayor) permiten subrayado y se guardan bien en estantería. En Kindle se lleva entero en el móvil y facilita búsquedas de términos. En Audiolibro deja escuchar el texto de Pascal Bruckner sin pasar páginas, útil para trayectos.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "formatos_disponibles"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Sufro, luego existo: La víctima como héroe: 158 (Biblioteca de Ensayo / Serie mayor), de Pascal Bruckner, comparte autor, editorial Ediciones Siruela y colección Biblioteca de Ensayo / Serie mayor; Un instante eterno: Filosofía de la longevidad: 117 (Biblioteca de Ensayo / Serie mayor) cambia el foco hacia la longevidad en lugar de la condición de víctima. Con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado), de María Belmonte, coincide en interrogar formas de vivir, pero con autoría distinta y desde otro catálogo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388032042",
+        "isbn-9791387964719"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b927af53bd030f2d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "27f1382fdeb00eff",
+  "origen": "meta-web"
 }

@@ -4,28 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan aventuras donde confluyen la fantasía y la ciencia ficción. Sus 166 páginas ofrecen una extensión contenida para quienes prefieren novelas breves frente a las sagas de gran volumen. Se aleja de los intereses de quienes buscan ficción estrictamente realista.",
+      "texto": "Encaja con lectores de fantasía, aventuras y ciencia ficción que siguen trilogías juveniles, en este caso La trilogía de las esferas. El título Mytikas y el abismo de la esfera identifica entrega de saga. No encaja con quien busca ensayo o una novela autoconclusiva sin continuidad.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 166 páginas y permite incorporar el ejemplar a una colección física de la trilogía. La versión Kindle facilita la lectura durante desplazamientos y permite ajustar el tamaño de letra según las preferencias del lector.",
+      "texto": "Se ofrece en Tapa blanda y en Kindle. La tapa blanda, con 166 páginas, sirve para colección de la trilogía; el Kindle permite llevar las 166 páginas en el móvil y continuar la lectura fuera de casa.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y pertenencia a la misma trilogía con Adria y la esfera en el espejo (La trilogía de las esferas) y La última esfera (La trilogía de las esferas). Los títulos distinguen sus respectivos planteamientos mediante referencias al abismo, al espejo y a la última esfera.",
+      "texto": "Con Adria y la esfera en el espejo (La trilogía de las esferas) comparte trilogía y universo, por lo que mantiene la idea de las esferas, pero cambia protagonista y entrega. Con La última esfera (La trilogía de las esferas) ocurre lo mismo y ayuda a situar Mytikas y el abismo de la esfera dentro del orden de lectura de La trilogía de las esferas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9781953540522",
@@ -35,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f91b50d3750c4cad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5500d43443737c6d",
+  "origen": "meta-web"
 }

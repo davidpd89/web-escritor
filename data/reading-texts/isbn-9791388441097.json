@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras y de cómic y novela gráfica que siguen la obra de Harold Foster en Príncipe valiente integral: 1950-1957. No encaja con quien busca novela escrita o una historia autoconclusiva breve, porque es una edición integral de 360 páginas.",
+      "texto": "Encaja con lectores que buscan aventura en viñetas clásicas y recopilaciones de archivo. Príncipe valiente integral: 1950-1957, de Harold Foster, tiene 360 páginas y la editorial lo sitúa en cómic y novela gráfica. No encaja con quien prefiera solo texto sin imágenes o historias actuales de pocas páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura. Con 360 páginas, Príncipe valiente integral: 1950-1957 aguanta mejor el peso del papel y la lectura en mesa, y queda ordenado en estantería como tomo de archivo.",
+      "texto": "Está disponible en Tapa dura, que es la edición de Sin Fronteras. Con 360 páginas, la tapa dura protege mejor las páginas de viñetas y aguanta la consulta repetida. Para esta obra, el formato grande permite ver el dibujo con más detalle.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) comparte la mirada histórica sobre el medio, pero estudia una revista frente a la recuperación de tiras de aventura de Príncipe valiente integral. 6. Corto Maltés En Siberia (B/N) coincide en aventuras en cómic y novela gráfica, con otro autor y otro contexto geográfico.",
+      "texto": "Frente a 6. Corto Maltés En Siberia (B/N), que en el catálogo aparece como entrega numerada en blanco y negro, este tomo reúne el periodo 1950-1957 en un único volumen de tapa dura. Con 100% Marvel masacre-gwen. completamente nueva, completamente mortífera comparte la etiqueta de cómic y novela gráfica, pero uno es superhéroes y el otro es la aventura clásica de Harold Foster.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "titulo"
+        "categorias",
+        "formato_edicion"
       ],
       "enlaces": [
-        "isbn-9788402425171",
+        "isbn-9791370134945",
         "isbn-9788467944372"
       ]
     }

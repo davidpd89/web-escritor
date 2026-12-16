@@ -4,28 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La madeja de ariadna, de Prudencio Tercero Nieto, encaja con lectores de poesía y literatura juvenil que prefieren libros breves. Sus 92 páginas ofrecen una extensión reducida, menos ajustada a quienes buscan una novela larga de narrativa adulta.",
+      "texto": "Encaja con lectores de poesía que buscan un volumen corto; La madeja de ariadna, de Prudencio Tercero Nieto, consta de 92 páginas y la editorial la incluye en poesía. No encaja con quien espera una novela larga o una historia con trama narrativa tradicional.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La madeja de ariadna está editada en tapa blanda por Platero CoolBooks, con 92 páginas en castellano. Su encuadernación flexible y su extensión facilitan llevar el ejemplar en una mochila o bolso y consultarlo durante desplazamientos.",
+      "texto": "Está disponible solo en Tapa blanda; La madeja de ariadna, de Prudencio Tercero Nieto, consta de 92 páginas en edición de Platero CoolBooks en tapa blanda publicada el 2026-09-24. El formato blando aligera el volumen para llevarlo y subrayar poemas, y al ser la única opción no hay que elegir entre dura, Kindle o audiolibro.",
       "evidencias": [
         "titulo",
+        "autores",
         "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede ponerse junto a (B)andadas y junto a 100 poemas para matar el tiempo. La madeja de ariadna, de Prudencio Tercero Nieto, comparte con ellos el foco en poesía en castellano y el formato breve de 92 páginas, pero se diferencia en autoría y planteamiento propio.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c8ac4a5cdbb74251",
-  "origen": "chatgpt-web"
+  "fuente_hash": "959ae11991dae1bc",
+  "origen": "meta-web"
 }

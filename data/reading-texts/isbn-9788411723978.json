@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la elaboración casera de perfumes y preparados aromáticos desde una perspectiva botánica y espiritual. Su orientación práctica encaja menos con quienes buscan un tratado especializado de química o una historia de la perfumería.",
+      "texto": "Encaja con quien disfruta de la botánica, el aroma y las fórmulas caseras para la piel y el hogar, con un enfoque que une magia y ciencia. Quien busque una novela o un manual de perfumería industrial encontrará aquí otro tipo de lectura, más doméstica y contemplativa.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura resulta adecuada para conservar el libro como material de consulta doméstica. Sus 160 páginas permiten manejarlo durante la preparación de fórmulas y volver a consultarlo en distintas ocasiones.",
+      "texto": "En tapa dura, sus 160 páginas se consultan con comodidad en casa mientras se preparan las fórmulas. El formato resiste el uso repetido y queda bien como libro de consulta en la estantería.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "titulo"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diez diálogos espirituales con grandes maestros (Fragmentos): y tres entrevistas con E. S. sobre la esencia del ajedrez: 1 (Biblioteca Eduardo Scala) comparte la inquietud espiritual, pero lo hace mediante el diálogo y el ajedrez, no mediante fórmulas. El herbario de los perfumes: Botánica, magia y ciencia del aroma: Fórmulas caseras para tu piel y tu hogar (ESPIRITUALIDAD Y VIDA INTERIOR) resulta más práctico, porque propone elaboraciones para la piel y el hogar.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419943590"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e284e3afd20cb16",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6967bc2083edd973",
+  "origen": "meta-web"
 }

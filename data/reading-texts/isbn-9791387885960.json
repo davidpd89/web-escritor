@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los diarios de la boticaria núm. 16 encaja con lectores de cómic y novela gráfica que buscan fantasía y aventuras. El título lo identifica como el n.º 16, de modo que se orienta especialmente a quienes siguen esta colección de Hyuganatsu, más que a quienes prefieren comenzar por una primera entrega.",
+      "texto": "Encaja con lectores que siguen la serie Los diarios de la boticaria núm. 16 de Hyuganatsu y quieren continuar en tapa blanda con sus 168 páginas. No encaja con quien busca prosa sin imágenes, porque Devir lo edita como cómic y novela gráfica, con base de aventuras y fantasía.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "categorias",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Devir publica Los diarios de la boticaria núm. 16 en tapa blanda, con 168 páginas en castellano. Es una edición física para leer el cómic y conservarlo junto a otros números de la colección, con una extensión menor que la de una novela larga.",
+      "texto": "Está disponible en tapa blanda, en edición de Devir de 168 páginas. Ese formato conserva el dibujo a doble página y se guarda bien junto a los tomos anteriores de la colección.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los diarios de la boticaria núm. 15, de Hyuganatsu es la entrega inmediatamente anterior dentro de la misma serie y mantiene autoría y formato. Las memorias de Xiaolan Núm. 01: 1, de Hyuganatsu parte del mismo universo con guion original de Hyuganatsu, pero cambia el punto de vista hacia Xiaolan.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791370520397",
+        "isbn-9791387885823"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f38400c1d9554d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5a3ec98f7a75a5a",
+  "origen": "meta-web"
 }

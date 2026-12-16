@@ -4,24 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la historia del cómic, la evolución del dibujo narrativo y la cultura popular norteamericana. Su planteamiento analítico se diferencia de una recopilación de historietas destinada exclusivamente a disfrutar de las aventuras de sus personajes.",
+      "texto": "Encaja con quien sigue la historia del cómic de prensa y quiere entender su etapa entre 1929 y 1949. No encaja con quien busca ficción o tiras sueltas para leer, porque es un análisis de Comic strips made IN USA: 1929-1949 firmado por Antoni Guiral.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la transformación de las historietas publicadas en la prensa norteamericana entre 1929 y 1949. Antoni Guiral relaciona la aparición de aventuras protagonizadas por héroes recurrentes con los cambios sociales, económicos y artísticos del periodo, mediante el estudio de series y dibujantes.",
+      "texto": "Trata cómo cambiaron enfoque, impronta estética y popularidad de las tiras en un contexto sociopolítico y económico complejo. Lo hace desde el ensayo, con el paso del tono jocoso a personajes heroicos de continuidad en ciencia ficción, fantasía, aventura, policiaco o wéstern, y con series como Buck Rogers, Tarzan, Dick Tracy o Flash Gordon.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 288 páginas dedicadas al estudio histórico de las tiras de prensa. La encuadernación rígida favorece la conservación del volumen cuando se utiliza para consultas recurrentes o se incorpora a una biblioteca especializada en historieta.",
+      "texto": "En tapa dura, sus 288 páginas resisten la consulta y el subrayado, y aguantan bien como volumen de referencia en estantería. Al estar disponible solo en Tapa dura, es la opción para lectura pausada y para conservar láminas y nombres como Hal Foster o Alex Raymond sin depender del móvil.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
@@ -30,19 +31,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo mejor de las mujeres de Bruguera (Bruguera Clásica) comparte el interés por la historieta y la participación de Antoni Guiral. Mientras aquel volumen reúne una selección centrada en personajes femeninos de Bruguera, este ensayo estudia la evolución artística e histórica de las tiras de prensa norteamericanas.",
+      "texto": "Frente a Comic strips made IN usa: 1894-1928, de Antoni Guiral, este segundo volumen se centra en 1929-1949 y en la edad de oro con héroes de continuidad. Comparte autor y enfoque ensayístico con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, pero aquí el objeto es la prensa norteamericana, no Bruguera.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402432216"
+        "isbn-9788410390249",
+        "isbn-9788402425171"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c7501490d0dcbeb2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56948f089272e6e0",
+  "origen": "meta-web"
 }

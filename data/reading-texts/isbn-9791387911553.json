@@ -4,23 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de ciencia ficción interesados también en la narrativa contemporánea. Sus 384 páginas plantean una lectura de extensión considerable para quienes prefieren obras breves.",
+      "texto": "Encaja con lectores de ciencia ficción que sigan una historia de disidencia dentro del Proyecto Alborada. Quien busque narrativa contemporánea sin elementos especulativos encontrará otro tipo de relato.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite leer sus 384 páginas en un volumen físico de cubierta flexible. Este formato facilita el transporte y permite incorporar anotaciones durante la lectura.",
+      "texto": "La única opción es la tapa blanda en castellano de Editorial Nazarí S.l., pensada para leer la novela de principio a fin sin cargar con un volumen rígido. Sus 384 páginas la sitúan como una lectura de ciencia ficción de extensión media, que se puede llevar en la mochila y retomar en cualquier momento. Quien busque tapa dura, Kindle o audiolibro no encontrará aquí esa alternativa.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "idioma",
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1984 (Austral Mínima), de George Orwell, el fondo de control y disidencia propio de la ciencia ficción distópica. El de Enrique Palomo Atance se articula en torno al Proyecto Alborada, mientras el de Orwell sitúa su relato en un Londres vigilado por la Policía del Pensamiento.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a19f9862ecbeff7d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a5496764ca350f60",
+  "origen": "meta-web"
 }

@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rafael Azcona. Lo que no pudo ser: (y lo que fue de aquella manera): 134 (Ensayo) se dirige a lectores interesados en el ensayo y en asuntos relacionados con el arte y el diseño. Sus 336 páginas corresponden a una obra de no ficción, por lo que no responde a la búsqueda de una novela de aventuras o una historia romántica.",
+      "texto": "Encaja con quien sigue la obra de Bernardo Sánchez y Santiago Aguilar Alvear y busca un Ensayo sobre Rafael Azcona en la colección de Pepitas de calabaza. No encaja con quien espera una novela o un manual práctico, porque se mueve en arte y diseño y ensayo.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Rafael Azcona. Lo que no pudo ser: (y lo que fue de aquella manera): 134 (Ensayo) se presenta en tapa blanda, con 336 páginas en castellano. Esta edición permite leer el ensayo por partes, volver a pasajes anteriores y conservar el volumen en papel para futuras consultas.",
+      "texto": "En Tapa blanda, sus 336 páginas resultan manejables para lectura continuada y para anotar referencias de cine. Solo figura Tapa blanda en formatos disponibles, por lo que no hay opción en tapa dura, Kindle o audiolibro para este Rafael Azcona. Lo que no pudo ser.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El desencanto, 50 años, de Carlos F. Heredero, Santiago Aguilar Alvear, Felipe Cabrerizo, comparte autoría de Santiago Aguilar Alvear y el ámbito de cine español. Con Abrazar al monstruo. (Blow Up), de Alberto Barreiro, coincide en el enfoque de ensayo sobre cine, pero cambia de objeto y autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788486877606",
+        "isbn-9791387960407"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3fe4685f60f8622b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9b0540d158b1d6e6",
+  "origen": "meta-web"
 }

@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores interesados en conocer a Jaime I desde una perspectiva documental y visual. Sus 52 páginas encajan menos con quienes buscan un estudio histórico de gran extensión o una recreación novelada del personaje.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 52 páginas y permite consultar la obra en soporte físico. Su reducida extensión facilita el transporte y la consulta puntual de su contenido documental y visual.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 fotografías que remueven la conciencia el acercamiento visual al conocimiento histórico. La obra de Francesc Torres Faus y Francisca Ortega Dicha se concentra en Jaime I, mientras que el otro libro reúne fotografías vinculadas a la historia contemporánea.",
+      "texto": "Encaja con quien busca historia en formato breve sobre Jaime I, un viaje documental y visual, de Francesc Torres Faus y Francisca Ortega Dicha. Con sus 52 páginas y enfoque documental y visual, queda corto para quien necesite un manual extenso de historia medieval.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda en la edición de Generalitat Valenciana, con 52 páginas. Esa ligereza facilita llevarlo en la mochila, consultarlo sobre la marcha y guardarlo sin ocupar estantería.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte mirada histórica con \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), aunque este se centra en perfil y actividad diplomática de embajadores. Frente a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), que edita actas municipales concretas, Jaime I, un viaje documental y visual articula el recorrido en torno a una figura y a fuentes visuales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791387694982",
+        "isbn-9788413195520"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0cce45969a55cf7e",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

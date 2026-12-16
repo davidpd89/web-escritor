@@ -4,26 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la relación entre la salud bucal, la prevención de enfermedades y la autoestima. Su enfoque centrado en la boca encaja menos con quien busca un libro dedicado principalmente a la alimentación, el ejercicio físico o el bienestar emocional sin abordar la salud oral.",
+      "texto": "La salud empieza en tu boca: Bienvenidos a la revolución que previene enfermedades, mejora la autoestima y alarga la vida (No ficción) de Sandra G. Martín encaja con quien quiere entender la relación entre boca y salud general. No encaja con quien busca ficción o un poemario, porque la editorial lo incluye en salud.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece 256 páginas en papel para consultar los contenidos sobre salud bucal y prevención. Kindle permite acceder al mismo título de Sandra G. Martín desde un lector electrónico o un móvil, una alternativa para quienes prefieren consultar libros de salud en formato digital.",
+      "texto": "En tapa blanda ofrece 256 páginas para subrayar y consultar en papel. En Kindle permite llevar el texto en el móvil y buscar términos durante la lectura.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "80 recomendaciones para evitar tóxicos: Reduce tu exposición a disruptores endocrinos y microplásticos (Salud y bienestar), de Dr. Nicolás Olea coincide en el enfoque de prevención en salud y bienestar, con otro tema distinto a la boca. Activa tus mitocondrias: El secreto para una vida más longeva (Alienta), de Antonio Valenzuela también trata longevidad desde la divulgación, mientras que La salud empieza en tu boca: Bienvenidos a la revolución que previene enfermedades, mejora la autoestima y alarga la vida (No ficción) de Sandra G. Martín se centra en la boca.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "edicion"
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788491182788",
+        "isbn-9788413442747"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3b59107f25507b4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b5424a9d4d2ecb2e",
+  "origen": "meta-web"
 }

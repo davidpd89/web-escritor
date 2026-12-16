@@ -4,26 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Venganza de dragones (La orden de Hereshia 2) (Colección Salamandra Juvenil) encaja con lectores de fantasía juvenil que buscan también una vertiente romántica. Sus 512 páginas apuntan a una lectura extensa, menos adecuada para quien prefiere novelas breves o historias ajenas a la fantasía. El título lo identifica como el n.º 2 de La orden de Hereshia.",
+      "texto": "Para quien sigue fantasía romántica juvenil y quiere continuar una serie; el título lo identifica como el n.º 2. No encaja con quien busque una novela autoconclusiva corta, porque consta de 512 páginas.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Venganza de dragones (La orden de Hereshia 2) (Colección Salamandra Juvenil) es de tapa blanda y pertenece al catálogo de Salamandra. Con 512 páginas, ofrece una lectura larga en un volumen flexible, más cómodo de transportar que una encuadernación rígida de tamaño equivalente. Es una edición física para quienes prefieren leer y conservar sus novelas en papel.",
+      "texto": "En tapa blanda de Salamandra, con 512 páginas, pide marcapáginas y apoyo en mesa por su grosor, dentro de Colección Salamandra Juvenil. Al constar solo en tapa blanda, es el formato que permite seguir La orden de Hereshia 2 de C.A. Todorova en papel.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion",
+        "numero_paginas",
+        "editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con A siete años de ti (Chi) (Titania fresh) comparte el componente romántico y la colección juvenil, aunque aquel no incluye dragones en el título. Con A una traición de perdernos (SIREN FANTASY) coincide en el marco de fantasía de SIREN, pero Venganza de dragones (La orden de Hereshia 2) (Colección Salamandra Juvenil) pertenece a la saga La orden de Hereshia de C.A. Todorova.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789566402756",
+        "isbn-9788410391154",
+        "isbn-9791387864293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "54ca22603fe0ec18",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6a267ecc826e7785",
+  "origen": "meta-web"
 }

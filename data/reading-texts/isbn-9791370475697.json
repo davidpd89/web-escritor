@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una obra sobre poder y política, filosofía y derecho en tapa blanda de 388 páginas. No encaja con quien espera cómic y novela gráfica, fantasía o romance juvenil, porque Political Philosophy and Good Government pertenece a otro ámbito.",
+      "texto": "Encaja con lectores interesados en la filosofía política y en el buen gobierno desde el derecho y el poder y política. Quien busque una novela, un manual práctico o una lectura ligera no encontrará ese tipo de libro aquí.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "De momento está en tapa blanda, con 388 páginas. Ese formato facilita el subrayado y el uso en mesa de estudio, y aguanta el transporte diario mejor que una edición más voluminosa.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para subrayar y llevar a clase o a la biblioteca. Sus 388 páginas lo hacen manejable para una lectura de estudio sin recurrir a un volumen pesado.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -22,19 +21,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En los márgenes del Estado moderno: Teoría crítica y derecho (Pensamiento Herder) comparte el cruce entre filosofía y derecho, pero desde teoría crítica. Asalto final a la justicia: Crónica de un juez en las trincheras se centra en cómo funciona la Justicia española, un ángulo más cronístico que el de Political Philosophy and Good Government.",
+      "texto": "En los márgenes del Estado moderno: Teoría crítica y derecho (Pensamiento Herder), de Seyla Benhabib, coincide con Political Philosophy and Good Government en tratar el Estado moderno, el derecho y el poder político. El primero pone el acento en los márgenes del Estado moderno; el segundo, en la filosofía política y el buen gobierno.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788425452932",
-        "isbn-9788410944688"
+        "isbn-9788425452932"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fad1f50f2f92611e",
+  "fuente_hash": "8bd7df3abfd6280b",
   "origen": "meta-web"
 }

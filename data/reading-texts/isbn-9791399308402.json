@@ -4,32 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Cómic y novela gráfica e Infantil y juvenil que siguen series por entregas; el título lo identifica como el n.º 3. No encaja con quien busque un álbum fotográfico o un relato en prosa sin viñetas.",
+      "texto": "Encaja con quien busca Nina 3, de Sabine Lemire, en castellano y en formato cómic breve. Son 104 páginas incluidas en cómic y novela gráfica, infantil y juvenil, en tapa blanda; quien no quiera ese formato o busque texto sin viñetas no encaja.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "titulo"
+        "formato_edicion",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda y tiene 104 páginas, una extensión manejable para llevar en mochila y leer por capítulos. Al ser cómic, el papel facilita pasar viñetas y releer escenas sin depender de pantalla.",
+      "texto": "Está en Tapa blanda. Con 104 páginas y fecha 2026-11-11, resulta manejable para llevar y conservar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte intención infantil con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), pero Nina 3 es una entrega actual de 104 páginas en tapa blanda y no un repaso histórico. Frente a 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), cambia el humor de Mortadelo por una serie de cómic juvenil de Sabine Lemire.",
+      "texto": "Coincide con 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica) en ser cómic en castellano. Nina 3 se presenta con 104 páginas en tapa blanda y foco infantil dentro de cómic y novela gráfica, sin la línea Súper Humor.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "afines_catalogo",
         "numero_paginas",
         "formato_edicion",
-        "autores"
+        "categorias",
+        "idioma"
       ],
       "enlaces": [
-        "isbn-9788402425171",
         "isbn-9788402431790"
       ]
     }

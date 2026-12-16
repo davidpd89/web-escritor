@@ -4,49 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El universo de cary Grant se dirige a lectores adultos interesados en publicaciones sobre cine y figuras cinematográficas. Es una obra colectiva vinculada al ámbito del arte y diseño, por lo que se aleja de las novelas de ficción y de los manuales de aprendizaje práctico.",
+      "texto": "Encaja con quien sigue a Cary Grant desde biografías y memorias y arte y diseño con mirada coral. No encaja si busca novela, porque El universo de cary Grant reúne a varios autores y se centra en cine en 408 páginas en tapa dura, con enfoque de no ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El volumen toma como eje la figura de cary Grant desde una perspectiva vinculada al arte y diseño. Reúne las aportaciones de Quim Casas, Espido Freire y otros cinco autores en una publicación colectiva de 408 páginas, con un planteamiento distinto al de una autobiografía escrita por su protagonista.",
+      "texto": "Aborda la figura de Cary Grant desde el cine y su universo visual. El universo de cary Grant reúne a Quim Casas, Espido Freire, Alejandro Melero Salvador, Fernando Rodriguez Lafuente, Oti Rodriguez Marchante, Gerardo Sanchez y Adrián Sánchez. La editorial lo incluye en arte y diseño y en biografías y memorias, con 408 páginas en tapa dura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El universo de cary Grant se presenta en tapa dura, con 408 páginas en castellano. Esta encuadernación permite conservar el volumen en una biblioteca dedicada al cine y consultarlo físicamente, además de utilizarlo como regalo para lectores interesados en su protagonista.",
+      "texto": "Solo está en Tapa dura, con 408 páginas. Ese formato aguanta mejor la relectura y el regalo y mantiene abiertas páginas con aparato gráfico si el lector consulta fotos o filmografía mientras lee.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El maquinista de la general. El libro del centenario (Coleccion aniversarios) y Metropolis. El libro del centenario (Coleccion aniversarios) comparten con El universo de cary Grant la participación de Quim Casas y su vinculación con el cine. Los dos primeros se centran en obras cinematográficas concretas y su centenario, mientras que el tercero toma como referencia a una figura del cine.",
+      "texto": "Se parece a El maquinista de la general. El libro del centenario (Coleccion aniversarios), de Quim Casas, Jaime Iglesias, Ernesto Perez Moran, en que ambos son libros colectivos de Quim Casas sobre cine desde arte y diseño. Se diferencia de 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, que es memoria personal de director de orquesta, mientras El universo de cary Grant articula biografía coral sobre actor.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788410247581",
-        "isbn-9788410247598"
+        "isbn-9791370092962"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2e5dbc6d1d87308",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0ecc1ecf99f4d0b1",
+  "origen": "meta-web"
 }

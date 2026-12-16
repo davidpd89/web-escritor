@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a viajeros que preparan una estancia en Indonesia y desean combinar visitas culturales con actividades en la naturaleza. Su finalidad práctica encaja menos con quienes buscan una novela ambientada en el archipiélago o un relato autobiográfico de viajes.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Funciona como guía de planificación turística para explorar diferentes zonas del archipiélago. Combina propuestas relacionadas con la cultura de Bali, el patrimonio religioso y volcánico de Java y los desplazamientos marítimos por las islas de Komodo.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La guía se publica en tapa blanda sin solapas y contiene 688 páginas. La cubierta flexible facilita su manipulación durante las consultas, aunque la extensión del volumen aconseja tener en cuenta el espacio que ocupará en el equipaje.",
-      "evidencias": [
-        "edicion",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Indonesia 7 y Brasil 8 (Guías de País Lonely Planet) comparten la orientación turística y la participación de Anthony Ham. La primera centra sus propuestas en la cultura insular, los volcanes y la navegación, mientras que la segunda aborda un destino caracterizado por sus playas, su selva tropical y su diversidad urbana y cultural.",
+      "texto": "Encaja con quien prepara una estancia en Indonesia y quiere orientarse antes de salir, con rutas y consejos de expertos. No encaja con quien busca una novela o un relato de viaje, porque su función es preparar la aventura.",
       "evidencias": [
         "titulo",
         "autores",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Indonesia 7 propone una lectura de consulta para preparar una aventura por un archipiélago diverso. La ayuda viene de expertos en viajes, así que sirve para planificar y para decidir qué ver durante el recorrido.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 688 páginas se consultan bien en casa mientras se prepara el viaje. El volumen es amplio, así que conviene reservarlo para planificar con calma y no como lectura ligera de bolsillo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Argelia 1: Rutas detalladas, las mejores experiencias, mapas y consejos de expertos (Guías de País Lonely Planet) comparte el mismo planteamiento de guía de país con rutas y consejos de expertos, pero cambia el destino. Australia 4 (Guías de País Lonely Planet) también es una guía de país coral, con más autores, y sirve para comparar cómo se organiza otro destino extenso.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408324065"
+        "isbn-9788408312352",
+        "isbn-9788408178965"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f6dfc8cbf755b68",
-  "origen": "chatgpt-web"
+  "fuente_hash": "460cbb7524b57b2e",
+  "origen": "meta-web"
 }

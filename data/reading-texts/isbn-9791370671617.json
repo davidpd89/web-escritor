@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sin Aliento encaja con lectores habituales de ciencia ficción que buscan una obra narrativa de 374 páginas en castellano. Por su género, responde a expectativas distintas de las de quienes prefieren historias estrictamente realistas o libros de divulgación científica.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Sin Aliento reúne 374 páginas en castellano. Su encuadernación flexible permite alternar la lectura doméstica con los desplazamientos y utilizar un marcapáginas para retomar la historia en sesiones sucesivas.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Sin Aliento comparte el ámbito de la ciencia ficción con 1984 (Platino Clásicos Ilustrados), de George Orwell. La obra de Cinta Canalda ofrece una lectura de ciencia ficción publicada en 2026, frente al referente distópico de 1949 presentado en una edición ilustrada.",
+      "texto": "Encaja con lectores de ciencia ficción que buscan una novela extensa de Cinta Canalda. Quien prefiera relatos breves, ensayo o fantasía clásica no encontrará aquí ese tipo de lectura.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "fecha_publicacion",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 374 páginas resultan manejables para una lectura continuada en casa o en el transporte. Al ser un solo formato disponible, la elección es entre llevar este ejemplar físico o esperar a otra edición.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1984 (Austral Mínima), de George Orwell, la adscripción a la ciencia ficción, pero Sin Aliento es una obra actual de Cinta Canalda y no una distopía clásica de 1949. Frente a 1984 (edición especial limitada con cantos tintados), también de George Orwell, la diferencia está en la autoría y en el momento histórico que retrata cada novela.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791387952860"
+        "isbn-9788445021248",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e66bcd87a1f1f14",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a55eb95bbb3e1dee",
+  "origen": "meta-web"
 }

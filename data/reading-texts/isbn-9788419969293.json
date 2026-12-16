@@ -4,33 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo según Camba: Diccionario literario y sentimental: 79 (Periplos) se dirige a lectores adultos interesados en literatura, viajes y obras de consulta con una perspectiva personal. Su carácter de diccionario literario lo distancia de las guías turísticas centradas en itinerarios, alojamientos o información práctica sobre destinos.",
+      "texto": "Para quien disfruta de diccionarios de autor y crónica literaria con fondo viajero. No encaja con quien busque guía práctica de viaje actual, porque El mundo según Camba: Diccionario literario y sentimental: 79 (Periplos) se incluye en ensayo y guías y referencia con intención literaria.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El mundo según Camba: Diccionario literario y sentimental: 79 (Periplos) aborda una visión del mundo vinculada a la literatura y a la sensibilidad personal. El subtítulo anuncia una organización de tipo diccionario, mientras que su clasificación editorial relaciona la obra con el ensayo, los viajes y los libros de referencia.",
+      "texto": "Recoge entradas de corte literario y sentimental a partir de la mirada de Julio Camba. El enfoque es de diccionario de autor, con 364 páginas y firma compartida con Francisco Javier Jiménez Rubio y Andrés Amorós, en edición de Fórcola Ediciones.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 364 páginas de El mundo según Camba: Diccionario literario y sentimental: 79 (Periplos) en una edición física de Fórcola Ediciones. Este formato permite consultar y marcar pasajes en papel, algo útil en una obra presentada como diccionario literario.",
+      "texto": "Disponible en Tapa blanda, con 364 páginas, permite consulta por entradas y lectura fragmentada. El formato de Fórcola Ediciones en tapa blanda facilita subrayar y llevar en bolsa.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El arte del toreo: Enciclopedia práctica de la lidia y de sus grandes maestros, de Andrés Amorós, coincide en autor y en formato enciclopédico, pero allí el objeto es la lidia y aquí es la literatura de Camba. Frente a Filosofía vulgar: La verdad de los refranes: 66 (Periplos), de Andrés Amorós, ambos son ensayo de Amorós, aunque uno parte de refranes y este de un diccionario literario.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788413847818",
+        "isbn-9788419969019"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cc1177d4e0b201c4",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

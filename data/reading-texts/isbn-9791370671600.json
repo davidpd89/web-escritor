@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busque una novela de ciencia ficción en castellano firmada por Germán Temprano. No encaja con quien espere un ensayo científico o una memoria, porque es ficción narrativa de 290 páginas incluida en ciencia ficción.",
+      "texto": "Encaja con lectores que disfrutan de la ciencia ficción en castellano y de novelas de 290 páginas con un héroe en apuros. Quien no lea ciencia ficción o busque un relato corto encontrará aquí una propuesta alejada de sus gustos.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, que es la edición de Grupo Editorial Círculo Rojo SL. Con 290 páginas, da para lectura continuada sin el peso de un volumen mayor y resulta fácil de guardar.",
+      "texto": "Solo está disponible en tapa blanda, un formato práctico para leer sus 290 páginas en casa o fuera sin cargar con un volumen pesado. Su extensión media lo hace adecuado para una lectura seguida durante varios días.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a 1984 (Austral Mínima), de George Orwell por el tema del poder que vigila y por el tono distópico contado en prosa larga. Se diferencia de 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic), de George Orwell, Jean-Christophe Derrien, Rémi Torregrossa, que narra la misma historia en viñetas, con autoría compartida entre guion y dibujo y lectura visual en lugar de novela en texto corrido.",
+      "texto": "1984 (Austral Mínima) comparte con Las miserias del héroe el terreno de la ciencia ficción, aunque la obra de George Orwell es una distopía clásica y la de Germán Temprano una novela actual. 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) se separa aún más por su forma, ya que cuenta la misma distopía en viñetas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788445021248",
@@ -37,6 +37,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bc2b9c862ea63759",
+  "fuente_hash": "f5f27b31a6a6f12b",
   "origen": "meta-web"
 }

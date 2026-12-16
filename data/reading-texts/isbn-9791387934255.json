@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer la vida de un pintor a través de su producción artística. Responde menos a quienes buscan aprender técnicas de pintura mediante ejercicios prácticos.",
+      "texto": "Encaja con lectores que quieren conocer la trayectoria de Vincent Van Gogh a partir de sus obras más importantes. Quien busque una novela o un estudio centrado solo en una etapa concreta encontrará aquí un recorrido biográfico contado desde el arte.",
       "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la relación entre la trayectoria personal y la creación artística de Vincent Van Gogh. Nick Trend utiliza las obras del pintor como punto de partida para explicar su biografía.",
+      "texto": "Nick Trend cuenta la vida de Vincent Van Gogh desde sus cuadros, siguiendo su trayectoria a partir de las piezas que más pesan en su producción. El enfoque une biografía y arte, por lo que cada etapa se entiende a través de lo que pintaba en ese momento. Con 184 páginas en tapa dura, publicado por Cinco Tintas, funciona como recorrido manejable para quien quiere conocer al pintor sin abordar un ensayo extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias",
+        "numero_paginas",
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 184 páginas dedicadas a la vida y la producción artística del pintor. La encuadernación rígida favorece su conservación como libro de consulta y su uso como regalo.",
+      "texto": "Solo está disponible en tapa dura, un formato que sostiene bien las 184 páginas y la consulta de imágenes. Sirve tanto para leerlo de principio a fin como para volver a las obras que más interesen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Artemisia Gentileschi. Una vida en imágenes (ARTE) comparte autor y planteamiento biográfico con este volumen. Ambos reconstruyen la trayectoria de un artista mediante sus creaciones, aunque cada libro se centra en una figura diferente.",
+      "texto": "Comparte planteamiento con Artemisia Gentileschi. Una vida en imágenes (ARTE), de Nick Trend, pues ambos cuentan la trayectoria de un artista a partir de sus obras más importantes. Se diferencia en el protagonista, Vincent Van Gogh, y en el periodo y la obra que recorren sus 184 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -44,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "33f84348b65bfc12",
-  "origen": "chatgpt-web"
+  "fuente_hash": "26b2e4e867282d21",
+  "origen": "meta-web"
 }

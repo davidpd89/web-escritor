@@ -4,47 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción en castellano en formato corto, con 70 páginas de Pilar Riveros. No encaja con quien quiere novela larga de ciencia ficción con desarrollo extenso.",
+      "texto": "Encaja con quien busque una lectura corta de ciencia ficción en castellano, de Pilar Riveros, que se pueda terminar en una tarde. No encaja con quien quiera una novela extensa de ciencia ficción con mundo desarrollado durante muchas páginas.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores",
         "titulo",
-        "idioma"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 70 páginas de Grupo Editorial Círculo Rojo SL de Un viaje al reencuentro de Pilar Riveros ocupan poco y se leen en una sentada. En Kindle, esas mismas 70 páginas en castellano de ciencia ficción permiten llevar el libro en el móvil y retomar la lectura en trayectos.",
+      "texto": "En tapa blanda, sus 70 páginas se llevan con facilidad y se leen de una sentada. En Kindle, el mismo texto corto cabe entero en el móvil para leer en trayectos. La elección depende de si se prefiere el papel o la lectura en pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo",
-        "autores",
-        "idioma",
-        "categorias",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparado con 1984 (Austral Mínima), de George Orwell y 1984 (Vintage), de George Orwell, ambos comparten ciencia ficción como marco, pero Un viaje al reencuentro es de Pilar Riveros, con 70 páginas en tapa blanda, frente a distopías más extensas y de autoría distinta. Ayuda a calibrar si se prefiere relato breve contemporáneo o clásico largo.",
+      "texto": "1984 (Austral Mínima), de George Orwell comparte con Un viaje al reencuentro la pertenencia a la ciencia ficción y la reflexión sobre un mundo distinto al cotidiano. Se diferencia en que Orwell plantea una distopía de control político, mientras el título de Pilar Riveros anuncia un reencuentro. Quien lea ambos puede comparar dos formas muy distintas de imaginar el futuro.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias",
+        "titulo",
         "autores",
-        "numero_paginas",
-        "titulo"
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445021248",
-        "isbn-9791387788452"
+        "isbn-9788445021248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afea0da9bd404994",
+  "fuente_hash": "9aa6a72669dec746",
   "origen": "meta-web"
 }

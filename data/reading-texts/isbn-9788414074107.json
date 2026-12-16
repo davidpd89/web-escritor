@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores infantiles que disfrutan de álbumes ilustrados de aventuras protagonizados por animales. Quien espere romance en cómic o novela gráfica extensa no lo encontrará aquí, porque consta de 34 páginas y la editorial la incluye en infantil.",
+      "texto": "Ratón va a la montaña (Álbumes ilustrados), de Alice Melvin, William Snow y Elena Gallo Krahe, encaja con lectores infantiles que disfrutan de los álbumes ilustrados y de las aventuras. Con 34 páginas, se lee en poco tiempo y admite la lectura acompañada. No encaja con quien busca una novela larga de aventuras para leer en solitario.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es tapa dura de Editorial Luis Vives (edelvives), que coincide con los formatos disponibles. Con 34 páginas, el cartón resiste el uso frecuente y la lectura compartida.",
+      "texto": "Solo está disponible en tapa dura, un formato que protege bien un álbum ilustrado de 34 páginas y que aguanta la manipulación frecuente. La encuadernación rígida también lo hace cómodo para regalar. Quien busca llevarlo en el móvil o escucharlo no tiene aquí esa opción.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, Ratón va a la montaña (Álbumes ilustrados) comparte la aventura para lectores jóvenes, pero este es un álbum ilustrado de 34 páginas y aquel se presenta como el inicio de una serie. Frente a 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS), de Artur Laperla, la diferencia está en el protagonista y en el formato, porque aquí el viaje lo hace un ratón.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788418279614",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2a0bdcaf5cacc400",
+  "fuente_hash": "d2ff1657bb44cddf",
   "origen": "meta-web"
 }

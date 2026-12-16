@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Parecidos razonables, de Ignacio Garcia Casas, se dirige a lectores interesados en arte y diseño que buscan una obra de cierta extensión. Con 340 páginas, se aleja de los libros breves y de las lecturas centradas exclusivamente en ficción narrativa.",
+      "texto": "Se dirige a lectores adultos interesados en publicaciones sobre arte y diseño en castellano. Por su temática, queda fuera de las preferencias de quienes buscan principalmente novelas de ficción o entretenimiento narrativo.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
+        "idioma",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Parecidos razonables se presenta en tapa blanda, con 340 páginas publicadas por Ediciones la Libreria. El formato físico permite consultar el volumen y volver a sus páginas sin depender de un dispositivo electrónico.",
+      "texto": "La edición en tapa blanda reúne 340 páginas en un volumen físico adecuado para incorporar a una biblioteca personal de arte. La cubierta flexible facilita su manejo durante las sesiones de lectura y consulta.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Parecidos razonables comparte el interés por las disciplinas artísticas con 100 historias breves sobre diseño, cuyo título anuncia un planteamiento basado en historias cortas. También guarda afinidad temática con 100 fotografías que remueven la conciencia, centrado específicamente en imágenes representativas de la historia contemporánea.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c0b547256cc98348",
+  "fuente_hash": "e134f885052df55c",
   "origen": "chatgpt-web"
 }

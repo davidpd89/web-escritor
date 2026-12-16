@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se ajusta a lectores interesados en la ilustración artística y en la representación de establecimientos imaginarios. Su planteamiento visual responde menos a quienes buscan una novela en prosa o un directorio de comercios reales.",
+      "texto": "Comercios imaginarios (LIBROS DE ILUSTRACIONES), de Mateusz Urbanowicz, encaja con quien busca arte y diseño en libro ilustrado y disfruta de comercios dibujados. No encaja con quien busca cómic con diálogos o novela con trama seguida, porque la obra se incluye en arte y diseño.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 144 páginas en castellano. El formato físico permite detenerse en las ilustraciones, volver a ellas y distribuir la consulta del libro en sesiones independientes.",
+      "texto": "Figura en tapa blanda de Tomodomo, con 144 páginas. Con esa paginación de libro de ilustraciones, la tapa blanda deja ver las láminas a doble mano y se guarda fácil en mesa de trabajo o estantería de arte.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por la representación visual. Mientras Comercios imaginarios (LIBROS DE ILUSTRACIONES) presenta establecimientos ficticios mediante ilustraciones, el otro título reúne fotografías de la historia contemporánea.",
+      "texto": "Frente a 100 historias breves sobre diseño, de Cristóbal Páez, ambos pertenecen a arte y diseño, pero Comercios imaginarios se apoya en ilustraciones de tiendas, no en textos breves. Comparado con 100 fotografías que remueven la conciencia, de Varios autores, comparte la idea de libro visual, aunque uno muestra comercios imaginarios dibujados y el otro fotografía documental.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f54cc785be3dfff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ff22ea7dfeb75c42",
+  "origen": "meta-web"
 }

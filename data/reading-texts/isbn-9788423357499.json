@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la participación ciudadana, la protesta pacífica y los movimientos sociales. Su naturaleza reivindicativa encaja menos con quienes buscan una exposición política neutral o una narración de ficción.",
+      "texto": "Encaja con quien quiere un alegato breve sobre insurrección pacífica e inspiración para movimientos sociales. No encaja con quien busque un tratado extenso de historia o poder y política con desarrollo académico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,26 +12,40 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El texto defiende la insurrección pacífica como forma de respuesta ciudadana y aborda su relación con la movilización social. Stéphane Hessel adopta un planteamiento reivindicativo propio del ensayo político, articulado en una publicación de 64 páginas.",
+      "texto": "Aborda la indignación como motor de insurrección pacífica, desde la perspectiva de Stéphane Hessel. El planteamiento es de ensayo corto publicado por Editorial Planeta, con 64 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 64 páginas en castellano y permite subrayar argumentos o prestar el ejemplar para una lectura compartida. La versión Kindle facilita consultar el texto desde dispositivos compatibles y ajustar el tamaño de letra durante la lectura.",
+      "texto": "En tapa blanda, sus 64 páginas se lee de una sentada y sirve como regalo o lectura de bolsillo. En Kindle, ¡Indignaos!: El mayor alegato a favor de la insurrección pacífica que sigue inspirando a los movimientos sociales (Referentes) ocupa mínimo espacio en el móvil y permite releerlo en trayectos.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "¡Indignaos!: Manifiesto a favor de la insurrección pacífica (Austral Esenciales), de Stéphane Hessel es el mismo texto de Stéphane Hessel en otra edición de bolsillo, con idéntico enfoque. Algoritmos de resistencia (Ensayo), de Emiliano Treré, Tiziano Bonini comparte la preocupación por movimientos sociales, pero desde el análisis de algoritmos y no desde el alegato breve.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788423366972",
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6a5c10b43246da0",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

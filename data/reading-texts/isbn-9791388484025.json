@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cofre Especial El Último Ronin se dirige a lectores de cómic interesados en las aventuras y la ciencia ficción, especialmente a quienes buscan una edición extensa en papel. Sus 736 páginas y su presentación en tapa dura lo alejan de las lecturas breves y de quienes prefieren libros de narrativa convencional sin formato de cómic.",
+      "texto": "Cofre Especial El Último Ronin, de Kevin Eastman, Peter Laird, Tom Waltz y otros, encaja con quien busca cómic y novela gráfica de aventuras y ciencia ficción. No encaja con quien evita los volúmenes de 736 páginas centrados en un universo ya establecido.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas",
-        "formatos_disponibles"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cofre Especial El Último Ronin se presenta en tapa dura, con 736 páginas editadas por Moztros Producciones SL. La cubierta rígida resulta apropiada para conservar un volumen de esta extensión y para incorporarlo a una colección de cómics físicos, aunque requiere más espacio que una edición breve.",
+      "texto": "Está en tapa dura, con 736 páginas que exigen un cofre resistente y una lectura por entregas. Ese formato de Moztros Producciones sostiene bien el peso y protege la colección en la estantería.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Teenage Mutant Ninja Turtles: El último ronin - Día de entrenamiento comparte con Cofre Especial El Último Ronin la vinculación a El Último Ronin y varios autores, entre ellos Kevin Eastman, Tom Waltz, Isaac Escorza y Ben Bishop. También puede compararse con Teenage Mutant Ninja Turtles vol. 3, de Gene Luen Yang y Freddie E. Williams II, aunque el cofre reúne 736 páginas en tapa dura y cuenta con un equipo creativo más amplio.",
+      "texto": "Frente a Teenage Mutant Ninja Turtles: El último ronin - Día de entrenamiento, de Kevin Eastman, Tom Waltz, Isaac Escorza, Ben Bishop, comparte universo y autoría con Kevin Eastman y Tom Waltz, pero este cofre reúne 736 páginas en tapa dura. Difiere por formato y extensión respecto a esa entrega más breve centrada en el mismo universo.",
       "evidencias": [
         "titulo",
-        "autores",
+        "afines_catalogo",
         "numero_paginas",
         "formatos_disponibles",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388484049",
         "isbn-9791388484001"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5276613ffd298a61",
-  "origen": "chatgpt-web"
+  "fuente_hash": "93ce57692f54ba1c",
+  "origen": "meta-web"
 }

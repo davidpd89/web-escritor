@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788428377393",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido está dirigido a lectores que buscan formación sobre prevención de riesgos laborales vinculada al ámbito de Imagen y Sonido. Su orientación específica lo diferencia de los libros de divulgación científica general y de los manuales dedicados a otros sectores profesionales.",
+      "texto": "Encaja con estudiantes del módulo MP1782 de Prevención de riesgos laborales en la familia de Imagen y Sonido que necesitan el contenido del nivel básico. No encaja con quien busca lectura general o narrativa, porque MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido es un manual de formación de 144 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene las 144 páginas de MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido. Es la edición física disponible, en castellano, para quienes prefieren trabajar con el contenido en papel.",
+      "texto": "Existe solo en tapa blanda de Ediciones Paraninfo, con 144 páginas en castellano y fecha de publicación 2026-09-11. MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido, de Javier Rodrigo Agulló, es un manual corto que cabe en la mochila y se subraya para clase o puesto de trabajo. Al no haber otras opciones, no hay versión en Kindle ni audiolibro para este título.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
+        "editorial",
+        "numero_paginas",
         "idioma",
+        "fecha_publicacion",
+        "titulo",
+        "autores",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "MP1782. Nivel básico de Prevención de riesgos laborales - Imagen y Sonido comparte temática y autoría con MP 1782. Nivel básico de Prevención de riesgos laborales (Hostelería y Turismo), de Javier Rodrigo Agulló. Ambos se ocupan de la prevención de riesgos laborales desde un nivel básico, pero se distinguen por el ámbito profesional al que se dirigen: Imagen y Sonido frente a Hostelería y Turismo.",
+      "texto": "Comparte autor y estructura con MP 1724. Prevención de riesgos laborales en construcción (Edificación y Obra Civil), de Javier Rodrigo Agulló, pero aquel se centra en construcción y no en Imagen y Sonido. Con MP 1782. Nivel básico de Prevención de riesgos laborales (Fabricación Mecánica), de Javier Rodrigo Agulló coincide en nivel y código, y cambia el sector productivo de referencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788428377270",
+        "isbn-9788428377379",
         "isbn-9788428377355",
-        "isbn-9788428377348"
+        "isbn-9788428377348",
+        "isbn-9788428377416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fbca62f4f1605c58",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e33d93ab708b5189",
+  "origen": "meta-web"
 }

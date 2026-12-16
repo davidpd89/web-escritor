@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de aventuras y ciencia ficción que buscan Beïllum: La historia de los Príncipes, de Ricardo Domingo Nacher. No encaja con quien quiere ensayo académico, porque su marco es narrativo de príncipes y viaje.",
+      "texto": "Encaja con quien busque una historia de ciencia ficción y aventuras de Ricardo Domingo Nacher en un volumen breve de 148 páginas. No encaja con quien prefiera una novela larga y muy extensa, porque aquí la lectura se resuelve en pocas páginas.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, con 148 páginas, se lleva en mochila y aguanta el intercambio entre lectores. Al ser el único de los formatos disponibles, es la opción directa para quien quiere marcar páginas y releer capítulos cortos.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero que facilita llevar sus 148 páginas en la mochila o en el bolso. Esa misma encuadernación lo hace práctico para una lectura seguida sin el peso de un volumen grande.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1984 (Austral Mínima), de George Orwell, comparte el terreno de la ciencia ficción, pero su autor y su planteamiento son distintos de los de Ricardo Domingo Nacher. 1984 (edición especial limitada con cantos tintados), también de George Orwell, ofrece otra distopía clásica, frente a la historia de príncipes que propone Beïllum: La historia de los Príncipes.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445021248",
+        "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1b19e4c2b2c17505",
+  "fuente_hash": "0d07f79f5089e131",
   "origen": "meta-web"
 }

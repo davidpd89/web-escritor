@@ -4,64 +4,66 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los pecados de mis hermanas encaja con lectores adultos interesados en el terror y las historias de venganza protagonizadas por mujeres. Sus trece relatos incluyen violencia, duelo, creencias religiosas y elementos sobrenaturales; no está orientado a quienes buscan una lectura juvenil o un terror sin temas perturbadores.",
+      "texto": "Encaja con lectores de Terror y Relatos que buscan trece historias de ira femenina, duelo y venganza con elementos como pueblos aislados, pactos y esqueletos. Quien evite sangre necesaria, sacrificios de madres o infanticidio con motivación religiosa encontrará menos encaje.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra reúne trece relatos de terror con protagonistas femeninas y conflictos relacionados con la ira, el duelo y la venganza. Sus historias incorporan criaturas sobrenaturales, pactos, posesiones, intervenciones del más allá y sacrificios, con escenarios que van de un pueblo aislado a conventos y burdeles.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Esta edición de Stoker reúne los trece relatos de Los pecados de mis hermanas en un volumen de 184 páginas. Está publicada en castellano y presenta el texto de J. V. Gachs acompañado de un prólogo de Elaine Vilar Madruga.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra los trece relatos en un volumen de 184 páginas, un formato manejable para alternar historias y retomar la lectura en distintos momentos. Es la edición disponible en este catálogo para quien quiera leer Los pecados de mis hermanas en papel.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Los pecados de mis hermanas comparte con ATLAS NEGRO: Compendio de un infierno arrasado: 1 (Saga Radiata) la aproximación a territorios de terror y oscuridad, aunque el primero concentra sus trece historias en la ira y la venganza femeninas. También puede compararse con Anatomía del miedo, de Rubin Editorial, por su relación con el terror, frente a la estructura de relatos de J. V. Gachs.",
+      "texto": "Los pecados de mis hermanas, de J. V. Gachs, propone una colección de trece historias donde mujeres derraman sangre para preservar la comunidad. La editorial la sitúa en relatos, terror, con motivos de sacrificio, duelo y venganza en escenarios como conventos, burdeles y fosas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición es la de Stoker en tapa blanda con 184 páginas, publicada el 2026-11-26. Reúne las trece historias en un volumen breve que mantiene la estructura de antología cerrada de la colección Stoker.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 184 páginas permiten leer una o varias de las trece historias por sesión sin añadir peso. El volumen compacto de Stoker se guarda con facilidad y favorece la relectura de relatos concretos de ira y venganza.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ahí fuera gritando (Terror), de Jordan Peele, coincide en Terror antológico pero Los pecados de mis hermanas se centra en ira femenina y sacrificios. Comparado con Anatomía del miedo, de Rubin Editorial, ambos reúnen cuentos donde la normalidad se desmorona ante lo macabro, aunque J. V. Gachs lo limita a trece relatos con hilo de venganza femenina.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786316730589",
-        "isbn-9788412604238"
+        "isbn-9788445018347",
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1ee8deced433e268",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

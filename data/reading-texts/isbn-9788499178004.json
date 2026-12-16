@@ -4,22 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Utopía - El estado perfecto (Clásicos Literarios), de Tomás Moro, encaja con quien busca un clásico de 216 páginas incluido en clásicos, filosofía y poder y política. Quien no busca filosofía ni política encuentra poco ajuste aquí.",
+      "texto": "Encaja con quien quiere clásicos de Filosofía y Política y actualidad para entender la idea de estado perfecto. No encaja con quien busca novela histórica actual o manual de política partidista.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Utopía - El estado perfecto (Clásicos Literarios) solo está en Tapa blanda, con 216 páginas de Redbook. Ese formato conserva el texto para anotaciones y lectura lineal.",
+      "texto": "Solo está en Tapa blanda. Utopía - El estado perfecto (Clásicos Literarios), de Tomás Moro, con 216 páginas, funciona bien para anotar pasajes clásicos y para regalo de biblioteca básica.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Utopía, ambos son la misma obra de Tomás Moro, lo que permite elegir entre Utopía - El estado perfecto (Clásicos Literarios) y la otra edición. Frente a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista, los dos discuten modelos de estado, uno desde Utopía y otro desde el anarcocapitalismo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388182457"
       ]
     }
   ],

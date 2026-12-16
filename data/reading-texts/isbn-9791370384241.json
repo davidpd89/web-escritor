@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370384241",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores adultos interesados en la intervención con cuidadores informales y la Terapia de Aceptación y Compromiso. Su orientación como manual de intervención lo aleja de las lecturas narrativas sobre experiencias personales de cuidado.",
+      "texto": "Está destinado a profesionales y estudiantes de psicología interesados en la intervención con personas que ejercen labores de cuidado informal. Su enfoque se vincula a la Terapia de Aceptación y Compromiso, frente a los libros de orientación general sobre autocuidado o bienestar emocional.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,18 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Tirant Humanidades se presenta en tapa blanda y reúne 168 páginas en castellano. Este formato permite consultar el manual en papel y volver a sus apartados durante el estudio o el trabajo con sus contenidos.",
+      "texto": "El manual se presenta en tapa blanda y tiene 168 páginas. La edición impresa permite trabajar con anotaciones, subrayados y marcas de consulta durante el estudio de la intervención psicológica con cuidadores.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abrir caminos para el cambio: Soluciones de terapia breve para adolescentes con problemas (Terapia Familiar) comparte con este manual la orientación hacia la intervención psicológica. Ambos se diferencian por sus destinatarios y planteamientos terapéuticos: la terapia breve con adolescentes frente al trabajo con cuidadores informales desde la Terapia de Aceptación y Compromiso.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788425453595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "42c77827abbb5533",
+  "fuente_hash": "7c5af94a4319c861",
   "origen": "chatgpt-web"
 }

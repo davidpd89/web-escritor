@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9791388255793",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Algún día pintaré flores, de Cristina Gómez Ruiz, encaja con lectores de poesía que buscan un libro corto de 86 páginas en tapa blanda. No encaja con quien busca narrativa o ensayo extenso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, Algún día pintaré flores suma 86 páginas que caben en cualquier bolso y aguantan la lectura en papel. Al figurar solo ese formato, es la opción para lectura pausada y regalo.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con 100 poemas para matar el tiempo por su adscripción a poesía breve en castellano. Frente a (B)andadas, mantiene el género pero cambia de autoría, con Cristina Gómez Ruiz y edición de Exlibric.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791388532122",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "d3a20a7f5a82b272",
+  "origen": "meta-web"
+}

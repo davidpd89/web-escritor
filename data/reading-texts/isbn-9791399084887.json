@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9791399084887",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Marrones, de Varios autores, encaja con quien disfruta hojeando un libro de arte y diseño y deteniéndose en las imágenes. No encaja con quien busque una novela con trama ni un manual con instrucciones paso a paso.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Marrones, de Varios autores, solo está disponible en tapa blanda en esta edición de Ediciones Fatcap. Sus 148 páginas en castellano lo hacen un volumen manejable para hojearlo en casa, pasar las páginas hacia atrás y hacia adelante y dejarlo a mano para consultarlo. Quien busque leerlo en el móvil o escucharlo no encontrará aquí Kindle ni audiolibro.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, Marrones comparte la autoría colectiva y el peso de lo visual. Se diferencia en que el primero se organiza en torno a fotografías, mientras Marrones se presenta como un libro de arte y diseño.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388023989"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "7718a812ae0ebf40",
+  "origen": "meta-web"
+}

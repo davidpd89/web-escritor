@@ -1,10 +1,10 @@
 {
   "id": "isbn-9798901961698",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a docentes de ballet, responsables de academias y personas interesadas en la pedagogía de la danza. Su orientación metodológica responde a necesidades formativas más que al interés por la historia del espectáculo o las biografías de bailarines.",
+      "texto": "Responde a los intereses de docentes de ballet, responsables de academias y estudiantes de pedagogía de la danza. Su atención a la metodología de enseñanza, basada en la experiencia de la Escuela Cubana de Ballet, lo diferencia de las lecturas destinadas al entretenimiento o a la divulgación artística general.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,29 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 228 páginas en un volumen manejable para consultas durante la actividad docente. El soporte impreso permite marcar apartados y añadir anotaciones relacionadas con la planificación de las clases.",
+      "texto": "Con 228 páginas en tapa blanda, el volumen ofrece un soporte físico para estudiar la propuesta metodológica y realizar consultas posteriores. Permite incorporar anotaciones personales durante la preparación de clases o la revisión de métodos de enseñanza.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Apuntes de diseño de interiores: Principios básicos de escalas, espacios, colores y más comparte el interés por la formación en disciplinas artísticas. Mientras ese título aborda fundamentos relacionados con el diseño de espacios, Beatriz Abreu León desarrolla una propuesta metodológica centrada en la enseñanza del ballet.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789587713718"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8725931f6653f5c4",
+  "fuente_hash": "b8945c9003c881ba",
   "origen": "chatgpt-web"
 }

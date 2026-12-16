@@ -4,25 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la relación entre el pensamiento filosófico y los conceptos científicos, particularmente la fractalidad y la incertidumbre. Se aleja de las preferencias de quienes buscan ficción narrativa o lecturas centradas en experiencias personales.",
+      "texto": "Encaja con quien busca en Cognitive Technologies un ensayo breve sobre fractalidad e incertidumbre desde filosofía y ciencia. No encaja con quien espere un manual técnico con ejercicios, porque la ficha lo sitúa en Ensayo, Filosofía y consta de 140 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Fractalidad e incertidumbre, de Joan Gener, Jesús Devesa, está en Tapa blanda y Kindle, con 140 páginas editadas por Cognitive Technologies. En tapa blanda deja margen para subrayar un ensayo que la editorial sitúa en ensayo, filosofía, ciencia, en Kindle ocupa poco y se lleva entero en el móvil para releer fragmentos. Con esa extensión breve, ambos permiten una lectura seguida sin convertirse en un volumen de referencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar sus 140 páginas en papel, subrayar conceptos y tomar anotaciones durante la lectura. Kindle facilita llevar el ensayo en un dispositivo electrónico y ajustar el tamaño de la letra.",
+      "modulo": "lecturas_afines",
+      "texto": "Tiene aire ensayístico en común con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA) y con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado). Se diferencia porque Fractalidad e incertidumbre se centra en fractalidad e incertidumbre, mientras los otros dos abordan filosofía del lenguaje y retratos de inconformistas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f928d8695264c403",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

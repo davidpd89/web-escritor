@@ -4,40 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca antologías de relatos breves y con quien sigue a autoras como Ali Smith y a autores como Charlie Kaufman. No encaja con quien quiere una sola novela lineal o con quien evita los volúmenes de voces múltiples.",
+      "texto": "Está dirigido a lectores interesados en la narrativa breve de inspiración kafkiana y en las distintas perspectivas que aporta una obra colectiva. Encaja menos con quienes prefieren seguir una única trama novelesca durante todo el volumen.",
       "evidencias": [
-        "autores",
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reúne diez historias vinculadas a lo que indica su propio título, dentro de la colección Tremebundas. Consta de 208 páginas en tapa blanda de Mutatis Mutandis Editorial, con autoría coral que incluye a Ali Smith y a Charlie Kaufman entre otros.",
+      "texto": "Propone una lectura fragmentada en diez historias vinculadas por su carácter kafkiano. La participación de distintos escritores permite acercarse a una misma tradición literaria mediante voces narrativas diferentes, dentro de un volumen de 208 páginas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "editorial",
-        "autores"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, con 208 páginas, de Mutatis Mutandis Editorial. La tapa blanda de ese grosor permite avanzar relato a relato y marcar páginas sin añadir peso. Corresponde a la presentación habitual del volumen 2 de Tremebundas.",
+      "texto": "La edición en tapa blanda reúne las diez historias en 208 páginas. La estructura de relatos permite organizar la lectura por piezas, interrumpirla entre textos y regresar posteriormente a cada historia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "titulo"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Biblioteca Pública (Otras Latitudes), de Ali Smith, comparte a Ali Smith pero este título reúne diez firmas en torno a lo kafkiano. Respecto a Mundo hormiga, de Charlie Kaufman, coincide en la presencia de Charlie Kaufman y se diferencia en que aquí su texto forma parte de una antología, no de una obra individual.",
+      "texto": "Comparte la participación de Ali Smith con Biblioteca Pública (Otras Latitudes) y la de Charlie Kaufman con Mundo hormiga. Frente a esos títulos de autoría individual, este volumen reúne distintas firmas alrededor de una propuesta común de inspiración kafkiana.",
       "evidencias": [
-        "afines_catalogo",
-        "autores"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410200609",
@@ -47,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31e13076083cf08b",
-  "origen": "meta-web"
+  "fuente_hash": "db49078e1c5e9599",
+  "origen": "chatgpt-web"
 }

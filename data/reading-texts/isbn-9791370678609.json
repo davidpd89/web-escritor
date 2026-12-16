@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Futbolista Frustrado: ¿Alguna vez soñaste con jugar en Primera?, de Paco Gregorio, encaja con quien busca narrativa contemporánea ligada al fútbol y al ocio. No encaja con quien quiere un manual táctico, pues el título plantea el sueño de jugar en Primera desde la experiencia personal.",
+      "texto": "El Futbolista Frustrado: ¿Alguna vez soñaste con jugar en Primera? se dirige a lectores que se identifican con la aspiración de dedicarse al fútbol. Su planteamiento temático resulta más cercano a los aficionados a este deporte que a quienes buscan lecturas ajenas al ámbito futbolístico.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Futbolista Frustrado: ¿Alguna vez soñaste con jugar en Primera? está en Tapa blanda, con 172 páginas de Grupo Editorial Círculo Rojo SL. Ese volumen corto se guarda fácil y se termina en pocas sentadas, sin necesitar dispositivo.",
+      "texto": "La tapa blanda permite disponer de las 172 páginas en una edición flexible y manejable. Su extensión facilita llevar el libro durante los desplazamientos o repartir la lectura entre distintos momentos de ocio.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Cuerpo a cuerpo (Feltrinelli) ofrece otro acercamiento literario a las aspiraciones personales y las incertidumbres vitales. Mientras Lucas Schaefer presenta a un adolescente que desconoce qué hacer con su vida, Paco Gregorio plantea desde el título el deseo de jugar al fútbol profesional.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388111242"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "32c66bf3468850b3",
-  "origen": "meta-web"
+  "fuente_hash": "d5d4251b30e6f939",
+  "origen": "chatgpt-web"
 }

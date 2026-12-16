@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee historia y biografías y memorias en castellano y quiere acercarse a Fernando VII, sus comienzos de Marqués de Laserna ÍÑIGO MORENO DE ARTEAGA. Con 234 páginas, encaja en lecturas de historia centradas en una figura; no encaja con quien busca ciencia ficción o desarrollo personal.",
+      "texto": "Fernando VII, sus comienzos encaja con quien sigue a Marqués de la Serna Íñigo Moreno de Arteaga y busca historia centrada en los inicios de Fernando VII. Con 234 páginas en tapa blanda, no encaja con quien espera ficción contemporánea o una biografía completa de todo el reinado.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda. Sus 234 páginas de Real de Catorce aguantan el uso con marcadores y notas al margen, sin necesidad de dispositivo.",
+      "texto": "Solo en Tapa blanda, Fernando VII, sus comienzos presenta 234 páginas en edición de Real de Catorce, manejable para anotar y prestar. Su extensión contenida lo hace práctico para lectura en mesa sin necesitar versión digital.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Senderos de caza, Fernando VII, sus comienzos mantiene la autoría de Marqués de la Serna Íñigo Moreno de Arteaga y cambia la caza por los inicios de Fernando VII. Frente a 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), se diferencia por público y enfoque: biografía histórica adulta frente a semblanzas breves infantiles.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412983944",
+        "isbn-9788427215023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "516beb8b5793c318",
+  "fuente_hash": "56523471881c5d0c",
   "origen": "meta-web"
 }

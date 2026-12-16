@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a estudiantes y profesionales interesados en el estudio de los tejidos biológicos. Su orientación académica y su especialización en histología responden a necesidades de formación científica, más que a las de quien busca divulgación general sobre el cuerpo humano.",
+      "texto": "Encaja con quien estudia histología y necesita el volumen II para seguir el temario. No encaja con quien busca una lectura general sobre el cuerpo, porque Histologia volumen II es un manual de 387 páginas.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Con 387 páginas en tapa blanda, este volumen tiene una extensión adecuada para organizar el estudio de la histología en sesiones sucesivas. El ejemplar impreso permite utilizar separadores, subrayar terminología científica y añadir notas para preparar repasos o consultas académicas.",
+      "texto": "Solo está disponible en tapa blanda, un formato que facilita llevar las 387 páginas a clase y subrayar durante el estudio. Quien prefiera una edición rígida para conservarla en la estantería no tiene aquí esa opción.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital la finalidad formativa y la especialización en una disciplina concreta. Sus contenidos responden a necesidades académicas diferentes: el estudio de los tejidos biológicos frente a la adquisición de conocimientos sobre transformación digital.",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, comparte el carácter de manual de formación, pero Histologia volumen II trata una materia de ciencia y no la gestión. Frente a (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, la diferencia es parecida: ambos sirven para aprender, con campos distintos.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
+        "isbn-9791388334726",
         "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "31fa2847711d4a7c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "69969b3476340ca7",
+  "origen": "meta-web"
 }

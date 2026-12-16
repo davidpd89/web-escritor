@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en La noche de las marfantas (Novela de intriga) una intriga de terror y fantasía firmada por Joan Roca Navarro. No encaja con quien evita lo inquietante o espera romance, memoria real o manual práctico.",
+      "texto": "Encaja con lectores que buscan novelas de intriga donde confluyen el terror y la fantasía. Se aleja de las preferencias de quienes buscan historias realistas o aventuras sin componentes inquietantes.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La noche de las marfantas (Novela de intriga) está registrada en tapa blanda, en edición de Grijalbo, con 224 páginas. Ese volumen compacto facilita llevarla, anotar y prestar, sin versión en Kindle ni audiolibro entre los formatos disponibles.",
+      "texto": "La edición en tapa blanda tiene 224 páginas, una extensión manejable para llevar el libro durante los desplazamientos cotidianos. Su encuadernación favorece una lectura cómoda fuera de casa.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Caníbales de caramelandia la proximidad entre fantasía y terror. La diferencia está en que este último introduce criaturas hechas de caramelo, mientras que la novela de Joan Roca Navarro se presenta expresamente como una historia de intriga.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412837278"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "346281b46d1ab4fa",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

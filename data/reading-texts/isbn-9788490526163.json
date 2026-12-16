@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a desarrolladores, auditores, investigadores y profesionales responsables de proteger sistemas que incorporan inteligencia artificial. Su atención a los controles de seguridad y las técnicas defensivas lo aleja de las introducciones generales destinadas a usuarios de aplicaciones generativas.",
+      "texto": "Encaja con profesionales y estudiantes de tecnología que trabajan con modelos de inteligencia artificial y necesitan protegerlos frente a amenazas actuales. No encaja con quien busca una introducción divulgativa sin base técnica, porque el enfoque es la protección de ecosistemas con modelos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un manual técnico que combina fundamentos de seguridad con procedimientos avanzados de evaluación y defensa. Abarca grandes modelos de lenguaje, sistemas generativos, agentes autónomos y protocolos MCP. También examina las responsabilidades éticas y legales asociadas al mantenimiento de estos sistemas.",
+      "texto": "Fundamentos de ciberseguridad en inteligencia artificial propone una lectura formativa para entender cómo se protegen los sistemas que usan modelos inteligentes. Empieza por las nociones básicas y llega a prácticas avanzadas de ataque simulado y defensa, con atención a los modelos de lenguaje, la generación automática, los agentes que actúan por su cuenta y los protocolos de contexto.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 330 páginas y permite utilizar el libro como material de formación o referencia profesional. El formato facilita señalar los controles de seguridad, localizar las técnicas defensivas estudiadas y recuperar conceptos durante el mantenimiento de sistemas.",
+      "texto": "En tapa blanda, sus 330 páginas resultan manejables para consultar los controles de seguridad y las técnicas avanzadas durante el trabajo o el estudio. Es la única presentación recogida para este título de José Manuel Ortega Candel, por lo que no hay que elegir entre otras ediciones.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo conectado: explorando el internet de las cosas (IoT) (Informática) comparte autoría con este manual y aborda otro ámbito de la tecnología digital. José Manuel Ortega Candel dedica aquel título al internet de las cosas, mientras que aquí desarrolla cuestiones específicas de protección, evaluación y mantenimiento de sistemas de inteligencia artificial.",
+      "texto": "El mundo conectado: explorando el internet de las cosas (IoT) (Informática) comparte autor con Fundamentos de ciberseguridad en inteligencia artificial, José Manuel Ortega Candel, y el ámbito tecnológico. Se diferencia en que el primero se centra en la protección de modelos de inteligencia artificial, mientras el título afín explora el internet de las cosas.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788428376259"
@@ -41,6 +42,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4efe568aaf6f0b83",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b8022ce3d6b66826",
+  "origen": "meta-web"
 }

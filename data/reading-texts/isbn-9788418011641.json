@@ -4,26 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en comprender cómo el diálogo interno condiciona sus emociones y decisiones. Combina explicaciones sobre los sesgos cognitivos y la rumiación con recursos prácticos, por lo que se aleja de las lecturas centradas exclusivamente en la motivación personal.",
+      "texto": "Encaja con lectores adultos que quieren revisar su voz interior y sus hábitos mentales con base psicológica; el autor aborda la depresión y la rumiación con honestidad y humor. No encaja con quien busque ficción o un libro infantil, porque el libro de Miguel de Lucas se centra en pensamientos y sesgos cognitivos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 250 páginas dedicadas al funcionamiento del pensamiento y sus consecuencias cotidianas. El formato físico permite señalar las explicaciones sobre los hábitos mentales y volver a las herramientas propuestas para modificar el diálogo interno.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Abraza a tu niño interior: Nunca es tarde para sanar tu infancia comparte el interés por comprender cómo las experiencias anteriores influyen en la conducta presente. La obra de Victoria Cadarso sitúa la infancia en el centro de esa explicación, mientras que Miguel de Lucas amplía el enfoque hacia los sesgos cognitivos, la rumiación y los patrones actuales de pensamiento.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, con 250 páginas que se manejan bien para subrayar y volver a las herramientas de diálogo interior. Ese formato sirve para la lectura pausada en casa y para llevarlo en la mochila sin depender de una pantalla.",
       "evidencias": [
-        "autores",
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Abraza a tu niño interior: Nunca es tarde para sanar tu infancia, de Victoria Cadarso, parte de la infancia para entender el presente, mientras Eres lo que piensas: (no lo que piensas que eres) (Crecimiento personal) se centra en la voz interior actual y los sesgos cognitivos. El primero mira hacia atrás para explicar patrones; el segundo trabaja el diálogo que se mantiene hoy.",
+      "evidencias": [
+        "titulo",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
@@ -34,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d4a4c3ce122f9ff3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8785a18b45f344e5",
+  "origen": "meta-web"
 }

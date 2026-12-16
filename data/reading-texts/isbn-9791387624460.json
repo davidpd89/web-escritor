@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Florencia Abadi y busca un ensayo breve de filosofía. El sacrificio de Narciso: 66 (Historia y pensamiento) entra en la colección Historia y pensamiento con 128 páginas. No encaja con quien busca narrativa histórica novelada o manual práctico, porque se mueve en ensayo y filosofía.",
+      "texto": "El sacrificio de Narciso: 66 (Historia y pensamiento), de Florencia Abadi, encaja con quien lee ensayo de filosofía y sigue la colección Historia y pensamiento. No encaja con quien busca narrativa de ficción o un texto ajeno a la filosofía y al ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Con 128 páginas de Punto de Vista Editores resulta ligero para subrayar y llevar en la mochila. Al ser tapa blanda no ofrece la resistencia de la tapa dura para regalo de vitrina.",
+      "texto": "En tapa blanda, El sacrificio de Narciso: 66 (Historia y pensamiento) suma 128 páginas y se maneja con facilidad para subrayar y llevar de un sitio a otro. Es el formato disponible en la edición de Punto de Vista Editores del 2026-10-14.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), comparte la pertenencia a ensayo y filosofía, pero con autoría y enfoque distintos, el de Florencia Abadi en Historia y pensamiento. Con Almas libres y joviales: Inconformistas, rebeldes y «outsiders»: 533 (El Acantilado) coincide en el terreno ensayístico, aunque uno parte del mito de Narciso y el otro de perfiles inconformistas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399263213",
+        "isbn-9791387964719"
       ]
     }
   ],

@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para interesados en Historia antigua y arqueología romana que siguen trabajos sobre Urbs Julia. Encaja si buscan una monografía universitaria de 384 páginas; no si buscan guía turística.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda el pasado de Urbs Julia desde la investigación arqueológica. El estudio lo firman Darío Bernal Casasola, Laura Esparragosa Díaz y Jose J. Díaz Rodríguez y se inscribe en Historia.",
+      "texto": "Encaja con lectores interesados en historia y arqueología que siguen a Darío Bernal Casasola, Laura Esparragosa Díaz y Jose J. Díaz Rodríguez. No encaja con quien busca novela histórica o guía turística rápida, porque el enfoque es de estudio sobre Urbs Julia.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,11 +12,36 @@
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda, con 384 páginas. El formato en rústica permite llevarlo a campo y manejar planos y notas durante la lectura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata el pasado de Urbs Julia desde historia, con lectura de archivo y mirada arqueológica. Reúne a Darío Bernal Casasola, Laura Esparragosa Díaz y Jose J. Díaz Rodríguez en un volumen en castellano de 384 páginas, en tapa blanda, encuadrado en historia.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "formato_edicion",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, sus 384 páginas dan margen para aparato gráfico y referencias sin peso excesivo. Es el único formato disponible, pensado para lectura de estudio y consulta en biblioteca.",
+      "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1500-900 cal AC: las últimas sociedades de la Edad del Bronce en la península ibérica: Homenaje a Mauro S. Hernández Pérez (Publicacions Institucionals de la Universitat d'Alacant) comparte cronología peninsular y carácter académico, pero abarca Edad del Bronce y no una ciudad concreta. Administración romana y lucha contra la piratería: del hostis humani generis a la jurisdicción universal contemporánea: COLECCIÓN «ROMA, DERECHO Y GLOBALIZACIÓN» (monografico) también se centra en mundo romano, desde ángulo jurídico en vez de arqueológico local.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788413023786",
+        "isbn-9791370650148"
       ]
     }
   ],

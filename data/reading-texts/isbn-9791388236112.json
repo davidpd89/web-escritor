@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La insomne felicidad. Antología poética- rústica (POESÍA) está dirigida a lectores de poesía interesados en una selección extensa de textos de Pier Paolo Pasolini. Con 640 páginas, se distancia de los poemarios breves y de las lecturas que buscan una narración continua en prosa.",
+      "texto": "Para lectores de poesía que siguen a Pier Paolo Pasolini y quieren una antología amplia en castellano, como La insomne felicidad. Antología poética- rústica (POESÍA). Encaja con quien busca un volumen de fondo para lectura intermitente; no encaja con quien espera narrativa o ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La insomne felicidad. Antología poética- rústica (POESÍA) se presenta en tapa blanda, con 640 páginas publicadas por Galaxia Gutenberg. Es una edición física extensa que permite consultar distintos poemas y regresar a ellos sin depender de un dispositivo electrónico.",
+      "texto": "Solo figura en Tapa blanda, con 640 páginas que hacen de La insomne felicidad. Antología poética- rústica (POESÍA) un tomo de consulta y relectura. En ese formato se maneja como libro de estantería para marcar poemas y volver sobre ellos.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en el género poesía, pero La insomne felicidad. Antología poética- rústica (POESÍA) es una antología de autor con firma de Pier Paolo Pasolini. Con 12 sones para 12 poetas, de Anthony Geist, Paco Díez, comparte el formato antológico, aunque aquel reúne varias voces y este se centra en una sola.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "80a838d589901671",
-  "origen": "chatgpt-web"
+  "fuente_hash": "978dbd0b51e1b738",
+  "origen": "meta-web"
 }

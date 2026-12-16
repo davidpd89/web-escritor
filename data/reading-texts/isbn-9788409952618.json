@@ -4,41 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano una novela histórica basada en hechos reales sobre mujeres, violencia y memoria. No encaja con quien evita relatos centrados en violencia o prefiere narrativa sin referencia histórica.",
+      "texto": "Encaja con lectores adultos que buscan ficción inspirada en acontecimientos reales y centrada en la experiencia de las mujeres. La presencia de la violencia y la memoria como asuntos centrales puede resultar poco adecuada para quienes prefieren lecturas de evasión.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 106 páginas se llevan fácil y se prestan. En Kindle, el mismo texto de Eva Jaime Rentero ocupa poco espacio en el móvil y permite buscar términos de la edición de Eva Jaime Rentero.",
+      "texto": "La tapa blanda ofrece una novela de 106 páginas fácil de transportar y leer en pocas sesiones. La edición Kindle permite aprovechar esa extensión para avanzar durante desplazamientos o leer en el móvil con el tamaño de letra ajustado.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 257: Camino a la Inmortalidad, de Ricardo Jose Aponte Torres, ambos están en castellano y en tapa blanda, pero este es novela histórica de Eva Jaime Rentero basada en hechos reales. El otro no comparte el eje de mujeres, violencia y memoria del título Las mariposas también tienen miedo: Novela basada en hechos reales (Mujeres, violencia y memoria).",
+      "texto": "Comparte autoría con Las hijas del silencio: Cuatro voces, una misma herida. Ambos títulos remiten a experiencias femeninas marcadas por el sufrimiento, aunque la novela de las mariposas parte de acontecimientos reales y aborda expresamente la violencia y la memoria, mientras que el otro título plantea una perspectiva de cuatro voces.",
       "evidencias": [
-        "afines_catalogo",
-        "idioma",
-        "formatos_disponibles",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9798951264879"
+        "isbn-9788409949281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7b8ffd31ccacf3de",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

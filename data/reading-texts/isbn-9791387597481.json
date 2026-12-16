@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El secreto del bosque de Wildoak (Los pequeños salvajes), de C. C. Harrington, pertenece a la literatura infantil y juvenil. Encaja con lectores que buscan historias de este ámbito y una extensión de 288 páginas; no está orientado a quien busque un ensayo o una novela específicamente adulta.",
+      "texto": "Encaja con lectores de Infantil que buscan aventura en el bosque de la mano de C. C. Harrington; El secreto del bosque de Wildoak (Los pequeños salvajes) tiene 288 páginas. No encaja si busca poesía o ensayo para adultos, porque pertenece a Infantil y juvenil y forma parte de Los pequeños salvajes.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,18 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El secreto del bosque de Wildoak (Los pequeños salvajes) es de tapa blanda y tiene 288 páginas. Errata naturae lo publica en castellano, en un volumen físico de cubierta flexible que puede transportarse y guardarse sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "Está en Tapa blanda, con 288 páginas de Errata naturae que pesan poco en mochila y resisten el uso escolar. El secreto del bosque de Wildoak (Los pequeños salvajes) en ese formato se abre bien para lectura compartida y para llevar de casa al colegio.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, coincide en público infantil y en edición en tapa blanda, pero El secreto del bosque de Wildoak (Los pequeños salvajes) es ficción narrativa y no divulgación. Con 1.100 preguntas, respuestas y curiosidades, de F. Valiente, Equipo Susaeta, comparte el sello infantil, aunque uno propone historia seguida y el otro preguntas y respuestas.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791370342135",
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c85e6ac60e06b0c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be739fd41fd536b3",
+  "origen": "meta-web"
 }

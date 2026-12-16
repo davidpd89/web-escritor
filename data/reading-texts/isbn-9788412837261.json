@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "UNA CASA EN GAZA: o El jardín de Baal: 22 (Tar) se dirige a lectores que buscan fantasía, aventuras y elementos de terror en una misma obra. Sus 179 páginas permiten abordar una narración relativamente breve; quienes prefieran historias ajenas al terror encontrarán aquí un género distinto al que buscan.",
+      "texto": "Está dirigido a lectores que disfrutan de la combinación de terror, fantasía y aventuras en obras de extensión contenida. Sus 179 páginas se ajustan menos a quienes buscan una narración extensa o prefieren evitar los elementos propios del terror.",
       "evidencias": [
-        "titulo",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de UNA CASA EN GAZA: o El jardín de Baal: 22 (Tar) está disponible en tapa blanda, con 179 páginas en castellano. Este formato permite llevar el libro en una mochila o bolso y leerlo en papel sin el peso habitual de una edición extensa en tapa dura.",
+      "texto": "La edición en tapa blanda reúne 179 páginas en un volumen de extensión reducida, manejable para leer fuera de casa. La encuadernación flexible facilita su transporte y ocupa poco espacio en una colección de libros físicos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Una casa en gaza: O El jardín de Baal: 22 (Tar) comparte autoría con La vieja sangre: 17 (Tar), otra obra de Alfredo Álamo Marzo. También guarda relación con Valores familiares (Tar), aunque esta última reúne las aportaciones de varios autores frente a la autoría individual de la primera.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788494756580",
+        "isbn-9788412604221"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cee7e7bce3fe49c7",
+  "fuente_hash": "874e3f088ab57a33",
   "origen": "chatgpt-web"
 }

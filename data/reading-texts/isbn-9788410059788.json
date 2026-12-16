@@ -4,34 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere acercarse a las brigadas internacionales en la guerra civil española en formato visual breve. No encaja con quien busca un ensayo extenso o una novela histórica sin componente gráfico.",
+      "texto": "Está dirigido a lectores interesados en la historia militar y en la participación internacional en la guerra civil española a través del cómic. Su temática concreta lo aleja de quienes buscan una introducción general a la historia del siglo XX o una lectura de entretenimiento infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata las brigadas internacionales y su participación en la guerra civil española. Lo hace en 134 páginas como obra de Alfredo Albero Vilaplana incluida por la editorial en cómic y novela gráfica, con base en Siglo XX e Historia.",
+      "texto": "La obra centra su atención en las brigadas internacionales y su relación con el conflicto civil español. El tratamiento mediante la narrativa gráfica distingue su propuesta de los estudios históricos concebidos exclusivamente como textos expositivos.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite consultar las 134 páginas en papel y apreciar la composición gráfica de la obra sin depender de una pantalla. La edición Kindle facilita llevarla en un dispositivo electrónico, preferiblemente con una superficie de lectura adecuada para las imágenes y los textos del cómic.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda y Kindle. La Tapa blanda deja ver mejor las viñetas de sus 134 páginas y sirve para regalo o colección; Kindle lo lleva en el móvil y permite ampliar detalle.",
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con Che / Evita (Reservoir Gráfica), de Héctor Germán Oesterheld y Alberto Breccia, por su aproximación gráfica a figuras y acontecimientos históricos. La diferencia temática reside en el protagonismo colectivo de las brigadas internacionales frente al interés por figuras individuales que plantea el otro título.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419940568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "cb7e4dfb1126fe3e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

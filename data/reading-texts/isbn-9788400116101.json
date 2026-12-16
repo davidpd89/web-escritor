@@ -1,28 +1,45 @@
 {
   "id": "isbn-9788400116101",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La transcripción fonética en los atlas regionales del español de España: 113 (Anejos de la Revista de Filología Española) se dirige a lectores interesados en la fonética, la dialectología y la investigación lingüística. Su objeto de estudio especializado lo separa de los manuales generales para aprender español o de las lecturas introductorias sobre lengua.",
+      "texto": "Encaja con quien investiga la transcripción fonética en los atlas regionales del español de España y trabaja con materiales de Consejo Superior de Investigaciones Científicas. No encaja con quien busca narrativa o entretenimiento infantil, porque La transcripción fonética en los atlas regionales del español de España: 113 (Anejos de la Revista de Filología Española) es un trabajo de 234 páginas incluido en ensayo y en Manuales y formación.",
       "evidencias": [
         "titulo",
+        "editorial",
+        "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La transcripción fonética en los atlas regionales del español de España: 113 (Anejos de la Revista de Filología Española) cuenta con una edición en tapa blanda de 234 páginas. El volumen físico permite consultar y anotar pasajes durante el trabajo académico, con una extensión delimitada para el estudio especializado.",
+      "texto": "En este catálogo aparece solo en Tapa blanda, con 234 páginas en castellano de Consejo Superior de Investigaciones Científicas. Ese soporte permite subrayar y consultar con calma las 234 páginas, sin versión Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estantería con #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital por ser títulos de Manuales y formación en tapa blanda. Se diferencia porque La transcripción fonética en los atlas regionales del español de España: 113 (Anejos de la Revista de Filología Española) aborda la transcripción fonética en atlas regionales, mientras los otros tratan fiscalidad y transformación digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6351bc8789d46adb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2dbbf86fa66ff003",
+  "origen": "meta-web"
 }

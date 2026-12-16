@@ -1,39 +1,45 @@
 {
   "id": "isbn-9791388514005",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bases de la ecografía. Volumen 1: Historia y evolución · Principios físicos · Formación de la imagen · Seguridad está dirigido a lectores que necesitan estudiar los fundamentos de la ecografía. Su contenido técnico encaja menos con quienes buscan una explicación general de la medicina sin abordar los principios físicos de una técnica de imagen.",
+      "texto": "Encaja con estudiantes y profesionales que empiezan con ecografía y necesitan historia y evolución, principios físicos y formación de la imagen en 147 páginas. No encaja con quien busca narrativa o romance, porque el libro de Playformación SL es un manual en tapa blanda.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bases de la ecografía. Volumen 1: Historia y evolución · Principios físicos · Formación de la imagen · Seguridad se publica en tapa blanda y tiene 147 páginas. El formato físico permite consultar sus apartados técnicos durante el estudio y volver a los conceptos anteriores sin depender de una pantalla.",
+      "texto": "Solo consta en Tapa blanda, con 147 páginas en edición de Playformación Editorial Docente. Ese formato facilita el estudio y el subrayado de Bases de la ecografía. Volumen 1: Historia y evolución · Principios físicos · Formación de la imagen · Seguridad.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bases de la ecografía. Volumen 1: Historia y evolución · Principios físicos · Formación de la imagen · Seguridad comparte autoría y materia con Bases de la ecografía. Edición especial: Volúmenes 1 y 2. La diferencia indicada en los títulos es el alcance: el primero se identifica como volumen inicial y la edición especial reúne ambos volúmenes.",
+      "texto": "Es la primera parte de Bases de la ecografía. Edición especial: Volúmenes 1 y 2, que reúne los dos volúmenes, mientras este título se centra solo en historia, principios y seguridad. Frente a Bases de la ecografía. Volumen 2: Sala · Ecógrafo · Técnica · Física Doppler · Hemodinámica, de Playformación SL, este volumen 1 aporta las bases físicas y la evolución.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791388514029"
+        "isbn-9791388514029",
+        "isbn-9791388514012"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e014e6717c7a21de",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6c8873a7e236b09f",
+  "origen": "meta-web"
 }

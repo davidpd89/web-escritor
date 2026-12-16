@@ -4,43 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a docentes y familias que buscan incorporar actividades lúdicas al aprendizaje matemático. Su planteamiento se aparta de las necesidades de quienes buscan exclusivamente explicaciones teóricas o ejercicios matemáticos convencionales.",
+      "texto": "Encaja con docentes y familias que quieren enseñar matemáticas a través del juego, con propuestas prácticas para explorar, equivocarse y reflexionar. No encaja con quien busca un manual de cálculo avanzado o una novela sobre escuela.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de carácter didáctico centrada en la aplicación del juego a la enseñanza matemática. Las actividades relacionan la resolución de problemas con la toma de decisiones, la experimentación y la reflexión sobre los errores.",
+      "texto": "Propone una lectura de formación con propuestas prácticas donde las matemáticas se presentan como retos y decisiones, no como ejercicios sueltos. Su idea central es que jugar es explorar, equivocarse, reflexionar y volver a intentarlo, con recursos para docentes y familias. Con 110 páginas en tapa blanda, funciona como guía de aula más que como tratado teórico.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 110 páginas. El formato físico permite consultar las propuestas durante la preparación de actividades matemáticas, señalar ejercicios y realizar anotaciones para su aplicación en casa o en el aula.",
+      "texto": "Solo consta en tapa blanda en Horsori, con 110 páginas. En tapa blanda resulta manejable para tenerlo a mano en clase o en casa y consultar actividades sueltas sin cargar con un volumen grande.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aprender jugando comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, el interés por las metodologías formativas. El primero aborda la enseñanza matemática mediante actividades lúdicas, mientras que el segundo se centra en la gestión del talento y la transformación digital.",
+      "texto": "Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, ambos son manuales de formación, pero Aprender jugando se centra en didáctica de matemáticas con juego, no en empresa. Con (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, comparte el formato formativo, aunque aquí el público es docente y familias, no profesional de transformación digital.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1cd23ecf18f1e32",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b41e7702ceda99a2",
+  "origen": "meta-web"
 }

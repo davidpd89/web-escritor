@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee ensayo filosófico sobre educación y mito en clave humanista, como plantea El fuego de Prometeo. El alma del maestro. Educación y mito en clave humanista: 1 (Areté) de Pablo Jesús Díaz Tenza. Quien busque novela, poesía o una guía práctica no lo encontrará aquí.",
+      "texto": "Encaja con lectores de CEU Ediciones interesados en educación y mito en clave humanista a partir de El fuego de Prometeo. El alma del maestro. Educación y mito en clave humanista: 1 (Areté), de Pablo Jesús Díaz Tenza. No encaja con quien busque poesía como género principal, aunque la editorial lo incluya en poesía, ensayo, porque la obra se presenta como ensayo filosófico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,12 +14,23 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, El fuego de Prometeo. El alma del maestro. Educación y mito en clave humanista: 1 (Areté) reúne 115 páginas en un volumen ligero de CEU Ediciones, manejable para subrayar y llevar. Al ser el único formato disponible, concentra la lectura seguida sin alternativas de escucha o pantalla.",
+      "texto": "Figura solo en Tapa blanda, con 115 páginas que se leen en una tarde y se llevan fácil en mochila. Esa extensión breve en tapa blanda de CEU Ediciones facilita la anotación y el préstamo, sin alternativa digital listada.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Tiene puntos en común con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, por el encuadre ensayístico y filosófico. Se diferencia porque El fuego de Prometeo. El alma del maestro. Educación y mito en clave humanista: 1 (Areté) se centra en la figura del maestro y el mito de Prometeo, mientras Alfabeto natural aborda otras cuestiones del pensamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399263213"
       ]
     }
   ],

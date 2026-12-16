@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ciego que describía el mundo (SUMA), de David Martínez Álvarez (Rayden), se dirige a lectores de narrativa contemporánea en castellano. Su clasificación lo sitúa fuera de los manuales prácticos y de la divulgación especializada, por lo que encaja menos con quienes buscan una lectura de carácter técnico.",
+      "texto": "Encaja con lectores de narrativa contemporánea que siguen a David Martínez Álvarez (Rayden) y buscan una novela en castellano de 256 páginas. Quien prefiera fantasía, romance o un relato juvenil encontrará aquí otro tipo de lectura.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
         "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ciego que describía el mundo (SUMA) se ofrece en tapa blanda, con 256 páginas en castellano. La edición de Suma de Letras permite leerlo en papel, transportarlo en una mochila y conservarlo en la biblioteca sin necesitar una aplicación de lectura.",
+      "texto": "En tapa blanda, El ciego que describía el mundo (SUMA) se lleva con facilidad y se lee en casa o fuera con sus 256 páginas. Al ser el único formato disponible, la elección se reduce a esta edición de Suma de Letras.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez comparte con El ciego que describía el mundo (SUMA) la narrativa contemporánea en castellano, aunque se distingue por su autoría a dos manos. 25 últimos veranos (Memorias), de Stephan Schäfer se separa más, porque su título lo presenta como memorias y no como novela.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "81bd920214b9f8e2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c62fb6f03030dc5e",
+  "origen": "meta-web"
 }

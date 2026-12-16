@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791370678562",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Del tatami a la vida se dirige a lectores interesados en las artes marciales y su relación con la vida cotidiana. Su temática se aleja de otras lecturas de entretenimiento centradas en la ficción o los pasatiempos.",
+      "texto": "Encaja con lectores que practican o siguen artes marciales y quieren trasladar lo aprendido en el tatami a su vida diaria. No encaja con quien busque un manual técnico de técnicas o un libro de entrenamiento físico.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,16 +12,27 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 160 páginas en castellano. Su extensión permite llevar el libro durante los desplazamientos y distribuir la lectura en sesiones breves, además de realizar anotaciones directamente sobre el papel.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para leer poco a poco y releer pasajes. Con sus 160 páginas, se adapta bien a la lectura en casa y al transporte en la bolsa de entrenamiento.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Lecciones entre Repeticiones, de Sergio Moraleda Pérez, este libro de Juan Pineda García parte del tatami para hablar de la vida. Ambos unen práctica física y reflexión personal, pero aquí el punto de partida es el arte marcial, no el entrenamiento con repeticiones.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370673611"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6109733afa30aad7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "89ec3a9e0e48c374",
+  "origen": "meta-web"
 }

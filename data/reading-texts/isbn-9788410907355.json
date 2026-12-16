@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Despierta, humanidad, de Fernando Varela de Ugarte, está dirigido a lectores interesados en desarrollo personal, filosofía y ensayo. Con 164 páginas, se adapta a quienes buscan una obra de reflexión de extensión contenida, pero no a quienes prefieren una narración romántica o una novela de aventuras.",
+      "texto": "Para quien quiere un ensayo breve sobre humanidad y cambio de mirada. Despierta, humanidad, de Fernando Varela de Ugarte, tiene 164 páginas y la editorial lo incluye en autoayuda, ensayo y filosofía. No encaja con quien busca manual práctico con ejercicios o relato de ficción.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Despierta, humanidad se publica en tapa blanda, con 164 páginas en castellano bajo el sello de Editorial Letra Minúscula. La extensión permite transportarlo con facilidad y leerlo en papel por sesiones, además de conservarlo para volver a consultar sus contenidos.",
+      "texto": "Está en tapa blanda y en Kindle. La tapa blanda de Editorial Letra Minúscula, de 164 páginas, sirve para subrayar y prestar. El Kindle permite llevarlo en el móvil y retomar la lectura en trayectos cortos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con El código bushido: La filosofía de los samuráis / Edición comentada por Marcos Cartagena, de Inazo Nitobe, comparte el fondo de filosofía, pero uno mira a la humanidad actual y el otro a la tradición samurái. Frente a A vivir también se aprende: Los 5 pilares de la sabiduría para ubicarse en tiempos de cambio (Deusto), de Frédéric Lenoir, ambos tratan de vivir con más criterio, con autoría y enfoque distintos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388080968",
+        "isbn-9788423440887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "69e2d7ea5cd01f07",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e6b5df1e1ba8819a",
+  "origen": "meta-web"
 }

@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Infantil que buscan Aventuras en libro ilustrado de 52 páginas. No encaja con quien busca novela juvenil extensa, porque El país de las chuches es lectura corta en tapa dura.",
+      "texto": "Encaja con quien busca una historia de aventuras en clave infantil, firmada por Cinthya González Redondo. Con 52 páginas en tapa dura, está pensada para lectores que empiezan con libros ilustrados. Quien busque novela juvenil larga o géneros ajenos a las aventuras no encaja.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
         "formato_edicion"
@@ -14,11 +15,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura con 52 páginas. La tapa dura resiste mejor el uso diario y la lectura compartida en casa, sin que haya tapa blanda ni versión digital en los formatos disponibles.",
+      "texto": "El país de las chuches solo está en Tapa dura en Fílide Ediciones. Con 52 páginas, el cartoné aguanta mejor el manejo infantil y se presta al regalo y a tenerlo a mano en casa. Es un volumen corto de Cinthya González Redondo para leer en una sentada.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "numero_paginas",
+        "formatos_disponibles",
         "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en aventuras e infantil con 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, aunque este es un clásico de otra autoría. Con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, comparte el público de iniciación y el marco de aventuras, pero El país de las chuches es un título único y no parte de serie middle grade.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9791387972936"
       ]
     }
   ],
