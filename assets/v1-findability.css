@@ -36,7 +36,7 @@ html.v1 [data-family="findability"] .findability-recovery{display:grid;grid-temp
    + WCAG text spacing that floor exceeds the track the grid actually has
    room for, so the item ignores the track and pushes the page wider. */
 html.v1 [data-family="findability"] .findability-recovery>*{min-width:0;max-width:100%}
-html.v1 [data-family="findability"] .findability-folio{margin:0;color:var(--color-accent-strong);font:400 clamp(5rem,18vw,13rem)/.72 var(--font-display);letter-spacing:-.04em}
+html.v1 [data-family="findability"] .findability-folio{margin:0;padding-bottom:.16em;color:var(--color-accent-strong);font:400 clamp(5rem,18vw,13rem)/.72 var(--font-display);letter-spacing:-.04em}
 html.v1 [data-family="findability"] .findability-recovery h1{max-width:13ch;margin:1.2rem 0;font:400 var(--text-4xl)/1 var(--font-display);text-wrap:balance}
 html.v1 [data-family="findability"] .findability-recovery__copy{max-width:52ch;margin:0 0 1.5rem;font:400 var(--text-lg)/1.55 var(--font-reading)}
 html.v1 [data-family="findability"] .recovery-secondary{border-top:1px solid var(--color-border);padding-top:.7rem}

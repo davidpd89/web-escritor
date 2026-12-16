@@ -73,3 +73,14 @@ del dist. La fase 2 añadirá un check sobre el dist que falle si queda algún `
 - Hugo, `resources.Fingerprint`: https://gohugo.io/functions/resources/fingerprint/
 - Rails asset pipeline, fingerprinting: https://guides.rubyonrails.org/asset_pipeline.html
 - Git, merge drivers no ejecutados por GitHub: https://docs.github.com/en/repositories/working-with-files/managing-files/customizing-how-changed-files-appear-on-github
+
+## Fase 2 (16/12/2026): contador congelado
+
+Hecha en parte: el `?v=` del repo ya no se sube. `check-asset-versions.py` deja de exigir hash/versión (solo vigila que
+todas las referencias coincidan con TRACKED_ASSETS), `regenerar_pr.py` (que ejecuta regenerar-pr.yml) ya no sube
+versiones y `build-public-dist.py` convierte un fallo de la huella en error, porque sin ella el visitante vería la
+caché vieja. Efecto: editar un asset toca solo el asset, así que dos PR sobre el mismo asset se fusionan sin conflicto
+de versiones (test: `tests/test_versiones_sin_choque.py`). Alternativa descartada: hash en el repo (cada edición
+reescribiría igualmente todas las referencias y dos PR darían hashes distintos) y merge driver (GitHub no lo ejecuta).
+Pendiente: borrar `asset-version-hashes.json`, el bump manual y `test-v1-shell-preload-parity` si lo exige; contrato
+sobre el dist (ningún `?v=` local que no sea huella) y revalidación del service worker.

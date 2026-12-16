@@ -132,12 +132,12 @@ const FORMATO_TXT = { ebook: 'ebook', audiolibro: 'audiolibro', 'tapa-dura': 'ta
 
 /** Texto listo para Discord o Telegram (Markdown sencillo). */
 export function formatear({ resultados, total }, frase) {
-  if (!resultados.length) return `No he encontrado nada en el catálogo para «${frase}». Prueba con un género (thriller, fantasía, romántica…), un autor o un tema. Catálogo completo: https://davidportodiaz.com/lecturas/`;
+  if (!resultados.length) return `No he encontrado nada en el catálogo para «${frase}». Prueba con un género (thriller, fantasía, romántica…), un autor o un tema. Catálogo completo: https://davidportodiaz.com/recomendaciones/`;
   const lineas = resultados.map(({ libro, compra, razones }, i) => {
     const precio = compra ? ` · ${euros(compra.precio)} (${FORMATO_TXT[compra.formato] || compra.formato})` : '';
     const sinopsis = libro.sinopsis.length > 180 ? libro.sinopsis.slice(0, 177).trimEnd() + '…' : libro.sinopsis;
     return `**${i + 1}. ${libro.titulo}** — ${libro.autores.join(', ')}${precio}\n${sinopsis}\n${razones.length ? `_${razones.join(' · ')}_\n` : ''}🛒 ${compra ? compra.url : libro.amazon} · 📖 ${libro.web}`;
   });
-  const mas = total > resultados.length ? `\n\nHay ${total - resultados.length} más en https://davidportodiaz.com/lecturas/` : '';
+  const mas = total > resultados.length ? `\n\nHay ${total - resultados.length} más en https://davidportodiaz.com/recomendaciones/` : '';
   return lineas.join('\n\n') + mas + '\n\n_Enlaces de afiliado: no te cuestan más y ayudan a mantener la web._';
 }

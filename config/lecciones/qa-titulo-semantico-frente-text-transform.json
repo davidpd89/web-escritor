@@ -1,0 +1,10 @@
+{
+  "id": "qa-titulo-semantico-frente-text-transform",
+  "clase": "contratos de interfaz",
+  "invariante": "Las comprobaciones del título semántico leen textContent: innerText incorpora text-transform y cambia con la presentación en mayúsculas aunque el texto del DOM sea el mismo.",
+  "control": [
+    "qa/reading-catalogue-browser.mjs",
+    "qa/recommendations-browser.mjs"
+  ],
+  "estado": "automatica"
+}

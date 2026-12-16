@@ -505,7 +505,9 @@ class ReleaseRediscoveryTests(unittest.TestCase):
         self.assertFalse(self.needs(b,self.at('2027-01-30')),'tras los dos hitos vuelve la espera de 90 días')
 
     def test_complete_or_undated_books_are_not_searched_by_release(self):
-        self.assertFalse(self.needs(self.book('2026-11-03',formats=('ebook','audiolibro')),self.at('2026-12-10')))
+        # Completo = los cuatro formatos (16/12): con solo los dos digitales falta la otra edición en papel.
+        self.assertFalse(self.needs(self.book('2026-11-03',formats=('tapa-blanda','tapa-dura','ebook','audiolibro')),self.at('2026-12-10')))
+        self.assertTrue(self.needs(self.book('2026-11-03',formats=('tapa-blanda','ebook','audiolibro')),self.at('2026-12-10')))
         self.assertFalse(self.needs(self.book('2026-11-03',published='2026'),self.at('2026-12-10')))
         self.assertFalse(self.needs(self.book('2026-11-03',published=None),self.at('2026-12-10')))
 

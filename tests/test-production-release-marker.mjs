@@ -59,6 +59,28 @@ tipSha='c'.repeat(40);
 await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,...opt}),/unavailable/);
 srv.close();
 
+// Aviso con intento y ms cuando el marcador llega tras reintentos (sin red: servidor local 404,404,200).
+{
+  const LATE='d'.repeat(40);
+  let hits=0;
+  const s2=http.createServer((q,s)=>{
+    if(q.url.split('?')[0]===`/_release/${LATE}.json`&&++hits>=3){s.setHeader('content-type','application/json');return s.end(JSON.stringify({schemaVersion:1,sha:LATE}))}
+    s.statusCode=404;s.end('no');
+  });
+  await new Promise(r=>s2.listen(0,'127.0.0.1',r));
+  const o2=`http://127.0.0.1:${s2.address().port}`;
+  const warns=[];const orig=console.warn;console.warn=(...a)=>warns.push(a.join(' '));
+  try{
+    assert.equal((await assertProductionRelease({origin:o2,sha:LATE,attempts:5,delayMs:1,timeoutMs:2000})).superseded,false);
+    assert.equal(warns.length,1,warns.join('\n'));
+    assert.match(warns[0],/intento 3\/5 tras \d+ ms/);
+    // A la primera, sin aviso.
+    await assertProductionRelease({origin:o2,sha:LATE,attempts:5,delayMs:1,timeoutMs:2000});
+    assert.equal(warns.length,1,'sin aviso si llega al primer intento');
+  }finally{console.warn=orig}
+  s2.close();
+}
+
 // Un solo sitio comprueba el marcador (08/12): seis auditorías lo pedían a mano, sin el caso «sustituido», y un
 // despliegue posterior las ponía en rojo («release marker missing») auditando un SHA que ya no estaba publicado.
 {
