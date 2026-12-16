@@ -211,6 +211,12 @@ def technical_occurrence(text: str, m: re.Match) -> bool:
     if (m.group()[0].isupper() and re.fullmatch(r'…\s*', text[m.end():])
             and re.search(r'\b(?:de|por)\s+$', text[:m.start()], re.I)):
         return True
+    # Y un rótulo cortado puede llevarse la palabra en mayúscula que lo marcaba como Título En Mayúsculas: si la
+    # siguiente se cortó, decide la anterior. Origen (15/12, #2314): el pie Anterior/Siguiente corta a 160 caracteres
+    # «…La Unica Linea De Varones…» en «…La Unica Linea…», y la ficha pasaba mientras su rótulo fallaba.
+    if (m.group()[0].isupper() and re.fullmatch(r'…\s*', text[m.end():])
+            and re.search(r"\b[A-ZÁÉÍÓÚÑ][\w'’]*\s+$", text[:m.start()])):
+        return True
     if re.search(r"\w['’]s\s+$", text[:m.start()]):
         return True  # inglés tras un posesivo: «Juliette's version» (lote 42444782344, título de HarperCollins)
     return False

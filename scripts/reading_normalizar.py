@@ -186,6 +186,7 @@ def normalizar_urls(book):
 
 # «La editorial la incluye en . Publicación…»: la frase de plantilla sin su dato (materia retirada o vacía).
 FRASE_VACIA = re.compile(r' ?La editorial la incluye en\s*[.,;]+(?= |$)')
+UNA_PAGINAS = re.compile(r'(?<![\d.,])1 páginas')  # «Consta de 1 páginas»: el singular concuerda
 
 
 def normalizar_sinopsis(book):
@@ -200,7 +201,7 @@ def normalizar_sinopsis(book):
             limpio = FRASE_VACIA.sub('', limpio)
             if key == 'descripcion_breve':  # empieza por el título, con sus mismos signos sueltos
                 limpio = signos_sueltos(limpio)
-            limpio = recortar(limpio, limite)
+            limpio = UNA_PAGINAS.sub('1 página', recortar(limpio, limite))
             cambios += _set(book, key, limpio)
     return cambios
 
