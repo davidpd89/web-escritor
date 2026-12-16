@@ -74,7 +74,7 @@ try {
         const link = box.locator('a');
         await link.waitFor();
         assert.equal(await link.innerText(), 'Goodreads · ver opiniones');
-        assert.equal(await link.getAttribute('href'), `https://www.goodreads.com/book/isbn/${isbn}`);
+        assert.equal(await link.getAttribute('href'), `https://www.goodreads.com/search?q=${isbn}`);
       } else assert.equal(await box.isHidden(), true, 'sin ISBN no hay enlace que ofrecer');
       await noScores(page, 'ficha');
       await context.close();
