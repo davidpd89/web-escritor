@@ -1,13 +1,20 @@
 // Recorrido de lector sobre el buscador: Pagefind (el que usa el asistente) y el buscador del catálogo.
-// Uso: node qa/buscador-lector.mjs [base=https://davidportodiaz.com] [salida=.s76tmp/resultado.json]
+// Uso: node qa/buscador-lector.mjs [publicada|local] [nombre=buscador-resultado.json]
+// El informe va siempre a qa-artifacts/ (solo se usa el nombre del fichero) y la base es un origen conocido,
+// nunca una URL libre: SonarCloud marca path traversal/SSRF si la ruta o la URL salen de la línea de órdenes.
 // Cada consulta lleva `exp` (un trozo del título esperado, sin tildes) o `isbn`; el script comprueba antes
 // con data/reading-catalogue/libros/*.json que el libro existe, y solo entonces exige que salga.
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const BASE = (process.argv[2] || 'https://davidportodiaz.com').replace(/\/$/, '');
-const OUT = process.argv[3] || '.s76tmp/resultado.json';
+const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
+const BASE = BASES[process.argv[2] || 'publicada'];
+if (!BASE) throw new Error(`base desconocida: usa ${Object.keys(BASES).join(' o ')}`);
+const NOMBRE = path.basename(process.argv[3] || 'buscador-resultado.json');
+if (['', '.', '..'].includes(NOMBRE)) throw new Error('nombre de salida no válido');
+fs.mkdirSync('qa-artifacts', { recursive: true });
+const OUT = path.join('qa-artifacts', NOMBRE);
 const norm = s => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9ñ]+/g, ' ').trim();
 
 const dir = 'data/reading-catalogue/libros';
@@ -111,7 +118,11 @@ try {
     }
     if (r.cat.cards === 0 && !r.cat.emptyVisible) r.avisos.push('cat: 0 tarjetas y sin estado «sin resultados»');
     if (r.cat.cards > 0 && r.cat.emptyVisible) r.avisos.push('cat: tarjetas Y estado vacío a la vez');
-    const m = /([\d.]+)\s+libro/.exec(r.cat.count || '');
+    // Sin regex (Sonar: backtracking): la cifra es la palabra justo antes de «libro».
+    const palabras = (r.cat.count || '').split(/\s+/);
+    const iLibro = palabras.findIndex(w => w.startsWith('libro'));
+    const cifra = iLibro > 0 && /^\d[\d.]*$/.test(palabras[iLibro - 1]) ? palabras[iLibro - 1] : null;
+    const m = cifra ? [cifra, cifra] : null;
     if (m && !r.cat.emptyVisible && Number(m[1].replace(/\./g, '')) === 0) r.avisos.push('cat: recuento 0 sin estado vacío');
     if (m && r.cat.cards > Number(m[1].replace(/\./g, ''))) r.avisos.push(`cat: más tarjetas (${r.cat.cards}) que el recuento (${m[1]})`);
     // enlaces: los 3 primeros de cada lado
