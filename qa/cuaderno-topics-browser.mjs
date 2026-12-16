@@ -147,7 +147,7 @@ async function assertCore(spec, page) {
       title: String(node.querySelector('h2')?.textContent || '').replace(/\s+/g, ' ').trim(),
     })));
     assert.deepEqual(visible, expectedItems, `${spec.key}: orden visual = schema 1/2/3`);
-    assert.equal(norm(await page.locator('.cuaderno-topic-revision').textContent()), 'Revisión de esta colección: 2026-08-21', `${spec.key}: fecha preservada`);
+    assert.equal(norm(await page.locator('.cuaderno-topic-revision').textContent()), 'Revisión de esta colección: 21 de agosto de 2026', `${spec.key}: fecha preservada`);
 
     for (const item of expectedItems) {
       const response = await page.context().request.get(BASE + item.href, { maxRedirects: 3 });
