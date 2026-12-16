@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Recorrido SEO tecnico de la web publicada (muestra del sitemap).
 
-Uso: python qa/seo_tecnico_recorrido.py [--base URL] [--n 1500] [--seed 7] [--out qa/_seo.json]
+Uso: python qa/seo_tecnico_recorrido.py [--base publicada|local] [--n 1500] [--seed 7] [--out seo.json]
+(el informe va siempre a qa-artifacts/; --base elige entre orígenes conocidos, nunca una URL libre:
+SonarCloud marca SSRF y path traversal si la URL o la ruta salen de la línea de órdenes)
 
 Clases: canonical_otra_url, canonical_roto, titulo_vacio, titulo_duplicado,
 desc_vacia, desc_duplicada, jsonld_invalido, jsonld_tipo, og_image_rota,
@@ -13,11 +15,14 @@ import argparse, json, random, re, sys, time, threading
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
+from pathlib import Path
 from urllib.parse import urljoin, urlsplit, urldefrag
 import xml.etree.ElementTree as ET
 
 import requests
 
+BASES = {"publicada": "https://davidportodiaz.com", "local": "http://127.0.0.1:4173"}
+QA_ARTIFACTS = Path(__file__).resolve().parents[1] / "qa-artifacts"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; qa-seo-tecnico/1.0)"}
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 _lock = threading.Lock()
@@ -197,12 +202,18 @@ def analizar(s, base, url, sitemap, caches):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--base", default="https://davidportodiaz.com")
+    ap.add_argument("--base", choices=sorted(BASES), default="publicada")
     ap.add_argument("--n", type=int, default=1500)
     ap.add_argument("--seed", type=int, default=7)
     ap.add_argument("--workers", type=int, default=8)
-    ap.add_argument("--out", default="qa/_seo_resultado.json")
+    ap.add_argument("--out", default="seo_resultado.json")
     a = ap.parse_args()
+    a.base = BASES[a.base]
+    nombre = Path(a.out).name
+    if nombre in ("", ".", ".."):
+        ap.error(f"--out no válido: {a.out}")
+    QA_ARTIFACTS.mkdir(exist_ok=True)
+    salida = QA_ARTIFACTS / nombre
     s = requests.Session()
     sitemap = cargar_sitemap(s, a.base)
     print(f"sitemap: {len(sitemap)} URLs", flush=True)
@@ -284,7 +295,7 @@ def main():
         for u, m in clases[c][:5]: print(f"    {u}  [{m}]")
         res[c] = clases[c][:200]
     json.dump({"muestra": len(muestra), "total_sitemap": total, "clases": {c: len(v) for c, v in clases.items()}, "ejemplos": res},
-              open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+              open(salida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":
