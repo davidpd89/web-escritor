@@ -1,0 +1,11 @@
+{
+  "id": "fusionar-durante-carga",
+  "clase": "integración",
+  "invariante": "La carga no exige que main esté quieto: lo generado no va en git (#1934), la PR de datos solo toca data/ y un avance de main no la deja desfasada; fusionar no espera a la carga.",
+  "control": [
+    "scripts/materializar_generados.py",
+    "tests/test_publicar_limite_job.py"
+  ],
+  "adr": "docs/decisiones/0002-html-generado-fuera-de-git.md",
+  "estado": "automatica"
+}

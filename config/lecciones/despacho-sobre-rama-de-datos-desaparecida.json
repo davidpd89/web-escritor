@@ -1,0 +1,9 @@
+{
+  "id": "despacho-sobre-rama-de-datos-desaparecida",
+  "clase": "ci",
+  "invariante": "Despachar CI (workflow_dispatch) o esperar su resultado sobre la rama de datos de una carga nunca la tumba si esa rama ya no existe: la PR se fusionó (otra carga o el auto-merge la cerró entre el 'pr view' y el POST) o se cerró. Antes de cada despacho y en cada vigilancia de main se comprueba git/ref/heads/<rama>; si no existe, fusionada = la carga sigue sin error (sus datos ya están en main) y cerrada sin fusionar = StaleMerge (regenera desde main). Un 422 «No ref found» con la rama viva, o cualquier otro error de la API, sigue siendo fallo. Caso 15/12, run 49428211342: el lote 2 despachó broken-links.yml sobre automation/reading-catalogue-2026-12-15-49401953712 diez segundos después de fusionarse la PR #2281.",
+  "control": [
+    "tests/test_publish_rama_desaparecida.py"
+  ],
+  "estado": "automatica"
+}

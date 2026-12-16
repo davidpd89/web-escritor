@@ -1,0 +1,11 @@
+{
+  "id": "borrador-congelado",
+  "clase": "integración",
+  "invariante": "Nunca gh pr ready a mano: el borrador puede estar congelado por la carga.",
+  "control": [
+    "scripts/agente/guarda.py",
+    "tests/test_agente_guarda.py"
+  ],
+  "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+  "estado": "automatica"
+}

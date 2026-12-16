@@ -7,6 +7,7 @@ las fichas nuevas antes de los builders que leen `git ls-files` (site-shell, Pag
     python scripts/materializar_generados.py --check    # solo comprueba que lo versionado está al día
     python scripts/materializar_generados.py --solo-construir   # CI (.github/actions/materializar): sin comprobar
     python scripts/materializar_generados.py --asegurar   # antes de una suite: construye solo si hace falta
+    python scripts/materializar_generados.py --asegurar-dia   # refresco social: como mucho una vez por día de Madrid
 """
 from __future__ import annotations
 
@@ -56,6 +57,7 @@ FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py',
            '**/*.html.tmpl', '**/*.html')
 TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado sigue en git (antes del corte)
 HUELLA = Path('.local') / 'materializado.huella'
+HUELLA_DIA = Path('.local') / 'materializado.dia'   # --asegurar-dia: día de Madrid de la última materialización
 
 
 # Páginas escritas a mano dentro de carpetas generadas: son fuente y se versionan (.gitignore las niega con `!`).
@@ -186,6 +188,30 @@ def asegurar(root: Path = ROOT) -> bool:
     return True
 
 
+def asegurar_del_dia(root: Path = ROOT) -> bool:
+    """Como asegurar(), pero construye como mucho una vez por día de Madrid; devuelve si construyó.
+
+    Para consumidores que solo necesitan que las fichas existan en disco, no que reflejen el último commit de main:
+    el refresco social (cada 6 h, `reset --hard origin/main` antes) solo materializa para que los pines de RRSS
+    encuentren `recomendaciones/libros/*/index.html`. Con la huella completa, cualquier cambio en data/** de main
+    (varios al día) disparaba la cadena entera: ~3,2 GB de RAM y ~20 min por refresco. Su commit es un clon aparte que
+    solo toca redes-sociales/social-metrics.json y no pasa por ninguna puerta de generados.
+    """
+    if versionado(root):
+        return False
+    import site_clock
+    hoy, marca = site_clock.site_today().isoformat(), root / HUELLA_DIA
+    if (root / TESTIGO).exists() and marca.exists() and marca.read_text(encoding='utf-8').strip() == hoy:
+        return False
+    try:
+        return asegurar(root)   # misma huella que la última construcción: tampoco repite el primer refresco del día
+    finally:
+        # También si la cadena falla: el 15-16/12 fallaba en un paso posterior a las fichas (que sí quedaban en disco)
+        # y, sin marca, cada refresco volvía a pagar ~20 min y 3,2 GB para fallar igual. El fallo sigue saliendo (rc≠0).
+        marca.parent.mkdir(parents=True, exist_ok=True)
+        marca.write_text(hoy, encoding='utf-8')
+
+
 def comprobar(root: Path = ROOT, assets: bool = True) -> None:
     for script in CHECKS:
         _py(root, script, '--check')
@@ -209,6 +235,9 @@ def main(argv: list[str]) -> int:
         if salida:
             with open(salida, 'a', encoding='utf-8') as f:
                 f.write(f'huella={h}' + chr(10))
+        return 0
+    if '--asegurar-dia' in argv:
+        asegurar_del_dia()
         return 0
     if '--asegurar' in argv:
         _a_github_output('construido', asegurar())   # la acción solo guarda caché si de verdad construyó
