@@ -522,7 +522,7 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-author{font:400 var(--text
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author a{position:relative;z-index:2;display:inline;padding-block:.15rem;color:var(--color-text);text-decoration-color:rgba(23,20,18,.28);text-underline-offset:.22em;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-author a:hover{color:var(--color-accent);text-decoration-color:currentColor;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline{font:400 var(--text-xs)/1.45 var(--font-ui);}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{position:relative;z-index:2;display:inline;min-height:0;min-width:0;padding-block:4px;text-decoration-color:transparent;text-underline-offset:.22em;}
+html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a{position:relative;z-index:2;display:inline;min-height:0;min-width:0;padding-block:5px;text-decoration-color:transparent;text-underline-offset:.22em;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-byline a:hover{color:var(--color-text);text-decoration-color:currentColor;}
 /* géneros como texto: «Historia · Religión y espiritualidad» */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-tags--compact{display:flex;flex-wrap:wrap;font:400 var(--text-xs)/1.45 var(--font-ui);}
