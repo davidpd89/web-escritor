@@ -808,6 +808,15 @@ def card_title(b):
     return cut(name, CARD_TITLE_CHARS)
 
 
+def accessible_name_with_visible(visible, label):
+    """aria-label que contiene el texto visible del enlace (WCAG 2.5.3, axe label-content-name-mismatch).
+
+    El título de la tarjeta sale abreviado («Los diarios de la boticaria (la novela…»): con el título completo como
+    etiqueta, quien maneja por voz no podía decir lo que ve y el lector de pantalla leía otra cosa. Si el texto visible
+    ya está en la etiqueta no se toca; si no, va delante y el título completo detrás."""
+    return label if visible.strip().casefold() in label.casefold() else f'{visible.strip()}: {label}'
+
+
 def badge(b, anchor=None):
     """'proximamente', 'novedad' o '' según la fecha de Amazon frente a hoy (la web lo recalcula cada día en JS)."""
     stamp = b.get('fecha_publicacion')
@@ -1896,7 +1905,12 @@ def format_box(b, compact=False, anchor=None, trial=True):
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
     heading = '' if compact else '<h2>Formatos y precios en Amazon</h2>'
     trial_html = '' if compact or not trial else trial_links(b, by_format)
-    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + '</section>'
+    # En la tarjeta no es una región: con 20 tarjetas por página salían 20 landmarks con el mismo nombre (axe landmark-unique)
+    # y la lista de regiones del lector de pantalla quedaba inservible. Es un grupo con el título del libro; en la ficha sigue siendo la región.
+    if compact:
+        return (f'<div class="catalogue-formats catalogue-formats--card" role="group" aria-label="Formatos y precios de {esc(display_title(b["titulo"]))} en Amazon">'
+                '<ul>' + ''.join(cells) + '</ul>' + trial_html + '</div>')
+    return f'<section class="catalogue-formats" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + '</section>'
 
 
 MONTHS_ES = ('', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
@@ -2512,7 +2526,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         if affiliate_link:
             amazon_attrs = f'href="{esc(affiliate_link)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
             cover_link = amazon_attrs + f' aria-label="{esc(b["titulo"])} en Amazon (otra pestaña)"'
-            title_link = amazon_attrs + f' aria-label="{esc(b["titulo"])} en Amazon (otra pestaña)"'
+            title_link = amazon_attrs + f' aria-label="{esc(accessible_name_with_visible(card_title(b), b["titulo"] + " en Amazon (otra pestaña)"))}"'
         else:
             cover_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (otra pestaña)"'
             title_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ficha de {esc(b["titulo"])} en otra pestaña"'
