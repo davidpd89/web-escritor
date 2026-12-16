@@ -1,0 +1,11 @@
+{
+  "id": "canario-bloquea-prs",
+  "clase": "CI",
+  "invariante": "No se lanza reading-catalogue-sync con dry_run: 75 min que tumban «Espera a la carga» en todas las PR.",
+  "control": [
+    "scripts/agente/guarda.py",
+    "tests/test_agente_guarda.py"
+  ],
+  "adr": "docs/decisiones/0001-metodo-de-trabajo.md",
+  "estado": "automatica"
+}

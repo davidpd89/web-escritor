@@ -4,7 +4,7 @@ Qué cambia y por qué, en dos o tres frases.
 
 - **Causa:** (si arregla un fallo) la causa raíz y la clase de fallo, no solo el caso.
 - **ADR:** (si cambia arquitectura) `docs/decisiones/NNNN-...md`; si no, «no aplica».
-- **Lección:** entrada de `config/lecciones.json` con su control, o «no aplica».
+- **Lección:** entrada de `config/lecciones/<id>.json` con su control, o «no aplica».
 
 ## Evidence
 

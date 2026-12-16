@@ -1,0 +1,9 @@
+{
+  "id": "paginas-que-crecen",
+  "clase": "escala",
+  "invariante": "Ninguna página enlaza libro a libro: los listados paginan y un test vigila que no crecen con el catálogo.",
+  "control": [
+    "tests/test-reading-catalogue.py"
+  ],
+  "estado": "automatica"
+}
