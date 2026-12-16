@@ -11,8 +11,8 @@ Por check (workflow que da un contexto obligatorio) calcula:
 - «único»: rojos en los que ningún otro check más rápido estaba rojo en ese mismo commit (valor marginal);
 - los rojos de main de los últimos días y qué check de la PR corre el mismo workflow o job.
 
-Caché en disco (`--cache`): los días cerrados no se vuelven a pedir. Uso:
-    python scripts/ci_valor_checks.py --dias 30 --salida .ci/valor-checks.json
+Caché en disco (~/.cache/ci_valor_checks): los días cerrados no se vuelven a pedir. Uso:
+    python scripts/ci_valor_checks.py --dias 30 > .ci/valor-checks.json
 """
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import gh_listas  # noqa: E402
 
 # Workflow (fichero) -> contextos obligatorios que da. La lista de contextos vive en config/checks-requeridos.json.
-CONFIG = ROOT / 'config' / 'checks-requeridos.json'
+CACHE = Path.home() / '.cache' / 'ci_valor_checks'  # fija: ninguna ruta llega por argumentos
 WORKFLOWS_PR = ['required-merge-gate', 'content-index-check', 'lighthouse-ci', 'pa11y-baseline', 'pr-marcadores',
                 'sitewide-reflow-qa', 'visual-regression-qa']
 ROJOS = {'failure', 'startup_failure'}
@@ -227,7 +227,7 @@ def prs_fusionadas(r, dias, cache: Path):
 
 def slo_creacion_a_fusion(r, dias=30, max_ficheros=10, max_lineas=300, cache: Path | None = None):
     """p50/p90 (min) de creación a fusión de las PR pequeñas fusionadas en los últimos `dias`."""
-    prs = prs_fusionadas(r, dias, cache or Path.home() / '.cache' / 'ci_valor_checks')
+    prs = prs_fusionadas(r, dias, cache or CACHE)
     m = [(ts(p['mergedAt']) - ts(p['createdAt'])).total_seconds() / 60 for p in prs
          if p['changedFiles'] <= max_ficheros and p['additions'] + p['deletions'] <= max_lineas and not p['bot']]
     return {'prs_pequenas': len(m), 'prs_total': len(prs), 'p50_min': pct(m, 50), 'p90_min': pct(m, 90)}
@@ -277,10 +277,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dias', type=int, default=30)
     ap.add_argument('--muestra-jobs', type=int, default=150, help='runs verdes por workflow de los que pedir jobs')
-    ap.add_argument('--cache', default=str(Path.home() / '.cache' / 'ci_valor_checks'))
-    ap.add_argument('--salida', default='')
     a = ap.parse_args()
-    r, cache = repo(), Path(a.cache)
+    r, cache = repo(), CACHE
     hoy = datetime.now(timezone.utc).replace(hour=0, minute=0, second=0, microsecond=0)
     dias = [hoy - timedelta(days=i) for i in range(a.dias + 1)]
     tareas = [(w, d) for w in WORKFLOWS_PR for d in dias]
@@ -302,10 +300,8 @@ def main():
               'slo': slo_creacion_a_fusion(r, a.dias, cache=cache), 'rojos_main': rojos_main(r, a.dias, cache),
               'checks_sin_valor': checks_sin_valor(resumen)}
     txt = json.dumps(salida, indent=1, ensure_ascii=False)
-    if a.salida:
-        Path(a.salida).write_text(txt, encoding='utf-8')
-    else:
-        print(txt)
+    sys.stdout.reconfigure(encoding='utf-8')
+    print(txt)
 
 
 if __name__ == '__main__':

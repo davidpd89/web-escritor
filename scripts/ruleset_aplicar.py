@@ -6,7 +6,7 @@ Sin `--aplicar` solo enseña el cambio. Se ejecuta DESPUÉS de fusionar la PR qu
 con el ruleset nuevo y los workflows viejos, una PR se quedaría esperando un contexto que ya no existe.
 
     python scripts/ruleset_aplicar.py                    # diferencia
-    python scripts/ruleset_aplicar.py --aplicar --guardar .ci/ruleset-aplicado-2026-12-16.json
+    python scripts/ruleset_aplicar.py --aplicar > .ci/ruleset-aplicado-2026-12-16.json
 """
 from __future__ import annotations
 
@@ -45,7 +45,6 @@ def nuevo_cuerpo(ruleset: dict, esperado: dict) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument('--aplicar', action='store_true')
-    ap.add_argument('--guardar', default='')
     a = ap.parse_args()
     repo = subprocess.run(['gh', 'repo', 'view', '--json', 'nameWithOwner', '-q', '.nameWithOwner'],
                           capture_output=True, text=True, encoding='utf-8', check=True).stdout.strip()
@@ -64,9 +63,9 @@ def main() -> int:
     if not a.aplicar:
         return 0
     nuevo = gh('-X', 'PUT', f'repos/{repo}/rulesets/{main_rs[0]["id"]}', '--input', '-', entrada=json.dumps(cuerpo))
-    if a.guardar:
-        Path(a.guardar).write_text(json.dumps(nuevo, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
-    print('ruleset aplicado')
+    print('ruleset aplicado; JSON del ruleset:', file=sys.stderr)
+    sys.stdout.reconfigure(encoding='utf-8')
+    print(json.dumps(nuevo, indent=2, ensure_ascii=False))
     return 0
 
 

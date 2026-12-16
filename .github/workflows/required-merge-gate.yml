@@ -72,7 +72,7 @@ jobs:
         run: |
           git fetch --no-tags --depth=1 origin main
           if git show origin/main:tests/test_ci_arquitectura.py > "$RUNNER_TEMP/test_ci_arquitectura.py"; then
-            python3 -c 'import yaml' 2>/dev/null || python3 -m pip install --quiet pyyaml
+            python3 -m pip install --quiet --only-binary :all: --require-hashes --requirement scripts/requirements.txt
             CI_ARQ_ROOT="$PWD" python3 "$RUNNER_TEMP/test_ci_arquitectura.py"
           else
             echo "main aún no tiene tests/test_ci_arquitectura.py: se omite"

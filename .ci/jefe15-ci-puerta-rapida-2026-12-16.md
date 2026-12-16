@@ -14,7 +14,7 @@
   - `tests/test_ci_arquitectura.py`, `tests/test_ci_valor_checks.py`, `tests/test_pr_solo_obligatorios.py` (ahora lee la config).
   - Pulso: comprobación `slo_ci` (SLO p50 ≤ 30 / p90 ≤ 60 min de PR pequeña; aviso a los 2 días seguidos y si un check
     posterior a la fusión pasa 30 días sin cazar nada).
-  - `scripts/ruleset_aplicar.py`: aplica el ruleset esperado (diferencia por defecto; `--aplicar --guardar`).
+  - `scripts/ruleset_aplicar.py`: aplica el ruleset esperado (diferencia por defecto; `--aplicar > fichero.json`).
   - Lección `ci-pesada-en-la-pr-sin-valor-medido`; `.ci/PENDIENTES.md` («Jefe 16/12»); `.ci/jefe-2026-12-16.md`.
 
 ## Tabla de valor por check (60 días) y decisión
@@ -47,12 +47,12 @@ No hay «después» medido: no se lanzó ningún run de verificación, como orde
   `test_pr_solo_obligatorios`, `test_ci_valor_checks`, `test_ci_plan`, `test_ci_borradores`, `test_lecciones`, `test_pulso`,
   `test_gh_listas`, `test_reparar_en_origen`, `test_check_reading_data_cobertura`.
 - `scripts/ruleset_aplicar.py` (sin `--aplicar`) contra GitHub: quita `lighthouse`, `pa11y-baseline`, `reflow-sitewide`; no añade nada.
-- El script y la caché de Fase A corren de extremo a extremo con `--dias 60` y `--dias 2`.
+- El script y la caché de Fase A corren de extremo a extremo con `--dias 60 > ...` y `--dias 2`.
 
 ## Pendiente (no comprobado)
 - CI de la PR y fusión (lanzada con `gh pr ready` y auto-merge; sin veredicto en este informe). No se ha ejecutado el paso
   nuevo de la puerta contra GitHub: en esta PR `origin/main` aún no tiene el test y se omite.
-- **Ruleset**: tras fusionar, `python scripts/ruleset_aplicar.py --aplicar --guardar .ci/ruleset-aplicado-<fecha>.json`
+- **Ruleset**: tras fusionar, `python scripts/ruleset_aplicar.py --aplicar > .ci/ruleset-aplicado-<fecha>.json`
   y dejar ese JSON en `.ci/`. Sin hacer: el ruleset no se toca antes de fusionar.
 - Después: vaciar `transicion` de `config/checks-requeridos.json` y quitar `pull_request` de los tres workflows (el contrato lo exige).
 - Strict y controlador real (#2350, 21 PR abiertas): no hechos; strict solo con el controlador real y los auto-merge vaciados.
@@ -64,5 +64,5 @@ No hay «después» medido: no se lanzó ningún run de verificación, como orde
 
 ## Prompt para seguir
 «Lee `.ci/jefe15-ci-puerta-rapida-2026-12-16.md`. Si la PR del ADR 0009 está fusionada, aplica el ruleset con
-`scripts/ruleset_aplicar.py --aplicar --guardar .ci/ruleset-aplicado-<fecha>.json`, deja el JSON y la config en una PR
+`scripts/ruleset_aplicar.py --aplicar > .ci/ruleset-aplicado-<fecha>.json`, deja el JSON y la config en una PR
 pequeña que vacíe `transicion` y quite `pull_request` de pa11y, lighthouse y reflow.»

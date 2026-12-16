@@ -119,7 +119,7 @@ Lecturas:
 Consultadas el 16/12/2026. La respuesta completa de GPT High (con su búsqueda web) está en
 `.ci/jefe15-gpt-ci-2026-12-16.txt`; solo se citan las fuentes de las que depende una decisión.
 
-- Datos propios: `.ci/valor-checks-2026-12-16.json` (`scripts/ci_valor_checks.py --dias 60`), `.ci/samuel52-medir-actions-2026-12-15.md`.
+- Datos propios: `.ci/valor-checks-2026-12-16.json` (`scripts/ci_valor_checks.py --dias 60 > ...`), `.ci/samuel52-medir-actions-2026-12-15.md`.
 - GitHub, concurrencia (un activo y un pendiente):
   https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/control-the-concurrency-of-workflows-and-jobs
 - GitHub, los eventos disparados con `GITHUB_TOKEN` no lanzan otros workflows:

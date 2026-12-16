@@ -126,5 +126,5 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 - [ ] 21 PR abiertas que se vacían con el controlador de fusión en modo real (ADR 0008 F1, #2350).
 - [ ] jefe05 en espera de #2340 y #2328.
 - [ ] Tras el controlador real: borrar los worktrees fusionados uno a uno, sin `--force`.
-- [ ] ADR 0009 (jefe15, `.ci/jefe15-ci-puerta-rapida-2026-12-16.md`): tras fusionar su PR, `python scripts/ruleset_aplicar.py --aplicar --guardar .ci/ruleset-aplicado-<fecha>.json` (quita lighthouse, pa11y-baseline y reflow-sitewide de los obligatorios); después vaciar `transicion` de `config/checks-requeridos.json` y quitar `pull_request` de esos tres workflows (lo exige `tests/test_ci_arquitectura.py`).
+- [ ] ADR 0009 (jefe15, `.ci/jefe15-ci-puerta-rapida-2026-12-16.md`): tras fusionar su PR, `python scripts/ruleset_aplicar.py --aplicar > .ci/ruleset-aplicado-<fecha>.json` (quita lighthouse, pa11y-baseline y reflow-sitewide de los obligatorios); después vaciar `transicion` de `config/checks-requeridos.json` y quitar `pull_request` de esos tres workflows (lo exige `tests/test_ci_arquitectura.py`).
 - [ ] Strict en el ruleset solo cuando el controlador esté en modo real y los auto-merge nativos estén vacíos.
