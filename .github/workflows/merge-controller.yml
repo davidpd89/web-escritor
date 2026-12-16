@@ -7,10 +7,22 @@ name: Controlador de fusión
 #   sombra (por defecto, o sin definir): solo decide y lo escribe en el resumen; el token es de solo lectura.
 #   real: ejecuta con el token de la App reparador (lo que fusiona GITHUB_TOKEN no dispara el despliegue de main).
 # Sin pull_request_target a propósito: secretos sobre eventos de PR están vetados
-# (tests/test_workflow_secret_boundaries.py). La pasada es por reloj y a mano.
+# (tests/test_workflow_secret_boundaries.py).
+#
+# Disparadores: el reloj solo no basta. GitHub descarta los cron de este repo cuando Actions va cargado: la noche del
+# 16/12 el */10 no corrió ni una vez en 5 h y el reaper horario corrió 2 veces en 48 h. Por eso la pasada también
+# arranca por eventos: cada push a main (tras una fusión toca la siguiente) y cada vez que termina la puerta
+# obligatoria de una PR (una PR que se pone verde puede fusionarse). workflow_run corre el workflow de main con
+# los permisos de main, nunca el código de la PR. La concurrencia deja una pasada en curso y una en espera: las
+# ráfagas se funden en una.
 on:
   schedule:
     - cron: '*/10 * * * *'
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ['Required merge gate']
+    types: [completed]
   workflow_dispatch:
 
 permissions:
