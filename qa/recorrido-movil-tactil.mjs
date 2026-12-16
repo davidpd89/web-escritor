@@ -182,7 +182,7 @@ try {
   }
 } finally { await browser.close(); }
 await fs.writeFile(`${OUT}/resultados.json`, JSON.stringify(resultados, null, 1));
-const cuenta = (f) => resultados.filter(f).length;
+const cuenta = (f) => resultados.filter((r) => f(r)).length;
 console.log('paginas x viewport:', resultados.length, 'paginas distintas:', new Set(resultados.map((r) => r.ruta)).size);
 console.log('desbordamiento horizontal:', cuenta((r) => r.scrollW > r.vw), '| sobresalen:', cuenta((r) => r.sobresale?.length), '| zoom bloqueado:', cuenta((r) => r.zoomBloqueado),
   '| con objetivos <24px:', cuenta((r) => r.nPequenos), '| objetivos que fallan WCAG 2.5.8:', cuenta((r) => r.objetivosFallan?.length), '| pegados:', cuenta((r) => r.pegados?.length), '| imagenes raras:', cuenta((r) => r.imagenes?.length),
@@ -190,5 +190,8 @@ console.log('desbordamiento horizontal:', cuenta((r) => r.scrollW > r.vw), '| so
   '| errores:', cuenta((r) => r.errores?.length), '| fallos:', cuenta((r) => r.fallo));
 const agr = {};
 for (const r of resultados) for (const k of ['sobresale', 'pequenos', 'objetivosFallan', 'pegados', 'imagenes', 'bloques', 'cortado', 'tapado', 'fijosGrandes', 'errores'])
-  for (const v of r[k] || []) { const clave = k + ' | ' + v.replace(/\d+x\d+/g, 'AxB').replace(/\d{3,}/g, 'N').slice(0, 90); (agr[clave] ||= { n: 0, ej: r.tipo + ' ' + r.ruta }).n++; }
+  for (const v of r[k] || []) { const clave = k + ' | ' + v.replace(/\d+(?:x\d+)?/g, (m) => {
+    if (m.includes('x')) return 'AxB';
+    return m.length >= 3 ? 'N' : m;
+  }).slice(0, 90); (agr[clave] ||= { n: 0, ej: r.tipo + ' ' + r.ruta }).n++; }
 for (const [k, v] of Object.entries(agr).sort((a, b) => b[1].n - a[1].n).slice(0, 40)) console.log(String(v.n).padStart(4), k, '←', v.ej);
