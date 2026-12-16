@@ -59,7 +59,14 @@ MANIFEST_NAME = "eligible-manifest.json"
 # is already indexed on its own, so indexing it again only duplicated
 # results and pushed pagefind/ past its size budget once every author with
 # ≥2 books got a page (tests/test_zone_pagefind_artifact_budget.py).
-EXCLUDE_SELECTORS = "header.site-header, dialog.explore-dialog, footer.site-footer, ul.catalogue-author-books"
+# Ruido que aparecía en los extractos de los resultados (15/12, ronda samuel76): «contenido Novedad8 de abril
+# de 2027Añadir al calendario» eran el enlace «Saltar al contenido», la etiqueta «Novedad» (oculta hasta que
+# el JS la muestra, y pegada a la fecha sin espacio), el enlace «Añadir al calendario» y el « (otra pestaña)»
+# solo para lectores de pantalla que sigue a cada enlace externo. Nadie busca esos textos.
+RUIDO_EXTRACTOS = ("a.skip-link", "[data-release-label]", "a.catalogue-calendar", "a .sr-only")
+EXCLUDE_SELECTORS = ", ".join(
+    ("header.site-header", "dialog.explore-dialog", "footer.site-footer", "ul.catalogue-author-books", *RUIDO_EXTRACTOS)
+)
 
 class RobotsMetaParser(HTMLParser):
     """Read noindex tokens regardless of HTML attribute order or quoting."""

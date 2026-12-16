@@ -600,6 +600,15 @@
       "invariante": "En táctil un :hover no pinta chips ni botones (todo efecto de fondo por :hover va en @media (hover:hover)); la hoja «Género» sube sobre el teclado virtual (visualViewport) y deja a la vista el campo y los resultados; y una pestaña de vista («Próximos») cambia al primer toque aunque el índice tarde o la página se recargue por versión desfasada (el hash manda desde el principio). Caso 16/12 (jefe09): chip azul pegado tras Atrás, hoja bajo el teclado y «Próximos» sin responder en Android.",
       "control": ["qa/catalogo-movil-chip-hoja-pestana.mjs", "tests/test_catalogo_movil_tactil_hover_teclado.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "bump-indice-conserva-skip-worktree",
+      "clase": "ci",
+      "invariante": "Reescribir en el índice un fichero fuera del sparse checkout (bump-asset-version.patch_index_only) vuelve a marcarlo skip-worktree: `git update-index --cacheinfo` quita ese bit, el fichero ausente del disco pasa a verse borrado y el siguiente `git add -A` commitea el borrado. Caso 15/12, PR #2314 (commit 4e1fad29113): el bump de v1-shell.js a ?v=48 en el worktree ligero de samuel58 borró recomendaciones/magia-con-coste, portal-fantasy-espanol y politica-de-recomendaciones, y cayeron 11 checks por missing-source.",
+      "control": [
+        "tests/test_bump_asset_version_ligero.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
