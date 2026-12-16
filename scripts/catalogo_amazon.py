@@ -1714,6 +1714,27 @@ def cover_for(record, fetch_image, convert, typographic):
     return (*typographic(record), False)
 
 
+def relink_published(books, resolve, skip=frozenset()):
+    """Reparación en origen: un libro publicado sin enlace a sello cuyo sello ya tiene ficha se enlaza.
+
+    `resolve(nombre)` es `publisher_for` de la carga. Cubre la clase entera (el sello pudo tener ficha después del alta,
+    o el libro entró cuando su modelo editorial no era enlazable). Idempotente; nunca toca un libro ya enlazado ni
+    inventa fichas: sin ficha, el libro se queda como estaba. Devuelve cuántos enlaza."""
+    count = 0
+    for book in books:
+        if book.get('editorial_slug') or book.get('editorial_catalogo_slug') or not book.get('editorial'):
+            continue
+        if book.get('id') in skip or book.get('estado') != 'publicado':
+            continue
+        found = resolve(book['editorial'])
+        if not found.get('slug'):
+            continue
+        book['editorial_catalogo_slug' if found.get('catalogo') else 'editorial_slug'] = found['slug']
+        book['editorial'] = found['name']
+        count += 1
+    return count
+
+
 def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fetch_amazon_image):
     from reading_catalogue_publishers import display_name
     from reading_intake_core import normalize_text, publisher_slug
@@ -1829,6 +1850,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
             book.clear()
             book.update(before)
             failures.append({'isbn13': book.get('isbn13'), 'fase': 'enlazar', 'motivo': f'{type(exc).__name__}: {exc}'[:200]})
+    relinked = relink_published(catalogue['libros'], publisher_for, set(added))
     apply_derived(catalogue)
     for book_id, (path, image, small, _) in added.items():
         for relative, content in ((path, image), (path.replace('.webp', '-320.webp'), small)):
@@ -1900,7 +1922,7 @@ def aplicar(day, tag, candidates, transform_failures, root=ROOT, fetch_image=fet
     write_json(WORK / f'fallos-{day}.json', report)
     # Con los motivos viajan los nodos que faltan en AMAZON_SUBJECTS y dos ejemplos por motivo: el informe del
     # artefacto es lo único durable de una carga y sin ellos no se puede comprobar si un control rechaza libros válidos.
-    return {'publicados': len(added), 'enlazados': linked, 'fallos': len(failures), 'motivos': report['motivos'],
+    return {'publicados': len(added), 'enlazados': linked, 'sellos_reenlazados': relinked, 'fallos': len(failures), 'motivos': report['motivos'],
             'nodos_sin_mapear': dict(list(report['nodos_sin_mapear'].items())[:40]),
             'ejemplos': {r: items[:2] for r, items in report['ejemplos'].items()}}
 
