@@ -593,6 +593,15 @@
       "invariante": "Un enlace interno a una vista filtrada solo se emite si el filtro puede devolver resultados: «Más del autor» (/recomendaciones/autores/#q=nombre) exige que el autor tenga ficha en el índice de Autores. Caso 16/12 (samuel83): 27 de 60 fichas llevaban a «0 autores».",
       "control": ["tests/test-reading-more-author-link-needs-author-page.py", "qa/enlaces_internos_fichas.py"],
       "estado": "automatica"
+    },
+    {
+      "id": "numero-de-coleccion-no-separa-ediciones",
+      "clase": "relacionados",
+      "invariante": "Una ficha no recomienda otra edición de sí misma: frente al libro propio, el número entre paréntesis separa obras solo si los dos títulos lo llevan («(Game Changers 1)», «(13/20)», «(Books4pocket narrativa)» son colección). Con varias entradas de una saga con la misma clave, la posición se elige por el paréntesis. Caso 16/12 (samuel91): 15 fichas.",
+      "control": [
+        "tests/test_reading_related_books.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
