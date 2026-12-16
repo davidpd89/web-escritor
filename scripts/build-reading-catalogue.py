@@ -18,6 +18,7 @@ import os
 import re
 import unicodedata
 import sys
+import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, quote, quote_plus, urlparse
@@ -4646,9 +4647,35 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, genre
     return original.replace('</main>', block + '</main>', 1)
 
 
+class _Fases:
+    """Tiempo por fase de render_outputs (16/12): una línea por fase en stderr y, en CI, en el resumen del paso."""
+
+    def __init__(self, nombre):
+        self.nombre, self.filas = nombre, []
+        self.inicio = self.ultimo = time.perf_counter()
+
+    def marca(self, fase):
+        ahora = time.perf_counter()
+        self.filas.append((fase, ahora - self.ultimo))
+        self.ultimo = ahora
+        print(f'[{self.nombre}] {fase}: {self.filas[-1][1]:.1f} s', file=sys.stderr, flush=True)
+
+    def cierra(self):
+        total = time.perf_counter() - self.inicio
+        print(f'[{self.nombre}] total: {total:.1f} s', file=sys.stderr, flush=True)
+        resumen = os.environ.get('GITHUB_STEP_SUMMARY')
+        if resumen:
+            with open(resumen, 'a', encoding='utf-8') as fh:
+                fh.write(f'### {self.nombre}: {total:.1f} s\n\n| fase | s |\n|---|---:|\n')
+                fh.writelines(f'| {f} | {t:.1f} |\n' for f, t in self.filas)
+                fh.write('\n')
+
+
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
+    fases = _Fases('render_outputs')
     books = validate(data, root)  # fija OFFERS_SWEEP
+    fases.marca('validar')
     OWN_TEXTS.clear()
     OWN_TEXTS.update(load_own_texts(root))
     AUTHOR_TEXTS.clear()
@@ -4666,34 +4693,42 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     WORK_OF.update(work_of)
     index_categories(data)
     authors = author_records(root)
+    fases.marca('cargar textos, obras y autores')
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
     outputs = {'recomendaciones/index.html': hubs[0], CATALOGUE_INDEX_PATH: catalogue_index(data, hub_ctx)}
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
+    fases.marca('hubs y portada')
     for b in books:
         outputs[url(b).lstrip('/') + 'index.html'] = render_book(data, b, template)
+    fases.marca(f'fichas de libro ({len(books)})')
     active_authors = [a for a in authors if any(a['nombre'] in b['autores'] for b in books)]
     anchor = data_anchor(books)
     for a in active_authors:
         outputs[author_url(a).lstrip('/') + 'index.html'] = render_author(a, data, books, template, active_authors, anchor)
+    fases.marca(f'fichas de autor ({len(active_authors)})')
     catalogue_publishers = all_publisher_records(root)
     author_pages = max(1, math.ceil(len(author_rows(active_authors, books, data, catalogue_publishers, data_anchor(books))) / CATALOGUE_PAGE_SIZE))
     publisher_index_pages = max(1, math.ceil(len(publisher_rows(catalogue_publishers, books, data, data_anchor(books))) / hub_page_size(publisher_hub_spec())))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(active_authors, books, template, data, number, catalogue_publishers)
+    fases.marca(f'índice de autores ({author_pages} páginas)')
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
         outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, authors, catalogue_publishers, author_pages, [c for c, _ in genre_hubs(data, books)], publisher_index_pages)
+    fases.marca('créditos y mapa')
     active_publishers = [p for p in catalogue_publishers if any(book_publisher_slug(b) == p['slug'] for b in books)]
     publisher_pages = {p['slug']: publisher_page_count(p, books) for p in active_publishers}
     for p in active_publishers:
         for number in range(1, publisher_pages[p['slug']] + 1):
             outputs[publisher_page_url(p, number).lstrip('/') + 'index.html'] = render_publisher(p, data, books, template, {a['nombre'] for a in authors}, active_authors, number)
+    fases.marca(f'fichas de sello ({len(active_publishers)})')
     for number in range(1, publisher_index_pages + 1):
         outputs[catalogue_page_url(number, PUBLISHERS_BASE).lstrip('/') + 'index.html'] = render_publishers_index(catalogue_publishers, books, template, data, number)
+    fases.marca(f'índice de sellos ({publisher_index_pages} páginas)')
     hubs = genre_hubs(data, books)
     for c, selected in hubs:
         outputs[genre_url(c).lstrip('/') + 'index.html'] = render_genre(c, selected, data, books, template, hubs, active_authors)
@@ -4701,6 +4736,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     for c, selected in hubs:
         outputs[genre_feed_path(c)] = render_feed('Novedades de ' + _genre_label(c) + ' · David Porto Díaz', genre_url(c), 'Últimos libros de ' + _genre_label(c) + ' publicados, con ficha de edición.', selected, anchor_day, genre_feed_path(c))
     outputs[NEWS_FEED_PATH] = render_feed('Novedades de libros · David Porto Díaz', '/recomendaciones/', 'Últimos libros publicados en el catálogo, con ficha de edición.', books, anchor_day, NEWS_FEED_PATH)
+    fases.marca(f'géneros y feeds ({len(hubs)})')
     if hubs:
         outputs[GENRES_BASE.lstrip('/') + 'index.html'] = render_genres_index(hubs, books, template)
     if week_page := render_week_page(books, data, template, hubs):
@@ -4709,6 +4745,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[DEALS_PATH] = render_deals(books)
     outputs[OFFERS_STATE_PATH] = json.dumps({'schema_version': 1, 'comprobado': OFFERS_SWEEP}) + '\n'
     outputs.update(render_llms(data, books, active_authors, active_publishers, root))
+    fases.marca('semana, ics, ofertas y llms')
     existing = root / 'recomendaciones/libros'
     orphans = [p for p in existing.glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
     orphans += [p for p in (root / 'recomendaciones/pagina').glob('*/index.html') if p.relative_to(root).as_posix() not in outputs]
@@ -4721,6 +4758,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         if stale.relative_to(root).as_posix() not in outputs:
             outputs[stale.relative_to(root).as_posix()] = genre_redirect(stale.parent.name)
             outputs[stale.parent.relative_to(root).as_posix() + '/feed.xml'] = render_feed('Género sin página propia', '/recomendaciones/', 'Este género ya no tiene página propia.', [], data_anchor(books), stale.parent.relative_to(root).as_posix() + '/feed.xml')
+    fases.marca('huérfanas')
     require(not orphans, 'Hay fichas existentes fuera de los datos: revisar retirada/URL antes de eliminarlas')
     # El registro versionado no entra en la huella de materializar: si solo cambia él, la caché de generados
     # devuelve el registro anterior. Un cambio a mano en el registro necesita tocar también una fuente.
@@ -4742,6 +4780,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id':f'reading-page-editorial-{p["slug"]}-{n}','url':publisher_page_url(p, n),'label':f'{p["nombre"]}: página {n}','shortLabel':f'{p["nombre"]} · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':publisher_page_url(p, n).lstrip('/')+'index.html'} for p in active_publishers for n in range(2, publisher_pages[p['slug']] + 1)]
     registry['entries'] = merge_registry(previous, registry['entries'])
     outputs['data/content-registry.json'] = json.dumps(registry, ensure_ascii=False, indent=2) + '\n'
+    fases.marca('registro')
+    fases.cierra()
     return books, outputs
 
 
@@ -4758,6 +4798,7 @@ def main():
     try:
         data = catalogue_store.load(args.data or root / 'data/reading-catalogue.json')
         books, outputs = render_outputs(root, data)
+        comparar = _Fases('comparar con disco')
         drift = []
         for rel, text in outputs.items():
             target = root / rel
@@ -4767,6 +4808,8 @@ def main():
                 if not args.check:
                     target.parent.mkdir(parents=True, exist_ok=True)
                     (target.write_bytes(text.encode('utf-8')) if rel.endswith('.ics') else target.write_text(text, encoding='utf-8', newline='\n'))
+        comparar.marca(f'{len(outputs)} archivos')
+        comparar.cierra()
         require(not args.check or not drift, 'Catálogo desactualizado: ' + ', '.join(drift))
         print(f'Catálogo OK: {len(books)} libros publicados; {len(drift)} archivos {"pendientes" if args.check else "actualizados"}.')
         return 0
