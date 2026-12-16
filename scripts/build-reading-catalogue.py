@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from reading_intake_core import strip_shouting, decode_text_entities
 from reading_titles import display_title, etiqueta_paginas
+from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
 import portada_provisional
@@ -3628,7 +3629,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + esc(trail[-1][0]) + '</li>'
     heading = esc(p['nombre']) if first else esc(p['nombre']) + ': página ' + str(page_number)
     lead = (('<p>' + esc(own['intro']) + '</p>' if own else '') + '<p>' + esc(summary) + '</p>') if first else ('<p>' + esc(summary) + ' <a class="text-action" href="' + publisher_url(p) + '">Volver a la ficha del sello</a></p>')
-    position = ('<p class="catalogue-count-line">Mostrando ' + str(offset + 1) + '–' + str(offset + len(selected)) + ' de ' + str(count) + ' libros.</p>') if pages > 1 else ''
+    position = ('<p class="catalogue-count-line">Mostrando ' + miles(offset + 1) + '–' + miles(offset + len(selected)) + ' de ' + miles(count) + ' libros.</p>') if pages > 1 else ''
     sources = ('<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes'])
                + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
@@ -4412,9 +4413,9 @@ def hub_static_count(rows, noun1, nounn, first, offset, shown):
     próximos lanzamientos» y al cambiar de texto el bloque saltaba 28 px (CLS 0,10 medido el 15/12/2026 en
     /recomendaciones/editoriales/). Las páginas estáticas 2..N sin JS sí llevan el rango."""
     if not first:
-        return f'Mostrando {offset + 1}–{offset + shown} de {len(rows)} {nounn}'
+        return f'Mostrando {miles(offset + 1)}–{miles(offset + shown)} de {miles(len(rows))} {nounn}'
     released = sum(1 for r in rows if r['latest'])
-    return f'{released:,}'.replace(',', '.') + ' ' + (noun1 if released == 1 else nounn)
+    return miles(released) + ' ' + (noun1 if released == 1 else nounn)
 
 
 def render_hub_index(spec, rows, books, template, data, page_number=1):

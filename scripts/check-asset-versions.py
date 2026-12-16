@@ -92,7 +92,7 @@ TRACKED_ASSETS = {
     "v1-reflow-hardening-v7.css": "1",
     "v1-text-resilience-v8.css": "1",
     "v1-shell.css": "21",
-    "v1-shell.js": "50",
+    "v1-shell.js": "51",
     "v1-components.css": "3",
     "v1-families.css": "2",
     "newsletter-general.js": "6",
@@ -183,7 +183,7 @@ TRACKED_ASSETS = {
     "v1-fragments.js": "2",
     "manecillas-funnel.js": "2",
     "manecillas-book.js": "1",
-    "v1-editorial-interior-v4.js": "17",
+    "v1-editorial-interior-v4.js": "18",
     # Guía por zonas: la carga v1-shell.js (GUIA_WEB_SRC) y ella carga Driver.js (DRIVER_JS/DRIVER_CSS).
     "guia-web.js": "9",
     "guia-web.css": "2",
