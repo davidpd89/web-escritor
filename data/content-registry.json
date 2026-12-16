@@ -560866,24 +560866,6 @@
       "sourceFile": "recomendaciones/generos/ciencia-ficcion/index.html"
     },
     {
-      "id": "reading-genre-psicologia",
-      "url": "/recomendaciones/generos/psicologia/",
-      "label": "Libros de psicología",
-      "shortLabel": "Psicología",
-      "type": "article",
-      "territory": "recomendaciones",
-      "parentId": "recommendations-hub",
-      "hubId": "recommendations-hub",
-      "discoverability": "secondary",
-      "audience": [
-        "reader"
-      ],
-      "jobs": [
-        "buscar-lecturas"
-      ],
-      "sourceFile": "recomendaciones/generos/psicologia/index.html"
-    },
-    {
       "id": "reading-genre-derecho",
       "url": "/recomendaciones/generos/derecho/",
       "label": "Libros de derecho",
@@ -560902,10 +560884,10 @@
       "sourceFile": "recomendaciones/generos/derecho/index.html"
     },
     {
-      "id": "reading-genre-relatos",
-      "url": "/recomendaciones/generos/relatos/",
-      "label": "Libros de relatos",
-      "shortLabel": "Relatos",
+      "id": "reading-genre-psicologia",
+      "url": "/recomendaciones/generos/psicologia/",
+      "label": "Libros de psicología",
+      "shortLabel": "Psicología",
       "type": "article",
       "territory": "recomendaciones",
       "parentId": "recommendations-hub",
@@ -560917,7 +560899,7 @@
       "jobs": [
         "buscar-lecturas"
       ],
-      "sourceFile": "recomendaciones/generos/relatos/index.html"
+      "sourceFile": "recomendaciones/generos/psicologia/index.html"
     },
     {
       "id": "reading-genre-economia-y-empresa",
@@ -560936,6 +560918,24 @@
         "buscar-lecturas"
       ],
       "sourceFile": "recomendaciones/generos/economia-y-empresa/index.html"
+    },
+    {
+      "id": "reading-genre-relatos",
+      "url": "/recomendaciones/generos/relatos/",
+      "label": "Libros de relatos",
+      "shortLabel": "Relatos",
+      "type": "article",
+      "territory": "recomendaciones",
+      "parentId": "recommendations-hub",
+      "hubId": "recommendations-hub",
+      "discoverability": "secondary",
+      "audience": [
+        "reader"
+      ],
+      "jobs": [
+        "buscar-lecturas"
+      ],
+      "sourceFile": "recomendaciones/generos/relatos/index.html"
     },
     {
       "id": "reading-genre-ocio-y-aficiones",
@@ -561028,24 +561028,6 @@
       "sourceFile": "recomendaciones/generos/romantasy/index.html"
     },
     {
-      "id": "reading-genre-narrativa-juvenil",
-      "url": "/recomendaciones/generos/narrativa-juvenil/",
-      "label": "Libros de narrativa juvenil",
-      "shortLabel": "Narrativa juvenil",
-      "type": "article",
-      "territory": "recomendaciones",
-      "parentId": "recommendations-hub",
-      "hubId": "recommendations-hub",
-      "discoverability": "secondary",
-      "audience": [
-        "reader"
-      ],
-      "jobs": [
-        "buscar-lecturas"
-      ],
-      "sourceFile": "recomendaciones/generos/narrativa-juvenil/index.html"
-    },
-    {
       "id": "reading-genre-viajes",
       "url": "/recomendaciones/generos/viajes/",
       "label": "Libros de viajes",
@@ -561062,6 +561044,24 @@
         "buscar-lecturas"
       ],
       "sourceFile": "recomendaciones/generos/viajes/index.html"
+    },
+    {
+      "id": "reading-genre-narrativa-juvenil",
+      "url": "/recomendaciones/generos/narrativa-juvenil/",
+      "label": "Libros de narrativa juvenil",
+      "shortLabel": "Narrativa juvenil",
+      "type": "article",
+      "territory": "recomendaciones",
+      "parentId": "recommendations-hub",
+      "hubId": "recommendations-hub",
+      "discoverability": "secondary",
+      "audience": [
+        "reader"
+      ],
+      "jobs": [
+        "buscar-lecturas"
+      ],
+      "sourceFile": "recomendaciones/generos/narrativa-juvenil/index.html"
     },
     {
       "id": "reading-genre-nutricion-y-bienestar",
