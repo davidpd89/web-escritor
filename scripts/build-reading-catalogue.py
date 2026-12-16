@@ -2683,7 +2683,8 @@ def isbn_facts_block(data, b, _pilot=False):
         who = ' de ' + ' y '.join(b['autores'][:2]) if b.get('autores') else ''
         facts.append('<p>' + esc(display_title(b['titulo']) + who) + ', esta edición: ' + esc('; '.join(own)) + '.</p>')
     key = edition_key(b['titulo'])
-    others = [x for x in same_author_books(data, b) if x['id'] != b['id'] and edition_key(x['titulo']) == key][:4]
+    own_key = work_group_key(b['titulo'])
+    others = [x for x in same_author_books(data, b) if x['id'] != b['id'] and work_group_key(x['titulo']) == own_key][:4]
     if others:
         facts.append('<p>' + esc(display_title(b['titulo'])) + ' también se publica en: ' + '; '.join(
             '<a href="' + url(x) + '">' + esc((x.get('edicion') or 'otra edición') + (f" ({x['anio_publicacion']})" if x.get('anio_publicacion') else '')) + '</a>' for x in others) + '.</p>')
@@ -3112,9 +3113,26 @@ def edition_key(title):
     return work_key(title, subtitle=False)
 
 
+# Paréntesis que, enteros, dicen que el libro es OTRA cosa que el texto original: «Odisea (cómic)» no es una edición de
+# «Odisea». Solo el paréntesis completo: «(Mi primer cómic)» es una colección y «Austral Cómic» un sello.
+ADAPTATION_BRACKET = re.compile(r'\((?:comic|novela grafica|manga|graphic novel|adaptad[ao][^)]{0,40}|'
+                                r'version (?:libre|juvenil|infantil)|resumen)\)')
+
+
+def adaptation_kind(title):
+    """'comic', 'novela grafica'… si el título lo marca como adaptación; '' si es el texto de siempre."""
+    hit = ADAPTATION_BRACKET.search(_plain(title))
+    return hit.group(0).strip('()') if hit else ''
+
+
+def work_group_key(title):
+    """Clave de «misma obra»: la de edición más el tipo de adaptación, para que un cómic no cuelgue de la novela."""
+    return edition_key(title), adaptation_kind(title)
+
+
 def edition_subject(title):
     """Lo que dicen los paréntesis que no son marca de edición: «(Química)» → «quimica»; «(Bolsillo)» → ''."""
-    parts = [a or b for a, b in BRACKETS.findall(_plain(title))]
+    parts = [a or b for a, b in BRACKETS.findall(ADAPTATION_BRACKET.sub(' ', _plain(title)))]  # la adaptación ya va en la clave
     return ' '.join(re.sub(r'[^a-z0-9]+', ' ', p).strip() for p in parts if not EDITION_WORDS.search(p)).strip()
 
 
@@ -3124,7 +3142,7 @@ def group_editions(selected):
     Turismo)») son obras distintas; uno solo (una colección, una serie) no separa nada."""
     groups = {}
     for b in selected:
-        groups.setdefault(edition_key(b['titulo']), []).append(b)
+        groups.setdefault(work_group_key(b['titulo']), []).append(b)
     out = []
     for g in groups.values():
         subjects = {edition_subject(b['titulo']) for b in g} - {''}

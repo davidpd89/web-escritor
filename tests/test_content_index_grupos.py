@@ -36,7 +36,7 @@ class Grupos(unittest.TestCase):
         self.assertEqual(self.jobs['plan'], {'uses': './.github/workflows/ci-plan.yml', 'with': {'suite': 'indices'}})
         grupo, omitido = self.jobs['grupo'], self.jobs['omitido']
         self.assertEqual(grupo['needs'], 'plan')
-        self.assertEqual(grupo['if'], '${{ !cancelled() }}', 'plan caído = matriz completa, no grupos saltados')
+        self.assertEqual(grupo['if'], "${{ !cancelled() && needs.plan.outputs.borrador != 'true' }}", 'plan caído = matriz completa, no grupos saltados')
         self.assertEqual(omitido['name'], grupo['name'], 'los checks obligatorios se llaman igual en los dos jobs')
         self.assertEqual(omitido['strategy']['matrix']['grupo'], '${{ fromJSON(needs.plan.outputs.omitidos) }}')
         self.assertIn("needs.plan.outputs.omitidos != '[]'", omitido['if'])

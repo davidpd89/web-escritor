@@ -424,7 +424,7 @@ const readingOffers = (() => {
       box.replaceChildren(); box.hidden = Boolean(box.closest('.catalogue-card')) || !isbn;
       if (box.hidden) continue;
       const ref = document.createElement('a'); ref.target = '_blank'; ref.rel = 'noopener noreferrer'; ref.className = 'catalogue-rating__ref';
-      ref.href = 'https://www.goodreads.com/book/isbn/' + isbn; ref.dataset.ratingState = 'unavailable'; ref.textContent = 'Goodreads · ver opiniones';
+      ref.href = 'https://www.goodreads.com/search?q=' + isbn; ref.dataset.ratingState = 'unavailable'; ref.textContent = 'Goodreads · ver opiniones';
       box.append(ref);
     }
   }

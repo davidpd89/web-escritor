@@ -119,6 +119,27 @@ class CasosRealesDeCuarentena(unittest.TestCase):
         self.assertEqual([o.get('precio_centimos') for o in libro['formatos_compra'] if o['formato'] != 'ebook'], [1515, 503])
         self.assertIsNone(origen.detecta_precios(libro))
 
+    def test_precio_de_vendedor_externo_se_retira_y_un_libro_caro_de_verdad_no(self):
+        # 15/12/2026: «Culpa la tienes tú» a 531,00 € y «Magritte» (tapa blanda) a 1000,00 € en la ficha; los 700 € de
+        # un fotolibro en tapa dura son reales.
+        def libro(formato, precio):
+            return {'id': 'x', 'precios_amazon_revision': '2026-12-13',
+                    'formatos_compra': [{'formato': formato, 'fecha_verificacion': '2026-12-13', 'precio_centimos': precio,
+                                         'precio_referencia_centimos': precio + 100}]}
+        for formato, precio in (('tapa-blanda', 53100), ('tapa-blanda', 100000), ('ebook', 60000), ('tapa-dura', 120000)):
+            malo = libro(formato, precio)
+            self.assertIn('precio sospechoso', origen.detecta_precios(malo, date(2026, 12, 15)), (formato, precio))
+            self.assertEqual(origen.reparar([malo]).get('precios'), 1)
+            self.assertNotIn('precio_centimos', malo['formatos_compra'][0])
+            self.assertNotIn('precio_referencia_centimos', malo['formatos_compra'][0])
+            self.assertIsNone(origen.detecta_precios(malo))
+        for formato, precio in (('tapa-blanda', 49499), ('tapa-dura', 70000), ('ebook', 24898)):
+            bueno = libro(formato, precio)
+            copia = json.loads(json.dumps(bueno))
+            self.assertIsNone(origen.detecta_precios(bueno, date(2026, 12, 15)), (formato, precio))
+            self.assertEqual(origen.reparar([bueno]), {})
+            self.assertEqual(bueno, copia)
+
     def test_fechas_de_precio_se_acotan_y_un_precio_no_entero_se_retira(self):
         libro = {'id': 'x', 'precios_amazon_revision': '2099-01-01',
                  'formatos_compra': [{'formato': 'ebook', 'fecha_verificacion': '2099-02-01', 'precio_centimos': '5,99'},
@@ -263,6 +284,42 @@ class FechaImposible(unittest.TestCase):
         copia = json.loads(json.dumps(bueno))
         self.assertEqual(origen.reparar([bueno]), {})
         self.assertEqual(bueno, copia)
+
+
+class BasuraDeLaFuente(unittest.TestCase):
+    """15/12/2026, lector real: «Sin Prestar Atención: null» (h1 y <title>), «Seguros de responsabilidad Civil:
+    #¡REF! (Estudios…)» y autoras «Bach NULL» / «María del Rosario Acosta López NULL»."""
+    CASOS = (
+        ({'titulo': 'Sin Prestar Atención: null', 'autores': ['Rick Arellano'],
+          'descripcion_breve': 'Sin Prestar Atención: null, de Rick Arellano. Edición de X.'},
+         'Sin Prestar Atención', ['Rick Arellano'], 'Sin Prestar Atención, de Rick Arellano. Edición de X.'),
+        ({'titulo': 'Seguros de responsabilidad Civil: #¡REF! (Estudios y Comentario)', 'autores': ['Abel B. Veiga Copo'],
+          'descripcion_breve': 'Seguros de responsabilidad Civil: #¡REF! (Estudios y Comentario), de Abel B. Veiga Copo. Edición de X.'},
+         'Seguros de responsabilidad Civil (Estudios y Comentario)', ['Abel B. Veiga Copo'],
+         'Seguros de responsabilidad Civil (Estudios y Comentario), de Abel B. Veiga Copo. Edición de X.'),
+        ({'titulo': 'Cerrar sesión (La otra h)', 'autores': ['Bach NULL'],
+          'descripcion_breve': 'Cerrar sesión (La otra h), de Bach NULL. Edición de La Otra H.'},
+         'Cerrar sesión (La otra h)', ['Bach'], 'Cerrar sesión (La otra h), de Bach. Edición de La Otra H.'),
+    )
+
+    def test_se_quita_la_basura_con_el_mismo_detector_del_contrato(self):
+        for libro, titulo, autores, breve in self.CASOS:
+            self.assertTrue(origen.detecta_basura_fuente(libro), libro['titulo'])
+            self.assertEqual(origen.reparar([libro]).get('basura_fuente'), 1)
+            self.assertEqual((libro['titulo'], libro['autores'], libro['descripcion_breve']), (titulo, autores, breve))
+            self.assertIsNone(origen.detecta_basura_fuente(libro))
+            self.assertNotIn('basura_fuente', origen.reparar([libro]))  # idempotente
+
+    def test_lo_que_parece_basura_pero_es_del_libro_no_se_toca(self):
+        for titulo, autor in (('Nulo y vacío: la nada', 'Dr. Null'), ('El número null en medio', 'Ana Pérez')):
+            libro = {'titulo': titulo, 'autores': [autor], 'descripcion_breve': f'{titulo}, de {autor}. Edición de X.'}
+            copia = json.loads(json.dumps(libro))
+            self.assertIsNone(origen.detecta_basura_fuente(libro), titulo)
+            origen.reparar([libro])
+            self.assertEqual(libro, copia)
+
+    def test_nunca_deja_un_titulo_en_blanco(self):
+        self.assertEqual(origen.sin_basura_de_fuente('#REF!'), '#REF!')
 
 
 class Aprendizaje(unittest.TestCase):
