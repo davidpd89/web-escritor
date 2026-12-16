@@ -131,11 +131,32 @@ def test_workflow_en_sombra_no_puede_escribir():
     # GitHub descarta los cron: la pasada también arranca por push a main y al terminar la puerta obligatoria.
     on = wf.split('\npermissions:')[0]
     assert re.search(r"^  push:\s*\n\s+branches: \[main\]", on, re.M)
-    assert re.search(
-        r"^  workflow_run:\s*\n\s+workflows: \['Required merge gate'\]\s*\n\s+types: \[completed\]", on, re.M)
+    # Sin workflow_run (tests/test-workflow-run-solo-main.py lo veta sin `branches: [main]`): la puerta lo lanza por dispatch.
+    sin_comentarios = '\n'.join(l for l in on.splitlines() if not l.lstrip().startswith('#'))
+    assert 'workflow_run' not in sin_comentarios
+    assert re.search(r"^  workflow_dispatch:", sin_comentarios, re.M)
     # Con esos disparadores, el token sigue siendo de solo lectura (permisos globales y ningún job los amplía).
     assert not re.search(r'(contents|pull-requests|actions|issues|checks): write', wf.split('\njobs:')[0])
     assert not re.search(r'^\s+permissions:\s*\n(\s+[\w-]+: .*\n)*?\s+[\w-]+: write', wf.split('\njobs:')[1], re.M)
+
+
+def test_puerta_dispara_el_controlador_con_dispatch_y_actions_write_solo_en_ese_job():
+    """ADR 0008 F1: al acabar en verde la puerta, un job final lanza el controlador sobre main (workflow_dispatch)."""
+    import yaml
+    wf = yaml.safe_load((ROOT / '.github/workflows/required-merge-gate.yml').read_text(encoding='utf-8'))
+    job = wf['jobs']['disparar-controlador']
+    assert job['needs'] == 'required-merge-gate'
+    assert "needs.required-merge-gate.result == 'success'" in job['if']
+    assert job['permissions'] == {'actions': 'write'}
+    cmds = [p['run'] for p in job['steps']]
+    assert cmds == ['gh workflow run merge-controller.yml --ref main --repo "$GITHUB_REPOSITORY"']
+    assert job['steps'][0]['env'] == {'GH_TOKEN': '${{ secrets.GITHUB_TOKEN }}'}
+    # Ningún otro job tiene escritura y este no hace checkout (no ejecuta código de la PR).
+    assert wf['permissions'].get('actions') == 'read'
+    for nombre, otro in wf['jobs'].items():
+        if nombre != 'disparar-controlador':
+            assert 'write' not in (otro.get('permissions') or {}).values(), nombre
+    assert not any('uses' in p for p in job['steps'])
 
 
 def test_esperado_es_json_valido():
