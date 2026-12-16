@@ -24,3 +24,10 @@ referencias y dos PR dan hashes distintos); un merge driver tampoco (GitHub no l
 - Retirar `asset-version-hashes.json`, bump manual, contrato del dist y service worker (ADR).
 - Mirar el rojo de content-indexes de #2347.
 - Worktree `.worktrees/jefe02` conservado (PR sin fusionar). `scripts/worktrees.py` no existe en el main local (desactualizado); se usó la copia de origin/main con WEB_ESCRITOR_REPO.
+
+## Continuación (16/12, sesión 2)
+- #2353: sin ningún check en `failure` en 0360bea18ec (comprobado con `gh run list --commit`); la cola de CI sigue saturada y los obligatorios (content-indexes, pa11y, reflow, public-artifact-contract, merge gate) seguían pendientes tras 18 min de espera con `esperar_requeridos.py`. NO está fusionada: pendiente.
+- #2347 (samuel93): la colisión real era doble: `asset-version-hashes.json` en conflicto (solo el sha256) y `reading-catalogue.js` ya en `?v=95` en main por otra PR (ef7fe2d) con contenido distinto, así que `check-asset-versions --solo-versionado` fallaba. Arreglo: merge de origin/main, `bump-asset-version.py reading-catalogue.js 96` (3 referencias), commit 8456bec6fbc empujado. Ahora BLOCKED (antes DIRTY). Tests locales OK (41 + test-novedades-ultimos-30-dias). Esta colisión es la clase que #2353 elimina.
+- content-indexes de #2347: la ejecución sobre 8456bec (run 49750001969) seguía pendiente; no se puede decir si el rojo era real. Pendiente de ver el resultado y, si falla, regenerar con el `build-*.py --check` que indique el log.
+- #2336: estado UNKNOWN en la última consulta (antes BLOCKED); sin tocar.
+- Worktree `.worktrees/jefe02` conservado (#2353 sin fusionar).
