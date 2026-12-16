@@ -5,12 +5,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const base = BASES[process.argv[2]];
 if (!base) { console.error('Primer argumento: publicada o local'); process.exit(2); }
-const nombre = path.basename(process.argv[3] || 'ediciones-formatos-lector.json');
-if (['', '.', '..'].includes(nombre)) { console.error('Nombre de informe no válido'); process.exit(2); }
+const salidaInforme = rutaInforme(process.argv[3], 'ediciones-formatos-lector.json');
 const SAMPLE = 60;
 
 const dir = 'data/reading-catalogue/libros';
@@ -76,8 +76,7 @@ try {
 } finally {
   await browser.close();
 }
-fs.mkdirSync('qa-artifacts', { recursive: true });
-fs.writeFileSync(path.join('qa-artifacts', nombre), JSON.stringify({ base, fichas: pick.length, problems }, null, 1));
+fs.writeFileSync(salidaInforme, JSON.stringify({ base, fichas: pick.length, problems }, null, 1));
 console.log(`${pick.length} fichas, ${problems.length} problemas`);
 for (const p of problems.slice(0, 40)) console.log(`- ${p.slug}: ${p.msg}`);
 process.exit(problems.length ? 1 : 0);
