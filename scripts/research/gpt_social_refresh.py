@@ -133,12 +133,19 @@ def materializar_fichas() -> None:
     RRSS (tools/pinterest_landing.py) enlaza cada pin a la ficha que encuentra en este checkout. Tras el corte de la
     fase 5 las fichas ya no se versionan y el `reset --hard` del runner las borraría; sin ellas, el pin cae al enlace
     genérico. Antes del corte es un no-op. Nunca tumba el refresco: un fallo solo se anota.
+
+    --asegurar-dia y no --asegurar: el commit social (clon aparte, solo redes-sociales/social-metrics.json) no necesita
+    los generados, y los pines solo necesitan que la ficha exista. Con --asegurar cada `reset --hard` a un main con
+    data/** nuevo reconstruía el catálogo entero (~3,2 GB, ~20 min) cuatro veces al día; así, una vez por día de Madrid.
     """
     script = REPO / "scripts" / "materializar_generados.py"
     try:
-        r = subprocess.run([sys.executable, str(script), "--asegurar"], cwd=REPO, capture_output=True, text=True,
+        r = subprocess.run([sys.executable, str(script), "--asegurar-dia"], cwd=REPO, capture_output=True, text=True,
                            encoding="utf-8", errors="replace", timeout=3600)
-        log("materializar: ok" if r.returncode == 0 else f"materializar falló rc={r.returncode}: {r.stderr[-400:]}")
+        # El último paso impreso en stdout («  build-x.py») nombra el builder que falló; el final de stderr no lo dice.
+        paso = (r.stdout or "").strip().splitlines()[-1:] or ["?"]
+        log("materializar: ok" if r.returncode == 0 else
+            f"materializar falló rc={r.returncode} en {paso[0].strip()}: {r.stderr[-400:]}")
     except (OSError, subprocess.SubprocessError) as exc:
         log(f"materializar falló: {exc}")
 

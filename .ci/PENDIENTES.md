@@ -64,7 +64,7 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 - Falta: formato de etiquetas de género (esperar referencias de portodiaz y que David elija), testeo móvil de filtros en producción tras deploy, huecos Kindle/Audible con enlaces propios, avisar a David.
 
 ## REVISAR 17/12 (no olvidar)
-- [ ] Medir otra vez la CI: python .ci/medir-ci.py. Hipotesis:  0e fallos de Required merge gate bajo de 55 % (12/22) a <25 % con el hook pre-push (.git/hooks/pre-push, automatico en todos los worktrees). Si no baja, revisar con esos datos.
+- [x] Medir otra vez la CI: python .ci/medir-ci.py. Hipotesis:  0e fallos de Required merge gate bajo de 55 % (12/22) a <25 % con el hook pre-push (.git/hooks/pre-push, automatico en todos los worktrees). Si no baja, revisar con esos datos. RESULTADO 16/12: hipotesis NO confirmada (fallos gate 24 % antes vs 28 % despues; PR con >=1 fallo 23 % vs 34 %; push->verde mediana 34 -> 166 min; cola 110 vs 9 en curso). Ver .ci/medir-ci-prepush-2026-12-16.md
 - [ ] 18/12 CI descongelada: por que el gate tarda 42 min; docs-only sin Reflow/Pa11y/Lighthouse; merge queue para choques tipo #2250/#2255. Un cambio cada vez, con cifra previa.
 - [ ] Codex sin cuota (usage_limit_exceeded 14/12): mirar ~/.codex/sessions por rate_limits cada cierto tiempo; la tarea tarea-codex-catalogo-movil.txt sigue sin ejecutar. → 15/12: la tarea del catálogo móvil pasa a samuel53 (tras #2302).
 - [x] (15/12: ya en main) Informe .ci/cuello-botella-ci-2026-12-14.md y .ci/medir-ci.py sin commitear: subirlos dentro de la proxima PR de codigo.
@@ -112,12 +112,14 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 - [x] #2302 DIRTY (15/12 17:05): conflicto de ?v= con main (CSS 105 en las dos ramas) → fusionado main, CSS a v=106, JS 94; pre-push ok.
 - [x] samuel66 (claude 28968): causa real de PD /prensa (25), RB con aviso de caché (13) y ~19 sueltos; arreglo en scripts/tests. → PR #2318 (solo informe): /prensa cerrado por #2142 (huella de assets); RB: 85 runs clasificados, aviso de caché benigno, único vigente = guía (#2317, que es editoriales y no autores como copia el informe). Sin diagnosticar: «hash de página ≠ página mostrada».
 - [ ] samuel67 (claude 6928): clase del fallo de #2317 — selectores muertos en TODAS las zonas de guia-web.js, test sin red contra los generadores y FALLO con página y ancho en qa/guia-web-browser.mjs. → MUERTO a las 17:20 por límite de 5 h de samuel; se relanza solo a las 20:42 (C:/tmp/relanzar_2042.ps1).
-- [ ] samuel68 (tarea-samuel68.txt): diagnosticar «hash de página ≠ página mostrada» (fuzz del catálogo, 3 runs) → en cola, arranca a las 20:42 con samuel67.
+- [x] NO REPRODUCIBLE: samuel68 (tarea-samuel68.txt): diagnosticar «hash de página ≠ página mostrada» (fuzz del catálogo, 3 runs). [jefe19 16/12: NO reproducido en 60 secuencias × 20 pasos con 6 semillas ni con carrera forzada; sin diagnosticar, ver .ci/hash-pagina-fuzz-2026-12-16.md]
 - [ ] 15/12 17:20 samuel al límite de 5 h (renueva 20:40): s61/s64/s65 se pararán en su próximo turno → revisar a las 20:45 y relanzarlos con «continúa» sobre su worktree. davidpd89 al 56 % semanal (tope 60 %), portodiaz y codex sin cuota.
 - [x] 15/12 17:45 #2314 rojo = COPY TILDES sobre un rótulo Anterior/Siguiente cortado a 160 car. («…La Unica Linea…» perdía la palabra en mayúscula siguiente). Arreglado en origen en check-copy-tildes (commit 99f925f2778) + test; pendiente que pase su CI.
 - [ ] #2285 (datos 15/12) rojo = 10 fotos de autor enlazadas sin fichero (run 49441665706). Causa ya arreglada en main por #2286 (soltar_fotos_sin_fichero). No parchear a mano: la carga 15→16/12 genera la nueva PR; entonces cerrar #2285 como sustituida.
 - [ ] 15/12 20:00 ARQUITECTURA CI (prioridad 1, pedido de David): solución total y duradera, no parches. Causa estructural: lo obligatorio por PR son ~22 jobs (gate 12 + content-indexes 3 + Pa11y 4 + Reflow 2 + Lighthouse + visual) con 20 runners de cuenta -> techo ~4 pushes de PR/h. Método skill cambio-arquitectura: GPT High (r-ci-arq-1) + crítica, ADR 0008, fases con cuarentena/paridad, contratos sobre YAML, métrica diaria con aviso. Sin tocar workflows hasta el ADR.
 - [x] 15/12 19:45 #2314 segundo rojo: v1-shell.js sin subir ?v= -> 48 (4e1fad29113). Run zombi 43671627810 ya estaba terminado.
+- [x] 16/12 DECISIÓN TOMADA: el mínimo de autores para ficha se queda en 2 (no bajar a 1 libro). Bajarlo supondría unas 19.000 fichas finas de un solo libro, con peor SEO y más peso del sitio; los autores de 1 libro siguen en texto.
+- [ ] 16/12 b6: sellos con ficha existente se enlazan aunque su modelo sea «por verificar»/«coedición»/«mixto» (include_existing en la carga). Los 102 libros ya publicados se relinkean con la carga/Actions, no a mano. Informe .ci/b6-enlazar-sellos-existentes-2026-12-16.md
 
 ## Jefe 16/12
 - [ ] Fusionar RRSS #251 (enlace de Pinterest, con la sesión del Edge 9227).

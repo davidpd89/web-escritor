@@ -1,0 +1,9 @@
+{
+  "id": "formatos-se-buscan-al-salir",
+  "clase": "carga",
+  "invariante": "Los formatos de un libro (Kindle, audiolibro) se vuelven a buscar el día de su salida y a las dos semanas, no solo cada 90 días desde la última búsqueda: Amazon los da de alta al publicarse y un libro buscado meses antes (anunciado) salía sin ellos hasta el trimestre siguiente («Los fuegos de Diciembre», 10/12).",
+  "control": [
+    "tests/test_reading_amazon_market.py"
+  ],
+  "estado": "automatica"
+}
