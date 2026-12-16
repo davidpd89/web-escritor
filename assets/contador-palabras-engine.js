@@ -18,7 +18,7 @@
 
   // Se cuentan los caracteres que ve el escritor, no unidades UTF-16: un emoji pesa 1, no 2.
   // Sin marcas combinantes, ZWJ, selectores de variaci\u00F3n ni pares sustitutos, longitud = caracteres.
-  const NEEDS_SEGMENTING = /[\u0300-\u036F\u200D\uFE00-\uFE0F\uD800-\uDFFF]/;
+  const NEEDS_SEGMENTING = /[\u0300-\u036F\u200D\uD800-\uDFFF]|[\uFE00-\uFE0F]/;
   const SEGMENTER = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('es', { granularity: 'grapheme' }) : null;
   function visibleLength(str) {
     if (!NEEDS_SEGMENTING.test(str)) return str.length;
