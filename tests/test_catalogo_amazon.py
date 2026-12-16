@@ -1681,3 +1681,44 @@ class InformeArtefactoTest(unittest.TestCase):
         self.assertIn('guardar_informe_artefacto(report, args.dia, args.fase)', (raiz / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8'))
         flujo = (raiz / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
         self.assertIn('path: .ci/reading-intake/', flujo)
+
+
+class ReenlazarPublicados(unittest.TestCase):
+    """b6 (16/12): la carga repara los libros ya publicados cuyo sello tiene ficha y les falta el enlace."""
+
+    def resolver(self, name):
+        fichas = {
+            'Amarante': {'name': 'Amarante', 'slug': 'amarante'},
+            'Épeiron': {'name': 'Épeiron', 'slug': 'epeiron', 'catalogo': True},
+        }
+        return fichas.get(name, {'name': name, 'slug': None})
+
+    def libros(self):
+        return [
+            {'id': 'a', 'estado': 'publicado', 'editorial': 'Amarante'},
+            {'id': 'b', 'estado': 'publicado', 'editorial': 'Épeiron'},
+            {'id': 'c', 'estado': 'publicado', 'editorial': 'Sin ficha'},
+            {'id': 'd', 'estado': 'publicado', 'editorial': 'Amarante', 'editorial_slug': 'otro'},
+            {'id': 'e', 'estado': 'borrador', 'editorial': 'Amarante'},
+            {'id': 'f', 'estado': 'publicado', 'editorial': 'Amarante'},
+        ]
+
+    def test_enlaza_toda_la_clase_y_deja_lo_demas(self):
+        libros = self.libros()
+        self.assertEqual(ca.relink_published(libros, self.resolver, skip={'f'}), 2)
+        por_id = {b['id']: b for b in libros}
+        self.assertEqual(por_id['a']['editorial_slug'], 'amarante')
+        self.assertEqual(por_id['b']['editorial_catalogo_slug'], 'epeiron')
+        self.assertNotIn('editorial_slug', por_id['b'])
+        for sin_cambio in 'cdef':
+            self.assertEqual(por_id[sin_cambio].get('editorial_slug'), {'d': 'otro'}.get(sin_cambio))
+            self.assertNotIn('editorial_catalogo_slug', por_id[sin_cambio])
+
+    def test_es_idempotente(self):
+        libros = self.libros()
+        ca.relink_published(libros, self.resolver)
+        self.assertEqual(ca.relink_published(libros, self.resolver), 0)
+
+    def test_aplicar_lo_ejecuta_en_la_carga(self):
+        fuente = (Path(__file__).resolve().parents[1] / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8')
+        self.assertIn("relink_published(catalogue['libros'], publisher_for, set(added))", fuente)
