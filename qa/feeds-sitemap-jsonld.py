@@ -41,9 +41,12 @@ def nombre_informe(arg: str) -> str:
     nombre = Path(arg).name
     if nombre in ("", ".", ".."):
         raise SystemExit("nombre de informe no válido")
-    carpeta = Path(os.environ.get("QA_ARTIFACTS", "qa-artifacts"))
+    carpeta = Path(os.environ.get("QA_ARTIFACTS", "qa-artifacts")).resolve()
     carpeta.mkdir(parents=True, exist_ok=True)
-    return str(carpeta / nombre)
+    destino = (carpeta / nombre).resolve()
+    if not destino.is_relative_to(carpeta):   # Sonar S8707: la ruta de argv se acota a la carpeta de informes
+        raise SystemExit("nombre de informe fuera de la carpeta de artefactos")
+    return str(destino)
 
 
 class _SinRedireccion(urllib.request.HTTPRedirectHandler):
