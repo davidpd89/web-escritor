@@ -199,6 +199,25 @@ class CasosReales(unittest.TestCase):
         origen.reparar([otro], recuperadores=[lambda b: {'titulo': 'Mar', 'autores': ['Luis Gil']}])
         self.assertEqual(otro['titulo'], 'Mar')
 
+    def test_la_cuarentena_pasa_la_fuente_por_isbn_al_reparador(self):
+        """16/12: isbn-9781329655430 («A», autor «a») volvía a cuarentena cada noche porque repair_normalizar no pasaba
+        ningún recuperador a reparar(): la fuente por ISBN existía pero nadie la usaba."""
+        llamadas = []
+
+        def fuente(book):
+            llamadas.append(book['isbn13'])
+            return {'titulo': 'Aire de otoño', 'autores': ['Ana Pérez']}
+        libro = _libro_vacio()
+        anterior = reading_quarantine.RECUPERADORES
+        reading_quarantine.RECUPERADORES = (fuente,)
+        try:
+            reading_quarantine.repair_normalizar([libro], ROOT, '2026-12-16')
+        finally:
+            reading_quarantine.RECUPERADORES = anterior
+        self.assertEqual(llamadas, ['9781329655430'])
+        self.assertEqual((libro['titulo'], libro['autores']), ('Aire de otoño', ['Ana Pérez']))
+        self.assertEqual(origen.sin_reparar(libro), [])
+
     def test_titulo_vacio_sin_fuente_sigue_a_cuarentena_y_la_fuente_caida_no_tumba(self):
         def caida(book):
             raise OSError('sin red')
