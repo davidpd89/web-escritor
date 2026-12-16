@@ -359,6 +359,7 @@ const readingOffers = (() => {
   };
   const exactDay = s => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return NaN; const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s ? t : NaN; };
   const ageDays = s => (Date.parse(today() + 'T00:00:00Z') - exactDay(s)) / 86400000;
+  const daysAgo = n => new Date(Date.parse(today() + 'T00:00:00Z') - n * 86400000).toISOString().slice(0, 10);
   const isNew = (s, window) => { const days = ageDays(s); return window === 'proximamente' ? days < 0 : days >= 0 && (window === '15' ? days < 15 : days <= Number(window)); };
   function renderNovelty(scope = root) {
     for (const label of scope.querySelectorAll('[data-release-label]')) {
@@ -858,7 +859,7 @@ const readingOffers = (() => {
     const steps = [
       {key: 'grupo', question: '¿Qué tipo de libro buscas?', options: () => optionsFrom('grupo')},
       {key: 'novedad', question: '¿Buscas algo recién publicado?', options: () => [
-        {label: 'Sí, de los últimos 30 días', values: {desde: new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10)}},
+        {label: 'Sí, de los últimos 30 días', values: {desde: daysAgo(30)}},
         {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
       {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
       {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
