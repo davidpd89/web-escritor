@@ -1,53 +1,16 @@
 {
- "dia": "2026-12-15",
+ "dia": "2026-12-16",
  "intentos": [
   {
-   "run": 49401953712,
-   "intento": 1,
-   "sha": "72e89a299b6ff4e633f73c810fe5793b720e6a4d",
-   "motivo": "manual",
-   "inicio": "2026-12-14T23:06:41Z",
-   "fin": "2026-12-15T02:56:42Z",
-   "resultado": "aplazado",
-   "clase": null,
-   "firma": null,
-   "codigo": "e680e2f9465addb73aabacfdbcdd0531bb881081"
-  },
-  {
-   "run": 49428211342,
-   "intento": 1,
-   "sha": "ae2acbb72d300483d1f70b66370303e00128badc",
+   "run": null,
+   "intento": null,
+   "sha": null,
    "motivo": "cadena",
-   "inicio": "2026-12-15T02:57:21Z",
-   "fin": "2026-12-15T03:00:41Z",
-   "resultado": "fallido",
+   "inicio": "2026-12-16T01:09:03Z",
+   "fin": null,
+   "resultado": "pendiente",
    "clase": null,
-   "firma": null,
-   "codigo": "e5b59cd1e4e2f5bcb50530f154b8544e03cac72b"
-  },
-  {
-   "run": 49441665706,
-   "intento": 1,
-   "sha": "ed16bc7571e58bed07c10a3c285dbea241e69bac",
-   "motivo": "reintento",
-   "inicio": "2026-12-15T03:03:23Z",
-   "fin": "2026-12-15T05:42:19Z",
-   "resultado": "fallido",
-   "clase": null,
-   "firma": null,
-   "codigo": "5b6a5e0b9b620cc2a97bb8d9eee68f7ff07da80c"
-  },
-  {
-   "run": 49645048410,
-   "intento": 1,
-   "sha": "623755e2220cf009658aacd2d35d5afd2a1bb175",
-   "motivo": "cron",
-   "inicio": "2026-12-15T21:19:09Z",
-   "fin": "2026-12-16T01:09:00Z",
-   "resultado": "aplazado",
-   "clase": null,
-   "firma": null,
-   "codigo": "00e2abfd40e8a7e53e1eb9afb3751b2a19a00be4"
+   "firma": null
   }
  ]
 }
