@@ -32,6 +32,7 @@ from typing import Callable, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
+from reading_amazon_market import precio_de_socio_audible  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, sin_basura_de_fuente,  # noqa: E402
@@ -261,6 +262,8 @@ def precio_incumple(book, option, hoy=None):
         return 'precio no entero'
     if precio_fuera_de_rango(precio, option.get('formato')):
         return 'precio sospechoso'
+    if precio_de_socio_audible(option.get('formato'), precio, option.get('precio_referencia_centimos')):
+        return 'precio de socio de Audible'
     return None
 
 
@@ -290,6 +293,11 @@ def repara_precios(book, ctx, hoy=None):
             opcion['fecha_verificacion'] = revision.isoformat()
             cambios += 1
         precio = opcion['precio_centimos']
+        if precio_de_socio_audible(opcion.get('formato'), precio, opcion.get('precio_referencia_centimos')):
+            # El precio público (sin suscripción) es la referencia que da Amazon: se publica ese, sin «descuento».
+            opcion['precio_centimos'] = opcion.pop('precio_referencia_centimos')
+            cambios += 1
+            continue
         if not isinstance(precio, int) or isinstance(precio, bool) or precio_fuera_de_rango(precio, opcion.get('formato')):
             opcion.pop('precio_centimos')
             opcion.pop('precio_referencia_centimos', None)  # una referencia sin precio no se puede mostrar
