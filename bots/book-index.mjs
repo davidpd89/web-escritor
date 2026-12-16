@@ -31,7 +31,8 @@ export function expandirIndice(manifiesto, trozos) {
         fecha: r.f ?? null,
         formatos,
         amazon: r.x ?? `https://www.amazon.es/s?k=${r.i.replace(/^isbn-/, '')}&tag=${AFILIADO}`,
-        web: `${web}/lecturas/#q=${encodeURIComponent(r.t)}`,
+        // La ficha publicada; /lecturas/ es una fixture que no se publica (404, #2352).
+        web: r.u ? `${web}/recomendaciones/libros/${r.u}/` : `${web}/recomendaciones/`,
         portada,
       });
     }

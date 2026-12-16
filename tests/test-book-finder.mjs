@@ -11,7 +11,7 @@ const titulos = (q, o = {}) => buscar(indice, q, { hoy, ...o }).resultados.map(r
 
 // Reconstrucción de lo que el índice no guarda.
 const coraline = indice.libros[0];
-assert.equal(coraline.web, "https://davidportodiaz.com/lecturas/#q=Coraline");
+assert.equal(coraline.web, "https://davidportodiaz.com/recomendaciones/libros/coraline/");
 assert.equal(coraline.formatos.ebook.url, "https://www.amazon.es/dp/B0H1X9ZQT8?tag=davidporto-21&linkCode=ogi&th=1&psc=1");
 assert.equal(coraline.portada, "https://almacen.example/portadas/coraline-9788498382372.webp", "portada con nombre propio");
 assert.equal(coraline.amazon, "https://www.amazon.es/dp/8498382378?tag=davidporto-21", "enlace propio se conserva");
@@ -88,7 +88,7 @@ if (fs.existsSync(new URL("recomendaciones/bot-books.json", raiz))) {
   const real = await descargarIndice("https://davidportodiaz.com/recomendaciones/bot-books.json", dePrueba);
   assert.ok(real.libros.length > 100, "índice vacío o incompleto: python scripts/build-bot-index.py");
   for (const b of real.libros) {
-    assert.ok(b.titulo && b.web.startsWith("https://davidportodiaz.com/lecturas/#q="), b.id);
+    assert.ok(b.titulo && b.web === `https://davidportodiaz.com/recomendaciones/libros/${b.web.split("/").at(-2)}/` && !b.web.includes("/lecturas/"), b.id);
     assert.match(b.amazon || "", /^https:\/\/www\.amazon\.es\//, `${b.id} sin enlace de Amazon`);
     for (const f of Object.values(b.formatos)) assert.match(f.url, /tag=davidporto-21/, `${b.id}: enlace sin tag de afiliado`);
     for (const c of b.categorias) assert.ok(real.categorias[c], `${b.id}: categoría ${c} sin nombre`);
@@ -99,3 +99,7 @@ if (fs.existsSync(new URL("recomendaciones/bot-books.json", raiz))) {
 }
 
 console.log("test-book-finder: PASS");
+
+// /lecturas/ es una fixture con noindex que no se publica: ningún texto del bot puede enviar allí (da 404).
+assert.ok(!formatear(buscar(indice, "xyzzy-no-existe", { hoy }), "xyzzy").includes("/lecturas/"));
+assert.ok(!formatear(buscar(indice, "novela", { hoy, limite: 1 }), "novela").includes("/lecturas/"));

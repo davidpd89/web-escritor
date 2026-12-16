@@ -6,7 +6,7 @@
  *   POST /telegram  Webhook del bot de Telegram (mensajes privados, /buscar y modo inline).
  *
  * El catálogo se lee de la web publicada (recomendaciones/bot-books.json y sus trozos), así el bot siempre
- * recomienda lo mismo que hay en /lecturas/ sin desplegar nada nuevo.
+ * recomienda lo mismo que hay en /recomendaciones/ sin desplegar nada nuevo.
  *
  * Secretos (wrangler secret put …), nunca en el repositorio:
  *   DISCORD_PUBLIC_KEY        clave pública de la aplicación (hex), para verificar Ed25519
@@ -77,7 +77,7 @@ function embedsDiscord({ resultados }) {
     description: recorte(libro.sinopsis, 300) + (razones.length ? `\n\n*${razones.join(' · ')}*` : ''),
     author: { name: recorte(libro.autores.join(', '), 250) },
     thumbnail: libro.portada ? { url: libro.portada } : undefined,
-    fields: compra ? [{ name: 'Desde', value: `${(compra.precio / 100).toFixed(2).replace('.', ',')} € · ${compra.formato.replace('-', ' ')}`, inline: true }, { name: 'En la web', value: `[Ver en lecturas](${libro.web})`, inline: true }] : [{ name: 'En la web', value: `[Ver en lecturas](${libro.web})`, inline: true }],
+    fields: compra ? [{ name: 'Desde', value: `${(compra.precio / 100).toFixed(2).replace('.', ',')} € · ${compra.formato.replace('-', ' ')}`, inline: true }, { name: 'En la web', value: `[Ver en la web](${libro.web})`, inline: true }] : [{ name: 'En la web', value: `[Ver en la web](${libro.web})`, inline: true }],
     color: 0xb4532a,
   }));
 }

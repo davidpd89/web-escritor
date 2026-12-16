@@ -9,10 +9,10 @@ export const manifiesto = {
   trozos: [{ ruta: "/recomendaciones/bot-books/00.json", libros: 5 }, { ruta: "/recomendaciones/bot-books/01.json", libros: 5 }],
 };
 // categorias por posición: 0 adultos, 1 fantasia, 2 infantil, 3 misterio-y-thriller, 4 romance, 5 terror
-const L = (i, t, a, s, c, extra = {}) => ({ i, t, a, s, c, ...extra });
+const L = (i, t, a, s, c, extra = {}) => ({ i, t, a, s, c, u: i, ...extra });
 export const trozos = [
   { schema_version: 2, trozo: 0, libros: [
-    L("lib-0001", "Coraline", ["Neil Gaiman"], "Una niña descubre una puerta a otro mundo con otra madre.", [1, 2, 5], { e: 9, f: "2020-05-01", p: { ebook: [599, DP("B0H1X9ZQT8")] }, x: "https://www.amazon.es/dp/8498382378?tag=davidporto-21", o: "0:coraline-9788498382372.webp" }),
+    L("lib-0001", "Coraline", ["Neil Gaiman"], "Una niña descubre una puerta a otro mundo con otra madre.", [1, 2, 5], { u: "coraline", e: 9, f: "2020-05-01", p: { ebook: [599, DP("B0H1X9ZQT8")] }, x: "https://www.amazon.es/dp/8498382378?tag=davidporto-21", o: "0:coraline-9788498382372.webp" }),
     L("isbn-9780000000002", "El método Wilson", ["Neill Wilson"], "Un detective investiga un crimen en Madrid.", [0, 3], { f: "2026-09-01", p: { "tapa-blanda": [1200, DP("8425375045")] }, o: 0 }),
     L("isbn-9780000000003", "Sombras en la niebla", ["Ana Uno"], "Thriller de suspense con un asesino en serie.", [0, 3], { f: "2019-01-01", p: { ebook: [499, DP("B0AAAAAAA1")] }, o: 0 }),
     L("isbn-9780000000004", "La noche del cazador", ["Ana Uno"], "Otro thriller de la misma autora, con intriga y crimen.", [0, 3], { f: "2018-01-01", p: { ebook: [450, DP("B0AAAAAAA2")] }, o: 0 }),

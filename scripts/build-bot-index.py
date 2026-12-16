@@ -89,6 +89,8 @@ def construir(cat: dict, site: str = WEB) -> dict[str, str]:
         fila = {"i": b["id"], "t": b["titulo"], "a": b.get("autores") or [],
                 "s": b.get("sinopsis_breve") or b.get("descripcion_breve") or "",
                 "c": sorted(por_libro.get(b["id"], []))}
+        if b.get("slug"):
+            fila["u"] = b["slug"]   # ficha /recomendaciones/libros/<slug>/ (/lecturas/ no se publica: 404, #2352)
         edad = edad_minima(b.get("edad_recomendada"))
         if edad is not None:
             fila["e"] = edad

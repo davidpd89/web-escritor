@@ -1,28 +1,18 @@
-// Rescata en el navegador dos clases de enlace que acaban en 404 (el alojamiento no admite reglas de redirección):
-// 1) Enlaces mal formados con el dominio delante ("/davidportodiaz.com/cuaderno/") partían las estadísticas de
-//    GoatCounter: reenviamos a la ruta real conservando query y hash.
-// 2) Rutas con mayúsculas ("/Recomendaciones/Autores/"): todas las URL del sitio son minúsculas; si la versión en
-//    minúsculas existe (HEAD 2xx) reenviamos a ella. La minúscula no vuelve a entrar aquí (no tiene mayúsculas).
-// Solo se reenvía dentro del propio origen: una ruta como "//otro.com/" nunca sale del sitio (redirección abierta).
+// Enlaces mal formados (p. ej. "/davidportodiaz.com/cuaderno/") llegaban al 404 y
+// partian las estadisticas de GoatCounter. Si la ruta lleva el dominio delante,
+// reenviamos a la ruta real conservando query y hash.
+// Las rutas del sitio son siempre en minusculas: "/Cuaderno/" o "/LIBROS/" (escritas a mano o autocorregidas
+// por un teclado) acaban aqui con un 404; las reenviamos a la ruta en minusculas (una sola vez, sin bucle).
 (function () {
-  var loc = location;
-  function interno(ruta) {
-    if (ruta.charAt(0) !== "/" || ruta.charAt(1) === "/" || ruta.charAt(1) === "\\") return null;
-    var u = new URL(ruta, loc.origin);
-    return u.origin === loc.origin ? u.pathname : null;
+  // Siempre dentro de este origen: "//otro.com" o "/\otro.com" (barras de más) no pueden ser un destino externo.
+  function aqui(ruta) {
+    return location.origin + "/" + ruta.replace(/^[/\\]+/, "");
   }
-  var m = loc.pathname.match(/^\/(?:www\.)?(?:davidportodiaz\.com|david-porto-preview\.[a-z0-9.-]*workers\.dev)(\/.*)?$/i);
+  var m = location.pathname.match(/^\/(?:www\.)?(?:davidportodiaz\.com|david-porto-preview\.[a-z0-9.-]*workers\.dev)(\/.*)?$/i);
   if (m) {
-    var real = interno(m[1] || "/");
-    if (real) loc.replace(real + loc.search + loc.hash);
+    location.replace(aqui(m[1] || "/") + location.search + location.hash);
     return;
   }
-  var path = loc.pathname;
-  var lower = path.toLowerCase();
-  if (lower === path || typeof fetch !== "function") return;
-  var destino = interno(lower);
-  if (!destino) return;
-  fetch(destino, { method: "HEAD", credentials: "omit", redirect: "follow" }).then(function (r) {
-    if (r.ok) loc.replace(destino + loc.search + loc.hash);
-  }, function () {});
+  var minusculas = location.pathname.toLowerCase();
+  if (minusculas !== location.pathname) location.replace(aqui(minusculas) + location.search + location.hash);
 })();

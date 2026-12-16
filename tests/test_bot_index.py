@@ -101,7 +101,7 @@ class IndiceDeBots(unittest.TestCase):
         node = shutil.which('node')
         if not node:
             self.skipTest('sin node')
-        for test in ('test-book-finder.mjs', 'test-community-bot-worker.mjs', 'test-404-redirect.mjs'):
+        for test in ('test-book-finder.mjs', 'test-community-bot-worker.mjs', 'test-404-redirect-mayusculas.mjs'):
             r = subprocess.run([node, f'tests/{test}'], cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
             self.assertEqual(r.returncode, 0, f'{test}: {r.stdout}{r.stderr}'[-1500:])
 
