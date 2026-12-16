@@ -293,7 +293,9 @@
       const hubLabel = document.createElement('strong');
       hubLabel.textContent = family[2];
       const count = document.createElement('small');
-      count.textContent = `${entry[1] + 1} de ${family[3]}`;
+      // Miles con punto, como el resto del sitio («8.370 de 26.125», no «8370 de 26125»).
+      const miles = (n) => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join('');
+      count.textContent = `${miles(entry[1] + 1)} de ${miles(family[3])}`;
       hub.append(hubLabel, count);
       nav.append(
         cell(entry[2], entry[3], 'prev', '← Anterior'),
