@@ -5,7 +5,7 @@ Ronda 92 (portadas e imágenes): /libros/ declaraba la antología «La memoria d
 saltaba al cargar. Clase: cualquier <img src="/assets/…"> con width y height distintos de los del fichero.
 """
 import re
-import subprocess
+import sys
 import unittest
 from pathlib import Path
 
@@ -15,6 +15,8 @@ except ImportError:  # pragma: no cover
     Image = None
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import arbol_publicado  # noqa: E402  (árbol publicado: el fuente versionado, sin git a pelo)
 GENERADOS = ('recomendaciones/', 'pagefind/', 'lab/', 'research/')
 IMG = re.compile(r'<img\b[^>]*>')
 SRC = re.compile(r'\bsrc="(/assets/[^"?#]+)"')
@@ -24,8 +26,7 @@ TOLERANCIA = 0.03
 
 
 def paginas_estaticas() -> list[str]:
-    salida = subprocess.run(['git', 'ls-files', '*.html'], cwd=ROOT, capture_output=True, text=True, check=True).stdout
-    return [f for f in salida.splitlines() if f and not f.startswith(GENERADOS)]
+    return [f for f in arbol_publicado.versionados(ROOT, '*.html') if not f.startswith(GENERADOS)]
 
 
 def desajustes(texto: str, abrir) -> list[tuple[str, int, int, int, int]]:
