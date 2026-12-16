@@ -45,6 +45,18 @@ SAFE_IGNORE = (
     ".github/*.md",
     ".gitignore",
     ".gitattributes",
+    # Herramientas de los agentes y QA en Python: ni se sirven ni los ejecuta el reflow (que corre qa/*.mjs, ver el
+    # cierre de más abajo). Medido el 16/12: 4 de las últimas 30 PR de trabajadores solo tocaban esto (más
+    # config/lecciones.json, que exige la skill causa-raiz en cada fallo) y arrancaban 3 shards de ~13 min.
+    "qa/*.py",
+    ".claude/*",
+    ".agents/*",
+    "config/lecciones/*",
+    "config/agente.json",
+    "config/gpt-modos.json",
+    "config/pulso.json",
+    "config/ruleset-esperado.json",
+    "config/workers-reparto.json",
 )
 
 

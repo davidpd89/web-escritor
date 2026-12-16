@@ -1,0 +1,10 @@
+{
+  "id": "stash-compartido",
+  "clase": "entorno",
+  "invariante": "Nunca git stash: la pila es común a todos los worktrees y sesiones, y un stash al final de una cadena esconde el trabajo sin avisar (07/12).",
+  "control": [
+    "scripts/agente/guarda.py",
+    "tests/test_agente_guarda.py"
+  ],
+  "estado": "automatica"
+}

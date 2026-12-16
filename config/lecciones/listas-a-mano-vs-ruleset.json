@@ -1,0 +1,10 @@
+{
+  "id": "listas-a-mano-vs-ruleset",
+  "clase": "CI",
+  "invariante": "Ninguna lista de checks obligatorios se mantiene a mano: se lee del ruleset de GitHub.",
+  "control": [
+    "scripts/publish-radar-refresh.py",
+    "tests/test_radar_required_jobs_ruleset.py"
+  ],
+  "estado": "automatica"
+}
