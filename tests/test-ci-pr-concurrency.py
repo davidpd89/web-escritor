@@ -34,7 +34,9 @@ DAYTIME_OK = {"radar-clock-refresh.yml", "reading-catalogue-sync.yml", "reading-
              # reaper: las cargas acaban también de día y las PR congeladas esperarían a la madrugada.
              "reading-catalogue-reaper.yml",
              # deploy-pages: el despliegue diario cambia de fecha a medianoche de Madrid (22-23 UTC).
-             "deploy-pages.yml"}
+             "deploy-pages.yml",
+             # merge-controller (ADR 0008): la fusión en serie tiene que avanzar también de día; pasada de 5 min.
+             "merge-controller.yml"}
 daytime = []
 for path in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
     if path.name in DAYTIME_OK:
