@@ -18,7 +18,7 @@ assert.deepEqual(interpretar("neil gaiman").libres, ["neil", "gaiman"]);
 // Cada libro del índice tiene lo que necesita el bot.
 assert.ok(indice.libros.length > 100, "índice vacío o incompleto: regenerar con scripts/build-bot-index.py");
 for (const b of indice.libros) {
-  assert.ok(b.titulo && b.web.startsWith("https://davidportodiaz.com/lecturas/#q="), b.id);
+  assert.ok(b.titulo && b.web === `https://davidportodiaz.com/recomendaciones/libros/${b.web.split("/").at(-2)}/` && !b.web.includes("/lecturas/"), b.id);
   assert.match(b.amazon || "", /^https:\/\/www\.amazon\.es\//, `${b.id} sin enlace de Amazon`);
   for (const f of Object.values(b.formatos)) assert.match(f.url, /tag=davidporto-21/, `${b.id}: enlace sin tag de afiliado`);
 }
@@ -49,3 +49,7 @@ assert.match(txt, /Enlaces de afiliado/);
 assert.match(formatear({ resultados: [], total: 0 }, "zzz"), /No he encontrado nada/);
 
 console.log("test-book-finder: PASS");
+
+// /lecturas/ es una fixture con noindex que no se publica: ningún texto del bot puede enviar allí (da 404).
+assert.ok(!formatear(buscar(indice, "xyzzy-no-existe", { hoy }), "xyzzy").includes("/lecturas/"));
+assert.ok(!formatear(buscar(indice, "novela", { hoy, limite: 1 }), "novela").includes("/lecturas/"));

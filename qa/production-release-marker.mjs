@@ -29,6 +29,7 @@ export async function assertProductionRelease({origin, sha, label='release', att
   if(known) return superseded({label,expected,tip:known,exitOnSuperseded,remembered:true});
   const base=String(origin||'').replace(/\/$/,'');
   let lastError=null;
+  const startedAt=Date.now();
   for(let attempt=1;attempt<=attempts;attempt++){
     try{
       const url=`${base}/_release/${expected}.json?qa_release=${encodeURIComponent(label)}&attempt=${attempt}`;
@@ -40,6 +41,8 @@ export async function assertProductionRelease({origin, sha, label='release', att
       if(response.status===200){
         const body=await response.json();
         assert.deepEqual(body,{schemaVersion:1,sha:expected},'release marker mismatch');
+        // Medición (16/12): el log no distinguía un 200 al primer intento de uno tras reintentos.
+        if(attempt>1) console.warn(`WARN release marker [${String(label).replace(/[^\w.-]/g,'_')}] disponible en el intento ${attempt}/${attempts} tras ${Date.now()-startedAt} ms`);
         return {superseded:false};
       }
       lastError=new Error(`release marker HTTP ${response.status} (attempt ${attempt}/${attempts})`);

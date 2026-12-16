@@ -89,6 +89,47 @@ class RelatedBooksTest(unittest.TestCase):
         self.assertIn('/d/', html)
         self.assertIn('/e/', html, 'otra entrega numerada es otra obra')
 
+    def test_el_numero_de_coleccion_no_hace_de_otra_edicion_otra_obra(self):
+        """16/12 (ronda sagas, samuel91): 15 fichas recomendaban otra edición de sí mismas porque un número de colección
+        entre paréntesis («(Game Changers 1)», «(13/20)», «(Books4pocket narrativa)») las separaba de la edición sin él."""
+        data = {'categorias': [{'id': 'novela', 'nombre': 'Novela', 'tipo': 'genero', 'orden': 1},
+                               {'id': 'drama', 'nombre': 'Drama', 'tipo': 'genero', 'orden': 2}], 'libros': []}
+        template = self.books[0]
+        def book(i, titulo, autor, cat='novela'):
+            return {**template, 'id': i, 'slug': i, 'titulo': titulo, 'autores': [autor], 'categorias': [cat]}
+        data['libros'] = [book('a', 'Cambiar el juego (Game Changers 1)', 'Elle'), book('b', 'Cambiar el juego (Best Seller)', 'Elle'),
+                          book('c', 'El maestro (13/20)', 'Elle'), book('d', 'El maestro (Edición conmemorativa) (Contemporánea)', 'Elle'),
+                          book('e', 'El sonido (Books4pocket narrativa)', 'Elle'), book('f', 'El sonido (Titania fresh)', 'Elle'),
+                          book('g', 'Saga (Libro 1)', 'Otro', 'drama'), book('h', 'Saga (Libro 2)', 'Otro2', 'drama')]
+        original = builder.categories
+        builder.categories = lambda d, b, index=None: [c for c in d['categorias'] if c['id'] in b['categorias']]
+        try:
+            vecinos = {i: builder.related_books(data, next(b for b in data['libros'] if b['id'] == i)) for i in 'acegh'}
+        finally:
+            builder.categories = original
+        self.assertNotIn('/b/', vecinos['a'], 'otra edición con y sin número de colección')
+        self.assertNotIn('/d/', vecinos['c'], 'fracción de colección «13/20»')
+        self.assertNotIn('/f/', vecinos['e'], 'dígito pegado a la palabra «Books4pocket»')
+        self.assertIn('/h/', vecinos['g'], 'dos entregas numeradas siguen siendo dos obras')
+        self.assertIn('/g/', vecinos['h'])
+
+    def test_ninguna_ficha_recomienda_otra_edicion_de_si_misma(self):
+        malos = {}
+        for b in self.books:
+            propio = builder.related_work(b)
+            for x in self.related(b):
+                if x['id'] != b['id'] and builder.same_work_as(propio, builder.related_work(x)):
+                    malos.setdefault(b['id'], f"recomienda otra edición de sí misma: {x['id']}")
+        incumplen('relacionados sin otra edición del propio libro', malos)
+
+    def test_la_posicion_en_la_saga_distingue_entradas_con_la_misma_clave(self):
+        saga = {'nombre': 'JSA', 'libros': ['JSA de Geoff Johns', 'Justice Society of America (2007)', 'Justice Society of America (2022)']}
+        self.assertEqual(builder.saga_position(saga, 'Justice Society of America (2022)'), 2)
+        self.assertEqual(builder.saga_position(saga, 'Justice Society of America (2007) (DC Black Label)'), 1)
+        self.assertEqual(builder.saga_position(saga, 'Justice Society of America'), 1, 'sin pista, la primera')
+        self.assertEqual(builder.saga_position(saga, 'JSA de Geoff Johns'), 0)
+        self.assertIsNone(builder.saga_position(saga, 'Otro libro'))
+
     def test_rare_shared_categories_outrank_common_ones(self):
         """Con «Romance» y «Hockey» delante, gana quien comparte «Hockey» aunque su título vaya después en el alfabeto."""
         data = {'categorias': [{'id': 'romance', 'nombre': 'Romance', 'tipo': 'genero', 'orden': 1},
