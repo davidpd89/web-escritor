@@ -765,8 +765,11 @@ const readingOffers = (() => {
     const holder = root.querySelector('[data-catalogue-active]'), link = root.querySelector('[data-catalogue-clear]');
     if (!holder) return;
     const active = activeFilters(v);
+    // Quitar el último chip con el teclado destruía el botón enfocado y el foco caía al <body>: se devuelve al primer chip que quede o al recuento.
+    const hadFocus = holder.contains(document.activeElement);
+    const restoreFocus = () => { if (!hadFocus) return; const next = holder.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); if (next) { next.tabIndex = next.matches('button') ? next.tabIndex : -1; next.focus({preventScroll: true}); } };
     holder.replaceChildren(); holder.hidden = !active.length; if (link) link.hidden = !active.length;
-    if (!active.length) return;
+    if (!active.length) { restoreFocus(); return; }
     const list = document.createElement('ul'); list.className = 'catalogue-active__list'; list.setAttribute('aria-label', 'Filtros aplicados');
     for (const item of active) {
       const li = document.createElement('li'), chip = document.createElement('button');
@@ -779,7 +782,7 @@ const readingOffers = (() => {
     }
     const all = document.createElement('button'); all.type = 'button'; all.className = 'catalogue-clear-link'; all.textContent = 'Eliminar todos';
     all.addEventListener('click', clearAll);
-    holder.append(list, all);
+    holder.append(list, all); restoreFocus();
   }
   function clearAll() {
     for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
