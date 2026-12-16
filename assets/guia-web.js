@@ -117,11 +117,10 @@
       id: 'sellos',
       ruta: /^\/recomendaciones\/editoriales\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Las editoriales', 'Los sellos con libros en el catálogo.'],
-        // En móvil el buscador va en el cajón «Filtrar»: el paso señala el botón (en escritorio no se ve y se salta).
-        ['[data-catalogue-refine-toggle]', 'Encuentra un sello', 'Pulsa Filtrar y escribe parte del nombre para filtrar la lista.'],
-        ['form[data-index-filters]', 'Encuentra un sello', 'Escribe parte del nombre para filtrar la lista.'],
-        ['section[aria-labelledby="publishers-list"]', 'Elige uno', 'Cada sello tiene su página con sus novedades y próximos lanzamientos.'],
+        ['header.catalogue-hero', 'Las editoriales', 'Los sellos con libros en el catálogo.'],
+        // Desde #2262 el índice usa el mismo componente que autores: el buscador es [data-filter="q"] (en móvil también a la vista).
+        ['[data-filter="q"]', 'Encuentra un sello', 'Escribe parte del nombre para filtrar la lista.'],
+        ['.catalogue-grid', 'Elige uno', 'Cada sello tiene su página con sus novedades y próximos lanzamientos.'],
       ],
     },
     {

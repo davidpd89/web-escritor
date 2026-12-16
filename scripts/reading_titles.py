@@ -218,7 +218,17 @@ def tidy_title(title, proper=None):
         if key(rest.split(' ')[0]) not in proper:
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
+    title = SUBTITULO_NULO.sub('', title).rstrip() or title
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
+
+
+# La fuente a veces trae el subtítulo vacío como el texto «null»: «Sin Prestar Atención: null» (15/12/2026).
+SUBTITULO_NULO = re.compile(r'\s*:\s*(?:null|none|undefined|nan)\s*$', re.I)
+
+
+def etiqueta_paginas(n):
+    """«1 página», «480 páginas»: el recuento de la ficha concuerda en número."""
+    return f'{n} página' if str(n) == '1' else f'{n} páginas'
 
 
 # Detector del contrato test_titulo_dos_puntos y de la regla `dos_puntos` de reparar_en_origen (misma expresión).

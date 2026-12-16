@@ -26,7 +26,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from reading_intake_core import strip_shouting, decode_text_entities
-from reading_titles import display_title
+from reading_titles import display_title, etiqueta_paginas
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
 import portada_provisional
@@ -808,6 +808,15 @@ def card_title(b):
     return cut(name, CARD_TITLE_CHARS)
 
 
+def accessible_name_with_visible(visible, label):
+    """aria-label que contiene el texto visible del enlace (WCAG 2.5.3, axe label-content-name-mismatch).
+
+    El título de la tarjeta sale abreviado («Los diarios de la boticaria (la novela…»): con el título completo como
+    etiqueta, quien maneja por voz no podía decir lo que ve y el lector de pantalla leía otra cosa. Si el texto visible
+    ya está en la etiqueta no se toca; si no, va delante y el título completo detrás."""
+    return label if visible.strip().casefold() in label.casefold() else f'{visible.strip()}: {label}'
+
+
 def badge(b, anchor=None):
     """'proximamente', 'novedad' o '' según la fecha de Amazon frente a hoy (la web lo recalcula cada día en JS)."""
     stamp = b.get('fecha_publicacion')
@@ -842,7 +851,7 @@ def edition_meta(b):
     única cada ficha. Solo hechos de la ficha. Cae en etapas: sin editorial, sin páginas, título más corto, autoría
     «y otros» y, al final, título recortado por palabra."""
     fmt = (b.get('formato_edicion') or '').replace('-', ' ')
-    pages = f"{b['numero_paginas']} páginas" if b.get('numero_paginas') else ''
+    pages = etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else ''
     publisher = b.get('editorial') or ''
     isbn = f"ISBN {b['isbn13'].strip()}"
     authors = [', '.join(b['autores'])] + ([b['autores'][0] + ' y otros'] if len(b['autores']) > 1 else [])
@@ -1156,7 +1165,7 @@ def _compute_shared_own_metas(data):
 
 def _own_meta(b, ident=''):
     t = OWN_TEXTS[b['id']]
-    fmt, pages, age = (b.get('formato_edicion', '').replace('-', ' '), f"{b['numero_paginas']} páginas" if b.get('numero_paginas') else '',
+    fmt, pages, age = (b.get('formato_edicion', '').replace('-', ' '), etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '',
                        age_phrase(b.get('edad_recomendada', '')))
     # Cabe en 160 sin cortar frases: primero cae el segundo tema y después la nota de edición o la serie del título;
     # si aún no cabe (autorías largas), los datos de la edición se recortan: páginas, formato y por último la edad.
@@ -1735,8 +1744,8 @@ def release_line(b, upcoming=False, ribbon=False):
 def byline(b):
     """Editorial y páginas justo debajo del autor, sin etiquetas."""
     pub = publisher_link(b)
-    parts = [pub if pub.startswith('<') else ('<span class="catalogue-publisher">' + pub + '</span>' if pub else ''), ('<span class="catalogue-pages">' + esc(b['numero_paginas']) + ' páginas</span>') if b.get('numero_paginas') else '']
-    full = ' · '.join(x for x in (b.get('editorial') or '', (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if x)
+    parts = [pub if pub.startswith('<') else ('<span class="catalogue-publisher">' + pub + '</span>' if pub else ''), ('<span class="catalogue-pages">' + esc(etiqueta_paginas(b['numero_paginas'])).replace(' ', ' ') + '</span>') if b.get('numero_paginas') else '']
+    full = ' · '.join(x for x in (b.get('editorial') or '', etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '') if x)
     return '<p class="catalogue-byline" title="' + esc(full) + '">' + '<span aria-hidden="true"> · </span>'.join(x for x in parts if x) + '</p>' if any(parts) else ''
 
 
@@ -1896,7 +1905,12 @@ def format_box(b, compact=False, anchor=None, trial=True):
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
     heading = '' if compact else '<h2>Formatos y precios en Amazon</h2>'
     trial_html = '' if compact or not trial else trial_links(b, by_format)
-    return f'<section class="catalogue-formats{" catalogue-formats--card" if compact else ""}" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + '</section>'
+    # En la tarjeta no es una región: con 20 tarjetas por página salían 20 landmarks con el mismo nombre (axe landmark-unique)
+    # y la lista de regiones del lector de pantalla quedaba inservible. Es un grupo con el título del libro; en la ficha sigue siendo la región.
+    if compact:
+        return (f'<div class="catalogue-formats catalogue-formats--card" role="group" aria-label="Formatos y precios de {esc(display_title(b["titulo"]))} en Amazon">'
+                '<ul>' + ''.join(cells) + '</ul>' + trial_html + '</div>')
+    return f'<section class="catalogue-formats" aria-label="Formatos y precios en Amazon">{heading}<ul>' + ''.join(cells) + '</ul>' + trial_html + '</section>'
 
 
 MONTHS_ES = ('', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre')
@@ -2089,7 +2103,7 @@ def llms_book_lines(data, books, index=None):
         # Los datos de la edición van siempre enteros; los autores ceden sitio («y N más») y género, temas y edad
         # entran solo si caben. Lote 42436110753: una antología desbordó la línea (1224) y se revirtió la ingesta.
         edition = [b.get('editorial'), b.get('anio_publicacion') and str(b['anio_publicacion']), formats.get(b.get('formato_edicion')),
-                   b.get('numero_paginas') and f"{b['numero_paginas']} páginas", b.get('isbn13') and 'ISBN ' + b['isbn13']]
+                   b.get('numero_paginas') and etiqueta_paginas(b['numero_paginas']), b.get('isbn13') and 'ISBN ' + b['isbn13']]
         edition = '. '.join(f.rstrip('.') for f in edition if f)
         facts = llms_authors(b['autores'], max(40, LLMS_FACTS_END - len(head) - len(edition) - 4)) + '. ' + edition
         age = b.get('edad_recomendada') or ', '.join(c['nombre'] for c in cats if c['tipo'] == 'edad')
@@ -2197,20 +2211,24 @@ def facet_group(key, label, options, opened=False, counts=None):
     return f'<details class="catalogue-facet" data-facet-group="{key}"' + (' open' if opened else '') + f'><summary>{esc(label)} <small data-facet-selected></small></summary><div class="catalogue-facet__options">{boxes}</div></details>'
 
 
-def genre_menu(hubs, top=6):
-    """Géneros: píldoras con los más grandes y «Todos los géneros» (hoja con buscador y cuadrícula). Todo son enlaces HTML."""
+# Géneros que no se ofrecen como atajo aunque sean grandes: son residuales o no son un género de lectura. Siguen en el desplegable.
+QUICK_GENRES_SKIP = {'manuales-y-formacion', 'guias-y-referencia', 'ocio-y-aficiones', 'sin-genero'}
+
+
+def genre_menu(hubs, top=8):
+    """Géneros: desplegable «Género: Todos» (hoja con buscador y todos los géneros con libros) y, debajo, los atajos
+    de los géneros con más libros (el orden sale de los datos; el JS recorta a dos líneas). Todo son enlaces HTML."""
     if not hubs:
         return ''
-    pills = ''.join(f'<a href="{genre_url(c)}"{genre_attr([c])}>{esc(c["nombre"])}</a>' for c, _ in hubs[:top])
-    more = ''
-    if len(hubs) > top:
-        grid = ''.join(f'<li><a href="{genre_url(c)}"{genre_attr([c])} data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in hubs)
-        more = (f'<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog">Todos los géneros <span>{len(hubs)}</span></button>'
-                '<dialog class="genres-sheet" aria-label="Todos los géneros"><div class="genres-sheet__head"><strong>Géneros</strong>'
-                '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
-                '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
-                f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
-    return '<nav class="quick-genres" aria-label="Géneros">' + pills + more + '</nav>'
+    popular = [(c, n) for c, n in hubs if c['id'] not in QUICK_GENRES_SKIP and n > 0][:top]
+    pills = ''.join(f'<a href="{genre_url(c)}">{esc(c["nombre"])}</a>' for c, _ in popular)
+    grid = ''.join(f'<li><a href="{genre_url(c)}" data-genre-name="{esc(c["nombre"].casefold())}"><span>{esc(c["nombre"])}</span><small>{format(n, ",").replace(",", ".")}</small></a></li>' for c, n in hubs if n > 0)
+    more = ('<button type="button" class="quick-genres__all" data-genres-open aria-haspopup="dialog" aria-expanded="false">Género: <strong>Todos</strong> <span aria-hidden="true">▾</span></button>'
+            '<dialog class="genres-sheet" aria-label="Elegir género"><div class="genres-sheet__head"><strong>Género</strong>'
+            '<button type="button" data-genres-close aria-label="Cerrar">×</button></div>'
+            '<label class="genres-sheet__search"><span class="sr-only">Buscar un género</span><input type="search" placeholder="Buscar un género" autocomplete="off" data-genres-search></label>'
+            f'<ul class="genres-sheet__grid">{grid}</ul><p class="genres-sheet__empty" hidden>Ningún género con ese nombre.</p></dialog>')
+    return '<nav class="quick-genres" aria-label="Géneros">' + more + '<div class="quick-genres__chips">' + pills + '</div></nav>'
 
 
 def filter_panel(search, facets, controls, quick=''):
@@ -2252,7 +2270,8 @@ def render_filters(data, type_options, counts=None, quick=()):
         choices = sorted((c for c in data['categorias'] if c['tipo'] == kind and c['activa'] and c['id'] in used), key=age_order if kind == 'edad' else lambda c: (c['orden'], c['id']))
         if not choices:
             continue
-        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE else [])
+        # «Sin género indicado» / «Sin edad indicada» solo si algún libro de la vista por defecto los tiene: un valor con 0 resultados no se ofrece.
+        options = [(c['id'], c['nombre']) for c in choices] + ([(NO_VALUE[kind]['id'], NO_VALUE[kind]['nombre'])] if kind in NO_VALUE and (counts is None or counts.get((kind, NO_VALUE[kind]['id']), 0) > 0) else [])
         # Las ofertas de Amazon se filtran con «Ofertas» (descuento vigente), no como temporada.
         facets += facet_group(kind, label, options, counts=counts)
     facets += facet_group('formato', 'Formato', list(FORMATS.items()), counts=counts)
@@ -2507,7 +2526,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         if affiliate_link:
             amazon_attrs = f'href="{esc(affiliate_link)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
             cover_link = amazon_attrs + f' aria-label="{esc(b["titulo"])} en Amazon (otra pestaña)"'
-            title_link = amazon_attrs + f' aria-label="{esc(b["titulo"])} en Amazon (otra pestaña)"'
+            title_link = amazon_attrs + f' aria-label="{esc(accessible_name_with_visible(card_title(b), b["titulo"] + " en Amazon (otra pestaña)"))}"'
         else:
             cover_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (otra pestaña)"'
             title_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ficha de {esc(b["titulo"])} en otra pestaña"'
@@ -2655,7 +2674,7 @@ def isbn_facts_block(data, b, _pilot=False):
         return pilot_blocks(data).get(b['id'], '') if catalogue_cache(data) is not None else ''
     facts = []
     kind = (b.get('edicion') or '').split(' · ')[0]
-    own = [x for x in (kind and 'formato: ' + kind.lower(), b.get('numero_paginas') and f"{b['numero_paginas']} páginas",
+    own = [x for x in (kind and 'formato: ' + kind.lower(), b.get('numero_paginas') and etiqueta_paginas(b['numero_paginas']),
                        b.get('fecha_publicacion') and 'publicada el ' + fecha_es(b['fecha_publicacion'])) if x]
     if own:
         who = ' de ' + ' y '.join(b['autores'][:2]) if b.get('autores') else ''
@@ -3406,7 +3425,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None):
     groups=group_editions(released)
     items=''
     for b,others in groups:
-        metadata=' · '.join(v for v in (edition_date_html(b),esc(b.get('editorial') or ''),(str(b['numero_paginas'])+' páginas') if b.get('numero_paginas') else '') if v)
+        metadata=' · '.join(v for v in (edition_date_html(b),esc(b.get('editorial') or ''),etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '') if v)
         more=('<p>Otras ediciones: '+', '.join('<a href="'+url(o)+'">'+esc(' · '.join(str(v) for v in (o.get('editorial'),publication_date_label(o)) if v) or o['titulo'])+'</a>' for o in others)+'</p>') if others else ''
         items+=list_book(b, anchor, metadata, more)
     coming=''
@@ -3534,7 +3553,7 @@ def _book_items(selected, notes=None, anchor=None):
     """Lista de libros; notes ({id: texto}) añade una línea editorial bajo los datos de la edición."""
     items = ''
     for b in selected:
-        metadata = ' · '.join(str(v) for v in (publication_date_label(b), b.get('editorial'), (str(b['numero_paginas']) + ' páginas') if b.get('numero_paginas') else '') if v)
+        metadata = ' · '.join(str(v) for v in (publication_date_label(b), b.get('editorial'), etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '') if v)
         note = (notes or {}).get(b['id'])
         items += list_book(b, anchor, esc(metadata), ('<p class="genre-pick-why">' + esc(note) + '</p>') if note else '', new_tab=True)
     return items

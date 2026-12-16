@@ -32,6 +32,7 @@ from typing import Callable, Optional
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_normalizar  # noqa: E402
+import reading_sinopsis_corte  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (basura_de_fuente, editorial_al_final, grita_al_inicio, is_shouting, sin_basura_de_fuente,  # noqa: E402
                             sin_editorial_en_titulo, tidy_title, titulo_legible)
@@ -83,6 +84,20 @@ def detecta_gritos(book):
 
 
 def repara_gritos(book, ctx):
+    return cambiar_titulo(book, tidy_title(_titulo(book))) + reading_normalizar.normalizar_sinopsis(book)
+
+
+# --- subtítulo «null» y «1 páginas» ----------------------------------------------------------------------------------
+def detecta_texto_nulo(book):
+    from reading_titles import SUBTITULO_NULO
+    if SUBTITULO_NULO.search(_titulo(book)):
+        return f'subtítulo nulo en el título: {_titulo(book)[:60]}'
+    if reading_normalizar.UNA_PAGINAS.search(book.get('descripcion_breve') or ''):
+        return 'descripción con «1 páginas»'
+    return None
+
+
+def repara_texto_nulo(book, ctx):
     return cambiar_titulo(book, tidy_title(_titulo(book))) + reading_normalizar.normalizar_sinopsis(book)
 
 
@@ -358,6 +373,7 @@ REGLAS = {
     'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'basura_fuente': Regla('basura_fuente', detecta_basura_fuente, repara_basura_fuente),
+    'texto_nulo': Regla('texto_nulo', detecta_texto_nulo, repara_texto_nulo),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
@@ -366,6 +382,8 @@ REGLAS = {
                           _repara_con(reading_normalizar.normalizar_titulo)),
     'autores': Regla('autores', _detecta_con(reading_normalizar.normalizar_autores),
                      _repara_con(reading_normalizar.normalizar_autores)),
+    'sinopsis_cortada': Regla('sinopsis_cortada', reading_sinopsis_corte.detecta_sinopsis_cortada,
+                              reading_sinopsis_corte.repara_sinopsis_cortada),
     'isbn': Regla('isbn', _detecta_con(reading_normalizar.normalizar_isbn),
                   _repara_con(reading_normalizar.normalizar_isbn)),
     'fechas_urls': Regla('fechas_urls', _detecta_con(lambda b: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
@@ -387,9 +405,11 @@ FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'te
 # o None con el porqué. tests/test_reparar_en_origen.py falla si aparece un contrato sin decidir.
 CONTRATOS = {
     'test_reading_editorial_shouting': 'gritos',
+    'test_ficha_lector_exploratorio.CatalogoRealTest': 'texto_nulo',
     'test_reading_title_editorial.EditorialEnElTitulo.test_tras_reparar_ningun_libro_del_catalogo_conserva_su_editorial_en_el_titulo': 'editorial_en_titulo',
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',
     'test_reading_text_encoding': 'mojibake',
+    'test_reading_sinopsis_cortada': 'sinopsis_cortada',
     'test_reading_author_split': 'autores',
     'test_published_book_author_parity': 'autores',
     'test_published_isbn_schema_parity': 'isbn',
