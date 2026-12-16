@@ -67,6 +67,9 @@ def patch_index_only(rel: str, pattern: re.Pattern, new_ref: bytes) -> int:
         blob = _git("hash-object", "-w", "--stdin", data=patched).decode().strip()
         mode = (_git("ls-tree", "HEAD", "--", rel).decode().split() or ["100644"])[0]
         _git("update-index", "--cacheinfo", f"{mode},{blob},{rel}")
+        # --cacheinfo quita el bit skip-worktree: sin él el fichero ausente se ve borrado y un `git add -A`
+        # posterior commitea el borrado (#2314, 15/12/2026). Se vuelve a marcar.
+        _git("update-index", "--skip-worktree", "--", rel)
     return hits
 
 

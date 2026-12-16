@@ -850,8 +850,9 @@ def repair_inherited_health(catalogue: dict, by_book: dict) -> list:
             edits.append(book['id'], ESOTERIC_ID)
             by_book[book['id']].add(ESOTERIC_ID)
         book['descripcion_breve'] = re.sub(
-            r'(La editorial la incluye en )([^.]*)\.',
-            lambda m: m[1] + ', '.join(x for x in m[2].split(', ') if normalize_text(x) != 'salud') + '.',
+            r'La editorial la incluye en ([^.]*)\.( ?)',
+            lambda m: ('La editorial la incluye en ' + ', '.join(rest) + '.' + m[2]) if (rest := [
+                x for x in m[1].split(', ') if normalize_text(x) != 'salud']) else '',  # sin materia, sin frase
             book.get('descripcion_breve') or '')
         repaired.append(book['id'])
     edits.apply(catalogue)

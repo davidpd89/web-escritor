@@ -126,7 +126,11 @@ def clean_author(value: str) -> str:
     return " ".join(words)
 
 
-_AUTHOR_SEPARATOR = re.compile(r"\s+/\s+|\s*;\s*")
+# Barra con o sin espacios: «A / B» y también «Cyril Lieron/Benoît Dahan», «Delitte/ Baiguera» (15/12/2026: 7 libros con dos
+# personas en una firma). Con espacios solo en un lado la fuente sigue separando a dos autores.
+_AUTHOR_SEPARATOR = re.compile(r"\s*/\s*|\s*;\s*")
+# Años de vida pegados al nombre por la fuente («José María 1860-1933 Vargas Vila»): no son parte de la firma.
+_LIFE_YEARS = re.compile(r"\s*\(?\b\d{3,4}\s*-\s*\d{3,4}\b\)?\s*")
 _HANDLE = re.compile(r"\s*\(?@[\w.]+\)?")
 # Rol editorial pegado al nombre: «(Ed.) José Rico Pavés», «Ana Gil (coord.)», «trad. Luis Paz». No es parte del nombre.
 _ROLE = re.compile(r"\s*[\(\[]\s*(?:eds?|ed\.?\s*lit|coords?|dirs?|comps?|trads?|ilustr?|il|pr[oó]l|sel|ed\.\s*a\s*cargo\s*de)\.?\s*[\)\]]\s*"
@@ -244,7 +248,7 @@ def split_authors(names) -> list[str]:
     («Úrsula Perona @ursulaperonapsicologa») o repiten el nombre pegado. Idempotente."""
     out: list[str] = []
     for raw in names or []:
-        for piece in _AUTHOR_SEPARATOR.split(_drop_role(_HANDLE.sub("", str(raw)))):
+        for piece in _AUTHOR_SEPARATOR.split(_drop_role(_LIFE_YEARS.sub(" ", _HANDLE.sub("", str(raw))))):
             for pair in _split_pair(clean_title(piece), r"\s+(?:y|&|and)\s+"):
                 for part in _split_pair(pair, r"\s*,\s+"):
                     name = _collective(_drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/"))))))

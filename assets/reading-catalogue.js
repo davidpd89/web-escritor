@@ -277,11 +277,16 @@ const readingOffers = (() => {
 
   const compact = s => normalize(s).replace(/[^\p{L}\p{N}]+/gu, '');
 
-  const searchQuery = s => {
+  const searchQuery = raw => {
+    // Etiquetas HTML pegadas («<b>quijote</b>») no son parte del título; los términos que son solo símbolos
+    // (emoji, «&», «·») no están en el índice y vaciaban la búsqueda si había otra palabra.
+    const s = raw.replace(/<\/?[a-z][^<>]*>/gi, ' ');
     const candidate = s.trim().replace(/^ISBN(?:-13)?\s*:?\s*/i, '');
     if (/^97[89](?:[\s-]*\d){10}$/.test(candidate)) return candidate.replace(/[\s-]/g, '');
 
-    return normalize(s).split(' ').map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
+    const terms = normalize(s).split(' ');
+    const words = terms.filter(w => /[\p{L}\p{N}]/u.test(w));
+    return (words.length ? words : terms).map(w => /^97[89](?:-?\d)+-?$/.test(w) ? w.replace(/-/g, '') : w).join(' ');
   };
   const form = root.querySelector('[data-catalogue-filters]');
   let cards, searchIndex, compactIndex, originalOrder, hasDiscounts;
@@ -423,7 +428,7 @@ const readingOffers = (() => {
       box.replaceChildren(); box.hidden = Boolean(box.closest('.catalogue-card')) || !isbn;
       if (box.hidden) continue;
       const ref = document.createElement('a'); ref.target = '_blank'; ref.rel = 'noopener noreferrer'; ref.className = 'catalogue-rating__ref';
-      ref.href = 'https://www.goodreads.com/book/isbn/' + isbn; ref.dataset.ratingState = 'unavailable'; ref.textContent = 'Goodreads · ver opiniones';
+      ref.href = 'https://www.goodreads.com/search?q=' + isbn; ref.dataset.ratingState = 'unavailable'; ref.textContent = 'Goodreads · ver opiniones';
       box.append(ref);
     }
   }

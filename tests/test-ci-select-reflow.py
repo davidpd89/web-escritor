@@ -26,6 +26,10 @@ CASOS = [
     (["archivo-desconocido.bin"], True),
     ([".github/workflows/sitewide-reflow-qa.yml"], True),
     ([".github/workflows/otro.yml"], False),
+    (["qa/seo_tecnico_recorrido.py", "qa/feeds-sitemap-jsonld.py"], False),  # QA en Python: el reflow corre qa/*.mjs
+    (["config/lecciones.json", ".claude/skills/causa-raiz/SKILL.md"], False),  # herramientas de los agentes
+    (["config/reading-moods.json"], True),  # config que sí puede alimentar al sitio: sigue contando
+    (["config/lecciones.json", "assets/styles.css"], True),  # mixto
     ([], True),
 ]
 fallos = 0
