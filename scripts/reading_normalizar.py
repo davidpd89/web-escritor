@@ -83,11 +83,25 @@ def normalizar_autores(book):
     return _set(book, 'autores', limpios) if limpios else 0
 
 
+# Amazon deja el subtítulo vacío como «Vol. 4: .», «tomo I:» o «Título: . (Colección)», y a veces un espacio antes de la
+# coma o del punto final («La gotita , la esencia», «Las alas invisibles .»). Visto en 25 fichas el 16/12/2026.
+SUBTITULO_VACIO = re.compile(r'\s*:\s*\.(?=\s*\(|\s*$|,\s+de\s)|\s*:\s*$')
+ESPACIO_ANTES_COMA = re.compile(r'(?<=\S)\s+(?=[,;](?:\s|$))')
+PUNTO_SUELTO_FINAL = re.compile(r'(?<=\S)\s+\.\s*$')
+
+
+def signos_sueltos(texto):
+    """Quita el subtítulo vacío y el espacio antes de «,» «;» o del punto final. Idempotente."""
+    texto = SUBTITULO_VACIO.sub('', texto)
+    texto = ESPACIO_ANTES_COMA.sub('', texto)
+    return PUNTO_SUELTO_FINAL.sub('', texto).strip() or texto
+
+
 def normalizar_titulo(book):
     titulo = book.get('titulo')
     if not isinstance(titulo, str) or not titulo.strip():
         return 0
-    limpio = texto_plano(titulo)
+    limpio = signos_sueltos(texto_plano(titulo))
     if len(limpio) > 200:  # el contrato admite hasta 200
         # Primero se quita el subtítulo; si aun así no cabe, corte por palabra.
         principal = re.split(r'\s[:\-–—]\s|:\s', limpio, maxsplit=1)[0].strip()
@@ -137,6 +151,10 @@ def normalizar_urls(book):
     return cambios
 
 
+# «La editorial la incluye en . Publicación…»: la frase de plantilla sin su dato (materia retirada o vacía).
+FRASE_VACIA = re.compile(r' ?La editorial la incluye en\s*[.,;]+(?= |$)')
+
+
 def normalizar_sinopsis(book):
     cambios = 0
     for key, limite in (('descripcion_breve', DESCRIPCION_MAX), ('sinopsis_breve', 700), ('sinopsis_completa', 4500)):
@@ -146,6 +164,9 @@ def normalizar_sinopsis(book):
             letras = [c for c in limpio if c.isalpha()]
             if letras and sum(c.isupper() for c in letras) / len(letras) > 0.6:  # gritada entera: solo entonces
                 limpio = strip_shouting(limpio)
+            limpio = FRASE_VACIA.sub('', limpio)
+            if key == 'descripcion_breve':  # empieza por el título, con sus mismos signos sueltos
+                limpio = signos_sueltos(limpio)
             limpio = recortar(limpio, limite)
             cambios += _set(book, key, limpio)
     return cambios
