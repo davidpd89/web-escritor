@@ -30,7 +30,12 @@ direction: every page would agree on ?v=1, correctly per this checker,
 while every returning visitor's cached ?v=1 response is now wrong. A
 content-hash guardrail closes that gap: see HASH_LOCK_PATH below.
 
-This checker has three things it can be pointed at:
+ADR 0006 fase 2 (16/12/2026): el punto 3 (candado de hashes) y la exigencia de subir ?v= al editar un asset se
+retiraron. El contador del repo chocaba cada noche entre PR que tocaban el mismo asset (#2334 dejó DIRTY #2336 y
+#2347). Ahora el ?v= del repo es solo un identificador estable (no se sube) y el visitante recibe ?v=<huella del
+contenido> que calcula scripts/huella_assets.py al construir el dist.
+
+This checker has three things it can be pointed at (the third is retired, see above):
   1. The current canonical version per asset, read from TRACKED_ASSETS
      below (kept here instead of a separate config file so there is
      exactly one place to bump each — update the relevant entry AND run
@@ -92,7 +97,7 @@ TRACKED_ASSETS = {
     "v1-reflow-hardening-v7.css": "1",
     "v1-text-resilience-v8.css": "1",
     "v1-shell.css": "21",
-    "v1-shell.js": "50",
+    "v1-shell.js": "51",
     "v1-components.css": "3",
     "v1-families.css": "2",
     "newsletter-general.js": "6",
@@ -108,7 +113,7 @@ TRACKED_ASSETS = {
     "v1-identity.css": "4",
     "v1-tools-publishing.css": "1",
     "v1-recommendations.css": "6",
-    "v1-findability.css": "4",
+    "v1-findability.css": "5",
     "v1-book.css": "4",
     "v1-editoriales-detail.css": "1",
     "assistant.css": "1",
@@ -140,8 +145,8 @@ TRACKED_ASSETS = {
     "fragmento.css": "1",
     "auditor-pagina-libro.css": "1",
     "auditor-pagina-libro.js": "1",
-    "contador-palabras-engine.js": "3",
-    "contador-palabras.js": "1",
+    "contador-palabras-engine.js": "4",
+    "contador-palabras.js": "2",
     "dialogo-convenciones.js": "1",
     "dialogo-espanol.css": "1",
     "pov-distribucion.css": "1",
@@ -157,8 +162,8 @@ TRACKED_ASSETS = {
     "kit-prensa-escritor.css": "1",
     "kit-prensa-escritor.js": "3",
     "legibilidad-espanol.css": "1",
-    "legibilidad-espanol.js": "1",
-    "limpiador-manuscritos-engine.js": "3",
+    "legibilidad-espanol.js": "2",
+    "limpiador-manuscritos-engine.js": "4",
     "limpiador-manuscritos.js": "1",
     "analizador-capitulos.css": "1",
     "analizador-capitulos.js": "2",
@@ -183,7 +188,7 @@ TRACKED_ASSETS = {
     "v1-fragments.js": "2",
     "manecillas-funnel.js": "2",
     "manecillas-book.js": "1",
-    "v1-editorial-interior-v4.js": "17",
+    "v1-editorial-interior-v4.js": "18",
     # Guía por zonas: la carga v1-shell.js (GUIA_WEB_SRC) y ella carga Driver.js (DRIVER_JS/DRIVER_CSS).
     "guia-web.js": "9",
     "guia-web.css": "2",
@@ -191,7 +196,7 @@ TRACKED_ASSETS = {
     "vendor/driver/driver.css": "1",
     "reading-list.css": "2",
     "reading-catalogue.css": "107",
-    "reading-catalogue.js": "95",
+    "reading-catalogue.js": "96",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "4",
     "v1-samuel.css": "2",
@@ -308,55 +313,10 @@ def load_hash_lock() -> dict[str, dict[str, str]]:
 
 
 def update_hashes() -> int:
-    """Records a hash for every TRACKED_ASSETS entry whose current version
-    has no matching lockfile entry yet -- i.e. a version a human just
-    bumped. Never touches an already-recorded (asset, version) pair, so
-    running this can't paper over an actual content/version mismatch;
-    that always needs a real version bump first."""
-    lock = load_hash_lock()
-    updated = []
-    for asset, version in TRACKED_ASSETS.items():
-        asset_path = resolve_asset_path(asset)
-        if asset_path is None:
-            print(f"SKIP {asset}: file not found under assets/ or repo root", file=sys.stderr)
-            continue
-        entry = lock.get(asset)
-        if entry is not None and entry.get("version") == version:
-            continue  # already recorded for this exact version
-        lock[asset] = {"version": version, "sha256": sha256_of(asset_path)}
-        updated.append(f"{asset}?v={version}")
-
-    HASH_LOCK_PATH.write_text(json.dumps(lock, indent=2, sort_keys=True) + "\n", encoding="utf-8")
-    if updated:
-        print(f"Recorded {len(updated)} new hash(es): {', '.join(updated)}")
-        print(f"Commit {HASH_LOCK_PATH.relative_to(ROOT)} alongside your change.")
-    else:
-        print("No new versions to record; lockfile already up to date.")
+    """Obsoleto (ADR 0006 fase 2): el candado de hashes ya no se exige ni se actualiza, así que dos PR que tocan el
+    mismo asset no chocan en scripts/asset-version-hashes.json. Se conserva solo para quien aún lo invoque."""
+    print("--update-hashes ya no hace nada: el ?v= publicado es la huella del contenido (ADR 0006).")
     return 0
-
-
-def check_hashes() -> list[str]:
-    lock = load_hash_lock()
-    errors = []
-    for asset, version in TRACKED_ASSETS.items():
-        asset_path = resolve_asset_path(asset)
-        if asset_path is None:
-            errors.append(f"{asset}: file referenced in TRACKED_ASSETS but does not exist under assets/ or repo root")
-            continue
-        entry = lock.get(asset)
-        if entry is None or entry.get("version") != version:
-            errors.append(
-                f"assets/{asset}: no recorded hash for ?v={version} in {HASH_LOCK_PATH.name} "
-                f"-- run `python {Path(__file__).name} --update-hashes` after bumping this version and commit the result"
-            )
-            continue
-        current_hash = sha256_of(asset_path)
-        if current_hash != entry.get("sha256"):
-            errors.append(
-                f"assets/{asset}: file content changed but ?v={version} was not bumped "
-                f"(hash {current_hash[:12]}... != recorded {entry.get('sha256', '?')[:12]}...)"
-            )
-    return errors
 
 
 def sync_refs() -> int:
@@ -435,7 +395,8 @@ def main() -> int:
             elif version != canonical:
                 errors.append(f"{rel}: {asset}?v={version} (expected ?v={canonical}) [via import()/href=]")
 
-    errors.extend(check_hashes())
+    # ADR 0006 fase 2: ya no se exige subir ?v= al cambiar el contenido (check_hashes retirado): el visitante recibe
+    # ?v=<huella> calculada en el dist (scripts/huella_assets.py). Aquí solo se vigila que las referencias coincidan.
 
     if errors:
         print(f"FAIL — {len(errors)} issue(s) across {scanned} page(s) checked:")
@@ -444,7 +405,7 @@ def main() -> int:
         return 1
 
     versions = ", ".join(f"{a}?v={v}" for a, v in TRACKED_ASSETS.items())
-    print(f"OK — {scanned} page(s) checked, all tracked asset references and content hashes match ({versions}).")
+    print(f"OK — {scanned} page(s) checked, all tracked asset references match ({versions}).")
     return 0
 
 

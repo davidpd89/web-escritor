@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from reading_intake_core import strip_shouting, decode_text_entities
 from reading_titles import display_title, etiqueta_paginas
+from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
 import portada_provisional
@@ -58,8 +59,8 @@ SHARE_ICON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
 
 def share_button(b):
     """Botón de compartir la ficha del libro (Web Share API; sin ella copia el enlace). Lo gestiona reading-catalogue.js."""
-    return (f'<button type="button" class="catalogue-share" data-share-url="{esc(url(b))}" data-share-title="{esc(b["titulo"])}" '
-            f'aria-label="Compartir {esc(b["titulo"])}" title="Compartir">{SHARE_ICON}</button>')
+    return (f'<button type="button" class="catalogue-share" data-share-url="{esc(url(b))}" data-share-title="{esc(display_title(b["titulo"]))}" '
+            f'aria-label="Compartir {esc(display_title(b["titulo"]))}" title="Compartir">{SHARE_ICON}</button>')
 
 
 def catalogue_channel_links(icons=False):
@@ -1247,7 +1248,7 @@ def image(b, lazy=False, sizes='(max-width: 600px) 35vw, 260px', cls='catalogue-
     loading = 'loading="lazy"' if lazy else 'fetchpriority="high"'
     preview = b['portada_local'].replace('.webp', '-320.webp')
     responsive = f' srcset="{esc(preview)} 320w, {esc(b["portada_local"])} {b["portada_ancho"]}w" sizes="{esc(sizes)}"' if b['portada_local'].startswith('/assets/reading-covers/isbn-') else ''
-    alt = f'Portada de {b["titulo"]} — {b["edicion"]}' if alt is None else alt
+    alt = f'Portada de {display_title(b["titulo"])} — {b["edicion"]}' if alt is None else alt
     return f'<img class="{cls}" src="{esc(b["portada_local"])}"{responsive} alt="{esc(alt)}" width="{b["portada_ancho"]}" height="{b["portada_alto"]}" {loading} decoding="async">'
 
 
@@ -2205,7 +2206,8 @@ def facet_counts(data, books, anchor):
 
 def facet_group(key, label, options, opened=False, counts=None):
     def badge(v):
-        return f'({counts.get((key, v), 0)})' if counts is not None else ''
+        # mismo separador de miles que la web al filtrar (assets/reading-catalogue.js: fmt): «(19.980)», no «(19980)»
+        return f'({counts.get((key, v), 0):,})'.replace(',', '.') if counts is not None else ''
     # Dos nombres pueden dar el mismo valor («Grupo Anaya» y una variante): una casilla por valor, la primera,
     # o el id del input se repite (pa11y, #2042) y el filtro marca dos casillas a la vez.
     seen = set()
@@ -2536,7 +2538,7 @@ def render_hub(data, books, template, page_number=1, ctx=None):
         # Sin caja: portada con la cinta en su esquina, fecha, título, autoría, editorial, géneros como texto, sinopsis, formatos
         # y una fila «Ver ficha · Comprar en Amazon». La tarjeta entera abre Amazon (el título estira su enlace por CSS).
         ribbon = novelty(b, '')
-        cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(b["titulo"])} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
+        cards.append(f'<li class="catalogue-card" {attrs} data-card="libro"><a class="catalogue-card__cover" {cover_link}><span class="catalogue-cover-box">{image(b,i>1)}{ribbon}</span></a><div><p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{author_links(b)}</p>{byline(b)}{tags(cats, compact=True)}<p class="catalogue-card__description">{esc(card_synopsis(b, anchor=anchor))}</p>{format_box(b, compact=True, anchor=anchor)}<div class="catalogue-card__actions"><a class="catalogue-card__ficha" href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (se abre en otra pestaña)">Ver ficha</a>' + affiliate_cta + share_button(b) + '</div></div></li>')
     sort = '<label class="catalogue-sort"><span class="sr-only">Ordenar por</span><select name="orden" data-filter="orden" form="catalogue-search-form" disabled><option value="editorial">Más recientes</option><option value="fecha_asc">Más antiguos</option><option value="paginas_asc">Páginas · menor a mayor</option><option value="paginas_desc">Páginas · mayor a menor</option>' + ''.join(f'<option value="precio_{k}">{esc(FORMATS[k])} · del más barato al más caro</option>' for k in BOX_ORDER) + '<option value="ventas" data-sort-market="sales_ranks" disabled hidden>Amazon.es · más vendidos</option></select></label>'
     # Lo primero que se ve son los libros ya publicados (los más recientes arriba); los próximos lanzamientos van aparte.
     show = '<select hidden aria-label="Vista del catálogo" name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Ya publicados (todos al buscar)</option><option value="publicados">Solo ya publicados (también al buscar)</option><option value="novedades" id="estado=novedades">Novedades · 7 días</option><option value="proximos" id="estado=proximos">Próximos lanzamientos</option><option value="todos" id="estado=todos">Todos</option></select>'
@@ -2682,7 +2684,6 @@ def isbn_facts_block(data, b, _pilot=False):
     if own:
         who = ' de ' + ' y '.join(b['autores'][:2]) if b.get('autores') else ''
         facts.append('<p>' + esc(display_title(b['titulo']) + who) + ', esta edición: ' + esc('; '.join(own)) + '.</p>')
-    key = edition_key(b['titulo'])
     own_key = work_group_key(b['titulo'])
     others = [x for x in same_author_books(data, b) if x['id'] != b['id'] and work_group_key(x['titulo']) == own_key][:4]
     if others:
@@ -2690,9 +2691,9 @@ def isbn_facts_block(data, b, _pilot=False):
             '<a href="' + url(x) + '">' + esc((x.get('edicion') or 'otra edición') + (f" ({x['anio_publicacion']})" if x.get('anio_publicacion') else '')) + '</a>' for x in others) + '.</p>')
     saga = book_saga(b, author_records())
     if saga:
-        titles = [edition_key(t) for t in saga['libros']]
-        if key in titles:
-            facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {titles.index(key) + 1} de {len(titles)} de la saga «{esc(saga['nombre'])}».</p>")
+        place = saga_position(saga, b['titulo'])
+        if place is not None:
+            facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {place + 1} de {len(saga['libros'])} de la saga «{esc(saga['nombre'])}».</p>")
     pool = related_pool(data)
     if CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and b['id'] in pool['cats']:
         near = related_reciprocal(data, pool)[b['id']][0][:2]
@@ -2739,7 +2740,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if edition_key(x)==edition_key(b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -2863,12 +2864,13 @@ def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refa
     # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
     # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
     # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
-    seen=[related_work(book)]
+    anchor=related_work(book)
+    seen=[]
     picked=[]
     for row in heapq.nsmallest(RELATED_LIMIT*4,ranked):
         candidate=books_[row[3]]
         w=related_work(candidate)
-        if w in seen:
+        if same_work_as(anchor,w) or w in seen:
             continue
         seen.append(w)
         if wider is not None:
@@ -2882,6 +2884,15 @@ def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refa
 
 def related_work(b):
     return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
+
+
+def same_work_as(anchor,other):
+    """¿`other` (salida de related_work) es otra edición del libro `anchor`? Misma clave y, si los dos llevan número de
+    entrega entre paréntesis, el mismo. Si solo uno lo lleva («(Game Changers 1)» frente a «(Game Changers)» o a nada,
+    «(Books4pocket narrativa)» frente a «(Titania fresh)», «(13/20)» frente a la colección de otro sello) el número es
+    de colección, no una entrega distinta: la ficha no recomienda otra edición de sí misma (15 fichas, 16/12/2026).
+    Solo frente al libro propio: entre dos recomendados ajenos el número sigue separando («(Libro 1)» ≠ «(Libro 2)»)."""
+    return anchor[:2]==other[:2] and (anchor[2]==other[2] or not anchor[2] or not other[2])
 
 
 SERIES_VOLUME = re.compile(r'\s+(?:(?:n[^\w\s]{0,2}o?[^\w\s]{0,2}|tomo|vol\w*|libro|parte|num\w*)\s*)?\d+(?!\w).*$')
@@ -2944,7 +2955,7 @@ def related_reciprocal(data, pool):
             if live.get(weak,0)>RELATED_WEAK or ceded.get(host,0)>=RELATED_RECIPROCAL:
                 continue
             picks=current[host]
-            if any(c['id']==weak for c in picks) or work[weak]==work[host] or any(work[c['id']]==work[weak] for c in picks):
+            if any(c['id']==weak for c in picks) or same_work_as(work[host],work[weak]) or any(work[c['id']]==work[weak] for c in picks):
                 continue
             if not _reinforce_ok(pool,host,weak,by_id[host],by_id[weak]) or (series[weak] and (series[weak]==series[host] or any(series[c['id']]==series[weak] for c in picks))):
                 continue
@@ -2992,7 +3003,7 @@ def render_detail_page(template,main,canonical,title,description,schema,b=None):
     description=visible_meta(description)
     values={'description':description,'og:title':title,'og:description':description,'og:url':canonical,'twitter:title':title,'twitter:description':description}
     if b:
-        values.update({'og:image':SITE+b['portada_local'],'og:image:alt':'Portada de '+b['titulo'],'og:image:width':b['portada_ancho'],'og:image:height':b['portada_alto'],'twitter:image':SITE+b['portada_local'],'twitter:image:alt':'Portada de '+b['titulo']})
+        values.update({'og:image':SITE+b['portada_local'],'og:image:alt':'Portada de '+display_title(b['titulo']),'og:image:width':b['portada_ancho'],'og:image:height':b['portada_alto'],'twitter:image':SITE+b['portada_local'],'twitter:image:alt':'Portada de '+display_title(b['titulo'])})
     book=next((n for n in schema.get('@graph',[]) if n.get('@type')=='Book'),None)
     if book:
         values['og:type']='book'
@@ -3231,6 +3242,21 @@ def book_saga(b, authors):
         if any(edition_key(x) == key for x in s['libros']):
             return s
     return None
+
+
+def saga_position(saga, title):
+    """Posición (desde 0) de este libro en el orden de lectura de su saga, o None si no consta.
+
+    La lista de la saga distingue entregas con paréntesis que `edition_key` descarta («Justice Society of America
+    (2007)» y «(2022)», «Harley Quinn (2013-2016)» y «(Rebirth, 2016)»): con varias entradas de la misma clave la ficha
+    decía siempre «libro 2 de 3» y el JSON-LD marcaba las dos como esta ficha. Se elige la que más palabras de paréntesis
+    comparte con el título (a igualdad, la primera)."""
+    key = edition_key(title)
+    hits = [i for i, x in enumerate(saga['libros']) if edition_key(x) == key]
+    if len(hits) < 2:
+        return hits[0] if hits else None
+    mine = set(edition_subject(title).split())
+    return max(hits, key=lambda i: (len(mine & set(edition_subject(saga['libros'][i]).split())), -i))
 
 
 def author_text_sections(a, t, selected, related_by_name, editions=('author-books', 'Ediciones en España')):
@@ -3540,7 +3566,7 @@ def release_milestones(selected, anchor):
         if pick:
             b = pick[0][1]
             day = publication_date_label(b)
-            rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(b['titulo']) + '</a>'
+            rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(display_title(b['titulo'])) + '</a>'
                         + (' <span class="catalogue-milestone-date">(' + esc(day) + ')</span>' if day else '') + '</li>')
     return ('<ul class="catalogue-milestones">' + ''.join(rows) + '</ul>') if rows else ''
 
@@ -3557,17 +3583,17 @@ def list_book(b, anchor, metadata, extra='', upcoming=False, new_tab=False):
     ficha_attrs = ' target="_blank" rel="noopener noreferrer"' if new_tab else ''
     ficha_tab = NEW_TAB if new_tab else ''
     if not buy:
-        return ('<li><a href="' + url(b) + '"' + ficha_attrs + '>' + image(b, True) + '<span>' + esc(b['titulo']) + '</span>' + ficha_tab + '</a><p>' + metadata + '</p>' + extra + '</li>')
+        return ('<li><a href="' + url(b) + '"' + ficha_attrs + '>' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span>' + ficha_tab + '</a><p>' + metadata + '</p>' + extra + '</li>')
     amazon = ' target="_blank" rel="sponsored nofollow noopener noreferrer"'
     suffix = '' if upcoming else buy_suffix(b, anchor)
     if upcoming:
-        text, label = 'Ver en Amazon', 'Ver «' + b['titulo'] + '» en Amazon (otra pestaña)'
+        text, label = 'Ver en Amazon', 'Ver «' + display_title(b['titulo']) + '» en Amazon (otra pestaña)'
     else:
         text = ('<span class="catalogue-list-buy__fmt">' + esc(suffix[3:]) + '</span> en Amazon') if suffix else 'Comprar en Amazon'
-        label = 'Comprar «' + b['titulo'] + '» en Amazon' + suffix + ' (otra pestaña)'
-    return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(b['titulo']) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(b['titulo']) + '</span></a><p>' + metadata + '</p>' + extra
+        label = 'Comprar «' + display_title(b['titulo']) + '» en Amazon' + suffix + ' (otra pestaña)'
+    return ('<li><a class="catalogue-list-book" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(display_title(b['titulo'])) + ' en Amazon (otra pestaña)">' + image(b, True) + '<span>' + esc(display_title(b['titulo'])) + '</span></a><p>' + metadata + '</p>' + extra
             + '<p class="catalogue-list-actions"><a class="catalogue-list-buy" href="' + esc(buy) + '"' + amazon + ' aria-label="' + esc(label) + '">' + text + ' <span aria-hidden="true">↗</span></a>'
-            + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(b['titulo']) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
+            + '<a class="catalogue-list-ficha" href="' + url(b) + '"' + ficha_attrs + ' aria-label="Ver ficha de ' + esc(display_title(b['titulo'])) + (' (otra pestaña)' if new_tab else '') + '">Ver ficha</a></p></li>')
 
 
 def _book_items(selected, notes=None, anchor=None):
@@ -3646,7 +3672,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + esc(trail[-1][0]) + '</li>'
     heading = esc(p['nombre']) if first else esc(p['nombre']) + ': página ' + str(page_number)
     lead = (('<p>' + esc(own['intro']) + '</p>' if own else '') + '<p>' + esc(summary) + '</p>') if first else ('<p>' + esc(summary) + ' <a class="text-action" href="' + publisher_url(p) + '">Volver a la ficha del sello</a></p>')
-    position = ('<p class="catalogue-count-line">Mostrando ' + str(offset + 1) + '–' + str(offset + len(selected)) + ' de ' + str(count) + ' libros.</p>') if pages > 1 else ''
+    position = ('<p class="catalogue-count-line">Mostrando ' + miles(offset + 1) + '–' + miles(offset + len(selected)) + ' de ' + miles(count) + ' libros.</p>') if pages > 1 else ''
     sources = ('<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes'])
                + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
@@ -4430,9 +4456,9 @@ def hub_static_count(rows, noun1, nounn, first, offset, shown):
     próximos lanzamientos» y al cambiar de texto el bloque saltaba 28 px (CLS 0,10 medido el 15/12/2026 en
     /recomendaciones/editoriales/). Las páginas estáticas 2..N sin JS sí llevan el rango."""
     if not first:
-        return f'Mostrando {offset + 1}–{offset + shown} de {len(rows)} {nounn}'
+        return f'Mostrando {miles(offset + 1)}–{miles(offset + shown)} de {miles(len(rows))} {nounn}'
     released = sum(1 for r in rows if r['latest'])
-    return f'{released:,}'.replace(',', '.') + ' ' + (noun1 if released == 1 else nounn)
+    return miles(released) + ' ' + (noun1 if released == 1 else nounn)
 
 
 def render_hub_index(spec, rows, books, template, data, page_number=1):
@@ -4533,12 +4559,12 @@ def publisher_card(r, lazy=True):
     count = len(bs)
     owner = '' if r['owner'] == 'Sellos independientes' else r['owner']
     names = r['authors']
-    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{image(bs[0], lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + bs[0]["titulo"])}</a>'
+    return (f'<li class="catalogue-card" {attrs}><a class="catalogue-card__cover" {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{image(bs[0], lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(bs[0]["titulo"]))}</a>'
             + '<div>' + (f'<p class="eyebrow catalogue-when">{esc(when)}</p>' if when else '') + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '')
             + f'<h3><a {amazon} aria-label="Libros de {esc(p["nombre"])} en Amazon (otra pestaña)">{esc(p["nombre"])}</a></h3>'
             + f'<p class="author-book-count"><strong>{count}</strong> {"libro" if count == 1 else "libros"} en el catálogo · {names} {"autor" if names == 1 else "autores"}</p>'
             + (f'<p class="catalogue-author">{esc(owner)}</p>' if owner else '<p class="catalogue-author">Sello independiente</p>')
-            + f'<p class="catalogue-card__description">{esc(", ".join(b["titulo"] for b in bs[:2]))}{"…" if count > 2 else ""}</p>'
+            + f'<p class="catalogue-card__description">{esc(", ".join(display_title(b["titulo"]) for b in bs[:2]))}{"…" if count > 2 else ""}</p>'
             + f'<a class="text-action catalogue-card__ficha" href="{publisher_url(p)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(p["nombre"])} (se abre en otra pestaña)">Ver ficha</a>'
             + f'<a class="catalogue-buy-link catalogue-card__buy" {amazon} aria-label="Ver los libros de {esc(p["nombre"])} en Amazon (otra pestaña)">Sus libros en Amazon <span aria-hidden="true">↗</span></a></div></li>')
 
