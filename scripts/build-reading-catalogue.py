@@ -4402,6 +4402,18 @@ def hub_page_url(spec, number):
     return catalogue_page_url(number, spec['base'])
 
 
+def hub_static_count(rows, noun1, nounn, first, offset, shown):
+    """Texto del recuento que viaja en el HTML estático del índice. En la primera página es lo que el JS pintará al arrancar
+    (`noun(visible)` de reading-catalogue.js: «863 sellos», con puntos de millar y solo lo ya publicado, la vista por
+    defecto). Antes decía «Mostrando 1–866 de 866 sellos», más ancho: en 390 px no cabía junto al enlace «Ver sellos con
+    próximos lanzamientos» y al cambiar de texto el bloque saltaba 28 px (CLS 0,10 medido el 15/12/2026 en
+    /recomendaciones/editoriales/). Las páginas estáticas 2..N sin JS sí llevan el rango."""
+    if not first:
+        return f'Mostrando {offset + 1}–{offset + shown} de {len(rows)} {nounn}'
+    released = sum(1 for r in rows if r['latest'])
+    return f'{released:,}'.replace(',', '.') + ' ' + (noun1 if released == 1 else nounn)
+
+
 def render_hub_index(spec, rows, books, template, data, page_number=1):
     """Índice de un tipo de ficha del catálogo (autores, editoriales) con el mismo formato que el catálogo de libros:
     test, filtros con recuentos, «Mostrar», «Ordenar por», tarjetas y páginas estáticas de 96 que el JS une para filtrar y
@@ -4422,7 +4434,7 @@ def render_hub_index(spec, rows, books, template, data, page_number=1):
     sort = ('<label>Ordenar por<select name="orden" data-filter="orden" form="catalogue-search-form" disabled>' + ''.join(f'<option value="{v}">{esc(t)}</option>' for v, t in spec['sorts'](rows)) + '</select></label>') if first else ''
     show = ('<label>Mostrar<select name="estado" data-filter="estado" form="catalogue-search-form" disabled><option value="">Con libros publicados</option><option value="proximos" id="estado=proximos">Con próximos lanzamientos</option><option value="todos">Todos</option></select></label>') if first else ''
     upcoming = f'<div class="catalogue-shortcuts"><a class="catalogue-upcoming-link" href="#estado=proximos" data-catalogue-upcoming>Ver {nounn} con próximos lanzamientos →</a></div>' if first and any(r['upcoming'] for r in rows) else ''
-    static_count = f'Mostrando {offset + 1}–{offset + len(visible)} de {len(rows)} {nounn}' if rows else '0 ' + nounn
+    static_count = hub_static_count(rows, noun1, nounn, first, offset, len(visible))
     catalogue = ('<section class="catalogue-section" id="catalogo" aria-label="Buscar ' + nounn + '"><div class="' + ('catalogue-layout' if first else 'catalogue-static-layout') + '">' + filters
                  + '<div class="catalogue-main"><div class="catalogue-results-head"><h2>' + spec['h2'] + '</h2><div class="catalogue-results-controls">' + show + sort + '</div>' + upcoming
                  + '<div class="catalogue-count-line"><p role="status" aria-live="polite" data-catalogue-count>' + static_count + '</p>' + ('<button type="button" class="catalogue-clear-link" data-catalogue-clear hidden>Eliminar filtros</button>' if first else '') + '</div>'
