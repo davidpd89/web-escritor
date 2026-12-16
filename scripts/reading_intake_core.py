@@ -16,7 +16,7 @@ from urllib.parse import urlencode
 
 import sys as _sys
 _sys.path.insert(0, str(Path(__file__).resolve().parent))  # cargado por ruta (tests): el hermano no está en sys.path
-from author_names import author_index as _author_index, collective_fold, resolve_author
+from author_names import author_index as _author_index, collective_fold, may_have_card as _may_have_card, resolve_author
 
 _ISBN13 = re.compile(r"97[89]\d{10}\Z")
 _ISBN10 = re.compile(r"\d{9}[\dX]\Z")
@@ -292,7 +292,63 @@ def unify_spellings(signatures, records=(), pinned=()) -> dict:
         if len(names) > 1:
             best = min(names, key=lambda n: _spelling_rank(n, counts.get(n, 0), n in recorded, n in pinned))
             mapping.update({n: best for n in names if n != best and n in counts})
+    _unify_rotations(mapping, counts, recorded, set(pinned))
     return mapping
+
+
+def _name_words(name: str) -> list[str]:
+    return [w for w in (_fold(w) for w in str(name).split()) if w]
+
+
+def rotation_key(name) -> str:
+    """Clave de la misma persona con el apellido delante: «Doyle Arthur Conan» / «Arthur Conan Doyle», «Banfi Cristina»
+    / «Cristina Banfi» (la fuente vuelca «Apellido, Nombre» sin la coma). Es la menor rotación de sus palabras plegadas.
+    Solo personas de 2 o 3 palabras distintas: un cambio de orden que no es rotación («García Martín» / «Martín García»)
+    puede ser otra persona y no se toca, ni «Asato Asato», ni entidades («Susaeta Ediciones»). Vacía si no aplica."""
+    words = _name_words(name)
+    if (not 2 <= len(words) <= 3 or len(set(words)) < len(words) or not _may_have_card(name)
+            or any(w in _COLLECTIVE for w in words)):  # «VVAA Varios Autores»: colectiva, no persona
+        return ""
+    return min(" ".join(words[i:] + words[:i]) for i in range(len(words)))
+
+
+def _unify_rotations(mapping: dict, counts: dict, recorded: set, pinned: set) -> None:
+    """Completa `mapping` con las grafías que son rotación de otra (`rotation_key`). Decide el orden: manda la ficha
+    escrita a mano; si no, la que empieza por un nombre de pila según el propio catálogo (cuántas firmas empiezan y
+    cuántas acaban por esa palabra: «Cristina» abre 120 firmas, «Banfi» una); en empate, `_spelling_rank`."""
+    names = counts.keys() | recorded
+    first: dict[str, int] = {}
+    last: dict[str, int] = {}
+    for name in names:
+        words = _name_words(name)
+        if len(words) >= 2:
+            first[words[0]] = first.get(words[0], 0) + 1
+            last[words[-1]] = last.get(words[-1], 0) + 1
+
+    def given_first(name: str) -> int:
+        words = _name_words(name)
+        lean = lambda w: first.get(w, 0) - last.get(w, 0)  # noqa: E731 - cuánto parece nombre de pila
+        return lean(words[0]) - lean(words[-1])
+
+    books: dict[str, int] = {}
+    for name, count in counts.items():
+        target = mapping.get(name, name)
+        books[target] = books.get(target, 0) + count
+    # Una grafía por pliegue: la ya elegida para las firmas y, sin firmas con ese pliegue, el nombre de la ficha.
+    chosen = {mapping.get(n, n) for n in counts}
+    folds = {_fold(n) for n in chosen}
+    chosen |= {n for n in recorded if _fold(n) not in folds}
+    groups: dict[str, set] = {}
+    for name in chosen:
+        if rotation_key(name):
+            groups.setdefault(rotation_key(name), set()).add(name)
+    for group in groups.values():
+        if len({_fold(n) for n in group}) < 2:
+            continue
+        best = min(group, key=lambda n: (n not in pinned, -given_first(n),
+                                         *_spelling_rank(n, books.get(n, 0), n in recorded, n in pinned)))
+        losers = {n for n in group if _fold(n) != _fold(best)}
+        mapping.update({n: best for n in counts if n != best and (n in losers or mapping.get(n) in losers)})
 
 
 _AUTHOR_INDEX: dict = {}
