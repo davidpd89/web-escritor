@@ -16,7 +16,19 @@
       label: 'Espacios al final de línea',
       apply(text) {
         let n = 0;
-        const out = text.replace(/[ \t]+(?=\r?\n|$)/g, () => { n += 1; return ''; });
+        // Recorrido lineal: `/[ \t]+(?=\r?\n|$)/` reintentaba desde cada espacio de una racha larga
+        // sin salto detrás (relleno de ancho fijo) y tardaba segundos con decenas de miles de espacios.
+        const parts = text.split('\n');
+        const last = parts.length - 1;
+        const out = parts.map((line, i) => {
+          const cr = i < last && line.endsWith('\r') ? '\r' : '';
+          const body = cr ? line.slice(0, -1) : line;
+          let end = body.length;
+          while (end > 0 && (body[end - 1] === ' ' || body[end - 1] === '\t')) end -= 1;
+          if (end === body.length) return line;
+          n += 1;
+          return body.slice(0, end) + cr;
+        }).join('\n');
         return { text: out, count: n };
       },
     },
@@ -61,7 +73,18 @@
       label: 'Espacio antes de , . ; : ! ?',
       apply(text) {
         let n = 0;
-        const out = text.replace(/[ \t]+([,.;:!?])/g, (m, p) => { n += 1; return p; });
+        // Recorrido lineal por rachas de espacio (mismo motivo que trailingSpaces).
+        const isBlank = (c) => c === ' ' || c === '\t';
+        let out = '';
+        let i = 0;
+        while (i < text.length) {
+          if (!isBlank(text[i])) { out += text[i]; i += 1; continue; }
+          let j = i;
+          while (j < text.length && isBlank(text[j])) j += 1;
+          if (j < text.length && ',.;:!?'.includes(text[j])) n += 1;
+          else out += text.slice(i, j);
+          i = j;
+        }
         return { text: out, count: n };
       },
     },
