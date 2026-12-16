@@ -1,0 +1,9 @@
+{
+  "id": "reparar-en-origen",
+  "clase": "datos",
+  "invariante": "Un fallo de datos visto una vez no vuelve a pasar: toda regla reparable del contrato de datos tiene su reparador en scripts/reparar_en_origen.py (corre al entrar el dato, con el mismo detector que el contrato) y todo contrato de DATA_CONTRACTS está clasificado como reparable o no. Lo irreparable va a cuarentena y queda en data/reading-reglas-por-reparar.json como regla nueva por reparar.",
+  "control": [
+    "tests/test_reparar_en_origen.py"
+  ],
+  "estado": "automatica"
+}

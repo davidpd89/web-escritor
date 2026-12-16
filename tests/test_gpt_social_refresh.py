@@ -113,7 +113,7 @@ class MaterializarFichasTests(unittest.TestCase):
         ok = refresh.subprocess.CompletedProcess([], 0, "", "")
         with mock.patch.object(refresh.subprocess, "run", return_value=ok) as run, mock.patch.object(refresh, "log"):
             refresh.materializar_fichas()
-        self.assertIn("--asegurar", run.call_args[0][0])
+        self.assertIn("--asegurar-dia", run.call_args[0][0])   # no la huella completa: ~20 min y 3,2 GB por refresco
         self.assertEqual(run.call_args[1]["cwd"], refresh.REPO)
 
 

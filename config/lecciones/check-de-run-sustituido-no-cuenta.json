@@ -1,0 +1,9 @@
+{
+  "id": "check-de-run-sustituido-no-cuenta",
+  "clase": "ci",
+  "invariante": "Un check rojo o cancelado de un run más viejo que el último run de su mismo workflow en la PR no cuenta para decidir: el obligatorio queda pendiente hasta que el run nuevo publique el suyo. Lo aplican cola_fusiones.estado_checks (y con ella el controlador de fusión) y esperar_requeridos, por scripts/checks_vigentes.py. Caso 15/12, #2323: tras gh pr ready, Required merge gate y reflow-sitewide del run en borrador (49635778106, 49635777753) seguían en rojo mientras sus runs nuevos (49636043551, 49636043894) corrían; esperar_requeridos dio la PR por roja.",
+  "control": [
+    "tests/test_checks_vigentes.py"
+  ],
+  "estado": "automatica"
+}
