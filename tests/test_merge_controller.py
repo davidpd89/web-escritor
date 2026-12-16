@@ -128,6 +128,14 @@ def test_workflow_en_sombra_no_puede_escribir():
     assert "vars.MERGE_CONTROLLER_MODO" in wf
     # En modo real el token es el de la App: lo que fusiona GITHUB_TOKEN no dispara el despliegue de main.
     assert 'app_token.mjs' in wf
+    # GitHub descarta los cron: la pasada también arranca por push a main y al terminar la puerta obligatoria.
+    on = wf.split('\npermissions:')[0]
+    assert re.search(r"^  push:\s*\n\s+branches: \[main\]", on, re.M)
+    assert re.search(
+        r"^  workflow_run:\s*\n\s+workflows: \['Required merge gate'\]\s*\n\s+types: \[completed\]", on, re.M)
+    # Con esos disparadores, el token sigue siendo de solo lectura (permisos globales y ningún job los amplía).
+    assert not re.search(r'(contents|pull-requests|actions|issues|checks): write', wf.split('\njobs:')[0])
+    assert not re.search(r'^\s+permissions:\s*\n(\s+[\w-]+: .*\n)*?\s+[\w-]+: write', wf.split('\njobs:')[1], re.M)
 
 
 def test_esperado_es_json_valido():
