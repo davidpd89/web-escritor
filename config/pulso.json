@@ -1,5 +1,5 @@
 {
- "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions; main_rojo: último veredicto de cada workflow en main (ignorar = nombres). max_horas = horas sin correr o sin avanzar antes de avisar.",
+ "_nota": "Pulso de procesos (scripts/pulso.py). tarea: tarea de Windows; patron: nombre del patrón de progreso (PATRONES en pulso.py); pausa: nombre de PAUSAS; local: JSON de estado_local; workflow: Actions; disco: GB libres (minimo_gb); main_rojo: último veredicto de cada workflow en main (ignorar = nombres). max_horas = horas sin correr o sin avanzar antes de avisar.",
  "avisos": {
   "recuperaciones": false
  },
@@ -110,6 +110,11 @@
    "max_horas": 30,
    "desde_hora": 13,
    "paso": "Ciclo diario completado"
+  },
+  {
+   "nombre": "disco C libre",
+   "disco": "C:/",
+   "minimo_gb": 10
   },
   {
    "nombre": "cupo workers",

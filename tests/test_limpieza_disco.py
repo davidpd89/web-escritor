@@ -231,6 +231,110 @@ class PresionDeDiscoTest(unittest.TestCase):
         self.assertTrue(self.wt.exists())
 
 
+class SinPrTest(unittest.TestCase):
+    """16/12: ~60 worktrees sin PR (ci0xx, s19-*, autorepair-*) no salían nunca: solo se quitaban los de PR cerrada."""
+    def setUp(self):
+        import subprocess
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = Path(self.tmp.name) / 'repo'
+        self.repo.mkdir()
+        def g(*a, cwd=self.repo):
+            return subprocess.run(['git', *a], cwd=cwd, check=True, capture_output=True, text=True).stdout.strip()
+        self.g = g
+        g('init', '-q', '-b', 'main')
+        g('config', 'user.name', 't'); g('config', 'user.email', 't@example.invalid')
+        (self.repo / 'a').write_text('1')
+        g('add', '-A'); g('commit', '-q', '-m', 'base')
+        self.wt = self.repo / '.worktrees' / 'ci099'
+        g('worktree', 'add', '-q', '-b', 'ci099/x', str(self.wt))
+        (self.wt / 'a').write_text('2')
+        g('commit', '-q', '-am', 'trabajo', cwd=self.wt)
+        envejecer(Path(g('rev-parse', '--absolute-git-dir', cwd=self.wt)) / 'logs' / 'HEAD', 13 * 3600)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def subir(self):
+        self.g('update-ref', 'refs/remotes/origin/ci099/x', 'ci099/x')
+
+    def limpiar(self, procesos=''):
+        m = unittest.mock
+        with m.patch.object(wt, 'REPO', self.repo),                 m.patch.object(wt, 'pr_de_rama', return_value=('SIN-PR', '')),                 m.patch.object(wt, 'lineas_de_procesos', return_value=procesos),                 m.patch.object(wt, 'limpiar_restos'):
+            wt.limpiar(True, [self.repo])
+
+    def test_sin_pr_ya_empujada_e_inactiva_sale(self):
+        self.subir()
+        self.limpiar()
+        self.assertFalse(self.wt.exists())
+
+    def test_sin_pr_con_commits_sin_empujar_queda(self):
+        self.limpiar()
+        self.assertTrue(self.wt.exists())
+
+    def test_sin_pr_con_cambios_sin_commit_queda(self):
+        self.subir()
+        (self.wt / 'nuevo.txt').write_text('x')
+        self.limpiar()
+        self.assertTrue(self.wt.exists())
+
+    def test_sin_pr_en_uso_o_tocada_hace_poco_queda(self):
+        self.subir()
+        self.limpiar(procesos=str(self.wt).lower().replace(os.sep, '/'))
+        self.assertTrue(self.wt.exists())
+        envejecer(Path(self.g('rev-parse', '--absolute-git-dir', cwd=self.wt)) / 'logs' / 'HEAD', 3600)
+        self.limpiar()
+        self.assertTrue(self.wt.exists())
+
+
+class CachesTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.home = Path(self.tmp.name)
+        for v, edad in (('win64-1', 40 * DIA), ('win64-2', 30 * DIA), ('win64-3', 20 * DIA)):
+            d = self.home / '.cache/puppeteer/chrome' / v
+            d.mkdir(parents=True)
+            (d / 'chrome.exe').write_bytes(b'x' * 10)
+            envejecer(d, edad)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def nombres(self, procesos='python.exe'):
+        return sorted(p.name for p in ld.caches_viejas(self.home, 24 * 14, procesos))
+
+    def test_versiones_viejas_salen_menos_la_mas_reciente(self):
+        self.assertEqual(self.nombres(), ['win64-1', 'win64-2'])
+
+    def test_la_mas_reciente_queda_aunque_sea_vieja(self):
+        for v in ('win64-1', 'win64-2', 'win64-3'):
+            envejecer(self.home / '.cache/puppeteer/chrome' / v, 90 * DIA + int(v[-1]))
+        self.assertEqual(self.nombres(), ['win64-2', 'win64-3'])
+
+    def test_una_version_en_uso_o_sin_lista_de_procesos_queda(self):
+        usada = str(self.home / '.cache/puppeteer/chrome/win64-1').lower().replace(os.sep, '/')
+        self.assertEqual(self.nombres(procesos=usada + '/chrome.exe'), ['win64-2'])
+        self.assertEqual(self.nombres(procesos=''), [])
+
+    def test_simulacro_no_borra_y_lista(self):
+        import io, contextlib
+        buf = io.StringIO()
+        with unittest.mock.patch.object(ld.Path, 'home', return_value=self.home),                 unittest.mock.patch.object(ld, 'lineas_de_procesos', return_value='python.exe'),                 unittest.mock.patch.dict(os.environ, {'LIMPIEZA_TMP_REVISAR': str(self.home / 'no-existe')}),                 contextlib.redirect_stdout(buf):
+            ld.main(['--simulacro', '--sin-worktrees', '--minimo-gb', '0'])
+        self.assertIn('borraría caché', buf.getvalue())
+        self.assertEqual(len(list((self.home / '.cache/puppeteer/chrome').iterdir())), 3)
+
+    def test_simulacro_y_borrar_son_excluyentes(self):
+        with self.assertRaises(SystemExit):
+            ld.main(['--simulacro', '--borrar'])
+
+    def test_tmp_compartido_solo_se_informa(self):
+        grande = self.home / 'grande.bin'
+        grande.write_bytes(b'x' * 200)
+        envejecer(grande, 40 * DIA)
+        self.assertEqual([p.name for p, _ in ld.a_revisar_en_tmp(self.home, 30, 100)], ['grande.bin'])
+        self.assertTrue(grande.exists())
+
+
 class SlugTest(unittest.TestCase):
     def test_remotos_https_y_ssh(self):
         for url in ('https://github.com/o/r.git', 'git@github.com:o/r.git', 'https://github.com/o/r'):

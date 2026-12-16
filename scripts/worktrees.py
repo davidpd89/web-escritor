@@ -142,6 +142,12 @@ def punta_a_salvo(path: Path, cabeza_pr: str) -> bool:
     return git('merge-base', '--is-ancestor', 'HEAD', 'origin/main', cwd=path, check=False).returncode == 0
 
 
+def en_remoto(path: Path) -> bool:
+    """La punta de HEAD ya está en alguna rama remota: borrar el worktree no pierde ningún commit."""
+    r = git('for-each-ref', '--count=1', '--format=%(refname)', '--contains', 'HEAD', 'refs/remotes', cwd=path, check=False)
+    return r.returncode == 0 and bool(r.stdout.strip())
+
+
 def lineas_de_procesos() -> str | None:
     """Órdenes de los procesos vivos en minúsculas; None si no se pueden leer (entonces no se borra nada)."""
     if os.name != 'nt':
@@ -220,10 +226,13 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
             en_origin = (presion and estado == 'OPEN' and bool(cabeza)
                          and git('rev-parse', 'HEAD', cwd=path, check=False).stdout.strip() == cabeza
                          and horas_sin_tocar(path) >= INACTIVO_HORAS)
-            apto = (cerrada and not nuevo_commit or en_origin) and not sucio and not usado
+            # Sin PR (ci0xx, s19-*, autorepair-*, cabezas sueltas): el 16/12 eran ~60 y nunca salían. Si la punta ya
+            # está en una rama remota e inactiva, el worktree se recrea con `nuevo`; si no, conserva lo único local.
+            huerfana = (estado in ('SIN-PR', 'SIN-RAMA') and en_remoto(path) and horas_sin_tocar(path) >= INACTIVO_HORAS)
+            apto = (cerrada and not nuevo_commit or en_origin or huerfana) and not sucio and not usado
             nota = (' (cambios sin commit)' if sucio else ' (en uso)' if usado
                     else ' (commits tras la PR)' if nuevo_commit else ' (abierta, ya en origin)' if apto and en_origin
-                    else '')
+                    else ' (sin PR, ya en remoto)' if apto and huerfana else '')
             print(f"{'fuera ' if apto else 'queda '} {path.name:24} {rama:42} {estado}{nota}")
             if apto and borrar:
                 r = git('worktree', 'remove', '--force', str(path), cwd=repo, check=False)
@@ -232,7 +241,8 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
                     continue
                 if path.exists():
                     restos.append(path)
-                git('branch', '-D', rama, cwd=repo, check=False)
+                if rama:
+                    git('branch', '-D', rama, cwd=repo, check=False)
                 quitados += 1
             elif borrar and repo == REPO and not sucio and not usado and not es_ligero(path):
                 # Lo generado (fichas, Pagefind, portadas) sale del disco; lo commiteado sigue en la rama.

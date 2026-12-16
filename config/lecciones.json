@@ -602,6 +602,16 @@
         "tests/test_bump_asset_version_ligero.py"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "disco-lleno-sin-aviso",
+      "clase": "infraestructura",
+      "invariante": "Todo lo que crece sin tope necesita un limpiador que cubra TODOS sus estados y un aviso visible por debajo de un mínimo. Caso 15/12: el disco C: se llenó (paró samuel57; 3,9 GB libres el 16/12) porque la limpieza solo quitaba worktrees de PR cerrada (los ~60 sin PR: ci0xx, s19-*, autorepair-* no salían nunca), no tocaba cachés regenerables (puppeteer, npm) y su único aviso era una línea en limpieza.log.",
+      "control": [
+        "tests/test_limpieza_disco.py",
+        "tests/test_pulso.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
