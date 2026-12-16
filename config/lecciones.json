@@ -579,6 +579,22 @@
       ]
     },
     {
+      "id": "borrador-sin-ci-pesada",
+      "clase": "ci",
+      "invariante": "Una PR en borrador no gasta runners pesados y no puede fusionarse sin la CI completa (ADR 0008 F2). ci-plan da borrador=true y run=false; el check obligatorio de cada workflow pesado FALLA en borrador (un check saltado cuenta como superado); los workflows escuchan ready_for_review y converted_to_draft, así que `gh pr ready` relanza la CI entera. Caso 15/12: con 6-8 PR de trabajadores empujando cada pocos minutos, cada push lanzaba ~11 workflows pesados y Actions no avanzó en todo el día.",
+      "control": [
+        "tests/test_ci_borradores.py"
+      ],
+      "estado": "automatica"
+    }
+    ,{
+      "id": "enlace-interno-sin-destino-poblado",
+      "clase": "enlaces",
+      "invariante": "Un enlace interno a una vista filtrada solo se emite si el filtro puede devolver resultados: «Más del autor» (/recomendaciones/autores/#q=nombre) exige que el autor tenga ficha en el índice de Autores. Caso 16/12 (samuel83): 27 de 60 fichas llevaban a «0 autores».",
+      "control": ["tests/test-reading-more-author-link-needs-author-page.py", "qa/enlaces_internos_fichas.py"],
+      "estado": "automatica"
+    },
+    {
       "id": "bump-indice-conserva-skip-worktree",
       "clase": "ci",
       "invariante": "Reescribir en el índice un fichero fuera del sparse checkout (bump-asset-version.patch_index_only) vuelve a marcarlo skip-worktree: `git update-index --cacheinfo` quita ese bit, el fichero ausente del disco pasa a verse borrado y el siguiente `git add -A` commitea el borrado. Caso 15/12, PR #2314 (commit 4e1fad29113): el bump de v1-shell.js a ?v=48 en el worktree ligero de samuel58 borró recomendaciones/magia-con-coste, portal-fantasy-espanol y politica-de-recomendaciones, y cayeron 11 checks por missing-source.",
