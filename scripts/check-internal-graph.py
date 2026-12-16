@@ -119,6 +119,36 @@ def extract_canonical(text: str) -> str | None:
     return h.group(1).strip() if h else None
 
 
+def extract_og_url(text: str) -> str | None:
+    m = re.search(r'<meta[^>]+property=["\']og:url["\'][^>]*>', text, flags=re.I)
+    if not m:
+        return None
+    c = re.search(r'content=["\']([^"\']+)["\']', m.group(0), flags=re.I)
+    return html.unescape(c.group(1)).strip() if c else None
+
+
+def uppercase_path(url: str | None) -> bool:
+    """Ruta interna con mayúsculas. Todas las URL del sitio son minúsculas y el alojamiento distingue mayúsculas:
+    «/Recomendaciones/» es un 404 (assets/404-redirect.js solo rescata al lector, no a buscadores ni a quien comparte).
+    Solo mira la ruta: query y fragmento pueden llevar mayúsculas. Los externos no cuentan."""
+    if not url or url.startswith(("mailto:", "tel:", "javascript:", "//")):
+        return False
+    if url.startswith(("http://", "https://")):
+        if not url.startswith(DOMAIN):
+            return False
+    elif not url.startswith("/"):
+        return False
+    return any(ch.isupper() for ch in urlparse(url).path)
+
+
+def sitemap_locs(root: Path) -> list[tuple[str, str]]:
+    """(fichero, <loc>) de los sitemaps de la raíz: sitemap*.xml y editoriales-sitemap.xml (generados, pueden no estar)."""
+    out = []
+    for f in sorted(set(root.glob("sitemap*.xml")) | set(root.glob("*-sitemap.xml"))):
+        out += [(f.name, html.unescape(loc).strip()) for loc in re.findall(r"<loc>([^<]+)</loc>", read_text(f))]
+    return out
+
+
 def has_noindex(text: str) -> bool:
     m = re.search(r'<meta[^>]+name=["\']robots["\'][^>]*>', text, flags=re.I)
     if not m:
@@ -263,6 +293,7 @@ def main() -> int:
         pages[key] = {
             "path": f,
             "canonical": canonical,
+            "og_url": extract_og_url(txt),
             "links": extract_anchor_links(txt),
         }
 
@@ -275,6 +306,8 @@ def main() -> int:
             resolved = resolve_link(src, link, root)
             if not resolved:
                 continue
+            if uppercase_path(resolved):
+                findings.append(Finding("ERROR", "uppercase-path", f"{short(src, root)} -> {link}"))
             target = url_to_file(root, resolved)
             if target is None and resolved.endswith("/"):
                 target = url_to_file(root, resolved + "index.html")
@@ -296,6 +329,9 @@ def main() -> int:
     for key, meta in pages.items():
         canon = meta["canonical"]
         path = meta["path"]
+        for kind, url in (("canonical", canon), ("og:url", meta["og_url"])):
+            if uppercase_path(url):
+                findings.append(Finding("ERROR", "uppercase-path", f"{short(path, root)} {kind}: {url}"))
         if not canon:
             findings.append(
                 Finding("WARNING", "missing-canonical", short(path, root))
@@ -305,6 +341,10 @@ def main() -> int:
             findings.append(
                 Finding("WARNING", "orphan", f"{short(path, root)} ({label})")
             )
+
+    for name, loc in sitemap_locs(root):
+        if uppercase_path(loc):
+            findings.append(Finding("ERROR", "uppercase-path", f"{name} <loc>: {loc}"))
 
     canon_map: dict[str, list[str]] = defaultdict(list)
     for key, meta in pages.items():

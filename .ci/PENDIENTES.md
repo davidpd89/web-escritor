@@ -1,5 +1,9 @@
 # Pendientes (lista viva) — actualizada 15/12 08:10
 
+## 16/12 (jefe13) — redirecciones/404 de samuel89 (PR #2352): decisiones del jefe
+- [ ] A) URL con mayúsculas → 404. NO tocar Cloudflare. (1) 404.html redirige en el navegador a la versión en minúsculas si existe (comprobar que funciona hoy); (2) contrato en la puerta de enlaces/SEO ya existente: ningún href/canonical/sitemap/og:url interno con mayúsculas en la ruta; arreglar en el builder de origen con test; (3) URL externas con mayúsculas que dan 404: impacto bajo, aceptadas. Estado: hecho en la PR jefe13 (404-redirect con minúsculas + contrato uppercase-path en check-internal-graph; 0 casos en origen). Pendiente CI/fusión.
+- [ ] B) data/bot-books.json (1.805 de 26.125 libros; regenerar entero ≈25 MB rompe test-book-finder). NO regenerar entero ni subir el tope. Rediseñar como índice compacto solo con los campos que se consumen (o troceado), generado por el builder de cada carga, consumidor y test-book-finder ajustados, contrato --check de cobertura total. Estado: hecho en la PR jefe13 (índice en 16 trozos, 26.125/26.125, 11,9 MB, publicado en recomendaciones/, --check de cobertura). Causa: data/ no se publicaba (404). Pendiente CI/fusión y despliegue del worker (David).
+
 ## 15/12 mañana (jefe) — ver .ci/jefe-2026-12-15-manana.md
 - [x] #2286 fusionada 06:44 UTC. Samuel42 acabado; worktree borrado.
 - [x] Cuarentena lote 1 «título repetido» (9788470749919, 9788413197845): la carga corrió antes de #2269; con main dan 0 repetidos. Se liberan en la próxima carga, sin regla nueva. 9781329655430 (título «A») se queda en cuarentena a propósito.

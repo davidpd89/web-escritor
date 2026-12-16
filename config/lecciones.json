@@ -602,6 +602,27 @@
         "tests/test_bump_asset_version_ligero.py"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "indice-de-bots-versionado-a-mano",
+      "clase": "datos-derivados",
+      "invariante": "Un índice derivado del catálogo (data/bot-books.json) que se versiona y se regenera a mano se desincroniza: el 16/12 tenía 1.841 de 26.125 libros publicados, regenerarlo entero daba 25 MB en un solo fichero y data/ no se publica (la URL daba 404). Todo índice derivado del catálogo lo escribe un builder de la cadena de generados, vive bajo un prefijo público, se trocea por tamaño y su --check falla si no cubre exactamente los libros publicados.",
+      "control": [
+        "tests/test_bot_index.py",
+        "scripts/build-bot-index.py"
+      ],
+      "estado": "automatica"
+    },
+    {
+      "id": "ruta-interna-con-mayusculas",
+      "clase": "seo",
+      "invariante": "El alojamiento distingue mayúsculas: una ruta con mayúsculas es un 404 (informe de samuel89, PR #2352). Ningún href interno, canonical, og:url ni <loc> de sitemap lleva mayúsculas en la ruta; los enlaces externos mal escritos se rescatan en el navegador (assets/404-redirect.js) y no se tocan las reglas de Cloudflare.",
+      "control": [
+        "scripts/check-internal-graph.py",
+        "tests/test_internal_graph_mayusculas.py",
+        "tests/test-404-redirect.mjs"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [

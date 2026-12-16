@@ -25,11 +25,12 @@ ROOT = Path(__file__).resolve().parents[1]
 GENERADOS = (
     'pagefind/*', 'recomendaciones/*.html', 'editoriales/*.html', 'editoriales-sitemap.xml', 'sitemap*.xml',
     'assets/page-order.generated.js', 'recomendaciones/page-order/*', 'editoriales/editoriales-data.json', 'recomendaciones/llms.txt', 'recomendaciones/llms/*',
-    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
+    'recomendaciones/ofertas.json', 'recomendaciones/ofertas-estado.json', 'recomendaciones/indice-catalogo.json', 'recomendaciones/bot-books.json', 'recomendaciones/bot-books/*', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/*.xml',
 )
 # Hasta aquí se crean rutas nuevas; los siguientes leen `git ls-files` y necesitan verlas registradas.
 CREAN_RUTAS = (
     ('build-reading-catalogue.py',),
+    ('build-bot-index.py',),
     ('build-editoriales.py', '--data', 'data/editoriales.json', '--output', '.'),
     ('build-page-order.py',),
 )
@@ -39,7 +40,7 @@ INDEXAN = (
     ('build-pagefind-index.py',),
 )
 BUILDERS = CREAN_RUTAS + INDEXAN
-CHECKS = ('build-reading-catalogue.py', 'build-page-order.py', 'build-site-shell.py', 'build-sitemap.py',
+CHECKS = ('build-reading-catalogue.py', 'build-bot-index.py', 'build-page-order.py', 'build-site-shell.py', 'build-sitemap.py',
           'build-pagefind-index.py')
 RUTAS_NUEVAS = ('recomendaciones', 'editoriales', 'mapa-del-sitio')
 # Entradas de los builders: la misma lista que la clave de caché de .github/actions/materializar (lo comprueba un test).
