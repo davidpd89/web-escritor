@@ -602,6 +602,15 @@
         "tests/test_bump_asset_version_ligero.py"
       ],
       "estado": "automatica"
+    },
+    {
+      "id": "limite-nombre-sello-unico",
+      "clase": "carga de datos",
+      "invariante": "El límite de longitud del nombre de un sello vive en una sola constante (reading_catalogue_publishers.NOMBRE_MAX=120) que usan el alta automática y el contrato de data/reading-publishers.json; el slug se trunca a SLUG_MAX=60 y dos nombres largos con el mismo slug se rechazan, no se funden. Caso 16/12: «Editorial Universidad de Sevilla-Secretariado de Publicaciones» y «Sociedad Científica Sanitaria Europea…» se rechazaban por un 60 repetido en dos sitios.",
+      "control": [
+        "tests/test_reading_catalogue_publishers.py"
+      ],
+      "estado": "automatica"
     }
   ],
   "prohibido_en_instrucciones": [
