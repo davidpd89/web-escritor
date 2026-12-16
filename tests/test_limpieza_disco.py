@@ -255,30 +255,39 @@ class SinPrTest(unittest.TestCase):
         self.tmp.cleanup()
 
     def subir(self):
+        """Empujada a su rama remota, pero NO fusionada: es trabajo en curso."""
         self.g('update-ref', 'refs/remotes/origin/ci099/x', 'ci099/x')
+
+    def fusionar(self):
+        self.g('update-ref', 'refs/remotes/origin/main', 'ci099/x')
 
     def limpiar(self, procesos=''):
         m = unittest.mock
         with m.patch.object(wt, 'REPO', self.repo),                 m.patch.object(wt, 'pr_de_rama', return_value=('SIN-PR', '')),                 m.patch.object(wt, 'lineas_de_procesos', return_value=procesos),                 m.patch.object(wt, 'limpiar_restos'):
             wt.limpiar(True, [self.repo])
 
-    def test_sin_pr_ya_empujada_e_inactiva_sale(self):
-        self.subir()
+    def test_sin_pr_fusionada_en_main_e_inactiva_sale(self):
+        self.fusionar()
         self.limpiar()
         self.assertFalse(self.wt.exists())
+
+    def test_sin_pr_solo_empujada_queda(self):
+        self.subir()
+        self.limpiar()
+        self.assertTrue(self.wt.exists())
 
     def test_sin_pr_con_commits_sin_empujar_queda(self):
         self.limpiar()
         self.assertTrue(self.wt.exists())
 
     def test_sin_pr_con_cambios_sin_commit_queda(self):
-        self.subir()
+        self.fusionar()
         (self.wt / 'nuevo.txt').write_text('x')
         self.limpiar()
         self.assertTrue(self.wt.exists())
 
     def test_sin_pr_en_uso_o_tocada_hace_poco_queda(self):
-        self.subir()
+        self.fusionar()
         self.limpiar(procesos=str(self.wt).lower().replace(os.sep, '/'))
         self.assertTrue(self.wt.exists())
         envejecer(Path(self.g('rev-parse', '--absolute-git-dir', cwd=self.wt)) / 'logs' / 'HEAD', 3600)
