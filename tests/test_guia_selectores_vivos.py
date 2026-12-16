@@ -14,12 +14,12 @@ import importlib.util
 import re
 import sys
 import unittest
-from html.parser import HTMLParser
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / 'scripts'))
 sys.path.insert(0, str(RAIZ / 'tests'))
+from html_eventos import HTMLParser  # noqa: E402  (scripts/ ya está en sys.path)
 GUIA = RAIZ / 'assets' / 'guia-web.js'
 
 # (zona, selector) → motivo por el que puede no estar en la muestra de páginas.
