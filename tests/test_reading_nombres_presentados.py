@@ -1,0 +1,92 @@
+"""Nombres que ve el lector en las páginas de autor y de sello (ronda samuel96).
+
+Clase de fallo: una firma o un sello que la fuente trae mal escrito llega tal cual al h1, a las migas y a la frase de
+presentación («osvaldo cibils escribe sobre…», «DOBBS.», «editorial minúscula (sello independiente)…»). Se arregla al leer
+los datos, y libro y ficha pasan por la misma función, así que el nombre sigue uniendo un libro con su autor.
+"""
+from __future__ import annotations
+
+import importlib.util
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from reading_intake_core import display_author, display_publisher  # noqa: E402
+
+spec = importlib.util.spec_from_file_location("builder_nombres", ROOT / "scripts/build-reading-catalogue.py")
+builder = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(builder)
+
+
+class NombreDeAutorTests(unittest.TestCase):
+    def test_minusculas_enteras_pasan_a_nombre_propio(self):
+        self.assertEqual(display_author("osvaldo cibils"), "Osvaldo Cibils")
+        self.assertEqual(display_author("national geographic"), "National Geographic")
+        self.assertEqual(display_author("maría del carmen ramírez torres"), "María del Carmen Ramírez Torres")
+        self.assertEqual(display_author("josep-joan badia ardanuy"), "Josep-Joan Badia Ardanuy")
+
+    def test_estilo_propio_de_la_persona_se_respeta(self):
+        for nombre in ("bell hooks", "rupi kaur", "khara", "KKAM", "J. R. R. Tolkien", "Ursula K. Le Guin"):
+            self.assertEqual(display_author(nombre), nombre)
+
+    def test_punto_de_cierre_de_la_firma_se_quita_pero_no_el_de_una_abreviatura(self):
+        self.assertEqual(display_author("Adams."), "Adams")
+        self.assertEqual(display_author("DOBBS."), "DOBBS")
+        self.assertEqual(display_author("De Lorenzo Román."), "De Lorenzo Román")
+        for nombre in ("Gomdori Co.", "Lulu Press, Inc.", "Pablo C. Reyna", "A. Sr."):
+            self.assertEqual(display_author(nombre), nombre)
+
+    def test_tilde_mayuscula_dentro_de_la_palabra(self):
+        self.assertEqual(display_author("Gema SÁnchez JimÉnez"), "Gema Sánchez Jiménez")
+        self.assertEqual(display_author("BOLLÉE"), "BOLLÉE")  # seudónimo en mayúsculas: no es un fallo
+        self.assertEqual(display_author("MARÍA DE LA O"), "María de la O")
+
+    def test_es_idempotente(self):
+        for nombre in ("osvaldo cibils", "DOBBS.", "Gema SÁnchez JimÉnez", "Neil Gaiman", "Saku."):
+            self.assertEqual(display_author(display_author(nombre)), display_author(nombre))
+
+
+class NombreDeSelloTests(unittest.TestCase):
+    def test_sello_en_minusculas_y_punto_final(self):
+        self.assertEqual(display_publisher("editorial minúscula"), "Editorial Minúscula")
+        self.assertEqual(display_publisher("Saku."), "Saku")
+        self.assertEqual(display_publisher("Oficina Española de Patentes y Marcas."), "Oficina Española de Patentes y Marcas")
+
+    def test_sellos_correctos_no_cambian(self):
+        for nombre in ("DK", "Lulu Press, Inc.", "Gato Sueco Editorial S. Coop. Mad.", "Penguin Bolsillo", "1st-ed 1st-im"):
+            self.assertEqual(display_publisher(nombre), nombre)
+
+
+class ConstructorTests(unittest.TestCase):
+    def test_validate_devuelve_los_libros_con_el_nombre_que_se_muestra(self):
+        libro = {"autores": ["osvaldo cibils", "DOBBS."], "editorial": "editorial minúscula"}
+        devuelto = builder.con_libro(lambda data, root, actual: [libro])({}, ROOT)
+        self.assertEqual(devuelto[0]["autores"], ["Osvaldo Cibils", "DOBBS"])
+        self.assertEqual(devuelto[0]["editorial"], "Editorial Minúscula")
+
+    def test_dos_fichas_que_acabarian_con_el_mismo_nombre_conservan_su_grafia(self):
+        fichas = [{"nombre": "ana ruiz"}, {"nombre": "Ana Ruiz"}, {"nombre": "luis gil"}]
+        builder.presentar_registros(fichas, display_author)
+        self.assertEqual([f["nombre"] for f in fichas], ["ana ruiz", "Ana Ruiz", "Luis Gil"])
+
+    def test_fichas_reales_ningun_nombre_de_autor_ni_de_sello_se_muestra_roto(self):
+        fichas = builder.author_records(ROOT)
+        sellos = builder.all_publisher_records(ROOT)
+        self.assertEqual(sorted(f["nombre"] for f in fichas if display_author(f["nombre"]) != f["nombre"]), [])
+        self.assertEqual(sorted(s["nombre"] for s in sellos if display_publisher(s["nombre"]) != s["nombre"]), [])
+
+    def test_libro_y_ficha_siguen_unidos_por_el_nombre_tras_el_cambio(self):
+        crudas = [{"nombre": "osvaldo cibils"}, {"nombre": "Gema SÁnchez JimÉnez"}, {"nombre": "Neil Gaiman"}]
+        libros = [{"autores": ["osvaldo cibils"]}, {"autores": ["Gema SÁnchez JimÉnez", "Neil Gaiman"]}]
+        antes = sum(any(f["nombre"] in b["autores"] for b in libros) for f in crudas)
+        builder.presentar_nombres(libros)
+        builder.presentar_registros(crudas, display_author)
+        despues = sum(any(f["nombre"] in b["autores"] for b in libros) for f in crudas)
+        self.assertEqual((antes, despues), (3, 3))
+
+
+if __name__ == "__main__":
+    unittest.main()
