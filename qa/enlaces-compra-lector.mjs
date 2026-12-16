@@ -82,14 +82,14 @@ try {
     const vistos = new Map();
     for (const l of compra) { const k = l.card + '|' + l.href + '|' + l.cls; vistos.set(k, (vistos.get(k) || 0) + 1); }
     for (const [k, n] of vistos) if (n > 1) hay('boton-duplicado', url, k.slice(0, 160));
-    if (b && !amz.some(l => /\/dp\/|\/s\?|\/s$/.test(new URL(l.href).pathname) || new URL(l.href).pathname === '/s')) hay('sin-enlace-compra', url, b.titulo);
+    if (b && !amz.some(l => /\/dp\/|\/s(?:\?|$)/.test(new URL(l.href).pathname) || new URL(l.href).pathname === '/s')) hay('sin-enlace-compra', url, b.titulo);
     for (const l of links) if (/^https?:/.test(l.href) && !l.href.startsWith(BASE) && !amz.includes(l)) externos.set(l.href, url);
     for (const l of otras) {
       if (l.target !== '_blank' || !/noopener/.test(l.rel)) hay('rel-otra-tienda', url, `${l.rel}|${l.target} ${l.href}`);
     }
     // Precios mostrados frente a datos.
     const texto = await page.evaluate(() => document.body.innerText);
-    for (const m of texto.matchAll(/\d[\d.]*[.,]?\d*\s?€|€\s?\d[\d.,]*|\d+\.\d{2}\s?(?:€|EUR)/g)) {
+    for (const m of texto.matchAll(/\d[\d.,]*\s?€|€\s?\d[\d.,]*|\d+\.\d{2}\s?EUR/g)) {
       const s = m[0];
       if (!/^\d{1,3}(\.\d{3})*,\d{2} €$/.test(s) && !/^\d+ €$/.test(s)) hay('formato-precio', url, JSON.stringify(s));
     }
