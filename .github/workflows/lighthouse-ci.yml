@@ -84,6 +84,11 @@ jobs:
     needs: plan
     if: ${{ !cancelled() && (needs.plan.outputs.run != 'false' || needs.plan.outputs.borrador == 'true') }}
     runs-on: ubuntu-24.04
+    # ADR 0009 + fase 1d: check obligatorio, así que en push a main no va en carril sino que espera en el environment
+    # sin ocupar runner (tests/test_esperar_cache_main.py, CON_ESPERA). En PR y de noche, un environment sin reglas.
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
     # Espera a la caché de la puerta (hasta 25 min con el constructor en marcha, scripts/esperar_cache_main.py)
     # + construir si vence + medir (~7 min). Con 15 se cancelaba a mitad de la medición (#2039, #2040):
     # tests/test_timeout_cubre_espera_cache.py exige plazo + 20.
