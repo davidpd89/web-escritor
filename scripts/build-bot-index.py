@@ -8,7 +8,6 @@ import json
 import pathlib
 import re
 import sys
-from urllib.parse import quote
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import reading_cover_store as cover_store  # noqa: E402
@@ -53,7 +52,7 @@ def main():
             "paginas": b.get("numero_paginas"),
             "formatos": formatos,
             "amazon": b.get("url_amazon_afiliada") or b.get("amazon_busqueda_isbn"),
-            "web": f"{WEB}/lecturas/#q={quote(b['titulo'])}",
+            "web": f"{WEB}/recomendaciones/libros/{b['slug']}/",
             "portada": cover_store.public_url(b['portada_local'], site=WEB) if b.get("portada_local") else None,
             "fecha": b.get("fecha_publicacion"),
         })
