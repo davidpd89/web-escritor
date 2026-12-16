@@ -81,6 +81,22 @@ def money_cents(money):
         return None
 
 
+# Audible vende a sus socios con un 30 % menos y Creators lo devuelve como precio de la oferta, con el público en savingBasis
+# («Días en blanco», 16/12/2026: 10,84 € en la web y 15,48 € en Amazon «-30 % para suscriptores»). Medido en los 857 audiolibros
+# publicados: 437 tenían precio = 70 % de la referencia (razones 0,688-0,701 por el redondeo al céntimo), ninguno entre 0,70 y
+# 0,95. La web publica el precio sin suscripción; el descuento de socio no es una oferta (price_discount ya lo ocultaba).
+SOCIO_RAZON_MIN, SOCIO_RAZON_MAX = 0.685, 0.705
+
+
+def precio_de_socio_audible(formato, precio, referencia):
+    """True si el precio de un audiolibro es el de socio de Audible (≈70 % de su precio público). La MISMA función la usa
+    la entrada (select_offers), el reparador (reparar_en_origen.precio_incumple) y, por él, el contrato de datos."""
+    if formato != 'audiolibro':
+        return False
+    enteros = all(isinstance(v, int) and not isinstance(v, bool) and v > 0 for v in (precio, referencia))
+    return enteros and precio < referencia and SOCIO_RAZON_MIN * referencia <= precio <= SOCIO_RAZON_MAX * referencia
+
+
 class DailyLimitReached(Exception):
     """Amazon's 8640 requests a day are spent. Not a LookupError: a KeyError in the
     data must not pass for the end of the night."""
@@ -407,7 +423,9 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None):
                    'actualizado_en':now.isoformat(timespec='seconds').replace('+00:00','Z'),
                    'caduca_en':expires.isoformat(timespec='seconds').replace('+00:00','Z')}
             reference=money_cents(amazon_dict(price.get('savingBasis')).get('money'))
-            if reference and reference>cents:
+            if precio_de_socio_audible(fmt,cents,reference):
+                offer['precio_centimos']=cents=reference  # el precio sin suscripción; el de socio no es el del libro
+            elif reference and reference>cents:
                 offer['precio_referencia_centimos']=reference
             # Con el título idéntico no se cambia por uno parecido más barato: el parecido es el último recurso.
             if fmt not in offers or (relaxed,cents)<(relaxed_fmt[fmt],offers[fmt]['precio_centimos']):
@@ -723,7 +741,9 @@ def discovery_reason(book,now):
     """Por qué toca buscar Kindle y audiolibro: 'nuevo' (nunca buscado), 'hito' (día de salida o dos semanas después),
     'espera' (pasó la espera de 90 o 7 días) o 'metodo' (buscado antes de DISCOVERY_METHOD_DAY). None si no toca."""
     formats={o['formato'] for o in book.get('formatos_compra',[])}
-    if DIGITAL_FORMATS<=formats:
+    # Los cuatro formatos, no solo los digitales: con Kindle y audiolibro, la otra edición en papel (tapa dura o blanda,
+    # otro ASIN) no se buscaba nunca; 681 libros publicados estaban así (16/12). getVariations la trae con la misma petición.
+    if set(FORMAT_ORDER)<=formats:
         return None
     searched=book.get('formatos_amazon_buscados')
     if not searched:

@@ -359,6 +359,7 @@ const readingOffers = (() => {
   };
   const exactDay = s => { if (!/^\d{4}-\d{2}-\d{2}$/.test(s || '')) return NaN; const t = Date.parse(s + 'T00:00:00Z'); return Number.isFinite(t) && new Date(t).toISOString().slice(0, 10) === s ? t : NaN; };
   const ageDays = s => (Date.parse(today() + 'T00:00:00Z') - exactDay(s)) / 86400000;
+  const daysAgo = n => new Date(Date.parse(today() + 'T00:00:00Z') - n * 86400000).toISOString().slice(0, 10);
   const isNew = (s, window) => { const days = ageDays(s); return window === 'proximamente' ? days < 0 : days >= 0 && (window === '15' ? days < 15 : days <= Number(window)); };
   function renderNovelty(scope = root) {
     for (const label of scope.querySelectorAll('[data-release-label]')) {
@@ -764,8 +765,11 @@ const readingOffers = (() => {
     const holder = root.querySelector('[data-catalogue-active]'), link = root.querySelector('[data-catalogue-clear]');
     if (!holder) return;
     const active = activeFilters(v);
+    // Quitar el último chip con el teclado destruía el botón enfocado y el foco caía al <body>: se devuelve al primer chip que quede o al recuento.
+    const hadFocus = holder.contains(document.activeElement);
+    const restoreFocus = () => { if (!hadFocus) return; const next = holder.querySelector('.catalogue-chip') || root.querySelector('.catalogue-results-head h2, [data-catalogue-count]'); if (next) { next.tabIndex = next.matches('button') ? next.tabIndex : -1; next.focus({preventScroll: true}); } };
     holder.replaceChildren(); holder.hidden = !active.length; if (link) link.hidden = !active.length;
-    if (!active.length) return;
+    if (!active.length) { restoreFocus(); return; }
     const list = document.createElement('ul'); list.className = 'catalogue-active__list'; list.setAttribute('aria-label', 'Filtros aplicados');
     for (const item of active) {
       const li = document.createElement('li'), chip = document.createElement('button');
@@ -778,7 +782,7 @@ const readingOffers = (() => {
     }
     const all = document.createElement('button'); all.type = 'button'; all.className = 'catalogue-clear-link'; all.textContent = 'Eliminar todos';
     all.addEventListener('click', clearAll);
-    holder.append(list, all);
+    holder.append(list, all); restoreFocus();
   }
   function clearAll() {
     for (const f of fields) setField(f, f.dataset.filter === 'orden' ? f.value : '');
@@ -865,7 +869,7 @@ const readingOffers = (() => {
     const steps = [
       {key: 'grupo', question: '¿Qué tipo de libro buscas?', options: () => optionsFrom('grupo')},
       {key: 'novedad', question: '¿Buscas algo recién publicado?', options: () => [
-        {label: 'Sí, de los últimos 30 días', values: {desde: new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10)}},
+        {label: 'Sí, de los últimos 30 días', values: {desde: daysAgo(30)}},
         {label: 'Un próximo lanzamiento', values: {estado: 'proximos'}}]},
       {key: 'genero', question: '¿Qué género te apetece?', options: () => optionsFrom('genero')},
       {key: 'edad', question: '¿Para quién buscas el libro?', options: () => optionsFrom('edad')},
