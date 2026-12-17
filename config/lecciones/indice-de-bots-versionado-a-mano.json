@@ -1,0 +1,10 @@
+{
+  "id": "indice-de-bots-versionado-a-mano",
+  "clase": "datos-derivados",
+  "invariante": "Un índice derivado del catálogo (data/bot-books.json) que se versiona y se regenera a mano se desincroniza: el 16/12 tenía 1.841 de 26.125 libros publicados, regenerarlo entero daba 25 MB en un solo fichero y data/ no se publica (la URL daba 404). Todo índice derivado del catálogo lo escribe un builder de la cadena de generados, vive bajo un prefijo público, se trocea por tamaño y su --check falla si no cubre exactamente los libros publicados.",
+  "control": [
+    "tests/test_bot_index.py",
+    "scripts/build-bot-index.py"
+  ],
+  "estado": "automatica"
+}
