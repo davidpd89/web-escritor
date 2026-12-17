@@ -18,7 +18,9 @@ const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_E
 const results=[];
 const visible=page=>page.locator('[data-catalogue-book]:visible').evaluateAll(es=>es.map(e=>e.dataset.bookId));
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
-const openFilters=async page=>{const toggle=page.locator('[data-catalogue-refine-toggle]');if(await toggle.isVisible()&&await toggle.getAttribute('aria-expanded')==='false')await toggle.click();};
+const openFilters=async page=>{const toggle=page.locator('[data-catalogue-refine-toggle]');if(await toggle.isVisible()&&await toggle.getAttribute('aria-expanded')==='false')await toggle.click();
+  // Desde #2134 precio, páginas y fechas van en secciones plegables del panel lateral (también en escritorio).
+  await page.locator('details[data-panel-section]').evaluateAll(sections=>sections.forEach(d=>{d.open=true;}));};
 
 async function runCase(width,mode){
   const context=await browser.newContext({viewport:{width,height:900},reducedMotion:'reduce'});
