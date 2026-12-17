@@ -99,7 +99,8 @@ class Borradores(unittest.TestCase):
                                 f'{nombre}: el job {job_id} no debe saltarse en borrador')
 
     def test_puerta_falla_en_borrador(self) -> None:
-        previa = cargar('required-merge-gate.yml')['jobs']['previa']
+        # 17/12: previa, orden y construir son un solo job (nivel 1); el paso de borrador sigue siendo el primero.
+        previa = cargar('required-merge-gate.yml')['jobs']['construir']
         primero = previa['steps'][0]
         self.assertTrue(lee_estado_vivo(primero), 'el paso de borrador va el primero y lee el estado vivo de la PR')
         self.assertIn('exit 1', primero['run'], 'la puerta debe fallar en borrador')

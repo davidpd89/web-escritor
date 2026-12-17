@@ -181,7 +181,8 @@ try {
     assert.equal(await page.locator('[data-catalogue-book]:visible').count(), Math.min(realCount,24));
     await page.waitForFunction(() => document.documentElement.scrollWidth <= innerWidth + 1);
     await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo({ top: 0, behavior: 'instant' }); });
-    await page.waitForFunction(() => window.scrollY === 0);
+    // Reintenta el scroll dentro de la espera: carga perezosa o anclaje de scroll pueden recolocarlo y scrollY puede quedar fraccional.
+    await page.waitForFunction(() => { if (Math.round(window.scrollY) > 1) window.scrollTo({ top: 0, behavior: 'instant' }); return Math.round(window.scrollY) <= 1; }, null, { polling: 100 });
     await page.screenshot({ path: `${OUT}/catalogue-${width}.png`, fullPage: true });
     await page.goto(`${BASE}/cuaderno/`);
     assert.equal(await page.locator('.cuaderno-feature h2 a, .cuaderno-entry h3 a').count(), 8);
