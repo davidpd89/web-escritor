@@ -180,6 +180,10 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 - [x] 16/12 DECISIÓN TOMADA: el mínimo de autores para ficha se queda en 2 (no bajar a 1 libro). Bajarlo supondría unas 19.000 fichas finas de un solo libro, con peor SEO y más peso del sitio; los autores de 1 libro siguen en texto.
 - [ ] 16/12 b6: sellos con ficha existente se enlazan aunque su modelo sea «por verificar»/«coedición»/«mixto» (include_existing en la carga). Los 102 libros ya publicados se relinkean con la carga/Actions, no a mano. Informe .ci/b6-enlazar-sellos-existentes-2026-12-16.md MEDIDO 17/12 (#2376 y #2378 fusionadas el 16/12): siguen sin enlace 102 libros en main (104 en #2407: +Fragua, +Univ. del País Vasco). relink_published no falla: solo corre dentro de catalogo_amazon.aplicar y la carga 16→17 reanudó datos sin consulta, así que no corrió (sin contador sellos_reenlazados). Se espera 0 tras la primera carga que consulte Amazon; si #2407 sigue abierta, la reanudación vuelve a saltarse el relink.
 
+## ACTIONS: registro problema → solución permanente
+
+- [ ] 17/12, revisión jefe GPT puntos 1 y 4C (#2410: seis contratos de main cancelados): rojo sobre base vieja apartado, rulesets desactivados/otras ramas incluidos y cancelación del run activo. Arreglo local: revalidar rojo atrasado, leer reglas activas de main y conservar run activo; regresiones reproducen los tres fallos y puerta de seis suites pasa (78 tests, 33 subtests). Tarea `fix/controlador-rojo-viejo-2026-12-17`; [informe](controlador-rojo-viejo-2026-12-17.md). Sin push: run de main [50005813074](https://github.com/davidpd89/web-escritor/actions/runs/50005813074) queued. Pendiente fusión y verificación real; no marcar resuelto todavía.
+
 ## Jefe 16/12
 - [ ] Fusionar RRSS #251 (enlace de Pinterest, con la sesión del Edge 9227).
 - [ ] `cola.ps1` arreglada: log compartido, `tail` de huérfanos y RAM con 0 procesos vivos.
