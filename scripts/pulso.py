@@ -211,6 +211,48 @@ def chequear_main_rojo(c, t, runs=None):
     return True, f'{len(ultimo)} workflows con último veredicto verde'
 
 
+def chequear_slo_ci(c, t, hist, medir=None, sin_valor=None):
+    """SLO de la CI (ADR 0009): PR pequeña de creación a fusión con p50/p90 por debajo de `p50_min`/`p90_min`.
+
+    Mide una vez al día (scripts/ci_valor_checks.py) y guarda el historial; falla si se incumple dos días seguidos.
+    Avisa también de los checks que corren tras fusionar y llevan `sin_valor_dias` sin cazar nada, para revisarlos.
+    Devuelve (bien, texto, historial).
+    """
+    dia = t.astimezone(ZoneInfo('Europe/Madrid')).date().isoformat()
+    dias = dict(hist.get('dias', {}))
+    if dia not in dias:
+        try:
+            if medir is None:
+                import ci_valor_checks
+                medir = lambda: ci_valor_checks.slo_creacion_a_fusion(c.get('repo', 'davidpd89/web-escritor'), c['dias'])  # noqa: E731
+            m = medir()
+        except Exception as e:  # gh o la red caídos no son un incumplimiento del SLO
+            return None, f'no se pudo medir el SLO: {type(e).__name__}: {e}', hist
+        dias[dia] = {'p50': m['p50_min'], 'p90': m['p90_min'], 'n': m['prs_pequenas'],
+                     'viola': m['p50_min'] is None or m['p50_min'] > c['p50_min'] or m['p90_min'] > c['p90_min']}
+    dias = dict(sorted(dias.items())[-14:])
+    ultimos = list(dias.items())[-2:]
+    texto = ' | '.join(f"{d}: p50 {v['p50']} p90 {v['p90']} min ({v['n']} PR)" for d, v in ultimos)
+    seguidos = (len(ultimos) == 2 and all(v['viola'] for _, v in ultimos)
+                and (dt.date.fromisoformat(ultimos[1][0]) - dt.date.fromisoformat(ultimos[0][0])).days == 1)
+    if seguidos:
+        return False, f"SLO incumplido dos días seguidos (p50 <= {c['p50_min']}, p90 <= {c['p90_min']}): {texto}", {'dias': dias}
+    muertos = []
+    if dias[dia].get('muertos') is None and c.get('postmerge'):
+        try:
+            if sin_valor is None:
+                import ci_valor_checks
+                sin_valor = lambda: ci_valor_checks.postmerge_sin_valor(  # noqa: E731
+                    c.get('repo', 'davidpd89/web-escritor'), c['postmerge'], c.get('sin_valor_dias', 30))
+            dias[dia]['muertos'] = sin_valor()
+        except Exception:  # la revisión de valor es secundaria: no tumba el SLO
+            dias[dia]['muertos'] = []
+    muertos = dias[dia].get('muertos') or []
+    if muertos:
+        return False, f"sin cazar nada en {c.get('sin_valor_dias', 30)} d, revisar: {', '.join(muertos)}", {'dias': dias}
+    return True, texto, {'dias': dias}
+
+
 def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
     """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
     try:
@@ -399,6 +441,9 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_workflow(c, t, exito)
             elif 'main_rojo' in c:
                 resultados[n] = chequear_main_rojo(c, t)
+            elif 'slo_ci' in c:
+                bien, texto, logs[n] = chequear_slo_ci(c, t, logs.get(n, {}))
+                resultados[n] = (bien, texto)
             elif 'disco' in c:
                 resultados[n] = chequear_disco(c, t)
             elif 'cupo_workers' in c:

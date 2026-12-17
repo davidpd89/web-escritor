@@ -125,6 +125,16 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 - [x] 16/12 DECISIÓN TOMADA: el mínimo de autores para ficha se queda en 2 (no bajar a 1 libro). Bajarlo supondría unas 19.000 fichas finas de un solo libro, con peor SEO y más peso del sitio; los autores de 1 libro siguen en texto.
 - [ ] 16/12 b6: sellos con ficha existente se enlazan aunque su modelo sea «por verificar»/«coedición»/«mixto» (include_existing en la carga). Los 102 libros ya publicados se relinkean con la carga/Actions, no a mano. Informe .ci/b6-enlazar-sellos-existentes-2026-12-16.md MEDIDO 17/12 (#2376 y #2378 fusionadas el 16/12): siguen sin enlace 102 libros en main (104 en #2407: +Fragua, +Univ. del País Vasco). relink_published no falla: solo corre dentro de catalogo_amazon.aplicar y la carga 16→17 reanudó datos sin consulta, así que no corrió (sin contador sellos_reenlazados). Se espera 0 tras la primera carga que consulte Amazon; si #2407 sigue abierta, la reanudación vuelve a saltarse el relink.
 
+## Jefe 16/12
+- [ ] Fusionar RRSS #251 (enlace de Pinterest, con la sesión del Edge 9227).
+- [ ] `cola.ps1` arreglada: log compartido, `tail` de huérfanos y RAM con 0 procesos vivos.
+- [ ] RAM: VS Code ocupa 2,8 GB; David cierra las ventanas que no usa.
+- [ ] 21 PR abiertas que se vacían con el controlador de fusión en modo real (ADR 0008 F1, #2350).
+- [ ] jefe05 en espera de #2340 y #2328.
+- [ ] Tras el controlador real: borrar los worktrees fusionados uno a uno, sin `--force`.
+- [ ] ADR 0009 (jefe15, `.ci/jefe15-ci-puerta-rapida-2026-12-16.md`): tras fusionar su PR, `python scripts/ruleset_aplicar.py --aplicar > .ci/ruleset-aplicado-<fecha>.json` (quita lighthouse, pa11y-baseline y reflow-sitewide de los obligatorios); después vaciar `transicion` de `config/checks-requeridos.json` y quitar `pull_request` de esos tres workflows (lo exige `tests/test_ci_arquitectura.py`).
+- [ ] Strict en el ruleset solo cuando el controlador esté en modo real y los auto-merge nativos estén vacíos.
+
 ## Formatos y precios (David 16/12, ejemplo «Días en blanco») — jefe10, rama jefe10/formatos-precios
 - [x] Audiolibro a precio de socio (10,84 € en vez de 15,48 €): 438 audiolibros publicados de 857 (70 % del público). Entrada (select_offers) + reparador (precio_incumple, mismo detector que el contrato) + datos reparados en la PR (438 libros). Test: tests/test_audiolibro_precio_publico_y_formatos.py. Lección en config/lecciones.json.
 - [x] Otra edición en papel no buscada: discovery_reason dejaba fuera a los libros con Kindle y audiolibro (681 con un solo papel). Ahora «completo» = los cuatro formatos; entran en el relleno 'metodo' (~1.200/día, los más recientes primero).
