@@ -26,3 +26,8 @@ Parte de «dejar verde Recommendations browser QA en main» (ver `.ci/carga-2407
 
 ## Procesos
 Servidor de 4311 cerrado; sin navegadores abiertos.
+
+## Merge con main (17/12)
+- #2412 creó qa/lib/numero-es.mjs (enteroEs) a la vez que #2420 (contadorEs): conflicto add/add. Resuelto con la versión de main; qa/catalogue-facet-count-parity.mjs usa enteroEs (lanza error en vez de NaN si no hay número). catalogue-mobile-discovery.mjs no importaba el módulo.
+- Clase de fallo: dos trabajadores crearon el mismo helper en paralelo. Arreglo: antes de crear qa/lib/* o scripts/lib/* buscar en main y en gh pr list. Fila pendiente (scripts/pendientes_indice.py no existe en main): --nuevo actions --pr 2420.
+
