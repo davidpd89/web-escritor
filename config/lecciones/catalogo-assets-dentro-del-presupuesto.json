@@ -1,0 +1,9 @@
+{
+  "id": "catalogo-assets-dentro-del-presupuesto",
+  "clase": "rendimiento",
+  "invariante": "Las entregas visuales compartidas cumplen el presupuesto existente del catálogo antes de publicarse; el historial y los comentarios extensos del desarrollo no obligan a aumentar sus límites.",
+  "control": [
+    "scripts/check-performance-budgets.py"
+  ],
+  "estado": "automatica"
+}

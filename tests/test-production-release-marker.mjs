@@ -38,6 +38,30 @@ assert.equal((await assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,
       if(process.platform==='win32'&&status===3221226505&&/UV_HANDLE_CLOSING/.test(stderr)) status=0;
       res({status,stdout,stderr});
     }));
+  // NO VERIFICADO: sin otro SHA live, el marcador ausente no es rojo (exit 0, aviso, resumen) y el paso siguiente no espera.
+  const runSha=(sha,extraEnv={})=>new Promise(res=>execFile(process.execPath,['--input-type=module','-e',
+    `import {assertProductionRelease} from ${JSON.stringify(marker)};
+     await assertProductionRelease({origin:${JSON.stringify(o)},sha:'${sha}',label:'hija',tipUrl:${JSON.stringify(`${o}/none`)},attempts:1,delayMs:1,timeoutMs:2000});
+     console.log('SIGUIO');`],
+    {encoding:'utf8',env:{...process.env,RUNNER_TEMP:tmp,GITHUB_STEP_SUMMARY:summary,GITHUB_ACTIONS:'true',GITHUB_EVENT_NAME:'workflow_run',...extraEnv}},
+    (err,stdout,stderr)=>{
+      let status=err?(err.code??1):0;
+      if(process.platform==='win32'&&status===3221226505&&/UV_HANDLE_CLOSING/.test(stderr)) status=0;
+      res({status,stdout,stderr});
+    }));
+  const LOST='e'.repeat(40);
+  const nv1=await runSha(LOST);
+  assert.equal(nv1.status,0,nv1.stderr);
+  assert.doesNotMatch(nv1.stdout,/SIGUIO/);
+  assert.match(nv1.stdout,/::warning title=RELEASE-MARKER-NO-PROPAGADO::/);
+  assert.match(fs.readFileSync(summary,'utf8'),/NO VERIFICADO/);
+  const nv2=await runSha(LOST);
+  assert.equal(nv2.status,0,nv2.stderr);
+  assert.match(nv2.stderr,/ya detectado en este job/);
+  // En la ejecucion nocturna (schedule) la ausencia es real: rojo.
+  const nv3=await runSha('f'.repeat(40),{GITHUB_EVENT_NAME:'schedule'});
+  assert.notEqual(nv3.status,0,'schedule debe fallar');
+  assert.match(nv3.stderr,/release marker unavailable/);
   const first=await run(`${o}/tip`);
   assert.equal(first.status,0,first.stderr);
   assert.doesNotMatch(first.stdout,/SIGUIO/,'la auditoría no debe seguir tras SUPERSEDED');
@@ -50,14 +74,109 @@ assert.equal((await assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,
   fs.rmSync(tmp,{recursive:true,force:true});
 }
 // stale sha without tip info -> still fails
-await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/none`,...opt}),/unavailable/);
+await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/none`,...opt,strict:true}),/unavailable/);
 // expected is the tip but its marker is missing -> still fails
 tipSha=OLD;
-await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,...opt}),/unavailable/);
+await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,...opt,strict:true}),/unavailable/);
 // tip marker not live -> still fails
 tipSha='c'.repeat(40);
-await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,...opt}),/unavailable/);
+await assert.rejects(assertProductionRelease({origin:o,sha:OLD,tipUrl:`${o}/tip`,...opt,strict:true}),/unavailable/);
 srv.close();
+
+// Aviso con intento y ms cuando el marcador llega tras reintentos (sin red: servidor local 404,404,200).
+{
+  const LATE='d'.repeat(40);
+  let hits=0;
+  const s2=http.createServer((q,s)=>{
+    if(q.url.split('?')[0]===`/_release/${LATE}.json`&&++hits>=3){s.setHeader('content-type','application/json');return s.end(JSON.stringify({schemaVersion:1,sha:LATE}))}
+    s.statusCode=404;s.end('no');
+  });
+  await new Promise(r=>s2.listen(0,'127.0.0.1',r));
+  const o2=`http://127.0.0.1:${s2.address().port}`;
+  const warns=[];const orig=console.warn;console.warn=(...a)=>warns.push(a.join(' '));
+  try{
+    assert.equal((await assertProductionRelease({origin:o2,sha:LATE,attempts:5,delayMs:1,timeoutMs:2000})).superseded,false);
+    assert.equal(warns.length,1,warns.join('\n'));
+    assert.match(warns[0],/intento 3\/5 tras \d+ ms/);
+    // A la primera, sin aviso.
+    await assertProductionRelease({origin:o2,sha:LATE,attempts:5,delayMs:1,timeoutMs:2000});
+    assert.equal(warns.length,1,'sin aviso si llega al primer intento');
+  }finally{console.warn=orig}
+  s2.close();
+}
+
+// Espera con backoff y plazo, sin red ni tiempo real: fetch, sleep y reloj inyectados (16/12: antes 8 reintentos
+// fijos ~42 s; ahora sondeo hasta un plazo y, si no llega, aviso y no rojo).
+{
+  const fs=await import('node:fs');
+  const os=await import('node:os');
+  const path=await import('node:path');
+  const SHA2='1'.repeat(40), TIP2='2'.repeat(40);
+  const json=(status,body)=>({status,json:async()=>body});
+  const rig=(handler)=>{
+    const st={t:0,sleeps:[],urls:[]};
+    return {st,opts:{fetchFn:async(u)=>{st.urls.push(String(u));return handler(String(u),st)},sleepFn:async ms=>{st.sleeps.push(ms);st.t+=ms},nowFn:()=>st.t}};
+  };
+  const capture=async fn=>{const w=[];const o=console.warn;console.warn=(...a)=>w.push(a.join(' '));try{return {r:await fn(),w}}finally{console.warn=o}};
+  const saved={RUNNER_TEMP:process.env.RUNNER_TEMP,GITHUB_ACTIONS:process.env.GITHUB_ACTIONS,GITHUB_REPOSITORY:process.env.GITHUB_REPOSITORY,GITHUB_STEP_SUMMARY:process.env.GITHUB_STEP_SUMMARY};
+  const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'release-mock-'));
+  process.env.RUNNER_TEMP=tmp; delete process.env.GITHUB_ACTIONS; delete process.env.GITHUB_REPOSITORY; delete process.env.GITHUB_STEP_SUMMARY;
+  try{
+    // 404, 404, 200: espera 1,5 s y 3 s (backoff doble) y avisa del intento y del tiempo.
+    {
+      const {st,opts}=rig((u,s)=>s.urls.length>=3?json(200,{schemaVersion:1,sha:SHA2}):json(404));
+      const {r,w}=await capture(()=>assertProductionRelease({origin:'http://x',sha:SHA2,label:'m1',...opts}));
+      assert.equal(r.superseded,false);
+      assert.deepEqual(st.sleeps,[1500,3000]);
+      assert.equal(w.length,1);
+      assert.match(w[0],/intento 3 tras 4500 ms/);
+    }
+    // Llega a los 4 min (dentro de 5): 200, sin rojo. Los retardos suben hasta el tope de 20 s.
+    {
+      const {st,opts}=rig((u,s)=>s.t>=240000?json(200,{schemaVersion:1,sha:SHA2}):json(404));
+      const {r}=await capture(()=>assertProductionRelease({origin:'http://x',sha:SHA2,label:'m2',...opts}));
+      assert.equal(r.superseded,false);
+      assert.ok(Math.max(...st.sleeps)===20000&&st.t>=240000&&st.t<=260000,`t=${st.t}`);
+    }
+    // Nunca llega: espera el plazo completo (5 min, el ultimo sleep recortado) y avisa sin lanzar ni salir.
+    {
+      const {st,opts}=rig(()=>json(404));
+      const {r,w}=await capture(()=>assertProductionRelease({origin:'http://x',sha:SHA2,label:'m3',exitOnUnavailable:false,...opts}));
+      assert.equal(r.unavailable,true);
+      assert.equal(st.t,300000,'espera exactamente el plazo');
+      assert.ok(st.sleeps.every(ms=>ms<=20000));
+      assert.match(w.join(' | '),/NO VERIFICADO \[m3\].*no cuenta como PASS/);
+      // Paso siguiente del mismo runner: no vuelve a esperar ni a pedir nada.
+      const again=rig(()=>json(404));
+      const second=await capture(()=>assertProductionRelease({origin:'http://x',sha:SHA2,label:'m3b',exitOnUnavailable:false,...again.opts}));
+      assert.equal(second.r.unavailable,true);
+      assert.equal(again.st.urls.length,0);
+      assert.match(second.w.join(' | '),/ya detectado en este job/);
+    }
+    // Modo estricto: mismo plazo y despues error.
+    {
+      const {st,opts}=rig(()=>json(404));
+      await assert.rejects(capture(()=>assertProductionRelease({origin:'http://x',sha:'3'.repeat(40),label:'m4',strict:true,...opts})),/release marker unavailable after .*HTTP 404/);
+      assert.equal(st.t,300000);
+    }
+    // Plazo configurable por entorno (RELEASE_MARKER_DEADLINE_MS) y por opcion.
+    {
+      const {st,opts}=rig(()=>json(404));
+      await capture(()=>assertProductionRelease({origin:'http://x',sha:'4'.repeat(40),label:'m5',deadlineMs:10000,exitOnUnavailable:false,...opts}));
+      assert.equal(st.t,10000);
+    }
+    // Agotado el plazo pero main ya sirve otro SHA: SUPERSEDED, no NO VERIFICADO.
+    {
+      const {opts}=rig((u)=>u.includes('/tip')?json(200,{sha:TIP2}):u.includes(`/_release/${TIP2}.json`)?json(200,{schemaVersion:1,sha:TIP2}):json(404));
+      const {r}=await capture(()=>assertProductionRelease({origin:'http://x',sha:'5'.repeat(40),label:'m6',tipUrl:'http://x/tip',exitOnSuperseded:false,deadlineMs:5000,...opts}));
+      assert.equal(r.superseded,true);
+      assert.equal(r.tip,TIP2);
+    }
+  }finally{
+    for(const [k,v] of Object.entries(saved)){if(v===undefined) delete process.env[k]; else process.env[k]=v}
+    fs.rmSync(tmp,{recursive:true,force:true});
+  }
+}
 
 // Un solo sitio comprueba el marcador (08/12): seis auditorías lo pedían a mano, sin el caso «sustituido», y un
 // despliegue posterior las ponía en rojo («release marker missing») auditando un SHA que ya no estaba publicado.

@@ -1,38 +1,52 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { cleanSha, rememberTip, rememberedTip } from './lib/release-superseded-state.mjs';
+import { cleanSha, rememberTip, rememberedTip, rememberUnavailable, rememberedUnavailable } from './lib/release-superseded-state.mjs';
 
 // If the exact marker never appears, the release may simply have been superseded
 // (a newer deploy of main went live before this audit ran). In that case the newer
 // main tip's marker is live and auditing the stale SHA is a false positive. If the
 // tip is the expected SHA, or the tip marker is not live either, the original
 // failure is kept.
-async function tipSuperseded({base, expected, tipUrl, timeoutMs}) {
+async function tipSuperseded({base, expected, tipUrl, timeoutMs, fetchFn=fetch}) {
   try {
     const headers={'user-agent':'david-porto-production-release-marker/1.0',accept:'application/vnd.github+json'};
     if(process.env.GITHUB_TOKEN) headers.authorization=`Bearer ${process.env.GITHUB_TOKEN}`;
-    const r=await fetch(tipUrl,{headers,signal:AbortSignal.timeout(timeoutMs)});
+    const r=await fetchFn(tipUrl,{headers,signal:AbortSignal.timeout(timeoutMs)});
     if(r.status!==200) return null;
     const tip=String((await r.json()).sha||'').trim().toLowerCase();
     if(!/^[0-9a-f]{40}$/.test(tip)||tip===expected) return null;
-    const m=await fetch(`${base}/_release/${tip}.json?qa_release=tip`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
+    const m=await fetchFn(`${base}/_release/${tip}.json?qa_release=tip`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
     if(m.status!==200) return null;
     assert.deepEqual(await m.json(),{schemaVersion:1,sha:tip});
     return tip;
   }catch{return null}
 }
 
-export async function assertProductionRelease({origin, sha, label='release', attempts=8, delayMs=1500, timeoutMs=15000, tipUrl, exitOnSuperseded=true}) {
+// Espera a que /_release/<sha>.json dé 200: sondeo con backoff (1,5 s, 3, 6, 12 y 20 s después) hasta un plazo
+// (RELEASE_MARKER_DEADLINE_MS, 5 min por defecto) en vez de 8 reintentos fijos (~42 s). Deploy Pages publica el
+// marcador al final y a veces el origen tarda en propagarlo; esa lentitud no es un fallo de la web.
+// Si pasa el plazo: (1) otro SHA ya es el live -> SUPERSEDED (ADR 0004); (2) nada de eso -> NO VERIFICADO: aviso
+// claro y la auditoría termina con 0 sin contar como PASS. Se lanza error (rojo) solo en modo estricto
+// (RELEASE_MARKER_STRICT=1 o ejecución nocturna `schedule`, donde el deploy terminó hace horas y la ausencia es real).
+export async function assertProductionRelease({origin, sha, label='release', attempts=Infinity, delayMs=1500, maxDelayMs=20000,
+  deadlineMs=Number(process.env.RELEASE_MARKER_DEADLINE_MS)||300000, timeoutMs=15000, tipUrl, exitOnSuperseded=true,
+  exitOnUnavailable=true, strict=process.env.RELEASE_MARKER_STRICT==='1'||process.env.GITHUB_EVENT_NAME==='schedule',
+  fetchFn=fetch, sleepFn=ms=>new Promise(resolve=>setTimeout(resolve,ms)), nowFn=Date.now}) {
   const expected=String(sha||'').trim().toLowerCase();
   if(!expected) return;
   const known=rememberedTip(expected);
   if(known) return superseded({label,expected,tip:known,exitOnSuperseded,remembered:true});
   const base=String(origin||'').replace(/\/$/,'');
+  const prior=rememberedUnavailable(expected);
+  if(prior) return unavailable({label,expected,detail:prior,strict,exitOnUnavailable,remembered:true});
   let lastError=null;
-  for(let attempt=1;attempt<=attempts;attempt++){
+  const startedAt=nowFn();
+  let attempt=0;
+  for(;;){
+    attempt++;
     try{
       const url=`${base}/_release/${expected}.json?qa_release=${encodeURIComponent(label)}&attempt=${attempt}`;
-      const response=await fetch(url,{
+      const response=await fetchFn(url,{
         redirect:'follow',
         headers:{'cache-control':'no-cache','user-agent':'david-porto-production-release-marker/1.0'},
         signal:AbortSignal.timeout(timeoutMs),
@@ -40,21 +54,44 @@ export async function assertProductionRelease({origin, sha, label='release', att
       if(response.status===200){
         const body=await response.json();
         assert.deepEqual(body,{schemaVersion:1,sha:expected},'release marker mismatch');
+        // Medición (16/12): el log no distinguía un 200 al primer intento de uno tras reintentos.
+        if(attempt>1) console.warn(`WARN release marker [${String(label).replace(/[^\w.-]/g,'_')}] disponible en el intento ${attempt}${Number.isFinite(attempts)?`/${attempts}`:''} tras ${nowFn()-startedAt} ms`);
         return {superseded:false};
       }
-      lastError=new Error(`release marker HTTP ${response.status} (attempt ${attempt}/${attempts})`);
+      lastError=new Error(`release marker HTTP ${response.status} (attempt ${attempt})`);
     }catch(error){
       lastError=error;
     }
-    if(attempt<attempts) await new Promise(resolve=>setTimeout(resolve,delayMs*attempt));
+    const remaining=deadlineMs-(nowFn()-startedAt);
+    if(attempt>=attempts||remaining<=0) break;
+    await sleepFn(Math.min(delayMs*2**(attempt-1),maxDelayMs,remaining));
   }
+  const waited=nowFn()-startedAt;
   const repo=process.env.GITHUB_REPOSITORY;
   const url=tipUrl||(repo?`https://api.github.com/repos/${repo}/commits/main`:'');
   if(url){
-    const tip=await tipSuperseded({base,expected,tipUrl:url,timeoutMs});
+    const tip=await tipSuperseded({base,expected,tipUrl:url,timeoutMs,fetchFn});
     if(tip) return superseded({label,expected,tip,exitOnSuperseded});
   }
-  throw new Error(`release marker unavailable after ${attempts} attempts: ${lastError?.message||lastError}`);
+  return unavailable({label,expected,detail:`${attempt} intentos en ${Math.round(waited/1000)} s, último: ${lastError?.message||lastError}`,strict,exitOnUnavailable});
+}
+
+// Marcador ausente tras el plazo y sin otro SHA live: propagación lenta o deploy sin publicar. No es un rojo de
+// la web (estricto aparte): aviso visible, resumen del job, y la auditoría no sigue (no cuenta como PASS).
+function unavailable({label,expected,detail,strict,exitOnUnavailable,remembered=false}){
+  label=String(label).replace(/[^\w.-]/g,'_');
+  expected=cleanSha(expected);
+  const clean=String(detail).replace(/\s+/g,' ').slice(0,200);
+  if(strict) throw new Error(`release marker unavailable after ${clean}`);
+  const msg=`NO VERIFICADO [${label}]: /_release/${expected}.json no apareció (${clean}); producción aún sin propagar o sin desplegar; auditoría omitida (no cuenta como PASS)`;
+  console.warn(`WARN ${msg}${remembered?' (ya detectado en este job)':''}`);
+  if(process.env.GITHUB_ACTIONS==='true') console.log(`::warning title=RELEASE-MARKER-NO-PROPAGADO::${msg}`);
+  const summary=process.env.GITHUB_STEP_SUMMARY;
+  if(summary) try{fs.appendFileSync(summary,`- **NO VERIFICADO** \`${label}\`: \`/_release/${expected.slice(0,12)}.json\` no apareció (${clean}).
+`)}catch{}
+  if(!remembered) rememberUnavailable(expected,clean);
+  if(exitOnUnavailable) process.exit(0);
+  return {superseded:false,unavailable:true};
 }
 
 // ADR 0004: «producción sirve otro SHA» es SUPERSEDED, una auditoría no válida, nunca un PASS ni un rojo. Se

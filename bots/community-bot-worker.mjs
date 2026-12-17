@@ -5,20 +5,21 @@
  *   POST /discord   Interactions Endpoint URL de la aplicación de Discord (slash command /libro).
  *   POST /telegram  Webhook del bot de Telegram (mensajes privados, /buscar y modo inline).
  *
- * El catálogo se lee de la web publicada (data/bot-books.json), así el bot siempre
- * recomienda lo mismo que hay en /lecturas/ sin desplegar nada nuevo.
+ * El catálogo se lee de la web publicada (recomendaciones/bot-books.json y sus trozos), así el bot siempre
+ * recomienda lo mismo que hay en /recomendaciones/ sin desplegar nada nuevo.
  *
  * Secretos (wrangler secret put …), nunca en el repositorio:
  *   DISCORD_PUBLIC_KEY        clave pública de la aplicación (hex), para verificar Ed25519
  *   TELEGRAM_BOT_TOKEN        token de @BotFather
  *   TELEGRAM_WEBHOOK_SECRET   cadena aleatoria; Telegram la reenvía en cada petición
  * Variables opcionales:
- *   BOT_INDEX_URL             por defecto https://davidportodiaz.com/data/bot-books.json
+ *   BOT_INDEX_URL             por defecto https://davidportodiaz.com/recomendaciones/bot-books.json
  *   BOT_AI=true + binding AI  Workers AI reescribe la petición en palabras clave antes de buscar
  */
 import { buscar, formatear } from './book-finder.mjs';
+import { descargarIndice } from './book-index.mjs';
 
-const INDEX_URL = 'https://davidportodiaz.com/data/bot-books.json';
+const INDEX_URL = 'https://davidportodiaz.com/recomendaciones/bot-books.json';
 const INDEX_TTL_MS = 10 * 60 * 1000;
 const AI_MODEL = '@cf/meta/llama-3.1-8b-instruct';
 let cache = { at: 0, indice: null };
@@ -27,9 +28,9 @@ const json = (data, status = 200) => new Response(JSON.stringify(data), { status
 
 export async function cargarIndice(env, fetcher = fetch) {
   if (cache.indice && Date.now() - cache.at < INDEX_TTL_MS) return cache.indice;
-  const r = await fetcher(env.BOT_INDEX_URL || INDEX_URL, { cf: { cacheTtl: 600 } });
-  if (!r.ok) { if (cache.indice) return cache.indice; throw new Error(`índice ${r.status}`); }
-  cache = { at: Date.now(), indice: await r.json() };
+  try {
+    cache = { at: Date.now(), indice: await descargarIndice(env.BOT_INDEX_URL || INDEX_URL, fetcher) };
+  } catch (e) { if (cache.indice) return cache.indice; throw e; }
   return cache.indice;
 }
 
@@ -76,7 +77,7 @@ function embedsDiscord({ resultados }) {
     description: recorte(libro.sinopsis, 300) + (razones.length ? `\n\n*${razones.join(' · ')}*` : ''),
     author: { name: recorte(libro.autores.join(', '), 250) },
     thumbnail: libro.portada ? { url: libro.portada } : undefined,
-    fields: compra ? [{ name: 'Desde', value: `${(compra.precio / 100).toFixed(2).replace('.', ',')} € · ${compra.formato.replace('-', ' ')}`, inline: true }, { name: 'En la web', value: `[Ver en lecturas](${libro.web})`, inline: true }] : [{ name: 'En la web', value: `[Ver en lecturas](${libro.web})`, inline: true }],
+    fields: compra ? [{ name: 'Desde', value: `${(compra.precio / 100).toFixed(2).replace('.', ',')} € · ${compra.formato.replace('-', ' ')}`, inline: true }, { name: 'En la web', value: `[Ver en la web](${libro.web})`, inline: true }] : [{ name: 'En la web', value: `[Ver en la web](${libro.web})`, inline: true }],
     color: 0xb4532a,
   }));
 }

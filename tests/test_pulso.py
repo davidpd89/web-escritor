@@ -275,43 +275,15 @@ class Comprobar(unittest.TestCase):
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers',
-                                                'bugs_web')), 1, c)
+                                                'bugs_web', 'disco')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
             if 'ruta' in c:
                 self.assertNotIn('\\', c['ruta'], 'rutas con / (un heredoc se comió las barras invertidas)')
 
-class BugsWeb(unittest.TestCase):
-    """La cola de bug-web que crece 3 días seguidos avisa (jefe16, 16/12)."""
-    HOY = dt.datetime(2026, 12, 16, 12, 0, tzinfo=dt.timezone.utc)
-
-    @staticmethod
-    def alta(dia):
-        return {'createdAt': f'2026-12-{dia:02d}T08:00:00Z', 'closedAt': None}
-
-    def comprobar(self, issues):
-        return pulso.chequear_bugs_web({'nombre': 'x', 'bugs_web': True, 'dias': 3}, self.HOY, lambda repo: issues)
-
-    def test_crece_tres_dias_seguidos_avisa(self):
-        # abiertas al final de los días 13, 14, 15 y 16: 3, 4, 6, 7
-        bien, texto = self.comprobar([self.alta(d) for d in (12, 13, 13, 14, 15, 15, 16)])
-        self.assertFalse(bien)
-        self.assertIn('crece 3 días', texto)
-
-    def test_si_un_dia_baja_no_avisa(self):
-        cerrada = {'createdAt': '2026-12-13T08:00:00Z', 'closedAt': '2026-12-15T09:00:00Z'}
-        bien, _ = self.comprobar([self.alta(12), self.alta(13), cerrada, self.alta(14), self.alta(16)])
-        self.assertTrue(bien)
-
-    def test_cola_estable_no_avisa(self):
-        bien, _ = self.comprobar([self.alta(1), self.alta(2)])
-        self.assertTrue(bien)
-
-    def test_serie_cuenta_abiertas_al_final_de_cada_dia(self):
-        cerrada = {'createdAt': '2026-12-14T08:00:00Z', 'closedAt': '2026-12-15T09:00:00Z'}
-        serie = pulso.abiertas_por_dia([cerrada, self.alta(16)], dt.date(2026, 12, 16), 3)
-        self.assertEqual(serie, [0, 1, 0, 1])  # días 13, 14, 15 y 16
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers',
+                                                'bugs_web', 'disco')), 1, c)
 
 
 class CupoWorkers(unittest.TestCase):

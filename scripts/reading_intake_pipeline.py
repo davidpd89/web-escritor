@@ -717,7 +717,9 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
         directory_names |= {normalize_text(a) for a in override.get('aliases', [])}
     directory_slugs = {p.get('slug') for p in registry.get('publishers', [])}
     allowed = resolve_publishers(registry, config.get('publisher_aliases', []))
-    publishers = {p['slug']: p for p in allowed}
+    # Enlazar no exige que el sello sea «relevante» para buscar: basta con que su ficha exista.
+    linkable = resolve_publishers(registry, config.get('publisher_aliases', []), include_existing=True)
+    publishers = {p['slug']: p for p in linkable}
     existing = {b.get('isbn13') for b in catalogue['libros']}
     by_isbn = {b.get('isbn13'): b for b in catalogue['libros']}
     known_urls = {b['fuente_bibliografica_url']: b['isbn13'] for b in catalogue['libros'] if b.get('fuente_bibliografica_url')}
@@ -841,8 +843,8 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                 if author_identity_conflicts(record,state):
                     raise SourceError('Autor homónimo o perfil editorial distinto; requiere desambiguación')
                 record['cover_use_basis'] = source['cover_use_basis']
-                canonical_publisher = publisher_slug(record['editorial'], allowed) or publisher_slug(
-                    re.sub(r'^(?:Editorial|Ediciones)\s+(?=\S{4})', '', record['editorial'], flags=re.I), allowed)
+                canonical_publisher = publisher_slug(record['editorial'], linkable) or publisher_slug(
+                    re.sub(r'^(?:Editorial|Ediciones)\s+(?=\S{4})', '', record['editorial'], flags=re.I), linkable)
                 catalogue_only = None
                 if not canonical_publisher:
                     # Sello fuera del directorio de manuscritos: ficha propia del catálogo, con fuente.

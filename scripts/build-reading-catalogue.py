@@ -27,6 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from reading_intake_core import strip_shouting, decode_text_entities
 from reading_titles import display_title, etiqueta_paginas
+from miles_es import miles
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, work_key
 import reading_cover_store as cover_store
 import portada_provisional
@@ -2683,7 +2684,6 @@ def isbn_facts_block(data, b, _pilot=False):
     if own:
         who = ' de ' + ' y '.join(b['autores'][:2]) if b.get('autores') else ''
         facts.append('<p>' + esc(display_title(b['titulo']) + who) + ', esta edición: ' + esc('; '.join(own)) + '.</p>')
-    key = edition_key(b['titulo'])
     own_key = work_group_key(b['titulo'])
     others = [x for x in same_author_books(data, b) if x['id'] != b['id'] and work_group_key(x['titulo']) == own_key][:4]
     if others:
@@ -2691,9 +2691,9 @@ def isbn_facts_block(data, b, _pilot=False):
             '<a href="' + url(x) + '">' + esc((x.get('edicion') or 'otra edición') + (f" ({x['anio_publicacion']})" if x.get('anio_publicacion') else '')) + '</a>' for x in others) + '.</p>')
     saga = book_saga(b, author_records())
     if saga:
-        titles = [edition_key(t) for t in saga['libros']]
-        if key in titles:
-            facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {titles.index(key) + 1} de {len(titles)} de la saga «{esc(saga['nombre'])}».</p>")
+        place = saga_position(saga, b['titulo'])
+        if place is not None:
+            facts.append(f"<p>Orden de lectura: {esc(display_title(b['titulo']))} es el libro {place + 1} de {len(saga['libros'])} de la saga «{esc(saga['nombre'])}».</p>")
     pool = related_pool(data)
     if CATEGORY_INDEX is not None and CATEGORY_INDEX[0] is data and b['id'] in pool['cats']:
         near = related_reciprocal(data, pool)[b['id']][0][:2]
@@ -2740,7 +2740,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if edition_key(x)==edition_key(b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -2864,12 +2864,13 @@ def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refa
     # en otra edición) y dos ediciones de una misma obra ajena ocupan un hueco cada una. Se mira solo entre las
     # mejores y entre libros del mismo autor. La colección entre paréntesis («(Vintage)», «(Austral Mínima)») no
     # separa obras; un número sí («(Libro 2)», «(Tomo 3)»): es otra entrega y se recomienda.
-    seen=[related_work(book)]
+    anchor=related_work(book)
+    seen=[]
     picked=[]
     for row in heapq.nsmallest(RELATED_LIMIT*4,ranked):
         candidate=books_[row[3]]
         w=related_work(candidate)
-        if w in seen:
+        if same_work_as(anchor,w) or w in seen:
             continue
         seen.append(w)
         if wider is not None:
@@ -2883,6 +2884,15 @@ def _related_base(data, book, wider=None):  # skipcq: PY-R1000 (orden P2-1: refa
 
 def related_work(b):
     return (frozenset(b['autores']),edition_key(b['titulo']),tuple(re.findall(r'\d+',edition_subject(b['titulo']))))
+
+
+def same_work_as(anchor,other):
+    """¿`other` (salida de related_work) es otra edición del libro `anchor`? Misma clave y, si los dos llevan número de
+    entrega entre paréntesis, el mismo. Si solo uno lo lleva («(Game Changers 1)» frente a «(Game Changers)» o a nada,
+    «(Books4pocket narrativa)» frente a «(Titania fresh)», «(13/20)» frente a la colección de otro sello) el número es
+    de colección, no una entrega distinta: la ficha no recomienda otra edición de sí misma (15 fichas, 16/12/2026).
+    Solo frente al libro propio: entre dos recomendados ajenos el número sigue separando («(Libro 1)» ≠ «(Libro 2)»)."""
+    return anchor[:2]==other[:2] and (anchor[2]==other[2] or not anchor[2] or not other[2])
 
 
 SERIES_VOLUME = re.compile(r'\s+(?:(?:n[^\w\s]{0,2}o?[^\w\s]{0,2}|tomo|vol\w*|libro|parte|num\w*)\s*)?\d+(?!\w).*$')
@@ -2945,7 +2955,7 @@ def related_reciprocal(data, pool):
             if live.get(weak,0)>RELATED_WEAK or ceded.get(host,0)>=RELATED_RECIPROCAL:
                 continue
             picks=current[host]
-            if any(c['id']==weak for c in picks) or work[weak]==work[host] or any(work[c['id']]==work[weak] for c in picks):
+            if any(c['id']==weak for c in picks) or same_work_as(work[host],work[weak]) or any(work[c['id']]==work[weak] for c in picks):
                 continue
             if not _reinforce_ok(pool,host,weak,by_id[host],by_id[weak]) or (series[weak] and (series[weak]==series[host] or any(series[c['id']]==series[weak] for c in picks))):
                 continue
@@ -3232,6 +3242,21 @@ def book_saga(b, authors):
         if any(edition_key(x) == key for x in s['libros']):
             return s
     return None
+
+
+def saga_position(saga, title):
+    """Posición (desde 0) de este libro en el orden de lectura de su saga, o None si no consta.
+
+    La lista de la saga distingue entregas con paréntesis que `edition_key` descarta («Justice Society of America
+    (2007)» y «(2022)», «Harley Quinn (2013-2016)» y «(Rebirth, 2016)»): con varias entradas de la misma clave la ficha
+    decía siempre «libro 2 de 3» y el JSON-LD marcaba las dos como esta ficha. Se elige la que más palabras de paréntesis
+    comparte con el título (a igualdad, la primera)."""
+    key = edition_key(title)
+    hits = [i for i, x in enumerate(saga['libros']) if edition_key(x) == key]
+    if len(hits) < 2:
+        return hits[0] if hits else None
+    mine = set(edition_subject(title).split())
+    return max(hits, key=lambda i: (len(mine & set(edition_subject(saga['libros'][i]).split())), -i))
 
 
 def author_text_sections(a, t, selected, related_by_name, editions=('author-books', 'Ediciones en España')):
@@ -3647,7 +3672,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + esc(trail[-1][0]) + '</li>'
     heading = esc(p['nombre']) if first else esc(p['nombre']) + ': página ' + str(page_number)
     lead = (('<p>' + esc(own['intro']) + '</p>' if own else '') + '<p>' + esc(summary) + '</p>') if first else ('<p>' + esc(summary) + ' <a class="text-action" href="' + publisher_url(p) + '">Volver a la ficha del sello</a></p>')
-    position = ('<p class="catalogue-count-line">Mostrando ' + str(offset + 1) + '–' + str(offset + len(selected)) + ' de ' + str(count) + ' libros.</p>') if pages > 1 else ''
+    position = ('<p class="catalogue-count-line">Mostrando ' + miles(offset + 1) + '–' + miles(offset + len(selected)) + ' de ' + miles(count) + ' libros.</p>') if pages > 1 else ''
     sources = ('<details class="catalogue-details"><summary>Fuentes</summary><ul>' + ''.join('<li><a href="' + esc(s['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(s['titulo']) + NEW_TAB + '</a></li>' for s in p['fuentes'])
                + ''.join('<li>' + ('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f['titulo']) + NEW_TAB + '</a>' if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in own_sources)
                + '</ul>' + ('<p class="catalogue-source">Historia y preguntas revisadas ' + esc(_on_date(life_date_label(own['fecha_revision']))) + '.</p>' if own and own.get('fecha_revision') else '') + '</details>') if first and (p['fuentes'] or own_sources or (own and own.get('fecha_revision'))) else ''
@@ -3801,9 +3826,11 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
     upcoming = sorted((b for b in selected if b.get('fecha_publicacion', '') > anchor), key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold(), b['id']))
     released = _newest_first([b for b in selected if is_released(b, anchor)])
     recent = [b for b in released if badge(b, anchor) == 'novedad']
-    shown_upcoming = upcoming[:GENRE_HUB_UPCOMING]
-    shown_recent = recent[:GENRE_HUB_UPCOMING]
     picks, pick_notes = genre_picks(c, selected)
+    # Un libro de «Por dónde empezar» no se repite en novedades ni en próximos (tampoco en el ItemList de la página).
+    picked = {b['id'] for b in picks}
+    shown_upcoming = [b for b in upcoming if b['id'] not in picked][:GENRE_HUB_UPCOMING]
+    shown_recent = [b for b in recent if b['id'] not in picked][:GENRE_HUB_UPCOMING]
     seen = {b['id'] for b in shown_upcoming + shown_recent + picks}
     latest = [b for b in released if b['id'] not in seen][:GENRE_HUB_LIST]
     count = len(selected)
@@ -3832,8 +3859,11 @@ def render_genre(c, selected, data, books, template, hubs, authors=()):
         return ('<section aria-labelledby="genre-' + key + '"><h2 id="genre-' + key + '">' + esc(title) + '</h2><p>' + esc(intro)
                 + '</p><ul class="catalogue-author-books">' + _book_items(items, notes, anchor) + '</ul></section>') if items else ''
 
+    # Los libros con solo mes o año futuro no son publicados ni próximos con día: la cabecera los cuenta aparte para que sume.
+    undated = count - len(released) - len(upcoming)
+    undated_clause = ' y ' + str(undated) + ' sin día de salida confirmado' if undated > 0 else ''
     summary = (c['nombre'] + ': ' + str(count) + (' libro' if count == 1 else ' libros') + ' en este catálogo'
-               + (' (' + str(len(released)) + ' ya publicados y ' + str(len(upcoming)) + (' próximo lanzamiento' if len(upcoming) == 1 else ' próximos lanzamientos') + ')' if upcoming else '')
+               + (' (' + str(len(released)) + ' ya publicados' + (', ' if undated > 0 else ' y ') + str(len(upcoming)) + (' próximo lanzamiento' if len(upcoming) == 1 else ' próximos lanzamientos') + undated_clause + ')' if upcoming else '')
                + ', con fecha de salida, editorial y edición de cada uno.')
     facts = []
     if upcoming:
@@ -4431,9 +4461,9 @@ def hub_static_count(rows, noun1, nounn, first, offset, shown):
     próximos lanzamientos» y al cambiar de texto el bloque saltaba 28 px (CLS 0,10 medido el 15/12/2026 en
     /recomendaciones/editoriales/). Las páginas estáticas 2..N sin JS sí llevan el rango."""
     if not first:
-        return f'Mostrando {offset + 1}–{offset + shown} de {len(rows)} {nounn}'
+        return f'Mostrando {miles(offset + 1)}–{miles(offset + shown)} de {miles(len(rows))} {nounn}'
     released = sum(1 for r in rows if r['latest'])
-    return f'{released:,}'.replace(',', '.') + ' ' + (noun1 if released == 1 else nounn)
+    return miles(released) + ' ' + (noun1 if released == 1 else nounn)
 
 
 def render_hub_index(spec, rows, books, template, data, page_number=1):
