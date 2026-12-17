@@ -54,3 +54,6 @@ DIRTY minutos después de resolverla). `merge=union` no sirve: GitHub no ejecuta
 «Revisa las PR #2425 #2423 #2422 #2416 #2401 #2383 #2381 #2375 #2370 #2368 tras fusionarse la PR de pendientes por
 fichero: pasa sus cambios de .ci/PENDIENTES.md a ficheros en .ci/pendientes/ con scripts/pendientes_indice.py --nuevo.
 Informe: .ci/pendientes-por-fichero-2026-12-17.md»
+
+## 17/12 tarde (h7b)
+DIRTY por #2416/#2423 resuelto; rojo por git ls-files a pelo. Fusionado origin/main (0b9e3cf82b1): las filas nuevas de `.ci/PENDIENTES.md` (#2416, #2423, #2428, #2368, #2381; 10 actualizadas, 29 nuevas) pasan a `.ci/pendientes/`; `test_pendientes_md_no_se_versiona` usa `arbol_publicado.versionados`. Comprobado: pytest de arbol_publicado, pendientes_por_fichero y los tres de antes de cada push (75 ok; falla `test_los_mjs_tampoco` solo en el worktree ligero, falta assets/404-redirect.js). `puerta_previa.py` supera 10 min: la cubre Actions.
