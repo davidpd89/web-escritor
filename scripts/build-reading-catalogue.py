@@ -2639,30 +2639,59 @@ def _shingles5(texto):
     return {' '.join(palabras[i:i + 5]) for i in range(max(1, len(palabras) - 4))} if palabras else set()
 
 
+def _pilot_prefix(size):
+    """Cuántos shingles (los más raros primero) indexar y consultar de un bloque de `size` para no perder ningún par
+    con Jaccard >= PILOT_DUP_MAX (filtro por prefijo, Bayardo et al. 2007): un par así comparte al menos
+    ceil(t·size) shingles, así que sus prefijos de size - ceil(t·size) + 1 se cortan. Uno de margen frente al redondeo."""
+    return size - max(1, math.ceil(PILOT_DUP_MAX * size) - 1) + 1
+
+
 def pilot_blocks(data):
     """{id: html} del piloto: publicadas, sin textos propios y con la sinopsis más corta (orden estable), saltando los
-    bloques casi idénticos a uno ya elegido (tomos de una serie con las mismas fichas). Solo con índice activo."""
+    bloques casi idénticos a uno ya elegido (tomos de una serie con las mismas fichas). Solo con índice activo.
+
+    17/12: comparar cada bloque con todos los elegidos que comparten algún shingle costaba ~105 s del build (51 M
+    comparaciones: las frases fijas del bloque las comparten casi todos). Ahora solo se buscan los elegidos que
+    comparten un shingle del prefijo de rareza (`_pilot_prefix`) y a esos se les calcula el Jaccard exacto con la
+    misma división: mismos elegidos, mismo orden."""
     def pick():
         pool = [x for x in published_books(data) if x['id'] not in OWN_TEXTS]
         pool.sort(key=lambda x: (len(x.get('sinopsis_completa') or x.get('descripcion_breve') or ''), x['id']))
-        chosen, index = {}, {}
-        sizes = {}
-        for x in pool:
+        # Los PILOT_LIMIT primeros se pintan siempre (cada vuelta elige como mucho uno): de ellos sale el orden fijo
+        # de rareza de los shingles, igual para todos los bloques (lo exige el filtro por prefijo).
+        head = min(len(pool), PILOT_LIMIT)
+        blocks = [isbn_facts_block(data, x, _pilot=True) for x in pool[:head]]
+        shingles = [_shingles5(html) if html else set() for html in blocks]
+        freq = {}
+        for sh in shingles:
+            for h in sh:
+                freq[h] = freq.get(h, 0) + 1
+        chosen, index, kept = {}, {}, {}
+        for n, x in enumerate(pool):
             if len(chosen) >= PILOT_LIMIT:
                 break
-            html = isbn_facts_block(data, x, _pilot=True)
+            html = blocks[n] if n < head else isbn_facts_block(data, x, _pilot=True)
             if not html:
                 continue
-            sh = _shingles5(html)
-            common = {}
-            for h in sh:
+            sh = shingles[n] if n < head else _shingles5(html)
+            prefix = sorted(sh, key=lambda h: (freq.get(h, 0), h))[:_pilot_prefix(len(sh))]
+            seen, dup = set(), False
+            for h in prefix:
                 for j in index.get(h, ()):
-                    common[j] = common.get(j, 0) + 1
-            if any(c / (len(sh) + sizes[j] - c) >= PILOT_DUP_MAX for j, c in common.items()):
+                    if j in seen:
+                        continue
+                    seen.add(j)
+                    c = len(sh & kept[j])
+                    if c / (len(sh) + len(kept[j]) - c) >= PILOT_DUP_MAX:
+                        dup = True
+                        break
+                if dup:
+                    break
+            if dup:
                 continue
             chosen[x['id']] = html
-            sizes[x['id']] = len(sh)
-            for h in sh:
+            kept[x['id']] = sh
+            for h in prefix:
                 index.setdefault(h, []).append(x['id'])
         return chosen
     return cached(data, 'pilot_blocks', pick)
@@ -2742,7 +2771,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b)
     saga=book_saga(b,authors)
-    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=next((a for a in authors if a['nombre']==name),None)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
+    schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a)} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+{'tapa-dura':'Hardcover','tapa-blanda':'Paperback','ebook':'EBook','audiolibro':'AudiobookFormat'}[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=[c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**({'isPartOf':{'@type':'BookSeries','@id':canonical+'#saga','name':saga['nombre']}} if saga else {}),**({'sameAs':[b['fuente_bibliografica_url']]} if b.get('fuente_bibliografica_url','').startswith('https://') else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {})},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),(shown,url(b))])]}]+([{'@type':'ItemList','@id':canonical+'#orden-saga','name':'Orden de lectura de '+saga['nombre'],'numberOfItems':len(saga['libros']),'itemListElement':[{'@type':'ListItem','position':i,'name':x,**({'item':{'@id':canonical+'#book'}} if i-1==saga_position(saga,b['titulo']) else {})} for i,x in enumerate(saga['libros'],1)]}] if saga else [])}
     if reviews:
         schema['@graph'][0]['review']=[{'@type':'Review','author':{'@type':'Person','name':r['nombre_publico']},'datePublished':r['fecha_envio'],'name':r['titulo_resena'],'reviewBody':r['texto_resena'],'reviewRating':{'@type':'Rating','ratingValue':r['puntuacion'],'bestRating':5,'worstRating':1}} for r in reviews]
         schema['@graph'][0]['aggregateRating']={'@type':'AggregateRating','ratingValue':round(sum(r['puntuacion'] for r in reviews)/len(reviews),2),'ratingCount':len(reviews),'bestRating':5,'worstRating':1}
@@ -3184,6 +3213,8 @@ def _plain(title):
     return unicodedata.normalize('NFKD', title).encode('ascii', 'ignore').decode().casefold()
 
 
+# Funciones puras del título, memorizadas (17/12): el build las pedía ~850.000 veces para ~26.000 títulos (68 s).
+@functools.lru_cache(maxsize=None)
 def edition_key(title):
     """Misma obra en otra edición: título sin acentos, sin marcas de edición ni paréntesis («(Bolsillo)»,
     «(Biblioteca Agatha Christie)»). Los paréntesis que distinguen obras los separa `group_editions`."""
@@ -3196,6 +3227,7 @@ ADAPTATION_BRACKET = re.compile(r'\((?:comic|novela grafica|manga|graphic novel|
                                 r'version (?:libre|juvenil|infantil)|resumen)\)')
 
 
+@functools.lru_cache(maxsize=None)
 def adaptation_kind(title):
     """'comic', 'novela grafica'… si el título lo marca como adaptación; '' si es el texto de siempre."""
     hit = ADAPTATION_BRACKET.search(_plain(title))
@@ -3207,6 +3239,7 @@ def work_group_key(title):
     return edition_key(title), adaptation_kind(title)
 
 
+@functools.lru_cache(maxsize=None)
 def edition_subject(title):
     """Lo que dicen los paréntesis que no son marca de edición: «(Química)» → «quimica»; «(Bolsillo)» → ''."""
     parts = [a or b for a, b in BRACKETS.findall(ADAPTATION_BRACKET.sub(' ', _plain(title)))]  # la adaptación ya va en la clave
@@ -3300,9 +3333,25 @@ def work_year_label(year):
     return f'{-year} a. C.' if year < 0 else str(year)
 
 
+_AUTHOR_BY_NAME: dict = {}
+
+
+def _author_by_name(authors):
+    """{nombre: primer autor con ese nombre} de `authors`, como el next() que recorría la lista en cada ficha; se
+    rehace si cambia la lista (otro objeto u otra longitud)."""
+    hit = _AUTHOR_BY_NAME.get('v')
+    if hit and hit[0] is authors and hit[1] == len(authors):
+        return hit[2]
+    by_name = {}
+    for a in authors:
+        by_name.setdefault(a['nombre'], a)
+    _AUTHOR_BY_NAME['v'] = (authors, len(authors), by_name)
+    return by_name
+
+
 def book_saga(b, authors):
     """Saga del texto propio del primer autor que incluye esta obra (misma obra en otra edición cuenta), o None."""
-    a = next((a for a in authors if a['nombre'] == b['autores'][0]), None) if b.get('autores') else None
+    a = _author_by_name(authors).get(b['autores'][0]) if b.get('autores') else None
     key = edition_key(b['titulo'])
     for s in (AUTHOR_TEXTS.get(a.get('slug')) or {}).get('sagas', []) if a else []:
         if any(edition_key(x) == key for x in s['libros']):
