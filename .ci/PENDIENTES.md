@@ -1,5 +1,60 @@
 # Pendientes (lista viva) — actualizada 15/12 08:10
 
+## ACTIONS: registro problema → solución permanente (jefe, desde 17/12; mantener vivo)
+Regla de David (17/12): cada problema detectado se apunta aquí con cifras, causa y **arreglo permanente** (contrato, test, workflow o método automático), no con un parche. Una fila se marca `[x]` solo cuando ese arreglo está **en main** y se ha **verificado** en una ejecución real. Los parches temporales se anotan como tales, junto a la tarea que los sustituye. Cada informe en `.ci/` con un hallazgo de CI añade o actualiza su fila.
+Síntoma global: un cambio mínimo tarda unas 3 h en fusionar. Objetivos (SLO, revisión GPT del 17/12):
+- De lista a todo lo requerido en verde: p50 ≤25 min y p90 ≤45 min.
+- Del verde a la fusión: p50 ≤5 min y p90 ≤15 min.
+Análisis completo en `.ci/actions-gpt-revision-2026-12-17.md`.
+- [ ] P1 **Validación sobre una base vieja.** Una PR se valida contra un main que ya ha cambiado. Ejemplo: #2396, un test de repo completo que pasaba en la fusión congelada y fallaba con el main actual.
+  - Arreglo permanente (ADR 0008): controlador de fusión en serie en modo real y, después, strict en el ruleset.
+  - Tareas: c2 (arreglar el controlador), después controlador en modo real y después la PR de strict. Las dos últimas aún sin tarea; crearlas al fusionarse c2.
+  - Verificación: 0 PR fusionadas con rojo en main en 7 días.
+- [ ] P1 **El controlador aparta PR en rojo por una base vieja.** `decidir_pr()` mira el rojo antes que `behind`. Ejemplo: #2410 el 17/12 (1 commit por detrás, test_salida_qa_js ya arreglado en main).
+  - Arreglo: si está en rojo y por detrás, hace update-branch; si está en rojo y al día, la aparta. Con test.
+  - Tarea: c2, en espera de #2366.
+  - Parche temporal: el jefe hace update-branch a mano.
+- [ ] P1 **El controlador lee rulesets desactivados.** `leer_ruleset()` los recorre todos.
+  - Arreglo: leer `rules/branches/main`, con test. Tarea: c2.
+- [ ] P1 **«Contratos en main tras fusionar» se cancela solo.** Tiene `cancel-in-progress: true`; el 17/12 hubo 6 validaciones de main canceladas seguidas.
+  - Arreglo: `cancel-in-progress: false` (ADR 0009, punto 2). Tarea: c2.
+- [ ] P1 **Carrera entre push y `gh pr ready`.** La ejecución del push (payload con draft=true) cancela la de ready y la puerta falla con la PR ya lista. Un rerun no sirve porque reutiliza el payload. Ejemplo: #2412 el 17/12; se perdieron 25 min.
+  - Arreglo: la puerta consulta el estado vivo de la PR por la API, con un contrato que lo exige. Tarea: c3.
+  - Parche temporal: norma de los trabajadores de esperar 60 s entre el último push y ready.
+  - Efecto secundario: devolver la PR a borrador quita el auto-merge.
+- [ ] P1 **QA pesada (lighthouse, pa11y y reflow) en cada PR.** Gasta runners y alarga la cola.
+  - Arreglo (ADR 0009): esa QA corre en push a main y por la noche, de forma coalescente; la PR solo lleva 4 workflows, con el contrato `test_workflows_pr_exactos`.
+  - Tareas: #2366 y después b2-jefe15b (ruleset con copia previa; de 10 a 7 contextos).
+- [ ] P1 **`content-indexes` agota sus 40 min.** Pendientes de los datos de a0m (`.ci/actions-causas-2026-12-17.json`) antes de crear la tarea.
+- [ ] P1 **radar-clock dejaba un job abierto hasta 110 min** esperando la CI y relanzándose.
+  - Arreglo: el job abre la PR con la App, activa el auto-merge y termina (30 min); el guardián cierra los radares de cualquier día. PR #2415.
+  - Verificación pendiente en la primera ejecución real: PR de la App, auto-merge, CI, deploy-pages, y cierre de #2397 y #2408.
+- [ ] P2 **Sin medición por etapas.** No sabemos cuánto se pierde en borrador, en la espera del verde, en update-branch, en reintentos o en cancelados.
+  - Arreglo: métricas por PR desde la timeline y los jobs por intento; lo que falte queda como «desconocido», nunca como 0. Comparar con los SLO cada día (pulso).
+  - Tarea: a0m (medición) y después la tarea de métricas.
+- [ ] P2 **Los tests no tocados pueden fallar por la combinación de dos PR.**
+  - Arreglo: herramienta de diagnóstico `fusion_recalculada.py` (ADR 0010, no es paso de la puerta). Tarea: e3.
+- [ ] P2 **Riesgo de la cola en serie:** a unos 35 min por candidato, salen 1,7 fusiones por hora.
+  - Arreglo: protección contra la inanición de la cabeza de cola en el controlador; medir con las métricas. Sin tarea hasta que el controlador esté en modo real.
+- [ ] P2 **actionlint y zizmor** dentro de jobs ya existentes, sin workflow nuevo.
+- [ ] P2 **Las PR en conflicto (DIRTY) se quedan paradas** sin que nadie las vea. Tarea: h1 (samuel). Pendiente: convertirlo en detección automática en el pulso.
+- Medición de a0m (#2418, `scripts/ci_tiempos.py`): 289 PR fusionadas entre el 10 y el 17/12.
+  - Del último push a la fusión: p50 46 min, p90 211 min. De lista a fusión: p50 77 min, p90 530 min.
+  - El 26 % de las PR pequeñas tarda 3 h o más.
+  - `Required merge gate` es el último check en ponerse verde en el 81 % de las PR.
+- [ ] P1 **Espera de runner por niveles en serie** (plan → matriz → resumen): 1.888 min al día. Es la causa nº 1.
+  - Cada push lanza unos 35 jobs, y 14 duran menos de 90 s.
+  - Arreglo: juntar los jobs cortos, quitar niveles y añadir un contrato con tope de jobs. Tarea: f2, en espera de #2366 y c2.
+- [ ] P1 **Pushes abandonados: 48,8 % de los minutos de espera.** Son fallos propios, merges de main con la puerta ya verde y runs cancelados.
+  - Arreglo: puerta local antes de cada push (norma ya vigente), el controlador solo actualiza cuando hace falta (c2 y modo real) y la carrera push/ready (c3).
+- [ ] P1 **Rachas en rojo en main que nadie ve:** `reading-failure-resilience` lleva 37 seguidos y `recommendations-browser-qa` 16.
+  - Arreglo: f1 para resilience y a3 para browser-qa. La detección automática de rachas va en f3.
+- [ ] P1 **El pulso y la autorreparación no corren desde el 11/12.** La tarea `web-escritor-autorepair` está Disabled.
+  - Arreglo: f3 hace que el pulso corra programado, sin LLM e independiente de la autorreparación, y que detecte rachas rojas y PR bloqueadas más de 60 min.
+- [ ] P2 **Una ejecución cancelada publica FAILURE** (#2415, run 49998752130, 17/12 07:13Z): la concurrency cancela la ejecución vieja, pero el job final tiene `if: always()`, corre con PREVIA=cancelled y deja un rojo falso en el rollup hasta que termina la nueva. Confunde a vigías y controlador. Pasa lo mismo en content-index-check («Todos los grupos en verde», #2412, run 49995799575).
+  - Medido el 17/12 a las 07:32Z: 40 ejecuciones en cola y 8 en curso. El reemplazo de #2412 llevaba 14 min en cola, porque cada PR lanza pa11y, reflow y lighthouse (fila «QA pesada en cada PR»).
+  - Arreglo: `if: !cancelled()` en los jobs agregadores y contrato `test_job_final_no_falla_al_cancelar`. Tarea: c4, en espera de c3 porque toca el mismo workflow.
+
 ## 16/12 (jefe13) — redirecciones/404 de samuel89 (PR #2352): decisiones del jefe
 - [ ] A) URL con mayúsculas → 404. NO tocar Cloudflare. (1) 404.html redirige en el navegador a la versión en minúsculas si existe (comprobar que funciona hoy); (2) contrato en la puerta de enlaces/SEO ya existente: ningún href/canonical/sitemap/og:url interno con mayúsculas en la ruta; arreglar en el builder de origen con test; (3) URL externas con mayúsculas que dan 404: impacto bajo, aceptadas. Estado: hecho en la PR jefe13 (404-redirect con minúsculas + contrato uppercase-path en check-internal-graph; 0 casos en origen). Pendiente CI/fusión.
 - [ ] B) data/bot-books.json (1.805 de 26.125 libros; regenerar entero ≈25 MB rompe test-book-finder). NO regenerar entero ni subir el tope. Rediseñar como índice compacto solo con los campos que se consumen (o troceado), generado por el builder de cada carga, consumidor y test-book-finder ajustados, contrato --check de cobertura total. Estado: hecho en la PR jefe13 (índice en 16 trozos, 26.125/26.125, 11,9 MB, publicado en recomendaciones/, --check de cobertura). Causa: data/ no se publicaba (404). Pendiente CI/fusión y despliegue del worker (David).
@@ -18,16 +73,16 @@ Tarjeta del libro:
 - [x] (PR fix/tarjeta-precio-formatos) «· 320 páginas» desalineado (tarjeta de «Debate»).
 - [x] (PR fix/tarjeta-precio-formatos) Cinta «PRÓXIMAMENTE» sobre la portada ilegible/cortada.
 Filtros:
-- [ ] Chips de género con colores mezclados y sin gusto: botones más elegantes y cómodos, color único de la web. → EN PR #2302 (samuel47, auto-merge; QA arreglada para recuentos «1.234» en d2e606f6110).
-- [ ] «Todos los géneros» no se entiende como desplegable: usar un desplegable que se lea como filtro; si quedan chips, solo los más usados (Romance, Fantasía, Thriller…, no Manuales), máximo 2 líneas. → EN PR #2302.
-- [ ] Modal «Ordenar»: el botón CERRAR queda mal bajo/sobre el select; tras ordenar, llevar al inicio de los resultados. → EN PR #2302.
+- [x] Chips de género con colores mezclados y sin gusto: botones más elegantes y cómodos, color único de la web. → EN PR #2302 (samuel47, auto-merge; QA arreglada para recuentos «1.234» en d2e606f6110). → fusionada 15/12
+- [x] «Todos los géneros» no se entiende como desplegable: usar un desplegable que se lea como filtro; si quedan chips, solo los más usados (Romance, Fantasía, Thriller…, no Manuales), máximo 2 líneas. → EN PR #2302. → fusionada 15/12
+- [x] Modal «Ordenar»: el botón CERRAR queda mal bajo/sobre el select; tras ordenar, llevar al inicio de los resultados. → EN PR #2302. → fusionada 15/12
 Procesos:
 - [x] Testeo de la web en vivo: ronda GPT (.ci/gpt-prueba-vivo-2026-12-15.md) + Playwright ordenar/filtrar 390/320 (.worktrees/pw/interacciones.js). Fallos de ordenar/recuentos → tarea-samuel45.
 - [ ] Hallazgos GPT 15/12: HECHO sr-only «En Amazon en Amazon» (#2297) y FAQ de autor (#2298); ASIGNADO a samuel (tarea-samuel-jefe-fechas.txt, encadenada tras samuel47): fechas >=2028 y títulos con autor/sello dentro. POR DISEÑO: autores sin página (catálogo no crea fichas); rótulo «Un libro en Amazon» (ancho #2048). COMPROBADO 15/12 12:58 en producción (8 fichas al azar): 0 enlaces de Amazon sin tag; las 2-3 búsquedas por formato llevan tag y son a propósito (formato sin precio comprobado); el H1 de la ficha es el título del libro → sin fallo. Recuento 37 vs 43 sin datos para reproducir (probable caché), se cierra salvo que reaparezca. FALTA: editoriales sin enlace (en curso abajo). → fechas: PR #2303 (auto-merge).
-- [ ] samuel44 (en marcha, PR #2296 DIRTY tras fusionar #2291 v103: rebase + bump). Cadena: samuel47 (filtros UI + ordenar) → fechas. #2291 fusionada 15/12 11:31. → #2296 FUSIONADA 15/12.
-- [ ] Carga: falta la fuente 2 «completar bibliografía de autores ya en el catálogo» (solo existe presente/futuro por fechas + semillas TTL). → PR #2304 (fuente 2, auto-merge).
+- [x] samuel44 (en marcha, PR #2296 DIRTY tras fusionar #2291 v103: rebase + bump). Cadena: samuel47 (filtros UI + ordenar) → fechas. #2291 fusionada 15/12 11:31. → #2296 FUSIONADA 15/12. → fusionada 15/12
+- [x] Carga: falta la fuente 2 «completar bibliografía de autores ya en el catálogo» (solo existe presente/futuro por fechas + semillas TTL). → PR #2304 (fuente 2, auto-merge). → fusionada 15/12
   - 15/12 13:20 ASIGNADO a samuel (tarea-samuel-fuente2.txt), encadenado tras fechas (encadena-samuel-fuente2.ps1, PID 35344). 13:19: parado un samuel47 duplicado (lanza.ps1 a mano 12:51, repetía la comparación CSS de #2296); sigue solo 27244.
-- [ ] Editoriales: crear página para las que no la tienen, enlazarlas desde fichas/tarjetas y añadir su información (Wikidata/web). → #2299 fusionada (579 fichas); sameAs Wikidata ya en main; emparejado nuevo en PR #2305. samuel49 (15:50): fichas de sello finas → noindex.
+- [x] Editoriales: crear página para las que no la tienen, enlazarlas desde fichas/tarjetas y añadir su información (Wikidata/web). → #2299 fusionada (579 fichas); sameAs Wikidata ya en main; emparejado nuevo en PR #2305. samuel49 (15:50): fichas de sello finas → noindex. → fusionada 15/12
   - 15/12 EN CURSO (jefe, worktree jefe-edit): `scripts/editoriales_desde_libros.py` crea las fichas confirmadas por todostuslibros (sellos de 3 o más libros) y enlaza los libros; medido: 53 % de los libros sin enlace, 883 sellos candidatos; prueba con 25 sellos: 14 fichas y 1.164 libros. Después: PR solo de data+scripts y auto-merge. Luego: Wikidata (editoriales_wikidata.py) y los sellos con 1-2 libros. Anotado: los grupos de las fichas antiguas con ruido («CAPITÁN SWING LIBROS») → reparar con `group_for`.
   - 15/12 13:20 HECHO, PR #2299 con auto-merge: 579 fichas creadas, 6.709 libros enlazados (sin enlace: 13.882 → 7.173) y 122 grupos reparados. LF verificado; en los libros solo cambian los campos de la editorial. Regeneración de páginas: run 49537602363. FALTA: confirmar la fusión, añadir los alias de los 3 sellos del directorio (lista en C:/tmp/rechazados.json), revisar los 18 nombres no válidos, pasar Wikidata a las fichas nuevas y tratar los sellos de 1-2 libros.
   - 15/12 tarde: los 3 sellos del directorio (Amarante, Ápeiron, Letra r) NO llevan alias: `relevant_publisher` los deja fuera a propósito (modelo por verificar / mixto / coedición) → quedan en texto POR DISEÑO. Los 18 nombres «no válidos» eran reales: arreglado en origen (rama jefe/sellos-nombres: `bare_name` quita paréntesis y forma jurídica, letras Unicode y «/»; LEGAL_FORM único compartido con publisher_key; test). 205 tests verdes. FALTA: tras fusionar #2299, rebasar y `editoriales_desde_libros.py --escribir` para crear esas fichas.
@@ -77,7 +132,7 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 
 - [x] Carga 15/12: lote 2 (run 49428211342) falló al despachar broken-links.yml sobre una rama de datos ya borrada (HTTP 422 No ref found). Encargado en tarea-samuel41.txt (lanzar cuando acabe samuel40). Comprobar que el reintento dejó los datos y que el lote 3/4 pasan. → ARREGLO FUSIONADO #2284 (15/12 04:50); verificar en la carga 15→16/12. VERIFICADO 16/12: runs 15→16/12 (49673334539 y lotes 49682510260, 49690095241, 49696232097) success; 0 HTTP 422 al despachar (el único 422 fue un merge conflict al actualizar la rama de #2330, resuelto por la carga); 26.128 libros publicados. RE-VERIFICADO 17/12 (carga 16→17, run 49940446436, PR de datos #2407): 0 HTTP 422 al despachar; la carga reanudó los datos de #2345 sin nueva consulta. Informe .ci/verificacion-carga-2026-12-17.md.
 
-- [ ] Carga 14-15/12 lote 1 (run 49401953712, PR #2281 fusionada): 994 ediciones verificadas; 3 en cuarentena: isbn-9788470749919 y isbn-9788413197845 (contrato título único: título repetido) e isbn-9781329655430 (título vacío/ilegible); 15 liberadas. El artefacto reading-intake-review NO trae nodos_sin_mapear (solo pr-body, publisher-report y carga-descargar). Comprobar si el reparador `titulo_unico` (#2269) las libera la próxima carga; si siguen en cuarentena, regla en origen. publisher-report: «CI timed out; PR left open: recommendations-browser-qa.yml» (la PR se fusionó luego a mano/auto). PARCIAL 16/12: las dos de título repetido ya no chocan con book_title de main (reproducido) y #2345 no las trae; isbn-9781329655430 («A», autor «a») seguía en cuarentena: reading_quarantine.repair_normalizar no pasaba recuperadores a reparar(). Arreglado en la PR de fix/titulo-vacio-recuperador; sigue [ ] hasta que #2345 o la carga siguiente la libere.
+- [ ] Carga 14-15/12 lote 1 (run 49401953712, PR #2281 fusionada): 994 ediciones verificadas; 3 en cuarentena: isbn-9788470749919 y isbn-9788413197845 (contrato título único: título repetido) e isbn-9781329655430 (título vacío/ilegible); 15 liberadas. El artefacto reading-intake-review NO trae nodos_sin_mapear (solo pr-body, publisher-report y carga-descargar). Comprobar si el reparador `titulo_unico` (#2269) las libera la próxima carga; si siguen en cuarentena, regla en origen. publisher-report: «CI timed out; PR left open: recommendations-browser-qa.yml» (la PR se fusionó luego a mano/auto). PARCIAL 16/12: las dos de título repetido ya no chocan con book_title de main (reproducido) y #2345 no las trae; isbn-9781329655430 («A», autor «a») seguía en cuarentena: reading_quarantine.repair_normalizar no pasaba recuperadores a reparar(). Arreglado en la PR de fix/titulo-vacio-recuperador; sigue [ ] hasta que #2345 o la carga siguiente la libere. → #2345 CERRADA sin fusionar, revisar
 
 - [x] PEDIDO DE DAVID 15/12 (tarjeta del catálogo), encargo listo en C:\Users\pblac\ia\tarea-samuel48.txt: lanzar con lanza.ps1 samuel tarea-samuel48.txt en cuanto acabe samuel47 (filtros-ui, vivo a las 13:58). Maquetación: un formato = etiqueta izquierda y precio derecha en la misma fila; dos formatos = etiqueta arriba y precio pegado debajo; descuento pegado al precio. Verificar enlaces «Prueba gratis» de Kindle Unlimited (hoy /kindleunlimited genérico, sospechoso) y Audible con tag/actionCode que paga Afiliados; mostrar precios cuando existan. → LANZADA: PR #2301 (auto-merge). → #2301 FUSIONADA 15/12 ~16:15.
 - [ ] DAVID (necesita su sesión): mirar en Afiliados → Informes → Bonificaciones si se acreditan las pruebas de Kindle Unlimited (3 €) y Audible (10 €) tras unos días; los enlaces conservan el tag (verificado 15/12 con Edge real). Samuel48 lanzado 14:00 → #2301.
@@ -108,7 +163,7 @@ Hechas por Claude desde la sesión principal, salvo lo marcado.
 
 - [ ] samuel61 (17:30, claude 10832): content-indexes (catalogo) 40 min; perfilar y acelerar en scripts/ con mismo veredicto.
 - [x] samuel62 (17:40, claude 24228): rojo real RB .dp-guia-boton en /recomendaciones/autores/ desde #2262. → PR #2317 (auto-merge): el rojo era /recomendaciones/editoriales/ (zona «sellos» de guia-web.js con selectores desfasados desde #2262), no autores; selectores nuevos, guia-web v9, test.
-- [ ] Corregir #2313/medir-actions.py: la caché de jobs dejó 107 runs vacíos (los «sin jobs» son 40, no 147). → samuel64 (claude 18252) sobre la misma PR #2313.
+- [ ] Corregir #2313/medir-actions.py: la caché de jobs dejó 107 runs vacíos (los «sin jobs» son 40, no 147). → samuel64 (claude 18252) sobre la misma PR #2313. → #2313 CERRADA sin fusionar, revisar
 - [ ] Tras 18/12: postdeploy-deep-audit espere a /_release/<sha>.json 200 (hoy 8 reintentos ~42 s); medir antes cuántos 404 pasan a 200 en 3-5 min.
 - [x] samuel59 → PR #2316 (auto-merge): preconnect al host de portadas en la plantilla; LCP ficha ~2,7 s → ~1,2 s en laboratorio; test tests/test-portadas-preconnect.py. Pendiente: medir en vivo tras desplegar.
 - [x] samuel63 (claude 21004): falsos negativos del detector de sinopsis cortadas, commits sobre #2311. → commit 4ff4c0d en #2311: clase «palabra final truncada» (vocabulario del catálogo), 6 fichas; resto de patrones (306 minúscula, «…», mayúsculas, longitudes tope) legítimos o ≤3 casos, conservados.
