@@ -190,8 +190,8 @@ class PresionDeDiscoTest(unittest.TestCase):
         self.g = g
         g('init', '-q', '-b', 'main')
         g('config', 'user.name', 't'); g('config', 'user.email', 't@example.invalid')
-        (self.repo / 'recomendaciones').mkdir()
-        (self.repo / 'recomendaciones/f.html').write_text('x')
+        (self.repo / 'pagefind').mkdir()
+        (self.repo / 'pagefind/f.html').write_text('x')
         (self.repo / 'a').write_text('1')
         g('add', '-A'); g('commit', '-q', '-m', 'base')
         self.wt = self.repo / '.worktrees' / 'abierta'
@@ -215,7 +215,7 @@ class PresionDeDiscoTest(unittest.TestCase):
         self.assertTrue(self.wt.exists())
         self.assertTrue(wt.es_ligero(self.wt))
         self.assertTrue((self.wt / 'a').exists())
-        self.assertFalse((self.wt / 'recomendaciones/f.html').exists())
+        self.assertFalse((self.wt / 'pagefind/f.html').exists())
 
     def test_con_presion_sale_si_ya_esta_en_origin_e_inactiva(self):
         self.limpiar(presion=True)
