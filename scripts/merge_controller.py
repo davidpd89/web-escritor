@@ -72,11 +72,12 @@ def decidir_pr(pr: dict, requeridos: set[str]) -> dict:
     if estado == 'DIRTY':
         return {'accion': 'apartar', 'pr': n, 'motivo': 'conflicto con main'}
     checks = estado_checks(pr.get('statusCheckRollup') or [], requeridos)
-    if checks.startswith('roja'):
-        # Antes que actualizar: un rojo en su cabeza lo arregla el autor (y eso ya trae commit nuevo); actualizarla
-        # solo gastaría otra CI completa en algo que va a seguir rojo.
-        return {'accion': 'apartar', 'pr': n, 'motivo': checks}
     behind = pr.get('behind')
+    if checks.startswith('roja'):
+        # Revalidar una base vieja antes de atribuir el fallo a la PR. Si sigue roja al día, se aparta.
+        if behind is not None and behind > 0:
+            return {'accion': 'actualizar', 'pr': n, 'motivo': 'rojo sobre base vieja: revalidar', 'sha': cabeza}
+        return {'accion': 'apartar', 'pr': n, 'motivo': checks}
     if behind is None or estado in ('', 'UNKNOWN'):
         return {'accion': 'esperar', 'pr': n, 'motivo': f'estado sin calcular ({estado or "?"}, atrás {behind})'}
     if behind > 0:
@@ -145,13 +146,12 @@ def leer_esperado() -> dict:
 
 
 def leer_ruleset() -> dict:
-    """Unión de los checks obligatorios de todos los rulesets y si alguno exige rama al día (strict)."""
+    """Checks y strict de las reglas activas aplicables a main, incluidas las heredadas."""
     checks, strict = set(), False
-    for rs in json.loads(cola.gh('api', f'repos/{REPO}/rulesets').stdout):
-        for regla in json.loads(cola.gh('api', f'repos/{REPO}/rulesets/{rs["id"]}').stdout).get('rules', []):
-            if regla['type'] == 'required_status_checks':
-                checks |= {c['context'] for c in regla['parameters']['required_status_checks']}
-                strict = strict or bool(regla['parameters'].get('strict_required_status_checks_policy'))
+    for regla in json.loads(cola.gh('api', f'repos/{REPO}/rules/branches/main').stdout):
+        if regla['type'] == 'required_status_checks':
+            checks |= {c['context'] for c in regla['parameters']['required_status_checks']}
+            strict = strict or bool(regla['parameters'].get('strict_required_status_checks_policy'))
     return {'checks': checks, 'strict': strict}
 
 

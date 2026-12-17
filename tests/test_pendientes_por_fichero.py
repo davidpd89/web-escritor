@@ -21,16 +21,20 @@ pi = importlib.util.module_from_spec(spec)
 sys.modules['pendientes_indice'] = pi
 spec.loader.exec_module(pi)
 
+sys.path.insert(0, str(RAIZ / 'scripts'))
+import arbol_publicado  # noqa: E402
+
 VALIDA = pi.contenido_entrada('[ ]', 'normal', 'Una tarea', '#2401', 'Una tarea con texto.')
 
 
 # --- el repositorio ----------------------------------------------------------------------------------------------
 
 def test_pendientes_md_no_se_versiona():
-    r = subprocess.run(['git', 'ls-files', '--', '.ci/PENDIENTES.md'], cwd=RAIZ, capture_output=True, text=True)
-    if r.returncode != 0:
+    try:
+        versionado = arbol_publicado.versionados(RAIZ, '.ci/PENDIENTES.md')
+    except (OSError, subprocess.CalledProcessError):
         pytest.skip('sin git')
-    assert r.stdout.strip() == '', (
+    assert versionado == [], (
         '.ci/PENDIENTES.md es un índice generado y no se versiona: ninguna PR lo edita a mano (un fichero único '
         'dejaba DIRTY a todas las PR abiertas tras cada fusión). Borra el fichero del commit y pasa tus filas a '
         'ficheros: python scripts/pendientes_indice.py --nuevo <seccion> --tarea "..." (norma: .ci/pendientes/actions/).')

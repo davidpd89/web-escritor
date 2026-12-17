@@ -58,6 +58,12 @@ def workflows_en_pr() -> set[str]:
 
 
 class ArquitecturaDeCI(unittest.TestCase):
+    def test_contratos_main_conserva_el_run_activo_y_coalesce_el_pendiente(self) -> None:
+        # ADR 0009 punto 2: cancelar el activo deja main sin validar durante una ráfaga de fusiones.
+        datos = workflow('main-contratos.yml')
+        self.assertEqual(datos['concurrency']['group'], 'main-contratos')
+        self.assertIs(datos['concurrency']['cancel-in-progress'], False)
+
     def test_ruleset_esperado_es_la_lista_del_fichero(self) -> None:
         esperado = json.loads((ROOT / 'config' / 'ruleset-esperado.json').read_text(encoding='utf-8'))
         self.assertEqual(sorted(esperado['required_status_checks']), sorted(config()['pr']['requeridos']),
