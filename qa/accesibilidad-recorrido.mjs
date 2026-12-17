@@ -4,10 +4,11 @@
 // imágenes sin alt, encabezados saltados, botones sin nombre, enlace de salto y recorrido con Tab.
 import { chromium } from 'playwright';
 import { createServer } from 'node:http';
-import { readFile, stat, writeFile, mkdir } from 'node:fs/promises';
-import { resolve, extname, join, basename } from 'node:path';
+import { readFile, stat, writeFile } from 'node:fs/promises';
+import { resolve, extname, join } from 'node:path';
 import { createRequire } from 'node:module';
 import { publicFile } from './lib/public-path.mjs';
+import { rutaInforme } from './lib/salida-qa.mjs';
 import { readdirSync } from 'node:fs';
 
 const require = createRequire(import.meta.url);
@@ -147,12 +148,8 @@ async function main() {
     server.close();
   }
   if (salida) {
-    // Solo cuenta el nombre: los informes van siempre a qa-artifacts/ (SonarCloud: path traversal, como #2326/#2327)
-    const nombre = basename(salida);
-    if (!nombre || nombre === '.' || nombre === '..') throw new Error(`nombre de informe no válido: ${salida}`);
-    const dir = resolve(import.meta.dirname, '..', 'qa-artifacts');
-    await mkdir(dir, { recursive: true });
-    await writeFile(join(dir, nombre), JSON.stringify(informe, null, 1));
+    // Solo cuenta el nombre: los informes van siempre a qa-artifacts/ (qa/lib/salida-qa.mjs)
+    await writeFile(rutaInforme(salida), JSON.stringify(informe, null, 1));
   }
   return informe;
 }
