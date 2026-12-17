@@ -1,8 +1,6 @@
 name: Sitewide Reflow QA
 
 on:
-  pull_request:
-    types: [opened, synchronize, reopened, ready_for_review, converted_to_draft]
   push:
     branches: [main]
     paths:
@@ -27,11 +25,10 @@ permissions:
   contents: read
 
 concurrency:
-  # En una PR, un push nuevo cancela la CI del commit anterior; main y los programados no se cancelan.
-  # ADR 0009: en main y de noche la QA pesada coalesce: un run activo (no se cancela) y como mucho uno pendiente,
-  # el del último commit; GitHub descarta los pendientes intermedios.
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || (github.event_name == 'schedule' && 'noche' || 'main') }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  # ADR 0009: sin pull_request, la QA pesada coalesce en main y de noche: un run activo (no se cancela)
+  # y como mucho uno pendiente, el del último commit; GitHub descarta los pendientes intermedios.
+  group: ${{ github.workflow }}-${{ github.event_name == 'schedule' && 'noche' || 'main' }}
+  cancel-in-progress: false
 
 jobs:
   # Decide antes de arrancar los runners (4 en main, 3 en una PR) si hay algo que medir y con cuántos shards (scripts/ci_plan.py).

@@ -27,9 +27,8 @@ WORKFLOWS = ROOT / '.github' / 'workflows'
 ACCIONES = ROOT / '.github' / 'actions'
 EXCEPCIONES = ROOT / 'tests' / 'workflow-politica-excepciones.json'
 TOPE_MIN = 360  # límite de un job alojado en GitHub; igual que TOPE_RUNNER en test_gate_espera.py
-# Los que emiten los checks obligatorios del ruleset (pro-resources-qa emite lighthouse-pro-resources, que no lo es).
-OBLIGATORIOS = ('required-merge-gate.yml', 'sitewide-reflow-qa.yml', 'pa11y-baseline.yml', 'lighthouse-ci.yml',
-                'visual-regression-qa.yml', 'pr-marcadores.yml', 'content-index-check.yml')
+# Los que emiten los checks obligatorios del ruleset (ADR 0009: la QA pesada ya no es obligatoria).
+OBLIGATORIOS = ('required-merge-gate.yml', 'visual-regression-qa.yml', 'pr-marcadores.yml', 'content-index-check.yml')
 
 
 def eventos(wf):
