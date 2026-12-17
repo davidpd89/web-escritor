@@ -38,7 +38,21 @@ Análisis completo en `.ci/actions-gpt-revision-2026-12-17.md`.
   - Arreglo: protección contra la inanición de la cabeza de cola en el controlador; medir con las métricas. Sin tarea hasta que el controlador esté en modo real.
 - [ ] P2 **actionlint y zizmor** dentro de jobs ya existentes, sin workflow nuevo.
 - [ ] P2 **Las PR en conflicto (DIRTY) se quedan paradas** sin que nadie las vea. Tarea: h1 (samuel). Pendiente: convertirlo en detección automática en el pulso.
-- [ ] P2 **Una ejecución cancelada publica FAILURE** (#2415, run 49998752130, 17/12 07:13Z): la concurrency cancela la ejecución vieja, pero el job final tiene `if: always()`, corre con PREVIA=cancelled y deja un rojo falso en el rollup hasta que termina la nueva. Confunde a vigías y controlador.
+- Medición de a0m (#2418, `scripts/ci_tiempos.py`): 289 PR fusionadas entre el 10 y el 17/12.
+  - Del último push a la fusión: p50 46 min, p90 211 min. De lista a fusión: p50 77 min, p90 530 min.
+  - El 26 % de las PR pequeñas tarda 3 h o más.
+  - `Required merge gate` es el último check en ponerse verde en el 81 % de las PR.
+- [ ] P1 **Espera de runner por niveles en serie** (plan → matriz → resumen): 1.888 min al día. Es la causa nº 1.
+  - Cada push lanza unos 35 jobs, y 14 duran menos de 90 s.
+  - Arreglo: juntar los jobs cortos, quitar niveles y añadir un contrato con tope de jobs. Tarea: f2, en espera de #2366 y c2.
+- [ ] P1 **Pushes abandonados: 48,8 % de los minutos de espera.** Son fallos propios, merges de main con la puerta ya verde y runs cancelados.
+  - Arreglo: puerta local antes de cada push (norma ya vigente), el controlador solo actualiza cuando hace falta (c2 y modo real) y la carrera push/ready (c3).
+- [ ] P1 **Rachas en rojo en main que nadie ve:** `reading-failure-resilience` lleva 37 seguidos y `recommendations-browser-qa` 16.
+  - Arreglo: f1 para resilience y a3 para browser-qa. La detección automática de rachas va en f3.
+- [ ] P1 **El pulso y la autorreparación no corren desde el 11/12.** La tarea `web-escritor-autorepair` está Disabled.
+  - Arreglo: f3 hace que el pulso corra programado, sin LLM e independiente de la autorreparación, y que detecte rachas rojas y PR bloqueadas más de 60 min.
+- [ ] P2 **Una ejecución cancelada publica FAILURE** (#2415, run 49998752130, 17/12 07:13Z): la concurrency cancela la ejecución vieja, pero el job final tiene `if: always()`, corre con PREVIA=cancelled y deja un rojo falso en el rollup hasta que termina la nueva. Confunde a vigías y controlador. Pasa lo mismo en content-index-check («Todos los grupos en verde», #2412, run 49995799575).
+  - Medido el 17/12 a las 07:32Z: 40 ejecuciones en cola y 8 en curso. El reemplazo de #2412 llevaba 14 min en cola, porque cada PR lanza pa11y, reflow y lighthouse (fila «QA pesada en cada PR»).
   - Arreglo: `if: !cancelled()` en los jobs agregadores y contrato `test_job_final_no_falla_al_cancelar`. Tarea: c4, en espera de c3 porque toca el mismo workflow.
 
 ## 16/12 (jefe13) — redirecciones/404 de samuel89 (PR #2352): decisiones del jefe
