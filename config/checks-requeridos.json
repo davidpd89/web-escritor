@@ -18,7 +18,26 @@
       "visual-regression-qa.yml"
     ],
     "suites_ci_plan": ["visual", "indices"],
-    "presupuesto_jobs": 22
+    "presupuesto_jobs": 19,
+    "puerta": {
+      "_doc": "required-merge-gate.yml (17/12, .ci/puerta-jobs-cortos-2026-12-17.md): cada nivel de jobs en serie vuelve a la cola de runners (causa nº 1 de #2418). Tope de jobs y de niveles, y p50 de cada job medido con scripts/puerta_jobs.py (runs de PR en verde). Un job de menos de corto_s lleva un comentario `# corto: <motivo>` encima: si no aporta paralelismo, va dentro del job que lo precede. `estimado` = suma de los jobs fusionados hasta tener medida.",
+      "tope_jobs": 11,
+      "tope_niveles": 4,
+      "corto_s": 90,
+      "p50_s": {
+        "construir": {"s": 80, "estimado": "previa 6 + orden 25 + construir 49 (150 runs, 17/12)"},
+        "contratos-1": {"s": 853},
+        "contratos-2": {"s": 858},
+        "contratos-3": {"s": 790},
+        "comprobaciones": {"s": 586},
+        "evidencia-2": {"s": 325},
+        "evidencia-3": {"s": 421, "estimado": "evidencia 415 + sonar 6 (150 runs, 17/12)"},
+        "public-artifact-contract": {"s": 320},
+        "catalogo-humo": {"s": 275},
+        "required-merge-gate": {"s": 3},
+        "disparar-controlador": {"s": 4}
+      }
+    }
   },
   "postmerge": {
     "_doc": "QA pesada: en main (push, coalescente: un run activo y como mucho uno pendiente, el último commit) y de noche. Un rojo en main lo recoge la autorreparación (scripts/main_verde.py) y el pulso.",
