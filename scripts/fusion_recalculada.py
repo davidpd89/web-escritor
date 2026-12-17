@@ -19,6 +19,22 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 ES_TEST_PY = re.compile(r'^tests/(?:.*/)?test_[^/]*\.py$')
 ES_TEST_NODE = re.compile(r'^tests/(?:.*/)?[^/]*\.test\.m?js$')
+RE_REF_SEGURA = re.compile(r'^[A-Za-z0-9_][A-Za-z0-9_./~^@:+,=-]*$')  # ramas, refs y SHA; nunca empieza por «-»
+
+
+def ref_segura(valor, que='referencia'):
+    """Devuelve `valor` si es una ref/rama/SHA con forma estricta; si no, RuntimeError (error controlado)."""
+    if not isinstance(valor, str) or not RE_REF_SEGURA.match(valor):
+        raise RuntimeError(f'{que} no válida: {str(valor)[:60]!r}')
+    return valor
+
+
+def numero_pr(valor):
+    """Número de PR como entero positivo; cualquier otra cosa es un error controlado."""
+    texto = str(valor).strip()
+    if not re.fullmatch(r'[0-9]{1,9}', texto) or int(texto) < 1:
+        raise RuntimeError(f'número de PR no válido: {str(valor)[:60]!r}')
+    return int(texto)
 
 
 def git(repo, *args, check=True):
@@ -64,15 +80,16 @@ def correr(directorio, tests, tope):
 def fusion_recalculada(repo, cabeza, base_congelada, main, tope=300):
     """Fusiona `cabeza` sobre `main` en un worktree temporal y corre los tests tocados. Devuelve un dict resumen."""
     repo = Path(repo)
+    cabeza, base_congelada, main = ref_segura(cabeza, 'cabeza'), ref_segura(base_congelada, 'base'), ref_segura(main, 'main')
     lado_pr, lado_main = elegir_tests(repo, cabeza, base_congelada, main)
     tests = lado_pr + lado_main
     resumen = {'tests_pr': lado_pr, 'tests_main': lado_main, 'main_avanzo': git(repo, 'rev-parse', main) != base_congelada}
     tmp = Path(tempfile.mkdtemp(prefix='fusion-recalculada-'))
     wt = tmp / 'wt'
     try:
-        git(repo, 'worktree', 'add', '--detach', '-q', str(wt), main)
+        git(repo, 'worktree', 'add', '--detach', '-q', '--', str(wt), main)
         fusion = subprocess.run(['git', '-C', str(wt), '-c', 'user.name=diag', '-c', 'user.email=diag@localhost',
-                                 'merge', '--no-commit', '--no-ff', cabeza], capture_output=True, text=True, encoding='utf-8')
+                                 'merge', '--no-commit', '--no-ff', cabeza, '--'], capture_output=True, text=True, encoding='utf-8')
         if fusion.returncode:
             resumen.update(estado='conflicto', detalle='la fusión con main actual tiene conflictos: actualiza la rama')
             return resumen
@@ -89,10 +106,14 @@ def fusion_recalculada(repo, cabeza, base_congelada, main, tope=300):
 
 def _resolver_pr(repo, numero, main):
     """Trae la cabeza y la fusión congelada de la PR; devuelve (cabeza, base_congelada)."""
-    git(repo, 'fetch', '-q', main.split('/')[0], main.split('/', 1)[1])
-    git(repo, 'fetch', '-q', 'origin', f'refs/pull/{numero}/head:refs/diag/pr-{numero}-head')
+    numero = numero_pr(numero)
+    main = ref_segura(main, 'main')
+    if '/' not in main:
+        raise RuntimeError(f'main debe ser remoto/rama: {main!r}')
+    git(repo, 'fetch', '-q', '--', main.split('/')[0], main.split('/', 1)[1])
+    git(repo, 'fetch', '-q', '--', 'origin', f'refs/pull/{numero}/head:refs/diag/pr-{numero}-head')
     cabeza = f'refs/diag/pr-{numero}-head'
-    r = subprocess.run(['git', '-C', str(repo), 'fetch', '-q', 'origin', f'refs/pull/{numero}/merge:refs/diag/pr-{numero}-merge'],
+    r = subprocess.run(['git', '-C', str(repo), 'fetch', '-q', '--', 'origin', f'refs/pull/{numero}/merge:refs/diag/pr-{numero}-merge'],
                        capture_output=True, text=True)
     if r.returncode == 0:
         return cabeza, git(repo, 'rev-parse', f'refs/diag/pr-{numero}-merge^1')
@@ -101,11 +122,14 @@ def _resolver_pr(repo, numero, main):
 
 def main_cli(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument('pr', type=int)
+    ap.add_argument('pr')
     ap.add_argument('--main', default='origin/main')
     ap.add_argument('--tope', type=int, default=300, help='segundos por tanda de tests')
     a = ap.parse_args(argv)
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8', errors='replace')
     try:
+        a.pr = numero_pr(a.pr)
         cabeza, base = _resolver_pr(RAIZ, a.pr, a.main)
         res = fusion_recalculada(RAIZ, cabeza, base, a.main, a.tope)
     except RuntimeError as e:

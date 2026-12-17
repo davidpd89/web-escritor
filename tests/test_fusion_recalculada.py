@@ -4,6 +4,8 @@ Repo git temporal: la base tiene qa/a.mjs con el helper; la PR añade un test qu
 sobre su base); main añade después qa/b.mjs sin helper. La fusión recalculada debe elegir ese test y fallar; con main
 sin avanzar, o con un main que cumple el helper, debe pasar.
 """
+import contextlib
+import io
 import subprocess
 import sys
 import tempfile
@@ -82,6 +84,36 @@ class FusionRecalculada(unittest.TestCase):
         res = fr.fusion_recalculada(self.repo, cabeza2, self.base, 'main')
         self.assertEqual(res['estado'], 'falla', res)
         self.assertEqual(res['tests_main'], ['tests/test_qa_helper.py'])
+
+
+class EntradasInvalidas(unittest.TestCase):
+    def _cli(self, *argv):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            codigo = fr.main_cli(list(argv))
+        return codigo, out.getvalue()
+
+    def test_pr_no_numerica_es_error_controlado(self):
+        for malo in ('abc', '12;rm', '-1', '0', '1 2', ''):
+            codigo, salida = self._cli(malo)
+            self.assertEqual(codigo, 2, malo)
+            self.assertIn('número de PR no válido', salida)
+
+    def test_main_que_empieza_por_guion_es_error_controlado(self):
+        codigo, salida = self._cli('5', '--main=--upload-pack=x')
+        self.assertEqual(codigo, 2)
+        self.assertIn('no válida', salida)
+
+    def test_refs_con_guion_inicial_se_rechazan(self):
+        with self.assertRaises(RuntimeError):
+            fr.fusion_recalculada('.', '--evil', 'abc', 'main')
+        with self.assertRaises(RuntimeError):
+            fr._resolver_pr('.', 7, '-origin/main')
+
+    def test_salida_con_acentos(self):
+        codigo, salida = self._cli('x')
+        self.assertEqual(codigo, 2)
+        self.assertIn('válido', salida)  # tilde intacta en la salida (stdout reconfigurado a UTF-8)
 
 
 if __name__ == '__main__':
