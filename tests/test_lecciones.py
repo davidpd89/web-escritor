@@ -54,9 +54,18 @@ for md in adrs + [carpeta / 'plantilla.md']:
 # Instrucciones vigentes
 instrucciones = [p for p in (RAIZ / 'AGENTS.md', RAIZ / 'CLAUDE.md') if p.exists()]
 instrucciones += sorted((RAIZ / '.claude' / 'skills').rglob('*.md'))
+# Instrucciones del bot (las reglas con «ambito» solo rigen aquí, p. ej. --draft: #1617)
+instrucciones += [p for p in [RAIZ / '.github' / 'copilot-instructions.md', *sorted((RAIZ / '.github' / 'empleados').glob('*.md'))] if p.exists()]
+reglas_con_ambito = [r for r in datos['prohibido_en_instrucciones'] if r.get('ambito')]
+assert any(r['texto'] == '--draft' for r in reglas_con_ambito), '--draft debe estar acotado al bot, no prohibido en todas las instrucciones'
+assert not any(r['texto'] == 'gh pr ready' for r in datos['prohibido_en_instrucciones']), 'gh pr ready es el flujo de ADR 0008 F2'
 for p in instrucciones:
     texto = p.read_text(encoding='utf-8')
+    rel = p.relative_to(RAIZ).as_posix()
     for regla in datos['prohibido_en_instrucciones']:
+        ambito = regla.get('ambito')  # sin ámbito vale para todas las instrucciones; con él, solo para esas rutas
+        if ambito and not any(rel == a or rel.startswith(a.rstrip('/') + '/') for a in ambito):
+            continue
         assert regla['texto'] not in texto, f"{p.relative_to(RAIZ)} contiene «{regla['texto']}»: {regla['motivo']}"
 
 print(f'ok test_lecciones ({len(vistos)} lecciones, {len(adrs)} ADR, {len(instrucciones)} instrucciones)')

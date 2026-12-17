@@ -1,0 +1,9 @@
+---
+estado: "[ ]"
+prioridad: "normal"
+tarea: "P2 **Sin medición por etapas.** No sabemos cuánto se pierde en borrador, en la espera del…"
+pr: ""
+---
+P2 **Sin medición por etapas.** No sabemos cuánto se pierde en borrador, en la espera del verde, en update-branch, en reintentos o en cancelados.
+  - Arreglo: métricas por PR desde la timeline y los jobs por intento; lo que falte queda como «desconocido», nunca como 0. Comparar con los SLO cada día (pulso).
+  - Tarea: a0m (medición) y después la tarea de métricas.

@@ -21,6 +21,8 @@ import yaml
 ROOT = Path(os.environ.get('CI_ARQ_ROOT') or Path(__file__).resolve().parents[1])
 WORKFLOWS = ROOT / '.github' / 'workflows'
 SUITES_PESADAS = {'pa11y', 'lighthouse', 'reflow'}
+DOS_PR = ('Regla: cambio de política de CI en dos PR: 1) el test acepta antiguo y nuevo, '
+          '2) el cambio de workflow; ver ADR 0009.')
 
 
 def config() -> dict:
@@ -58,6 +60,18 @@ def workflows_en_pr() -> set[str]:
 
 
 class ArquitecturaDeCI(unittest.TestCase):
+    """Contrato de la arquitectura de CI (ADR 0009). Lo ejecuta la copia de main contra los ficheros de la PR.
+
+    Regla: cambio de política de CI en dos PR: 1) el test acepta antiguo y nuevo, 2) el cambio de workflow;
+    ver ADR 0009.
+    """
+
+    def test_contratos_main_conserva_el_run_activo_y_coalesce_el_pendiente(self) -> None:
+        # ADR 0009 punto 2: cancelar el activo deja main sin validar durante una ráfaga de fusiones.
+        datos = workflow('main-contratos.yml')
+        self.assertEqual(datos['concurrency']['group'], 'main-contratos')
+        self.assertIs(datos['concurrency']['cancel-in-progress'], False)
+
     def test_ruleset_esperado_es_la_lista_del_fichero(self) -> None:
         esperado = json.loads((ROOT / 'config' / 'ruleset-esperado.json').read_text(encoding='utf-8'))
         self.assertEqual(sorted(esperado['required_status_checks']), sorted(config()['pr']['requeridos']),
@@ -105,9 +119,18 @@ class ArquitecturaDeCI(unittest.TestCase):
                 grupo = datos['concurrency']['group']
                 self.assertIn("'main'", grupo, 'main comparte un grupo: un activo y un pendiente (el último commit)')
                 self.assertIn("'noche'", grupo)
-                self.assertNotIn('pull_request', grupo + str(on), 'la QA pesada ya no corre en la PR (ADR 0009)')
-                self.assertIs(datos['concurrency']['cancel-in-progress'], False,
-                              'main y la noche no cancelan el run activo: coalescen')
+                cancelar = datos['concurrency'].get('cancel-in-progress', False)
+                if 'pull_request' in on:
+                    # Estado (a): la QA pesada aún corre también en la PR; solo la PR cancela el run en curso.
+                    self.assertIn("github.event_name == 'pull_request'", str(cancelar),
+                                  'con pull_request, solo la PR cancela el run en curso; main y la noche no se '
+                                  'cancelan. ' + DOS_PR)
+                else:
+                    # Estado (b) (#2426): sin PR; main y la noche coalescen sin cancelar el run activo.
+                    self.assertNotIn('pull_request', grupo, 'sin pull_request el grupo no la menciona. ' + DOS_PR)
+                    self.assertIs(cancelar, False,
+                                  'sin pull_request, cancel-in-progress es false o no está: main y la noche '
+                                  'coalescen. ' + DOS_PR)
 
     def test_ningun_obligatorio_es_qa_pesada_salvo_transicion(self) -> None:
         cfg = config()
