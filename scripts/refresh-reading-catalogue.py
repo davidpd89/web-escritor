@@ -612,6 +612,16 @@ def refresh(*, publish=False):
         authors_failure = exc
         print(f'::error::Autores fallidos ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
         git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
+    # Fichas de sello: la cola de sellos sin ficha la consumía solo un lote a mano (6,8 mil libros sin enlace, 16/12).
+    # Cada noche enlaza con las fichas existentes y crea las de los sellos que todostuslibros confirma, por nº de libros.
+    publishers_failure = None
+    antes = git_estado.foto(ROOT, *SOURCE_PATHS)
+    try:
+        changed = sellos_refresh() or changed
+    except (Exception, SystemExit) as exc:  # noqa: BLE001
+        publishers_failure = exc
+        print(f'::error::Fichas de sello fallidas ({type(exc).__name__}: {exc}); se deshacen y sigue la carga', flush=True)
+        git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
     # Primero a salvo y luego a main: si follow_main no puede ni restaurar la ingesta sobre su base, lo consultado
     # ya está en la rama de datos y la siguiente ejecución lo recupera con carry (r25-03). Reescribe el guardado
     # previo, si lo hubo, en vez de dejar dos ramas con la misma noche.
@@ -640,6 +650,7 @@ def refresh(*, publish=False):
             + ('siguen guardadas, pendientes de publicar' if aplazada else 'sí se publicaron'))
     degrade('sinopsis', synopsis_failure, 'el resto de la carga siguió')
     degrade('fichas de autor', authors_failure, 'el resto de la carga siguió')
+    degrade('fichas de sello', publishers_failure, 'el resto de la carga siguió')
     if both:
         raise failure  # nada se publicó: en rojo para que entre el reintento (puede ser la red o el proveedor)
     if aplazada:
@@ -815,6 +826,27 @@ def autores_refresh():
         # tumbó la carga entera horas después, con los precios de toda la noche. Si falla, la fase se deshace y sigue.
         reading_quarantine.build.load_author_records(paths[0])
     return after != before
+
+
+SELLOS_POR_NOCHE = 30      # claves de sello probadas por noche (≈1 petición/s, hasta 3 ISBN cada una)
+SELLOS_MINIMO = 3 * 60     # rato garantizado aunque el plazo común ya haya vencido
+
+
+def sellos_refresh():
+    """Una pasada de `editoriales_desde_libros.procesar` sobre el catálogo del job: devuelve si cambió algún dato
+    publicado (libros enlazados o fichas de sello nuevas). Un sello que la fuente no confirma se anota en la memoria de
+    intentos del estado y no se repite en 30 días: la cola avanza cada noche en vez de pedir los mismos nombres."""
+    from editoriales_desde_libros import procesar
+    from reading_ttl_source import consulta_ttl
+    limite = publisher.publication.limite_del_job()
+    inicio = time.monotonic()
+    plazo = lambda: (limite is not None and time.monotonic() - inicio >= SELLOS_MINIMO  # noqa: E731
+                     and limite - time.monotonic() < RESERVA_PUBLICAR)
+    stats, changed = procesar(ROOT, max_sellos=SELLOS_POR_NOCHE, consulta=consulta_ttl(), escribir=True, stop=plazo,
+                              today=datetime.now(ZoneInfo('Europe/Madrid')).date().isoformat())
+    print('Sellos: ' + json.dumps(dict(stats), ensure_ascii=True), flush=True)
+    write_if_changed(ROOT / '.ci/reading-intake/sellos-report.json', dict(stats))
+    return changed
 
 
 def sinopsis_refresh(config, *, publish):

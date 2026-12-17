@@ -76,9 +76,21 @@ def test_py_modificado_corre_los_trinquetes_de_su_carpeta(tmp_path: Path) -> Non
     raiz = _repo(tmp_path, {'tests/test_trinquete.py': "for f in (ROOT / 'scripts').rglob('*.py'): pass\n",
                             'tests/test_ajeno.py': 'import json\n'})
     elegidos = puerta_previa.elegir(['scripts/viejo.py'], raiz)
-    assert elegidos.get('tests/test_trinquete.py') == 'recorre scripts/ y cambia un .py suyo', elegidos
+    assert elegidos.get('tests/test_trinquete.py') == 'recorre scripts/ y cambia un fichero suyo', elegidos
     assert 'tests/test_ajeno.py' not in elegidos
     assert 'tests/test_trinquete.py' not in puerta_previa.elegir(['scripts/datos.json'], raiz)
+
+
+def test_fichero_tocado_en_qa_o_assets_elige_los_contratos_que_recorren_la_carpeta(tmp_path: Path) -> None:
+    """#2381 (17/12): un .mjs tocado en qa/ no arrastraba test_salida_qa_js.py (RECORRE_CARPETA solo cubria scripts/tests)."""
+    raiz = _repo(tmp_path, {'tests/test_salida_qa_js.py': "for f in (ROOT / 'qa').glob('*.mjs'): pass\n",
+                            'tests/test_assets.py': "for f in Path('assets').rglob('*.js'): pass\n",
+                            'tests/test_ajeno.py': 'import json\n'})
+    qa = puerta_previa.elegir(['qa/recorrido-clics-escritorio.mjs'], raiz)
+    assert qa == {'tests/test_salida_qa_js.py': 'recorre qa/ y cambia un fichero suyo'}, qa
+    assets = puerta_previa.elegir(['assets/x.js'], raiz)
+    assert assets.get('tests/test_assets.py') == 'recorre assets/ y cambia un fichero suyo', assets
+    assert 'tests/test_ajeno.py' not in assets
 
 
 def test_claves_de_un_modulo_de_paquete() -> None:
