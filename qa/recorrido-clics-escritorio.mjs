@@ -10,12 +10,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseNombre = process.argv[2] || 'local';
 if (!Object.hasOwn(BASES, baseNombre)) throw new Error('base: local | publicada');
 const BASE = BASES[baseNombre];
-const informe = process.argv[3] ? path.join('qa-artifacts', path.basename(process.argv[3])) : null;
+const informe = process.argv[3] ? rutaInforme(process.argv[3]) : null;
 const RUTA = '/recomendaciones/';
 const hallazgos = [];
 const bug = (tipo, detalle) => {
