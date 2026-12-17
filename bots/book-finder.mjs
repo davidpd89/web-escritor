@@ -1,6 +1,6 @@
 // Buscador de libros para los bots de comunidad (Discord y Telegram).
 // Sin dependencias: funciona igual en Node y en un Cloudflare Worker.
-// Entrada: el índice de data/bot-books.json y una frase libre en español.
+// Entrada: el índice ya expandido por bots/book-index.mjs (recomendaciones/bot-books.json) y una frase libre en español.
 
 const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/(\d)[.,](\d)/g, '$1.$2').replace(/[^a-z0-9€. ]+|\.(?!\d)|(?<!\d)\./g, ' ').replace(/\s+/g, ' ').trim();
 

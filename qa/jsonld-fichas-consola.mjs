@@ -2,8 +2,8 @@
 // Uso: node qa/jsonld-fichas-consola.mjs publicada|local [informe.json]
 // La base solo puede ser una de BASES; el informe va siempre a qa-artifacts/<nombre>.
 import fs from 'node:fs';
-import path from 'node:path';
 import { chromium } from 'playwright';
+import { rutaInforme } from './lib/salida-qa.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const FICHAS = 60;
@@ -14,13 +14,7 @@ if (!base) {
   console.error('uso: jsonld-fichas-consola.mjs publicada|local [informe.json]');
   process.exit(2);
 }
-const nombre = path.basename(process.argv[3] || 'jsonld-fichas-consola.json');
-if (['', '.', '..'].includes(nombre)) {
-  console.error('nombre de informe no válido');
-  process.exit(2);
-}
-const salida = path.join('qa-artifacts', nombre);
-fs.mkdirSync('qa-artifacts', { recursive: true });
+const salida = rutaInforme(process.argv[3], 'jsonld-fichas-consola.json');
 
 // Selección repartida por letras: determinista, sin azar.
 async function fichasRepartidas() {

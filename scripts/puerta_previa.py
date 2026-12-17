@@ -67,12 +67,28 @@ PIDE_RECOMENDACIONES = re.compile(r'No such file or directory: .{0,200}recomenda
 LEE_GENERADO = re.compile(r'recomendaciones/|editoriales/|pagefind', re.I)
 # La puerta da respuesta rápida; un contrato lento lo corre igual la CI. 900 s por contrato la hacía de >10 min.
 PLAZO_S = int(os.environ.get('CONTRATO_TIMEOUT_S', '300'))
-GANCHO = """#!/bin/sh
-# Instalado por scripts/puerta_previa.py --instalar: corre la puerta previa del worktree que hace push.
-# Las ramas que aún no tienen el script pasan sin más.
+GANCHO = r"""#!/bin/sh
+# Instalado por scripts/puerta_previa.py --instalar. Corre en TODOS los worktrees del clon al hacer push.
+# Se salta en ramas de automatizacion y en main. Para saltarlo a mano: SKIP_PREPUSH=1 git push
+[ -n "$SKIP_PREPUSH" ] && exit 0
+rama=$(git rev-parse --abbrev-ref HEAD 2>/dev/null)
+case "$rama" in automation/*|main) exit 0;; esac
 raiz=$(git rev-parse --show-toplevel) || exit 0
-[ -f "$raiz/scripts/puerta_previa.py" ] || exit 0
-cd "$raiz" && exec python scripts/puerta_previa.py --desde-gancho
+# 16/12: un merge dejo <<<<<<< en v1-shell.js (#2314) y solo lo vio la regresion visual 40 min despues.
+if git diff origin/main...HEAD 2>/dev/null | grep -qE '^\+(<<<<<<< |>>>>>>> )'; then
+  git diff origin/main...HEAD | grep -nE '^\+(<<<<<<< |>>>>>>> )' | head -5
+  echo "[pre-push] FALLA: marcadores de conflicto en el diff contra main. Resuelve el merge antes de empujar."
+  exit 1
+fi
+cambios=$(git diff --name-only origin/main...HEAD 2>/dev/null | grep -E '\.(py|json|js|mjs|css|tmpl|html)$' | head -1)
+[ -z "$cambios" ] && exit 0
+cd "$raiz" || exit 0
+# 16/12: un solo comando (base + tocados + builders + Sonar); no repite lo que ya paso para este commit y esta base.
+if [ -f scripts/antes_de_push.py ]; then
+  exec python scripts/antes_de_push.py --desde-gancho
+fi
+[ -f scripts/puerta_previa.py ] && exec python scripts/puerta_previa.py --desde-gancho
+exit 0
 """
 
 
@@ -249,7 +265,8 @@ def main(argv: list[str] | None = None) -> int:
         ganchos = Path(git('rev-parse', '--path-format=absolute', '--git-common-dir').strip()) / 'hooks'
         ganchos.mkdir(exist_ok=True)
         destino = ganchos / 'pre-push'
-        if destino.exists() and 'puerta_previa.py' not in destino.read_text(encoding='utf-8', errors='replace'):
+        previo = destino.read_text(encoding='utf-8', errors='replace') if destino.exists() else ''
+        if previo and not re.search(r'puerta_previa\.py|Puerta local automatica|antes_de_push\.py', previo):
             print(f'ya hay un pre-push que no es este: {destino}; no lo piso', file=sys.stderr)
             return 1
         destino.write_text(GANCHO, encoding='utf-8', newline='\n')
