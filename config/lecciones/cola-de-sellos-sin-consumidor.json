@@ -1,0 +1,9 @@
+{
+  "id": "cola-de-sellos-sin-consumidor",
+  "clase": "datos",
+  "invariante": "Toda cola de «cosas por crear» que la carga alimenta (pendientes-creacion.json: sellos y autores desconocidos) tiene un consumidor automático dentro de la carga nocturna, ordenado por nº de libros y con memoria de lo ya probado para que avance en vez de repetir los mismos nombres. refresh-reading-catalogue.sellos_refresh llama a editoriales_desde_libros.procesar (≤30 claves por noche; lo que todostuslibros no confirma se anota en intentos-sellos.json del estado y no se repite en 30 días; un fallo se deshace y degrada sin tumbar la carga). Las fichas de autor ya las daba cada noche alta_autores (autores con ≥2 obras). Caso 16/12: el lote de sellos de #2299 solo se lanzaba a mano, 6.8 mil libros (26 %) seguían sin ficha de sello y nadie consumía la cola.",
+  "control": [
+    "tests/test_editoriales_desde_libros.py"
+  ],
+  "estado": "automatica"
+}

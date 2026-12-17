@@ -98,5 +98,90 @@ class AsignarTest(unittest.TestCase):
         self.assertEqual(stats['fuente_cortada_429'], 1)
 
 
+class ColaAutomaticaTest(unittest.TestCase):
+    """La cola de sellos sin ficha la consume la carga nocturna: avanza por nº de libros y no repite lo no confirmado."""
+
+    def libros(self):
+        # «Lulu» (3 libros) no se confirma nunca; «Alfa» (2) sí; la clase: lo no confirmado no bloquea el cupo
+        return [book(f'978840000000{i}', 'Lulu') for i in range(3)] + [
+            book('9788411111111', 'Alfa'), book('9788411111112', 'Alfa')]
+
+    def pasada(self, books, attempts, today, max_sellos=1, store=None, stop=None):
+        store = store if store is not None else {'schema_version': 1, 'editoriales': []}
+        pages = {'9788411111111': ttl_page('9788411111111', 'Alfa', 'Alfa Ediciones SL')}
+        calls = []
+
+        def consulta(isbn):
+            calls.append(isbn)
+            return pages.get(isbn, '')
+        stats = mod.asignar(books, store, DIRECTORY, set(), set(), consulta, 2, today, max_sellos,
+                            intentos=attempts, stop=stop)
+        return stats, store, calls
+
+    def test_cada_noche_avanza_por_la_cola_sin_repetir_lo_no_confirmado(self):
+        books, attempts = self.libros(), {}
+        stats, store, _ = self.pasada(books, attempts, '2026-12-16')   # cupo 1: solo prueba «lulu» (la de más libros)
+        self.assertEqual((stats['sin_confirmar'], stats['sellos_creados']), (1, 0))
+        self.assertEqual(attempts['lulu']['resultado'], 'sin_confirmar')
+        stats, store, _ = self.pasada(books, attempts, '2026-12-17', store=store)   # «lulu» ya probada: toca «alfa»
+        self.assertEqual(stats['sellos_creados'], 1)
+        self.assertEqual(stats['claves_ya_probadas'], 1)
+        self.assertTrue(mod.linked(books[3]))
+
+    def test_lo_no_confirmado_se_reintenta_pasados_los_dias(self):
+        books, attempts = self.libros(), {'lulu': {'fecha': '2026-12-16', 'resultado': 'sin_confirmar'}}
+        self.assertFalse(mod.pendiente_de_probar(attempts, 'lulu', '2027-01-14'))
+        self.assertTrue(mod.pendiente_de_probar(attempts, 'lulu', '2027-01-15'))
+        stats, _, calls = self.pasada(books, attempts, '2027-01-15')
+        self.assertEqual(stats['claves_ya_probadas'], 0)
+        self.assertTrue(calls)
+
+    def test_el_plazo_corta_sin_anotar_intentos(self):
+        attempts = {}
+        stats, _, calls = self.pasada(self.libros(), attempts, '2026-12-16', max_sellos=5, stop=lambda: True)
+        self.assertEqual((calls, attempts, stats['cortado_por_plazo']), ([], {}, 1))
+
+    def test_procesar_escribe_intentos_y_la_segunda_pasada_no_pide_lo_mismo(self):
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'data').mkdir()
+            (root / 'data/reading-publishers.json').write_text('{"schema_version": 1, "editoriales": []}', encoding='utf-8')
+            (root / 'data/editoriales.json').write_text('{"publishers": []}', encoding='utf-8')
+            calls = []
+            original = mod.directory_entries
+            mod.directory_entries = lambda r: ([], set(), set())
+            import reading_catalogue_store as store_mod
+            original_load = store_mod.load
+            store_mod.load = lambda path: {'libros': self.libros()}
+            try:
+                def consulta(isbn):
+                    calls.append(isbn)
+                    return ''
+                stats, changed = mod.procesar(root, minimo=2, max_sellos=5, consulta=consulta, today='2026-12-16',
+                                              escribir=True)
+                first = len(calls)
+                saved = json.loads((root / mod.INTENTOS).read_text(encoding='utf-8'))
+                stats2, _ = mod.procesar(root, minimo=2, max_sellos=5, consulta=consulta, today='2026-12-17',
+                                         escribir=True)
+            finally:
+                mod.directory_entries = original
+                store_mod.load = original_load
+            self.assertFalse(changed)
+            self.assertEqual(set(saved), {'lulu', 'alfa'})
+            self.assertGreater(first, 0)
+            self.assertEqual(len(calls), first)   # la segunda noche no repite ninguna petición
+            self.assertEqual(stats2['claves_ya_probadas'], 2)
+
+    def test_la_carga_nocturna_llama_a_la_fase_y_el_estado_guarda_los_intentos(self):
+        root = Path(__file__).resolve().parents[1]
+        refresh = (root / 'scripts/refresh-reading-catalogue.py').read_text(encoding='utf-8')
+        self.assertIn('sellos_refresh() or changed', refresh)
+        self.assertIn("degrade('fichas de sello'", refresh)
+        estado = (root / 'scripts/catalogo_estado.py').read_text(encoding='utf-8')
+        self.assertIn("'intentos-sellos.json'", estado)
+
+
 if __name__ == '__main__':
     unittest.main()
