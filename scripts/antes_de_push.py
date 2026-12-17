@@ -24,11 +24,13 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
+import contextlib
 import json
 import os
 import re
 import subprocess
 import sys
+import tempfile
 import time
 from pathlib import Path
 
@@ -104,15 +106,20 @@ def _correr(orden: tuple[str, ...], cwd: Path = RAIZ) -> tuple[str, int, float, 
     t = time.monotonic()
     cmd = [sys.executable, *orden]
     plazo = min(PLAZO_S, max(1.0, _LIMITE[0] - t)) if _LIMITE else PLAZO_S
-    proc = subprocess.Popen(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
-                            encoding='utf-8', errors='replace')
-    try:
-        salida, _ = proc.communicate(timeout=plazo)
-        rc = proc.returncode
-    except subprocess.TimeoutExpired:
-        cerrojo.matar_arbol(proc)      # el hijo y sus nietos (pytest, builders), no solo el primero
-        proc.communicate()
-        rc, salida = 124, f'sin terminar en {plazo:.0f} s'
+    # La salida va a un fichero y no a una tubería: un nieto que sobreviva al taskkill mantendría abierta la tubería y
+    # communicate() no volvería nunca (17/12: el tope calculado no cortaba y el gancho seguía a los 473 s).
+    with tempfile.TemporaryFile() as fuera:
+        proc = subprocess.Popen(cmd, cwd=cwd, stdout=fuera, stderr=subprocess.STDOUT)
+        try:
+            rc = proc.wait(timeout=plazo)
+            sobra = ''
+        except subprocess.TimeoutExpired:
+            cerrojo.matar_arbol(proc)      # el hijo y sus nietos (pytest, builders), no solo el primero
+            with contextlib.suppress(subprocess.TimeoutExpired):
+                proc.wait(timeout=15)
+            rc, sobra = 124, f'sin terminar en {plazo:.0f} s\n'
+        fuera.seek(0)
+        salida = sobra + fuera.read().decode('utf-8', errors='replace')
     return ' '.join(orden), rc, time.monotonic() - t, salida
 
 
@@ -144,10 +151,10 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     os.environ.setdefault(cerrojo.ENV_LLAMANTE, 'antes_de_push')   # los builds pesados delegan en Actions si el cerrojo no se libera
-    t_inicio = time.monotonic()
     tope = cerrojo.tope_s('antes-de-push', TOPE_DEFECTO_S, TOPE_MINIMO_S)
+    rutas = cambiados(a.base)       # git, con la máquina cargada, también tarda: el reloj del tope arranca después
+    t_inicio = time.monotonic()
     _LIMITE[:] = [t_inicio + tope]
-    rutas = cambiados(a.base)
     trabajos: list[tuple[str, ...]] = [('-m', 'pytest', *BASE_TESTS, '-q', '-x'), ('scripts/puerta_previa.py',)]
     if any(TOCA_BUILDERS.search(r) for r in rutas):
         trabajos += list(BUILDERS_VERSIONADOS)

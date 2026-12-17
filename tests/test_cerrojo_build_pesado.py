@@ -144,6 +144,17 @@ class TopeDeLaPuertaTest(unittest.TestCase):
         self.assertIn('sin terminar en', salida)
         self.assertLess(time.monotonic() - t, 30)
 
+    def test_un_nieto_que_retiene_la_salida_no_impide_cortar(self):
+        codigo = ("import subprocess, sys, time\n"
+                  "subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)'])\n"
+                  "time.sleep(60)\n")
+        t = time.monotonic()
+        with mock.patch.object(antes_de_push, '_LIMITE', [time.monotonic() + 2]):
+            _, rc, _, salida = antes_de_push._correr(('-c', codigo))
+        self.assertEqual(rc, 124)
+        self.assertLess(time.monotonic() - t, 40)
+        self.assertIn('sin terminar en', salida)
+
     def test_sin_historial_el_tope_es_el_defecto_y_con_historial_el_doble(self):
         with tempfile.TemporaryDirectory() as d:
             d = Path(d)
