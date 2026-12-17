@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lo innombrable / The Unnameable se sitúa entre las lecturas de desarrollo personal, psicología y ensayo. La obra de Ana Isabel Santa María T. se dirige a quienes buscan estos enfoques en un libro de 420 páginas. No pertenece a la narrativa de ficción ni está presentada como un manual técnico especializado en una única disciplina.",
+      "texto": "Responde al interés de lectores que buscan aproximarse al desarrollo personal desde la psicología y la reflexión ensayística. Sus 420 páginas se ajustan a una lectura prolongada, más que a la búsqueda de un texto breve de consulta inmediata.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lo innombrable / The Unnameable está editado en tapa blanda y reúne 420 páginas en castellano. La edición de Bruguera ofrece una lectura física de extensión considerable, con posibilidad de regresar a capítulos anteriores y consultar pasajes concretos. La cubierta flexible permite manejar el volumen sin la rigidez de una encuadernación de tapa dura.",
+      "texto": "La edición en tapa blanda reúne 420 páginas en castellano. El soporte físico permite incorporar anotaciones personales, marcar fragmentos relacionados con cuestiones psicológicas y retomar la lectura en distintas sesiones.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "idioma",
-        "editorial"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el ámbito del desarrollo personal con Abraza a tu niño interior: Nunca es tarde para sanar tu infancia y 5 consejos para potenciar la inteligencia: Edición limitada a precio especial (Colección Especial). Victoria Cadarso centra su atención en la influencia de la infancia y Enrique Rojas en el desarrollo de la inteligencia, mientras que Ana Isabel Santa María T. presenta una obra enmarcada también en el ensayo psicológico.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467082128",
+        "isbn-9788410944206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f5f5fbb1db1245c",
+  "fuente_hash": "fa9b6bd524c02ac7",
   "origen": "chatgpt-web"
 }

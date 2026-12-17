@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien lee relatos de fantasía con raíz local y quiere folk horror aragonés en castellano. No encaja con quien busca novela larga o prefiere fantasía sin componente de terror rural.",
+      "texto": "Encaja con quien busca Terror contado en Relatos y con interés por el folk horror aragonés de Bajo cielos oscuros: Relatos de folk horror aragoneses. No encaja con quien quiere una novela larga de trama única ni con quien evita el horror ligado a creencias y paisaje rural.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 192 páginas de Tozal Editorial se subrayan y prestan con facilidad. En Kindle, el mismo libro de Mariano Aspas ocupa poco y permite llevar los relatos en el móvil.",
+      "texto": "En Tapa blanda, las 192 páginas de Bajo cielos oscuros: Relatos de folk horror aragoneses se llevan bien para leer un cuento suelto, anotar y prestar. En Kindle, ese mismo bloque ocupa poco y permite llevar los relatos en el móvil para alternar lecturas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "autores"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Ahí fuera gritando (Terror), coincide en reunir Terror en forma de Relatos, pero Bajo cielos oscuros: Relatos de folk horror aragoneses acota el foco al folk horror aragoneses que indica su título. Respecto a Anatomía del miedo, ambos presentan cuentos donde la normalidad se desmorona ante lo macabro, aunque esa antología reúne más de 80 cuentos y no se ciñe a ese subtipo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445018347",
+        "isbn-9786316730589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "100e951b31624e1d",
+  "fuente_hash": "afb7cb7f271eb494",
   "origen": "meta-web"
 }

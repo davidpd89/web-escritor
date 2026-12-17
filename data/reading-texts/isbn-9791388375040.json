@@ -4,16 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de intriga histórica interesados en el esoterismo, los manuscritos antiguos y las organizaciones secretas. La combinación de tradiciones religiosas y operaciones de inteligencia lo distancia de las novelas históricas centradas exclusivamente en reconstruir la vida cotidiana de una época.",
+      "texto": "Encaja con lectores adultos interesados en enigmas históricos y en relatos que cruzan épocas y geografías tras un manuscrito. No encaja con quien busque una novela de época centrada en un solo momento o sin elementos esotéricos y de intriga.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Guillermo Mas Arellano combina la intriga histórica con elementos esotéricos mediante el seguimiento del Lemegeton a través de diferentes épocas. La disputa por el manuscrito conecta tradiciones religiosas, servicios de inteligencia y organizaciones clandestinas, de modo que la investigación del pasado condiciona el conflicto narrativo.",
+      "texto": "El testamento del rey salomón: 34 (Hespérides), de Guillermo Mas Arellano, propone una novela histórica con intriga alrededor del testamento del rey Salomón y del Lemegeton. La búsqueda del manuscrito enfrenta a órdenes religiosas, servicios de inteligencia y a los Agentes del Caos.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -21,31 +24,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Editorial Eas consta de 360 páginas en castellano. El ejemplar físico permite marcar pasajes y recuperar referencias a las organizaciones, tradiciones esotéricas y periodos históricos que intervienen en la trama.",
+      "texto": "En tapa blanda, sus 360 páginas resultan manejables para una lectura seguida en casa o en desplazamientos. Es el único formato disponible entre los recogidos, así que la elección pasa por ese ejemplar en papel.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Puede compararse con Alarcón y el caso protestante, de Adrián Fonseca, por el interés narrativo de los asuntos religiosos. Guillermo Mas Arellano desarrolla específicamente una intriga esotérica que atraviesa distintas épocas y vincula la búsqueda de un manuscrito con actividades de inteligencia.",
+      "texto": "Frente a Aquitania: Edición limitada a precio especial (Colección Especial), de Eva García Sáenz de Urturi, comparte el peso de la investigación histórica, pero aquí el motor es un grimorio perseguido a lo largo de siglos y no una trama centrada en un periodo concreto. Frente a Alarcón y el caso protestante, de Adrián Fonseca, coincide en la intriga documental, aunque este libro amplía el escenario a varias épocas y geografías.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388290671"
+        "isbn-9791388290671",
+        "isbn-9788408326649"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3b0ea438f75d1560",
-  "origen": "chatgpt-web"
+  "fuente_hash": "69e959e3304eb0dd",
+  "origen": "meta-web"
 }

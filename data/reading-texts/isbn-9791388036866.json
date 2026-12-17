@@ -4,18 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores adultos interesados en las memorias y en la dimensión reflexiva del ensayo. Su pertenencia a la no ficción encaja menos con quienes buscan una novela de aventuras, una historia fantástica o una trama de suspense.",
+      "texto": "Un día, en otra vida encaja con lectores adultos interesados en la literatura biográfica y el ensayo. Sus 190 páginas ofrecen una extensión moderada para quienes prefieren acercarse a estos géneros sin abordar volúmenes extensos, frente a quienes buscan una trama de ficción.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 190 páginas y permite alternar sesiones de lectura en casa con otras fuera de ella. El soporte físico facilita subrayar fragmentos, incorporar notas personales y volver sobre determinados pasajes.",
+      "texto": "La tapa blanda reúne las 190 páginas en una edición impresa en castellano. Es un formato manejable para alternar sesiones de lectura en casa con desplazamientos y permite marcar pasajes para recuperarlos posteriormente.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un día, en otra vida comparte espacio lector con Aprendiendo a vivir: 13 (Biblioteca Clarice Lispector) y Bartleby y yo: Retratos de Nueva York (Literaturas) por su proximidad a la escritura reflexiva y biográfica. La diferencia temática más concreta respecto al segundo es que este anuncia expresamente una serie de retratos vinculados a Nueva York.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410415836",
+        "isbn-9788420477480"
       ]
     }
   ],

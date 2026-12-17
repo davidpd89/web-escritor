@@ -4,35 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Viajar por el mundo 3 se dirige a lectores interesados en conocer países mediante curiosidades geográficas, animales, paisajes y costumbres. Su enfoque divulgativo se diferencia de una guía práctica orientada a organizar alojamientos, transportes o itinerarios concretos.",
+      "texto": "Encaja con quien disfruta de las curiosidades geográficas y culturales y quiere hojear datos breves sobre países de todo el mundo. No encaja con quien busca una guía práctica para organizar un viaje concreto.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Malcolm Croft propone una exploración de países a través de hechos singulares y rasgos culturales o naturales. Entre los ejemplos aparecen la bandera de Nepal, la posición ecuatorial de Ecuador y un museo de Corea del Sur, lo que sitúa la lectura en la divulgación de curiosidades sobre destinos.",
+      "texto": "Viajar por el mundo 3, de Malcolm Croft, propone un recorrido por países a través de datos sorprendentes, paisajes, animales y tradiciones. La lectura avanza por curiosidades sueltas, como la bandera de Nepal o un pie en cada hemisferio en Ecuador.",
       "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura sin sobrecubierta reúne 212 páginas en un volumen de cartón rígido. Es una presentación física apropiada para consultar diferentes países por separado, conservar el libro en casa o entregarlo como regalo relacionado con los viajes.",
-      "evidencias": [
-        "formatos_disponibles",
-        "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 212 páginas se prestan a la consulta ocasional y a tener el libro a mano en casa. Al ser el único formato disponible, no hay versión para llevar en el móvil ni para escuchar.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "33 islas: Un periplo mediterráneo. De Marettimo a Venecia., de Lucio Bellomo, comparte con Viajar por el mundo 3 el interés por conocer lugares, aunque delimita su recorrido a islas mediterráneas. El libro de Malcolm Croft amplía la perspectiva a países de distintas partes del mundo y se apoya en curiosidades geográficas, naturales y culturales.",
+      "texto": "Frente a 101 cosas que hacer en Madrid al menos una vez en la vida (FUERA DE ESCENA), de Arantxa Neyra, que se concentra en una sola ciudad, Viajar por el mundo 3 salta de país en país. Frente a 33 islas: Un periplo mediterráneo. De Marettimo a Venecia., de Lucio Bellomo, que recorre un mar concreto, el de Malcolm Croft mezcla geografía, animales y tradiciones de todo el mundo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -40,6 +38,7 @@
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388015946",
         "isbn-9791387873127",
         "isbn-9791387873103"
       ]
@@ -47,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b161e7632c358c10",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b1160d9fe0756a99",
+  "origen": "meta-web"
 }

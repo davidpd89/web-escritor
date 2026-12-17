@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el pensamiento lacaniano y el ensayo psicológico. Su planteamiento temático encaja menos con quienes buscan consejos cotidianos de bienestar emocional o ejercicios de desarrollo personal.",
+      "texto": "Para quien sigue la obra de Josep Maria Panes (Compilador) y busca un texto de psicología y ensayo con desarrollo teórico. Ensayos de ecologia lacaniana cuenta con 286 páginas y se mueve en el registro ensayístico, por lo que encaja menos con quien busque una guía práctica o un relato personal.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 286 páginas en castellano. El soporte impreso permite alternar la lectura de los ensayos con anotaciones al margen y consultas posteriores de los pasajes señalados.",
+      "texto": "Solo está en Tapa blanda. Con 286 páginas en edición de Xoroi Edicions, es un volumen manejable para subrayado y notas al margen. El título lo identifica como Ensayos de ecologia lacaniana.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento), que aborda la soledad desde el ensayo de pensamiento, Ensayos de ecologia lacaniana se centra en psicología desde la compilación de Josep Maria Panes (Compilador). Con Anatomía de la nostalgia: Una disertación médica (fuera de colección), comparte la mirada psicológica, pero este último parte de un caso médico histórico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788418967931",
+        "isbn-9788425453281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7886ddf91a98ee49",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,26 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los desesperados: Una historia de Billy el Niño (Andanzas), de Éric Vuillard, se dirige a lectores de narrativa contemporánea interesados en las aventuras con trasfondo histórico. Sus 152 páginas ofrecen una extensión relativamente breve; encaja menos con quien busca una novela extensa o un manual de historia.",
+      "texto": "Encaja con quien busca novela histórica breve centrada en Billy el Niño. Los desesperados: Una historia de Billy el Niño (Andanzas), de Éric Vuillard, tiene 152 páginas y la editorial lo sitúa en aventuras e historia, así que no encaja con quien espera un manual documental extenso.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer sus 152 páginas en papel y conservar el ejemplar en una estantería sin el volumen de una edición más extensa. Kindle reúne el mismo título en formato digital y facilita llevar la lectura en el móvil o en un lector electrónico, sin transportar el libro físico.",
+      "texto": "Figura en Tapa blanda y en Kindle. La tapa blanda de Tusquets Editores sirve para subrayar y prestar las 152 páginas; el Kindle permite llevar Los desesperados: Una historia de Billy el Niño (Andanzas) entero en el móvil y leer sin peso.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon, de Valerio Massimo Manfredi, coincide en novela histórica pero con otro periodo y protagonista. Al otro lado de la niebla (Novela), de Juan Luis Arsuaga, también se presenta como relato con base histórica y prehistoria, frente al enfoque de Éric Vuillard en Billy el Niño.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788423370849",
+        "isbn-9786287897090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b6af65e958a44c11",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e5c48661aea5b5ec",
+  "origen": "meta-web"
 }

@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791387521455",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos que quieran leer La Ilíada de Homero en una edición extensa de 1200 páginas. Queda fuera quien busque un resumen breve o una introducción corta al poema.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, sus 1200 páginas aguantan mejor la lectura prolongada y la consulta en casa. En Kindle se transporta sin cargar el volumen físico, y el audiolibro permite escucharla sin seguir el texto.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Ilíada (Austral Singular) ofrece el mismo texto de Homero en otra edición, frente a esta de Abada Editores en tapa dura. Estuche Ilíada & Odisea. Edición limitada con cantos decorados añade la Odisea y un estuche, para quien quiera las dos obras juntas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788408322610",
+        "isbn-9788467055214"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "21a69a7e4f115ea9",
+  "origen": "meta-web"
+}

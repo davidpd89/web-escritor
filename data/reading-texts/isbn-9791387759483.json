@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mas alla hay dragones se dirige a lectores interesados en adquirir conocimientos científicos mediante obras de divulgación. Pese a las asociaciones fantásticas que puede suscitar su título, pertenece al ámbito de la ciencia y no responde a las expectativas de quienes buscan una novela de fantasía.",
+      "texto": "Encaja con lectores curiosos por la ciencia que quieran leer Mas alla hay dragones, de Cristina Amanda Tur, con calma y atención. No encaja con quien busque un manual técnico ni una novela, porque el libro se sitúa en la divulgación científica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Tundra Ediciones presenta la obra en tapa blanda, con 372 páginas en castellano. El formato permite distribuir la lectura científica en varias sesiones, subrayar explicaciones y conservar referencias físicas para recuperar conceptos durante futuras consultas.",
-      "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Mas alla hay dragones comparte con 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción) su orientación hacia la transmisión de conocimientos. El libro de Tim Harford se distingue por abordar la interpretación de la realidad mediante datos numéricos, frente a la adscripción científica del volumen de Cristina Amanda Tur.",
+      "modulo": "que_formato_elegir",
+      "texto": "Mas alla hay dragones, de Cristina Amanda Tur, solo se ofrece en tapa blanda, así que la decisión no es entre formatos sino si esa edición conviene para el uso previsto. Sus 372 páginas lo convierten en un volumen de lectura por capítulos, manejable en casa y transportable sin ser un libro de bolsillo. Al estar en castellano y situarse en divulgación científica, esa tapa blanda de Tundra sirve para leerlo con calma y volver a pasajes concretos.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "categorias",
-        "afines_catalogo"
+        "idioma",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, comparte la divulgación para lectores no especialistas, pero Mas alla hay dragones no se centra en los números. Frente a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, coincide en explicar la ciencia en lenguaje cercano, aunque aquí el tema no es el cerebro cotidiano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788466368216"
+        "isbn-9788466368216",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41d953319155f352",
-  "origen": "chatgpt-web"
+  "fuente_hash": "157352011d09e6fd",
+  "origen": "meta-web"
 }

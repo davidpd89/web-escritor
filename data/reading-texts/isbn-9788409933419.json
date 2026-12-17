@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Dónde están las llaves?: Reflexiones sobre cómo habitar encaja con quien busca Ensayo y Filosofía sobre el habitar cotidiano. Sus 302 páginas de Aruca Gómez proponen pensar el espacio desde lo doméstico. Quien busque una novela con trama o un manual de decoración paso a paso no lo encontrará aquí.",
+      "texto": "Para quien lee ensayo y filosofía y busca reflexiones sobre habitar en castellano. ¿Dónde están las llaves?: Reflexiones sobre cómo habitar, de Aruca Gómez, con 302 páginas, pide calma; no encaja si se busca novela de trama o guía técnica paso a paso.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece en Tapa blanda, con 302 páginas de Araceli Gómez García. El blando resulta cómodo para subrayar y llevar en la mochila. No hay en este catálogo edición en tapa dura ni audiolibro para escucha.",
+      "texto": "Solo figura Tapa blanda. Con 302 páginas en tapa blanda, la edición de Araceli Gómez García permite subrayado y lectura por capítulos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, que también se sitúa en ensayo y filosofía con formato reflexivo, mientras ¿Dónde están las llaves?: Reflexiones sobre cómo habitar propone 302 páginas sobre habitar de la mano de Aruca Gómez. Con (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes, comparte el fondo filosófico, pero difiere en autoría y en planteamiento académico.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9791399263213"
       ]
     }
   ],

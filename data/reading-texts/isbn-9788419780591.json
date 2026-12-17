@@ -4,24 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apoyo domiciliario. Nueva edición. (CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC), de Montserrat Sorribas Pareja, Carlos Villuendas Garcia, Esther Ramos Sicart, encaja con alumnado de ciclos de atención a personas en situación de dependencia que necesita base normativa y práctica domiciliaria. No encaja con quien busca lectura narrativa o ensayo general sobre derecho.",
+      "texto": "Para estudiantes del CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC que necesitan el módulo de Apoyo domiciliario en castellano. No encaja con quien busca novela o divulgación general, porque es un manual de 175 páginas de Editorial Altamar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se presenta en Tapa blanda con 175 páginas, manejable para subrayar y llevar a prácticas. Ese grosor permite estudiar un tema completo sin convertirse en volumen de consulta pesado.",
+      "texto": "Se ofrece en tapa blanda, con 175 páginas, en la edición de Editorial Altamar. La tapa blanda permite llevarlo a clase y subrayar, con un peso contenido para el día a día.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Organización de la atención a las personas en situación de dependencia. Nueva edición (CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC) comparte ciclo y editorial con este manual. La diferencia está en el módulo que desarrolla dentro del mismo itinerario.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788419780577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2e7405ff92a33c02",
+  "fuente_hash": "981c747c79c62036",
   "origen": "meta-web"
 }

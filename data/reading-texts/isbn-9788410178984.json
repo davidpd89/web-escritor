@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Radio Sarajevo: 369 (Libros del Asteroide), de Tijan Sila, se sitúa en la narrativa contemporánea y se dirige a quienes buscan ficción de este ámbito. Sus 200 páginas ofrecen una extensión más breve que la de muchas novelas largas; no responde, por su clasificación editorial, a una búsqueda centrada específicamente en fantasía o novela histórica.",
+      "texto": "Se orienta a lectores de narrativa contemporánea que prefieren obras de extensión contenida. Sus 200 páginas permiten abordar la lectura sin el compromiso de un volumen largo, mientras que su planteamiento literario se aleja de los manuales y las guías prácticas.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Radio Sarajevo: 369 (Libros del Asteroide) tiene una edición en tapa blanda de 200 páginas, publicada en castellano por Libros del Asteroide. Su extensión permite llevar el libro físico en una bolsa sin el volumen de una obra de mayor paginación. La cubierta flexible resulta práctica para leerlo durante desplazamientos.",
+      "texto": "La tapa blanda reúne las 200 páginas en un ejemplar de extensión moderada, adecuado para transportar durante desplazamientos y leer fuera de casa. También permite señalar fragmentos y conservar el volumen junto a otras obras de narrativa contemporánea de Libros del Asteroide.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "categorias",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede situarse junto a 25 últimos veranos (Memorias), de Stephan Schäfer, dentro de las opciones de lectura narrativa, aunque este último título presenta una orientación memorialística explícita. La obra de Tijan Sila se distingue por su adscripción a la narrativa contemporánea y por la referencia a Sarajevo presente en su título.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e0fb87ec772eb39f",
+  "fuente_hash": "2c4bd54e0d510415",
   "origen": "chatgpt-web"
 }

@@ -4,30 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una aproximación breve a bioética y ética ecológica desde el ensayo y la filosofía, con 168 páginas de Comares en castellano. No encaja con quien espera narrativa o un manual técnico; el texto se mueve en el ámbito de ciencia que señala la editorial.",
+      "texto": "Se dirige a lectores interesados en las cuestiones éticas relacionadas con la vida y el medioambiente. Su orientación filosófica encaja menos con quienes buscan una guía práctica de conservación ambiental o un libro dedicado exclusivamente a explicar fenómenos naturales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 168 páginas se leen en pocas sesiones y caben en cualquier bolso para clase o biblioteca. Al figurar como único formato, es el soporte para subrayar y llevar anotaciones al margen.",
+      "texto": "La edición en tapa blanda reúne 168 páginas de contenido filosófico. Es un formato manejable para alternar la lectura con la toma de apuntes, transportar el ejemplar o volver sobre determinados pasajes durante el estudio.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Bioetica y etica ecologica comparte el ámbito de la reflexión filosófica con (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), de Alejandro Llano Cifuentes. La diferencia reside en su objeto de estudio: las cuestiones éticas vinculadas a la vida y la ecología frente a la filosofía trascendental.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788431340995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "502bebea1d8189bc",
-  "origen": "meta-web"
+  "fuente_hash": "07b090347ec2cf4e",
+  "origen": "chatgpt-web"
 }

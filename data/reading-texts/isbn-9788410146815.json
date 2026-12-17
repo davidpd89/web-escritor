@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788410146815",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este estudio está orientado a lectores interesados en la organización de servicios sanitarios y la atención hospitalaria domiciliaria en Mallorca. Su contenido especializado se distancia de las guías de cuidados domésticos destinadas al público general.",
+      "texto": "Encaja con lectores interesados en la hospitalización a domicilio en Mallorca y en una propuesta de mejora mediante un modelo organizativo insular. Quien busque un manual general de hospitalización, sin ese ámbito concreto, no encontrará aquí ese enfoque.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda recoge las 52 páginas del estudio en castellano, en un volumen físico de extensión reducida. Permite consultar la propuesta organizativa sobre hospitalización domiciliaria y trabajar con el texto impreso durante su revisión.",
+      "texto": "Se ofrece en tapa blanda, con 52 páginas, un formato ligero para una lectura breve sobre la situación actual y la propuesta de mejora. Es la única opción disponible para este libro, pensada para consultarlo y transportarlo con facilidad.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se diferencia de #Sistema fiscal español I_2026, de Varios autores, por tema y autoría: este libro trata la hospitalización a domicilio en Mallorca y está firmado por Jose Manuel Oran Hernandez. Quien busque organización sanitaria, y no fiscalidad, encontrará aquí el tema que le interesa.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6908a7315f1b6c4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0358655162bf426e",
+  "origen": "meta-web"
 }

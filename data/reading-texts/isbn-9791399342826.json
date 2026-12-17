@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La llave II: Los Siete: 2 encaja con lectores de fantasía acostumbrados a narraciones extensas, pues reúne 892 páginas. El título lo identifica como el n.º 2, una característica relevante para quienes prefieren comenzar las obras numeradas desde el principio.",
+      "texto": "Encaja con quien busca La llave II: Los Siete: 2, de Vanessa Aguilar, en castellano y dentro de fantasía. El título lo identifica como el n.º 2 y su edición de 892 páginas en tapa blanda encaja menos para quien no lea sagas largas en este formato.",
       "evidencias": [
         "titulo",
+        "autores",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 892 páginas hacen de esta edición en tapa blanda un volumen de considerable extensión. La lectura en casa permite apoyarlo sobre una superficie y manejarlo con mayor comodidad durante sesiones prolongadas.",
+      "texto": "Solo figura en tapa blanda. Con 892 páginas de La Llave, la tapa blanda facilita apoyar el libro y avanzar por tramos, aunque pesa más que una edición breve.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llave I: Los buscadores de almas: 1 comparte con este libro la autoría de Vanessa Aguilar y la denominación La llave. El título lo identifica como el n.º 2, mientras que la otra obra ocupa el número 1 según su propia numeración.",
+      "texto": "Respecto a La llave I: Los buscadores de almas: 1, de Vanessa Aguilar, comparte autora y sello de fantasía y editorial La Llave. La llave II: Los Siete: 2 se presenta con 892 páginas en tapa blanda y el título lo identifica como el n.º 2, frente al inicio de la saga del mismo catálogo.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "afines_catalogo"
+        "categorias",
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ],
       "enlaces": [
         "isbn-9791399342802"
@@ -34,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "362ec4092d194bc2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e705df49257b4cc3",
+  "origen": "meta-web"
 }

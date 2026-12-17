@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bienvenido al zoo está dirigido a niños pequeños que sienten curiosidad por los animales y los parques zoológicos. La edición de 10 páginas de cartón se orienta al primer contacto con los libros, más que a quienes buscan explicaciones extensas sobre zoología.",
+      "texto": "Está dirigido a niños pequeños que empiezan a familiarizarse con los libros y sienten curiosidad por los animales del zoológico. Sus 10 páginas resultan menos adecuadas para lectores infantiles que ya buscan historias extensas o explicaciones detalladas sobre fauna.",
       "evidencias": [
         "titulo",
         "numero_paginas",
@@ -14,35 +14,36 @@
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "El libro puede utilizarse para iniciar conversaciones sobre los animales antes o después de una visita al zoo. Durante la lectura acompañada, el niño puede manipular las páginas de cartón mientras el adulto introduce preguntas relacionadas con este entorno.",
+      "texto": "Puede utilizarse para compartir una actividad breve de lectura y conversación sobre los animales del zoológico. Las páginas de cartón facilitan que el niño participe pasando las hojas mientras el adulto introduce vocabulario relacionado con el tema.",
       "evidencias": [
         "titulo",
         "edicion",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El ejemplar en tapa dura reúne 10 páginas de cartón en castellano. Su construcción rígida facilita que el niño practique el paso de las páginas y participe físicamente en la lectura sin depender por completo del adulto.",
+      "texto": "La edición de tapa dura está fabricada en cartón y tiene 10 páginas. Este soporte facilita el manejo por parte de manos pequeñas y ofrece mayor resistencia al uso repetido que las hojas convencionales de papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "edicion",
-        "idioma",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bienvenido al zoo comparte con Animales y Aprende a contar animales el interés por la temática animal y la autoría de Susaeta Ediciones. Animales desarrolla seis cuentos ilustrados y Aprende a contar animales trabaja la numeración, mientras que Bienvenido al zoo se centra en el entorno zoológico.",
+      "texto": "Comparte temática animal y autoría editorial con Animales, que reúne cuentos ilustrados protagonizados por distintas especies. Bienvenido al zoo presenta un marco temático más concreto, el zoológico, en un volumen breve de cartón destinado al público infantil.",
       "evidencias": [
         "titulo",
         "autores",
+        "edicion",
+        "numero_paginas",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791370341589",
-        "isbn-9791370341176"
+        "isbn-9791370343064"
       ]
     }
   ],

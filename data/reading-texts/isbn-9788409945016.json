@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "365 desayunos o meriendas saludables encaja con quienes desean variar su alimentación cotidiana en esas comidas del día. Su enfoque resulta menos adecuado para lectores que buscan un recetario general de almuerzos y cenas.",
+      "texto": "365 desayunos o meriendas saludables, de Inma Clemente Alarcón, encaja con quien busca ideas de cocina en castellano centradas en desayunos y meriendas. No encaja con quien busca narrativa o ensayo, porque la editorial la incluye en salud y es un recetario.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 176 páginas en un volumen pensado para conservarse y consultarse con frecuencia. La rigidez de las cubiertas ofrece mayor protección durante el uso cotidiano en la cocina.",
+      "texto": "Solo está en Tapa dura. Con 176 páginas, la tapa dura de ICA resiste el uso en la cocina y se sostiene abierta mejor que una edición blanda.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cocina y Ponte en Forma: 90 Recetas con IG Bajo y 80 Ejercicios: 8 (Salud y Bienestar) comparte con 365 desayunos o meriendas saludables el interés por la alimentación vinculada al bienestar. El primero combina cocina y ejercicio físico, mientras que el segundo centra su propuesta en desayunos y meriendas.",
+      "texto": "Frente a Ayuno intermitente saludable: Gana energía y salud, mejora tu descanso y potencia tu longevidad (Salud natural), de Carla Zaplana, que trata el ayuno, 365 desayunos o meriendas saludables, de Inma Clemente Alarcón, se centra en desayunos y meriendas. Con Chef sapiens: De los orígenes a la actualidad en 100 recetas saludables (Best Seller | No Ficción), de Marcos Vázquez, Elizabeth Ochoa, comparte las recetas saludables, pero uno abarca orígenes a la actualidad y el otro desayunos y meriendas.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466244336"
+        "isbn-9788418118401",
+        "isbn-9788466395939"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "346167ddc06954a6",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

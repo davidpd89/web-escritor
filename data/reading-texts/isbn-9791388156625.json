@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan testimonios personales relacionados con la marginación social. Su carácter autobiográfico lo diferencia tanto de las novelas sobre exclusión como de los manuales profesionales dedicados a la intervención social.",
+      "texto": "Para quien busca el testimonio de Bernardo Ortín Pérez sobre los márgenes de la marginación. Es un libro de 244 páginas que la editorial incluye en biografías y memorias. No encaja con quien busca ficción o un ensayo general sin base biográfica.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 244 páginas y permite conservar el testimonio en un volumen físico. Su extensión admite una lectura repartida en varias sesiones y facilita volver a los pasajes señalados mediante marcadores o anotaciones.",
+      "texto": "Solo figura Tapa blanda. Con 244 páginas, la edición en tapa blanda de Jot Down Books facilita la lectura seguida y el subrayado. Al no constar Kindle, la consulta depende del ejemplar físico.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por la experiencia personal como materia de lectura. Bernardo Ortín Pérez centra su relato en la marginación, mientras que el otro título plantea una reflexión organizada alrededor de lecciones vitales.",
+      "texto": "Frente a 1 de 700. Mi historia, de Rocío Ortega López, que también se formula como Mi historia, Mi historia: Los márgenes de la marginación, de Bernardo Ortín Pérez, aborda la marginación desde su propia trayectoria. Frente a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, que sitúa la memoria en otro contexto geográfico y político, este título de Jot Down Books se mantiene en el ámbito biográfico de la exclusión social.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
+        "editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9782315023707",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c1eab0911e27653",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

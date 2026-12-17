@@ -4,25 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de novela histórica y narrativa contemporánea interesados en la figura de un novelista adulto. The Master: Retrato del novelista adulto (Contemporánea | Narrativa), de Colm Tóibín, se aleja de las propuestas centradas en la acción y pertenece a una narrativa de enfoque biográfico.",
+      "texto": "Se dirige a lectores adultos de novela histórica interesados en la figura del escritor como personaje literario. Su planteamiento de retrato personal encaja menos con quienes buscan principalmente aventuras históricas o un manual sobre el oficio de escribir.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición de bolsillo de 472 páginas, adecuada para llevar en el bolso o leer durante los desplazamientos. Kindle permite consultar la misma obra desde un lector electrónico o un dispositivo compatible, sin transportar el volumen físico.",
+      "texto": "La edición de bolsillo en tapa blanda reúne 472 páginas en un formato pensado para facilitar el transporte. Kindle permite prescindir del volumen físico y modificar el tamaño de letra durante sesiones prolongadas de lectura.",
       "evidencias": [
-        "numero_paginas",
         "edicion",
+        "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Mago. La historia de Thomas Mann (Contemporánea | Narrativa) comparte con esta obra la autoría de Colm Tóibín y el interés por una figura literaria. Un largo invierno, también de Colm Tóibín, se diferencia por presentar una desaparición familiar en el Pirineo catalán, en lugar del retrato de un novelista adulto.",
+      "texto": "El Mago. La historia de Thomas Mann (Contemporánea | Narrativa) comparte autor y el interés por convertir la figura del escritor en materia narrativa. En cambio, Un largo invierno, también de Colm Tóibín, sitúa el conflicto en el ámbito familiar mediante la desaparición de una madre, alejándose del retrato de una figura literaria.",
       "evidencias": [
         "titulo",
         "autores",
@@ -36,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "71e5941cb9382a15",
+  "fuente_hash": "d405714a461a56b0",
   "origen": "chatgpt-web"
 }

@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de poesía que buscan una obra de autor individual y extensión contenida. Sus 104 páginas ofrecen una alternativa a las antologías extensas, pero no responden a la búsqueda de una narración novelesca.",
+      "texto": "Encaja con lectores de poesía contemporánea que siguen a José Manuel García Gil y buscan un libro breve para leer de una sentada. No encaja con quien espera narrativa o ensayo, porque Al irse la luz (POESIA) se presenta como poemario.",
       "evidencias": [
+        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 104 páginas de poesía en castellano en un volumen de extensión reducida. Su formato permite llevarlo durante los desplazamientos y recuperar poemas concretos sin necesidad de mantener una lectura continuada.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte el género poético con 100 poemas para matar el tiempo, de Manuel Vivanco. Ambos son libros de autor individual, aunque el segundo plantea expresamente una colección de poemas para ocupar momentos de ocio.",
+      "modulo": "que_formato_elegir",
+      "texto": "Está en tapa blanda, con 104 páginas que lo hacen ligero para llevar y anotar. Al ser el único formato disponible, resulta manejable para la relectura y para intercalar con otros libros.",
       "evidencias": [
-        "categorias",
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 100 poemas para matar el tiempo, de Manuel Vivanco, coincide en la brevedad y en el formato de poemario, pero Al irse la luz (POESIA) es obra de José Manuel García Gil centrada en un solo autor. Frente a (B)andadas, de David Rejas Plazas, ambos son poesía en tapa blanda, con distinta voz autoral.",
+      "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "385d3f4c2d3196cc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "993419005b28e0a1",
+  "origen": "meta-web"
 }

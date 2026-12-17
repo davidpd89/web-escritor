@@ -4,27 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pulso oculto encaja con lectores interesados en la narrativa contemporánea que buscan una obra de 228 páginas. Su propuesta pertenece al ámbito literario, frente a las preferencias de quienes buscan textos de divulgación, formación o consulta especializada.",
+      "texto": "Pulso oculto, de Joan Canyes, encaja con quien busca misterio y thriller con base de ciencia ficción en edición de Distrito 93. Con 228 páginas, es lectura breve en castellano; quien quiera solo novela histórica o solo narrativa contemporánea sin tensión criminal no encajará aquí.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Pulso oculto se presenta en tapa blanda, con 228 páginas en castellano y edición de Distrito 93. La cubierta flexible y la extensión del volumen permiten alternar la lectura en casa con sesiones fuera de ella sin recurrir a un dispositivo electrónico.",
+      "texto": "Solo consta en Tapa blanda y edición Tapa blanda · Distrito 93. Sus 228 páginas en tapa blanda se llevan fácil y se prestan; al no haber Kindle ni audiolibro en lo listado, no hay opción de llevarlo entero en el móvil ni escucha.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aberración, de Santiago López de Hoyos, que comparte misterio, Pulso oculto, de Joan Canyes, suma el componente de ciencia ficción y distinta autoría. Animales difíciles: La Humanidad está en juego: 4 (Novela), de Rosa Montero, también combina ciencia ficción y novela, pero desde una serie larga y no desde un volumen breve de 228 páginas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399297508",
+        "isbn-9788432249280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f63cb0ae8bcc3e3e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "367e97d3aa3c8619",
+  "origen": "meta-web"
 }

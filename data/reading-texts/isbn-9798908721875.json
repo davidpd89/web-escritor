@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores que buscan aplicar herramientas de inteligencia artificial en actividades educativas, investigadoras, editoriales, empresariales o de comunicación digital. Su orientación hacia el uso de instrucciones y prompts responde a necesidades prácticas, frente a quienes buscan una lectura exclusivamente teórica sobre esta tecnología.",
-      "evidencias": [
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 279 páginas dedicadas al uso práctico de herramientas de inteligencia artificial. El ejemplar físico permite consultar comandos y prompts junto al ordenador, mantener las instrucciones visibles mientras se prueban las herramientas y anotar modificaciones propias.",
+      "texto": "Encaja con quien busca el Manual Práctico de Herramientas de Inteligencia Artificial: Comandos, prompts y aplicaciones prácticas para investigación, educación, editorial, negocios y redes sociales, de Dra. Fany J. BENAVIDEZ, como manual de 279 páginas orientado a economía y empresa. No encaja con quien espera un ensayo teórico sin comandos ni aplicaciones prácticas.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La obra de Dra. Fany J. BENAVIDEZ comparte con (ADGD349PO) Programa avanzado en transformación digital el interés por la aplicación práctica de tecnologías digitales. El manual de inteligencia artificial concreta su enfoque en comandos y prompts para distintos sectores, mientras que la obra de María José Rivas aborda la transformación digital desde un planteamiento formativo más amplio.",
+      "modulo": "que_formato_elegir",
+      "texto": "Manual Práctico de Herramientas de Inteligencia Artificial: Comandos, prompts y aplicaciones prácticas para investigación, educación, editorial, negocios y redes sociales está en Tapa blanda, con 279 páginas para consultar junto al ordenador. Ese formato de Editorial Ágape permite tener tablas de comandos a la vista y marcar páginas de uso frecuente.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte ámbito formativo con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, ambos en economía y empresa con enfoque práctico. Frente a (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, centrado en transformación digital general, el Manual Práctico de Herramientas de Inteligencia Artificial detalla comandos y prompts para investigación, educación, editorial, negocios y redes sociales.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791388334726",
         "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "17962e380ceee1df",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e906820e0d0b5f44",
+  "origen": "meta-web"
 }

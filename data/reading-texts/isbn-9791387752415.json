@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los mitos de Cthulhu (Panorama) está dirigido a lectores de terror interesados en los clásicos de H. P. Lovecraft. Con 576 páginas, supone una lectura extensa dentro del género; no responde a las preferencias de quienes buscan romance o narrativa realista alejada del terror.",
+      "texto": "Encaja con quien busca Terror y Relatos clásicos de H. P. Lovecraft en castellano, con Los mitos de Cthulhu (Panorama) reunido en un solo volumen. No encaja con quien evita el terror cósmico o prefiere novela larga en lugar de relatos breves.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Los mitos de Cthulhu (Panorama) se presenta en tapa dura, con 576 páginas y edición de Editorial Alma. La encuadernación rígida resulta apropiada para conservar un volumen de esta extensión, consultarlo en papel o entregarlo como regalo a un lector de terror clásico.",
+      "texto": "En Tapa dura, sus 576 páginas aguantan mejor la relectura y el regalo, según la edición Tapa dura · Editorial Alma de Editorial Alma. Es el único formato listado, pensado para conservar el conjunto.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos de H. P. Lovecraft (Austral Cuentos), coincide en Terror y en autor, pero Los mitos de Cthulhu (Panorama) se presenta como panorama en 576 páginas. Respecto a Cuentos de Terror / Horror Stories, comparte el foco en relatos con otra selección y otra edición.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "afines_catalogo",
         "numero_paginas",
-        "editorial",
+        "autores",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788445020616",
+        "isbn-9786073878524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1aed0faebfa60ce5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "883308814864b73d",
+  "origen": "meta-web"
 }

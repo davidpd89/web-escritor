@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a profesionales sanitarios y estudiantes interesados en profundizar en la neuroprotección aplicada al glaucoma. Su especialización temática encaja menos con quienes buscan una introducción general a la salud ocular o consejos cotidianos sobre el cuidado de la vista.",
+      "texto": "Encaja con profesionales sanitarios y estudiantes que necesitan una base sobre glaucoma y neuroprotección. No encaja con quien busca consejos generales de salud ocular para el día a día.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,38 +12,37 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de formación sanitaria centrada en la neuroprotección de pacientes con glaucoma. Sus 84 páginas y su delimitación temática corresponden a una obra de alcance especializado, más centrada en una cuestión clínica concreta que en el estudio general de la oftalmología.",
+      "texto": "Propone una lectura técnica y breve sobre Neuroprotección en pacientes con glaucoma. Es un texto de 84 páginas incluido por su editorial en ciencia, con autoría múltiple especializada.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 84 páginas configuran un volumen de extensión reducida para transportar entre sesiones de formación. El soporte impreso facilita las anotaciones y la recuperación de pasajes relacionados con la neuroprotección en el glaucoma.",
+      "texto": "Solo existe en tapa blanda. Con 84 páginas, resulta manejable para consulta en servicio o para llevar en la bata y anotar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD349PO) Programa avanzado en transformación digital su orientación hacia la formación especializada, aunque las materias son diferentes. El primero aborda una cuestión médica relacionada con el glaucoma y el segundo se ocupa de la transformación digital, por lo que la afinidad es formativa y no clínica.",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) coincide en ser obra de Varios autores en formato manual, pero trata materia fiscal y no clínica. (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital también es un manual de formación, aunque orientado a gestión empresarial y no a oftalmología.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388334702"
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5b852731706e001",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f48da337ffe16e91",
+  "origen": "meta-web"
 }

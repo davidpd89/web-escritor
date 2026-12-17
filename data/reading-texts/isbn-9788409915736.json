@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la narrativa contemporánea que también frecuentan el ensayo y los relatos. Su adscripción a estas formas literarias encaja menos con quienes buscan exclusivamente aventuras, fantasía o una trama de suspense.",
+      "texto": "Encaja con quien sigue a Fernando Salgado López y busca narrativa contemporánea en castellano, con una lectura contenida de 283 páginas. No encaja con quien busca ensayo académico o quiere una novela juvenil corta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "idioma",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La versión en tapa blanda reúne 283 páginas en castellano y permite conservar un ejemplar físico para futuras consultas o relecturas. Kindle facilita alternar la lectura entre dispositivos compatibles y modificar el tamaño de la tipografía sin depender de la impresión original.",
+      "texto": "En tapa blanda, sus 283 páginas se leen como libro físico único de Fernando Salgado y se guardan fácil en estantería. En Kindle se lleva entero en el móvil y permite búsquedas rápidas del texto.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "25 últimos veranos (Memorias), de Stephan Schäfer, permite establecer una comparación entre distintas formas de abordar la narrativa. Su título remite expresamente a las memorias, mientras que EL NIÑO BAJO EL SOMBRERO: Donde nacen los aplausos, de Fernando Salgado López, se vincula también con el ensayo y los relatos.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, comparte foco en narrativa contemporánea, pero El niño bajo el sombrero: Donde nacen los aplausos es de autoría individual de Fernando Salgado López. Frente a 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero, coincide en formato breve, pero se distancia por ser una obra unitaria y no parte con numeración de enciclopedia.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388136023"
+        "isbn-9791399148749",
+        "isbn-9788412983401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0552edb124d0fa62",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f13557b37796c08e",
+  "origen": "meta-web"
 }

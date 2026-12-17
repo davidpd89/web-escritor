@@ -4,25 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a quienes combinan el interés por correr con la exploración de territorios, ecosistemas e historia de los viajes. Su enfoque en rutas y carreras lo diferencia de las guías destinadas a organizar visitas turísticas convencionales; no se centra exclusivamente en monumentos o alojamientos.",
+      "texto": "Un planeta para correr: Rutas y carreras tras las huellas de los exploradores, de Jorge González de Matauco, encaja con quien busca Viajes y rutas por ecosistemas e historia. No encaja con quien busca novela o manual de derecho, porque la editorial lo incluye en viajes, tiempo libre y consta de 336 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Un planeta para correr se publica en tapa blanda, con 336 páginas en castellano dedicadas a rutas, carreras y territorios vinculados a exploradores. El volumen físico permite llevar la lectura durante un viaje o señalar los recorridos que despierten interés para consultarlos después.",
+      "texto": "Solo consta en Tapa blanda. Con 336 páginas, esa edición de Libros de Ruta resulta práctica para planificar rutas y llevar anotaciones durante el entrenamiento.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 50 viajes en bicicleta por españa, de ConAlforjas, que propone recorridos en bicicleta por España, este título de Jorge González de Matauco se centra en correr tras huellas de exploradores por ecosistemas del mundo. Frente a España en moto: 13 676 km en rutas de un día + Camino de Santiago (Nómadas), de Pedro Pardo, que plantea rutas en moto, aquí el desplazamiento es a pie y ligado a carreras.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788409893836",
+        "isbn-9788408324812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b4f98fe8903557ae",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1f7000f6bf1f3a6a",
+  "origen": "meta-web"
 }

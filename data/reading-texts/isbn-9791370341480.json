@@ -1,43 +1,47 @@
 {
   "id": "isbn-9791370341480",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El café se dirige a lectores interesados en conocer el origen, el cultivo y las distintas maneras de preparar esta bebida. Su contenido combina la perspectiva histórica con aspectos relacionados con el consumo y la cultura gastronómica. No está orientado a quienes buscan una novela ambientada en el pasado ni una historia protagonizada por personajes ficticios.",
+      "texto": "Encaja con lectores de cocina e historia que quieren saber de cultivo, historia y preparación del café según la edición de Susaeta Ediciones. No encaja con quien busca fantasía, relatos o ficción ilustrada para primeros lectores.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de El café está disponible en tapa dura y contiene 256 páginas en castellano. Este formato permite conservar el volumen en una biblioteca de consulta sobre bebidas, historia y gastronomía. La encuadernación rígida también resulta práctica para regalar un libro físico dedicado a un tema concreto.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
+        "categorias",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El café y Aston Martin (Atlas Ilustrado) comparten la autoría de Yomikoko y el tratamiento de asuntos específicos mediante libros de carácter informativo. El primero examina una bebida desde su historia, cultivo y preparación; el segundo se identifica por su título con una marca de automóviles y un formato de atlas ilustrado. La elección depende del interés por la cultura gastronómica o por el ámbito del automóvil.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en Tapa dura, con 256 páginas de El café, de Yomikoko. La tapa dura aguanta la consulta en cocina y la estantería a la vista, y las 256 páginas permiten un volumen compacto para regalo.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Aston Martin (Atlas Ilustrado), de Yomikoko, ambos son de Yomikoko y planteamiento ilustrado de Susaeta Ediciones, pero El café, de Yomikoko, trata del café como bebida y arte para paladares gourmet y no de ingeniería británica. Frente a Susaeta - Fórmula 1 (Atlas Ilustrado), de Yomikoko, comparten autor y sello, aunque uno aborda historia y preparación del café y el otro, competición.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370342715"
+        "isbn-9791370342715",
+        "isbn-9791370340148"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "57a3b2b7da680293",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4f61ac1c2e53b024",
+  "origen": "meta-web"
 }

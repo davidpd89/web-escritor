@@ -1,50 +1,53 @@
 {
   "id": "isbn-9791370383343",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con adultos interesados en comprender las autolesiones durante la infancia y la adolescencia desde el ámbito de la comunicación. Su orientación reflexiva se distancia de las lecturas juveniles de entretenimiento y de los libros centrados en el bienestar emocional cotidiano.",
+      "texto": "Encaja con profesionales de psicología y ciencias de la comunicación interesados en menores y autolesiones y en el papel del lenguaje. No encaja con quien busque una novela o una autoayuda centrada en testimonios personales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El eje del libro es la relación entre la comunicación y las autolesiones en menores. La obra reúne aportaciones de distintos autores y sitúa esta problemática en la intersección entre el análisis comunicativo y la psicología.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de reflexión desde la comunicación sobre menores y autolesiones, con autoría colectiva de Esther Martínez Pastor, Celia Nogales González y otros. Consta de 152 páginas y está editada en tapa blanda por Tirant Humanidades.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La publicación en tapa blanda tiene 152 páginas y permite alternar la lectura continuada con la consulta de pasajes concretos. El ejemplar físico facilita subrayar conceptos y tomar anotaciones durante el estudio de las cuestiones psicológicas y comunicativas que aborda.",
+      "texto": "Está solo en tapa blanda y consta de 152 páginas, por lo que se lee en pocas horas y cabe en la mochila para llevarlo a clase o a reuniones. La edición de Tirant Humanidades en castellano, dentro de Ciencias de la comunicación, está pensada para consulta directa y subrayado en seminario.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion",
         "titulo",
-        "categorias"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acompañar al niño en su duelo (PROYECTO), de Consuelo Santamaria, comparte el interés por situaciones de sufrimiento emocional durante la infancia. La diferencia reside en el problema estudiado: el duelo en la obra de Consuelo Santamaria y las autolesiones en menores desde una perspectiva comunicativa en este ensayo colectivo.",
+      "texto": "Frente a A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), de Raúl Lizana Zamudio, que aborda violencia vicaria en pareja, este libro se centra en autolesiones y comunicación en menores. Ambos tratan infancia y daño, pero uno desde la violencia machista y otro desde lo que no se dice.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788429332988"
+        "isbn-9788425455070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5b6d8264c0e6a553",
-  "origen": "chatgpt-web"
+  "fuente_hash": "dd16d568dec0ed83",
+  "origen": "meta-web"
 }

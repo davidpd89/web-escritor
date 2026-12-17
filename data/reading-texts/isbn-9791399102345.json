@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de historia y memorias interesados en la actividad de un cónsul inglés durante el franquismo y la II Guerra Mundial. Sus 710 páginas y el marco temporal de 1939-1945 lo alejan de quienes buscan una introducción breve a la historia española o una narración de ficción.",
+      "texto": "Encaja con lectores de biografías y memorias e historia interesados en un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945), como narra Leverkus 2: Un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945), de William Leverkus. No encaja con quien busca ficción ligera, por el volumen de 710 páginas y el enfoque histórico.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 710 páginas en castellano, publicadas por Ediciones Nova Spartaria. Por su extensión, resulta un volumen para consultar y leer durante varias sesiones, con la posibilidad de señalar pasajes relacionados con el periodo histórico tratado.",
+      "texto": "Solo consta en tapa blanda, edición de Ediciones Nova Spartaria. Con 710 páginas, la tapa blanda pide lectura en mesa y marca páginas por su peso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
+        "edicion",
         "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, comparte el género de biografías y memorias con foco en historia reciente de España, aunque Leverkus 2: Un cónsul inglés en la España de Franco durante la II Guerra Mundial (1939-1945), de William Leverkus, se centra en un cónsul inglés y en el periodo 1939-1945. Con 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil), de Sandra Elmert, coincide en el interés biográfico, pero aquel es no ficción infantil y este es relato histórico adulto.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788427215023",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5537a399c338d75d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "af9a19624b9e9937",
+  "origen": "meta-web"
 }

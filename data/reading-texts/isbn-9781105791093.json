@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9781105791093",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores adultos que leen poesía en castellano y prefieren libros breves de Juan Martínez. No encaja con quien busque una novela, un relato con trama o un libro de autoayuda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 72 páginas hacen de Primera temporada un libro ligero, fácil de llevar y de leer en una sentada. Es la única presentación disponible, así que conviene pensar en él como lectura breve y de sobremesa.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, Primera temporada comparte la poesía, pero con una extensión mucho más breve y la voz de Juan Martínez. Frente a Tu órgano más obediente: Por qué la fuerza de voluntad no funciona y qué hacer en su lugar, del mismo autor, la diferencia es de género: aquel es un texto de otro ámbito y este es poesía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399322378",
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "43eacee708c44630",
+  "origen": "meta-web"
+}

@@ -4,27 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lobito y la paciencia: 2 (VALORES) está orientado al público infantil y a familias interesadas en trabajar la paciencia como valor. Con 40 páginas, se diferencia de las lecturas juveniles extensas y de los libros de crianza dirigidos exclusivamente a adultos.",
+      "texto": "Encaja con quien busca en castellano una historia de valores protagonizada por Lobito, dentro de familia y crianza e infantil. Quien espera una novela larga o un ensayo para adultos no lo encontrará aquí, porque Lobito y la paciencia: 2 (VALORES) consta de 40 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
+        "idioma",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 40 páginas de Lobito y la paciencia: 2 (VALORES) en una edición física en castellano. Su extensión permite organizar lecturas breves y volver a consultar el contenido en familia, sin depender de un dispositivo electrónico.",
+      "texto": "En este catálogo figura solo en Tapa blanda, en castellano y con 40 páginas editadas por Ediciones Horizonte Infinito. Ese formato de tapa blanda facilita la lectura compartida y el transporte en mochila, sin alternativa Kindle o audiolibro entre los formatos disponibles.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
         "idioma",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a 100 juegos divertidos - el fútbol y a 100 juegos divertidos- princesas y unicornios por pertenecer a Infantil y juvenil y por el formato breve de 40 páginas en tapa blanda. Se diferencia porque Lobito y la paciencia: 2 (VALORES) es de Equipo Horizonte Infinito y se centra en valores, no en recopilaciones de juegos.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2c660dbef3c89f3e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b58b1700984ae11e",
+  "origen": "meta-web"
 }

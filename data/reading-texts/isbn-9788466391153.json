@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este estuche está pensado para lectores de misterio, thriller y terror que quieran reunir dos obras de Paul Pen. Contiene El brillo de las luciérnagas y El canto de los grillos, por lo que se distancia de las colecciones de relatos de humor o de las lecturas centradas en el romance.",
+      "texto": "Encaja con quien busca Estuche Paul Pen (contiene: El brillo de las luciérnagas | El canto de los grillos) (Best Seller | Ficción), de Paul Pen, encuadrado en misterio y thriller y también en misterio, terror. No encaja con quien quiera romance, ensayo o relatos autoconclusivos sueltos, porque aquí se agrupan dos títulos de la misma serie.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Penguin Bolsillo reúne El brillo de las luciérnagas y El canto de los grillos dentro de un estuche de Paul Pen. Es la alternativa para conservar ambos títulos en papel; Kindle permite optar por la lectura digital desde un dispositivo compatible, sin necesidad de espacio físico en la estantería.",
+      "texto": "Está en Tapa blanda y Kindle como estuche en libro de bolsillo. La tapa blanda concentra en un solo objeto El brillo de las luciérnagas y El canto de los grillos para tenerlos juntos; el Kindle reúne ambos en un archivo para llevarlos en el móvil sin cargar dos lomos.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El aviso (Best Seller | Ficción), de Paul Pen, comparte autor y colección Best Seller | Ficción con Estuche Paul Pen (contiene: El brillo de las luciérnagas | El canto de los grillos), pero es una novela independiente, no un estuche doble. El canto de los grillos (Serie Luciérnagas 2) (Best Seller | Ficción) es uno de los dos títulos incluidos en el estuche, por lo que allí aparece dentro de un pack y aquí como entrega suelta identificada como Serie Luciérnagas 2.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466378888",
+        "isbn-9788466390996",
+        "isbn-9788466389891",
+        "isbn-9788466391412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fddc60eefc1229e7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fdd7cea71aa61901",
+  "origen": "meta-web"
 }

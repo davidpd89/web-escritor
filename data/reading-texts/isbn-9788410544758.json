@@ -4,48 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vacunas. La ciencia de anticiparse a la infección se dirige a lectores interesados en las vacunas y su relación con las enfermedades infecciosas. Su enfoque científico se aleja de la narrativa de ficción y de las lecturas centradas en experiencias personales.",
+      "texto": "Encaja con quien estudia o trabaja en laboratorio y necesita una introducción a Vacunas. La ciencia de anticiparse a la infección. No encaja con quien busque una historia novelada sobre vacunas, porque es un manual breve de 40 páginas de ciencia.",
       "evidencias": [
         "titulo",
         "categorias",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una publicación científica centrada en las vacunas como herramienta para anticiparse a las infecciones. Sus 40 páginas delimitan una extensión breve dentro de las obras dedicadas a cuestiones de salud y ciencia.",
+      "texto": "Propone una lectura de manual de formación, centrada en Vacunas. La ciencia de anticiparse a la infección, con foco científico y didáctico. Sus 40 páginas apuntan a consulta puntual y no a desarrollo extenso.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 40 páginas de Vacunas. La ciencia de anticiparse a la infección en un volumen físico de extensión reducida. Está publicada en castellano por Monsalvez2007 S.l. y permite consultar el contenido directamente en papel.",
+      "texto": "Figura en Tapa blanda, con 40 páginas que se leen en una sola sesión y se archivan sin ocupar sitio. Al ser breve, la versión física facilita el repaso rápido en clase o en el laboratorio.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "idioma"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I comparte con Vacunas. La ciencia de anticiparse a la infección el ámbito de las infecciones y la inmunología, pero se presenta como una obra de casos clínicos. Efecto de los nuevos fármacos inmunomoduladores en la infección se centra en medicamentos que modifican la respuesta inmunitaria, frente al enfoque sobre vacunas de este título.",
+      "texto": "Con Bioestadística aplicada al laboratorio clínico, comparte editorial y equipo autoral y ámbito de laboratorio, pero uno se centra en estadística y Vacunas. La ciencia de anticiparse a la infección en vacunas. Frente a Casos Clínicos de Microbiología e Inmunología, del microorganismo a la respuesta inmunitaria, Parte I, mantiene el marco de ciencia y el formato breve, aunque cambia de las vacunas a casos clínicos.",
       "evidencias": [
         "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788410544765",
-        "isbn-9788410544895"
+        "isbn-9788410544949",
+        "isbn-9788410544765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a1cf6133debf32b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "456ac6f5a1cddc52",
+  "origen": "meta-web"
 }

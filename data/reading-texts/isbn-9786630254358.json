@@ -1,40 +1,42 @@
 {
   "id": "isbn-9786630254358",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta a lectores con interés especializado en química analítica y ciencias ambientales. Su concentración en una familia concreta de herbicidas lo diferencia de las introducciones generales a la agricultura o al cuidado de plantas.",
+      "texto": "Encaja con quien estudia o trabaja en química ambiental y necesita el estudio de Herbicidas de la familia de las sulfonilureas: Presencia ambiental y determinación analítica, de Mara Anahi Martínez Viola, Liliana Patricia Fernández, Maria Carolina Talio. No encaja con quien busca narrativa, divulgación general o lectura infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen de 312 páginas se presenta en tapa blanda. El formato físico permite señalar apartados relacionados con el análisis químico y mantener el libro abierto junto a otros materiales de consulta.",
+      "texto": "En tapa blanda, las 312 páginas facilitan la consulta en laboratorio, clase o biblioteca. Es el único formato disponible en esta edición de Editorial Academica Espanola.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Química Analítica Verde: Fundamentos, métricas y metodologías sostenibles y Ecotoxicología acuática: Fundamentos, bioindicadores y experimentación comparten la autoría de Maria Carolina Talio con este libro. Los primeros abordan metodologías químicas sostenibles y ecotoxicología acuática, respectivamente, mientras que este volumen delimita su estudio a las sulfonilureas.",
+      "texto": "Coincide en autoría y enfoque analítico con Química Analítica Verde: Fundamentos, métricas y metodologías sostenibles, de Maria Carolina Talio, que trata metodologías sostenibles y no solo sulfonilureas. Se diferencia de Ecotoxicología acuática: Fundamentos, bioindicadores y experimentación, de Maria Carolina Talio, Fernando Ángel Giannini, centrado en bioindicadores y experimentación en medio acuático.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9786630343090",
-        "isbn-9786630375152"
+        "isbn-9786630375152",
+        "isbn-9786630343090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "923822451d165e16",
-  "origen": "chatgpt-web"
+  "fuente_hash": "eb80da961b76760e",
+  "origen": "meta-web"
 }

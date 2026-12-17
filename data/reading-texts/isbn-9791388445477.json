@@ -4,23 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en el ensayo y que prefieren obras de extensión reducida. Sus 124 páginas permiten abordar una lectura breve frente a quienes buscan una novela extensa o una colección de relatos.",
+      "texto": "Las capacidades. Una historia susurrada, de Margarita Hans, encaja con quien busca narrativa contemporánea breve centrada en las capacidades en tono íntimo. No encaja con quien espera ensayo académico o novela larga, porque son 124 páginas en tapa blanda.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 124 páginas fácil de transportar y consultar en papel. La edición Kindle permite ajustar el tamaño de letra y continuar la lectura desde distintos dispositivos compatibles.",
+      "texto": "En tapa blanda, las 124 páginas de Exlibric invitan a la lectura pausada y al préstamo. En Kindle, el mismo texto de Las capacidades. Una historia susurrada se lleva entero en el móvil para notas y subrayado discreto.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Al otro lado: 10 (Centellas), Las capacidades. Una historia susurrada comparte la forma breve, pero uno se presenta como relato de capacidades y el otro como entrega de la colección Centellas. Frente a Cuando el mundo era de otros colores, ambas son narrativa contemporánea corta, aunque la segunda evoca un cambio de mundo y la primera una historia susurrada.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419550132",
+        "isbn-9788412680393"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "01e4a23c242fb1cf",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

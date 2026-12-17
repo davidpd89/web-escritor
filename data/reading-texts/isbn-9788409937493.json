@@ -4,34 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan El cuento de Cocoliso: 1 (Los Sueños de Cocoliso), de José Gil Die, dentro de Infantil y juvenil. Sus 40 páginas en formato breve funcionan para primeras lecturas compartidas; quien busque una novela larga o una trama juvenil no lo encontrará aquí.",
+      "texto": "Encaja con primeros lectores de infantil que buscan cuentos breves de 40 páginas y que siguen series, como marca el título El cuento de Cocoliso: 1 (Los Sueños de Cocoliso) de José Gil Die. No encaja con quien quiere una novela juvenil extensa o un ensayo, porque es un álbum corto pensado para lectura compartida.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en Tapa dura, con 40 páginas que facilitan el manejo por manos pequeñas y la conservación en estantería infantil. Ese acabado de El cuento de Cocoliso: 1 (Los Sueños de Cocoliso) resiste mejor el uso repetido y el préstamo entre hermanos.",
+      "texto": "Solo está en Tapa dura y tiene 40 páginas en la edición de José Gil Die. Ese cartoné protege mejor el uso repetido de manos pequeñas y funciona como regalo al ocupar poco y aguantar golpes.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "formato_edicion",
+        "edicion",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, de Spaulding C Crystal: ¿Por qué late mi corazón?, que responde preguntas de conocimiento, este título propone ficción numerada como 1 de una serie. A diferencia de 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, centrado en historia editorial, aquí la autoría es de José Gil Die y el foco es narrativo infantil.",
+      "texto": "Se puede comparar con 100 juegos divertidos - el fútbol, de BALLON, que también se dirige a público infantil, pero propone juego en lugar de relato. Con 100 juegos divertidos- princesas y unicornios, de BALLON, coincide en formato breve para niños, aunque cambia fútbol por princesas y unicornios.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788353755235",
-        "isbn-9788402425171"
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],

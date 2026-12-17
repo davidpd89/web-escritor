@@ -4,49 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Su destinatario es el público de primera infancia que comparte actividades de regazo con un adulto. La combinación de temática musical y formato de cartón responde a una experiencia acompañada, distinta de la lectura individual de cuentos largos.",
+      "texto": "Encaja con primera infancia y con quien lee en regazo, porque Mi sol si de regazo: Volume 2 está en libro de cartón de 16 páginas. No encaja con quien busca historia larga o texto corrido.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "categorias",
-        "sinopsis_editorial"
+        "formato_edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Puede incorporarse a los momentos de juego con el niño sentado en el regazo del adulto. La actividad puede combinar el contacto físico, la voz y la manipulación compartida de las páginas de cartón.",
+      "texto": "Mi sol si de regazo: Volume 2 se usa en brazos, en contacto, pasando sus 16 páginas de libro de cartón mientras suenan las piezas. La edición de Combel Editorial en castellano, con autoría de Cristina Correro Iglesias, Anna Molins Raich, Núria Vilà Miquel, Eduard Iniesta Torres, está pensada para señalar, nombrar y repetir con el bebé.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "autores",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Las 16 páginas de esta edición de cartón permiten sostener el libro durante las actividades de regazo. La encuadernación en tapa dura aporta rigidez al soporte cuando el adulto y el niño lo manipulan juntos.",
+      "texto": "Está en Tapa dura como libro de cartón, único formato en formatos disponibles. Las 16 páginas de cartón grueso de Combel Editorial facilitan que el bebé agarre, pase página y lo lleve de un sitio a otro.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "edicion",
-        "formatos_disponibles"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene los mismos autores que Mi sol si de nanas: Volume 1 y Mi sol si de cantinelas: Volume 3. La diferencia temática reside en el tipo de actividad compartida: el juego de regazo frente a las canciones para dormir y las cantinelas.",
+      "texto": "Mi sol si de nanas: Volume 1 y Mi sol si de cantinelas: Volume 3 comparten autoría de Cristina Correro Iglesias, Anna Molins Raich, Núria Vilà Miquel, Eduard Iniesta Torres y el mismo formato de libro de cartón. Cambia el repertorio musical, mientras que Antoni Gaudí - ¡Mira qué artista! ya no es para regazo sino una introducción a un creador.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788411583497",
-        "isbn-9788411583459"
+        "isbn-9788411583459",
+        "isbn-9788411583152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5dd6dc5520b0c683",
-  "origen": "chatgpt-web"
+  "fuente_hash": "687968ffc602d837",
+  "origen": "meta-web"
 }

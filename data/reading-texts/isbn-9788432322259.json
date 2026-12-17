@@ -4,38 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El informante encaja con lectores interesados en obras de historia de extensión reducida. Sus 104 páginas permiten abordar una lectura histórica sin dedicarle el tiempo que requiere un volumen extenso; responde menos a quienes buscan una narración de ficción.",
+      "texto": "El informante, de Sheila Fitzpatrick, encaja con quien quiere una lectura corta de historia contemporánea en 104 páginas. No encaja con quien busque una obra extensa de referencia o un manual con aparato crítico amplio.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 104 páginas resulta manejable para leer fuera de casa y realizar anotaciones sobre el papel. El formato Kindle permite consultar el texto desde dispositivos electrónicos y ajustar el tamaño de letra.",
+      "texto": "El informante, de Sheila Fitzpatrick, está en Tapa blanda y en Kindle, ambos con 104 páginas según la edición de Siglo XXI de España Editores. La Tapa blanda sirve para subrayar y conservar un libro de historia breve. El Kindle ocupa lo mismo que el móvil, permite buscar nombres y llevar las 104 páginas sin peso extra.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "El informante comparte el interés por la historia con 100 fotografías que remueven la conciencia. La diferencia está en el planteamiento: el volumen de Sheila Fitzpatrick tiene 104 páginas, mientras que la segunda obra reúne fotografías representativas de la historia contemporánea.",
-      "evidencias": [
+        "numero_paginas",
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388023989"
+        "editorial",
+        "categorias"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d6804602346eba6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7b9112079f25b0d4",
+  "origen": "meta-web"
 }

@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca humor en clave de ensayo y una lectura breve de 143 páginas firmada por Fran Ferriz; Desastre ilustrado se mueve entre Humor y Ensayo. No encaja con quien espere novela larga o teatro clásico.",
+      "texto": "Desastre ilustrado, de Fran Ferriz, encaja con lectores que buscan humor con forma de ensayo y textos breves. No encaja con quien busque una novela ni con lectores infantiles, porque la editorial lo incluye en ensayo.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Desastre ilustrado mantiene las 143 páginas en un volumen manejable de Editorial Luz de Fondo, S.l., útil para subrayar y prestar. En Kindle se lleva entero en el móvil y ocupa menos en la mochila, con la misma edición en castellano de 2026-10-28.",
+      "texto": "La versión en tapa blanda de Editorial Luz de Fondo tiene 143 páginas en castellano y se maneja bien para leer en papel en casa o fuera. En Kindle, el texto de Fran Ferriz se lleva en el móvil sin cargar con el ejemplar. Para subrayar o prestar el libro, la tapa blanda lo deja a mano; para leer en desplazamientos, Kindle evita llevar las 143 páginas encima.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "editorial",
-        "fecha_publicacion",
+        "edicion",
+        "numero_paginas",
+        "idioma",
         "formatos_disponibles",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Allegro ma non troppo (Divulgación), de Carlo M. Cipolla la mirada desde el humor hacia el ensayo breve; Desastre ilustrado, de Fran Ferriz, es obra individual de 143 páginas. Frente a Breve diario, comentado, de un imbécil, de Carlos Marchena González, coincide en tono humorístico pero no en formato de diario comentado.",
+      "texto": "Allegro ma non troppo (Divulgación), de Carlo M. Cipolla, comparte con Desastre ilustrado el humor aplicado a un tema expuesto en forma breve. Se diferencia en la autoría y en el enfoque: Cipolla escribe desde la divulgación, mientras Fran Ferriz firma un ensayo de humor.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408007067",
         "isbn-9788484329077",
-        "isbn-9788408323761",
-        "isbn-9791388391279"
+        "isbn-9788408323761"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d3cef3e5f47ef603",
+  "fuente_hash": "41cbe0851eb32a89",
   "origen": "meta-web"
 }

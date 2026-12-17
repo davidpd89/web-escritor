@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en los debates filosóficos y económicos sobre la acumulación extrema de riqueza. Su planteamiento pertenece al ensayo de pensamiento político y económico, antes que a los manuales orientados a gestionar las finanzas personales.",
+      "texto": "Para quien sigue debates de filosofía, economía y política sobre la riqueza extrema. Encaja con lectores que buscan el planteamiento de Ingrid Robeyns en Limitarianismo: Contra la riqueza extrema; no encaja con quien busque manual técnico o ficción.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Taurus reúne 384 páginas de ensayo económico y filosófico en castellano. El formato permite realizar anotaciones, subrayar argumentos y volver sobre determinados pasajes durante una lectura de estudio o reflexión.",
+      "texto": "El libro solo figura en Tapa blanda en los formatos disponibles, edición de Taurus. Son 384 páginas de Limitarianismo: Contra la riqueza extrema de Ingrid Robeyns, un volumen que se subraya y se consulta mejor en papel. Al ser tapa blanda, resulta más ligero para llevar que una tapa dura del mismo grosor.",
       "evidencias": [
-        "editorial",
         "formatos_disponibles",
+        "editorial",
         "numero_paginas",
-        "idioma",
+        "titulo",
+        "autores",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Si lo comparas con Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), ambos tratan economía y filosofía política, pero este defiende limitar la riqueza y aquel expone las raíces del anarcocapitalismo. Con Soy anarcocapitalista: Una defensa radical de la libertad individual (Deusto) comparte el cruce de economía y empresa y política y actualidad, con tesis opuestas sobre el papel de la riqueza.",
+      "evidencias": [
+        "afines_catalogo",
         "categorias",
-        "sinopsis_editorial"
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388182457",
+        "isbn-9788423440573"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b7c4b5d297281783",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

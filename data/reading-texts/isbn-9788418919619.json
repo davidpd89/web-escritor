@@ -1,27 +1,41 @@
 {
   "id": "isbn-9788418919619",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Responde a los intereses de quienes practican la agricultura biodinámica o desean consultar un calendario dedicado a esta actividad durante 2027. Su temática específica encaja menos con lectores que buscan una introducción general a la agricultura o una lectura recreativa.",
+      "texto": "Encaja con quien trabaja la agricultura biodinámica y quiere un calendario anual concreto, el de 2027 firmado por Maria Thun. No encaja con quien busca narrativa o recetario, porque es una guía incluida en Guías y referencia y Ocio y aficiones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 130 páginas en un volumen físico destinado a la consulta del calendario de 2027. El soporte en papel permite señalar fechas y añadir anotaciones junto al contenido impreso.",
+      "texto": "Solo aparece en Tapa blanda, con 130 páginas, editado por Rudolf Steiner. Ese formato permite tenerlo abierto en la mesa de trabajo y consultarlo por meses sin depender de pantalla.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona con Compañía botánica: La guía definitiva de la jardinería urbana, de Cecilia Bernard, Meena Ferrea, por compartir el enfoque de guía práctica de cultivo, aunque Calendario agricultura biodinámica 2027: El original desde hace 65 años. se organiza como calendario anual. Respecto a Clave para identificar anfibios, de Ion Garin Barrio, Iñaki Romero Iraola, Iñaki Sanz Azkue, ambos son referencia de campo, pero el segundo identifica fauna y no labores agrícolas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788410192416",
+        "isbn-9788417338886"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad1f51832d3e16d5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "353e486175da6dc5",
+  "origen": "meta-web"
 }

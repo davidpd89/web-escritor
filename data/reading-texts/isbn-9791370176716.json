@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El arte de seducir a tu rival: 242 (Miniserie Bianca) encaja con lectores de romance que buscan una relación sentimental construida a partir de la rivalidad y la competencia. La historia combina una disputa por recuperar una colección de cuadros con la atracción entre sus dos protagonistas; no es una novela centrada exclusivamente en el mundo del arte.",
+      "texto": "Encaja con quien busca romance de rivalidad profesional y atracción imprevista, con protagonistas vinculados al mundo del arte. No encaja con quien evita el romance como eje central o prefiere historias sin competencia amorosa entre protagonistas.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Es una entrega de romance donde Krew, marchante de arte, busca los cuadros robados de su padre y compite con Peachy, que necesita la colección para tener casa propia. El título El arte de seducir a tu rival: 242 (Miniserie Bianca) lo identifica como el n.º 242 y sitúa la trama entre subastas de alto riesgo y una competencia que deriva en atracción.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,41 +21,30 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La historia plantea una relación de rivales a amantes alrededor de una colección de cuadros robados. Krew quiere recuperar las obras de su padre, mientras Peachy necesita hacerse con ellas para cumplir su objetivo de tener una casa propia; la competencia entre ambos cambia de naturaleza durante la búsqueda.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 192 páginas, con una extensión contenida para quienes prefieren llevar un libro en papel. Es el formato disponible de El arte de seducir a tu rival: 242 (Miniserie Bianca), publicado por Harlequin Ibérica, S.a.",
+      "texto": "En tapa blanda, sus 192 páginas se manejan como lectura breve y funcionan como regalo físico de la Miniserie Bianca; ocupa poco y se presta. En Kindle, El arte de seducir a tu rival: 242 (Miniserie Bianca) se lleva entero en el móvil para leer en trayectos y retomar la carrera por la colección sin cargar papel.",
       "evidencias": [
         "titulo",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El arte de amarte en Transilvania: 241 (Miniserie Bianca), también de Michele Renae, comparte el protagonismo de una relación sentimental y el enfoque romántico. La diferencia está en el conflicto: El arte de seducir a tu rival: 242 (Miniserie Bianca) parte de una competición por una colección de arte, mientras el otro título presenta a una bibliotecaria que comienza de nuevo tras dejar plantado a su prometido infiel.",
+      "texto": "Comparte autora y colección con El arte de amarte en Transilvania: 241 (Miniserie Bianca), de Michele Renae: ambos son romance de la Miniserie Bianca centrados en un nuevo comienzo ligado a una meta personal. El arte de seducir a tu rival: 242 (Miniserie Bianca) se diferencia al articular la trama alrededor de arte robado, subastas y competencia directa entre protagonistas. Frente a 10 citas a ciegas (Ficción), de Ashley Elston, cambia el entorno profesional del arte y la pareja de rivales por una estructura de citas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370176709"
+        "isbn-9791370176709",
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d8ccc02e5ee0591",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f967b96b00e3381f",
+  "origen": "meta-web"
 }

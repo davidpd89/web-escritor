@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Aventuras y Cómic y novela gráfica que siguen la serie de Manuel Gago y quieren el vol. 04 de la Edición 80º aniversario. No encaja con quien busca narrativa solo en texto, porque la obra es en tapa dura de 200 páginas de cómic.",
+      "texto": "Encaja con aficionados al cómic de aventuras y lectores interesados en las ediciones conmemorativas de Manuel Gago. El título identifica el ejemplar como el vol. 04, por lo que responde menos a quienes buscan comenzar una colección por su volumen inicial.",
       "evidencias": [
-        "categorias",
-        "autores",
         "titulo",
-        "numero_paginas",
-        "formato_edicion"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa dura, con 200 páginas, dentro de los formatos disponibles. La tapa dura protege mejor las páginas de viñetas y aguanta la relectura y el regalo, con encuadernación de Plan B Publicaciones, S.l.",
+      "texto": "La tapa dura de esta edición conmemorativa protege las 200 páginas del cómic durante su conservación y las sucesivas relecturas. Es un formato orientado tanto a incorporar el volumen a una colección física como a regalar un ejemplar de la serie.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se lee en continuidad con El guerrero del antifaz: Edición 80º aniversario vol. 03 de la misma serie de aventuras. Comparte personaje y colección conmemorativa en tapa dura con el otro volumen, cambiando solo el número de entrega",
+      "texto": "El guerrero del antifaz: Edición 80º aniversario vol. 03 pertenece a la misma edición conmemorativa y comparte autoría con este volumen. El guerrero del antifaz Vol. 10 también lleva la firma de Manuel Gago, aunque corresponde a una numeración distinta y su título no lo identifica como parte de la edición de aniversario.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "categorias",
-        "formato_edicion"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388074097",
         "isbn-9791388074141"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cc7bfbf7c4206bd3",
-  "origen": "meta-web"
+  "fuente_hash": "671492dbe7141490",
+  "origen": "chatgpt-web"
 }

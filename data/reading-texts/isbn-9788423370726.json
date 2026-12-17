@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Narrativa contemporánea que siguen a Pedro Mairal y buscan Los nuevos (Novela) en edición de Booket. No encaja con quien necesita un ensayo breve o infantil, porque son 448 páginas de novela en castellano.",
+      "texto": "Encaja con quien sigue la narrativa contemporánea y busca una novela en castellano de Pedro Mairal de 448 páginas; quien evita el libro de bolsillo extenso o prefiere otro género encontrará menos encaje. Los nuevos (Novela) se mueve en narrativa contemporánea, por lo que no cuadra con quien busca ensayo, memorias o divulgación.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 448 páginas resultan cómodas para lectura continuada y préstamo. En Kindle se lleva entero en el móvil, y en Audiolibro permite avanzar sin tener el libro a mano.",
+      "texto": "En tapa blanda, sus 448 páginas corresponden a la edición de bolsillo de Booket y aguantan el transporte diario; en Kindle se lleva entero en el móvil para lectura fragmentada. El audiolibro de Los nuevos (Novela) permite alternar sin pasar página. Los tres formatos mantienen el texto en castellano de Pedro Mairal publicado por Booket.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con (A)típicas coincide en narrativa actual en castellano, pero Los nuevos (Novela) es una novela de Pedro Mairal de 448 páginas con desarrollo propio. Con 10 citas a ciegas (Ficción) comparte la etiqueta de ficción contemporánea, y se diferencia por planteamiento y tono dentro de la narrativa contemporánea.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Los nuevos (Novela) comparte catálogo en castellano pero con autoría individual de Pedro Mairal y no en coautoría. Respecto a 25 últimos veranos (Memorias), de Stephan Schäfer, se distingue por ser novela y no memorias, aunque ambos aparecen como libros en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo",
-        "numero_paginas",
+        "idioma",
         "categorias"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9788408234401"
+        "isbn-9791388136023"
       ]
     }
   ],

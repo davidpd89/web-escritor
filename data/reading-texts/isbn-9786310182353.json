@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historias que el miedo ocultó: Relatos reales, oscuros y emocionales que nunca debieron ser contados se dirige a lectores interesados en el misterio y los relatos de temática oscura. Por su enfoque en el miedo y las emociones, se aleja de las lecturas que buscan asuntos ligeros o ajenos al suspense.",
+      "texto": "Para quien busca relatos reales, oscuros y emocionales que nunca debieron ser contados, en clave de Terror. Historias que el miedo ocultó: Relatos reales, oscuros y emocionales que nunca debieron ser contados, de Teresa Isabel Molinas, con 322 páginas en tapa dura, encaja con lectores de Misterio y thriller y Relatos; no encaja con quien prefiere historias infantiles o manuales.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Historias que el miedo ocultó: Relatos reales, oscuros y emocionales que nunca debieron ser contados es de tapa dura y reúne 322 páginas. Publicada por Teresa Isabel Molinas en castellano, permite leer y conservar los relatos en un único volumen físico.",
+      "texto": "Está en Tapa dura y alcanza 322 páginas, formato que protege la relectura de relatos y resulta presentable para regalo. Al ser la única opción, el uso es lectura pausada en papel, con marca de páginas para retomar cada historia.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a EL ÚLTIMO LUGAR REAL: Cuando tus ojos pueden mentirte, ¿en quién confiás?, de Teresa Isabel Molinas, comparte autora y atmósfera de inquietud con narrador en primera persona, cambiando de colección de relatos a novela corta de suspense. Frente a Cuentos de misterio y terror (edición especial en tapa dura) (Ediciones Conmemorativas), de Edgar Allan Poe, coincide en tema de terror y misterio, con diferencia de autoría clásica y estructura de antología.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786310182377",
+        "isbn-9788491058458"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "667eda22d4ecdf3c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8e686f7e7303729f",
+  "origen": "meta-web"
 }

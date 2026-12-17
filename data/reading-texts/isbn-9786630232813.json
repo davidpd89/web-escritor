@@ -1,39 +1,41 @@
 {
   "id": "isbn-9786630232813",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a lectores con interés académico o profesional en las sustancias químicas y sus implicaciones biológicas y ambientales. Su objeto de estudio es más específico que el de una introducción general a los elementos químicos.",
+      "texto": "Encaja con lectores interesados en el mercurio desde la química, la biología, la toxicología y las ciencias ambientales. No encaja con quien busca un texto breve de divulgación general. Mercurio: El metal líquido: una visión integral desde la química, la biología, la toxicología y las ciencias ambientales de Maria Carolina Talio es un manual especializado.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 216 páginas dedicadas al estudio del mercurio. El formato permite trabajar directamente sobre el ejemplar, marcar conceptos científicos y recuperar pasajes durante consultas posteriores.",
+      "texto": "Está disponible en Tapa blanda, con 216 páginas que dan espacio para el enfoque integral que indica el título. La edición de Editorial Academica Espanola se maneja como libro de referencia.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "titulo",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Selenio: Un enfoque interdisciplinario desde la química hasta la salud comparte con este libro la autoría de Maria Carolina Talio y el estudio de un elemento químico desde distintas disciplinas. El volumen sobre el mercurio incorpora específicamente la perspectiva toxicológica y ambiental.",
+      "texto": "Frente a Selenio: Un enfoque interdisciplinario desde la química hasta la salud, de Maria Carolina Talio, comparte el esquema interdisciplinar por elemento y cambia el elemento estudiado. Con Calidad química de infusiones y bebidas de consumo cotidiano: Composición, contaminantes, propiedades funcionales y métodos de análisis, coincide en autora y base química y se diferencia por abordar un metal líquido en lugar de bebidas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9786630345650",
         "isbn-9786630235371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "daa43e2fba47b86b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8e90f86228e937e4",
+  "origen": "meta-web"
 }

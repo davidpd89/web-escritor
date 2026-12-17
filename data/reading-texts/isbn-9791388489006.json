@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue la historia local y quiere ver la transformación de Eibar desaparecida a través de memoria visual y tiempo libre. No encaja con quien busca una novela o una guía de viaje actual sin foco histórico.",
+      "texto": "Para quien busca Eibar desaparecida, de Josean Blanco, y le interesan los cambios urbanos de Eibar desde la historia y el tiempo libre. No encaja con quien espere ficción histórica o manual práctico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 184 páginas de Eibar desaparecida aguantan el paso por fotografías antiguas y comparativas sin doblarse. Al ser el único formato disponible, es la edición pensada para consulta y exposición en casa.",
+      "texto": "Eibar desaparecida, de Josean Blanco, figura únicamente en Tapa dura · Editorial Efadós, con 184 páginas en castellano. La tapa dura mantiene plano el libro al mostrar fotos a doble página y resiste el uso en biblioteca o centro cultural. Con ese paginado no pesa para llevarlo a una presentación.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "formatos_disponibles",
-        "formato_edicion"
+        "edicion",
+        "numero_paginas",
+        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Hondarribia desaparecida, de Pedro Barruso Barés, repite colección y formato pero se centra en Eibar. Con El Madrid que no fue, de Ricardo Blanco Sánchez, comparte la idea de mostrar lo que ya no está, aunque una se ciñe a un municipio y la otra a proyectos no realizados.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788498736267",
+        "isbn-9791387658984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e87c2bcd5891c3cb",
+  "fuente_hash": "5e04adc20b6286e0",
   "origen": "meta-web"
 }

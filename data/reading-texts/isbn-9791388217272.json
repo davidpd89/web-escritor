@@ -4,37 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles interesados en los gatos y las responsabilidades asociadas a su cuidado, especialmente si disfrutan de la lectura en cómic. Su temática cotidiana y vinculada a los animales responde a intereses distintos de los de quienes buscan aventuras fantásticas o historias deportivas.",
+      "texto": "Encaja con quien quiere Esta gata es Mía: Manual de cuidados gatunos, de Pedro Zuazua, una lectura breve y visual sobre convivencia con gatos contada en clave de humor. No encaja para quien busque un tratado veterinario extenso y técnico, ya que son 96 páginas en tono ligero y gráfico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de 96 páginas resulta manejable para la lectura infantil y permite transportar el ejemplar en una mochila. Su extensión facilita alternar la lectura autónoma con momentos compartidos en familia para conversar sobre el cuidado de los gatos.",
+      "texto": "Solo consta en Tapa blanda, con 96 páginas en la edición de Editorial Eccomi S.l. Ese formato se abre bien sobre la mesa y sirve para consultar cuidados en casa, regalar y llevar en la mochila.",
       "evidencias": [
-        "titulo",
-        "categorias",
         "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con Los mellizos Escuadra 1. ¡Chutan balones de verdad! la orientación hacia lectores jóvenes interesados en actividades cercanas a su vida cotidiana. La diferencia temática está en el protagonismo del fútbol en la obra de Sti frente al cuidado de los gatos en Esta gata es Mía: Manual de cuidados gatunos.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791387744380"
+        "numero_paginas",
+        "edicion"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afef3e81480e454e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f3946eb2be731f43",
+  "origen": "meta-web"
 }

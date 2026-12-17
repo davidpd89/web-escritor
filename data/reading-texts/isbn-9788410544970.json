@@ -1,34 +1,31 @@
 {
   "id": "isbn-9788410544970",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los disruptores endocrinos y las cuestiones científicas relacionadas con ellos. Por su temática específica y su inclusión editorial en ciencia, queda alejado de quienes buscan narrativa o una introducción general a disciplinas ajenas a este campo.",
+      "texto": "Encaja con quien estudia o trabaja en ciencia y necesita una aproximación a los disruptores endocrinos. No encaja con quien busque divulgación general sobre salud sin base científica, porque el libro se sitúa en el ámbito de la ciencia.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Monsalvez2007 S.l. contiene 51 páginas en castellano. Su extensión permite manejarla como una publicación breve en papel, tanto para una lectura seguida como para volver a consultar el tema.",
+      "texto": "Solo está disponible en tapa blanda, con 51 páginas. Esa extensión breve facilita una lectura de consulta y repaso, y hace el volumen fácil de transportar junto a otros materiales de estudio.",
       "evidencias": [
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica comparte varios autores con Disruptores endocrinos y pertenece también al ámbito científico de la salud. El primero se concentra en mecanismos inmunitarios y práctica clínica; el segundo delimita su objeto de estudio a los disruptores endocrinos.",
+      "texto": "Comparte equipo autoral y enfoque clínico con Autoinmunidad: Mecanismos, Fisiopatología y Autoanticuerpos en la práctica clínica, de Alicia Hita Ruiz, Cristina Guirao Blázquez, Sara Requena López, Mireia García López, Carlos Jiménez González, Luis Cánovas García, Nico Agostino La Franca, María Ángeles Torregrosa Hernández, Moisés Ruiz Mendieta. Ambos son trabajos breves de ciencia escritos por varios autores; el primero trata disruptores endocrinos y el segundo, autoinmunidad y autoanticuerpos en la práctica clínica.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "categorias"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410545007"
@@ -37,6 +34,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8514846fa77b14d9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "822a769c1fc8b731",
+  "origen": "meta-web"
 }

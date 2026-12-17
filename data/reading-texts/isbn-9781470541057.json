@@ -4,41 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de El Gran Reino De Compton, de Jessica James-Lewis, que disfrutan de fantasía breve en castellano y de historias de 46 páginas. No encaja con quien busca una novela larga para adultos, porque la editorial lo incluye en narrativa contemporánea y en formato corto.",
+      "texto": "Está dirigido a lectores infantiles interesados en la fantasía y en historias de extensión reducida. Sus 46 páginas permiten plantear sesiones cortas de lectura, frente a las novelas fantásticas extensas que buscan lectores más experimentados.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "El Gran Reino De Compton está en Tapa blanda y en Kindle. La tapa blanda, con 46 páginas, funciona para lectura compartida y biblioteca infantil; el Kindle permite llevarlo entero en el móvil y ajustar letra.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda ofrece un ejemplar de 46 páginas manejable para la lectura infantil compartida. La edición Kindle permite acceder al libro desde un dispositivo compatible y prescindir del ejemplar físico durante los desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte: A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte. por su público infantil y juvenil y su extensión breve, pero El Gran Reino De Compton, de Jessica James-Lewis, se mueve en fantasía. Con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral: 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral. comparte interés por el mundo del cómic y la revista, aunque este es historia del medio y no ficción.",
+      "texto": "Comparte el interés por la fantasía infantil con Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas. Mientras esta última obra inicia una serie centrada en la magia y las aventuras con humor, El Gran Reino De Compton ofrece una lectura de 46 páginas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9788410558595"
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ea555f44d577f4b5",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

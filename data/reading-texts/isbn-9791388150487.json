@@ -4,24 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se orienta al público infantil que disfruta de las aventuras en libros de extensión reducida. Sus 36 páginas permiten plantear sesiones breves de lectura, frente a las novelas juveniles de mayor recorrido narrativo.",
+      "texto": "Encaja con quien busca Las aventuras del explorador bebuno: 0 (CHIHUAHUA) de Maya Palacios para primeros lectores atraídos por las aventuras. No encaja con quien quiere una novela juvenil larga, porque son 36 páginas en tapa dura.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura proporciona una cubierta rígida que protege las 36 páginas durante el manejo habitual del libro. Es una presentación adecuada para la lectura compartida, las relecturas infantiles y su conservación en una biblioteca familiar.",
+      "texto": "Solo está en Tapa dura con 36 páginas en la edición de Editorial Rimpompante de Las aventuras del explorador bebuno: 0 (CHIHUAHUA) de Maya Palacios. Con 36 páginas, el cartonado en tapa dura resiste el uso repetido en casa, se abre plano para lectura compartida y soporta mejor el transporte en la mochila que un cuadernillo fino.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), ambos son aventuras, pero Las aventuras del explorador bebuno: 0 (CHIHUAHUA) de Maya Palacios tiene 36 páginas y está pensado para etapa infantil. Comparado con 4 cobayas mutantes. La bestia de las profundidades: (4 guinea pigs. The beast of the deep - Spanish Edition) (HARPERKIDS), comparte el tono de aventura breve, con distinta autoría y protagonista.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9788418279614"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "43819a91a358c330",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

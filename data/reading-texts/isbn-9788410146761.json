@@ -1,28 +1,40 @@
 {
   "id": "isbn-9788410146761",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este trabajo se dirige a personas interesadas en el papel de la inteligencia emocional ante las enfermedades crónicas, incluidos quienes estudian la atención sanitaria. Su enfoque específico se aleja de los libros generales de bienestar emocional sin relación con la enfermedad.",
+      "texto": "Encaja con lectores interesados en Psicología y en Manuales y formación que trabajen el afrontamiento de enfermedades crónicas desde la inteligencia emocional. No encaja con quien busque una novela o divulgación general, porque el texto de June Barcina Lopez se centra en la persona que sufre y el entorno sanitario.",
       "evidencias": [
+        "categorias",
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 52 páginas en castellano y permite consultar el trabajo como documento físico de extensión breve. Es un formato manejable para revisar sus cuestiones sobre inteligencia emocional y enfermedades crónicas durante el estudio o la consulta.",
+      "texto": "Solo está disponible en Tapa blanda, con 52 páginas, formato breve pensado para consulta rápida en consulta o en casa. Esa extensión facilita subrayar y compartir entre profesionales sin cargar con un volumen extenso.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), que aborda el impacto psicológico de la violencia en menores, este título se centra en enfermedades crónicas y entorno sanitario. Con Aceptar, sostener y cuidar. Manual de intervención con cuidadores informales desde la Terapia de Aceptación y Compromiso (Manuales humanidades y ciencias sociales) comparte el enfoque de cuidado, pero aquí la herramienta es la inteligencia emocional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425455070",
+        "isbn-9791370384241"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f93a872c903e283",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f93f34f3b806e2a9",
+  "origen": "meta-web"
 }

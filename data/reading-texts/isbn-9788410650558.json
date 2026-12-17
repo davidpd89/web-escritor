@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para personas interesadas en el diseño textil y en técnicas como el plisado, el fruncido, el corte y el acolchado. Su contenido se centra en la manipulación de tejidos, por lo que no responde a quien busca un libro de diseño gráfico o una lectura de ficción.",
+      "texto": "Encaja con lectores de manuales y formación y arte y diseño que sigan a Floriane Schmitt y busquen La biblia de la manipulación de tejidos. Técnicas de plisado, fruncido, corte y acolchado. No encaja con quien busque ficción o ensayo sin aplicación práctica, porque es un manual de técnicas textiles.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La biblia de la manipulación de tejidos. Técnicas de plisado, fruncido, corte y acolchado se publica en tapa blanda, con 320 páginas en castellano. El volumen físico permite tener las técnicas a mano mientras se trabaja con tejidos y volver a consultar sus apartados.",
+      "texto": "Solo consta en Tapa blanda, con 320 páginas en la edición de Hoaki. Ese volumen ilustrado pide mesa amplia y manejo a dos manos, más cómodo en papel que en pantalla pequeña.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Construcción para no técnicos: de propietario a abogado o comercial: Todo lo que necesitas saber sobre ingeniería y arquitectura básica para no depender de terceros comparte enfoque de manual paso a paso, pero el primero se centra en textil y el segundo en obra. Respecto a Figurines de moda: Patrones para ilustración de moda, ambos miran a moda desde arte y diseño, pero La biblia de la manipulación de tejidos. Técnicas de plisado, fruncido, corte y acolchado enseña manipulación directa del tejido y el otro dibujo de figurín.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781967167739",
+        "isbn-9788425222139"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64cab31bc8e5f9ec",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cfd2bc56cecb7867",
+  "origen": "meta-web"
 }

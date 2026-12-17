@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mundo de los Bach: La historia de la familia de un genio: 531 (El Acantilado) se dirige a lectores interesados en la historia familiar, las biografías y el ensayo histórico. Volker Hagedorn centra el tema en los Bach, por lo que no responde a quien busque una novela de ficción o un manual práctico de música.",
+      "texto": "Encaja con quien busca en castellano la historia de la familia Bach contada por Volker Hagedorn desde la mirada de la biografía y la historia. No encaja con quien espera una novela o un manual técnico, porque la obra de Editorial Acantilado se sitúa en biografías y memorias, ensayo, historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Editorial Acantilado se presenta en tapa blanda, con 416 páginas en castellano. Este formato permite mantener el volumen en una biblioteca personal y consultar de nuevo los pasajes sobre la historia de la familia Bach sin recurrir a una pantalla.",
+      "texto": "Solo está en tapa blanda dentro de Editorial Acantilado, con 416 páginas. Ese formato facilita la lectura seguida y el subrayado, y resulta manejable para llevarlo aunque ocupe sitio en la mochila.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Dominus Dei, de Javier M. Pernía Casas comparte el fondo histórico y biográfico, pero se centra en otro ámbito distinto al mundo musical de los Bach. El oficio de entender. Siete filólogos enfrentados al siglo XX alemán: 26 (Biblioteca de la Memoria), de David Martínez Perucha también es ensayo histórico, aunque aborda la filología alemana tras la Primera Guerra Mundial y no una saga familiar de músicos.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788409934591",
+        "isbn-9791388381515"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "067c89d0db6996b9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7a7691608e890be1",
+  "origen": "meta-web"
 }

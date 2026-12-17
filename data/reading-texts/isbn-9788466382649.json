@@ -4,34 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en testimonios personales sobre la privación de libertad y los conflictos políticos. El cautiverio y la lucha contra el Estado Islámico son asuntos centrales que pueden resultar difíciles para quienes prefieren evitar experiencias traumáticas en sus lecturas.",
+      "texto": "Para quien busca en castellano el testimonio directo de Nadia Murad sobre cautiverio y lucha contra el Estado Islámico. No encaja con quien espera ficción o análisis académico distante, porque Yo seré la última: Historia de mi cautiverio y mi lucha contra el Estado Islámico (Best Seller | Ficción) se presenta como biografías y memorias.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Aborda la experiencia del cautiverio y la oposición al Estado Islámico desde una perspectiva autobiográfica. La dimensión política del libro parte de una experiencia individual, vinculando la historia personal con el ejercicio del poder.",
+      "texto": "Aborda el cautiverio y la lucha contra el Estado Islámico desde la memoria personal. El enfoque es el de Yo seré la última: Historia de mi cautiverio y mi lucha contra el Estado Islámico (Best Seller | Ficción), de Nadia Murad, Amal Clooney, editado por Penguin Bolsillo en libro de bolsillo, con poder y política como marco.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de bolsillo en tapa blanda contiene 368 páginas en castellano. Su encuadernación flexible está orientada al transporte y al manejo cotidiano de un testimonio autobiográfico de extensión media.",
+      "texto": "Solo está en Tapa blanda en los formatos disponibles. Con 368 páginas, la edición de Penguin Bolsillo resulta manejable para lectura continuada y para llevar.",
       "evidencias": [
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, que se centra en liderazgo político español, este título parte de una experiencia de violencia y activismo internacional. Con Saben que lo sé todo: Mi vida en Françafrique, de Robert Bourgi, Frédéric Lejeal, comparte el eje de poder y política, pero aquí el relato es en primera persona y no un recorrido por redes diplomáticas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9c3b48fad5bc14c8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -4,65 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las sombras del Titanic (Contempla) se dirige a lectores juveniles interesados en las novelas históricas, los secretos del pasado y los relatos relacionados con el Titanic. Su argumento incorpora visiones traumáticas, hipnosis y recuerdos de un naufragio, por lo que puede no encajar con quienes buscan una narración histórica sin elementos de misterio o tensión psicológica.",
+      "texto": "Encaja con quien busca una novela histórica breve sobre el Titanic contada desde una superviviente que lo recuerda años después. No encaja con quien prefiera un relato directo de 1912 sin el marco de París de los años 20 ni la hipnosis.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela histórica que combina una ambientación en el París de los años veinte con un misterio relacionado con el hundimiento del Titanic. La narración sigue a Catherine, cuya identidad y pasado se vinculan con el desastre marítimo de 1912, mediante recuerdos que emergen durante una sesión de hipnosis.",
+      "texto": "Propone una lectura de misterio histórico centrada en Catherine y en unas visiones relacionadas con el agua. La sesión de hipnosis conecta su vida en París con un secreto oculto durante diecisiete años.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición de Contempla, publicada el 15 de noviembre de 2026, presenta Las sombras del Titanic (Contempla) en tapa dura, con 157 páginas en castellano. La editorial la identifica como una edición ilustrada de lujo, una característica que distingue su presentación física de una edición de texto convencional.",
+      "texto": "Esta edición de Contempla es en tapa dura, en castellano y consta de 157 páginas. Se presenta como edición ilustrada de lujo, un rasgo que la distingue de una edición corriente en tapa blanda.",
       "evidencias": [
-        "titulo",
         "editorial",
         "edicion",
-        "fecha_publicacion",
         "numero_paginas",
-        "idioma",
-        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne las 157 páginas de Las sombras del Titanic (Contempla) en un volumen físico de encuadernación rígida. Su presentación ilustrada y su acabado de tapa dura permiten conservarlo como libro de biblioteca o incorporarlo a una colección de ediciones ilustradas.",
+      "texto": "El formato disponible es la tapa dura, adecuada para conservar las 157 páginas y para regalar la edición ilustrada. No consta opción en Kindle ni en tapa blanda entre los formatos disponibles.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las sombras del Titanic (Contempla), de Cécile Roumiguière, comparte autoría con Agua (Todo lo que me rodea), también de Cécile Roumiguière, y ambos títulos incorporan una referencia al agua. Se diferencian en su planteamiento: el primero desarrolla una novela histórica vinculada al Titanic, mientras que el segundo pertenece a una colección identificada como Todo lo que me rodea.",
+      "texto": "Se compara con Agua (Todo lo que me rodea), de Cécile Roumiguière, por compartir autoría, aunque aquí el eje es el Titanic y una superviviente. Frente a Tierra (Todo lo que me rodea), también de Cécile Roumiguière, esta novela sitúa el conflicto en París y en 1912.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399153347"
+        "isbn-9791399153347",
+        "isbn-9791399153330"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "59b8fe148c4d1100",
-  "origen": "chatgpt-web"
+  "fuente_hash": "de990c3156b1a716",
+  "origen": "meta-web"
 }

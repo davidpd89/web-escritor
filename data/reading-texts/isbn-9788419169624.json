@@ -4,28 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores juveniles interesados en las historias románticas de ambientación contemporánea y las publicaciones vinculadas a Wattpad. Encaja menos con quienes buscan una novela centrada en conflictos históricos o elementos fantásticos.",
+      "texto": "Encaja con lectores jóvenes que disfrutan del romance contemporáneo y de las historias que nacieron en Wattpad. No encaja con quien busque un romance adulto o una novela alejada del mundo juvenil.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El rasgo que distingue esta edición es la revisión del texto por la propia Ariana Godoy, un dato relevante para quienes ya hayan leído la novela en una versión anterior. Montena publicó este volumen en castellano el 21 de julio de 2022, dentro de su línea Wattpad. La edición impresa consta de 336 páginas en tapa blanda, características que permiten identificar el ejemplar concreto al comparar distintas versiones de la obra.",
+      "texto": "Esta es la edición revisada por la autora de Sigue mi voz, publicada por Montena en la colección Wattpad. La revisión de Ariana Godoy la distingue de la versión original publicada en la plataforma.",
       "evidencias": [
         "titulo",
         "autores",
         "editorial",
-        "fecha_publicacion",
-        "idioma",
-        "numero_paginas",
-        "formato_edicion"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite leer las 336 páginas en papel y conservar el ejemplar en una biblioteca personal. Kindle facilita continuar la lectura desde el móvil, mientras que el audiolibro permite seguir la narración durante desplazamientos o tareas cotidianas.",
+      "texto": "En tapa blanda, sus 336 páginas se llevan con facilidad y se prestan bien a la lectura seguida. En Kindle se lee entero en el móvil, y en audiolibro permite seguir la historia sin tener el libro en las manos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -33,20 +31,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autora y vinculación con Wattpad con Fleur. Mi desesperada decisión (edición revisada por la autora) (DARKS 0) (Wattpad). Ambas publicaciones incorporan una revisión de Ariana Godoy, pero esta novela se presenta como una lectura romántica juvenil, mientras que la otra pertenece a la serie DARKS.",
+      "texto": "Black & Blue: No debí retarlo comparte la autoría de Ariana Godoy y el romance juvenil, pero con otros personajes y otra trama. Mi amor de Wattpad también es de Ariana Godoy y parte del mismo origen en Wattpad, aunque es una historia distinta de Sigue mi voz.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788418798719"
+        "isbn-9791387724153",
+        "isbn-9788408253426"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "db9a24c876a8d58a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b335ae620ee34380",
+  "origen": "meta-web"
 }

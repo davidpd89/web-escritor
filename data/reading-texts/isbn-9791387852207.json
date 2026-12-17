@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387852207",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la espiritualidad vinculada a la magia y al desarrollo de su propia creatividad. La elaboración de un grimorio personal introduce una finalidad práctica que se distancia de las lecturas exclusivamente históricas sobre creencias y tradiciones religiosas.",
+      "texto": "Encaja con lectores adultos que quieren crear su grimorio y trabajar la magia creativa desde una práctica personal. No encaja con quien busque una novela de brujas ni con quien prefiera una espiritualidad ajena a ese enfoque.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,28 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Hestia reúne 256 páginas dedicadas a la magia creativa y la elaboración de un grimorio. El soporte físico permite alternar la lectura con el trabajo en un cuaderno independiente y regresar a los pasajes relacionados con la creación del grimorio personal.",
+      "texto": "Está disponible en tapa blanda, práctica para consultar sus 256 páginas y volver a los ejercicios de creación del grimorio. Es un formato ligero para tenerlo a mano mientras se escribe o se prepara el propio cuaderno.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se compara con 40 Días de Viaje en Silencio con Dios: El Libro Devocional Cristiano en Español para Soltar y Sanar tus Heridas, con 92 Tarjetas Bíblicas Incluidas, de Clara Duarte, porque ambos proponen una práctica espiritual guiada. Se diferencia en el enfoque: Kate Belew habla de magia creativa y de grimorio, frente al devocional cristiano de Clara Duarte.",
       "evidencias": [
         "titulo",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9798190512571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "25d1748d097fa60e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "77776b2b6c61ab96",
+  "origen": "meta-web"
 }

@@ -4,48 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las revistas literarias, el surrealismo y las relaciones culturales entre Europa y América. Su naturaleza documental responde menos a quien busca un poemario contemporáneo de autor único o una introducción práctica a la escritura de versos.",
+      "texto": "Está orientado a lectores interesados en la historia literaria, el surrealismo y las relaciones culturales entre Europa y América. Su naturaleza facsimilar encaja menos con quienes buscan un poemario contemporáneo de autor único o una introducción elemental a la escritura poética.",
       "evidencias": [
         "titulo",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición facsimilar de Ulises consta de 408 páginas en castellano y tapa blanda. El volumen forma parte del trabajo investigador de Eva Valcárcel sobre Eugenio Granell y la presencia del surrealismo en República Dominicana, con especial atención a la actividad de la revista entre 1943 y 1947.",
+      "texto": "Ediciones Ulises recupera en formato facsimilar una publicación literaria dominicana aparecida entre 1943 y 1947. El volumen de 408 páginas, publicado en tapa blanda el 26 de octubre de 2026, se vincula al trabajo investigador de Eva Valcárcel sobre el surrealismo.",
       "evidencias": [
-        "titulo",
         "editorial",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "idioma",
         "formato_edicion",
-        "autores",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "autores"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Examina la relación entre creación literaria, vanguardias artísticas y resistencia cultural frente a la dictadura de Rafael Leónidas Trujillo. La revista reunió aportaciones de escritores como Juan Ramón Jiménez y André Breton, representativas del intercambio intelectual entre distintos ámbitos lingüísticos y geográficos.",
+      "texto": "El volumen permite estudiar el surrealismo como espacio de colaboración entre escritores europeos y americanos. También documenta la creación de una iniciativa literaria independiente frente a la política cultural de la dictadura de Rafael Leónidas Trujillo, con aportaciones de autores como Juan Ramón Jiménez y André Breton.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un soporte físico para consultar las 408 páginas de esta recuperación facsimilar. Su carácter documental permite recorrer el volumen por colaboradores y textos, además de utilizarlo como material de consulta durante el estudio de las vanguardias literarias.",
+      "texto": "La tapa blanda permite manejar las 408 páginas de esta edición facsimilar durante las consultas literarias. El soporte impreso facilita la anotación mediante marcadores y la comparación entre las distintas aportaciones de la revista.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mediodía: Revista de Sevilla. 1926-1933 (FACSIMILES), de José María Barrera López, comparte el interés por recuperar publicaciones literarias históricas. La diferencia reside en el ámbito cultural: aquella revista se vincula a un grupo literario sevillano, mientras que la edición de Eva Valcárcel documenta la colaboración internacional alrededor del surrealismo en República Dominicana.",
+      "texto": "Mediodía: Revista de Sevilla. 1926-1933 (FACSIMILES) comparte con este volumen la recuperación de publicaciones periódicas vinculadas a la renovación literaria. La diferencia reside en su ámbito cultural: José María Barrera López recupera una revista sevillana, mientras Eva Valcárcel aborda una iniciativa dominicana con participación intelectual internacional.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -55,6 +58,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "eb85b3d16d85c71a",
+  "fuente_hash": "4b0761f874c317d0",
   "origen": "chatgpt-web"
 }

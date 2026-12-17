@@ -4,27 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lucky luke 3 - en canadá: Lucky luke en canadá está dirigido al público infantil y juvenil que lee cómics y prefiere historias presentadas en formato gráfico. Sus 48 páginas lo distinguen de las novelas extensas y de los libros destinados principalmente a la lectura de texto continuo.",
+      "texto": "Para lectores de Aventuras y Humor que siguen el cómic europeo. Lucky luke 3 - en canadá: Lucky luke en canadá, de René Goscinny, es un álbum de 48 páginas en Cómic y novela gráfica. No encaja con quien busca una novela extensa o un libro sin ilustraciones.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Lucky luke 3 - en canadá: Lucky luke en canadá se publica en tapa dura, con 48 páginas en castellano. La encuadernación rígida resulta práctica para conservar un cómic infantil que se consulta varias veces y también para regalarlo en formato físico.",
+      "texto": "Solo está en Tapa dura. Con 48 páginas, la tapa dura protege mejor el dibujo y facilita la relectura y el regalo. Es el formato de edición indicado para esta entrega de Bayard Komi.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Astérix y los normandos. Edición especial comparte el mismo tipo de álbum en tapa dura y el mismo autor, aunque cambia de serie y de protagonistas. Lucky luke 1 Jesse James: Jesse James pertenece a la misma serie que Lucky luke 3 - en canadá: Lucky luke en canadá, por lo que coincide en personaje y en las 48 páginas de la edición en tapa dura, y se diferencia por la historia centrada en Jesse James frente a la centrada en Canadá.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788469646472",
+        "isbn-9791399214031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ea789f4d812040f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "beb631b2f1149097",
+  "origen": "meta-web"
 }

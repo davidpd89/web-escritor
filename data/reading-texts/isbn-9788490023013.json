@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía en castellano que buscan un volumen de extensión reducida. Sus 80 páginas permiten distribuir la lectura en sesiones breves, frente a quienes prefieren una narración extensa con personajes y una trama continuada.",
-      "evidencias": [
-        "categorias",
-        "idioma",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 80 páginas en un volumen fácil de transportar. Su extensión permite llevarlo durante los desplazamientos y alternar su lectura con obras más largas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Esto es todo comparte espacio con 100 poemas para matar el tiempo entre las lecturas destinadas al público interesado en la poesía. El primero pertenece a Juan Cobos Wilkins, mientras que el segundo reúne poemas de Manuel Vivanco y presenta una cantidad concreta de composiciones desde su título.",
+      "texto": "Encaja con lectores que buscan poesía en castellano de Juan Cobos Wilkins en una lectura breve. Sus 80 páginas permiten leerlo en una o dos sentadas y volver a algunos poemas. Quien busque una novela o un libro extenso no encontrará aquí esa experiencia.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para llevar sus 80 páginas en el bolso o la mochila. Sirve tanto para una primera lectura como para regalar poesía sin un volumen pesado. La edición es de Hiperión.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 100 poemas para matar el tiempo, de Manuel Vivanco, el formato breve de poesía en castellano. Esto es todo, de Juan Cobos Wilkins, se centra en la voz de un solo autor, mientras el otro título sugiere una selección de cien piezas. Quien quiera probar a un autor concreto empezará mejor por el primero.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9789560116741"
@@ -35,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78739c98c2aec9bf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "88c4a75182b11d5b",
+  "origen": "meta-web"
 }

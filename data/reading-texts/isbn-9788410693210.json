@@ -4,47 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En la ciudad (Lengüetas sonoras) se orienta al público infantil que muestra interés por el entorno urbano y por los libros con mecanismos sonoros. Frente a una narración extensa, plantea una aproximación breve a la ciudad mediante la observación y la interacción física.",
+      "texto": "En la ciudad (Lengüetas sonoras) encaja con público de Infantil y juvenil que reconoce vehículos, edificios y ruidos urbanos en libros cortos. No es para quien busca relato con personajes o aprendizaje enciclopédico extenso.",
       "evidencias": [
         "titulo",
         "categorias",
-        "edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "En la ciudad (Lengüetas sonoras) propone recorrer sus páginas y utilizar las lengüetas sonoras asociadas a su temática urbana. La actividad combina la exploración visual de la ciudad con la escucha y permite volver sobre los elementos del libro durante distintas sesiones.",
+      "texto": "El uso es el que anuncia Lengüetas sonoras: tirar de cada lengüeta de En la ciudad (Lengüetas sonoras) para activar el sonido de la escena. Al ser libro de cartón de 10 páginas de Todolibro Ediciones, se maneja con una mano y permite repetición inmediata.",
       "evidencias": [
         "titulo",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de En la ciudad (Lengüetas sonoras) se ofrece en tapa dura y está realizada como libro de cartón por Todolibro Ediciones. Con 10 páginas, permite alternar momentos cortos de lectura y manipulación, utilizando directamente las lengüetas sonoras del ejemplar físico.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
         "edicion",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Atlas del mundo (Atlas con sonidos), de Equipo Todolibro, comparte con En la ciudad (Lengüetas sonoras) la combinación de lugares y sonidos, pero aborda un ámbito geográfico más amplio que la ciudad. El bosque (Tira y escucha), también de Equipo Todolibro, conserva la interacción sonora y cambia el escenario urbano por un entorno natural.",
+      "modulo": "que_formato_elegir",
+      "texto": "En la ciudad (Lengüetas sonoras) de Equipo Todolibro solo figura en Tapa dura, como Libro de cartón de Todolibro Ediciones en castellano. Son 10 páginas publicadas el 2025-11-13, así que la tapa dura evita que se doblen las lengüetas sonoras, aguanta la manipulación diaria de manos pequeñas y mantiene el libro abierto para señalar vehículos y edificios sin sujetarlo.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "fecha_publicacion",
+        "idioma",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Atlas del mundo (Atlas con sonidos), de Equipo Todolibro, en la idea de libro con sonido del mismo Equipo Todolibro, pero cambia la escala de atlas a calle. Con Atlas de animales con solapas (Atlas con solapas), de Equipo Todolibro, comparte editorial y brevedad, aunque uno trabaja solapas y otro lengüetas sonoras.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410696402",
-        "isbn-9788410695702"
+        "isbn-9788410693111",
+        "isbn-9788410696402"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91120e76179cba95",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d2a74b235d0ce7ce",
+  "origen": "meta-web"
 }

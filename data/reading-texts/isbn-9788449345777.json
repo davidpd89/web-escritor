@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contra el esfuerzo: Por una pedagogía de la dedicación se dirige a lectores interesados en ensayos sobre educación y pedagogía. María Acaso y Pedagogías Invisibles abordan la dedicación desde un planteamiento ensayístico, por lo que no responde a quien busca una novela de ficción o una historia protagonizada por personajes.",
+      "texto": "Encaja con quien busca un ensayo sobre pedagogía y quiere leer a María Acaso y Pedagogías Invisibles en 224 páginas. No encaja con quien busca narrativa o un manual técnico de ejercicios.",
       "evidencias": [
-        "titulo",
+        "categorias",
         "autores",
-        "categorias"
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Contra el esfuerzo: Por una pedagogía de la dedicación está disponible en tapa blanda y Kindle. La edición física de Ediciones Paidós reúne 224 páginas en un volumen que permite consultar y señalar pasajes sobre papel; Kindle ofrece el mismo título en formato digital para leerlo desde un dispositivo compatible.",
+      "texto": "En Tapa blanda, las 224 páginas de Ediciones Paidós se llevan y subrayan con facilidad; en Kindle, el mismo texto de Contra el esfuerzo: Por una pedagogía de la dedicación se lleva entero en el móvil para consultas rápidas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), comparte la condición de ensayo en castellano y cambia de objeto y autoría. Con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1, coincide en ensayo y tapa blanda y se diferencia por tema histórico y por autor.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788431340995",
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3c9d72d36e6bee2f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d6904576cdba6543",
+  "origen": "meta-web"
 }

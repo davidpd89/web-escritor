@@ -4,45 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con integrantes de agrupaciones corales, lectores interesados en la memoria universitaria y aficionados a la historia musical. Su atención a la trayectoria de una formación concreta lo diferencia de los libros destinados al aprendizaje general del canto.",
+      "texto": "Encaja con lectores que siguen la historia de un coro universitario y buscan una obra de 308 páginas sobre música, amistad y familia. No encaja con quien busca un método de técnica vocal, porque la obra se incluye en arte y diseño y narra una trayectoria colectiva.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El libro aborda 25 años de trayectoria del Coro de la UPV desde una perspectiva musical y humana. La amistad y los vínculos familiares forman parte del planteamiento de una publicación que combina memoria colectiva e historia institucional.",
+      "texto": "Aborda 25 años de música, amistad y familia ligados al Coro de la UPV, tal como recoge el subtítulo de la obra. Lo hace desde Historia y Arte y diseño en una edición en tapa blanda de 308 páginas de Editorial Universitat Politècnica de València, incluida en arte y diseño según sinopsis editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "edicion",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece un volumen de 308 páginas dedicado a la trayectoria coral. Es un formato que permite conservar la publicación como recuerdo institucional y consultarla sin recurrir a una encuadernación rígida.",
+      "texto": "En este catálogo figura en Tapa blanda. La edición es Tapa blanda · Editorial Universitat Politècnica de València, con 308 páginas en tapa blanda, manejable para lectura seguida.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por la historia musical con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958, de Juan Antonio Prieto. Mientras este último se centra en el repertorio de zarzuelas de distintas épocas, el presente volumen aborda 25 años de actividad coral universitaria, con atención a los vínculos personales surgidos alrededor de la música.",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, que recorre imágenes históricas, este título se centra en un caso concreto musical e institucional valenciano. Con 124 zarzuelas montañesas en la cueva del olvido: Escritas entre 1853 y 1958, de Juan Antonio Prieto, comparte el interés por el patrimonio musical, pero uno recopila piezas históricas y el otro narra una historia coral de 25 años.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
+        "isbn-9791388023989",
         "isbn-9791399183030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ec5ea9deaf8ce32",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5968bebf8d775877",
+  "origen": "meta-web"
 }

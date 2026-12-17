@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la situación de Ucrania desde una perspectiva periodística e histórica. La obra de Andréi Kurkov pertenece al terreno de la no ficción y se aleja de quienes buscan una novela ambientada en un conflicto bélico o una aventura militar ficticia.",
+      "texto": "Encaja con lectores de biografías y memorias y de política y actualidad que quieren crónica directa sobre Ucrania, contada por Andréi Kurkov. No es para quien busca ficción o manual académico alejado del testimonio personal.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Debate consta de 248 páginas en tapa blanda. Su presentación física permite realizar anotaciones durante la lectura y recuperar pasajes concretos al consultar cuestiones relacionadas con la historia o la actualidad política.",
+      "texto": "Ucrania: Los años bajo el fuego (Crónica y Periodismo) está disponible en Tapa blanda de Debate, con 248 páginas. Ese volumen se lleva y subraya con facilidad y ocupa poco en la estantería.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "\"Saben que lo sé todo\": Mi vida en \"Françafrique\" comparte el enfoque de memoria y política reciente, pero desde la trastienda francesa y no desde Ucrania. Adolfo Suárez: La opción más difícil (Biografías) también es biografía con fondo político, centrada en una trayectoria individual española frente a las 248 páginas de crónica en guerra de Andréi Kurkov.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9782315023707",
+        "isbn-9788430628537"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0eeba071fc46b1dc",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

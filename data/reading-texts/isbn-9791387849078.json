@@ -1,30 +1,42 @@
 {
   "id": "isbn-9791387849078",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mamá necesita un minuto (Crianza) se dirige a lectores interesados en la maternidad, la crianza y las experiencias personales contadas mediante recursos gráficos. Por su temática y su clasificación como cómic y novela gráfica, se aleja de los manuales técnicos de educación infantil y de la narrativa de ficción.",
+      "texto": "Mamá necesita un minuto (Crianza) encaja con lectores adultos interesados en la maternidad, las experiencias personales y el humor gráfico. Su planteamiento se distancia de los manuales de crianza centrados en instrucciones y procedimientos educativos.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Mamá necesita un minuto (Crianza) se presenta en tapa blanda y reúne 304 páginas en castellano. Este formato permite consultar distintos pasajes y volver a las páginas de contenido gráfico en papel, sin depender de una pantalla.",
+      "texto": "La edición en tapa blanda reúne 304 páginas en un volumen con cubierta flexible. El soporte impreso permite consultar las viñetas y los textos directamente sobre la página, sin necesidad de un dispositivo electrónico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La Volátil Mamma Mia! (edición en español), de Agustina Guerrero, comparte con Mamá necesita un minuto (Crianza) el interés por la maternidad. Ambas propuestas permiten acercarse a esta experiencia desde perspectivas autorales diferentes, con Mary Catherine Starr al frente de la segunda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788426402035"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15bf874b99b76c90",
+  "fuente_hash": "c382bece80da6903",
   "origen": "chatgpt-web"
 }

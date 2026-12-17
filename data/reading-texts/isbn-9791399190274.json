@@ -4,27 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El título lo identifica como el n.º 2 de Fiero y Espina y encaja con lectores de fantasía que ya siguen a Juliet Marillier. Quien no haya leído el primero puede perderse referencias de saga.",
+      "texto": "Torre de espinas: Fiero y Espina, libro 2 (LA OTRA FANTASIA), de Juliet Marillier, encaja con quien sigue sagas de fantasía en castellano y busca una entrega larga; sus 520 páginas sostienen mundo y personajes. El título lo identifica como el n.º 2 de Fiero y Espina, así que no encaja con quien quiere un volumen autoconclusivo sin continuidad.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, edición de Duermevela Ediciones, sus 520 páginas corresponden a TORRE DE ESPINAS: Fiero y Espina, libro 2 (LA OTRA FANTASIA) de Juliet Marillier. Ese volumen pide marcapáginas y lectura asentada en casa, y funciona bien como regalo de saga.",
+      "texto": "Torre de espinas: Fiero y Espina, libro 2 (LA OTRA FANTASIA) solo figura en Tapa blanda, con 520 páginas que se prestan a lectura en casa y a guardar tras la lectura de saga. Sin Kindle ni audiolibro en el listado, el ejemplar físico de Duermevela Ediciones es el que concentra la experiencia.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Torre de espinas: Fiero y Espina, libro 2 (LA OTRA FANTASIA) coincide con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) en el uso de magia y escuela, pero uno es continuación de Fiero y Espina y el otro pertenece a Enseñanza Mágica Obligatoria. Con A donde te lleve el tiempo / Wherever Time Takes You comparte la fantasía como motor, aunque con distinta autoría y planteamiento.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399305517",
+        "isbn-9786073862240"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2ab41508af674de0",
+  "fuente_hash": "f561daf3743f8810",
   "origen": "meta-web"
 }

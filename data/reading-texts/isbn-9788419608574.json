@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia en castellano sobre vida marina en un libro corto de 140 páginas de Natalia Rodríguez Ruiz. No encaja con quien espera manual técnico de inteligencia artificial o libro de productividad y no le interesa el ensayo de ciencia.",
+      "texto": "Encaja con quien tenga curiosidad por la ciencia y prefiera un libro breve, de 140 páginas, para una primera aproximación. Quien busque un tratado extenso o un manual especializado encontrará aquí un texto divulgativo y corto.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial",
-        "idioma"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se ofrece en tapa blanda, con 140 páginas fáciles de anotar y de llevar fuera de casa. Al no existir otras opciones entre los formatos disponibles, la elección pasa por esa encuadernación para lectura y consulta.",
+      "texto": "Solo está en tapa blanda, un formato manejable para sus 140 páginas y cómodo para leer en casa o fuera. Su extensión lo hace fácil de terminar en pocos días.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de (IFCD0099) Inteligencia artificial generativa y mejora de la productividad (CERTIFICADOS DE PROFESIONALIDAD), que trata de inteligencia artificial y productividad, Sin aletas no hay paraíso se centra en ciencia natural. Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), que explica fenómenos con números, este libro de Natalia Rodríguez Ruiz mantiene un recorte temático marino.",
+      "texto": "Frente a 10 reglas para comprender el mundo: Cómo los números pueden explicar (y mejorar) lo que sucede (Best Seller | No Ficción), de Tim Harford, que explica el mundo desde los números, Sin aletas no hay paraíso, de Natalia Rodríguez Ruiz, aborda la ciencia desde otro tema y en 140 páginas. Frente a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, centrado en el cerebro, el libro de Rodríguez Ruiz ofrece otra materia divulgativa.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788410360860",
-        "isbn-9788466368216"
+        "isbn-9788466368216",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a09cb2a40a13555",
+  "fuente_hash": "1de4bd6d751b189e",
   "origen": "meta-web"
 }

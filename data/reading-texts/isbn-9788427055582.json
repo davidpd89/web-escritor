@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela negra interesados en los misterios ambientados en lugares de trabajo y en el ámbito editorial. La presencia de una muerte violenta lo distancia de las historias centradas exclusivamente en las aspiraciones profesionales de sus protagonistas.",
+      "texto": "Encaja con quien busca novela negra con ambiente de oficina editorial y un misterio que nace de una muerte repentina. La protagonista llega ilusionada a un nuevo puesto y se topa con un suceso que rompe sus planes. Quien prefiera historias sin fallecimientos ni tensión se sentirá fuera de este registro.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una intriga criminal dentro del sector editorial, con una becaria como protagonista. El contraste entre sus expectativas profesionales y la muerte de una escritora convierte el entorno laboral en el escenario del conflicto narrativo.",
+      "texto": "La becaria propone una lectura de misterio con arranque en el entorno laboral de una editorial. La historia gira en torno a Tessa Hale, becaria en Blackpage, y a la muerte de Jane Sterling tras tirarse desde su despacho en la editorial. La editorial la incluye en novela negra.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en rústica con solapas contiene 400 páginas y permite seguir la intriga en un ejemplar físico. Kindle ofrece una alternativa para leer durante los desplazamientos y ajustar el tamaño de letra según las preferencias personales.",
+      "texto": "La edición en tapa blanda, en rústica con solapas de Ediciones Martínez Roca, reúne las 400 páginas en un volumen manejable para leer en casa, en transporte o prestar. Su condición de novela negra con un misterio en una editorial hace que la lectura en papel facilite volver atrás y repasar pistas. En Kindle, ese mismo texto cabe entero en el móvil y permite retomar la historia en ratos cortos sin cargar con el libro.",
       "evidencias": [
         "edicion",
         "numero_paginas",
+        "categorias",
+        "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La becaria comparte con El asesinato de Roger Ackroyd (Edición especial con cantos tintados) la presencia de una muerte como elemento de intriga criminal. Álvaro Jurado sitúa el conflicto en una editorial y lo vincula a las experiencias de una becaria, mientras que la obra de Agatha Christie se inscribe en la investigación detectivesca.",
+      "texto": "Frente a El asesinato de Roger Ackroyd (Edición especial con cantos tintados), de Agatha Christie, comparte el enigma criminal y la investigación como motor. La becaria sitúa ese enigma en una editorial actual, con una becaria como protagonista, mientras la obra de Christie pertenece a la investigación detectivesca clásica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467083934"
@@ -44,6 +49,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60d2af9d5db44cb4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fb2a7179a6ddb328",
+  "origen": "meta-web"
 }

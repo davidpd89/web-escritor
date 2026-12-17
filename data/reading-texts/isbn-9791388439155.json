@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinada a lectores infantiles interesados en comprender datos y cifras mediante representaciones visuales. Su estructura enciclopédica responde a intereses de consulta y aprendizaje, más que a la búsqueda de una historia de ficción con personajes y argumento.",
+      "texto": "Encaja con niños y niñas que disfrutan de los datos y las cifras explicados con imágenes, con la Enciclopedia infográfica Britannica de Andrew Pettie y Conrad Quilty-Harper. No encaja con quien busque un relato seguido, porque aquí la lectura se organiza por datos y cifras en 336 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 336 páginas de contenido enciclopédico basado en imágenes. La encuadernación favorece su conservación como libro de consulta frecuente y permite incorporarlo a una biblioteca infantil de referencia.",
+      "texto": "Solo está disponible en tapa dura, un formato que aguanta bien la consulta repetida de sus 336 páginas y el uso en casa. Esa encuadernación también protege las imágenes cuando el libro pasa de mano en mano.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la finalidad de consulta y aprendizaje visual con Atlas de animales con solapas (Atlas con solapas). La enciclopedia aborda datos y cifras mediante infografías, mientras que el atlas concentra su contenido en los animales e incorpora solapas como elemento de interacción.",
+      "texto": "Atlas de animales con solapas (Atlas con solapas), de Equipo Todolibro, comparte el planteamiento de consulta con imágenes, pero se centra en los animales. Atlas de mitos (Myth Atlas - Spanish Edition), de Thiago de Moraes, también se apoya en la imagen para explicar sus temas, mientras que esta enciclopedia abarca datos y cifras de muchos temas.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410693111"
+        "isbn-9788410693111",
+        "isbn-9788417222208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1091825afa0ad4d4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3870d7b995796a07",
+  "origen": "meta-web"
 }

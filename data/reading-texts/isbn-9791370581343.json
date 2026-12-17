@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las aventuras de superheroínas y en recuperar etapas anteriores de sus colecciones. Sus 640 páginas se ajustan menos a quienes buscan una lectura breve o un único episodio independiente.",
+      "texto": "Encaja con quien quiere leer las aventuras de la Princesa Amazona anteriores a Crisis en tierras infinitas. Quien busque una historia autoconclusiva breve o un punto de entrada actual al personaje encontrará otra propuesta en este catálogo.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de cómic de aventuras que recopila varias entregas de Wonder Woman y de otras series relacionadas. El conjunto se sitúa en la etapa de la Princesa Amazona anterior a Crisis en tierras infinitas.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Es una recopilación extensa de aventuras de superhéroes anteriores a Crisis en tierras infinitas. Reúne publicaciones de distintas series, con los enfrentamientos de Diana contra sus adversarios como parte del contenido.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda y formato Bunko concentra 640 páginas en un solo volumen. La cubierta flexible facilita su manipulación, aunque su extensión hace más cómoda la lectura sobre una superficie de apoyo durante sesiones prolongadas.",
+      "texto": "En tapa blanda, sus 640 páginas permiten tener reunida una etapa larga en un solo tomo, aunque pesa más que una entrega corta. Es la única presentación recogida para este título, pensada para leer la etapa por orden y consultarla después.",
       "evidencias": [
-        "edicion",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Marvel essentials 49: doctor muerte. señor de latveria comparte con Dc finest. wonder woman: la leyenda de wonder woman el carácter recopilatorio y la participación de Kurt Busiek. La diferencia está en los personajes que protagonizan las respectivas colecciones y en las series originales reunidas.",
+      "texto": "Frente a Marvel essentials 49: doctor muerte. señor de latveria, que se centra en un antagonista, este tomo sigue a una heroína en una etapa clásica. Comparte con ese título la condición de recopilación amplia, aunque aquí el material abarca varias series y un número de páginas mayor.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791370581336"
@@ -44,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7578ed7d635f5ce",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a0fa1ce5a2c9c4ba",
+  "origen": "meta-web"
 }

@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emelia (CAMPOS DE GIRALUNA) se dirige a lectores de narrativa contemporánea que buscan una novela extensa en castellano. La obra de Zenón Aranda cuenta con 478 páginas y se encuadra también en el ámbito familiar. No responde a la búsqueda de una lectura breve ni de un manual práctico.",
+      "texto": "Encaja con quien busca narrativa contemporánea extensa de 478 páginas en torno a familia y crianza, con la marca CAMPOS DE GIRALUNA. No encaja con quien evita novelas largas en tapa dura o prefiere otros géneros.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Emelia (CAMPOS DE GIRALUNA) puede leerse en tapa dura o Kindle. La edición física de Editorial Letra Minúscula reúne 478 páginas y ofrece una cubierta rígida para conservar el volumen o regalarlo. Kindle permite llevar la lectura en un dispositivo compatible sin transportar el libro físico, una diferencia práctica en una obra de esta extensión.",
+      "texto": "En tapa dura, sus 478 páginas de Emelia (CAMPOS DE GIRALUNA) aguantan mejor la relectura y el regalo y quedan bien en estantería. En Kindle se lleva entero en el móvil para leer por capítulos sin cargar volumen.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "En el catálogo figura junto a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, y a 0. Elisa / Sofía.: 1 (La enciclopedia inabarcable.), de fjromero. Se parecen por ser narrativa contemporánea de autoría actual, se diferencian porque este título es una novela de 478 páginas de Zenón Aranda con foco en familia y crianza.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "numero_paginas",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9788412983401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4d99f568d14e1f10",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cb25774e7085317e",
+  "origen": "meta-web"
 }

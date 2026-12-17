@@ -4,45 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca recursos para infancia desde la neuroestimulación y el desarrollo integral. No encaja con quien espera una novela juvenil con trama, porque el título apunta a propuesta educativa.",
+      "texto": "Encaja con quien trabaja con infancia y busca favorecer el desarrollo integral a través de la neuroestimulación; quien espera ficción o un ensayo generalista sobre crianza encontrará un planteamiento más técnico y centrado.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone lectura centrada en experimentar para crecer en la infancia mediante la neuroestimulación. Es una edición en tapa blanda de Tirant Humanidades, con 128 páginas, dentro de la colección Márgenes.",
+      "texto": "Propone una lectura de manual breve, de 128 páginas, sobre desarrollo infantil desde la neuroestimulación. La editorial la incluye en Psicología y Manuales y formación, con foco en experimentar para crecer.",
       "evidencias": [
         "titulo",
-        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 128 páginas. Ese volumen breve se consulta en el aula y se lleva entre materiales de trabajo.",
+      "texto": "Está en Tapa blanda, con 128 páginas de Tirant Humanidades en castellano, publicada el 25 de noviembre de 2026. El formato ligero ocupa poco en la bolsa, permite marcar actividades de neuroestimulación y llevarlo a aula o a consulta; al ser el único disponible, no hay variante digital ni dura que comparar.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), que es ficción sobre citas, este título trabaja desarrollo infantil y neuroestimulación. Con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), que plantea cartas diarias de tono amoroso, la diferencia está en el enfoque formativo y no narrativo.",
+      "texto": "Comparado con 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia y con A mí también me duele: Violencia vicaria: Niñas, niños y adolescentes supervivientes de la violencia machista en la pareja (Biblioteca de Psicología), coincide en infancia y enfoque psicológico, pero este título de Rocío Collado Soler y otros autores se orienta a la neuroestimulación y al desarrollo integral, no a trastorno clínico ni a violencia.",
       "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9788408312604"
+        "isbn-9791388501142",
+        "isbn-9788425455070"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d496ed26f0681585",
+  "fuente_hash": "c54882349d622228",
   "origen": "meta-web"
 }

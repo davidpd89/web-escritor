@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ciencia ficción en castellano y quiere una novela extensa. Vastación, de Rosa del Desierto, con 478 páginas, se mueve dentro de la ciencia ficción y no encaja con quien busque un manual formativo o un tratado jurídico.",
+      "texto": "Vastación encaja con lectores de ciencia ficción que buscan una lectura de extensión considerable. Sus 478 páginas se alejan de las preferencias de quienes buscan relatos breves o lecturas que puedan terminar en pocas sesiones.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 478 páginas en edición de Grupo Editorial Círculo Rojo SL. La tapa blanda aligera un volumen largo para lectura continuada y para llevarlo fuera de casa.",
+      "texto": "La edición en tapa blanda permite leer las 478 páginas en un volumen con cubiertas flexibles. Es un formato práctico para distribuir la lectura en varias sesiones sin el peso adicional de una encuadernación rígida.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "1984 (Austral Mínima), de George Orwell, es distopía clásica que comparte género de ciencia ficción con Vastación, de Rosa del Desierto, pero con autoría y contexto histórico distintos. 1984 (edición especial limitada con cantos tintados) mantiene ese mismo universo de control y vigilancia, mientras Vastación propone otra voz contemporánea dentro de la ciencia ficción.",
+      "texto": "Vastación comparte el ámbito de la ciencia ficción con 1984 (edición especial limitada con cantos tintados), de George Orwell. Mientras esta última presenta una sociedad sometida a la vigilancia y al control del pensamiento, Vastación ofrece una alternativa de distinta autoría en una edición convencional de tapa blanda.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
+        "formatos_disponibles",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445021248",
         "isbn-9788491058298"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5bc0da1e37902dc5",
-  "origen": "meta-web"
+  "fuente_hash": "3758af574570e263",
+  "origen": "chatgpt-web"
 }

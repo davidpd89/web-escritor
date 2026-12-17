@@ -1,49 +1,49 @@
 {
   "id": "isbn-9791370385705",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien estudia o trabaja cultura, territorio y turismo en Iberoamérica y quiere una visión colectiva firmada por José Juan Cano Delgado y otros autores. No encaja con quien busca una guía de viaje práctica o una novela, porque es un ensayo de 214 páginas.",
+      "texto": "Encaja con lectores interesados en el patrimonio cultural y su relación con la actividad turística y el territorio. Su objeto de estudio se distancia de las guías de viaje destinadas a organizar visitas o seleccionar destinos vacacionales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda patrimonio vivo desde la relación entre cultura, territorio y turismo en Iberoamérica, como recoge su título. El enfoque es coral y académico, con diez autores y edición de Tirant Humanidades.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de ensayo centrada en las relaciones entre cultura, patrimonio y turismo en Iberoamérica. La autoría colectiva y la delimitación geográfica distinguen esta obra de una narración personal sobre experiencias de viaje.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible en Tapa blanda, con 214 páginas. Ese formato facilita llevarlo a clase o a campo y tomar notas al margen.",
+      "texto": "Sus 214 páginas se presentan en una edición en tapa blanda. El soporte físico facilita la consulta en contextos de estudio, con espacio para señalar pasajes y relacionar las cuestiones culturales, territoriales y turísticas durante la lectura.",
       "evidencias": [
+        "numero_paginas",
         "formatos_disponibles",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con \"Por mi raza hablará el espíritu” :palabra y territorio en los textos coloniales: 31 (Parecos y australes. Ensayos de Cultura de la Colonia) comparte el interés por palabra y territorio, pero este libro lo centra en cultura, territorio y turismo en Iberoamérica. Frente a (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano), que trata metafísica y filosofía del lenguaje, aquí el objeto es patrimonio vivo.",
+      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital la orientación hacia ámbitos de conocimiento especializados. El libro de María José Rivas aborda la gestión profesional y la digitalización, mientras que esta obra colectiva se ocupa del patrimonio, la cultura y el turismo en Iberoamérica.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788491925422",
-        "isbn-9788431341046"
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "901a65eebad97e7f",
-  "origen": "meta-web"
+  "fuente_hash": "e764f4d12d735bb1",
+  "origen": "chatgpt-web"
 }

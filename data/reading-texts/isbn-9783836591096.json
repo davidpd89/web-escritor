@@ -4,22 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un volumen de fotografía de carreras de caballos de Neil Leifer, publicado por Taschen en castellano. No encaja con quien busca una novela o un manual técnico, porque la editorial lo incluye en arte y diseño y ocio y tiempo libre.",
+      "texto": "Encaja con quien disfruta del arte y diseño y del ocio y tiempo libre en torno a la fotografía de carreras. No encaja con quien busque una novela o un manual práctico, porque Neil Leifer. Horse Racing, de Neil Leifer, es una obra visual en castellano de 292 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 292 páginas ofrecen el formato habitual de Taschen para visualización de imágenes a doble página y para regalo. Al ser la única presentación disponible, es la opción para consulta en mesa y para archivo.",
+      "texto": "En tapa blanda, sus 292 páginas ofrecen un volumen manejable para mesa y consulta visual repetida. Al ser el único entre los formatos disponibles, concentra toda la edición de Taschen en ese soporte.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Aprender a dibujar Manga y Anime como un Pro: Como dibujar Manga - Aprende a dibujar paso a paso (regalos anime) es aprendizaje paso a paso del dibujo, mientras Neil Leifer. Horse Racing es fotografía documental. Arte en 15 minutos. Dibujo a tinta: Aprende a dibujar con tinta y plumilla en seis pasos o menos también es didáctico de técnica, a diferencia del enfoque de archivo de Neil Leifer.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9783989294202",
+        "isbn-9788425236266"
       ]
     }
   ],

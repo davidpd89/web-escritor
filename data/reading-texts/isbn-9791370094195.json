@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía de aventuras y relatos largos en la línea Runas de Joe Abercrombie. No encaja con quien quiere lecturas breves o alejadas de la fantasía, porque son 684 páginas en castellano.",
+      "texto": "Encaja con quien sigue a Joe Abercrombie en La voz de las espadas (Runas) y quiere fantasía con aventuras en formato largo de 684 páginas. No encaja con quien evita las novelas extensas y prefiere relatos breves.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,8 +14,10 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 684 páginas quedan protegidas y sirven para relectura y estantería; en Kindle permite llevar el volumen completo en el móvil y buscar nombres. La edición es de Alianza Editorial.",
+      "texto": "Está en Tapa dura con 684 páginas y en Kindle en la edición de Alianza Editorial de La voz de las espadas (Runas). La tapa dura de 684 páginas de Joe Abercrombie aguanta bien la relectura y el préstamo y queda sólida para regalo; en Kindle se lleva entero en el móvil y permite buscar nombres y continuar sin cargar peso.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
@@ -24,20 +26,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Tierras Rojas (Runas) comparte autor, Joe Abercrombie, y sello Runas, aunque es otra historia dentro del mismo universo. Con Antes de que los cuelguen (Runas) coincide también en autor y colección, pero es la continuación directa de La voz de las espadas, no un título independiente.",
+      "texto": "Con Antes de que los cuelguen (Runas), del mismo Joe Abercrombie, comparte mundo y autoría, pero La voz de las espadas (Runas) abre la serie y tiene 684 páginas en tapa dura. Frente a Tierras Rojas (Runas), mantiene la fantasía de Abercrombie, aunque uno pertenece al ciclo de Runas y el otro explora otro escenario dentro de su obra.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9791370092634",
-        "isbn-9791370094218"
+        "isbn-9791370094218",
+        "isbn-9791370092634"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d31a340e44ea373",
+  "fuente_hash": "57a313bfa7965b3a",
   "origen": "meta-web"
 }

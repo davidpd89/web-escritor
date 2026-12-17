@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la influencia de los libros sobre su manera de pensar y comprender la realidad. Se aleja de quienes buscan una historia de ficción o un manual con ejercicios para desarrollar el hábito lector.",
+      "texto": "Un laberinto propio: La lectura como conversación con la vida: 177 (El Ojo del Tiempo) de Luis González encaja con quien disfruta Ensayo sobre literatura, música y ciudades que configuran una forma de comprender el mundo. No encaja con quien busca ficción o manual técnico, porque es un itinerario personal sobre beneficios de la lectura.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Luis González examina la relación entre la lectura, la creatividad, el pensamiento crítico y el bienestar personal. Su enfoque combina reflexiones sobre literatura y música con recuerdos propios y encuentros con figuras del ámbito literario.",
+      "texto": "Aborda el papel de la lectura en la vida a partir de un recorrido por literatura, música, ciudades y paisajes que han configurado al autor. Presenta la lectura como recurso humano que une dedicación y disfrute y que apoya la imaginación, el análisis y la salud.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 400 páginas que permite subrayar y anotar las reflexiones del autor. Kindle facilita la consulta de pasajes concretos mediante búsquedas y marcadores digitales, además de permitir la lectura desde el móvil.",
+      "texto": "Está en tapa blanda con 400 páginas en edición de Ediciones Siruela, formato que aguanta anotaciones a lo largo del recorrido. En Kindle, esas 400 páginas se llevan completas en el móvil para retomar capítulos entre lecturas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano) el interés por cuestiones relacionadas con el pensamiento y la expresión humana. Mientras ese volumen aborda problemas metafísicos y lingüísticos, Luis González examina la influencia de la lectura sobre la creatividad y la comprensión de la experiencia personal.",
+      "texto": "Frente a (A.L. I) Kant y la filosofía trascendental: Fenómeno y trascendencia en Kant. Estudios sobre filosofía trascendental: 1 (Obras Selectas Alejandro Llano), Un laberinto propio: La lectura como conversación con la vida: 177 (El Ojo del Tiempo) comparte Filosofía pero uno se centra en Kant y el otro en un recorrido por literatura, música, ciudades y paisajes. Con 100 Mitos de la historia de México 1 / 100 Myths of the History of Mexico 1 la diferencia es de ámbito: mitos históricos de México frente a ensayo sobre lectura como conversación con la vida.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9788431340995",
+        "isbn-9786073848442"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "018f4c784a2f638a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

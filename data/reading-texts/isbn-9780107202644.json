@@ -3,27 +3,33 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "El secreto del rey cuervo (Maeva noir) se dirige a lectores de misterio, thriller y narrativa contemporánea. Sus 352 páginas permiten abordar una novela de extensión intermedia, mientras que quienes buscan principalmente fantasía o romance encontrarán aquí una clasificación de género diferente.",
+      "modulo": "que_formato_elegir",
+      "texto": "En Tapa blanda, El secreto del rey cuervo (Maeva noir) ofrece 352 páginas en edición de Ediciones Maeva, con cuerpo suficiente para una investigación larga y lomo que aguanta el uso. Al figurar solo Tapa blanda entre los formatos disponibles, es el soporte para leer, guardar y prestar.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "El secreto del rey cuervo (Maeva noir) se ofrece en tapa blanda, con 352 páginas en castellano. La cubierta flexible facilita manejar el libro durante la lectura y guardarlo en una bolsa, mientras que su extensión resulta más cómoda de transportar que la de un volumen de muchas más páginas.",
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con 25 días hasta Navidad, de Per Jacobsen, El secreto del rey cuervo (Maeva noir) comparte la adscripción a Misterio y thriller y se separa por colección y autoría de Griffiths Elly. Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, coincide en estar en tapa blanda y se diferencia por tono y público del thriller frente a la novela romántica.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "formatos_disponibles"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "930e593efbc486f1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "365e1db4782c6478",
+  "origen": "meta-web"
 }

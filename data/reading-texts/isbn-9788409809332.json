@@ -4,22 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores jóvenes que disfrutan resolviendo enigmas, interpretando mensajes y relacionando pistas. Su estructura participativa exige una implicación distinta de la lectura convencional de una novela de ciencia ficción.",
+      "texto": "Encaja con quien quiere resolver diez misiones de misterio e ingenio a bordo de la Nimbo, examinando registros y descifrando mensajes, con tres pruebas por misión. No encaja con quien espera una novela tradicional, porque Nimbo. Expedientes orbitales: Diez misiones de misterio e ingenio en el espacio propone anotar deducciones y consultar ayudas y soluciones.",
       "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura funciona como una actividad de investigación ambientada en el espacio, organizada en diez misiones con tres pruebas por misión. El lector puede registrar sus conclusiones, recurrir a las ayudas y contrastar después sus deducciones con las soluciones.",
-      "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone diez misiones a bordo de la Nimbo donde el lector revisa registros, interpreta mensajes y enlaza pistas para entender averías. Cada misión trae tres pruebas y hueco para anotar deducciones, con ayudas si se atasca y archivo de soluciones para comprobar respuestas, en 160 páginas.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 160 páginas y permite realizar las actividades directamente sobre el papel. Los espacios reservados para escribir deducciones hacen que el formato físico tenga una función práctica durante la resolución de las pruebas.",
+      "texto": "En tapa blanda, las 160 páginas aguantan el uso con lápiz para anotar deducciones en cada misión. Al ser el único formato disponible, se guarda y se presta sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -28,19 +31,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) el entretenimiento basado en la resolución de enigmas. La diferencia está en la ambientación espacial y la organización por misiones del libro de Sergio Montealegre González, frente al planteamiento de casos breves del otro título.",
+      "texto": "Se parece a 100 juegos divertidos - el fútbol, de BALLON, y a 100 juegos divertidos- princesas y unicornios, de BALLON, en que los tres proponen actividades de ocio y aficiones con pruebas para resolver. Se diferencia porque Nimbo. Expedientes orbitales: Diez misiones de misterio e ingenio en el espacio plantea diez misiones de misterio e ingenio en el espacio con registros y mensajes, y no juegos temáticos de fútbol o princesas.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419982919"
+        "isbn-9789403239484",
+        "isbn-9789403239460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "b53856e2c92a835d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

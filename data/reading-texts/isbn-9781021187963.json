@@ -4,49 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la poesía amorosa y las composiciones organizadas en cantos. Su estructura responde a una experiencia literaria distinta de la que busca quien prefiere una historia romántica desarrollada en prosa.",
+      "texto": "Encaja con lectores que buscan poesía en castellano de Ramón de Campoamor y que prefieren un poema articulado en tres cantos. No encaja con quien busque novela o un texto extenso, porque esta edición consta de 64 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Legare Street Press publicó esta edición en julio de 2023, en castellano y con encuadernación en tapa blanda. Sus 64 páginas contienen una composición poética organizada en tres cantos.",
+      "texto": "La versión que firma Legare Street Press ofrece el poema en castellano y en tapa blanda, con salida el 2023-07-18. El Amor Y El Rio Piedra, de Ramón de Campoamor, Poema En Tres Cantos; se presenta aquí en 64 páginas.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
+        "edicion",
         "fecha_publicacion",
-        "idioma",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 64 páginas, una extensión que facilita su transporte y la lectura en sesiones breves. El soporte físico permite señalar versos y regresar a determinados pasajes del poema.",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer las 64 páginas de una sentada o en varias lecturas cortas. Su tamaño reducido lo hace fácil de llevar y de guardar junto a otros libros de poesía.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte género literario con 100 poemas para matar el tiempo, de Manuel Vivanco. Frente a una recopilación de poemas, este libro presenta una única composición poética distribuida en tres cantos y centrada en el amor.",
+      "texto": "Se acerca a 100 poemas para matar el tiempo, de Manuel Vivanco, por compartir la forma breve y la lectura de poemas sueltos. Se diferencia de (B)andadas, de David Rejas Plazas, porque aquí el autor es Ramón de Campoamor y el texto se organiza como poema en tres cantos.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd554f0aa0777388",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f38648fcbf08f442",
+  "origen": "meta-web"
 }

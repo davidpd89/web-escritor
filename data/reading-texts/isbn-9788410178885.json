@@ -1,29 +1,43 @@
 {
   "id": "isbn-9788410178885",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cómo hablar de la muerte a los niños: 365 (Libros del Asteroide) está dirigido a quienes buscan una lectura ensayística sobre cómo abordar la muerte con los niños. Su tema lo diferencia de los libros de ficción infantil y de los manuales de actividades escolares; está firmado por Delphine Horvilleur.",
+      "texto": "Encaja con adultos que necesitan hablar de la muerte a los niños y buscan una orientación breve de Delphine Horvilleur. Quien busque un libro para que lo lea directamente un niño o un tratado extenso puede no encontrar aquí lo que espera.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Cómo hablar de la muerte a los niños: 365 (Libros del Asteroide) cuenta con una edición en tapa blanda de 104 páginas. El volumen de Libros del Asteroide tiene una extensión breve para leerlo en papel, transportarlo o volver a consultar sus páginas cuando surja una conversación sobre el tema.",
+      "texto": "La edición disponible es en tapa blanda, con 104 páginas, fácil de leer en una o dos sesiones y de consultar antes de una conversación delicada. Su brevedad la hace manejable para releer el pasaje que se necesite en cada momento.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cómo criar jóvenes de fe sólida: Ideas diarias para edificar sobre convicciones firmes, de Kara Powell, Chap Clark, este libro de Delphine Horvilleur aborda un tema concreto de crianza, la muerte, en 104 páginas. Frente a Padres centrados en el evangelio (La vida centrada en el evangelio), de Rose Marie Miller, Deborah Harrell, Jack Klumpenhower, comparte el destinatario adulto, pero con otro enfoque y otra autora.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9780829760774",
+        "isbn-9781955182843"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00d3f643a86b9b53",
-  "origen": "chatgpt-web"
+  "fuente_hash": "99b027fbca85b352",
+  "origen": "meta-web"
 }

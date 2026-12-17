@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Stan Lee: Una vida entre viñetas se orienta a lectores interesados en la figura de Stan Lee y en los libros de ensayo relacionados con el mundo de las viñetas. Por su planteamiento ensayístico, se aleja de quienes buscan una aventura de ficción contada mediante una sucesión de historietas.",
+      "texto": "Stan Lee: Una vida entre viñetas encaja con lectores interesados en las biografías de figuras vinculadas al mundo del cómic. Su planteamiento biográfico se aleja de lo que busca quien prefiere leer historietas de ficción o aprender técnicas de dibujo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Stan Lee: Una vida entre viñetas cuenta con una edición en tapa dura de 256 páginas, publicada por Plan B Publicaciones, S.l. Su encuadernación rígida permite conservar el ensayo en una biblioteca personal y facilita su presentación como regalo para lectores interesados en el tema.",
+      "texto": "La edición en tapa dura de Stan Lee: Una vida entre viñetas resulta adecuada para conservar el volumen en una biblioteca dedicada al cómic. Sus 256 páginas permiten repartir la lectura en varias sesiones, mientras que la encuadernación favorece su conservación.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "formatos_disponibles",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Stan Lee: Una vida entre viñetas comparte con Algo que sirva como luz: Supersubmarina: la historia de cuatro amigos que vivieron el éxito y la tragedia (Best Seller | Ficción) el interés por las trayectorias personales dentro de la cultura. El primero se centra en una figura vinculada al cómic, mientras que el segundo aborda la historia colectiva de cuatro amigos en el ámbito musical.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788466388597"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8a5d66924c393cd2",
+  "fuente_hash": "2ed1356b00a16db2",
   "origen": "chatgpt-web"
 }

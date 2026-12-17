@@ -4,28 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuando la herida se transforma en camino, de José María Pardo Sáenz, encaja con lectores que buscan un texto breve de Desarrollo personal situado también en Psicología y Religión y espiritualidad. No es para quien quiere manual clínico o novela, porque son 180 páginas de ensayo reflexivo en tapa blanda.",
+      "texto": "Encaja con lectores adultos interesados en reflexionar sobre el sufrimiento y su transformación desde una perspectiva filosófica. Su planteamiento ensayístico responde a intereses distintos de quienes buscan un manual clínico de psicología o una novela centrada en conflictos emocionales.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está disponible en tapa blanda, con 180 páginas que se leen en pocas sesiones y se prestan con facilidad. El formato de Editorial Dykinson, S.l. facilita anotar al margen y retomarlo como lectura de consulta breve.",
+      "texto": "La tapa blanda permite transportar este ensayo de 180 páginas y alternar la lectura con momentos de reflexión personal. Su extensión facilita distribuir el contenido en sesiones breves, tanto en casa como durante los desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte el interés por la transformación del sufrimiento con Los dones salvajes del dolor: Rituales de renovación para acompañar la pérdida y recuperar la plenitud del alma (Autoconocimiento), de Francis Weller. Mientras este último centra su propuesta en los rituales vinculados a la pérdida, Cuando la herida se transforma en camino, de José María Pardo Sáenz, se sitúa en el terreno del ensayo filosófico.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788411193436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2984df7ccfa386de",
-  "origen": "meta-web"
+  "fuente_hash": "6c6bdb736b4d29af",
+  "origen": "chatgpt-web"
 }

@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de fantasía que buscan sueños como conflicto central, con No abras los ojos: Si a ti también te atormenta un sueño (Crónicas de Lethen), de Sra. Fa Mallouk. Encaja si gusta la fantasía con tono inquietante; no encaja con quien evita historias centradas en pesadillas.",
+      "texto": "No abras los ojos: Si a ti también te atormenta un sueño (Crónicas de Lethen), de Sra. Fa Mallouk, encaja con quien busca fantasía con marca de saga Crónicas de Lethen. Con 253 páginas en castellano, pide lectores de ciclos fantásticos; quien evite la fantasía o busque solo manual no encontrará aquí su lectura.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda y en Kindle, con 253 páginas. La Tapa blanda de Fa Mallouk sostiene bien la lectura continuada de Crónicas de Lethen; Kindle deja llevar el libro en el móvil y avanzar entre capítulos cortos.",
+      "texto": "Está en Tapa blanda y Kindle y edición Tapa blanda · Fa Mallouk. En tapa blanda, sus 253 páginas se regalan y se anotan fácil; en Kindle se lleva entero en el móvil para leer por la noche sin peso.",
       "evidencias": [
         "formatos_disponibles",
+        "formato_edicion",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, que es entrega 9 de enseñanza mágica, No abras los ojos: Si a ti también te atormenta un sueño (Crónicas de Lethen), de Sra. Fa Mallouk, comparte escuela fantástica pero desde otras crónicas y con 253 páginas. A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte, también es serie numerada, pero desde danza y brujo y no desde sueño atormentado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788410558595",
+        "isbn-9791399305517"
       ]
     }
   ],

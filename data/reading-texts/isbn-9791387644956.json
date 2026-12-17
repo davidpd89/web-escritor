@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en la literatura dramática del siglo XX y el humor teatral. Su naturaleza escénica la distingue de las novelas humorísticas y de las lecturas destinadas a quienes prefieren una narración convencional.",
+      "texto": "Encaja con quien quiere leer Teatro en castellano de Ramón María del Valle-Inclán, en este caso Los cuernos de don Friolera: 063 (VdB Teatro SIGLO XX). No encaja con quien busca narrativa o solo Humor sin estructura dramática.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 122 páginas en un volumen manejable para la lectura individual o el estudio teatral. La encuadernación facilita el transporte y permite incorporar anotaciones durante la lectura del texto dramático.",
+      "texto": "Solo consta en Tapa blanda, con 122 páginas en la edición de Uvedebe. Ese formato ligero facilita llevarlo a clase, anotar y trabajar el texto.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con SONATA DE OTOÑO: Memorias del Marqués de Bradomín (Facsímiles), del mismo Ramón María del Valle-Inclán, que mantiene la autoría pero cambia de Teatro a memorias noveladas. Con Del teatro y otros males que acechan en los corrales: 26 (Pigmalión Candilejas) comparte el interés por el Teatro, aunque este último es ensayo sobre la escena y no una pieza dramática.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788418567926",
+        "isbn-9788419370396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "051513b8163ae957",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

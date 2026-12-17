@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien imparte Enseñar Educación Física en 4.º de ESO: programación, metodología y situaciones prácticas y necesita organizar el curso. No encaja con quien busca novela o divulgación general, porque es un manual de 72 páginas centrado en la asignatura.",
+      "texto": "Encaja con docentes de Educación Física que preparan clases para 4.º de ESO y necesitan programación, metodología y situaciones prácticas. No encaja con quien busque ejercicios para practicar por su cuenta sin enfoque docente.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece únicamente en tapa blanda y suma 72 páginas, un tamaño que cabe en la mochila del profesor. Al estar en castellano resulta práctico para anotar y revisar la programación entre clase y clase.",
+      "texto": "Solo está disponible en tapa blanda, un formato práctico para llevar las 72 páginas al centro y consultar la programación entre clases. Su extensión breve facilita repasar la metodología y las situaciones prácticas de 4.º de ESO.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "idioma"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA) y a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, comparte el carácter de manual técnico. Se diferencia porque Enseñar Educación Física en 4.º de ESO: programación, metodología y situaciones prácticas, de José Miras Milla, trata didáctica específica de secundaria, no fiscalidad ni empresa.",
+      "texto": "En este catálogo, (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte el carácter formativo y la atención a nuevas metodologías, pero se dirige a la gestión del talento y no a la Educación Física. (ADGD349PO) Programa avanzado en transformación digital también es formación sobre transformación digital, sin la programación ni las situaciones prácticas para 4.º de ESO.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "30873ef221faa341",
+  "fuente_hash": "31d2fa38e7659570",
   "origen": "meta-web"
 }

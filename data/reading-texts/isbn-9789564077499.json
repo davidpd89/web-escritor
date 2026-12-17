@@ -1,30 +1,44 @@
 {
   "id": "isbn-9789564077499",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El individuo Contra El Estado se dirige a lectores interesados en cuestiones jurídicas y en la relación entre las personas y el poder estatal. Por su temática y su extensión de 110 páginas, se diferencia tanto de una novela de entretenimiento como de un manual jurídico de gran volumen.",
+      "texto": "Es para quien quiere un texto breve de pensamiento político y jurídico de Herbert Spencer. No encaja con quien busca novela o guía práctica, porque El individuo Contra El Estado figura en Ensayo y consta de 110 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El individuo Contra El Estado se publica en tapa blanda, en una edición identificada como Bunko por Ediciones Olejnik. Sus 110 páginas en castellano permiten manejar un volumen relativamente breve para la lectura y la consulta en papel.",
+      "texto": "La opción registrada es Tapa blanda, con 110 páginas en edición de Ediciones Olejnik. Ese formato de El individuo Contra El Estado permite lectura rápida y anotación, acorde a su extensión de 110 páginas.",
       "evidencias": [
-        "titulo",
-        "edicion",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Conecta directamente con Obras Filosóficas De Spencer..., de Herbert Spencer, por compartir autoría y enfoque filosófico. Frente a El individuo y la libertad, de Georg Simmel, ambos tratan el individuo ante lo colectivo, pero uno es de Herbert Spencer y el otro de Georg Simmel, con 110 páginas frente a otro desarrollo.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9781021214843",
+        "isbn-9791370330712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d10a7cda14f47cc9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b6bd3472c487b92a",
+  "origen": "meta-web"
 }

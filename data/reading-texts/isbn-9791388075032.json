@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en los descubrimientos científicos y su influencia en el desarrollo del conocimiento. Su perspectiva histórica responde menos a las necesidades de quienes buscan un manual de ejercicios de física nuclear.",
+      "texto": "Está orientado a lectores interesados en la historia de los descubrimientos científicos y en los orígenes de la física nuclear. Su enfoque histórico y divulgativo responde a intereses distintos de los de quien busca un manual de ejercicios o cálculos especializados.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El tema central es el descubrimiento de la radiactividad y su repercusión en la evolución de la física nuclear. José Luis Gutiérrez Villanueva aborda esta materia desde la historia de la ciencia y su relación con el conocimiento contemporáneo.",
+      "texto": "El tema central es la historia de la radiactividad y su influencia en la evolución del conocimiento científico. El enfoque relaciona este descubrimiento con el nacimiento de la física nuclear y las transformaciones posteriores de la ciencia.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 272 páginas se presentan en tapa blanda, un formato adecuado para repartir la lectura en varias sesiones. El soporte impreso permite marcar pasajes y volver a las explicaciones científicas durante la consulta.",
+      "texto": "La edición en tapa blanda contiene 272 páginas, una extensión que permite distribuir la lectura en varias sesiones. El formato impreso facilita marcar referencias y volver sobre las explicaciones científicas que susciten mayor interés.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Breve Historia de la alquimia: Desde el fuego sagrado a la ciencia moderna comparte el interés por los antecedentes del conocimiento científico actual. La diferencia está en la disciplina estudiada: el desarrollo de la química en aquel libro y la radiactividad como antecedente de la física nuclear en este.",
+      "texto": "Comparte con Breve Historia de la alquimia: Desde el fuego sagrado a la ciencia moderna el interés por los antecedentes históricos del conocimiento científico. José Luis Gutiérrez Villanueva centra su obra en la radiactividad y la física nuclear, mientras que Luis Claret examina la contribución de la alquimia al desarrollo de la química moderna.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788413055473"
@@ -42,6 +43,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2f4fda143139bdd",
+  "fuente_hash": "72a6e4d626e6ae8e",
   "origen": "chatgpt-web"
 }

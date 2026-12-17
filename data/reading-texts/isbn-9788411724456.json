@@ -4,44 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a estudiantes de arte, artistas y lectores interesados en comprender los fundamentos de la composición visual. Su orientación teórica lo distingue de los libros dedicados a enseñar técnicas pictóricas mediante ejercicios prácticos.",
+      "texto": "Encaja con lectores interesados en arte abstracto que quieran entender cómo funcionan el punto, la línea y el plano en una composición. No encaja con quien busca una biografía de Wassily Kandinsky o un manual de técnicas de pintura paso a paso.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Wassily Kandinsky propone una lectura teórica sobre los fundamentos del arte abstracto. Examina cómo la disposición y orientación de los elementos gráficos producen sensaciones de movimiento o equilibrio, y establece relaciones con otras disciplinas artísticas.",
+      "texto": "Propone una lectura de teoría del arte centrada en punto, línea y plano como fuerzas que crean tensiones y direcciones. Punto y línea sobre el plano (ESTUDIOS Y DOCUMENTOS), de Wassily Kandinsky, conecta ese análisis con música, danza, arquitectura, poesía y naturaleza para entender la composición abstracta.",
       "evidencias": [
+        "titulo",
         "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 224 páginas. El soporte físico permite subrayar conceptos sobre composición, añadir anotaciones personales y regresar a los análisis de los elementos gráficos durante el estudio de la obra.",
+      "texto": "Circula en Tapa blanda con 224 páginas, un volumen breve que cabe en la mochila para consultar en el museo o en clase. Al estar solo en ese soporte, sirve para lectura anotada y para llevarlo a exposiciones.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por las manifestaciones visuales con 100 fotografías que remueven la conciencia, de Varios autores. Este último reúne imágenes vinculadas a la historia contemporánea, mientras Wassily Kandinsky estudia los principios formales que intervienen en la composición artística.",
+      "texto": "Se acerca a 100 historias breves sobre diseño, de Cristóbal Páez, porque ambos tratan forma y composición desde ejemplos concretos, pero el de Wassily Kandinsky se centra en el lenguaje abstracto del punto y la línea. Se diferencia de 100 fotografías que remueven la conciencia, de Varios autores, que trabaja con imagen documental, mientras Punto y línea sobre el plano (ESTUDIOS Y DOCUMENTOS) analiza la estructura interna de la forma.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791388023989",
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cf2c0e032332cb09",
-  "origen": "chatgpt-web"
+  "fuente_hash": "534063829ded8424",
+  "origen": "meta-web"
 }

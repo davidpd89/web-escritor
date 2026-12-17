@@ -4,43 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos de novela gráfica interesados en la delincuencia organizada y las tradiciones artesanales japonesas. Quienes busquen una aproximación exclusivamente cultural al tatuaje encontrarán también una trama marcada por las agresiones y el peligro criminal.",
+      "texto": "Encaja con quien lee cómic ambientado en el Japón actual y quiere seguir a Yoshi mientras aprende el oficio del tatuaje manual con un maestro paciente. No encaja con quien busca un manual de tatuaje, porque la técnica aparece dentro de una historia en la que el joven debe tratar con clientes de la Yakuza.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina el thriller criminal con una historia de aprendizaje artesanal ambientada en el Japón contemporáneo. La formación de un joven tatuador permite abordar el contraste entre la disciplina de un oficio tradicional y las amenazas asociadas a la delincuencia organizada.",
+      "texto": "Tebori obra completa reúne los tres volúmenes de la obra en un pack, con 160 páginas en tapa dura. La lectura propone el aprendizaje paciente de un oficio artesanal preciso y el encargo posterior de tratar con clientes discretos y peligrosos.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación en tapa dura reúne los tres volúmenes de la obra en un mismo pack. Permite adquirir la historia completa de una vez y disponer de una encuadernación rígida para conservar los ejemplares y releerlos.",
+      "texto": "Solo está disponible en tapa dura, en edición de Diabolo Ediciones, con 160 páginas. Ese formato conviene para tener juntos los tres volúmenes y para el regalo de navidades que menciona la edición.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "American Caper nº 01: 1 (Thriller) comparte con Tebori obra completa el interés por la ficción criminal. La particularidad de Tebori obra completa reside en su ambientación japonesa y en el vínculo entre el aprendizaje del tatuaje tradicional y la delincuencia organizada.",
+      "texto": "Amber Blake. Edición integral (Súper BD) también presenta una edición integral en cómic, aunque parte de una infancia abandonada y de una institución que ocultaba abusos y explotación. Tebori obra completa se diferencia por situarse en el Japón actual y por girar en torno al aprendizaje del tatuaje manual y al trato con la Yakuza.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491738107"
+        "isbn-9791388003592"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1f59f0f773070baa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c7c5ac044fdf82bc",
+  "origen": "meta-web"
 }

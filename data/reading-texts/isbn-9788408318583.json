@@ -4,55 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien lee romance y sigue a Jade Presley en saga, con el título La lista negra: La lista 1. La lista negra. Edición con cantos tintados (Ficción) que lo marca como primera entrega. No encaja con quien prefiere autoconclusivos breves, porque son 592 páginas en tapa dura de Crossbooks pensadas para continuar.",
+      "texto": "Encaja con lectores que buscan novelas donde la fantasía comparte protagonismo con las relaciones románticas. Sus 592 páginas responden a una preferencia por lecturas extensas, frente a quienes buscan historias breves o fantasía sin componente amoroso.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es la de Crossbooks en tapa dura con cantos tintados, que la distingue de una rústica sin cantos. Consta de 592 páginas y salió el 29 de abril de 2026; el título lo identifica como el n.º 1 de La lista.",
+      "texto": "La edición de Crossbooks combina la encuadernación en tapa dura con los cantos tintados, un acabado decorativo aplicado a los bordes de las páginas. Contiene 592 páginas en castellano y el título lo identifica como el n.º 1 de La lista.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "formato_edicion",
         "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura con cantos tintados, sus 592 páginas de La lista negra: La lista 1. La lista negra. Edición con cantos tintados (Ficción) aguantan mejor la relectura y lucen en estantería para regalo. Según los formatos disponibles, este ISBN solo circula en tapa dura.",
+      "texto": "La tapa dura ofrece una cubierta rígida que protege el volumen durante la lectura y su conservación en la estantería. Con 592 páginas y cantos tintados, presenta unas características físicas orientadas también al coleccionismo, aunque resulta menos manejable para leer durante los desplazamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "formato_edicion",
-        "edicion"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La lista de los Reyes: La lista 2. La lista de los Reyes. Edición con cantos tintados (Ficción) es la continuación directa de la misma autora, Jade Presley, y también en tapa dura con cantos tintados. 10 citas a ciegas (Ficción) comparte el terreno del romance, pero como título independiente y no como parte de La lista.",
+      "texto": "Comparte autora y colección con La lista de los Reyes: La lista 2. La lista de los Reyes. Edición con cantos tintados (Ficción). Ambos volúmenes presentan el mismo tipo de acabado decorativo, pero sus títulos los identifican como entregas distintas de La lista.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408327769",
-        "isbn-9788408234401"
+        "isbn-9788408327769"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f553f5f1c7c692a0",
-  "origen": "meta-web"
+  "fuente_hash": "8c22aac677f2b493",
+  "origen": "chatgpt-web"
 }

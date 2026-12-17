@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Wordle in crime: La palabra asesina del día está pensado para quienes disfrutan resolviendo acertijos de palabras y misterios criminales. Su mecánica de deducción mediante letras encaja menos con lectores que buscan una novela policiaca convencional, en la que la investigación avanza sin intervención del lector.",
+      "texto": "Está dirigido a quienes disfrutan resolviendo enigmas criminales mediante juegos de palabras y ejercicios de deducción. Se distancia de las novelas policiacas convencionales, puesto que la resolución de los asesinatos depende de la participación del lector.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Wordle in crime: La palabra asesina del día combina entretenimiento lingüístico e investigación criminal. La actividad consiste en relacionar las habilidades con las letras y la resolución de asesinatos en los que intervienen sospechosos y coartadas.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -12,42 +20,31 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Wordle in crime: La palabra asesina del día combina pasatiempos lingüísticos e investigaciones criminales. El lector debe utilizar las letras para esclarecer asesinatos, enfrentarse a declaraciones sospechosas y examinar coartadas dudosas. La propuesta traslada la mecánica de Wordle al terreno de la deducción criminal.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "Wordle in crime: La palabra asesina del día se publica en tapa blanda con solapas y tiene 256 páginas. Su formato impreso permite consultar las pistas y trabajar con las letras durante la resolución de los casos, sin depender de una pantalla.",
+      "texto": "Las 256 páginas se presentan en tapa blanda con solapas. La edición física permite consultar los planteamientos de los casos y realizar anotaciones durante la resolución de los juegos de palabras.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
         "edicion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Wordle in crime: La palabra asesina del día y Bingo musical: Dale al play y que empiece la fiesta (Voces de hoy) comparten la autoría de Cocoludic y su planteamiento lúdico, pero uno gira alrededor de crímenes y letras y el otro de un bingo musical. Frente a 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores), incorpora una mecánica inspirada en Wordle y Murdle.",
+      "texto": "Wordle in crime: La palabra asesina del día y Bingo musical: Dale al play y que empiece la fiesta (Voces de hoy) comparten autoría y plantean actividades que requieren la participación del lector. Cocoludic utiliza las letras y la investigación criminal en el primero, mientras que el segundo traslada el entretenimiento al bingo musical.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388279478",
-        "isbn-9788419982919"
+        "isbn-9791388279478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf8c8e0230de2ffd",
+  "fuente_hash": "956efe413a4c08db",
   "origen": "chatgpt-web"
 }

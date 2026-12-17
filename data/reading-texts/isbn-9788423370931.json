@@ -4,38 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un crimen dialéctico encaja con lectores adultos de novela negra que buscan conflictos políticos y dilemas morales. La misión violenta encomendada al protagonista y su pasado revolucionario lo alejan de los misterios detectivescos ligeros y de las historias centradas únicamente en resolver un enigma.",
+      "texto": "Encaja con lectores que disfrutan del policial con preguntas sobre la elección humana y con protagonistas que deben decidir ante un encargo violento. Quien busque una investigación policial convencional, sin carga filosófica, puede encontrarlo alejado de lo que espera.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La novela combina intriga criminal y reflexión filosófica sobre la responsabilidad de elegir. Un doctor en ciencias debe afrontar un encargo de sus antiguos compañeros revolucionarios durante una transición política, con unas elecciones presidenciales como elemento decisivo del conflicto.",
+      "texto": "Un crimen dialéctico propone una narración policial con fondo filosófico centrada en decidir. El protagonista es un doctor en ciencias con pasado militante al que antiguos compañeros encargan un crimen.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Ediciones Destino tiene 208 páginas y se presenta en rústica con solapas, una opción física manejable para esta novela. La versión Kindle permite leerla en formato digital, sin ocupar espacio en la estantería ni llevar el volumen impreso.",
+      "texto": "En tapa blanda, sus 208 páginas resultan manejables para leer en casa o fuera sin cargar con un volumen pesado. En Kindle se lleva entero en el móvil y permite avanzar por una novela de extensión contenida sin depender del ejemplar físico.",
       "evidencias": [
-        "edicion",
-        "editorial",
         "numero_paginas",
         "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un crimen dialéctico y El asesinato de Roger Ackroyd (Edición especial con cantos tintados), de Agatha Christie, comparten el terreno de la ficción criminal. La obra de Guillermo Martínez introduce militancia política y decisiones morales, mientras que la de Agatha Christie sitúa la investigación detectivesca y la resolución del enigma en primer plano.",
+      "texto": "El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparte la investigación detectivesca, pero se centra en la resolución del enigma dentro de la tradición de Agatha Christie. Un crimen dialéctico, de Guillermo Martínez, desplaza el peso hacia el dilema moral del protagonista y la decisión que debe tomar.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
@@ -46,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "681946abadb1dbb0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bbf36675252cf5f3",
+  "origen": "meta-web"
 }

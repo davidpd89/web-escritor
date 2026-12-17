@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen la serie de Jérôme Hamon y buscan cómic y novela gráfica en castellano, con 48 páginas en tapa dura. El título lo identifica como el n.º 5, continuación directa, no como inicio independiente para quien no conoce la serie.",
+      "texto": "Encaja con lectores infantiles y juveniles que siguen cómics en tapa dura y quieren continuar con Emma y Capuchina 5. Un verano demasiado corto, de Jérôme Hamon. Quien busque una novela larga en prosa no encontrará aquí ese formato, porque la obra tiene 48 páginas y pertenece al cómic.",
       "evidencias": [
         "titulo",
         "autores",
@@ -15,23 +15,22 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, las 48 páginas de Emma y Capuchina 5. Un verano demasiado corto resisten mejor el paso de manos y el préstamo. Es el formato que figura para la edición de Editorial Base (es) en castellano.",
+      "texto": "Solo está disponible en tapa dura, así que la elección es esa edición de Editorial Base. Sus 48 páginas la hacen manejable para leer en casa y para regalar, y la cubierta rígida protege mejor un cómic que se relee.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "formato_edicion",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se parece a Emma y Capuchina 6. Una vuelta llena de sorpresas porque comparte protagonistas, autoría de Jérôme Hamon y formato de cómic. Se diferencia de Golondrinas de verano (Cómic infantil juvenil) en que este último es de Sara Aguilar Perea y no pertenece a la misma saga numerada.",
+      "texto": "Emma y Capuchina 6. Una vuelta llena de sorpresas, también de Jérôme Hamon, continúa la misma serie y los mismos personajes después del verano. Golondrinas de verano (Cómic infantil juvenil), de Sara Aguilar Perea, comparte el formato de cómic infantil juvenil, pero cambia de autora y de historia.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388439285",
@@ -41,6 +40,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8347919a284f6b12",
+  "fuente_hash": "b20c63e585d96380",
   "origen": "meta-web"
 }

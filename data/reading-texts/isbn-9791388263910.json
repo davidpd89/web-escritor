@@ -4,44 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en la narrativa breve que utiliza referencias religiosas para examinar problemas sociales. Se aleja de las lecturas destinadas exclusivamente a la oración o a la enseñanza doctrinal.",
+      "texto": "Encaja con quien busca relatos breves que toman artículos de la oración Credo como punto de partida para observar lo contemporáneo. No es para quien quiere novela extensa o catequesis, porque Credo: 232 (Narrativa), de Francisco Rodríguez Pastoriza, plantea lecturas con ironía y horizonte apocalíptico en 104 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Ofrece una colección de relatos que relaciona las creencias expresadas en una oración cristiana con situaciones de la sociedad actual. Su tratamiento literario oscila entre la ironía y las interpretaciones de carácter apocalíptico.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 104 páginas, una extensión reducida para una colección de relatos. El formato físico permite alternar la lectura de las piezas con pausas para reflexionar sobre sus referencias religiosas y sociales.",
-      "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "El arte de la vida: 101 relatos cortos con moraleja, de Bruno Brisa, comparte el uso de narraciones breves para abordar cuestiones que invitan a la reflexión. Frente a sus fábulas y parábolas de intención didáctica, Francisco Rodríguez Pastoriza emplea referencias cristianas para interpretar la sociedad desde la ironía y el apocalipsis.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de relatos donde cada pieza toma como hilo artículos de fe del Credo. Son 104 páginas en tapa blanda que abordan aspectos contemporáneos aludidos en dichos artículos, con registro irónico y apocalíptico.",
       "evidencias": [
-        "autores",
+        "titulo",
+        "numero_paginas",
+        "formato_edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 104 páginas se leen en ratos cortos y cabe en cualquier bolso para releer un relato suelto. Al estar disponible solo en Tapa blanda, es la edición para lectura fragmentada y préstamo.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 40 Cuentos De Semana Santa Para 40 Noches De Cuaresma (CUENTOS PARA ALARGAR-LA-VIDA), de Antonio Puente Mayor, que organiza relatos por calendario litúrgico, Credo: 232 (Narrativa) parte de artículos concretos del Credo. Se parece a Cuentos mágicos y del intramundo (Best Seller | Ficción), de Alejandro Jodorowsky por el formato breve, pero aquí el foco es Religión y espiritualidad desde la sociedad actual.",
+      "evidencias": [
+        "titulo",
+        "categorias",
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409939701"
+        "isbn-9788496870987",
+        "isbn-9788499088280"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b401ff298b5f6fb4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f321e7f6b7e27183",
+  "origen": "meta-web"
 }

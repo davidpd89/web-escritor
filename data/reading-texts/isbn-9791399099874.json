@@ -4,25 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca ensayo breve de psicología en castellano. Tu Tú no tú y tu yo real de Erika Serra López tiene 52 páginas en tapa blanda de Varia Editio. No encaja con quien prefiera un manual extenso.",
+      "texto": "Encaja con quien busca psicología y ensayo breve sobre identidad y quiere una lectura de 52 páginas de Erika Serra López. No encaja tanto con quien espera un manual extenso o una novela, porque Tu Tú no tú y tu yo real se mueve en formato corto y está incluido por la editorial en psicología, ensayo.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Tu Tú no tú y tu yo real de Erika Serra López ofrece 52 páginas que se leen de una sentada y se transportan sin peso. Es el único formato entre los disponibles, por lo que concentra lectura, subrayado y préstamo en papel.",
+      "texto": "En tapa blanda, Tu Tú no tú y tu yo real, de Erika Serra López, reúne sus 52 páginas en un cuadernillo ligero que se lee de una sentada y se presta bien. Es el formato disponible, editado por Varia Editio en castellano.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
         "formatos_disponibles",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Para orientarse, compáralo con A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento) y con Anatomía de la nostalgia: Una disertación médica (fuera de colección). Con A veces nadie: Un viaje al corazón de la soledad (Ensayo y Pensamiento) comparte el cruce entre ensayo y psicología sobre la experiencia interior, aunque Tu Tú no tú y tu yo real, de Erika Serra López, lo hace en 52 páginas y con foco en el yo. Frente a Anatomía de la nostalgia, coincide en el tono ensayístico, pero se separa por centrarse en identidad y no en una disertación médica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418967931",
+        "isbn-9788425453281"
       ]
     }
   ],

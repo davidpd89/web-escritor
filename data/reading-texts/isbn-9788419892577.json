@@ -4,51 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga la esclavitud, la comunicación y el comercio en España y en el Mediterráneo durante la Edad Moderna. No encaja con quien busca novela histórica o divulgación ligera; es un título de la serie Estudios de Marcial Pons Ediciones de Historia.",
+      "texto": "Encaja con quien investiga en castellano la esclavitud, la comunicación y el comercio en España y el Mediterráneo en la Edad Moderna. No encaja con quien busca novela histórica o relato divulgativo ligero, porque Mar cautivo, el: Esclavitud, comunicación y comercio en España y en el Mediterráneo durante la Edad Moderna (Estudios) es un estudio de 308 páginas de Daniel Hershenzon.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la esclavitud, la comunicación y el comercio en España y en el Mediterráneo durante la Edad Moderna, tal como recoge el título. El enfoque es académico, de la colección Estudios de Marcial Pons Ediciones de Historia, con 308 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
         "categorias",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 308 páginas según la edición de Marcial Pons Ediciones de Historia. Ese soporte pesa poco para llevarlo a biblioteca y deja margen para subrayar y anotar. Al ser en castellano y en rústica, se consulta mejor abierto sobre mesa que una edición cartoné pensada para regalo.",
+      "texto": "En Tapa blanda, las 308 páginas permiten lectura de estudio con marcadores y notas al margen. Al aparecer solo Tapa blanda, no hay edición en tapa dura ni versión digital listada para este título.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
         "formato_edicion"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Frente a \"Engañadores, fieles y prudentes\":: Perfil y actividad diplomática de embajadores en la Baja Edad Media (1350-1525) (Sílex Universidad), de Álvaro Adot Lerga, Óscar Villarroel González, coincide en historia del Mediterráneo, pero aquel analiza embajadores y diplomacia entre 1350 y 1525. Respecto a \"Libros de Cámara del Concejo\". Actas municipales de Vitoria (1428): 15 (Inéditos de Historia), de José Antonio Munita Loinaz, Agurtzane Paz Moro, Ismael García Gómez, José Rodríguez Fernández, Ana Galdós Monfort, este no edita actas municipales sino que estudia esclavitud y comercio.",
-      "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "categorias"
-      ],
-      "enlaces": [
-        "isbn-9791387694982",
-        "isbn-9788413195520"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la relación entre esclavitud, comunicación y comercio en España y el Mediterráneo durante la Edad Moderna. El enfoque conecta estas cuestiones dentro de un espacio geográfico y un periodo histórico delimitados, en lugar de tratar la esclavitud como un fenómeno aislado de los intercambios y las comunicaciones.",
-      "evidencias": [
-        "titulo",
-        "categorias"
       ]
     }
   ],
-  "descartados": [
-    "temas_y_enfoque: repite otro bloque",
-    "faltan módulos: temas_y_enfoque"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "7b0ebbeee0cad671",
+  "fuente_hash": "f7e25debb5a52590",
   "origen": "meta-web"
 }

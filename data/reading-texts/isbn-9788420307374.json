@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a personas interesadas en el Wing Chun y en las experiencias de quienes practican esta disciplina. El título anuncia vivencias personales, por lo que se diferencia de los libros de ocio basados en ejercicios, pasatiempos o actividades para completar.",
+      "texto": "Encaja con lectores que practican Wing Chun y quieren vivencias de un viejo practicante contadas por Fernando Lasa Urrestarazu. No encaja con quien busca una novela o una guía general de artes marciales sin experiencia personal, porque el libro se sitúa en ocio y aficiones y tiempo libre.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,16 +13,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Wing Chun. Vivencias de un viejo practicante cuenta con una edición en tapa blanda de 254 páginas. El formato permite llevar el libro a sesiones de lectura fuera de casa y conservarlo como testimonio escrito sobre la práctica del Wing Chun, sin necesidad de un lector electrónico.",
+      "texto": "Está en tapa blanda con 254 páginas de Editorial Alas, formato ligero para consulta en el gimnasio y para llevar a clase. La edición en tapa blanda permite abrirlo con una mano mientras se repasan posiciones.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1 Jornadas Ecuestres/1st Equestrian Conference (EQUITACION) comparte el área de ocio y aficiones, pero sobre hípica, mientras Wing Chun. Vivencias de un viejo practicante se centra en artes marciales. 100 motivos para que te guste el rugby: 38 (Cien x 100) también es afición deportiva, con tono divulgativo de motivos, frente a vivencias personales de un practicante.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formatos_disponibles"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788493189631",
+        "isbn-9788418735837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a2a84013d5e1938",
-  "origen": "chatgpt-web"
+  "fuente_hash": "1de029d4a1261ef0",
+  "origen": "meta-web"
 }

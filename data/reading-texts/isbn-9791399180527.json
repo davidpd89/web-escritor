@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "No círculo / en el círculo, de Pura Salceda, encaja con lectores interesados en la poesía escrita en castellano. Con 132 páginas, se presenta como un volumen de extensión contenida; no corresponde a quien busca una novela narrativa o un libro de divulgación.",
+      "texto": "Es para quien lee poesía en castellano y prefiere un volumen algo más extenso, de 132 páginas, de Pura Salceda. Quien busque una novela, un manual o una lectura infantil encontrará un planteamiento distinto en este libro.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "No círculo / en el círculo está disponible en tapa blanda, con 132 páginas en castellano. La edición de In-verso Ediciones de Poesía ofrece un volumen flexible y manejable para leer en desplazamientos o consultar de nuevo sus páginas en casa.",
+      "texto": "Consta en tapa blanda, suficiente para manejar sus 132 páginas y leerlo en casa o de viaje. La cubierta flexible ayuda a abrirlo y retomarlo por partes, algo útil en un libro de poemas de esta extensión.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con \"Cuando se quiere de veras...\" 2da Ed, de Edmundo Llamas, otro título de poesía del catálogo. No círculo / en el círculo se diferencia por su autoría, Pura Salceda, y por un título que contrapone dos formulaciones en torno al círculo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781716131264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7f6938390377e4a4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c62e3e114cf700ca",
+  "origen": "meta-web"
 }

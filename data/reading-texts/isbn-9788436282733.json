@@ -1,28 +1,39 @@
 {
   "id": "isbn-9788436282733",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estadística aplicada a las ciencias sociales. Ejercicios resueltos. (COLECCIÓN TEMÁTICA) está orientado a estudiantes adultos y personas que necesitan practicar estadística aplicada a las ciencias sociales. Su planteamiento mediante ejercicios resueltos lo diferencia de los ensayos de reflexión general y de las lecturas de divulgación histórica.",
+      "texto": "Está dirigido a estudiantes de ciencias sociales que necesitan practicar procedimientos estadísticos mediante ejercicios con solución. Su orientación práctica responde a necesidades de estudio y aplicación de conocimientos, más que a una búsqueda de divulgación científica general.",
       "evidencias": [
         "titulo",
-        "editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible para este volumen de 276 páginas publicado por Uned. Al tratarse de una obra de ejercicios resueltos, la edición impresa facilita mantener abiertas las páginas durante el trabajo con problemas y consultar soluciones mientras se toman apuntes.",
+      "texto": "Las 276 páginas en tapa blanda permiten consultar los ejercicios mientras se realizan los cálculos en un cuaderno independiente. El soporte impreso también facilita marcar las resoluciones que requieren un repaso posterior.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación formativa de (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital. La diferencia está en la materia de estudio: este manual trabaja la estadística mediante ejercicios resueltos, mientras que el título de María José Rivas se ocupa de la gestión del talento y la digitalización.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7ac8490e03e6505e",
+  "fuente_hash": "d2e3e8ca78941cfd",
   "origen": "chatgpt-web"
 }

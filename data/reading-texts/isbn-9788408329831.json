@@ -4,9 +4,10 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mañana volverás a perder encaja con lectores a partir de 16 años interesados en relaciones sentimentales condicionadas por experiencias familiares dolorosas. Su tratamiento del miedo y la incertidumbre emocional se aleja de las preferencias de quienes buscan romances desenfadados.",
+      "texto": "Mañana volverás a perder encaja con lectores desde los 16 años que buscan una novela romántica sin finales limpios ni salvación prometida. No encaja con quien prefiera historias bonitas o con desenlace reparador.",
       "evidencias": [
         "titulo",
+        "autores",
         "edad_recomendada",
         "categorias",
         "sinopsis_editorial"
@@ -14,46 +15,56 @@
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La lectura está recomendada a partir de los 16 años. La convivencia del afecto con el miedo dentro del hogar y el tratamiento de experiencias familiares difíciles pueden resultar incómodos para lectores especialmente sensibles a los conflictos domésticos.",
+      "texto": "La editorial recomienda Mañana volverás a perder a partir de 16 años. Su planteamiento renuncia a finales limpios y a golpes de luz, así que conviene tener en cuenta ese tono antes de regalarlo a lectores más jóvenes.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una novela romántica de carácter dramático, donde las experiencias compartidas durante la infancia tienen relevancia emocional. La historia aborda los vínculos afectivos desde una perspectiva que evita presentar el amor como garantía de salvación o bienestar.",
+      "texto": "Mañana volverás a perder propone una novela romántica que no intenta parecer bonita. La historia se presenta como una de esas que no prometen salvación, lo que marca su tono desde el principio.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda con solapas permite leer las 368 páginas en papel sin recurrir a una encuadernación rígida. Las solapas sirven para señalar el punto de lectura y ofrecen protección adicional a los bordes de la cubierta.",
+      "texto": "La edición de Crossbooks ofrece Mañana volverás a perder en tapa blanda, en rústica con solapas, con 368 páginas. Las solapas dan algo más de cuerpo y protección al ejemplar frente a una rústica sin ellas, y el volumen sigue siendo manejable para leer en casa o llevar en la mochila. Su publicación editorial es del 20 de enero de 2027 y la editorial la recomienda a partir de 16 años.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "edad_recomendada",
+        "formatos_disponibles",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el interés por los vínculos sentimentales con 24 historias para enamorarte en navidad: Relatos navideños y 30 relatos de amor y 1 poema desesperado. A diferencia de esas recopilaciones de textos breves, Mañana volverás a perder desarrolla una historia novelesca marcada por el miedo dentro del entorno familiar.",
+      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, que lleva las citas en el propio título, Mañana volverás a perder se presenta como una historia sin salvación ni finales limpios. Frente a 25 citas y un café (ACTUAL), de Laura Alonso, comparte el terreno romántico pero se aparta de la fórmula de citas que anuncia su título.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177",
-        "isbn-9791388234095"
+        "isbn-9788408234401",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "003f68b4efde47cb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7d9218ba9c037bfb",
+  "origen": "meta-web"
 }

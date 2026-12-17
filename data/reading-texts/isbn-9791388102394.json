@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido al público juvenil que disfruta de los cómics fantásticos con enfrentamientos entre personajes y disputas por el poder. Encaja menos con quienes prefieren historias centradas en la vida cotidiana, alejadas de los combates y las amenazas sobrenaturales.",
+      "texto": "Está orientado a lectores juveniles de manhwa que disfrutan de los torneos, los enfrentamientos y la fantasía centrada en conflictos de poder. Encaja menos con quienes prefieren aventuras sin combates o buscan una novela escrita en prosa en lugar de una narración gráfica.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,31 +12,31 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de acción fantástica en formato manhwa, donde las decisiones estratégicas condicionan el desarrollo de los enfrentamientos. Combina la competición por una posición de autoridad con una amenaza colectiva protagonizada por los muertos.",
+      "texto": "The World After the Fall nº 05 combina narración gráfica, fantasía de acción y enfrentamientos competitivos. Los combates tienen consecuencias sobre el reparto del poder y la estabilidad del mundo narrativo, mientras una amenaza paralela amplía el conflicto más allá del torneo.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 304 páginas en castellano y presenta una encuadernación con solapas. Este formato facilita la manipulación durante la lectura de las viñetas y permite utilizar las solapas para señalar el punto de lectura.",
+      "texto": "La tapa blanda con solapas presenta el manhwa en un volumen de 304 páginas. La edición física permite apreciar la composición de las viñetas sobre el papel y conservar el ejemplar junto a otros tomos numerados.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
         "edicion",
+        "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The World After the Fall nº 02: 2 (Manhwa) comparte autoría con este volumen y constituye una referencia anterior dentro de la misma colección. El título del presente libro lo identifica como el n.º 05, cuya acción gira alrededor de un torneo y una amenaza sobrenatural.",
+      "texto": "The World After the Fall nº 02: 2 (Manhwa) comparte autoría y denominación de serie con The World After the Fall nº 05. La diferencia visible entre ambos títulos es su numeración: corresponden a tomos distintos, por lo que la comparación responde a una continuidad de lectura más que a la búsqueda de historias independientes.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387919191"
@@ -45,6 +45,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "faaecfd71ff176c3",
+  "fuente_hash": "e93c3f0c18986a13",
   "origen": "chatgpt-web"
 }

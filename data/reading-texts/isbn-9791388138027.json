@@ -1,28 +1,42 @@
 {
   "id": "isbn-9791388138027",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores adultos interesados en la historia del español, la documentación histórica y los estudios lingüísticos. Su enfoque en el Archivo Municipal de El Escorial lo aleja de las lecturas narrativas sobre historia o de las introducciones generales al idioma.",
+      "texto": "Textos para la historia del español XVIII: Archivo Municipal de El Escorial (Fuentes Documentales: Documentos de Lingüística), de Pedro Sánchez-Prieto Borja, Delfina Vázquez Balonga, encaja con quien investiga cómo se escribía el español en el siglo XVIII desde documentos de archivo. No encaja con quien busca ensayo de opinión actual, porque ofrece textos del Archivo Municipal de El Escorial para trabajo filológico.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 284 páginas en castellano, publicadas por Editorial Universidad de Alcalá. El formato físico permite consultar el volumen durante el estudio y regresar a sus páginas para revisar los materiales documentales.",
+      "texto": "Textos para la historia del español XVIII: Archivo Municipal de El Escorial (Fuentes Documentales: Documentos de Lingüística), de Pedro Sánchez-Prieto Borja, Delfina Vázquez Balonga, está disponible en Tapa blanda. Con 284 páginas, la edición en tapa blanda de Editorial Universidad de Alcalá resulta práctica para tener a mano en mesa y para marcar pasajes.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, que es manual de economía y empresa, este título de Pedro Sánchez-Prieto Borja y Delfina Vázquez Balonga trabaja fuentes lingüísticas del Archivo Municipal de El Escorial. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, no trata transformación digital, sino documentos de lingüística.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bd363e6a32eadb11",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b4f6369ddfd4b575",
+  "origen": "meta-web"
 }

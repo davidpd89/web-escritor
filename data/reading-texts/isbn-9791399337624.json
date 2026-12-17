@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Insolación, de Emilia Pardo Bazán, encaja con quien busca clásicos en castellano dentro de narrativa contemporánea. Quien evite ediciones en tapa blanda de Editorial Balduque S.l. o prefiera novelas más extensas que 180 páginas encontrará otras opciones.",
+      "texto": "Insolación, de Emilia Pardo Bazán, encaja con quien sigue a la autora y disfruta de novelas breves en castellano. No encaja con quien busque manual práctico o ensayo actual, porque es una obra de ficción de 180 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "editorial",
         "numero_paginas",
-        "formato_edicion"
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda entre los formatos disponibles, con 180 páginas en edición de Editorial Balduque S.l. Ese tamaño se lleva cómodo en bolso y deja subrayar sin miedo, y en estantería ocupa poco.",
+      "texto": "Figura únicamente en Tapa blanda, la edición de Editorial Balduque S.l. en tapa blanda. Con 180 páginas se lee en dos tardes y cabe en cualquier bolso.",
       "evidencias": [
         "formatos_disponibles",
+        "edicion",
         "numero_paginas",
         "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Tribuna (Clásicos), de Emilia Pardo Bazán, comparte autora y pertenencia a clásicos y narrativa contemporánea; Los pazos de Ulloa: Edición con prólogo y notas, de Emilia Pardo Bazán, suma la misma autoría con aparato de prólogo y notas, mientras Insolación consta de 180 páginas en tapa blanda.",
+      "texto": "Con La Tribuna (Clásicos), de Emilia Pardo Bazán comparte autora y un foco en mujeres trabajadoras y su voz propia. Con Los pazos de Ulloa: Edición con prólogo y notas, de Emilia Pardo Bazán coincide en autora y en escritura de época con conflictos familiares, pero cambia escenario y elenco.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9791399094633",
@@ -41,6 +39,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35675f429345f138",
+  "fuente_hash": "a5c8dab44eee2e6f",
   "origen": "meta-web"
 }

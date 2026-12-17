@@ -1,28 +1,40 @@
 {
   "id": "isbn-9791388409721",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la relación entre el derecho y la vacunación en España, especialmente desde una perspectiva histórica y jurídica. Su enfoque temático se aleja de las lecturas destinadas exclusivamente a resolver dudas médicas sobre las vacunas.",
+      "texto": "Encaja con quien quiere estudiar en castellano La vacunación en España: Evolución histórica y problemática jurídica desde el Derecho con perspectiva histórica. No encaja con quien busca una lectura ligera de divulgación o una novela.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 396 páginas en castellano. El formato físico permite alternar la lectura continuada con la consulta puntual de contenidos jurídicos y realizar anotaciones durante el estudio.",
+      "texto": "Solo está disponible en Tapa blanda, con 396 páginas de J.m. Bosch Editor. Ese formato permite subrayar, anotar y trasladarlo con comodidad a clase, biblioteca o despacho.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Administración romana y lucha contra la piratería: del hostis humani generis a la jurisdicción universal contemporánea: COLECCIÓN «ROMA, DERECHO Y GLOBALIZACIÓN» (monografico), comparte el análisis jurídico con raíz histórica, pero este se centra en la vacunación en España. Respecto a Cuba en el siglo XXI: 25 años de estado y derecho, ambos abordan Derecho contemporáneo, con distinto país y objeto de estudio.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791370650148",
+        "isbn-9791370476427"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "29394cb2b79d25b6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "69c0abeceb473800",
+  "origen": "meta-web"
 }

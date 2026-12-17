@@ -4,26 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bossier 01, que empiecen los juegos: 1, de Robert Alexander, encaja con quien busca cómic y novela gráfica de misterio y novela juvenil con estructura de serie. No encaja con quien prefiere cómic autoconclusivo, porque el título lo identifica como el n.º 1.",
+      "texto": "Encaja con lectores juveniles que buscan misterio en formato cómic y que quieren empezar una serie desde el principio. El título lo identifica como el n.º 1, así que marca el punto de entrada a los juegos de Bossier. No encaja con quien prefiera una historia autoconclusiva sin continuidad.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Bossier 01, que empiecen los juegos: 1 solo consta en tapa blanda en Lateo Media, S.l., con 180 páginas. Ese formato conserva la lectura de viñeta y aguanta el uso repetido propio de una primera entrega.",
+      "texto": "Solo está disponible en tapa blanda, con 180 páginas. Ese formato resulta manejable para leer en casa o llevarlo en la mochila. Al ser la única opción, la elección es entre leerlo ahora o esperar a otra edición.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bossier 02, jugar para ganar: 2, de Robert Alexander continúa la misma serie y autoría, por lo que Bossier 01 es el punto de inicio y Bossier 02 su continuación directa. Frente a Bossier 03, basta de juegos: 3, de Robert Alexander, Bossier 01 plantea el arranque de los juegos y el 3 cierra el arco que indica su título.",
+      "texto": "Comparte autor y serie con Bossier 02, jugar para ganar: 2 y con Bossier 03, basta de juegos: 3, de Robert Alexander. Los tres pertenecen a la misma continuidad, así que el orden importa para seguir los juegos. Este primer volumen abre la serie en lugar de continuar una trama ya empezada.",
       "evidencias": [
         "titulo",
         "autores",
@@ -37,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53c404b7490b6878",
+  "fuente_hash": "2d02da2c694d070c",
   "origen": "meta-web"
 }

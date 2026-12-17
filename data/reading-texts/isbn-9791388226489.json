@@ -4,39 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca biografías y memorias sobre mujeres y quiere un relato breve y centrado. No encaja con quien espera novela o un manual histórico general, porque el libro se presenta desde la memoria personal.",
+      "texto": "Lucrecia y aquellas mujeres nuestras, de Celia Rodríguez, encaja con quien busca biografías y memorias en castellano centradas en vidas de mujeres. Sus 126 páginas no encajan con quien busca una biografía extensa o una novela.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 126 páginas que se llevan bien en bolso y se terminan en pocas sentadas. Ese acabado de Ediciones CON M de Mujer deja escribir al margen y compartir el ejemplar sin depender de dispositivos.",
+      "texto": "Solo está disponible en tapa blanda, un formato cómodo para la lectura continuada. Sus 126 páginas lo hacen fácil de llevar y de terminar en pocos días.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con 1 de 700. Mi historia, de Rocío Ortega López en que ambos se presentan en biografías y memorias centradas en una trayectoria personal. Se diferencia de 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop), de Kent Nagano, Inge Kloepfer, que aborda otra etapa vital, mientras Lucrecia y aquellas mujeres nuestras, de Celia Rodríguez mantiene el foco que indica su título.",
+      "texto": "Frente a 1 de 700. Mi historia, de Rocío Ortega López, Lucrecia y aquellas mujeres nuestras comparte el relato de vidas en primera persona. La diferencia está en que aquí el foco son varias mujeres, no una sola trayectoria.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791388202933",
-        "isbn-9791370092962"
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec90bc551c61d019",
+  "fuente_hash": "6937e2244fed9a97",
   "origen": "meta-web"
 }

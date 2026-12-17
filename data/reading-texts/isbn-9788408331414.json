@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Historiones de la mitología se dirige a lectores interesados en los relatos clásicos, sus héroes, monstruos y conflictos, tratados desde la divulgación con humor. No responde al enfoque de quien busca una novela de fantasía con una trama original ni una guía de práctica religiosa.",
+      "texto": "Encaja con lectores curiosos por la mitología clásica que quieren entender sus relatos sin conocimientos previos. No encaja con quien busca un libro de devoción o de doctrina, porque Historiones de la mitología recupera relatos del mundo clásico con humor y rigor.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra propone una lectura divulgativa de la mitología clásica, centrada en las relaciones, transformaciones y enfrentamientos de sus personajes. Irene González Cabrera combina una explicación rigurosa con un registro cercano y humorístico, en lugar de construir una ficción independiente de los relatos tradicionales.",
+      "texto": "Historiones de la mitología propone una lectura divulgativa sobre los mitos clásicos, tratados como historias de pasiones, venganzas, cambios de forma, héroes con defectos y criaturas temibles. Irene González Cabrera los narra con un estilo próximo y documentado, pensado para quien se acerca por primera vez a ese mundo.",
       "evidencias": [
         "titulo",
         "autores",
@@ -22,22 +22,21 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Historiones de la mitología está disponible en tapa dura, con encuadernación de cartón y 248 páginas. Es una edición física que permite conservar el volumen en una biblioteca y volver a consultar sus relatos sin depender de un dispositivo electrónico.",
+      "texto": "En tapa dura, sus 248 páginas aguantan bien la consulta y la relectura, y resultan adecuadas como regalo. Al estar disponible solo en ese formato, la elección es sencilla: tapa dura para consultar y conservar el libro.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atlas de la mitología ilustrado comparte con Historiones de la mitología el interés por acercar los relatos mitológicos al lector, aunque el primero se presenta como un atlas ilustrado y el segundo utiliza una narración divulgativa con humor. Atlas de la Biblia ilustrado también aborda un patrimonio cultural mediante un formato de atlas, pero su temática bíblica lo separa de los mitos clásicos tratados por Irene González Cabrera.",
+      "texto": "Frente a Atlas de la mitología ilustrado, de Aude Goeminne y Anne-Laure Varoutsikos, que se presenta como atlas ilustrado, Historiones de la mitología es un relato narrado por Irene González Cabrera sobre los grandes relatos clásicos. Frente a Atlas de la Biblia ilustrado, de Sophie Caux-Lourié y Anne-Laure Varoutsikos, que mira a la cultura bíblica, el libro de González Cabrera se centra en el mundo clásico.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388220111",
@@ -47,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "04ea20d973f30c12",
-  "origen": "chatgpt-web"
+  "fuente_hash": "70614ac57644be1c",
+  "origen": "meta-web"
 }

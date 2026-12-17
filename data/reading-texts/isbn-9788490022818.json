@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores habituales de poesía y con quienes buscan acercarse al género mediante un volumen breve. Sus 76 páginas ofrecen una alternativa a las lecturas extensas, especialmente para quienes prefieren el verso frente a la narrativa.",
+      "texto": "Encaja con lectores de poesía que buscan un libro breve de Francisco Castaño para leer despacio y releer poemas sueltos. No encaja con quien busque una novela o un relato con trama continuada, porque se trata de un poemario.",
       "evidencias": [
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda resulta manejable en un volumen de 76 páginas. Su extensión permite llevarlo durante los desplazamientos y alternar sesiones breves de lectura con la relectura de poemas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "titulo",
+        "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, constituye otra opción dentro de la lectura poética. Frente a una obra cuyo título anuncia una cantidad concreta de poemas, Bajo la condición de forajido, de Francisco Castaño, ofrece un volumen de 76 páginas.",
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, un formato ligero para sus 76 páginas y para llevarlo en el bolso o la mochila. Su extensión corta invita a lecturas fragmentadas, un poema cada vez, sin necesidad de un formato de consulta.",
       "evidencias": [
-        "afines_catalogo",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con 100 poemas para matar el tiempo comparte el formato de poemario breve y la lectura por piezas, aunque cada uno reúne la voz de su propio autor. Frente a (B)andadas, de David Rejas Plazas, este libro es la propuesta de Francisco Castaño dentro del mismo género poético.",
+      "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "22c788a10190d334",
-  "origen": "chatgpt-web"
+  "fuente_hash": "39dafbaf0282a8c0",
+  "origen": "meta-web"
 }

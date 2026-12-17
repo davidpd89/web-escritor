@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Electric miles: Wilbur (Comics europeos) se orienta a lectores de cómic europeo interesados en obras relacionadas con la ciencia ficción y el misterio. Por su formato de novela gráfica, se diferencia de las novelas de esos géneros escritas únicamente en prosa. Su clasificación temática permite situarlo entre las lecturas de ficción gráfica para adultos.",
+      "texto": "Para quien lee cómic europeo de misterio y thriller y ciencia ficción firmado por Fabien Nury y Brüno Thielleux. No encaja con quien busca novela sin imágenes o una historia autoconclusiva en prosa.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Electric miles: Wilbur (Comics europeos) cuenta con una edición en tapa dura de 104 páginas, publicada por Tengu Ediciones. Este formato permite conservar las páginas impresas de una obra clasificada como cómic y novela gráfica, con una encuadernación rígida para su consulta y relectura.",
+      "texto": "Solo está en Tapa dura, con 104 páginas, publicado por Tengu Ediciones como Comics europeos. La tapa dura del 2026-12-07 protege el dibujo de Fabien Nury y Brüno Thielleux y queda bien en estantería para una lectura completa de Electric miles: Wilbur.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
         "formatos_disponibles",
+        "numero_paginas",
         "editorial",
-        "categorias"
+        "fecha_publicacion",
+        "titulo",
+        "autores",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Electric miles: Wilbur (Comics europeos) y Blade runner 2019 integral: 1 comparten su vinculación con la ciencia ficción en formato gráfico. La primera obra está firmada por Fabien Nury y Brüno Thielleux y pertenece al ámbito del cómic europeo; la segunda reúne a Andres Guinaldo, Mike Johnson, Marco Lesko y Michael Green. Sus títulos identifican proyectos diferentes dentro de la ficción gráfica.",
+      "texto": "Blade runner 2019 integral: 1, de Andrés Guinaldo, Mike Johnson, Marco Lesko, Michael Green, comparte el escenario futurista distópico pero es una saga coral. El barco de teseo 02, de Toshiya Higashimoto, coincide en misterio y thriller en formato de serie, con planteamiento distinto al de Fabien Nury y Brüno Thielleux.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467986167"
+        "isbn-9788467986167",
+        "isbn-9788467979503"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "ba5dc68274a35176",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

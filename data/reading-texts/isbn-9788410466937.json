@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía con salto al Londres de 1810, con Coleridge, lord Byron y el rey Jorge entre los personajes. No encaja con quien espera solo ciencia ficción sin magia, porque la obra combina hechicero capaz de cambiar la historia, licántropo y payaso con experimentos.",
+      "texto": "Se dirige a lectores interesados en las aventuras temporales, la literatura del romanticismo inglés y la fantasía que altera acontecimientos históricos. Encaja menos con quienes buscan reconstrucciones históricas realistas o prefieren evitar situaciones violentas y transformaciones corporales inquietantes.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de fantasía y aventuras con viaje en el tiempo como motor. El punto de partida es Brendan Doyle, experto en el romanticismo inglés, que queda anclado en el pasado y se cruza con payaso, hechicero, doble asesino y chica disfrazada.",
+      "texto": "Propone una aventura fantástica que utiliza los desplazamientos temporales para modificar el curso de la historia. La ambientación en el Londres de 1810 reúne referencias literarias, hechicería y criaturas capaces de cambiar de cuerpo. La supervivencia del protagonista depende de desenvolverse en un pasado sometido a alteraciones sobrenaturales.",
       "evidencias": [
-        "sinopsis_editorial",
         "categorias",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición es Tapa dura de Nova, de 560 páginas, con fecha de publicación 2027-02-04. Se distingue por incluir 10 ilustraciones del artista David Palumbo y por presentarse como edición ilustrada dentro de Nova.",
+      "texto": "Esta edición ilustrada de Nova incorpora 10 ilustraciones realizadas por David Palumbo. El volumen reúne 560 páginas en castellano y presenta una encuadernación en tapa dura, con un componente visual añadido a la narración.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "editorial",
         "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial",
+        "idioma",
         "formato_edicion",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figuran Tapa dura y Kindle. La Tapa dura de 560 páginas sostiene mejor la relectura y la conservación de las 10 ilustraciones; en Kindle se lleva entero en el móvil para lectura continuada.",
+      "texto": "La tapa dura reúne 560 páginas y 10 ilustraciones de David Palumbo en un volumen físico destinado a la lectura y la conservación. Kindle permite llevar la novela en un dispositivo electrónico, ajustar el tamaño de letra y evitar transportar un libro de esa extensión.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -43,21 +41,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Adria y la esfera en el espejo (La trilogía de las esferas) y El Jinete de Larrola, centrados en trilogía de esferas y jinete, Las puertas de Anubis (edición ilustrada) (Nova) de Tim Powers plantea un salto al Londres de 1810 con Brendan Doyle atrapado en el pasado. Comparte fantasía y aventuras con ellos, pero su conflicto es la ancla temporal, con hechicero, doble de lord Byron y licántropo.",
+      "texto": "Adria y la esfera en el espejo (La trilogía de las esferas), de Mar M. G., comparte con la novela de Tim Powers el interés por la fantasía. Mientras que el título de la primera la sitúa dentro de una trilogía, la segunda combina desplazamientos temporales, personajes del romanticismo inglés y hechicería en una aventura ambientada en el Londres de 1810.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
+        "categorias",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781953540522",
-        "isbn-9791370676773"
+        "isbn-9781953540522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "89dbfdaf1fbc28e6",
-  "origen": "meta-web"
+  "fuente_hash": "33c354cc9a9a917c",
+  "origen": "chatgpt-web"
 }

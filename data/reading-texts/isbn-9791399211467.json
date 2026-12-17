@@ -4,27 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Hasta que no queden más fantasmas: 2 está dirigido a lectores que buscan romance en castellano. Nerea Franco firma una obra de 272 páginas cuyo título incorpora el número 2, por lo que se aleja de quienes prefieren lecturas de otros géneros o buscan específicamente una novela sin numeración en el título.",
+      "texto": "Encaja con lectores de romance que ya conocen la serie y buscan la continuación. El título lo identifica como el n.º 2 y consta de 272 páginas en tapa blanda. Quien prefiera historias autoconclusivas o no siga romances por entregas puede perderse sin el volumen previo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
         "numero_paginas",
-        "idioma"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Hasta que no queden más fantasmas: 2 puede leerse en tapa blanda o Kindle. La edición física contiene 272 páginas y permite conservar el libro en papel; Kindle facilita transportarlo digitalmente y leerlo desde el móvil sin llevar el volumen impreso.",
+      "texto": "Entre los formatos disponibles está Tapa blanda y Kindle. La Tapa blanda, con 272 páginas, funciona para anotar y prestar. En Kindle, de Romantic Ediciones, se lleva entero en el móvil y permite ajustar letra.",
       "evidencias": [
-        "titulo",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, comparte el eje romance, pero Hasta que no queden más fantasmas: 2, de Nerea Franco, es una segunda entrega con 272 páginas y no una historia suelta. Con 24 historias para enamorarte en navidad: Relatos navideños, coincide en temática amorosa, aunque uno es novela continuada y el otro recopila relatos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9cce9f1aeb87837",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ca8ef0aeeb431657",
+  "origen": "meta-web"
 }

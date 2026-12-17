@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Peritación técnica de manuscritos (Instrumenta Bibliologica) encaja con lectores interesados en el examen técnico de documentos manuscritos. Por su asunto y sus 300 páginas, se orienta a una lectura especializada, no a quien busque una novela de ficción o una introducción general a las artes visuales.",
+      "texto": "Encaja con estudiantes y profesionales interesados en la evaluación técnica de manuscritos y el estudio especializado del patrimonio escrito. Su orientación formativa se aleja de las lecturas recreativas y de las obras generales sobre historia del arte.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Peritación técnica de manuscritos (Instrumenta Bibliologica) se presenta en tapa blanda, con 300 páginas en castellano. Es una edición física que permite consultar el contenido y volver a distintos pasajes durante el estudio de los manuscritos, sin depender de un dispositivo de lectura.",
+      "texto": "La edición en tapa blanda ofrece un manual de 300 páginas que puede utilizarse como material de estudio y consulta sobre peritación de manuscritos. El soporte impreso permite incorporar anotaciones, marcar pasajes técnicos y mantener abiertas las páginas durante el trabajo con otros documentos.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la orientación especializada de 77 preguntas sobre el espacio arquitectónico, de Andrea Deplazes, aunque sustituye el estudio de la arquitectura por la evaluación de manuscritos. Ambos títulos se dirigen a lectores interesados en adquirir conocimientos sobre una disciplina concreta, con objetos de estudio diferentes.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425236518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1af20c5ae1af33ed",
+  "fuente_hash": "43d663d2265eef27",
   "origen": "chatgpt-web"
 }

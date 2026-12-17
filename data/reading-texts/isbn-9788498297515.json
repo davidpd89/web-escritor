@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a adultos que practican esquí de montaña o preparan salidas por terrenos nevados. Sus contenidos técnicos, propuestas de travesías y análisis del equipamiento tienen menos encaje con lectores que buscan relatos de aventuras o actividades recreativas sin componente montañero.",
+      "texto": "Encaja con lectores de Ocio y tiempo libre que practican esquí de montaña y buscan itinerarios, técnica y material para 2026-2027. No encaja con quien busque novela o ensayo general sobre montaña sin contenido técnico.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es un número especializado en esquí de montaña que reúne propuestas de rutas, información técnica y contenidos sobre material. Incluye travesías por el norte de Suecia y los Pirineos, análisis de condiciones nivometeorológicas, planificación de salidas nocturnas y selección de equipamiento.",
+      "texto": "Propone una lectura de revista monográfica con viajes, travesías, ascensiones, artículos técnicos y selección de equipamiento. Incluye propuestas como norte de Suecia con Xavi Fanlo, Val d'Aran, Castro Valnera (1.718 m) y análisis nivometeorológico.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "categorias"
+        "autores",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda concentra sus 96 páginas en una revista física que permite consultar artículos técnicos, recorridos y referencias de equipamiento durante la preparación de salidas. Es el formato disponible para esta edición.",
+      "texto": "Solo en Tapa blanda, sus 96 páginas con fotos y tablas de material se hojean mejor en papel y sirven en refugio o tienda. Al ser Desnivel 447, mantiene formato de revista para consulta rápida de itinerarios.",
       "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "edicion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atrápame si puedes (Libro interactivo) comparte el interés por resolver situaciones mediante pistas, pero lo plantea como un juego de investigación con sospechosos y culpables. Especial esquí de montaña 2026-2027: Desnivel 447, en cambio, traslada la consulta práctica al terreno montañero, con recorridos, técnicas y selección de material.",
+      "texto": "Frente a Bloc de Crucigramas 12 (\"Desafío\"), de Varios autores, que propone pasatiempos en papel, este número de Varios autores ofrece rutas y técnica en nieve. Frente a Abecedarios bordados a mano: Más de 1.000 letras y números con sus diagramas, de Varios autores, centrado en labores textiles, Especial esquí de montaña 2026-2027 se ocupa de esquís, botas, fijaciones y seguridad.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388220500"
+        "isbn-9788498748208",
+        "isbn-9789493361850"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae5934aba65048da",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d76fc8a44c30cd7",
+  "origen": "meta-web"
 }

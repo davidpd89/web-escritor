@@ -4,44 +4,58 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere historia en profundidad sobre el ascenso y caída del régimen nazi contado por un corresponsal que lo vivió. No encaja con quien busca una síntesis rápida, pues exige tiempo por su extensión.",
+      "texto": "Encaja con lectores interesados en la historia política y en el estudio del régimen nazi desde la perspectiva de un testigo de la época. Sus 1600 páginas plantean una lectura extensa, diferente de una introducción histórica breve o una novela ambientada en aquel periodo.",
       "evidencias": [
+        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La edición especial de Ediciones Península contiene 1600 páginas en castellano y presenta una encuadernación en tapa dura con sobrecubierta. Esta configuración distingue físicamente el volumen de las presentaciones en rústica y proporciona una cubierta exterior adicional que protege la encuadernación.",
+      "evidencias": [
+        "titulo",
+        "editorial",
+        "numero_paginas",
+        "idioma",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El eje del libro es la trayectoria histórica del régimen nazi, desde su ascenso hasta su desaparición. William L. Shirer aborda este periodo desde su experiencia como corresponsal que presenció y narró los acontecimientos, vinculando la reconstrucción histórica con el testimonio periodístico.",
+      "evidencias": [
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Es Auge y caída del Tercer Reich (edición especial), de William L. Shirer, en tapa dura con sobrecubierta de Ediciones Península. Consta de 1600 páginas y su publicación editorial es de 2026-11-18, presentada como edición especial de la obra definitiva.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata el apogeo y el colapso del Tercer Reich, con atención a cómo Adolf Hitler logró hacerse con el poder. El enfoque es histórico y testimonial, firmado por uno de los corresponsales que narró la historia de primera mano.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura con sobrecubierta, las 1600 páginas quedan protegidas para consulta continuada y regalo. En Kindle, ese mismo texto se lleva en el móvil y permite búsquedas internas, con dos opciones.",
+      "texto": "La tapa dura con sobrecubierta permite conservar las 1600 páginas en un volumen físico para lectura y consulta en casa. Kindle evita transportar un ejemplar de semejante extensión y permite ajustar la presentación del texto durante sesiones prolongadas de lectura.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "edicion"
       ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 'quo vadis', Washington: Ee.Uu. Frente a américa y el mundo: 44 (Khronos) el interés por el poder político y su dimensión histórica. El libro de Pablo Javier Davoli aborda la posición estadounidense frente al resto del mundo, mientras que William L. Shirer concentra su estudio en la trayectoria del régimen nazi.",
+      "evidencias": [
+        "autores",
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388375002"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c2f3b9cb8fe63d79",
-  "origen": "meta-web"
+  "fuente_hash": "63f38bd44f7fa8fd",
+  "origen": "chatgpt-web"
 }

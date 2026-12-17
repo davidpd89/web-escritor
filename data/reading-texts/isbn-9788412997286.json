@@ -4,25 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segador de almas: Los crímenes del agua II encaja con lectores que buscan misterio y thriller en una novela de 408 páginas. El título lo identifica como la segunda entrega de Los crímenes del agua; quien prefiera narrativa ajena al misterio encontrará aquí una orientación de género distinta.",
+      "texto": "El segador de almas: Los crímenes del agua II encaja con quien sigue el Misterio y thriller de Samuel Vernal y busca continuar la serie. No encaja con quien evita segundas partes, porque el título lo identifica como el n.º II de Los crímenes del agua.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El segador de almas: Los crímenes del agua II está disponible en tapa blanda y Kindle. La edición impresa reúne sus 408 páginas en un volumen que puede prestarse, mientras que Kindle permite continuar la lectura desde un dispositivo electrónico sin llevar el libro físico.",
+      "texto": "El segador de almas: Los crímenes del agua II está en Tapa blanda y en Kindle, edición Tapa blanda · Uzanza Editorial en castellano. En Tapa blanda, sus 408 páginas ofrecen lectura seguida propia de saga y resisten relectura. En Kindle, permite llevar la segunda entrega sin peso, retomar la trama donde se dejó y guardar subrayados.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
+        "edicion",
+        "editorial",
+        "idioma",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a El verdugo del agua: Los crímenes del agua I, de Samuel Vernal, comparte autor, editorial Uzanza Editorial y serie, pero este es la continuación directa. Con (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, coincide en el público de novela, aunque se diferencia en universo y autoría independiente de Samuel Vernal.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788412997248",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "013c08506b888240",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f2a2ae062fbc2ee0",
+  "origen": "meta-web"
 }

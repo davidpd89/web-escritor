@@ -4,23 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómics de superhéroes que disfrutan de los enfrentamientos contra criaturas gigantes y las alianzas entre adversarios. Se aleja de quienes prefieren historias centradas en conflictos cotidianos o aventuras sin elementos de ciencia ficción.",
+      "texto": "Encaja con quien sigue a los héroes y villanos de Marvel y busca un enfrentamiento a gran escala con Godzilla. Quien prefiere historias íntimas o sin personajes del universo Marvel encontrará otra propuesta en este catálogo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una aventura gráfica de ciencia ficción basada en una amenaza que obliga a héroes y villanos a colaborar. El conflicto enfrenta a personajes habitualmente enfrentados con un enemigo común, Godzilla.",
+      "texto": "Propone una lectura de cómic de acción que reúne cinco entregas: Godzilla Destroys the Marvel Universe 1-5. En ella, héroes y villanos deben actuar juntos contra Godzilla, porque los primeros no bastan por sí solos. Con 128 páginas y edición en tapa dura de Panini Marvel, se lee como un tomo cerrado de aventuras y ciencia ficción, centrado en un único enfrentamiento.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 128 páginas en un volumen físico de cubierta rígida. Su extensión permite distribuir la lectura en sesiones breves y la encuadernación favorece la conservación del ejemplar.",
+      "texto": "En tapa dura, sus 128 páginas se conservan bien para la relectura y para tener el tomo completo en la estantería. Es la única presentación recogida para este título, así que la elección es entre tenerlo en papel o esperar a otra edición.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
@@ -28,20 +34,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la autoría de Gerry Duggan con Hombre maravilla: luces, camara, accion. Mientras este último sitúa a un personaje concreto en el título, Godzilla destruye el universo marvel plantea un conflicto colectivo que requiere la intervención de héroes y villanos.",
+      "texto": "Comparte autor con Hombre maravilla: luces, camara, accion, también de Gerry Duggan, aunque aquí el peso recae en un choque colectivo contra Godzilla y allí en un personaje concreto. Frente a Marvel premiere. destino de x 03: preludio al dia del juicio, este tomo se centra en un único enfrentamiento, mientras el otro funciona como antesala de un evento más amplio.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "autores",
+        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370582210",
         "isbn-9791370581381"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d50ae6068da8773",
-  "origen": "chatgpt-web"
+  "fuente_hash": "32a224ba48c25a14",
+  "origen": "meta-web"
 }

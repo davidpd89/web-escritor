@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de poesía interesados en la incertidumbre personal, las oportunidades perdidas y el temor a quedarse atrás. Su atención a las emociones individuales lo distancia de las lecturas buscadas principalmente por su argumento narrativo.",
+      "texto": "Encaja con lectores de poesía que siguen a Manu Erena y buscan textos sobre no perderse oportunidades y miedo a quedarse atrás. No encaja con quien busque novela o un poemario narrativo con personajes continuados.",
       "evidencias": [
         "categorias",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una propuesta poética de carácter introspectivo que aborda el miedo a desaprovechar las posibilidades de la vida. El contenido gira alrededor de la insatisfacción, las experiencias que se desean vivir y las dudas que surgen ante las decisiones personales.",
+      "texto": "Lo que nunca te dije (Somos B), de Manu Erena, propone una lectura poética breve sobre el deseo de estar en todas partes y llorar lugares lejanos. La edición de Ediciones B reúne esa línea en 144 páginas, como regreso tras otros títulos del autor.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura contiene 144 páginas y está orientada al uso en papel. Su encuadernación rígida protege el volumen durante las consultas repetidas, la conservación en una colección de poesía o su entrega como regalo.",
+      "texto": "En tapa dura, sus 144 páginas funcionan como objeto de regalo y aguantan mejor la relectura suelta. En Kindle permite llevar los poemas en el móvil y retomar versos cortos en trayectos.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Consecuencias de decir te quiero (Best Seller | Ficción) y Nos quedarán más atardeceres (edición limitada) (Campaña | Ahora por menos) pertenecen también a Manu Erena. Dentro de su producción, esta obra aborda específicamente la inquietud por las experiencias pendientes y el temor a perder oportunidades.",
+      "texto": "Frente a Consecuencias de decir te quiero (Best Seller | Ficción), de Manu Erena, mantiene autoría y tono amoroso, pero Lo que nunca te dije se presenta como poesía y no como ficción. Con Nos quedarán más atardeceres (edición limitada) (Campaña | Ahora por menos), de Manu Erena, comparte la voz del mismo poeta, aunque este título es su entrega más breve en tapa dura.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788410381605",
@@ -43,6 +46,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cce4868e09ea436",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4d78d38d957eeea7",
+  "origen": "meta-web"
 }

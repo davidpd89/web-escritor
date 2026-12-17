@@ -4,24 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores de Virginia Woolf interesados en prosa introspectiva. Al Faro: 81 (NUEVA FONTANA) se encuadra en Narrativa contemporánea, con foco en percepciones y tiempo interno; no encaja con quien busca trama policial lineal.",
+      "texto": "Encaja con lectores interesados en la narrativa literaria de Virginia Woolf y en historias centradas en la convivencia familiar. La estancia junto al mar y la expectativa de visitar un faro sitúan la lectura lejos de las aventuras dominadas por la acción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es Tapa blanda. Con 256 páginas, esa tapa blanda facilita la lectura pausada y el transporte, sin ofrecer alternativa en tapa dura, Kindle o audiolibro en los datos listados.",
+      "texto": "La edición en tapa blanda presenta la novela en castellano a lo largo de 256 páginas. Su extensión permite llevar el volumen durante los desplazamientos y alternar la lectura fuera de casa con sesiones más prolongadas.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español) es la misma obra de Virginia Woolf con otra traducción y presentación, por lo que coincide en contenido y difiere en edición. Flush (FICCIÓN) es también de Virginia Woolf, pero cambia de enfoque al centrarse en la biografía de un perro.",
+      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español) presenta la misma obra de Virginia Woolf con una nueva traducción. La señora Dalloway (edición especial limitada con cantos tintados) comparte autoría, pero sustituye el entorno familiar junto al mar por una jornada en la vida de una mujer de clase alta.",
       "evidencias": [
         "titulo",
         "autores",
@@ -29,12 +32,12 @@
       ],
       "enlaces": [
         "isbn-9781836472568",
-        "isbn-9788419990921"
+        "isbn-9788491057031"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b3969dec791ecf6",
-  "origen": "meta-web"
+  "fuente_hash": "41889b5b85a43bed",
+  "origen": "chatgpt-web"
 }

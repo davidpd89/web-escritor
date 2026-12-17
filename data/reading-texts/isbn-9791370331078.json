@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca historia sobre el presente reciente y quiere un volumen corto para situarse. No encaja con quien espera una novela o una biografía centrada en una sola persona.",
+      "texto": "Transitando un mundo en cambio, de Francisco Hidalgo Fernandez, encaja con quien busca historia en castellano y quiere entender un periodo de transformación. Sus 172 páginas no encajan con quien busca una obra de consulta extensa o una novela histórica.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo existe en Tapa blanda, con 172 páginas que se leen en un par de tardes y se subrayan con facilidad. Ese formato de Comares facilita llevarlo en la mochila y consultarlo durante el curso.",
+      "texto": "La única opción es la tapa blanda de Comares, publicada el 2026-10-01 en castellano, sin edición en tapa dura, Kindle ni audiolibro en los datos de esta ficha. Sus 172 páginas lo sitúan como un libro de historia de extensión media, manejable para leer por capítulos y volver a consultar. Quien prefiera un manual extenso o una edición de consulta pesada no lo encontrará en este formato.",
       "evidencias": [
         "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
         "numero_paginas",
-        "editorial"
+        "categorias",
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene vecindad con Administración romana y lucha contra la piratería: del hostis humani generis a la jurisdicción universal contemporánea: COLECCIÓN ROMA, DERECHO Y GLOBALIZACIÓN (monografico), de José Luis Zamora Manzano por tratar historia desde un ángulo temático. Se distancia de Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX (Sociedad y Ciencias Sociales), de Lucía Alvaredo, que aborda un objeto muy concreto, mientras Transitando un mundo en cambio, de Francisco Hidalgo Fernandez plantea un marco más amplio.",
+      "texto": "Frente a Aguas subterráneas en España y Portugal durante la segunda mitad del siglo XX, de Lucía Alvaredo, Transitando un mundo en cambio comparte el interés por procesos históricos recientes. La diferencia está en el tema: uno se centra en los acuíferos y el otro en un mundo en cambio.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias"
       ],
       "enlaces": [
-        "isbn-9791370650148",
         "isbn-9788491597582"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9068f14e5ff50469",
+  "fuente_hash": "9e324a054f33b46b",
   "origen": "meta-web"
 }

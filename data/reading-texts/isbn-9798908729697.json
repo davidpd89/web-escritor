@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén encaja con lectores adultos que buscan ciencia ficción en formato de relatos y obras vinculadas a imaginarios cósmicos. Su título combina una referencia a los ancestros con otra a Borikén, mientras que su extensión alcanza las 548 páginas.",
+      "texto": "Para quien busca ciencia ficción en castellano con una entrega larga de 548 páginas. ANCESTROS CÓSMICOS Libro 1: El llamado de Borikén, de Luis S. Romero Trinidad, es tapa blanda de Editorial Mundo Latino y el título lo identifica como el n.º 1. No encaja con quien quiere relato breve o ensayo puro.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 548 páginas en un volumen físico, con Editorial Mundo Latino como sello editorial. Kindle permite llevar la lectura en un dispositivo electrónico sin ocupar espacio en la estantería; ambos formatos corresponden a esta edición en castellano.",
+      "texto": "Está en Tapa blanda y Kindle. En tapa blanda, las 548 páginas piden marcador y mesa para lectura continuada; en Kindle se lleva entero en el móvil y facilita la búsqueda dentro del Libro 1. Ambos reflejan la edición en castellano de Editorial Mundo Latino.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "edicion",
-        "idioma",
-        "editorial"
+        "numero_paginas",
+        "editorial",
+        "idioma"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d793ef0e0321151d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b92f4faeb86ef33e",
+  "origen": "meta-web"
 }

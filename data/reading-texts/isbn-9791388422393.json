@@ -4,23 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan narrativa contemporánea donde coincidan el misterio y las relaciones sentimentales. Su combinación de géneros se ajusta menos a quienes prefieren historias exclusivamente románticas o centradas únicamente en la intriga.",
+      "texto": "Encaja con quien busca romance con misterio y narrativa contemporánea en formato breve; La llave del tiovivo: Hay regalos que tardan diecisiete años en sonar de Raúl López Sánchez tiene 220 páginas en tapa blanda. Quien no quiera historias centradas en relaciones y secretos a lo largo de años puede preferir otra lectura.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 220 páginas, una extensión que permite repartir la lectura entre varias sesiones. El formato impreso facilita llevar el libro durante desplazamientos y recuperar pasajes anteriores relacionados con el misterio.",
+      "texto": "Está disponible en Tapa blanda, con 220 páginas en edición de Universo de Letras. La tapa blanda aligera el transporte y la lectura seguida, sin añadir volumen para llevar en bolso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparado con Si no te veo en 25 horas, me muero y con Día de mareas (Panorama de narrativas), La llave del tiovivo: Hay regalos que tardan diecisiete años en sonar comparte el tono de narrativa contemporánea con componente sentimental. Si no te veo en 25 horas, me muero se centra en una cuenta atrás personal, Día de mareas (Panorama de narrativas) aborda un retrato más coral, mientras este título de Raúl López Sánchez articula el misterio en torno a un regalo aplazado.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788412146554",
+        "isbn-9788433951137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1d3730431f31ec79",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

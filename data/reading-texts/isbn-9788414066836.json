@@ -4,47 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con prelectores que disfrutan de álbumes ilustrados en libro de cartón y de historias de animales; menos con quien busca un capítulo largo de infantil y juvenil. El koala que pudo (Álbumes ilustrados), de Rachel Bright, se lee en casa y en escuela infantil.",
+      "texto": "Encaja con peques que empiezan con álbumes en libro de cartón y familias que leen en voz alta historias de 31 páginas. No encaja con quien busca novela con capítulos o texto largo, pues es un álbum ilustrado de Editorial Luis Vives pensado para primera infancia.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "formato_edicion"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se utiliza como álbum ilustrado de 31 páginas para mirar, señalar y comentar cada escena. El koala que pudo (Álbumes ilustrados), de Rachel Bright, en libro de cartón de Editorial Luis Vives (edelvives), invita a pasar página y a conversar sobre lo que hace el koala.",
+      "texto": "Se lee como álbum de tapa dura de 31 páginas, página a página, señalando ilustraciones y repitiendo estribillos. Su formato de libro de cartón resiste manos pequeñas y permite abrir, cerrar y volver atrás sin romper.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
         "formato_edicion",
-        "editorial",
-        "autores"
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 31 páginas en libro de cartón de Editorial Luis Vives (edelvives) aguantan la lectura repetida y la manipulación. El koala que pudo (Álbumes ilustrados), de Rachel Bright, en ese formato se abre bien en plano para ver las ilustraciones y se guarda sin doblarse, con edición en castellano del 15 de marzo de 2026.",
+      "texto": "Solo está en Tapa dura, en libro de cartón de Editorial Luis Vives. Ese cartón grueso aguanta golpes, babas y lecturas repetidas y se sostiene abierto en mesa o alfombra.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "formato_edicion",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "idioma"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Desordenasaurio (Álbumes ilustrados), de Rachel Bright, y La tortuga que cambió su rumbo (Álbumes ilustrados), de Rachel Bright, comparten autora, colección y extensión similar. El koala que pudo (Álbumes ilustrados) mantiene ese mismo planteamiento de álbum ilustrado en 31 páginas, cambiando de protagonista.",
+      "texto": "Comparte colección, autora y formato con El Desordenasaurio (Álbumes ilustrados), de Rachel Bright, aunque cambia el protagonista y la situación que afronta. Con La tortuga que cambió su rumbo (Álbumes ilustrados), también de Rachel Bright, coincide en álbum ilustrado de Editorial Luis Vives, con otra aventura animal pensada para leer acompañado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "numero_paginas"
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788414074121",
@@ -54,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dafda368ba8a91f8",
+  "fuente_hash": "46de26ce997735e1",
   "origen": "meta-web"
 }

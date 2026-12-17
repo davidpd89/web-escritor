@@ -4,21 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Biografías y memorias e Historia y quiere leer a Juan Roberto Menchaca Montano en Eludiendo la muerte...: Memorias de la FEU, 1952-1959. No encaja con quien busca novela inventada, porque el subtítulo marca memorias entre 1952-1959.",
+      "texto": "Encaja con quien busca memorias en primera persona sobre la FEU entre 1952-1959 contadas por Juan Roberto Menchaca Montano. No encaja con quien quiere ficción o un manual breve, porque son 486 páginas de biografías y memorias e Historia.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 486 páginas aguantan el subrayado y la consulta. En Kindle, ese mismo texto de Eludiendo la muerte...: Memorias de la FEU, 1952-1959 de Juan Roberto Menchaca Montano se lleva entero en el móvil.",
+      "texto": "Figura en Tapa blanda y en Kindle. La tapa blanda sostiene mejor las 486 páginas para anotar y subrayar; el Kindle permite llevar el volumen completo y buscar nombres y fechas en el texto.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede leerse junto a Adolfo Suárez: La opción más difícil (Biografías), de Juan Francisco Fuentes, por el encuadre en biografías y memorias con fondo histórico; Eludiendo la muerte... se ciñe a la FEU de 1952-1959 y a la voz de Juan Roberto Menchaca Montano. Frente a A la sombra de Quetzalcóatl / In the Shadow of Quetzalcoatl: Zelia Nuttall and the Search For Mexico's Ancient Civilizations, de Merilee Grindle, ambos son no ficción histórica, pero el segundo aborda otra geografía y otra protagonista.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
+        "categorias",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9786073865951",
+        "isbn-9788430628537"
       ]
     }
   ],

@@ -4,24 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de derecho penal interesados en jurisprudencia alemana, con 96 páginas en castellano en tapa blanda (bunko). No encaja con quien busque ficción o manual introductorio general, porque Vestigios De La Dogmatica Penal En La Jurisprudencia Alemana de Thomas Fischer es un análisis dogmático.",
+      "texto": "Encaja con quien sigue a Thomas Fischer y quiere un acercamiento breve a la dogmática penal alemana; Vestigios De La Dogmatica Penal En La Jurisprudencia Alemana se ubica en derecho y manuales y formación. No encaja con quien busca narrativa o una introducción general al derecho español.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, edición de Ediciones Olejnik de 2026-10-27. Con 96 páginas, se lee como cuaderno de estudio y se archiva sin ocupar, propio del formato bunko.",
+      "texto": "En tapa blanda, sus 96 páginas de Ediciones Olejnik ocupan poco y se llevan fácil para consulta puntual. Al estar solo como Tapa blanda, esa edición en castellano es la opción para este título.",
       "evidencias": [
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "formatos_disponibles",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Abogacía Internacional: Nuevos horizontes de una profesión global, de Ana Fernández Pérez y a Actas de derecho industrial y derecho de autor, de Anxo Tato Plaza, Julio Costas Comesaña, comparte materia de derecho. Vestigios De La Dogmatica Penal En La Jurisprudencia Alemana se centra, por su título, en la jurisprudencia alemana, mientras los otros tratan abogacía global y derecho industrial.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791388078644",
+        "isbn-9791388286506"
       ]
     }
   ],

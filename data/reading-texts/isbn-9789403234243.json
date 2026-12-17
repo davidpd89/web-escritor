@@ -4,41 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a niños pequeños que están ampliando su vocabulario mediante el reconocimiento de imágenes relacionadas con la granja. Su función es la adquisición de palabras, frente a los cuentos infantiles centrados en personajes y acontecimientos.",
+      "texto": "Mi primer diccionario en imágenes - la granja, de BALLON, encaja con lectores muy pequeños que empiezan a nombrar animales y objetos de la granja. Su libro de cartón de 20 páginas pensado para infantil invita a señalar y repetir. Quien busque narración larga o texto corrido no encontrará aquí esa estructura.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "El diccionario puede emplearse para relacionar imágenes con palabras del entorno de la granja. Durante la lectura compartida, el adulto puede señalar una imagen, nombrarla y pedir al niño que la localice o recuerde su nombre.",
-      "evidencias": [
-        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de tapa dura consta de 20 páginas en formato de libro de cartón. Su soporte facilita la manipulación infantil y las consultas repetidas de las imágenes durante las actividades de adquisición de vocabulario.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se usa como diccionario visual: cada página de Mi primer diccionario en imágenes - la granja muestra una imagen grande con la palabra al lado. El adulto nombra, el niño señala y repite. El formato de libro de cartón de Ballon permite abrir, cerrar y transportar sus 20 páginas con uso repetido.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formato_edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa dura como libro de cartón, pensado para manos pequeñas. Sus 20 páginas aguantan el manejo diario y el golpe en mochila. Es la edición de Ballon del 20 de septiembre de 2023.",
+      "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "edicion",
+        "formato_edicion",
         "numero_paginas",
-        "titulo"
+        "editorial",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Descubro y escucho - la naturaleza (Descubro y escucho - libro sonoro) comparte autoría con este diccionario infantil. La diferencia está en el recurso de aprendizaje: aquel incorpora sonidos relacionados con la naturaleza, mientras que este trabaja el vocabulario de la granja mediante imágenes.",
+      "texto": "Frente a 100 juegos divertidos - el fútbol, de BALLON, que propone actividades, Mi primer diccionario en imágenes - la granja se centra en vocabulario por imágenes. Comparte enfoque de primeras palabras con Descubro y escucho - la naturaleza (Descubro y escucho - libro sonoro), aunque este incorpora sonido y aquel es solo visual.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9789403239484",
         "isbn-9789403238555",
         "isbn-9789403238562"
       ]
@@ -46,6 +52,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "adc48bebd13792c2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7575b0659e9e73fe",
+  "origen": "meta-web"
 }

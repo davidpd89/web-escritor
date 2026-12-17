@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la ficción especulativa que prefieren libros de extensión reducida. Sus 138 páginas encajan menos con quienes buscan narraciones largas o estudios científicos de carácter divulgativo.",
+      "texto": "Encaja con lectores adultos que disfrutan de la ciencia ficción con un planteamiento insólito en Los dinosaurios perecieron de hastío, de Liviu Nanu. Quien busque una novela extensa puede encontrar breves sus 138 páginas, y quien prefiera un relato realista quedará fuera de su propuesta.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sus 138 páginas en tapa blanda constituyen una edición física de extensión reducida. Permite llevar el libro durante los desplazamientos y alternar sesiones de lectura sin depender de dispositivos electrónicos.",
+      "texto": "Los dinosaurios perecieron de hastío, de Liviu Nanu, se ofrece en tapa blanda, un formato cómodo para una lectura de 138 páginas en pocas sesiones. No hay en esta ficha tapa dura, Kindle ni audiolibro entre los formatos disponibles, así que la edición en papel es la opción de esta ficha.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "titulo",
+        "autores",
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los dinosaurios perecieron de hastío comparte el terreno de la ficción especulativa con 1984 (Platino Clásicos Ilustrados). La obra de George Orwell pertenece específicamente a la tradición distópica, mientras que la de Liviu Nanu se presenta dentro del ámbito general de la ciencia ficción.",
+      "texto": "Frente a 1984 (Platino Clásicos Ilustrados), de George Orwell, Los dinosaurios perecieron de hastío, de Liviu Nanu, aparece en el mismo catálogo como lectura afín, pero su título apunta a los dinosaurios mientras el otro apunta al año 1984. El texto del catálogo presenta 1984 como una de las grandes distopías de la literatura moderna, un marco distinto al que sugiere el título de Liviu Nanu. Quien busque esa distopía encontrará en Orwell un referente, mientras que quien parta del título de Nanu encontrará otra propuesta de ciencia ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791387952860"
@@ -34,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "91907c5b163326b9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0dda7bd071db3093",
+  "origen": "meta-web"
 }

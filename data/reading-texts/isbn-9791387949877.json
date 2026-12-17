@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791387949877",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a niñas de 7, 8 y 9 años interesadas en la fantasía, las aventuras y el mundo de las superestrellas del Kpop. Doble vida de superestrellas (Kpop Girls 1): (Libros para niñas de 7, 8 y 9 años) (Sin límites), de Silvia Aliaga, se aleja de las lecturas centradas en el realismo cotidiano y se orienta hacia una propuesta fantástica.",
+      "texto": "Encaja con quien busca Doble vida de superestrellas (Kpop Girls 1): (Libros para niñas de 7, 8 y 9 años) (Sin límites), de Silvia Aliaga, pensado para lectoras de 7, 8 y 9 años interesadas en fantasía, aventuras y arte y diseño. No encaja si quiere otro rango de edad o temáticas alejadas de esa combinación.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,18 +13,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es en tapa dura, con 192 páginas en castellano y publicada por Alfaguara. Este formato permite conservar el volumen en una estantería infantil y utilizarlo para lecturas repetidas; su encuadernación rígida también resulta práctica para regalar un ejemplar físico.",
+      "texto": "Solo está en Tapa dura, con 192 páginas. Ese acabado protege el ejemplar en mochilas y préstamos y deja un objeto más vistoso para regalo, mientras mantiene una extensión manejable para la franja infantil.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comeback inesperado, un (Kpop Girls 2) (Sin límites) comparte autora, Silvia Aliaga, con Doble vida de superestrellas (Kpop Girls 1): (Libros para niñas de 7, 8 y 9 años) (Sin límites); el título lo identifica como el n.º 2 de Sin límites. KPop Demon Hunters - La película en viñetas: Retelling oficial (Montena) coincide en temática Kpop pero se presenta en viñetas y como retelling oficial, con formato y autoría distintos del volumen en tapa dura de 192 páginas de Alfaguara.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "edicion"
+        "formatos_disponibles",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387949907",
+        "isbn-9791387973353"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "361c25dfa8475c07",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9239488b3a56b14f",
+  "origen": "meta-web"
 }

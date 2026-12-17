@@ -4,49 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Y si desaparece Cupido? está dirigido a lectores que disfrutan resolviendo enigmas y participando directamente en una investigación ficticia. La búsqueda de Cupido exige interpretar pistas e identificar al responsable entre numerosos sospechosos; no responde al formato de una novela romántica convencional.",
+      "texto": "Encaja con quien quiera resolver pistas y sospechar de muchos personajes en torno a San Valentín. No encaja con quien busque una novela romántica al uso, porque aquí el lector actúa como Detective del Amor ante un secuestro.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Sion Serra Lopes propone una investigación interactiva en la que el lector asume el papel de Detective del Amor. El caso consiste en resolver el secuestro de Cupido antes de San Valentín, utilizando 12 pistas para buscar al culpable entre 40.000 sospechosos. La participación del lector es el mecanismo central de la obra.",
-      "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "¿Y si desaparece Cupido? se presenta en tapa blanda, en una edición rústica sin solapas de Libros Cúpula. Sus 256 páginas ofrecen un soporte físico para avanzar por las pistas de la investigación y regresar a las anteriores mientras se intenta identificar al secuestrador.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "¿Y si desaparece Cupido? comparte con 101 casos (asombrosos) para descifrar en 5 minutos (¿Quién ha sido? 3) (Jóvenes lectores) la participación del lector en la resolución de enigmas. El primero desarrolla una investigación centrada en un secuestro, frente a la colección de casos breves del segundo, dirigido a lectores jóvenes.",
+      "modulo": "encaje_documentado",
+      "texto": "¿Y si desaparece Cupido? propone un juego de investigación: un secuestro, 12 pistas y 40.000 sospechosos, con un solo culpable. La acción se sitúa en la víspera de San Valentín, cuando hay que encontrar a Cupido a tiempo.",
       "evidencias": [
         "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, sus 256 páginas se manejan bien para ir y venir entre las pistas y releer los datos del caso. Es el único formato disponible, pensado para una lectura participativa en papel.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 101 casos (asombrosos) para descifrar en 5 minutos, este libro plantea un solo caso largo, con 12 pistas y un culpable, en lugar de muchos casos breves. Frente a 101 juegos colaborativos, comparte el carácter lúdico, pero aquí el juego es investigar un secuestro en la víspera de San Valentín.",
+      "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419982919"
+        "isbn-9791399267525"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e300d472ea8d532c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b02afe24a86b50a7",
+  "origen": "meta-web"
 }

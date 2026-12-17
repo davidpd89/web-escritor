@@ -1,30 +1,45 @@
 {
   "id": "isbn-9791387852245",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Confía en tu intuición: Cómo el cerebro detecta peligros, oportunidades y emociones antes de que seas consciente se dirige a lectores interesados en comprender las respuestas intuitivas del cerebro. El planteamiento de Elizabeth Greenwood se centra en la percepción y las emociones, no en actividades manuales ni en pasatiempos de resolución de ejercicios.",
+      "texto": "Confía en tu intuición: Cómo el cerebro detecta peligros, oportunidades y emociones antes de que seas consciente, de Elizabeth Greenwood, encaja con quien sigue temas de Psicología y busca divulgación sobre cómo el cerebro anticipa. No encaja con quien busca ficción o un manual técnico, porque la editorial lo incluye en tiempo libre y Divulgación científica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Confía en tu intuición: Cómo el cerebro detecta peligros, oportunidades y emociones antes de que seas consciente tiene una edición en tapa blanda de 272 páginas. Publicada por Hestia en castellano, permite leer en papel las explicaciones sobre intuición y volver a los apartados que interesen sin depender de una pantalla.",
+      "texto": "Solo está en Tapa blanda, con 272 páginas. Ese formato de Hestia facilita la lectura continua y el subrayado, con un volumen manejable para llevar.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cerebro, infancia y juego: Cómo los juegos de mesa cambian el cerebro (Imago Mundi), de María Couso, que centra el cerebro en la infancia y el juego de mesa, este título de Elizabeth Greenwood aborda la detección de peligros y emociones. Frente a 24 horas en la vida de tu cerebro: Qué hacer a lo largo del día para pensar, sentir y vivir mejor (Vergara), de Jesús C. Guillén, que organiza el día para pensar y sentir mejor, aquí el foco es la intuición previa a la conciencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788423362691",
+        "isbn-9788423369126",
+        "isbn-9791388038129"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d5b5952ce17199fd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b98dbecc11a6ac7e",
+  "origen": "meta-web"
 }

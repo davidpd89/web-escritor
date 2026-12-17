@@ -4,28 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La ira de los mansos: Los casos iniciales (La ira de los mansos + Me llaman Nadie) (NdeNovela) se dirige a lectores de misterio y thriller interesados en relatos organizados alrededor de casos. La obra de Manuel Esteban tiene 448 páginas y se aparta de la narrativa histórica o del ensayo.",
+      "texto": "Encaja con lectores que buscan misterio en castellano y quieren empezar una serie por sus primeros casos. La ira de los mansos: Los casos iniciales (La ira de los mansos + Me llaman Nadie) (NdeNovela) reúne dos entregas en un solo volumen de Manuel Esteban. No encaja con quien busque una historia autoconclusiva breve, porque consta de 448 páginas.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La ira de los mansos: Los casos iniciales (La ira de los mansos + Me llaman Nadie) (NdeNovela) se publica en tapa dura, con 448 páginas en castellano. Esta edición de NdeNovela ofrece una encuadernación rígida para conservar el volumen y consultarlo durante sucesivas lecturas.",
+      "texto": "En tapa dura, sus 448 páginas se prestan a conservar el volumen doble y a regalarlo como edición de NdeNovela. En Kindle, el mismo contenido se lleva entero en el móvil sin cargar con el tomo. La elección depende de si se prioriza el objeto físico o la lectura en desplazamiento.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a (In) esperado (Colección Titania NOVELA), de Asier Olaizola Bermejo, este volumen de Manuel Esteban se sitúa en el misterio con casos encadenados en lugar de centrarse en una trama romántica. Frente a 25 días hasta Navidad, de Per Jacobsen, comparte el pulso de thriller, pero su estructura es de casos iniciales y no de cuenta atrás navideña.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "6890885e624769e6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "291d32d8a0cf6642",
+  "origen": "meta-web"
 }

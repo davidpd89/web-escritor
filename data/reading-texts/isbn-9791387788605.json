@@ -4,29 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escándalo en el Upper East Side (THRILLER), de Gigi Waldorf, está dirigido a lectores de misterio, thriller y aventuras. Con 384 páginas, responde a quien busca ficción dentro de esos géneros, no a quien prefiera una obra divulgativa o una historia ajena al suspense.",
+      "texto": "Encaja con quien busca Misterio y thriller y sigue la firma de Gigi Waldorf en Escándalo en el Upper East Side (THRILLER). No encaja con quien quiere salir del género de misterio y evita las tramas de thriller.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Escándalo en el Upper East Side (THRILLER) cuenta con una edición en tapa dura de 384 páginas. Newton Compton Editores la publica en castellano, con encuadernación rígida para quienes prefieren conservar sus novelas de misterio en formato físico o regalarlas.",
+      "texto": "De momento solo consta Tapa dura para Escándalo en el Upper East Side (THRILLER). Sus 384 páginas en tapa dura aguantan mejor el uso continuado y el préstamo.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "idioma",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 25 días hasta Navidad, que también se presenta como thriller, Escándalo en el Upper East Side (THRILLER) mantiene el foco en el misterio según la editorial. Frente a (In) esperado (Colección Titania NOVELA), que figura como novela, este título se encuadra en Misterio y thriller y firma Gigi Waldorf.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388058615",
+        "isbn-9788427055063"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "021ef1b0fcd2512c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "13070f8f216ef745",
+  "origen": "meta-web"
 }

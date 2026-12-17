@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791387787844",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Está dirigido a quienes buscan una lectura centrada en las relaciones sentimentales y prefieren dedicar varias sesiones a una misma obra. Sus 338 páginas responden a ese tipo de lectura, frente a quienes buscan relatos románticos breves o historias ajenas al género sentimental.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda permite leer las 338 páginas en un ejemplar con cubiertas flexibles. Es una presentación orientada al uso cotidiano, tanto para alternar sesiones de lectura en casa como para llevar el libro durante desplazamientos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Convénceme (Phoebe) comparte autoría con Condéname (Phoebe), por lo que permite explorar otro título de Sara Cate. En cambio, 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet, ofrece una propuesta sentimental de distinta autoría, organizada en relatos de temática navideña.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387787578",
+        "isbn-9788409929177"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "941977462402115d",
+  "origen": "chatgpt-web"
+}

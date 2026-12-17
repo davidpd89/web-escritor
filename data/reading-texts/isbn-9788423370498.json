@@ -4,27 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a lectores de biografías, memorias y ensayos interesados en Borges y en la escritura de Adolfo Bioy Casares. Sus 2112 páginas plantean una lectura extensa, menos adecuada para quien busca una introducción breve o un libro de consulta rápida.",
+      "texto": "Es para quien quiere leer a Adolfo Bioy Casares sobre Borges en una edición de testimonio directo. Con 2112 páginas y encuadre de Ediciones Destino en biografías y memorias, ensayo e historia, no encaja con quien busca ficción breve o una introducción corta.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Borges: Edición al cuidado de Daniel Martino (Imago Mundi) está disponible en tapa dura, con 2112 páginas en castellano. Por su extensión, resulta más apropiada para leer sobre una mesa o conservar en una biblioteca que para llevarla a diario en el bolso.",
+      "texto": "En este catálogo solo figura en Tapa dura, edición de Ediciones Destino. Borges: Edición al cuidado de Daniel Martino (Imago Mundi), de Adolfo Bioy Casares, suma 2112 páginas, por lo que la tapa dura ayuda a manejarlo en mesa y a mantener el bloque sin alabeos en lecturas largas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
+        "edicion",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La invención de Morel (Contemporánea | Narrativa), de Adolfo Bioy Casares, comparte autoría con Borges: Edición al cuidado de Daniel Martino (Imago Mundi) pero es narrativa y no memoria. Antología de la literatura fantástica: 45 (Pocket), de Adolfo Bioy Casares, J.L. Borges, Silvia Ocampo, reúne a Adolfo Bioy Casares como antólogo junto a J.L. Borges y cambia el enfoque a selección de textos fantásticos.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9788435017947",
+        "isbn-9788466360272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "316774203a7b1f29",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0dc905bbbef1ecf6",
+  "origen": "meta-web"
 }

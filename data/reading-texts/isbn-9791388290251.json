@@ -4,44 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que quieren una novela corta de narrativa contemporánea en castellano, con 156 páginas firmadas por Francisco Piniella. No encaja con quien busca ensayo o biografía extensa; la edición de Platero CoolBooks lo sitúa en narrativa contemporánea y novela juvenil.",
+      "texto": "Se dirige a lectores jóvenes interesados en la narrativa contemporánea y en novelas de extensión contenida. Sus 156 páginas encajan menos con quienes buscan una lectura extensa que los acompañe durante numerosas sesiones.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "categorias",
-        "editorial",
-        "idioma",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 156 páginas se terminan en un par de tardes y pesan poco para llevar en el metro. Al ser el único formato, es el soporte pensado para lectura seguida y préstamo.",
+      "texto": "Con 156 páginas y encuadernación en tapa blanda, el libro ofrece un formato manejable para llevar en la mochila. Su extensión permite distribuir la lectura en pocas sesiones sin transportar un volumen grueso.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dentro del catálogo se puede contrastar con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, y con 10 citas a ciegas (Ficción), de Ashley Elston. El rector no tiene quien le escriba comparte con ambos la adscripción a narrativa contemporánea, pero mantiene autoría única de Francisco Piniella frente a la coautoría de (A)típicas y al enfoque de ficción juvenil de 10 citas a ciegas (Ficción).",
+      "texto": "El rector no tiene quien le escriba y 25 últimos veranos (Memorias) ofrecen alternativas de lectura narrativa firmadas por autores distintos. La primera obra se dirige al público juvenil, mientras que el título de Stephan Schäfer remite al género de las memorias.",
       "evidencias": [
         "titulo",
-        "autores",
-        "afines_catalogo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399148749",
-        "isbn-9788408234401"
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9ffdc1744654a796",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

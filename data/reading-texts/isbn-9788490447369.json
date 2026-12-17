@@ -4,35 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien investiga cárceles de esclavos y forzados en Almadén y quiere un estudio académico de 330 páginas. No encaja con quien busca ficción o memorias personales; es un volumen de la colección ESTUDIOS en tapa blanda.",
+      "texto": "Encaja con quien investiga historia moderna, instituciones punitivas y trabajo forzado en Almadén y busca un estudio académico. No encaja con quien quiere una novela histórica sobre esclavos o una visita guiada breve, porque el título Las Reales cárceles de esclavos y forzados de Almadén: 181 (ESTUDIOS) indica monografía.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "formato_edicion",
-        "formatos_disponibles"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Trata las Reales cárceles de esclavos y forzados de Almadén, según indica su título. El enfoque es académico, con autoría de Emiliano Almansa Rodríguez, Rafael Gil Bautista y Demetrio Fuentes Ferrera, y encuadre en ensayo e historia.",
+      "texto": "Aborda el funcionamiento de las cárceles reales ligadas a la minería de Almadén y la situación de quienes cumplían allí condena como esclavos y forzados. Lo hace desde la historia, como estudio monográfico de 330 páginas en castellano.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en tapa blanda con 330 páginas. Ese formato facilita la consulta y el subrayado en un estudio de 330 páginas pensado para trabajo universitario.",
+      "texto": "En tapa blanda, las 330 páginas de Las Reales cárceles de esclavos y forzados de Almadén: 181 (ESTUDIOS) permiten lectura de fondo y consulta con notas. Al estar solo en ese formato, es la edición para biblioteca y trabajo académico en papel.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7af9206de7e70924",
+  "fuente_hash": "cfcc3b2c5c398dbe",
   "origen": "meta-web"
 }

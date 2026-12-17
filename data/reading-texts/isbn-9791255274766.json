@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores adultos interesados en las biografías de figuras literarias y en la relación entre literatura y trayectoria personal. Su combinación de biografía y ensayo responde mejor a esos intereses que a la búsqueda de una novela de ciencia ficción.",
+      "texto": "Encaja con quien quiere acercarse a Mary Shelley desde las biografías y memorias, con 352 páginas sobre su vida y contexto. No encaja con quien busque solo ciencia ficción o una novela de la autora, porque el libro de Laura Guglielmi es un relato biográfico.",
       "evidencias": [
         "titulo",
         "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 352 páginas en castellano. La encuadernación flexible facilita su manejo durante sesiones prolongadas de lectura y resulta práctica para quienes prefieren consultar y anotar pasajes sobre papel.",
+      "texto": "Solo está en tapa blanda, con 352 páginas, manejable para lectura continuada y para anotaciones al margen. Al ser edición de Morellini Edciones en castellano, resulta cómodo para llevar y consultar.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
         "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) el interés por las trayectorias personales. Mientras Laura Guglielmi centra su obra en Mary Shelley, Kent Nagano e Inge Kloepfer presentan un título orientado hacia las enseñanzas vitales.",
+      "texto": "Con (Historias) Bajo cero: De Barcelona a la Costa Brava: 28 (Narrativa), de Juan Vallejo Llanos comparte el relato basado en experiencias, aunque aquel es narrativa y este es biografías y memorias de Laura Guglielmi. Con \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal coincide en el formato biográfico, pero con protagonistas y contextos distintos.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9782315023707",
+        "isbn-9788482169446"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "745dbd1003d2c272",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

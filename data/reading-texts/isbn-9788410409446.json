@@ -1,40 +1,40 @@
 {
   "id": "isbn-9788410409446",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a estudiantes y docentes que firman como Marta García-Lastra, José Luis García Llamas y otros seis autores y necesitan ordenar métodos y diseños en contextos socioeducativos. No encaja con quien busca lectura divulgativa breve, porque son 274 páginas de materia estructurada.",
+      "texto": "Encaja con quien estudia o trabaja en contextos socioeducativos y necesita métodos y diseños de investigación. No encaja con quien busca narrativa o ensayo divulgativo general, por tratarse de un manual de 274 páginas con ocho autores.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata los métodos y diseños de investigación aplicados a contextos socioeducativos, tal como indica el título de Marta García-Lastra y otros. El enfoque es el de la edición en tapa blanda de Editorial Sanz y Torres, S.l., con exposición sistemática en 274 páginas.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de manual universitario sobre métodos y diseños de investigación en contextos socioeducativos, con trabajo de ocho autores. La editorial lo ubica en Manuales y formación y lo presenta en 274 páginas como obra de referencia para aula y prácticas.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "categorias",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Figura en Tapa blanda, con 274 páginas en castellano, editado por Editorial Sanz y Torres, S.l. Ese formato de Métodos y diseños de investigación en contextos socioeducativos permite marcar capítulos, consultar tablas y llevarlo a seminarios durante todo el curso.",
+      "texto": "En Tapa blanda, las 274 páginas admiten subrayado, esquemas y uso continuado como libro de curso. Al figurar solo Tapa blanda, no hay versión en tapa dura, Kindle o audiolibro para este título.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide en autoría con Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes) en la parte firmada por José Quintanal Díaz e Isabel Martínez Sánchez, pero allí el objeto es el autismo y aquí son los diseños de investigación. Uno mira a la intervención y el otro a la metodología en contextos socioeducativos.",
+      "texto": "Frente a Autismo: Fundamentos básicos: 8 (Desarrollos Diferentes), de José Quintanal Díaz y otros, que trata un ámbito específico de la educación especial, Métodos y diseños de investigación en contextos socioeducativos aborda herramientas metodológicas transversales. Ambos comparten autores como José Quintanal Díaz e Isabel Martínez Sánchez y enfoque formativo.",
       "evidencias": [
         "titulo",
         "afines_catalogo",
@@ -47,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "620bf1cf2474404f",
+  "fuente_hash": "fad764545f7c65b1",
   "origen": "meta-web"
 }

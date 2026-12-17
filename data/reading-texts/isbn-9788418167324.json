@@ -1,39 +1,52 @@
 {
   "id": "isbn-9788418167324",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes y profesionales de la comunicación interesados en las relaciones entre el poder, las redes sociales y los medios informativos. Su orientación analítica se ajusta menos a quienes buscan instrucciones prácticas para gestionar perfiles sociales o crear campañas publicitarias.",
+      "texto": "Encaja con estudiantes y profesionales que investigan la comunicación del poder, el análisis del discurso en redes y las estrategias de cobertura mediática. No encaja con quien busque una novela o un ensayo generalista sin base académica.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Propone lectura de manual colectivo, con diez autorías coordinadas, sobre discurso y cobertura mediática. La comunicación del poder. Análisis del discurso en redes y estrategias de cobertura mediática (Colección Comunicación e Información Digital) se organiza en 172 páginas de enfoque académico en castellano.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "categorias"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda consta de 172 páginas y permite trabajar directamente sobre el texto durante sesiones de estudio. El soporte impreso facilita señalar conceptos relacionados con el análisis del discurso, añadir anotaciones y recuperar pasajes para consultas académicas o profesionales.",
+      "texto": "Solo figura en tapa blanda, 172 páginas, edición de Ediciones Egregius publicada el 24 de febrero de 2021. Ese soporte físico facilita el subrayado, la cita académica y el préstamo en clase para La comunicación del poder. Análisis del discurso en redes y estrategias de cobertura mediática (Colección Comunicación e Información Digital). Al no existir versión en Kindle, no se puede llevar entero en el móvil ni ajustar tipografía.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Caer en la red con Inteligencia (Artificial) (Sociedad y comunicación) comparte la participación de Almudena Barrientos-Báez y David Caldevilla Domínguez, además del interés por la comunicación digital. Aquel título introduce la inteligencia artificial como elemento temático, mientras que este volumen se centra en el poder, el discurso en redes y la cobertura informativa.",
+      "texto": "Caer en la red con Inteligencia (Artificial) (Sociedad y comunicación), de Almudena Barrientos-Báez, Alba María Martínez-Sala, David Caldevilla Domínguez mantiene el mismo núcleo de autoría y el marco de comunicación, pero centra el objeto en inteligencia artificial. Claves del diálogo entre la comunicación y la salud: 11 (Comunicación, Neurocomunicación y Salud) comparte autoras y colección, pero lleva el análisis al ámbito de la salud.",
       "evidencias": [
-        "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413817934"
+        "isbn-9788413817934",
+        "isbn-9791399156744"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9c4c25baae9675cf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6af5a979f8ff278c",
+  "origen": "meta-web"
 }

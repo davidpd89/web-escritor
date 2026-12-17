@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere salir al campo con una guía de naturaleza sobre humedales de interior, firmada por Santiago Osácar. Gallocanta y los humedales de interior: 42 (Guías de la naturaleza) es una guía de 239 páginas centrada en un entorno concreto, no encaja para quien busque ficción o manual generalista.",
+      "texto": "Encaja con quien prepara salidas a Gallocanta y a otros humedales de interior y quiere orientarse sobre el terreno con una guía en tapa blanda. No encaja con quien busca una novela o una lectura de corrido, porque el libro de Santiago Osácar se presenta como guía de la naturaleza.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda según formatos disponibles. Con 239 páginas, la edición de Prames S.a. funciona como libro de mochila para consulta en ruta, más manejable que un volumen de referencia pesado.",
+      "texto": "En tapa blanda, sus 239 páginas resultan manejables para llevarlo en la mochila durante una salida y consultarlo sobre el terreno. Es el único formato disponible, así que la elección es entre llevar este ejemplar o buscar otra obra distinta.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
+        "formatos_disponibles",
         "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo), de Toni Llobet, Pere Aymerich, ambas son guías de campo, pero Gallocanta y los humedales de interior: 42 (Guías de la naturaleza) se centra en humedales y la otra en flora pirenaica. Frente a 100 000 porqués para niños pequeños y preescolares con respuestas sorprendentes: Un libro sencillo para explorar las maravillas del mundo, despertar ... habilidades clave en niños de 2 a 5 años, difiere en público y enfoque divulgativo.",
+      "texto": "105 Flores de alta montaña de los Pirineos: que hay que conocer (Miniguía de campo) comparte el enfoque de guía de campo para identificar especies en un entorno concreto, aunque se centra en flora de alta montaña y no en humedales. Gallocanta y los humedales de interior: 42 (Guías de la naturaleza) se distingue por tratar un paisaje concreto de interior y por su extensión mayor, con 239 páginas.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788353755235",
         "isbn-9788418735967"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c2987c67df6b95f",
+  "fuente_hash": "96db43124d7a2539",
   "origen": "meta-web"
 }

@@ -4,25 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En la escuela del capitalismo: 18 (Mecanoclastis) se dirige a quienes leen ensayos sobre poder, política y cuestiones económicas vinculadas al capitalismo. Sus 256 páginas corresponden a una obra de no ficción; no responde a la búsqueda de una novela con personajes y una trama narrativa.",
+      "texto": "En la escuela del capitalismo: 18 (Mecanoclastis) encaja con lectores de Política y actualidad y Ensayo interesados en el análisis del sistema educativo desde el capitalismo. No encaja con quien busca cocina, desarrollo personal o ficción, porque Cécile Gorré, Nico Hirtt firman un ensayo de Hoja de Lata.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de En la escuela del capitalismo: 18 (Mecanoclastis) permite consultar y señalar pasajes en sus 256 páginas impresas. Kindle ofrece la alternativa de leer el ensayo en formato digital, con la posibilidad de buscar términos y conservar anotaciones electrónicas según el dispositivo utilizado.",
+      "texto": "En Tapa blanda, sus 256 páginas sirven para lectura atenta y subrayado. En Kindle, se lleva entero en el móvil y facilita buscar citas para trabajo o estudio.",
       "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 99 fraudes: Así nos engañan, de Rubén Sánchez, comparte la mirada crítica sobre poder y actualidad, pero desde autoría y enfoque distintos: Cécile Gorré, Nico Hirtt analizan escuela y capitalismo. Con Algoritmos de resistencia (Ensayo), de Emiliano Treré, Tiziano Bonini, coincide en formato Ensayo de 256 páginas y tono de análisis social, aunque aquel se centra en tecnología.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409929818",
+        "isbn-9788483813218"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5030239edff2192",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8df8edbf729a115f",
+  "origen": "meta-web"
 }

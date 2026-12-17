@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan aventuras sobre amistad, duelo y búsqueda de identidad. Lolo y la Escuela del Alma: Una novela juvenil de aventuras sobre la amistad, el duelo y la búsqueda de identidad, de Fernando Flores Fernández, sitúa a Lolo entre minas, pérdidas y preguntas en una escuela sin pupitres. No encaja si se espera una guía con ejercicios, es una novela de 158 páginas.",
+      "texto": "Encaja con lectores jóvenes que disfrutan de las aventuras sobre la amistad, el duelo y la búsqueda de identidad. No encaja con quien busque una aventura de acción continua, porque el peso del libro está en escuchar, reconocer ecos y caminar con miedo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda, con 158 páginas. Es un volumen ligero que se lee en pocos ratos y se guarda fácil en la mochila del instituto. La edición de Editorial Musa en castellano mantiene el texto corrido sin extras, pensado para lectura seguida.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la aventura juvenil con una historia de aprendizaje emocional. El conflicto de Lolo gira alrededor de la pérdida, la superación del miedo y la necesidad de construir su propia identidad sin renunciar a sus orígenes.",
+      "texto": "Lolo y la Escuela del Alma, de Fernando Flores Fernández, sigue a Lolo entre minas, pérdidas y preguntas. Su escuela sin pupitres propone aprender a escuchar el silencio y a entender que la grandeza está en lo que hacemos cuando nadie mira.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "autores",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Lolo y la Escuela del Alma, de Fernando Flores Fernández, solo está disponible en tapa blanda, así que no hay que elegir entre tapa dura, Kindle o audiolibro. La edición de Editorial Musa tiene 158 páginas en castellano, una extensión corta que permite leerla en pocas sesiones y retomarla sin perder el hilo de Lolo. El formato ligero facilita llevarla al colegio, a casa de otra persona o de viaje, y prestarla al terminarla.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma",
+        "categorias"
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: repite otro bloque",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
-  "fuente_hash": "3eff9d7a989e3e4c",
+  "fuente_hash": "77447a4c5a6004ac",
   "origen": "meta-web"
 }

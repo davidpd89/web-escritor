@@ -1,41 +1,50 @@
 {
   "id": "isbn-9788416831852",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con profesionales sanitarios que necesitan criterios de derivación y manejo integral del paciente con STUI; su enfoque técnico lo aleja de quien busca divulgación general sobre salud. El título Criterios de derivación y manejo integral del paciente con STUI marca ese uso clínico.",
+      "texto": "Para profesionales sanitarios que deben decidir derivación y manejo integral del paciente con STUI y buscan criterios claros. No encaja con quien quiere información general sobre salud o una lectura sin base clínica.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura técnica y de consulta sobre criterios de derivación y manejo integral del paciente con STUI. Es obra de autores como Antonio Alcántara Montero y José Medina Polo, con 100 páginas, incluida por la editorial en ciencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa dura, edición de Sanidad y Ediciones SL. Sus 100 páginas en tapa dura aguantan el uso en consulta y el préstamo entre servicios, sin depender de batería ni conexión.",
+      "texto": "Solo consta en tapa dura, de Sanidad y Ediciones, con 100 páginas centradas en Criterios de derivación y manejo integral del paciente con STUI. El cartoné aguanta el paso por consulta y la lectura entre servicios, y el volumen corto permite localizar criterios sin cargar con un manual extenso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La atención a los pacientes con vejiga hiperactiva comparte autor Antonio Alcántara Montero y enfoque en patología vesical, pero aquel se centra en vejiga hiperactiva y Criterios de derivación y manejo integral del paciente con STUI aborda STUI en general. Con SemergenDOC Dolor Agudo coincide en ser manual breve del mismo grupo de autores y en público clínico, con distinta dolencia.",
+      "texto": "La atención a los pacientes con vejiga hiperactiva comparte varios autores, como Antonio Alcántara Montero y José Medina Polo, y el foco urológico, pero se centra en vejiga hiperactiva y no en STUI en general. Tratado de Urología amplía el campo a toda la urología, con más extensión y autoría colectiva distinta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788410312548",
-        "isbn-9788410312531"
+        "isbn-9788411063371"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "00fa877784278dac",
+  "fuente_hash": "8517881e8e36793b",
   "origen": "meta-web"
 }

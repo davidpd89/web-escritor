@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las obras literarias ilustradas y en la relación entre narración e imagen. Se ajusta menos a quienes buscan una edición dedicada exclusivamente al texto, puesto que el componente gráfico forma parte de la identidad del volumen.",
+      "texto": "Encaja con quien busca La metamorfosis en versión ilustrada por Tomás Fernández, en una edición corta de 78 páginas. No encaja si se busca el texto sin ilustraciones o un estudio crítico extenso, porque la edición se presenta como cómic y novela gráfica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La metamorfosis ilustrada por Tomás Fernández se distingue por su presentación gráfica y su extensión de 78 páginas. Publicada por Liberlibro.com A.c. en castellano y tapa blanda, constituye una edición identificable por su tratamiento ilustrado.",
+      "texto": "Esta edición es Tapa blanda de Liberlibro.com A.c., con 78 páginas, firmada como La metamorfosis ilustrada por Tomás Fernández de Tomás Fernández Cantos. Se distingue por presentar la obra como cómic y novela gráfica, con autoría de ilustración identificada en el propio título.",
       "evidencias": [
         "titulo",
+        "autores",
         "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
+        "formato_edicion",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El volumen en tapa blanda tiene 78 páginas, una extensión reducida que facilita su transporte y consulta. La presentación impresa permite detenerse en las ilustraciones y recuperar páginas anteriores durante la lectura sin depender de una pantalla.",
+      "texto": "Solo consta en Tapa blanda, con 78 páginas. Ese formato favorece la lectura visual, el hojeo de ilustraciones y el regalo, sin necesidad de dispositivo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica) el interés por la expresión gráfica vinculada a publicaciones literarias. La obra de Antoni Guiral se centra en la trayectoria de una revista, mientras que la de Tomás Fernández Cantos presenta una obra concreta mediante una edición ilustrada.",
+      "texto": "Con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) comparte el formato de cómic y novela gráfica que parte de un título literario conocido, uno con George Orwell y Jean-Christophe Derrien y otro firmado por Tomás Fernández Cantos. Con #drcl midnight children, vol.7 coincide en ser volumen de cómic y novela gráfica, pero uno es entrega de serie y otro se presenta como La metamorfosis ilustrada por Tomás Fernández.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
@@ -41,12 +43,13 @@
         "categorias"
       ],
       "enlaces": [
-        "isbn-9788402425171"
+        "isbn-9791388495007",
+        "isbn-9788411615327"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "93af822bf17fda65",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

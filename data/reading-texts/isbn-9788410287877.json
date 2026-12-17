@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de ciencia ficción interesados en la mitología y el nacimiento de las civilizaciones. Su combinación de exploración espacial, violencia y preguntas sobre el pasado humano se aparta de las aventuras centradas exclusivamente en la tecnología futurista.",
+      "texto": "Encaja con lectores de Ciencia ficción y de Cómic y novela gráfica que disfrutan con orígenes de la civilización y con dioses y humanos en Mesopotamia. No encaja con quien busca un cómic infantil de ciencia ficción ligera sin componente mitológico.",
       "evidencias": [
         "categorias",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una novela gráfica de ciencia ficción ambientada en los orígenes de la civilización humana. La investigación de una desaparición sirve para plantear cuestiones sobre la influencia de seres extraterrestres en la historia y la formación de los relatos mitológicos.",
+      "texto": "Propone una lectura de cómic y novela gráfica de ciencia ficción incluida en novela juvenil. La historia sigue a una delegada espacial que llega a la Tierra para localizar a su antecesor perdido entre las primeras ciudades de Mesopotamia, en un momento en que humanos y dioses conviven.",
       "evidencias": [
-        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura protege las 200 páginas de esta novela gráfica frente al desgaste habitual de la lectura. Es un formato orientado a conservar el volumen en una biblioteca personal o entregarlo como regalo.",
+      "texto": "Solo está en Tapa dura, con 200 páginas en la edición de Nuevo Nueve Editores, S.l.. La tapa dura sostiene el dibujo a página completa y resiste relecturas; al ser álbum de 200 páginas, pesa poco para su extensión.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el formato narrativo visual con 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic). Mientras ese volumen adapta una obra literaria, Simon Spruyt desarrolla una investigación espacial vinculada a los mitos sobre el origen de la civilización.",
+      "texto": "Frente a 1984 (novela gráfica): Basado en la obra de George Orwell (Austral Cómic) comparte la etiqueta de novela gráfica de ciencia ficción, pero El Paseo Lunar (Novela Gráfica) lleva la acción a los orígenes urbanos y al mito. Con Akira color 01 (Nuevo pvp): 1 coincide en ciencia ficción en viñetas, y se diferencia en que aquí el conflicto es entre humanos y dioses y la duda sobre quién observa a quién.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788411615327"
+        "isbn-9788411615327",
+        "isbn-9788467968248"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad66a6d16e914bb0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3ee402e4e0836469",
+  "origen": "meta-web"
 }

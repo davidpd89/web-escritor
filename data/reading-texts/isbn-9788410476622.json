@@ -4,28 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La otra historia de los Estados Unidos: 97 (ensayo), de Howard Zinn, se dirige a lectores interesados en la historia, el poder político y el ensayo histórico. Sus 774 páginas permiten abordar estos asuntos con una extensión propia de un estudio amplio; no es una obra de narrativa ni de ficción.",
+      "texto": "Encaja con quien quiere Ensayo de historia y política y busca La otra historia de los Estados Unidos: 97 (ensayo) de Howard Zinn. No encaja con quien busca ficción, porque la obra se incluye en ensayo, historia y poder y política.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es el formato disponible de La otra historia de los Estados Unidos: 97 (ensayo), de Howard Zinn. Sus 774 páginas forman un volumen extenso, pensado para una lectura que puede repartirse en varias sesiones; la edición está publicada por Pepitas de calabaza.",
+      "texto": "En Tapa blanda, sus 774 páginas piden lectura por tramos y subrayado, propio del ensayo de Pepitas de calabaza. Es el formato recogido para la edición del 2026-09-23.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Al lado de Cómo cambiar el mundo (Memoria Crítica), coincide con La otra historia de los Estados Unidos: 97 (ensayo) en la mirada de ensayo histórico y poder y política. Se diferencia en que el libro de Howard Zinn se centra en Estados Unidos, mientras el otro propone un recorrido más general.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788491999201"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "233cd33685a7ded9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7516866b2c6aa6f6",
+  "origen": "meta-web"
 }

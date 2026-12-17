@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Aventuras de 132 páginas que buscan Las aventuras de Nimué y Malosín de Guadalupe Castillo García. No encaja con quien quiere ensayo o manual, porque es una historia de aventuras en tapa blanda.",
+      "texto": "Encaja con lectores infantiles que buscan aventuras con dos protagonistas, Nimué y Malosín, en un libro de 132 páginas. Quien prefiera relatos para adultos o sin personajes infantiles no encontrará aquí su lectura.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Aparece en Tapa blanda, con 132 páginas, publicado por Grupo Editorial Círculo Rojo SL. En Las aventuras de Nimué y Malosín, ese grosor corto facilita terminarlo en pocas sentadas y meterlo en la mochila del colegio.",
+      "texto": "La única opción es la tapa blanda de Grupo Editorial Círculo Rojo para Las aventuras de Nimué y Malosín, de Guadalupe Castillo García. Son 132 páginas en castellano, un grosor manejable para llevar en la mochila y leer por capítulos sin perder el hilo. La edición es de 2026-10-22, por lo que quien prefiera Kindle o audiolibro deberá esperar a otra edición.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
         "editorial",
         "titulo",
+        "autores",
+        "numero_paginas",
+        "idioma",
+        "fecha_publicacion",
         "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Abril Abremundos 1 - El bosque susurrador (Montena), de Mar Benegas, por su aventura pensada para lectores jóvenes. Frente a 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne, Las aventuras de Nimué y Malosín es una obra actual de Guadalupe Castillo García, no un clásico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789871129492",
+        "isbn-9791387972936"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b93dc515a9abf49f",
+  "fuente_hash": "4ea1e3e438fb6e5a",
   "origen": "meta-web"
 }

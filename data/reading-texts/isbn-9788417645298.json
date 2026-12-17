@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de cómic y novela gráfica y de humor que disfrutan de historias con toque diabólico de Richard Sala. No encaja con quien busca novela larga o manual, es un volumen ilustrado de 128 páginas.",
+      "texto": "Para lectores que quieren una historia dibujada de Richard Sala con humor negro y divertimentos diabólicos, en 128 páginas. Su sitio está en el cómic y el humor visual, así que no encaja con quien busca novela solo de texto o un manual práctico.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa dura de Es Pop Ediciones, con 128 páginas en castellano. La dura protege las ilustraciones de Los espantajos: Y otros diabólicos divertimentos, de Richard Sala, y aguanta mejor la relectura y el regalo.",
+      "texto": "Está disponible en tapa dura, que es la edición de Es Pop Ediciones con 128 páginas. Ese cartoné protege mejor el dibujo y la doble página y queda bien como regalo y en estantería, frente a una lectura solo en pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "formato_edicion",
-        "editorial",
         "numero_paginas",
-        "idioma",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Junto a Crecer es bonito (Sarah's Scribbles 5) (Biblioteca Sarah Andersen), de Sarah Andersen, comparte la base de historietas, pero Los espantajos: Y otros diabólicos divertimentos es de Richard Sala y va por el humor más oscuro y el divertimento diabólico. Frente a COLS - La cara B, de Clara Cábez, Olivia Cábez, ambos son cómic en tapa dura, aunque con autoría y enfoque distintos.",
+      "evidencias": [
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791399121605",
+        "isbn-9791388220555"
       ]
     }
   ],

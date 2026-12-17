@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La leyenda de Sleepy Hollow: Y otros cuentos de fantasmas: 43 (Gótica) encaja con lectores adultos interesados en el terror clásico y los relatos sobrenaturales. Reúne historias de apariciones, leyendas y sucesos extraordinarios de Washington Irving, por lo que se aleja de la novela de terror contemporánea centrada en una única trama.",
+      "texto": "Encaja con quien busca cuentos de fantasmas y terror clásico firmados por Washington Irving en edición de Valdemar. No encaja con quien espera una novela actual de largo recorrido, porque el volumen reúne piezas breves como La leyenda de Sleepy Hollow y Rip van Winkle.",
       "evidencias": [
         "titulo",
         "autores",
+        "editorial",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La leyenda de Sleepy Hollow: Y otros cuentos de fantasmas: 43 (Gótica) es una antología de relatos fantásticos con elementos de terror y tradición legendaria. Incluye historias como Rip van Winkle y La leyenda de Sleepy Hollow, junto a narraciones ambientadas en la Alhambra y en la Revolución Francesa.",
+      "texto": "Propone lectura de relatos de terror fantástico reunidos en un volumen de 288 páginas. Incluye Rip van Winkle, La leyenda de Sleepy Hollow con el jinete sin cabeza, Leyenda de la rosa de la Alhambra, La leyenda del astrólogo árabe, El espectro del novio y La aventura del estudiante alemán.",
       "evidencias": [
         "titulo",
-        "autores",
+        "numero_paginas",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura reúne sus 288 páginas en una edición física con cubierta rígida, apropiada para conservar una antología de relatos y mantenerla en la biblioteca. Es el formato disponible para La leyenda de Sleepy Hollow: Y otros cuentos de fantasmas: 43 (Gótica).",
+      "texto": "En tapa dura, sus 288 páginas resisten mejor el subrayado y la relectura en estantería; es la edición de Valdemar en castellano. En Kindle se lleva completo en el móvil para leer cuento a cuento. En audiolibro permite escuchar cada relato sin cargar el volumen.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
+        "edicion",
         "formatos_disponibles",
-        "edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La leyenda de Sleepy Hollow: Y otros cuentos de fantasmas: 43 (Gótica) comparte autor con Cuentos de la Alhambra: 82 (NUEVA FONTANA), de Washington Irving, y ambos títulos recogen la vertiente fantástica de su literatura. Este volumen reúne distintas historias sobrenaturales, mientras que el otro se centra en las tradiciones y leyendas vinculadas a la Alhambra.",
+      "texto": "Con Cuentos de la Alhambra: 82 (NUEVA FONTANA), de Washington Irving: Cuentos de la Alhambra: 82 (NUEVA FONTANA), de Washington Irving comparte autor y los relatos de la Alhambra incluidos en la antología. La diferencia es que La leyenda de Sleepy Hollow: Y otros cuentos de fantasmas: 43 (Gótica) suma además Rip van Winkle, El espectro del novio y La aventura del estudiante alemán dentro del mismo volumen de 288 páginas.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788416827787"
@@ -48,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41e8a176322fb2d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "693e1665762cc2de",
+  "origen": "meta-web"
 }

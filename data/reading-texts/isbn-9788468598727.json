@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca relatos en castellano de Tomás Jurado en formato breve de 166 páginas. No encaja con quien quiere novela larga o manual, porque es una colección incluida en relatos por Bubok Publishing.",
+      "texto": "Encaja con quien busca relatos breves en castellano, con Tranqueando de Tomás Jurado y 166 páginas publicadas por Bubok Publishing el 2026-10-01, incluida por la editorial en narrativa contemporánea, familia y crianza y poesía. No encaja con quien espera novela larga, manual técnico o biografía documental.",
       "evidencias": [
         "titulo",
         "autores",
         "numero_paginas",
-        "categorias",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 166 páginas en castellano de Bubok Publishing. Tranqueando, de Tomás Jurado, al ser relatos breves, funciona bien en papel para lecturas interrumpidas y para subrayar. No existe en Kindle ni audiolibro, así que no permite ajustar letra en el móvil ni escucha.",
+      "texto": "Tranqueando, de Tomás Jurado, está en tapa blanda en castellano, con 166 páginas y edición de Bubok Publishing del 2026-10-01. Ese formato de tapa blanda facilita anotar al margen y llevarlo en el día a día sin añadir volumen.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial",
         "titulo",
         "autores",
-        "formato_edicion"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "idioma",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a 24 historias para enamorarte en navidad: Relatos navideños por ser relatos breves y a 30 relatos de amor y 1 poema desesperado por estructura de colección corta. Se diferencia por autoría y sello: Tranqueando es de Tomás Jurado en Bubok Publishing, con 166 páginas, no antología navideña.",
+      "texto": "Se aproxima a 13 Elefantes Rosados, de Gaba Agudo Adriani, por moverse en relatos breves actuales. Se distancia de 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, orientado a público infantil y humor.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788409929177",
-        "isbn-9791388234095"
+        "isbn-9788427256774",
+        "isbn-9789801883333"
       ]
     }
   ],

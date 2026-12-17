@@ -4,28 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sobre el amor (Los secretos de Diotima), de Platón, se dirige a lectores interesados en la reflexión filosófica sobre el amor. Sus 144 páginas corresponden a un ensayo, por lo que se aleja de las novelas románticas centradas en personajes y acontecimientos.",
+      "texto": "Encaja con quien quiere leer a Platón en un volumen breve de 144 páginas centrado en el amor y en Diotima. No encaja con quien busca narrativa contemporánea o prefiere evitar ensayo filosófico clásico.",
       "evidencias": [
-        "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Sobre el amor (Los secretos de Diotima) está disponible en tapa blanda, con 144 páginas en castellano. Esta edición de Guillermo Escolar Editor permite consultar y releer pasajes en papel sin manejar un volumen extenso.",
+      "texto": "Solo está en tapa blanda, con 144 páginas de Sobre el amor (Los secretos de Diotima) que facilitan llevarlo en bolso y anotar al margen. Ese formato sostiene la relectura de pasajes cortos sin depender de dispositivo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se relaciona directamente con El banquete, de Platón, y con La República (Clásicos), de Platón, del mismo autor. Comparten autoría y tradición filosófica, pero este título acota el foco a los secretos de Diotima y al amor, con 144 páginas, mientras los otros abordan diálogos más amplios.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9786078738656",
+        "isbn-9788491058199",
+        "isbn-9791387833480",
+        "isbn-9788491056966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "674203045c38c5a5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d74c89a425481637",
+  "origen": "meta-web"
 }

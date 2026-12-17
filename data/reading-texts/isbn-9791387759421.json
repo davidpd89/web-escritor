@@ -4,21 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer en castellano el texto clásico de Henry David Thoreau sobre desobediencia civil acompañado de selección de citas. No encaja con quien busca novela actual o relato biográfico extenso, porque la obra es un ensayo breve de 116 páginas.",
+      "texto": "Encaja con quien quiere leer a Henry David Thoreau en castellano en texto breve de 116 páginas sobre Poder y política y Filosofía. No encaja con quien busca novela, ni con quien quiere un manual actual de política y actualidad extenso.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, Sobre el deber de la desobediencia civil y selección de citas condensa en 116 páginas un texto corto para subrayar y llevar en el bolsillo. Al figurar solo en ese soporte, no hay versión en tapa dura, Kindle o audiolibro para este título.",
+      "texto": "Solo consta en Tapa blanda, edición de Tundra en tapa blanda. Sus 116 páginas se llevan fácil y se subrayan sin peso, sin versión en tapa dura o escucha.",
       "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Walden: La vida en los bosques (NARRATIVA), también de Henry David Thoreau, comparte autoría y fondo filosófico, pero este título se centra en el deber de la desobediencia civil y selección de citas en 116 páginas. Frente a Anarquía capitalista: Una introducción a las raíces económicas y políticas del pensamiento anarcocapitalista (Ensayo), coincide en Poder y política y se diferencia en época y planteamiento.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
         "titulo",
         "numero_paginas",
-        "formatos_disponibles"
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788411724524",
+        "isbn-9791388182457"
       ]
     }
   ],

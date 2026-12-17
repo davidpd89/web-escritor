@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en La Bestia de Corleone (Novela gráfica), de J.D. Morvan, Facundo Percio, una novela gráfica vinculada a Biografías y memorias e Historia. Quien no lea Cómic y novela gráfica o evite los relatos de corte biográfico encontrará menos afinidad.",
+      "texto": "Para quien lee cómic y novela gráfica de no ficción con base histórica. La Bestia de Corleone (Novela gráfica), de J.D. Morvan, Facundo Percio, se encuadra en biografías y memorias, historia y cómic y novela gráfica. No encaja con quien busca novela solo en texto o historia sin apoyo gráfico.",
       "evidencias": [
         "titulo",
         "autores",
@@ -13,13 +13,25 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, La Bestia de Corleone (Novela gráfica) tiene 136 páginas en edición de Planeta Cómic, más sólida para conservar. En Kindle permite leerlo completo en el móvil sin volumen extra.",
+      "texto": "En tapa dura, sus 136 páginas mantienen el dibujo a doble página y resisten el paso por varias manos. En Kindle, esas 136 páginas permiten ampliar viñetas y llevar el álbum en el móvil. Son los dos formatos disponibles para esta edición de Planeta Cómic.",
       "evidencias": [
         "titulo",
         "numero_paginas",
         "formatos_disponibles",
-        "editorial",
-        "formato_edicion"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte formato de cómic y novela gráfica con Che / Evita (Reservoir Gráfica), ambos en biografía y en cómic, aunque abordan figuras distintas. Con Cisneros coincide en la base histórica dentro del cómic, pero con protagonista y periodo diferentes a La Bestia de Corleone (Novela gráfica).",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788419940568",
+        "isbn-9791399295290"
       ]
     }
   ],

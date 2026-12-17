@@ -1,27 +1,42 @@
 {
   "id": "isbn-9788428371933",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Prevención de riesgos laborales en construcción (Edificación y Obra Civil) se dirige a quienes buscan una lectura sobre seguridad laboral en edificación y obra civil. Su enfoque sectorial se aleja de las obras de divulgación científica general y de los libros centrados en otras actividades profesionales.",
+      "texto": "Encaja con quien estudia o trabaja en edificación y obra civil y necesita base en prevención de riesgos, con 268 páginas de José María Palomino Granados. No encaja con quien busca ficción o biografía, porque Prevención de riesgos laborales en construcción (Edificación y Obra Civil) es un manual de formación.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de Prevención de riesgos laborales en construcción (Edificación y Obra Civil) está disponible en tapa blanda y reúne 268 páginas. Este formato permite consultar el volumen en papel y transportarlo para estudiar cuestiones relacionadas con la prevención de riesgos en construcción.",
+      "texto": "Está en Tapa blanda, con 268 páginas editadas por Ediciones Paraninfo. Ese formato permite subrayar normativa y llevar el manual a obra o a clase sin añadir rigidez.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Coincide en carácter formativo con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, aunque uno trata prevención en construcción y el otro gestión del talento. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, se separa por ámbito, obra civil contra fiscalidad, pero ambos responden a programas de estudio profesional.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3e93e6dab3fcab13",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6d2bb998ee64c87e",
+  "origen": "meta-web"
 }

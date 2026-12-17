@@ -4,26 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Minihércules 1 se orienta al público infantil y juvenil que busca fantasía y aventuras. Su clasificación temática lo distingue de las lecturas realistas o de los libros centrados en contenidos divulgativos, y el título lo identifica como el n.º 1.",
+      "texto": "Encaja con lectores de Infantil y juvenil que disfrutan de fantasía, humor y cómic y novela gráfica en castellano, con historias de 208 páginas. No encaja con quien busca novela larga sin dibujo y sin tono de parodia mitológica.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Minihércules 1 se presenta en tapa dura, con 208 páginas en castellano. La encuadernación rígida ofrece mayor protección física para un libro infantil que puede manipularse y releerse con frecuencia, y permite entregarlo como regalo sin necesidad de una edición especial.",
+      "texto": "En Tapa dura, sus 208 páginas de Destino Infantil & Juvenil aguantan el trote de mochila y biblioteca. Es el único de los formatos disponibles y el título lo identifica como el n.º 1, pensado para tener a mano.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "categorias"
+        "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Cómic Moztruos 1: Un amigo muy espacial por el formato de cómic infantil de aventuras con humor, pero Minihércules 1 tira de mitología y de la firma de Jon Lock. Frente a Emilio y Margot 3 Un jaleo monstruoso, ambos juegan con monstruos, aunque el de Destino Infantil & Juvenil se presenta como inicio de serie en tapa dura.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410558618",
+        "isbn-9788419183262"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d901becbaf2c36a3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5793ad8f40575b73",
+  "origen": "meta-web"
 }

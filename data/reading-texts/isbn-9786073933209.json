@@ -4,36 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos que buscan una novela centrada en las relaciones amorosas, con elementos de ficción histórica. No responde a la búsqueda de un ensayo sobre las relaciones ni de una obra exclusivamente histórica.",
+      "texto": "Encaja con lectores que buscan romance con trasfondo histórico y siguen a Guadalupe Loaeza. No encaja con quien evita las historias centradas en vínculos amorosos, pues sus 216 páginas giran en torno a esa trama.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 216 páginas de esta edición en un volumen físico. Kindle permite leer la obra en formato digital, mientras que el audiolibro ofrece la alternativa de escucharla sin depender de la lectura en papel.",
+      "texto": "En tapa blanda son 216 páginas, manejables para llevar y para anotar. En Kindle se lee completo en el móvil y en audiolibro permite escucharlo, dentro de los formatos disponibles Tapa blanda, Kindle, Audiolibro.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor en tiempos de guerra: [nueva edición] comparte con esta novela la combinación de relaciones amorosas y contexto histórico. Frente a ese título, Los Amores de Sofía (Novela) / The Loves of Sofía (a Novel) presenta desde su propio título los amores de una protagonista como eje de lectura.",
+      "texto": "Comparado con 1898-El padre ausente, de Alfonso De Sas, comparte el peso del contexto histórico, pero Los Amores de Sofía (Novela) / The Loves of Sofía (a Novel) se centra en el romance. Frente a A Sir Phillip con amor (Titania época), de Julia Quinn, ambos son romance, aunque el segundo pertenece a una serie de época ya establecida.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791399280647"
+        "isbn-9791387643850",
+        "isbn-9788410391536"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "7e1f43ef592614f3",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

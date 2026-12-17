@@ -4,24 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan un testimonio de vida contado en primera persona y enmarcado en biografías y memorias y desarrollo personal. Con 204 páginas, se mueve entre relato autobiográfico y reflexión personal. No encaja con quien busca ficción o manual técnico.",
+      "texto": "Encaja con lectores adultos interesados en la introspección y el crecimiento personal desde una perspectiva biográfica. Su orientación hacia la autoayuda responde a intereses diferentes de los de quienes buscan ficción de entretenimiento o formación técnica.",
       "evidencias": [
+        "titulo",
         "categorias",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en Tapa blanda, con 204 páginas, formato manejable para lectura continuada y para regalo. Al figurar solo Tapa blanda, no hay versión digital o sonora alternativa dentro de lo listado.",
+      "texto": "La edición en tapa blanda reúne 204 páginas en un volumen que puede transportarse y leerse por sesiones. El soporte físico permite subrayar pasajes y recuperar anotaciones durante posteriores lecturas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con 1 de 700. Mi historia el interés por la dimensión personal de la biografía, aunque Carmen Concejero plantea su obra desde la introspección. También se relaciona con 100 consejos para vivir 100 años: Longevidad, optimismo y buen humor (Hestia), que aborda el bienestar personal mediante consejos centrados en la longevidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388202933",
+        "isbn-9791387852290"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "151bf1a5b57c36cc",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

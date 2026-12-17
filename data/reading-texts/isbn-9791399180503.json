@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "ROMA 2023 D. C., de Antonio Tello, se dirige a quienes buscan poesía en castellano y prefieren obras de extensión reducida. Sus 66 páginas permiten una lectura breve en papel; encaja menos con quien busca una novela de trama extensa.",
+      "texto": "Es para lectores de poesía en castellano que prefieren libros cortos, aquí de 66 páginas. Antonio Tello firma un volumen que se lee en pocas sesiones; quien busque narrativa extensa o ensayo argumentado encontrará otro tipo de lectura.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "idioma",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "ROMA 2023 D. C. está disponible en tapa blanda, con 66 páginas publicadas por In-verso Ediciones de Poesía. Esta extensión permite llevar el ejemplar en el bolso y alternar sesiones de lectura cortas con la consulta de páginas anteriores.",
+      "texto": "Solo consta en tapa blanda, adecuada para un libro de 66 páginas que se transporta con facilidad. Ese formato favorece leerlo de una sentada o retomarlo en trayectos cortos, sin el peso de una edición rígida.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La comparación natural es con (B)andadas, de David Rejas Plazas, otro título breve de poesía del catálogo. Frente a ese juego gráfico del título, ROMA 2023 D. C., de Antonio Tello, se presenta con una referencia a un lugar y una fecha en la cubierta.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388532122"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "030ccdb69042bf03",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5fe2b474fa7de695",
+  "origen": "meta-web"
 }

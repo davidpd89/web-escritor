@@ -1,29 +1,41 @@
 {
   "id": "isbn-9786630126976",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los Hijos Perdidos: Pautas y orientaciones para padres decepcionados y traicionados se dirige a padres interesados en abordar conflictos familiares desde una perspectiva psicológica. Por su enfoque de ensayo y orientación parental, encaja menos con quienes buscan ficción o una introducción general a la psicología sin un contexto familiar concreto.",
+      "texto": "Está dirigido a padres que buscan orientación ante experiencias de decepción o traición en la relación con sus hijos. Su enfoque se centra en el malestar familiar desde la perspectiva de los progenitores, más que en las cuestiones generales del desarrollo infantil.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne las 216 páginas de Los Hijos Perdidos: Pautas y orientaciones para padres decepcionados y traicionados en un volumen físico. Es una opción para leer en papel, consultar distintos apartados y conservar las orientaciones sobre relaciones entre padres e hijos.",
+      "texto": "La edición en tapa blanda cuenta con 216 páginas y permite realizar una lectura pausada. El soporte físico facilita subrayar las orientaciones y regresar a los pasajes relacionados con situaciones familiares concretas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Adictos a las pantallas (Padres e hijos), de Rafa Guerrero, el interés por las dificultades en las relaciones familiares. Mientras este último aborda el uso de dispositivos electrónicos, Miguel Ángel Broc Cavero centra su obra en la decepción y los sentimientos de traición experimentados por los padres.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788448049089",
+        "isbn-9786076392973"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dd399f7a20852049",
+  "fuente_hash": "d8f3f002d5d9e5d6",
   "origen": "chatgpt-web"
 }

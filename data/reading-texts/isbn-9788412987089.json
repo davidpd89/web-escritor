@@ -4,24 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de fantasía en castellano que siguen sagas largas. El fenix que volo a la montaña rota 1 el ocaso de la magia, de Claudia la Foret, tiene 596 páginas en tapa blanda y el título lo identifica como el n.º 1. No encaja con quien busque un relato corto autoconclusivo.",
+      "texto": "Encaja con quien busca Fantasía extensa y quiere empezar una serie; el título lo identifica como el n.º 1. No encaja con quien prefiere novelas cortas y autoconclusivas sin continuidad entre entregas.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion",
         "categorias",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo aparece Tapa blanda, con 596 páginas de El Transbordador. Ese grosor se sostiene bien en blanda para lectura continuada en casa. No hay tapa dura, Kindle ni audiolibro en esta ficha para comparar usos.",
+      "texto": "Solo está en Tapa blanda, con 596 páginas que piden marcapáginas y tiempo de lectura largo. Ese formato facilita llevarlo en mochila y anotar genealogías o mapas sin depender de batería.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "titulo"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria), de Sergio Sánchez Morán, por la presencia de magia y saga numerada. Frente a 3 en números arábigos, de Jose Gamia Sunday, se diferencia por extensión y por mantenerse en Fantasía en lugar de una propuesta más breve.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791370670504",
+        "isbn-9791399305517"
       ]
     }
   ],

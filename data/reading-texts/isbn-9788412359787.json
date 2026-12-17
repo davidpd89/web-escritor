@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores infantiles que disfrutan de las aventuras de ciencia ficción y sienten curiosidad por resolver misterios, en este caso alrededor de un paquete. Sus 48 páginas permiten plantear sesiones cortas de lectura autónoma o compartida en familia. El título lo identifica como el n.º 2, un detalle que conviene tener en cuenta al elegir por dónde empezar. Se ajusta menos a quienes buscan una novela juvenil de mayor extensión.",
+      "texto": "Está pensado para lectores infantiles interesados en las aventuras, los misterios y la ciencia ficción. Sus 48 páginas responden a una preferencia por las historias breves frente a las narraciones juveniles de mayor extensión.",
       "evidencias": [
         "titulo",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La tapa blanda de 48 páginas permite manejar un ejemplar ligero durante la lectura infantil. Su extensión se adapta tanto a sesiones breves de lectura individual como a momentos de lectura compartida en familia.",
+      "evidencias": [
+        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda de Emonautas reúne 48 páginas en castellano, una extensión manejable para lectores infantiles. La cubierta flexible y el reducido número de páginas facilitan su transporte en la mochila para leer fuera de casa. Como ejemplar físico, permite compartir la lectura con un adulto, detenerse en determinados pasajes y retomarlos sin depender de una pantalla.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Antoine y su aventura en el tiempo: Libro 2 en el planteamiento de aventuras vinculadas a la ciencia ficción. Mientras ese título introduce el tiempo como elemento distintivo, Aventuras de Blef. Un paquete misterioso: 2 presenta el misterio alrededor de un paquete.",
+      "texto": "100 momentos que cambiaron la historia (Colección 100) (No ficción infantil), de Mercè Fabregat, comparte con la obra de Eva Clemente su orientación hacia el público infantil. La diferencia está en el tipo de lectura: acontecimientos históricos desde la no ficción frente a una narración de aventuras con elementos de ciencia ficción.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409806065",
-        "isbn-9791399267556"
+        "isbn-9788427218062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "400ad53b07117423",
+  "fuente_hash": "bdbd81eb855ac96b",
   "origen": "chatgpt-web"
 }

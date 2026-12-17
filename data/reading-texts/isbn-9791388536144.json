@@ -1,0 +1,44 @@
+{
+  "id": "isbn-9791388536144",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Las cartas que nunca envié de A. F. Ramírez encaja con quien busca poesía en castellano en formato breve. No encaja con quien espera novela o ensayo, porque la editorial la incluye en poesía y consta de 126 páginas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda. Con 126 páginas de Talón de Aquiles resulta ligero para llevar y manejar. La edición es tapa blanda · Talón de Aquiles publicada el 2026-09-07.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a \"Cuando se quiere de veras...\" 2da Ed de Edmundo Llamas, que también está en el catálogo como poesía vinculada a temática amorosa, comparte género pero cambia de autoría a A. F. Ramírez. Frente a (B)andadas de David Rejas Plazas, coincide en la adscripción a poesía y en ser obra de autor único contemporáneo, con tono distinto por la propuesta epistolar del título.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9781716131264",
+        "isbn-9791388532122"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "f7497f981cc0476d",
+  "origen": "meta-web"
+}

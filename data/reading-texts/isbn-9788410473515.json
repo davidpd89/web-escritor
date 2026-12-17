@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a profesionales sanitarios y estudiantes interesados en el abordaje del dolor pélvico crónico mediante la medicina física y la rehabilitación. Su planteamiento centrado en el manejo del paciente lo distingue de los libros divulgativos sobre bienestar destinados al público general.",
+      "texto": "Se dirige principalmente a profesionales sanitarios y estudiantes interesados en el manejo del dolor pélvico crónico desde la medicina física y la rehabilitación. Su planteamiento como manual de atención al paciente responde a necesidades de formación profesional, frente a las de quien busca divulgación general sobre salud.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,28 +12,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 72 páginas, una extensión reducida para un manual especializado. El formato impreso facilita su transporte, la incorporación de anotaciones y las consultas puntuales durante el estudio o la formación profesional.",
+      "texto": "La edición en tapa blanda tiene 72 páginas, una extensión que facilita su transporte y consulta durante la formación sanitaria. El formato impreso permite marcar apartados y añadir anotaciones para posteriores consultas.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital la orientación hacia la formación especializada. Sus ámbitos profesionales son distintos: el manual médico aborda el tratamiento rehabilitador del dolor pélvico crónico, mientras que el otro libro se ocupa de la gestión del talento y la transformación digital.",
+      "texto": "Comparte la orientación hacia la formación profesional con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital y (ADGD349PO) Programa avanzado en transformación digital. La diferencia es temática: estos títulos se ocupan de la gestión del talento y la transformación digital, mientras que el manual de Elena Villalobos Baeza y Ana Isabel Borobia Perez aborda la atención sanitaria.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "afines_catalogo"
+        "autores",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388334726"
+        "isbn-9791388334726",
+        "isbn-9791388334702"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a67d9b17e5724f8a",
+  "fuente_hash": "15e9a2d092782dea",
   "origen": "chatgpt-web"
 }

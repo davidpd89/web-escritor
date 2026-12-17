@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la filosofía y en el pensamiento de Peter Sloterdijk, particularmente en la macrosferología. Sus 928 páginas y la especialización temática lo alejan de las introducciones breves destinadas a obtener una visión general de la disciplina.",
+      "texto": "Encaja con quien lee Ensayo y Filosofía y quiere continuar la serie Esferas de Peter Sloterdijk. No encaja si busca una introducción breve, porque son 928 páginas de Biblioteca de Ensayo / Serie mayor.",
       "evidencias": [
         "titulo",
         "autores",
@@ -14,16 +14,31 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición Kindle facilita transportar una obra de 928 páginas, ajustar la tipografía y localizar términos filosóficos mediante búsquedas internas. La tapa blanda permite trabajar sobre el texto impreso, incorporar anotaciones manuscritas y mantener señalados distintos pasajes durante el estudio.",
+      "texto": "En Tapa blanda, las 928 páginas de Ediciones Siruela pesan para lectura prolongada y ocupan bastante en estantería. En Kindle, se consulta y se transporta sin cargar el volumen de Esferas II. Globos: Macrosferología: 164 (Biblioteca de Ensayo / Serie mayor).",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Prometeo arrepentido: Del regalo del fuego al incendio global: 95 (Biblioteca de Ensayo / Serie menor), del mismo Peter Sloterdijk, Esferas II. Globos: Macrosferología: 164 (Biblioteca de Ensayo / Serie mayor) amplía el proyecto de Esferas y multiplica la extensión. Respecto a Alfabeto natural (ENSAYO Y TEORIA_FILOSOFIA), de Pablo Gianera, comparte biblioteca de ensayo, pero este título es una segunda parte de una trilogía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791388032530",
+        "isbn-9791399263213"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "97ed8a9081e89711",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

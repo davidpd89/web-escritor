@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Control discreto está dirigido a lectores que estudian o trabajan con el análisis y diseño de sistemas de control discretos. Aborda conceptos teóricos, aplicaciones mediante MATLAB y ejercicios resueltos, por lo que se orienta a la formación técnica y no a lectores que busquen una introducción general a la informática.",
+      "texto": "Encaja con estudiantes e ingenieros que necesitan analizar y diseñar sistemas discretos y practicar con MATLAB. No encaja con quien busque divulgación general ni una introducción sin matemáticas ni ejercicios.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Control discreto combina explicación teórica con ejercicios e implementación práctica en MATLAB. Esta tercera edición incorpora 160 problemas resueltos paso a paso y recorre contenidos que incluyen transformada Z, ecuaciones en diferencias y diseño de sistemas discretos.",
+      "texto": "Control discreto propone un recorrido desde los fundamentos clásicos hasta las estrategias más avanzadas, con su materialización sobre hardware real. Cada concepto teórico va acompañado de su implementación en MATLAB y de problemas resueltos paso a paso.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,9 +22,8 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne 740 páginas de contenido técnico, teoría y problemas desarrollados. Por su extensión y orientación práctica, el volumen físico permite tener reunidos los ejercicios y explicaciones para consultarlos durante el estudio o el trabajo.",
+      "texto": "En tapa blanda, sus 740 páginas y sus 160 problemas resueltos piden una lectura de trabajo, con el libro abierto junto al ordenador. Al ser el único formato disponible, es la opción para estudiar y consultar durante el curso.",
       "evidencias": [
-        "edicion",
         "numero_paginas",
         "formatos_disponibles",
         "sinopsis_editorial"
@@ -33,21 +31,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Control discreto comparte el enfoque formativo con (ADGD349PO) Programa avanzado en transformación digital, de María José Rivas, y (ADGD352PO) Transformación digital de la empresa, también de María José Rivas. La diferencia está en el campo de aplicación: este manual desarrolla conceptos de ingeniería y sistemas de control, mientras los otros títulos se centran en la transformación digital.",
+      "texto": "#Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el carácter de texto de estudio para una materia concreta. Control discreto, de Basil Mohammed Al-Hadithi, se centra en los sistemas discretos con práctica en MATLAB, mientras el otro libro trata la fiscalidad española.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388334702",
-        "isbn-9791388334429"
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5c0cc546133347ff",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f6105fd9d80e82d7",
+  "origen": "meta-web"
 }

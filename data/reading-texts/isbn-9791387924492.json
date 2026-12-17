@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de romance contemporáneo que disfrutan de las rivalidades profesionales, las identidades ocultas y los ambientes literarios. Quienes prefieran historias sentimentales ajenas a los conflictos laborales encontrarán aquí una relación condicionada por la competencia económica entre librerías.",
+      "texto": "Encaja con quien disfruta del romance con rivalidad laboral y de historias ambientadas en librerías de Boston. No encaja con quien busca thriller o ensayo, porque La guerra de las librerías (Lo más visto) sigue a Josie Klein y Ryan Lawson en competencia por un ascenso y en un foro literario online.",
       "evidencias": [
+        "titulo",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Es una novela romántica que combina rivalidad laboral y enamoramiento a través de internet. El conflicto sentimental depende del contraste entre la competencia presencial de los protagonistas y la confianza que desarrollan mediante conversaciones anónimas en un foro literario.",
+      "texto": "Propone romance con rivalidad entre gerentes de librerías en la misma calle de Boston y fusión de tiendas. La historia combina competencia por beneficios durante el verano y amistad en un foro literario online, con Josie Klein y Ryan Lawson chateando sin saber quién es el otro.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 464 páginas y permite repartir la lectura de la novela en varias sesiones. Su presentación física también permite regalarla a lectores interesados en historias románticas ambientadas en librerías.",
+      "texto": "En tapa blanda, sus 464 páginas dan margen para una lectura por entregas y para marcar eventos competitivos. Es el formato recogido para la edición de Montena, cómodo para lectura en casa y para transporte.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la temática sentimental con 24 historias para enamorarte en navidad: Relatos navideños y 30 relatos de amor y 1 poema desesperado. Frente a la estructura de relatos de ambos títulos, Ali Brady desarrolla una relación central marcada por la rivalidad profesional y el anonimato en internet.",
+      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, que plantea citas concertadas, La guerra de las librerías (Lo más visto) plantea rivalidad entre librerías y contacto anónimo en foro. Ambas son romance, pero una se organiza en torno a citas y la otra en torno a trabajo y fusión de tiendas.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177",
-        "isbn-9791388234095"
+        "isbn-9788408234401"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f2ec377882b91c46",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

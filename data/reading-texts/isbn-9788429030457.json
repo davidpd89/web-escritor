@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a juristas, investigadores y estudiantes interesados en la propiedad intelectual de obras que han quedado fuera de los canales comerciales. Su objeto de estudio es jurídico, por lo que responde a intereses distintos de los de quien busca aprender técnicas de distribución o comercialización editorial.",
+      "texto": "Encaja con quien necesita estudiar El régimen jurídico de las obras fuera del circuito comercial: 126 (Propiedad Intelectual) de Brenda Andrea Mora Rodríguez desde una mirada jurídica especializada. No encaja con quien busca una introducción general o una novela, porque la obra se sitúa en derecho y propiedad intelectual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene un estudio jurídico de 410 páginas sobre propiedad intelectual. El soporte impreso permite incorporar anotaciones y marcadores durante una lectura de estudio que requiera volver a determinados pasajes.",
+      "texto": "Está en tapa blanda en Editorial Reus, con 410 páginas, una extensión que pide lectura con marcas y notas al margen. Ese único formato disponible en Editorial Reus S.a. sostiene bien el uso de estudio prolongado.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "titulo"
+        "formatos_disponibles",
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el ámbito de la propiedad intelectual con \"La protección jurídica de las expresiones culturales tradicionales en México. El caso de las artesanías. Una mirada desde la propiedad intelectual y los derechos humanos\": 1069 (Doctrina Jurídica). La diferencia reside en el objeto de estudio: las obras ajenas al circuito comercial frente a la protección de las manifestaciones culturales tradicionales.",
+      "texto": "Comparte foco con \"La protección jurídica de las expresiones culturales tradicionales en México. El caso de las artesanías. Una mirada desde la propiedad intelectual y los derechos humanos\": 1069 (Doctrina Jurídica), de Patricia Basurto Gálvez, Manuel Becerra Ramírez, por tratar propiedad intelectual en un supuesto concreto. Se distancia de Acceso a la justicia e integración digital de las personas mayores (Estudios), de Ana Isabel Blanco García, que aborda acceso a la justicia y no obras fuera de circuito.",
       "evidencias": [
+        "titulo",
         "afines_catalogo",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9786076428375"
+        "isbn-9786076428375",
+        "isbn-9791370610128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "632b3bb106fcad0b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "42e0c2ad4701e337",
+  "origen": "meta-web"
 }

@@ -4,41 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para lectores de Toni Bernardino que buscan cuentos variados en una sola entrega. Los mejores cuentos universales: 11 (UNIVERSO) pertenece a Relatos, con piezas cortas que se leen de forma independiente; no encaja con quien quiere una sola trama larga y continua.",
+      "texto": "Responde a los intereses de lectores que prefieren las recopilaciones de cuentos a las novelas con una trama continuada. Sus 512 páginas permiten distribuir la lectura en distintas sesiones, algo menos adecuado para quien busca seguir una única historia extensa.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El catálogo lista únicamente Tapa blanda para Los mejores cuentos universales: 11 (UNIVERSO). Con 512 páginas en castellano y edición de Olmak Trade, S.l., esa tapa blanda permite avanzar cuento a cuento y marcar piezas sin depender de batería; al ser antología, la lectura fragmentada funciona mejor que intentar terminarla de una sentada.",
+      "texto": "La edición en tapa blanda contiene 512 páginas de cuentos en castellano. Por su extensión y estructura recopilatoria, permite alternar la lectura continuada en casa con sesiones dedicadas a relatos individuales.",
       "evidencias": [
         "titulo",
+        "categorias",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a 24 historias para enamorarte en navidad: Relatos navideños, ambos son recopilaciones de relatos, pero Los mejores cuentos universales: 11 (UNIVERSO) no se limita a una temática estacional. Frente a 30 relatos de amor y 1 poema desesperado, coincide en la estructura breve y difiere en autoría, al ser de Toni Bernardino.",
+      "texto": "Comparte el formato de recopilación narrativa con 24 historias para enamorarte en navidad: Relatos navideños, de Patricia Bonet. La diferencia está en el enfoque: este volumen plantea una selección de cuentos universales, mientras que el otro reúne historias alrededor del amor y la Navidad.",
       "evidencias": [
         "titulo",
-        "autores",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409929177",
-        "isbn-9791388234095"
+        "isbn-9788409929177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "95f7f1475d6374d9",
-  "origen": "meta-web"
+  "fuente_hash": "ecb71a13c0aca2ad",
+  "origen": "chatgpt-web"
 }

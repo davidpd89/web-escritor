@@ -4,27 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien sigue a Varios autores y busca libros de Arte y diseño reunidos en un volumen breve. No encaja con quien busca novela o ensayo extenso, porque Banksy: I want to be what you saw in me (MISCELANEAS) se presenta en 128 páginas centradas en lo visual.",
+      "texto": "Se dirige a lectores interesados en el arte contemporáneo y, particularmente, en Banksy. Su temática artística responde a una búsqueda diferente de la de quienes desean una novela de ficción o un manual de técnicas de dibujo.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, Banksy: I want to be what you saw in me (MISCELANEAS) ofrece 128 páginas fáciles de llevar y hojear. Al ser el único formato disponible, resulta manejable para consulta visual y transporte.",
+      "texto": "La Marca Editora publica esta obra en tapa blanda, con 128 páginas en castellano. Es un formato que permite alternar la lectura continuada con consultas puntuales y transportar el ejemplar sin el peso adicional de una cubierta rígida.",
       "evidencias": [
-        "titulo",
+        "editorial",
         "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion"
+        "idioma"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, comparte autoría coral y formato visual, pero este se centra en arte urbano y no en fotografía histórica. Con Charlotte Perriand. La libertad de repensar el mundo, de Varios autores, coincide en Arte y diseño y en autoría de Varios autores, mientras aquel trata diseño y arquitectura.",
+      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por las manifestaciones de la cultura visual y la autoría colectiva. Banksy: I want to be what you saw in me (MISCELANEAS) centra su atención en una figura artística concreta, mientras que el otro volumen reúne fotografías representativas de la historia contemporánea.",
       "evidencias": [
         "titulo",
         "autores",
@@ -32,13 +30,12 @@
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388023989",
-        "isbn-9788416411993"
+        "isbn-9791388023989"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "0365ec1a2efda346",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

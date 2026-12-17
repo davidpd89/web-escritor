@@ -4,21 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía contemporánea con brujas y redescubrimiento de la magia. No encaja con quien quiere ensayo sobre magia o manual práctico, porque Reembrujada: ¡Llegó la hora de redescubrir la magia! (EMBOLSILLORed) se publica como ficción en tapa dura.",
+      "texto": "Reembrujada: ¡Llegó la hora de redescubrir la magia! (EMBOLSILLORed), de Lucy Jane Wood, encaja con quien busca fantasía dentro de la línea de aventuras que indica la editorial. No encaja con quien prefiere historias sin elementos mágicos ni con lectores que evitan la fantasía contemporánea.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
-        "formato_edicion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa dura, sus 432 páginas de Maeva Ediciones aguantan bien la relectura y el préstamo. Es el formato recogido, útil si se quiere conservar la edición en estantería.",
+      "texto": "En tapa dura, Reembrujada: ¡Llegó la hora de redescubrir la magia! (EMBOLSILLORed) presenta 432 páginas en la edición de Maeva Ediciones publicada el 2026-10-14. Es el formato disponible recogido y sostiene bien el uso continuado y el regalo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Deshechizada: La perfección es un hechizo común, llegó el momento de romperlo... (MAEVARed), comparte autora, Lucy Jane Wood, y la inclusión en aventuras, fantasía de Maeva Ediciones. Reembrujada: ¡Llegó la hora de redescubrir la magia! (EMBOLSILLORed) se edita en tapa dura, mientras la otra referencia figura en tapa blanda.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias",
         "editorial",
         "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9791388136412"
       ]
     }
   ],

@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una mujer valiente: Memorias de migración, vivienda y resistencia se dirige a lectores interesados en las experiencias personales vinculadas a problemas sociales. Su carácter memorialístico responde a intereses distintos de los de quien busca ficción o instrucciones prácticas sobre vivienda.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 98 páginas de esta edición en tapa blanda permiten abordar la lectura en pocas sesiones. La encuadernación flexible facilita transportarla y conservar un ejemplar físico para futuras consultas.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Una mujer valiente: Memorias de migración, vivienda y resistencia comparte la perspectiva biográfica con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop). Luisa A. Pinales centra sus memorias en cuestiones migratorias y de vivienda, mientras que el otro título plantea una reflexión sobre las enseñanzas vitales.",
+      "texto": "Encaja con lectores de biografías y memorias interesados en migración, vivienda y resistencia, eje de Una mujer valiente: Memorias de migración, vivienda y resistencia de Luisa A. Pinales. No encaja con quien busca ficción histórica o manual práctico. Son 98 páginas en tapa blanda de La Portela Editorial.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Una mujer valiente: Memorias de migración, vivienda y resistencia de Luisa A. Pinales solo figura en tapa blanda, con 98 páginas de La Portela Editorial. Ese tamaño corto se lee en una tarde, se subraya rápido y se guarda como testimonio de bolsillo. Al ser biografías y memorias en castellano, el papel facilita prestar y retomar citas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "idioma",
+        "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 de 700. Mi historia, de Rocío Ortega López, comparte el carácter de memoria personal en primera persona, aunque Una mujer valiente: Memorias de migración, vivienda y resistencia concreta su tema en migración, vivienda y resistencia. Respecto a \"Saben que lo sé todo\": Mi vida en \"Françafrique\", de Robert Bourgi, Frédéric Lejeal, ambas son memorias, pero la segunda se centra en la Françafrique.",
+      "evidencias": [
+        "titulo",
+        "categorias",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9782315023707",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "8dd6d16028acb035",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

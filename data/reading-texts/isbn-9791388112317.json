@@ -4,49 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer la trayectoria personal e intelectual de Eduardo Benot mediante una publicación universitaria. Sus 120 páginas ofrecen una extensión acotada para quienes buscan acercarse a esta figura, frente a quienes prefieren una autobiografía o una narración de ficción.",
+      "texto": "Encaja con quien quiere conocer en castellano la trayectoria de Eduardo Benot a partir de una aproximación breve. Eduardo Benot: vida y obra del sabio gaditano (Fuera de colección), de Rafael Ángel Jimenez Gámez, son 120 páginas en tapa blanda, no un estudio extenso para quien busca un tratado largo.",
       "evidencias": [
         "titulo",
-        "editorial",
+        "autores",
         "numero_paginas",
+        "formato_edicion",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El estudio de Rafael Ángel Jimenez Gámez aborda la trayectoria biográfica de Eduardo Benot y su producción intelectual. El enfoque reúne dos perspectivas complementarias: el conocimiento de su figura personal y el acercamiento a su legado como intelectual gaditano, dentro de una publicación de carácter universitario.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne el estudio biográfico en 120 páginas, una extensión manejable para alternar la lectura continuada con consultas puntuales. El soporte impreso permite marcar pasajes y tomar anotaciones durante el estudio de la trayectoria de Eduardo Benot.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop) comparte el interés por la trayectoria vital de una persona. Mientras ese título plantea una reflexión sobre las enseñanzas de la experiencia personal, Rafael Ángel Jimenez Gámez centra su libro en la biografía y la obra de Eduardo Benot.",
+      "texto": "Aborda la figura de Eduardo Benot a partir de su vida y de su producción como sabio gaditano. El título lo sitúa en Fuera de colección y la editorial lo incluye en biografías y memorias, con autoría de Rafael Ángel Jimenez Gámez.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Está en Tapa blanda con 120 páginas en castellano. Ese formato aligera la lectura continuada y facilita llevarlo en cartera para consultas breves.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 1 de 700. Mi historia, de Rocío Ortega López, que narra una historia personal contemporánea, Eduardo Benot: vida y obra del sabio gaditano se centra en una figura histórica y su obra. Con \" Las victimas del ángel exterminador, de Rafael Salin-Pascual, comparte la estantería de biografías y memorias pero cambia el personaje y el periodo.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9780557238149",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "9f7cd87fce6bab53",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

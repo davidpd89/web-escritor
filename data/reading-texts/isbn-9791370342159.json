@@ -1,0 +1,42 @@
+{
+  "id": "isbn-9791370342159",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores infantiles que buscan rimas en un álbum ilustrado, como indica Humpty Dumpty y otras rimas (Albúm ilustrado). No encaja con quien prefiere una historia única y larga, porque el título anuncia varias rimas en 24 páginas.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Consta únicamente en tapa blanda, en la edición en castellano de Susaeta Ediciones. Al tener 24 páginas, es un formato breve para leer rimas en sesiones cortas y volver a ellas sin cargar un tomo grueso.",
+      "evidencias": [
+        "formatos_disponibles",
+        "idioma",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Animales, de Susaeta Ediciones, por ser también una propuesta infantil ilustrada de la misma editorial. La diferencia está en el contenido anunciado: Animales reúne seis cuentos ilustrados y Humpty Dumpty y otras rimas (Albúm ilustrado) reúne rimas.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791370341589",
+        "isbn-9791370343064"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3c4c1c03fcea3f38",
+  "origen": "meta-web"
+}

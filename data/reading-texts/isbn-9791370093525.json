@@ -4,16 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que disfrutan de la poesía simbólica, la musicalidad del verso y las composiciones vinculadas a la tradición popular. La presencia del amor, la marginación y la fatalidad ofrece una experiencia distinta de la lectura de una novela con argumento continuo.",
+      "texto": "Encaja con quien busca Poesía de Federico García Lorca y disfruta de imágenes de luna, agua, viento, noche y caballos. Quien espere trama narrativa o rechace la reelaboración del romance popular en clave andaluza encontrará menos encaje.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura poética en la que los elementos naturales adquieren significado simbólico. Federico García Lorca reelabora la tradición del romance mediante imágenes que expresan el deseo, las amenazas contra la libertad y la fatalidad.",
+      "texto": "Romancero gitano: Edición especial con cantos tintados: 1 (Especial (Únicos)), de Federico García Lorca, propone una lectura poética que convierte la tradición del romance en imágenes de Andalucía, deseo y presagio. Publicado en 1928, articula muchachas, jinetes, sombras y símbolos vinculados a la libertad y la fatalidad.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -21,41 +24,43 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alianza Editorial presenta una edición especial en tapa dura de 120 páginas, identificada por sus cantos tintados. Forma parte de la recuperación editorial de las voces de la Generación del 27 con motivo de su centenario.",
+      "texto": "Esta edición es la de Alianza Editorial en tapa dura con 120 páginas y cantos tintados, identificada como Edición especial con cantos tintados: 1 (Especial (Únicos)). Se distingue de otras rústicas por el acabado en tapa dura y por la presentación conmemorativa ligada al centenario de la Generación del 27.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
+        "editorial",
         "numero_paginas",
+        "titulo",
+        "formato_edicion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura de 120 páginas incorpora cantos tintados, un elemento físico relevante para quien busca un ejemplar de regalo o colección. Kindle permite consultar los poemas individualmente desde un dispositivo electrónico, sin transportar el volumen.",
+      "texto": "En tapa dura, con 120 páginas, resulta manejable para lectura repetida y para regalo por el acabado con cantos tintados. En Kindle se lleva completo en el móvil y permite buscar versos donde aparecen la luna, el agua o el caballo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo",
-        "categorias"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa (Obras Completas) comparte autoría con este poemario, pero abarca el conjunto de la producción poética de Federico García Lorca. Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS) ofrece, en cambio, una selección de veinte textos frente a una obra centrada en la tradición del romance.",
+      "texto": "Frente a Llanto por Ignacio Sanchez Mejias, de Federico García Lorca, comparte autor y registro poético, pero esta edición se centra en el ciclo del romance gitano y no en la elegía taurina. Con Los árboles se han ido (ed. especial con ilustración) (ILUSTRADOS), de Federico García Lorca, coincide en selección breve del granadino, aunque aquí se ofrece un poemario completo con presentación propia.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791388306570",
-        "isbn-9791388236099"
+        "isbn-9791370330590",
+        "isbn-9791388306570"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "42229f23f5585a3f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

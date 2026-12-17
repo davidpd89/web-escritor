@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791388023583",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores interesados en la ciencia y en la historia del espacio, que quieran un libro de 288 páginas sobre ese ámbito. No encaja con quien busque una novela espacial o un manual técnico de astronomía.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa dura, un formato resistente para conservar sus 288 páginas y para el regalo. Su encuadernación lo hace adecuado para la estantería y para la relectura, más que para llevarlo doblado en un bolsillo.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se acerca a Cazadores de estrellas: Una historia global de nuestra relación con el cosmos (Ciencia) por su mirada histórica a la relación con el cosmos. Se diferencia porque Diario espacial, de Dallas Campbell, se presenta con el marco de un diario y con un recorrido propio, no como una historia global del tema.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788430628452"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "3e89f33ab546056f",
+  "origen": "meta-web"
+}

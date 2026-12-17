@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue ensayo y psicología en castellano y la escritura de Luciano Luterau. El lado oscuro de la familia 4ª ED. tiene 168 páginas y aborda dinámicas familiares; no encaja con quien busca ciencia ficción o una biografía histórica.",
+      "texto": "Encaja con quien lee ensayo y psicología sobre vínculos familiares y sigue a Luciano Luterau; El lado oscuro de la familia 4ª ED., con 168 páginas de Letras del SUR, aparece incluida en ciencia por la editorial. No encaja con quien busca ficción o un manual de autoayuda breve.",
       "evidencias": [
-        "categorias",
         "titulo",
         "autores",
         "numero_paginas",
-        "idioma"
+        "categorias",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda. Sus 168 páginas de Letras del SUR permiten subrayar y volver a capítulos concretos sin depender de batería.",
+      "texto": "Solo consta en tapa blanda; sus 168 páginas de Letras del SUR permiten lectura en una tarde y subrayado cómodo. La edición en tapa blanda en castellano es manejable para consulta.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autor y objeto con Una familia no es un clan, de Luciano Luterau; ambos trabajan la familia desde ensayo y psicología. El lado oscuro de la familia 4ª ED. aborda el lado oscuro en 168 páginas, mientras Una familia no es un clan plantea la distinción entre familia y clan.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9789874441768"
       ]
     }
   ],

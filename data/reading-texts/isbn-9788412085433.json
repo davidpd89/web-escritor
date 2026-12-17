@@ -4,50 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía interesados en composiciones organizadas en cantos y en la forma literaria del oratorio. Su estructura poética lo diferencia de las novelas convencionales y de las lecturas centradas en una trama narrativa.",
+      "texto": "Encaja con quien lee poesía en castellano y busca un libro breve de 60 páginas con forma de oratorio. No encaja con quien espere narrativa o ensayo, porque la editorial lo incluye en poesía y el título indica XVII cantos.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "In-verso Ediciones de Poesía publicó este oratorio de Anna Rossell el 5 de mayo de 2021. El volumen consta de 60 páginas en castellano y presenta una composición identificada en el título como Oratorio en XVII cantos.",
+      "texto": "Esta edición es la de In-verso Ediciones de Poesía, en tapa blanda y en castellano. Consta de 60 páginas y su publicación es 2021-05-05, lo que la distingue por sello, idioma y fecha.",
       "evidencias": [
         "editorial",
-        "autores",
-        "sinopsis_editorial",
+        "formato_edicion",
+        "idioma",
+        "numero_paginas",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda en la edición de In-verso Ediciones de Poesía, con 60 páginas y texto en castellano. Con esa extensión cabe en un bolsillo, se lee en una sentada o por cantos del oratorio y funciona bien como regalo breve.",
+      "evidencias": [
+        "formatos_disponibles",
+        "editorial",
         "numero_paginas",
         "idioma",
         "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne los cantos del oratorio en un volumen de 60 páginas. El formato permite alternar la lectura completa de la composición con la relectura individual de sus cantos y las anotaciones sobre el texto.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el género poético con 100 poemas para matar el tiempo, de Manuel Vivanco. Anna Rossell organiza su propuesta bajo la forma de un oratorio dividido en cantos, frente a la presentación de poemas que identifica el título de Manuel Vivanco.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, ambos están en poesía pero este de Anna Rossell presenta estructura de oratorio en XVII cantos. Respecto a (B)andadas, de David Rejas Plazas, comparte sello poético breve, aunque el enfoque de legado de Rossell es distinto.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9791388532122",
         "isbn-9789560116741"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d36da48e811089c5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "433dda38f51c870a",
+  "origen": "meta-web"
 }

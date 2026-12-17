@@ -1,40 +1,45 @@
 {
   "id": "isbn-9791370476380",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el ensayo y en la relación entre las herramientas y la formación de imperios que plantea su título. Sus 446 páginas corresponden a una lectura extensa, alejada de quienes buscan una introducción breve o una historia de ficción.",
+      "texto": "Encaja con quien busca Novela histórica con Aventuras y sigue a Carlos Fernández de Cañete Echegoyen en La herramienta que forjó un imperio. No encaja con quien quiere ensayo técnico breve o evita la ficción ambientada en el pasado.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "autores",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 446 páginas en un volumen físico que permite subrayar y añadir anotaciones. Su encuadernación flexible facilita la consulta durante sesiones de lectura repartidas en varios días.",
+      "texto": "La herramienta que forjó un imperio solo está en Tapa blanda, con 446 páginas de Editorial Dykinson que pesan menos que el cartoné para lectura prolongada. El rústico de Carlos Fernández de Cañete Echegoyen publicado el 2026-12-03 deja subrayar y llevar el volumen de Novela histórica en la mochila sin añadir bulto.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial",
+        "autores",
+        "fecha_publicacion",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la lectura de ensayo con (A.L. II) Estudios de metafísica y filosofía del lenguaje (Obras Selectas Alejandro Llano). Mientras Carlos Fernández de Cañete Echegoyen plantea desde el título la relación entre una herramienta y un imperio, Alejandro Llano Cifuentes aborda cuestiones filosóficas vinculadas al lenguaje y la metafísica.",
+      "texto": "Coincide con Aléxandros II: Las Arenas de Amón / Aléxandros II: The Sands of Ammon en narrar campañas y formación de un poder antiguo, aunque La herramienta que forjó un imperio lleva la firma de Carlos Fernández de Cañete Echegoyen. Frente a Amazonas: Las reinas guereras (Narrativas Históricas), comparte la etiqueta de Novela histórica y cambia el foco geográfico y el periodo.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788431341046"
+        "isbn-9786287897090",
+        "isbn-9788435065429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "974d4cced106e9ad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "23182207486f33b2",
+  "origen": "meta-web"
 }

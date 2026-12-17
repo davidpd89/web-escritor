@@ -1,27 +1,44 @@
 {
   "id": "isbn-9789464993035",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tarot de los tatuajes vintage.: MANUAL Y BARAJA DE 78 CARTAS (ESOTERISMO) está dirigido a quienes buscan una baraja de tarot acompañada de un manual. Su orientación esotérica lo distingue de los libros de desarrollo personal centrados en hábitos cotidianos, salud o técnicas de productividad.",
+      "texto": "Encaja con quien busca un manual práctico de tarot vinculado a la estética del tatuaje vintage. El tarot de los tatuajes vintage.: MANUAL Y BARAJA DE 78 CARTAS (ESOTERISMO), de Alyssa Wilson, está incluido en Religión y espiritualidad y cuenta con 96 páginas; no encaja con quien evita los mazos y barajas como herramienta.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura de El tarot de los tatuajes vintage.: MANUAL Y BARAJA DE 78 CARTAS (ESOTERISMO) contiene un manual de 96 páginas y una baraja de 78 cartas, según indica el título. Es un conjunto físico pensado para combinar la lectura del manual con el manejo de las cartas.",
+      "texto": "En Tapa dura, sus 96 páginas conservan mejor la baraja de 78 cartas y el manual para consulta repetida. Es el único formato listado, pensado para tener el mazo a mano en mesa.",
       "evidencias": [
+        "numero_paginas",
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte estante con \"Estas doctrinas enseño\": Guía de estudio para las Obras de Wesley, de William Jones, en que ambos trabajan doctrinas y guías desde Religión y espiritualidad, pero este es un manual con baraja de 78 cartas y aquel es una guía de estudio. Con 12 intimidaciones: Las mentiras que Satanas usa para obstaculizar nuestra evangelizacion, de R. Larry Moyer, coincide en el enfoque espiritual, aunque aquel trata evangelización y este tarot y tatuajes vintage.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9781955761604",
+        "isbn-9798988975045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "78111db800ec42c3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ef05d2a39cb345d4",
+  "origen": "meta-web"
 }

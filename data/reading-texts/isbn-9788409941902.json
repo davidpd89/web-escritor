@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía y aventuras en 237 páginas para iniciar una saga. No encaja con quien busca ensayo o con quien quiere una historia autoconclusiva sin continuidad entre entregas.",
+      "texto": "Encaja con quien busca Fantasía y Aventuras en clave Juvenil; el título lo identifica como el n.º 1 de ALGO PASA EN MI MUNDO. No encaja con quien evita las series con continuidad o prefiere historias autoconclusivas sin saga.",
       "evidencias": [
-        "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda y en Kindle. La tapa blanda, de 237 páginas, es manejable para llevar y regalar; el Kindle permite tenerlo en el móvil y retomar la lectura sin peso.",
+      "texto": "En Tapa blanda, sus 237 páginas se manejan bien para préstamo, subrayado y lectura seguida. En Kindle se lleva entero en el móvil y permite retomar la lectura en cualquier sitio sin cargar peso.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte autoría y ámbito con Donde fuimos nosotros (Bilogía Destino Eterno I), de M.i. Martin, ambos de M.i. Martin en Fantasía y Juvenil. Se diferencia de Ace of Spades, de David Rubín, Benja Amorín, que firma a dos manos y se mueve con otro reparto de voces dentro de Aventuras.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788409932856",
+        "isbn-9791370520021"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a92b2fefca171629",
+  "fuente_hash": "5c202eb9e5ef2b98",
   "origen": "meta-web"
 }

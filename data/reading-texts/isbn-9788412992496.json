@@ -4,22 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca en castellano un cómic breve que cruza geografía e historieta, firmado por Juaco Vizuete y Fran Toro. No encaja con quien espere una novela extensa, porque Grafito Editorial lo edita en tapa blanda con 96 páginas dentro de cómic y novela gráfica.",
+      "texto": "Encaja con lectores de Historia que disfrutan del cómic y la novela gráfica en formato corto, que es donde sitúa Geografía e historieta de Juaco Vizuete y Fran Toro sus 96 páginas. No encaja con quien quiere ensayo histórico extenso sin imágenes, porque la edición de Grafito Editorial en tapa blanda es historieta.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
         "numero_paginas",
-        "editorial"
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, las 96 páginas de Geografía e historieta se hojean rápido y se prestan bien para lectura visual. Al ser el único formato disponible, es el que sirve para consulta, regalo y llevar en bolsa.",
+      "texto": "Geografía e historieta está en Tapa blanda según los formatos disponibles, con 96 páginas de Grafito Editorial que se abren bien para viñetas y mapas. Al ser solo Tapa blanda, no hay versión en tapa dura ni lectura en Kindle listada para este título.",
       "evidencias": [
         "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Antiguas Civilizaciones en Cómic: 2 (Mi Primer Cómic), comparte el cruce de historia y cómic, pero Geografía e historieta lo plantean Juaco Vizuete y Fran Toro desde geografía. Con Che / Evita (Reservoir Gráfica) coincide en ser cómic y novela gráfica sobre historia, aunque aquel se centra en figuras biográficas y este en territorio y representación gráfica.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788466242660",
+        "isbn-9788419940568"
       ]
     }
   ],

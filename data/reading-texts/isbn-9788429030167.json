@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788429030167",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orientado a lectores adultos interesados en Derecho penal, políticas europeas y protección jurídica de la salud pública. Su delimitación institucional y normativa lo distancia de las obras divulgativas sobre consumo de drogas o de los relatos de investigación criminal.",
+      "texto": "Se dirige a estudiantes de Derecho, profesionales jurídicos y lectores interesados en las políticas europeas contra el tráfico de drogas. Su perspectiva penal y de protección de la salud pública responde a un interés jurídico especializado, distinto del de quienes buscan información médica sobre las adicciones.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,17 +12,30 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda contiene 248 páginas en castellano y ofrece una edición física para la lectura y consulta de cuestiones jurídicas. Permite señalar pasajes y volver a los apartados relacionados con la política europea y el tráfico de drogas.",
+      "texto": "La edición en tapa blanda reúne 248 páginas de contenido jurídico en un volumen físico. Este formato permite incorporar anotaciones, señalar pasajes sobre política europea y recuperar argumentos durante el estudio de cuestiones relacionadas con el derecho penal.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la perspectiva jurídica internacional con Abogacía Internacional: Nuevos horizontes de una profesión global, aunque José Daniel Royo Pascual centra su atención en las políticas europeas contra el tráfico de drogas y no en el ejercicio profesional de la abogacía. Acceso a la justicia e integración digital de las personas mayores (Estudios) aborda otra relación entre el derecho y las necesidades sociales, centrada en la inclusión digital.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791388078644",
+        "isbn-9791370610128"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a2e1c26ada784adb",
+  "fuente_hash": "3faaf6ba144bd279",
   "origen": "chatgpt-web"
 }

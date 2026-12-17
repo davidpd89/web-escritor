@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles aficionados al manga de aventuras, la mitología y los enfrentamientos contra gobernantes tiránicos. Su planteamiento se aleja de las historias realistas y de quienes buscan una narración histórica sin componentes fantásticos.",
-      "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Planeta Manga: Aten propone una aventura fantástica de estilo shonen inspirada en la mitología egipcia. El conflicto gira alrededor de la reaparición de la tiranía tras una antigua victoria contra ella, con una edición que reúne la serie e incorpora material adicional y páginas en color.",
+      "texto": "Planeta Manga: Aten encaja con lectores juveniles interesados en las aventuras fantásticas, los héroes de la antigüedad y los conflictos inspirados en la mitología egipcia. Su tratamiento ficticio de estos elementos responde a gustos distintos de los de quienes buscan una explicación histórica rigurosa sobre los faraones.",
       "evidencias": [
         "titulo",
         "categorias",
@@ -20,8 +12,16 @@
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Es una aventura fantástica narrada mediante las convenciones del manga shonen. La mitología egipcia sirve de marco para explorar la resistencia frente a la tiranía y la repetición de conflictos a través de distintas generaciones, dentro de una serie recopilada en un único volumen.",
+      "evidencias": [
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 216 páginas en un tomo físico que puede incorporarse a una colección de manga. La edición Kindle permite leer la obra en dispositivos compatibles, aunque el tamaño de la pantalla condiciona la visualización de las viñetas.",
+      "texto": "La tapa blanda reúne la serie en un volumen de 216 páginas que incorpora contenido adicional y páginas en color. Kindle permite leer el manga sin transportar el ejemplar físico, aunque una pantalla amplia y con reproducción cromática facilita apreciar las ilustraciones y las páginas coloreadas.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -30,20 +30,22 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga: Aten puede compararse con Albus cambia el mundo vol.1 por su presentación dentro del catálogo de manga. La diferencia está en la organización de la lectura: Drawill reúne su serie en un único tomo, mientras que el otro título forma parte de una publicación distribuida en volúmenes.",
+      "texto": "Planeta Manga: Aten puede compararse con Albus cambia el mundo vol.1 y Albus cambia el mundo vol. 3 por su presentación en volúmenes de narrativa gráfica. La diferencia práctica está en la organización de la lectura: Drawill reúne su serie en un tomo, mientras que los títulos de Akihisa Maki y Miki Yatsubo identifican entregas numeradas.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "categorias",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791388055898",
         "isbn-9791388055478"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bfcae65911c23310",
+  "fuente_hash": "0ff5215bbb2847ad",
   "origen": "chatgpt-web"
 }

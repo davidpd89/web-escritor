@@ -4,25 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien quiere entender la crisis ecológica y el cambio climático desde la psicología humana. Libro de Ensayo y Psicología con 304 páginas; no encaja con quien busca relato infantil o autoayuda centrada solo en relaciones personales.",
+      "texto": "Se dirige a lectores interesados en la relación entre los problemas medioambientales y la psicología humana. Su enfoque ensayístico encaja menos con quienes buscan un manual práctico de sostenibilidad o una introducción exclusivamente científica al cambio climático.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 304 páginas, en la edición de Xoroi Ediciones. La tapa blanda de ese grosor se maneja bien para lectura de estudio y transporte; las 304 páginas permiten desarrollo argumental sin dividir la lectura.",
+      "texto": "La edición en tapa blanda reúne 304 páginas en un volumen físico adecuado para la lectura pausada. Permite subrayar conceptos, incorporar anotaciones y recuperar pasajes durante consultas posteriores.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "edicion"
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Anatomía de la nostalgia: Una disertación médica (fuera de colección) el interés por comprender aspectos de la experiencia humana. Mientras este último aborda la nostalgia desde una perspectiva médica, Antoni Talarn relaciona la psicología con los problemas medioambientales.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788425453281"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "c9e49a14d3ba50d7",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

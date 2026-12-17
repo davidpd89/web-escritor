@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este ensayo de Mrs Carmen Centeno Añeses se dirige a lectores interesados en estudios de literatura puertorriqueña y cuestiones de periferia intelectual. Su enfoque literario encaja menos con quienes buscan una novela de ficción o una lectura centrada en el desarrollo personal.",
+      "texto": "Para quien investiga literatura puertorriqueña y quiere un estudio de 301 páginas de Mrs Carmen Centeno Añeses en ensayo. Quien busque ficción o un manual técnico de otra disciplina no encaja con Crítica literaria, periferia intelectual y disonancias.: Estudios de literatura puertorriqueña.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Crítica literaria, periferia intelectual y disonancias.: Estudios de literatura puertorriqueña se publica en tapa blanda y cuenta con 301 páginas en castellano. El ejemplar físico permite subrayar, añadir notas y volver a pasajes concretos durante la consulta de los estudios.",
+      "texto": "En tapa blanda, sus 301 páginas se llevan con facilidad a clase o a biblioteca y facilitan el subrayado. Es el formato recogido para la edición de PLATANAL.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Aspectos de Teoría de la Literatura: Institucionalización, investigación, innovación, comparte el enfoque de teoría y crítica, pero aquel aborda institucionalización general y este estudios de literatura puertorriqueña de Mrs Carmen Centeno Añeses. Con Cervantes. El arte de la novela: Cervantes creador de la novela moderna coincide en ensayo sobre literatura, uno sobre corpus puertorriqueño y otro sobre Cervantes.",
+      "evidencias": [
+        "afines_catalogo",
+        "categorias",
+        "titulo",
+        "autores"
+      ],
+      "enlaces": [
+        "isbn-9791387583590",
+        "isbn-9783631914618"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c5db02d1abb51385",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8446ca48ece9f7e4",
+  "origen": "meta-web"
 }

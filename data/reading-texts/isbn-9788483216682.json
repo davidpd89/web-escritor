@@ -4,15 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en el patrimonio histórico y artístico de Albalate del Arzobispo (Teruel). Su concentración en un enclave concreto responde a intereses más específicos que los de quien busca una introducción general a la historia del arte.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El abrigo de los Chaparros constituye el centro temático de una obra que relaciona historia, arte y patrimonio territorial. Su vinculación con el Parque Cultural del Río Martín sitúa el enclave dentro de un contexto geográfico y cultural concreto.",
+      "texto": "Encaja con lectores de historia y arte interesados en el abrigo de los Chaparros y el Parque Cultural del Río Martín en Albalate del Arzobispo (Teruel). No encaja con quien busca novela o guía general de arte, porque El abrigo de los Chaparros: Albalate del Arzobispo (Teruel). Parque Cultural del Río Martín es un estudio localizado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -20,29 +12,40 @@
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata del abrigo de los Chaparros en el contexto del Parque Cultural del Río Martín. La edición de Prames S.a. lo sitúa en historia, arte y diseño, con 132 páginas de monografía territorial.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 132 páginas dedicadas al patrimonio de un enclave concreto. Su extensión permite tanto una lectura previa a una visita cultural como la consulta posterior de la obra en casa.",
+      "texto": "Figura solo Tapa blanda, con 132 páginas. Ese formato de Prames S.a. se guarda fácil en mochila para visita al parque y consulta en campo.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "titulo"
+        "formato_edicion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por las manifestaciones visuales desde una perspectiva histórica. Mientras ese volumen reúne fotografías conocidas de la época contemporánea, esta obra concentra su atención en el patrimonio de Albalate del Arzobispo.",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, que recopila imágenes contemporáneas, este libro se centra en un enclave arqueológico concreto. Comparte interés por patrimonio con 1815, el momento de la restitucion, de Bénédicte Savoy, pero desde un abrigo turolense y no desde la restitución europea.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791388023989"
+        "isbn-9791388023989",
+        "isbn-9788484806707"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4f3d56d06cf5775d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a47f43d4784c1377",
+  "origen": "meta-web"
 }

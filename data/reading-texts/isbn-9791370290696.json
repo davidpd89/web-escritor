@@ -4,40 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue Narrativa contemporánea en castellano y quiere una lectura breve firmada por Germán Borda. Con 130 páginas, no encaja con quien busca un ensayo o una novela larga de muchas horas.",
+      "texto": "Encaja con quien busca una ficción breve de Germán Borda y prefiere empezar por un primer volumen. Con 130 páginas, no encaja con quien espere una novela larga o una obra cerrada sin continuidad.",
       "evidencias": [
-        "categorias",
+        "titulo",
         "autores",
         "numero_paginas",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Letrame S.l. Con 130 páginas, la tapa blanda resulta manejable para llevar y anotar.",
+      "texto": "Solo está disponible en tapa blanda, con 130 páginas. Ese formato se lleva con facilidad y permite leerlo en pocas sesiones, aunque no ofrece la opción de lectura en el móvil ni de escucha.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez comparte autoría múltiple y enfoque de narrativa actual con En la hora y en la hora: 1 (Ficción), mientras que 25 últimos veranos (Memorias) se aparta por su base testimonial. El primero mantiene ficción coral, el segundo se centra en recuerdo personal.",
+      "texto": "Comparte con (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, la condición de ficción contemporánea en castellano. Se diferencia de 4 Pecados capitales, de Manuel Amores Torrijos, porque el título lo identifica como el n.º 1 de una serie y no como un volumen único.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399148749",
-        "isbn-9791388136023"
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ef3d4ac897e09f06",
+  "fuente_hash": "3e85fcf70c2f3c7c",
   "origen": "meta-web"
 }

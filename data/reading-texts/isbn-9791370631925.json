@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores de poesía reflexiva interesados en la filosofía, la ciencia y las relaciones humanas. Su combinación de pensamiento y expresión lírica se aleja de lo que busca quien prefiere una historia con personajes y conflictos narrativos.",
+      "texto": "Encaja con lectores que leen poesía en castellano o portugués y disfrutan de imágenes, metáforas y reflexión sobre experiencia personal, amor solidario, espacio y tiempo. No encaja con quien busque una novela o un relato lineal, porque el libro se presenta como selección poética.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura poética en la que las imágenes y las metáforas sirven para desarrollar ideas filosóficas y sociales. La experiencia individual, la solidaridad y las relaciones entre el espacio y el tiempo forman parte de sus preocupaciones temáticas. Se dirige tanto al lector en castellano como al lector en portugués.",
+      "texto": "Mi selección poética: Minha seleção poética, de Pedro Sevylla de Juana, ofrece poemas en dos lenguas ibéricas, con una voz que mezcla descripción, reflexión y metáfora. El material nace de vivencias propias enriquecidas por mucha lectura, y aborda el amor solidario, el espacio, el tiempo y la tensión entre lo grande y lo pequeño.",
       "evidencias": [
-        "categorias",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 376 páginas, una extensión que permite distribuir la lectura poética en numerosas sesiones. El soporte impreso facilita señalar versos, relacionar metáforas y recuperar composiciones durante la relectura.",
+      "texto": "La única edición disponible es en tapa blanda, de Letrame Grupo Editorial, con 376 páginas en castellano. Ese volumen invita a leer por poemas sueltos, volver a los que más interesan y alternar entre las dos lenguas del libro. Al ser tapa blanda, se maneja con comodidad en casa o en trayectos, aunque no ofrece la rigidez de una edición de consulta para subrayar con fuerza.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "categorias",
+        "editorial",
+        "idioma",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con esta obra el empleo del verso como forma de expresión literaria. Pedro Sevylla de Juana desarrolla una selección poética vinculada al pensamiento filosófico, la ciencia y la experiencia personal, mientras que el título de Manuel Vivanco plantea una colección con una cantidad determinada de poemas.",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el formato breve del poema y la lectura por piezas. Se diferencia en que aquí la selección es bilingüe en castellano y portugués y está firmada por Pedro Sevylla de Juana.",
       "evidencias": [
         "afines_catalogo",
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9789560116741"
@@ -44,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d118fe4dcee42b9f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "62fa7a8261364ecc",
+  "origen": "meta-web"
 }

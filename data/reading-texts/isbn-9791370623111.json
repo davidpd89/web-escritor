@@ -1,27 +1,42 @@
 {
   "id": "isbn-9791370623111",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Administrativo/a seguridad social 2027 temario especifico 1 está orientado a quienes buscan material de estudio sobre el temario específico de administrativo de la Seguridad Social. Su enfoque de preparación temática encaja menos con lectores interesados en ensayos de reflexión general o narrativa de entretenimiento.",
+      "texto": "Administrativo/a seguridad social 2027 temario especifico 1, de Varios autores, encaja con quien prepara oposición y necesita temario específico en papel. La editorial la incluye en Manuales y formación y la edición es en tapa blanda. No encaja con quien busca narrativa o divulgación general.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Administrativo/a seguridad social 2027 temario especifico 1 se publica en tapa blanda y contiene 344 páginas. El ejemplar físico permite trabajar el temario con subrayados, notas al margen y separadores para localizar las materias durante los repasos.",
+      "texto": "Está en Tapa blanda entre los formatos disponibles, con 344 páginas pensadas para subrayar y repasar. Ese soporte de Editorial MAD aguanta el uso intensivo de estudio. No hay edición en Kindle ni audiolibro para este título.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Administrativo/a temario 1 acceso libre, de Varios autores, comparte autoría y objetivo de acceso a administración, pero Administrativo/a seguridad social 2027 temario especifico 1 se centra en Seguridad Social. Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, ambos son manuales de Varios autores, pero el segundo se adscribe a fiscalidad y no a temario de oposiciones de Seguridad Social.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791370623234"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "016edca97aed5838",
-  "origen": "chatgpt-web"
+  "fuente_hash": "77fb10cad9f443a6",
+  "origen": "meta-web"
 }

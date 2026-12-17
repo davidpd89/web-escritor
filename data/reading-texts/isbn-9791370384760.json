@@ -1,52 +1,49 @@
 {
   "id": "isbn-9791370384760",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores jóvenes interesados en poder y política y en cómo se piensa la guerra en el siglo XXI. No encaja con quien busca una novela bélica o un relato autobiográfico del frente.",
-      "evidencias": [
-        "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de análisis sobre la guerra en el siglo XXI desde poder y política, en la colección Plural. Es una obra coral de catorce autores publicada por Tirant Humanidades.",
+      "texto": "Encaja con lectores que siguen poder y política y quieren pensar la guerra en el siglo XXI desde varias voces. No encaja con quien busque un relato único de memorias o una guía práctica inmediata.",
       "evidencias": [
         "titulo",
         "categorias",
-        "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Pensar la guerra en el Siglo XXI (Plural) está solo en tapa blanda de Tirant Humanidades, con 304 páginas y autoría coral de catorce nombres encabezada por José Maria Beneyto. Ese formato facilita la lectura con marcas, la discusión en clase y el uso como libro de consulta por capítulos.",
-      "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata la guerra contemporánea como cuestión plural, con catorce autores como José Maria Beneyto, Diego Martínez Gómez y Miguel Ángel Ballesteros Martín. El enfoque es coral y ensayístico, incluido por la editorial en poder y política y política y actualidad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda y con 304 páginas, resulta manejable para leer por capítulos firmados por distintos especialistas. Ese formato facilita el traslado y la anotación en una obra colectiva.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Construir un enemigo. Discursos e imaginarios sociales de legitimación de la violencia (Plural) comparte la reflexión sobre violencia desde discursos e imaginarios, mientras Pensar la guerra en el Siglo XXI (Plural) se centra en la guerra actual desde poder y política. A la sombra del Estado trata espionaje y guerra híbrida con otro recorte.",
+      "texto": "Respecto a Construir un enemigo. Discursos e imaginarios sociales de legitimación de la violencia (Plural), de Juan C. Valderrama Abenza, Ángel Barahona Plaza y otros, comparte autores como Ángel Barahona Plaza y la serie Plural, y la preocupación por violencia y legitimación. Se diferencia en que uno se centra en discursos que legitiman y el otro en pensar la guerra en el siglo XXI.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791370384289",
-        "isbn-9788434441057"
+        "isbn-9791370384289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be80041e5c92f8c8",
+  "fuente_hash": "9766e630aa480d59",
   "origen": "meta-web"
 }

@@ -1,30 +1,48 @@
 {
   "id": "isbn-9791388501012",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Supervivencia global de las terapias anti-BCMA se dirige a lectores interesados en una cuestión científica concreta relacionada con terapias y supervivencia global. Por su asunto especializado y su extensión de 4 páginas, se diferencia de los libros extensos de divulgación general y de los ensayos filosóficos de temática amplia.",
+      "texto": "Encaja con quien busca Supervivencia global de las terapias anti-BCMA de Permanyer México como consulta puntual de 4 páginas incluida en filosofía, ciencia. No encaja con quien espera una novela histórica o un ensayo de desarrollo personal extenso, porque consta de 4 páginas en tapa blanda.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Supervivencia global de las terapias anti-BCMA se publica en tapa blanda y consta de 4 páginas. Esta edición de Permanyer en castellano permite una consulta breve en papel, centrada en el asunto específico que identifica el título.",
+      "texto": "Tapa blanda es el formato disponible para Supervivencia global de las terapias anti-BCMA, con 4 páginas de Permanyer fáciles de archivar y fotocopiar. Al ser tan breve, se lee y se guarda como hoja de referencia.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
         "formatos_disponibles",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), Supervivencia global de las terapias anti-BCMA no trata fiscalidad sino terapias anti-BCMA en 4 páginas de Permanyer. Con (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital comparte la etiqueta de formación, pero el de Permanyer México es un texto clínico breve incluido en filosofía, ciencia.",
+      "evidencias": [
+        "titulo",
+        "autores",
         "numero_paginas",
         "editorial",
-        "idioma"
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788434440869",
+        "isbn-9791388334726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d7809455df56106d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e88e958163d764c4",
+  "origen": "meta-web"
 }

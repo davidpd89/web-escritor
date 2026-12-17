@@ -4,28 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Eonn 03, de Abel Carrasco y Josep Busquet, se dirige a lectores de fantasía y aventuras que buscan una obra de extensión breve. Sus 76 páginas encajan menos con quienes prefieren novelas largas o lecturas centradas en el realismo.",
+      "texto": "Eonn 03, de Abel Carrasco, Josep Busquet, encaja con quien sigue cómic de fantasía y aventuras en entregas cortas. Con 76 páginas en tapa dura, de Maldragon Editorial, pide lectura visual continuada. No encaja con quien busca novela solo de texto o manual extenso.",
       "evidencias": [
         "titulo",
         "autores",
+        "numero_paginas",
+        "formato_edicion",
         "categorias",
-        "numero_paginas"
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Eonn 03 se presenta en tapa dura, con 76 páginas en castellano y edición de Maldragon Editorial. Su encuadernación rígida permite conservarlo en una estantería y manejarlo como ejemplar físico de extensión reducida.",
+      "texto": "Solo está en Tapa dura entre los formatos disponibles, con 76 páginas que protegen mejor el dibujo y el color. Esa edición de Maldragon Editorial funciona para colección y regalo. No hay tapa blanda ni Kindle para este título.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
-        "editorial"
+        "editorial",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Alas de fuego (novela gráfica) 1 - La profecía: La profecía/ The Prophecy (Ficción Kids), de Tui T. Sutherland, comparte formato de novela gráfica de fantasía y aventuras, pero Alas de fuego adapta saga juvenil y Eonn 03 es serie propia de 76 páginas. Frente a A returner's Magic should BE special 06: 6, de WOOKJAKGA, USONAN, ambos son cómic de fantasía, pero el segundo sigue estructura manga de academia mágica.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "numero_paginas",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788467981827",
+        "isbn-9788427223516"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e11e8f881ce23ed8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c0adb7866475341b",
+  "origen": "meta-web"
 }

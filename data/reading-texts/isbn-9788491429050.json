@@ -4,29 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca El Principito (Calcetín), de Antoine de Saint-Exupéry, y disfruta de la fantasía sobre un encuentro en el desierto con un niño de otro asteroide. No encaja con quien evita los clásicos de tono reflexivo sobre amistad y sentido, que es lo que propone este título.",
+      "texto": "Encaja con lectores infantiles que disfrutan de los cuentos con preguntas sobre la amistad, el amor y lo que da sentido a la vida. No encaja con quien busque una aventura con acción continua, porque El Principito (Calcetín), de Antoine de Saint-Exupéry, se construye sobre el diálogo entre un aviador y un niño llegado de un asteroide.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Principito (Calcetín), de Antoine de Saint-Exupéry, solo está en Tapa blanda, con 160 páginas. La tapa blanda de Algar aligera el peso en la mochila y deja abrir el libro para releer diálogos, frente a otras ediciones en tapa dura que ocupan más.",
+      "texto": "Solo está disponible en tapa blanda, un formato ligero para leer sus 160 páginas en casa, en el colegio o de viaje. Su encuadernación facilita sostenerlo durante la lectura compartida y volver a pasajes concretos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El Principito (edición original con las acuarelas del autor), de Antoine de Saint-Exupéry, esta edición Calcetín comparte el mismo texto y el mismo autor. Se diferencia por su presentación, mientras la otra destaca las acuarelas del autor en su edición.",
       "evidencias": [
         "titulo",
         "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788412901177",
+        "isbn-9788418797453",
+        "isbn-9788419868725",
+        "isbn-9788498381498"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0363b5dc2373ba9b",
+  "fuente_hash": "2deb468816957ac2",
   "origen": "meta-web"
 }

@@ -1,53 +1,40 @@
 {
   "id": "isbn-9788431341688",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En vivo y en directo. Color, percepción y experiencia (Fuera de colección), de Museo Universidad de Navarra, encaja con quien sigue arte y diseño y quiere una lectura breve de 172 páginas. No encaja con quien busca una historia cronológica extensa, por su extensión y enfoque.",
+      "texto": "Encaja con quien investiga color, percepción y experiencia desde historia, arte y diseño. No encaja con quien busca ficción narrativa o cómic. Es una lectura de consulta, no una historia con personajes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata color, percepción y experiencia desde el ámbito del museo universitario. El enfoque es visual y expositivo, incluido por la editorial en historia, arte y diseño, con publicación el 2026-12-10.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "categorias",
-        "fecha_publicacion"
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 172 páginas, publicado por Ediciones Universidad de Navarra, S.a. Ese formato en papel facilita la lectura pausada y la conservación como volumen breve de arte y diseño.",
+      "texto": "Está disponible en Tapa blanda, con 172 páginas. Ese formato facilita la lectura seguida y el subrayado para trabajo o estudio.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 fotografías que remueven la conciencia, de Varios autores, que recorre imágenes famosas de la historia contemporánea, este título de Museo Universidad de Navarra se centra en color y percepción. Con 1599. Un año en la vida de William Shakespeare: 173 (El Ojo del Tiempo), de James Shapiro, comparte la etiqueta de historia, pero uno mira literatura isabelina y el otro experiencia visual.",
+      "texto": "Frente a 100 fotografías que remueven la conciencia, que reúne imágenes históricas comentadas, En vivo y en directo. Color, percepción y experiencia (Fuera de colección) se centra en la teoría del color y la experiencia visual. Con 100 historias breves sobre diseño comparte el enfoque en arte y diseño, pero aquí el objeto es la percepción del color en vivo, no anécdotas de objetos.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "autores"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9791388023989",
-        "isbn-9791388032813"
+        "isbn-9788419555601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "335413432351dbbb",
+  "fuente_hash": "97a5d10388db8097",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores aficionados al humor costumbrista, las caricaturas de personajes populares y las particularidades de la cultura gaditana. Quien prefiera una representación sobria y realista de la vida cotidiana encontrará aquí una comicidad basada en la exageración.",
+      "texto": "Encaja con quien disfruta del humor costumbrista gaditano y del retrato de tipos locales como el bizco Durán. No encaja con quien busca novela de trama larga, porque es un fresco de carcajada y astracanada.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -12,8 +12,9 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura se inscribe en el humor costumbrista de carácter local. José Rodríguez Plocia utiliza la figura del bizco Durán y los personajes de su entorno para llevar los tipos populares gaditanos hacia situaciones propias de la astracanada.",
+      "texto": "Ubi sunt? Pisha (Edición 25 aniversario): El libro del bizco Durán, de José Rodríguez Plocia, propone humor costumbrista alrededor de Durán, descrito como muy bizco. La lectura apuesta por la carcajada y la astracanada a partir de fenotipos clásicos de la zona.",
       "evidencias": [
+        "titulo",
         "autores",
         "categorias",
         "sinopsis_editorial"
@@ -21,40 +22,41 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Se trata de una edición conmemorativa del 25 aniversario de la primera obra de José Rodríguez Plocia. Publicada por Q-book Cultura Integral, S.l., consta de 140 páginas e incorpora un prólogo firmado por Juan Bouza.",
+      "texto": "Esta edición sale en tapa blanda, con 140 páginas y fecha de 2026-11-02, a cargo de Q-book Cultura Integral, S.l. Recupera en castellano el texto firmado por José Rodríguez Plocia y mantiene el formato blando.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "editorial",
+        "edicion",
+        "idioma",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 140 páginas en un ejemplar de extensión reducida. Su formato permite transportarlo con facilidad y conservar en papel esta edición conmemorativa del 25 aniversario.",
+      "texto": "En tapa blanda, sus 140 páginas se manejan con una mano y admiten lectura en ratos cortos. Al ser el único soporte, concentra la lectura, el préstamo y la anotación rápida.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, comparte con esta obra la intención humorística. El título de José Rodríguez Plocia se distingue por su retrato costumbrista gaditano, frente a las historias infantiles concebidas para lecturas breves del otro libro.",
+      "texto": "Frente a 100% Jaimito. Historias para leer en 5 minutos: ¡Te partirás de risa! (Ficción Kids), de María Rubio, este título de José Rodríguez Plocia no es chiste infantil breve sino retrato local sostenido. Con 444 chistes de fútbol para marcar gol: Libro de chistes para niños y niñas (No ficción ilustrados), de Pau Clua, Àlex López, comparte la búsqueda de risa, pero aquí el foco es el tipo gaditano y su cuadrilla.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788427256774"
+        "isbn-9788427256774",
+        "isbn-9788419085665"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e46ea4a98cd1615d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6319b4b633ac9a80",
+  "origen": "meta-web"
 }

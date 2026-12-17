@@ -4,30 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Tamara (Novela Histórica / A Historical Novel), de Pedro Ángel Palou, dentro de la novela histórica en castellano. No encaja con quien evita la narrativa contemporánea centrada en contexto histórico y prefiere otros géneros.",
+      "texto": "Encaja con lectores de ficción histórica que siguen a Pedro Ángel Palou y quieren una lectura de 344 páginas. No encaja con quien busca solo relato contemporáneo sin anclaje en el pasado, ya que el propio título la presenta como Novela Histórica.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo se encuentra en Tapa blanda, que es el único formato recogido para Tamara. Sus 344 páginas permiten llevarlo en mochila y manejarlo con comodidad en lecturas en casa.",
+      "texto": "En tapa blanda las 344 páginas dan cuerpo para lectura continuada y préstamo. En Kindle se transporta sin peso y en audiolibro se sigue en desplazamientos, con los tres formatos disponibles Tapa blanda, Kindle, Audiolibro.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, Tamara comparte la autoría en español y la edición en tapa blanda pero se separa por su enfoque histórico. Con 25 últimos veranos (Memorias), de Stephan Schäfer, coincide en la base de memoria y tiempo, aunque uno parte de hechos históricos y el otro de recuerdo personal.",
+      "texto": "Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, ambas son narrativa, pero Tamara (Novela Histórica / A Historical Novel) se presenta como novela histórica. Con 25 últimos veranos (Memorias), de Stephan Schäfer, comparte la edición en tapa blanda de corte memorialístico, mientras Tamara parte de la ficción histórica firmada por Pedro Ángel Palou.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "autores"
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399148749",
@@ -37,6 +36,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9522200146653a53",
+  "fuente_hash": "b87b8b951384d609",
   "origen": "meta-web"
 }

@@ -4,25 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de Fantasía que siguen títulos de Adn Editorial Grupo Anaya con 272 páginas de narrativa en castellano. Encaja con quien busca aventuras y narrativa contemporánea con componente fantástico; no encaja con quien busca manual o ensayo.",
+      "texto": "Encaja con lectores que disfrutan de la fantasía combinada con elementos de aventura y narrativa contemporánea. Resulta menos afín a quienes prefieren historias estrictamente realistas o buscan lecturas de carácter documental.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Disponible en Tapa blanda y en Kindle. La tapa blanda de 272 páginas funciona para regalo y estantería; en Kindle permite llevar la novela completa en el móvil y ajustar tipografía.",
+      "texto": "La tapa blanda permite leer sus 272 páginas en papel y conservar el ejemplar en una biblioteca personal. La edición Kindle facilita la lectura durante desplazamientos, con la posibilidad de ajustar el tamaño de letra en dispositivos compatibles.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con A bailar 6: Coppélia y el brujo la presencia de elementos fantásticos. Mientras el título de María Menéndez-Ponte vincula la fantasía con la danza y la brujería, Ben Reeves combina este género con la aventura y la narrativa contemporánea.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "categorias",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "3130db15d3458ae8",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

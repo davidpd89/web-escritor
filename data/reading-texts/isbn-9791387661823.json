@@ -1,0 +1,40 @@
+{
+  "id": "isbn-9791387661823",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Se dirige a lectores de poesía que buscan un volumen de extensión reducida para alternar con otras lecturas. Sus 112 páginas responden a una preferencia literaria diferente de la de quienes buscan una novela extensa o una sucesión de acontecimientos narrativos.",
+      "evidencias": [
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda reúne 112 páginas en un volumen físico de extensión reducida. Su encuadernación permite señalar pasajes, incorporar anotaciones personales y transportar el libro sin el volumen adicional de unas cubiertas rígidas.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "100 poemas para matar el tiempo, de Manuel Vivanco, comparte con Andrómaca su pertenencia al género poético, aunque presenta una selección cuantificada de poemas desde el título. 12 sones para 12 poetas, de Anthony Geist y Paco Díez, incorpora una referencia musical y colectiva frente a la autoría individual de Javier Sánchez Sánchez.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789560116741",
+        "isbn-9791387753689"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "eeebc1f8a9e2dfcd",
+  "origen": "chatgpt-web"
+}

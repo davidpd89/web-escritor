@@ -1,0 +1,43 @@
+{
+  "id": "isbn-9791399025965",
+  "familia": "infantil",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con familias que buscan en castellano un libro de 32 páginas sobre burlas para explicar qué pasa cuando se burlan de un niño. No encaja con quien busca una historia larga o para adultos, porque la editorial la incluye en clásicos, infantil y su edición es en tapa dura.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "categorias",
+        "formato_edicion"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa dura, las 32 páginas de Bayard Kids resisten el uso diario de manos pequeñas y quedan bien en la estantería baja. Es el único acabado para este número, pensado para leer juntos y pasar páginas con calma.",
+      "evidencias": [
+        "formato_edicion",
+        "numero_paginas",
+        "editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se parece a Mis pequeños porqués: Las pantallas: 1, de Stéphanie Redoulès, por pertenecer a la misma serie de la misma autora y editorial en tapa dura de 32 páginas. Se diferencia por foco: este volumen trata el acoso entre iguales y el otro las pantallas, ambos en castellano.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9791399025941"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "5316dcc01e485b97",
+  "origen": "meta-web"
+}

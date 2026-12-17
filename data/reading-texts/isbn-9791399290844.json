@@ -4,34 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca una novela de Natsume Soseki narrada por un gato en castellano. Soy un gato tiene 588 páginas en tapa dura; no encaja si se quiere una historia breve o centrada desde el inicio en protagonistas humanos.",
+      "texto": "Soy un gato, de Natsume Soseki, encaja con quien busca humor narrado desde una mirada distinta a la humana. Sus 588 páginas piden una lectura pausada, así que no conviene a quien busque chistes breves o humor de consumo rápido.",
       "evidencias": [
         "titulo",
         "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Soy un gato está en Tapa dura y Kindle. La tapa dura de 588 páginas de Ediciones Mi-lla SL en castellano ocupa estante y sirve para regalo; el Kindle lleva esas mismas 588 páginas en el móvil para trayectos. Quien alterna casa y calle puede combinar el ejemplar físico con la copia digital del mismo texto de Natsume Soseki.",
+      "texto": "Soy un gato, de Natsume Soseki, en la edición en castellano de Ediciones Mi-lla, suma 588 páginas, así que la tapa dura conviene para leer en casa por capítulos y releer sin que el volumen se deteriore. Para leer en trayectos o por ratos fuera de casa, el Kindle permite llevar el texto completo en el móvil sin cargar con el libro. Si es para regalo, la tapa dura de esta edición, publicada el 2026-10-20, se presenta mejor en la estantería.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
         "editorial",
         "idioma",
-        "autores"
+        "numero_paginas",
+        "formatos_disponibles",
+        "fecha_publicacion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con LOS RECOVECOS DEL CORAZÓN: y otros relatos: 214 (CENTELLAS) comparte autoría, Natsume Soseki, y mantiene el marco en castellano; uno es novela extensa de 588 páginas y el otro reúne relatos. Con Sanshiro (N.Ed.) (Los Aerolitos) también coincide el autor, pero cambia el protagonista humano frente al narrador felino de Soy un gato.",
+      "texto": "Sanshiro (N.Ed.) (Los Aerolitos), de Natsume Soseki, comparte autor y mirada sobre la vida cotidiana, pero cambia de narrador y de historia. Los recovecos del corazón: Y otros relatos: 214 (CENTELLAS), de Natsume Soseki, también es del mismo autor, aunque se organiza en relatos y no en una novela larga.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
         "autores",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791399285086",
@@ -41,6 +41,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "35ca534bc63549a7",
+  "fuente_hash": "8c1bc06186f3cbb0",
   "origen": "meta-web"
 }

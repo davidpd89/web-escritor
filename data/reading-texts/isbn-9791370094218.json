@@ -3,31 +3,42 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Para quien sigue la fantasía y las aventuras de Joe Abercrombie en formato largo. Encaja con lectores que buscan Antes de que los cuelguen (Runas) con 704 páginas; no encaja con quien busque infantil o quiera novela corta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, las 704 páginas aguantan mejor la relectura y el regalo y protegen un volumen largo de Alianza Editorial. En Kindle se lleva entero en el móvil y evita cargar el peso para lectura en trayectos.",
+      "texto": "Está en Tapa dura y en Kindle. En Tapa dura, sus 704 páginas de Alianza Editorial aguantan mejor la relectura y el regalo; en Kindle se lleva entero en el móvil sin cargar con el volumen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y mundo con La voz de las espadas (Runas), de Joe Abercrombie, aunque aquel abre la saga y este es Antes de que los cuelguen (Runas). Frente a Los diablos (Fantasía), del mismo autor, mantiene la autoría de Joe Abercrombie y el sello de fantasía, pero cambia de serie dentro de Runas.",
+      "texto": "Si lo comparas con La voz de las espadas (Runas), del mismo Joe Abercrombie, comparten autor y sello Runas y la fantasía de aventuras, aunque son títulos distintos del catálogo. Con Los diablos (Fantasía), también de Joe Abercrombie, coincide en autor y en fantasía, pero este es Antes de que los cuelguen (Runas) en tapa dura de 704 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "autores"
+        "autores",
+        "titulo",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9791370094195",
         "isbn-9791370092689",
-        "isbn-9791387739515"
+        "isbn-9791387739515",
+        "isbn-9791370094195"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8b3396c811ab988c",
+  "fuente_hash": "373e2b7a1dbf30fb",
   "origen": "meta-web"
 }

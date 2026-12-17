@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Colores de Tokyo está dirigido a lectores adultos interesados en conocer la ciudad japonesa a través de sus barrios, su arquitectura y sus expresiones culturales. Su enfoque combina ilustración, gastronomía, arte y tradiciones, por lo que se diferencia de una guía centrada exclusivamente en itinerarios, transportes o datos prácticos de viaje.",
+      "texto": "Encaja con quien prepara una visita a Tokyo o disfruta de los libros ilustrados sobre ciudades y cultura nipona. No encaja con quien busque una guía exhaustiva de horarios ni un relato de ficción.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Colores de Tokyo propone una aproximación visual y cultural a la capital japonesa mediante ilustraciones y recorridos por distintos barrios. También incorpora cinco destinos cercanos para visitar en un día, contenidos sobre gastronomía y una mirada al proceso de creación del propio libro.",
+      "texto": "Colores de Tokyo propone una visión íntima de Tokyo a través de ilustraciones. Recorre barrios emblemáticos y menos conocidos, cinco destinos cercanos, gastronomía, arquitectura, ocio, arte y tradiciones.",
       "evidencias": [
         "titulo",
         "autores",
@@ -23,23 +22,20 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne las 52 páginas de Colores de Tokyo en una edición física ilustrada. Este formato permite hojear sus imágenes y consultar sus contenidos culturales en papel, tanto durante la preparación de una visita como después del viaje.",
+      "texto": "En tapa blanda, sus 52 páginas hacen el libro fácil de llevar durante el viaje y de hojear por barrios o temas. Al ser el único formato disponible, funciona como cuaderno visual antes y durante la visita.",
       "evidencias": [
-        "titulo",
         "numero_paginas",
-        "formatos_disponibles",
-        "formato_edicion",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Siempre París: Guía ilustrada de una ciudad infinita comparte con Colores de Tokyo el enfoque ilustrado aplicado a una gran ciudad y sus espacios. La diferencia principal está en el destino: el primero se centra en París y el segundo en los barrios, la gastronomía y las tradiciones de Tokyo, además de incorporar cinco destinos cercanos.",
+      "texto": "Siempre París: Guía ilustrada de una ciudad infinita, de Marin Montagut, comparte la mirada ilustrada de una ciudad y su vida cotidiana. Colores de Tokyo se centra en Tokyo y añade destinos cercanos y el proceso de creación del libro.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387761356"
@@ -48,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ae77ca721210684e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b5cf175db4371e92",
+  "origen": "meta-web"
 }

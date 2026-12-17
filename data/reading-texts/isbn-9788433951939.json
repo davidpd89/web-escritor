@@ -4,36 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El temblor de la falsificación (Compactos) se dirige a lectores que buscan misterio dentro de la narrativa contemporánea. Su propuesta se aleja de la ficción fantástica y de las lecturas centradas exclusivamente en el romance.",
+      "texto": "Encaja con lectores de Misterio y thriller que siguen a Patricia Highsmith en edición de Editorial Anagrama. El temblor de la falsificación (Compactos), con 280 páginas, no encaja con quien busque aventuras históricas o novela juvenil, que no están en su clasificación editorial.",
       "evidencias": [
         "titulo",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Sus 280 páginas se presentan en una edición en tapa blanda de Editorial Anagrama. La combinación de extensión y encuadernación facilita transportarlo y continuar la lectura durante los desplazamientos.",
-      "evidencias": [
+        "autores",
+        "categorias",
         "numero_paginas",
-        "formatos_disponibles",
         "editorial"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo consta Tapa blanda, con 280 páginas en la edición en tapa blanda. Ese tamaño se maneja bien en papel para lectura en casa y para llevar, sin alternativa Kindle o audiolibro en esta ficha.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La máscara de Ripley: 4 (Compactos) comparte con El temblor de la falsificación (Compactos) la autoría de Patricia Highsmith y la colección editorial. La primera obra se identifica en su título como el n.º 4, una diferencia relevante para quienes organizan sus lecturas por entregas numeradas.",
+      "texto": "Comparado con La máscara de Ripley: 4 (Compactos), coincide en autora, Patricia Highsmith, y en colección Compactos, pero son títulos distintos de su bibliografía de misterio. Frente a (In) esperado (Colección Titania NOVELA), ambos aparecen en el catálogo como novela, pero uno es thriller psicológico y el otro pertenece a otra colección y autoría.",
       "evidencias": [
         "titulo",
         "autores",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788433977953"
+        "isbn-9788433977953",
+        "isbn-9791388058615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "15538724665f527e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "967ffc5e96f11351",
+  "origen": "meta-web"
 }

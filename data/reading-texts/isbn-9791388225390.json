@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue la Saga Vinculación de Alberto Melis Belloch en castellano y ya conoce los libros anteriores. No encaja con quien busca una historia autoconclusiva, porque el título lo identifica como Libro Tercero y la editorial lo incluye en fantasía.",
+      "texto": "Encaja con quien sigue la fantasía de sagas largas y ya conoce la Saga Vinculación; el título lo identifica como Libro Tercero y suma 328 páginas de continuidad. Quien no lea fantasía en serie o busque una historia autoconclusiva sin entregas previas encontrará otra propuesta.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda. Con 328 páginas, la edición de Grupo Editorial Arcanas, S. L. es manejable para continuar la saga en casa o fuera.",
-      "evidencias": [
-        "formatos_disponibles",
+        "categorias",
         "numero_paginas",
-        "editorial",
         "formato_edicion"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, que para 328 páginas del Grupo Editorial Arcanas, S. L. facilita llevar la entrega en mochila y marcar páginas. El blanda sostiene bien una lectura seguida de saga.",
+      "evidencias": [
+        "titulo",
+        "formatos_disponibles",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Vínculos de Guerra. Libro Segundo: Saga Vinculación, de Alberto Melis Belloch y Vínculos de sangre: Libro primero, de Alberto Melis Belloch, del mismo autor, Vínculos de Venganza: Saga Vinculación. Libro Tercero de Alberto Melis Belloch continúa la misma saga. Los tres comparten mundo y autoría, y se diferencian por el lugar que ocupan en la secuencia.",
+      "texto": "Con Vínculos de sangre: Libro primero, de Alberto Melis Belloch, comparte autor y universo de Saga Vinculación, pero aquel abre la historia y este es el Libro Tercero. Frente a Vínculos de Guerra. Libro Segundo: Saga Vinculación, de Alberto Melis Belloch, mantiene la misma serie y autoría, cambiando el foco de guerra a venganza dentro de la continuidad.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410218994",
@@ -38,6 +38,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9da7b7a5a687afd3",
+  "fuente_hash": "b728a278c8169610",
   "origen": "meta-web"
 }

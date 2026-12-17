@@ -4,28 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue series de romance en cómic y novela gráfica y quiere continuar la historia; el título lo identifica como el n.º 04. No encaja con quien busque álbum infantil o novela gráfica autoconclusiva, porque consta de 164 páginas en tapa blanda (bunko) y pertenece a una serie.",
+      "texto": "Encaja con lectores de cómic romántico interesados en las relaciones afectivas entre mujeres y el matrimonio. El título lo identifica como el n.º 04, circunstancia que debe tener en cuenta quien busca comenzar una colección desde su primera entrega.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "numero_paginas",
-        "formato_edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está en tapa blanda, en la edición de Ediciones Babylon en tapa blanda (bunko). Con 164 páginas, es un tomo ligero para llevar en mochila y continuar la colección en el mismo formato.",
+      "texto": "La edición en tapa blanda de formato Bunko contiene 164 páginas. El ejemplar físico permite apreciar la composición de las viñetas sobre el papel y conservar el volumen junto a otras entregas de la colección.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
+        "edicion",
         "numero_paginas",
+        "formatos_disponibles",
+        "categorias",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte la narrativa gráfica publicada por entregas con Afterimage slow motion, vol 2, de JYANOME. La obra de Shio Usui presenta el matrimonio entre amigas como eje temático, mientras que la de JYANOME forma parte de la saga Twilight Outfocus.",
+      "evidencias": [
         "titulo",
-        "editorial"
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388495366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "f6315980e9cd361c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

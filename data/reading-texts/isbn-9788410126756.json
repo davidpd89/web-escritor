@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien sigue a Javier Pérez Alarcón y quiere leer sobre traducción en formato cómic y novela gráfica con un componente de ensayo. No encaja con quien busca solo manual práctico o ficción, porque el libro se presenta como Yo, traductor en 148 páginas.",
+      "texto": "Encaja con quien sigue a Javier Pérez Alarcón y busca un ensayo sobre el oficio de traducir contado en formato de cómic y novela gráfica. No encaja con quien espera una novela o un manual técnico de traducción sin componente gráfico.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Es la versión de Fandogamia Editorial, C.b. en castellano y tapa blanda, con 148 páginas. Aparece encuadrada en cómic y novela gráfica y en ensayo y vio la luz en septiembre de 2026.",
+      "texto": "Esta edición es la de Fandogamia Editorial, C.b. en castellano, publicada el 2026-09-02 en tapa blanda. Consta de 148 páginas y se presenta como Yo, traductor de Javier Pérez Alarcón.",
       "evidencias": [
+        "titulo",
+        "autores",
         "editorial",
-        "idioma",
-        "formato_edicion",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "categorias",
-        "fecha_publicacion"
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, con 148 páginas que se leen de una sentada y se guardan fácil. Ese formato de Fandogamia Editorial, C.b. sirve para anotar y para llevarlo a clase o al trabajo.",
+      "texto": "Solo está disponible en tapa blanda, con 148 páginas que se abren bien para la lectura de viñetas y notas al margen. Ese formato facilita subrayar y llevarlo en la mochila sin depender de pantalla.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "editorial"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Allí donde vas (NOVELA GRAFICA) comparte el formato de novela gráfica pero trata del acompañamiento en alzhéimer, no de traducción. Chomsky: Una guía ilustrada (Filosofía - Filosofía y Ensayo) coincide en el enfoque de ensayo ilustrado y en divulgar un oficio intelectual desde otra disciplina.",
+      "texto": "Comparado con Allí donde vas (NOVELA GRAFICA), de Étienne Davodeau, ambos usan la novela gráfica para contar un acompañamiento profesional, pero Yo, traductor se centra en el trabajo con la lengua y no en el cuidado. Frente a Culos. Una historia gráfica del trasero (y lo que hay detrás), comparte el cruce de ensayo y cómic, aunque con tema y enfoque distintos.",
       "evidencias": [
-        "afines_catalogo",
-        "categorias"
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788410264618",
-        "isbn-9788430994281"
+        "isbn-9788402431646"
       ]
     }
   ],

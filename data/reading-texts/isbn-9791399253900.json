@@ -4,26 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quienes investigan la relación entre literatura, cine e historia cultural de la Generación de la República. Hijos del 27: Los escritores cinematográficos de la Generación de la República: 1 (Ensayo), de Fernando Lara Pérez, se sitúa en el terreno del ensayo histórico y artístico, no en el de la narrativa de ficción.",
+      "texto": "Hijos del 27: Los escritores cinematográficos de la Generación de la República: 1 (Ensayo) encaja con quien investiga Historia, Arte y diseño y cine de la República. Fernando Lara Pérez firma un ensayo de 568 páginas, por lo que no encaja con quien busca novela ligera o fantasía.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición listada es Tapa blanda de Saco Roto S. L. con 568 páginas en castellano. Para un Ensayo de Fernando Lara Pérez incluido en arte y diseño, ensayo, historia, esa extensión en tapa blanda facilita dividir la lectura y anotar referencias.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
         "titulo",
         "autores",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 568 páginas en castellano, una extensión que permite abordar el volumen por apartados y volver a pasajes concretos durante una consulta. Publicada por Saco Roto S. L., ofrece un soporte físico para conservar anotaciones y referencias de lectura.",
+      "modulo": "lecturas_afines",
+      "texto": "Frente a ALDO ROSSI Y EL GRUPO 2C: Redes internacionales de la revista 2c Construcción (ARQUITECTURA), ambos son historia del arte desde revistas y grupos. Respecto a El cine según Saturnino Ulargui: De distribuidor a productor en un periodo político convulso (1926-1947), coincide en cine del periodo 1926-1947 pero uno centra el relato en escritores y el otro en distribuidor a productor.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "editorial"
+        "titulo",
+        "afines_catalogo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9791387634728",
+        "isbn-9788499602097"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0cd13af65dcd947e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "18aff27f8e078a9f",
+  "origen": "meta-web"
 }

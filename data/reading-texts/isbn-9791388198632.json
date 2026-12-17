@@ -4,26 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Composición de plano para cine, fotografía y arte está orientado a lectores interesados en la construcción visual de imágenes y su aplicación a distintas disciplinas artísticas. Su temática resulta menos afín a quienes buscan exclusivamente historia del cine, biografías de artistas o narrativa de ficción.",
+      "texto": "Encaja con quien estudia o trabaja en cine, fotografía y arte y necesita entender la composición de plano. La edición de Imprimelibros lo encuadra en arte y diseño y en Manuales y formación. No encaja con quien busca novela o relato de ficción.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Composición de plano para cine, fotografía y arte cuenta con una edición en tapa blanda de 318 páginas, publicada en castellano. El formato físico permite consultar el volumen durante el estudio de la composición y regresar a distintos apartados sin utilizar una pantalla.",
+      "texto": "Solo consta Tapa blanda en los formatos disponibles. Con 318 páginas, es un volumen manejable para mesa de trabajo, subrayado y consulta con imágenes. En Imprimelibros, en tapa blanda.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma"
+        "formato_edicion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Diseño de Iluminación para Cine, del mismo autor Miguel Ángel Postigo Palacios, comparte enfoque de oficio cinematográfico, centrado en luz en lugar de encuadre. 77 preguntas sobre el espacio arquitectónico, de Andrea Deplazes, también habla de espacio, pero desde arquitectura y no desde plano de cine y fotografía.",
+      "evidencias": [
+        "afines_catalogo",
+        "autores",
+        "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388198649",
+        "isbn-9788425236518"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4cafb975aef9c744",
-  "origen": "chatgpt-web"
+  "fuente_hash": "aa543d2e240df79b",
+  "origen": "meta-web"
 }

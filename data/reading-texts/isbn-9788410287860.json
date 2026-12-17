@@ -4,46 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles interesados en los cómics de intriga criminal, espionaje y enfrentamientos entre organizaciones mafiosas. La presencia de secuestros, amenazas de muerte y personajes violentos lo aleja de las lecturas juveniles que buscan conflictos más ligeros.",
+      "texto": "Encaja con lectores juveniles de cómic y novela gráfica que disfrutan del misterio y thriller ambientado en Cuba, 1958, con mafia y CIA. No encaja con quien busque una novela solo en texto o una historia sin violencia entre bandas.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina la narrativa gráfica de suspense criminal con el espionaje en Cuba durante 1958. La tensión surge de los intereses enfrentados de las organizaciones mafiosas, los servicios de inteligencia y los personajes implicados en un secuestro. El título lo identifica como el n.º 2.",
+      "texto": "Propone una lectura de 88 páginas en tapa dura que continúa la trama de Lily, que ha cumplido el secuestro de Concepción para liberar a su padre detective ludópata. Avanza con John, exagente de la CIA, y José, en un contexto de persecución de la mafia, El Torturador y tensiones con partidarios castristas.",
       "evidencias": [
         "titulo",
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formato_edicion",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 88 páginas de narrativa gráfica. La cubierta rígida aporta protección al volumen durante las relecturas y favorece su conservación como parte de una colección de cómics.",
+      "texto": "En tapa dura, sus 88 páginas de Nuevo Nueve Editores aguantan bien la relectura y el regalo como segundo tomo de la serie. Al ser una edición de 88 páginas en tapa dura, el formato preserva el dibujo y facilita la lectura de viñetas.",
       "evidencias": [
-        "numero_paginas",
         "formatos_disponibles",
-        "categorias"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con American Caper nº 01: 1 (Thriller) el interés por la ficción criminal. Habana Split - 2: Tropicana distingue su propuesta mediante la ambientación cubana de 1958 y la combinación de rivalidades mafiosas con conflictos relacionados con el espionaje.",
+      "texto": "Frente a American Caper nº 01: 1 (Thriller), de Dan Houser, Lazlow, David Lapham, Brent Anderson, que lleva el crimen al terreno de la ficción criminal más vendida, Habana Split - 2: Tropicana lo traslada a Cuba, 1958, con el secuestro de Concepción y la presión de la mafia. Respecto a American Paranoia ¡Arde, Hollywood, arde! (NOVELA GRAFICA), ambos son cómic y novela gráfica, pero este segundo volumen se centra en Lily, John y José entre puros habanos.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491738107"
+        "isbn-9788491738107",
+        "isbn-9788410264779"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "72ad53dcd4788fb2",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f487da89875d8f5e",
+  "origen": "meta-web"
 }

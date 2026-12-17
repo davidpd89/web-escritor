@@ -4,56 +4,56 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de misterio que disfrutan formulando hipótesis sobre un crimen antes de conocer su explicación. Quienes prefieran una historia centrada en la acción física antes que en los secretos y la investigación encontrarán aquí otro tipo de intriga.",
+      "texto": "Encaja con lectores que disfrutan de la novela negra y de reconstruir un crimen a partir de pistas y testimonios. No encaja con quien busque acción continua ni con quien prefiera conocer la resolución desde el principio.",
       "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una investigación detectivesca construida alrededor de información comprometedora y secretos personales. La presentación de la solución en un sobre cerrado permite al lector detenerse antes del desenlace y elaborar su propia hipótesis.",
+      "texto": "Propone una investigación detectivesca centrada en Roger Ackroyd, un hombre que sabía demasiado sobre un envenenamiento. La lectura avanza por lo que los personajes sabían y callaron, hasta el enigma final.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Espasa presenta esta edición de 272 páginas en tapa dura, con sobrecubierta y cantos tintados. La solución del misterio se encuentra dentro de un sobre sellado situado al término del volumen, un elemento que distingue su experiencia de lectura.",
+      "texto": "Esta edición de Editorial Espasa usa tapa dura con sobrecubierta y cantos tintados. La solución queda guardada en un sobre cerrado que se abre al terminar la lectura, dentro de un volumen de 272 páginas.",
       "evidencias": [
-        "editorial",
         "edicion",
-        "numero_paginas",
-        "titulo",
-        "sinopsis_editorial"
+        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición especial en tapa dura permite disfrutar de los cantos tintados y del sobre que guarda la solución. La tapa blanda resulta práctica para transportar el libro, mientras que Kindle facilita leerlo en dispositivos electrónicos. El audiolibro permite seguir la investigación mediante la escucha.",
+      "texto": "En tapa dura, sus 272 páginas y los cantos tintados se conservan mejor para la relectura y el regalo. En tapa blanda resulta más manejable, en Kindle se lleva entero en el móvil y en audiolibro se escucha la investigación sin leer.",
       "evidencias": [
         "formatos_disponibles",
-        "titulo",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigmático míster Quin comparte la autoría de Agatha Christie y el interés por los enigmas, pero distribuye la lectura en doce relatos en lugar de una única novela. El misterio de las siete esferas (Biblioteca Agatha Christie) parte de una reunión entre amigos y una broma, frente a los secretos comprometedores que originan esta investigación.",
+      "texto": "El enigmático míster Quin, de Agatha Christie, comparte autora y misterio, pero reúne doce relatos en lugar de una novela con un solo enigma. Asesinato en el campo de golf (Biblioteca Agatha Christie), de Agatha Christie, se acerca más por ser también una investigación larga de la misma autora.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788408331520",
-        "isbn-9788467085082"
+        "isbn-9788467083507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f1726e9a01525daf",
-  "origen": "chatgpt-web"
+  "fuente_hash": "79ace50bb7189e57",
+  "origen": "meta-web"
 }

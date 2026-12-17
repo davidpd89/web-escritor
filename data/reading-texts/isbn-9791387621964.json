@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía acogedora con alojamiento con encanto como eje, en la línea de Bed & Breakfast. El encanto de Foxglove Cottage Bed & Breakfast, de Audrey Rose, suma 464 páginas en edición de Entre Libros. No encaja con quien evita fantasía o prefiere relato corto y urbano sin componente mágico.",
+      "texto": "Encaja con lectores interesados en la fantasía y atraídos por historias vinculadas a lugares con identidad propia, en este caso un alojamiento. Sus 464 páginas plantean una lectura extensa, menos adecuada para quienes buscan relatos fantásticos breves.",
       "evidencias": [
         "titulo",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "categorias"
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda, sus 464 páginas se leen con calma y quedan bien como regalo para lector de fantasía. En Kindle se lleva entero en el móvil y permite retomar la historia entre desplazamientos. Ambos formatos recogen la misma edición de Entre Libros del 2026-11-12.",
+      "texto": "Kindle permite llevar las 464 páginas de esta obra de fantasía en un dispositivo compatible sin cargar con el volumen físico. La tapa blanda ofrece una alternativa para quienes prefieren repartir una lectura extensa entre distintas sesiones y conservar el ejemplar en su biblioteca.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "titulo"
+        "categorias",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El encanto de Foxglove Cottage Bed & Breakfast comparte el componente fantástico con A bailar 6: Coppélia y el brujo, de María Menéndez-Ponte. Mientras Audrey Rose sitúa un alojamiento en el centro de su título, la segunda obra vincula la fantasía con la danza y la figura de un brujo.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788410558595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1f94d97a930c67ca",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

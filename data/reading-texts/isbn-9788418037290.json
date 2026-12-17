@@ -4,50 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía y aventuras que disfrutan de las sagas extensas y buscan continuar la Trilogía Original Mistborn. Sus 760 páginas y su posición dentro de la serie lo alejan de las preferencias de quienes buscan una novela breve e independiente.",
+      "texto": "Encaja con lectores que disfrutan de la fantasía de aventuras y quieren cerrar una trilogía larga. No encaja con quien busque una lectura breve, una historia independiente o una primera toma de contacto con el género.",
       "evidencias": [
-        "categorias",
         "titulo",
-        "numero_paginas"
+        "categorias"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Nova publicó esta edición ilustrada en castellano el 18 de noviembre de 2021, con 760 páginas y encuadernación en tapa dura. El título lo identifica como el n.º 3 de la Trilogía Original Mistborn, lo que permite situarlo dentro de esta colección de ediciones ilustradas.",
+      "texto": "El título lo identifica como el n.º 3 de la Trilogía Original Mistborn, en edición ilustrada de Nova. Se publica en tapa dura y con 760 páginas, lo que la distingue de las ediciones sin ilustraciones.",
       "evidencias": [
         "titulo",
         "editorial",
-        "sinopsis_editorial",
-        "idioma",
         "numero_paginas",
         "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura favorece la conservación de esta edición ilustrada de 760 páginas y su incorporación a una colección física. Kindle reduce la carga durante los desplazamientos y permite continuar una lectura tan extensa desde distintos dispositivos compatibles.",
+      "texto": "En tapa dura, sus 760 páginas aguantan mejor la relectura y la consulta de una trilogía larga, y las ilustraciones se aprecian con más detalle. En Kindle se lleva entero en el móvil sin cargar con el volumen.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Hombre Iluminado: Una novela del Cosmere (Nova) comparte autor y sello editorial con esta obra de Brandon Sanderson. La diferencia está en su identificación dentro de las respectivas publicaciones: aquel se presenta como una novela del Cosmere y este pertenece a la Trilogía Original Mistborn.",
+      "texto": "El Hombre Iluminado: Una novela del Cosmere comparte la autoría de Brandon Sanderson y la fantasía, pero es una novela del Cosmere distinta de la Trilogía Original Mistborn. Canciones de los muertos (Las Guerras de los Estratos 1) (Nova) también es fantasía de Brandon Sanderson, aunque abre otra serie con Peter Orullian.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "editorial",
-        "titulo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788410466555",
         "isbn-9788419260123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7298a2c49c256740",
-  "origen": "chatgpt-web"
+  "fuente_hash": "40a25c6209b5dc74",
+  "origen": "meta-web"
 }

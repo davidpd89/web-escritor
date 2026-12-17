@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que buscan una primera aproximación a La isla del tesoro a través de la adaptación de Aurora Molina. No encaja con quien quiere la novela íntegra para adultos, porque esta edición consta de 96 páginas en tapa dura y se incluye en infantil.",
+      "texto": "Está dirigido a lectores infantiles interesados en las aventuras y en sus primeras lecturas de clásicos literarios. Sus 96 páginas ofrecen una extensión contenida para quienes todavía no disfrutan de las novelas largas; encaja menos con quienes buscan una edición íntegra de la obra original.",
       "evidencias": [
         "titulo",
         "autores",
+        "categorias",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Susaeta - La isla del tesoro (Nuevos clásicos juveniles) solo está en tapa dura, de Susaeta Ediciones en castellano. Con 96 páginas, esa cubierta protege esquinas y lomo en mochila y estantería. Al no existir en blanda ni en Kindle, es la opción para lectura en papel y para regalo.",
+      "texto": "La tapa dura resulta práctica para conservar esta adaptación en una biblioteca infantil y protegerla durante las relecturas. Con 96 páginas, también permite regalar un clásico en una edición de extensión reducida.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial",
-        "idioma"
+        "titulo",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), de Antoni Guiral, comparte el vínculo con la historia del tebeo clásico, pero uno es adaptación de novela de aventuras y el otro es ensayo sobre revista. Con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) coincide en ser no ficción infantil breve, aunque aquel es divulgación histórica y este es ficción adaptada.",
+      "texto": "Comparte el acercamiento infantil a la literatura clásica de aventuras con 20 mil leguas de viaje submarino/ 20000 Leagues Under the Sea (Clasicos Para La Juventud / Youth Classics), de Jules Verne. La diferencia temática está en la búsqueda de un tesoro frente a la exploración submarina.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "titulo",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9788427218062"
+        "isbn-9789871129492"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9d41515c33508a0",
-  "origen": "meta-web"
+  "fuente_hash": "f664f87d6b22ef65",
+  "origen": "chatgpt-web"
 }

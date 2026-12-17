@@ -4,26 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con estudiantes de formación profesional que necesitan el módulo de atención y apoyo psicosocial. Con 184 páginas en tapa blanda de Editorial Altamar, es un manual de ciclo y no un tratado de derecho general.",
+      "texto": "Para alumnado del CFGM ATENCIÓN A PERSONAS EN SITUACIÓN DE DEPENDENC que cursa el módulo de Atención y apoyo psicosocial en castellano. No encaja con lectores de ficción, porque es un manual de 184 páginas incluido en derecho por la editorial.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
         "numero_paginas",
-        "formato_edicion",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Se ofrece en Tapa blanda, con 184 páginas en edición de Editorial Altamar. La tapa blanda pesa poco en la mochila y permite subrayar y llevarlo a clase y a prácticas.",
+      "texto": "Disponible en tapa blanda, con 184 páginas, edición de Editorial Altamar. Ese formato facilita el estudio, el transporte en mochila y las anotaciones al margen.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "edicion",
         "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "1782. Prevención de riesgos laborales. Administración y gestión comparte carácter de manual de formación profesional con este título. Se centra en seguridad laboral frente al apoyo psicosocial del manual de atención a personas en situación de dependencia.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo",
+        "categorias",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9791370272142"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4e75e135146c973c",
+  "fuente_hash": "be18317749653e80",
   "origen": "meta-web"
 }

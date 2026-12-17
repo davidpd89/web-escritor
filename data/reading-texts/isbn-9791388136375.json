@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El club de las canguro 16: Kristy y el desastre con patas (Novela gráfica) se dirige al público infantil y juvenil que prefiere historias contadas mediante viñetas. Sus 160 páginas en castellano corresponden a una novela gráfica, por lo que encaja menos con lectores que buscan narrativa sin ilustraciones o libros de divulgación.",
+      "texto": "Está dirigido al público infantil que disfruta de las historias contadas mediante viñetas y personajes recurrentes. El título lo identifica como el n.º 16 de una colección, por lo que responde menos a los intereses de quienes buscan narrativa exclusivamente textual.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda es la presentación de El club de las canguro 16: Kristy y el desastre con patas (Novela gráfica), publicado por Maeva Ediciones. Sus 160 páginas permiten leer la historia en papel y seguir la narración gráfica directamente sobre las páginas impresas.",
+      "texto": "La edición en tapa blanda reúne 160 páginas de novela gráfica en un volumen manejable. Su presentación facilita la lectura de las viñetas en papel y el transporte del ejemplar en la mochila.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Ada, ¡vaya liada! 1 - Sobreviviendo al campamento (Lo más visto) el público infantil y la presencia de protagonistas femeninas. Se distinguen por el formato narrativo, pues las aventuras del club se presentan mediante una novela gráfica y las de Ada adoptan la forma de un diario.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388222757"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4dd18c1a6315b0fe",
+  "fuente_hash": "37b296c2c924f82f",
   "origen": "chatgpt-web"
 }

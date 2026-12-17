@@ -1,0 +1,39 @@
+{
+  "id": "isbn-9788467982367",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores juveniles que disfrutan de la ciencia ficción en formato cómic. Quien busque una novela en prosa o una historia cerrada en un solo volumen encontrará otro tipo de lectura, pues este es el primer volumen.",
+      "evidencias": [
+        "titulo",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está disponible en tapa blanda, un formato manejable para leer sus 216 páginas. Su extensión lo hace adecuado para una primera toma de contacto con la serie antes de seguir con los siguientes volúmenes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a MAD 03: 3, de Yusuke Otori, este volumen es el inicio de la misma serie y del mismo autor. Frente a Akira color 01 (Nuevo pvp): 1, de Katsuhiro Otomo, comparte la ciencia ficción en viñetas, aunque MAD 01: 1 pertenece a una serie distinta y más reciente.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467982381",
+        "isbn-9788467968248"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "34dd68e9b656a75b",
+  "origen": "meta-web"
+}

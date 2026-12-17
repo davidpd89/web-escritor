@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de fantasía juvenil interesados en dragones, pruebas de supervivencia y formación de jinetes. La historia sitúa a los aspirantes ante una competición donde pueden perder la vida. Resulta menos adecuada para quienes prefieren aventuras sin violencia ni amenazas mortales.",
+      "texto": "Encaja con lectores desde los 14 años que disfrutan de la fantasía con dragones y pruebas de ingreso en un colegio de guerra. No encaja con quien busque una novela larga y cerrada, porque este volumen tiene 304 páginas y se centra en un solo día decisivo.",
       "evidencias": [
+        "edad_recomendada",
         "categorias",
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación editorial comienza a partir de los 14 años. La prueba central enfrenta a cadetes con dragones y contempla expresamente la posibilidad de morir. El riesgo físico, la competición y la violencia asociada al fuego forman parte del planteamiento.",
+      "texto": "La editorial lo sitúa a partir de 14 años. La Trilla es una prueba dura en el Colegio de Guerra Basgiath, donde los aspirantes a jinetes intentan unirse a un dragón y el fracaso puede costarles la vida.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,7 +22,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone fantasía de formación militar con criaturas dracónicas y una prueba decisiva de vinculación. Los aspirantes del Colegio de Guerra Basgiath deben conseguir un dragón mientras afrontan un peligro mortal. El conflicto se articula alrededor de la supervivencia y del vínculo entre jinete y criatura.",
+      "texto": "Propone una lectura de fantasía juvenil centrada en un rito de paso. El conflicto es claro: superar la Trilla en el Colegio de Guerra Basgiath y conseguir el vínculo con un dragón.",
       "evidencias": [
         "categorias",
         "sinopsis_editorial"
@@ -29,41 +30,40 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta versión se distingue por sus cantos tintados y su presentación limitada. Editorial Planeta la publica en tapa dura con sobrecubierta y una extensión de 304 páginas. El título la vincula expresamente con Empíreo, lo que permite identificarla dentro de ese conjunto de obras.",
+      "texto": "Esta edición limitada se presenta en tapa dura con sobrecubierta y cantos tintados. Tiene 304 páginas y corresponde al mundo de Empíreo, de Rebecca Yarros.",
       "evidencias": [
         "titulo",
         "edicion",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La presentación disponible es en tapa dura con sobrecubierta, publicada por Editorial Planeta. Reúne 304 páginas y añade cantos tintados, un detalle físico relevante para quien colecciona ediciones de Empíreo. También permite regalar un ejemplar con una presentación diferenciada.",
+      "texto": "En tapa dura, las 304 páginas se leen en pocas sesiones y la edición con cantos tintados se conserva bien en la estantería. Es el único formato disponible en los datos de esta ficha.",
       "evidencias": [
         "formatos_disponibles",
-        "edicion",
-        "editorial",
         "numero_paginas",
         "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alas de Hierro. Edición especial limitada con cantos decorados: Empíreo, 2 (Colección Especial) comparte con este libro la autoría de Rebecca Yarros, el universo de Empíreo y la presentación con cantos ornamentados. Su título identifica aquella obra como el número 2, mientras que este volumen se centra en la prueba que deben superar los aspirantes a jinetes de dragón.",
+      "texto": "Alas de Hierro. Edición Especial Limitada Con Cantos Decorados / Iron Flame. Limited Special Edition with Sprayed Edges: 2 (Empíreo / Empyrean), de Rebecca Yarros, sigue en el mismo Colegio de Guerra Basgiath con una trama más extensa. El día de la Trilla (Empíreo), de Rebecca Yarros, es la misma historia sin la edición limitada con cantos tintados.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408326472"
+        "isbn-9786073950664",
+        "isbn-9788408326472",
+        "isbn-9788408326847"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60950e9eec2f6d2b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7f212acaa67dcf3f",
+  "origen": "meta-web"
 }

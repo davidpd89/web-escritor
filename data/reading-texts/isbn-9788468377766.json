@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores que siguen series de aventuras infantiles y disfrutan de historias por entregas; el título lo identifica como el n.º 4. No encaja con quien busca novela autoconclusiva larga o temática juvenil, porque Stop invasión. Misión galáctica: 4 tiene 104 páginas y está en tapa blanda pensado para lectura corta.",
+      "texto": "Encaja con lectores que buscan aventuras en castellano y siguen la serie Stop invasión. Misión galáctica: 4, de Teresa Blanch. El título lo identifica como el n.º 4 y sus 104 páginas en tapa blanda de Edebé marcan una lectura corta de aventuras e infantil.",
       "evidencias": [
         "titulo",
+        "autores",
         "categorias",
         "numero_paginas",
-        "formato_edicion"
+        "editorial",
+        "edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en Tapa blanda, en edición de Edebé. Sus 104 páginas se llevan con facilidad en la mochila y aguantan el uso escolar, con una edición de 2026-10-14 pensada para mano infantil.",
+      "texto": "Solo está en Tapa blanda dentro de los formatos disponibles, con 104 páginas en la edición de Edebé. Ese formato de Stop invasión. Misión galáctica: 4 facilita llevarlo al colegio y compartirlo.",
       "evidencias": [
-        "formatos_disponibles",
+        "titulo",
         "numero_paginas",
-        "edicion",
-        "fecha_publicacion"
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Los BuscaPistas 3 - El caso del robo de la Mona Louisa (Jóvenes lectores), de Teresa Blanch, José Ángel Labari, que comparte autora y tono de investigación por capítulos, pero cambia la aventura espacial por misterio detectivesco. También con Los Exploragómez 3 - En busca de la Isla Tiburón (Montena), de José Ángel Labari, Teresa Blanch, donde repite equipo autoral y estructura de saga juvenil, aunque con escenario de exploración insular.",
+      "texto": "Los BuscaPistas 3 - El caso del robo de la Mona Louisa (Jóvenes lectores), de Teresa Blanch, José Ángel Labari comparte autora, Teresa Blanch, y línea de misterio infantil con Stop invasión. Misión galáctica: 4, pero aquel pertenece a otra serie de la autora. Los BuscaPistas 7 - El caso del trofeo desaparecido (Jóvenes lectores), de Teresa Blanch, José Ángel Labari también comparte autoría y enfoque de caso, frente al planteamiento de ciencia ficción y aventuras de este título.",
       "evidencias": [
+        "titulo",
         "autores",
         "afines_catalogo",
-        "titulo"
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788490430040",
-        "isbn-9791387809010"
+        "isbn-9788490431603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d82fbcc15362c7ea",
+  "fuente_hash": "66f9dd5f30607d98",
   "origen": "meta-web"
 }

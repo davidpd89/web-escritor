@@ -1,28 +1,41 @@
 {
   "id": "isbn-9788410312494",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en el tratamiento de la enfermedad inflamatoria intestinal, especialmente desde una perspectiva sanitaria. Por su asunto clínico y sus 32 páginas, se diferencia de una obra general sobre alimentación o bienestar digestivo.",
+      "texto": "Encaja con profesionales sanitarios que trabajan con la enfermedad inflamatoria intestinal y necesitan conocer experiencias terapéuticas concretas. No encaja con quien busque una lectura divulgativa general ni con pacientes que esperen una guía de autocuidado.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
-        "categorias"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición disponible es de tapa blanda, con encuadernación grapada y 32 páginas. Este formato permite manejar el volumen como una publicación breve y consultar sus contenidos sin cargar con un manual extenso.",
+      "texto": "Experiencias terapéuticas en enfermedad inflamatoria intestinal, de Jordi Gordillo Ábalos, Elisabeth Sant Savall, Juan Ángel Ferrer Rosique y Ariadna Altadill Mauri, está disponible en tapa blanda. Con 32 páginas, se consulta entre pacientes o en una reunión clínica y cabe en una carpeta junto a otros documentos de trabajo.",
       "evidencias": [
+        "titulo",
+        "autores",
         "formatos_disponibles",
-        "edicion",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, este libro trata un tema clínico y no fiscal. Comparte con ese título el carácter de texto de trabajo, pero su contenido se dirige a la práctica terapéutica en enfermedad inflamatoria intestinal.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788434440869"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e6a3f9495413cb8c",
-  "origen": "chatgpt-web"
+  "fuente_hash": "16987cc0a22abd70",
+  "origen": "meta-web"
 }

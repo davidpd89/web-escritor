@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un manual de consulta sobre terapias avanzadas en EII firmado por Francisca Murciano Gonzalo y Ester Navarro Correal. No encaja con quien espere una narrativa extensa, pues Terapias avanzadas en EII. Puntos clave consta de 8 páginas y la editorial lo incluye en ciencia.",
+      "texto": "Se dirige a lectores que necesitan una consulta breve y especializada sobre las terapias avanzadas en EII. Sus 8 páginas responden a una necesidad de síntesis técnica, distinta de la de quienes buscan un tratado médico extenso o una introducción general a la salud.",
       "evidencias": [
         "titulo",
-        "autores",
         "numero_paginas",
-        "categorias",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Está disponible solo en Tapa blanda. Con 8 páginas, cabe en carpeta de apuntes y se consulta rápido entre consultas.",
+      "texto": "La edición en tapa blanda consta de 8 páginas en castellano, por lo que su extensión permite consultarla en una sola sesión. El formato impreso facilita subrayar los puntos clave y conservar el documento junto a otros materiales de formación especializada.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "idioma",
+        "titulo",
         "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a #Sistema fiscal español I_2026 (ECONOMIA Y EMPRESA), de Varios autores, comparte el carácter de manual técnico pero cambia el ámbito fiscal por el sanitario de Terapias avanzadas en EII. Puntos clave. Frente a (ADGD0104) Gestión del talento: Habilidades, nuevas metodologías y transformación digital, de María José Rivas, ambos son formación profesional, aunque este último trata gestión y transformación digital y no puntos clave de terapias.",
+      "texto": "(ADGD349PO) Programa avanzado en transformación digital y (ADGD352PO) Transformación digital de la empresa comparten la orientación hacia contenidos de formación especializada. Ambos se centran en la digitalización, mientras que este documento aborda las terapias avanzadas en EII desde una perspectiva sanitaria y concentra su contenido en 8 páginas.",
       "evidencias": [
         "titulo",
-        "afines_catalogo",
-        "categorias"
+        "categorias",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788434440869",
-        "isbn-9791388334726"
+        "isbn-9791388334702",
+        "isbn-9791388334429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b08e2cf8da221838",
-  "origen": "meta-web"
+  "fuente_hash": "d7c91c6100bef670",
+  "origen": "chatgpt-web"
 }

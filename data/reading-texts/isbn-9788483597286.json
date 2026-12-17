@@ -4,45 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de literatura clásica interesados en las consecuencias humanas de los conflictos militares. Su atención al miedo, la vanidad de los oficiales y el sufrimiento durante el asedio se aleja de las aventuras bélicas centradas en las gestas heroicas.",
+      "texto": "Encaja con lectores de Clásicos y Relatos interesados en la guerra de Crimea y en León Tolstói como oficial de artillería en Sebastopol. No encaja con quien busca épica patriótica o novela larga, porque Relatos de Sebastopol reúne tres piezas centradas en bastiones, hospitales de campaña y artillería en 218 páginas.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Reúne relatos de temática bélica que nacen de la experiencia militar de León Tolstói durante la guerra de Crimea. La narración combina la observación de una ciudad sitiada con el examen de las motivaciones personales de quienes participan en su defensa.",
-      "evidencias": [
+        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 218 páginas y reúne los relatos en un volumen físico. Su división en narraciones diferenciadas permite alternar sesiones de lectura independientes con la lectura consecutiva del conjunto.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Смерть Ивана Ильича: 1 (Universales) comparte autoría con este volumen y permite ampliar la lectura de León Tolstói. Frente a esa obra individual, los relatos ambientados en Sebastopol reúnen distintas perspectivas sobre una misma experiencia colectiva de guerra.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone lectura de relatos bélicos sin épica patriótica, con tres textos: Sebastopol en diciembre, Sebastopol en mayo y Sebastopol en agosto. Es de León Tolstói, en tapa blanda por Calambur Editorial, S.l., con 218 páginas, y narra el asedio de 1854 desde los bastiones y hospitales, anticipando la mirada de Guerra y paz.",
       "evidencias": [
+        "titulo",
         "autores",
-        "afines_catalogo",
+        "editorial",
+        "numero_paginas",
+        "formato_edicion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "En tapa blanda, las 218 páginas de Relatos de Sebastopol: 22 (Clásicos) facilitan la lectura lineal y el subrayado para estudio. En Kindle, el mismo texto de León Tolstói se lleva entero en el móvil y permite buscar nombres y pasajes del asedio sin cargar el volumen.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Guerra y Paz, de León Tolstói, que despliega una novela extensa con múltiples líneas, estos Relatos de Sebastopol concentran la experiencia bélica en tres piezas breves desde el asedio. Respecto a Смерть Ивана Ильича: 1 (Universales), de León Tolstói, comparte autoría y fondo clásico, pero cambia la introspección sobre la muerte por la observación del frente y la caída de la ciudad.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788415083917",
         "isbn-9791370198152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d17f111976d3002a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d8fd7b891ce4402f",
+  "origen": "meta-web"
 }

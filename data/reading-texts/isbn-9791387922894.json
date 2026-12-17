@@ -4,51 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores infantiles que disfrutan de las aventuras fantásticas y a adultos interesados en recuperar los clásicos de su infancia. Las equivocaciones del protagonista, sus actos de rebeldía y sus consecuencias introducen conflictos morales que van más allá de la aventura, por lo que se aleja de los cuentos centrados exclusivamente en el entretenimiento.",
+      "texto": "Encaja con quien quiere leer Las aventuras de Pinocho (ed. especial bicentenario) (Ilustrados) de Carlo Collodi con tiempo para mirar. Su encuadre en Fantasía, Clásicos, Aventuras e Infantil y juvenil y su relato del niño-títere con descubrimientos alegres y dolorosos lo sitúan entre lectores de clásicos ilustrados. No encaja con quien busca una edición de bolsillo sin aparato gráfico.",
       "evidencias": [
+        "titulo",
+        "autores",
         "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial del bicentenario incorpora ilustraciones de Alberto Gamón y un prólogo de Jesús Marchamalo. Nórdica Libros reúne el texto de Carlo Collodi y estos elementos complementarios en un volumen de 196 páginas encuadernado en tapa dura.",
+      "texto": "Esta edición de Nórdica Libros se presenta como Tapa dura, ed. especial bicentenario, con 196 páginas. Incluye ilustraciones de Alberto Gamón y prólogo de Jesús Marchamalo, con la historia del seudónimo de Carlo Lorenzini. Frente a otras versiones del mismo clásico, el acento está en el apartado visual.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
         "editorial",
+        "formato_edicion",
         "numero_paginas",
-        "formato_edicion"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura está orientada tanto a la lectura como a la conservación del volumen ilustrado. Sus 196 páginas permiten repartir la lectura compartida entre varias sesiones, mientras que la encuadernación rígida protege el interior durante las sucesivas consultas y relecturas.",
+      "texto": "Solo está disponible en Tapa dura, con 196 páginas según la edición de Nórdica Libros. La tapa dura protege las ilustraciones de Alberto Gamón y aguanta mejor el uso compartido y el regalo. Con ese número de páginas sigue siendo manejable para lectura en mesa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Pinocho (edición conmemorativa) (Penguin Clásicos) comparte la obra original de Carlo Collodi; esta edición del bicentenario incorpora las ilustraciones de Alberto Gamón. Abril Abremundos 1 - El bosque susurrador (Montena) también combina fantasía y aventuras infantiles, pero pertenece a una serie de Mar Benegas que incorpora magia y humor.",
+      "texto": "Se compara con Las aventuras de Pinocho (edición conmemorativa) (Penguin Clásicos) y con Las aventuras de Pinocho (Clásicos ilustrados). Las tres parten de la obra de Carlo Collodi sobre el niño-títere y sus vicisitudes, pero esta ed. especial bicentenario (Ilustrados) mantiene 196 páginas en tapa dura.",
       "evidencias": [
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "categorias",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "formato_edicion",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788491056584",
-        "isbn-9791387972936"
+        "isbn-9788414016923",
+        "isbn-9798874345143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "4a81656352cce0b8",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

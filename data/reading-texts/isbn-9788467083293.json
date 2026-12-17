@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al otro lado del Nilo encaja con lectores interesados en la historia y la religión, especialmente en libros que relacionan ambos ámbitos. Su clasificación lo sitúa en el ensayo histórico y espiritual, por lo que no responde a quien busca una novela histórica de ficción.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda reúne sus 272 páginas en un ejemplar físico para quien prefiere leer en papel y conservar el libro en su biblioteca. Kindle permite acceder a Al otro lado del Nilo, de José Manuel Galán, en formato digital.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Una ventana abierta al antiguo Egipto: Proyecto Djehuty: 25 años excavando en Luxor (DIVULGACION), de José Manuel Galán, es una lectura afín a Al otro lado del Nilo por su vinculación con el antiguo Egipto y por compartir autor. El primero sitúa su contenido en un proyecto arqueológico y sus años de excavación, mientras que el segundo se presenta desde un enfoque histórico y religioso.",
+      "texto": "Encaja con quien sigue historia y religión y espiritualidad y quiere leer Al otro lado del Nilo de José Manuel Galán. No encaja con quien busca novela histórica con trama, porque la edición de Editorial Espasa en tapa blanda con 272 páginas se presenta como historia y religión y espiritualidad.",
       "evidencias": [
         "titulo",
         "autores",
         "categorias",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "Hay Tapa blanda y Kindle. La Tapa blanda de 272 páginas de Al otro lado del Nilo sirve para anotar; el Kindle permite llevarlo entero en el móvil para consulta en viaje.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con UNA VENTANA ABIERTA AL ANTIGUO EGIPTO: Proyecto Djehuty : 25 años excavando en Luxor: 45 (Colección Divulgación) comparte autor, José Manuel Galán, y trabajo en Egipto, pero aquel detalla el proyecto Djehuty en Luxor y este es Al otro lado del Nilo. Frente a Una ventana abierta al antiguo Egipto: Proyecto Djehuty: 25 años excavando en Luxor (DIVULGACION) mantiene el mismo ámbito histórico y cambia el enfoque del relato.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788400116590",
         "isbn-9788410677180"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "16d3295b156d216b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d900807a1f5350f6",
+  "origen": "meta-web"
 }

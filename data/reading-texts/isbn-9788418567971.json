@@ -1,0 +1,45 @@
+{
+  "id": "isbn-9788418567971",
+  "familia": "residual",
+  "bloques": [
+    {
+      "modulo": "para_quien",
+      "texto": "Encaja con lectores de poesía que busquen un poemario breve de Luís Pimentel, publicado por Alvarellos Editora en la colección Libros do Sarela. Sus 62 páginas permiten leerlo en pocas sesiones y volver a poemas sueltos. No encaja con quien busque una novela, un relato largo en prosa o un libro extenso de consulta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda de Alvarellos Editora, en castellano, tiene 62 páginas y forma un volumen ligero, fácil de llevar y de releer por poemas. Esa brevedad lo hace adecuado para la lectura en sesiones cortas o para tenerlo a mano. Al ser la única opción disponible en este catálogo, no hay que elegir entre otros formatos.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial",
+        "idioma",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 100 poemas para matar el tiempo, de Manuel Vivanco, comparte el formato de libro de poemas. Cunetas (Libros do Sarela) es un poemario de un solo autor, Luís Pimentel, mientras el otro reúne cien poemas de Manuel Vivanco.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9789560116741"
+      ]
+    }
+  ],
+  "descartados": [],
+  "version": 3,
+  "fuente_hash": "1bb238ee5531403a",
+  "origen": "meta-web"
+}

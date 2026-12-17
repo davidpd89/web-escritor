@@ -1,54 +1,50 @@
 {
   "id": "isbn-9791370387341",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere una aproximación a las cuestiones fundamentales del arte desde la estética y busca un manual de humanidades. No encaja con quien espera una novela de ficción juvenil con personajes y trama amorosa.",
+      "texto": "Está dirigido a lectores interesados en la reflexión filosófica sobre el arte y a estudiantes de humanidades. Su orientación teórica responde a intereses distintos de los de quien busca aprender técnicas de creación artística mediante ejercicios prácticos.",
       "evidencias": [
         "titulo",
-        "edicion",
-        "sinopsis_editorial"
+        "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de manual sobre estética, con aproximaciones a cuestiones fundamentales del arte. Con 228 páginas y autoría múltiple encabezada por Fernando Rampérez, se presenta como texto de consulta.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda los fundamentos del arte desde la estética, una disciplina vinculada a la filosofía. La obra reúne aportaciones de distintos autores dentro de una colección dedicada a la formación en humanidades y ciencias sociales.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
         "autores",
-        "edicion"
+        "categorias"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo está en tapa blanda entre los formatos disponibles, con 228 páginas en edición de Tirant Humanidades. Ese formato permite llevar a clase el tratado de Fernando Rampérez y otros autores, subrayar aproximaciones a cuestiones fundamentales del arte y consultar capítulos sueltos.",
+      "texto": "La edición en tapa blanda contiene 228 páginas y permite trabajar directamente sobre el texto. Su carácter formativo favorece un uso de consulta, con anotaciones y marcas que faciliten recuperar conceptos durante el estudio de la estética.",
       "evidencias": [
         "formatos_disponibles",
-        "formato_edicion",
         "numero_paginas",
-        "editorial",
         "titulo",
-        "autores"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 10 citas a ciegas (Ficción), de Ashley Elston, que es ficción, este es un manual de estética sin trama romántica. Comparado con 31 días para enamorarte: Cada día, una carta (Destino Juvenil), de Sophie Jomain, que trabaja el enamoramiento por cartas, el Tratado se centra en cuestiones fundamentales del arte desde varios autores.",
+      "texto": "Comparte con Dialéctica de la estetización: Ensayos sobre la relación entre el arte y la vida (Biblioteca de Filosofía) la reflexión filosófica sobre el arte. También coincide temáticamente con La música en la estética contemporánea, aunque esta última delimita su estudio al ámbito musical, frente al planteamiento general sobre los fundamentos artísticos del tratado.",
       "evidencias": [
         "afines_catalogo",
         "titulo",
-        "edicion"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9788408234401",
-        "isbn-9788408312604"
+        "isbn-9788425454257",
+        "isbn-9791399113693"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0d89f4d3c76cdec",
-  "origen": "meta-web"
+  "fuente_hash": "04765939238aec5e",
+  "origen": "chatgpt-web"
 }

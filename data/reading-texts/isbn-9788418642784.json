@@ -1,28 +1,44 @@
 {
   "id": "isbn-9788418642784",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en la psicología, el uso de videojuegos y la prevención de problemas asociados a esta actividad entre estudiantes universitarios. Su carácter investigador lo distingue de las guías sobre videojuegos y los libros dedicados al entretenimiento digital.",
+      "texto": "Encaja con quien estudia psicología y quiere datos sobre adicción a videojuegos en población universitaria de Ceuta, en el trabajo de José María Romero Rodríguez. No encaja con quien busca una novela o una guía general de videojuegos, porque es un trabajo de investigación de 102 páginas.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 102 páginas en castellano, en un volumen físico de extensión contenida. Este formato permite consultar y subrayar el estudio sobre adicción a los videojuegos, especialmente al trabajar sus aspectos de análisis y prevención.",
+      "texto": "Análisis y prevención de la adicción a los videojuegos en la población universitaria de Ceuta: 0 (Trabajos de investigación) solo figura en Tapa blanda. Son 102 páginas en castellano del Instituto de Estudios Ceutíes, de 2026-09-17, que caben en una carpeta y se revisan en una tarde. Al no haber tapa dura, Kindle ni audiolibro, la blanda sirve para subrayar, fotocopiar tablas y llevar a clase.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
         "numero_paginas",
+        "editorial",
         "idioma",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede comparar con Adicciones en el trabajo: Guía práctica. Alcohol, fármacos, drogas, juego y pantallas: prevenir, detectar y actuar en la empresa sin estigmatizar, de José Luis Efraín Zeballos, porque ambos tratan adicciones con pantallas y juego, pero el de Romero Rodríguez se centra en universitarios de Ceuta y el otro en entorno laboral. Frente a 10 Preguntas Clave en Psiquiatría Clínica: Trastorno obsesivo-compulsivo en la infancia y la adolescencia, de Emmanuel Isaías Sarmiento Hernández, comparten el área de psicología, aunque uno aborda videojuegos y el otro trastorno obsesivo-compulsivo.",
+      "evidencias": [
+        "afines_catalogo",
         "titulo"
+      ],
+      "enlaces": [
+        "isbn-9791388501142",
+        "isbn-9791399320756"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dad1dce69c1961a5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be0d92a2a6b10181",
+  "origen": "meta-web"
 }

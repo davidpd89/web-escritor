@@ -4,55 +4,63 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de narrativa intimista interesados en la soledad, las relaciones del pasado y la pérdida de autonomía durante la vejez. Su atención a la fragilidad física y emocional se distancia de las novelas centradas en la aventura o la acción constante.",
+      "texto": "Agua pesada, de Pia Prezelj, encaja con quien busca una novela breve sobre duelo, vejez y memoria en un entorno rural. Quien prefiera tramas de acción o un relato ligero quedará fuera de su registro íntimo.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura psicológica en la que el presente de Ida se entrelaza con sus recuerdos juveniles. El conflicto nace de la tensión entre su deterioro corporal, la necesidad de conservar cierta independencia y las consecuencias emocionales de antiguas decisiones.",
+      "texto": "La novela sigue a Ida, sola tras la muerte de su marido, mientras su rutina se desmorona entre visitas al hospital y vecinos entrometidos. La narración entrelaza ese presente con episodios decisivos de su juventud, secretos y decisiones que la persiguen.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Posidonia publica la novela de Pia Prezelj en castellano, con 124 páginas y encuadernación en tapa blanda. Su extensión concentra el retrato de la protagonista en un volumen breve que aborda tanto su situación presente como sus experiencias juveniles.",
+      "texto": "El ejemplar es de Posidonia, en castellano y en tapa blanda, con fecha de 2026-11-10. Suma 124 páginas y la editorial la sitúa en narrativa contemporánea, así que quien busque una novela corta sabe qué extensión y registro encontrará. Esa brevedad permite leer la historia de Ida en pocos días sin interrumpir la continuidad del duelo y los recuerdos.",
       "evidencias": [
+        "titulo",
         "editorial",
-        "autores",
-        "idioma",
+        "edicion",
+        "fecha_publicacion",
         "numero_paginas",
-        "formato_edicion",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda y las 124 páginas configuran un ejemplar de extensión reducida, fácil de transportar. Permite abordar la novela en pocas sesiones o distribuir la lectura en intervalos breves para detenerse en los recuerdos de la protagonista.",
+      "texto": "Solo existe en tapa blanda, así que no hay que elegir entre presentaciones. Con 124 páginas cabe en un bolso y se lee en pocas sentadas, algo útil para seguir sin cortes la rutina que se desmorona de Ida. Su tamaño también la hace un regalo sencillo para quien lee novela contemporánea breve.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "(A)típicas ofrece otro punto de comparación por su autoría contemporánea, en este caso compartida entre Laura Távora de la Riva y Paula Domínguez Domínguez. Pia Prezelj firma en solitario una novela centrada en la experiencia individual de una viuda y su relación con el pasado.",
+      "texto": "Frente a 25 últimos veranos (Memorias), de Stephan Schäfer, Agua pesada, de Pia Prezelj, comparte la mirada hacia el recuerdo y el paso del tiempo, pero lo hace desde la ficción y desde la vida de Ida. Frente a (A)típicas, de Laura Távora de la Riva, Paula Domínguez Domínguez, se distancia por su tono íntimo y su protagonista en la vejez.",
       "evidencias": [
-        "afines_catalogo",
+        "titulo",
         "autores",
+        "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399148749"
+        "isbn-9791399148749",
+        "isbn-9791388136023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "49abdd64ae3a1903",
-  "origen": "chatgpt-web"
+  "fuente_hash": "043113e6cfa0879b",
+  "origen": "meta-web"
 }

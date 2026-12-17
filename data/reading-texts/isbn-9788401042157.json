@@ -4,29 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) está dirigido a quienes disfrutan resolviendo enigmas criminales mediante la observación. Propone examinar escenas para identificar responsables, por lo que encaja menos con lectores que prefieren una novela policíaca convencional sin participación activa. Reúne doce casos en 216 páginas.",
+      "texto": "Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) de Modesto García encaja con quien disfruta resolviendo casos observando ilustraciones. No encaja con quien busca novela al uso, porque propone examinar escenas en 216 páginas.",
       "evidencias": [
         "titulo",
+        "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura y la tapa blanda permiten examinar en papel los casos de Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas). La primera ofrece una encuadernación más rígida y la segunda facilita transportar sus 216 páginas. Kindle permite consultar el libro en formato digital, con una experiencia de observación que dependerá del tamaño de la pantalla.",
+      "texto": "En tapa dura, sus 216 páginas resisten el uso repetido y funciona como regalo visible. En tapa blanda resulta más ligero para llevar, y en Kindle se consulta en el móvil sin cargar peso.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crímenes ilustrados - ¿Quién es el asesino?: Resuelve este y otros once casos examinando la escena del crimen (Obras diversas) comparte autor y mecánica de investigación con Crímenes ilustrados - ¿Quién está mintiendo? (Edición tapa blanda): Resuelve este y otros once casos examinando la escena del crimen (Obras diversas). Ambos son de Modesto García, pero uno plantea identificar al asesino y el otro averiguar quién miente. La diferencia está en la pregunta que guía la resolución de los casos.",
+      "texto": "Crímenes ilustrados - ¿Quién está mintiendo? (Edición tapa blanda): Resuelve este y otros once casos examinando la escena del crimen (Obras diversas), de Modesto García mantiene la misma mecánica de doce casos con escena ilustrada, con otro subtítulo. Crímenes ilustrados - ¿Suicidio o asesinato? (Edición tapa blanda): Resuelve este y otros once casos examinando la escena del crimen (Obras diversas), de Modesto García también pertenece a la misma serie del autor, cambiando la pregunta central.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788401042164",
@@ -36,6 +35,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7d8feec3a515d0e9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5a236e4c7af0f74a",
+  "origen": "meta-web"
 }

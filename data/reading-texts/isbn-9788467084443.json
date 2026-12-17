@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El último crimen del año. Un nuevo caso de Hércules Poirot encaja con lectores adultos de novela detectivesca que prefieren enigmas criminales y amenazas anunciadas. Sophie Hannah sitúa la investigación en una celebración de fin de año, por lo que su propuesta se aleja de la acción bélica y del espionaje político.",
+      "texto": "Encaja con quien disfruta de los casos de Hércules Poirot y de los misterios con amenaza anunciada y cuenta atrás. No encaja con quien busque una novela de acción continua sin investigación detectivesca.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El último crimen del año. Un nuevo caso de Hércules Poirot plantea un misterio detectivesco con la posibilidad de anticiparse a un asesinato. La acción comienza durante la Nochevieja de 1932, cuando Hércules Poirot y Edward Catchpool llegan a una mansión de la isla griega de Lamperos, donde una amenaza conocida condiciona la celebración.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda de El último crimen del año. Un nuevo caso de Hércules Poirot reúne 384 páginas en rústica con solapas, para leer y conservar el misterio en papel. Kindle permite seguir la investigación en el móvil o en un lector electrónico, con la misma obra en un formato que no ocupa espacio físico.",
+      "modulo": "encaje_documentado",
+      "texto": "El último crimen del año. Un nuevo caso de Hércules Poirot, de Sophie Hannah, propone un misterio con un crimen anunciado que nadie evitó. La pregunta central es si Poirot podrá detener un asesinato antes de las doce campanadas.",
       "evidencias": [
         "titulo",
-        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "que_formato_elegir",
+      "texto": "La edición en tapa blanda es la de Editorial Espasa en rústica con solapas, con 384 páginas para seguir el caso de principio a fin sin perder el hilo de la amenaza anunciada. En Kindle, el libro completo cabe en el móvil y permite retomar la investigación en pausas cortas. Para leer en casa con calma, la tapa blanda facilita volver atrás a las pistas; para leer en desplazamientos, el Kindle resulta más práctico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "editorial",
         "edicion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El último crimen del año. Un nuevo caso de Hércules Poirot y El asesinato de Roger Ackroyd (Edición especial con cantos tintados) comparten el interés por la resolución de enigmas detectivescos. Sophie Hannah plantea una amenaza criminal durante una celebración, mientras que la edición de la obra de Agatha Christie destaca por presentar la solución en un sobre sellado.",
+      "texto": "Frente a El asesinato de Roger Ackroyd (Edición especial con cantos tintados), de Agatha Christie, comparte la investigación detectivesca y el enigma central. El libro de Sophie Hannah sitúa a Poirot en la Nochevieja de 1932 en la isla griega de Lamperos, con el inspector Edward Catchpool a su lado.",
       "evidencias": [
         "titulo",
         "autores",
@@ -47,6 +50,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a9ccf1b3fabd2a84",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d7eb59f6f1bf7491",
+  "origen": "meta-web"
 }

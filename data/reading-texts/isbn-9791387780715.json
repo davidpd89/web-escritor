@@ -4,40 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores de Sara Lozoya que buscan romance en formato manga dentro de lo juvenil. No encaja con quien evita el cómic romántico, porque la editorial lo incluye en Romance, Juvenil, Cómic y novela gráfica y LGTBIQ+.",
+      "texto": "Encaja con lectores juveniles que disfrutan del romance entre chicos y de las historias de confesiones a contrarreloj. Quien busque un manga autoconclusivo o sin continuidad puede no encajar, porque el título lo identifica como el n.º 02.",
       "evidencias": [
-        "autores",
+        "titulo",
         "categorias",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de romance en viñetas con una cuenta atrás antes de una marcha para convertirse en idol. Es el volumen identificado como nº 02, con 224 páginas en edición de Planeta Cómic en rústica sin solapas.",
+      "texto": "Propone una lectura de cómic romántico sobre dos jóvenes músicos que comparten una actuación de despedida antes de que uno de ellos emprenda su camino como idol. El eje es lo que queda sin decir entre ambos y cómo esa última interpretación se tuerce.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "formato_edicion",
+        "categorias",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, en rústica sin solapas con s/cub., las 224 páginas se leen como tomo manga habitual y aguantan el transporte. En Kindle, el mismo contenido de Planeta Cómic se lleva entero en el móvil para lectura en desplazamiento.",
+      "texto": "En tapa blanda, sus 224 páginas se leen de una sentada y se conservan bien como entrega de colección. En Kindle se lleva entero en el móvil y permite seguir la serie sin cargar con el tomo.",
       "evidencias": [
-        "formatos_disponibles",
         "numero_paginas",
-        "formato_edicion",
-        "editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con A Business Proposal nº 08: 8 (Manhwa), de Narak, Perilla, Haehwa, comparte serie romántica en formato manhwa y se diferencia por autores y planteamiento. Con Afterimage slow motion, vol 2, de JYANOME, coincide en ser continuación romántica de Planeta Manga y cambia en pareja protagonista y contexto.",
+      "texto": "Se acerca a A Business Proposal nº 08: 8 (Manhwa) por ser también una serie dibujada de romance con entregas numeradas, pero cambia de autores y de pareja protagonista. Frente a Afterimage slow motion, vol 2, comparte el formato de serie, aunque aquí el conflicto es la despedida de Jongsu y Haejin.",
       "evidencias": [
+        "titulo",
+        "autores",
         "afines_catalogo",
-        "editorial"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387781552",
@@ -47,6 +44,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c06d751282e32161",
+  "fuente_hash": "19ba44ea2ad5822b",
   "origen": "meta-web"
 }

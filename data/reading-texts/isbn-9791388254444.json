@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes buscan una lectura divulgativa centrada en el autismo y su tratamiento sin filtros. Por su enfoque temático, se aparta de los libros de ciencia dedicados a tecnología, física u otras disciplinas sin relación directa con el autismo.",
+      "texto": "No somos el problema: El autismo sin filtro de Vanesa Almeida Querejazu encaja con quien busca un relato en primera persona sobre autismo contado sin filtro. No encaja con quien espera una guía clínica o una novela, porque el foco es testimonial y directo.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece las 306 páginas de No somos el problema: El autismo sin filtro en un volumen físico que puede consultarse y conservarse. La edición Kindle permite leer el mismo título en un dispositivo compatible o desde una aplicación de lectura, sin transportar el ejemplar impreso.",
+      "texto": "Está en Tapa blanda y en Kindle. La Tapa blanda, con 306 páginas, sirve para lectura pausada y préstamo; el Kindle permite llevar el texto completo en el móvil y ajustar el tamaño de letra.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Detrás del ruido: Todo lo que aprendí para rehacerme por completo y mantener la cordura (Colección Especial) comparte con No somos el problema: El autismo sin filtro de Vanesa Almeida Querejazu el relato en primera persona sobre salud mental. Ansiedad. ¿Cómo se sale de aquí? también aborda vivencia psicológica, pero desde un registro gráfico y divulgativo, mientras que el libro de Vanesa Almeida Querejazu se presenta como memoria personal.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788402431967",
+        "isbn-9788408302926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1389819de5e91faa",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4361342e50dd8766",
+  "origen": "meta-web"
 }

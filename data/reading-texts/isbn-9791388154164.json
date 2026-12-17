@@ -4,31 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Banquete / Symposium, de Muriel Spark, se dirige a lectores de narrativa contemporánea que buscan una novela de extensión intermedia. Sus 208 páginas en castellano permiten situarla frente a obras más largas del mismo género. No está planteada como un manual ni como una lectura de carácter técnico.",
+      "texto": "Encaja con lectores de narrativa contemporánea que buscan una obra de Muriel Spark de extensión moderada. Sus 208 páginas permiten plantear una lectura más breve que la de una novela extensa, frente a quienes prefieren dedicar varias semanas a una misma obra.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "numero_paginas",
-        "idioma"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El Banquete / Symposium se presenta en tapa blanda, con 208 páginas, en la edición en castellano de Blackie Books. Es un volumen físico de extensión intermedia que puede transportarse para leer fuera de casa o conservarse en una biblioteca personal. La edición corresponde a la obra de Muriel Spark publicada el 22 de septiembre de 2026.",
+      "texto": "La edición en tapa blanda de 208 páginas permite transportar el libro durante los desplazamientos cotidianos. Su extensión también facilita distribuir la lectura entre varias sesiones sin recurrir a un volumen de gran tamaño.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Puede compararse con (A)típicas y 4 Pecados capitales desde el interés por la narrativa contemporánea. Una diferencia concreta es la autoría: El Banquete / Symposium pertenece a Muriel Spark, mientras que (A)típicas está firmado conjuntamente por Laura Távora de la Riva y Paula Domínguez Domínguez, y 4 Pecados capitales corresponde a Manuel Amores Torrijos.",
       "evidencias": [
         "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791399148749",
+        "isbn-9791388477720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "fd1c4b981271bfa2",
+  "fuente_hash": "d9a96d4185c9694e",
   "origen": "chatgpt-web"
 }

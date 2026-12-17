@@ -4,47 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores interesados en la literatura de viajes y en los primeros escritos de Federico García Lorca. Su contenido responde a intereses literarios y biográficos, antes que a la búsqueda de itinerarios turísticos o recomendaciones para organizar vacaciones.",
+      "texto": "Encaja con quien sigue a Federico García Lorca en su primera etapa y con quien busca un relato de viajes por Galicia y el noroeste peninsular a partir de los viajes de estudios de 1916 y 1917. No encaja con quien espera teatro o poesía posterior del autor, porque aquí el centro son las impresiones de juventud y la decisión de ser escritor.",
       "evidencias": [
         "autores",
+        "titulo",
+        "categorias",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una lectura de viajes en edición facsimilar e ilustrada que recupera el primer libro del autor. Parte de los viajes de estudios de 1916 y 1917 y suma una galería con fotos en Santiago de Compostela, Salamanca y Burgos más dedicatorias manuscritas.",
+      "evidencias": [
+        "titulo",
         "sinopsis_editorial",
         "categorias"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Combina prosa de viajes y documentación sobre la formación literaria del escritor. Reproduce la edición publicada en 1918 e incorpora fotografías de las excursiones universitarias y dedicatorias manuscritas, materiales que permiten relacionar el texto con las experiencias de su autor.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda reúne 334 páginas con el facsímil y los materiales gráficos. La encuadernación flexible permite alternar la lectura continuada del texto con la consulta de las fotografías y dedicatorias.",
+      "texto": "En tapa blanda conserva las 334 páginas de facsímil e ilustraciones para hojear la galería y las dedicatorias. En Kindle lleva el mismo contenido en el móvil para consultar el texto fuera de casa.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autoría y presencia de material gráfico con Bodas de sangre. Edición ilustrada (Austral Ilustrados). Mientras esta última presenta una tragedia centrada en una pasión imposible, Impresiones y paisajes (Edición facsimilar e ilustrada) reúne prosa de viajes y documentos vinculados a la juventud del escritor.",
+      "texto": "Frente a Bodas de sangre (Contemporánea | Narrativa), de Federico García Lorca, que es teatro, este volumen es prosa de viajes y edición facsimilar e ilustrada. Frente a Bodas de sangre: 1 (Los esenciales), del mismo autor, comparte autoría pero cambia de género y de formato, pues aquí hay galería con fotos y manuscritos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "titulo",
+        "categorias"
       ],
       "enlaces": [
         "isbn-9788466337878",
-        "isbn-9788408328148",
         "isbn-9791399165524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d9265100108e948d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a9df860a88629a65",
+  "origen": "meta-web"
 }

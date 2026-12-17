@@ -4,25 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca Romance y Narrativa contemporánea en formato de lectura continuada. No encaja con quien evita tramas románticas o prefiere otros géneros del catálogo.",
+      "texto": "Para quien busca romance de Abby Jimenez en castellano. Encaja con lectores que siguen El recuerdo perfecto (Contraluz); no encaja con quien evite el romance o prefiera otros géneros.",
       "evidencias": [
-        "categorias"
+        "titulo",
+        "autores",
+        "categorias",
+        "idioma"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, las 408 páginas de El recuerdo perfecto (Contraluz), de Abby Jimenez, dan cuerpo para regalo y lectura en casa. Es el único formato disponible en Contraluz para esta edición.",
+      "texto": "El recuerdo perfecto (Contraluz) está en Tapa blanda y en Kindle según los formatos disponibles. La Tapa blanda de Contraluz, con 408 páginas, funciona para conservar, prestar y marcar. En Kindle, esas 408 páginas viajan en el móvil y permiten retomar la lectura de Abby Jimenez sin cargar con el libro.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a 10 citas a ciegas (Ficción), ambos se mueven en romance con citas y relaciones, pero este es El recuerdo perfecto (Contraluz) de Abby Jimenez. Con 25 citas y un café (ACTUAL) comparte la idea de encuentros, aunque aquel se presenta como ACTUAL y este como Contraluz de 408 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ],
+      "enlaces": [
+        "isbn-9788408234401",
+        "isbn-9791399120578"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "03d99cd209b087d2",
+  "fuente_hash": "9e83701f99f8ff3f",
   "origen": "meta-web"
 }

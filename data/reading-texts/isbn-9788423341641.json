@@ -4,48 +4,57 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores adultos interesados en los clásicos literarios que abordan periodos concretos de la historia. Sus 1416 páginas requieren una dedicación considerable, por lo que encaja menos con quienes buscan una primera aproximación breve a Benito Pérez Galdós.",
+      "texto": "Encaja con quien busca clásicos de Benito Pérez Galdós y novela histórica extensa para leer con tiempo. No encaja con quien quiere una lectura breve o actual, porque este volumen reúne 1416 páginas de la Cuarta serie en tapa dura.",
       "evidencias": [
-        "titulo",
         "autores",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición de Ediciones Destino reúne la cuarta serie de los Episodios nacionales en un volumen de 1416 páginas. Publicada en 2009, cuenta con la edición de Dolores Troncoso y una introducción firmada por Carmen Luna Sellés, elementos que acompañan la lectura del texto literario.",
+      "texto": "Esta edición es Episodios nacionales. Cuarta serie: La era Isabelina. Edición de Dolores Troncoso. Introducción de Carmen Luna Sellés: 1157 (Áncora & Delfín) en tapa dura de Ediciones Destino con 1416 páginas y fecha 2009-06-09",
       "evidencias": [
         "titulo",
         "editorial",
+        "edicion",
+        "numero_paginas",
         "fecha_publicacion",
-        "numero_paginas"
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura resulta adecuada para conservar un volumen de 1416 páginas destinado a numerosas sesiones de lectura. Por su extensión, es una edición más apropiada para consultar y leer en casa que para transportar a diario.",
+      "texto": "Solo está en Tapa dura según formatos disponibles. Sus 1416 páginas en tapa dura resisten mejor el peso y la consulta continuada de la Cuarta serie. Al ser un volumen único de gran extensión, la encuadernación rígida facilita tenerlo abierto sobre mesa.",
       "evidencias": [
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "titulo",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte autor y proyecto literario con Trafalgar: Episodios Nacionales, 1 / Primera serie (El libro de bolsillo - Bibliotecas de autor - Biblioteca Pérez Galdós - Episodios Nacionales). Mientras ese título identifica el comienzo de la primera serie, este volumen corresponde a la cuarta y centra su atención en la era isabelina.",
+      "texto": "Frente a Trafalgar: Episodios nacionales (Colección Milano - Novela), de Benito Pérez Galdós, comparte autor y pertenencia a Episodios Nacionales, pero este volumen corresponde a la Cuarta serie: La era Isabelina con 1416 páginas. El lector que viene de Trafalgar encuentra aquí la misma autoría con otra etapa histórica y un tomo unitario en tapa dura de Ediciones Destino",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
         "autores",
-        "afines_catalogo"
+        "numero_paginas",
+        "editorial",
+        "formato_edicion"
       ],
       "enlaces": [
+        "isbn-9788491819622",
+        "isbn-9791388282188",
         "isbn-9788420693712"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "cb241768ac80702b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "13e4877fd43dd693",
+  "origen": "meta-web"
 }

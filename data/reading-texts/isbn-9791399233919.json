@@ -4,40 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está dirigido a lectores interesados en las memorias personales y la reflexión ensayística. Sus 1200 páginas requieren una dedicación prolongada, por lo que se aleja de las lecturas biográficas breves.",
+      "texto": "Encaja con quien busca biografías y memorias extensas y quiere dedicar tiempo a un testimonio en primera persona. No encaja con quien prefiere lecturas breves, porque Memorias de una idealista (EL JARDIN DE EPICURO) consta de 1200 páginas.",
       "evidencias": [
         "titulo",
         "categorias",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda permite consultar y anotar el texto directamente sobre el papel. Debido a sus 1200 páginas, resulta más manejable sobre una superficie de apoyo que durante desplazamientos o lecturas de pie.",
-      "evidencias": [
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "que_formato_elegir",
+      "texto": "Solo está en tapa blanda, con 1200 páginas, un volumen que pide lectura por tramos y apoyo en mesa. Lo firma Malwida von Meysenbug en edición en castellano de Hermida Editores, S.l.",
+      "evidencias": [
+        "formatos_disponibles",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "idioma"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la perspectiva autobiográfica con 10 lecciones en mi vida: Lo que de verdad importa (Alianza Pop). El título de este último plantea una selección de aprendizajes personales, mientras que las memorias de Malwida von Meysenbug presentan una extensión de 1200 páginas y una orientación ensayística.",
+      "texto": "Al lado de 1 de 700. Mi historia y de \"Saben que lo sé todo\": Mi vida en \"Françafrique\", comparte el encuadre en relato de vida. Los otros dos remiten a historias personales más breves en el catálogo, mientras Memorias de una idealista (EL JARDIN DE EPICURO) se presenta con 1200 páginas dentro de biografías y memorias.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias",
+        "afines_catalogo",
         "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "categorias"
       ],
       "enlaces": [
-        "isbn-9791370092962"
+        "isbn-9782315023707",
+        "isbn-9791388202933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "6c8876b077128c3f",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

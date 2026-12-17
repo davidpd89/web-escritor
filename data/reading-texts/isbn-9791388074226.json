@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para aficionados al cine que desean examinar Star Wars: El Imperio contraataca más allá de su argumento. No responde a la búsqueda de una novela ambientada en ese universo, pues su contenido se centra en el análisis cinematográfico y la producción.",
+      "texto": "Encaja con quien sigue Star Wars y quiere revisitar El Imperio contraataca fotograma a fotograma, desde la batalla de Hoth y el entrenamiento en Dagobah hasta la Ciudad de las Nubes. No encaja con quien busca una novela de la saga o una introducción general a la franquicia.",
       "evidencias": [
         "titulo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Star Wars: Escena por escena: Episodio V propone una lectura analítica de la película estrenada en 1980. Alberto López Calvo combina el examen de sus imágenes y secuencias con información sobre las circunstancias de producción y las particularidades del rodaje.",
+      "texto": "Plantea una lectura de ensayo sobre Star Wars: El Imperio contraataca a partir del repaso de cada escena del Episodio V. Abarca desde Hoth y Dagobah hasta la Ciudad de las Nubes, con intrahistorias de producción y anécdotas de rodaje del estreno de 1980.",
       "evidencias": [
         "titulo",
         "autores",
@@ -21,28 +23,19 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 288 páginas de análisis cinematográfico. Su encuadernación rígida favorece la conservación del volumen para consultarlo mientras se revisitan determinadas secuencias de la película.",
+      "texto": "En tapa dura, sus 288 páginas sostienen mejor la consulta repetida y la conservación de imágenes del análisis escena por escena. Al ser el único formato disponible, es el que recoge el trabajo de Alberto López Calvo tal como lo edita Plan B Publicaciones.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte con 100 fotografías que remueven la conciencia el interés por imágenes vinculadas a la cultura contemporánea. La obra de Alberto López Calvo delimita su estudio a una película concreta, mientras que el otro volumen reúne fotografías de relevancia histórica.",
-      "evidencias": [
+        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ],
-      "enlaces": [
-        "isbn-9791388023989"
+        "numero_paginas",
+        "formatos_disponibles",
+        "formato_edicion",
+        "editorial"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "2d8f7808c447d5c7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3e162d774df53862",
+  "origen": "meta-web"
 }

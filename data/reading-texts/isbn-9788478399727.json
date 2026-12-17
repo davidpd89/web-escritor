@@ -4,24 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien busca Sobre mis escombros: Estampas de la guerra civil española de Tere Medina y lee biografías y memorias sobre el Siglo XX e Historia. No encaja con quien quiere novela de ficción bélica sin base testimonial.",
+      "texto": "Se dirige a lectores adultos interesados en la memoria histórica y las experiencias humanas vinculadas a la guerra civil española. Su enfoque mediante estampas y su relación con la poesía lo alejan de las lecturas centradas exclusivamente en la cronología militar o el análisis estratégico del conflicto.",
       "evidencias": [
         "titulo",
-        "autores",
-        "categorias"
+        "categorias",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo consta en Tapa blanda, con 196 páginas. Ese formato permite lectura por estampas y transporte sencillo.",
+      "texto": "La edición en tapa blanda contiene 196 páginas en castellano. Su extensión permite distribuir la lectura de las estampas históricas entre distintas sesiones y conservar el ejemplar físico para releer pasajes o realizar anotaciones personales.",
       "evidencias": [
+        "titulo",
         "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Sobre mis escombros: Estampas de la guerra civil española comparte con Agustín penón y Federico García Lorca el interés por la memoria histórica española. Mientras Tere Medina aborda el conflicto mediante estampas, Juan Carlos García de Polavieja centra su atención en una investigación biográfica sobre la vida y la muerte del poeta.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788418567933"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "2e83443bc2118e9c",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

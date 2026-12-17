@@ -4,60 +4,64 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Flores malditas 2. Flor del infierno se dirige a lectores desde los 16 años que buscan fantasía romántica con demonios, magia de sangre y conflictos de poder. Su ambientación infernal y su amenaza sobrenatural la alejan de las historias románticas realistas.",
+      "texto": "Encaja con lectores a partir de 16 años que siguen fantasía juvenil con romance, magia de sangre y un infierno organizado en círculos. No encaja con quien busque una historia autoconclusiva sin continuidad, porque el título lo identifica como el n.º 2.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación editorial comienza a partir de 16 años. La historia incluye un entorno infernal, magia de sangre, cautiverio y la intervención de un príncipe demoníaco, elementos que conviene considerar ante lectores sensibles a las amenazas sobrenaturales.",
+      "texto": "La edad recomendada es a partir de 16 años, en línea con su clasificación juvenil y de romance dentro de la fantasía. El contenido sensible procede del infierno como escenario, la magia de sangre de Ethel Ashbourne y su encierro en el círculo de la Soberbia bajo el juego de Altairon, en un volumen de 464 páginas identificado en el título como el n.º 2.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La novela combina fantasía romántica con poderes ligados a la sangre y conflictos entre fuerzas demoníacas. Ethel Ashbourne debe buscar al rebelde Orfeo por orden de Altairon, mientras permanece atrapada en un entorno infernal.",
-      "evidencias": [
         "categorias",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa dura con sobrecubierta de Crossbooks contiene 464 páginas y ofrece una presentación física para conservar el volumen de la serie. Kindle permite leer Flores malditas 2. Flor del infierno en formato digital, especialmente cuando se prefiere llevar una novela extensa en el móvil o lector electrónico.",
+      "texto": "En tapa dura con sobrecubierta, sus 464 páginas se conservan mejor para seguir la serie y para regalo. En Kindle, ese mismo volumen se lleva en el móvil sin cargar un libro extenso.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "formatos_disponibles"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial) comparte con Flores malditas 2. Flor del infierno la autoría de Nerea Llanes, aunque pertenece a otra serie. Un deseo por Navidad: 24 días para enamorarte (Lit - New Adult) también incluye a Nerea Llanes entre sus autores, pero propone una lectura romántica organizada alrededor de la Navidad, en lugar de una trama de magia demoníaca.",
+      "texto": "Se compara con Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), de Nerea Llanes, por compartir autoría y numeración de serie. Frente a A siete años de ti, de Ashley Poston, aquí la autoría es de Nerea Llanes y el escenario es el infierno.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408325635",
-        "isbn-9791370310226"
+        "isbn-9788410391154",
+        "isbn-9789566402756"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Flores malditas 2. Flor del infierno continúa la historia de Ethel Ashbourne tras desatar su magia de sangre. La lectura combina fantasía infernal, conflicto de poder y vínculo romántico dentro de una saga.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "categorias"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: repite otro bloque",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
-  "fuente_hash": "da7d7ff0de09e6db",
-  "origen": "chatgpt-web"
+  "fuente_hash": "497057beea90b63c",
+  "origen": "meta-web"
 }

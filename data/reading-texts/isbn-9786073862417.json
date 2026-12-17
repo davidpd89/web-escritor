@@ -4,32 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se dirige a lectores preocupados por la crisis climática que buscan una perspectiva alejada del derrotismo. Encaja menos con quienes prefieren una lectura científica centrada exclusivamente en cuestiones técnicas.",
+      "texto": "Para quien busca una guía breve sobre crisis climática desde la esperanza y no quiere rendirse, con 184 páginas. No encaja con quien prefiera un manual técnico extenso o un análisis centrado solo en política, porque el título lo plantea como guía.",
       "evidencias": [
         "titulo",
+        "numero_paginas",
         "categorias"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Pablo Montano aborda la crisis climática desde la esperanza y la voluntad de afrontar sus consecuencias. El planteamiento reúne el interés científico por el clima y la dimensión política de los problemas medioambientales.",
+      "texto": "Aborda la crisis climática y las respuestas posibles para quien no quiere rendirse. Lo firma Pablo Montano y la editorial lo incluye en ciencia, con edición en castellano de Penguin Random House Grupo Editorial.",
       "evidencias": [
         "titulo",
         "autores",
-        "categorias"
+        "categorias",
+        "editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 184 páginas, una extensión manejable para alternar la lectura con otras actividades. Su encuadernación facilita el transporte y permite realizar anotaciones directamente sobre el papel.",
+      "texto": "Solo existe en tapa blanda, con 184 páginas, así que El libro de la esperanza climática: Una guía para quienes no quieren rendirse frente a la crisis cabe en cualquier bolso. La edición en castellano de Penguin Random House Grupo Editorial firmada por Pablo Montano se lee en dos tardes y permite prestar y subrayar. Al no tener Kindle ni audiolibro listados, el papel es la vía directa.",
       "evidencias": [
         "formatos_disponibles",
+        "numero_paginas",
+        "titulo",
+        "editorial",
+        "autores",
+        "idioma"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a El fondo del pozo: De la transición energética fallida a las guerras por el petróleo (Imago Mundi), de Antonio Turiel, este título pone el acento en la esperanza climática y no en el diagnóstico del petróleo. Con Lo último que se pierde: Visionarios alrededor del mundo luchando por un futuro mejor (Ciencia y Tecnología), de Alan Weisman, comparte el enfoque en iniciativas, pero aquí desde una guía breve de 184 páginas.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
         "numero_paginas"
+      ],
+      "enlaces": [
+        "isbn-9788423370610",
+        "isbn-9791387600860"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "1dea9351a8a1835a",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

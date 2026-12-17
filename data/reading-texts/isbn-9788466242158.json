@@ -4,45 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en conocer personajes mitológicos, divinidades y relatos legendarios mediante una obra de consulta. Su naturaleza enciclopédica la diferencia de las novelas de fantasía y de los libros que desarrollan una única historia mitológica.",
+      "texto": "Encaja con quien busca una obra de consulta sobre dioses, héroes, mitos y leyendas y está familiarizado con títulos de Marisa Belmonte Carmona, Margarita Burgueño Gallego y Equipo Editorial. No encaja con quien quiere una novela mitológica continuada, porque propone formato enciclopédico.",
+      "evidencias": [
+        "titulo",
+        "autores",
+        "categorias"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Trata dioses, héroes, mitos y leyendas dentro de la colección Grandes Libros. La obra aparece encuadrada en historia y en Religión y espiritualidad. Se organiza como enciclopedia de consulta sobre mitología.",
       "evidencias": [
         "titulo",
         "categorias"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda la mitología a través de sus divinidades, figuras heroicas y tradiciones legendarias. El planteamiento enciclopédico orienta la lectura hacia el conocimiento de estos personajes y relatos, con conexiones temáticas con la historia y las creencias religiosas.",
-      "evidencias": [
-        "titulo",
-        "categorias",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa dura reúne 304 páginas en castellano. La encuadernación rígida resulta práctica para conservar el volumen como obra de referencia doméstica, realizar consultas recurrentes o entregarlo como regalo a lectores interesados en la mitología.",
+      "texto": "En tapa dura, con 304 páginas, la edición de Libsa de 2022-06-08 de Enciclopedia de Mitología: Dioses, Héroes, Mitos y Leyendas: 5 (Grandes Libros) en castellano resiste bien la consulta repetida en estantería. El volumen único concentra dioses, héroes, mitos y leyendas y se maneja sin pantalla. Al estar solo en tapa dura, no hay alternativa en blanda para aligerar peso en mochila.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
+        "formato_edicion",
         "numero_paginas",
-        "idioma"
+        "editorial",
+        "fecha_publicacion",
+        "titulo",
+        "idioma",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tiene en común con Grandes Mujeres de la Historia: Personajes entre el Mito y el Olvido que Cambiaron el Mundo: 1 (Grandes Personajes) el interés por figuras vinculadas al imaginario cultural. La enciclopedia se ocupa de divinidades, héroes y leyendas, mientras que el otro volumen centra su atención en mujeres de la historia.",
+      "texto": "Comparado con Diccionario Básico de Español-Francés e Francés-Español: 3 y Diccionario Básico de Español-Inglés e Inglés-Español: 4, los tres son obras de Equipo Editorial pensadas para consulta rápida. Se diferencia porque Enciclopedia de Mitología: Dioses, Héroes, Mitos y Leyendas: 5 (Grandes Libros) trata contenidos de historia y religión, no de lengua.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788466238809"
+        "isbn-9788466242899",
+        "isbn-9788466242905"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "175d310d593ae47d",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

@@ -1,28 +1,45 @@
 {
   "id": "isbn-9780241837832",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El libro de la brujería (Magia y misterio) (Enciclopedia visual) se dirige a quienes buscan una obra sobre brujería vinculada a la magia, el misterio y la espiritualidad. Por su planteamiento de enciclopedia visual, responde a una búsqueda distinta de la de una novela de suspense con una trama de ficción.",
+      "texto": "Es para quien busca una aproximación visual a la brujería dentro de religión y espiritualidad, con formato de consulta, no para quien espera novela o práctica litúrgica concreta. El libro de la brujería (Magia y misterio) (Enciclopedia visual), de Semra Haksever, presenta el tema en 304 páginas como enciclopedia visual.",
       "evidencias": [
         "titulo",
-        "categorias"
+        "autores",
+        "categorias",
+        "numero_paginas",
+        "formato_edicion"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La edición de El libro de la brujería (Magia y misterio) (Enciclopedia visual) se presenta en tapa dura y tiene 304 páginas. Este soporte físico permite consultar la enciclopedia visual y conservarla en una estantería, además de utilizarla como libro de regalo.",
+      "texto": "Solo existe en tapa dura, de DK, lo que sostiene sus 304 páginas ilustradas y el uso como libro de mesa y consulta. La encuadernación rígida aguanta mejor la apertura frecuente y el repaso de imágenes.",
+      "evidencias": [
+        "formatos_disponibles",
+        "formato_edicion",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Respecto a Magia para el día a día: Rituales, hechizos y pociones para una vida mejor (MISTICA), de la misma Semra Haksever, ambos tratan magia y espiritualidad, pero El libro de la brujería (Magia y misterio) (Enciclopedia visual) es una enciclopedia visual de 304 páginas en tapa dura, mientras el otro se centra en rituales diarios.",
       "evidencias": [
         "titulo",
-        "formatos_disponibles",
+        "autores",
+        "afines_catalogo",
         "numero_paginas",
-        "edicion"
+        "formato_edicion"
+      ],
+      "enlaces": [
+        "isbn-9788419043511"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4666b5f48b9d4f0f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "75a69d1ff21f086f",
+  "origen": "meta-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9791254990902",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está orientado a estudiantes, profesionales y usuarios que desean incorporar herramientas de inteligencia artificial a sus tareas habituales. Su enfoque en búsquedas, producción de contenidos y productividad encaja menos con quienes buscan estudiar exclusivamente los fundamentos matemáticos de esta tecnología.",
+      "texto": "Se dirige a quienes quieren aprender a utilizar Gemini, NotebookLM y Deep Research para estudiar, buscar información o crear contenidos. Su orientación hacia el manejo de herramientas concretas encaja menos con quienes buscan una explicación teórica sobre la inteligencia artificial.",
       "evidencias": [
         "titulo",
         "categorias"
@@ -12,7 +12,7 @@
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda permite consultar las 240 páginas del manual junto al ordenador mientras se utilizan las herramientas descritas. El soporte impreso también facilita mantener visibles las explicaciones sin ocupar espacio en la pantalla donde se trabaja con Gemini o NotebookLM.",
+      "texto": "La edición en tapa blanda permite consultar sus 240 páginas mientras se trabaja con las aplicaciones en el ordenador. El soporte impreso también permite marcar instrucciones y localizar posteriormente los apartados dedicados a cada herramienta.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
@@ -21,19 +21,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Escribir prompts eficaces para Dummies: Técnicas de prompting adaptadas a cualquier IA - Generar prompts eficaces utilizando los metaprompts comparte autoría y orientación práctica. La diferencia está en que ese manual se centra en formular instrucciones para distintas inteligencias artificiales, mientras este aborda herramientas específicas de Google y sus aplicaciones.",
+      "texto": "Comparte autor y orientación formativa con ChatGPT para Dummies, aunque este volumen se centra en las herramientas de inteligencia artificial de Google. Escribir prompts eficaces para Dummies: Técnicas de prompting adaptadas a cualquier IA - Generar prompts eficaces utilizando los metaprompts, también de Bonaventura Di Bello, aborda la formulación de instrucciones aplicables a distintas plataformas.",
       "evidencias": [
-        "afines_catalogo",
         "titulo",
-        "autores"
+        "autores",
+        "categorias",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791254990124",
         "isbn-9791254990926"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e3033a7036328e53",
+  "fuente_hash": "0e455cb5b699be75",
   "origen": "chatgpt-web"
 }

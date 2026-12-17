@@ -4,44 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Empezar de cero: Nuevo colegio. Nuevos amigos. Nuevos retos (Novela gráfica), de Gale Galligan, encaja con quien busca una novela gráfica en castellano sobre cambio de colegio y nuevos amigos. Entra en cómic y novela gráfica, infantil y no encaja con quien no quiera ese formato, por la edición de Maeva Ediciones en tapa blanda.",
+      "texto": "Se dirige a lectores infantiles interesados en las historias sobre nuevos colegios, amistades y retos escolares. Su presentación como novela gráfica encaja menos con quienes prefieren relatos escritos sin viñetas.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "editorial",
-        "formato_edicion",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Solo figura en Tapa blanda. Con 288 páginas de Maeva Ediciones, resulta manejable como libro físico para llevar y guardar. No hay versión Kindle ni audiolibro entre los formatos listados para este título.",
+      "texto": "La tapa blanda permite manejar con comodidad una novela gráfica de 288 páginas durante sesiones de lectura prolongadas. El soporte impreso facilita recorrer las viñetas y volver a escenas anteriores sin depender de una pantalla.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "categorias"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 años de Pulgarcito: La revista donde empezó todo (Bruguera Clásica), Empezar de cero: Nuevo colegio Nuevos amigos Nuevos retos (Novela gráfica) no hace historia de una cabecera, sino que cuenta cambio de centro en novela gráfica de Gale Galligan. Frente a 7 Rebolling street (Súper Humor Mortadelo 48) (Bruguera Clásica), comparte estante de cómic y novela gráfica en tapa blanda pero cambia humor de agentes por vida escolar.",
+      "texto": "Comparte el interés por la amistad y la convivencia con 3. La fiesta de la amistad (Cómic. Las diminutas aventuras de abril), de Atolonia. Ambas obras utilizan la narrativa gráfica, aunque Gale Galligan centra su historia en los retos asociados a cambiar de colegio y establecer nuevas amistades.",
       "evidencias": [
         "titulo",
         "autores",
-        "afines_catalogo",
         "categorias",
-        "formato_edicion"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402425171",
-        "isbn-9788402431790"
+        "isbn-9788468377667"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "fuente_hash": "63ec456c119d813e",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

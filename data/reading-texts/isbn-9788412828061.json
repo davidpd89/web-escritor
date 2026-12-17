@@ -4,29 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El bosque de coquito se dirige al público infantil interesado en historias sobre la convivencia, los oficios y los cambios que afectan a una comunidad. En sus 48 páginas, Martin Leon Barreto plantea una situación de destrucción causada por un huracán, un elemento que puede inquietar a los niños sensibles a las catástrofes naturales.",
+      "texto": "Encaja con niños interesados en la naturaleza, los oficios y la convivencia entre vecinos. La construcción de viviendas en el bosque y la llegada de una tormenta permiten conversar sobre el entorno y los cambios inesperados, aunque su planteamiento narrativo difiere del de un libro informativo sobre fenómenos meteorológicos.",
       "evidencias": [
-        "titulo",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "El bosque de coquito se publica en tapa dura, con 48 páginas en castellano. La encuadernación rígida resulta práctica para conservar el ejemplar durante las lecturas compartidas y para regalarlo en formato físico; su extensión permite organizar la lectura en sesiones breves.",
+      "texto": "La edición en tapa dura tiene 48 páginas, una extensión adecuada para organizar sesiones de lectura compartida. La cubierta rígida aporta resistencia al manejo frecuente del ejemplar y facilita su conservación cuando los niños vuelven a leerlo.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
-        "idioma",
         "categorias"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte público infantil con 100 momentos que cambiaron la historia (Colección 100) (No ficción infantil) y 100 mujeres que cambiaron el mundo (Colección 100) (No ficción infantil). Mientras estos títulos presentan acontecimientos y figuras históricas desde la no ficción, El bosque de coquito aborda los cambios en una comunidad mediante un relato protagonizado por sus habitantes.",
+      "evidencias": [
+        "titulo",
+        "categorias",
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788427218062",
+        "isbn-9788427215023"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6dc25bc6e71bf2f",
+  "fuente_hash": "4ddd408be779264b",
   "origen": "chatgpt-web"
 }

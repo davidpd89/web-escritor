@@ -4,33 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Princesas. Unicorn Wish 1 está dirigido a niños de 3 a 5 años que disfrutan de cuentos de princesas, unicornios y aventuras mágicas. Sus historias incorporan amistad, escenarios encantados y desafíos. No está orientado a quienes buscan una narración realista o una novela extensa de lectura continuada.",
+      "texto": "Encaja con niños de 3 a 5 años que disfrutan de los cuentos de princesas, las criaturas mágicas y las historias sobre amistad. Su planteamiento infantil resulta menos adecuado para lectores mayores que buscan conflictos fantásticos de mayor complejidad o narraciones alejadas de los personajes de Disney.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "categorias",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Princesas. Unicorn Wish 1 tiene una edad recomendada de 3 a 5 años y reúne tres cuentos en 96 páginas. La edición de Libros Disney está encuadernada en tapa dura y escrita en castellano. Su estructura de relatos permite abordar cada aventura por separado durante las sesiones de lectura infantil.",
+      "texto": "Está destinado a niños de 3 a 5 años y contiene 96 páginas en tapa dura. La distribución del contenido en tres cuentos permite organizar la lectura acompañada en sesiones independientes, con Rapunzel, Blancanieves y Bella como protagonistas de las aventuras.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
         "numero_paginas",
-        "edicion",
-        "editorial",
-        "idioma",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "Princesas. Unicorn Wish 1 puede adquirirse en tapa dura o Kindle. La edición física contiene 96 páginas y permite compartir los tres cuentos en un volumen de cartoné, mientras que Kindle facilita llevarlos en un dispositivo electrónico. Ambas opciones reúnen las aventuras protagonizadas por princesas y unicornios.",
+      "texto": "La tapa dura ofrece un volumen de 96 páginas con cubiertas rígidas que favorecen su conservación durante las lecturas compartidas. Kindle permite disponer de los tres cuentos en un dispositivo electrónico y acceder a ellos fuera de casa sin transportar el ejemplar físico.",
       "evidencias": [
-        "titulo",
         "formatos_disponibles",
         "numero_paginas",
         "edicion",
@@ -39,9 +34,8 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Princesas. Obras maestras (Disney. Princesas) comparte con Princesas. Unicorn Wish 1 la temática de las princesas Disney, con la particularidad de que este último reúne tres cuentos centrados en unicornios mágicos, aventuras y amistad.",
+      "texto": "Princesas. Obras maestras (Disney. Princesas) comparte la temática fantástica y los personajes del universo de Disney. Ambas obras recopilan cuentos de princesas, aunque la primera reúne diez relatos clásicos y la segunda presenta tres aventuras centradas en unicornios mágicos.",
       "evidencias": [
-        "titulo",
         "autores",
         "sinopsis_editorial",
         "afines_catalogo"
@@ -53,6 +47,6 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "627d54ab023b1ee3",
+  "fuente_hash": "0dfb18ab829a8674",
   "origen": "chatgpt-web"
 }

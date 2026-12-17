@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788412918601",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca novela sobre MotoGP y psicología del deporte con protagonista piloto, firmada por Cristina García Marcos. No encaja con quien quiere solo manual teórico de desarrollo personal sin trama, porque Velocismo: Novela épica ambientada en MotoGP: psicología del deporte y mucha velocidad. La historia de un piloto de motociclismo es novela de 400 páginas con carrera deportiva.",
+      "texto": "Encaja con quien busca Narrativa contemporánea sobre MotoGP y psicología del deporte a través de la historia de un piloto de motociclismo. No encaja con quien no quiera Ocio y tiempo libre centrado en competición de motociclismo.",
       "evidencias": [
         "titulo",
-        "autores",
         "categorias",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "que_formato_elegir",
-      "texto": "En Tapa blanda, sus 400 páginas de Velocismo Editorial se abren bien para leer entre entrenos y subrayar escenas de carrera. En Kindle, esas 400 páginas viajan en el móvil y facilitan retomar la historia del piloto en cualquier pausa.",
+      "texto": "En Tapa blanda, sus 400 páginas corresponden a la edición de Velocismo Editorial del 26 de noviembre de 2026. En Kindle, el mismo texto de Cristina García Marcos se lleva entero en el móvil para leer entre entrenamientos.",
       "evidencias": [
         "formatos_disponibles",
         "numero_paginas",
         "editorial",
-        "titulo"
+        "fecha_publicacion",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Se puede poner al lado de Cada día es un buen día (Novela) porque ambos figuran como Narrativa contemporánea, pero Velocismo: Novela épica ambientada en MotoGP: psicología del deporte y mucha velocidad. La historia de un piloto de motociclismo se centra en la competición. Frente a Crónicas del gato viajero (Narrativa), comparte el tipo de edición en castellano y la extensión narrativa, se diferencia en que uno trata motociclismo y el otro no.",
+      "evidencias": [
+        "afines_catalogo",
+        "titulo",
+        "categorias"
+      ],
+      "enlaces": [
+        "isbn-9788408313922",
+        "isbn-9788426430601"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b7c9d461a6c42bca",
+  "fuente_hash": "c3a1a3a689ea32ac",
   "origen": "meta-web"
 }
