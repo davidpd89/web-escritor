@@ -1,5 +1,24 @@
 # ADR 0010: herramienta de diagnóstico de fusión recalculada (17/12/2026)
 
+rojo CI-027: git sin -z en fusion_recalculada.py; corregido con git_estado
+
+## Corrección CI-027 (17/12/2026, PR #2429)
+- Integrado `origin/main` sin conflictos en un worktree ligero propio.
+- `tests_cambiados()` usa `git_estado.nombres()`; regresión con tildes y espacios en la ruta.
+- Importación compatible con importlib mediante `sys.path.insert`, exigida por `test_git_estado_rutas`.
+- El contrato CI-027 lista solo fuentes versionadas con `arbol_publicado.versionados()`: mantiene detector y
+  aserción, sin materializar HTML/Pagefind. Detector comprobado sobre 352 fuentes: cero infracciones.
+- Tras corregir la importación: fusión recalculada y contrato de importlib, **10 passed** en 59,22 s.
+- Bloque final `pytest -q tests/test_git_rutas_nul.py tests/test_reparar_en_origen.py
+  tests/test_check_reading_data_cobertura.py tests/test_gh_listas.py`: **exit 0** tras el ajuste del listado.
+- `git diff --check`: aprobado. No se repite la puerta completa: su único fallo de código quedó corregido y
+  comprobado; los avisos restantes de generados y materialización los cubre Actions.
+- Puerta previa: 33 contratos, 404 s. Detectó la importación anterior (corregida); dos avisos de generado local
+  y un timeout de materialización de 300 s. Dependencia local reparada usando node_modules compartido.
+- Main: último run completado no cancelado aprobado: https://github.com/davidpd89/web-escritor/actions/runs/50078172293.
+- Rojo original: https://github.com/davidpd89/web-escritor/actions/runs/50018606895.
+- Pendiente: CI remota y fusión a cargo del jefe; borrador y auto-merge sin modificar.
+
 Tarea del jefe: ADR 0010 pasa a herramienta de diagnóstico, no a paso de la puerta.
 
 ## Cambios

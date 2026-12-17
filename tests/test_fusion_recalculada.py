@@ -69,6 +69,11 @@ class FusionRecalculada(unittest.TestCase):
         res = fr.fusion_recalculada(self.repo, self.cabeza, self.base, 'main')
         self.assertEqual(res['estado'], 'pasa', res)
 
+    def test_tests_cambiados_con_tildes_y_espacios(self):
+        ruta = 'tests/test_ñandú con espacio.py'
+        cabeza = _commit(self.repo, ruta, 'def test_ok():\n    pass\n', 'test con ruta acentuada')
+        self.assertEqual(fr.tests_cambiados(self.repo, self.base, cabeza), [ruta])
+
     def test_conflicto_se_avisa_y_no_deja_worktrees(self):
         _commit(self.repo, 'tests/test_qa_helper.py', 'def test_otro():\n    pass\n', 'main: mismo fichero')
         res = fr.fusion_recalculada(self.repo, self.cabeza, self.base, 'main')

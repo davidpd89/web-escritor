@@ -16,6 +16,9 @@ import sys
 import tempfile
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import git_estado
+
 RAIZ = Path(__file__).resolve().parents[1]
 ES_TEST_PY = re.compile(r'^tests/(?:.*/)?test_[^/]*\.py$')
 ES_TEST_NODE = re.compile(r'^tests/(?:.*/)?[^/]*\.test\.m?js$')
@@ -46,8 +49,9 @@ def git(repo, *args, check=True):
 
 def tests_cambiados(repo, desde, hasta):
     """Ficheros de test que existen en `hasta` y cambiaron entre `desde` y `hasta` (los borrados no se ejecutan)."""
-    salida = git(repo, 'diff', '--name-only', '--diff-filter=d', f'{desde}..{hasta}', '--', 'tests')
-    return [f for f in salida.splitlines() if ES_TEST_PY.match(f) or ES_TEST_NODE.match(f)]
+    rutas = git_estado.nombres(repo, 'diff', '--name-only', '--diff-filter=d',
+                               f'{desde}..{hasta}', '--', 'tests', timeout=600)
+    return [f for f in rutas if ES_TEST_PY.match(f) or ES_TEST_NODE.match(f)]
 
 
 def elegir_tests(repo, cabeza, base_congelada, main):
