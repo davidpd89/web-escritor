@@ -13,3 +13,8 @@ research/vendor/** -text
 # cmd interpreta mal un .cmd con LF (bloques multilinea: «"not" no se reconoce», 11/12); el lanzador de la tarea de Windows
 # lo trae `git show origin/main:` tal cual esta en el blob, asi que va guardado con CRLF.
 scripts/night-autorepair.cmd -text
+# .ci/PENDIENTES.md es la lista compartida donde casi cada PR añade o marca una línea: 17 PR la tocaron en 3 días y la #2401
+# volvió a quedar DIRTY minutos después de resolverla (17/12). merge=union conserva las dos versiones de un choque en vez de
+# parar con marcadores; un tick doble ([ ] y [x] de la misma línea) se ve en la revisión y se borra a mano. Solo afecta al
+# merge local/git: GitHub no ejecuta drivers, así que el arreglo de fondo es una línea por entrada (ver .ci/dirty-repetido-2026-12-17.md).
+.ci/PENDIENTES.md merge=union
