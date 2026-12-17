@@ -1,4 +1,4 @@
-// Test offline de qa/lib/numero-es.mjs: node qa/lib/numero-es.test.mjs (lo lanza tests/test_qa_comercio_proximos.py).
+﻿// Test offline de qa/lib/numero-es.mjs: node qa/lib/numero-es.test.mjs (lo lanza tests/test_qa_comercio_proximos.py).
 import assert from 'node:assert/strict';
 import { enteroEs } from './numero-es.mjs';
 

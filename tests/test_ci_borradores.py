@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -37,6 +38,19 @@ def on(datos: dict) -> dict:
     return datos.get(True, datos.get('on')) or {}
 
 
+VIVO = 'pulls/${PR_NUMBER}'
+RESPALDO = re.compile(r'\s*DRAFT_PAYLOAD:\s*\$\{\{\s*github\.event\.pull_request\.draft\s*\}\}\s*$')
+
+
+def lee_estado_vivo(paso: dict) -> bool:
+    """El paso consulta la PR con la API (estado vivo) y deja el payload solo como respaldo (DRAFT_PAYLOAD)."""
+    env = paso.get('env') or {}
+    return (paso.get('if') == "github.event_name == 'pull_request'"
+            and 'gh api' in str(paso.get('run', '')) and VIVO in str(paso.get('run', ''))
+            and 'pull_request.draft' in str(env.get('DRAFT_PAYLOAD', ''))
+            and bool(env.get('GH_TOKEN')) and bool(env.get('PR_NUMBER')))
+
+
 def falla_en_borrador(job: dict, condicion: str) -> bool:
     for paso in job.get('steps') or []:
         if condicion in str(paso.get('if', '')) and 'exit 1' in str(paso.get('run', '')):
@@ -57,8 +71,12 @@ class Borradores(unittest.TestCase):
         job = datos['jobs']['plan']
         self.assertIn('steps.borrador.outputs.run', job['outputs']['run'])
         paso = next(p for p in job['steps'] if p.get('id') == 'borrador')
-        self.assertIn('github.event.pull_request.draft', paso['if'])
+        self.assertTrue(lee_estado_vivo(paso), 'el borrador se lee del estado vivo de la PR (gh api), no del payload')
         self.assertIn('run=false', paso['run'])
+        # Los pasos siguientes deciden por la salida del paso, no por su outcome (que ahora es success siempre).
+        for p in job['steps']:
+            if p.get('id') in ('plan',) or p.get('name', '').startswith('Checkout'):
+                self.assertIn("steps.borrador.outputs.borrador != 'true'", p['if'])
 
     def test_grupos_de_borrador_son_la_matriz_por_defecto(self) -> None:
         paso = next(p for p in cargar('ci-plan.yml')['jobs']['plan']['steps'] if p.get('id') == 'borrador')
@@ -80,11 +98,25 @@ class Borradores(unittest.TestCase):
 
     def test_puerta_falla_en_borrador(self) -> None:
         # 17/12: previa, orden y construir son un solo job (nivel 1); el paso de borrador sigue siendo el primero.
-        primero_job = cargar('required-merge-gate.yml')['jobs']['construir']
-        self.assertTrue(falla_en_borrador(primero_job, 'github.event.pull_request.draft'))
-        primero = primero_job['steps'][0]
-        self.assertIn('github.event.pull_request.draft', str(primero.get('if', '')),
-                      'el paso de borrador va el primero: sin checkout ni nada más')
+        previa = cargar('required-merge-gate.yml')['jobs']['construir']
+        primero = previa['steps'][0]
+        self.assertTrue(lee_estado_vivo(primero), 'el paso de borrador va el primero y lee el estado vivo de la PR')
+        self.assertIn('exit 1', primero['run'], 'la puerta debe fallar en borrador')
+        self.assertIn('borrador', primero['run'])
+        self.assertEqual(previa['permissions'].get('pull-requests'), 'read')
+
+    def test_ningun_workflow_decide_por_el_payload(self) -> None:
+        """El payload puede estar viejo (#2412, 17/12): solo vale como respaldo DRAFT_PAYLOAD junto a la consulta viva."""
+        errores = []
+        for f in sorted(WORKFLOWS.glob('*.y*ml')):
+            texto = f.read_text(encoding='utf-8')
+            for n, linea in enumerate(texto.splitlines(), 1):
+                if 'pull_request.draft' not in linea or linea.lstrip().startswith('#'):
+                    continue
+                if RESPALDO.match(linea) and 'gh api' in texto and VIVO in texto:
+                    continue
+                errores.append(f'{f.name}:{n}: decide por github.event.pull_request.draft sin estado vivo')
+        self.assertFalse(errores, chr(10).join(errores))
 
     def test_jobs_pesados_no_corren_en_borrador(self) -> None:
         grupo = cargar('content-index-check.yml')['jobs']['grupo']

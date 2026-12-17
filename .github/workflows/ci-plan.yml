@@ -71,17 +71,28 @@ jobs:
       # podría fusionar antes de que arranque la CI de verdad.
       - name: Borrador
         id: borrador
-        if: github.event_name == 'pull_request' && github.event.pull_request.draft
+        if: github.event_name == 'pull_request'
         env:
           SUITE: ${{ inputs.suite }}
+          # Estado VIVO, no el payload (puede estar viejo: #2412, 17/12). Repo público: basta contents: read del llamador.
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          DRAFT_PAYLOAD: ${{ github.event.pull_request.draft }}
         run: |
+          if vivo=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}" --jq .draft) && [ "$vivo" = true -o "$vivo" = false ]; then
+            echo "Estado vivo de la PR: draft=${vivo} (payload del evento: draft=${DRAFT_PAYLOAD})"
+          else
+            vivo="$DRAFT_PAYLOAD"
+            echo "::warning::La API no devolvió el estado vivo de la PR; uso el payload del evento: draft=${vivo}"
+          fi
+          [ "$vivo" = true ] || exit 0
           echo 'PR en borrador: sin CI pesada hasta `gh pr ready` (ADR 0008 F2)'
           { echo run=false; echo borrador=true; } >> "$GITHUB_OUTPUT"
           # content-index-check: los tres grupos salen por `omitido`, que falla en borrador.
           [ "$SUITE" != indices ] || echo 'omitidos=["catalogo", "paginas", "general"]' >> "$GITHUB_OUTPUT"
 
       - name: Checkout (solo scripts, sin blobs)
-        if: steps.borrador.outcome != 'success'
+        if: steps.borrador.outputs.borrador != 'true'
         uses: actions/checkout@v7
         with:
           filter: blob:none
@@ -90,7 +101,7 @@ jobs:
 
       - name: Plan
         id: plan
-        if: steps.borrador.outcome != 'success'
+        if: steps.borrador.outputs.borrador != 'true'
         env:
           SUITE: ${{ inputs.suite }}
           EVENT_NAME: ${{ github.event_name }}

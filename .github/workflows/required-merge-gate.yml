@@ -35,14 +35,29 @@ jobs:
     permissions:
       contents: read
       actions: read
+      pull-requests: read
     outputs:
       catalogue_mode: ${{ steps.catalogo.outputs.catalogue_mode }}
     steps:
+      # Estado VIVO de la PR, no el payload del evento: el push (draft=true) y `gh pr ready` van en el mismo grupo de
+      # concurrency, la ejecución del push cancela la de ready_for_review y su payload ya estaba viejo (#2412, 17/12).
       - name: Borrador sin CI pesada
-        if: github.event_name == 'pull_request' && github.event.pull_request.draft
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          DRAFT_PAYLOAD: ${{ github.event.pull_request.draft }}
         run: |
-          echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
-          exit 1
+          if borrador=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}" --jq .draft) && [[ "$borrador" == true || "$borrador" == false ]]; then
+            echo "Estado vivo de la PR: draft=${borrador} (payload del evento: draft=${DRAFT_PAYLOAD})"
+          else
+            borrador="$DRAFT_PAYLOAD"
+            echo "::warning::La API no devolvió el estado vivo de la PR; uso el payload del evento: draft=${borrador}"
+          fi
+          if [[ "$borrador" == true ]]; then
+            echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
+            exit 1
+          fi
 
       - name: Checkout
         uses: actions/checkout@v7
