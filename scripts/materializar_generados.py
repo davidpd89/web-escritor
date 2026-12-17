@@ -88,9 +88,21 @@ def entrada(path: str) -> bool:
                                  for patron in FUENTES)
 
 
+def _stderr_propio():
+    """stderr de este proceso, explícito. Con el heredado por defecto, en Windows el error del builder se perdía cuando
+    quien nos lanzó captura stderr (el refresco social: 17/12, tres días de «materializar falló» sin causa). Sin fileno()
+    (pytest con captura en memoria) se hereda como antes."""
+    try:
+        sys.stderr.fileno()
+    except (AttributeError, ValueError, OSError):
+        return None
+    return sys.stderr
+
+
 def _py(root: Path, script: str, *args: str) -> None:
     print('  ' + ' '.join((script, *args)), flush=True)
-    subprocess.run([sys.executable, 'scripts/' + script, *args], cwd=root, check=True)
+    sys.stderr.flush()
+    subprocess.run([sys.executable, 'scripts/' + script, *args], cwd=root, check=True, stderr=_stderr_propio())
 
 
 def registrar_rutas_nuevas(root: Path = ROOT) -> list[str]:
@@ -249,5 +261,19 @@ def main(argv: list[str]) -> int:
     return 0
 
 
+def cli(argv: list[str]) -> int:
+    """main() para la línea de órdenes: un subproceso que falla acaba en UNA línea («FALLO build-x.py rc=N»), sin el
+    traceback de este script. Quien captura stderr y se queda con la cola (refresh.log guarda 400 caracteres) vería
+    solo ese traceback («.run(...check=True)») y no el error del builder, que va justo antes (17/12: tres días sin causa).
+    """
+    try:
+        return main(argv)
+    except subprocess.CalledProcessError as exc:
+        cmd = [str(c) for c in exc.cmd] if isinstance(exc.cmd, (list, tuple)) else [str(exc.cmd)]
+        paso = Path(cmd[1]).name if len(cmd) > 1 and cmd[1].endswith('.py') else ' '.join(cmd[:2])
+        print(f'FALLO {paso} rc={exc.returncode}', file=sys.stderr, flush=True)
+        return exc.returncode or 1
+
+
 if __name__ == '__main__':
-    sys.exit(main(sys.argv[1:]))
+    sys.exit(cli(sys.argv[1:]))
