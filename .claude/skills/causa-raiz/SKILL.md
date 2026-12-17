@@ -9,7 +9,7 @@ ADR: `docs/decisiones/0001-metodo-de-trabajo.md`. Ningún arreglo se da por term
 
 1. **Investigar antes de cambiar nada.** Leer el log entero del paso que falla (`gh run view <id> --log-failed`),
    el diff que lo introdujo (`git log -S`, `git blame`) y si ya pasó antes: `config/lecciones.json`,
-   `.ci/PENDIENTES.md` y los informes de `.ci/`. Si la lección ya existe con control, el fallo es que el control
+   `.ci/pendientes/` (ficheros; el índice `.ci/PENDIENTES.md` se genera con `python scripts/pendientes_indice.py`) y los informes de `.ci/`. Si la lección ya existe con control, el fallo es que el control
    no lo vio: se arregla el control.
 2. **Reproducir en local** con la entrada mínima: un test que falle hoy por la misma causa. Sin reproducción no
    hay causa, hay hipótesis; si no se puede reproducir, decirlo y no darlo por arreglado.
@@ -27,4 +27,4 @@ ADR: `docs/decisiones/0001-metodo-de-trabajo.md`. Ningún arreglo se da por term
 En la PR (plantilla `.github/pull_request_template.md`): causa, clase, test y lección.
 
 No vale: reintentar hasta que pase, subir un timeout sin saber por qué tarda, desactivar el check, parchear el
-dato de esta noche, o anotar la lección solo en memoria o en PENDIENTES.
+dato de esta noche, o anotar la lección solo en memoria o en `.ci/pendientes/`.

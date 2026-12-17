@@ -12,6 +12,7 @@ no el código de salida:
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 - `main_rojo`: el último veredicto de algún workflow en main es un fallo (cancelados y saltados no cuentan; `ignorar`
   excluye por nombre). Los QA que solo corren tras fusionar dejaron main en rojo horas sin aviso (09/12).
+- `bugs_web`: la cola de issues `bug-web` abiertas crece `dias` (3) días seguidos (scripts/bugs_web.py, jefe16).
 - `disco`: GB libres de la unidad por debajo de `minimo_gb` (10): el disco C: lleno paró tareas el 15/12.
 - `cupo_workers`: invocaciones de Workers de hoy (UTC, GraphQL) por encima de `umbral` × `cupo_workers`. Al pasar el
   cupo (100.000 en el plan Free) Cloudflare responde 1027 en todo el host hasta las 00:00 UTC: el 06/12 producción
@@ -211,6 +212,82 @@ def chequear_main_rojo(c, t, runs=None):
     return True, f'{len(ultimo)} workflows con último veredicto verde'
 
 
+def issues_bug_web(repo):
+    """Issues `bug-web` (abiertas y cerradas) con fecha de alta y cierre."""
+    return gh_listas.lista(_gh, 'issue', 'list', '-R', repo, '--label', 'bug-web', '--state', 'all',
+                           '--json', 'createdAt,closedAt', tope=2000)
+
+
+def abiertas_por_dia(issues, hoy, dias):
+    """Bugs abiertos al final de cada uno de los últimos `dias`+1 días (UTC), del más viejo al de hoy.
+
+    Se deduce de las fechas de alta y cierre de las issues: no hace falta guardar ninguna serie aparte."""
+    serie = []
+    for k in range(dias, -1, -1):
+        corte = dt.datetime.combine(hoy - dt.timedelta(days=k), dt.time.max, tzinfo=dt.timezone.utc)
+        serie.append(sum(1 for i in issues if _fecha(i['createdAt']) <= corte
+                         and (not i.get('closedAt') or _fecha(i['closedAt']) > corte)))
+    return serie
+
+
+def chequear_bugs_web(c, t, issues=None):
+    """Avisa si la cola de bug-web crece `dias` días seguidos (3 por defecto): (bien, texto).
+
+    El bucle cerrado (scripts/bugs_web.py) solo sirve si se arregla más de lo que aparece."""
+    dias = c.get('dias', 3)
+    try:
+        lista = (issues or issues_bug_web)(c.get('repo', 'davidpd89/web-escritor'))
+    except RuntimeError as e:
+        return None, f'gh no responde: {e}'
+    serie = abiertas_por_dia(lista, t.astimezone(dt.timezone.utc).date(), dias)
+    texto = f"bug-web abiertos, últimos {dias + 1} días: " + ' → '.join(map(str, serie))
+    if all(b > a for a, b in zip(serie, serie[1:])):
+        return False, f'la cola crece {dias} días seguidos. ' + texto
+    return True, texto
+
+
+def chequear_slo_ci(c, t, hist, medir=None, sin_valor=None):
+    """SLO de la CI (ADR 0009): PR pequeña de creación a fusión con p50/p90 por debajo de `p50_min`/`p90_min`.
+
+    Mide una vez al día (scripts/ci_valor_checks.py) y guarda el historial; falla si se incumple dos días seguidos.
+    Avisa también de los checks que corren tras fusionar y llevan `sin_valor_dias` sin cazar nada, para revisarlos.
+    Devuelve (bien, texto, historial).
+    """
+    dia = t.astimezone(ZoneInfo('Europe/Madrid')).date().isoformat()
+    dias = dict(hist.get('dias', {}))
+    if dia not in dias:
+        try:
+            if medir is None:
+                import ci_valor_checks
+                medir = lambda: ci_valor_checks.slo_creacion_a_fusion(c.get('repo', 'davidpd89/web-escritor'), c['dias'])  # noqa: E731
+            m = medir()
+        except Exception as e:  # gh o la red caídos no son un incumplimiento del SLO
+            return None, f'no se pudo medir el SLO: {type(e).__name__}: {e}', hist
+        dias[dia] = {'p50': m['p50_min'], 'p90': m['p90_min'], 'n': m['prs_pequenas'],
+                     'viola': m['p50_min'] is None or m['p50_min'] > c['p50_min'] or m['p90_min'] > c['p90_min']}
+    dias = dict(sorted(dias.items())[-14:])
+    ultimos = list(dias.items())[-2:]
+    texto = ' | '.join(f"{d}: p50 {v['p50']} p90 {v['p90']} min ({v['n']} PR)" for d, v in ultimos)
+    seguidos = (len(ultimos) == 2 and all(v['viola'] for _, v in ultimos)
+                and (dt.date.fromisoformat(ultimos[1][0]) - dt.date.fromisoformat(ultimos[0][0])).days == 1)
+    if seguidos:
+        return False, f"SLO incumplido dos días seguidos (p50 <= {c['p50_min']}, p90 <= {c['p90_min']}): {texto}", {'dias': dias}
+    muertos = []
+    if dias[dia].get('muertos') is None and c.get('postmerge'):
+        try:
+            if sin_valor is None:
+                import ci_valor_checks
+                sin_valor = lambda: ci_valor_checks.postmerge_sin_valor(  # noqa: E731
+                    c.get('repo', 'davidpd89/web-escritor'), c['postmerge'], c.get('sin_valor_dias', 30))
+            dias[dia]['muertos'] = sin_valor()
+        except Exception:  # la revisión de valor es secundaria: no tumba el SLO
+            dias[dia]['muertos'] = []
+    muertos = dias[dia].get('muertos') or []
+    if muertos:
+        return False, f"sin cazar nada en {c.get('sin_valor_dias', 30)} d, revisar: {', '.join(muertos)}", {'dias': dias}
+    return True, texto, {'dias': dias}
+
+
 def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
     """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
     try:
@@ -399,6 +476,11 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_workflow(c, t, exito)
             elif 'main_rojo' in c:
                 resultados[n] = chequear_main_rojo(c, t)
+            elif 'bugs_web' in c:
+                resultados[n] = chequear_bugs_web(c, t)
+            elif 'slo_ci' in c:
+                bien, texto, logs[n] = chequear_slo_ci(c, t, logs.get(n, {}))
+                resultados[n] = (bien, texto)
             elif 'disco' in c:
                 resultados[n] = chequear_disco(c, t)
             elif 'cupo_workers' in c:

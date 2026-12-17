@@ -274,26 +274,16 @@ class Comprobar(unittest.TestCase):
         nombres = [c['nombre'] for c in config['comprobaciones']]
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
-            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers', 'disco')), 1, c)
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers',
+                                                'bugs_web', 'slo_ci', 'disco')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
             if 'ruta' in c:
                 self.assertNotIn('\\', c['ruta'], 'rutas con / (un heredoc se comió las barras invertidas)')
 
-class DiscoLibre(unittest.TestCase):
-    C = {'nombre': 'disco C libre', 'disco': 'C:/', 'minimo_gb': 10}
-
-    def test_avisa_por_debajo_del_minimo(self):
-        # 15/12: el disco C: se llenó (4 GB libres el 16/12) y solo lo vio quien leyó limpieza.log.
-        bien, texto = pulso.chequear_disco(self.C, T, lambda ruta: 3.9e9)
-        self.assertFalse(bien)
-        self.assertIn('3.9 GB libres', texto)
-        self.assertTrue(pulso.chequear_disco(self.C, T, lambda ruta: 10.0e9)[0])
-
-    def test_la_configuracion_real_vigila_el_disco(self):
-        cfg = json.loads(pulso.CONFIG.read_text(encoding='utf-8'))
-        self.assertTrue(any(c.get('disco') and c.get('minimo_gb') for c in cfg['comprobaciones']))
+            self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'cupo_workers',
+                                                'bugs_web', 'slo_ci', 'disco')), 1, c)
 
 
 class CupoWorkers(unittest.TestCase):

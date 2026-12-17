@@ -35,7 +35,7 @@ def acciones(prs, **k):
 
 
 def test_el_esperado_coincide_con_lo_que_vigila_la_puerta():
-    assert len(REQ) == 10 and ESPERADO['strict'] is False
+    assert len(REQ) == 7 and ESPERADO['strict'] is False
 
 
 def test_verde_al_dia_y_clean_se_fusiona_con_la_cabeza_validada():
@@ -44,12 +44,12 @@ def test_verde_al_dia_y_clean_se_fusiona_con_la_cabeza_validada():
 
 
 def test_por_detras_de_main_se_actualiza_antes_de_esperar_checks():
-    pendiente = [c for c in VERDE if c['name'] != 'lighthouse']
+    pendiente = [c for c in VERDE if c['name'] != 'content-indexes (general)']
     assert acciones([pr(1, behind=3, statusCheckRollup=pendiente)]) == [('actualizar', 1)]
 
 
 def test_checks_pendientes_esperan():
-    pendiente = [c for c in VERDE if c['name'] != 'lighthouse']
+    pendiente = [c for c in VERDE if c['name'] != 'content-indexes (general)']
     assert acciones([pr(1, statusCheckRollup=pendiente)]) == [('esperar', 1)]
 
 
@@ -63,13 +63,50 @@ def test_estado_sin_calcular_o_api_sin_behind_nunca_cuenta_como_exito():
 
 
 def test_rojo_o_cancelado_se_aparta_y_se_pasa_a_la_siguiente():
-    roja = [dict(c, conclusion='CANCELLED') if c['name'] == 'lighthouse' else c for c in VERDE]
+    roja = [dict(c, conclusion='CANCELLED') if c['name'] == 'content-indexes (general)' else c for c in VERDE]
     assert acciones([pr(1, statusCheckRollup=roja), pr(2)]) == [('apartar', 1), ('fusionar', 2)]
 
 
-def test_rojo_se_aparta_aunque_vaya_por_detras():
+def test_rojo_sobre_base_vieja_se_actualiza_y_detiene_el_avance():
     roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
-    assert acciones([pr(1, behind=5, statusCheckRollup=roja)]) == [('apartar', 1)]
+    [a] = decidir([pr(1, behind=5, statusCheckRollup=roja), pr(2)])
+    assert a['accion'] == 'actualizar'
+    assert a['motivo'] == 'rojo sobre base vieja: revalidar'
+    assert a['sha'] == 'sha1'
+
+
+def test_rojo_real_se_aparta_en_la_siguiente_pasada_al_dia():
+    roja = [dict(c, conclusion='FAILURE') if c['name'] == 'Required merge gate' else c for c in VERDE]
+    assert acciones([pr(1, behind=0, statusCheckRollup=roja), pr(2)]) == [('apartar', 1), ('fusionar', 2)]
+
+
+def test_ruleset_efectivo_excluye_desactivados_y_otras_ramas(monkeypatch):
+    from types import SimpleNamespace
+
+    def regla(contexto, strict=False):
+        return {'type': 'required_status_checks', 'parameters': {
+            'required_status_checks': [{'context': contexto}],
+            'strict_required_status_checks_policy': strict}}
+
+    # El endpoint antiguo enumera también reglas desactivadas y de otras ramas.
+    respuestas = {
+        f'repos/{mc.REPO}/rulesets': [
+            {'id': 1, 'enforcement': 'active'}, {'id': 2, 'enforcement': 'disabled'},
+            {'id': 3, 'enforcement': 'active'}],
+        f'repos/{mc.REPO}/rulesets/1': {'rules': [regla('vigente')]},
+        f'repos/{mc.REPO}/rulesets/2': {'rules': [regla('desactivado', True)]},
+        f'repos/{mc.REPO}/rulesets/3': {'rules': [regla('otra-rama', True)]},
+        f'repos/{mc.REPO}/rules/branches/main': [
+            {'type': 'deletion'}, regla('vigente'), regla('otro-vigente', True)]}
+    llamadas = []
+
+    def gh(*args):
+        llamadas.append(args)
+        return SimpleNamespace(stdout=json.dumps(respuestas[args[1]]))
+
+    monkeypatch.setattr(mc.cola, 'gh', gh)
+    assert mc.leer_ruleset() == {'checks': {'vigente', 'otro-vigente'}, 'strict': True}
+    assert llamadas == [('api', f'repos/{mc.REPO}/rules/branches/main')]
 
 
 def test_conflicto_se_aparta():
@@ -100,7 +137,7 @@ def test_auto_merge_cuenta_solo_en_sombra():
 
 def test_ci08_ruleset_cambiado_detiene_sin_fusionar():
     assert acciones([pr(1)], ruleset={'checks': REQ | {'nuevo'}, 'strict': False}) == [('detenido', None)]
-    assert acciones([pr(1)], ruleset={'checks': REQ - {'lighthouse'}, 'strict': False}) == [('detenido', None)]
+    assert acciones([pr(1)], ruleset={'checks': REQ - {'content-indexes (general)'}, 'strict': False}) == [('detenido', None)]
     assert acciones([pr(1)], ruleset={'checks': set(REQ), 'strict': True}) == [('detenido', None)]
 
 

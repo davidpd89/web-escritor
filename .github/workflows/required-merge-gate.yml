@@ -28,14 +28,29 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: read
+      pull-requests: read
     outputs:
       catalogue_mode: ${{ steps.catalogo.outputs.catalogue_mode }}
     steps:
+      # Estado VIVO de la PR, no el payload del evento: el push (draft=true) y `gh pr ready` van en el mismo grupo de
+      # concurrency, la ejecución del push cancela la de ready_for_review y su payload ya estaba viejo (#2412, 17/12).
       - name: Borrador sin CI pesada
-        if: github.event_name == 'pull_request' && github.event.pull_request.draft
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          DRAFT_PAYLOAD: ${{ github.event.pull_request.draft }}
         run: |
-          echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
-          exit 1
+          if borrador=$(gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}" --jq .draft) && [[ "$borrador" == true || "$borrador" == false ]]; then
+            echo "Estado vivo de la PR: draft=${borrador} (payload del evento: draft=${DRAFT_PAYLOAD})"
+          else
+            borrador="$DRAFT_PAYLOAD"
+            echo "::warning::La API no devolvió el estado vivo de la PR; uso el payload del evento: draft=${borrador}"
+          fi
+          if [[ "$borrador" == true ]]; then
+            echo 'PR en borrador: la CI pesada espera a `gh pr ready` (ADR 0008 F2). Este check falla a propósito para que nada se fusione sin ella.'
+            exit 1
+          fi
 
       - name: Checkout
         uses: actions/checkout@v7
@@ -49,6 +64,9 @@ jobs:
             /tests/test_requirements_lock.py
             /.github/workflows/
             /.github/dependabot.yml
+            /config/checks-requeridos.json
+            /config/ruleset-esperado.json
+            /config/pulso.json
 
       # ¿Toca la PR la página del catálogo? none / data / full para el job catalogo-humo (09/12).
       - name: Modo del humo del catálogo
@@ -61,6 +79,19 @@ jobs:
       # (#1882, CI-021). Aquí falla en segundos y sin esos jobs; el segador no lo relanza: mira solo el paso de abajo.
       - name: Check lockfile consistency
         run: python3 tests/test_requirements_lock.py
+
+      # ADR 0009: la arquitectura de CI (qué es obligatorio, qué corre en la PR, qué tras fusionar) la fija
+      # config/checks-requeridos.json. Se evalúa con el test de main contra los ficheros de la PR: un cambio no puede
+      # aflojar a la vez la política y su test. Mientras main no lo tenga, el contrato corre solo en los contratos Python.
+      - name: Arquitectura de CI (test de main)
+        run: |
+          git fetch --no-tags --depth=1 origin main
+          if git show origin/main:tests/test_ci_arquitectura.py > "$RUNNER_TEMP/test_ci_arquitectura.py"; then
+            python3 -m pip install --quiet --only-binary :all: --require-hashes --requirement scripts/requirements.txt
+            CI_ARQ_ROOT="$PWD" python3 "$RUNNER_TEMP/test_ci_arquitectura.py"
+          else
+            echo "main aún no tiene tests/test_ci_arquitectura.py: se omite"
+          fi
 
   # Orden de los contratos (10/12): tests/contratos-lentos.txt reparte los tres trozos y llevaba desfasado desde el
   # 05/12 porque nadie lo regeneraba; el trozo 1/3 cargaba con los dos más lentos (~22 min frente a ~12). Este job lo

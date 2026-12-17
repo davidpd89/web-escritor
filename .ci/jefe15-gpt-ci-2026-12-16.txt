@@ -1,0 +1,2493 @@
+ChatGPT dijo:
+Auditoría de CI/CD: reducir el tiempo de fusión sin degradar main
+
+Fecha de revisión: 16 de diciembre de 2026.
+
+Tu propuesta tiene una dirección correcta, pero cambiaría tres elementos fundamentales: mantendría una comprobación reducida de reflow y accesibilidad antes de fusionar, evitaría que el reparador automático sustituyese al control de estabilidad de main y diseñaría el controlador de fusión para no provocar nuevas ejecuciones innecesarias de CI.
+
+El problema principal de tu infraestructura no parece ser la velocidad individual de los tests, sino la combinación de concurrencia, amplitud de las matrices, commits invalidados y competencia por los runners.
+
+1. Qué dicen realmente tus cifras
+Consumo estimado en 45 días
+178.000 min
+2.967 horas de runner
+Consumo de los checks que moverías
+50,8 %
+Antes de añadir su ejecución en main
+Puertas canceladas por push
+39,6 %
+1.256 de 3.174 ejecuciones
+Fallos adicionales de checks trasladados
+44
+Observaciones, no necesariamente commits únicos
+
+Distribución del consumo de runners
+
+Reflow sitewide
+
+71.500 min · 40.2 %
+
+Puerta
+
+61.000 min · 34.3 %
+
+Content-indexes
+
+25.000 min · 14.0 %
+
+Pa11y
+
+15.600 min · 8.8 %
+
+Lighthouse
+
+3400 min · 1.9 %
+
+Regresión visual
+
+1500 min · 0.8 %
+
+Trasladar a main
+Mantener en PR
+
+Tu propuesta retiraría del camino crítico de las PR unos 90.500 minutos de runner cada 45 días, equivalentes a 1.508 horas. No es el ahorro neto final, porque parte de ese trabajo se ejecutaría posteriormente en main.
+
+La siguiente tabla muestra qué comprobaciones aportan más detecciones adicionales en relación con su coste histórico.
+
+Check
+
+	
+
+Minutos de runner
+
+	
+
+Rojos no vistos por la puerta
+
+	
+
+Minutos por rojo adicional
+
+
+
+
+Regresión visual
+
+	
+
+1.500
+
+	
+
+16
+
+	
+
+94
+
+
+
+
+Content-indexes
+
+	
+
+25.000
+
+	
+
+35
+
+	
+
+714
+
+
+
+
+Pa11y
+
+	
+
+15.600
+
+	
+
+11
+
+	
+
+1.418
+
+
+
+
+Reflow sitewide
+
+	
+
+71.500
+
+	
+
+32
+
+	
+
+2.234
+
+
+
+
+Lighthouse
+
+	
+
+3.400
+
+	
+
+1
+
+	
+
+3.400
+
+Esta es una aproximación al rendimiento marginal de cada check respecto a la puerta y los marcadores. No mide todavía la gravedad de los fallos ni el solapamiento entre checks.
+
+De aquí salen cuatro conclusiones:
+
+Regresión visual: es tu comprobación más rentable. No la retiraría de las PR.
+
+Content-indexes: debe seguir bloqueando la fusión. Detecta demasiadas incidencias adicionales.
+
+Lighthouse: es el candidato más claro para trasladar íntegramente a post-merge.
+
+Reflow: es tu mayor oportunidad de ahorro, pero también el traslado con mayor riesgo de introducir regresiones.
+
+Hay otro dato importante: repartidos entre los 45 días completos, los 178.000 minutos representan una ocupación media equivalente a solo 2,75 runners de los 20 disponibles. Eso apunta a saturación por ráfagas, concentración horaria, otros workflows concurrentes o una combinación de las tres. No a una insuficiencia permanente de capacidad.
+
+Y tu objetivo p50 ≤ 30 minutos tiene un obstáculo previo: la puerta actual ya consume 30 minutos de mediana por sí sola. Retirar checks secundarios no garantiza alcanzar ese SLO.
+
+2. Qué hacen proyectos reales de gran tamaño
+
+La investigación no confirma que exista una práctica generalizada consistente en trasladar todas las comprobaciones visuales, de rendimiento y accesibilidad a después de la fusión. Hay proyectos importantes que hacen precisamente lo contrario.
+
+Estas son las referencias que considero relevantes. Cuando una fuente no muestra fecha de actualización, indico la fecha de consulta: 16/12/2026.
+
+Proyecto
+
+	
+
+Estrategia comprobada
+
+	
+
+Fuente
+
+
+
+
+Docusaurus (Meta)
+
+	
+
+Lighthouse y regresión visual mediante Argos en PR.
+
+	
+
+GitHub Actions · ejecuciones del 16/11/2026
+
+
+
+
+MDN Content
+
+	
+
+Build, diferencias de contenido, lint y comprobaciones de PR.
+
+	
+
+GitHub Actions · ejecuciones del 14/12/2026
+
+
+
+
+Kubernetes
+
+	
+
+Infraestructura Prow, presubmits, postsubmits y comprobaciones periódicas; fusión coordinada mediante Tide.
+
+	
+
+test-infra · consulta 16/12/2026
+
+
+
+
+University of California OSPO
+
+	
+
+Build estático, enlaces y Pa11y CI antes de fusionar. Despliegue en main.
+
+	
+
+Workflow pr.yml · consulta 16/12/2026
+
+
+
+
+Microsoft Omnichannel Chat Widget
+
+	
+
+Escaneo ampliado de accesibilidad nocturno y manual, sin bloquear la fusión.
+
+	
+
+Documentación de accesibilidad · consulta 16/12/2026
+
+Docusaurus: mantener las comprobaciones visuales en PR
+
+Repositorios y configuración:
+
+Repositorio meta/docusaurus
+
+Workflow Argos CI
+
+Historial de GitHub Actions
+
+El historial público muestra ejecuciones de Lighthouse Report y Argos CI asociadas a la PR #13065. Esto confirma su ejecución pre-merge, aunque no permite afirmar que todos esos checks sean obligatorios en la protección de rama. 
+GitHub
++1
+
+Aplicación a tu web: conservar regresión visual es coherente con este enfoque y, además, está especialmente justificado por tus datos: representa únicamente el 0,84 % del consumo total y encuentra 16 fallos adicionales.
+
+MDN: build y diferencias de contenido
+
+Repositorio mdn/content
+
+Ejecuciones de sus workflows
+
+Guía de contribución
+
+El 14 de diciembre de 2026 aparecen, entre otras, estas ejecuciones:
+
+PR
+
+	
+
+Comprobación
+
+	
+
+Duración
+
+
+
+
+#47035
+
+	
+
+Build Content and Diff
+
+	
+
+1 min 31 s
+
+
+
+
+#47035
+
+	
+
+PR Test
+
+	
+
+28 s
+
+
+
+
+#47035
+
+	
+
+PR checks
+
+	
+
+52 s
+
+
+
+
+#47036
+
+	
+
+Build Content and Diff
+
+	
+
+1 min 49 s
+
+
+
+
+#47036
+
+	
+
+PR Test
+
+	
+
+41 s
+
+No son directamente comparables con tu build, pero ilustran una estrategia útil: producir evidencia de las diferencias generadas por cada modificación, en lugar de tratar todo cambio como una alteración indistinguible del sitio completo. 
+GitHub
+
+Microsoft: accesibilidad ampliada fuera de la puerta
+
+La documentación de microsoft/omnichannel-chat-widget identifica un workflow denominado accessibility-scan.yml, que ejecuta axe y Accessibility Insights sobre Storybook en una pasada nocturna o manual y conserva los informes como artefactos.
+
+Es explícitamente no bloqueante. 
+GitHub
+
+Es el precedente más próximo a la división de responsabilidades que recomendaría para Pa11y, aunque se trata de una biblioteca de componentes, no de un catálogo estático de 20.000 páginas.
+
+Lighthouse CI: no necesita rastrear todo el sitio
+
+La documentación oficial de Google permite seleccionar un subconjunto de URLs o páginas HTML en la configuración de Lighthouse CI.
+
+Configuración oficial de Lighthouse CI
+
+Guía de integración continua
+
+Consulta: 16/12/2026. 
+GitHub
++1
+
+En tu caso, con un único fallo adicional en 2.746 ejecuciones, trasladaría Lighthouse íntegramente a main. No necesitas mantenerlo obligatorio por el mero hecho de que otros proyectos lo hagan.
+
+Límite de la investigación: no he encontrado evidencia primaria suficiente para atribuir a Astro Docs, web.dev, GOV.UK o WebKit un traslado específico de Lighthouse, Pa11y y reflow a post-merge. Tampoco he verificado un precedente de un catálogo estático equivalente al tuyo que retire conjuntamente esas tres comprobaciones. No utilizaría esos nombres para justificar una decisión que tus propios datos permiten analizar mejor.
+
+3. Trunk-based development: fix-forward frente a revert
+Qué hacen Chromium, Mozilla, Rust y Kubernetes
+
+Proyecto
+
+	
+
+Modelo
+
+	
+
+Reacción ante fallos
+
+
+
+
+Chromium
+
+	
+
+Commit Queue y responsables de estabilidad (sheriffs)
+
+	
+
+Localizar el cambio, corregirlo o revertirlo; cerrar el árbol si procede.
+
+
+
+
+Mozilla
+
+	
+
+Autoland como rama de integración
+
+	
+
+Backout de cambios problemáticos y cierre temporal del árbol.
+
+
+
+
+Rust
+
+	
+
+Bors, con pruebas sobre el resultado de integrar la PR
+
+	
+
+No incorpora el candidato si falla la comprobación previa.
+
+
+
+
+Kubernetes
+
+	
+
+Tide, con agrupación de PR y retests
+
+	
+
+Valida cambios individuales o lotes antes de fusionarlos.
+
+Chromium / Google. La documentación de Chromium OS contempla solicitar el revert cuando la corrección de un build roto tarda más de 5–10 minutos. No plantea mantener indefinidamente una rama rota mientras alguien prepara una solución.
+
+Fuentes, consultadas el 16/12/2026:
+
+Chromium OS — Sheriff FAQ.
+
+Chromium — Tree Sheriffs.
+
+Google SRE — Canarying Releases, publicado originalmente en 2018.
+
+Sheriff FAQ: Chromium OS
++2
+
+Mozilla. Autoland permite integrar cambios y detectar regresiones antes de trasladarlos a la rama principal correspondiente. Los sheriffs pueden revertir los cambios implicados y cerrar temporalmente el árbol.
+
+Mozilla — Tree Rules/Integration.
+
+Firefox — Tree Closures.
+
+Mozilla — Deciding To Close A Tree.
+
+Consulta: 16/12/2026. 
+MozillaWiki
++2
+
+Rust. Hay una novedad importante en 2026: Rust terminó la migración desde Homu a su nueva implementación de Bors, escrita en Rust. Esta crea un candidato integrado con la última versión de la rama base, ejecuta CI y decide si puede incorporarlo.
+
+Anuncio oficial del 13/01/2026.
+
+Repositorio rust-lang/bors.
+
+Diseño interno del controlador.
+
+Cola de fusión en funcionamiento.
+
+Inside Rust Blog
++1
+
+Kubernetes. Tide comprueba la integración con la base actual y agrupa PR cuando resulta posible. El procesamiento por lotes evita repetir toda la validación después de cada fusión individual.
+
+Tide — Documentación oficial.
+
+Configuración real de Kubernetes.
+
+Estado público de Tide.
+
+Consulta: 16/12/2026. 
+Prow
++2
+
+Qué política implantaría en tu repositorio
+
+No equipararía un fallo de Lighthouse con la desaparición de miles de fichas del catálogo.
+
+Incidencia
+
+	
+
+Actuación
+
+	
+
+¿Bloquear fusiones ordinarias?
+
+
+
+
+Build roto
+
+	
+
+Revert prioritario
+
+	
+
+Sí
+
+
+
+
+Pérdida masiva de páginas
+
+	
+
+Revert prioritario
+
+	
+
+Sí
+
+
+
+
+Índices corruptos
+
+	
+
+Revert o reparación inmediata
+
+	
+
+Sí
+
+
+
+
+Reflow que inutiliza la navegación móvil
+
+	
+
+Revert o reparación inmediata
+
+	
+
+Sí
+
+
+
+
+Reflow aislado en una ficha
+
+	
+
+Fix-forward
+
+	
+
+No, normalmente
+
+
+
+
+Pa11y: regresión generalizada
+
+	
+
+Reparación prioritaria
+
+	
+
+Según gravedad
+
+
+
+
+Pa11y: error localizado
+
+	
+
+Issue y reparación
+
+	
+
+No
+
+
+
+
+Lighthouse: descenso de puntuación
+
+	
+
+Issue tras confirmar la regresión
+
+	
+
+No
+
+
+
+
+Timeout o error de infraestructura
+
+	
+
+Reintento controlado
+
+	
+
+No revertir
+
+El criterio es el impacto real, no el nombre del workflow.
+
+Cuándo automatizar el revert
+
+Exigiría simultáneamente:
+
+Fallo funcional, determinista y reproducible.
+
+Identificación del commit responsable.
+
+Existencia de una versión anterior comprobada.
+
+Revert sin conflictos ni dependencias posteriores incompatibles.
+
+Validación satisfactoria del candidato de revert.
+
+Comprobación de que la rama no ha cambiado desde que se tomó la decisión.
+
+Protección contra bucles de revert y reparación.
+
+Si falla cualquiera de estas condiciones, el controlador debe suspender la fusión ordinaria y abrir una incidencia, no deshacer indiscriminadamente el último commit.
+
+Árbol de decisión para main
+
+En una web estática tienes una ventaja considerable: puedes separar la recuperación de producción de la recuperación de Git.
+
+Si una versión publicada resulta defectuosa, puedes volver a publicar el último artefacto validado mientras el reparador prepara una corrección. No necesitas esperar a que una nueva PR de reparación complete toda la CI para recuperar el servicio.
+
+4. Pruebas por impacto: ¿merecen la pena?
+
+No invertiría ahora en filtros por rutas complejos. Sí invertiría en selección de pruebas basada en el resultado generado.
+
+Nx utiliza un grafo de dependencias para identificar qué tareas quedan afectadas por un cambio. Bazel construye un grafo de acciones e identifica sus entradas y salidas para evitar repetir trabajo.
+
+Fuentes oficiales, consultadas el 16/12/2026:
+
+Nx — Run Only Tasks Affected by a PR.
+
+Nx — Inputs and Named Inputs.
+
+Bazel — Remote Caching.
+
+Nx
++2
+
+El inconveniente de aplicar directamente este enfoque a tu sitio es que un único generador compartido puede convertir todo el catálogo en una única unidad afectada.
+
+Variante A: filtrado por rutas
+Texto sin formato
+README.md                  → checks documentales
+datos/libros/*.json        → catálogo e índices
+scripts/build/**           → sitewide
+src/components/**          → sitewide
+src/layouts/**             → sitewide
+src/styles/**              → sitewide
+
+Es sencillo, pero tus propios datos indican que gran parte de los cambios relevantes acabarían clasificados como sitewide.
+
+Variante B: impacto sobre el HTML generado — recomendada
+
+Durante el build, genera un manifiesto con información como esta:
+
+JSON
+{
+  "/recomendaciones/libro-ejemplo/": {
+    "template": "ficha-libro",
+    "html_sha256": "...",
+    "css_sha256": "...",
+    "js_sha256": "...",
+    "layout_signature": "ficha-libro-larga",
+    "dependencies": [
+      "layout-principal",
+      "tarjeta-libro",
+      "barra-compra"
+    ]
+  }
+}
+
+Compara el manifiesto con el del último build válido.
+
+Cambio detectado
+
+	
+
+Pruebas que ejecutaría
+
+
+
+
+Texto en una ficha
+
+	
+
+Ficha modificada y muestra de su plantilla
+
+
+
+
+CSS compartido
+
+	
+
+Todas las familias de plantillas
+
+
+
+
+Componente de tarjeta
+
+	
+
+Fichas y listados que lo utilizan
+
+
+
+
+Generador de índices
+
+	
+
+Content-indexes completo
+
+
+
+
+Nueva plantilla
+
+	
+
+Todas las variantes relevantes de esa plantilla
+
+
+
+
+Dependencias o impacto desconocido
+
+	
+
+Modo conservador ampliado
+
+No basta con comparar el hash del HTML: un cambio en el CSS o JavaScript compartido puede romper una página cuyo HTML permanece idéntico.
+
+Muestra de reflow y Pa11y para la PR
+
+Empezaría con una muestra fija de 24–40 páginas, ajustada después de analizar tus fallos históricos.
+
+Familia
+
+	
+
+URLs orientativas
+
+
+
+
+Portada y páginas principales
+
+	
+
+3
+
+
+
+
+Fichas de libro
+
+	
+
+8
+
+
+
+
+Listados y paginación
+
+	
+
+5
+
+
+
+
+Fichas de autor
+
+	
+
+4
+
+
+
+
+Editoriales y colecciones
+
+	
+
+4
+
+
+
+
+Géneros y filtros
+
+	
+
+4
+
+
+
+
+Casos extremos
+
+	
+
+6
+
+
+
+
+Total inicial
+
+	
+
+34
+
+Los casos extremos son más importantes que una selección aleatoria: títulos largos, muchos metadatos, imágenes ausentes, navegación extensa, cadenas sin espacios, filtros activos y elementos fijos en móvil.
+
+Para reflow utilizaría al menos 320 y 390 píxeles de anchura. Ejecutaría Pa11y y las comprobaciones geométricas sobre un único build, con uno o dos jobs adicionales como máximo.
+
+Esto no garantiza recuperar los 43 fallos adicionales históricos de Pa11y y reflow. La eficacia real de esa muestra debe reconstruirse a partir de las URLs y selectores que fallaron en tus informes existentes.
+
+5. Caché y reutilización del build
+
+Aquí hay una oportunidad de mejora que no sacrifica cobertura.
+
+Distinguiría tres mecanismos: caché de dependencias, caché de resultados del build y artefactos compartidos entre jobs.
+
+Mecanismo
+
+	
+
+Qué almacenar
+
+	
+
+Prioridad
+
+
+
+
+Caché de dependencias
+
+	
+
+npm, pip, binarios de navegador
+
+	
+
+P0
+
+
+
+
+Artefacto compartido
+
+	
+
+dist/ y manifiesto de generación
+
+	
+
+P0
+
+
+
+
+Caché por hash
+
+	
+
+Build o etapas de generación reproducibles
+
+	
+
+P1
+
+
+
+
+Caché incremental por página
+
+	
+
+Resultados parciales del generador
+
+	
+
+P2
+
+5.1. Generar el sitio una sola vez
+
+La arquitectura que utilizaría es esta:
+
+GitHub documenta expresamente este patrón con needs, upload-artifact y download-artifact. Sus acciones permiten compartir archivos incluso entre ejecuciones distintas identificando el run-id.
+
+Fuentes, consultadas el 16/12/2026:
+
+GitHub — Store and share data with workflow artifacts.
+
+actions/upload-artifact.
+
+actions/download-artifact.
+
+GitHub Enterprise Cloud Docs
++2
+
+Ejemplo de estructura de workflow:
+
+YAML
+name: PR gate
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+concurrency:
+  group: pr-gate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build
+        run: ./scripts/ci/build.sh
+
+      - name: Package
+        run: |
+          tar -cf - dist/ | zstd -T0 -3 > dist.tar.zst
+          sha256sum dist.tar.zst > dist.sha256
+          git rev-parse HEAD > build-commit.txt
+          git rev-parse 'HEAD^{tree}' > build-tree.txt
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            dist.tar.zst
+            dist.sha256
+            build-commit.txt
+            build-tree.txt
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
+
+  browser-tests:
+    needs: build
+    runs-on: ubuntu-latest
+
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        suite: [visual, reflow-smoke, pa11y-smoke]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: site-${{ github.sha }}-${{ github.run_attempt }}
+
+      - name: Verify and extract
+        run: |
+          sha256sum -c dist.sha256
+          test "$(cat build-commit.txt)" = "$(git rev-parse HEAD)"
+          zstd -dc dist.tar.zst | tar -xf -
+
+      - name: Test
+        run: ./scripts/ci/test-${{ matrix.suite }}.sh
+
+El empaquetado con tar y zstd es una opción que probaría frente a subir los 20.000 ficheros individualmente. Al estar ya comprimido el archivo, se evita una segunda compresión mediante compression-level: 0.
+
+Si solo falla un consumidor y se reejecuta ese job sin repetir el build, conviene identificar el artefacto mediante el ID producido por el job de build, en lugar de depender exclusivamente de run_attempt.
+
+Verificación: las acciones, versiones principales indicadas y sus parámetros están documentados públicamente. Los scripts ./scripts/ci/… son interfaces propuestas; no he comprobado que existan en tu repositorio ni he ejecutado este YAML contra él.
+
+5.2. Caché del build por hash
+
+No utilizaría el SHA del commit como única clave de caché. Dos commits diferentes pueden producir exactamente el mismo sitio.
+
+Para comenzar de manera conservadora, usaría el hash del árbol completo, las versiones de herramientas y la configuración externa del build.
+
+YAML
+- name: Compute build key
+  id: build-key
+  env:
+    BUILD_VARIANT: production
+    BUILD_ENV_FINGERPRINT: ${{ vars.BUILD_ENV_FINGERPRINT }}
+  run: |
+    {
+      git rev-parse 'HEAD^{tree}'
+      python --version
+      node --version
+      printf '%s\n' "$BUILD_VARIANT"
+      printf '%s\n' "$BUILD_ENV_FINGERPRINT"
+      printf '%s\n' "build-schema-v1"
+    } | sha256sum | cut -d' ' -f1 |
+      sed 's/^/key=/' >> "$GITHUB_OUTPUT"
+
+- name: Restore build
+  id: build-cache
+  uses: actions/cache@v6
+  with:
+    path: dist/
+    key: site-${{ runner.os }}-${{ runner.arch }}-${{ steps.build-key.outputs.key }}
+
+- name: Build on cache miss
+  if: steps.build-cache.outputs.cache-hit != 'true'
+  run: |
+    rm -rf dist/
+    ./scripts/ci/build.sh
+
+Después incorporaría una clave más selectiva que excluya archivos demostrablemente ajenos a la generación.
+
+También añadiría al hash las versiones de datos externos, la configuración, los lockfiles y cualquier fecha de referencia que altere el contenido. Esto último importa especialmente si el catálogo genera novedades, próximos lanzamientos o información dependiente del día actual.
+
+5.3. El problema de la caché entre PR y main
+
+La documentación de GitHub confirma que una caché creada durante pull_request queda asociada a la referencia de integración de esa PR. No puedes asumir que main recuperará automáticamente esa misma caché.
+
+Fuente: GitHub — Dependency caching reference, consulta 16/12/2026. 
+GitHub Docs
+
+Por eso utilizaría:
+
+Artefactos: reutilización del build de una ejecución concreta.
+
+Caché de Actions: dependencias y resultados dentro de los ámbitos compatibles.
+
+Manifiesto de contenido: verificación de equivalencia entre el árbol probado y el árbol fusionado.
+
+Almacenamiento direccionado por contenido: segunda fase, si el ahorro potencial justifica desarrollarlo.
+
+Si el árbol de Git fusionado coincide con el árbol utilizado para generar el artefacto, y las entradas externas y herramientas también coinciden, puedes reutilizarlo sin exigir que el SHA del commit sea idéntico. Esto es especialmente útil con squash merge.
+
+5.4. ¿Cuánto compensa?
+Simulador de reutilización del build
+Valores iniciales hipotéticos. Sustitúyelos por los tiempos de tus logs.
+Build completo (min)
+Descarga y extracción (min)
+Empaquetado y subida (min)
+Ejecuciones en 45 días
+Jobs adicionales que necesitan el sitio
+
+5
+
+Reconstrucciones independientes
+
+36.0 min
+
+Build único y distribución
+
+14.5 min
+
+Ahorro estimado en 45 días
+717 h
+Variación
+59.7 %
+
+El cálculo mide consumo de runner, no duración de una PR. Un build único introduce una dependencia común, por lo que también hay que medir cuánto retrasa el comienzo de los consumidores.
+
+6. Merge queue sin organización de GitHub: alternativas reales en 2026
+
+He confirmado que tu diagnóstico sobre la cola nativa sigue siendo correcto. GitHub continúa ofreciendo Merge Queue para repositorios públicos pertenecientes a organizaciones y determinados repositorios privados de organizaciones.
+
+Fuente: GitHub — Managing a merge queue, consultada el 16/12/2026. 
+GitHub Docs
+
+No obstante, hay alternativas.
+
+Solución
+
+	
+
+Estado comprobado en 2026
+
+	
+
+Cuenta personal
+
+	
+
+Mi valoración para tu caso
+
+
+
+
+Kodiak
+
+	
+
+Código público, documentación y servicio disponibles
+
+	
+
+Confirmada; gratuito para uso personal
+
+	
+
+Primera opción externa
+
+
+
+
+Mergify
+
+	
+
+Producto activo, documentación actualizada en diciembre
+
+	
+
+Instalación personal concreta sin verificar
+
+	
+
+Interesante para procesamiento especulativo
+
+
+
+
+Trunk Merge Queue
+
+	
+
+Producto activo
+
+	
+
+Compatibilidad personal sin verificar
+
+	
+
+Probablemente sobredimensionado
+
+
+
+
+Aviator MergeQueue
+
+	
+
+Producto y documentación disponibles
+
+	
+
+Compatibilidad personal sin verificar
+
+	
+
+Alternativa secundaria
+
+
+
+
+bors-ng
+
+	
+
+Desarrollo de nuevas funcionalidades abandonado
+
+	
+
+Autohospedable
+
+	
+
+Descartaría
+
+
+
+
+Rust Bors
+
+	
+
+Nueva implementación operativa desde enero de 2026
+
+	
+
+Adaptación personal sin verificar
+
+	
+
+Referencia técnica
+
+
+
+
+Kubernetes Tide
+
+	
+
+Activo y utilizado en producción
+
+	
+
+Requiere infraestructura propia
+
+	
+
+Excesivo para un repositorio
+
+
+
+
+Controlador propio
+
+	
+
+Implementable mediante API de GitHub
+
+	
+
+Sí
+
+	
+
+Primera opción si buscas control total
+
+6.1. Kodiak: el candidato que probaría primero
+
+Es el producto para el que he encontrado confirmación explícita de uso personal gratuito. Además, su documentación contempla evitar actualizaciones innecesarias de ramas y reducir el consumo de CI.
+
+chdsbd/kodiak
+
+Código abierto del controlador de fusión.
+
+Versiones publicadas · Configuración
+
+Configuración inicial propuesta en .kodiak.toml:
+
+toml
+version = 1
+
+[merge]
+automerge_label = "ready-to-merge"
+method = "squash"
+prioritize_ready_to_merge = true
+optimistic_updates = false
+
+[update]
+always = false
+
+La intención es que Kodiak:
+
+Solo procese las PR que hayas marcado.
+
+Evite actualizar permanentemente todas las ramas.
+
+No espere innecesariamente a una PR desactualizada si existe otra que puede fusionarse.
+
+Evite actualizaciones especulativas prematuras.
+
+Fuentes, consulta 16/12/2026: Kodiak Billing, Kodiak Features y Configuration Reference. 
+Kodiak
++2
+
+Instalación: https://kodiakhq.com/
+
+No he probado una instalación real en tu cuenta. Tampoco he verificado que Kodiak permita expresar toda la política de estabilidad de main que necesitas sin componentes adicionales.
+
+6.2. Mergify
+
+Mergify proporciona colas de fusión, agrupación de cambios y validación de candidatos integrados.
+
+Fuentes:
+
+Cómo configurar una merge queue, actualizado el 4 de diciembre de 2026.
+
+Producto Merge Queue.
+
+Integración con GitHub.
+
+Precios actuales.
+
+Repositorios públicos.
+
+Mergify
++2
+
+Es interesante si tus datos demuestran que la serialización simple resulta insuficiente y necesitas procesamiento por lotes o especulativo.
+
+6.3. Trunk y Aviator
+
+Ambos mantienen productos específicos de merge queue.
+
+Trunk
+
+	
+
+Aviator
+
+
+
+
+Producto y precios
+
+	
+
+Documentación MergeQueue
+
+
+
+
+Guía de merge queue
+
+	
+
+Configuración inicial
+
+
+
+
+Repositorios públicos
+
+	
+
+Configuración del controlador
+
+Consulta: 16/12/2026. 
+Trunk
++3
+
+Para estos dos servicios y Mergify, la comprobación pendiente es que el instalador permita seleccionar un repositorio perteneciente directamente a una cuenta personal y activar todas las funciones de cola necesarias. No los consideraría confirmados hasta completar esa comprobación.
+
+6.4. No confundir bors-ng con el nuevo Rust Bors
+
+Son dos proyectos diferentes.
+
+bors-ng/bors-ng: su propio repositorio anuncia que no acepta nuevas funcionalidades.
+
+rust-lang/bors: implementación nueva, operativa en Rust desde enero de 2026.
+
+GitHub
++2
+
+Utilizaría el segundo como referencia arquitectónica, pero no desplegaría toda su infraestructura para tu catálogo.
+
+7. Cómo construir tu propio controlador de fusión
+
+Tu repositorio necesita un controlador pequeño que gestione estados, no otro sistema de CI completo.
+
+Lo organizaría en cuatro componentes:
+
+Componente
+
+	
+
+Responsabilidad
+
+
+
+
+merge-controller
+
+	
+
+Seleccionar y fusionar PR preparadas
+
+
+
+
+main-health
+
+	
+
+Registrar qué commits han sido comprobados
+
+
+
+
+failure-triage
+
+	
+
+Clasificar y atribuir regresiones
+
+
+
+
+repair-controller
+
+	
+
+Preparar reparaciones o reverts
+
+7.1. Máquina de estados
+
+La cola no debe representarse mediante una acumulación de ejecuciones de GitHub Actions pendientes. Las etiquetas y el estado de las PR constituyen la cola persistente; el controlador solo consulta y procesa su contenido.
+
+7.2. Operaciones de GitHub verificadas
+
+La API REST permite actualizar una PR comprobando su SHA y fusionarla indicando el commit esperado.
+
+Documentación: GitHub REST API — Pull requests, consulta 16/12/2026. 
+GitHub Docs
+
+Ejemplos de las llamadas que utilizaría el controlador:
+
+Bash
+# Consultar una PR
+gh api repos/OWNER/REPO/pulls/123
+Bash
+# Actualizar exclusivamente la PR seleccionada
+gh api \
+  --method PUT \
+  repos/OWNER/REPO/pulls/123/update-branch \
+  -f expected_head_sha="$HEAD_SHA"
+Bash
+# Fusionar únicamente el head comprobado
+gh api \
+  --method PUT \
+  repos/OWNER/REPO/pulls/123/merge \
+  -f sha="$HEAD_SHA" \
+  -f merge_method="squash"
+
+La protección estricta debe seguir vigente y el controlador no debe saltársela. El parámetro sha protege frente a cambios del head de la PR; la comprobación estricta de GitHub protege frente a una base desactualizada.
+
+Fuente: GitHub — About protected branches. 
+GitHub Docs
+
+7.3. Un detalle importante: GITHUB_TOKEN
+
+Si el controlador fusiona cambios utilizando el GITHUB_TOKEN del propio workflow, el push resultante no desencadena automáticamente otros workflows de push.
+
+Eso puede dejar sin ejecutar precisamente tus nuevas comprobaciones de main.
+
+Utilizaría un token de instalación de GitHub App o un token personal apropiado para el controlador, o un mecanismo explícito de dispatch.
+
+Fuente: GitHub — Triggering a workflow, consultada el 16/12/2026. 
+GitHub Docs
+
+7.4. Workflow post-merge coalescente
+
+Tu propuesta de mantener un proceso activo y únicamente otro pendiente es válida. GitHub documenta este comportamiento de concurrencia.
+
+YAML
+name: Main extended quality
+
+on:
+  push:
+    branches: [main]
+
+  schedule:
+    - cron: "23 2 * * *"
+
+  workflow_dispatch:
+
+concurrency:
+  group: main-extended-quality
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Record audited commit
+        run: |
+          git rev-parse HEAD > audited-sha.txt
+
+      - name: Extended audit
+        run: ./scripts/ci/main-extended-quality.sh
+
+Fuentes oficiales:
+
+Control workflow concurrency.
+
+Workflow syntax.
+
+Consulta: 16/12/2026. 
+GitHub Docs
++1
+
+GitHub también documenta actualmente la posibilidad de ampliar la cola de concurrencia mediante queue. No la utilizaría aquí: conservar una sola ejecución pendiente es precisamente tu objetivo.
+
+Sin embargo, existen tres problemas importantes:
+
+Primero: coalescer no equivale a comprobar cada commit. Un fallo introducido por A y corregido por C puede no detectarse nunca si solo se examina C.
+
+Segundo: no existe garantía de orden FIFO por SHA. Si quieres auditar estrictamente el último estado al comenzar un trabajo, debes resolver explícitamente el tip de main, registrar ese SHA y utilizarlo como referencia de todos los resultados.
+
+Tercero: si un fallo pertenece a un commit que ya no es el último de main, no debes revertirlo automáticamente sin verificar si sigue presente.
+
+Para solucionarlo, persistiría un registro semejante a este:
+
+JSON
+{
+  "latest_main_sha": "...",
+  "last_audited_sha": "...",
+  "last_critical_green_sha": "...",
+  "last_deployed_sha": "...",
+  "critical_health": "green",
+  "extended_health": "pending",
+  "merge_paused": false
+}
+
+Separaría además la auditoría nocturna exhaustiva de la post-merge. Compartirían los scripts y resultados reutilizables, pero tendría en cuenta que una nocturna pendiente puede ser desplazada por un push si ambas comparten el mismo grupo de concurrencia.
+
+8. Dónde se equivoca tu plan
+
+Estos son los problemas que considero más relevantes, ordenados por prioridad.
+
+Prioridad
+
+	
+
+Problema
+
+	
+
+Corrección
+
+
+
+
+P0
+
+	
+
+La puerta ya tarda 30/107 minutos
+
+	
+
+Optimizar su camino crítico
+
+
+
+
+P0
+
+	
+
+Retirar todo reflow permite regresiones funcionales
+
+	
+
+Mantener reflow smoke
+
+
+
+
+P0
+
+	
+
+El reparador puede acumular fallos en main
+
+	
+
+Pausa selectiva ante incidentes críticos
+
+
+
+
+P0
+
+	
+
+Strict puede multiplicar las actualizaciones
+
+	
+
+Actualizar únicamente la PR elegida
+
+
+
+
+P0
+
+	
+
+Una auditoría coalescente dificulta atribuir fallos
+
+	
+
+Registrar último verde y rango sospechoso
+
+
+
+
+P1
+
+	
+
+Los jobs de main competirán con las PR
+
+	
+
+Limitar el paralelismo post-merge
+
+
+
+
+P1
+
+	
+
+Repetir pushes durante CI desperdicia capacidad
+
+	
+
+Agrupar cambios y reducir ejecuciones obsoletas
+
+
+
+
+P1
+
+	
+
+Demasiados shards generan demasiadas asignaciones
+
+	
+
+Simular matrices más pequeñas
+
+
+
+
+P1
+
+	
+
+Un rojo no implica necesariamente un defecto funcional
+
+	
+
+Clasificar por impacto y reproducibilidad
+
+
+
+
+P2
+
+	
+
+Desarrollar un sistema affected completo puede ser costoso
+
+	
+
+Empezar por plantillas y manifiestos
+
+Error 1. Strict más una cola serial puede empeorar el tiempo de fusión
+
+Supongamos que diez PR están listas y que cada una necesita 20 minutos de validación tras actualizarse a la última versión de main.
+
+Con una cola estrictamente serial, la última PR podría esperar más de tres horas, incluso sin problemas de runners.
+
+Simulación de una ráfaga de PR
+PR preparadas simultáneamente
+
+10
+
+Validación por candidato (min)
+
+20
+
+PR por lote
+
+1
+
+Tiempo p50
+100 min
+Tiempo p90
+180 min
+Última PR fusionada
+200 min
+Capacidad teórica
+3.0 PR/h
+
+PR 1
+
+20 min
+
+PR 2
+
+40 min
+
+PR 3
+
+60 min
+
+PR 4
+
+80 min
+
+PR 5
+
+100 min
+
+PR 6
+
+120 min
+
+PR 7
+
+140 min
+
+PR 8
+
+160 min
+
+PR 9
+
+180 min
+
+PR 10
+
+200 min
+
+Modelo idealizado: candidatos verdes, lotes sin conflictos, duración constante y sin cola de runners. No constituye una predicción de tus resultados reales.
+
+De ahí que Kubernetes y Rust utilicen mecanismos de agrupación de PR. Una cola serial es una mejora sobre la descoordinación, pero no necesariamente la solución definitiva.
+
+Error 2. Mover los jobs a main sin limitar su consumo
+
+Tu reflow sitewide utiliza ocho shards. Pa11y, cuatro. Lighthouse, uno.
+
+Si los ejecutas en paralelo después de cada fusión, todavía puedes tener trece jobs pesados compitiendo con la puerta de la siguiente PR.
+
+Comenzaría con:
+
+Suite
+
+	
+
+Shards actuales
+
+	
+
+Paralelismo inicial propuesto
+
+
+
+
+Contratos Python
+
+	
+
+3
+
+	
+
+2–3
+
+
+
+
+Content-indexes
+
+	
+
+3
+
+	
+
+2
+
+
+
+
+Regresión visual
+
+	
+
+1
+
+	
+
+1
+
+
+
+
+Reflow smoke
+
+	
+
+—
+
+	
+
+1
+
+
+
+
+Pa11y smoke
+
+	
+
+—
+
+	
+
+Compartir job si compensa
+
+
+
+
+Reflow completo
+
+	
+
+8
+
+	
+
+Máximo 2–3 simultáneos
+
+
+
+
+Pa11y completo
+
+	
+
+4
+
+	
+
+Máximo 1–2 simultáneos
+
+
+
+
+Lighthouse
+
+	
+
+1
+
+	
+
+1
+
+La intención es que las tareas post-merge no monopolicen los runners. max-parallel controla una matriz concreta, no establece una reserva global de capacidad. Para conseguir una reserva efectiva tendrías que coordinar también las matrices que se ejecutan simultáneamente.
+
+Error 3. Considerar todos los runs cancelados como consumo perdido
+
+El 39,6 % de cancelaciones de la puerta es preocupante, pero no significa que se desperdicie el 39,6 % de sus minutos.
+
+Un run cancelado antes de adquirir un runner consume una cantidad de ejecución muy distinta de otro cancelado al finalizar el build.
+
+La variable correcta es:
+
+Texto sin formato
+Minutos desperdiciados =
+    suma de tiempo ejecutado por jobs
+    de commits sustituidos antes de fusionarse
+
+Antes de incorporar un debounce complicado, analizaría cuántos minutos efectivos se pierden por pushes que llegan durante los primeros 2, 5 y 10 minutos de CI.
+
+No añadiría un sleep 300 dentro de cada job: mantendría ocupado un runner sin hacer trabajo útil.
+
+Error 4. Utilizar el reparador como mecanismo principal de calidad
+
+Un reparador automático reduce el coste de resolver incidencias, pero no evita que se produzcan.
+
+Además, cada reparación puede originar nuevas PR, nuevas ejecuciones y nuevos fallos. Si el sistema genera varias PR por cada error detectado, introduces un circuito de realimentación que puede saturar nuevamente la infraestructura.
+
+Establecería una incidencia por huella del fallo, una sola reparación activa por incidencia y un máximo de intentos antes de detener la reparación automática.
+
+Error 5. No distinguir main de producción
+
+La fusión rápida no obliga a publicar inmediatamente todos los cambios.
+
+Puedes tener tres estados diferentes:
+
+Último commit fusionado.
+
+Último commit validado para publicación.
+
+Última versión publicada.
+
+Esto permite mantener el desarrollo fluido sin publicar una regresión crítica conocida.
+
+9. Cómo validar la propuesta con tus 18.000 runs, sin ejecutar CI nueva
+
+Esta sería mi prioridad inmediata. Ya tienes un conjunto de datos suficientemente grande para una evaluación retrospectiva.
+
+9.1. Exportar y cruzar los datos existentes
+
+GitHub permite consultar los runs y sus jobs, con tiempos de comienzo, finalización, conclusión y pasos individuales.
+
+Fuentes, consultadas el 16/12/2026:
+
+REST API — Workflow runs.
+
+REST API — Workflow jobs.
+
+REST API — Artifacts.
+
+GitHub Docs
++2
+
+Comandos de lectura para recuperar información existente:
+
+Bash
+gh api --paginate \
+  "repos/OWNER/REPO/actions/runs?event=pull_request&per_page=100"
+Bash
+gh api --paginate \
+  "repos/OWNER/REPO/actions/runs/RUN_ID/jobs?filter=all&per_page=100"
+Bash
+gh api --paginate \
+  "repos/OWNER/REPO/actions/runs/RUN_ID/artifacts?per_page=100"
+
+En el primer endpoint, segmentaría las consultas por día o semana mediante created para recuperar volúmenes grandes y evitar truncamientos de las búsquedas.
+
+El modelo de datos mínimo:
+
+Texto sin formato
+pr_number
+pr_created_at
+pr_ready_at
+pr_merged_at
+head_sha
+base_sha
+tested_sha
+run_id
+run_attempt
+workflow
+job
+queued_at
+started_at
+completed_at
+conclusion
+cancel_reason
+changed_paths
+failed_urls
+failure_fingerprint
+
+La API no siempre proporciona directamente todas estas variables. Algunas tendrás que reconstruirlas mediante los eventos de PR, logs y artefactos que ya conserves. No confundiría el comienzo de un workflow con el momento exacto en que cada job estuvo disponible para adquirir un runner.
+
+9.2. Medir los fallos verdaderamente exclusivos
+
+Tu indicador «no visto por la puerta» es útil, pero necesitas refinarlo.
+
+Por ejemplo, de los 32 fallos de reflow que no encontró la puerta:
+
+¿Cuántos encontró también la regresión visual?
+
+¿Cuántos coincidieron con content-indexes?
+
+¿Cuántos se corrigieron antes de que la PR estuviese preparada?
+
+¿Cuántos correspondían a defectos funcionales graves?
+
+¿Cuántos habría detectado una muestra de 34 páginas?
+
+Los 44 fallos adicionales de los checks que quieres trasladar representan entre 32 y 44 commits distintos si cada observación corresponde a un commit único dentro de su suite. Sin cruzar los SHA no se puede determinar la cifra exacta ni cuántos escaparían de toda la nueva puerta.
+
+Haría una consulta de este tipo sobre tus datos normalizados:
+
+SQL
+WITH failures AS (
+    SELECT
+        pr_number,
+        head_sha,
+        MAX(CASE WHEN suite = 'gate'
+            THEN 1 ELSE 0 END) AS gate,
+        MAX(CASE WHEN suite = 'markers'
+            THEN 1 ELSE 0 END) AS markers,
+        MAX(CASE WHEN suite = 'visual'
+            THEN 1 ELSE 0 END) AS visual,
+        MAX(CASE WHEN suite = 'content-indexes'
+            THEN 1 ELSE 0 END) AS indexes,
+        MAX(CASE WHEN suite = 'reflow'
+            THEN 1 ELSE 0 END) AS reflow,
+        MAX(CASE WHEN suite = 'pa11y'
+            THEN 1 ELSE 0 END) AS pa11y,
+        MAX(CASE WHEN suite = 'lighthouse'
+            THEN 1 ELSE 0 END) AS lighthouse
+    FROM classified_failures
+    WHERE real_failure = 1
+    GROUP BY pr_number, head_sha
+)
+SELECT
+    COUNT(*) AS escaped_commits
+FROM failures
+WHERE gate = 0
+  AND markers = 0
+  AND visual = 0
+  AND indexes = 0
+  AND (
+      reflow = 1
+      OR pa11y = 1
+      OR lighthouse = 1
+  );
+
+Las tablas y columnas son un esquema propuesto. Hay que adaptarlas a tus exportaciones, y verificar que los checks conservados terminaron en verde: una ejecución cancelada o ausente no equivale a una comprobación superada.
+
+Este dato sería más decisivo que el recuento actual de 44 observaciones.
+
+9.3. Evaluar la muestra de reflow sin lanzar navegadores
+
+Aprovecharía los informes históricos de reflow y Pa11y.
+
+Agruparía cada fallo según:
+
+Dimensión
+
+	
+
+Ejemplo
+
+
+
+
+Plantilla
+
+	
+
+Ficha de libro
+
+
+
+
+Elemento
+
+	
+
+Barra de compra
+
+
+
+
+Selector
+
+	
+
+.book-title
+
+
+
+
+Anchura
+
+	
+
+320 px
+
+
+
+
+Tipo de fallo
+
+	
+
+Desbordamiento horizontal
+
+
+
+
+Alcance
+
+	
+
+300 páginas
+
+
+
+
+Causa
+
+	
+
+CSS compartido
+
+
+
+
+Severidad
+
+	
+
+Funcional o cosmética
+
+Después escogería las páginas representativas mediante un algoritmo de cobertura de conjuntos (set cover): seleccionar primero las URLs que habrían permitido detectar más regresiones históricas diferentes.
+
+La muestra no debería elegirse y evaluarse con los mismos datos. Utilizaría los primeros 30 días para construirla y los últimos 15 para comprobar retrospectivamente su cobertura.
+
+9.4. Simular una cola de 20 runners
+
+No restaría directamente los tiempos p50 y p90 de los workflows eliminados. Los percentiles no son aditivos.
+
+Construiría una simulación discreta utilizando las llegadas reales de trabajos, sus dependencias, las cancelaciones y las duraciones observadas.
+
+Repositorio público adecuado: SimPy. Documentación: https://simpy.readthedocs.io/
+
+Compararía estos escenarios:
+
+Escenario
+
+	
+
+Configuración
+
+
+
+
+A
+
+	
+
+CI histórica
+
+
+
+
+B
+
+	
+
+Tu propuesta original
+
+
+
+
+C
+
+	
+
+Tu propuesta + reflow/Pa11y smoke
+
+
+
+
+D
+
+	
+
+C + reutilización del build
+
+
+
+
+E
+
+	
+
+D + controlador serial
+
+
+
+
+F
+
+	
+
+D + lotes de 2–3 PR
+
+La simulación debe reproducir razonablemente los resultados históricos del escenario A antes de confiar en las predicciones de B a F.
+
+También debería incorporar los jobs de otros workflows que utilizan los mismos runners. De lo contrario, infravalorará la competencia por capacidad.
+
+9.5. Métricas que utilizaría para aprobar el cambio
+
+Métrica
+
+	
+
+Objetivo inicial propuesto
+
+
+
+
+PR pequeña: creación → fusión p50
+
+	
+
+≤30 min
+
+
+
+
+PR pequeña: creación → fusión p90
+
+	
+
+≤60 min
+
+
+
+
+PR preparada → fusión p50
+
+	
+
+≤20 min
+
+
+
+
+Puerta: duración p50
+
+	
+
+≤15 min
+
+
+
+
+Puerta: duración p90
+
+	
+
+≤35 min
+
+
+
+
+Cola de jobs de PR p90
+
+	
+
+≤5 min
+
+
+
+
+Minutos desperdiciados por commits obsoletos
+
+	
+
+Reducir ≥60 %
+
+
+
+
+Consumo total de runner
+
+	
+
+Reducir ≥35 %
+
+
+
+
+Cobertura retrospectiva de fallos críticos
+
+	
+
+100 % de los identificados
+
+
+
+
+Detección de fallos adicionales mediante smoke
+
+	
+
+≥90 % como objetivo experimental
+
+
+
+
+Tiempo de recuperación de producción crítica
+
+	
+
+≤15 min
+
+Estos son objetivos que propongo, no resultados medidos ni garantías.
+
+10. Estimación económica de la nueva arquitectura
+
+Tus tres suites trasladables consumen 90.500 minutos en 45 días.
+
+La ejecución completa media de las tres, calculada a partir de tus totales, representa aproximadamente 33 minutos acumulados de runner. Es una aproximación que incluye ejecuciones canceladas, por lo que probablemente infravalora el coste de una auditoría completa que llegue a término.
+
+Puedes utilizar el siguiente simulador para estimar la sensibilidad del ahorro al número de auditorías post-merge.
+
+Simulador de consumo durante 45 días
+Auditorías post-merge por día
+
+10
+
+Coste por auditoría (min de runner)
+
+40
+
+Coste adicional smoke por PR (min)
+
+2
+
+Ejecuciones de PR en 45 días
+
+2000
+
+Coste de auditoría nocturna (min)
+
+50
+
+Situación actual
+
+178.000 min
+
+Nueva arquitectura
+
+111.750 min
+
+Reducción del consumo
+37.2 %
+Horas ahorradas
+1104
+Mantiene constantes los 87.500 minutos históricos de la puerta, índices y visual. No incluye posibles ahorros adicionales por caché, cancelaciones o mejoras de la puerta. Tampoco incluye marcadores u otros workflows no cuantificados.
+
+El volumen de fusiones diarias y el coste real de cada auditoría completa determinarán si tu propuesta consigue un ahorro sustancial o simplemente desplaza el consumo.
+
+11. Arquitectura final que recomiendo
+FASE 1 · PRE-MERGE OBLIGATORIO
+
+Puerta rápida
+
+Contratos Python
+
+Build único
+
+Marcadores
+
+Content-indexes
+
+Regresión visual
+
+Reflow + Pa11y smoke
+
+Objetivo: 15 minutos de mediana para la puerta principal.
+
+Merge controller
+
+Ready-to-merge · strict · SHA comprobado
+
+MAIN
+
+POST-MERGE
+
+Auditoría coalescente
+
+Reflow completo, Pa11y y Lighthouse.
+
+Paralelismo limitado
+PUBLICACIÓN
+
+Artefacto validado
+
+Conservar la última versión correcta.
+
+Recuperación independiente
+
+Auditoría nocturna
+
+Cobertura exhaustiva, detección de deriva, informes históricos, actualización de muestras y clasificación de incidencias.
+
+12. Las cinco decisiones concretas que tomaría
+
+Prioridad
+
+	
+
+Decisión
+
+	
+
+Justificación y fuente
+
+
+
+
+1 — P0
+
+	
+
+Trasladar Lighthouse íntegramente a main. Trasladar las versiones completas de reflow y Pa11y, pero conservar smoke tests en PR.
+
+	
+
+Retira gran parte de los 90.500 minutos sin renunciar a una barrera funcional. Lighthouse CI · Microsoft: workflow nocturno.
+
+
+
+
+2 — P0
+
+	
+
+Mantener content-indexes y visual obligatorios. Optimizar la puerta hasta p50 ≤15 minutos.
+
+	
+
+Tus datos justifican ambos checks. Docusaurus Argos · MDN Actions.
+
+
+
+
+3 — P0
+
+	
+
+Generar un único build por candidato, distribuirlo mediante artefactos y verificar su identidad mediante hashes.
+
+	
+
+Elimina trabajo duplicado sin perder cobertura. GitHub Artifacts · Bazel Remote Caching.
+
+
+
+
+4 — P0
+
+	
+
+Implantar una cola coordinada que actualice únicamente la PR seleccionada. Evaluar Kodiak antes de desarrollar una cola especulativa propia.
+
+	
+
+Evita invalidaciones masivas y actualizaciones innecesarias. Kodiak · Rust Bors · Kubernetes Tide.
+
+
+
+
+5 — P0
+
+	
+
+Establecer recuperación de producción independiente, pausa por fallos críticos y revert automático condicionado.
+
+	
+
+Evita que el reparador normalice una rama rota. Chromium Sheriff FAQ · Mozilla Tree Rules · Google SRE.
+
+Todas las fuentes anteriores se han consultado el 16/12/2026.
+
+Conclusión: aprobaría tu propuesta con modificaciones. No necesitas eliminar más controles indiscriminadamente; necesitas separar comprobaciones rápidas, validaciones exhaustivas y trabajo repetido.
+
+Los tres indicadores que más vigilaría son la duración de la puerta, los minutos desperdiciados por commits obsoletos y los fallos funcionales que escaparían de la nueva puerta. Son los que determinarán si puedes pasar de 2–10 horas a 30–60 minutos de forma sostenible.
+
+La principal limitación de este análisis es que dispongo de tus cifras agregadas, no de las 18.000 ejecuciones individuales. Tampoco he ejecutado los ejemplos de código ni instalado los servicios externos. Por tanto, las estimaciones, los tamaños de las muestras y los objetivos intermedios deben validarse retrospectivamente antes de adoptarlos. No he modificado ni publicado nada en ningún repositorio o servicio.
+
+ChatGPT puede cometer errores. Comprueba la información importante.
+Última respuesta
+
+
+
+
+High
