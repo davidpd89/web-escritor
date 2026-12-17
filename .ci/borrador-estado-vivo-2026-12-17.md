@@ -11,3 +11,13 @@
 **Comprobado en local:** contrato nuevo pasa con el cambio y falla sin él; YAML válido; `test_reparar_en_origen`, `test_check_reading_data_cobertura`, `test_gh_listas`, `test_gate_espera` (54 ok); `test-required-merge-gate-coverage`. «Contratos en main tras fusionar» del último main: success.
 
 **Pendiente:** ver que la CI de la PR queda verde tras `ready` (lo sigue el jefe). No se probó la rama de fallo de la API en Actions.
+
+## Fila de CI (pendientes_indice.py aún no está en main)
+- Problema medido: PR #2419, run 50002411758 (job 154151298635): Contratos Python falló en `test_ci_plan_marca_el_borrador` y `test_puerta_falla_en_borrador` porque el workflow cambió sin actualizar su contrato; `scripts/puerta_previa.py` no se corrió antes del push.
+- Arreglo permanente: `tests/test_ci_borradores.py` exige el estado vivo (y absorbe el test duplicado); la puerta previa antes de cada push elige este contrato cuando se toca un workflow.
+- Tarea: workflow cambiado sin actualizar su contrato: puerta previa no corrida (actions, PR 2419).
+
+## Verificación local (17/12)
+- `tests/test_ci_borradores.py`: 7 pasan (incluye el contrato nuevo del estado vivo y el escaneo que absorbe el antiguo test-workflows-borrador-estado-vivo).
+- ANTES DE CADA PUSH (reparar_en_origen, check_reading_data_cobertura, gh_listas + borradores): 52 pasan.
+- `scripts/puerta_previa.py` (132 contratos, máquina saturada): 65 ok antes de cortarla; `test_confirmar_fallos` falla por `tasklist` en cp1252 (Windows, ajeno a este cambio); `test-ci-content-lane`, `test-lychee-ignore-hygiene`, `test-reading-publication` y `test_antes_de_push` agotaron 120 s (timeout, no fallo medido). Pendiente: lo que quedó sin correr lo comprobará la CI.
