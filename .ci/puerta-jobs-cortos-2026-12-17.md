@@ -64,7 +64,11 @@ Números:
 
 ## 4. Verificado y pendiente
 
-- **Comprobado en local**: ver la PR (puerta local abajo). **No comprobado**: la CI remota con la estructura nueva; el
+- **Comprobado en local**: `test_ci_arquitectura`, lo tocado y los tres de ANTES DE CADA PUSH: 121 tests y 155 subtests
+  en verde. `puerta_previa.py`: 142 de 146. Fallan 4 ajenos al cambio: `test_builders_versiones_vigentes` y
+  `test_git_rutas_nul` leen generados locales desfasados (los comprueba la CI), y `test_confirmar_fallos` y
+  `test_night_autorepair` fallan por un `UnicodeDecodeError` al leer `tasklist` en Windows. PR: #2436.
+  **No comprobado**: la CI remota con la estructura nueva; el
   primer run real dirá la duración de `construir` fusionado (estimada 80 s) y si Sonar llega a tiempo en la evidencia.
 - **Pendiente**: tras unos días en main, `python scripts/puerta_jobs.py --runs 150` y actualizar `p50_s` con lo medido;
   la espera ahorrada se ve en la métrica de #2418 (`scripts/ci_tiempos.py`) cuando esté en main.

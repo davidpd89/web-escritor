@@ -44,7 +44,7 @@ Análisis completo en `.ci/actions-gpt-revision-2026-12-17.md`.
   - `Required merge gate` es el último check en ponerse verde en el 81 % de las PR.
 - [ ] P1 **Espera de runner por niveles en serie** (plan → matriz → resumen): 1.888 min al día. Es la causa nº 1.
   - Cada push lanza unos 35 jobs, y 14 duran menos de 90 s.
-  - Arreglo: juntar los jobs cortos, quitar niveles y añadir un contrato con tope de jobs. Tarea: f2, en espera de #2366 y c2.
+  - Arreglo: juntar los jobs cortos, quitar niveles y añadir un contrato con tope de jobs. **PR #2436** (17/12): la puerta pasa de 14 a 11 jobs y de 5 a 4 niveles; contrato en `tests/test_ci_arquitectura.py` (`pr.puerta`). Informe: `.ci/puerta-jobs-cortos-2026-12-17.md`. [x] cuando esté en main y un run real de la puerta lo confirme.
 - [ ] P1 **Pushes abandonados: 48,8 % de los minutos de espera.** Son fallos propios, merges de main con la puerta ya verde y runs cancelados.
   - Arreglo: puerta local antes de cada push (norma ya vigente), el controlador solo actualiza cuando hace falta (c2 y modo real) y la carrera push/ready (c3).
 - [ ] P1 **Rachas en rojo en main que nadie ve:** `reading-failure-resilience` lleva 37 seguidos y `recommendations-browser-qa` 16.
