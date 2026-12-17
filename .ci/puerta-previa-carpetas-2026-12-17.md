@@ -10,3 +10,5 @@ Hallazgo: cuando el diff toca scripts/, puerta_previa elige decenas de contratos
 Propuesta (sin implementar): tope por numero (p. ej. 8) o por tiempo, y para scripts/ elegir solo los contratos que importan o referencian el fichero tocado (grep del nombre del modulo en tests/); el resto, a Actions.
 
 Pendiente: seguimiento de CI y merge por el jefe.
+
+- rojo CI-027: subprocess sin -z en puerta_previa.py; corregido (ls-tree -z + git_estado.partir).

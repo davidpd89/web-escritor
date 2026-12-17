@@ -52,9 +52,9 @@ RECORRE_WORKFLOWS = re.compile(r"\.github/workflows|['\"]workflows['\"]")
 # Un fichero nuevo (o, fuera de scripts/ y tests/, tocado) en una carpeta de primer nivel lo ven los contratos que la
 # recorren entera (registros, imports, qa/*.mjs: #2381 17/12 perdio una vuelta por test_salida_qa_js.py).
 def carpetas_versionadas() -> list[str]:
-    r = subprocess.run(['git', 'ls-tree', '-d', '--name-only', 'HEAD'], cwd=RAIZ, capture_output=True, text=True,
+    r = subprocess.run(['git', 'ls-tree', '-d', '-z', '--name-only', 'HEAD'], cwd=RAIZ, capture_output=True,
                        check=False)
-    nombres = [n for n in r.stdout.split() if re.fullmatch(r'[A-Za-z][\w-]*', n)]
+    nombres = [n for n in git_estado.partir(r.stdout) if re.fullmatch(r'[A-Za-z][\w-]*', n)]
     return sorted(set(nombres) | {'scripts', 'tests', 'qa', 'assets', 'data', 'config'})
 
 
