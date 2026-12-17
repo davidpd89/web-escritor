@@ -76,7 +76,14 @@ rows = [
 run, calls = fake_run(rows)
 guard.check_no_open_radar_pr('2026-10-23', run=run, supersede=True)
 closes = [argv for argv, _ in calls if argv[:3] == ["gh", "pr", "close"]]
-assert [argv[3] for argv in closes] == ["730"], closes  # Only today's PR; other days are never touched.
+# El job ya no espera a su CI: una PR de un día anterior sigue abierta por la misma razón y se sustituye también.
+assert sorted(argv[3] for argv in closes) == ["689", "730"], closes
+assert all("--delete-branch" in argv and "--comment" in argv for argv in closes)
+rows_otros = [{"number": 33, "headRefName": "feature/radar-clock-design"},
+              {"number": 40, "headRefName": "automation/reading-catalogue-2026-10-23-1"}]
+run, calls = fake_run(rows_otros)
+guard.check_no_open_radar_pr('2026-10-23', run=run, supersede=True)
+assert [argv for argv, _ in calls if argv[:3] == ["gh", "pr", "close"]] == []  # Nunca toca PR que no son del radar.
 assert all("--delete-branch" in argv and "--comment" in argv for argv in closes)
 assert all(options["check"] for _, options in calls)
 run, calls = fake_run([])
@@ -88,5 +95,6 @@ assert 'python scripts/radar_pr_guard.py --supersede-stale --today "${{ steps.cl
 assert workflow.index("python scripts/radar_pr_guard.py") < workflow.index('git switch -c "$branch"')
 assert "GITHUB_RUN_ID" in workflow  # Serialized runs still use independent branches.
 # Superseding is only safe while no other run can be in flight.
-assert "group: refresh-radar-clock" in workflow and "cancel-in-progress: false" in workflow
-print("PASS radar same-day PR guard: 5 scenarios, stale same-day PR superseded, malformed input, API failure, guard before branch creation")
+# Una regeneración nueva cancela la anterior (el job ya no espera CI); el grupo es propio del radar.
+assert "group: refresh-radar-clock" in workflow and "cancel-in-progress: true" in workflow
+print("PASS radar same-day PR guard: 5 scenarios, stale radar PRs of any day superseded, malformed input, API failure, guard before branch creation")

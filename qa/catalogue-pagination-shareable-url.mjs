@@ -4,7 +4,9 @@ import {chromium} from 'playwright';
 const BASE=(process.env.QA_ORIGIN||process.env.SITE_BASE_URL||'http://127.0.0.1:4173').replace(/\/$/,'');
 const route='/recomendaciones/';
 const browser=await chromium.launch({headless:true});
-const snapshot=page=>page.evaluate(()=>[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden).map(c=>({id:c.dataset.bookId,cover:c.querySelector('img')?.getAttribute('src')||(c.querySelector('.pcover')?'provisional':'')})));
+// Las tarjetas de las páginas 2+ se rellenan al pintarlas (fetch de /pagina/N/): se espera a que todas las visibles tengan portada.
+const snapshot=async page=>{await page.waitForFunction(()=>{const v=[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);return v.length>0&&v.every(c=>c.querySelector('img')?.getAttribute('src'));},null,{timeout:15000}).catch(()=>{});return snapshotNow(page);};
+const snapshotNow=page=>page.evaluate(()=>[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden).map(c=>({id:c.dataset.bookId,cover:c.querySelector('img')?.getAttribute('src')||(c.querySelector('.pcover')?'provisional':'')})));
 try {
   const context=await browser.newContext();
   await context.addInitScript(()=>localStorage.setItem('nl-popup-ts',String(Date.now())));
