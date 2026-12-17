@@ -21,7 +21,7 @@ concurrency:
 
 jobs:
   detectar:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
@@ -34,6 +34,8 @@ jobs:
           sparse-checkout: |
             /*
             !/assets/no usadas/
+      - name: Materializar páginas generadas (el recorrido de clics las abre)
+        uses: ./.github/actions/materializar
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
@@ -56,7 +58,8 @@ jobs:
         run: |
           python scripts/bugs_web.py sincronizar \
             --fuente enlaces=qa-artifacts/enlaces.json \
-            --fuente seo=qa-artifacts/seo.json             --fuente escritorio=qa-artifacts/escritorio.json
+            --fuente seo=qa-artifacts/seo.json \
+            --fuente escritorio=qa-artifacts/escritorio.json
       - name: Métrica diaria
         run: |
           python scripts/bugs_web.py metricas | tee "$RUNNER_TEMP/bugs-web-hoy.json"
