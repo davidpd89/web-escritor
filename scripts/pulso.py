@@ -12,9 +12,10 @@ no el código de salida:
   pasada esa hora: el envío diario de Telegram avisaba a las 30 h y el 05/12 nadie se enteró hasta la tarde).
 - `main_rojo`: el último veredicto de algún workflow en main es un fallo (cancelados y saltados no cuentan; `ignorar`
   excluye por nombre). Los QA que solo corren tras fusionar dejaron main en rojo horas sin aviso (09/12).
-- `racha_main`: un workflow con `minimo` (3) o más fallos seguidos en main por push o schedule (16 rojos de
+- `racha_main`: un workflow con `minimo` (2) o más fallos seguidos en main por push o schedule (16 rojos de
   recommendations-browser-qa y 37 de reading-failure-resilience pasaron sin aviso: el último veredicto ya lo daba
   `main_rojo`, pero nadie contaba la racha).
+- `pr_dirty`: PR abierta (no borrador) en DIRTY en dos vueltas seguidas del pulso: se avisa con número y rama.
 - `pr_atascada`: PR abierta con auto-merge activado desde hace más de `max_min` (60) minutos y en DIRTY o BLOCKED.
 - `bugs_web`: la cola de issues `bug-web` abiertas crece `dias` (3) días seguidos (scripts/bugs_web.py, jefe16).
 - `disco`: GB libres de la unidad por debajo de `minimo_gb` (10): el disco C: lleno paró tareas el 15/12.
@@ -47,7 +48,7 @@ ESTADO_DIR = Path(os.environ.get('AUTOREPAIR_ESTADO_DIR') or
                   Path(os.environ.get('LOCALAPPDATA') or Path.home()) / 'web-escritor-autorepair')
 RECORDATORIO_H = 24
 # Comprobaciones que solo necesitan gh: las que corre `--actions` en empleados-latido.yml (sin PC, sin cuota de Claude).
-CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'pr_atascada')
+CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'pr_atascada', 'pr_dirty')
 DEDUP_H = 3  # conserva la causa aunque se recupere entre dos pasadas
 _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
@@ -235,23 +236,30 @@ def chequear_racha_main(c, t, runs=None):
             por.setdefault(run['workflowName'], []).append(run)
     ignorar, rachas = set(c.get('ignorar', [])), {}
     for nombre, runs_wf in por.items():
-        n = 0
+        seguidos = []
         for run in runs_wf:  # de más reciente a más antiguo: la racha acaba en el primer éxito
             if run['conclusion'] == 'success':
                 break
-            n += 1
-        if n >= c.get('minimo', 3) and nombre not in ignorar:
-            rachas[nombre] = (n, runs_wf[0]['url'])
+            seguidos.append(run)
+        if len(seguidos) >= c.get('minimo', 2) and nombre not in ignorar:
+            rachas[nombre] = seguidos
     if rachas:
-        mayores = sorted(rachas.items(), key=lambda kv: -kv[1][0])
-        return False, f'{len(rachas)} con racha roja: ' + ', '.join(f'{n} ({k} seguidos, {u})' for n, (k, u) in mayores)
-    return True, f'ninguno con {c.get("minimo", 3)} rojos seguidos en main'
+        mayores = sorted(rachas.items(), key=lambda kv: (-len(kv[1]), kv[0]))
+        return False, f'{len(rachas)} con racha roja: ' + ', '.join(
+            f'{n} ({len(rs)} seguidos, runs {_ids_runs(rs)})' for n, rs in mayores)
+    return True, f'ninguno con {c.get("minimo", 2)} rojos seguidos en main'
+
+
+def _ids_runs(runs, tope=3):
+    """Ids de run (último tramo de la URL) de los más recientes, para localizarlos sin abrir Actions."""
+    ids = [r['url'].rstrip('/').rsplit('/', 1)[-1] for r in runs[:tope]]
+    return ', '.join(ids) + (', …' if len(runs) > tope else '')
 
 
 def prs_abiertas(repo):
     """PR abiertas con su estado de fusión y el auto-merge."""
     return gh_listas.lista(_gh, 'pr', 'list', '-R', repo, '-s', 'open',
-                           '--json', 'number,url,isDraft,mergeStateStatus,autoMergeRequest')
+                           '--json', 'number,url,isDraft,mergeStateStatus,autoMergeRequest,headRefName')
 
 
 def chequear_pr_atascadas(c, t, prs=None):
@@ -273,6 +281,26 @@ def chequear_pr_atascadas(c, t, prs=None):
         return False, f'{len(atascadas)} PR atascadas: ' + ', '.join(
             f'#{n} {e} {m:.0f} min ({u})' for n, e, m, u in sorted(atascadas))
     return True, f'ninguna PR con auto-merge atascada más de {c.get("max_min", 60)} min'
+
+
+def chequear_pr_dirty(c, t, previo, prs=None):
+    """Avisa de PR abiertas (no borrador) en DIRTY en dos vueltas seguidas del pulso: (bien, texto, estado nuevo).
+
+    Una PR recién actualizada pasa por DIRTY un momento: solo se avisa si ya lo estaba en la vuelta anterior.
+    El texto no lleva minutos, para que no cambie entre vueltas y el aviso no se repita sin cambios.
+    """
+    try:
+        lista = (prs or prs_abiertas)(c.get('repo', 'davidpd89/web-escritor'))
+    except RuntimeError as e:  # incluye Truncada
+        return None, f'gh no responde: {e}', previo
+    vistas = {str(pr['number']): pr for pr in lista if not pr.get('isDraft') and pr.get('mergeStateStatus') == 'DIRTY'}
+    antes = previo.get('dirty', {})
+    nuevo = {'dirty': {n: antes.get(n) or t.isoformat() for n in vistas}}
+    paradas = sorted((int(n), vistas[n].get('headRefName', '?')) for n in vistas if n in antes)
+    if paradas:
+        return False, f'{len(paradas)} PR en conflicto (DIRTY) paradas: ' + ', '.join(
+            f'#{n} ({r})' for n, r in paradas), nuevo
+    return True, 'ninguna PR abierta en DIRTY durante más de una vuelta', nuevo
 
 
 def issues_bug_web(repo):
@@ -548,6 +576,9 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = chequear_racha_main(c, t)
             elif 'pr_atascada' in c:
                 resultados[n] = chequear_pr_atascadas(c, t)
+            elif 'pr_dirty' in c:
+                bien, texto, logs[n] = chequear_pr_dirty(c, t, logs.get(n, {}))
+                resultados[n] = (bien, texto)
             elif 'bugs_web' in c:
                 resultados[n] = chequear_bugs_web(c, t)
             elif 'slo_ci' in c:

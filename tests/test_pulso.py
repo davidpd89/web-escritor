@@ -133,17 +133,23 @@ class RachaMain(unittest.TestCase):
                 'url': f'https://x/{nombre}/{n}', 'event': event}
 
     def chequear(self, runs, **c):
-        return pulso.chequear_racha_main({'racha_main': True, **c}, T, lambda *_: runs)
+        return pulso.chequear_racha_main({'racha_main': True, 'minimo': 2, **c}, T, lambda *_: runs)
 
     def test_tres_rojos_seguidos_avisan_con_la_cuenta(self):
         bien, texto = self.chequear([self.r('qa', 'failure', n) for n in range(1, 5)] + [self.r('qa', 'success', 0)])
         self.assertFalse(bien)
-        self.assertIn('qa (4 seguidos', texto)
+        self.assertIn('qa (4 seguidos, runs 4, 3, 2, …)', texto)
 
-    def test_dos_rojos_o_un_exito_en_medio_no_avisan(self):
-        self.assertTrue(self.chequear([self.r('qa', 'failure', 1), self.r('qa', 'failure', 2)])[0])
+    def test_dos_rojos_avisan_con_nombre_y_runs_tambien_los_advisory(self):
+        bien, texto = self.chequear([self.r('Catalogue failure resilience', 'failure', 2),
+                                     self.r('Catalogue failure resilience', 'failure', 1)])
+        self.assertFalse(bien)
+        self.assertIn('Catalogue failure resilience (2 seguidos, runs 2, 1)', texto)
+        self.assertTrue(self.chequear([self.r('qa', 'failure', 1)])[0])
+
+    def test_un_exito_en_medio_no_avisa(self):
         runs = [self.r('qa', 'failure', 1), self.r('qa', 'failure', 2), self.r('qa', 'success', 3),
-                self.r('qa', 'failure', 4), self.r('qa', 'failure', 5)]
+                self.r('qa', 'failure', 4)]
         self.assertTrue(self.chequear(runs)[0])
 
     def test_cancelados_no_cortan_ni_suman_y_otros_eventos_no_cuentan(self):
@@ -154,7 +160,7 @@ class RachaMain(unittest.TestCase):
         self.assertTrue(self.chequear(manual)[0])
 
     def test_un_workflow_no_tapa_a_otro_y_gh_caido_no_cuenta(self):
-        runs = [self.r('a', 'failure', 1), self.r('b', 'failure', 2), self.r('a', 'failure', 3), self.r('b', 'success', 4)]
+        runs = [self.r('a', 'failure', 1), self.r('b', 'failure', 2), self.r('a', 'success', 3), self.r('b', 'success', 4)]
         self.assertTrue(self.chequear(runs)[0])
 
         def caido(*_):
@@ -189,6 +195,50 @@ class PrAtascadas(unittest.TestCase):
         def caido(*_):
             raise RuntimeError('sin red')
         self.assertIsNone(pulso.chequear_pr_atascadas({'pr_atascada': True}, T, caido)[0])
+
+
+class PrDirty(unittest.TestCase):
+    """PR abierta en DIRTY en dos vueltas seguidas: se avisa con número y rama, una sola vez mientras nada cambie."""
+
+    @staticmethod
+    def pr(n, estado='DIRTY', draft=False, rama=None):
+        return {'number': n, 'url': f'https://x/pull/{n}', 'isDraft': draft, 'mergeStateStatus': estado,
+                'headRefName': rama or f'rama-{n}'}
+
+    def vuelta(self, prs, previo, t=T):
+        return pulso.chequear_pr_dirty({'pr_dirty': True}, t, previo, lambda *_: prs)
+
+    def test_primera_vuelta_no_avisa_la_segunda_si_con_numero_y_rama(self):
+        bien, texto, estado = self.vuelta([self.pr(7)], {})
+        self.assertTrue(bien)
+        bien, texto, estado = self.vuelta([self.pr(7)], estado)
+        self.assertFalse(bien)
+        self.assertIn('#7 (rama-7)', texto)
+
+    def test_borradores_otros_estados_y_las_que_se_arreglan_no_avisan(self):
+        prs = [self.pr(1, draft=True), self.pr(2, 'CLEAN'), self.pr(3, 'BLOCKED'), self.pr(4)]
+        _, _, estado = self.vuelta(prs, {})
+        self.assertEqual(list(estado['dirty']), ['4'])
+        bien, _, estado = self.vuelta([self.pr(4, 'CLEAN')], estado)
+        self.assertTrue(bien)
+        self.assertEqual(estado['dirty'], {})
+
+    def test_el_aviso_no_se_repite_si_nada_cambia(self):
+        _, _, estado = self.vuelta([self.pr(7)], {})
+        bien, texto, estado = self.vuelta([self.pr(7)], estado)
+        caidos, _, e1 = pulso.decidir_avisos({'dirty': (bien, texto)}, {}, T)
+        self.assertEqual(len(caidos), 1)
+        bien, texto, estado = self.vuelta([self.pr(7)], estado, T + dt.timedelta(minutes=30))
+        caidos, _, _ = pulso.decidir_avisos({'dirty': (bien, texto)}, e1, T + dt.timedelta(minutes=30))
+        self.assertEqual(caidos, [])
+
+    def test_gh_caido_no_cuenta_y_conserva_el_estado(self):
+        def caido(*_):
+            raise RuntimeError('sin red')
+        previo = {'dirty': {'7': T.isoformat()}}
+        bien, _, estado = pulso.chequear_pr_dirty({'pr_dirty': True}, T, previo, caido)
+        self.assertIsNone(bien)
+        self.assertEqual(estado, previo)
 
 
 class PulsoProgramado(unittest.TestCase):
@@ -379,7 +429,7 @@ class Comprobar(unittest.TestCase):
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main',
-                                                'pr_atascada', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco')), 1, c)
+                                                'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)
                 self.assertIn(c.get('pausa', 'run-desactivado'), pulso.PAUSAS, c)
