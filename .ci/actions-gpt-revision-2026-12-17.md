@@ -38,6 +38,14 @@ Conversación: https://chatgpt.com/c/6b2388a5-b68c-83ed-aa0e-9d71543909c4. La re
 - **b2-jefe15b**, ampliada: ruleset con copia previa, quitar pull_request, `cancel-in-progress: false` y el contrato `test_workflows_pr_exactos`.
 - **e3**, rehecha como herramienta de diagnóstico, sin tocar workflows.
 
+## Hallazgos de la mañana (08:20)
+
+- **Carrera entre push y `gh pr ready` (#2412):**
+  - La ejecución de `synchronize`, creada 1 s después y con `draft=true` en el payload, canceló la de `ready_for_review`. La puerta falló con la PR ya lista.
+  - Un rerun reutiliza el mismo payload, así que no sirve. La salida fue devolverla a borrador y marcarla lista de nuevo, lo que también quita el auto-merge.
+  - Arreglo por método en la tarea **c3**: la puerta consultará el estado vivo de la PR por la API y habrá un contrato que lo exija. Mientras tanto, la norma de los trabajadores pide 60 s entre el último push y `gh pr ready`.
+- **#2410 en rojo por base vieja:** la PR iba 1 commit por detrás y falló test_salida_qa_js, que main ya tiene arreglado. Es justo el caso de la tarea c2. Hecho update-branch a mano.
+
 ## Pendiente
 
 - Datos de a0m (`.ci/actions-causas-2026-12-17.json`) para la descomposición por etapas.

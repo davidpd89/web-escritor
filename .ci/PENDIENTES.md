@@ -1,5 +1,44 @@
 # Pendientes (lista viva) — actualizada 15/12 08:10
 
+## ACTIONS: registro problema → solución permanente (jefe, desde 17/12; mantener vivo)
+Regla de David (17/12): cada problema detectado se apunta aquí con cifras, causa y **arreglo permanente** (contrato, test, workflow o método automático), no con un parche. Una fila se marca `[x]` solo cuando ese arreglo está **en main** y se ha **verificado** en una ejecución real. Los parches temporales se anotan como tales, junto a la tarea que los sustituye. Cada informe en `.ci/` con un hallazgo de CI añade o actualiza su fila.
+Síntoma global: un cambio mínimo tarda unas 3 h en fusionar. Objetivos (SLO, revisión GPT del 17/12):
+- De lista a todo lo requerido en verde: p50 ≤25 min y p90 ≤45 min.
+- Del verde a la fusión: p50 ≤5 min y p90 ≤15 min.
+Análisis completo en `.ci/actions-gpt-revision-2026-12-17.md`.
+- [ ] P1 **Validación sobre una base vieja.** Una PR se valida contra un main que ya ha cambiado. Ejemplo: #2396, un test de repo completo que pasaba en la fusión congelada y fallaba con el main actual.
+  - Arreglo permanente (ADR 0008): controlador de fusión en serie en modo real y, después, strict en el ruleset.
+  - Tareas: c2 (arreglar el controlador), después controlador en modo real y después la PR de strict. Las dos últimas aún sin tarea; crearlas al fusionarse c2.
+  - Verificación: 0 PR fusionadas con rojo en main en 7 días.
+- [ ] P1 **El controlador aparta PR en rojo por una base vieja.** `decidir_pr()` mira el rojo antes que `behind`. Ejemplo: #2410 el 17/12 (1 commit por detrás, test_salida_qa_js ya arreglado en main).
+  - Arreglo: si está en rojo y por detrás, hace update-branch; si está en rojo y al día, la aparta. Con test.
+  - Tarea: c2, en espera de #2366.
+  - Parche temporal: el jefe hace update-branch a mano.
+- [ ] P1 **El controlador lee rulesets desactivados.** `leer_ruleset()` los recorre todos.
+  - Arreglo: leer `rules/branches/main`, con test. Tarea: c2.
+- [ ] P1 **«Contratos en main tras fusionar» se cancela solo.** Tiene `cancel-in-progress: true`; el 17/12 hubo 6 validaciones de main canceladas seguidas.
+  - Arreglo: `cancel-in-progress: false` (ADR 0009, punto 2). Tarea: c2.
+- [ ] P1 **Carrera entre push y `gh pr ready`.** La ejecución del push (payload con draft=true) cancela la de ready y la puerta falla con la PR ya lista. Un rerun no sirve porque reutiliza el payload. Ejemplo: #2412 el 17/12; se perdieron 25 min.
+  - Arreglo: la puerta consulta el estado vivo de la PR por la API, con un contrato que lo exige. Tarea: c3.
+  - Parche temporal: norma de los trabajadores de esperar 60 s entre el último push y ready.
+  - Efecto secundario: devolver la PR a borrador quita el auto-merge.
+- [ ] P1 **QA pesada (lighthouse, pa11y y reflow) en cada PR.** Gasta runners y alarga la cola.
+  - Arreglo (ADR 0009): esa QA corre en push a main y por la noche, de forma coalescente; la PR solo lleva 4 workflows, con el contrato `test_workflows_pr_exactos`.
+  - Tareas: #2366 y después b2-jefe15b (ruleset con copia previa; de 10 a 7 contextos).
+- [ ] P1 **`content-indexes` agota sus 40 min.** Pendientes de los datos de a0m (`.ci/actions-causas-2026-12-17.json`) antes de crear la tarea.
+- [ ] P1 **radar-clock dejaba un job abierto hasta 110 min** esperando la CI y relanzándose.
+  - Arreglo: el job abre la PR con la App, activa el auto-merge y termina (30 min); el guardián cierra los radares de cualquier día. PR #2415.
+  - Verificación pendiente en la primera ejecución real: PR de la App, auto-merge, CI, deploy-pages, y cierre de #2397 y #2408.
+- [ ] P2 **Sin medición por etapas.** No sabemos cuánto se pierde en borrador, en la espera del verde, en update-branch, en reintentos o en cancelados.
+  - Arreglo: métricas por PR desde la timeline y los jobs por intento; lo que falte queda como «desconocido», nunca como 0. Comparar con los SLO cada día (pulso).
+  - Tarea: a0m (medición) y después la tarea de métricas.
+- [ ] P2 **Los tests no tocados pueden fallar por la combinación de dos PR.**
+  - Arreglo: herramienta de diagnóstico `fusion_recalculada.py` (ADR 0010, no es paso de la puerta). Tarea: e3.
+- [ ] P2 **Riesgo de la cola en serie:** a unos 35 min por candidato, salen 1,7 fusiones por hora.
+  - Arreglo: protección contra la inanición de la cabeza de cola en el controlador; medir con las métricas. Sin tarea hasta que el controlador esté en modo real.
+- [ ] P2 **actionlint y zizmor** dentro de jobs ya existentes, sin workflow nuevo.
+- [ ] P2 **Las PR en conflicto (DIRTY) se quedan paradas** sin que nadie las vea. Tarea: h1 (samuel). Pendiente: convertirlo en detección automática en el pulso.
+
 ## 16/12 (jefe13) — redirecciones/404 de samuel89 (PR #2352): decisiones del jefe
 - [ ] A) URL con mayúsculas → 404. NO tocar Cloudflare. (1) 404.html redirige en el navegador a la versión en minúsculas si existe (comprobar que funciona hoy); (2) contrato en la puerta de enlaces/SEO ya existente: ningún href/canonical/sitemap/og:url interno con mayúsculas en la ruta; arreglar en el builder de origen con test; (3) URL externas con mayúsculas que dan 404: impacto bajo, aceptadas. Estado: hecho en la PR jefe13 (404-redirect con minúsculas + contrato uppercase-path en check-internal-graph; 0 casos en origen). Pendiente CI/fusión.
 - [ ] B) data/bot-books.json (1.805 de 26.125 libros; regenerar entero ≈25 MB rompe test-book-finder). NO regenerar entero ni subir el tope. Rediseñar como índice compacto solo con los campos que se consumen (o troceado), generado por el builder de cada carga, consumidor y test-book-finder ajustados, contrato --check de cobertura total. Estado: hecho en la PR jefe13 (índice en 16 trozos, 26.125/26.125, 11,9 MB, publicado en recomendaciones/, --check de cobertura). Causa: data/ no se publicaba (404). Pendiente CI/fusión y despliegue del worker (David).
