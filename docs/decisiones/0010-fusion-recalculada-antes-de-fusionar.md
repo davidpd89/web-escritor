@@ -41,6 +41,28 @@ cambiado en un lado, frente a ficheros nuevos del otro lado. Puede ser el test d
 como aquí, o un test nuevo en main frente a ficheros de la PR. Ya pasó el 24/11 (#1564 y #1395, en la cabecera de
 `main-contratos.yml`) y el 25/11 (ADR 0008).
 
+## Estado 17/12
+
+Decisión del jefe tras revisarlo con GPT: este ADR queda como **herramienta de diagnóstico**, no como paso de la
+puerta. No se toca `.github/workflows/`. La garantía la dan el controlador en serie y strict del ADR 0008. Se
+entrega `scripts/fusion_recalculada.py <PR>`: fusiona la PR con el `origin/main` actual en un worktree temporal, corre
+los tests tocados por cualquiera de los dos lados y imprime un resumen. `tests/test_fusion_recalculada.py` reproduce el
+caso #2396 (verde sobre la fusión congelada, rojo contra el main actual).
+
+Por qué no es paso de la puerta (tres agujeros):
+
+1. **Carrera entre validación y fusión.** Aunque se recalcule segundos antes, otra PR puede cambiar main en ese
+   intervalo. `gh pr merge --match-head-commit` protege la cabeza de la PR, no la base esperada de main.
+2. **Tests no tocados que rompen por combinación.** Si una PR cambia `scripts/generar_catalogo.py` y otra
+   `config/catalogo.json`, `tests/test_catalogo.py` no cambia en ninguna: ambas pasan por separado y la combinación
+   falla. Elegir tests por diff no la ve.
+3. **Tope de 5 minutos.** Los tests lentos que no quepan solo darían aviso, lo que no garantiza la integración. Además
+   el job final `required-merge-gate` tiene `timeout-minutes: 5` y no cabe el checkout, la instalación, materializar y
+   los tests.
+
+Uso previsto: diagnosticar un rojo en main o una duda sobre una PR «verde con base vieja». Lo de los apartados
+Decisión y Consecuencias (paso en el job final, fase 1 en sombra) queda como diseño descartado por ahora.
+
 ## Alternativas
 
 1. **No hacer nada.** Sigue la red de después más `night-autorepair`. Coste: horas de main en rojo y PR ajenas rojas
@@ -117,7 +139,7 @@ siguen sobre la fusión congelada.
 
 ## Control automático
 
-Pendiente: vendrá con la implementación, en la PR que toque el workflow (la lleva el jefe, ADR 0008).
+Estado 17/12: sin paso en el workflow; solo el test de la herramienta y la lección.
 
 - `tests/test_fusion_recalculada.py` reproduce el caso #2396 en un repo git temporal:
   - base con `qa/a.mjs`;
